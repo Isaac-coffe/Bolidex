@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CARDS_PATH = ROOT / "data" / "cartes.json"
 SOURCES_DIR = ROOT / "data" / "sources"
 REPORT_PATH = ROOT / "data" / "rapport.md"
-USER_AGENT = "BolidexDataCollector/1.0 (personal collection app; contact repository owner)"
+USER_AGENT = "BolidexDataCollector/1.1 (https://github.com/Isaac-coffe/Bolidex; personal collection app) python-requests"
 REQUEST_PAUSE = 1.0
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -43,13 +43,35 @@ def plain_text(value):
     return html.unescape(" ".join(" ".join(parser.parts).split()))
 
 
+RETRY_STATUSES = {429, 500, 502, 503, 504}
+MAX_TRIES = 6
+
+
 def get(url, params=None):
-    try:
-        response = session.get(url, params=params, timeout=30)
-    finally:
+    """GET poli : pause entre requêtes, et nouvel essai si le serveur demande de ralentir."""
+    for attempt in range(MAX_TRIES):
+        try:
+            response = session.get(url, params=params, timeout=30)
+        except requests.RequestException:
+            response = None
         time.sleep(REQUEST_PAUSE)
-    response.raise_for_status()
-    return response
+        if response is not None and response.status_code not in RETRY_STATUSES:
+            response.raise_for_status()
+            return response
+        if attempt == MAX_TRIES - 1:
+            if response is None:
+                raise requests.ConnectionError(f"Échec réseau répété : {url}")
+            response.raise_for_status()
+        wait = 5 * (2 ** attempt)
+        if response is not None:
+            try:
+                wait = max(wait, int(response.headers.get("Retry-After", 0)))
+            except ValueError:
+                pass
+        wait = min(wait, 120)
+        code = response.status_code if response is not None else "réseau"
+        print(f"  … {code}, nouvel essai dans {wait} s", flush=True)
+        time.sleep(wait)
 
 
 def get_json(url, params=None):
@@ -419,121 +441,128 @@ def recover(brand):
     used_images = {unquote(card.get("sources", {}).get("image", "")).rsplit("File:", 1)[-1].replace("_", " ")
                    for card in cards if card.get("image")}
 
+    echecs = []
     for row in rows:
-        card_id = (row.get("id") or "").strip()
-        if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", card_id):
-            raise ValueError(f"Identifiant de carte invalide dans {source_path.name} : {card_id!r}")
-        card = by_id.get(card_id)
-        if not card:
-            print(f"Carte absente de cartes.json, ligne ignorée : {row.get('id')}", file=sys.stderr)
-            continue
-        if card.get("verifie") is True:
-            print(f"Carte vérifiée, inchangée : {card['id']}")
-            continue
-        article_source = wikipedia_url(row.get("wiki_fr"), "fr") or wikipedia_url(row.get("wiki_en"), "en")
-        for field in ("nom", "wiki_fr", "wiki_en"):
-            fill(card, field, (row.get(field) or "").strip(), article_source)
+        try:
+            card_id = (row.get("id") or "").strip()
+            if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", card_id):
+                raise ValueError(f"Identifiant de carte invalide dans {source_path.name} : {card_id!r}")
+            card = by_id.get(card_id)
+            if not card:
+                print(f"Carte absente de cartes.json, ligne ignorée : {row.get('id')}", file=sys.stderr)
+                continue
+            if card.get("verifie") is True:
+                print(f"Carte vérifiée, inchangée : {card['id']}")
+                continue
+            article_source = wikipedia_url(row.get("wiki_fr"), "fr") or wikipedia_url(row.get("wiki_en"), "en")
+            for field in ("nom", "wiki_fr", "wiki_en"):
+                fill(card, field, (row.get(field) or "").strip(), article_source)
 
-        qid = (card.get("wikidata") or row.get("wikidata") or "").strip()
-        if not qid:
-            qid = qid_from_wikipedia(row.get("wiki_fr"), "fr")
-        if not qid:
-            qid = qid_from_wikipedia(row.get("wiki_en"), "en")
-        if not qid or not re.fullmatch(r"Q\d+", qid):
-            print(f"QID introuvable pour {card['id']}", file=sys.stderr)
-            continue
-        fill(card, "wikidata", qid, source_url(qid))
-        qid = card["wikidata"]
-        entity = entity_data(qid)
-        if not entity:
-            print(f"Entité Wikidata introuvable : {qid}", file=sys.stderr)
-            continue
-        base_url = source_url(qid)
+            qid = (card.get("wikidata") or row.get("wikidata") or "").strip()
+            if not qid:
+                qid = qid_from_wikipedia(row.get("wiki_fr"), "fr")
+            if not qid:
+                qid = qid_from_wikipedia(row.get("wiki_en"), "en")
+            if not qid or not re.fullmatch(r"Q\d+", qid):
+                print(f"QID introuvable pour {card['id']}", file=sys.stderr)
+                continue
+            fill(card, "wikidata", qid, source_url(qid))
+            qid = card["wikidata"]
+            entity = entity_data(qid)
+            if not entity:
+                print(f"Entité Wikidata introuvable : {qid}", file=sys.stderr)
+                continue
+            base_url = source_url(qid)
 
-        country_ids = [entity_id(value) for value in claim_values(entity, "P495")]
-        if country_ids and is_missing(card.get("pays")):
-            country = label_for(country_ids[0])
-            fill(card, "pays", country, source_url(qid, "P495"))
+            country_ids = [entity_id(value) for value in claim_values(entity, "P495")]
+            if country_ids and is_missing(card.get("pays")):
+                country = label_for(country_ids[0])
+                fill(card, "pays", country, source_url(qid, "P495"))
 
-        manufacturer_ids = [entity_id(value) for value in claim_values(entity, "P176")]
-        manufacturer_ids = [value for value in manufacturer_ids if value]
-        manufacturer_id = manufacturer_ids[0] if manufacturer_ids else ""
-        if manufacturer_id and is_missing(card.get("marque")):
-            fill(card, "marque", label_for(manufacturer_id), source_url(qid, "P176"))
+            manufacturer_ids = [entity_id(value) for value in claim_values(entity, "P176")]
+            manufacturer_ids = [value for value in manufacturer_ids if value]
+            manufacturer_id = manufacturer_ids[0] if manufacturer_ids else ""
+            if manufacturer_id and is_missing(card.get("marque")):
+                fill(card, "marque", label_for(manufacturer_id), source_url(qid, "P176"))
 
-        start_property = "P571" if claim_values(entity, "P571") else "P2031"
-        start_years = [year_from_time(value) for value in claim_values(entity, start_property)]
-        start_years = [year for year in start_years if year is not None]
-        if start_years:
-            fill(card, "debut", min(start_years), source_url(qid, start_property))
-        end_years = [year_from_time(value) for value in claim_values(entity, "P2032")]
-        end_years = [year for year in end_years if year is not None]
-        if end_years and card.get("fin") == "":
-            fill(card, "fin", max(end_years), source_url(qid, "P2032"))
+            start_property = "P571" if claim_values(entity, "P571") else "P2031"
+            start_years = [year_from_time(value) for value in claim_values(entity, start_property)]
+            start_years = [year for year in start_years if year is not None]
+            if start_years:
+                fill(card, "debut", min(start_years), source_url(qid, start_property))
+            end_years = [year_from_time(value) for value in claim_values(entity, "P2032")]
+            end_years = [year for year in end_years if year is not None]
+            if end_years and card.get("fin") == "":
+                fill(card, "fin", max(end_years), source_url(qid, "P2032"))
 
-        fill_claim(card, entity, qid, "puissance", "P2109",
-                   lambda item, prop: numeric_values(item, prop, "power"))
-        fill_claim(card, entity, qid, "vmax", "P2052",
-                   lambda item, prop: numeric_values(item, prop, "speed"))
-        fill_claim(card, entity, qid, "poids", "P2067",
-                   lambda item, prop: numeric_values(item, prop, "mass"))
-        production = numeric_values(entity, "P1092", "count")
-        if production:
-            fill(card, "prod", production[0], source_url(qid, "P1092"))
+            fill_claim(card, entity, qid, "puissance", "P2109",
+                       lambda item, prop: numeric_values(item, prop, "power"))
+            fill_claim(card, entity, qid, "vmax", "P2052",
+                       lambda item, prop: numeric_values(item, prop, "speed"))
+            fill_claim(card, entity, qid, "poids", "P2067",
+                       lambda item, prop: numeric_values(item, prop, "mass"))
+            production = numeric_values(entity, "P1092", "count")
+            if production:
+                fill(card, "prod", production[0], source_url(qid, "P1092"))
 
-        score = card.setdefault("scoreRarete", {})
-        if is_missing(score.get("langues")) or is_missing(score.get("vues12m")):
-            update_score(card, entity, row)
+            score = card.setdefault("scoreRarete", {})
+            if is_missing(score.get("langues")) or is_missing(score.get("vues12m")):
+                update_score(card, entity, row)
 
-        forced_image = (row.get("image_commons") or "").strip()
-        if forced_image.lower().startswith("file:") or forced_image.lower().startswith("fichier:"):
-            forced_image = forced_image.split(":", 1)[1]
-        image_values = [forced_image] if forced_image else claim_values(entity, "P18")
-        if image_values and not forced_image and image_values[0].replace("_", " ") in used_images:
-            print(f"Photo déjà utilisée par une autre carte, ignorée pour {card['id']} : {image_values[0]}", file=sys.stderr)
-            image_values = []
-        if is_missing(card.get("image")) and image_values:
-            image = download_vehicle_image(card, image_values[0])
-            if image:
-                card["image"] = image["image"]
-                credit = card.setdefault("credit_image", {})
-                for key, value in image["credit"].items():
-                    if is_missing(credit.get(key)):
-                        credit[key] = value
-                sources = card.setdefault("sources", {})
-                sources["image"] = image["source"]
-                sources["credit_image"] = image["source"]
-                used_images.add(image_values[0].replace("_", " "))
-                if forced_image:
-                    card.pop("image_a_verifier", None)
-                else:
-                    card["image_a_verifier"] = True
-
-        if manufacturer_id:
-            if manufacturer_id not in logo_cache:
-                manufacturer = entity_data(manufacturer_id)
-                logo_values = claim_values(manufacturer, "P154")
-                if logo_values:
-                    logo_brand = card.get("marque") or label_for(manufacturer_id)
-                    if logo_brand:
-                        logo_cache[manufacturer_id] = download_logo(logo_values[0], filename_slug(logo_brand))
+            forced_image = (row.get("image_commons") or "").strip()
+            if forced_image.lower().startswith("file:") or forced_image.lower().startswith("fichier:"):
+                forced_image = forced_image.split(":", 1)[1]
+            image_values = [forced_image] if forced_image else claim_values(entity, "P18")
+            if image_values and not forced_image and image_values[0].replace("_", " ") in used_images:
+                print(f"Photo déjà utilisée par une autre carte, ignorée pour {card['id']} : {image_values[0]}", file=sys.stderr)
+                image_values = []
+            if is_missing(card.get("image")) and image_values:
+                image = download_vehicle_image(card, image_values[0])
+                if image:
+                    card["image"] = image["image"]
+                    credit = card.setdefault("credit_image", {})
+                    for key, value in image["credit"].items():
+                        if is_missing(credit.get(key)):
+                            credit[key] = value
+                    sources = card.setdefault("sources", {})
+                    sources["image"] = image["source"]
+                    sources["credit_image"] = image["source"]
+                    used_images.add(image_values[0].replace("_", " "))
+                    if forced_image:
+                        card.pop("image_a_verifier", None)
                     else:
-                        print(f"Nom de marque introuvable pour le logo {manufacturer_id}", file=sys.stderr)
-                        logo_cache[manufacturer_id] = None
-                else:
-                    logo_cache[manufacturer_id] = None
-            logo = logo_cache[manufacturer_id]
-            if logo:
-                fill(card, "logo", logo["image"], logo["source"])
-                credit = card.setdefault("credit_logo", {})
-                for key, value in logo["credit"].items():
-                    if is_missing(credit.get(key)):
-                        credit[key] = value
-                sources = card.setdefault("sources", {})
-                sources["logo"] = logo["source"]
-                sources["credit_logo"] = logo["source"]
+                        card["image_a_verifier"] = True
 
-        print(f"Traité : {card['id']} ({base_url})")
+            if manufacturer_id:
+                if manufacturer_id not in logo_cache:
+                    manufacturer = entity_data(manufacturer_id)
+                    logo_values = claim_values(manufacturer, "P154")
+                    if logo_values:
+                        logo_brand = card.get("marque") or label_for(manufacturer_id)
+                        if logo_brand:
+                            logo_cache[manufacturer_id] = download_logo(logo_values[0], filename_slug(logo_brand))
+                        else:
+                            print(f"Nom de marque introuvable pour le logo {manufacturer_id}", file=sys.stderr)
+                            logo_cache[manufacturer_id] = None
+                    else:
+                        logo_cache[manufacturer_id] = None
+                logo = logo_cache[manufacturer_id]
+                if logo:
+                    fill(card, "logo", logo["image"], logo["source"])
+                    credit = card.setdefault("credit_logo", {})
+                    for key, value in logo["credit"].items():
+                        if is_missing(credit.get(key)):
+                            credit[key] = value
+                    sources = card.setdefault("sources", {})
+                    sources["logo"] = logo["source"]
+                    sources["credit_logo"] = logo["source"]
+
+            print(f"Traité : {card['id']} ({base_url})")
+        except requests.RequestException as error:
+            echecs.append(row.get("id"))
+            print(f"Échec réseau pour {row.get('id')} ({error}), carte laissée telle quelle", file=sys.stderr)
+    if echecs:
+        print(f"{len(echecs)} carte(s) non traitées à cause du réseau : {', '.join(echecs)}", file=sys.stderr)
 
     CARDS_PATH.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     write_report(cards)
