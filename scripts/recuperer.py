@@ -1,0 +1,505 @@
+#!/usr/bin/env python3
+"""Complète les fiches depuis Wikidata et Wikimedia Commons sans remplacer les saisies."""
+
+import csv
+import html
+import json
+import re
+import sys
+import time
+import unicodedata
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import parse_qs, quote, unquote, urlparse
+
+import requests
+
+
+ROOT = Path(__file__).resolve().parents[1]
+CARDS_PATH = ROOT / "data" / "cartes.json"
+SOURCES_DIR = ROOT / "data" / "sources"
+REPORT_PATH = ROOT / "data" / "rapport.md"
+USER_AGENT = "BolidexDataCollector/1.0 (personal collection app; contact repository owner)"
+REQUEST_PAUSE = 1.0
+WIKIDATA_API = "https://www.wikidata.org/w/api.php"
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+session = requests.Session()
+session.headers.update({"User-Agent": USER_AGENT})
+
+
+class TextOnly(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+
+    def handle_data(self, data):
+        self.parts.append(data)
+
+
+def plain_text(value):
+    parser = TextOnly()
+    parser.feed(value or "")
+    return html.unescape(" ".join(" ".join(parser.parts).split()))
+
+
+def get(url, params=None):
+    try:
+        response = session.get(url, params=params, timeout=30)
+    finally:
+        time.sleep(REQUEST_PAUSE)
+    response.raise_for_status()
+    return response
+
+
+def get_json(url, params=None):
+    return get(url, params).json()
+
+
+def is_missing(value):
+    return value is None or value == "" or value == []
+
+
+def fill(card, field, value, source):
+    if is_missing(value) or not is_missing(card.get(field)):
+        return False
+    card[field] = value
+    card.setdefault("sources", {})[field] = source
+    return True
+
+
+def claim_values(entity, prop):
+    values = []
+    for statement in entity.get("claims", {}).get(prop, []):
+        value = statement.get("mainsnak", {}).get("datavalue", {}).get("value")
+        if value is not None:
+            values.append(value)
+    return values
+
+
+def entity_id(value):
+    if isinstance(value, dict):
+        return value.get("id")
+    return None
+
+
+def year_from_time(value):
+    if not isinstance(value, dict):
+        return None
+    match = re.match(r"^[+-]?(\d{4,})-", value.get("time", ""))
+    return int(match.group(1)) if match else None
+
+
+def numeric_values(entity, prop, kind):
+    values = []
+    for raw in claim_values(entity, prop):
+        if not isinstance(raw, dict) or "amount" not in raw:
+            continue
+        try:
+            amount = float(raw["amount"])
+        except (TypeError, ValueError):
+            continue
+        unit = raw.get("unit", "")
+        if kind == "power":
+            if unit.endswith("/Q79739"):
+                amount *= 1.3596216173
+            elif unit.endswith("/Q25269"):
+                amount /= 735.49875
+        elif kind == "speed":
+            if unit.endswith("/Q182429"):
+                amount *= 3.6
+        elif kind == "mass":
+            if unit.endswith("/Q41803"):
+                amount /= 1000
+            elif unit.endswith("/Q191118"):
+                amount *= 1000
+        values.append(round(amount))
+    return sorted(set(values))[:2]
+
+
+def article_title(value):
+    value = (value or "").strip()
+    if value.startswith("http"):
+        parsed = urlparse(value)
+        if "/wiki/" in parsed.path:
+            return unquote(parsed.path.split("/wiki/", 1)[1]).replace("_", " ")
+        return parse_qs(parsed.query).get("title", [value])[0].replace("_", " ")
+    return value.replace("_", " ")
+
+
+def qid_from_wikipedia(value, language):
+    title = article_title(value)
+    if not title:
+        return None
+    data = get_json(WIKIDATA_API, {
+        "action": "wbgetentities",
+        "sites": f"{language}wiki",
+        "titles": title,
+        "props": "info",
+        "format": "json",
+    })
+    for qid, entity in data.get("entities", {}).items():
+        if re.fullmatch(r"Q\d+", qid) and "missing" not in entity:
+            return qid
+    return None
+
+
+def entity_data(qid):
+    payload = get_json(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json")
+    return payload.get("entities", {}).get(qid, {})
+
+
+def label_for(qid, language="fr"):
+    if not qid:
+        return ""
+    data = get_json(WIKIDATA_API, {
+        "action": "wbgetentities",
+        "ids": qid,
+        "props": "labels",
+        "languages": f"{language}|en",
+        "format": "json",
+    })
+    labels = data.get("entities", {}).get(qid, {}).get("labels", {})
+    return labels.get(language, labels.get("en", {})).get("value", "")
+
+
+def source_url(qid, prop=None):
+    return f"https://www.wikidata.org/wiki/{qid}" + (f"#{prop}" if prop else "")
+
+
+def wikipedia_url(value, language):
+    value = (value or "").strip()
+    if value.startswith("http"):
+        return value
+    title = quote(article_title(value).replace(" ", "_"), safe="()'")
+    return f"https://{language}.wikipedia.org/wiki/{title}" if title else ""
+
+
+def license_is_free(name):
+    normalized = plain_text(name).strip().lower()
+    if "public domain" in normalized or "domaine public" in normalized:
+        return True
+    return bool(re.match(r"^cc0(?:\s|$)", normalized) or
+                re.match(r"^cc by(?:-sa)?(?:\s|$)", normalized))
+
+
+def commons_file(filename, width=None):
+    params = {
+        "action": "query",
+        "titles": f"File:{filename}",
+        "prop": "imageinfo",
+        "iiprop": "url|extmetadata",
+        "format": "json",
+    }
+    if width:
+        params["iiurlwidth"] = width
+    data = get_json(COMMONS_API, params)
+    pages = data.get("query", {}).get("pages", {})
+    page = next(iter(pages.values()), {})
+    info = (page.get("imageinfo") or [None])[0]
+    if not info:
+        return None
+    metadata = info.get("extmetadata", {})
+    license_name = plain_text(metadata.get("LicenseShortName", {}).get("value", ""))
+    if not license_is_free(license_name):
+        print(f"Licence non libre, fichier ignoré : {filename} ({license_name or 'inconnue'})", file=sys.stderr)
+        return None
+    return {
+        "info": info,
+        "auteur": plain_text(metadata.get("Artist", {}).get("value", "")),
+        "licence": license_name,
+        "lien": info.get("descriptionurl", ""),
+    }
+
+
+def download_vehicle_image(card, filename):
+    try:
+        commons = commons_file(filename, width=800)
+    except requests.RequestException as error:
+        print(f"Photo Commons indisponible pour {card['id']} : {error}", file=sys.stderr)
+        return None
+    if not commons:
+        return None
+    info = commons["info"]
+    try:
+        response = get(info.get("thumburl") or info["url"])
+    except requests.RequestException as error:
+        print(f"Téléchargement de la photo impossible pour {card['id']} : {error}", file=sys.stderr)
+        return None
+    if response.headers.get("Content-Type", "").split(";", 1)[0].lower() != "image/jpeg":
+        print(f"Miniature non JPEG, image ignorée : {filename}", file=sys.stderr)
+        return None
+    path = ROOT / "images" / "voitures" / f"{card['id']}.jpg"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(response.content)
+    return {
+        "image": f"images/voitures/{card['id']}.jpg",
+        "credit": {"auteur": commons["auteur"], "licence": commons["licence"], "lien": commons["lien"]},
+        "source": commons["lien"] or info.get("descriptionurl", ""),
+    }
+
+
+def download_logo(filename, manufacturer_id):
+    try:
+        commons = commons_file(filename, width=800)
+    except requests.RequestException as error:
+        print(f"Logo Commons indisponible pour {manufacturer_id} : {error}", file=sys.stderr)
+        return None
+    if not commons:
+        return None
+    info = commons["info"]
+    url = info.get("url", "")
+    suffix = ".svg" if url.lower().split("?", 1)[0].endswith(".svg") else ".png"
+    try:
+        response = get(url)
+    except requests.RequestException as error:
+        print(f"Téléchargement du logo impossible pour {manufacturer_id} : {error}", file=sys.stderr)
+        return None
+    content_type = response.headers.get("Content-Type", "").split(";", 1)[0].lower()
+    if suffix == ".svg" and content_type not in ("image/svg+xml", "text/xml", "application/xml", "application/octet-stream"):
+        suffix = ""
+    elif suffix == ".png" and content_type != "image/png":
+        suffix = ""
+    if not suffix:
+        print(f"Format de logo non pris en charge : {filename}", file=sys.stderr)
+        return None
+    path = ROOT / "images" / "logos" / f"{manufacturer_id}{suffix}"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(response.content)
+    return {
+        "image": f"images/logos/{manufacturer_id}{suffix}",
+        "credit": {"auteur": commons["auteur"], "licence": commons["licence"], "lien": commons["lien"]},
+        "source": commons["lien"],
+    }
+
+
+def date_range():
+    today = datetime.now(timezone.utc).date()
+    end = today.replace(day=1) - timedelta(days=1)
+    month = end.month - 11
+    year = end.year
+    while month <= 0:
+        month += 12
+        year -= 1
+    start = end.replace(year=year, month=month, day=1)
+    return start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
+
+
+def pageviews(row):
+    for language, value in (("fr", row.get("wiki_fr")), ("en", row.get("wiki_en"))):
+        title = article_title(value)
+        if not title:
+            continue
+        start, end = date_range()
+        project = f"{language}.wikipedia.org"
+        article = quote(title.replace(" ", "_"), safe="")
+        url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
+               f"{project}/all-access/user/{article}/monthly/{start}/{end}")
+        try:
+            data = get_json(url)
+        except requests.RequestException as error:
+            print(f"Vues Wikimedia indisponibles pour {title} : {error}", file=sys.stderr)
+            continue
+        return sum(item.get("views", 0) for item in data.get("items", [])), url
+    return None
+
+
+def language_count(entity):
+    excluded = {"commonswiki", "metawiki", "specieswiki", "wikidatawiki"}
+    return sum(1 for site in entity.get("sitelinks", {})
+               if site.endswith("wiki") and site not in excluded)
+
+
+def filename_slug(value):
+    normalized = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
+    slug = re.sub(r"[^a-z0-9]+", "-", normalized.lower()).strip("-")
+    if not slug:
+        raise ValueError(f"Nom de marque invalide pour un fichier logo : {value!r}")
+    return slug
+
+
+def update_score(card, entity, row):
+    score = card.setdefault("scoreRarete", {})
+    if is_missing(score.get("langues")):
+        score["langues"] = language_count(entity)
+        card.setdefault("sources", {})["scoreRarete.langues"] = source_url(card["wikidata"])
+    if is_missing(score.get("vues12m")):
+        result = pageviews(row)
+        if result is not None:
+            views, url = result
+            score["vues12m"] = views
+            card.setdefault("sources", {})["scoreRarete.vues12m"] = url
+
+
+def fill_claim(card, entity, qid, field, prop, convert):
+    if not is_missing(card.get(field)):
+        return
+    values = convert(entity, prop)
+    if values:
+        fill(card, field, values, source_url(qid, prop))
+
+
+def missing_fields(card):
+    fields = [
+        "marque", "pays", "nom", "modele", "code", "debut", "fin", "cat", "carro",
+        "energie", "puissance", "couple", "vmax", "acc", "poids",
+        "prod", "moteur", "position", "trans", "boite", "histo", "info",
+        "rar", "wiki_fr", "wiki_en", "wikidata", "image",
+    ]
+    missing = [field for field in fields if is_missing(card.get(field))
+               and not (field == "fin" and card.get("fin") is None)]
+    credit = card.get("credit_image") or {}
+    if not all(credit.get(key) for key in ("auteur", "licence", "lien")):
+        missing.append("credit_image")
+    score = card.get("scoreRarete") or {}
+    missing.extend(f"scoreRarete.{key}" for key in ("langues", "vues12m")
+                   if score.get(key) is None)
+    return missing
+
+
+def write_report(cards):
+    lines = ["# Rapport de complétude", "",
+             "Champs encore vides après la dernière récupération (les valeurs manuelles sont conservées).", ""]
+    for card in cards:
+        missing = missing_fields(card)
+        lines.append(f"- **{card.get('id', 'sans identifiant')} — {card.get('nom') or 'Sans nom'}** : "
+                     + (", ".join(f"`{field}`" for field in missing) if missing else "aucun champ manquant"))
+    REPORT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def recover(brand):
+    if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", brand):
+        raise ValueError("Le nom de marque doit contenir uniquement des lettres minuscules, chiffres, tirets ou underscores.")
+    source_path = SOURCES_DIR / f"{brand}.csv"
+    if not source_path.is_file():
+        raise FileNotFoundError(f"Fichier source introuvable : {source_path.relative_to(ROOT)}")
+
+    with source_path.open(encoding="utf-8-sig", newline="") as stream:
+        reader = csv.DictReader(stream)
+        required = {"id", "nom", "wiki_fr", "wiki_en", "wikidata"}
+        if not reader.fieldnames or not required.issubset(reader.fieldnames):
+            raise ValueError(f"Le CSV doit contenir les colonnes : {', '.join(sorted(required))}")
+        rows = list(reader)
+
+    cards = json.loads(CARDS_PATH.read_text(encoding="utf-8"))
+    by_id = {card["id"]: card for card in cards}
+    logo_cache = {}
+
+    for row in rows:
+        card_id = (row.get("id") or "").strip()
+        if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", card_id):
+            raise ValueError(f"Identifiant de carte invalide dans {source_path.name} : {card_id!r}")
+        card = by_id.get(card_id)
+        if not card:
+            print(f"Carte absente de cartes.json, ligne ignorée : {row.get('id')}", file=sys.stderr)
+            continue
+        if card.get("verifie") is True:
+            print(f"Carte vérifiée, inchangée : {card['id']}")
+            continue
+        article_source = wikipedia_url(row.get("wiki_fr"), "fr") or wikipedia_url(row.get("wiki_en"), "en")
+        for field in ("nom", "wiki_fr", "wiki_en"):
+            fill(card, field, (row.get(field) or "").strip(), article_source)
+
+        qid = (card.get("wikidata") or row.get("wikidata") or "").strip()
+        if not qid:
+            qid = qid_from_wikipedia(row.get("wiki_fr"), "fr")
+        if not qid:
+            qid = qid_from_wikipedia(row.get("wiki_en"), "en")
+        if not qid or not re.fullmatch(r"Q\d+", qid):
+            print(f"QID introuvable pour {card['id']}", file=sys.stderr)
+            continue
+        fill(card, "wikidata", qid, source_url(qid))
+        qid = card["wikidata"]
+        entity = entity_data(qid)
+        if not entity:
+            print(f"Entité Wikidata introuvable : {qid}", file=sys.stderr)
+            continue
+        base_url = source_url(qid)
+
+        country_ids = [entity_id(value) for value in claim_values(entity, "P495")]
+        if country_ids and is_missing(card.get("pays")):
+            country = label_for(country_ids[0])
+            fill(card, "pays", country, source_url(qid, "P495"))
+
+        manufacturer_ids = [entity_id(value) for value in claim_values(entity, "P176")]
+        manufacturer_ids = [value for value in manufacturer_ids if value]
+        manufacturer_id = manufacturer_ids[0] if manufacturer_ids else ""
+        if manufacturer_id and is_missing(card.get("marque")):
+            fill(card, "marque", label_for(manufacturer_id), source_url(qid, "P176"))
+
+        start_property = "P571" if claim_values(entity, "P571") else "P2031"
+        start_years = [year_from_time(value) for value in claim_values(entity, start_property)]
+        start_years = [year for year in start_years if year is not None]
+        if start_years:
+            fill(card, "debut", min(start_years), source_url(qid, start_property))
+        end_years = [year_from_time(value) for value in claim_values(entity, "P2032")]
+        end_years = [year for year in end_years if year is not None]
+        if end_years and card.get("fin") == "":
+            fill(card, "fin", max(end_years), source_url(qid, "P2032"))
+
+        fill_claim(card, entity, qid, "puissance", "P2109",
+                   lambda item, prop: numeric_values(item, prop, "power"))
+        fill_claim(card, entity, qid, "vmax", "P2052",
+                   lambda item, prop: numeric_values(item, prop, "speed"))
+        fill_claim(card, entity, qid, "poids", "P2067",
+                   lambda item, prop: numeric_values(item, prop, "mass"))
+        production = numeric_values(entity, "P1092", "count")
+        if production:
+            fill(card, "prod", production[0], source_url(qid, "P1092"))
+
+        score = card.setdefault("scoreRarete", {})
+        if is_missing(score.get("langues")) or is_missing(score.get("vues12m")):
+            update_score(card, entity, row)
+
+        image_values = claim_values(entity, "P18")
+        if is_missing(card.get("image")) and image_values:
+            image = download_vehicle_image(card, image_values[0])
+            if image:
+                card["image"] = image["image"]
+                credit = card.setdefault("credit_image", {})
+                for key, value in image["credit"].items():
+                    if is_missing(credit.get(key)):
+                        credit[key] = value
+                sources = card.setdefault("sources", {})
+                sources["image"] = image["source"]
+                sources["credit_image"] = image["source"]
+
+        if manufacturer_id:
+            if manufacturer_id not in logo_cache:
+                manufacturer = entity_data(manufacturer_id)
+                logo_values = claim_values(manufacturer, "P154")
+                if logo_values:
+                    logo_brand = card.get("marque") or label_for(manufacturer_id)
+                    if logo_brand:
+                        logo_cache[manufacturer_id] = download_logo(logo_values[0], filename_slug(logo_brand))
+                    else:
+                        print(f"Nom de marque introuvable pour le logo {manufacturer_id}", file=sys.stderr)
+                        logo_cache[manufacturer_id] = None
+                else:
+                    logo_cache[manufacturer_id] = None
+            logo = logo_cache[manufacturer_id]
+            if logo:
+                fill(card, "logo", logo["image"], logo["source"])
+                credit = card.setdefault("credit_logo", {})
+                for key, value in logo["credit"].items():
+                    if is_missing(credit.get(key)):
+                        credit[key] = value
+                sources = card.setdefault("sources", {})
+                sources["logo"] = logo["source"]
+                sources["credit_logo"] = logo["source"]
+
+        print(f"Traité : {card['id']} ({base_url})")
+
+    CARDS_PATH.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_report(cards)
+    print(f"Rapport écrit : {REPORT_PATH.relative_to(ROOT)}")
+
+
+def main():
+    if len(sys.argv) != 2:
+        raise SystemExit("Usage : python scripts/recuperer.py <marque>")
+    recover(sys.argv[1].strip().lower())
+
+
+if __name__ == "__main__":
+    main()

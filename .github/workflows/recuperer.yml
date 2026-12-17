@@ -1,0 +1,52 @@
+name: Récupérer les données
+
+on:
+  workflow_dispatch:
+    inputs:
+      marque:
+        description: Marque correspondant à data/sources/<marque>.csv
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  recuperer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Installer requests
+        run: python -m pip install requests
+      - name: Récupérer les données Wikidata et Commons
+        env:
+          MARQUE: ${{ inputs.marque }}
+        run: python scripts/recuperer.py "$MARQUE"
+      - name: Ouvrir une pull request de relecture
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: donnees/recuperation
+          delete-branch: true
+          commit-message: "Données : mise à jour de ${{ inputs.marque }}"
+          title: "Données : mise à jour de ${{ inputs.marque }}"
+          body: |
+            Mise à jour automatisée à partir de Wikidata et Wikimedia Commons.
+
+            Pages : https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+
+            À vérifier avant fusion :
+            - les valeurs et leurs sources dans `data/cartes.json` ;
+            - les crédits et licences des images dans `images/` ;
+            - les champs manquants dans `data/rapport.md` ;
+            - les cartes vérifiées et leur rareté, qui ne sont jamais modifiées automatiquement.
+          add-paths: |
+            data/cartes.json
+            data/rapport.md
+            images/voitures/
+            images/logos/
