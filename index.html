@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolidex</title>
+<meta name="claude:search" content="Bolidex est un catalogue de cartes de voitures à collectionner, ici en prototype avec treize Porsche. On filtre et trie les cartes par rareté, catégorie, époque ou performances, on les ouvre en grand et on les retourne pour lire la fiche technique. Un écran de marques façon jeu de course permet de choisir un constructeur. Le style rappelle les cartes holographiques à collectionner, sur fond sombre avec des cadres métalliques par rareté.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/app.css">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#0c0d11">
+  <link rel="icon" href="./images/icon-192.png">
+</head>
+<body>
+
+
+<header>
+<div class="ht"><h1>Bolidex</h1>
+<div class="hud" id="hud"></div>
+<p class="sub-note">Prototype · données saisies à la main et à vérifier</p></div>
+<button class="mq" id="brands-btn"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></g></svg><span><small>Marque</small><b id="mq-cur">Toutes</b></span></button>
+</header>
+<div class="bar"><div class="bar-in">
+<input id="q" type="search" placeholder="Rechercher un modèle…" aria-label="Rechercher">
+<select id="f-cat" aria-label="Catégorie"><option value="">Toutes catégories</option></select>
+<select id="f-trans" aria-label="Transmission"><option value="">Toutes transmissions</option></select>
+<select id="f-epoque" aria-label="Époque"><option value="">Toutes époques</option></select>
+<select id="sort" aria-label="Trier par"><option value="num">Tri : numéro</option><option value="annee">Tri : année</option><option value="puissance">Tri : puissance</option><option value="vmax">Tri : Vmax</option><option value="acc">Tri : 0-100</option><option value="poids">Tri : poids</option><option value="prod">Tri : production</option><option value="rar">Tri : rareté</option><option value="nom">Tri : nom</option></select>
+<button class="dir-btn" id="dir" aria-label="Ordre du tri"></button>
+<button class="fav-btn" id="favs" aria-pressed="false">★ Favoris</button>
+<div class="rars" id="rars" role="group" aria-label="Rareté"></div>
+<div class="active" id="active"></div>
+</div></div>
+
+
+<main>
+<div class="sec" id="count"></div>
+<p class="empty" id="load-error" hidden role="alert"></p>
+<div class="grid" id="grid"></div>
+<p class="empty" id="empty" hidden>Aucune carte ne correspond à ces filtres.</p>
+</main>
+
+
+<div class="bs" id="bs" hidden role="dialog" aria-modal="true" aria-label="Choisir une marque">
+<div class="bs-bg"></div>
+<div class="bs-in">
+<div class="bs-head"><h2>Marques</h2><button class="x" id="bs-close" aria-label="Fermer">✕</button></div>
+<p class="bs-note">Les logos officiels viendront de Wikimedia Commons ; les marques grisées arriveront avec les prochaines bases.</p>
+<div class="bgrid" id="bgrid"></div>
+</div>
+</div>
+
+
+<div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-label="Carte">
+<div class="stage" id="stage"><div class="flip" id="flip"><div class="flip-in" id="flipin"></div></div></div>
+<div class="ctrl">
+<button id="prev" aria-label="Carte précédente">←</button>
+<button id="turn">Retourner</button>
+<button id="star" aria-label="Ajouter aux favoris">☆</button>
+<button id="next" aria-label="Carte suivante">→</button>
+<button id="close" aria-label="Fermer">✕</button>
+</div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="iris" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ee7ff"/><stop offset=".35" stop-color="#a77bff"/><stop offset=".7" stop-color="#ff6ad5"/><stop offset="1" stop-color="#ffd36a"/></linearGradient></defs></svg>
+
+<script src="./js/app.js" defer></script>
+</body>
+</html>
