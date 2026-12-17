@@ -90,7 +90,29 @@ def year_from_time(value):
     return int(match.group(1)) if match else None
 
 
+# Conversion vers les unités des cartes. Les unités sont reconnues par leur nom anglais
+# sur Wikidata (plus sûr que des numéros d'éléments recopiés à la main).
+UNIT_FACTORS = {
+    "power": {"kilowatt": 1.3596216173, "watt": 0.0013596216173, "metric horsepower": 1.0,
+              "horsepower": 1.0138696654, "mechanical horsepower": 1.0138696654},
+    "speed": {"kilometre per hour": 1.0, "metre per second": 3.6, "mile per hour": 1.609344},
+    "mass": {"kilogram": 1.0, "gram": 0.001, "tonne": 1000.0, "pound": 0.45359237},
+}
+unit_label_cache = {}
+ignored_units = []
+
+
+def unit_label(unit_url):
+    qid = unit_url.rsplit("/", 1)[-1]
+    if not re.fullmatch(r"Q\d+", qid):
+        return ""
+    if qid not in unit_label_cache:
+        unit_label_cache[qid] = label_for(qid, "en").strip().lower()
+    return unit_label_cache[qid]
+
+
 def numeric_values(entity, prop, kind):
+    """Renvoie [valeur] ou [min, max] dans l'unité des cartes ; ignore les unités inconnues."""
     values = []
     for raw in claim_values(entity, prop):
         if not isinstance(raw, dict) or "amount" not in raw:
@@ -100,21 +122,22 @@ def numeric_values(entity, prop, kind):
         except (TypeError, ValueError):
             continue
         unit = raw.get("unit", "")
-        if kind == "power":
-            if unit.endswith("/Q79739"):
-                amount *= 1.3596216173
-            elif unit.endswith("/Q25269"):
-                amount /= 735.49875
-        elif kind == "speed":
-            if unit.endswith("/Q182429"):
-                amount *= 3.6
-        elif kind == "mass":
-            if unit.endswith("/Q41803"):
-                amount /= 1000
-            elif unit.endswith("/Q191118"):
-                amount *= 1000
+        if kind == "count":
+            if unit not in ("", "1"):
+                ignored_units.append(f"{entity.get('id', '?')} {prop} : unité inattendue pour un nombre ({unit})")
+                continue
+        else:
+            label = unit_label(unit) if unit not in ("", "1") else ""
+            factor = UNIT_FACTORS[kind].get(label)
+            if factor is None:
+                ignored_units.append(f"{entity.get('id', '?')} {prop} : {raw['amount']} {label or 'sans unité'} (ignoré)")
+                continue
+            amount *= factor
         values.append(round(amount))
-    return sorted(set(values))[:2]
+    values = sorted(set(values))
+    if len(values) > 2:
+        values = [values[0], values[-1]]
+    return values
 
 
 def article_title(value):
@@ -364,6 +387,14 @@ def write_report(cards):
         missing = missing_fields(card)
         lines.append(f"- **{card.get('id', 'sans identifiant')} — {card.get('nom') or 'Sans nom'}** : "
                      + (", ".join(f"`{field}`" for field in missing) if missing else "aucun champ manquant"))
+    to_check = [card for card in cards if card.get("image_a_verifier")]
+    lines += ["", "## Photos à vérifier", "",
+              "Photos prises sur l'article général du modèle : elles peuvent montrer une autre version ou génération. "
+              "Pour imposer une photo, remplir la colonne image_commons du fichier source.", ""]
+    lines += [f"- **{card['id']} — {card.get('nom') or 'Sans nom'}** : {card.get('sources', {}).get('image', '')}"
+              for card in to_check] or ["- aucune"]
+    lines += ["", "## Valeurs ignorées (unité inconnue)", ""]
+    lines += [f"- {line}" for line in ignored_units] or ["- aucune"]
     REPORT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -451,7 +482,10 @@ def recover(brand):
         if is_missing(score.get("langues")) or is_missing(score.get("vues12m")):
             update_score(card, entity, row)
 
-        image_values = claim_values(entity, "P18")
+        forced_image = (row.get("image_commons") or "").strip()
+        if forced_image.lower().startswith("file:") or forced_image.lower().startswith("fichier:"):
+            forced_image = forced_image.split(":", 1)[1]
+        image_values = [forced_image] if forced_image else claim_values(entity, "P18")
         if is_missing(card.get("image")) and image_values:
             image = download_vehicle_image(card, image_values[0])
             if image:
@@ -463,6 +497,10 @@ def recover(brand):
                 sources = card.setdefault("sources", {})
                 sources["image"] = image["source"]
                 sources["credit_image"] = image["source"]
+                if forced_image:
+                    card.pop("image_a_verifier", None)
+                else:
+                    card["image_a_verifier"] = True
 
         if manufacturer_id:
             if manufacturer_id not in logo_cache:

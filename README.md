@@ -26,7 +26,9 @@ Puis visitez <http://localhost:8000>. Activez une fois **Settings → Pages → 
 
 ## Récupérer des données
 
-Créez `data/sources/<marque>.csv` avec les colonnes `id,nom,wiki_fr,wiki_en,wikidata`. Le QID est facultatif. Les identifiants doivent correspondre à ceux de `data/cartes.json`.
+Créez `data/sources/<marque>.csv` avec les colonnes `id,nom,wiki_fr,wiki_en,wikidata,image_commons`. Le QID est facultatif. Les identifiants doivent correspondre à ceux de `data/cartes.json`.
+
+La colonne `image_commons` est facultative : elle impose une photo précise (nom exact du fichier sur Wikimedia Commons). Sinon, la photo vient de l'article Wikidata et la carte est marquée `image_a_verifier`, car elle peut montrer une autre génération du modèle. Ces cartes sont listées dans `data/rapport.md`, avec les valeurs ignorées faute d'unité reconnue.
 
 ```sh
 python3 -m pip install requests
@@ -42,3 +44,7 @@ La même opération est disponible dans **Actions → Récupérer les données �
 Publiez d’abord le site en HTTPS sur GitHub Pages, puis ouvrez son adresse dans Chrome ou Firefox sur Android. Dans le menu du navigateur, choisissez **Ajouter à l’écran d’accueil** (ou **Installer l’application**). Après la première visite avec le réseau, Bolidex et ses cartes restent accessibles hors ligne ; les nouvelles données sont récupérées lorsque le réseau est disponible.
 
 Adresse Pages habituelle : `https://<utilisateur>.github.io/<depot>/`.
+
+## Mettre à jour l'appli installée
+
+Quand vous changez les fonds, les icônes ou l'interface, augmentez `VERSION` en haut de `sw.js`. Les téléphones qui ont installé l'appli téléchargeront alors la nouvelle version à la prochaine ouverture avec du réseau.
