@@ -34,8 +34,9 @@ const N = CARS.length;
 const fr = n => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const years = c => c.fin === null ? `depuis ${c.debut}` : c.fin === c.debut ? `${c.debut}` : `${c.debut} – ${c.fin}`;
-const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e']};
-const flag = p => FLAGS[p] ? `<div class="flag">${FLAGS[p].map(x => `<i style="background:${x}"></i>`).join('')}</div>` : '';
+const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135']};
+const VERT = ['Italie', 'France'];
+const flag = p => FLAGS[p] ? `<div class="flag" style="${VERT.includes(p) ? 'flex-direction:row' : ''}">${FLAGS[p].map(x => `<i style="background:${x}"></i>`).join('')}</div>` : '';
 
 // Barèmes des compteurs, communs à toutes les cartes.
 const STATS = [
@@ -89,9 +90,9 @@ function verso(c) {
   const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [c.cat, c.carro].join(' · ')], ['Fond', FONDS[c.fond]]];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>
 <div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}">${r.n}</span></div>
-<div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v)}</span></div>`).join('')}</div>
-<p class="histo">${esc(c.histo)}</p>
-<div class="info" style="border:1px solid ${r.chipB}"><b style="color:${r.chip}">INFO</b>${esc(c.info)}</div>
+<div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
+${c.histo ? `<p class="histo">${esc(c.histo)}</p>` : '<p class="histo" style="color:#8d95a3">Historique à venir.</p>'}
+${c.info ? `<div class="info" style="border:1px solid ${r.chipB}"><b style="color:${r.chip}">INFO</b>${esc(c.info)}</div>` : ''}
 <div class="foot"><a href="https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(c.wiki_fr || c.nom)}">Wikipédia ↗</a><span>${c.credit_image?.auteur ? `Photo : ${esc(c.credit_image.auteur)}` : 'Photo : à venir'}</span></div></div></div></div>`;
 }
 function tile(c) {
@@ -138,7 +139,7 @@ $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
 $('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
 fill($('f-cat'), [...new Set(CARS.map(c => c.cat))].sort());
-fill($('f-trans'), [...new Set(CARS.map(c => c.trans).filter(t => t !== '—'))].sort());
+fill($('f-trans'), [...new Set(CARS.map(c => c.trans).filter(t => t && t !== '—'))].sort());
 
 let onlyFav = false, list = [];
 function render() {

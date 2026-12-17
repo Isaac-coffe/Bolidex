@@ -415,6 +415,9 @@ def recover(brand):
     cards = json.loads(CARDS_PATH.read_text(encoding="utf-8"))
     by_id = {card["id"]: card for card in cards}
     logo_cache = {}
+    # Une même photo ne sert jamais à deux cartes (ex. l'article général d'un modèle partagé par plusieurs versions).
+    used_images = {unquote(card.get("sources", {}).get("image", "")).rsplit("File:", 1)[-1].replace("_", " ")
+                   for card in cards if card.get("image")}
 
     for row in rows:
         card_id = (row.get("id") or "").strip()
@@ -486,6 +489,9 @@ def recover(brand):
         if forced_image.lower().startswith("file:") or forced_image.lower().startswith("fichier:"):
             forced_image = forced_image.split(":", 1)[1]
         image_values = [forced_image] if forced_image else claim_values(entity, "P18")
+        if image_values and not forced_image and image_values[0].replace("_", " ") in used_images:
+            print(f"Photo déjà utilisée par une autre carte, ignorée pour {card['id']} : {image_values[0]}", file=sys.stderr)
+            image_values = []
         if is_missing(card.get("image")) and image_values:
             image = download_vehicle_image(card, image_values[0])
             if image:
@@ -497,6 +503,7 @@ def recover(brand):
                 sources = card.setdefault("sources", {})
                 sources["image"] = image["source"]
                 sources["credit_image"] = image["source"]
+                used_images.add(image_values[0].replace("_", " "))
                 if forced_image:
                     card.pop("image_a_verifier", None)
                 else:
