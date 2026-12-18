@@ -18,15 +18,35 @@ let choix = {};
 try { choix = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) {}
 const sauver = () => { try { localStorage.setItem(CLE, JSON.stringify(choix)); } catch (e) {} };
 
+// Doublons : même fichier, ou photo presque identique (empreinte visuelle proche).
+const nomFichier = c => decodeURIComponent((c.sources?.image || '').split('File:').pop()).replace(/_/g, ' ');
+const dist = (a, b) => { let x = BigInt('0x' + a) ^ BigInt('0x' + b), n = 0; while (x) { n += Number(x & 1n); x >>= 1n; } return n; };
+const empreinteDe = (id, v) => v === 'garder' ? cartes.find(c => c.id === id)?.empreinte_photo
+  : (candidats[id] || []).find(k => 'File:' + k.fichier === v)?.empreinte;
+function doublon(id, v) {
+  const fichier = v === 'garder' ? nomFichier(cartes.find(c => c.id === id) || {}) : v.slice(5);
+  const emp = empreinteDe(id, v);
+  for (const c of cartes) {
+    if (c.id === id) continue;
+    const enAttente = choix[c.id];
+    const sienne = enAttente && enAttente !== 'garder' ? enAttente.slice(5) : (c.image ? nomFichier(c) : null);
+    const sienneEmp = enAttente ? empreinteDe(c.id, enAttente) : c.empreinte_photo;
+    if ((sienne && sienne === fichier) || (emp && sienneEmp && dist(emp, sienneEmp) < 10)) return c.nom;
+  }
+  return null;
+}
+
 let filtre = 'verifier';
 const liste = document.getElementById('list');
 const envoyer = document.getElementById('send');
 
 function option(id, valeur, img, note, titre, texte, credit) {
   const on = choix[id] === valeur;
+  const deja = doublon(id, valeur);
+  if (deja) texte = `⚠ Déjà utilisée pour ${deja} · ${texte}`;
   return `<button type="button" class="opt" data-id="${esc(id)}" data-v="${esc(valeur)}" aria-pressed="${on}">
 <div class="img">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ''}${note != null ? `<span class="note" style="background:${couleur(note)}">${note}</span>` : ''}${titre ? `<span class="tag">${esc(titre)}</span>` : ''}<span class="pick">Choisie</span></div>
-<div class="txt">${esc(texte)}${credit ? `<span class="cr">${esc(credit)}</span>` : ''}</div></button>`;
+<div class="txt${texte.startsWith('⚠') ? ' warn' : ''}">${esc(texte)}${credit ? `<span class="cr">${esc(credit)}</span>` : ''}</div></button>`;
 }
 
 function rendre() {
@@ -51,7 +71,12 @@ liste.addEventListener('click', e => {
   const b = e.target.closest('.opt');
   if (!b) return;
   const {id, v} = b.dataset;
-  if (choix[id] === v) delete choix[id]; else choix[id] = v;
+  if (choix[id] === v) delete choix[id];
+  else {
+    const deja = doublon(id, v);
+    if (deja && !confirm(`Cette photo est déjà utilisée pour « ${deja} ». La prendre quand même ? Elle apparaîtrait sur deux cartes.`)) return;
+    choix[id] = v;
+  }
   sauver(); rendre();
 });
 document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
