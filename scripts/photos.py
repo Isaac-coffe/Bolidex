@@ -25,14 +25,15 @@ from urllib.parse import unquote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
-from ia_photos import noter  # noqa: E402
+from ia_photos import noter, preparer  # noqa: E402
 
 CANDIDATS_DIR = R.ROOT / "data" / "candidats"
 RAPPORT = R.ROOT / "data" / "rapport-photos.md"
 GARDER = 8            # candidates gardées par carte
 A_NOTER = 16          # photos envoyées à l'IA par carte
 NOTE_MINI = 55        # en dessous, pas de pose automatique
-ECART_REMPLACEMENT = 15
+ECART_REMPLACEMENT = 20  # une photo posée par le robot n'est remplacée que si la nouvelle est nettement meilleure
+NOTE_BONNE = 70       # au-dessus, une photo en place n'est jamais remplacée
 LARGEUR_MINI = 1000
 EXCLUS = re.compile(
     r"interi|innenraum|cockpit|dashboard|armaturen|steering|lenkrad|seat|sitz|engine|motor(?!sport)|"
@@ -139,9 +140,19 @@ def telecharger(url, dest):
     dest.write_bytes(r.content)
 
 
+def preparer_carte(card):
+    """Floute les personnes du fond et recadre la photo au format carte (une seule fois par photo)."""
+    chemin = R.ROOT / card["image"]
+    try:
+        preparer(chemin, chemin)
+        card["photo_preparee"] = nom_fichier(card)
+    except Exception as error:
+        print(f"  préparation impossible pour {card['id']} : {error}", file=sys.stderr)
+
+
 def poser(card, cand):
-    """Télécharge la photo choisie dans images/voitures et met à jour la carte."""
-    image = R.download_vehicle_image(card, cand["fichier"])
+    """Télécharge la photo choisie dans images/voitures, la prépare et met à jour la carte."""
+    image = R.download_vehicle_image(card, cand["fichier"], width=1600)
     if not image:
         return False
     card["image"] = image["image"]
@@ -150,6 +161,7 @@ def poser(card, cand):
     sources["image"] = sources["credit_image"] = image["source"]
     card["image_a_verifier"] = True
     card["image_choix"] = "auto"
+    preparer_carte(card)
     return True
 
 
@@ -186,8 +198,12 @@ def main(marque):
                 print(f"{card['id']} : aucune galerie")
                 continue
             liste = [t for t in fichiers_de(cat) if not EXCLUS.search(t)]
+            if card.get("wikidata"):  # la photo officielle de la fiche Wikidata concourt aussi
+                liste = [f"File:{f}" for f in R.claim_values(R.entity_data(card["wikidata"]), "P18")] + liste
             liste = list(dict.fromkeys(liste))
-            cands = sorted(infos(liste), key=pre_tri, reverse=True)[:A_NOTER]
+            officielles = set(liste[:3])
+            cands = sorted(infos(liste), key=lambda c: (f"File:{c['fichier']}" in officielles, *pre_tri(c)),
+                           reverse=True)[:A_NOTER]
             notes = []
             for i, cand in enumerate(cands):
                 fichier = tmp / f"{card['id']}-{i}.jpg"
@@ -212,8 +228,12 @@ def main(marque):
                     chemin = R.ROOT / card["image"]
                     actuelle = noter(chemin)["note"] if chemin.exists() else 0
                     card["note_photo"] = actuelle
-                if not force and meilleure["note"] >= NOTE_MINI and \
-                        (actuelle is None or meilleure["note"] >= actuelle + ECART_REMPLACEMENT):
+                # Une photo posée par le robot (jamais validée) peut être remplacée dès qu'il trouve mieux.
+                auto = card.get("image_choix") == "auto"
+                if not force and meilleure["note"] >= NOTE_MINI and (
+                        actuelle is None
+                        or (auto and meilleure["note"] >= actuelle + 5)
+                        or (actuelle < NOTE_BONNE and meilleure["note"] >= actuelle + ECART_REMPLACEMENT)):
                     ancienne = nom_fichier(card) if card.get("image") else None
                     if poser(card, meilleure):
                         card["note_photo"] = meilleure["note"]
@@ -222,6 +242,13 @@ def main(marque):
                             utilisees.discard(ancienne)
                         action = (f"photo remplacée ({actuelle} → {meilleure['note']})" if actuelle is not None
                                   else f"photo posée ({meilleure['note']}/100)")
+            if card.get("image") and card.get("photo_preparee") != nom_fichier(card):
+                # Photo déjà en place (même choisie par toi) : on la reprend en grand pour la flouter et la recadrer.
+                fichier = nom_fichier(card)
+                image = R.download_vehicle_image(card, fichier, width=1600) if fichier else None
+                if image:
+                    preparer_carte(card)
+                    action += " · photo recadrée"
             journal.append((card, cat, action))
             print(f"{card['id']} : galerie « {cat} », {len(notes)} notées, {action}")
         except R.requests.RequestException as error:

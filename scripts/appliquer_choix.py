@@ -53,7 +53,7 @@ def main():
             fichier = unquote(card.get("sources", {}).get("image", "")).rsplit("File:", 1)[-1].replace("_", " ")
         else:
             fichier = valeur.removeprefix("File:").strip()
-            image = R.download_vehicle_image(card, fichier)
+            image = R.download_vehicle_image(card, fichier, width=1600)
             if not image:
                 print(f"Photo impossible à poser pour {cid} : {fichier}", file=sys.stderr)
                 continue
@@ -63,6 +63,15 @@ def main():
             src["image"] = src["credit_image"] = image["source"]
         if fichier:
             row["image_commons"] = fichier
+        if valeur != "garder" or card.get("photo_preparee") != fichier:
+            try:
+                from ia_photos import preparer
+                image = R.download_vehicle_image(card, fichier, width=1600) if valeur == "garder" else True
+                if image:
+                    preparer(R.ROOT / card["image"], R.ROOT / card["image"])
+                    card["photo_preparee"] = fichier
+            except Exception as error:
+                print(f"Préparation impossible pour {cid} : {error}", file=sys.stderr)
         card["image_choix"] = "manuel"
         card.pop("image_a_verifier", None)
         faits.append(f"{cid} → {fichier or 'photo actuelle'}")
