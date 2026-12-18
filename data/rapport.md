@@ -2,229 +2,231 @@
 
 Champs encore vides après la dernière récupération (les valeurs manuelles sont conservées).
 
-- **lohner — Lohner-Porsche** : `modele`, `code`, `couple`, `vmax`, `acc`, `poids`, `prod`
-- **typ64 — Typ 64** : `puissance`, `couple`, `acc`, `poids`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **cisitalia360 — Cisitalia 360** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **356no1 — 356 « No. 1 » Roadster** : `puissance`, `couple`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **356 — 356** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **550 — 550 Spyder** : `puissance`, `couple`, `vmax`, `acc`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **356speedster — 356 Speedster** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **597 — 597 Jagdwagen** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **dieseljunior — Porsche-Diesel Junior** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **718rsk — 718 RSK** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **804 — 804** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **904 — 904 Carrera GTS** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **911-901 — 911 (901)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **912 — 912** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **906 — 906** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **lohner — Lohner-Porsche** : `modele`, `code`, `couple`, `vmax`, `acc`, `prod`
+- **typ64 — Typ 64** : `puissance`, `couple`, `acc`, `poids`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
+- **cisitalia360 — Cisitalia 360** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **356no1 — 356 « No. 1 » Roadster** : `couple`, `acc`, `position`, `trans`, `boite`, `wiki_fr`
+- **356 — 356** : `puissance`, `couple`, `vmax`, `acc`, `poids`
+- **550 — 550 Spyder** : `puissance`, `couple`, `vmax`, `acc`, `position`
+- **356speedster — 356 Speedster** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`
+- **597 — 597 Jagdwagen** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **dieseljunior — Porsche-Diesel Junior** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **718rsk — 718 RSK** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `info`
+- **804 — 804** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`
+- **904 — 904 Carrera GTS** : `couple`, `vmax`, `acc`, `poids`
+- **911-901 — 911 (901)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_fr`
+- **912 — 912** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`, `histo`, `info`
+- **906 — 906** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`
 - **911r — 911 R** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **911targa — 911 Targa (origine)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **908 — 908** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **917 — 917** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **914 — 914** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `credit_image`
-- **9148 — 914/8** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **9146 — 914/6** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **911targa — 911 Targa (origine)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **908 — 908** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`, `histo`, `info`
+- **917 — 917** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `boite`, `histo`, `info`
+- **914 — 914** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `histo`, `info`, `credit_image`
+- **9148 — 914/8** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `histo`, `info`
+- **9146 — 914/6** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `histo`, `info`
 - **rs27 — 911 Carrera RS 2.7** : `modele`, `code`
-- **911g — 911 série G** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **911g — 911 série G** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **930 — 911 Turbo (930)** : `modele`, `code`
-- **935 — 935** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **936 — 936** : `puissance`, `couple`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **924 — 924** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **928 — 928** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **911safari — 911 SC Safari** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **924cgt — 924 Carrera GT** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **944 — 944** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **935 — 935** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`
+- **936 — 936** : `puissance`, `couple`, `acc`, `poids`, `prod`, `boite`, `histo`, `info`
+- **924 — 924** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **928 — 928** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **911safari — 911 SC Safari** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **924cgt — 924 Carrera GT** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **944 — 944** : `puissance`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
 - **956 — 956** : `modele`, `code`, `couple`, `acc`
 - **953 — 953 (911 Paris-Dakar)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
 - **scrs — 911 SC RS** : `modele`, `code`, `couple`, `vmax`, `acc`
-- **962 — 962** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **962 — 962** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`
 - **984 — 984** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **944turbo — 944 Turbo** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **959dakar — 959 Paris-Dakar** : `puissance`, `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **944turbo — 944 Turbo** : `puissance`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **959dakar — 959 Paris-Dakar** : `puissance`, `couple`, `acc`, `prod`, `histo`, `info`
 - **959 — 959** : `modele`, `code`
-- **961 — 961** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **989 — 989** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **964 — 911 (964)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **panamericana — Panamericana** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **961 — 961** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`, `histo`, `info`
+- **989 — 989** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`, `histo`, `info`
+- **964 — 911 (964)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `position`, `trans`, `histo`, `info`
+- **panamericana — Panamericana** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`
 - **911cup — 911 GT3 Cup** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **968 — 968** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **964rs — 911 Carrera RS (964)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **boxsterconcept — Boxster Concept** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **993 — 911 (993)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **c88 — C88** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **993turbo — 911 Turbo (993)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **993gt2 — 911 GT2 (993)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **993rs — 911 Carrera RS (993)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **968 — 968** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **964rs — 911 Carrera RS (964)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `position`, `trans`, `histo`, `info`
+- **boxsterconcept — Boxster Concept** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **993 — 911 (993)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **c88 — C88** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`
+- **993turbo — 911 Turbo (993)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **993gt2 — 911 GT2 (993)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **993rs — 911 Carrera RS (993)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
 - **911gt1 — 911 GT1** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **986 — Boxster (986)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **986 — Boxster (986)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **911gt1route — 911 GT1 Strassenversion** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **996 — 911 (996)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **996gt3 — 911 GT3 (996)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **996turbo — 911 Turbo (996)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **cgtconcept — Carrera GT Concept** : `code`, `puissance`, `couple`, `acc`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **996gt2 — 911 GT2 (996)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **996 — 911 (996)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **996gt3 — 911 GT3 (996)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **996turbo — 911 Turbo (996)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **cgtconcept — Carrera GT Concept** : `code`, `puissance`, `couple`, `acc`, `histo`, `info`, `wiki_fr`
+- **996gt2 — 911 GT2 (996)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **cayenne1 — Cayenne (1re génération)** : `modele`, `code`
 - **cgt — Carrera GT** : `modele`, `code`
-- **987 — Boxster (987)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **997 — 911 (997)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **987c — Cayman (987)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **987 — Boxster (987)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **997 — 911 (997)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`
+- **987c — Cayman (987)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **rsspyder — RS Spyder** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **911rsr — 911 RSR** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **911gt3r — 911 GT3 R** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **panamera1 — Panamera (970)** : `puissance`, `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **cayenne2 — Cayenne (2e génération)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **997gt2rs — 911 GT2 RS (997)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **911rsr — 911 RSR** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_fr`
+- **911gt3r — 911 GT3 R** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **panamera1 — Panamera (970)** : `puissance`, `couple`, `acc`, `prod`, `moteur`, `boite`, `histo`, `info`
+- **cayenne2 — Cayenne (2e génération)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`
+- **997gt2rs — 911 GT2 RS (997)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **918concept — 918 Spyder Concept** : `code`, `puissance`, `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **997rs40 — 911 GT3 RS 4.0 (997)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **991 — 911 (991)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **981 — Boxster (981)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **panameraconcept — Panamera Sport Turismo Concept** : `code`, `puissance`, `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **981c — Cayman (981)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **991turbos — 911 Turbo S (991)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **997rs40 — 911 GT3 RS 4.0 (997)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **991 — 911 (991)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`
+- **981 — Boxster (981)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **panameraconcept — Panamera Sport Turismo Concept** : `code`, `puissance`, `couple`, `acc`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **981c — Cayman (981)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **991turbos — 911 Turbo S (991)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`
 - **918 — 918 Spyder** : `modele`, `code`
 - **macan — Macan (95B)** : `modele`, `code`, `image`, `credit_image`
-- **919 — 919 Hybrid** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **caymangt4 — Cayman GT4 (981)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **991gt3rs — 911 GT3 RS (991)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **missione — Mission E** : `code`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **919 — 919 Hybrid** : `couple`, `vmax`, `prod`, `position`, `histo`, `info`
+- **caymangt4 — Cayman GT4 (981)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **991gt3rs — 911 GT3 RS (991)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **missione — Mission E** : `code`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
 - **991r — 911 R (991)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **718boxster — 718 Boxster (982)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
 - **718cayman — 718 Cayman (982)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **panamera2 — Panamera (971)** : `puissance`, `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **991gt2rs — 911 GT2 RS (991)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **cayenne3 — Cayenne (3e génération)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **missionect — Mission E Cross Turismo** : `code`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **992 — 911 (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **panamera2 — Panamera (971)** : `puissance`, `couple`, `acc`, `prod`, `moteur`, `boite`, `histo`, `info`
+- **991gt2rs — 911 GT2 RS (991)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
+- **cayenne3 — Cayenne (3e génération)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`
+- **missionect — Mission E Cross Turismo** : `code`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **992 — 911 (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`
 - **99x — 99X Electric** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **taycan — Taycan** : `modele`, `code`, `prod`
-- **992turbos — 911 Turbo S (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **992turbos — 911 Turbo S (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`
 - **unseen — Concepts « Porsche Unseen »** : `modele`, `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **992gt3 — 911 GT3 (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **992gt3 — 911 GT3 (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **missionr — Mission R** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **visiongt — Vision Gran Turismo** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **visiongt — Vision Gran Turismo** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `boite`, `histo`, `info`, `wiki_fr`
 - **718gt4rs — 718 Cayman GT4 RS** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
 - **gt3rs992 — 911 GT3 RS (992)** : `modele`, `code`, `prod`
-- **992dakar — 911 Dakar (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **992sportclassic — 911 Sport Classic (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **963 — 963** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
-- **992st — 911 S/T (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **992dakar — 911 Dakar (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`
+- **992sportclassic — 911 Sport Classic (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`
+- **963 — 963** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **992st — 911 S/T (992)** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `image`, `credit_image`
 - **718spyderrs — 718 Spyder RS** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **panamera3 — Panamera (3e génération)** : `code`, `puissance`, `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **panamera3 — Panamera (3e génération)** : `code`, `puissance`, `couple`, `acc`, `prod`, `moteur`, `boite`, `histo`, `info`
 - **vision357 — Vision 357** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **missionx — Mission X** : `modele`, `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`
 - **macanev — Macan électrique** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **taycanturbogt — Taycan Turbo GT** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **cayenneev — Cayenne Electric** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **taycanturbogt — Taycan Turbo GT** : `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`
+- **cayenneev — Cayenne Electric** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`
 - **missions — Mission S** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
 
 ## Photos à vérifier
 
 Photos prises sur l'article général du modèle : elles peuvent montrer une autre version ou génération. Pour imposer une photo, remplir la colonne image_commons du fichier source.
 
-- **lohner — Lohner-Porsche** : https://commons.wikimedia.org/wiki/File:Lohnerporsche_at_Gaisbergrennen_2011_20.jpg
-- **typ64 — Typ 64** : https://commons.wikimedia.org/wiki/File:Porsche_Museum_IMG_20141112_111139_(15851068702).jpg
-- **cisitalia360 — Cisitalia 360** : https://commons.wikimedia.org/wiki/File:Porsche_Museum_IMG_20141112_111656_(15665925217).jpg
-- **356no1 — 356 « No. 1 » Roadster** : https://commons.wikimedia.org/wiki/File:Porsche_356_No._1_Roadster_IMG_0814.jpg
+- **lohner — Lohner-Porsche** : https://commons.wikimedia.org/wiki/File:Lohnerporsche_at_Gaisbergrennen_2011_01.jpg
+- **typ64 — Typ 64** : https://commons.wikimedia.org/wiki/File:Porsche_Typ_64_body_front-left_Porsche_Museum.jpg
+- **cisitalia360 — Cisitalia 360** : https://commons.wikimedia.org/wiki/File:Porsche_Museum_150.jpg
+- **356no1 — 356 « No. 1 » Roadster** : https://commons.wikimedia.org/wiki/File:Porsche_356_No._1_Roadster_Showcar_1X7A6624.jpg
 - **356 — 356** : https://commons.wikimedia.org/wiki/File:1959_Porsche_356_A_Cabriolet_Paul_Pietsch_Classic_2025_DSC_9001.jpg
 - **550 — 550 Spyder** : https://commons.wikimedia.org/wiki/File:1954_Porsche_550_RS_Spyder_Le_Mans.jpg
-- **356speedster — 356 Speedster** : https://commons.wikimedia.org/wiki/File:Light_blue_Porsche_Speedster.jpg
-- **597 — 597 Jagdwagen** : https://commons.wikimedia.org/wiki/File:MG_1222_(52509307607).jpg
+- **356speedster — 356 Speedster** : https://commons.wikimedia.org/wiki/File:Porsche_Museum_Stuttgart_-_2022-10-15_14_50_33_993000.jpeg
+- **597 — 597 Jagdwagen** : https://commons.wikimedia.org/wiki/File:Porsche_597_Jagdwagen_1958_(14492685283).jpg
 - **718rsk — 718 RSK** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2015_-_Porsche_718_RSK_-_1959_-_002.jpg
-- **804 — 804** : https://commons.wikimedia.org/wiki/File:1962-08-05_Joakim_Bonnier,_Porsche_F1-804_(sw).jpg
+- **804 — 804** : https://commons.wikimedia.org/wiki/File:Stuttgart_Jul_2012_70_(Porsche_Museum_-_1962_Porsche_804_Formel_1).JPG
 - **904 — 904 Carrera GTS** : https://commons.wikimedia.org/wiki/File:Porsche_904_Carrera_GTS_in_the_Porsche-Museum_(2009)_IMG_7409.jpg
 - **911-901 — 911 (901)** : https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg
 - **912 — 912** : https://commons.wikimedia.org/wiki/File:Roter_Porsche_912_Baujahr_1968.jpg
 - **906 — 906** : https://commons.wikimedia.org/wiki/File:Porsche_906_mit_J._Siffert_am_03.06.1966.jpg
-- **911r — 911 R** : https://commons.wikimedia.org/wiki/File:2016_Porsche_911_R_991.jpg
+- **911r — 911 R** : https://commons.wikimedia.org/wiki/File:Porsche_(8721652965).jpg
 - **911targa — 911 Targa (origine)** : https://commons.wikimedia.org/wiki/File:1969_Porsche_911.jpg
 - **908 — 908** : https://commons.wikimedia.org/wiki/File:1971-05-29_Vic_Elford,_Porsche_908-3_(Hatzenbach).jpg
-- **917 — 917** : https://commons.wikimedia.org/wiki/File:Porsche_917_(49428).jpg
+- **917 — 917** : https://commons.wikimedia.org/wiki/File:Porsche_917-30_Spyder_(1973)_Solitude_Revival_2022_1X7A0123.jpg
 - **914 — 914** : https://commons.wikimedia.org/wiki/File:VW-Porsche_914_am_17.06.2007.jpg
 - **9148 — 914/8** : https://commons.wikimedia.org/wiki/File:Porsche_914_8_im_Porsche_Museum_Stuttgart_September_2019.jpg
-- **9146 — 914/6** : https://commons.wikimedia.org/wiki/File:DSCF1286_DxO_(55569524360).jpg
-- **rs27 — 911 Carrera RS 2.7** : https://commons.wikimedia.org/wiki/File:1973_Porsche_911_Carrera_RS_(51290857351).jpg
-- **911g — 911 série G** : https://commons.wikimedia.org/wiki/File:1987_Porsche_930_Turbo_Cabriolet_Flatnose_in_Black,_front_left.jpg
+- **9146 — 914/6** : https://commons.wikimedia.org/wiki/File:Estoril_Classic_Week_2018_16_-_Porsche_914_6_(1970)_(44569843644).jpg
+- **rs27 — 911 Carrera RS 2.7** : https://commons.wikimedia.org/wiki/File:1973_Porsche_911_Carrera_RS_2.7_CHP.jpg
+- **911g — 911 série G** : https://commons.wikimedia.org/wiki/File:1987_Ruf_BTR_Cabriolet_Flachbau_in_Red,_front_right.jpg
 - **930 — 911 Turbo (930)** : https://commons.wikimedia.org/wiki/File:Porsche_930_coupes_IMG_5451.jpg
-- **935 — 935** : https://commons.wikimedia.org/wiki/File:Porsche935Whittington.jpg
-- **936 — 936** : https://commons.wikimedia.org/wiki/File:Le_Mans_Pescarolo_Porsche_936.jpg
+- **935 — 935** : https://commons.wikimedia.org/wiki/File:DSC05300_(20471064120).jpg
+- **936 — 936** : https://commons.wikimedia.org/wiki/File:1976_Porsche_936_Goodwood,_2009_(01).jpg
 - **924 — 924** : https://commons.wikimedia.org/wiki/File:Porsche_924_in_the_Porsche-Museum_(2009)_1X7A0347.jpg
-- **928 — 928** : https://commons.wikimedia.org/wiki/File:Klassikstadt,_Frankfurt_am_Main_(P1032524).jpg
-- **911safari — 911 SC Safari** : https://commons.wikimedia.org/wiki/File:Porsche_911_SC_Safari_front-left_Porsche_Museum.jpg
-- **924cgt — 924 Carrera GT** : https://commons.wikimedia.org/wiki/File:1981_Porsche_924_Carrera_GT_(no_185),_Rallye_Monte-Carlo_Historique_2025,_Bad_Homburg_(P1032920).jpg
+- **928 — 928** : https://commons.wikimedia.org/wiki/File:Klassikstadt,_Frankfurt_am_Main_(P1032536).jpg
+- **911safari — 911 SC Safari** : https://commons.wikimedia.org/wiki/File:Porsche_911_SC_Rally_(6843697397).jpg
+- **924cgt — 924 Carrera GT** : https://commons.wikimedia.org/wiki/File:Porsche_924_Le_Mans_1980_(01).jpg
 - **944 — 944** : https://commons.wikimedia.org/wiki/File:Porsche_944_Frontansicht.jpg
 - **956 — 956** : https://commons.wikimedia.org/wiki/File:Porsche956WBrun19850802.jpg
 - **953 — 953 (911 Paris-Dakar)** : https://commons.wikimedia.org/wiki/File:Porsche_953_front_side.JPG
-- **scrs — 911 SC RS** : https://commons.wikimedia.org/wiki/File:1984_Porsche_911_3.0_SC_RS_at_Lime_Rock,_front_right.jpg
+- **scrs — 911 SC RS** : https://commons.wikimedia.org/wiki/File:1984_Porsche_911_SCRS_-_Flickr_-_exfordy.jpg
 - **962 — 962** : https://commons.wikimedia.org/wiki/File:1987_Porsche_962_(45831139002).jpg
 - **984 — 984** : https://commons.wikimedia.org/wiki/File:MG_1353_(52509990866).jpg
-- **944turbo — 944 Turbo** : https://commons.wikimedia.org/wiki/File:Porsche_944_(52171866740).jpg
+- **944turbo — 944 Turbo** : https://commons.wikimedia.org/wiki/File:PCF_Ahvenisto_2013_(9384425160).jpg
 - **959dakar — 959 Paris-Dakar** : https://commons.wikimedia.org/wiki/File:Porsche_959_GIMS_2024_1X7A2269.jpg
-- **959 — 959** : https://commons.wikimedia.org/wiki/File:88_Porsche_959_(6251587959).jpg
+- **959 — 959** : https://commons.wikimedia.org/wiki/File:959_Stuttgart_Porsche_museum_-_right_side.jpg
 - **961 — 961** : https://commons.wikimedia.org/wiki/File:Porsche_961_Coupe_1986_frontleft_2009-03-14_A.jpg
 - **989 — 989** : https://commons.wikimedia.org/wiki/File:Porsche_989_Prototyp_Seitenansicht.jpg
 - **964 — 911 (964)** : https://commons.wikimedia.org/wiki/File:Porsche_964_front_20080515.jpg
 - **panamericana — Panamericana** : https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Porsche_Panamericana_-_001.jpg
 - **911cup — 911 GT3 Cup** : https://commons.wikimedia.org/wiki/File:BTCC_Round_5_@_Oulton_Park_2013_(9049406911).jpg
 - **968 — 968** : https://commons.wikimedia.org/wiki/File:Porsche_968_front_20071004.jpg
-- **964rs — 911 Carrera RS (964)** : https://commons.wikimedia.org/wiki/File:1992_Porsche_911_964_Carrera_2_2.jpg
+- **964rs — 911 Carrera RS (964)** : https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Porsche_911_Carrera_RS_-_1992_-_002.jpg
 - **boxsterconcept — Boxster Concept** : https://commons.wikimedia.org/wiki/File:Moscow,_Porsche_Boxster_black,_Sept_2025_05.jpg
-- **993 — 911 (993)** : https://commons.wikimedia.org/wiki/File:Bruxelles_Autoworld_Special_70_Years_of_Porsche_48.jpg
+- **993 — 911 (993)** : https://commons.wikimedia.org/wiki/File:DSC03903_(23219676666).jpg
 - **c88 — C88** : https://commons.wikimedia.org/wiki/File:Stuttgart_2009_-_Porsche_C88_in_the_Porsche-Museum_-_by-RaBoe_051.jpg
-- **993turbo — 911 Turbo (993)** : https://commons.wikimedia.org/wiki/File:1996_Porsche_993_Turbo_GT2_Recreation.jpg
-- **993gt2 — 911 GT2 (993)** : https://commons.wikimedia.org/wiki/File:1995_Porsche_911_GT2.jpg
-- **993rs — 911 Carrera RS (993)** : https://commons.wikimedia.org/wiki/File:1995_Porsche_911_993_Carrera_RS.jpg
+- **993turbo — 911 Turbo (993)** : https://commons.wikimedia.org/wiki/File:1998_Porsche_993_Turbo_WLS2_in_Polar_Silver_Metallic,_front_left.jpg
+- **993gt2 — 911 GT2 (993)** : https://commons.wikimedia.org/wiki/File:1995_Porsche_911_GT2_2.jpg
+- **993rs — 911 Carrera RS (993)** : https://commons.wikimedia.org/wiki/File:Porsche_911_993_Carrera_RS.jpg
 - **911gt1 — 911 GT1** : https://commons.wikimedia.org/wiki/File:2016_%E4%B8%96%E7%95%8C%E6%96%B0%E8%BB%8A%E5%A4%A7%E5%B1%95_(24164835882).jpg
-- **986 — Boxster (986)** : https://commons.wikimedia.org/wiki/File:2000_Porsche_Boxster_S_James_Dean_550_Spyder_Recreation.jpg
-- **911gt1route — 911 GT1 Strassenversion** : https://commons.wikimedia.org/wiki/File:1997_Porsche_911_GT1_HCC25.jpg
-- **996 — 911 (996)** : https://commons.wikimedia.org/wiki/File:Porsche_911_(Y639_NLN)_-_25_April_2026.jpg
+- **986 — Boxster (986)** : https://commons.wikimedia.org/wiki/File:N%C3%BCrburg_Germany_Fahrsicherheitszentrum-N%C3%BCrburgring-10.jpg
+- **911gt1route — 911 GT1 Strassenversion** : https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg
+- **996 — 911 (996)** : https://commons.wikimedia.org/wiki/File:Porsche_996_(1999_model_year).JPG
 - **996gt3 — 911 GT3 (996)** : https://commons.wikimedia.org/wiki/File:Porsche_992_GT3_1X7A0323.jpg
-- **996turbo — 911 Turbo (996)** : https://commons.wikimedia.org/wiki/File:Porsche,_TC_24,_Essen_(TCE43024).jpg
-- **cgtconcept — Carrera GT Concept** : https://commons.wikimedia.org/wiki/File:2006_Porsche_Carrera_GT_LC24.jpg
-- **996gt2 — 911 GT2 (996)** : https://commons.wikimedia.org/wiki/File:2001_Porsche_911_996_GT2_(80382).jpg
+- **996turbo — 911 Turbo (996)** : https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_(7502824128).jpg
+- **cgtconcept — Carrera GT Concept** : https://commons.wikimedia.org/wiki/File:Porsche_Carrera_GT_(39995187763).jpg
+- **996gt2 — 911 GT2 (996)** : https://commons.wikimedia.org/wiki/File:MG_1368_(52510266264).jpg
 - **cayenne1 — Cayenne (1re génération)** : https://commons.wikimedia.org/wiki/File:DSC_0540_(12951759663).jpg
-- **cgt — Carrera GT** : https://commons.wikimedia.org/wiki/File:2004_Porsche_Carrera_GT_5.7.jpg
+- **cgt — Carrera GT** : https://commons.wikimedia.org/wiki/File:Auto_2025,_Zurich_(20251029-P1074329).jpg
 - **987 — Boxster (987)** : https://commons.wikimedia.org/wiki/File:Porsche_Boxster_(987,_2006)_(54856807102).jpg
-- **997 — 911 (997)** : https://commons.wikimedia.org/wiki/File:Porsche_997_Carrera_(2004)_coupes_IMG_7311.jpg
-- **987c — Cayman (987)** : https://commons.wikimedia.org/wiki/File:Porsche_718_Cayman_GT4_Motorworld_Munich_1X7A0061.jpg
+- **997 — 911 (997)** : https://commons.wikimedia.org/wiki/File:GIMS_2019,_Le_Grand-Saconnex_(GIMS1289).jpg
+- **987c — Cayman (987)** : https://commons.wikimedia.org/wiki/File:2020_Pirelli_World_Challenge_Road_America_(50307189116).jpg
 - **rsspyder — RS Spyder** : https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed_2021_(51308222564).jpg
-- **911rsr — 911 RSR** : https://commons.wikimedia.org/wiki/File:1977_Porsche_911_Carrera_RSR_Kremer_Valliant_(59311).jpg
+- **911rsr — 911 RSR** : https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_RSR,_Tour_Auto_2014_Circuit_de_Dijon_Prenois_12.jpg
 - **911gt3r — 911 GT3 R** : https://commons.wikimedia.org/wiki/File:24H_Series_2022_Spa_Nr._719.jpg
-- **panamera1 — Panamera (970)** : https://commons.wikimedia.org/wiki/File:2025_Porsche_Panamera_in_Lugano_Blue,_front_left.jpg
-- **cayenne2 — Cayenne (2e génération)** : https://commons.wikimedia.org/wiki/File:PORSCHE_CAYENNE_FIRST_GENERATION_China.jpg
-- **997gt2rs — 911 GT2 RS (997)** : https://commons.wikimedia.org/wiki/File:2010_Porsche_911_GT2_RS.jpg
+- **panamera1 — Panamera (970)** : https://commons.wikimedia.org/wiki/File:14_Porsche_Panamera_Base.jpg
+- **cayenne2 — Cayenne (2e génération)** : https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_IMG_6129.jpg
+- **997gt2rs — 911 GT2 RS (997)** : https://commons.wikimedia.org/wiki/File:2010_Porsche_911_GT2_RS_(1)_Mondial_de_l%27automobile_Paris.jpg
 - **918concept — 918 Spyder Concept** : https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg
 - **997rs40 — 911 GT3 RS 4.0 (997)** : https://commons.wikimedia.org/wiki/File:2006_Porsche_911_997_R-GT_Art_Car_Ice_Race_Car_(80065).jpg
 - **991 — 911 (991)** : https://commons.wikimedia.org/wiki/File:2013_Porsche_911_Carrera_4S_(991)_(9626546987).jpg
-- **981 — Boxster (981)** : https://commons.wikimedia.org/wiki/File:PCGB_Spring_car_check_at_Porsche_Aberdeen_(41411600162).jpg
-- **panameraconcept — Panamera Sport Turismo Concept** : https://commons.wikimedia.org/wiki/File:Moscow,_Daihatsu_Thor,_Aug_2025_04.jpg
+- **981 — Boxster (981)** : https://commons.wikimedia.org/wiki/File:2012_Porsche_Boxster_24V_S-A_2.7.jpg
+- **panameraconcept — Panamera Sport Turismo Concept** : https://commons.wikimedia.org/wiki/File:Moscow,_Bolshaya_Ordynka_13,_blue_Porsche_Panamera,_July_2025_04.jpg
 - **981c — Cayman (981)** : https://commons.wikimedia.org/wiki/File:2014_Lone_Star_Le_Mans_(15111062869).jpg
-- **991turbos — 911 Turbo S (991)** : https://commons.wikimedia.org/wiki/File:GIMS_2019,_Le_Grand-Saconnex_(GIMS1067).jpg
-- **918 — 918 Spyder** : https://commons.wikimedia.org/wiki/File:2014_Lone_Star_Le_Mans_(15111137370).jpg
-- **919 — 919 Hybrid** : https://commons.wikimedia.org/wiki/File:Hamburg_Prototyp_Porsche_919_Hybrid_LMP1_Mock-up_01.jpg
-- **caymangt4 — Cayman GT4 (981)** : https://commons.wikimedia.org/wiki/File:2024_Cleveland_Auto_Show_(53572934669).jpg
-- **991gt3rs — 911 GT3 RS (991)** : https://commons.wikimedia.org/wiki/File:2015_Porsche_911_GT3_RS_1.jpg
-- **missione — Mission E** : https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S.jpg
+- **991turbos — 911 Turbo S (991)** : https://commons.wikimedia.org/wiki/File:2017_Porsche_911_Turbo_S_SCD_24.jpg
+- **918 — 918 Spyder** : https://commons.wikimedia.org/wiki/File:Porsche918Spyder_IAA2015.JPG
+- **919 — 919 Hybrid** : https://commons.wikimedia.org/wiki/File:Porsche_919_Hybrid_Evo_in_the_Porsche-Museum_(2009)_IMG_2784.jpg
+- **caymangt4 — Cayman GT4 (981)** : https://commons.wikimedia.org/wiki/File:DSC_6129_(17651311026).jpg
+- **991gt3rs — 911 GT3 RS (991)** : https://commons.wikimedia.org/wiki/File:Porsche_991_GT3_RS_(55553269317).jpg
+- **missione — Mission E** : https://commons.wikimedia.org/wiki/File:2022_Porsche_Taycan_GTS_Sport_Turismo.jpg
 - **991r — 911 R (991)** : https://commons.wikimedia.org/wiki/File:Campbell_Olsen_Werner_2019_Bathurst_12_Hour.jpg
 - **718boxster — 718 Boxster (982)** : https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Boxster_S_S-A_2.5_Front.jpg
 - **718cayman — 718 Cayman (982)** : https://commons.wikimedia.org/wiki/File:17_Porsche_718_Boxster_Base.jpg
-- **panamera2 — Panamera (971)** : https://commons.wikimedia.org/wiki/File:Moscow,_Porsche_Panamera_and_many_baskets,_Aug_2025_01.jpg
-- **991gt2rs — 911 GT2 RS (991)** : https://commons.wikimedia.org/wiki/File:2018_Porsche_911_GT2_RS_S-A_3.8.jpg
-- **cayenne3 — Cayenne (3e génération)** : https://commons.wikimedia.org/wiki/File:PORSCHE_CAYENNE_FIRST_GENERATION_China_(3).jpg
+- **panamera2 — Panamera (971)** : https://commons.wikimedia.org/wiki/File:PORSCHE_PANAMERA_FIRST_GENEGRATION_China_(3).jpg
+- **991gt2rs — 911 GT2 RS (991)** : https://commons.wikimedia.org/wiki/File:2019_Porsche_991.2_GT2_RS_at_Lime_Rock,_front_left.jpg
+- **cayenne3 — Cayenne (3e génération)** : https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_Turbo_1000053461.jpg
 - **missionect — Mission E Cross Turismo** : https://commons.wikimedia.org/wiki/File:2020s_Porsche_Taycan.jpg
 - **992 — 911 (992)** : https://commons.wikimedia.org/wiki/File:Porsche_992_Carrera_S_coupe_IMG_5838.jpg
-- **taycan — Taycan** : https://commons.wikimedia.org/wiki/File:2023_Porsche_Taycan_GTS_Sport_Turismo_(64004).jpg
+- **taycan — Taycan** : https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_Turbo_GT_Weissach.jpg
 - **992turbos — 911 Turbo S (992)** : https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Turbo_S_convertible_Auto_Zuerich_2025_DSC_3268.jpg
 - **992gt3 — 911 GT3 (992)** : https://commons.wikimedia.org/wiki/File:24h_Le_Mans_2025_-_WGI_(34).jpg
-- **missionr — Mission R** : https://commons.wikimedia.org/wiki/File:Porsche_Mission_R_IAA_2021_1X7A0121.jpg
+- **missionr — Mission R** : https://commons.wikimedia.org/wiki/File:Porsche_Mission_R_(10).jpg
 - **visiongt — Vision Gran Turismo** : https://commons.wikimedia.org/wiki/File:Porsche_Vision_Gran_Turismo_-_Stuttgart_Museum.jpg
-- **718gt4rs — 718 Cayman GT4 RS** : https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GT4_RS_8.jpg
-- **gt3rs992 — 911 GT3 RS (992)** : https://commons.wikimedia.org/wiki/File:2023_Porsche_911_992_GT3_RS.jpg
+- **718gt4rs — 718 Cayman GT4 RS** : https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GT4_RS_SCD24.jpg
+- **gt3rs992 — 911 GT3 RS (992)** : https://commons.wikimedia.org/wiki/File:2023_Porsche_911_GT3_RS_HCC23.jpg
+- **992dakar — 911 Dakar (992)** : https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_(992,_2022)_(52574988933).jpg
+- **992sportclassic — 911 Sport Classic (992)** : https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_(992,_2022)_(52573993407).jpg
 - **963 — 963** : https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Porsche_Penske_Motorsport_Porsche_963_No.5_(DSC03039).jpg
 - **panamera3 — Panamera (3e génération)** : https://commons.wikimedia.org/wiki/File:Moscow,_Porsche_Panamera,_Aug_2025_02.jpg
-- **vision357 — Vision 357** : https://commons.wikimedia.org/wiki/File:Porsche_Vision_357_(14).jpg
-- **missionx — Mission X** : https://commons.wikimedia.org/wiki/File:Porsche_Mission_X_IAA_2023_1X7A0291.jpg
-- **taycanturbogt — Taycan Turbo GT** : https://commons.wikimedia.org/wiki/File:2025_Porsche_Taycan_Turbo_GT_-_01.jpg
-- **cayenneev — Cayenne Electric** : https://commons.wikimedia.org/wiki/File:PORSCHE_CAYENNE_FIRST_GENERATION_China_(4).jpg
+- **vision357 — Vision 357** : https://commons.wikimedia.org/wiki/File:Porsche_Vision_357_(10).jpg
+- **missionx — Mission X** : https://commons.wikimedia.org/wiki/File:Porsche_Mission_X_IAA_2023_1X7A0014.jpg
+- **taycanturbogt — Taycan Turbo GT** : https://commons.wikimedia.org/wiki/File:Porsche_9J1.2_Taycan_Turbo_GT_Purple_Sky_Metallic_(5).jpg
+- **cayenneev — Cayenne Electric** : https://commons.wikimedia.org/wiki/File:PORSCHE_CAYENNE_FIRST_GENERATION_China.jpg
 
 ## Valeurs ignorées (unité inconnue)
 
