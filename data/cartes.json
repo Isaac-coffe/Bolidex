@@ -75,13 +75,17 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      35
+    ],
     "couple": [],
     "vmax": [
       160
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      535
+    ],
     "prod": 3,
     "prodApprox": false,
     "prodTxt": "",
@@ -116,7 +120,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Typ_64_body_front-left_Porsche_Museum.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_64"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_64",
+      "puissance": "https://de.wikipedia.org/wiki/VW_Typ_60_K_10",
+      "poids": "https://de.wikipedia.org/wiki/VW_Typ_60_K_10"
     },
     "sil": "vintage",
     "image_a_verifier": true,
@@ -355,9 +361,18 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      110,
+      135
+    ],
+    "couple": [
+      117,
+      145
+    ],
+    "vmax": [
+      225,
+      240
+    ],
     "acc": [],
     "poids": [
       550
@@ -399,7 +414,10 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_550",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_550",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_550",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_550"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_550",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_550",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_550",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_550"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -610,11 +628,23 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      142,
+      240
+    ],
+    "couple": [
+      146,
+      205
+    ],
+    "vmax": [
+      250,
+      260
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      456,
+      684
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -650,7 +680,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_718",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_718",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_718",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_718"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_718",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_718",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_718",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_718",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_718"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -680,9 +714,17 @@
     "course": "Formule 1",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      180,
+      190
+    ],
+    "couple": [
+      147,
+      153
+    ],
+    "vmax": [
+      270
+    ],
     "acc": [],
     "poids": [
       455
@@ -720,7 +762,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Stuttgart_Jul_2012_70_(Porsche_Museum_-_1962_Porsche_804_Formel_1).JPG",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_804"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_804",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_804",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_804",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_804"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -896,10 +941,20 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
+    "puissance": [
+      90
+    ],
+    "couple": [
+      122,
+      132
+    ],
+    "vmax": [
+      177,
+      185
+    ],
+    "acc": [
+      13.5
+    ],
     "poids": [
       965
     ],
@@ -936,7 +991,11 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_912",
-      "poids": "https://en.wikipedia.org/wiki/Porsche_912"
+      "poids": "https://en.wikipedia.org/wiki/Porsche_912",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_912",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_912",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_912",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_912"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -1163,9 +1222,18 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      350,
+      540
+    ],
+    "couple": [
+      325,
+      460
+    ],
+    "vmax": [
+      290,
+      330
+    ],
     "acc": [],
     "poids": [
       650
@@ -1203,7 +1271,10 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "poids": "https://en.wikipedia.org/wiki/Porsche_908",
-      "moteur": "https://en.wikipedia.org/wiki/Porsche_908"
+      "moteur": "https://en.wikipedia.org/wiki/Porsche_908",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_908",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_908",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_908"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -1233,11 +1304,25 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      520,
+      1100
+    ],
+    "couple": [
+      460,
+      1098
+    ],
+    "vmax": [
+      320,
+      409
+    ],
+    "acc": [
+      2.1
+    ],
+    "poids": [
+      730,
+      909
+    ],
     "prod": 25,
     "prodApprox": false,
     "prodTxt": "",
@@ -1273,7 +1358,12 @@
       "prod": "https://en.wikipedia.org/wiki/Porsche_917",
       "position": "https://en.wikipedia.org/wiki/Porsche_917",
       "trans": "https://en.wikipedia.org/wiki/Porsche_917",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_917"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_917",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_917",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_917",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_917",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_917",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_917"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -1304,11 +1394,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      80,
+      300
+    ],
+    "couple": [
+      136,
+      319
+    ],
+    "vmax": [
+      178,
+      250
+    ],
+    "acc": [
+      8.7,
+      13.3
+    ],
+    "poids": [
+      940,
+      985
+    ],
     "prod": 118978,
     "prodApprox": false,
     "prodTxt": "",
@@ -1345,7 +1450,12 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_914",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_914",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_914",
-      "position": "https://en.wikipedia.org/wiki/Porsche_914"
+      "position": "https://en.wikipedia.org/wiki/Porsche_914",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_914",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_914",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_914",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_914",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_914"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -1377,11 +1487,26 @@
       "concept"
     ],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      80,
+      300
+    ],
+    "couple": [
+      136,
+      319
+    ],
+    "vmax": [
+      178,
+      250
+    ],
+    "acc": [
+      8.7,
+      13.3
+    ],
+    "poids": [
+      940,
+      985
+    ],
     "prod": 118978,
     "prodApprox": false,
     "prodTxt": "concept",
@@ -1418,7 +1543,12 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_914",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_914",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_914",
-      "position": "https://en.wikipedia.org/wiki/Porsche_914"
+      "position": "https://en.wikipedia.org/wiki/Porsche_914",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_914",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_914",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_914",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_914",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_914"
     },
     "sil": "sport",
     "logo": "",
@@ -1449,11 +1579,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      80,
+      300
+    ],
+    "couple": [
+      136,
+      319
+    ],
+    "vmax": [
+      178,
+      250
+    ],
+    "acc": [
+      8.7,
+      13.3
+    ],
+    "poids": [
+      940,
+      985
+    ],
     "prod": 118978,
     "prodApprox": false,
     "prodTxt": "",
@@ -1490,7 +1635,12 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_914",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_914",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_914",
-      "position": "https://en.wikipedia.org/wiki/Porsche_914"
+      "position": "https://en.wikipedia.org/wiki/Porsche_914",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_914",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_914",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_914",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_914",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_914"
     },
     "sil": "sport",
     "logo": "",
@@ -1820,13 +1970,22 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      520,
+      620
+    ],
+    "couple": [
+      480,
+      588
+    ],
     "vmax": [
       360
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      700,
+      870
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -1862,7 +2021,10 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "moteur": "https://en.wikipedia.org/wiki/Porsche_936",
       "position": "https://en.wikipedia.org/wiki/Porsche_936",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_936"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_936",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_936",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_936",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_936"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -2175,14 +2337,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      150,
+      250
+    ],
     "couple": [
       201,
       349
     ],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      218,
+      260
+    ],
+    "acc": [
+      5.9,
+      8.5
+    ],
+    "poids": [
+      1180,
+      1400
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -2219,7 +2393,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_944",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_944",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_944",
-      "position": "https://en.wikipedia.org/wiki/Porsche_944"
+      "position": "https://en.wikipedia.org/wiki/Porsche_944",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_944",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_944",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_944",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_944"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2448,9 +2626,13 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      680
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      400
+    ],
     "acc": [],
     "poids": [
       850
@@ -2490,7 +2672,9 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_962",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_962",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_962"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_962",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_962",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_962"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -2577,14 +2761,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      150,
+      250
+    ],
     "couple": [
       201,
       349
     ],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      218,
+      260
+    ],
+    "acc": [
+      5.9,
+      8.5
+    ],
+    "poids": [
+      1180,
+      1400
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -2621,7 +2817,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_944",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_944",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_944",
-      "position": "https://en.wikipedia.org/wiki/Porsche_944"
+      "position": "https://en.wikipedia.org/wiki/Porsche_944",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_944",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_944",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_944",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_944"
     },
     "sil": "sport",
     "logo": "",
@@ -2652,12 +2852,18 @@
     "course": "Rallye-raid",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      450
+    ],
+    "couple": [
+      500
+    ],
     "vmax": [
       320
     ],
-    "acc": [],
+    "acc": [
+      3.7
+    ],
     "poids": [
       1450
     ],
@@ -2698,7 +2904,10 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_959",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_959",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_959",
-      "position": "https://en.wikipedia.org/wiki/Porsche_959"
+      "position": "https://en.wikipedia.org/wiki/Porsche_959",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_959",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_959",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_959"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2805,9 +3014,15 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      680
+    ],
+    "couple": [
+      656
+    ],
+    "vmax": [
+      330
+    ],
     "acc": [],
     "poids": [
       1150
@@ -2845,7 +3060,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_961_Coupe_1986_frontleft_2009-03-14_A.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "moteur": "https://fr.wikipedia.org/wiki/Porsche_961"
+      "moteur": "https://fr.wikipedia.org/wiki/Porsche_961",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_961",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_961",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_961"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2947,11 +3165,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      250,
+      381
+    ],
+    "couple": [
+      310,
+      520
+    ],
+    "vmax": [
+      256,
+      294
+    ],
+    "acc": [
+      4.6,
+      6.6
+    ],
+    "poids": [
+      1120,
+      1470
+    ],
     "prod": 63762,
     "prodApprox": false,
     "prodTxt": "",
@@ -2983,7 +3216,12 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_964_front_20080515.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_964_front_20080515.jpg",
       "prod": "https://en.wikipedia.org/wiki/Porsche_964",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_964"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_964",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_964",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_964",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_964",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_964",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_964"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3212,11 +3450,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      250,
+      381
+    ],
+    "couple": [
+      310,
+      520
+    ],
+    "vmax": [
+      256,
+      294
+    ],
+    "acc": [
+      4.6,
+      6.6
+    ],
+    "poids": [
+      1120,
+      1470
+    ],
     "prod": 63762,
     "prodApprox": false,
     "prodTxt": "",
@@ -3248,7 +3501,12 @@
       "image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Porsche_911_Carrera_RS_-_1992_-_002.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Porsche_911_Carrera_RS_-_1992_-_002.jpg",
       "prod": "https://en.wikipedia.org/wiki/Porsche_964",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_964"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_964",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_964",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_964",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_964",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_964",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_964"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3280,11 +3538,26 @@
       "concept"
     ],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      204,
+      500
+    ],
+    "couple": [
+      245,
+      450
+    ],
+    "vmax": [
+      240,
+      308
+    ],
+    "acc": [
+      3.4,
+      5.8
+    ],
+    "poids": [
+      1250,
+      1495
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
@@ -3318,7 +3591,12 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_Boxster"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3349,11 +3627,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      272,
+      450
+    ],
+    "couple": [
+      330,
+      540
+    ],
+    "vmax": [
+      265,
+      300
+    ],
+    "acc": [
+      3.8,
+      6.6
+    ],
+    "poids": [
+      1100,
+      1500
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3387,7 +3680,12 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_993",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_993",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_993",
-      "position": "https://en.wikipedia.org/wiki/Porsche_993"
+      "position": "https://en.wikipedia.org/wiki/Porsche_993",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_993",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_993",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_993",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_993",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_993"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3489,11 +3787,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      272,
+      450
+    ],
+    "couple": [
+      330,
+      540
+    ],
+    "vmax": [
+      265,
+      300
+    ],
+    "acc": [
+      3.8,
+      6.6
+    ],
+    "poids": [
+      1100,
+      1500
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3527,7 +3840,12 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_993",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_993",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_993",
-      "position": "https://en.wikipedia.org/wiki/Porsche_993"
+      "position": "https://en.wikipedia.org/wiki/Porsche_993",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_993",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_993",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_993",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_993",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_993"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3626,11 +3944,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      272,
+      450
+    ],
+    "couple": [
+      330,
+      540
+    ],
+    "vmax": [
+      265,
+      300
+    ],
+    "acc": [
+      3.8,
+      6.6
+    ],
+    "poids": [
+      1100,
+      1500
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3664,7 +3997,12 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_993",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_993",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_993",
-      "position": "https://en.wikipedia.org/wiki/Porsche_993"
+      "position": "https://en.wikipedia.org/wiki/Porsche_993",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_993",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_993",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_993",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_993",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_993"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3694,11 +4032,23 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      544,
+      600
+    ],
+    "couple": [
+      600,
+      630
+    ],
+    "vmax": [
+      310,
+      325
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      950,
+      1250
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3730,7 +4080,11 @@
       "image": "https://commons.wikimedia.org/wiki/File:2016_%E4%B8%96%E7%95%8C%E6%96%B0%E8%BB%8A%E5%A4%A7%E5%B1%95_(24164835882).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2016_%E4%B8%96%E7%95%8C%E6%96%B0%E8%BB%8A%E5%A4%A7%E5%B1%95_(24164835882).jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_911_GT1",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_911_GT1",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_911_GT1",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_911_GT1"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -3760,11 +4114,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      204,
+      500
+    ],
+    "couple": [
+      245,
+      450
+    ],
+    "vmax": [
+      240,
+      308
+    ],
+    "acc": [
+      3.4,
+      5.8
+    ],
+    "poids": [
+      1250,
+      1495
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3798,7 +4167,12 @@
       "image": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburg_Germany_Fahrsicherheitszentrum-N%C3%BCrburgring-10.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburg_Germany_Fahrsicherheitszentrum-N%C3%BCrburgring-10.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_Boxster"
     },
     "sil": "sport",
     "logo": "",
@@ -3829,11 +4203,23 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      544,
+      600
+    ],
+    "couple": [
+      600,
+      630
+    ],
+    "vmax": [
+      310,
+      325
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      950,
+      1250
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3865,7 +4251,11 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "image": "https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_911_GT1",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_911_GT1",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_911_GT1",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_911_GT1"
     },
     "sil": "proto",
     "logo": "",
@@ -4102,12 +4492,18 @@
       "concept"
     ],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      612
+    ],
+    "couple": [
+      590
+    ],
     "vmax": [
       330
     ],
-    "acc": [],
+    "acc": [
+      3.9
+    ],
     "poids": [
       1380
     ],
@@ -4149,7 +4545,10 @@
       "moteur": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
       "position": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -4410,11 +4809,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      204,
+      500
+    ],
+    "couple": [
+      245,
+      450
+    ],
+    "vmax": [
+      240,
+      308
+    ],
+    "acc": [
+      3.4,
+      5.8
+    ],
+    "poids": [
+      1250,
+      1495
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4448,7 +4862,12 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_(987,_2006)_(54856807102).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_(987,_2006)_(54856807102).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_Boxster"
     },
     "sil": "sport",
     "logo": "",
@@ -4616,9 +5035,15 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      480
+    ],
+    "couple": [
+      370
+    ],
+    "vmax": [
+      290
+    ],
     "acc": [],
     "poids": [
       775
@@ -4655,7 +5080,10 @@
       "image": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed_2021_(51308222564).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed_2021_(51308222564).jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_RS_Spyder",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_RS_Spyder",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_RS_Spyder"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -4686,11 +5114,20 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      415,
+      515
+    ],
+    "couple": [
+      380,
+      450
+    ],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1100,
+      1245
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4723,7 +5160,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_RSR,_Tour_Auto_2014_Circuit_de_Dijon_Prenois_12.jpg",
       "moteur": "https://en.wikipedia.org/wiki/Porsche_911_RSR",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_RSR",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_RSR"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_RSR",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_911_RSR",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_911_RSR",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_911_RSR"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -5027,12 +5467,20 @@
       "concept"
     ],
     "energie": "Hybride",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      129,
+      608
+    ],
+    "couple": [
+      1280
+    ],
     "vmax": [
       345
     ],
-    "acc": [],
+    "acc": [
+      2.5,
+      2.6
+    ],
     "poids": [
       1642
     ],
@@ -5069,7 +5517,10 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_918",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_918",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_918"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -5234,11 +5685,26 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      204,
+      500
+    ],
+    "couple": [
+      245,
+      450
+    ],
+    "vmax": [
+      240,
+      308
+    ],
+    "acc": [
+      3.4,
+      5.8
+    ],
+    "poids": [
+      1250,
+      1495
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -5272,7 +5738,12 @@
       "image": "https://commons.wikimedia.org/wiki/File:2012_Porsche_Boxster_24V_S-A_2.7.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2012_Porsche_Boxster_24V_S-A_2.7.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_Boxster"
     },
     "sil": "sport",
     "logo": "",
