@@ -30,7 +30,8 @@ def main():
     marque = m.group(1)
     choix = LIGNE.findall(corps)
     if not choix:
-        raise SystemExit("Aucun choix lisible dans la demande.")
+        print("Aucune photo à changer : seulement des remarques pour Claude.")
+        return
     cards = json.loads(R.CARDS_PATH.read_text(encoding="utf-8"))
     by_id = {c["id"]: c for c in cards}
     csv_path = R.SOURCES_DIR / f"{marque}.csv"

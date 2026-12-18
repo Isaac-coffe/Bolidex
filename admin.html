@@ -38,6 +38,9 @@ main{max-width:1100px;margin:0 auto;padding:12px 16px}
 .opt .txt{padding:7px 9px 9px;font-size:12px;line-height:1.35;color:#c3c7d2}
 .opt .txt .cr{display:block;color:#7d8696;font-size:11px;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .opt .txt.warn{color:#f0b36e}
+.rem{display:flex;flex-direction:column;gap:4px;margin-top:8px;font-size:12px;color:var(--mute)}
+.rem input{height:44px;border:1px solid var(--line);background:#15171d;color:#eef0f4;border-radius:8px;padding:0 12px;font:15px Inter,sans-serif}
+.rem input:focus{border-color:var(--acc);outline:none}
 .none{color:var(--mute);font-size:13px;padding:8px 0}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(12,13,17,.96);border-top:1px solid var(--line);padding:12px 16px}
 .bar-in{max-width:1100px;margin:0 auto;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
@@ -57,7 +60,7 @@ main{max-width:1100px;margin:0 auto;padding:12px 16px}
 </div>
 </div></header>
 <main>
-<p class="help">Touche la meilleure photo de chaque voiture, ou « Garder » pour valider la photo actuelle. La note vient de l'IA : elle juge l'angle de vue, le cadrage, la netteté, les personnes et objets sur la voiture, et signale un modèle douteux ; elle ne voit pas les poteaux ni les cordes de musée. ⚠ signale une photo déjà utilisée sur une autre carte. Quand tu as fini, « Envoyer mes choix » ouvre une demande sur GitHub : valide-la, et le robot « Appliquer les choix » prépare une pull request.</p>
+<p class="help">Touche la meilleure photo de chaque voiture, ou « Garder » pour valider la photo actuelle. La note vient de l'IA : elle juge l'angle de vue, le cadrage, la netteté, les personnes et objets sur la voiture, et signale un modèle douteux ; elle ne voit pas les poteaux ni les cordes de musée. ⚠ signale une photo déjà utilisée sur une autre carte. Les personnes au fond sont floutées automatiquement sur la photo choisie. Une remarque sous une carte m'est transmise avec tes choix. Quand tu as fini, « Envoyer mes choix » ouvre une demande sur GitHub : valide-la, et le robot « Appliquer les choix » prépare une pull request.</p>
 <div id="list"></div>
 </main>
 <div class="bar"><div class="bar-in">
