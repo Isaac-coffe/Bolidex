@@ -90,6 +90,9 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .bt[aria-pressed=true]{outline-color:#e8c66a}
 .bt[aria-pressed=true]::before{content:"";position:absolute;top:0;left:0;border:7px solid transparent;border-top-color:#e8c66a;border-left-color:#e8c66a}
 .bt .lg{height:64px;display:flex;align-items:center;justify-content:center;font:700 34px Rajdhani,sans-serif;letter-spacing:.04em}
+.bt .lg img{max-width:96px;max-height:64px;width:auto;height:auto;display:block}
+.bt .lg.plate{width:64px;height:64px;border-radius:12px;padding:6px}
+.bt .lg.plate img{width:100%;max-width:none}
 .bt .lg.ring{width:64px;border:3px solid #fff;border-radius:50%;font-size:24px}
 .bt .bn{font-size:17px;font-weight:600;line-height:1}
 .bt .all{font-size:26px;font-weight:600}
