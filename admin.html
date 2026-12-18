@@ -3,70 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bolidex · Choix des photos</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0c0d11">
-<link rel="icon" href="./images/icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--acc:#e8c66a;--line:#2a2f3a;--mute:#9aa3b2}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:#0c0d11;color:#eef0f4;font:15px/1.45 Inter,system-ui,sans-serif;padding-bottom:96px}
-a{color:#8cc4ee}
-header{position:sticky;top:0;z-index:5;background:rgba(12,13,17,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 16px}
-.hin{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-h1{margin:0;font:700 italic 24px Rajdhani,sans-serif;letter-spacing:.04em;text-transform:uppercase}
-h1 b{color:var(--acc)}
-.filters{display:flex;gap:6px;flex-wrap:wrap}
-.filters button{height:40px;padding:0 14px;border:1px solid var(--line);background:#15171d;color:#e8eaf0;cursor:pointer;font:600 14px Inter,sans-serif;border-radius:8px}
-.filters button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
-main{max-width:1100px;margin:0 auto;padding:12px 16px}
-.help{color:var(--mute);font-size:13px;margin:4px 0 14px}
-.car{border:1px solid var(--line);background:#121419;border-radius:12px;padding:12px;margin-bottom:14px}
-.car h2{margin:0 0 2px;font:700 20px Rajdhani,sans-serif;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-.car h2 small{font:500 12px Inter,sans-serif;color:var(--mute)}
-.row{display:flex;gap:10px;overflow-x:auto;padding:8px 2px 4px;scroll-snap-type:x proximity}
-.opt{flex:none;width:200px;scroll-snap-align:start;border:2px solid transparent;border-radius:10px;background:#181b22;padding:0;color:inherit;text-align:left;cursor:pointer;font:inherit;overflow:hidden}
-.opt[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 3px rgba(232,198,106,.25)}
-.opt .img{position:relative;aspect-ratio:330/204;background:#0d0f16}
-.opt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.opt .note{position:absolute;top:6px;left:6px;font:700 13px Inter,sans-serif;padding:2px 8px;border-radius:99px;color:#0a0b12}
-.opt .tag{position:absolute;top:6px;right:6px;font:700 11px Inter,sans-serif;padding:2px 8px;border-radius:99px;background:#0a0b12cc;color:#fff}
-.opt .pick{position:absolute;bottom:6px;right:6px;font:700 12px Inter,sans-serif;padding:2px 8px;border-radius:99px;background:var(--acc);color:#14110a;display:none}
-.opt[aria-pressed=true] .pick{display:block}
-.opt .txt{padding:7px 9px 9px;font-size:12px;line-height:1.35;color:#c3c7d2}
-.opt .txt .cr{display:block;color:#7d8696;font-size:11px;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.opt .txt.warn{color:#f0b36e}
-.rem{display:flex;flex-direction:column;gap:4px;margin-top:8px;font-size:12px;color:var(--mute)}
-.rem input{height:44px;border:1px solid var(--line);background:#15171d;color:#eef0f4;border-radius:8px;padding:0 12px;font:15px Inter,sans-serif}
-.rem input:focus{border-color:var(--acc);outline:none}
-.none{color:var(--mute);font-size:13px;padding:8px 0}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(12,13,17,.96);border-top:1px solid var(--line);padding:12px 16px}
-.bar-in{max-width:1100px;margin:0 auto;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.send{height:48px;padding:0 22px;border:0;cursor:pointer;font:700 18px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#14110a;background:linear-gradient(100deg,#e8c66a,#b98a2e);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
-.send:disabled{filter:grayscale(1) brightness(.6);cursor:default}
-.clear{background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;font:inherit;min-height:44px}
-:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-</style>
+<title>Bolidex · Admin</title>
+<meta http-equiv="refresh" content="0; url=./?admin">
+<script>location.replace('./?admin');</script>
 </head>
-<body>
-<header><div class="hin">
-<h1><b>Bolidex</b> · Choix des photos</h1>
-<div class="filters" role="group" aria-label="Cartes affichées">
-<button type="button" data-f="verifier" aria-pressed="true">À vérifier</button>
-<button type="button" data-f="sans" aria-pressed="false">Sans photo</button>
-<button type="button" data-f="toutes" aria-pressed="false">Toutes</button>
-</div>
-</div></header>
-<main>
-<p class="help">Touche la meilleure photo de chaque voiture, ou « Garder » pour valider la photo actuelle. La note vient de l'IA : elle juge l'angle de vue, le cadrage, la netteté, les personnes et objets sur la voiture, et signale un modèle douteux ; elle ne voit pas les poteaux ni les cordes de musée. ⚠ signale une photo déjà utilisée sur une autre carte. Les personnes au fond sont floutées automatiquement sur la photo choisie. Une remarque sous une carte m'est transmise avec tes choix. Quand tu as fini, « Envoyer mes choix » ouvre une demande sur GitHub : valide-la, et le robot « Appliquer les choix » prépare une pull request.</p>
-<div id="list"></div>
-</main>
-<div class="bar"><div class="bar-in">
-<button class="clear" id="clear" type="button">Tout effacer</button>
-<button class="send" id="send" type="button" disabled>Envoyer mes choix</button>
-</div></div>
-<script type="module" src="./js/admin.js"></script>
+<body style="background:#0c0d11;color:#eef0f4;font:16px system-ui,sans-serif;padding:24px">
+<p><a href="./?admin" style="color:#e8c66a">Ouvrir le Bolidex admin</a></p>
 </body>
 </html>

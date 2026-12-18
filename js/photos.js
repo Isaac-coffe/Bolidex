@@ -1,13 +1,24 @@
 // Page de choix des photos : affiche la photo actuelle et les candidates notées par l'IA,
 // garde tes choix dans ce navigateur, puis les envoie sous forme de demande (issue) GitHub.
 const DEPOT = 'Isaac-coffe/Bolidex';
-const marque = (new URLSearchParams(location.search).get('marque') || 'porsche').replace(/[^a-z0-9_-]/g, '');
+// Une marque = un fichier de candidates, une demande GitHub et des choix gardés à part.
+const slug = m => String(m || 'Porsche').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const toutes = (await (await fetch('./data/cartes.json', {cache: 'no-store'})).json()).map((c, i) => ({...c, num: i + 1}));
+// On trie par liste de marque (Porsche contient aussi Lohner-Porsche, Cisitalia…) : la liste porte le nom de sa marque principale.
+const listeDe = c => c.liste || 'porsche'; // les cartes d'avant le champ « liste » sont toutes dans la liste Porsche
+const nomListe = l => { const n = {}; toutes.filter(c => listeDe(c) === l).forEach(c => { n[c.marque] = (n[c.marque] || 0) + 1; }); return Object.entries(n).sort((a, b) => b[1] - a[1])[0][0]; };
+const MARQUES = [...new Set(toutes.map(listeDe))].map(l => [l, nomListe(l)]).sort((a, b) => a[1].localeCompare(b[1], 'fr'));
+const demandee = (new URLSearchParams(location.search).get('marque') || '').replace(/[^a-z0-9_-]/g, '');
+const marque = MARQUES.some(([s]) => s === demandee) ? demandee : MARQUES[0][0];
 const CLE = 'bolidex-choix-photos-' + marque;
+const menu = document.getElementById('marque');
+menu.innerHTML = MARQUES.map(([s, nom]) => `<option value="${s}"${s === marque ? ' selected' : ''}>${nom.replace(/[&<>"']/g, '')} (${toutes.filter(c => listeDe(c) === s).length})</option>`).join('');
+menu.addEventListener('change', () => { location.search = '?marque=' + menu.value; });
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
 const couleur = n => n >= 75 ? '#7ee0a1' : n >= 55 ? '#e8c66a' : n >= 35 ? '#f0a35e' : '#ef7a7a';
 
-const cartes = await (await fetch('./data/cartes.json', {cache: 'no-store'})).json();
+const cartes = toutes.filter(c => listeDe(c) === marque);
 let candidats = {};
 try {
   const r = await fetch(`./data/candidats/${marque}.json`, {cache: 'no-store'});
@@ -23,15 +34,16 @@ const nbEnvois = () => new Set([...Object.keys(choix), ...Object.keys(remarques)
 // Doublons : même fichier, ou photo presque identique (empreinte visuelle proche).
 const nomFichier = c => decodeURIComponent((c.sources?.image || '').split('File:').pop()).replace(/_/g, ' ');
 const dist = (a, b) => { let x = BigInt('0x' + a) ^ BigInt('0x' + b), n = 0; while (x) { n += Number(x & 1n); x >>= 1n; } return n; };
-const empreinteDe = (id, v) => v === 'garder' ? cartes.find(c => c.id === id)?.empreinte_photo
+const empreinteDe = (id, v) => v === 'aucune' ? null : v === 'garder' ? toutes.find(c => c.id === id)?.empreinte_photo
   : (candidats[id] || []).find(k => 'File:' + k.fichier === v)?.empreinte;
 function doublon(id, v) {
-  const fichier = v === 'garder' ? nomFichier(cartes.find(c => c.id === id) || {}) : v.slice(5);
+  if (v === 'aucune') return null;
+  const fichier = v === 'garder' ? nomFichier(toutes.find(c => c.id === id) || {}) : v.slice(5);
   const emp = empreinteDe(id, v);
-  for (const c of cartes) {
+  for (const c of toutes) {
     if (c.id === id) continue;
     const enAttente = choix[c.id];
-    const sienne = enAttente && enAttente !== 'garder' ? enAttente.slice(5) : (c.image ? nomFichier(c) : null);
+    const sienne = enAttente === 'aucune' ? null : enAttente && enAttente !== 'garder' ? enAttente.slice(5) : (c.image ? nomFichier(c) : null);
     const sienneEmp = enAttente ? empreinteDe(c.id, enAttente) : c.empreinte_photo;
     if ((sienne && sienne === fichier) || (emp && sienneEmp && dist(emp, sienneEmp) < 10)) return c.nom;
   }
@@ -44,6 +56,9 @@ const envoyer = document.getElementById('send');
 
 function option(id, valeur, img, note, titre, texte, credit) {
   const on = choix[id] === valeur;
+  if (valeur === 'aucune') return `<button type="button" class="opt vide" data-id="${esc(id)}" data-v="aucune" aria-pressed="${on}">
+<div class="img">Pas de photo<span class="pick">Choisi</span></div>
+<div class="txt">Aucune photo ne montre le bon modèle : la carte reste sans photo.</div></button>`;
   const deja = doublon(id, valeur);
   if (deja) texte = `⚠ Déjà utilisée pour ${deja} · ${texte}`;
   return `<button type="button" class="opt" data-id="${esc(id)}" data-v="${esc(valeur)}" aria-pressed="${on}">
@@ -53,7 +68,7 @@ function option(id, valeur, img, note, titre, texte, credit) {
 
 function rendre() {
   const vues = cartes.map((c, i) => ({...c, num: i + 1})).filter(c =>
-    filtre === 'toutes' ? true : filtre === 'sans' ? !c.image : (!c.image || c.image_a_verifier));
+    filtre === 'toutes' ? true : filtre === 'sans' ? !c.image : ((!c.image && c.image_choix !== 'aucune') || c.image_a_verifier));
   liste.innerHTML = vues.length ? vues.map(c => {
     const cands = (candidats[c.id] || []);
     const actuelle = c.image ? option(c.id, 'garder', c.image, c.note_photo ?? null, 'Actuelle',
@@ -61,10 +76,10 @@ function rendre() {
     const autres = cands.map(k => option(c.id, 'File:' + k.fichier, k.miniature, k.note, k.qualite ? 'Qualité' : '',
       (k.raisons || []).join(' · '), `${k.auteur || 'Auteur inconnu'} · ${k.licence}`)).join('');
     return `<section class="car"><h2>${esc(c.nom)} <small>N° ${String(c.num).padStart(3, '0')} · ${esc(c.marque || '')} · ${c.debut ?? ''}</small></h2>
-<div class="row">${actuelle}${autres || (c.image ? '' : '')}</div>
+<div class="row">${actuelle}${autres}${option(c.id, 'aucune')}</div>
 ${!cands.length ? '<p class="none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>' : ''}
 <label class="rem"><span>Remarque pour Claude (facultatif)</span><input type="text" data-rem="${esc(c.id)}" value="${esc(remarques[c.id] || '')}" placeholder="ex. mauvaise génération, recadrer plus large…"></label></section>`;
-  }).join('') : '<p class="none">Rien à vérifier ici.</p>';
+  }).join('') : '<p class="none">Rien à vérifier pour cette marque.</p>';
   const n = nbEnvois();
   envoyer.disabled = !n;
   envoyer.textContent = n ? `Envoyer mes choix (${n})` : 'Envoyer mes choix';
