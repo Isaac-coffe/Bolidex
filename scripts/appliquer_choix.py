@@ -68,6 +68,8 @@ def main():
                 from ia_photos import preparer
                 image = R.download_vehicle_image(card, fichier, width=1600) if valeur == "garder" else True
                 if image:
+                    from ia_photos import empreinte
+                    card["empreinte_photo"] = empreinte(R.ROOT / card["image"])
                     preparer(R.ROOT / card["image"], R.ROOT / card["image"])
                     card["photo_preparee"] = fichier
             except Exception as error:

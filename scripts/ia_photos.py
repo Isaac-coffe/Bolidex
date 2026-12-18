@@ -170,7 +170,12 @@ def noter(path, qualite=False, largeur_origine=None):
         return i > 0.85 * _area(o["boite"]) or i / (_area(o["boite"]) + car_area - i) > 0.5
     car_area = _area(car)
     autres = [o for o in voitures if o is not voiture and not meme_voiture(o)]
-    if any(0.25 * _area(o["boite"]) < _inter(o["boite"], car) and _area(o["boite"]) > 0.2 * car_area for o in autres):
+    devant_auto = [o for o in autres if _inter(o["boite"], car) > 0.1 * _area(o["boite"])
+                   and o["boite"][3] >= car[3] - 0.05 * (car[3] - car[1])]
+    if devant_auto:
+        # Une autre voiture au premier plan : la photo est écartée, même si la bonne voiture est derrière.
+        score -= 60; raisons.append("autre voiture au premier plan")
+    elif any(0.25 * _area(o["boite"]) < _inter(o["boite"], car) and _area(o["boite"]) > 0.2 * car_area for o in autres):
         score -= 15; raisons.append("autre voiture collée à la voiture")
     elif len(autres) >= 2:
         score -= 8; raisons.append(f"{len(autres)} autres véhicules")
@@ -233,6 +238,47 @@ def noter(path, qualite=False, largeur_origine=None):
     if largeur_origine and largeur_origine < 1200:
         score -= 10; raisons.append("petite résolution")
     return {"note": max(0, min(100, int(round(score)))), "raisons": raisons, "boite": [round(v) for v in car]}
+
+
+def empreinte(path):
+    """Empreinte visuelle (64 bits, en hexadécimal) : deux photos presque identiques ont des empreintes proches."""
+    img = Image.open(path).convert("L").resize((9, 8), Image.LANCZOS)
+    px = np.asarray(img, dtype=np.int16)
+    bits = (px[:, 1:] > px[:, :-1]).flatten()
+    return f"{int(''.join('1' if b else '0' for b in bits), 2):016x}"
+
+
+def distance(a, b):
+    """Nombre de bits différents entre deux empreintes (0 = identiques, moins de 10 = même photo)."""
+    return bin(int(a, 16) ^ int(b, 16)).count("1")
+
+
+def encoder_noms(noms):
+    """Prépare les descriptions de tous les modèles de la marque pour la vérification du modèle."""
+    c = clip()
+    if not c:
+        return None
+    model, _, _, torch = c
+    import open_clip
+    tok = open_clip.get_tokenizer("ViT-B-32")
+    with torch.no_grad():
+        t = model.encode_text(tok([f"a photo of a {n}" for n in noms]))
+        return t / t.norm(dim=-1, keepdim=True)
+
+
+def modele_probable(path, boite, feats_noms):
+    """Probabilités que la voiture de la photo soit chacun des modèles de la liste."""
+    c = clip()
+    if not c or feats_noms is None:
+        return None
+    model, pre, _, torch = c
+    img = Image.open(path).convert("RGB")
+    if boite:
+        img = img.crop(tuple(boite))
+    with torch.no_grad():
+        f = model.encode_image(pre(img).unsqueeze(0))
+        f = f / f.norm(dim=-1, keepdim=True)
+        return (100 * f @ feats_noms.T).softmax(dim=-1)[0].tolist()
 
 
 def preparer(src, dest, largeur_max=1200):

@@ -25,13 +25,14 @@ from urllib.parse import unquote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
-from ia_photos import noter, preparer  # noqa: E402
+from ia_photos import distance, empreinte, encoder_noms, modele_probable, noter, preparer  # noqa: E402
 
 CANDIDATS_DIR = R.ROOT / "data" / "candidats"
 RAPPORT = R.ROOT / "data" / "rapport-photos.md"
 GARDER = 8            # candidates gardées par carte
 A_NOTER = 16          # photos envoyées à l'IA par carte
 NOTE_MINI = 55        # en dessous, pas de pose automatique
+DOUBLON = 10          # empreintes à moins de 10 bits d'écart = même photo
 ECART_REMPLACEMENT = 20  # une photo posée par le robot n'est remplacée que si la nouvelle est nettement meilleure
 NOTE_BONNE = 70       # au-dessus, une photo en place n'est jamais remplacée
 LARGEUR_MINI = 1000
@@ -144,6 +145,7 @@ def preparer_carte(card):
     """Floute les personnes du fond et recadre la photo au format carte (une seule fois par photo)."""
     chemin = R.ROOT / card["image"]
     try:
+        card["empreinte_photo"] = empreinte(chemin)  # avant recadrage, pour comparer avec les candidates
         preparer(chemin, chemin)
         card["photo_preparee"] = nom_fichier(card)
     except Exception as error:
@@ -181,6 +183,35 @@ def main(marque):
         if c.get("wikidata"):
             qids[c["wikidata"]] = qids.get(c["wikidata"], 0) + 1
     utilisees = {nom_fichier(c) for c in cards if c.get("image")}
+    # Vérification du modèle : l'IA compare chaque photo aux noms de toutes les cartes de la marque.
+    noms = [f"{c.get('marque') or 'Porsche'} {re.sub(r'[«»]', '', c.get('nom') or '')}".strip() for c in cards]
+    try:
+        feats_noms = encoder_noms(noms)
+    except Exception as error:
+        print(f"Vérification du modèle indisponible : {error}", file=sys.stderr)
+        feats_noms = None
+    index = {c["id"]: i for i, c in enumerate(cards)}
+
+    def verifier(card, chemin, cand):
+        """Signale une photo qui ressemble nettement plus à un autre modèle d'une autre époque ou catégorie."""
+        try:
+            p = modele_probable(chemin, cand.get("boite"), feats_noms)
+        except Exception as error:
+            print(f"  vérification impossible : {error}", file=sys.stderr)
+            return
+        if not p:
+            return
+        moi = p[index[card["id"]]]
+        haut = max(range(len(p)), key=p.__getitem__)
+        autre = cards[haut]
+        rang = sorted(p, reverse=True).index(moi) + 1
+        eloigne = abs((autre.get("debut") or 0) - (card.get("debut") or 0)) > 12 or \
+            (autre.get("carro") != card.get("carro") and autre.get("cat") != card.get("cat"))
+        if haut != index[card["id"]] and rang > 5 and eloigne and p[haut] > 3 * moi:
+            cand["note"] = max(0, cand["note"] - 20)
+            cand["raisons"].append(f"modèle douteux : ressemble à {autre.get('nom')}")
+            cand["modele_douteux"] = autre.get("nom")
+
     CANDIDATS_DIR.mkdir(parents=True, exist_ok=True)
     sortie = CANDIDATS_DIR / f"{marque}.json"
     candidats = json.loads(sortie.read_text(encoding="utf-8")) if sortie.exists() else {}
@@ -214,10 +245,21 @@ def main(marque):
                     continue
                 cand.update(noter(fichier, cand["qualite"], cand["largeur"]))
                 cand["galerie"] = cat
+                cand["empreinte"] = empreinte(fichier)
+                if cand["note"] > 0:
+                    verifier(card, fichier, cand)
                 notes.append(cand)
             notes.sort(key=lambda c: c["note"], reverse=True)
+            # Même photo trouvée deux fois (copies, recadrages) : on ne garde que la mieux notée.
+            uniques = []
+            for cand in notes:
+                if all(distance(cand["empreinte"], u["empreinte"]) >= DOUBLON for u in uniques):
+                    uniques.append(cand)
+            notes = uniques
             candidats[card["id"]] = notes[:GARDER]
-            meilleure = next((c for c in notes if c["fichier"] not in utilisees), None)
+            ailleurs = [c.get("empreinte_photo") for c in cards if c is not card and c.get("empreinte_photo")]
+            meilleure = next((c for c in notes if c["fichier"] not in utilisees
+                              and all(distance(c["empreinte"], e) >= DOUBLON for e in ailleurs)), None)
             action = "aucune candidate"
             if meilleure:
                 action = f"meilleure : {meilleure['note']}/100"
