@@ -21,7 +21,9 @@ header h1{margin:0;font:700 italic 46px/0.95 Rajdhani,'Space Grotesk',sans-serif
 .mq span{display:flex;flex-direction:column;line-height:1}
 .mq small{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#3a2c10}
 .mq b{font-size:22px;font-weight:700;color:#14110a}
-header h1{margin:0;font-size:36px;line-height:1.05;letter-spacing:-.01em}
+header h1{margin:0;line-height:0}
+header h1 .wordmark{display:block;width:min(380px,84vw);height:auto;overflow:visible}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 header p{margin:0;color:var(--mute);font-size:14px}
 .bar{position:sticky;top:0;z-index:5;background:rgba(12,13,17,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent;border-image:linear-gradient(90deg,rgba(232,198,106,.6),rgba(232,198,106,0) 70%) 1}
 .bar-in{max-width:1240px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
