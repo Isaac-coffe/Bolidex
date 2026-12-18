@@ -156,10 +156,17 @@ let brand = '';
 const BRANDS = [...new Set(CARS.map(c => c.marque))].map(m => ({m, pays: CARS.find(c => c.marque === m).pays, n: CARS.filter(c => c.marque === m).length}));
 const initials = m => m.split(/[\s-]+/).map(w => w[0]).join('').slice(0, 3).toUpperCase();
 const SOON = ['Alpine', 'BMW', 'Citroën', 'Ferrari', 'Lamborghini', 'Mercedes-Benz', 'Peugeot', 'Renault'];
+// Écran des marques : l'emblème, sinon le badge d'initiales découpé dans le vrai logo, sinon les initiales.
+function brandLogo(m) {
+  const l = LOGOS[m] || {};
+  if (l.logo) return `<span class="lg"><img src="${esc(l.logo)}" alt=""></span>`;
+  if (l.ini) return `<span class="lg plate"><img src="${esc(l.ini)}" alt=""></span>`;
+  return `<span class="lg ring">${esc(initials(m))}</span>`;
+}
 function drawBrands() {
   const all = [...BRANDS.map(b => ({...b, on: 1})), ...SOON.filter(m => !BRANDS.some(b => b.m === m)).map(m => ({m, n: 0}))].sort((x, y) => x.m.localeCompare(y.m, 'fr'));
   $('bgrid').innerHTML = `<button class="bt" data-b="" aria-pressed="${!brand}"><span class="all">Toutes</span></button>`
-    + all.map(b => `<button class="bt" data-b="${esc(b.m)}" aria-pressed="${brand === b.m}" ${b.on ? '' : 'disabled'} aria-label="${esc(b.m)}${b.on ? ', ' + b.n + ' cartes' : ', à venir'}">${b.on ? `<span class="nb">${b.n}</span>` : ''}<span class="lg ring">${esc(initials(b.m))}</span><span class="bn">${esc(b.m)}</span></button>`).join('');
+    + all.map(b => `<button class="bt" data-b="${esc(b.m)}" aria-pressed="${brand === b.m}" ${b.on ? '' : 'disabled'} aria-label="${esc(b.m)}${b.on ? ', ' + b.n + ' cartes' : ', à venir'}">${b.on ? `<span class="nb">${b.n}</span>` : ''}${brandLogo(b.m)}<span class="bn">${esc(b.m)}</span></button>`).join('');
 }
 $('brands-btn').addEventListener('click', () => { drawBrands(); $('bs').hidden = false; });
 $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
