@@ -31,21 +31,28 @@
     "info": "Ce principe de moteurs-roues est encore étudié aujourd'hui pour les voitures électriques.",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 10,
+      "vues12m": 57
     },
     "wiki_fr": "Lohner-Porsche",
     "wiki_en": "Lohner–Porsche",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1042023",
+    "image": "images/voitures/lohner.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lohner_Porsche.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "vintage"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1042023",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1042023",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Lohner-Porsche/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Lohner_Porsche.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Lohner_Porsche.jpg"
+    },
+    "sil": "vintage",
+    "image_a_verifier": true
   },
   {
     "id": "typ64",
@@ -63,10 +70,12 @@
     "energie": "Essence",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      160
+    ],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 3,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
@@ -77,21 +86,38 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 18,
+      "vues12m": 17847
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 64",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q821126",
+    "image": "images/voitures/typ64.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "The original uploader was SamH at English Wikipedia .",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_64.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "vintage"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q821126",
+      "vmax": "https://www.wikidata.org/wiki/Q821126#P2052",
+      "prod": "https://www.wikidata.org/wiki/Q821126#P1092",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q821126",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_64/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_64.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_64.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "vintage",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "cisitalia360",
@@ -155,7 +181,9 @@
     "energie": "Essence",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      135
+    ],
     "acc": [],
     "poids": [],
     "prod": null,
@@ -169,21 +197,37 @@
     "info": "",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 8,
+      "vues12m": 9471
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 356/1",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1719966",
+    "image": "images/voitures/356no1.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander Migl",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_356_No._1_Roadster_IMG_0814.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "vintage"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1719966",
+      "vmax": "https://www.wikidata.org/wiki/Q1719966#P2052",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1719966",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_356%2F1/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_356_No._1_Roadster_IMG_0814.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_356_No._1_Roadster_IMG_0814.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "vintage",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "356",
@@ -215,12 +259,12 @@
     "info": "",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 31,
+      "vues12m": 25578
     },
     "wiki_fr": "Porsche 356",
     "wiki_en": "Porsche 356",
-    "wikidata": "",
+    "wikidata": "Q596504",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -228,8 +272,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q596504",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q596504",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_356/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "550",
@@ -249,8 +305,10 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      550
+    ],
+    "prod": 90,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
@@ -261,21 +319,38 @@
     "info": "",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 20,
+      "vues12m": 12597
     },
     "wiki_fr": "Porsche 550",
     "wiki_en": "Porsche 550",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1134282",
+    "image": "images/voitures/550.jpg",
     "credit_image": {
       "auteur": "",
-      "licence": "",
-      "lien": ""
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche-550-spyder_(filter).jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1134282",
+      "poids": "https://www.wikidata.org/wiki/Q1134282#P2067",
+      "prod": "https://www.wikidata.org/wiki/Q1134282#P1092",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1134282",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_550/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche-550-spyder_(filter).jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche-550-spyder_(filter).jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "356speedster",
@@ -307,12 +382,12 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 31,
+      "vues12m": 25578
     },
     "wiki_fr": "Porsche 356",
     "wiki_en": "Porsche 356",
-    "wikidata": "",
+    "wikidata": "Q596504",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -320,8 +395,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q596504",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q596504",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_356/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "597",
@@ -449,21 +536,36 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 15,
+      "vues12m": 3820
     },
     "wiki_fr": "Porsche 718",
     "wiki_en": "Porsche 718",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1542615",
+    "image": "images/voitures/718rsk.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Thesupermat",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2015_-_Porsche_718_RSK_-_1959_-_002.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1542615",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1542615",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_718/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2015_-_Porsche_718_RSK_-_1959_-_002.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2015_-_Porsche_718_RSK_-_1959_-_002.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "804",
@@ -483,7 +585,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      455
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -495,21 +599,37 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 899
     },
     "wiki_fr": "Porsche 804",
     "wiki_en": "Porsche 804",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q173568",
+    "image": "images/voitures/804.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander Migl",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_804_Solitude_Revival_2022_1X7A0078.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q173568",
+      "poids": "https://www.wikidata.org/wiki/Q173568#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q173568",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_804/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_804_Solitude_Revival_2022_1X7A0078.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_804_Solitude_Revival_2022_1X7A0078.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "904",
@@ -541,21 +661,36 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 17,
+      "vues12m": 5230
     },
     "wiki_fr": "Porsche 904",
     "wiki_en": "Porsche 904",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1475188",
+    "image": "images/voitures/904.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander-93",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_904_Carrera_GTS_in_the_Porsche-Museum_(2009)_IMG_7409.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1475188",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1475188",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_904/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_904_Carrera_GTS_in_the_Porsche-Museum_(2009)_IMG_7409.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_904_Carrera_GTS_in_the_Porsche-Museum_(2009)_IMG_7409.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "911-901",
@@ -587,21 +722,36 @@
     "info": "",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 142246
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 (classic)",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q2104548",
+    "image": "images/voitures/911-901.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Charles01",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_%28classic%29/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "912",
@@ -633,21 +783,36 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 26,
+      "vues12m": 9040
     },
     "wiki_fr": "Porsche 912",
     "wiki_en": "Porsche 912",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1126576",
+    "image": "images/voitures/912.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Rizzo",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Roter_Porsche_912_Baujahr_1968.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1126576",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1126576",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_912/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Roter_Porsche_912_Baujahr_1968.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Roter_Porsche_912_Baujahr_1968.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "906",
@@ -679,21 +844,36 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 14,
+      "vues12m": 4436
     },
     "wiki_fr": "Porsche 906",
     "wiki_en": "Porsche 906",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1254199",
+    "image": "images/voitures/906.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Lothar Spurzem",
+      "licence": "CC BY-SA 2.0 de",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_906_mit_J._Siffert_am_03.06.1966.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1254199",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1254199",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_906/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_906_mit_J._Siffert_am_03.06.1966.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_906_mit_J._Siffert_am_03.06.1966.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "911r",
@@ -771,12 +951,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 142246
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 (classic)",
-    "wikidata": "",
+    "wikidata": "Q2104548",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -784,8 +964,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_%28classic%29/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "908",
@@ -817,21 +1009,36 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 4378
     },
     "wiki_fr": "Porsche 908",
     "wiki_en": "Porsche 908",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1630928",
+    "image": "images/voitures/908.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Lothar Spurzem",
+      "licence": "CC BY-SA 2.0 de",
+      "lien": "https://commons.wikimedia.org/wiki/File:1971-05-29_Vic_Elford,_Porsche_908-3_(Hatzenbach).jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1630928",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1630928",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_908/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:1971-05-29_Vic_Elford,_Porsche_908-3_(Hatzenbach).jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1971-05-29_Vic_Elford,_Porsche_908-3_(Hatzenbach).jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "917",
@@ -863,21 +1070,36 @@
     "info": "",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 20,
+      "vues12m": 13226
     },
     "wiki_fr": "Porsche 917",
     "wiki_en": "Porsche 917",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1514835",
+    "image": "images/voitures/917.jpg",
     "credit_image": {
       "auteur": "",
-      "licence": "",
-      "lien": ""
+      "licence": "CC BY-SA 2.0 de",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_917_-_H_Kelleners_1970-05-31.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1514835",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1514835",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_917/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_917_-_H_Kelleners_1970-05-31.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_917_-_H_Kelleners_1970-05-31.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "914",
@@ -898,7 +1120,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 118978,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
@@ -909,21 +1131,37 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 26,
+      "vues12m": 15382
     },
     "wiki_fr": "Porsche 914",
     "wiki_en": "Porsche 914",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1347004",
+    "image": "images/voitures/914.jpg",
     "credit_image": {
       "auteur": "",
-      "licence": "",
-      "lien": ""
+      "licence": "CC BY-SA 2.0 de",
+      "lien": "https://commons.wikimedia.org/wiki/File:VW-Porsche_914_am_17.06.2007.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1347004",
+      "prod": "https://www.wikidata.org/wiki/Q1347004#P1092",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1347004",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_914/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:VW-Porsche_914_am_17.06.2007.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:VW-Porsche_914_am_17.06.2007.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "9148",
@@ -946,7 +1184,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 118978,
     "prodApprox": false,
     "prodTxt": "concept",
     "moteur": "",
@@ -957,12 +1195,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 26,
+      "vues12m": 15382
     },
     "wiki_fr": "Porsche 914",
     "wiki_en": "Porsche 914",
-    "wikidata": "",
+    "wikidata": "Q1347004",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -970,8 +1208,21 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1347004",
+      "prod": "https://www.wikidata.org/wiki/Q1347004#P1092",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1347004",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_914/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "9146",
@@ -992,7 +1243,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 118978,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
@@ -1003,12 +1254,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 26,
+      "vues12m": 15382
     },
     "wiki_fr": "Porsche 914",
     "wiki_en": "Porsche 914",
-    "wikidata": "",
+    "wikidata": "Q1347004",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -1016,8 +1267,21 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1347004",
+      "prod": "https://www.wikidata.org/wiki/Q1347004#P1092",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1347004",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_914/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "rs27",
@@ -1059,12 +1323,12 @@
     "info": "C'est la première 911 à porter le nom Carrera sur ses flancs.",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 51
     },
     "wiki_fr": "Porsche 911 Carrera RS 2.7",
     "wiki_en": "Porsche 911 (classic)",
-    "wikidata": "",
+    "wikidata": "Q2104548",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -1072,8 +1336,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_911_Carrera_RS_2.7/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "911g",
@@ -1105,12 +1381,12 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 142246
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 (classic)",
-    "wikidata": "",
+    "wikidata": "Q2104548",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -1118,8 +1394,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_%28classic%29/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "930",
@@ -1212,21 +1500,36 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 7487
     },
     "wiki_fr": "Porsche 935",
     "wiki_en": "Porsche 935",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q945563",
+    "image": "images/voitures/935.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Dan Wildhirt",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche935Whittington.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q945563",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q945563",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_935/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche935Whittington.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche935Whittington.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "936",
@@ -1244,7 +1547,9 @@
     "energie": "Essence",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      360
+    ],
     "acc": [],
     "poids": [],
     "prod": null,
@@ -1258,21 +1563,37 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 4981
     },
     "wiki_fr": "Porsche 936",
     "wiki_en": "Porsche 936",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1627691",
+    "image": "images/voitures/936.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Gillfoto from Juneau, Alaska, United States",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Le_Mans_Pescarolo_Porsche_936.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1627691",
+      "vmax": "https://www.wikidata.org/wiki/Q1627691#P2052",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1627691",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_936/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Le_Mans_Pescarolo_Porsche_936.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Le_Mans_Pescarolo_Porsche_936.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "924",
@@ -1304,21 +1625,36 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 30,
+      "vues12m": 34243
     },
     "wiki_fr": "Porsche 924",
     "wiki_en": "Porsche 924",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q615865",
+    "image": "images/voitures/924.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander Migl",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_924_in_the_Porsche-Museum_(2009)_1X7A0347.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q615865",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q615865",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_924/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_924_in_the_Porsche-Museum_(2009)_1X7A0347.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_924_in_the_Porsche-Museum_(2009)_1X7A0347.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "928",
@@ -1350,21 +1686,36 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 30,
+      "vues12m": 13478
     },
     "wiki_fr": "Porsche 928",
     "wiki_en": "Porsche 928",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q578057",
+    "image": "images/voitures/928.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander Migl",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_928_Classic-Days_2022_DSC_0022.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q578057",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q578057",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_928/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_928_Classic-Days_2022_DSC_0022.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_928_Classic-Days_2022_DSC_0022.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "911safari",
@@ -1396,12 +1747,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 142246
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 (classic)",
-    "wikidata": "",
+    "wikidata": "Q2104548",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -1409,8 +1760,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_%28classic%29/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "924cgt",
@@ -1442,12 +1805,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 30,
+      "vues12m": 34243
     },
     "wiki_fr": "Porsche 924",
     "wiki_en": "Porsche 924",
-    "wikidata": "",
+    "wikidata": "Q615865",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -1455,8 +1818,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q615865",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q615865",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_924/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "944",
@@ -1488,21 +1863,36 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 30,
+      "vues12m": 33572
     },
     "wiki_fr": "Porsche 944",
     "wiki_en": "Porsche 944",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1125114",
+    "image": "images/voitures/944.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Abehn",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_944_Frontansicht.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1125114",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1125114",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_944/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_944_Frontansicht.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_944_Frontansicht.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "956",
@@ -1540,21 +1930,36 @@
     "info": "C'est la première Porsche à châssis monocoque en aluminium.",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 14,
+      "vues12m": 9619
     },
     "wiki_fr": "Porsche 956",
     "wiki_en": "Porsche 956",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q666606",
+    "image": "images/voitures/956.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Lothar Spurzem",
+      "licence": "CC BY-SA 2.0 de",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche956WBrun19850802.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q666606",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q666606",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_956/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche956WBrun19850802.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche956WBrun19850802.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "953",
@@ -1586,21 +1991,28 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 6,
+      "vues12m": 10786
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 953",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q2086855",
+    "image": "images/voitures/953.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "bjmullan",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_953_front_side.JPG"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2086855",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2086855",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_953/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_953_front_side.JPG",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_953_front_side.JPG"
+    },
+    "sil": "sport",
+    "image_a_verifier": true
   },
   {
     "id": "scrs",
@@ -1636,12 +2048,12 @@
     "info": "20 exemplaires : le minimum exigé par le règlement Groupe B pour une évolution.",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 21
     },
     "wiki_fr": "Porsche 911 SC RS",
     "wiki_en": "Porsche 911 (classic)",
-    "wikidata": "",
+    "wikidata": "Q2104548",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -1649,8 +2061,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2104548",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_911_SC_RS/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "962",
@@ -1670,7 +2094,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      850
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -1682,21 +2108,37 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 12,
+      "vues12m": 8146
     },
     "wiki_fr": "Porsche 962",
     "wiki_en": "Porsche 962",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1886096",
+    "image": "images/voitures/962.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Brian Snelson from Hockley, Essex, England",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2006FOS_1988Porsche962CLeMans.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1886096",
+      "poids": "https://www.wikidata.org/wiki/Q1886096#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1886096",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_962/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:2006FOS_1988Porsche962CLeMans.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2006FOS_1988Porsche962CLeMans.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "984",
@@ -1776,12 +2218,12 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 30,
+      "vues12m": 33572
     },
     "wiki_fr": "Porsche 944",
     "wiki_en": "Porsche 944",
-    "wikidata": "",
+    "wikidata": "Q1125114",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -1789,8 +2231,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1125114",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1125114",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_944/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "959dakar",
@@ -1808,9 +2262,13 @@
     "energie": "Essence",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      320
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1450
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -1822,21 +2280,38 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 24,
+      "vues12m": 17064
     },
     "wiki_fr": "Porsche 959",
     "wiki_en": "Porsche 959",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q575937",
+    "image": "images/voitures/959dakar.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander-93",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_959_GIMS_2024_1X7A2269.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q575937",
+      "vmax": "https://www.wikidata.org/wiki/Q575937#P2052",
+      "poids": "https://www.wikidata.org/wiki/Q575937#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q575937",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_959/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_959_GIMS_2024_1X7A2269.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_959_GIMS_2024_1X7A2269.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "959",
@@ -1878,12 +2353,12 @@
     "info": "Une version course a remporté le Paris-Dakar en 1986.",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 24,
+      "vues12m": 17064
     },
     "wiki_fr": "Porsche 959",
     "wiki_en": "Porsche 959",
-    "wikidata": "",
+    "wikidata": "Q575937",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -1891,8 +2366,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q575937",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q575937",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_959/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "961",
@@ -1912,7 +2399,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1150
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -1924,21 +2413,37 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 9,
+      "vues12m": 1338
     },
     "wiki_fr": "Porsche 961",
     "wiki_en": "Porsche 961",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q2104587",
+    "image": "images/voitures/961.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Detectandpreserve",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_961_Coupe_1986_frontleft_2009-03-14_A.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q2104587",
+      "poids": "https://www.wikidata.org/wiki/Q2104587#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2104587",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_961/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_961_Coupe_1986_frontleft_2009-03-14_A.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_961_Coupe_1986_frontleft_2009-03-14_A.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "989",
@@ -1972,21 +2477,36 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 12,
+      "vues12m": 677
     },
     "wiki_fr": "Porsche 989",
     "wiki_en": "Porsche 989",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1531056",
+    "image": "images/voitures/989.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Dambedei",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_989_Prototyp_Seitenansicht.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1531056",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1531056",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_989/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_989_Prototyp_Seitenansicht.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_989_Prototyp_Seitenansicht.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "964",
@@ -2066,21 +2586,36 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 8,
+      "vues12m": 5288
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Panamericana",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1572561",
+    "image": "images/voitures/panamericana.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Baccharus",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Panamericana.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1572561",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1572561",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Panamericana/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_Panamericana.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Panamericana.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "911cup",
@@ -2112,21 +2647,28 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 9,
+      "vues12m": 28844
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Carrera Cup",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1634985",
+    "image": "images/voitures/911cup.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Norman22b at English Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Carrera_cup_field.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1634985",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1634985",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Carrera_Cup/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Carrera_cup_field.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Carrera_cup_field.jpg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true
   },
   {
     "id": "968",
@@ -2158,21 +2700,36 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 27,
+      "vues12m": 16010
     },
     "wiki_fr": "Porsche 968",
     "wiki_en": "Porsche 968",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1360380",
+    "image": "images/voitures/968.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Rudolf Stricker",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_968_front_20071004.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1360380",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1360380",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_968/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_968_front_20071004.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_968_front_20071004.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "964rs",
@@ -2252,21 +2809,36 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 35,
+      "vues12m": 14998
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Boxster",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q463640",
+    "image": "images/voitures/boxsterconcept.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander Migl",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_718_Boxster_T_Genf_2019_1Y7A5424.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q463640",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q463640",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Boxster/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_718_Boxster_T_Genf_2019_1Y7A5424.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_718_Boxster_T_Genf_2019_1Y7A5424.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "993",
@@ -2346,21 +2918,36 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 8,
+      "vues12m": 13785
     },
     "wiki_fr": "",
     "wiki_en": "Porsche C88",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q7230394",
+    "image": "images/voitures/c88.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "© Ra Boe / Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Stuttgart_2009_-_Porsche_C88_in_the_Porsche-Museum_-_by-RaBoe_051.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "suv"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q7230394",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q7230394",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_C88/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Stuttgart_2009_-_Porsche_C88_in_the_Porsche-Museum_-_by-RaBoe_051.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Stuttgart_2009_-_Porsche_C88_in_the_Porsche-Museum_-_by-RaBoe_051.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "suv",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "993turbo",
@@ -2438,21 +3025,36 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 17,
+      "vues12m": 138292
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT2",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1752875",
+    "image": "images/voitures/993gt2.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander Migl",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT2_1X7A8146.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1752875",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1752875",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT2/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT2_1X7A8146.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT2_1X7A8146.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "993rs",
@@ -2530,21 +3132,36 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 18,
+      "vues12m": 102935
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT1",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1328962",
+    "image": "images/voitures/911gt1.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2016_%E4%B8%96%E7%95%8C%E6%96%B0%E8%BB%8A%E5%A4%A7%E5%B1%95_(24164835882).jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1328962",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1328962",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT1/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:2016_%E4%B8%96%E7%95%8C%E6%96%B0%E8%BB%8A%E5%A4%A7%E5%B1%95_(24164835882).jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2016_%E4%B8%96%E7%95%8C%E6%96%B0%E8%BB%8A%E5%A4%A7%E5%B1%95_(24164835882).jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "986",
@@ -2576,12 +3193,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 35,
+      "vues12m": 14998
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Boxster",
-    "wikidata": "",
+    "wikidata": "Q463640",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -2589,8 +3206,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q463640",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q463640",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Boxster/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "911gt1route",
@@ -2622,12 +3251,12 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 18,
+      "vues12m": 102935
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT1",
-    "wikidata": "",
+    "wikidata": "Q1328962",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -2635,8 +3264,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1328962",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1328962",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT1/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "996",
@@ -2714,21 +3355,36 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 20,
+      "vues12m": 303597
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT3",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q1756139",
+    "image": "images/voitures/996gt3.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander Migl",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_992_GT3_1X7A0323.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT3/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_992_GT3_1X7A0323.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_992_GT3_1X7A0323.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "996turbo",
@@ -2794,10 +3450,14 @@
     "energie": "Essence",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      330
+    ],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1380
+    ],
+    "prod": 1270,
     "prodApprox": false,
     "prodTxt": "concept",
     "moteur": "",
@@ -2808,21 +3468,39 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 33,
+      "vues12m": 152734
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Carrera GT",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q748454",
+    "image": "images/voitures/cgtconcept.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "MrWalkr",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2006_Porsche_Carrera_GT_LC24.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q748454",
+      "vmax": "https://www.wikidata.org/wiki/Q748454#P2052",
+      "poids": "https://www.wikidata.org/wiki/Q748454#P2067",
+      "prod": "https://www.wikidata.org/wiki/Q748454#P1092",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q748454",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Carrera_GT/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:2006_Porsche_Carrera_GT_LC24.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2006_Porsche_Carrera_GT_LC24.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "996gt2",
@@ -2854,12 +3532,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 17,
+      "vues12m": 138292
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT2",
-    "wikidata": "",
+    "wikidata": "Q1752875",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -2867,8 +3545,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1752875",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1752875",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT2/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "cayenne1",
@@ -2917,21 +3607,36 @@
     "info": "Sa boîte de transfert à gamme courte lui permettait un vrai usage tout-terrain.",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 39,
+      "vues12m": 44382
     },
     "wiki_fr": "Porsche Cayenne",
     "wiki_en": "Porsche Cayenne",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q337148",
+    "image": "images/voitures/cayenne1.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander Migl",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_IMG_6129.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "suv"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q337148",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q337148",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Cayenne/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_IMG_6129.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_IMG_6129.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "suv",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "cgt",
@@ -2973,12 +3678,12 @@
     "info": "Son V10 vient d'un prototype du Mans abandonné en 1999, lui-même tiré d'un moteur de Formule 1.",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 33,
+      "vues12m": 25588
     },
     "wiki_fr": "Porsche Carrera GT",
     "wiki_en": "Porsche Carrera GT",
-    "wikidata": "",
+    "wikidata": "Q748454",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -2986,8 +3691,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q748454",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q748454",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Carrera_GT/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "987",
@@ -3019,12 +3736,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 35,
+      "vues12m": 14998
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Boxster",
-    "wikidata": "",
+    "wikidata": "Q463640",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3032,8 +3749,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q463640",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q463640",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Boxster/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "997",
@@ -3111,21 +3840,36 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 30,
+      "vues12m": 18038
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Cayman",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q247971",
+    "image": "images/voitures/987c.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander-93",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_718_Cayman_GT4_Motorworld_Munich_1X7A0061.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q247971",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q247971",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Cayman/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_718_Cayman_GT4_Motorworld_Munich_1X7A0061.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_718_Cayman_GT4_Motorworld_Munich_1X7A0061.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "rsspyder",
@@ -3145,7 +3889,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      775
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3157,21 +3903,37 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 12,
+      "vues12m": 33535
     },
     "wiki_fr": "",
     "wiki_en": "Porsche RS Spyder",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q265862",
+    "image": "images/voitures/rsspyder.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Nate Grigg",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Penske_Porsche_Utah.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q265862",
+      "poids": "https://www.wikidata.org/wiki/Q265862#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q265862",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_RS_Spyder/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Penske_Porsche_Utah.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Penske_Porsche_Utah.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "911rsr",
@@ -3203,12 +3965,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 3,
+      "vues12m": 30647
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 RSR",
-    "wikidata": "",
+    "wikidata": "Q113564433",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3216,7 +3978,11 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q113564433",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q113564433",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_RSR/monthly/20251201/20261130"
+    },
     "sil": "sport"
   },
   {
@@ -3281,9 +4047,13 @@
     "energie": "Essence",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      310
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1870
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3295,21 +4065,38 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 38,
+      "vues12m": 22303
     },
     "wiki_fr": "Porsche Panamera",
     "wiki_en": "Porsche Panamera",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q501349",
+    "image": "images/voitures/panamera1.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Ethan Llamas",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2025_Porsche_Panamera_in_Lugano_Blue,_front_left.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q501349",
+      "vmax": "https://www.wikidata.org/wiki/Q501349#P2052",
+      "poids": "https://www.wikidata.org/wiki/Q501349#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q501349",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Panamera/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:2025_Porsche_Panamera_in_Lugano_Blue,_front_left.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Porsche_Panamera_in_Lugano_Blue,_front_left.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "cayenne2",
@@ -3341,12 +4128,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 39,
+      "vues12m": 44382
     },
     "wiki_fr": "Porsche Cayenne",
     "wiki_en": "Porsche Cayenne",
-    "wikidata": "",
+    "wikidata": "Q337148",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3354,8 +4141,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "suv"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q337148",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q337148",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Cayenne/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "suv",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "997gt2rs",
@@ -3387,12 +4186,12 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 17,
+      "vues12m": 138292
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT2",
-    "wikidata": "",
+    "wikidata": "Q1752875",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3400,8 +4199,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1752875",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1752875",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT2/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "918concept",
@@ -3421,9 +4232,13 @@
     "energie": "Hybride",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      345
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1642
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
@@ -3435,21 +4250,38 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 36,
+      "vues12m": 177752
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 918 Spyder",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q962317",
+    "image": "images/voitures/918concept.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Thomas Wolf , www.foto-tw.de",
+      "licence": "CC BY-SA 3.0 de",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q962317",
+      "vmax": "https://www.wikidata.org/wiki/Q962317#P2052",
+      "poids": "https://www.wikidata.org/wiki/Q962317#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q962317",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_918_Spyder/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "997rs40",
@@ -3481,12 +4313,12 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 20,
+      "vues12m": 303597
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT3",
-    "wikidata": "",
+    "wikidata": "Q1756139",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3494,8 +4326,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT3/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "991",
@@ -3573,12 +4417,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 35,
+      "vues12m": 14998
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Boxster",
-    "wikidata": "",
+    "wikidata": "Q463640",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3586,8 +4430,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q463640",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q463640",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Boxster/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "panameraconcept",
@@ -3607,9 +4463,13 @@
     "energie": "Hybride",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      310
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1870
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
@@ -3621,12 +4481,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 38,
+      "vues12m": 275620
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Panamera",
-    "wikidata": "",
+    "wikidata": "Q501349",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3634,8 +4494,22 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q501349",
+      "vmax": "https://www.wikidata.org/wiki/Q501349#P2052",
+      "poids": "https://www.wikidata.org/wiki/Q501349#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q501349",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Panamera/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "981c",
@@ -3667,12 +4541,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 30,
+      "vues12m": 18038
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Cayman",
-    "wikidata": "",
+    "wikidata": "Q247971",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3680,8 +4554,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q247971",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q247971",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Cayman/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "991turbos",
@@ -3769,12 +4655,12 @@
     "info": "Elle a été produite à 918 exemplaires, comme son nom.",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 36,
+      "vues12m": 911
     },
     "wiki_fr": "Porsche 918 Spyder",
     "wiki_en": "Porsche 918 Spyder",
-    "wikidata": "",
+    "wikidata": "Q962317",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3782,8 +4668,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q962317",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q962317",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_918_Spyder/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "macan",
@@ -3830,12 +4728,12 @@
     "info": "Son nom vient du mot indonésien qui signifie « tigre ».",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 1,
+      "vues12m": 11451
     },
     "wiki_fr": "Porsche Macan",
     "wiki_en": "Porsche Macan",
-    "wikidata": "",
+    "wikidata": "Q128285777",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3843,7 +4741,11 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q128285777",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q128285777",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Macan/monthly/20251201/20261130"
+    },
     "sil": "suv"
   },
   {
@@ -3864,7 +4766,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      875
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3876,21 +4780,37 @@
     "info": "",
     "rar": "leg",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 17,
+      "vues12m": 8988
     },
     "wiki_fr": "Porsche 919 Hybrid",
     "wiki_en": "Porsche 919 Hybrid",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q14669289",
+    "image": "images/voitures/919.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Norbert Aepli, Switzerland ( User:Noebu )",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2014-03-04_Geneva_Motor_Show_1364_(cropped).JPG"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q14669289",
+      "poids": "https://www.wikidata.org/wiki/Q14669289#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q14669289",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_919_Hybrid/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:2014-03-04_Geneva_Motor_Show_1364_(cropped).JPG",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2014-03-04_Geneva_Motor_Show_1364_(cropped).JPG",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "caymangt4",
@@ -3922,12 +4842,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 30,
+      "vues12m": 18038
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Cayman",
-    "wikidata": "",
+    "wikidata": "Q247971",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3935,8 +4855,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q247971",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q247971",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Cayman/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "991gt3rs",
@@ -3968,12 +4900,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 20,
+      "vues12m": 303597
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT3",
-    "wikidata": "",
+    "wikidata": "Q1756139",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -3981,8 +4913,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT3/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "missione",
@@ -4186,9 +5130,13 @@
     "energie": "Essence",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      310
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1870
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4200,12 +5148,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 38,
+      "vues12m": 22303
     },
     "wiki_fr": "Porsche Panamera",
     "wiki_en": "Porsche Panamera",
-    "wikidata": "",
+    "wikidata": "Q501349",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -4213,8 +5161,22 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q501349",
+      "vmax": "https://www.wikidata.org/wiki/Q501349#P2052",
+      "poids": "https://www.wikidata.org/wiki/Q501349#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q501349",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Panamera/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "991gt2rs",
@@ -4246,12 +5208,12 @@
     "info": "",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 17,
+      "vues12m": 138292
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT2",
-    "wikidata": "",
+    "wikidata": "Q1752875",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -4259,8 +5221,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1752875",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1752875",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT2/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "cayenne3",
@@ -4292,12 +5266,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 39,
+      "vues12m": 44382
     },
     "wiki_fr": "Porsche Cayenne",
     "wiki_en": "Porsche Cayenne",
-    "wikidata": "",
+    "wikidata": "Q337148",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -4305,8 +5279,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "suv"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q337148",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q337148",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Cayenne/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "suv",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "missionect",
@@ -4324,11 +5310,15 @@
       "concept"
     ],
     "energie": "Électrique",
-    "puissance": [],
+    "puissance": [
+      761
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      2295
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
@@ -4340,21 +5330,38 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 29,
+      "vues12m": 183801
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Taycan",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q56307011",
+    "image": "images/voitures/missionect.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander-93",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_GTS_IAA_2025_DSC_1988.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q56307011",
+      "puissance": "https://www.wikidata.org/wiki/Q56307011#P2109",
+      "poids": "https://www.wikidata.org/wiki/Q56307011#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56307011",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Taycan/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_GTS_IAA_2025_DSC_1988.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_GTS_IAA_2025_DSC_1988.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "992",
@@ -4493,12 +5500,12 @@
     "info": "Sa boîte à 2 rapports sur l'essieu arrière est une rareté parmi les voitures électriques.",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 29,
+      "vues12m": 15325
     },
     "wiki_fr": "Porsche Taycan",
     "wiki_en": "Porsche Taycan",
-    "wikidata": "",
+    "wikidata": "Q56307011",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -4506,8 +5513,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q56307011",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56307011",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Taycan/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "992turbos",
@@ -4633,12 +5652,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 20,
+      "vues12m": 303597
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 911 GT3",
-    "wikidata": "",
+    "wikidata": "Q1756139",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -4646,8 +5665,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_911_GT3/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "missionr",
@@ -4681,21 +5712,36 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 6,
+      "vues12m": 12451
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Mission R",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q108439589",
+    "image": "images/voitures/missionr.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Alexander Migl",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Mission_R_IAA_2021_1X7A0121.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q108439589",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q108439589",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Mission_R/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_Mission_R_IAA_2021_1X7A0121.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Mission_R_IAA_2021_1X7A0121.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "visiongt",
@@ -4730,21 +5776,36 @@
     "info": "",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 4,
+      "vues12m": 5199
     },
     "wiki_fr": "",
     "wiki_en": "Porsche Vision Gran Turismo",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q123697045",
+    "image": "images/voitures/visiongt.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "GerdeeX",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Vision_Gran_Turismo_-_Stuttgart_Museum.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q123697045",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q123697045",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Vision_Gran_Turismo/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_Vision_Gran_Turismo_-_Stuttgart_Museum.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Vision_Gran_Turismo_-_Stuttgart_Museum.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "718gt4rs",
@@ -4832,12 +5893,12 @@
     "info": "Le haut de son aileron dépasse le toit : une première pour une Porsche de série.",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 20,
+      "vues12m": 25174
     },
     "wiki_fr": "Porsche 911 GT3",
     "wiki_en": "Porsche 911 GT3",
-    "wikidata": "",
+    "wikidata": "Q1756139",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -4845,8 +5906,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1756139",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_911_GT3/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "992dakar",
@@ -4972,21 +6045,36 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 13,
+      "vues12m": 87911
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 963",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q112690741",
+    "image": "images/voitures/963.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Jonathan Lund, uploaded with permission.",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_963_LMDh.jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q112690741",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q112690741",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_963/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:Porsche_963_LMDh.jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_963_LMDh.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "992st",
@@ -5096,9 +6184,13 @@
     "energie": "Hybride",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      310
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1870
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -5110,12 +6202,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 38,
+      "vues12m": 22303
     },
     "wiki_fr": "Porsche Panamera",
     "wiki_en": "Porsche Panamera",
-    "wikidata": "",
+    "wikidata": "Q501349",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -5123,8 +6215,22 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q501349",
+      "vmax": "https://www.wikidata.org/wiki/Q501349#P2052",
+      "poids": "https://www.wikidata.org/wiki/Q501349#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q501349",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Panamera/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "vision357",
@@ -5206,21 +6312,36 @@
     "info": "Porsche visait un rapport poids/puissance d'environ 1 kg par cheval.",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 7,
+      "vues12m": 3921
     },
     "wiki_fr": "Porsche Mission X",
     "wiki_en": "Porsche Mission X",
-    "wikidata": "",
-    "image": "",
+    "wikidata": "Q119238261",
+    "image": "images/voitures/missionx.jpg",
     "credit_image": {
-      "auteur": "",
-      "licence": "",
-      "lien": ""
+      "auteur": "Matti Blume",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:IAA_Mobility_2023,_Munich_(P1110366-Pano-3).jpg"
     },
     "verifie": false,
-    "sources": {},
-    "sil": "proto"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q119238261",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119238261",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Mission_X/monthly/20251201/20261130",
+      "image": "https://commons.wikimedia.org/wiki/File:IAA_Mobility_2023,_Munich_(P1110366-Pano-3).jpg",
+      "credit_image": "https://commons.wikimedia.org/wiki/File:IAA_Mobility_2023,_Munich_(P1110366-Pano-3).jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "proto",
+    "image_a_verifier": true,
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "macanev",
@@ -5252,12 +6373,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 1,
+      "vues12m": 11451
     },
     "wiki_fr": "Porsche Macan",
     "wiki_en": "Porsche Macan",
-    "wikidata": "",
+    "wikidata": "Q128285777",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -5265,7 +6386,11 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q128285777",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q128285777",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Macan/monthly/20251201/20261130"
+    },
     "sil": "suv"
   },
   {
@@ -5282,11 +6407,15 @@
     "course": "",
     "etiq": [],
     "energie": "Électrique",
-    "puissance": [],
+    "puissance": [
+      761
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      2295
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -5298,12 +6427,12 @@
     "info": "",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 29,
+      "vues12m": 15325
     },
     "wiki_fr": "Porsche Taycan",
     "wiki_en": "Porsche Taycan",
-    "wikidata": "",
+    "wikidata": "Q56307011",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -5311,8 +6440,22 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "sport"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q56307011",
+      "puissance": "https://www.wikidata.org/wiki/Q56307011#P2109",
+      "poids": "https://www.wikidata.org/wiki/Q56307011#P2067",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56307011",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Taycan/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "sport",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "cayenneev",
@@ -5344,12 +6487,12 @@
     "info": "",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
-      "vues12m": null
+      "langues": 39,
+      "vues12m": 44382
     },
     "wiki_fr": "Porsche Cayenne",
     "wiki_en": "Porsche Cayenne",
-    "wikidata": "",
+    "wikidata": "Q337148",
     "image": "",
     "credit_image": {
       "auteur": "",
@@ -5357,8 +6500,20 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
-    "sil": "suv"
+    "sources": {
+      "wikidata": "https://www.wikidata.org/wiki/Q337148",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q337148",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Cayenne/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    },
+    "sil": "suv",
+    "logo": "images/logos/porsche.svg",
+    "credit_logo": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "missions",
