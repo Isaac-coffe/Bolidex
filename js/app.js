@@ -99,7 +99,7 @@ function tile(c) {
   const r = RAR[c.rar], pw = bestOf(c, STATS[0]);
   return `<button class="tile" data-id="${c.id}" style="background:${r.frame}" aria-label="${esc(c.nom)}"><div class="tile-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">
 <span class="badge" style="background:${r.badge}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}
-<div class="pic">${c.image ? `<img src="${esc(c.image)}" alt="">` : sil(c.sil)}</div><div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div></div></button>`;
+<div class="pic">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async">` : sil(c.sil)}</div><div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div></div></button>`;
 }
 
 // Favoris : gardés dans ce navigateur seulement.
