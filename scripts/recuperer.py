@@ -412,6 +412,37 @@ def pageviews(row):
     return None
 
 
+# Grandes Wikipédia dont on additionne les visites (les petites changent peu le total).
+LANGUES_VUES = ("en", "de", "fr", "it", "es", "ja", "ru", "pt", "nl", "pl", "sv", "zh", "ko", "cs",
+                "tr", "ar", "fa", "uk", "hu", "fi", "no", "da")
+
+
+def pageviews_all(entity, years=3):
+    """Visites moyennes par an, toutes langues additionnées, sur les 3 dernières années complètes de mois.
+    La moyenne lisse l'effet d'actualité (salon, sortie d'un modèle)."""
+    links = entity.get("sitelinks", {})
+    today = datetime.now(timezone.utc).date()
+    end = today.replace(day=1) - timedelta(days=1)
+    start = end.replace(year=end.year - years, day=1) + timedelta(days=32)
+    start = start.replace(day=1)
+    total, lues = 0, []
+    for language in LANGUES_VUES:
+        title = (links.get(f"{language}wiki") or {}).get("title")
+        if not title:
+            continue
+        article = quote(title.replace(" ", "_"), safe="")
+        url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{language}.wikipedia.org/"
+               f"all-access/user/{article}/monthly/{start:%Y%m%d}/{end:%Y%m%d}")
+        try:
+            data = get_json(url)
+        except requests.RequestException as error:
+            print(f"Vues indisponibles pour {language}:{title} : {error}", file=sys.stderr)
+            continue
+        total += sum(item.get("views", 0) for item in data.get("items", []))
+        lues.append(language)
+    return (round(total / years), lues) if lues else None
+
+
 def language_count(entity):
     excluded = {"commonswiki", "metawiki", "specieswiki", "wikidatawiki"}
     return sum(1 for site in entity.get("sitelinks", {})
@@ -431,6 +462,11 @@ def update_score(card, entity, row):
     if is_missing(score.get("langues")):
         score["langues"] = language_count(entity)
         card.setdefault("sources", {})["scoreRarete.langues"] = source_url(card["wikidata"])
+    toutes = pageviews_all(entity)  # recalculé à chaque passage : la popularité évolue
+    if toutes is not None:
+        score["vuesAn"], langues = toutes
+        card.setdefault("sources", {})["scoreRarete.vuesAn"] = (
+            "Wikimedia, visites moyennes par an sur 3 ans, langues : " + ", ".join(langues))
     if is_missing(score.get("vues12m")):
         result = pageviews(row)
         if result is not None:
@@ -570,8 +606,7 @@ def recover(brand):
                 fill(card, "prod", production[0], source_url(qid, "P1092"))
 
             score = card.setdefault("scoreRarete", {})
-            if is_missing(score.get("langues")) or is_missing(score.get("vues12m")):
-                update_score(card, entity, row)
+            update_score(card, entity, row)
 
             forced_image = (row.get("image_commons") or "").strip()
             if forced_image.lower().startswith("file:") or forced_image.lower().startswith("fichier:"):
