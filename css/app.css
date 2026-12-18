@@ -1,7 +1,7 @@
 :root{color-scheme:dark;--bg:#111318;--panel:#1a1d24;--line:#2a2f3a;--ink:#eef0f4;--mute:#9aa3b2;--acc:#e8c66a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#0c0d11;color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse 90% 60% at 50% -10%,rgba(232,198,106,.10),transparent 60%),radial-gradient(ellipse 60% 50% at 100% 100%,rgba(94,231,255,.05),transparent 60%),url(../fonds/carbone.jpg) center/cover;opacity:.6}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse 90% 60% at 50% -10%,rgba(232,198,106,.10),transparent 60%),radial-gradient(ellipse 60% 50% at 100% 100%,rgba(94,231,255,.05),transparent 60%),url(../fonds/carbone-tuile.jpg) top left/540px auto repeat;opacity:.6}
 .rj{font-family:Rajdhani,'Space Grotesk',sans-serif}
 h1,h2,.sg{font-family:'Space Grotesk',sans-serif}
 button,select,input{font:inherit;color:inherit}
@@ -22,7 +22,7 @@ header h1{margin:0;font:700 italic 46px/0.95 Rajdhani,'Space Grotesk',sans-serif
 .mq small{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#3a2c10}
 .mq b{font-size:22px;font-weight:700;color:#14110a}
 header h1{margin:0;line-height:0}
-header h1 .wordmark{display:block;width:min(380px,84vw);height:auto;overflow:visible}
+header h1 .wordmark{display:block;width:min(270px,68vw);height:auto;overflow:visible}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 header p{margin:0;color:var(--mute);font-size:14px}
 .bar{position:sticky;top:0;z-index:5;background:rgba(12,13,17,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent;border-image:linear-gradient(90deg,rgba(232,198,106,.6),rgba(232,198,106,0) 70%) 1}
@@ -59,13 +59,22 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .tile-in{position:relative;height:100%;border-radius:12px;overflow:hidden;background:#0c0d16;display:flex;flex-direction:column;padding:10px;gap:6px}
 .tile-in>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tile-in>*:not(.bg){position:relative}
-.tile .badge{align-self:flex-start;font:700 9px 'Space Grotesk',sans-serif;letter-spacing:.12em;color:#0a0b12;border-radius:99px;padding:3px 8px}
-.tile .pic{flex:1;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;border-radius:8px;overflow:hidden}
+.tile .badge{font:700 9px 'Space Grotesk',sans-serif;letter-spacing:.12em;color:#0a0b12;border-radius:99px;padding:3px 8px}
+.t-top{display:flex;justify-content:space-between;align-items:center}
+.tile .pic{aspect-ratio:330/204;flex:none;border-radius:9px;padding:1.5px}
+.tile .pic>div{position:relative;height:100%;border-radius:7.5px;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .tile .pic svg{width:100%;height:auto}
 .tile .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
 .tile .nm{font:700 17px/1.1 Rajdhani,'Space Grotesk',sans-serif;letter-spacing:.01em}
 .tile .sub{font-size:12px;color:#c3c7d2}
-.tile .star{position:absolute;top:8px;right:8px;color:var(--acc);font-size:14px}
+.tile .star{color:var(--acc);font-size:14px}
+.t-brand{display:flex;align-items:center;gap:6px;margin-top:2px}
+.tlogo{height:22px;max-width:60px;object-fit:contain}
+.nologo{display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:5px;background:rgba(255,255,255,.08);font:700 10px 'Space Grotesk',sans-serif;color:#c3c7d2}
+.t-foot{margin-top:auto;display:flex;align-items:center;justify-content:flex-end;gap:5px;font-size:10px;color:#8a8fa0}
+.pixb{width:7px;height:10px;color:#e8c66a;opacity:.85;flex:none}
+.num{display:flex;align-items:center;gap:6px}
+.wm{position:absolute;right:-18px;bottom:-30px;width:220px;height:308px;color:#fff;opacity:.05;pointer-events:none}
 .empty{color:var(--mute);padding:40px 0;text-align:center}
 
 .bs{position:fixed;inset:0;z-index:15;overflow:auto;padding:24px 16px 40px;background:#0b0c0f}
@@ -114,8 +123,9 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .photo>div{overflow:hidden;position:relative}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
 .brand{display:flex;align-items:center;gap:8px;font-size:13px;color:#c3c7d2}
-.logo{width:22px;height:22px;border:1px dashed #6b7282;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:7px;color:#8d95a3}
-.brand img.logo{object-fit:contain;border-style:none}
+.logo{width:32px;height:32px;display:flex;align-items:center;justify-content:center}
+.logo.nologo{font-size:12px}
+.brand img.logo{object-fit:contain;width:auto;max-width:70px}
 .flag{display:flex;flex-direction:column;width:18px;height:12px;border-radius:2px;overflow:hidden}.flag i{flex:1}
 .name{font:700 28px/1.1 'Space Grotesk',sans-serif}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
