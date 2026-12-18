@@ -110,7 +110,7 @@ function tile(c) {
   return `<button class="tile" data-id="${c.id}" style="background:${r.frame}" aria-label="${esc(c.nom)}"><div class="tile-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">
 <div class="t-top"><span class="badge" style="background:${r.badge}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
 <div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async">` : sil(c.sil)}</div></div>
-<div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}</div>
+<div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}<span class="t-mq">${esc(c.marque)}</span></div>
 <div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
 <div class="t-foot"><span>N° ${String(c.num).padStart(3, '0')}</span>${PIXB('pixb')}</div></div></button>`;
 }
