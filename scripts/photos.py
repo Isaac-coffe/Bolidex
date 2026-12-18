@@ -25,7 +25,7 @@ from urllib.parse import unquote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
-from ia_photos import distance, empreinte, encoder_noms, modele_probable, noter, preparer  # noqa: E402
+from ia_photos import autre_generation, distance, empreinte, encoder_noms, modele_probable, noter, preparer  # noqa: E402
 
 CANDIDATS_DIR = R.ROOT / "data" / "candidats"
 RAPPORT = R.ROOT / "data" / "rapport-photos.md"
@@ -192,8 +192,20 @@ def main(marque):
         feats_noms = None
     index = {c["id"]: i for i, c in enumerate(cards)}
 
+    def compact(t):
+        return re.sub(r"[^a-z0-9]", "", (t or "").lower())
+
     def verifier(card, chemin, cand):
         """Signale une photo qui ressemble nettement plus à un autre modèle d'une autre époque ou catégorie."""
+        gen = autre_generation(cand["fichier"], card)
+        if gen:  # le nom du fichier annonce une autre génération : presque toujours la mauvaise voiture
+            cand["note"] = max(0, cand["note"] - 40)
+            cand["raisons"].append(f"autre génération dans le nom du fichier ({gen})")
+            cand["modele_douteux"] = f"génération {gen}"
+            return
+        nom = compact(re.sub(r"\(.*?\)", "", card.get("nom") or ""))
+        if len(nom) >= 4 and nom in compact(cand["fichier"]):
+            return  # le nom du fichier cite exactement ce modèle : pas de doute
         try:
             p = modele_probable(chemin, cand.get("boite"), feats_noms)
         except Exception as error:
@@ -269,6 +281,8 @@ def main(marque):
                 if card.get("image") and not force:
                     chemin = R.ROOT / card["image"]
                     actuelle = noter(chemin)["note"] if chemin.exists() else 0
+                    if autre_generation(nom_fichier(card) or "", card):
+                        actuelle = max(0, actuelle - 40)  # photo actuelle d'une autre génération : à remplacer
                     card["note_photo"] = actuelle
                 # Une photo posée par le robot (jamais validée) peut être remplacée dès qu'il trouve mieux.
                 auto = card.get("image_choix") == "auto"
