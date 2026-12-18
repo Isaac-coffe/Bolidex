@@ -28,10 +28,14 @@ jobs:
         env:
           MARQUE: ${{ inputs.marque }}
         run: python scripts/recuperer.py "$MARQUE"
+      - name: Lire les fiches techniques Wikipédia
+        env:
+          MARQUE: ${{ inputs.marque }}
+        run: python scripts/fiches.py "$MARQUE"
       - name: Ouvrir une pull request de relecture
         uses: peter-evans/create-pull-request@v7
         with:
-          branch: donnees/recuperation
+          branch: donnees/recuperation-${{ inputs.marque }}
           delete-branch: true
           commit-message: "Données : mise à jour de ${{ inputs.marque }}"
           title: "Données : mise à jour de ${{ inputs.marque }}"
@@ -48,5 +52,7 @@ jobs:
           add-paths: |
             data/cartes.json
             data/rapport.md
+            data/rapport-fiches.md
+            data/textes/
             images/voitures/
             images/logos/
