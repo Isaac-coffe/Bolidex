@@ -25,19 +25,55 @@ TEXTES_DIR = R.ROOT / "data" / "textes"
 RAPPORT = R.ROOT / "data" / "rapport-fiches.md"
 NB = r"(\d+(?:[ \u00a0\u202f.,]\d{3})*(?:[.,]\d+)?)"
 
-# Noms des champs dans les infobox (français, puis anglais).
+# Noms des champs dans les infobox : français, anglais, italien, espagnol, japonais.
 CHAMPS = {
-    "puissance": ["puissance", "puissance maximale", "power", "power_output", "power output"],
-    "couple": ["couple", "couple maximal", "torque"],
-    "vmax": ["vitesse maxi", "vitesse maximale", "vitesse max", "top_speed", "top speed"],
-    "acc": ["0 à 100 km/h", "0 à 100", "accélération", "0-100 km/h", "acceleration"],
-    "poids": ["poids", "poids à vide", "masse", "masse à vide", "weight", "curb_weight", "curb weight", "kerb_weight"],
-    "prod": ["production", "nombre d'exemplaires", "exemplaires", "units"],
-    "moteur": ["moteur", "moteurs", "engine"],
+    "puissance": ["puissance", "puissance maximale", "power", "power_output", "power output",
+                  "potenza", "potenza massima", "potencia", "potencia máxima", "最高出力"],
+    "couple": ["couple", "couple maximal", "torque", "coppia", "coppia massima", "par motor", "par", "最大トルク"],
+    "vmax": ["vitesse maxi", "vitesse maximale", "vitesse max", "top_speed", "top speed",
+             "velocità massima", "velocità max", "velocità", "velocidad máxima", "最高速度"],
+    "acc": ["0 à 100 km/h", "0 à 100", "accélération", "0-100 km/h", "acceleration", "accelerazione", "aceleración", "加速"],
+    "poids": ["poids", "poids à vide", "masse", "masse à vide", "weight", "curb_weight", "curb weight", "kerb_weight",
+              "peso", "massa", "peso en vacío", "車両重量", "重量"],
+    "prod": ["production", "nombre d'exemplaires", "exemplaires", "units", "esemplari prodotti", "esemplari",
+             "unità prodotte", "unidades producidas", "unidades", "生産台数", "販売台数"],
+    "moteur": ["moteur", "moteurs", "engine", "motore", "motor", "エンジン"],
     "position": ["position du moteur", "position moteur", "layout"],
-    "trans": ["transmission", "layout"],
-    "boite": ["boîte de vitesses", "boite de vitesses", "boîte", "transmission"],
+    "trans": ["transmission", "layout", "trazione", "tracción", "駆動方式"],
+    "boite": ["boîte de vitesses", "boite de vitesses", "boîte", "transmission", "cambio", "caja de cambios", "変速機"],
 }
+# Langues lues en premier selon le pays de la marque : l'article du pays d'origine est souvent le plus complet.
+PAYS_LANGUES = {"France": ["fr"], "Italie": ["it"], "Allemagne": ["de"], "Autriche": ["de"], "Suisse": ["de", "fr"],
+                "Japon": ["ja"], "Royaume-Uni": ["en"], "États-Unis": ["en"], "Suède": ["sv"], "Espagne": ["es"],
+                "Corée du Sud": ["ko"], "Tchéquie": ["cs"], "Pays-Bas": ["nl"], "Chine": ["zh"]}
+LANGUES_INFOBOX = ("fr", "en", "it", "es", "ja")   # langues dont on sait lire l'infobox
+MAX_ARTICLES = 4                                   # articles lus par carte, du plus riche au moins riche
+
+
+def articles(card, row):
+    """Articles Wikipédia de la carte dans chaque langue, du plus utile au moins utile :
+    langue du pays de la marque, puis les autres par taille décroissante (le plus riche d'abord)."""
+    titres = {}
+    if card.get("wikidata"):
+        for cle, lien in R.entity_data(card["wikidata"]).get("sitelinks", {}).items():
+            langue = cle[:-4] if cle.endswith("wiki") else None
+            if langue in LANGUES_INFOBOX or langue == "de":
+                titres[langue] = lien.get("title")
+    for langue in ("fr", "en"):  # un titre donné à la main dans la liste a priorité
+        t = R.article_title(row.get(f"wiki_{langue}") or card.get(f"wiki_{langue}"))
+        if t:
+            titres[langue] = t
+    tailles = {}
+    for langue, titre in titres.items():
+        try:
+            data = R.get_json(f"https://{langue}.wikipedia.org/w/api.php", {
+                "action": "query", "prop": "info", "titles": titre, "redirects": 1, "format": "json"})
+            tailles[langue] = max((p.get("length", 0) for p in data.get("query", {}).get("pages", {}).values()), default=0)
+        except R.requests.RequestException:
+            tailles[langue] = 0
+    pays = [l for l in PAYS_LANGUES.get(card.get("pays") or "", []) if l in titres]
+    autres = sorted((l for l in titres if l not in pays), key=lambda l: -tailles.get(l, 0))
+    return [(l, titres[l], tailles.get(l, 0)) for l in pays + autres]
 
 
 def wikitexte(titre, langue):
@@ -57,7 +93,8 @@ def introduction(titre, langue):
 
 def infobox(texte):
     """Découpe l'infobox en {champ: valeur brute}."""
-    debut = re.search(r"\{\{\s*Infobox[ _](?:Automobile|automobile|Véhicule|Voiture|Racing car|racing car|Formula One car)", texte)
+    debut = re.search(r"\{\{\s*(?:Infobox[ _](?:Automobile|automobile|Véhicule|Voiture|Racing car|racing car|Formula One car|[Aa]uto)"
+                      r"|Auto(?=\s*[\n|])|Ficha de automóvil|基礎情報[ _]自動車)", texte)
     if not debut:
         return {}
     i, prof = debut.start(), 0
@@ -115,9 +152,9 @@ def nombre(s):
 
 UNITES = {
     "puissance": [(r"ch|cv|ps|hp|bhp", 1.0, 1.0139), (r"kw", 1.3596, None)],
-    "couple": [(r"n[·⋅.\s]?m|nm|n m", 1.0, None), (r"lb[·⋅.\s-]?ft|lbf[·⋅.\s-]?ft|ft[·⋅.\s-]?lb", 1.3558, None), (r"m\.?kg|kgm", 9.807, None)],
+    "couple": [(r"n[·⋅.\s]?m|nm|n m", 1.0, None), (r"lb[·⋅.\s-]?ft|lbf[·⋅.\s-]?ft|ft[·⋅.\s-]?lb", 1.3558, None), (r"m\.?kg|kgm|kgf[·⋅・.\s-]?m", 9.807, None)],
     "vmax": [(r"km/h|km h", 1.0, None), (r"mph", 1.609, None)],
-    "acc": [(r"s\b|sec|secondes?", 1.0, None)],
+    "acc": [(r"s\b|sec|secondes?|secondi|segundos|秒", 1.0, None)],
     "poids": [(r"kg", 1.0, None), (r"lb|lbs", 0.4536, None), (r"t\b|tonnes?", 1000.0, None)],
 }
 BORNES = {"puissance": (3, 2500), "couple": (10, 3000), "vmax": (20, 500), "acc": (1.5, 40), "poids": (200, 4000)}
@@ -170,7 +207,7 @@ def lire(champs, langue):
                 res[nom] = sorted({min(v), max(v)})
     t = brut("prod")
     if t:
-        m = re.search(NB + r"\s*(?:exemplaires|unités|units|voitures|cars|built|produits)", t, re.I)
+        m = re.search(NB + r"\s*(?:exemplaires|unités|units|voitures|cars|built|produits|esemplari|unità|unidades|台)", t, re.I)
         if m:
             try:
                 res["prod"] = int(nombre(m.group(1)))
@@ -179,7 +216,7 @@ def lire(champs, langue):
     t = brut("moteur")
     if t:
         res["moteur"] = t[:90]
-    if langue == "en":
+    if langue == "en" and brut("position"):
         lay = brut("position").lower()
         if lay:
             if "mid" in lay:
@@ -197,7 +234,7 @@ def lire(champs, langue):
         t = champs.get("transmission")
         if t:
             res["boite"] = boite_fr(nettoyer(t))[:90]
-    else:
+    elif langue == "fr":
         for nom in ("position", "trans", "boite"):
             t = brut(nom)
             if t:
@@ -262,15 +299,14 @@ def main(marque):
             continue
         rempli, sources_txt = [], {}
         try:
-            for langue in ("fr", "en"):
-                titre = R.article_title(row.get(f"wiki_{langue}") or card.get(f"wiki_{langue}"))
-                if not titre:
-                    continue
+            liste = articles(card, row)
+            lus = [a for a in liste if a[0] in LANGUES_INFOBOX][:MAX_ARTICLES]
+            for langue, titre, taille in lus:
                 url = R.wikipedia_url(titre, langue)
                 texte = wikitexte(titre, langue)
                 intro = introduction(titre, langue)
                 if intro:
-                    sources_txt[langue] = {"titre": titre, "lien": url, "introduction": intro[:2500]}
+                    sources_txt[langue] = {"titre": titre, "lien": url, "taille": taille, "introduction": intro[:2500]}
                 if card.get("verifie") is True:
                     continue
                 for champ, valeur in lire(infobox(texte), langue).items():
@@ -290,7 +326,9 @@ def main(marque):
                         rempli.append(f"{champ} (de)")
             if sources_txt:
                 textes[card["id"]] = {"nom": card.get("nom"), **sources_txt}
-            journal.append((card, ", ".join(rempli) or "rien de nouveau"))
+            langues_lues = "articles lus : " + (", ".join(f"{l} ({t // 1000} ko)" for l, _, t in lus) or "aucun")
+            rempli_txt = ", ".join(rempli) or "rien de nouveau"
+            journal.append((card, f"{rempli_txt} — {langues_lues}"))
             print(f"{card['id']} : {', '.join(rempli) or 'rien de nouveau'}")
         except R.requests.RequestException as error:
             journal.append((card, f"erreur réseau ({error})"))
