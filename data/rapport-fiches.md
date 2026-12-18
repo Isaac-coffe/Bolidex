@@ -2,125 +2,43 @@
 
 | Stat | Cartes remplies |
 | --- | --- |
-| puissance | 49 / 114 |
-| couple | 38 / 114 |
-| vmax | 45 / 114 |
-| acc | 29 / 114 |
-| poids | 56 / 114 |
+| puissance | 101 / 146 |
+| couple | 26 / 146 |
+| vmax | 76 / 146 |
+| acc | 57 / 146 |
+| poids | 91 / 146 |
 
 | Carte | Champs ajoutés |
 | --- | --- |
-| lohner — Lohner-Porsche | rien de nouveau |
-| typ64 — Typ 64 | puissance (de), poids (de) |
-| cisitalia360 — Cisitalia 360 | rien de nouveau |
-| 356no1 — 356 « No. 1 » Roadster | rien de nouveau |
-| 356 — 356 | rien de nouveau |
-| 550 — 550 Spyder | puissance (de), couple (de), vmax (de) |
-| 356speedster — 356 Speedster | rien de nouveau |
-| 597 — 597 Jagdwagen | rien de nouveau |
-| dieseljunior — Porsche-Diesel Junior | rien de nouveau |
-| 718rsk — 718 RSK | puissance (de), couple (de), poids (de), vmax (de) |
-| 804 — 804 | puissance (de), couple (de), vmax (de) |
-| 904 — 904 Carrera GTS | rien de nouveau |
-| 911-901 — 911 (901) | boite (en) |
-| 912 — 912 | puissance (de), couple (de), vmax (de), acc (de) |
-| 906 — 906 | rien de nouveau |
-| 911r — 911 R | rien de nouveau |
-| 911targa — 911 Targa (origine) | boite (en) |
-| 908 — 908 | puissance (de), couple (de), vmax (de) |
-| 917 — 917 | boite (en), puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| 914 — 914 | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| 9148 — 914/8 | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| 9146 — 914/6 | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| rs27 — 911 Carrera RS 2.7 | rien de nouveau |
-| 911g — 911 série G | boite (en) |
-| 930 — 911 Turbo (930) | rien de nouveau |
-| 935 — 935 | rien de nouveau |
-| 936 — 936 | puissance (de), couple (de), poids (de) |
-| 924 — 924 | rien de nouveau |
-| 928 — 928 | rien de nouveau |
-| 911safari — 911 SC Safari | boite (en) |
-| 924cgt — 924 Carrera GT | rien de nouveau |
-| 944 — 944 | puissance (de), poids (de), vmax (de), acc (de) |
-| 956 — 956 | rien de nouveau |
-| 953 — 953 (911 Paris-Dakar) | rien de nouveau |
-| scrs — 911 SC RS | rien de nouveau |
-| 962 — 962 | puissance (de), vmax (de) |
-| 984 — 984 | rien de nouveau |
-| 944turbo — 944 Turbo | puissance (de), poids (de), vmax (de), acc (de) |
-| 959dakar — 959 Paris-Dakar | puissance (de), couple (de), acc (de) |
-| 959 — 959 | rien de nouveau |
-| 961 — 961 | puissance (de), couple (de), vmax (de) |
-| 989 — 989 | rien de nouveau |
-| 964 — 911 (964) | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| panamericana — Panamericana | rien de nouveau |
-| 911cup — 911 GT3 Cup | rien de nouveau |
-| 968 — 968 | rien de nouveau |
-| 964rs — 911 Carrera RS (964) | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| boxsterconcept — Boxster Concept | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| 993 — 911 (993) | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| c88 — C88 | rien de nouveau |
-| 993turbo — 911 Turbo (993) | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| 993gt2 — 911 GT2 (993) | rien de nouveau |
-| 993rs — 911 Carrera RS (993) | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| 911gt1 — 911 GT1 | puissance (de), couple (de), poids (de), vmax (de) |
-| 986 — Boxster (986) | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| 911gt1route — 911 GT1 Strassenversion | puissance (de), couple (de), poids (de), vmax (de) |
-| 996 — 911 (996) | rien de nouveau |
-| 996gt3 — 911 GT3 (996) | rien de nouveau |
-| 996turbo — 911 Turbo (996) | rien de nouveau |
-| cgtconcept — Carrera GT Concept | puissance (de), couple (de), acc (de) |
-| 996gt2 — 911 GT2 (996) | rien de nouveau |
-| cayenne1 — Cayenne (1re génération) | rien de nouveau |
-| cgt — Carrera GT | rien de nouveau |
-| 987 — Boxster (987) | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| 997 — 911 (997) | rien de nouveau |
-| 987c — Cayman (987) | rien de nouveau |
-| rsspyder — RS Spyder | puissance (de), couple (de), vmax (de) |
-| 911rsr — 911 RSR | puissance (de), couple (de), poids (de) |
-| 911gt3r — 911 GT3 R | rien de nouveau |
-| panamera1 — Panamera (970) | rien de nouveau |
-| cayenne2 — Cayenne (2e génération) | rien de nouveau |
-| 997gt2rs — 911 GT2 RS (997) | rien de nouveau |
-| 918concept — 918 Spyder Concept | puissance (de), couple (de), acc (de) |
-| 997rs40 — 911 GT3 RS 4.0 (997) | rien de nouveau |
-| 991 — 911 (991) | boite (en) |
-| 981 — Boxster (981) | puissance (de), couple (de), poids (de), vmax (de), acc (de) |
-| panameraconcept — Panamera Sport Turismo Concept | rien de nouveau |
-| 981c — Cayman (981) | rien de nouveau |
-| 991turbos — 911 Turbo S (991) | boite (en) |
-| 918 — 918 Spyder | rien de nouveau |
-| macan — Macan (95B) | rien de nouveau |
-| 919 — 919 Hybrid | rien de nouveau |
-| caymangt4 — Cayman GT4 (981) | rien de nouveau |
-| 991gt3rs — 911 GT3 RS (991) | rien de nouveau |
-| missione — Mission E | boite (en) |
-| 991r — 911 R (991) | rien de nouveau |
-| 718boxster — 718 Boxster (982) | boite (en) |
-| 718cayman — 718 Cayman (982) | boite (en) |
-| panamera2 — Panamera (971) | rien de nouveau |
-| 991gt2rs — 911 GT2 RS (991) | rien de nouveau |
-| cayenne3 — Cayenne (3e génération) | rien de nouveau |
-| missionect — Mission E Cross Turismo | boite (en) |
-| 992 — 911 (992) | rien de nouveau |
-| 99x — 99X Electric | rien de nouveau |
-| taycan — Taycan | rien de nouveau |
-| 992turbos — 911 Turbo S (992) | rien de nouveau |
-| unseen — Concepts « Porsche Unseen » | rien de nouveau |
-| 992gt3 — 911 GT3 (992) | rien de nouveau |
-| missionr — Mission R | rien de nouveau |
-| visiongt — Vision Gran Turismo | rien de nouveau |
-| 718gt4rs — 718 Cayman GT4 RS | boite (en) |
-| gt3rs992 — 911 GT3 RS (992) | rien de nouveau |
-| 992dakar — 911 Dakar (992) | rien de nouveau |
-| 992sportclassic — 911 Sport Classic (992) | rien de nouveau |
-| 963 — 963 | rien de nouveau |
-| 992st — 911 S/T (992) | rien de nouveau |
-| 718spyderrs — 718 Spyder RS | boite (en) |
-| panamera3 — Panamera (3e génération) | rien de nouveau |
-| vision357 — Vision 357 | rien de nouveau |
-| missionx — Mission X | rien de nouveau |
-| macanev — Macan électrique | rien de nouveau |
-| taycanturbogt — Taycan Turbo GT | rien de nouveau |
-| cayenneev — Cayenne Electric | rien de nouveau |
-| missions — Mission S | rien de nouveau |
+| alp-a106 — A106 | moteur (fr), trans (fr), boite (fr) — articles lus : fr (5 ko), es (15 ko), it (9 ko), en (8 ko) |
+| alp-a108 — A108 | moteur (fr), trans (fr), boite (fr) — articles lus : fr (5 ko), it (11 ko), en (5 ko), ja (5 ko) |
+| alp-interlagos — Willys Interlagos | moteur (fr), trans (fr), boite (fr) — articles lus : fr (5 ko), en (5 ko) |
+| alp-a110 — A110 Berlinette | acc (es), moteur (es), position (en), trans (en), boite (en), puissance (de), couple (de), poids (de), vmax (de) — articles lus : fr (0 ko), es (49 ko), en (20 ko), it (9 ko) |
+| alp-a110gt4 — A110 GT4 | acc (es), moteur (es), position (en), trans (en), boite (en), puissance (de), couple (de), poids (de), vmax (de) — articles lus : fr (0 ko), es (49 ko), en (20 ko), it (9 ko) |
+| alp-m64 — M64 | puissance (de), poids (de), vmax (de) — articles lus : fr (0 ko), ja (11 ko), en (9 ko), it (2 ko) |
+| alp-a210 — A210 | moteur (fr), trans (fr), boite (fr), puissance (de), poids (de), vmax (de) — articles lus : fr (7 ko), ja (11 ko), en (9 ko), it (2 ko) |
+| alp-a220 — A220 | moteur (fr), trans (fr), boite (fr) — articles lus : fr (2 ko), en (9 ko), it (2 ko) |
+| alp-a110gr4 — A110 1600 S Groupe 4 | acc (es), moteur (es), position (en), trans (en), boite (en), puissance (de), couple (de), poids (de), vmax (de) — articles lus : fr (0 ko), es (49 ko), en (20 ko), it (9 ko) |
+| alp-a310 — A310 | moteur (fr), trans (fr), boite (fr) — articles lus : fr (16 ko), it (28 ko), en (14 ko), ja (6 ko) |
+| alp-a441 — A441 | rien de nouveau — articles lus : fr (6 ko), en (8 ko), it (6 ko), ja (4 ko) |
+| alp-a442 — A442 | rien de nouveau — articles lus : fr (0 ko), en (14 ko), ja (13 ko), it (9 ko) |
+| alp-a500 — A500 | rien de nouveau — articles lus : fr (3 ko), en (101 ko), ja (30 ko), it (5 ko) |
+| alp-a310v6 — A310 V6 | moteur (fr), trans (fr), boite (fr) — articles lus : fr (16 ko), it (28 ko), en (14 ko), ja (6 ko) |
+| alp-a310gr4 — A310 V6 Groupe 4 | moteur (fr), trans (fr), boite (fr) — articles lus : fr (16 ko), it (28 ko), en (14 ko), ja (6 ko) |
+| alp-a443 — A443 | rien de nouveau — articles lus : fr (0 ko), en (14 ko), ja (13 ko), it (9 ko) |
+| alp-gta — GTA V6 Turbo | moteur (fr), trans (fr), boite (fr) — articles lus : fr (27 ko), en (30 ko), it (21 ko), ja (4 ko) |
+| alp-gtalemans — GTA Le Mans | moteur (fr), trans (fr), boite (fr) — articles lus : fr (27 ko), en (30 ko), it (21 ko), ja (4 ko) |
+| alp-a610 — A610 | moteur (fr), trans (fr), boite (fr), acc (es), puissance (de), couple (de), vmax (de) — articles lus : fr (14 ko), en (30 ko), es (19 ko), it (13 ko) |
+| alp-a11050 — A110-50 | moteur (en), position (en), trans (en), boite (en) — articles lus : fr (0 ko), en (6 ko), it (6 ko) |
+| alp-visiongt — Vision Gran Turismo | rien de nouveau — articles lus : fr (0 ko), en (0 ko) |
+| alp-vision — Alpine Vision | moteur (fr), trans (fr), boite (fr) — articles lus : fr (5 ko), it (5 ko), en (0 ko) |
+| alp-a460 — A460 | moteur (fr), boite (fr) — articles lus : fr (4 ko), en (28 ko), ja (7 ko), it (3 ko) |
+| alp-a110n — A110 | moteur (fr), trans (fr), boite (fr), position (en) — articles lus : fr (42 ko), en (42 ko), ja (32 ko), it (20 ko) |
+| alp-a110rally — A110 Rally | moteur (fr), trans (fr), boite (fr), position (en) — articles lus : fr (42 ko), en (42 ko), ja (32 ko), it (20 ko) |
+| alp-a480 — A480 | rien de nouveau — articles lus : fr (13 ko), es (31 ko), en (22 ko), ja (20 ko) |
+| alp-a521 — A521 | puissance (en) — articles lus : fr (12 ko), it (15 ko), ja (11 ko), en (9 ko) |
+| alp-alpenglow — Alpenglow | moteur (en), position (en), trans (en) — articles lus : fr (75 ko), it (21 ko), en (7 ko), es (4 ko) |
+| alp-a110r — A110 R | moteur (fr), trans (fr), boite (fr), position (en) — articles lus : fr (42 ko), en (42 ko), ja (32 ko), it (20 ko) |
+| alp-a424 — A424 | poids (es) — articles lus : fr (13 ko), en (26 ko), ja (17 ko), es (17 ko) |
+| alp-a290 — A290 | moteur (fr), trans (fr), boite (fr) — articles lus : fr (18 ko), en (38 ko), it (4 ko) |
+| alp-a390 — A390 | moteur (fr), trans (fr), boite (fr), poids (en) — articles lus : fr (10 ko), en (8 ko), it (3 ko), es (2 ko) |
