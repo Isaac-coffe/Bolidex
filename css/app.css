@@ -161,7 +161,10 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .t-foot .pixb{width:5px;height:7px;opacity:.75}
 
 /* Version admin : bandeau d'outils en haut */
-.adm{position:relative;z-index:30;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:6px 16px;background:#16120a;border-bottom:1px solid #5a4a24;font:600 14px Inter,sans-serif}
+.adm{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:6px 16px;background:#16120a;border-bottom:1px solid #5a4a24;font:600 14px Inter,sans-serif}
 .adm .adm-t{font:700 italic 14px Rajdhani,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e8c66a;margin-right:6px}
 .adm a{color:#e8eaf0;text-decoration:none;min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px;border:1px solid transparent}
 .adm a[aria-current]{border-color:#e8c66a;color:#e8c66a}
+.admin .bar{top:var(--adm-h,0px)}
+.admin .bs,.admin .ov{top:var(--adm-h,0px)}
+@media (max-width:480px){.adm{padding:4px 10px;gap:2px}.adm .adm-t{font-size:12px;margin-right:2px}.adm a{font-size:13px;padding:0 8px;min-height:38px}}
