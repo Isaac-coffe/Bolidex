@@ -75,20 +75,22 @@ const chips = c => {
   return list.map((t, i) => `<span class="chip" style="${i === 0 ? `color:${r.chip};border-color:${r.chipB}` : ''}">${esc(t)}</span>`).join('');
 };
 
+const PIXB = cls => `<svg class="${cls}" viewBox="0 0 5 7" aria-hidden="true"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1z" fill="currentColor"/></svg>`;
+const brandMark = (c, cls) => c.logo ? `<img class="${cls}" src="${esc(c.logo)}" alt="" title="${esc([c.credit_logo?.auteur, c.credit_logo?.licence].filter(Boolean).join(' · '))}">` : `<span class="${cls} nologo">${esc((c.marque || '').slice(0, 2).toUpperCase())}</span>`;
 function recto(c) {
   const r = RAR[c.rar];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">${r.shine ? '<div class="shine"></div>' : ''}
 <div class="c"><div class="top"><span class="bdg" style="background:${r.badge}">${r.n}</span><span class="yrs">${years(c)}</span></div>
 <div class="photo" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.nom)}">` : sil(c.sil)}</div></div>
-<div><div class="brand">${c.logo ? `<img class="logo" src="${esc(c.logo)}" alt="" title="${esc([c.credit_logo?.auteur, c.credit_logo?.licence].filter(Boolean).join(' · '))}">` : '<span class="logo">logo</span>'}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
+<div><div class="brand">${brandMark(c, 'logo')}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
 <div class="name">${esc(c.nom)}</div><div class="chips">${chips(c)}</div></div>
 <div class="gauges">${dials(c)}</div>
-<div class="foot"><span>${c.marque}${c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : ''}</span><span>N° ${String(c.num).padStart(3, '0')} / ${N}</span></div></div></div></div>`;
+<div class="foot"><span>${c.marque}${c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : ''}</span><span class="num">${PIXB('pixb')}N° ${String(c.num).padStart(3, '0')} / ${N}</span></div></div></div></div>`;
 }
 function verso(c) {
   const r = RAR[c.rar];
   const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [c.cat, c.carro].join(' · ')], ['Fond', FONDS[c.fond]]];
-  return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>
+  return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>${PIXB('wm')}
 <div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}">${r.n}</span></div>
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
 ${c.histo ? `<p class="histo">${esc(c.histo)}</p>` : '<p class="histo" style="color:#8d95a3">Historique à venir.</p>'}
@@ -98,8 +100,11 @@ ${c.info ? `<div class="info" style="border:1px solid ${r.chipB}"><b style="colo
 function tile(c) {
   const r = RAR[c.rar], pw = bestOf(c, STATS[0]);
   return `<button class="tile" data-id="${c.id}" style="background:${r.frame}" aria-label="${esc(c.nom)}"><div class="tile-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">
-<span class="badge" style="background:${r.badge}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}
-<div class="pic">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async">` : sil(c.sil)}</div><div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div></div></button>`;
+<div class="t-top"><span class="badge" style="background:${r.badge}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
+<div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async">` : sil(c.sil)}</div></div>
+<div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}</div>
+<div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
+<div class="t-foot">${PIXB('pixb')}<span>N° ${String(c.num).padStart(3, '0')}</span></div></div></button>`;
 }
 
 // Favoris : gardés dans ce navigateur seulement.
