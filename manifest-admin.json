@@ -1,0 +1,15 @@
+{
+  "id": "./?admin",
+  "name": "Bolidex Admin",
+  "short_name": "Bolidex Admin",
+  "description": "Bolidex complet et outils d'administration",
+  "start_url": "./?admin",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c0d11",
+  "theme_color": "#16120a",
+  "icons": [
+    {"src": "./images/icon-admin-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./images/icon-admin-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

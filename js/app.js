@@ -40,6 +40,8 @@ const ADMIN = new URLSearchParams(location.search).has('admin');
 if (ADMIN) {
   document.title = 'Bolidex · Admin';
   document.body.classList.add('admin');
+  document.querySelector('link[rel=icon]')?.setAttribute('href', './images/icon-admin-192.png');
+  document.querySelector('meta[name=theme-color]')?.setAttribute('content', '#16120a');
   const nav = document.createElement('nav');
   nav.className = 'adm';
   nav.setAttribute('aria-label', 'Outils admin');

@@ -9,7 +9,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./css/app.css">
-  <link rel="manifest" href="./manifest.json">
+  <link rel="manifest" href="./manifest.json" id="manifest">
+  <script>
+  // Version admin : sa propre appli à installer (nom, icône et page d'accueil à part).
+  if (new URLSearchParams(location.search).has('admin')) {
+    document.getElementById('manifest').href = './manifest-admin.json';
+  }
+  </script>
   <meta name="theme-color" content="#0c0d11">
   <link rel="icon" href="./images/icon-192.png">
 </head>

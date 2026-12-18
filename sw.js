@@ -1,6 +1,6 @@
 // À augmenter à chaque changement des fonds, des icônes ou de l'interface,
 // pour que les téléphones téléchargent la nouvelle version.
-const VERSION = 10;
+const VERSION = 11;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 const FILES = [
   './',
@@ -8,6 +8,9 @@ const FILES = [
   './css/app.css',
   './js/app.js',
   './manifest.json',
+  './manifest-admin.json',
+  './images/icon-admin-192.png',
+  './images/icon-admin-512.png',
   './data/cartes.json',
   './images/icon-192.png',
   './images/icon-512.png',
@@ -87,7 +90,7 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url);
   const sameOrigin = url.origin === self.location.origin;
   const dataRequest = sameOrigin && url.pathname.endsWith('/data/cartes.json');
-  const appShell = sameOrigin && /\/(css\/app\.css|js\/app\.js|manifest\.json)$/.test(url.pathname);
+  const appShell = sameOrigin && /\/(css\/app\.css|js\/app\.js|manifest(-admin)?\.json)$/.test(url.pathname);
   const mediaRequest = sameOrigin && /\/images\/(voitures|logos)\//.test(url.pathname);
   const navigation = request.mode === 'navigate';
   const googleFont = url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
