@@ -16,6 +16,16 @@ Le score donne un niveau par seuils fixes, réglés sur les 114 Porsche pour obt
 Ces parts sont un repère, pas une obligation : une marque de supercars aura naturellement
 plus de cartes rares, une marque populaire plus de communes.
 
+Planchers automatiques, appliqués après la note :
+  - voiture culte : une voiture très connue (article dans au moins 35 langues de Wikipédia) ne
+    descend jamais sous « peu commune », et sous « rare » à partir de 55 langues, même produite à
+    des millions d'exemplaires (2 CV, Coccinelle, Twingo, Lada Niva…) ;
+  - valeur historique : une voiture d'avant 1960 connue dans au moins 25 langues ne descend
+    jamais sous « rare » (Citroën Traction, Volkswagen Coccinelle…).
+Quand plusieurs cartes partagent le même article (les générations d'un modèle), seule la
+première génération reçoit ces planchers : c'est elle qui a fait la réputation du modèle.
+Ces planchers ne font jamais monter une carte en « ultra rare » ou « légendaire ».
+
 Deuxième temps : Claude relit le classement et ajuste les cartes mal classées (icônes
 sous-notées, voitures surnotées), avec une raison écrite, dans data/rarete/ajustements.json.
 Le robot applique ces ajustements à chaque passage et les liste dans data/rapport-rarete.md.
@@ -135,8 +145,35 @@ def niveau(score):
     return next(n for n, seuil in SEUILS if score >= seuil)
 
 
+ORDRE = ["com", "peu", "rare", "ultra", "leg"]
+CULTE_PEU, CULTE_RARE = 35, 55      # langues de Wikipédia
+HISTORIQUE_AVANT, HISTORIQUE_LANGUES = 1960, 25
+
+
+def planchers(cartes):
+    """Niveau minimal de chaque carte (voiture culte, valeur historique), avec sa raison."""
+    familles = {}
+    for c in cartes:
+        if c.get("wikidata"):
+            familles.setdefault(c["wikidata"], []).append(c)
+    res = {}
+    for c in cartes:
+        langues = (c.get("scoreRarete") or {}).get("langues") or 0
+        famille = familles.get(c.get("wikidata"), [c])
+        premiere = min(famille, key=lambda x: (x.get("debut") or 9999, x["id"])) is c
+        if not premiere or not langues:
+            continue
+        if langues >= CULTE_RARE:
+            res[c["id"]] = ("rare", f"voiture culte ({langues} langues)")
+        elif langues >= CULTE_PEU:
+            res[c["id"]] = ("peu", f"voiture culte ({langues} langues)")
+        if (c.get("debut") or 9999) < HISTORIQUE_AVANT and langues >= HISTORIQUE_LANGUES:
+            res[c["id"]] = ("rare", f"valeur historique ({c['debut']}, {langues} langues)")
+    return res
+
+
 def calculer(cartes, ajustements):
-    noto, perf = notoriete(cartes), performance(cartes)
+    noto, perf, mini = notoriete(cartes), performance(cartes), planchers(cartes)
     for c in cartes:
         p, p_info = production(c)
         n, n_info = noto[c["id"]]
@@ -145,6 +182,9 @@ def calculer(cartes, ajustements):
         c.setdefault("scoreRarete", {})
         c["scoreRarete"].update({"score": round(score, 1), "detail": f"{p_info}, {n_info}"})
         c["rar_algo"] = niveau(score)
+        if c["id"] in mini and ORDRE.index(mini[c["id"]][0]) > ORDRE.index(c["rar_algo"]):
+            c["rar_algo"] = mini[c["id"]][0]
+            c["scoreRarete"]["detail"] += f", plancher : {mini[c['id']][1]}"
         if c.get("verifie") is True:
             continue
         aj = ajustements.get(c["id"])
