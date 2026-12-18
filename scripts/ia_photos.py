@@ -1,86 +1,319 @@
 #!/usr/bin/env python3
-"""Juge une photo de voiture avec un détecteur d'objets (YOLOv8, modèle libre).
+"""IA des photos de voitures : note une photo, puis la prépare pour la carte.
 
-Note de 0 à 100 et raisons en français :
-- la voiture doit être grande dans l'image et entière ;
-- personne ni objet sur la voiture (sinon la photo est écartée) ;
-- peu de monde et peu d'autres véhicules dans le décor ;
-- bonus pour les photos labellisées « de qualité » par Wikimedia Commons.
+Notation (0 à 100), critères tirés des retours d'Isaac :
+- angle de vue : trois-quarts avant idéal, profil correct, de dos ou gros plan pénalisés
+  (modèle image-texte CLIP, s'il est disponible) ;
+- voiture nette sur fond flou (photo de course, bokeh) et bon contraste avec le fond ;
+- voiture entière : coupée à gauche ou à droite = forte pénalité ;
+- rien ni personne sur la voiture ; quelques personnes au loin passent, elles seront floutées ;
+- une voiture petite mais bien définie n'est pas un défaut : elle sera recadrée ;
+- bonus si Wikimedia la classe « image de qualité ».
 
-Le détecteur ne connaît pas les poteaux, cordes ou barrières de musée :
-ces cas restent à repérer dans la page de choix.
+Préparation (`preparer`) : floute les personnes de l'arrière-plan qui ne touchent pas la voiture,
+puis recadre la photo au format de la carte, centrée sur la voiture.
 """
 import sys
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
 
 VEHICULES = {2: "voiture", 5: "bus", 7: "camion"}
 GENANTS = {0: "personne", 1: "vélo", 3: "moto", 9: "feu", 11: "panneau", 13: "banc", 24: "sac à dos",
            26: "sac", 28: "valise", 39: "bouteille", 41: "tasse", 56: "chaise", 58: "plante", 60: "table", 67: "téléphone"}
-_model = None
+RATIO_CARTE = 330 / 204  # format de la photo sur la carte
+
+ANGLES = [  # (description, points)
+    ("a photo of a car seen from the front three-quarter angle", 18),
+    ("a photo of a car seen from the side, in profile", 4),
+    ("a photo of a car seen straight from the front", -4),
+    ("a photo of a car seen from the rear three-quarter angle", -12),
+    ("a photo of a car seen from behind", -20),
+    ("a close-up photo of a detail of a car, like a wheel or a headlight", -35),
+]
+CONTEXTES = [
+    ("a professional photo of a car driving on a race track", 10),
+    ("a professional studio photo of a car on a clean background", 10),
+    ("a photo of a car parked outdoors in nice scenery", 4),
+    ("a photo of a car at a crowded motor show", -8),
+    ("a photo of a car in a parking lot", -6),
+    ("a photo of a dirty or damaged car", -10),
+]
+
+_yolo = None
+_clip = None
 
 
-def model():
-    global _model
-    if _model is None:
+def yolo():
+    global _yolo
+    if _yolo is None:
         from ultralytics import YOLO
-        _model = YOLO("yolov8s.pt")
-    return _model
+        _yolo = YOLO("yolov8s-seg.pt")
+    return _yolo
 
 
-def _inter(a, b):
-    x1, y1, x2, y2 = max(a[0], b[0]), max(a[1], b[1]), min(a[2], b[2]), min(a[3], b[3])
-    return max(0.0, x2 - x1) * max(0.0, y2 - y1)
+def clip():
+    """Charge CLIP une fois ; renvoie None s'il n'est pas disponible (la note se passe alors de l'angle)."""
+    global _clip
+    if _clip is None:
+        try:
+            import open_clip
+            import torch
+            model, _, pre = open_clip.create_model_and_transforms("ViT-B-32", pretrained="laion2b_s34b_b79k")
+            tok = open_clip.get_tokenizer("ViT-B-32")
+            model.eval()
+            with torch.no_grad():
+                feats = []
+                for groupe in (ANGLES, CONTEXTES):
+                    t = model.encode_text(tok([d for d, _ in groupe]))
+                    feats.append(t / t.norm(dim=-1, keepdim=True))
+            _clip = (model, pre, feats, torch)
+        except Exception as error:  # pas de réseau vers les poids, etc.
+            print(f"CLIP indisponible, angle non évalué : {error}", file=sys.stderr)
+            _clip = False
+    return _clip or None
 
 
 def _area(b):
     return max(0.0, b[2] - b[0]) * max(0.0, b[3] - b[1])
 
 
-def noter(path, qualite=False, largeur_origine=None):
-    """Renvoie {"note", "raisons", "boite"} pour l'image du fichier `path`."""
-    r = model()(str(path), verbose=False, conf=0.25)[0]
+def _inter(a, b):
+    return _area([max(a[0], b[0]), max(a[1], b[1]), min(a[2], b[2]), min(a[3], b[3])])
+
+
+def est_devant(o, car):
+    """Un gêneur est devant la voiture s'il la chevauche ET descend jusqu'à son bas de caisse.
+    Une personne derrière (cachée en partie) ou le pilote dans l'habitacle ne compte pas."""
+    if _inter(o["boite"], car) / _area(car) <= 0.02:
+        return False
+    return o["boite"][3] > car[1] + 0.75 * (car[3] - car[1])
+
+
+def analyser(path):
+    """Détecte la voiture principale, les gêneurs et leurs contours."""
+    img = Image.open(path).convert("RGB")
+    r = yolo()(np.asarray(img)[:, :, ::-1], verbose=False, conf=0.2)[0]
     H, W = r.orig_shape
-    boxes = [(int(c), float(p), [float(v) for v in xyxy]) for c, p, xyxy in zip(r.boxes.cls, r.boxes.conf, r.boxes.xyxy)]
-    cars = [b for b in boxes if b[0] in VEHICULES and b[1] > 0.35]
-    if not cars:
+    objets = []
+    masques = r.masks.xy if r.masks is not None else [None] * len(r.boxes)  # contours en pixels de l'image
+    for c, p, xyxy, m in zip(r.boxes.cls, r.boxes.conf, r.boxes.xyxy, masques):
+        objets.append({"classe": int(c), "conf": float(p), "boite": [float(v) for v in xyxy], "masque": m})
+    voitures = [o for o in objets if o["classe"] in VEHICULES and o["conf"] > 0.25]
+    voiture = max(voitures, key=lambda o: _area(o["boite"])) if voitures else None
+    return img, W, H, objets, voitures, voiture
+
+
+def _nettete(gris, zone):
+    x0, y0, x1, y1 = [int(v) for v in zone]
+    bloc = gris[max(0, y0):y1, max(0, x0):x1]
+    if bloc.shape[0] < 8 or bloc.shape[1] < 8:
+        return 0.0
+    lap = np.abs(4 * bloc[1:-1, 1:-1] - bloc[:-2, 1:-1] - bloc[2:, 1:-1] - bloc[1:-1, :-2] - bloc[1:-1, 2:])
+    return float(lap.var())
+
+
+def _angle_contexte(img):
+    try:
+        return _angle_contexte_clip(img)
+    except Exception as error:
+        print(f"Angle non évalué : {error}", file=sys.stderr)
+        return None
+
+
+def _angle_contexte_clip(img):
+    c = clip()
+    if not c:
+        return None
+    model, pre, feats, torch = c
+    with torch.no_grad():
+        f = model.encode_image(pre(img).unsqueeze(0))
+        f = f / f.norm(dim=-1, keepdim=True)
+        res = []
+        for groupe, t in zip((ANGLES, CONTEXTES), feats):
+            p = (100 * f @ t.T).softmax(dim=-1)[0].tolist()
+            res.append((sum(pi * pts for pi, (_, pts) in zip(p, groupe)), groupe[int(np.argmax(p))][0], max(p)))
+    return res
+
+
+def noter(path, qualite=False, largeur_origine=None):
+    img, W, H, objets, voitures, voiture = analyser(path)
+    if not voiture:
         return {"note": 0, "raisons": ["aucune voiture détectée"], "boite": None}
-    car = max(cars, key=lambda b: _area(b[2]))[2]
-    car_area = _area(car)
+    car = voiture["boite"]
     score, raisons = 50, []
+    echelle = (largeur_origine or W) / W
 
-    part = car_area / (W * H)
-    if part < 0.12:
-        score -= 25; raisons.append("voiture trop petite")
-    elif part < 0.25:
-        score -= 8; raisons.append("voiture un peu petite")
-    else:
-        score += 10
+    # Taille : une voiture petite mais bien définie sera recadrée.
+    largeur_px = (car[2] - car[0]) * echelle
+    part = _area(car) / (W * H)
+    if largeur_origine and largeur_px < 700:
+        score -= 15; raisons.append("voiture trop petite pour être recadrée")
+    elif part > 0.25:
+        score += 5
 
+    # Voiture entière ?
     m = 0.01
-    coupee = [c for c, v in (("gauche", car[0] < W * m), ("droite", car[2] > W * (1 - m)),
-                             ("haut", car[1] < H * m), ("bas", car[3] > H * (1 - m))) if v]
-    if coupee:
-        score -= 10 * len(coupee); raisons.append("voiture coupée (" + ", ".join(coupee) + ")")
-
-    autres = [b for b in cars if b[2] is not car and _inter(b[2], car) < 0.9 * _area(b[2])]
-    if len(autres) >= 2:
-        score -= 10; raisons.append(f"{len(autres)} autres véhicules")
-
-    genants = [b for b in boxes if b[0] in GENANTS and b[1] > 0.3]
-    devant = [b for b in genants if _inter(b[2], car) / car_area > 0.02]
-    # Les spectateurs minuscules au loin (tribunes, bord de piste) comptent peu.
-    proches = [b for b in genants if b[0] == 0 and b not in devant and _area(b[2]) / (W * H) > 0.01]
-    if devant:
-        score -= 35; raisons.append("sur la voiture : " + ", ".join(sorted({GENANTS[b[0]] for b in devant})))
-    elif proches:
-        score -= 10 + min(15, 5 * len(proches)); raisons.append(f"{len(proches)} personne(s) dans le décor")
+    g, d = car[0] < W * m, car[2] > W * (1 - m)
+    h, b = car[1] < H * m, car[3] > H * (1 - m)
+    if (car[2] - car[0]) > 0.97 * W and (car[3] - car[1]) > 0.9 * H:
+        score -= 40; raisons.append("gros plan, voiture pas entière")
     else:
-        score += 15; raisons.append("décor sans personne")
+        coupe = 25 * (g + d) + 10 * h + 15 * b
+        if coupe:
+            score -= coupe
+            raisons.append("voiture coupée (" + ", ".join(n for n, v in (("gauche", g), ("droite", d), ("haut", h), ("bas", b)) if v) + ")")
+
+    # Autres véhicules, voitures qui se chevauchent.
+    def meme_voiture(o):  # le détecteur donne parfois deux boîtes pour la même voiture
+        i = _inter(o["boite"], car)
+        return i > 0.85 * _area(o["boite"]) or i / (_area(o["boite"]) + car_area - i) > 0.5
+    car_area = _area(car)
+    autres = [o for o in voitures if o is not voiture and not meme_voiture(o)]
+    devant_auto = [o for o in autres if _inter(o["boite"], car) > 0.1 * _area(o["boite"])
+                   and o["boite"][3] >= car[3] - 0.05 * (car[3] - car[1])]
+    if devant_auto:
+        # Une autre voiture au premier plan : la photo est écartée, même si la bonne voiture est derrière.
+        score -= 60; raisons.append("autre voiture au premier plan")
+    elif any(0.25 * _area(o["boite"]) < _inter(o["boite"], car) and _area(o["boite"]) > 0.2 * car_area for o in autres):
+        score -= 15; raisons.append("autre voiture collée à la voiture")
+    elif len(autres) >= 2:
+        score -= 8; raisons.append(f"{len(autres)} autres véhicules")
+
+    # Gêneurs sur la voiture, personnes au loin (floutées ensuite).
+    genants = [o for o in objets if o["classe"] in GENANTS and o["conf"] > 0.3]
+    devant = [o for o in genants if est_devant(o, car)]
+    loin = [o for o in genants if o["classe"] == 0 and o not in devant
+            and not _inter(o["boite"], car) > 0.8 * _area(o["boite"])]  # le pilote dans l'habitacle ne compte pas
+    if devant:
+        score -= 35; raisons.append("sur la voiture : " + ", ".join(sorted({GENANTS[o["classe"]] for o in devant})))
+    elif len(loin) > 5:
+        score -= 10; raisons.append(f"{len(loin)} personnes au fond (floutées)")
+    elif loin:
+        score -= 3; raisons.append(f"{len(loin)} personne(s) au fond (floutées)")
+    else:
+        score += 8; raisons.append("décor sans personne")
+
+    # Netteté de la voiture face au fond, et contraste de couleurs.
+    gris = np.asarray(img.convert("L"), dtype=np.float32)
+    n_car = _nettete(gris, car)
+    fond = [_nettete(gris, z) for z in ([0, 0, W, car[1]], [0, car[3], W, H], [0, 0, car[0], H], [car[2], 0, W, H])]
+    fond = [v for v in fond if v > 0]
+    if fond and n_car > 0:
+        ratio = n_car / (np.median(fond) + 1e-6)
+        if ratio > 3:
+            score += 15; raisons.append("voiture nette sur fond flou")
+        elif ratio > 1.8:
+            score += 7; raisons.append("fond plus doux que la voiture")
+    lab = np.asarray(img.convert("LAB"), dtype=np.float32)
+    x0, y0, x1, y1 = [int(v) for v in car]
+    cw, ch = x1 - x0, y1 - y0
+    coeur = lab[y0 + ch // 5:y1 - ch // 5, x0 + cw // 5:x1 - cw // 5].reshape(-1, 3)
+    mx, my = int(cw * 0.25), int(ch * 0.25)
+    autour = np.concatenate([lab[max(0, y0 - my):y0, max(0, x0 - mx):x1 + mx].reshape(-1, 3),
+                             lab[y1:y1 + my, max(0, x0 - mx):x1 + mx].reshape(-1, 3),
+                             lab[y0:y1, max(0, x0 - mx):x0].reshape(-1, 3),
+                             lab[y0:y1, x1:x1 + mx].reshape(-1, 3)])
+    if len(coeur) and len(autour):
+        ecart = float(np.linalg.norm(np.median(coeur, 0) - np.median(autour, 0)))
+        if ecart > 45:
+            score += 8; raisons.append("bon contraste avec le fond")
+        elif ecart < 15:
+            score -= 8; raisons.append("peu de contraste avec le fond")
+
+    # Angle de vue et contexte (CLIP).
+    ac = _angle_contexte(img.crop((max(0, x0 - mx), max(0, y0 - my), min(W, x1 + mx), min(H, y1 + my))))
+    if ac:
+        (pa, angle, _), (pc, ctx, _) = ac
+        score += round(pa + pc)
+        noms = {ANGLES[0][0]: "trois-quarts avant", ANGLES[1][0]: "profil", ANGLES[2][0]: "de face",
+                ANGLES[3][0]: "trois-quarts arrière", ANGLES[4][0]: "de dos", ANGLES[5][0]: "gros plan"}
+        raisons.append("vue " + noms[angle])
+        ctxs = {CONTEXTES[0][0]: "sur circuit", CONTEXTES[1][0]: "fond studio", CONTEXTES[2][0]: "beau décor",
+                CONTEXTES[3][0]: "salon bondé", CONTEXTES[4][0]: "parking", CONTEXTES[5][0]: "voiture sale ou abîmée"}
+        raisons.append(ctxs[ctx])
 
     if qualite:
-        score += 20; raisons.append("label qualité Wikimedia")
+        score += 10; raisons.append("label qualité Wikimedia")
     if largeur_origine and largeur_origine < 1200:
         score -= 10; raisons.append("petite résolution")
-    return {"note": max(0, min(100, score)), "raisons": raisons, "boite": [round(v) for v in car]}
+    return {"note": max(0, min(100, int(round(score)))), "raisons": raisons, "boite": [round(v) for v in car]}
+
+
+def empreinte(path):
+    """Empreinte visuelle (64 bits, en hexadécimal) : deux photos presque identiques ont des empreintes proches."""
+    img = Image.open(path).convert("L").resize((9, 8), Image.LANCZOS)
+    px = np.asarray(img, dtype=np.int16)
+    bits = (px[:, 1:] > px[:, :-1]).flatten()
+    return f"{int(''.join('1' if b else '0' for b in bits), 2):016x}"
+
+
+def distance(a, b):
+    """Nombre de bits différents entre deux empreintes (0 = identiques, moins de 10 = même photo)."""
+    return bin(int(a, 16) ^ int(b, 16)).count("1")
+
+
+def encoder_noms(noms):
+    """Prépare les descriptions de tous les modèles de la marque pour la vérification du modèle."""
+    c = clip()
+    if not c:
+        return None
+    model, _, _, torch = c
+    import open_clip
+    tok = open_clip.get_tokenizer("ViT-B-32")
+    with torch.no_grad():
+        t = model.encode_text(tok([f"a photo of a {n}" for n in noms]))
+        return t / t.norm(dim=-1, keepdim=True)
+
+
+def modele_probable(path, boite, feats_noms):
+    """Probabilités que la voiture de la photo soit chacun des modèles de la liste."""
+    c = clip()
+    if not c or feats_noms is None:
+        return None
+    model, pre, _, torch = c
+    img = Image.open(path).convert("RGB")
+    if boite:
+        img = img.crop(tuple(boite))
+    with torch.no_grad():
+        f = model.encode_image(pre(img).unsqueeze(0))
+        f = f / f.norm(dim=-1, keepdim=True)
+        return (100 * f @ feats_noms.T).softmax(dim=-1)[0].tolist()
+
+
+def preparer(src, dest, largeur_max=1200):
+    """Floute les personnes du fond et recadre au format carte, centré sur la voiture."""
+    img, W, H, objets, voitures, voiture = analyser(src)
+    if voiture:
+        car = voiture["boite"]
+        # 1. Flou des personnes qui ne touchent pas la voiture.
+        masque = np.zeros((H, W), dtype=np.float32)
+        for o in objets:
+            if o["classe"] == 0 and o["masque"] is not None and len(o["masque"]) > 2 and not est_devant(o, car) \
+                    and not (_inter(o["boite"], car) > 0.8 * _area(o["boite"])):  # pas le pilote
+                calque = Image.new("L", (W, H), 0)
+                ImageDraw.Draw(calque).polygon([tuple(pt) for pt in o["masque"]], fill=255)
+                masque = np.maximum(masque, np.asarray(calque, dtype=np.float32) / 255)
+        if masque.any():
+            rayon = max(6, W // 90)
+            doux = Image.fromarray((masque * 255).astype("uint8")).filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(rayon / 2))
+            if voiture["masque"] is not None and len(voiture["masque"]) > 2:  # on ne floute jamais la voiture
+                protege = Image.new("L", (W, H), 0)
+                ImageDraw.Draw(protege).polygon([tuple(pt) for pt in voiture["masque"]], fill=255)
+                doux = Image.fromarray(np.minimum(np.asarray(doux), 255 - np.asarray(protege.filter(ImageFilter.MaxFilter(5)))))
+            img = Image.composite(img.filter(ImageFilter.GaussianBlur(rayon)), img, doux)
+        # 2. Recadrage : la voiture occupe environ 78 % de la largeur, au format de la carte.
+        cx, cy = (car[0] + car[2]) / 2, (car[1] + car[3]) / 2
+        cw = max((car[2] - car[0]) / 0.78, (car[3] - car[1]) / 0.70 * RATIO_CARTE, 600)
+        cw = min(cw, W, H * RATIO_CARTE)
+        chh = cw / RATIO_CARTE
+        x0 = min(max(0, cx - cw / 2), W - cw)
+        y0 = min(max(0, cy - chh / 2 - 0.04 * chh), H - chh)
+        img = img.crop((round(x0), round(y0), round(x0 + cw), round(y0 + chh)))
+    if img.width > largeur_max:
+        img = img.resize((largeur_max, round(img.height * largeur_max / img.width)), Image.LANCZOS)
+    img.save(dest, "JPEG", quality=88)
+    return dest
 
 
 if __name__ == "__main__":

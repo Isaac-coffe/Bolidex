@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""Robot « Fiches techniques » : remplit les stats des cartes à partir des infobox de Wikipédia.
+
+Wikidata contient peu de fiches techniques ; les articles Wikipédia, eux, ont presque tous une
+infobox (puissance, couple, vitesse maxi, poids, moteur, boîte…). Pour chaque carte, le robot :
+1. lit l'infobox de l'article français, puis de l'article anglais ;
+2. en tire les valeurs, converties en ch, N·m, km/h, kg et secondes (plage min–max si l'article
+   couvre plusieurs versions) ;
+3. remplit SEULEMENT les champs vides, avec la source, sans toucher une carte vérifiée ;
+4. garde l'introduction des articles dans `data/textes/<marque>.json` : Claude s'en sert pour
+   écrire l'historique et l'info de chaque carte avec ses propres mots.
+
+Usage : python scripts/fiches.py porsche
+"""
+import csv
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import recuperer as R  # noqa: E402
+
+TEXTES_DIR = R.ROOT / "data" / "textes"
+RAPPORT = R.ROOT / "data" / "rapport-fiches.md"
+NB = r"(\d+(?:[ \u00a0\u202f.,]\d{3})*(?:[.,]\d+)?)"
+
+# Noms des champs dans les infobox (français, puis anglais).
+CHAMPS = {
+    "puissance": ["puissance", "puissance maximale", "power", "power_output", "power output"],
+    "couple": ["couple", "couple maximal", "torque"],
+    "vmax": ["vitesse maxi", "vitesse maximale", "vitesse max", "top_speed", "top speed"],
+    "acc": ["0 à 100 km/h", "0 à 100", "accélération", "0-100 km/h", "acceleration"],
+    "poids": ["poids", "poids à vide", "masse", "masse à vide", "weight", "curb_weight", "curb weight", "kerb_weight"],
+    "prod": ["production", "nombre d'exemplaires", "exemplaires", "units"],
+    "moteur": ["moteur", "moteurs", "engine"],
+    "position": ["position du moteur", "position moteur", "layout"],
+    "trans": ["transmission", "layout"],
+    "boite": ["boîte de vitesses", "boite de vitesses", "boîte", "transmission"],
+}
+
+
+def wikitexte(titre, langue):
+    data = R.get_json(f"https://{langue}.wikipedia.org/w/api.php", {
+        "action": "parse", "page": titre, "prop": "wikitext", "section": 0, "redirects": 1, "format": "json"})
+    return data.get("parse", {}).get("wikitext", {}).get("*", "")
+
+
+def introduction(titre, langue):
+    data = R.get_json(f"https://{langue}.wikipedia.org/w/api.php", {
+        "action": "query", "prop": "extracts", "exintro": 1, "explaintext": 1, "redirects": 1,
+        "titles": titre, "format": "json"})
+    for page in data.get("query", {}).get("pages", {}).values():
+        return page.get("extract", "") or ""
+    return ""
+
+
+def infobox(texte):
+    """Découpe l'infobox en {champ: valeur brute}."""
+    debut = re.search(r"\{\{\s*Infobox[ _](?:Automobile|automobile|Véhicule|Voiture|Racing car|racing car|Formula One car)", texte)
+    if not debut:
+        return {}
+    i, prof = debut.start(), 0
+    while i < len(texte):
+        if texte.startswith("{{", i):
+            prof += 1; i += 2; continue
+        if texte.startswith("}}", i):
+            prof -= 1; i += 2
+            if prof == 0:
+                break
+            continue
+        i += 1
+    corps = texte[debut.end():i - 2]
+    champs, prof, courant = {}, 0, ""
+    morceaux = []
+    for ch in re.split(r"(\{\{|\}\}|\[\[|\]\]|\|)", corps):
+        if ch in ("{{", "[["):
+            prof += 1
+        elif ch in ("}}", "]]"):
+            prof -= 1
+        if ch == "|" and prof == 0:
+            morceaux.append(courant); courant = ""
+        else:
+            courant += ch
+    morceaux.append(courant)
+    for m in morceaux:
+        if "=" in m:
+            k, v = m.split("=", 1)
+            champs[k.strip().lower().replace("_", " ")] = v.strip()
+    return champs
+
+
+def nettoyer(v):
+    v = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>|<!--.*?-->", " ", v, flags=re.S)
+    v = re.sub(r"<br\s*/?>", " ; ", v)
+    v = re.sub(r"<[^>]+>", " ", v)
+    # {{unité|300|ch}}, {{nobr|…}}, {{convert|300|hp|kW}} → « 300 ch », « 300 hp »
+    for _ in range(4):
+        v = re.sub(r"\{\{\s*(?:unité|unit|nobr|nowrap|nombre)\s*\|([^{}]*)\}\}",
+                   lambda m: " ".join(p for p in m.group(1).split("|") if "=" not in p), v, flags=re.I)
+        v = re.sub(r"\{\{\s*convert\s*\|([^|{}]*)\|([^|{}]*)(?:\|([^|{}]*))?[^{}]*\}\}",
+                   lambda m: f"{m.group(1)} {m.group(3) if m.group(2) in ('-', 'to', 'and', '–') and m.group(3) else m.group(2)}", v, flags=re.I)
+        v = re.sub(r"\{\{[^{}]*\}\}", " ", v)
+    v = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
+    v = v.replace("'''", "").replace("''", "").replace("&nbsp;", " ")
+    return re.sub(r"\s+", " ", v).strip(" ;,")
+
+
+def nombre(s):
+    s = s.replace("\u00a0", " ").replace("\u202f", " ")
+    if re.fullmatch(r"\d{1,3}([ .,]\d{3})+", s):
+        return float(re.sub(r"[ .,]", "", s))
+    return float(s.replace(" ", "").replace(",", "."))
+
+
+UNITES = {
+    "puissance": [(r"ch|cv|ps|hp de?|hp|bhp", 1.0, 1.0139), (r"kw", 1.3596, None)],
+    "couple": [(r"n[·⋅.\s]?m|nm|n m", 1.0, None), (r"lb[·⋅.\s-]?ft|lbf[·⋅.\s-]?ft|ft[·⋅.\s-]?lb", 1.3558, None), (r"m\.?kg|kgm", 9.807, None)],
+    "vmax": [(r"km/h|km h", 1.0, None), (r"mph", 1.609, None)],
+    "acc": [(r"s\b|sec|secondes?", 1.0, None)],
+    "poids": [(r"kg", 1.0, None), (r"lb|lbs", 0.4536, None), (r"t\b|tonnes?", 1000.0, None)],
+}
+BORNES = {"puissance": (3, 2500), "couple": (10, 3000), "vmax": (20, 500), "acc": (1.5, 40), "poids": (200, 4000)}
+
+
+def valeurs(champ, texte):
+    """Toutes les valeurs d'une unité connue dans le texte, converties."""
+    out = []
+    for motif, facteur, facteur_hp in UNITES[champ]:
+        for m in re.finditer(NB + r"\s*(?:-|–|à|to)?\s*" + r"(?:" + NB + r"\s*)?(" + motif + r")(?![a-z])", texte, re.I):
+            unite = m.group(3).lower()
+            f = facteur_hp if (champ == "puissance" and facteur_hp and unite.startswith(("hp", "bhp"))) else facteur
+            for g in (m.group(1), m.group(2)):
+                if g:
+                    try:
+                        x = nombre(g) * f
+                    except ValueError:
+                        continue
+                    lo, hi = BORNES[champ]
+                    if lo <= x <= hi:
+                        out.append(round(x, 1) if champ == "acc" else round(x))
+    return out
+
+
+def boite_fr(t):
+    """Traduit les boîtes de vitesses des articles anglais."""
+    t = re.sub(r"(\d+)[- ]speed", r"\1 rapports", t, flags=re.I)
+    for en, fr in (("dual-clutch", "double embrayage"), ("dual clutch", "double embrayage"), ("automatic", "automatique"),
+                   ("manual", "manuelle"), ("sequential", "séquentielle"), ("semi-automatic", "semi-automatique"),
+                   (" and ", " et "), (" or ", " ou ")):
+        t = re.sub(en, fr, t, flags=re.I)
+    return re.sub(r"(\d+ rapports) (manuelle|automatique|séquentielle|semi-automatique)", r"\2 \1", t)
+
+
+def lire(champs, langue):
+    """Tire de l'infobox les stats et les textes techniques, au format des cartes."""
+    res = {}
+    def brut(nom):
+        for cle in CHAMPS[nom]:
+            if cle in champs and champs[cle].strip():
+                return nettoyer(champs[cle])
+        return ""
+    for nom in ("puissance", "couple", "vmax", "acc", "poids"):
+        t = brut(nom)
+        if t:
+            v = valeurs(nom, t)
+            if v:
+                res[nom] = sorted({min(v), max(v)})
+    t = brut("prod")
+    if t:
+        m = re.search(NB + r"\s*(?:exemplaires|unités|units|voitures|cars|built|produits)", t, re.I)
+        if m:
+            try:
+                res["prod"] = int(nombre(m.group(1)))
+            except ValueError:
+                pass
+    t = brut("moteur")
+    if t:
+        res["moteur"] = t[:90]
+    if langue == "en":
+        lay = brut("position").lower()
+        if lay:
+            if "mid" in lay:
+                res["position"] = "Centrale arrière"
+            elif "rear-engine" in lay or "rear engine" in lay:
+                res["position"] = "Arrière"
+            elif "front" in lay and "engine" in lay:
+                res["position"] = "Avant"
+            if "all-wheel" in lay or "four-wheel" in lay or "4wd" in lay or "awd" in lay:
+                res["trans"] = "Intégrale"
+            elif "rear-wheel" in lay or "rear wheel" in lay:
+                res["trans"] = "Propulsion"
+            elif "front-wheel" in lay or "front wheel" in lay:
+                res["trans"] = "Traction"
+        t = champs.get("transmission")
+        if t:
+            res["boite"] = boite_fr(nettoyer(t))[:90]
+    else:
+        for nom in ("position", "trans", "boite"):
+            t = brut(nom)
+            if t:
+                res[nom] = t[:90]
+    return res
+
+
+def main(marque):
+    if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", marque):
+        raise SystemExit("Nom de marque invalide")
+    cards = json.loads(R.CARDS_PATH.read_text(encoding="utf-8"))
+    by_id = {c["id"]: c for c in cards}
+    with (R.SOURCES_DIR / f"{marque}.csv").open(encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.DictReader(f))
+    TEXTES_DIR.mkdir(parents=True, exist_ok=True)
+    textes_path = TEXTES_DIR / f"{marque}.json"
+    textes = json.loads(textes_path.read_text(encoding="utf-8")) if textes_path.exists() else {}
+    journal = []
+    for row in rows:
+        card = by_id.get((row.get("id") or "").strip())
+        if not card:
+            continue
+        rempli, sources_txt = [], {}
+        try:
+            for langue in ("fr", "en"):
+                titre = R.article_title(row.get(f"wiki_{langue}") or card.get(f"wiki_{langue}"))
+                if not titre:
+                    continue
+                url = R.wikipedia_url(titre, langue)
+                texte = wikitexte(titre, langue)
+                intro = introduction(titre, langue)
+                if intro:
+                    sources_txt[langue] = {"titre": titre, "lien": url, "introduction": intro[:2500]}
+                if card.get("verifie") is True:
+                    continue
+                for champ, valeur in lire(infobox(texte), langue).items():
+                    if R.is_missing(card.get(champ)) or (champ == "prod" and card.get(champ) in (None, 0)):
+                        card[champ] = valeur
+                        card.setdefault("sources", {})[champ] = url
+                        if champ == "prod":
+                            card["prodTxt"] = ""
+                        rempli.append(f"{champ} ({langue})")
+            if sources_txt:
+                textes[card["id"]] = {"nom": card.get("nom"), **sources_txt}
+            journal.append((card, ", ".join(rempli) or "rien de nouveau"))
+            print(f"{card['id']} : {', '.join(rempli) or 'rien de nouveau'}")
+        except R.requests.RequestException as error:
+            journal.append((card, f"erreur réseau ({error})"))
+            print(f"{card['id']} : erreur réseau ({error})", file=sys.stderr)
+    R.CARDS_PATH.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    textes_path.write_text(json.dumps(textes, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    stats = ("puissance", "couple", "vmax", "acc", "poids")
+    lignes = ["# Rapport du robot Fiches techniques", "",
+              "| Stat | Cartes remplies |", "| --- | --- |"]
+    lignes += [f"| {s} | {sum(1 for c in cards if c.get(s))} / {len(cards)} |" for s in stats]
+    lignes += ["", "| Carte | Champs ajoutés |", "| --- | --- |"]
+    lignes += [f"| {c['id']} — {c.get('nom', '')} | {a} |" for c, a in journal]
+    RAPPORT.write_text("\n".join(lignes) + "\n", encoding="utf-8")
+    print(f"Rapport écrit : {RAPPORT.relative_to(R.ROOT)}")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit("Usage : python scripts/fiches.py <marque>")
+    main(sys.argv[1].strip().lower())

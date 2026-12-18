@@ -273,9 +273,9 @@ def commons_file(filename, width=None):
     }
 
 
-def download_vehicle_image(card, filename):
+def download_vehicle_image(card, filename, width=800):
     try:
-        commons = commons_file(filename, width=800)
+        commons = commons_file(filename, width=width)
     except requests.RequestException as error:
         print(f"Photo Commons indisponible pour {card['id']} : {error}", file=sys.stderr)
         return None
