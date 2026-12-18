@@ -173,9 +173,25 @@ def article_title(value):
 
 
 def qid_from_wikipedia(value, language):
+    """Trouve la fiche Wikidata d'un article, en suivant les redirections de Wikipedia."""
     title = article_title(value)
     if not title:
         return None
+    data = get_json(f"https://{language}.wikipedia.org/w/api.php", {
+        "action": "query",
+        "prop": "pageprops",
+        "ppprop": "wikibase_item",
+        "redirects": 1,
+        "titles": title,
+        "format": "json",
+    })
+    for page in data.get("query", {}).get("pages", {}).values():
+        qid = page.get("pageprops", {}).get("wikibase_item")
+        if qid and re.fullmatch(r"Q\d+", qid):
+            redirect = (data["query"].get("redirects") or [{}])[0].get("to")
+            if redirect:
+                print(f"  {language} : « {title} » redirige vers « {redirect} »")
+            return qid
     data = get_json(WIKIDATA_API, {
         "action": "wbgetentities",
         "sites": f"{language}wiki",
@@ -233,7 +249,7 @@ def commons_file(filename, width=None):
         "action": "query",
         "titles": f"File:{filename}",
         "prop": "imageinfo",
-        "iiprop": "url|extmetadata",
+        "iiprop": "url|size|extmetadata",
         "format": "json",
     }
     if width:
@@ -316,6 +332,44 @@ def download_logo(filename, manufacturer_id):
         "credit": {"auteur": commons["auteur"], "licence": commons["licence"], "lien": commons["lien"]},
         "source": commons["lien"],
     }
+
+
+LOGO_PROPS = ("P8972", "P154")  # « petit logo ou icône », puis « logo »
+
+
+def brand_logos(manufacturer_id, brand):
+    """Cherche l'emblème carré d'une marque (et garde à part son logo en longueur)."""
+    result = {}
+    if not brand:
+        print(f"Nom de marque introuvable pour le logo {manufacturer_id}", file=sys.stderr)
+        return result
+    manufacturer = entity_data(manufacturer_id)
+    slug = filename_slug(brand)
+    seen = set()
+    for prop in LOGO_PROPS:
+        for filename in claim_values(manufacturer, prop):
+            if filename in seen:
+                continue
+            seen.add(filename)
+            try:
+                commons = commons_file(filename)
+            except requests.RequestException as error:
+                print(f"Logo Commons indisponible pour {brand} : {error}", file=sys.stderr)
+                continue
+            if not commons:
+                continue
+            width, height = commons["info"].get("width") or 0, commons["info"].get("height") or 0
+            ratio = width / height if width and height else 99
+            kind = "embleme" if 0.67 <= ratio <= 1.5 else "texte"
+            if kind in result:
+                continue
+            logo = download_logo(filename, slug if kind == "embleme" else f"{slug}-texte")
+            if logo:
+                result[kind] = logo
+                print(f"  Logo {brand} ({'emblème carré' if kind == 'embleme' else 'logo en longueur'}) : {filename}")
+    if "embleme" not in result:
+        print(f"Aucun emblème carré trouvé pour {brand} : la carte affichera ses initiales", file=sys.stderr)
+    return result
 
 
 def date_range():
@@ -535,27 +589,20 @@ def recover(brand):
 
             if manufacturer_id:
                 if manufacturer_id not in logo_cache:
-                    manufacturer = entity_data(manufacturer_id)
-                    logo_values = claim_values(manufacturer, "P154")
-                    if logo_values:
-                        logo_brand = card.get("marque") or label_for(manufacturer_id)
-                        if logo_brand:
-                            logo_cache[manufacturer_id] = download_logo(logo_values[0], filename_slug(logo_brand))
-                        else:
-                            print(f"Nom de marque introuvable pour le logo {manufacturer_id}", file=sys.stderr)
-                            logo_cache[manufacturer_id] = None
-                    else:
-                        logo_cache[manufacturer_id] = None
-                logo = logo_cache[manufacturer_id]
-                if logo:
-                    fill(card, "logo", logo["image"], logo["source"])
-                    credit = card.setdefault("credit_logo", {})
-                    for key, value in logo["credit"].items():
-                        if is_missing(credit.get(key)):
-                            credit[key] = value
-                    sources = card.setdefault("sources", {})
-                    sources["logo"] = logo["source"]
-                    sources["credit_logo"] = logo["source"]
+                    logo_cache[manufacturer_id] = brand_logos(manufacturer_id, card.get("marque") or label_for(manufacturer_id))
+                logos = logo_cache[manufacturer_id]
+                sources = card.setdefault("sources", {})
+                if logos.get("embleme"):
+                    # L'emblème carré remplace toujours un logo trouvé automatiquement.
+                    card["logo"] = logos["embleme"]["image"]
+                    card["credit_logo"] = logos["embleme"]["credit"]
+                    sources["logo"] = sources["credit_logo"] = logos["embleme"]["source"]
+                elif str(card.get("logo", "")).startswith("images/logos/") and not logos.get("embleme"):
+                    # Un logo en longueur n'est pas un emblème : la carte affiche les initiales en attendant.
+                    card["logo"] = ""
+                if logos.get("texte"):
+                    card["logo_texte"] = logos["texte"]["image"]
+                    card["credit_logo_texte"] = logos["texte"]["credit"]
 
             print(f"Traité : {card['id']} ({base_url})")
         except requests.RequestException as error:
