@@ -132,7 +132,7 @@ function recto(c) {
 }
 function verso(c) {
   const r = RAR[c.rar];
-  const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [c.cat, c.carro].join(' · ')], ['Fond', FONDS[c.fond]]];
+  const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [c.cat, c.carro].join(' · ')]];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>${PIXB('wm')}
 <div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}">${r.n}</span></div>
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
