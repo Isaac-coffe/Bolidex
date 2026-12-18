@@ -114,7 +114,7 @@ def nombre(s):
 
 
 UNITES = {
-    "puissance": [(r"ch|cv|ps|hp de?|hp|bhp", 1.0, 1.0139), (r"kw", 1.3596, None)],
+    "puissance": [(r"ch|cv|ps|hp|bhp", 1.0, 1.0139), (r"kw", 1.3596, None)],
     "couple": [(r"n[·⋅.\s]?m|nm|n m", 1.0, None), (r"lb[·⋅.\s-]?ft|lbf[·⋅.\s-]?ft|ft[·⋅.\s-]?lb", 1.3558, None), (r"m\.?kg|kgm", 9.807, None)],
     "vmax": [(r"km/h|km h", 1.0, None), (r"mph", 1.609, None)],
     "acc": [(r"s\b|sec|secondes?", 1.0, None)],
@@ -126,6 +126,8 @@ BORNES = {"puissance": (3, 2500), "couple": (10, 3000), "vmax": (20, 500), "acc"
 def valeurs(champ, texte):
     """Toutes les valeurs d'une unité connue dans le texte, converties."""
     out = []
+    if champ == "puissance" and re.search(r"\d\s*(?:ch|ps|cv)\b", texte, re.I):
+        texte = re.sub(NB + r"\s*kw\b", " ", texte, flags=re.I)  # la valeur en ch/PS est la référence
     for motif, facteur, facteur_hp in UNITES[champ]:
         for m in re.finditer(NB + r"\s*(?:-|–|à|to)?\s*" + r"(?:" + NB + r"\s*)?(" + motif + r")(?![a-z])", texte, re.I):
             unite = m.group(3).lower()
@@ -203,6 +205,46 @@ def lire(champs, langue):
     return res
 
 
+# Tableaux « Technische Daten » de Wikipédia en allemand : intitulé de ligne → champ.
+LIGNES_DE = [
+    (r"(?:max\.?\s*)?(?:Nenn)?leistung|Höchstleistung|Motorleistung", "puissance"),
+    (r"(?:max\.?\s*)?Drehmoment", "couple"),
+    (r"Höchstgeschwindigkeit|Vmax|Spitze", "vmax"),
+    (r"Beschleunigung|0\s*[–-]\s*100", "acc"),
+    (r"Leergewicht|Leermasse|Gewicht|Masse", "poids"),
+]
+
+
+def titre_de(card):
+    """Titre de l'article allemand, trouvé grâce au lien Wikidata de la carte."""
+    if not card.get("wikidata"):
+        return None
+    return R.entity_data(card["wikidata"]).get("sitelinks", {}).get("dewiki", {}).get("title")
+
+
+def tableau_de(titre):
+    """Valeurs des tableaux techniques d'un article allemand (toutes les versions → plage min–max)."""
+    data = R.get_json("https://de.wikipedia.org/w/api.php", {
+        "action": "parse", "page": titre, "prop": "wikitext", "redirects": 1, "format": "json"})
+    texte = data.get("parse", {}).get("wikitext", {}).get("*", "")
+    res = {}
+    for tableau in re.findall(r"\{\|.*?\n\|\}", texte, flags=re.S):
+        for ligne in re.split(r"\n\|-[^\n]*", tableau):
+            ligne = nettoyer(ligne.replace("\n", " "))
+            cellules = [c.strip() for c in re.split(r"\s*(?:\|\||!!|\||!)\s*", ligne) if c.strip()]
+            if len(cellules) < 2:
+                continue
+            for motif, champ in LIGNES_DE:
+                if re.fullmatch(rf"(?:{motif})\b.*", cellules[0], flags=re.I) and len(cellules[0]) < 45:
+                    if champ == "acc" and "100" not in cellules[0] and "100" not in " ".join(cellules[1:2]):
+                        continue
+                    v = valeurs(champ, " ; ".join(cellules[1:]))
+                    if v:
+                        res.setdefault(champ, []).extend(v)
+                    break
+    return {k: sorted({min(v), max(v)}) for k, v in res.items()}
+
+
 def main(marque):
     if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", marque):
         raise SystemExit("Nom de marque invalide")
@@ -238,6 +280,14 @@ def main(marque):
                         if champ == "prod":
                             card["prodTxt"] = ""
                         rempli.append(f"{champ} ({langue})")
+            titre = titre_de(card) if card.get("verifie") is not True else None
+            if titre:
+                url = R.wikipedia_url(titre, "de")
+                for champ, valeur in tableau_de(titre).items():
+                    if R.is_missing(card.get(champ)):
+                        card[champ] = valeur
+                        card.setdefault("sources", {})[champ] = url
+                        rempli.append(f"{champ} (de)")
             if sources_txt:
                 textes[card["id"]] = {"nom": card.get("nom"), **sources_txt}
             journal.append((card, ", ".join(rempli) or "rien de nouveau"))
