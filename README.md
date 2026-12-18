@@ -48,3 +48,7 @@ Adresse Pages habituelle : `https://<utilisateur>.github.io/<depot>/`.
 ## Mettre à jour l'appli installée
 
 Quand vous changez les fonds, les icônes ou l'interface, augmentez `VERSION` en haut de `sw.js`. Les téléphones qui ont installé l'appli téléchargeront alors la nouvelle version à la prochaine ouverture avec du réseau.
+
+## Licence
+
+Projet personnel, tous droits réservés : toute utilisation commerciale est interdite sans accord écrit. Les photos et données issues de Wikimedia gardent leur propre licence. Détails dans [LICENSE.md](LICENSE.md).
