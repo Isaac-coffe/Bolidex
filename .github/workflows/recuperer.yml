@@ -32,6 +32,8 @@ jobs:
         env:
           MARQUE: ${{ inputs.marque }}
         run: python scripts/fiches.py "$MARQUE"
+      - name: Calculer la rareté de toutes les cartes
+        run: python scripts/rarete.py
       - name: Ouvrir une pull request de relecture
         uses: peter-evans/create-pull-request@v7
         with:
@@ -48,11 +50,13 @@ jobs:
             - les valeurs et leurs sources dans `data/cartes.json` ;
             - les crédits et licences des images dans `images/` ;
             - les champs manquants dans `data/rapport.md` ;
-            - les cartes vérifiées et leur rareté, qui ne sont jamais modifiées automatiquement.
+            - la rareté calculée (`data/rapport-rarete.md`) : Claude relit le classement et ajuste les cartes mal classées dans `data/rarete/ajustements.json` ;
+            - les cartes vérifiées, qui ne sont jamais modifiées automatiquement.
           add-paths: |
             data/cartes.json
             data/rapport.md
             data/rapport-fiches.md
+            data/rapport-rarete.md
             data/textes/
             images/voitures/
             images/logos/

@@ -11,10 +11,15 @@ Trois signaux, chacun ramené entre 0 et 1 :
      rien de chaque version, et on prend une valeur neutre.
   3. Prestige (20 %) : voiture de course, record, supercar, ancienneté.
 
-Les niveaux sont donnés par rang sur tout le catalogue (toutes marques confondues) :
-les 6 % meilleurs scores sont légendaires, puis 12 % ultra rares, 20 % rares,
-27 % peu communes et 35 % communes. Ajouter des marques garde donc des proportions
-stables, sans réglage à la main.
+Le score donne un niveau par seuils fixes, réglés sur les 114 Porsche pour obtenir environ
+6 % de légendaires, 12 % d'ultra rares, 20 % de rares, 27 % de peu communes et 35 % de communes.
+Ces parts sont un repère, pas une obligation : une marque de supercars aura naturellement
+plus de cartes rares, une marque populaire plus de communes.
+
+Deuxième temps : Claude relit le classement et ajuste les cartes mal classées (icônes
+sous-notées, voitures surnotées), avec une raison écrite, dans data/rarete/ajustements.json.
+Le robot applique ces ajustements à chaque passage et les liste dans data/rapport-rarete.md.
+Les cartes marquées « verifie » ne changent jamais.
 """
 import json
 import math
@@ -28,7 +33,11 @@ CARTES = RACINE / "data" / "cartes.json"
 
 POIDS = {"production": 0.35, "notoriete": 0.25, "performance": 0.20, "prestige": 0.20}
 # Parts du catalogue, du plus rare au plus commun.
-NIVEAUX = [("leg", 0.06), ("ultra", 0.12), ("rare", 0.20), ("peu", 0.27), ("com", 0.35)]
+NIVEAUX = [("leg", 0.06), ("ultra", 0.12), ("rare", 0.20), ("peu", 0.27), ("com", 0.35)]  # repère
+SEUILS = [("leg", 59.0), ("ultra", 52.5), ("rare", 36.0), ("peu", 27.5), ("com", 0.0)]  # score minimal
+NOMS = {"leg": "légendaire", "ultra": "ultra rare", "rare": "rare", "peu": "peu commune", "com": "commune"}
+AJUSTEMENTS = RACINE / "data" / "rarete" / "ajustements.json"
+RAPPORT = RACINE / "data" / "rapport-rarete.md"
 # Production inconnue : estimation prudente selon le type (0 = très produite, 1 = pièce unique).
 PRODUCTION_INCONNUE = {"Concept": 0.55, "Course": 0.60, "Supercar": 0.50, "Curiosité": 0.50}
 PRODUCTION_SERIE_SPECIALE = 0.35   # nom de version sportive ou limitée (RS, GT3, Speedster…)
@@ -122,7 +131,11 @@ def prestige(c):
     return borne(p)
 
 
-def calculer(cartes):
+def niveau(score):
+    return next(n for n, seuil in SEUILS if score >= seuil)
+
+
+def calculer(cartes, ajustements):
     noto, perf = notoriete(cartes), performance(cartes)
     for c in cartes:
         p, p_info = production(c)
@@ -131,23 +144,49 @@ def calculer(cartes):
                        + POIDS["performance"] * perf[c["id"]] + POIDS["prestige"] * prestige(c))
         c.setdefault("scoreRarete", {})
         c["scoreRarete"].update({"score": round(score, 1), "detail": f"{p_info}, {n_info}"})
-    ordre = sorted(cartes, key=lambda c: (-c["scoreRarete"]["score"], c["id"]))
-    i = 0
-    for niveau, part in NIVEAUX:
-        nb = round(part * len(cartes)) if niveau != "com" else len(cartes) - i
-        for c in ordre[i:i + nb]:
-            c["rar"] = niveau
-        i += nb
+        c["rar_algo"] = niveau(score)
+        if c.get("verifie") is True:
+            continue
+        aj = ajustements.get(c["id"])
+        c["rar"] = aj["niveau"] if aj and aj.get("niveau") in NOMS else c["rar_algo"]
     return cartes
+
+
+def rapport(cartes, ajustements):
+    total = Counter(c["rar"] for c in cartes)
+    lignes = ["# Rapport du robot Rareté", "",
+              "| Niveau | Cartes | Part | Repère |", "| --- | --- | --- | --- |"]
+    for n, part in NIVEAUX:
+        lignes.append(f"| {NOMS[n]} | {total[n]} | {round(100 * total[n] / len(cartes))} % | {round(100 * part)} % |")
+    series = Counter(c.get("liste") or "porsche" for c in cartes)
+    lignes += ["", "## Par série", "", "| Série | " + " | ".join(NOMS[n] for n, _ in NIVEAUX) + " |",
+               "| --- |" + " --- |" * len(NIVEAUX)]
+    for serie in sorted(series):
+        cpt = Counter(c["rar"] for c in cartes if (c.get("liste") or "porsche") == serie)
+        lignes.append(f"| {serie} | " + " | ".join(str(cpt[n]) for n, _ in NIVEAUX) + " |")
+    lignes += ["", "## Ajustements de Claude", "", "| Carte | Algorithme | Retenu | Raison |", "| --- | --- | --- | --- |"]
+    par_id = {c["id"]: c for c in cartes}
+    for cid, aj in sorted(ajustements.items()):
+        c = par_id.get(cid)
+        if c:
+            lignes.append(f"| {c['nom']} | {NOMS[c['rar_algo']]} | {NOMS[c['rar']]} | {aj.get('raison', '')} |")
+    lignes += ["", "## À relire en priorité", "",
+               "Production inconnue et article partagé : l'algorithme a peu d'informations sur ces cartes.", ""]
+    lignes += [f"- {c['nom']} : {NOMS[c['rar']]} (score {c['scoreRarete']['score']})" for c in cartes
+               if c["id"] not in ajustements and "estimée" in c["scoreRarete"]["detail"] and "partagé" in c["scoreRarete"]["detail"]]
+    RAPPORT.write_text("\n".join(lignes) + "\n", encoding="utf-8")
 
 
 def main():
     cartes = json.loads(CARTES.read_text(encoding="utf-8"))
     avant = {c["id"]: c.get("rar") for c in cartes}
-    calculer(cartes)
+    ajustements = json.loads(AJUSTEMENTS.read_text(encoding="utf-8")) if AJUSTEMENTS.exists() else {}
+    ajustements = {k: v for k, v in ajustements.items() if not k.startswith("_")}
+    calculer(cartes, ajustements)
     if "--essai" in sys.argv:
         return cartes, avant
     CARTES.write_text(json.dumps(cartes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    rapport(cartes, ajustements)
     print(Counter(c["rar"] for c in cartes))
 
 
