@@ -161,7 +161,7 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .t-foot .pixb{width:5px;height:7px;opacity:.75}
 
 /* Version admin : bandeau d'outils en haut */
-.adm{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:6px 16px;background:#16120a;border-bottom:1px solid #5a4a24;font:600 14px Inter,sans-serif}
+.adm{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:6px;flex-wrap:nowrap;padding:6px 16px;background:#16120a;border-bottom:1px solid #5a4a24;font:600 14px Inter,sans-serif}
 .adm .adm-t{font:700 italic 14px Rajdhani,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e8c66a;margin-right:6px}
 .adm a{color:#e8eaf0;text-decoration:none;min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px;border:1px solid transparent}
 .adm a[aria-current]{border-color:#e8c66a;color:#e8c66a}
@@ -171,10 +171,12 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 
 .reset-btn{height:44px;padding:0 16px;border:1px solid #6a3a34;background:#1d1413;color:#ff9e8f;cursor:pointer;font:700 16px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 .reset-btn:hover{background:#2a1a18}.reset-btn[hidden]{display:none}
-.adm-prog{flex:1 1 100%;display:flex;align-items:center;gap:8px;padding:2px 0 4px;font:600 12px Inter,sans-serif;color:#aeb4bf}
+.adm-prog{flex:1 1 0;min-width:0;display:flex;align-items:center;gap:8px;margin-left:10px;font:600 12px Inter,sans-serif;color:#aeb4bf}
 .adm-prog-l{font:700 italic 12px Rajdhani,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#e8c66a}
-.adm-prog-t{flex:1;height:10px;background:#0d0c08;border:1px solid #5a4a24;position:relative;overflow:hidden;clip-path:polygon(4px 0,100% 0,100% calc(100% - 4px),calc(100% - 4px) 100%,0 100%,0 4px)}
+.adm-prog-t{flex:1 1 40px;min-width:28px;height:10px;background:#0d0c08;border:1px solid #5a4a24;position:relative;overflow:hidden;clip-path:polygon(4px 0,100% 0,100% calc(100% - 4px),calc(100% - 4px) 100%,0 100%,0 4px)}
 .adm-prog-t i{position:absolute;inset:0 auto 0 0;background:repeating-linear-gradient(-45deg,#e8c66a 0 6px,#b98a2e 6px 12px);background-size:17px 17px;animation:adm-defile 1s linear infinite;box-shadow:0 0 8px #e8c66a}
 .adm-prog-n{white-space:nowrap;font-variant-numeric:tabular-nums}.adm-prog-n b{color:#fff}
 @keyframes adm-defile{to{background-position:17px 0}}
 @media (prefers-reduced-motion:reduce){.adm-prog-t i{animation:none}}
+.adm-court{display:none}
+@media (max-width:640px){.adm-prog{gap:5px;margin-left:2px}.adm-prog-l,.adm-prog-p,.adm .adm-long{display:none}.adm .adm-court{display:inline}.adm-prog-n{font-size:11px}}
