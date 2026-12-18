@@ -1,0 +1,45 @@
+name: Appliquer les choix de photos
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  appliquer:
+    # Seulement pour une demande « Choix de photos » ouverte par le propriétaire du dépôt.
+    if: startsWith(github.event.issue.title, 'Choix de photos') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Installer requests
+        run: python -m pip install requests
+      - name: Appliquer les choix
+        env:
+          CORPS: ${{ github.event.issue.body }}
+        run: python scripts/appliquer_choix.py
+      - name: Ouvrir une pull request de relecture
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: photos/choix-${{ github.event.issue.number }}
+          delete-branch: true
+          commit-message: "Photos : choix de la demande #${{ github.event.issue.number }}"
+          title: "Photos : tes choix (demande #${{ github.event.issue.number }})"
+          body: |
+            Photos choisies dans la page de choix, demande #${{ github.event.issue.number }}.
+            Valider cette pull request ferme la demande.
+
+            Closes #${{ github.event.issue.number }}
+          add-paths: |
+            data/cartes.json
+            data/sources/
+            images/voitures/

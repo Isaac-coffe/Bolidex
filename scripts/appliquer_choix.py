@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Robot « Appliquer les choix » : pose sur les cartes les photos choisies dans la page de choix.
+
+Il lit le texte de la demande GitHub (issue) envoyée par la page de choix :
+    - 993gt2 : File:Porsche 993 GT2.jpg     → télécharge cette photo pour la carte
+    - 956 : garder                          → valide la photo actuelle
+Chaque choix est aussi écrit dans la colonne `image_commons` du CSV, pour qu'aucun robot
+ne le change plus jamais.
+"""
+import csv
+import io
+import json
+import os
+import re
+import sys
+from pathlib import Path
+from urllib.parse import unquote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import recuperer as R  # noqa: E402
+
+LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|File:[^\n|<>]+?)\s*$", re.M)
+
+
+def main():
+    corps = os.environ.get("CORPS", "")
+    m = re.search(r"<!-- bolidex-choix marque=([a-z0-9_-]+) -->", corps)
+    if not m:
+        raise SystemExit("Ce n'est pas une demande envoyée par la page de choix.")
+    marque = m.group(1)
+    choix = LIGNE.findall(corps)
+    if not choix:
+        raise SystemExit("Aucun choix lisible dans la demande.")
+    cards = json.loads(R.CARDS_PATH.read_text(encoding="utf-8"))
+    by_id = {c["id"]: c for c in cards}
+    csv_path = R.SOURCES_DIR / f"{marque}.csv"
+    with csv_path.open(encoding="utf-8-sig", newline="") as f:
+        lecteur = csv.DictReader(f)
+        champs = list(lecteur.fieldnames)
+        rows = list(lecteur)
+    if "image_commons" not in champs:
+        champs.append("image_commons")
+    par_id = {r["id"]: r for r in rows}
+    faits = []
+    for cid, valeur in choix:
+        card, row = by_id.get(cid), par_id.get(cid)
+        if not card or not row:
+            print(f"Carte inconnue, ignorée : {cid}", file=sys.stderr)
+            continue
+        if valeur == "garder":
+            if not card.get("image"):
+                continue
+            fichier = unquote(card.get("sources", {}).get("image", "")).rsplit("File:", 1)[-1].replace("_", " ")
+        else:
+            fichier = valeur.removeprefix("File:").strip()
+            image = R.download_vehicle_image(card, fichier)
+            if not image:
+                print(f"Photo impossible à poser pour {cid} : {fichier}", file=sys.stderr)
+                continue
+            card["image"] = image["image"]
+            card["credit_image"] = image["credit"]
+            src = card.setdefault("sources", {})
+            src["image"] = src["credit_image"] = image["source"]
+        if fichier:
+            row["image_commons"] = fichier
+        card["image_choix"] = "manuel"
+        card.pop("image_a_verifier", None)
+        faits.append(f"{cid} → {fichier or 'photo actuelle'}")
+    R.CARDS_PATH.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    sortie = io.StringIO()
+    w = csv.DictWriter(sortie, fieldnames=champs, lineterminator="\n")
+    w.writeheader()
+    w.writerows(rows)
+    csv_path.write_text(sortie.getvalue(), encoding="utf-8")
+    print("\n".join(["Choix appliqués :"] + faits))
+
+
+if __name__ == "__main__":
+    main()

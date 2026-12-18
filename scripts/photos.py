@@ -1,0 +1,245 @@
+#!/usr/bin/env python3
+"""Robot « Chercher les photos » : rassemble et note des photos candidates pour chaque carte.
+
+Pour chaque carte d'une marque :
+1. trouve sa galerie Wikimedia Commons (colonne `commons_categorie` du CSV, sinon une
+   galerie au nom précis de la version, sinon celle de la fiche Wikidata) ;
+2. garde les photos sous licence libre, assez grandes, qui ne sont pas des détails
+   (intérieur, moteur, jante, maquette…) ;
+3. les fait noter par l'IA (`ia_photos.py`) et écrit les 8 meilleures dans
+   `data/candidats/<marque>.json`, que la page de choix affiche ;
+4. pose automatiquement la meilleure photo si la carte n'en a pas, ou si la photo
+   choisie automatiquement avant était nettement moins bonne. Une photo choisie
+   par toi (colonne `image_commons`) ou une carte vérifiée ne change jamais.
+
+Usage : python scripts/photos.py porsche
+"""
+import csv
+import json
+import re
+import sys
+import tempfile
+import time
+from pathlib import Path
+from urllib.parse import unquote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import recuperer as R  # noqa: E402
+from ia_photos import noter  # noqa: E402
+
+CANDIDATS_DIR = R.ROOT / "data" / "candidats"
+RAPPORT = R.ROOT / "data" / "rapport-photos.md"
+GARDER = 8            # candidates gardées par carte
+A_NOTER = 16          # photos envoyées à l'IA par carte
+NOTE_MINI = 55        # en dessous, pas de pose automatique
+ECART_REMPLACEMENT = 15
+LARGEUR_MINI = 1000
+EXCLUS = re.compile(
+    r"interi|innenraum|cockpit|dashboard|armaturen|steering|lenkrad|seat|sitz|engine|motor(?!sport)|"
+    r"wheel|felge|rim\b|brake|bremse|badge|logo|emblem|schriftzug|detail|tail.?light|head.?light|"
+    r"scheinwerfer|model|modell|scale|toy|lego|diecast|miniatur|1[:_ ]?18|1[:_ ]?43|poster|drawing|"
+    r"zeichnung|plan\b|sketch|brochure|prospekt|key\b|gearbox|getriebe|exhaust|auspuff|chassis",
+    re.I)
+QUALITE = ("Quality images", "Featured pictures", "Valued images")
+MOTS_CLES = re.compile(r"\b(RS|R|GT\d?|GTS|Turbo|S/T|Targa|Speedster|Spyder|Cup|Dakar|Safari|Sport Classic|"
+                       r"Carrera|Cabriolet|Coupé|\d{3}[A-Z]?)\b", re.I)
+
+
+def api(params):
+    params = {**params, "format": "json"}
+    return R.get_json(R.COMMONS_API, params)
+
+
+def categorie_pour(card, row, qids_partages):
+    """Choisit la galerie Commons la plus précise pour cette carte."""
+    if (row.get("commons_categorie") or "").strip():
+        return row["commons_categorie"].strip().removeprefix("Category:")
+    qid = card.get("wikidata")
+    generale = None
+    if qid:
+        cats = R.claim_values(R.entity_data(qid), "P373")
+        generale = cats[0] if cats else None
+    # Plusieurs cartes partagent la même fiche (964, 964 RS, 964 Turbo…) : on cherche une galerie au nom de la version.
+    if not qid or qids_partages.get(qid, 0) > 1:
+        marque = card.get("marque") or "Porsche"
+        nom = re.sub(r"[«»()]", " ", card.get("nom") or "")
+        requete = f"{marque} {nom}".strip()
+        cles = {m.group(0).lower() for m in MOTS_CLES.finditer(nom)}
+        if "911" in cles and any(c.isdigit() and c != "911" for c in cles):
+            cles.discard("911")  # « 911 (964) » : la galerie s'appelle souvent juste « Porsche 964 … »
+        data = api({"action": "query", "list": "search", "srnamespace": 14, "srsearch": requete, "srlimit": 15})
+        for hit in data.get("query", {}).get("search", []):
+            titre = hit["title"].removeprefix("Category:")
+            bas = titre.lower()
+            if marque.lower() in bas and cles and all(re.search(rf"\b{re.escape(c)}\b", bas) for c in cles) \
+                    and not EXCLUS.search(titre):
+                return titre
+    return generale
+
+
+def fichiers_de(categorie, profondeur=1):
+    """Liste les photos d'une galerie et de ses sous-galeries (un niveau)."""
+    titres, sous = [], []
+    cont = {}
+    while len(titres) < 400:
+        data = api({"action": "query", "list": "categorymembers", "cmtitle": f"Category:{categorie}",
+                    "cmtype": "file|subcat", "cmlimit": 200, **cont})
+        for m in data.get("query", {}).get("categorymembers", []):
+            if m["ns"] == 6:
+                titres.append(m["title"])
+            elif m["ns"] == 14 and not EXCLUS.search(m["title"]):
+                sous.append(m["title"].removeprefix("Category:"))
+        if "continue" not in data:
+            break
+        cont = data["continue"]
+    if profondeur:
+        for s in sous[:8]:
+            titres += fichiers_de(s, profondeur - 1)[:60]
+    return titres
+
+
+def infos(titres):
+    """Licence, auteur, taille et miniature de chaque fichier, 50 par requête."""
+    out = []
+    for i in range(0, len(titres), 50):
+        data = api({"action": "query", "titles": "|".join(titres[i:i + 50]), "prop": "imageinfo",
+                    "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 640})
+        for page in data.get("query", {}).get("pages", {}).values():
+            info = (page.get("imageinfo") or [None])[0]
+            if not info or info.get("mime") != "image/jpeg":
+                continue
+            meta = info.get("extmetadata", {})
+            licence = R.plain_text(meta.get("LicenseShortName", {}).get("value", ""))
+            if not R.license_is_free(licence) or info.get("width", 0) < LARGEUR_MINI:
+                continue
+            if info["width"] < info["height"]:  # photo en hauteur : mauvais format pour la carte
+                continue
+            cats = R.plain_text(meta.get("Categories", {}).get("value", ""))
+            out.append({
+                "fichier": page["title"].removeprefix("File:"),
+                "miniature": info.get("thumburl") or info["url"],
+                "lien": info.get("descriptionurl", ""),
+                "largeur": info["width"], "hauteur": info["height"],
+                "auteur": R.plain_text(meta.get("Artist", {}).get("value", "")),
+                "licence": licence,
+                "qualite": any(q in cats for q in QUALITE),
+            })
+    return out
+
+
+def pre_tri(c):
+    """Classement avant l'IA : label qualité, puis taille."""
+    return (c["qualite"], min(c["largeur"], 4000))
+
+
+def telecharger(url, dest):
+    r = R.session.get(url, timeout=30)
+    time.sleep(0.4)
+    r.raise_for_status()
+    dest.write_bytes(r.content)
+
+
+def poser(card, cand):
+    """Télécharge la photo choisie dans images/voitures et met à jour la carte."""
+    image = R.download_vehicle_image(card, cand["fichier"])
+    if not image:
+        return False
+    card["image"] = image["image"]
+    card["credit_image"] = image["credit"]
+    sources = card.setdefault("sources", {})
+    sources["image"] = sources["credit_image"] = image["source"]
+    card["image_a_verifier"] = True
+    card["image_choix"] = "auto"
+    return True
+
+
+def nom_fichier(card):
+    return unquote(card.get("sources", {}).get("image", "")).rsplit("File:", 1)[-1].replace("_", " ")
+
+
+def main(marque):
+    if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", marque):
+        raise SystemExit("Nom de marque invalide")
+    cards = json.loads(R.CARDS_PATH.read_text(encoding="utf-8"))
+    by_id = {c["id"]: c for c in cards}
+    with (R.SOURCES_DIR / f"{marque}.csv").open(encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.DictReader(f))
+    qids = {}
+    for c in cards:
+        if c.get("wikidata"):
+            qids[c["wikidata"]] = qids.get(c["wikidata"], 0) + 1
+    utilisees = {nom_fichier(c) for c in cards if c.get("image")}
+    CANDIDATS_DIR.mkdir(parents=True, exist_ok=True)
+    sortie = CANDIDATS_DIR / f"{marque}.json"
+    candidats = json.loads(sortie.read_text(encoding="utf-8")) if sortie.exists() else {}
+    journal = []
+    tmp = Path(tempfile.mkdtemp())
+
+    for row in rows:
+        card = by_id.get((row.get("id") or "").strip())
+        if not card:
+            continue
+        try:
+            cat = categorie_pour(card, row, qids)
+            if not cat:
+                journal.append((card, None, "aucune galerie Commons trouvée"))
+                print(f"{card['id']} : aucune galerie")
+                continue
+            liste = [t for t in fichiers_de(cat) if not EXCLUS.search(t)]
+            liste = list(dict.fromkeys(liste))
+            cands = sorted(infos(liste), key=pre_tri, reverse=True)[:A_NOTER]
+            notes = []
+            for i, cand in enumerate(cands):
+                fichier = tmp / f"{card['id']}-{i}.jpg"
+                try:
+                    telecharger(cand["miniature"], fichier)
+                except Exception as error:
+                    print(f"  miniature indisponible : {cand['fichier']} ({error})", file=sys.stderr)
+                    continue
+                cand.update(noter(fichier, cand["qualite"], cand["largeur"]))
+                cand["galerie"] = cat
+                notes.append(cand)
+            notes.sort(key=lambda c: c["note"], reverse=True)
+            candidats[card["id"]] = notes[:GARDER]
+            meilleure = next((c for c in notes if c["fichier"] not in utilisees), None)
+            action = "aucune candidate"
+            if meilleure:
+                action = f"meilleure : {meilleure['note']}/100"
+                force = bool((row.get("image_commons") or "").strip()) or card.get("verifie") is True \
+                    or card.get("image_choix") == "manuel"
+                actuelle = None
+                if card.get("image") and not force:
+                    chemin = R.ROOT / card["image"]
+                    actuelle = noter(chemin)["note"] if chemin.exists() else 0
+                    card["note_photo"] = actuelle
+                if not force and meilleure["note"] >= NOTE_MINI and \
+                        (actuelle is None or meilleure["note"] >= actuelle + ECART_REMPLACEMENT):
+                    ancienne = nom_fichier(card) if card.get("image") else None
+                    if poser(card, meilleure):
+                        card["note_photo"] = meilleure["note"]
+                        utilisees.add(meilleure["fichier"])
+                        if ancienne:
+                            utilisees.discard(ancienne)
+                        action = (f"photo remplacée ({actuelle} → {meilleure['note']})" if actuelle is not None
+                                  else f"photo posée ({meilleure['note']}/100)")
+            journal.append((card, cat, action))
+            print(f"{card['id']} : galerie « {cat} », {len(notes)} notées, {action}")
+        except R.requests.RequestException as error:
+            journal.append((card, None, f"erreur réseau ({error})"))
+            print(f"{card['id']} : erreur réseau ({error})", file=sys.stderr)
+
+    sortie.write_text(json.dumps(candidats, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    R.CARDS_PATH.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    lignes = ["# Rapport du robot Photos", "",
+              f"{sum(1 for c in cards if c.get('image'))} cartes sur {len(cards)} ont une photo.", "",
+              "| Carte | Galerie Commons | Résultat |", "| --- | --- | --- |"]
+    for card, cat, action in journal:
+        lignes.append(f"| {card['id']} — {card.get('nom', '')} | {cat or '—'} | {action} |")
+    RAPPORT.write_text("\n".join(lignes) + "\n", encoding="utf-8")
+    print(f"Rapport écrit : {RAPPORT.relative_to(R.ROOT)}")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit("Usage : python scripts/photos.py <marque>")
+    main(sys.argv[1].strip().lower())
