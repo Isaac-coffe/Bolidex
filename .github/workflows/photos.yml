@@ -7,6 +7,11 @@ on:
         description: Marque correspondant à data/sources/<marque>.csv
         required: true
         type: string
+      cartes:
+        description: "Facultatif : identifiants des cartes à traiter, séparés par des virgules (ex. alp-m64,alp-a443). Vide = toute la marque."
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -31,7 +36,8 @@ jobs:
       - name: Chercher, noter et choisir les photos
         env:
           MARQUE: ${{ inputs.marque }}
-        run: python scripts/photos.py "$MARQUE"
+          CARTES: ${{ inputs.cartes }}
+        run: python scripts/photos.py "$MARQUE" "$CARTES"
       - name: Ouvrir une pull request de relecture
         uses: peter-evans/create-pull-request@v7
         with:
