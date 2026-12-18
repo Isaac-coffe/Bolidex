@@ -156,3 +156,9 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .tlogo.plate{width:24px;height:24px;border-radius:5px;padding:3px}
 .t-mq{font:600 11px/1 Rajdhani,'Space Grotesk',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#aeb4bf;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .t-foot .pixb{width:5px;height:7px;opacity:.75}
+
+/* Version admin : bandeau d'outils en haut */
+.adm{position:relative;z-index:30;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:6px 16px;background:#16120a;border-bottom:1px solid #5a4a24;font:600 14px Inter,sans-serif}
+.adm .adm-t{font:700 italic 14px Rajdhani,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e8c66a;margin-right:6px}
+.adm a{color:#e8eaf0;text-decoration:none;min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px;border:1px solid transparent}
+.adm a[aria-current]{border-color:#e8c66a;color:#e8c66a}

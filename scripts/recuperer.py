@@ -514,6 +514,7 @@ def recover(brand):
             if not card:
                 print(f"Carte absente de cartes.json, ligne ignorée : {row.get('id')}", file=sys.stderr)
                 continue
+            card["liste"] = brand  # liste d'origine (fichier CSV) : sert à la page de choix des photos
             if card.get("verifie") is True:
                 print(f"Carte vérifiée, inchangée : {card['id']}")
                 continue
@@ -575,7 +576,8 @@ def recover(brand):
             forced_image = (row.get("image_commons") or "").strip()
             if forced_image.lower().startswith("file:") or forced_image.lower().startswith("fichier:"):
                 forced_image = forced_image.split(":", 1)[1]
-            image_values = [forced_image] if forced_image else claim_values(entity, "P18")
+            # « aucune » : tu as choisi de laisser cette carte sans photo.
+            image_values = [] if forced_image.lower() == "aucune" else [forced_image] if forced_image else claim_values(entity, "P18")
             if image_values and not forced_image and image_values[0].replace("_", " ") in used_images:
                 print(f"Photo déjà utilisée par une autre carte, ignorée pour {card['id']} : {image_values[0]}", file=sys.stderr)
                 image_values = []
