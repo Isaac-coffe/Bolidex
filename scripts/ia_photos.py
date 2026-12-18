@@ -13,6 +13,7 @@ Notation (0 à 100), critères tirés des retours d'Isaac :
 Préparation (`preparer`) : floute les personnes de l'arrière-plan qui ne touchent pas la voiture,
 puis recadre la photo au format de la carte, centrée sur la voiture.
 """
+import re
 import sys
 
 import numpy as np
@@ -27,8 +28,8 @@ ANGLES = [  # (description, points)
     ("a photo of a car seen from the front three-quarter angle", 18),
     ("a photo of a car seen from the side, in profile", 4),
     ("a photo of a car seen straight from the front", -4),
-    ("a photo of a car seen from the rear three-quarter angle", -12),
-    ("a photo of a car seen from behind", -20),
+    ("a photo of a car seen from the rear three-quarter angle", -22),
+    ("a photo of a car seen from behind", -35),
     ("a close-up photo of a detail of a car, like a wheel or a headlight", -35),
 ]
 CONTEXTES = [
@@ -164,6 +165,13 @@ def noter(path, qualite=False, largeur_origine=None):
             score -= coupe
             raisons.append("voiture coupée (" + ", ".join(n for n, v in (("gauche", g), ("droite", d), ("haut", h), ("bas", b)) if v) + ")")
 
+    # Voiture encore entière une fois recadrée au format de la carte ?
+    perdu_l, perdu_h = perte_au_recadrage(W, H, car)
+    if perdu_l > 0.03 or perdu_h > 0.05:
+        malus = min(45, round(120 * perdu_l + 80 * perdu_h))
+        score -= malus
+        raisons.append(f"voiture coupée une fois au format de la carte ({round(100 * max(perdu_l, perdu_h))} %)")
+
     # Autres véhicules, voitures qui se chevauchent.
     def meme_voiture(o):  # le détecteur donne parfois deux boîtes pour la même voiture
         i = _inter(o["boite"], car)
@@ -281,6 +289,26 @@ def modele_probable(path, boite, feats_noms):
         return (100 * f @ feats_noms.T).softmax(dim=-1)[0].tolist()
 
 
+def fenetre(W, H, car):
+    """Cadre final au format de la carte : la voiture occupe environ 78 % de la largeur."""
+    cx, cy = (car[0] + car[2]) / 2, (car[1] + car[3]) / 2
+    cw = max((car[2] - car[0]) / 0.78, (car[3] - car[1]) / 0.70 * RATIO_CARTE, 600)
+    cw = min(cw, W, H * RATIO_CARTE)
+    chh = cw / RATIO_CARTE
+    x0 = min(max(0, cx - cw / 2), W - cw)
+    y0 = min(max(0, cy - chh / 2 - 0.04 * chh), H - chh)
+    return x0, y0, x0 + cw, y0 + chh
+
+
+def perte_au_recadrage(W, H, car):
+    """Part de la voiture (en largeur et en hauteur) qui sortirait du cadre de la carte."""
+    x0, y0, x1, y1 = fenetre(W, H, car)
+    lw, lh = car[2] - car[0], car[3] - car[1]
+    perdu_l = (max(0, x0 - car[0]) + max(0, car[2] - x1)) / lw if lw else 0
+    perdu_h = (max(0, y0 - car[1]) + max(0, car[3] - y1)) / lh if lh else 0
+    return perdu_l, perdu_h
+
+
 def preparer(src, dest, largeur_max=1200):
     """Floute les personnes du fond et recadre au format carte, centré sur la voiture."""
     img, W, H, objets, voitures, voiture = analyser(src)
@@ -303,13 +331,7 @@ def preparer(src, dest, largeur_max=1200):
                 doux = Image.fromarray(np.minimum(np.asarray(doux), 255 - np.asarray(protege.filter(ImageFilter.MaxFilter(5)))))
             img = Image.composite(img.filter(ImageFilter.GaussianBlur(rayon)), img, doux)
         # 2. Recadrage : la voiture occupe environ 78 % de la largeur, au format de la carte.
-        cx, cy = (car[0] + car[2]) / 2, (car[1] + car[3]) / 2
-        cw = max((car[2] - car[0]) / 0.78, (car[3] - car[1]) / 0.70 * RATIO_CARTE, 600)
-        cw = min(cw, W, H * RATIO_CARTE)
-        chh = cw / RATIO_CARTE
-        x0 = min(max(0, cx - cw / 2), W - cw)
-        y0 = min(max(0, cy - chh / 2 - 0.04 * chh), H - chh)
-        img = img.crop((round(x0), round(y0), round(x0 + cw), round(y0 + chh)))
+        img = img.crop(tuple(round(v) for v in fenetre(W, H, car)))
     if img.width > largeur_max:
         img = img.resize((largeur_max, round(img.height * largeur_max / img.width)), Image.LANCZOS)
     img.save(dest, "JPEG", quality=88)
@@ -320,3 +342,19 @@ if __name__ == "__main__":
     for p in sys.argv[1:]:
         n = noter(p)
         print(p.rsplit("/", 1)[-1], n["note"], "·", " ; ".join(n["raisons"]))
+
+
+GENERATIONS = re.compile(r"(?<![\d.,])(356|550|901|911|912|914|924|928|930|944|959|964|968|986|987|993|996|997|"
+                         r"981|982|991|992|970|971|955|957|958|9YA|9Y0|95B)(?![\d.,])", re.I)
+
+
+def autre_generation(nom_fichier, card):
+    """Le nom du fichier cite un code de génération différent de celui de la carte (« 992 » pour une 996)."""
+    codes_carte = set(GENERATIONS.findall(" ".join(str(card.get(k) or "") for k in ("nom", "code", "modele", "id"))))
+    codes_carte = {c.upper() for c in codes_carte} - {"911"}
+    if not codes_carte:
+        return None
+    cites = {c.upper() for c in GENERATIONS.findall(nom_fichier)} - {"911"}
+    autres = cites - codes_carte
+    return sorted(autres)[0] if autres and not (cites & codes_carte) else None
+
