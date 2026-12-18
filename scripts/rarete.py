@@ -93,20 +93,22 @@ def notoriete(cartes):
     partages = Counter(c.get("wikidata") for c in cartes if c.get("wikidata"))
     avec = [c for c in cartes if (c.get("scoreRarete") or {}).get("langues")]
     langues = [c["scoreRarete"]["langues"] for c in avec]
-    # Les visites ne sont comparables que mesurées de la même façon : on n'utilise le nouveau chiffre
-    # (toutes langues, moyenne sur 3 ans) que lorsque toutes les cartes l'ont, sinon l'ancien partout.
-    tous_vues_an = all(c["scoreRarete"].get("vuesAn") is not None for c in avec)
-
+    # Visites : nouveau chiffre (toutes langues, moyenne sur 3 ans) dès qu'il existe. Chaque carte est
+    # comparée aux cartes mesurées de la même façon (les anciennes séries, figées, gardent l'ancien chiffre).
     def nb_vues(sc):
-        return sc.get("vuesAn") if tous_vues_an else (sc.get("vues12m") or 0)
-    vues = [math.log10(1 + nb_vues(c["scoreRarete"])) for c in avec]
+        return sc.get("vuesAn") if sc.get("vuesAn") is not None else (sc.get("vues12m") or 0)
+
+    def mesure(sc):
+        return "an" if sc.get("vuesAn") is not None else "12m"
+    vues = {m: [math.log10(1 + nb_vues(c["scoreRarete"])) for c in avec if mesure(c["scoreRarete"]) == m]
+            for m in ("an", "12m")}
     res = {}
     for c in cartes:
         s = c.get("scoreRarete") or {}
         if not s.get("langues"):
             res[c["id"]] = (0.3, "notoriété inconnue")
             continue
-        brut = 0.6 * rang(s["langues"], langues) + 0.4 * rang(math.log10(1 + nb_vues(s)), vues)
+        brut = 0.6 * rang(s["langues"], langues) + 0.4 * rang(math.log10(1 + nb_vues(s)), vues[mesure(s)])
         k = partages.get(c.get("wikidata"), 1)
         attenue = 1 / math.sqrt(k)
         res[c["id"]] = (attenue * brut + (1 - attenue) * 0.3,
