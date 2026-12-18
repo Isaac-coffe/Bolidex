@@ -377,7 +377,7 @@ def brand_logos(manufacturer_id, brand):
                 target = f"images/logos/{slug}-initiales.svg"
                 make(ROOT / texte, ROOT / target)
                 result["initiales"] = {"image": target}
-            except Exception as error:  # un logo inhabituel ne doit pas arrêter le robot
+            except (Exception, SystemExit) as error:  # un logo inhabituel ne doit pas arrêter le robot
                 print(f"Initiales impossibles pour {brand} : {error}", file=sys.stderr)
     return result
 
