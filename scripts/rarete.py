@@ -5,8 +5,8 @@ Trois signaux, chacun ramené entre 0 et 1 :
   1. Production (45 %) : moins d'exemplaires = plus rare, sur une échelle logarithmique
      (1 exemplaire = 1, 1 000 = 0,5, 1 million = 0). Production inconnue : estimation
      prudente selon le type de voiture (concept, course, série…).
-  2. Notoriété (35 %) : nombre de langues de Wikipédia qui ont un article, et vues sur
-     12 mois. On ne compte que les cartes qui ont leur propre article : si plusieurs cartes
+  2. Notoriété : nombre de langues de Wikipédia qui ont un article (60 %) et visites
+     moyennes par an sur 3 ans, toutes grandes langues additionnées (40 %). On ne compte que les cartes qui ont leur propre article : si plusieurs cartes
      partagent le même article (une génération et ses versions), ses chiffres ne disent
      rien de chaque version, et on prend une valeur neutre.
   3. Prestige (20 %) : voiture de course, record, supercar, ancienneté.
@@ -88,14 +88,16 @@ def notoriete(cartes):
     partages = Counter(c.get("wikidata") for c in cartes if c.get("wikidata"))
     avec = [c for c in cartes if (c.get("scoreRarete") or {}).get("langues")]
     langues = [c["scoreRarete"]["langues"] for c in avec]
-    vues = [math.log10(1 + (c["scoreRarete"].get("vues12m") or 0)) for c in avec]
+    def nb_vues(sc):
+        return sc.get("vuesAn") if sc.get("vuesAn") is not None else (sc.get("vues12m") or 0)
+    vues = [math.log10(1 + nb_vues(c["scoreRarete"])) for c in avec]
     res = {}
     for c in cartes:
         s = c.get("scoreRarete") or {}
         if not s.get("langues"):
             res[c["id"]] = (0.3, "notoriété inconnue")
             continue
-        brut = 0.75 * rang(s["langues"], langues) + 0.25 * rang(math.log10(1 + (s.get("vues12m") or 0)), vues)
+        brut = 0.6 * rang(s["langues"], langues) + 0.4 * rang(math.log10(1 + nb_vues(s)), vues)
         k = partages.get(c.get("wikidata"), 1)
         attenue = 1 / math.sqrt(k)
         res[c["id"]] = (attenue * brut + (1 - attenue) * 0.3,
