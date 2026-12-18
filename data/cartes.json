@@ -75,13 +75,17 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      35
+    ],
     "couple": [],
     "vmax": [
       160
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      535
+    ],
     "prod": 3,
     "prodApprox": false,
     "prodTxt": "",
@@ -116,7 +120,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Typ_64_body_front-left_Porsche_Museum.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_64"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_64",
+      "puissance": "https://de.wikipedia.org/wiki/VW_Typ_60_K_10",
+      "poids": "https://de.wikipedia.org/wiki/VW_Typ_60_K_10"
     },
     "sil": "vintage",
     "image_a_verifier": true,
@@ -147,11 +153,18 @@
     "course": "Formule 1",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      304,
+      390
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      300
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      720
+    ],
     "prod": 1,
     "prodApprox": false,
     "prodTxt": "",
@@ -180,7 +193,10 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Museum_150.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Museum_150.jpg",
       "histo": "https://en.wikipedia.org/wiki/Cisitalia_360",
-      "prod": "https://en.wikipedia.org/wiki/Cisitalia_360"
+      "prod": "https://en.wikipedia.org/wiki/Cisitalia_360",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_360",
+      "vmax": "https://en.wikipedia.org/wiki/Porsche_360",
+      "poids": "https://www.stuttcars.com/porsche-models/360/"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -204,13 +220,15 @@
     "etiq": [],
     "energie": "Essence",
     "puissance": [
-      40
+      35
     ],
     "couple": [],
     "vmax": [
       135
     ],
-    "acc": [],
+    "acc": [
+      23.0
+    ],
     "poids": [
       585
     ],
@@ -240,18 +258,19 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1719966",
-      "vmax": "https://www.wikidata.org/wiki/Q1719966#P2052",
+      "vmax": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/01-datenblatt-porsche-356-nr-1-roadster-1000.pdf",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1719966",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_356%2F1/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_356_No._1_Roadster_Showcar_1X7A6624.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_356_No._1_Roadster_Showcar_1X7A6624.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "poids": "https://en.wikipedia.org/wiki/Porsche_356%2F1",
+      "poids": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/01-datenblatt-porsche-356-nr-1-roadster-1000.pdf",
       "moteur": "https://en.wikipedia.org/wiki/Porsche_356%2F1",
       "histo": "https://en.wikipedia.org/wiki/Porsche_356/1",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_356/1",
-      "prod": "https://en.wikipedia.org/wiki/Porsche_356/1"
+      "puissance": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/01-datenblatt-porsche-356-nr-1-roadster-1000.pdf",
+      "prod": "https://en.wikipedia.org/wiki/Porsche_356/1",
+      "acc": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/01-datenblatt-porsche-356-nr-1-roadster-1000.pdf"
     },
     "sil": "vintage",
     "image_a_verifier": true,
@@ -282,11 +301,17 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      40,
+      110
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      680,
+      880
+    ],
     "prod": 76313,
     "prodApprox": false,
     "prodTxt": "",
@@ -324,7 +349,9 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_356",
       "position": "https://en.wikipedia.org/wiki/Porsche_356",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_356",
-      "prod": "https://fr.wikipedia.org/wiki/Porsche_356"
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_356",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/356/generation/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/356/generation/"
     },
     "sil": "sport",
     "logo": "",
@@ -355,9 +382,18 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      110,
+      135
+    ],
+    "couple": [
+      117,
+      145
+    ],
+    "vmax": [
+      225,
+      240
+    ],
     "acc": [],
     "poids": [
       550
@@ -399,7 +435,10 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_550",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_550",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_550",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_550"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_550",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_550",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_550",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_550"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -430,11 +469,20 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      55,
+      60
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      160
+    ],
+    "acc": [
+      17.0
+    ],
+    "poids": [
+      770
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -471,7 +519,11 @@
       "trans": "https://fr.wikipedia.org/wiki/Porsche_356",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_356",
       "position": "https://en.wikipedia.org/wiki/Porsche_356",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_356"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_356",
+      "puissance": "https://www.autobild.de/klassik/artikel/porsche-356-1500-speedster-1675164.html",
+      "poids": "https://www.autobild.de/klassik/artikel/porsche-356-1500-speedster-1675164.html",
+      "acc": "https://www.autobild.de/klassik/artikel/porsche-356-1500-speedster-1675164.html",
+      "vmax": "https://www.autobild.de/klassik/artikel/porsche-356-1500-speedster-1675164.html"
     },
     "sil": "sport",
     "logo": "",
@@ -610,11 +662,23 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      142,
+      240
+    ],
+    "couple": [
+      146,
+      205
+    ],
+    "vmax": [
+      250,
+      260
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      456,
+      684
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -650,7 +714,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_718",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_718",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_718",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_718"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_718",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_718",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_718",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_718",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_718"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -680,9 +748,17 @@
     "course": "Formule 1",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      180,
+      190
+    ],
+    "couple": [
+      147,
+      153
+    ],
+    "vmax": [
+      270
+    ],
     "acc": [],
     "poids": [
       455
@@ -720,7 +796,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Stuttgart_Jul_2012_70_(Porsche_Museum_-_1962_Porsche_804_Formel_1).JPG",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_804"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_804",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_804",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_804",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_804"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -896,10 +975,20 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
+    "puissance": [
+      90
+    ],
+    "couple": [
+      122,
+      132
+    ],
+    "vmax": [
+      177,
+      185
+    ],
+    "acc": [
+      13.5
+    ],
     "poids": [
       965
     ],
@@ -910,8 +999,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Pour garder une Porsche abordable après la 356, la marque a installé le 4 cylindres de la 356 SC, ramené à 90 ch, dans la carrosserie de la 911. Plus légère à l'arrière, la 912 était réputée pour son équilibre et sa sobriété. Elle a fait un bref retour en 1976, aux États-Unis seulement, sous le nom de 912E.",
+    "info": "À ses débuts, elle s'est mieux vendue que la 911, qui coûtait nettement plus cher.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 26,
@@ -936,7 +1025,12 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_912",
-      "poids": "https://en.wikipedia.org/wiki/Porsche_912"
+      "poids": "https://en.wikipedia.org/wiki/Porsche_912",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_912",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_912",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_912",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_912",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_912"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -974,15 +1068,15 @@
       580,
       581
     ],
-    "prod": null,
+    "prod": 65,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "6 cylindres à plat",
     "position": "",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Conçue sous la direction de Ferdinand Piëch, neveu de Ferry Porsche, la 906 Carrera 6 associe le 6 cylindres 2 litres de la 911 à une carrosserie en fibre de verre aux portes papillon. Homologuée pour la route, elle a dominé sa catégorie en endurance en 1966 et a remporté la Targa Florio la même année.",
+    "info": "Le règlement l'obligeait à avoir un coffre et une roue de secours, même en course.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 14,
@@ -1009,7 +1103,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_906",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_906",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_906",
-      "poids": "https://en.wikipedia.org/wiki/Porsche_906"
+      "poids": "https://en.wikipedia.org/wiki/Porsche_906",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_906",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_906"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -1051,8 +1147,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Version d'usine radicalement allégée de la 911 S, la 911 R ne pesait qu'environ 800 kg grâce à ses portes, capots et vitres en plastique. Une vingtaine d'exemplaires seulement ont été construits. Elle a brillé en course et en rallye, et a battu plusieurs records d'endurance sur l'anneau de Monza en 1967.",
+    "info": "En 2016, Porsche a ressuscité le nom 911 R pour une série limitée à boîte manuelle, très recherchée.",
     "rar": "rare",
     "scoreRarete": {
       "langues": null,
@@ -1070,7 +1166,8 @@
     "verifie": false,
     "sources": {
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_(8721652965).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_(8721652965).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_(8721652965).jpg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_R"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -1105,8 +1202,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Face à la menace d'une interdiction des cabriolets aux États-Unis, Porsche a inventé en 1967 un toit amovible associé à un solide arceau de sécurité. Le nom Targa vient de la Targa Florio, course sicilienne où la marque brillait. Le mot est devenu un nom commun pour désigner ce type de carrosserie.",
+    "info": "Les premières Targa avaient une lunette arrière souple en plastique, remplacée ensuite par une vitre fixe.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 13,
@@ -1132,7 +1229,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:1969_Porsche_911.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
     },
     "sil": "sport",
     "logo": "",
@@ -1163,9 +1261,18 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      350,
+      540
+    ],
+    "couple": [
+      325,
+      460
+    ],
+    "vmax": [
+      290,
+      330
+    ],
     "acc": [],
     "poids": [
       650
@@ -1177,8 +1284,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Prototype de course animé par un 8 cylindres à plat de 3 litres, la 908 a été déclinée en coupé, puis en spyder ouvert de plus en plus léger. Aux côtés de la 917, elle a contribué aux titres mondiaux de Porsche en 1969, 1970 et 1971. La très légère 908/03 excellait sur les circuits sinueux comme la Targa Florio et le Nürburgring.",
+    "info": "Une 908 a servi de voiture caméra pendant les 24 Heures du Mans 1970 pour le film « Le Mans » de Steve McQueen.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 13,
@@ -1203,7 +1310,11 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "poids": "https://en.wikipedia.org/wiki/Porsche_908",
-      "moteur": "https://en.wikipedia.org/wiki/Porsche_908"
+      "moteur": "https://en.wikipedia.org/wiki/Porsche_908",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_908",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_908",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_908",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_908"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -1233,20 +1344,32 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      520,
+      1100
+    ],
+    "couple": [
+      460,
+      1098
+    ],
+    "vmax": [
+      320,
+      409
+    ],
     "acc": [],
-    "poids": [],
-    "prod": 25,
+    "poids": [
+      730,
+      909
+    ],
+    "prod": null,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Construite pour exploiter le règlement des voitures de sport de 5 litres, la 917 est animée par un 12 cylindres à plat. D'abord instable, elle est devenue redoutable après un gros travail sur l'aérodynamique et a offert à Porsche ses premières victoires au Mans, en 1970 et 1971. Sa version Can-Am turbo a dépassé les 1 000 ch.",
+    "info": "Pour obtenir l'homologation en 1969, Porsche a dû aligner 25 exemplaires terminés devant l'usine, sous les yeux des inspecteurs.",
     "rar": "leg",
     "scoreRarete": {
       "langues": 20,
@@ -1270,10 +1393,14 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_917-30_Spyder_(1973)_Solitude_Revival_2022_1X7A0123.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "prod": "https://en.wikipedia.org/wiki/Porsche_917",
       "position": "https://en.wikipedia.org/wiki/Porsche_917",
       "trans": "https://en.wikipedia.org/wiki/Porsche_917",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_917"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_917",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_917",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_917",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_917",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_917",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_917"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -1316,8 +1443,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "5 rapports manuels",
-    "histo": "",
-    "info": "",
+    "histo": "Fruit d'une collaboration entre Volkswagen et Porsche, la 914 est une biplace à moteur central et toit Targa, vendue en Europe sous le nom VW-Porsche. Produite à plus de 118 000 exemplaires de 1969 à 1976, elle a fait découvrir le moteur central à un large public. Son allure carrée a divisé, mais son équilibre a toujours été salué.",
+    "info": "Ses phares escamotables se relèvent pour éclairer, puis disparaissent dans les ailes.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 26,
@@ -1345,7 +1472,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_914",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_914",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_914",
-      "position": "https://en.wikipedia.org/wiki/Porsche_914"
+      "position": "https://en.wikipedia.org/wiki/Porsche_914",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_914"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -1382,15 +1510,15 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": 118978,
+    "prod": 2,
     "prodApprox": false,
-    "prodTxt": "concept",
+    "prodTxt": "",
     "moteur": "4 cylindres à plat Volkswagen (1.7 L, 1.8 L et 2.0 L) ; 6 cylindres à plat Porsche (2.0 L)",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "5 rapports manuels",
-    "histo": "",
-    "info": "",
+    "histo": "Deux 914 seulement ont reçu un 8 cylindres à plat dérivé de la 908 de course. La première, rouge, servait de voiture d'essai ; la seconde, argentée, a été offerte à Ferry Porsche pour ses 60 ans en 1969. Le projet de série a été abandonné, jugé trop coûteux.",
+    "info": "La voiture de Ferry Porsche était homologuée pour la route, un luxe rare pour un moteur de course.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 26,
@@ -1408,7 +1536,7 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1347004",
-      "prod": "https://www.wikidata.org/wiki/Q1347004#P1092",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_914",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1347004",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_914/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
@@ -1418,7 +1546,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_914",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_914",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_914",
-      "position": "https://en.wikipedia.org/wiki/Porsche_914"
+      "position": "https://en.wikipedia.org/wiki/Porsche_914",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_914"
     },
     "sil": "sport",
     "logo": "",
@@ -1449,20 +1578,22 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      110
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": 118978,
-    "prodApprox": false,
+    "prod": 3300,
+    "prodApprox": true,
     "prodTxt": "",
     "moteur": "4 cylindres à plat Volkswagen (1.7 L, 1.8 L et 2.0 L) ; 6 cylindres à plat Porsche (2.0 L)",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "5 rapports manuels",
-    "histo": "",
-    "info": "",
+    "histo": "Version haut de gamme de la 914, la 914/6 reçoit le 6 cylindres 2 litres de la 911 T et elle est assemblée par Porsche. Plus chère, elle s'est peu vendue, à environ 3 300 exemplaires. Sa version de course, la 914/6 GT, a remporté sa catégorie aux 24 Heures du Mans 1970.",
+    "info": "Une 914/6 a aussi gagné le classement GT du Marathon de la Route au Nürburgring en 1970.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 26,
@@ -1480,7 +1611,7 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1347004",
-      "prod": "https://www.wikidata.org/wiki/Q1347004#P1092",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_914",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1347004",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_914/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
@@ -1490,7 +1621,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_914",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_914",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_914",
-      "position": "https://en.wikipedia.org/wiki/Porsche_914"
+      "position": "https://en.wikipedia.org/wiki/Porsche_914",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_914",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_914"
     },
     "sil": "sport",
     "logo": "",
@@ -1610,8 +1743,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "La série G est la première grande évolution de la 911, reconnaissable à ses pare-chocs à soufflets imposés par les normes de sécurité américaines. Produite pendant quinze ans, de la Carrera 2.7 à la Carrera 3.2, elle a gagné l'injection et une caisse galvanisée. C'est elle qui a fait de la 911 une voiture fiable au quotidien.",
+    "info": "Grâce à sa caisse galvanisée, Porsche a pu offrir dès 1976 une garantie de six ans contre la corrosion, une première.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 13,
@@ -1637,7 +1770,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:1987_Ruf_BTR_Cabriolet_Flachbau_in_Red,_front_right.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
     },
     "sil": "sport",
     "logo": "",
@@ -1760,8 +1894,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle à 4 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Dérivée de la 911 Turbo pour le championnat des voitures « silhouettes » du Groupe 5, la 935 a dominé l'endurance à la fin des années 1970, en Europe comme aux États-Unis. Ses ailes avant aplaties, sur la version dite « Flachbau », sont devenues célèbres. En 1979, une 935 privée a même remporté le classement général des 24 Heures du Mans.",
+    "info": "La version la plus extrême, surnommée « Moby Dick », dépassait 360 km/h dans la ligne droite des Hunaudières.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 13,
@@ -1789,7 +1923,8 @@
       "trans": "https://fr.wikipedia.org/wiki/Porsche_935",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_935",
       "poids": "https://en.wikipedia.org/wiki/Porsche_935",
-      "position": "https://en.wikipedia.org/wiki/Porsche_935"
+      "position": "https://en.wikipedia.org/wiki/Porsche_935",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_935"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -1820,13 +1955,22 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      520,
+      620
+    ],
+    "couple": [
+      480,
+      588
+    ],
     "vmax": [
       360
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      700,
+      870
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -1834,8 +1978,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Barquette du Groupe 6 qui reprend de nombreux éléments de la 917, la 936 est animée par un 6 cylindres à plat turbo de 2,1 litres. Championne du monde en 1976, elle a remporté trois fois les 24 Heures du Mans, en 1976, 1977 et 1981, avec Jacky Ickx à chaque fois.",
+    "info": "Sa victoire de 1976 est la première d'un moteur turbo au Mans.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 13,
@@ -1862,7 +2006,11 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "moteur": "https://en.wikipedia.org/wiki/Porsche_936",
       "position": "https://en.wikipedia.org/wiki/Porsche_936",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_936"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_936",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_936",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_936",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_936",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_936"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -1905,8 +2053,8 @@
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle à 4/5 rapports ; Automatique à 3 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Développée au départ pour Volkswagen, la 924 a été reprise par Porsche quand VW a renoncé au projet. C'est la première Porsche de série à moteur avant refroidi par eau, avec la boîte placée à l'arrière pour bien répartir les masses. Grand succès commercial, elle a fait entrer de nombreux nouveaux clients dans la marque.",
+    "info": "Elle était assemblée par Audi à Neckarsulm, et son moteur était un proche cousin de celui de la camionnette Volkswagen LT.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 30,
@@ -1933,7 +2081,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_924",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_924",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_924",
-      "position": "https://en.wikipedia.org/wiki/Porsche_924"
+      "position": "https://en.wikipedia.org/wiki/Porsche_924",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_924"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -1975,8 +2124,8 @@
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle ; Automatique",
-    "histo": "",
-    "info": "",
+    "histo": "Pensée pour succéder un jour à la 911, la 928 est une grande GT à V8 avant et boîte arrière, d'une modernité frappante en 1977. Elle reste la seule voiture de sport élue Voiture européenne de l'année, en 1978. Les fidèles de la 911 l'ont pourtant boudée, et c'est la 911 qui lui a survécu.",
+    "info": "On la voit dans le film « Risky Business » (1983), avec un tout jeune Tom Cruise.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 30,
@@ -2003,7 +2152,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_928",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_928",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_928",
-      "position": "https://en.wikipedia.org/wiki/Porsche_928"
+      "position": "https://en.wikipedia.org/wiki/Porsche_928",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_928"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2046,8 +2196,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Pour le Safari Rally au Kenya en 1978, Porsche a préparé la 911 SC avec une caisse renforcée, une garde au sol relevée et des protections partout. Les deux voitures d'usine aux couleurs Martini ont longtemps mené la course, et l'une d'elles a terminé deuxième. La victoire viendra plus tard en rallye-raid, avec la 953.",
+    "info": "Porsche s'en est inspiré pour la 911 Dakar de 2022, surélevée et taillée pour la piste comme pour la terre.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 13,
@@ -2073,7 +2223,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_911_SC_Rally_(6843697397).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
     },
     "sil": "sport",
     "logo": "",
@@ -2109,15 +2260,15 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 406,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "4 cyl. 2.0 125/170/177/210 ch ; 4 cyl. 2.5 150/160 ch",
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle à 4/5 rapports ; Automatique à 3 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Version musclée de la 924 Turbo, la Carrera GT reçoit des ailes élargies, une prise d'air sur le capot et 210 ch. Elle a été produite à 406 exemplaires pour homologuer la voiture en course. Une version GTP a terminé sixième des 24 Heures du Mans 1980.",
+    "info": "Sa prise d'air décalée sur le capot, qui refroidit l'échangeur du turbo, est devenue sa signature.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 30,
@@ -2144,7 +2295,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_924",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_924",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_924",
-      "position": "https://en.wikipedia.org/wiki/Porsche_924"
+      "position": "https://en.wikipedia.org/wiki/Porsche_924",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_924",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_924"
     },
     "sil": "sport",
     "logo": "",
@@ -2175,11 +2328,11 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [
-      201,
-      349
+    "puissance": [
+      150,
+      250
     ],
+    "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
@@ -2190,8 +2343,8 @@
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle",
-    "histo": "",
-    "info": "",
+    "histo": "Évolution de la 924 avec un vrai moteur Porsche de 2,5 litres et des ailes largement bombées, la 944 a été un énorme succès, avec plus de 163 000 exemplaires toutes versions confondues. La presse a salué l'équilibre de son châssis, et elle a été déclinée en S, S2, Turbo et cabriolet.",
+    "info": "Son 4 cylindres est en fait une moitié du V8 de la 928.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 30,
@@ -2215,11 +2368,12 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_944_Frontansicht.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "couple": "https://fr.wikipedia.org/wiki/Porsche_944",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_944",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_944",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_944",
-      "position": "https://en.wikipedia.org/wiki/Porsche_944"
+      "position": "https://en.wikipedia.org/wiki/Porsche_944",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_944",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_944"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2321,7 +2475,9 @@
     "course": "Rallye-raid",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      300
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -2333,8 +2489,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Pour le Paris-Dakar 1984, Porsche a transformé une 911 en véritable engin de rallye-raid, avec la transmission intégrale en cours de développement pour la future 959. René Metge et Dominique Lemoyne l'ont menée à la victoire dès sa première participation.",
+    "info": "C'était un laboratoire roulant : beaucoup de ses solutions se retrouvent sur la 959.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 6,
@@ -2355,7 +2511,9 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2086855",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_953/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_953_front_side.JPG",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_953_front_side.JPG"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_953_front_side.JPG",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_953",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_953"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2448,9 +2606,13 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      680
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      400
+    ],
     "acc": [],
     "poids": [
       850
@@ -2462,8 +2624,8 @@
     "position": "",
     "trans": "Propulsion",
     "boite": "Boîte manuelle à cinq puis six rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Successeur de la 956, la 962 a été allongée pour respecter le règlement américain IMSA, qui imposait les pieds du pilote derrière l'axe avant. Elle a dominé l'endurance pendant une décennie, avec deux victoires au Mans, en 1986 et 1987, et d'innombrables succès en IMSA. Beaucoup ont été vendues à des écuries privées.",
+    "info": "En 1994, une version homologuée pour la route, la Dauer 962 Le Mans, a encore gagné Le Mans.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 12,
@@ -2490,7 +2652,10 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_962",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_962",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_962"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_962",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_962",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_962",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_962"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -2535,8 +2700,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Ce petit roadster étudié au milieu des années 1980 devait offrir une Porsche plus abordable. Plusieurs prototypes ont roulé, mais le projet a été arrêté en 1987, quand la chute du dollar a durement frappé les ventes de la marque aux États-Unis.",
+    "info": "L'idée d'une petite Porsche découvrable est revenue dix ans plus tard avec le Boxster.",
     "rar": "com",
     "scoreRarete": {
       "langues": null,
@@ -2577,11 +2742,11 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [
-      201,
-      349
+    "puissance": [
+      220,
+      250
     ],
+    "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
@@ -2592,8 +2757,8 @@
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle",
-    "histo": "",
-    "info": "",
+    "histo": "Avec son 4 cylindres turbo de 220 ch, puis 250 ch en version S, la 944 Turbo rivalisait avec la 911 de l'époque, avec une tenue de route plus rassurante. Elle se reconnaît à son bouclier avant plus lisse et a donné naissance à une coupe monomarque, la Turbo Cup.",
+    "info": "En 1987, elle a été l'une des premières voitures de série équipées d'airbags conducteur et passager.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 30,
@@ -2617,11 +2782,12 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "image": "https://commons.wikimedia.org/wiki/File:PCF_Ahvenisto_2013_(9384425160).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:PCF_Ahvenisto_2013_(9384425160).jpg",
-      "couple": "https://fr.wikipedia.org/wiki/Porsche_944",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_944",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_944",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_944",
-      "position": "https://en.wikipedia.org/wiki/Porsche_944"
+      "position": "https://en.wikipedia.org/wiki/Porsche_944",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_944",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_944"
     },
     "sil": "sport",
     "logo": "",
@@ -2652,12 +2818,18 @@
     "course": "Rallye-raid",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      450
+    ],
+    "couple": [
+      500
+    ],
     "vmax": [
       320
     ],
-    "acc": [],
+    "acc": [
+      3.7
+    ],
     "poids": [
       1450
     ],
@@ -2668,8 +2840,8 @@
     "position": "Arrière",
     "trans": "Intégrale",
     "boite": "Manuelle à 6 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Avant même la 959 de route, Porsche a engagé des versions rallye-raid de sa supercar au Paris-Dakar. En 1986, René Metge et Dominique Lemoyne ont gagné, et une autre 959 a pris la deuxième place, preuve de l'efficacité de leur transmission intégrale pilotée électroniquement.",
+    "info": "Jacky Ickx, sextuple vainqueur du Mans, faisait partie de l'équipe et a terminé deuxième.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 24,
@@ -2698,7 +2870,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_959",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_959",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_959",
-      "position": "https://en.wikipedia.org/wiki/Porsche_959"
+      "position": "https://en.wikipedia.org/wiki/Porsche_959",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_959",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_959",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_959",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_959"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2805,22 +2981,28 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      680
+    ],
+    "couple": [
+      656
+    ],
+    "vmax": [
+      330
+    ],
     "acc": [],
     "poids": [
       1150
     ],
-    "prod": null,
+    "prod": 1,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "Type-935",
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Version course de la 959, la 961 est la première voiture à transmission intégrale à avoir couru les 24 Heures du Mans. En 1986, elle a terminé septième et première de sa catégorie. Un seul exemplaire a été construit, et sa carrière s'est arrêtée avec la fin du Groupe B.",
+    "info": "Elle a brûlé après une sortie de piste au Mans en 1987, puis a été restaurée pour le musée Porsche.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 9,
@@ -2845,7 +3027,12 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_961_Coupe_1986_frontleft_2009-03-14_A.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "moteur": "https://fr.wikipedia.org/wiki/Porsche_961"
+      "moteur": "https://fr.wikipedia.org/wiki/Porsche_961",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_961",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_961",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_961",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_961",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_961"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2891,8 +3078,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Étudiée de 1988 à 1991, la 989 était une berline sportive à quatre portes, à V8 avant, à l'allure de 911 allongée. Faute de moyens au début des années 1990, Porsche a abandonné le projet. L'idée est revenue près de vingt ans plus tard avec la Panamera.",
+    "info": "Certains traits de son style ont été repris sur la 911 de génération 993.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 12,
@@ -2917,7 +3104,8 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "poids": "https://en.wikipedia.org/wiki/Porsche_989",
-      "moteur": "https://en.wikipedia.org/wiki/Porsche_989"
+      "moteur": "https://en.wikipedia.org/wiki/Porsche_989",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_989"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2947,20 +3135,23 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      250,
+      381
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": 63762,
+    "prod": null,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
     "position": "",
     "trans": "",
     "boite": "5 rapports Getrag G50 manuelle ; 4 rapports Tiptronic automatique ; 5 rapports 4WD Getrag ",
-    "histo": "",
-    "info": "",
+    "histo": "La 964 renouvelle profondément la 911 sous une silhouette familière : la grande majorité des pièces sont nouvelles, les pare-chocs sont intégrés et un aileron se lève tout seul à haute vitesse. Elle inaugure aussi la transmission intégrale, avec la Carrera 4, et la boîte automatique Tiptronic.",
+    "info": "Son aileron arrière se déploie automatiquement à partir de 80 km/h, puis se range à l'arrêt.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 17,
@@ -2982,8 +3173,9 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_964/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_964_front_20080515.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_964_front_20080515.jpg",
-      "prod": "https://en.wikipedia.org/wiki/Porsche_964",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_964"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_964",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_964",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_964"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3026,7 +3218,7 @@
     "position": "Arrière",
     "trans": "Intégrale",
     "boite": "manuelle 5 rapports",
-    "histo": "",
+    "histo": "Concept-car dessiné par l'équipe de Harm Lagaay, la Panamericana a été offerte à Ferry Porsche pour ses 80 ans, en 1989. Mi-roadster, mi-tout-terrain, elle annonçait le style de la future 911 de génération 993. Son nom rend hommage à la Carrera Panamericana, course mexicaine des années 1950.",
     "info": "",
     "rar": "peu",
     "scoreRarete": {
@@ -3054,7 +3246,8 @@
       "moteur": "https://en.wikipedia.org/wiki/Porsche_Panamericana",
       "position": "https://en.wikipedia.org/wiki/Porsche_Panamericana",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Panamericana",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_Panamericana"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_Panamericana",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Panamericana"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3097,8 +3290,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Depuis 1990, Porsche fabrique des 911 de course destinées à ses coupes monomarques, la Carrera Cup puis la Supercup. Très proches des 911 de route de la même génération, elles permettent à de jeunes pilotes de se mesurer sur des voitures identiques, où seul le talent fait la différence.",
+    "info": "La Porsche Supercup court en lever de rideau des Grands Prix de Formule 1 depuis 1993.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 9,
@@ -3119,7 +3312,8 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1634985",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Carrera_Cup/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:BTCC_Round_5_@_Oulton_Park_2013_(9049406911).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:BTCC_Round_5_@_Oulton_Park_2013_(9049406911).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:BTCC_Round_5_@_Oulton_Park_2013_(9049406911).jpg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Carrera_Cup"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3142,7 +3336,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      240
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -3154,8 +3350,8 @@
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 6 rapports ; Tiptronic 4 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Dernière évolution de la lignée commencée avec la 924, la 968 garde la silhouette de la 944 mais renouvelle l'essentiel de ses pièces. Son 4 cylindres de 3 litres et 240 ch comptait parmi les plus gros de son époque. Sa version Club Sport, allégée et dépouillée, est aujourd'hui très recherchée.",
+    "info": "Ses phares escamotables, posés à plat, rappellent ceux de la 928.",
     "rar": "com",
     "scoreRarete": {
       "langues": 27,
@@ -3182,7 +3378,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_968",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_968",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_968",
-      "position": "https://en.wikipedia.org/wiki/Porsche_968"
+      "position": "https://en.wikipedia.org/wiki/Porsche_968",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_968",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_968"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3212,20 +3410,22 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      260
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": 63762,
+    "prod": null,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
     "position": "",
     "trans": "",
     "boite": "5 rapports Getrag G50 manuelle ; 4 rapports Tiptronic automatique ; 5 rapports 4WD Getrag ",
-    "histo": "",
-    "info": "",
+    "histo": "Version allégée et radicale de la 964, la Carrera RS de 1992 renoue avec l'esprit de la 2.7 RS : plus de 100 kg en moins, suspension rabaissée, intérieur dépouillé. Pensée pour la course, elle reste utilisable sur route au prix d'un confort très spartiate.",
+    "info": "Elle n'a pas été vendue aux États-Unis, où une version « RS America » plus civilisée la remplaçait.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 17,
@@ -3247,8 +3447,9 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_964/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Porsche_911_Carrera_RS_-_1992_-_002.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Porsche_911_Carrera_RS_-_1992_-_002.jpg",
-      "prod": "https://en.wikipedia.org/wiki/Porsche_964",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_964"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_964",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_964",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_964"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3292,8 +3493,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Présenté au Salon de Detroit en 1993, ce concept roadster à moteur central est arrivé alors que Porsche traversait une grave crise. Son succès auprès du public a convaincu la marque de lancer le Boxster de série en 1996, en reprenant de près le style du concept.",
+    "info": "Son nom contracte « boxer », le type de moteur, et « roadster ».",
     "rar": "rare",
     "scoreRarete": {
       "langues": 35,
@@ -3318,7 +3519,8 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3349,7 +3551,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      272,
+      300
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -3361,8 +3566,8 @@
     "position": "Arrière",
     "trans": "Propulsion ou Intégrale",
     "boite": "Propulsion ou Intégrale",
-    "histo": "",
-    "info": "",
+    "histo": "Dernière 911 à moteur refroidi par air, la 993 est souvent citée parmi les plus belles. Un nouveau train arrière multibras a gommé le comportement délicat des anciennes 911, et ses phares plus inclinés ont adouci sa ligne. Son arrêt, en 1998, a marqué la fin d'une époque pour les puristes.",
+    "info": "À partir de 1996, son moteur a reçu le système Varioram, qui fait varier la longueur des conduits d'admission selon le régime.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 19,
@@ -3387,7 +3592,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_993",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_993",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_993",
-      "position": "https://en.wikipedia.org/wiki/Porsche_993"
+      "position": "https://en.wikipedia.org/wiki/Porsche_993",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_993",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_993"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3431,8 +3638,8 @@
     "position": "Avant",
     "trans": "Traction",
     "boite": "manuelle 5 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Porsche a conçu en quatre mois cette petite voiture familiale pour répondre à un appel du gouvernement chinois, qui cherchait des constructeurs pour une voiture populaire. Présentée au Salon de Pékin 1994, elle n'a jamais été produite et se trouve aujourd'hui au musée Porsche.",
+    "info": "Le chiffre 8, répété dans son nom, est réputé porter chance en Chine.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 8,
@@ -3459,7 +3666,8 @@
       "moteur": "https://en.wikipedia.org/wiki/Porsche_C88",
       "position": "https://en.wikipedia.org/wiki/Porsche_C88",
       "trans": "https://en.wikipedia.org/wiki/Porsche_C88",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_C88"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_C88",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_C88"
     },
     "sil": "suv",
     "image_a_verifier": true,
@@ -3489,7 +3697,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      408
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -3501,8 +3711,8 @@
     "position": "Arrière",
     "trans": "Propulsion ou Intégrale",
     "boite": "Propulsion ou Intégrale",
-    "histo": "",
-    "info": "",
+    "histo": "Première 911 Turbo à deux turbocompresseurs et à transmission intégrale, la 993 Turbo a rendu ses 408 ch bien plus faciles à exploiter que ses devancières. Elle est aussi la dernière 911 Turbo à moteur refroidi par air, ce qui la rend très recherchée.",
+    "info": "Ses jantes à rayons creux, plus légères, étaient une première sur une voiture de série.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 19,
@@ -3527,7 +3737,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_993",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_993",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_993",
-      "position": "https://en.wikipedia.org/wiki/Porsche_993"
+      "position": "https://en.wikipedia.org/wiki/Porsche_993",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_993",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_993"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3557,7 +3769,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      430,
+      450
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -3569,8 +3784,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Conçue pour homologuer une 911 de course en catégorie GT2, la 993 GT2 associe le moteur biturbo de la Turbo à une transmission aux seules roues arrière et à des ailes très élargies. Construite à très peu d'exemplaires, c'est l'une des 911 les plus rares et les plus cotées.",
+    "info": "Ses élargisseurs d'ailes sont vissés, pour être remplacés rapidement après un accrochage en course.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 17,
@@ -3595,7 +3810,9 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3626,7 +3843,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      300
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -3638,8 +3857,8 @@
     "position": "Arrière",
     "trans": "Propulsion ou Intégrale",
     "boite": "Propulsion ou Intégrale",
-    "histo": "",
-    "info": "",
+    "histo": "Dernière Carrera RS refroidie par air, la 993 RS reçoit un 3,8 litres de 300 ch, une caisse allégée et, en version Clubsport, un grand aileron. Pensée pour l'homologation en course, elle est restée rare et a solidement établi la réputation des RS.",
+    "info": "Elle n'a jamais été vendue officiellement aux États-Unis.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 19,
@@ -3664,7 +3883,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_993",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_993",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_993",
-      "position": "https://en.wikipedia.org/wiki/Porsche_993"
+      "position": "https://en.wikipedia.org/wiki/Porsche_993",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_993",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_993"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3694,7 +3915,10 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      544,
+      600
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -3706,8 +3930,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Pour revenir à la victoire au Mans, Porsche a créé la 911 GT1, qui ne garde de la 911 que l'allure de l'avant : son moteur biturbo est placé au centre, dans un châssis de prototype. Après une deuxième place en 1996, la version GT1-98 a remporté les 24 Heures du Mans 1998, seizième victoire de Porsche.",
+    "info": "Le règlement imposait d'en construire une version de route pour pouvoir courir : c'est la GT1 « Strassenversion ».",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 18,
@@ -3730,7 +3954,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:2016_%E4%B8%96%E7%95%8C%E6%96%B0%E8%BB%8A%E5%A4%A7%E5%B1%95_(24164835882).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2016_%E4%B8%96%E7%95%8C%E6%96%B0%E8%BB%8A%E5%A4%A7%E5%B1%95_(24164835882).jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT1",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_911_GT1"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -3772,8 +3998,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Premier roadster de série à moteur central de Porsche, le Boxster a remis la marque sur pied à la fin des années 1990. Il partageait beaucoup de pièces avec la 911 de génération 996, ce qui réduisait les coûts. Son succès a permis à Porsche de retrouver une bonne santé financière.",
+    "info": "Pour suivre la demande, une partie a été assemblée par Valmet, en Finlande.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 35,
@@ -3798,7 +4024,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburg_Germany_Fahrsicherheitszentrum-N%C3%BCrburgring-10.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburg_Germany_Fahrsicherheitszentrum-N%C3%BCrburgring-10.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster"
     },
     "sil": "sport",
     "logo": "",
@@ -3829,7 +4056,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      544
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -3841,8 +4070,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Pour homologuer la 911 GT1 en course, Porsche a dû construire une poignée de versions de route. Avec son moteur biturbo de 544 ch placé au centre et sa carrosserie de prototype, c'est une voiture de course à peine civilisée. Elle compte parmi les Porsche les plus rares.",
+    "info": "Seule une vingtaine d'exemplaires de route ont été produits.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 18,
@@ -3865,7 +4094,9 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "image": "https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT1",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT1"
     },
     "sil": "proto",
     "logo": "",
@@ -3908,8 +4139,8 @@
     "position": "Arrière",
     "trans": "Propulsion ou Intégrale",
     "boite": "Propulsion ou Intégrale",
-    "histo": "",
-    "info": "",
+    "histo": "La 996 a bousculé les fidèles : premier moteur refroidi par eau de la 911, nouvelle plateforme et phares avant partagés avec le Boxster. Ces choix ont fait baisser les coûts et ont aidé à sauver la marque. Avec le temps, elle est devenue l'une des portes d'entrée les plus abordables dans l'univers de la 911.",
+    "info": "Ses phares, surnommés « œufs au plat », ont été très critiqués à l'époque.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 23,
@@ -3934,7 +4165,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_996",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_996",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_996",
-      "position": "https://en.wikipedia.org/wiki/Porsche_996"
+      "position": "https://en.wikipedia.org/wiki/Porsche_996",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_996"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3964,7 +4196,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      360,
+      381
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -3976,8 +4211,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Première 911 à porter le nom GT3, la 996 GT3 reçoit un moteur dérivé de la 911 GT1 de course, conçu par l'ingénieur Hans Mezger. Plus basse, plus légère et sans sièges arrière, elle est faite pour la piste. Elle a fondé une lignée devenue mythique.",
+    "info": "Le moteur « Mezger » est réputé presque indestructible et reste très recherché.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 20,
@@ -4002,7 +4237,9 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -4032,7 +4269,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      420,
+      450
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -4044,8 +4284,8 @@
     "position": "Arrière",
     "trans": "Propulsion ou Intégrale",
     "boite": "Propulsion ou Intégrale",
-    "histo": "",
-    "info": "",
+    "histo": "La 996 Turbo associe un moteur biturbo dérivé de la course, la transmission intégrale et de larges entrées d'air latérales. Ses phares spécifiques ont fait taire une partie des critiques visant la 996. Très performante, elle est aujourd'hui l'une des supercars les plus abordables en occasion.",
+    "info": "Elle a été l'une des premières Porsche proposées avec des freins en céramique.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 23,
@@ -4070,7 +4310,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_996",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_996",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_996",
-      "position": "https://en.wikipedia.org/wiki/Porsche_996"
+      "position": "https://en.wikipedia.org/wiki/Porsche_996",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_996",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_996"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -4102,12 +4344,18 @@
       "concept"
     ],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      612
+    ],
+    "couple": [
+      590
+    ],
     "vmax": [
       330
     ],
-    "acc": [],
+    "acc": [
+      3.9
+    ],
     "poids": [
       1380
     ],
@@ -4118,8 +4366,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "manuelle 6 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Présenté en 2000 à Paris, ce concept roadster annonçait la Carrera GT. Il reprenait un V10 développé à l'origine pour un prototype du Mans resté secret. L'accueil enthousiaste du public a décidé Porsche à le produire.",
+    "info": "Il a été dévoilé au Louvre, à Paris, en marge du Mondial de l'automobile.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 33,
@@ -4149,7 +4397,11 @@
       "moteur": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
       "position": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -4180,7 +4432,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      462,
+      483
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -4192,8 +4447,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Plus radicale que la Turbo, la 996 GT2 renonce à la transmission intégrale et vise la piste. Ses freins en céramique sont montés de série, une première chez Porsche. Exigeante à conduire, elle s'adresse aux pilotes expérimentés.",
+    "info": "Comme la GT2 précédente, elle a hérité du surnom de « faiseuse de veuves ».",
     "rar": "rare",
     "scoreRarete": {
       "langues": 17,
@@ -4218,7 +4473,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:MG_1368_(52510266264).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:MG_1368_(52510266264).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
     },
     "sil": "sport",
     "logo": "",
@@ -4422,8 +4679,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Deuxième génération du Boxster, le 987 reprend les lignes du premier en les affinant, avec des phares ovales qui le distinguent mieux de la 911. Plus rigide et plus puissant, il a aussi servi de base au Cayman, sa version coupé.",
+    "info": "Le Boxster Spyder de 2010, très allégé, avait une capote en toile à installer à la main.",
     "rar": "com",
     "scoreRarete": {
       "langues": 35,
@@ -4448,7 +4705,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_(987,_2006)_(54856807102).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_(987,_2006)_(54856807102).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster"
     },
     "sil": "sport",
     "logo": "",
@@ -4491,8 +4749,8 @@
     "position": "Arrière",
     "trans": "Propulsion ou intégrale",
     "boite": "Manuelle,automatique ou robotisée",
-    "histo": "",
-    "info": "",
+    "histo": "Sixième génération de la 911, la 997 a retrouvé des phares ronds qui ont réconcilié les fans avec le modèle. Elle a reçu en cours de carrière l'injection directe et la boîte à double embrayage PDK. C'est la 911 qui a atteint le plus vite les 100 000 exemplaires vendus.",
+    "info": "La boîte PDK, arrivée en 2008, change de rapport en quelques millisecondes.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 22,
@@ -4517,7 +4775,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_997",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_997",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_997",
-      "position": "https://en.wikipedia.org/wiki/Porsche_997"
+      "position": "https://en.wikipedia.org/wiki/Porsche_997",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_997"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -4559,7 +4818,7 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
+    "histo": "Le Cayman est la version coupé du Boxster, avec un grand hayon et une caisse plus rigide. Placé entre le Boxster et la 911, il a souvent été jugé encore mieux équilibré que la 911, grâce à son moteur central.",
     "info": "",
     "rar": "com",
     "scoreRarete": {
@@ -4585,7 +4844,8 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayman",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayman"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayman",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Cayman"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -4616,9 +4876,15 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      480
+    ],
+    "couple": [
+      370
+    ],
+    "vmax": [
+      290
+    ],
     "acc": [],
     "poids": [
       775
@@ -4630,8 +4896,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Développée avec l'écurie Penske, la RS Spyder marque le retour de Porsche en prototypes, dans la catégorie LMP2. Elle a dominé sa catégorie en Amérique du Nord et au Mans, et a même battu au classement général des prototypes de la catégorie supérieure.",
+    "info": "Son nom rend hommage à la 550 Spyder des années 1950.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 12,
@@ -4655,7 +4921,11 @@
       "image": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed_2021_(51308222564).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed_2021_(51308222564).jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_RS_Spyder",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_RS_Spyder",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_RS_Spyder",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_RS_Spyder"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -4686,11 +4956,20 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      415,
+      515
+    ],
+    "couple": [
+      380,
+      450
+    ],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1100,
+      1245
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4698,8 +4977,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Depuis la Carrera RSR de 1973, le nom RSR désigne les 911 de course les plus abouties, engagées en endurance dans la catégorie GT. Elles ont remporté leur catégorie au Mans à de très nombreuses reprises. La version de 2017 a même reçu un moteur placé devant l'essieu arrière, une révolution pour une 911.",
+    "info": "La toute première RSR a remporté les 24 Heures de Daytona dès 1973.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 3,
@@ -4723,7 +5002,11 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_RSR,_Tour_Auto_2014_Circuit_de_Dijon_Prenois_12.jpg",
       "moteur": "https://en.wikipedia.org/wiki/Porsche_911_RSR",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_RSR",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_RSR"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_RSR",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_RSR",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_911_RSR",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_911_RSR",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_911_RSR"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -4758,8 +5041,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "La 911 GT3 R est la voiture de course que Porsche vend aux écuries clientes pour la catégorie GT3, très disputée dans le monde entier. On la retrouve aux 24 Heures de Spa et du Nürburgring comme dans de nombreux championnats nationaux.",
+    "info": "Elle a remporté plusieurs fois les 24 Heures du Nürburgring, l'une des courses les plus difficiles au monde.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 20,
@@ -4782,7 +5065,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:24H_Series_2022_Spa_Nr._719.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:24H_Series_2022_Spa_Nr._719.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT3_R",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3_R"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3_R",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT3_R"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -4814,13 +5098,9 @@
     "energie": "Essence",
     "puissance": [],
     "couple": [],
-    "vmax": [
-      310
-    ],
+    "vmax": [],
     "acc": [],
-    "poids": [
-      1870
-    ],
+    "poids": [],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4828,8 +5108,8 @@
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Première berline Porsche, la Panamera a concrétisé le vieux rêve de la 989 : quatre vraies places et des performances de sportive. Sa ligne de coupé allongé a fait débat, mais elle s'est très bien vendue et a ouvert la voie aux modèles hybrides de la marque.",
+    "info": "Comme la Carrera, elle doit son nom à la Carrera Panamericana, course mexicaine des années 1950.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 38,
@@ -4847,8 +5127,6 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q501349",
-      "vmax": "https://www.wikidata.org/wiki/Q501349#P2052",
-      "poids": "https://www.wikidata.org/wiki/Q501349#P2067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q501349",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Panamera/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:14_Porsche_Panamera_Base.jpg",
@@ -4856,7 +5134,8 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Panamera",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Panamera"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -4899,8 +5178,8 @@
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Plus léger et plus élégant que le premier, le Cayenne de deuxième génération a gagné en efficacité et a reçu une version hybride, puis hybride rechargeable. Il a confirmé le rôle du Cayenne comme pilier financier de Porsche.",
+    "info": "En 2020, Porsche a fêté le millionième Cayenne produit.",
     "rar": "com",
     "scoreRarete": {
       "langues": 39,
@@ -4925,7 +5204,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_IMG_6129.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_IMG_6129.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Cayenne"
     },
     "sil": "suv",
     "logo": "",
@@ -4956,20 +5236,22 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      620
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 500,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Première Porsche à porter le nom GT2 RS, la 997 GT2 RS est allégée et poussée à 620 ch. À sa sortie, c'était la Porsche de route la plus puissante jamais produite. Elle a été construite à 500 exemplaires.",
+    "info": "Elle a bouclé la Nordschleife du Nürburgring en 7 min 18 s, un temps de référence à l'époque.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 17,
@@ -4994,7 +5276,10 @@
       "image": "https://commons.wikimedia.org/wiki/File:2010_Porsche_911_GT2_RS_(1)_Mondial_de_l%27automobile_Paris.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2010_Porsche_911_GT2_RS_(1)_Mondial_de_l%27automobile_Paris.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "prod": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
     },
     "sil": "sport",
     "logo": "",
@@ -5027,12 +5312,20 @@
       "concept"
     ],
     "energie": "Hybride",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      129,
+      608
+    ],
+    "couple": [
+      1280
+    ],
     "vmax": [
       345
     ],
-    "acc": [],
+    "acc": [
+      2.5,
+      2.6
+    ],
     "poids": [
       1642
     ],
@@ -5043,8 +5336,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Présenté au Salon de Genève 2010, ce concept de supercar hybride rechargeable a rencontré un tel succès que Porsche a décidé de le produire. La 918 Spyder de série est arrivée en 2013, très fidèle au concept.",
+    "info": "Les nombreuses demandes de clients après le salon ont convaincu la direction de lancer la production.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 36,
@@ -5069,7 +5362,11 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_918",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_918",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_918"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -5099,20 +5396,22 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      500
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 600,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Dernière évolution de la 997 GT3 RS, la 4.0 reçoit un 6 cylindres de 4 litres et 500 ch, dérivé de la course. Produite à 600 exemplaires, c'est l'une des 911 atmosphériques les plus désirables. Elle est vue comme l'aboutissement du moteur Mezger.",
+    "info": "C'est la dernière 911 de route équipée d'un moteur Mezger.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 20,
@@ -5137,7 +5436,10 @@
       "image": "https://commons.wikimedia.org/wiki/File:2006_Porsche_911_997_R-GT_Art_Car_Ice_Race_Car_(80065).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2006_Porsche_911_997_R-GT_Art_Car_Ice_Race_Car_(80065).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "prod": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
     },
     "sil": "sport",
     "logo": "",
@@ -5180,8 +5482,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Septième génération de la 911, la 991 repose sur une plateforme entièrement nouvelle, avec un empattement allongé et beaucoup d'aluminium. Elle a inauguré la direction électrique et, en 2015, les moteurs turbo sur les Carrera. Elle a été produite à plus de 230 000 exemplaires.",
+    "info": "La millionième 911 de l'histoire, sortie en 2017, était une 991.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 22,
@@ -5205,7 +5507,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2013_Porsche_911_Carrera_4S_(991)_(9626546987).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_991",
       "trans": "https://en.wikipedia.org/wiki/Porsche_991",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_991"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_991",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_991"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -5246,8 +5549,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Troisième génération du Boxster, le 981 est plus long, plus large et plus léger grâce à l'aluminium. Son style plus tendu, avec des prises d'air latérales bien marquées, l'a rapproché de la Carrera GT.",
+    "info": "Le Boxster Spyder de cette génération a reçu le 3,8 litres de la 911 Carrera S.",
     "rar": "com",
     "scoreRarete": {
       "langues": 35,
@@ -5272,7 +5575,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:2012_Porsche_Boxster_24V_S-A_2.7.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2012_Porsche_Boxster_24V_S-A_2.7.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster"
     },
     "sil": "sport",
     "logo": "",
@@ -5307,13 +5611,9 @@
     "energie": "Hybride",
     "puissance": [],
     "couple": [],
-    "vmax": [
-      310
-    ],
+    "vmax": [],
     "acc": [],
-    "poids": [
-      1870
-    ],
+    "poids": [],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
@@ -5321,7 +5621,7 @@
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "",
-    "histo": "",
+    "histo": "Présenté au Salon de Paris 2012, ce concept imaginait une Panamera en break de chasse, à motorisation hybride rechargeable. Bien accueilli, il a donné naissance à la Panamera Sport Turismo de série en 2017.",
     "info": "",
     "rar": "com",
     "scoreRarete": {
@@ -5340,8 +5640,6 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q501349",
-      "vmax": "https://www.wikidata.org/wiki/Q501349#P2052",
-      "poids": "https://www.wikidata.org/wiki/Q501349#P2067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q501349",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Panamera/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
@@ -5349,7 +5647,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:Moscow,_Bolshaya_Ordynka_13,_blue_Porsche_Panamera,_July_2025_04.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Moscow,_Bolshaya_Ordynka_13,_blue_Porsche_Panamera,_July_2025_04.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Panamera",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Panamera"
     },
     "sil": "sport",
     "logo": "",
@@ -5392,8 +5691,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Le Cayman de troisième génération profite des progrès du Boxster 981 : plus léger, plus rigide, plus puissant. Il a reçu en 2015 une première version GT4 très affûtée, devenue une référence pour les amateurs de pilotage.",
+    "info": "Le Cayman GT4 reprenait le 3,8 litres de la 911 Carrera S.",
     "rar": "com",
     "scoreRarete": {
       "langues": 30,
@@ -5418,7 +5717,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:2014_Lone_Star_Le_Mans_(15111062869).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2014_Lone_Star_Le_Mans_(15111062869).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayman",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayman"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayman",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Cayman"
     },
     "sil": "sport",
     "logo": "",
@@ -5449,7 +5749,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      560,
+      580
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -5461,8 +5764,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Sommet de la gamme 991, la Turbo S associe un 6 cylindres biturbo, la transmission intégrale et des roues arrière directrices, une nouveauté sur la Turbo. Capable de rouler très vite sur toutes les routes et par tous les temps, elle a été la référence des supercars utilisables au quotidien.",
+    "info": "Les roues arrière directrices tournent dans le sens inverse des roues avant à basse vitesse, pour braquer plus court.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 22,
@@ -5486,7 +5789,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2017_Porsche_911_Turbo_S_SCD_24.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_991",
       "trans": "https://en.wikipedia.org/wiki/Porsche_991",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_991"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_991",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_991",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_991"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -5676,8 +5981,8 @@
     "position": "",
     "trans": "Propulsion, intégrale avec l'électrique",
     "boite": "Boîte séquentielle 7 rapports, à commande hydraulique",
-    "histo": "",
-    "info": "",
+    "histo": "Prototype hybride de la catégorie reine LMP1, la 919 Hybrid associe un petit V4 turbo de 2 litres à deux systèmes de récupération d'énergie. Elle a remporté trois fois de suite les 24 Heures du Mans, en 2015, 2016 et 2017, ainsi que les titres mondiaux d'endurance de ces trois saisons.",
+    "info": "Libérée du règlement, sa version « Evo » a bouclé la Nordschleife en 5 min 19 s en 2018, battant un record vieux de 35 ans.",
     "rar": "leg",
     "scoreRarete": {
       "langues": 17,
@@ -5706,7 +6011,8 @@
       "acc": "https://fr.wikipedia.org/wiki/Porsche_919_Hybrid",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_919_Hybrid",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_919_Hybrid",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_919_Hybrid"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_919_Hybrid",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_919_Hybrid"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -5737,7 +6043,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      385
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -5749,8 +6057,8 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Avec le Cayman GT4, Porsche a appliqué pour la première fois la recette de ses GT à sa petite sportive : moteur 3,8 litres de 385 ch, boîte manuelle, suspensions et aérodynamique de piste. Très équilibré, il a été salué comme l'une des meilleures voitures de pilotage de sa génération.",
+    "info": "Il n'existait qu'en boîte manuelle, un choix très apprécié des puristes.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 30,
@@ -5775,7 +6083,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:DSC_6129_(17651311026).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_6129_(17651311026).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayman",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayman"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayman",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Cayman",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_Cayman"
     },
     "sil": "sport",
     "logo": "",
@@ -5806,7 +6116,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      500,
+      520
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -5818,8 +6131,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Version encore plus radicale de la GT3, la 991 GT3 RS reçoit la carrosserie large de la Turbo, un grand aileron et des ouïes d'aération sur les ailes avant. Son moteur atmosphérique de 4 litres prend des tours comme un moteur de course. C'est une voiture de circuit à peine civilisée pour la route.",
+    "info": "Son toit est en magnésium, pour abaisser le centre de gravité.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 20,
@@ -5844,7 +6157,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_991_GT3_RS_(55553269317).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_991_GT3_RS_(55553269317).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
     },
     "sil": "sport",
     "logo": "",
@@ -5877,15 +6192,11 @@
       "concept"
     ],
     "energie": "Électrique",
-    "puissance": [
-      761
-    ],
+    "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [
-      2295
-    ],
+    "poids": [],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
@@ -5893,8 +6204,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Présenté au Salon de Francfort 2015, le concept Mission E annonçait la première Porsche 100 % électrique : une berline basse et sportive à recharge en 800 volts. Le modèle de série, rebaptisé Taycan, est arrivé quatre ans plus tard en reprenant largement son style.",
+    "info": "Son architecture électrique en 800 volts permet des recharges bien plus rapides que la plupart des voitures électriques de l'époque.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 29,
@@ -5912,14 +6223,13 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q56307011",
-      "puissance": "https://www.wikidata.org/wiki/Q56307011#P2109",
-      "poids": "https://www.wikidata.org/wiki/Q56307011#P2067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56307011",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Mission_E/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:2022_Porsche_Taycan_GTS_Sport_Turismo.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2022_Porsche_Taycan_GTS_Sport_Turismo.jpg",
       "moteur": "https://en.wikipedia.org/wiki/Porsche_Mission_E",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_Mission_E"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_Mission_E",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Mission_E"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -5949,20 +6259,22 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      500
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 991,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Clin d'œil à la 911 R de 1967, cette édition limitée associe le moteur de la GT3 RS à une boîte manuelle et à une carrosserie sans grand aileron. Pensée pour le plaisir de conduire sur route plutôt que pour le chrono, elle a été produite à 991 exemplaires.",
+    "info": "Sa cote a tellement grimpé qu'elle a poussé Porsche à proposer de nouveau une boîte manuelle sur la GT3.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": null,
@@ -5980,7 +6292,10 @@
     "verifie": false,
     "sources": {
       "image": "https://commons.wikimedia.org/wiki/File:Campbell_Olsen_Werner_2019_Bathurst_12_Hour.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Campbell_Olsen_Werner_2019_Bathurst_12_Hour.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Campbell_Olsen_Werner_2019_Bathurst_12_Hour.jpg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_R",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_R",
+      "prod": "https://en.wikipedia.org/wiki/Porsche_911_R"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -6015,8 +6330,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Quatrième génération du Boxster, le 982 reprend le nom 718 en hommage aux barquettes de course des années 1950. Il a surtout fait parler de lui en abandonnant le 6 cylindres pour un 4 cylindres turbo, choix contesté par les puristes. Le 6 cylindres est revenu en 2020 sur les versions GTS 4.0.",
+    "info": "Il est en partie fabriqué à Osnabrück, dans l'usine de l'ancien carrossier Karmann.",
     "rar": "com",
     "scoreRarete": {
       "langues": 7,
@@ -6038,7 +6353,8 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_718_Boxster%2FCayman/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Boxster_S_S-A_2.5_Front.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Boxster_S_S-A_2.5_Front.jpg",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -6079,8 +6395,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Le Cayman de quatrième génération adopte lui aussi le nom 718 et le 4 cylindres turbo, plus coupleux mais moins mélodieux que l'ancien 6 cylindres. Il a reçu ensuite les versions GT4 et GT4 RS, parmi les Porsche les plus appréciées des amateurs de pilotage.",
+    "info": "Le nom 718 rappelle la 718 RSK, barquette victorieuse à la Targa Florio en 1959.",
     "rar": "com",
     "scoreRarete": {
       "langues": 7,
@@ -6102,7 +6418,8 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_718_Boxster%2FCayman/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:17_Porsche_718_Boxster_Base.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:17_Porsche_718_Boxster_Base.jpg",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -6134,13 +6451,9 @@
     "energie": "Essence",
     "puissance": [],
     "couple": [],
-    "vmax": [
-      310
-    ],
+    "vmax": [],
     "acc": [],
-    "poids": [
-      1870
-    ],
+    "poids": [],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6148,8 +6461,8 @@
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "La deuxième Panamera a corrigé le principal reproche fait à la première : son arrière, désormais plus élancé et plus proche de la 911. Elle a reçu une version break, la Sport Turismo, et des motorisations hybrides rechargeables parmi les plus puissantes de la gamme.",
+    "info": "En 2020, une Panamera Turbo S a établi le record du tour du Nürburgring pour une berline de luxe.",
     "rar": "com",
     "scoreRarete": {
       "langues": 38,
@@ -6167,8 +6480,6 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q501349",
-      "vmax": "https://www.wikidata.org/wiki/Q501349#P2052",
-      "poids": "https://www.wikidata.org/wiki/Q501349#P2067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q501349",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Panamera/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
@@ -6176,7 +6487,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:PORSCHE_PANAMERA_FIRST_GENEGRATION_China_(3).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:PORSCHE_PANAMERA_FIRST_GENEGRATION_China_(3).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Panamera",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Panamera"
     },
     "sil": "sport",
     "logo": "",
@@ -6207,7 +6519,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      700
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -6219,8 +6533,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Avec 700 ch, la 991 GT2 RS est la 911 de route la plus puissante jamais produite à son lancement. Propulsion seulement, allégée et dotée d'un aérodynamisme de course, elle s'adresse aux pilotes très expérimentés.",
+    "info": "En 2017, elle est devenue la voiture de série la plus rapide sur la Nordschleife, en 6 min 47 s.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 17,
@@ -6245,7 +6559,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:2019_Porsche_991.2_GT2_RS_at_Lime_Rock,_front_left.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2019_Porsche_991.2_GT2_RS_at_Lime_Rock,_front_left.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
     },
     "sil": "sport",
     "logo": "",
@@ -6288,8 +6604,8 @@
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Le Cayenne de troisième génération est plus léger, plus technologique et reçoit en 2019 une version coupé. Ses motorisations hybrides rechargeables, jusqu'à la Turbo E-Hybrid, en font l'un des SUV les plus puissants du marché. Il reste le modèle qui fait vivre la marque.",
+    "info": "La version coupé reprend une ligne de toit plongeante inspirée de la 911.",
     "rar": "com",
     "scoreRarete": {
       "langues": 39,
@@ -6314,7 +6630,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_Turbo_1000053461.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_Turbo_1000053461.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Cayenne"
     },
     "sil": "suv",
     "logo": "",
@@ -6347,15 +6664,11 @@
       "concept"
     ],
     "energie": "Électrique",
-    "puissance": [
-      761
-    ],
+    "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [
-      2295
-    ],
+    "poids": [],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
@@ -6363,8 +6676,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Présenté au Salon de Genève 2018, ce concept transformait la Mission E en break surélevé, prêt pour les chemins. Il a donné naissance au Taycan Cross Turismo, commercialisé en 2021.",
+    "info": "Ses passages de roues protégés et sa garde au sol rehaussée annonçaient une électrique capable de quitter le bitume.",
     "rar": "com",
     "scoreRarete": {
       "langues": 29,
@@ -6382,8 +6695,6 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q56307011",
-      "puissance": "https://www.wikidata.org/wiki/Q56307011#P2109",
-      "poids": "https://www.wikidata.org/wiki/Q56307011#P2067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56307011",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Taycan/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:2020s_Porsche_Taycan.jpg",
@@ -6391,7 +6702,8 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "moteur": "https://en.wikipedia.org/wiki/Porsche_Taycan",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_Taycan"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_Taycan",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Taycan"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -6434,8 +6746,8 @@
     "position": "",
     "trans": "Propulsion ou intégrale",
     "boite": "Manuelle à 7 rapports ; Manuelle à 6 rapports ; Double embrayage PDK à 7 ou 8 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Huitième génération de la 911, la 992 est plus large, plus technologique et adopte un bandeau lumineux continu à l'arrière. Elle a reçu les plus grandes jantes jamais montées sur une 911 et, en 2024, un premier moteur hybride sur la Carrera GTS.",
+    "info": "C'est la première 911 de série avec des roues de tailles différentes à l'avant et à l'arrière (20 et 21 pouces).",
     "rar": "rare",
     "scoreRarete": {
       "langues": 15,
@@ -6459,7 +6771,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_992_Carrera_S_coupe_IMG_5838.jpg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_992",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_992"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -6499,7 +6812,7 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
+    "histo": "La 99X Electric est la monoplace de Porsche en Formule E, le championnat des voitures électriques. Après des débuts en 2019, l'équipe a remporté sa première course en 2022 au Mexique, puis le titre pilotes 2023-2024 avec Pascal Wehrlein.",
     "info": "",
     "rar": "peu",
     "scoreRarete": {
@@ -6516,7 +6829,9 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Porsche_99X_Electric"
+    },
     "sil": "proto"
   },
   {
@@ -6615,7 +6930,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      650,
+      711
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -6627,8 +6945,8 @@
     "position": "",
     "trans": "Propulsion ou intégrale",
     "boite": "Manuelle à 7 rapports ; Manuelle à 6 rapports ; Double embrayage PDK à 7 ou 8 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "La 992 Turbo S associe un 6 cylindres biturbo de 650 ch, puis plus de 700 ch avec l'hybridation en 2025, à la transmission intégrale. Capable d'abattre le 0 à 100 km/h en moins de 3 secondes, elle reste étonnamment confortable au quotidien.",
+    "info": "Comme toutes les 911 Turbo depuis la 930, elle porte de larges hanches arrière pour accueillir ses gros pneus.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 15,
@@ -6652,7 +6970,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Turbo_S_convertible_Auto_Zuerich_2025_DSC_3268.jpg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_992",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_992"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -6696,8 +7016,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "En 2020, Porsche a dévoilé dans un livre une série d'études de style restées secrètes, dessinées entre 2005 et 2019. On y découvre notamment une 917 modernisée, un petit Spyder minimaliste et un van de service course aux couleurs de la marque.",
+    "info": "Ces études montrent les idées que Porsche explore sans jamais les produire.",
     "rar": "peu",
     "scoreRarete": {
       "langues": null,
@@ -6730,7 +7050,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      510
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -6742,8 +7064,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "La 992 GT3 reçoit une suspension avant à double triangulation venue de la course, une première sur une 911 de route, et un aileron à col de cygne. Son 6 cylindres atmosphérique de 4 litres monte à 9 000 tr/min. Elle reste proposée en boîte manuelle comme en PDK.",
+    "info": "Son moteur est très proche de celui de la 911 GT3 R de course.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 20,
@@ -6768,7 +7090,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:24h_Le_Mans_2025_-_WGI_(34).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:24h_Le_Mans_2025_-_WGI_(34).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
     },
     "sil": "sport",
     "logo": "",
@@ -6813,8 +7137,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Présenté au salon de Munich en 2021, le Mission R imaginait une Porsche de course électrique destinée aux pilotes clients. Sa carrosserie remplace une partie de la fibre de carbone par des fibres naturelles, plus écologiques.",
+    "info": "En mode qualification, ses moteurs électriques dépassent les 1 000 ch.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 6,
@@ -6837,7 +7161,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Mission_R_(10).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Mission_R_(10).jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Mission_R"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -6883,8 +7208,8 @@
     "position": "",
     "trans": "Intégrale",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Première Porsche conçue spécialement pour un jeu vidéo, la Vision Gran Turismo a été dessinée pour Gran Turismo 7. Elle imagine une supercar électrique futuriste qui reprend les codes de la marque : ailes bombées, cockpit en bulle et bandeau lumineux.",
+    "info": "Elle n'existe que sous forme virtuelle et en maquette : on la conduit dans Gran Turismo 7.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 4,
@@ -6908,7 +7233,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Vision_Gran_Turismo_-_Stuttgart_Museum.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Vision_Gran_Turismo"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Vision_Gran_Turismo",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Vision_Gran_Turismo"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -6938,7 +7264,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      500
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -6950,8 +7278,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Le Cayman GT4 RS reçoit le 6 cylindres de 4 litres de la 911 GT3, dont le hurlement juste derrière les oreilles du conducteur est devenu légendaire. Avec 500 ch et un aérodynamisme de course, c'est le Cayman le plus radical jamais construit.",
+    "info": "Ses prises d'air remplacent les vitres arrière de custode et amènent l'air directement au moteur.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 7,
@@ -6973,7 +7301,9 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_718_Boxster%2FCayman/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GT4_RS_SCD24.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GT4_RS_SCD24.jpg",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7082,20 +7412,22 @@
       "tout-terrain"
     ],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      480
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 2500,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "6-cylindres à plat",
     "position": "",
     "trans": "Propulsion ou intégrale",
     "boite": "Manuelle à 7 rapports ; Manuelle à 6 rapports ; Double embrayage PDK à 7 ou 8 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Clin d'œil aux 953 et 959 du Paris-Dakar, la 911 Dakar est surélevée de 5 centimètres, chaussée de pneus tout-terrain et dotée de la transmission intégrale. Une fonction relève encore la caisse pour franchir les obstacles. Elle a été produite à 2 500 exemplaires.",
+    "info": "Elle peut recevoir en option une livrée inspirée de la 953 victorieuse au Dakar en 1984.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 15,
@@ -7119,7 +7451,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_(992,_2022)_(52574988933).jpg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_992",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_992"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7149,20 +7484,22 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      550
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1250,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "6-cylindres à plat",
     "position": "",
     "trans": "Propulsion ou intégrale",
     "boite": "Manuelle à 7 rapports ; Manuelle à 6 rapports ; Double embrayage PDK à 7 ou 8 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "La 911 Sport Classic marie le moteur biturbo de la Turbo à une boîte manuelle et à la seule propulsion, sous une carrosserie inspirée de la Carrera RS 2.7, avec son aileron « queue de canard ». Elle a été produite à 1 250 exemplaires.",
+    "info": "Elle reprend la double bande peinte et les jantes façon Fuchs des 911 des années 1970.",
     "rar": "peu",
     "scoreRarete": {
       "langues": 15,
@@ -7186,7 +7523,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_(992,_2022)_(52573993407).jpg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_992",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_992"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7230,8 +7570,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Prototype hybride conçu pour la catégorie LMDh, la 963 court à la fois en championnat du monde d'endurance et en championnat américain IMSA, avec l'écurie Penske. Elle a notamment remporté les 24 Heures de Daytona en 2024 et 2025.",
+    "info": "Son nom et sa livrée rendent hommage à la 956 et à la 962, qui ont dominé l'endurance dans les années 1980.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 13,
@@ -7255,7 +7595,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Porsche_Penske_Motorsport_Porsche_963_No.5_(DSC03039).jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "poids": "https://en.wikipedia.org/wiki/Porsche_963"
+      "poids": "https://en.wikipedia.org/wiki/Porsche_963",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_963"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -7286,20 +7627,22 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      525
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1963,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "6-cylindres à plat",
     "position": "",
     "trans": "Propulsion ou intégrale",
     "boite": "Manuelle à 7 rapports ; Manuelle à 6 rapports ; Double embrayage PDK à 7 ou 8 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Créée pour les 60 ans de la 911, la S/T associe le moteur atmosphérique de la GT3 RS, une boîte manuelle et une caisse allégée, sans grand aileron. C'est l'une des 911 modernes les plus légères. Elle a été produite à 1 963 exemplaires, en référence à l'année de naissance de la 911.",
+    "info": "Son nom reprend celui des 911 S/T de course de 1970.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 15,
@@ -7321,7 +7664,10 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_992/monthly/20251201/20261130",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_992",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_992"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7346,7 +7692,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      500
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -7358,8 +7706,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Le 718 Spyder RS associe le 6 cylindres de 4 litres et 500 ch de la GT4 RS à une carrosserie de roadster très allégée. Il est vu comme le dernier grand Boxster à moteur thermique avant le passage à l'électrique.",
+    "info": "Sa capote en toile, très légère, se monte et se démonte à la main.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 7,
@@ -7379,7 +7727,9 @@
       "wikidata": "https://www.wikidata.org/wiki/Q25383565",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q25383565",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_718_Boxster%2FCayman/monthly/20251201/20261130",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7406,13 +7756,9 @@
     "energie": "Hybride",
     "puissance": [],
     "couple": [],
-    "vmax": [
-      310
-    ],
+    "vmax": [],
     "acc": [],
-    "poids": [
-      1870
-    ],
+    "poids": [],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -7420,8 +7766,8 @@
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "La troisième Panamera inaugure une suspension active capable de soulever chaque roue indépendamment, pour gommer le roulis et le tangage. Elle mise sur des motorisations hybrides rechargeables plus puissantes et plus sobres.",
+    "info": "Sa suspension peut même relever la caisse pour faciliter l'entrée à bord.",
     "rar": "com",
     "scoreRarete": {
       "langues": 38,
@@ -7439,8 +7785,6 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q501349",
-      "vmax": "https://www.wikidata.org/wiki/Q501349#P2052",
-      "poids": "https://www.wikidata.org/wiki/Q501349#P2067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q501349",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Panamera/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
@@ -7448,7 +7792,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:Moscow,_Porsche_Panamera,_Aug_2025_02.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Moscow,_Porsche_Panamera,_Aug_2025_02.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Panamera",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Panamera"
     },
     "sil": "sport",
     "logo": "",
@@ -7493,8 +7838,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Dévoilé en 2023 pour les 75 ans de Porsche, le Vision 357 rend hommage à la 356, première voiture de la marque. Ce coupé reprend les formes douces de son ancêtre sur une base mécanique moderne de 718 Cayman.",
+    "info": "Son nom est un clin d'œil au chiffre suivant 356.",
     "rar": "peu",
     "scoreRarete": {
       "langues": null,
@@ -7542,7 +7887,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": 0,
+    "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
     "moteur": "Électrique",
@@ -7616,8 +7961,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Le Macan est le premier SUV de Porsche à passer entièrement à l'électrique, en 2024. Il repose sur une nouvelle plateforme électrique en 800 volts partagée avec Audi, et vise une autonomie de plus de 600 km.",
+    "info": "Comme les électriques Porsche suivantes, il remplace l'écusson entre ses feux arrière par le nom Porsche illuminé.",
     "rar": "com",
     "scoreRarete": {
       "langues": 1,
@@ -7636,7 +7981,8 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q128285777",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q128285777",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Macan/monthly/20251201/20261130"
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Macan/monthly/20251201/20261130",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Macan"
     },
     "sil": "suv"
   },
@@ -7654,15 +8000,11 @@
     "course": "",
     "etiq": [],
     "energie": "Électrique",
-    "puissance": [
-      761
-    ],
+    "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [
-      2295
-    ],
+    "poids": [],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -7670,8 +8012,8 @@
     "position": "",
     "trans": "Intégrale, Propulsion",
     "boite": "Automatique à 2 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Version la plus extrême du Taycan, la Turbo GT dépasse les 1 000 ch en pointe et perd du poids grâce à de nombreuses pièces en carbone. Avec le pack Weissach, elle supprime la banquette arrière et ajoute un aileron fixe.",
+    "info": "En 2024, elle a établi un record du tour du Nürburgring pour une voiture électrique de série.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 29,
@@ -7689,8 +8031,6 @@
     "verifie": false,
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q56307011",
-      "puissance": "https://www.wikidata.org/wiki/Q56307011#P2109",
-      "poids": "https://www.wikidata.org/wiki/Q56307011#P2067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56307011",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Taycan/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
@@ -7699,7 +8039,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_9J1.2_Taycan_Turbo_GT_Purple_Sky_Metallic_(5).jpg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_Taycan"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Taycan"
     },
     "sil": "sport",
     "logo": "",
@@ -7730,7 +8071,9 @@
     "course": "",
     "etiq": [],
     "energie": "Électrique",
-    "puissance": [],
+    "puissance": [
+      1156
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -7742,8 +8085,8 @@
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Dévoilé en novembre 2025, le Cayenne Electric est le premier Cayenne 100 % électrique, vendu aux côtés des versions thermiques et hybrides. Sa version Turbo atteint 1 156 ch, ce qui en fait la Porsche de série la plus puissante de l'histoire, et abat le 0 à 100 km/h en 2,5 secondes.",
+    "info": "C'est la première Porsche à pouvoir se recharger sans câble, par induction.",
     "rar": "com",
     "scoreRarete": {
       "langues": 39,
@@ -7768,7 +8111,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:PORSCHE_CAYENNE_FIRST_GENERATION_China.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:PORSCHE_CAYENNE_FIRST_GENERATION_China.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
-      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+      "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Cayenne",
+      "puissance": "https://newsroom.porsche.com/en_AU/2025/products/porsche-cayenne-electric-technological-milestone-41140.html"
     },
     "sil": "suv",
     "logo": "",
@@ -7813,8 +8158,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Présenté à New York en octobre 2026, le Mission S annonce une nouvelle supercar Porsche à moteur central, placée au-dessus de la 911. Ce concept montre aussi la nouvelle identité de style de la marque, sans dévoiler encore sa motorisation.",
+    "info": "Ses jantes s'inspirent du célèbre dessin « en cadran de téléphone » de la 928, et son arrière évoque le ventilateur de la 917.",
     "rar": "rare",
     "scoreRarete": {
       "langues": null,
