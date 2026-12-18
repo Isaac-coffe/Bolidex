@@ -62,21 +62,21 @@
 | A110 GT4 | rare | peu commune | Version 2+2 méconnue, mais rare. |
 | A110 R | commune | peu commune | Version extrême de l'A110, petite série. |
 | A110 Rally | rare | peu commune | Version rallye client récente, palmarès modeste. |
-| A220 | rare | peu commune | Programme V8 sans grand succès. |
+| A220 | ultra rare | peu commune | Programme V8 sans grand succès. |
 | A310 | peu commune | commune | Modèle de série 4 cylindres sans palmarès marquant. |
 | A310 V6 Groupe 4 | ultra rare | rare | Championne de France des rallyes 1977, mais pas de titre mondial. |
 | A310 V6 | commune | commune | Alpine la plus produite de son époque (plus de 9 000). |
 | A424 | ultra rare | ultra rare | Hypercar du Mans, victoire en championnat du monde à Fuji en 2025. |
 | A442 | ultra rare | légendaire | Seule victoire d'Alpine au classement général du Mans (1978). |
-| A443 | ultra rare | ultra rare | Exemplaire unique, la plus rapide au Mans 1978. |
+| A443 | légendaire | ultra rare | Exemplaire unique, la plus rapide au Mans 1978. |
 | A480 | rare | rare | 3e des 24 Heures du Mans 2021. |
-| A500 | rare | peu commune | Voiture d'essai F1 qui n'a jamais couru. |
+| A500 | légendaire | peu commune | Voiture d'essai F1 qui n'a jamais couru. |
 | A521 | ultra rare | ultra rare | Victoire en F1 au Grand Prix de Hongrie 2021. |
 | A610 | peu commune | peu commune | Seulement 818 exemplaires, dernière Alpine du XXe siècle. |
 | Alpenglow | rare | peu commune | Concept récent à hydrogène. |
 | GTA Le Mans | commune | rare | Série limitée à 325 exemplaires. |
 | Willys Interlagos | commune | peu commune | Curiosité brésilienne sous licence, 822 exemplaires. |
-| M64 | rare | rare | Prototype du Mans, victoire de classe en 1964. |
+| M64 | ultra rare | rare | Prototype du Mans, victoire de classe en 1964. |
 | Vision Gran Turismo | peu commune | commune | Voiture surtout virtuelle (jeu vidéo). |
 | Boxster Concept | rare | peu commune | Concept qui a annoncé le Boxster. |
 | Cayman GT4 (981) | peu commune | rare | Premier Cayman GT4, très apprécié. |
@@ -100,35 +100,35 @@
 Production inconnue et article partagé : l'algorithme a peu d'informations sur ces cartes.
 
 - 911 SC Safari : rare (score 52.3)
-- 944 : commune (score 28.3)
-- 959 Paris-Dakar : ultra rare (score 58.0)
+- 944 : commune (score 27.8)
+- 959 Paris-Dakar : ultra rare (score 57.5)
 - 911 (964) : peu commune (score 30.8)
 - 911 GT1 : légendaire (score 61.7)
 - Boxster (986) : commune (score 21.5)
 - 911 GT1 Strassenversion : ultra rare (score 57.1)
 - 911 (996) : commune (score 24.3)
 - 911 GT2 (996) : peu commune (score 36.6)
-- Boxster (987) : commune (score 20.3)
-- Cayman (987) : commune (score 21.1)
+- Boxster (987) : commune (score 20.2)
+- Cayman (987) : commune (score 21.0)
 - 911 GT3 R : rare (score 47.1)
-- Panamera (970) : peu commune (score 32.1)
+- Panamera (970) : peu commune (score 32.7)
 - Cayenne (2e génération) : commune (score 24.2)
 - 918 Spyder Concept : rare (score 42.0)
-- 911 (991) : commune (score 26.5)
-- Boxster (981) : commune (score 20.4)
-- Cayman (981) : commune (score 22.0)
-- 911 Turbo S (991) : peu commune (score 34.7)
+- 911 (991) : commune (score 27.1)
+- Boxster (981) : commune (score 20.6)
+- Cayman (981) : commune (score 22.1)
+- 911 Turbo S (991) : peu commune (score 34.6)
 - Mission E : peu commune (score 34.1)
-- 718 Boxster (982) : commune (score 13.3)
-- 718 Cayman (982) : commune (score 13.8)
-- Panamera (971) : peu commune (score 33.7)
+- 718 Boxster (982) : commune (score 13.6)
+- 718 Cayman (982) : commune (score 14.2)
+- Panamera (971) : peu commune (score 34.0)
 - Cayenne (3e génération) : commune (score 24.2)
-- 911 (992) : commune (score 18.7)
+- 911 (992) : commune (score 19.3)
 - Taycan : commune (score 21.5)
-- 911 Turbo S (992) : peu commune (score 29.7)
+- 911 Turbo S (992) : peu commune (score 29.6)
 - 911 GT3 (992) : peu commune (score 34.9)
 - Panamera (3e génération) : commune (score 27.1)
 - Macan électrique : commune (score 14.3)
 - Cayenne Electric : commune (score 24.2)
-- A210 : rare (score 42.4)
-- A110 : commune (score 18.5)
+- A210 : rare (score 44.2)
+- A110 : commune (score 18.4)

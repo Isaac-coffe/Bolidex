@@ -9174,7 +9174,7 @@
       "langues": 11,
       "vuesAn": 32332,
       "vues12m": 6877,
-      "score": 34.5,
+      "score": 34.4,
       "detail": "production connue, article propre"
     },
     "wiki_fr": "Alpine A106",
@@ -9246,7 +9246,7 @@
       "langues": 12,
       "vuesAn": 40883,
       "vues12m": 7318,
-      "score": 30.2,
+      "score": 30.1,
       "detail": "production connue, article propre"
     },
     "wiki_fr": "Alpine A108",
@@ -9294,11 +9294,19 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      40,
+      70
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      135,
+      160
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      600
+    ],
     "prod": 822,
     "prodApprox": false,
     "prodTxt": "",
@@ -9329,7 +9337,10 @@
       "trans": "https://fr.wikipedia.org/wiki/Willys_Interlagos",
       "boite": "https://fr.wikipedia.org/wiki/Willys_Interlagos",
       "histo": "https://fr.wikipedia.org/wiki/Willys_Interlagos",
-      "prod": "stationhaxo.fr"
+      "prod": "stationhaxo.fr",
+      "puissance": "https://www.gazetadopovo.com.br/automoveis/a-historia-do-interlagos-ao8ip68tkv3pv6zmo0my8vz2m/",
+      "vmax": "https://autoentusiastas.com.br/2014/08/joias-raras/",
+      "poids": "https://jkcarros.com.br/?p=6924"
     },
     "rar_algo": "com",
     "histo": "Au Brésil, Willys-Overland a fabriqué sous licence l'Alpine A108 sous le nom d'Interlagos, du nom du circuit de São Paulo. Proposée en coupé, cabriolet et Berlinette, elle a été la première sportive produite en série au Brésil, avec 822 exemplaires de 1962 à 1966.",
@@ -9380,7 +9391,7 @@
       "langues": 21,
       "vuesAn": 310814,
       "vues12m": 113341,
-      "score": 35.0,
+      "score": 34.3,
       "detail": "production connue, article partagé par 3 cartes"
     },
     "wiki_fr": "Alpine A110 (1961)",
@@ -9446,11 +9457,10 @@
       6.3
     ],
     "poids": [
-      710,
-      750
+      600
     ],
-    "prod": null,
-    "prodApprox": false,
+    "prod": 278,
+    "prodApprox": true,
     "prodTxt": "",
     "moteur": "4 en línea atmosférico de",
     "position": "Arrière",
@@ -9461,8 +9471,8 @@
       "langues": 21,
       "vuesAn": 310814,
       "vues12m": 113341,
-      "score": 41.3,
-      "detail": "production estimée (version spéciale), article partagé par 3 cartes"
+      "score": 46.9,
+      "detail": "production connue, article partagé par 3 cartes"
     },
     "wiki_fr": "Alpine A110 (1961)",
     "wiki_en": "Alpine A110",
@@ -9490,9 +9500,10 @@
       "boite": "https://en.wikipedia.org/wiki/Alpine_A110",
       "puissance": "https://de.wikipedia.org/wiki/Alpine_A110",
       "couple": "https://de.wikipedia.org/wiki/Alpine_A110",
-      "poids": "https://de.wikipedia.org/wiki/Alpine_A110",
+      "poids": "https://www.zwischengas.com/en/facsimile/null/86a9eb07-c1ca-4b24-af10-a70816ed78ac",
       "vmax": "https://de.wikipedia.org/wiki/Alpine_A110",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A110_(1961)"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A110_(1961)",
+      "prod": "https://www.largus.fr/actualite-automobile/une-rare-alpine-a110-a-4-places-est-a-vendre-30027593.html"
     },
     "image_a_verifier": true,
     "image_choix": "auto",
@@ -9534,7 +9545,7 @@
     "poids": [
       680
     ],
-    "prod": null,
+    "prod": 3,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
@@ -9546,8 +9557,8 @@
       "langues": 5,
       "vuesAn": 18568,
       "vues12m": 502,
-      "score": 43.7,
-      "detail": "production estimée (type), article partagé par 2 cartes"
+      "score": 54.6,
+      "detail": "production connue, article partagé par 2 cartes"
     },
     "wiki_fr": "Alpine M64",
     "wiki_en": "Alpine M64",
@@ -9563,7 +9574,8 @@
       "puissance": "ixocollections.com",
       "poids": "https://de.wikipedia.org/wiki/Alpine_A210",
       "vmax": "https://de.wikipedia.org/wiki/Alpine_A210",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_M64"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_M64",
+      "prod": "https://www.sportscarmarket.com/profile/1964-alpine-m64"
     },
     "logo_texte": "images/logos/alpine-texte.png",
     "credit_logo_texte": {
@@ -9571,7 +9583,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png"
     },
-    "rar_algo": "rare",
+    "rar_algo": "ultra",
     "histo": "Avec la M64, dessinée avec l'aide d'ingénieurs de Lotus, Alpine se lance dans l'endurance. Ce petit prototype à moteur Renault Gordini de 1,1 litre vise les catégories des petites cylindrées et l'indice de performance au Mans. En 1964, une M64 remporte sa classe et l'indice de performance aux 24 Heures du Mans.",
     "info": "L'indice de performance récompense la voiture qui dépasse le plus l'objectif de distance fixé selon sa cylindrée : un terrain de jeu idéal pour les petites Alpine."
   },
@@ -9590,15 +9602,16 @@
     "etiq": [],
     "energie": "Essence",
     "puissance": [
-      115
+      135,
+      160
     ],
     "couple": [],
     "vmax": [
-      290
+      270
     ],
     "acc": [],
     "poids": [
-      680
+      670
     ],
     "prod": null,
     "prodApprox": false,
@@ -9612,7 +9625,7 @@
       "langues": 5,
       "vuesAn": 18568,
       "vues12m": 3126,
-      "score": 42.4,
+      "score": 44.2,
       "detail": "production estimée (type), article partagé par 2 cartes"
     },
     "wiki_fr": "Alpine A210",
@@ -9629,9 +9642,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Alpine_A210",
       "trans": "https://fr.wikipedia.org/wiki/Alpine_A210",
       "boite": "https://fr.wikipedia.org/wiki/Alpine_A210",
-      "puissance": "https://de.wikipedia.org/wiki/Alpine_A210",
-      "poids": "https://de.wikipedia.org/wiki/Alpine_A210",
-      "vmax": "https://de.wikipedia.org/wiki/Alpine_A210",
+      "puissance": "https://www.caradisiac.com/Miniature-1-43eme-ALPINE-A210-prototype-30946.htm",
+      "poids": "https://en.wikipedia.org/wiki/Alpine_A210",
+      "vmax": "https://en.wikipedia.org/wiki/Alpine_A210",
       "histo": "https://fr.wikipedia.org/wiki/Alpine_A210"
     },
     "logo_texte": "images/logos/alpine-texte.png",
@@ -9658,12 +9671,15 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      310,
+      350
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 8,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "Renault Gordini (V8)",
@@ -9675,8 +9691,8 @@
       "langues": 3,
       "vuesAn": 6130,
       "vues12m": 2810,
-      "score": 43.7,
-      "detail": "production estimée (type), article propre"
+      "score": 57.9,
+      "detail": "production connue, article propre"
     },
     "wiki_fr": "Alpine A220",
     "wiki_en": "Alpine A220",
@@ -9692,9 +9708,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Alpine_A220",
       "trans": "https://fr.wikipedia.org/wiki/Alpine_A220",
       "boite": "https://fr.wikipedia.org/wiki/Alpine_A220",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A220"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A220",
+      "puissance": "https://collectorscarworld.com/?p=262065",
+      "prod": "https://www.ultimatecarpage.com/sn/2058/Alpine-A220.html"
     },
-    "rar_algo": "rare",
+    "rar_algo": "ultra",
     "histo": "Pour viser la victoire au classement général, Alpine et Gordini conçoivent l'A220, avec un V8 de 3 litres. Elle se révèle hélas peu fiable et peu compétitive face à Porsche et Ford. Le programme s'arrête en 1969, et Alpine reviendra au Mans dix ans plus tard avec Renault.",
     "info": "C'est la seule Alpine de course de son époque à moteur V8."
   },
@@ -9742,7 +9760,7 @@
       "langues": 21,
       "vuesAn": 310814,
       "vues12m": 113341,
-      "score": 54.7,
+      "score": 54.6,
       "detail": "production estimée (type), article partagé par 3 cartes"
     },
     "wiki_fr": "Alpine A110 (1961)",
@@ -9856,11 +9874,15 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      285
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      720
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -9873,7 +9895,7 @@
       "langues": 4,
       "vuesAn": 6044,
       "vues12m": 686,
-      "score": 43.7,
+      "score": 46.6,
       "detail": "production estimée (type), article propre"
     },
     "wiki_fr": "Alpine A441",
@@ -9887,7 +9909,9 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3613031",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, ja",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alpine_A441/monthly/20251201/20261130",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A441"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A441",
+      "puissance": "https://www.supercars.net/blog/1978-alpine-a442",
+      "poids": "https://www.conceptcarz.com/s32543/alpine-a441c.aspx"
     },
     "rar_algo": "rare",
     "histo": "Barquette de course légère à moteur V6 Renault-Gordini de 2 litres, l'A441 marque l'arrivée sérieuse de Renault en endurance. En 1974, elle remporte toutes les courses du championnat d'Europe des voitures de sport 2 litres, et Alain Serpaggi devient champion devant ses équipiers. Ce V6 deviendra ensuite, turbocompressé, l'arme de l'A442 au Mans.",
@@ -9911,9 +9935,14 @@
       500
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      360
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      685,
+      715
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -9926,7 +9955,7 @@
       "langues": 7,
       "vuesAn": 32516,
       "vues12m": 173,
-      "score": 55.2,
+      "score": 55.4,
       "detail": "production estimée (type), article partagé par 2 cartes"
     },
     "wiki_fr": "Renault-Alpine A442",
@@ -9941,7 +9970,9 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, ja, sv, hu",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Alpine_A442/monthly/20251201/20261130",
       "histo": "https://fr.wikipedia.org/wiki/Renault-Alpine_A442",
-      "puissance": "Wikipédia (24 Heures du Mans 1978)"
+      "puissance": "Wikipédia (24 Heures du Mans 1978)",
+      "vmax": "https://theoriginals.renault.com/en/alpine-a-442-b",
+      "poids": "https://www.artcurial.com/en/sales/6445/lots/80-a"
     },
     "logo_initiales": "images/logos/alpine-initiales.svg",
     "logo_texte": "images/logos/alpine-texte.svg",
@@ -9968,12 +9999,14 @@
     "course": "Formule 1",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      500
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
@@ -9985,8 +10018,8 @@
       "langues": 5,
       "vuesAn": 2546,
       "vues12m": 878,
-      "score": 43.1,
-      "detail": "production estimée (type), article propre"
+      "score": 63.5,
+      "detail": "production connue, article propre"
     },
     "wiki_fr": "Alpine A500",
     "wiki_en": "Alpine A500",
@@ -9999,9 +10032,11 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q104015892",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, it, ja, pt, pl",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alpine_A500/monthly/20251201/20261130",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A500"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A500",
+      "puissance": "https://formula143.org/2020/04/25/1976-alpine-a500/",
+      "prod": "https://www.unracedf1.com/?p=6711"
     },
-    "rar_algo": "rare",
+    "rar_algo": "leg",
     "histo": "Méconnue, l'A500 est la voiture d'essai construite à Dieppe pour préparer l'arrivée de Renault en Formule 1. Elle a servi à mettre au point le moteur turbo de 1,5 litre, une idée alors jugée folle. Elle n'a jamais couru, mais elle a ouvert la voie à la Renault RS01, première F1 turbo de l'histoire.",
     "info": "Le turbo, moqué à ses débuts en F1 sous le surnom de « théière jaune », est ensuite devenu la règle pour tous les moteurs."
   },
@@ -10045,7 +10080,7 @@
       "langues": 13,
       "vuesAn": 153442,
       "vues12m": 35859,
-      "score": 23.8,
+      "score": 23.1,
       "detail": "production connue, article partagé par 3 cartes"
     },
     "wiki_fr": "Alpine A310",
@@ -10094,11 +10129,17 @@
     "course": "Rallye",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      180,
+      200
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1030,
+      1060
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -10128,7 +10169,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Alpine_A310",
       "trans": "https://fr.wikipedia.org/wiki/Alpine_A310",
       "boite": "https://fr.wikipedia.org/wiki/Alpine_A310",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A310"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A310",
+      "puissance": "https://sportauto-heritage.fr/voitures-iconiques/lancia-stratos-group-iv/",
+      "poids": "https://sportauto-heritage.fr/voitures-iconiques/lancia-stratos-group-iv/"
     },
     "logo_initiales": "images/logos/alpine-initiales.svg",
     "logo_texte": "images/logos/alpine-texte.svg",
@@ -10138,7 +10181,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:2021_Renault_Group_logo.svg"
     },
     "rar_algo": "ultra",
-    "histo": "Préparée pour le rallye en Groupe 4, l'A310 V6 a pris la suite de la Berlinette sur les routes françaises. Avec Guy Fréquelin, elle remporte le championnat de France des rallyes 1977. Plus lourde et plus puissante que l'A110, elle n'a pourtant jamais connu sa gloire mondiale.",
+    "histo": "Préparée pour le rallye en Groupe 4, et en Groupe 5 pour les épreuves françaises, l'A310 V6 a pris la suite de la Berlinette sur les routes. Avec Guy Fréquelin, elle remporte le championnat de France des rallyes 1977. Plus lourde et plus puissante que l'A110, elle n'a pourtant jamais connu sa gloire mondiale.",
     "info": "Le titre de 1977 a été remporté avec la version V6, alors que la Berlinette avait dominé les rallyes quelques années plus tôt."
   },
   {
@@ -10164,7 +10207,7 @@
     ],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
@@ -10176,8 +10219,8 @@
       "langues": 7,
       "vuesAn": 32516,
       "vues12m": 98,
-      "score": 55.8,
-      "detail": "production estimée (type), article partagé par 2 cartes"
+      "score": 70.3,
+      "detail": "production connue, article partagé par 2 cartes"
     },
     "wiki_fr": "Alpine A443",
     "wiki_en": "Alpine A443",
@@ -10192,7 +10235,8 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Alpine_A443/monthly/20251201/20261130",
       "histo": "https://fr.wikipedia.org/wiki/Alpine_A443",
       "puissance": "Wikipédia (24 Heures du Mans 1978)",
-      "vmax": "Wikipédia (24 Heures du Mans 1978)"
+      "vmax": "Wikipédia (24 Heures du Mans 1978)",
+      "prod": "https://www.ultimatecarpage.com/car/2298/Renault-Alpine-A443.html"
     },
     "logo_initiales": "images/logos/alpine-initiales.svg",
     "logo_texte": "images/logos/alpine-texte.svg",
@@ -10201,7 +10245,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:2021_Renault_Group_logo.svg"
     },
-    "rar_algo": "ultra",
+    "rar_algo": "leg",
     "histo": "Dernière évolution de la lignée, l'A443 reçoit un V6 turbo porté à 2,1 litres et environ 520 ch, dans un châssis allongé et élargi. Au Mans 1978, elle est la voiture la plus rapide et mène la course pendant douze heures, avant d'abandonner sur casse. Elle laisse alors la victoire à l'A442B de la même équipe.",
     "info": "Dans la ligne droite des Hunaudières, l'A443 était chronométrée à environ 360 km/h, plus vite que les Porsche."
   },
@@ -10248,7 +10292,7 @@
       "langues": 10,
       "vuesAn": 46303,
       "vues12m": 18476,
-      "score": 19.4,
+      "score": 19.3,
       "detail": "production connue, article partagé par 2 cartes"
     },
     "wiki_fr": "Alpine GTA",
@@ -10457,7 +10501,9 @@
       "concept"
     ],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      400
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -10487,7 +10533,7 @@
     "liste": "alpine",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3425012",
-      "poids": "https://www.wikidata.org/wiki/Q3425012#P2067",
+      "poids": "https://wikiwand.com/en/Alpine_A110-50",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3425012",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, nl, sv, uk",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Renault_Alpine_A110-50/monthly/20251201/20261130",
@@ -10495,7 +10541,8 @@
       "position": "https://en.wikipedia.org/wiki/Renault_Alpine_A110-50",
       "trans": "https://en.wikipedia.org/wiki/Renault_Alpine_A110-50",
       "boite": "https://en.wikipedia.org/wiki/Renault_Alpine_A110-50",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A110-50"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A110-50",
+      "puissance": "https://www.caradisiac.com/Officielle-cette-fois-ci-Alpine-Renault-A110-50-78690.htm"
     },
     "logo_initiales": "images/logos/alpine-initiales.svg",
     "logo_texte": "images/logos/alpine-texte.svg",
@@ -10525,11 +10572,17 @@
       "fiction"
     ],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      450
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      320
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      900
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
@@ -10552,7 +10605,10 @@
     "histo": "Créée pour le jeu vidéo Gran Turismo 6, l'Alpine Vision Gran Turismo imagine une Alpine de course du futur, inspirée des prototypes du Mans. Une maquette à taille réelle a été construite pour être exposée. Elle a permis à Alpine de reconquérir un jeune public, avant même le retour de la marque sur la route.",
     "info": "Comme d'autres « Vision GT », elle n'existe vraiment que dans le jeu, où chacun peut la piloter.",
     "sources": {
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_Vision_Gran_Turismo"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_Vision_Gran_Turismo",
+      "puissance": "https://www.gran-turismo.com/au/news/00_8464176.html",
+      "vmax": "https://www.gran-turismo.com/au/news/00_8464176.html",
+      "poids": "https://www.gran-turismo.com/au/news/00_8464176.html"
     }
   },
   {
@@ -10574,7 +10630,9 @@
     "puissance": [],
     "couple": [],
     "vmax": [],
-    "acc": [],
+    "acc": [
+      4.5
+    ],
     "poids": [],
     "prod": null,
     "prodApprox": false,
@@ -10605,7 +10663,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Alpine_Vision",
       "trans": "https://fr.wikipedia.org/wiki/Alpine_Vision",
       "boite": "https://fr.wikipedia.org/wiki/Alpine_Vision",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_Vision"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_Vision",
+      "acc": "https://www.caradisiac.com/alpine-vision-toutes-les-photos-officielles-106813.htm"
     },
     "logo_texte": "images/logos/alpine-texte.png",
     "credit_logo_texte": {
@@ -10631,7 +10690,9 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      550
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -10650,7 +10711,7 @@
       "langues": 5,
       "vuesAn": 11192,
       "vues12m": 450,
-      "score": 40.7,
+      "score": 44.1,
       "detail": "production estimée (type), article propre"
     },
     "wiki_fr": "Alpine A460",
@@ -10661,13 +10722,14 @@
     "liste": "alpine",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q20199426",
-      "poids": "https://www.wikidata.org/wiki/Q20199426#P2067",
+      "poids": "https://www.autonocion.com/alpine-a460-la-bestia-con-motor-motor-vk45-que-dara-que-hablar-este-ano-en-el-wec/",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q20199426",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, ja, ru",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alpine_A460/monthly/20251201/20261130",
       "moteur": "https://fr.wikipedia.org/wiki/Alpine_A460",
       "boite": "https://fr.wikipedia.org/wiki/Alpine_A460",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A460"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A460",
+      "puissance": "https://www.racecar.com/news/78848/motorsport/two-alpine-a460-prototypes-hunting-for-success-in-2016-fia-wec8207"
     },
     "logo_initiales": "images/logos/alpine-initiales.svg",
     "logo_texte": "images/logos/alpine-texte.svg",
@@ -10721,7 +10783,7 @@
       "langues": 17,
       "vuesAn": 269787,
       "vues12m": 30009,
-      "score": 18.5,
+      "score": 18.4,
       "detail": "production estimée (série), article partagé par 3 cartes"
     },
     "wiki_fr": "Alpine A110 (2017)",
@@ -10769,12 +10831,15 @@
     "course": "Rallye",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      320,
+      330
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [
-      1103
+      1100
     ],
     "prod": null,
     "prodApprox": false,
@@ -10788,7 +10853,7 @@
       "langues": 17,
       "vuesAn": 269787,
       "vues12m": 30009,
-      "score": 50.7,
+      "score": 43.6,
       "detail": "production estimée (type), article partagé par 3 cartes"
     },
     "wiki_fr": "Alpine A110 (2017)",
@@ -10799,7 +10864,7 @@
     "liste": "alpine",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q24936559",
-      "poids": "https://www.wikidata.org/wiki/Q24936559#P2067",
+      "poids": "https://cdn.group.renault.com/alp/uk/pdf/competitions/Alpine-A110-Rally_MY24_EN.pdf.asset.pdf/56e131a986.pdf",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q24936559",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, ja, nl, pl, sv, ko, cs, uk, fi, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alpine_A110_%282017%29/monthly/20251201/20261130",
@@ -10807,7 +10872,8 @@
       "trans": "https://fr.wikipedia.org/wiki/Alpine_A110_(2017)",
       "boite": "https://fr.wikipedia.org/wiki/Alpine_A110_(2017)",
       "position": "https://en.wikipedia.org/wiki/Alpine_A110_(2017)",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A110_(2017)"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A110_(2017)",
+      "puissance": "https://cdn.group.renault.com/alp/uk/pdf/competitions/Alpine-A110-Rally_MY24_EN.pdf.asset.pdf/56e131a986.pdf"
     },
     "logo_texte": "images/logos/alpine-texte.png",
     "credit_logo_texte": {
@@ -10833,12 +10899,14 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      625
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [
-      833
+      900
     ],
     "prod": null,
     "prodApprox": false,
@@ -10852,7 +10920,7 @@
       "langues": 7,
       "vuesAn": 28296,
       "vues12m": 489,
-      "score": 43.6,
+      "score": 49.2,
       "detail": "production estimée (type), article propre"
     },
     "wiki_fr": "Alpine A480",
@@ -10863,11 +10931,12 @@
     "liste": "alpine",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q54917772",
-      "poids": "https://www.wikidata.org/wiki/Q54917772#P2067",
+      "poids": "https://www.gtplanet.net/alpine-reveals-a480-lm24-20210316/",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q54917772",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, fi",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alpine_A480/monthly/20251201/20261130",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A480"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A480",
+      "puissance": "https://www.gtplanet.net/alpine-reveals-a480-lm24-20210316/"
     },
     "logo_initiales": "images/logos/alpine-initiales.svg",
     "logo_texte": "images/logos/alpine-texte.svg",
@@ -10895,12 +10964,14 @@
     "etiq": [],
     "energie": "Essence",
     "puissance": [
-      963
+      950
     ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      752
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -10913,7 +10984,7 @@
       "langues": 12,
       "vuesAn": 30490,
       "vues12m": 2837,
-      "score": 56.2,
+      "score": 56.5,
       "detail": "production estimée (type), article propre"
     },
     "wiki_fr": "Alpine A521",
@@ -10929,8 +11000,9 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alpine_A521/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Alpine_F1_Team_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_F1_Team_Logo.svg",
-      "puissance": "https://en.wikipedia.org/wiki/Alpine_A521",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A521"
+      "puissance": "https://www.motorbox.com/auto/sport/f1/news/alpine-a521-scheda-tecnica",
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_A521",
+      "poids": "https://www.motorbox.com/auto/sport/f1/news/alpine-a521-scheda-tecnica"
     },
     "logo": "images/logos/alpine.svg",
     "credit_logo": {
@@ -10958,9 +11030,14 @@
       "concept"
     ],
     "energie": "Hydrogène",
-    "puissance": [],
+    "puissance": [
+      340,
+      740
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      330
+    ],
     "acc": [],
     "poids": [],
     "prod": 1,
@@ -10993,7 +11070,9 @@
       "moteur": "https://en.wikipedia.org/wiki/Alpine_Alpenglow",
       "position": "https://en.wikipedia.org/wiki/Alpine_Alpenglow",
       "trans": "https://en.wikipedia.org/wiki/Alpine_Alpenglow",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_Alpenglow"
+      "histo": "https://fr.wikipedia.org/wiki/Alpine_Alpenglow",
+      "puissance": "https://www.largus.fr/actualite-automobile/alpine-alpenglow-un-v6-de-740-ch-pour-le-prototype-a-hydrogene-30036742.html",
+      "vmax": "https://fr.motor1.com/news/737237/alpine-presente-alpenglow-hy6-hydrogene/"
     },
     "logo_texte": "images/logos/alpine-texte.png",
     "credit_logo_texte": {
@@ -11044,7 +11123,7 @@
       "langues": 17,
       "vuesAn": 269787,
       "vues12m": 30009,
-      "score": 26.2,
+      "score": 26.5,
       "detail": "production estimée (version spéciale), article partagé par 3 cartes"
     },
     "wiki_fr": "Alpine A110 (2017)",
@@ -11125,7 +11204,7 @@
       "langues": 10,
       "vuesAn": 93388,
       "vues12m": 9790,
-      "score": 55.5,
+      "score": 55.6,
       "detail": "production estimée (type), article propre"
     },
     "wiki_fr": "Alpine A424",
