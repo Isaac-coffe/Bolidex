@@ -1,6 +1,8 @@
 name: Chercher les photos
 
 on:
+  push:
+    branches: [robot-photos]  # essai temporaire avant fusion
   workflow_dispatch:
     inputs:
       marque:
@@ -30,15 +32,15 @@ jobs:
           python -m pip install ultralytics
       - name: Chercher, noter et choisir les photos
         env:
-          MARQUE: ${{ inputs.marque }}
+          MARQUE: ${{ inputs.marque || 'porsche' }}
         run: python scripts/photos.py "$MARQUE"
       - name: Ouvrir une pull request de relecture
         uses: peter-evans/create-pull-request@v7
         with:
           branch: photos/recherche
           delete-branch: true
-          commit-message: "Photos : candidates et choix automatiques pour ${{ inputs.marque }}"
-          title: "Photos : candidates et choix automatiques pour ${{ inputs.marque }}"
+          commit-message: "Photos : candidates et choix automatiques pour ${{ inputs.marque || 'porsche' }}"
+          title: "Photos : candidates et choix automatiques pour ${{ inputs.marque || 'porsche' }}"
           body: |
             Le robot « Chercher les photos » a parcouru les galeries Wikimedia Commons,
             noté les photos avec l'IA de détection et posé la meilleure quand c'était utile.
