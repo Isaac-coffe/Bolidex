@@ -89,8 +89,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Conçue pour une course Berlin–Rome qui n'eut jamais lieu à cause de la guerre, la Type 64 habille un châssis de Coccinelle d'une carrosserie en aluminium très profilée. Trois exemplaires seulement ont été construits. C'est l'ancêtre direct de la 356.",
+    "info": "C'est la première voiture à avoir porté le nom Porsche sur sa carrosserie.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 18,
@@ -109,13 +109,14 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q821126",
       "vmax": "https://www.wikidata.org/wiki/Q821126#P2052",
-      "prod": "https://www.wikidata.org/wiki/Q821126#P1092",
+      "prod": "https://en.wikipedia.org/wiki/Porsche_64",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q821126",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_64/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Typ_64_body_front-left_Porsche_Museum.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Typ_64_body_front-left_Porsche_Museum.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_64"
     },
     "sil": "vintage",
     "image_a_verifier": true,
@@ -151,15 +152,15 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Commandée par l'industriel italien Piero Dusio pour sa marque Cisitalia, cette monoplace de Grand Prix avait des années d'avance : 12 cylindres à plat à compresseur en position centrale et transmission intégrale débrayable. Trop coûteux, le projet ruina Cisitalia avant la moindre course.",
+    "info": "Les honoraires versés par Dusio ont aidé à faire libérer Ferdinand Porsche, emprisonné en France après la guerre.",
     "rar": "rare",
     "scoreRarete": {
       "langues": null,
@@ -177,7 +178,9 @@
     "verifie": false,
     "sources": {
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Museum_150.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Museum_150.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Museum_150.jpg",
+      "histo": "https://en.wikipedia.org/wiki/Cisitalia_360",
+      "prod": "https://en.wikipedia.org/wiki/Cisitalia_360"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -200,7 +203,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      40
+    ],
     "couple": [],
     "vmax": [
       135
@@ -209,15 +214,15 @@
     "poids": [
       585
     ],
-    "prod": null,
+    "prod": 1,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "1.1 L Type VW369 B4",
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Premier véhicule à porter le nom Porsche, ce roadster en aluminium a été assemblé à Gmünd, en Autriche, au printemps 1948. Il reprend la mécanique de la Coccinelle, mais avec un moteur placé devant l'essieu arrière, contrairement aux 356 de série.",
+    "info": "Son homologation, le 8 juin 1948, est considérée comme la date de naissance de la marque.",
     "rar": "leg",
     "scoreRarete": {
       "langues": 8,
@@ -243,7 +248,10 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "poids": "https://en.wikipedia.org/wiki/Porsche_356%2F1",
-      "moteur": "https://en.wikipedia.org/wiki/Porsche_356%2F1"
+      "moteur": "https://en.wikipedia.org/wiki/Porsche_356%2F1",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_356/1",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_356/1",
+      "prod": "https://en.wikipedia.org/wiki/Porsche_356/1"
     },
     "sil": "vintage",
     "image_a_verifier": true,
@@ -279,15 +287,15 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 76313,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "Moteur à plat boxer 4 cylindres refroidi par air, et version Fuhrmann-Motor Type 547",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "4 rapports + MAR",
-    "histo": "",
-    "info": "",
+    "histo": "Première Porsche de série, la 356 est née à Gmünd en 1948, puis sa production s'est installée à Zuffenhausen, près de Stuttgart, en 1950. Légère et agile, avec son 4 cylindres à plat refroidi par air placé à l'arrière, elle a été construite à plus de 76 000 exemplaires jusqu'en 1965.",
+    "info": "Environ la moitié des 356 produites existeraient encore aujourd'hui.",
     "rar": "leg",
     "scoreRarete": {
       "langues": 31,
@@ -314,7 +322,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_356",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_356",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_356",
-      "position": "https://en.wikipedia.org/wiki/Porsche_356"
+      "position": "https://en.wikipedia.org/wiki/Porsche_356",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_356",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_356"
     },
     "sil": "sport",
     "logo": "",
@@ -359,8 +369,8 @@
     "position": "",
     "trans": "Propulsion",
     "boite": "4 ou 5 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Présentée au Salon de Paris en 1953, la 550 Spyder est la première Porsche conçue pour la course : moteur central, carrosserie ouverte et poids plume. Elle a dominé les catégories 1,1 et 1,5 litre en endurance, et n'a été produite qu'à 90 exemplaires.",
+    "info": "C'est au volant d'une 550 Spyder surnommée « Little Bastard » que l'acteur James Dean s'est tué en 1955.",
     "rar": "leg",
     "scoreRarete": {
       "langues": 20,
@@ -379,7 +389,7 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1134282",
       "poids": "https://www.wikidata.org/wiki/Q1134282#P2067",
-      "prod": "https://www.wikidata.org/wiki/Q1134282#P1092",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_550",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1134282",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_550/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:1954_Porsche_550_RS_Spyder_Le_Mans.jpg",
@@ -388,7 +398,8 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_550",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_550",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_550"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_550",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_550"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -431,8 +442,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "4 rapports + MAR",
-    "histo": "",
-    "info": "",
+    "histo": "Imaginé à la demande de Max Hoffman, l'importateur de Porsche aux États-Unis, le Speedster est une 356 allégée et moins chère, avec un pare-brise bas et une capote très sommaire. Il a fait un tabac en Californie, où il brillait dans les courses du week-end.",
+    "info": "C'est l'une des voitures les plus reproduites en kit, tant l'original est devenu rare et cher.",
     "rar": "ultra",
     "scoreRarete": {
       "langues": 31,
@@ -459,7 +470,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_356",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_356",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_356",
-      "position": "https://en.wikipedia.org/wiki/Porsche_356"
+      "position": "https://en.wikipedia.org/wiki/Porsche_356",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_356"
     },
     "sil": "sport",
     "logo": "",
@@ -497,15 +509,15 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 71,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Porsche a conçu ce petit tout-terrain amphibie pour un appel d'offres de la Bundeswehr, la nouvelle armée ouest-allemande. Malgré ses qualités, c'est le DKW Munga qui l'a emporté, et seuls 71 exemplaires ont été produits.",
+    "info": "Jagdwagen signifie « voiture de chasse » : faute de contrat militaire, Porsche a tenté de le vendre aux chasseurs.",
     "rar": "rare",
     "scoreRarete": {
       "langues": null,
@@ -523,7 +535,9 @@
     "verifie": false,
     "sources": {
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_597_Jagdwagen_1958_(14492685283).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_597_Jagdwagen_1958_(14492685283).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_597_Jagdwagen_1958_(14492685283).jpg",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_597_Jagdwagen",
+      "prod": "https://en.wikipedia.org/wiki/Porsche_597_Jagdwagen"
     },
     "sil": "suv",
     "image_a_verifier": true,
@@ -560,8 +574,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "De 1956 à 1963, la marque Porsche-Diesel a fabriqué des tracteurs agricoles d'après des plans de Porsche. Le Junior, à moteur monocylindre, était le petit modèle de la gamme, destiné aux petites exploitations.",
+    "info": "Ferdinand Porsche rêvait d'un « tracteur du peuple », l'équivalent agricole de la Coccinelle.",
     "rar": "peu",
     "scoreRarete": {
       "langues": null,
@@ -577,7 +591,9 @@
       "lien": ""
     },
     "verifie": false,
-    "sources": {},
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Porsche-Diesel"
+    },
     "sil": "vintage"
   },
   {
@@ -606,7 +622,7 @@
     "position": "",
     "trans": "Propulsion",
     "boite": "Manuelle",
-    "histo": "",
+    "histo": "Évolution de la 550, la 718 RSK doit la lettre K à la forme de sa suspension avant. Cette barquette redoutable a remporté la Targa Florio 1959 et a ouvert la voie aux monoplaces Porsche de Formule 2 puis de Formule 1.",
     "info": "",
     "rar": "rare",
     "scoreRarete": {
@@ -633,7 +649,8 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_718",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_718",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_718"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_718",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_718"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -677,8 +694,8 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Seule Formule 1 entièrement conçue par Porsche, la 804 est animée par un 8 cylindres à plat refroidi par air. Elle a offert à la marque son unique victoire en Grand Prix, avec Dan Gurney au Grand Prix de France 1962, à Rouen. Porsche a quitté la F1 à la fin de cette saison.",
+    "info": "Une semaine plus tard, Gurney a aussi gagné la course de Solitude, près de Stuttgart, devant le public de la marque.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 13,
@@ -702,7 +719,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:Stuttgart_Jul_2012_70_(Porsche_Museum_-_1962_Porsche_804_Formel_1).JPG",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Stuttgart_Jul_2012_70_(Porsche_Museum_-_1962_Porsche_804_Formel_1).JPG",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_804"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -733,20 +751,22 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      180
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 120,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "2.0 L F4 ; 2.0 L F6 (904/6) ; 2.0 L F8 (904/8)",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "manuelle 5 rapports",
-    "histo": "",
-    "info": "",
+    "histo": "Dessinée par Ferdinand Alexander « Butzi » Porsche, la 904 Carrera GTS a une carrosserie en fibre de verre collée sur un châssis en acier. Homologuée pour la route, elle a gagné en circuit comme en rallye, avec notamment une deuxième place au Rallye Monte-Carlo 1965.",
+    "info": "Butzi Porsche, petit-fils de Ferdinand, a aussi dessiné la 911.",
     "rar": "rare",
     "scoreRarete": {
       "langues": 17,
@@ -773,7 +793,10 @@
       "moteur": "https://en.wikipedia.org/wiki/Porsche_904",
       "position": "https://en.wikipedia.org/wiki/Porsche_904",
       "trans": "https://en.wikipedia.org/wiki/Porsche_904",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_904"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_904",
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_904",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_904",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_904"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -815,8 +838,8 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "",
-    "info": "",
+    "histo": "Présentée en 1963 sous le nom de 901, la voiture est rebaptisée 911 car Peugeot revendiquait les noms à trois chiffres avec un zéro au milieu. Avec son 6 cylindres à plat refroidi par air placé à l'arrière, elle fonde une lignée qui ne s'est jamais interrompue depuis.",
+    "info": "Sa silhouette générale se reconnaît encore dans la 911 actuelle, plus de 60 ans après.",
     "rar": "leg",
     "scoreRarete": {
       "langues": 13,
@@ -842,7 +865,8 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
     },
     "sil": "sport",
     "image_a_verifier": true,
