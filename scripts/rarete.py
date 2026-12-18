@@ -30,6 +30,11 @@ Deuxième temps : Claude relit le classement et ajuste les cartes mal classées 
 sous-notées, voitures surnotées), avec une raison écrite, dans data/rarete/ajustements.json.
 Le robot applique ces ajustements à chaque passage et les liste dans data/rapport-rarete.md.
 Les cartes marquées « verifie » ne changent jamais.
+
+Rareté figée : une fois la série d'une marque validée, sa rareté est figée (« rar_fige ») et ne
+change plus jamais, même si le robot est relancé des années plus tard : les joueurs qui possèdent
+une carte gardent la même carte. Le robot continue de calculer « rar_algo » pour information.
+Figer une série : python scripts/rarete.py --figer <liste> (par exemple porsche).
 """
 import json
 import math
@@ -88,20 +93,22 @@ def notoriete(cartes):
     partages = Counter(c.get("wikidata") for c in cartes if c.get("wikidata"))
     avec = [c for c in cartes if (c.get("scoreRarete") or {}).get("langues")]
     langues = [c["scoreRarete"]["langues"] for c in avec]
-    # Les visites ne sont comparables que mesurées de la même façon : on n'utilise le nouveau chiffre
-    # (toutes langues, moyenne sur 3 ans) que lorsque toutes les cartes l'ont, sinon l'ancien partout.
-    tous_vues_an = all(c["scoreRarete"].get("vuesAn") is not None for c in avec)
-
+    # Visites : nouveau chiffre (toutes langues, moyenne sur 3 ans) dès qu'il existe. Chaque carte est
+    # comparée aux cartes mesurées de la même façon (les anciennes séries, figées, gardent l'ancien chiffre).
     def nb_vues(sc):
-        return sc.get("vuesAn") if tous_vues_an else (sc.get("vues12m") or 0)
-    vues = [math.log10(1 + nb_vues(c["scoreRarete"])) for c in avec]
+        return sc.get("vuesAn") if sc.get("vuesAn") is not None else (sc.get("vues12m") or 0)
+
+    def mesure(sc):
+        return "an" if sc.get("vuesAn") is not None else "12m"
+    vues = {m: [math.log10(1 + nb_vues(c["scoreRarete"])) for c in avec if mesure(c["scoreRarete"]) == m]
+            for m in ("an", "12m")}
     res = {}
     for c in cartes:
         s = c.get("scoreRarete") or {}
         if not s.get("langues"):
             res[c["id"]] = (0.3, "notoriété inconnue")
             continue
-        brut = 0.6 * rang(s["langues"], langues) + 0.4 * rang(math.log10(1 + nb_vues(s)), vues)
+        brut = 0.6 * rang(s["langues"], langues) + 0.4 * rang(math.log10(1 + nb_vues(s)), vues[mesure(s)])
         k = partages.get(c.get("wikidata"), 1)
         attenue = 1 / math.sqrt(k)
         res[c["id"]] = (attenue * brut + (1 - attenue) * 0.3,
@@ -191,8 +198,8 @@ def calculer(cartes, ajustements):
         if c["id"] in mini and ORDRE.index(mini[c["id"]][0]) > ORDRE.index(c["rar_algo"]):
             c["rar_algo"] = mini[c["id"]][0]
             c["scoreRarete"]["detail"] += f", plancher : {mini[c['id']][1]}"
-        if c.get("verifie") is True:
-            continue
+        if c.get("verifie") is True or c.get("rar_fige") is True:
+            continue  # rareté figée : elle ne change plus jamais
         aj = ajustements.get(c["id"])
         c["rar"] = aj["niveau"] if aj and aj.get("niveau") in NOMS else c["rar_algo"]
     return cartes
@@ -229,6 +236,12 @@ def main():
     ajustements = json.loads(AJUSTEMENTS.read_text(encoding="utf-8")) if AJUSTEMENTS.exists() else {}
     ajustements = {k: v for k, v in ajustements.items() if not k.startswith("_")}
     calculer(cartes, ajustements)
+    if "--figer" in sys.argv:
+        liste = sys.argv[sys.argv.index("--figer") + 1]
+        figees = [c for c in cartes if (c.get("liste") or "porsche") == liste]
+        for c in figees:
+            c["rar_fige"] = True
+        print(f"Rareté figée pour {len(figees)} cartes de la série {liste}")
     if "--essai" in sys.argv:
         return cartes, avant
     CARTES.write_text(json.dumps(cartes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
