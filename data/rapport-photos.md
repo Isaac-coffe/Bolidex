@@ -4,4 +4,4 @@
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| alp-m64 — M64 | Alpine M64 | photo posée (74/100) |
+| alp-a110rally — A110 Rally | Alpine A110 Rally RGT | photo remplacée (45 → 79) |
