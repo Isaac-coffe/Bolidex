@@ -554,11 +554,17 @@
       "tout-terrain"
     ],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      50
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      100
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      870
+    ],
     "prod": 71,
     "prodApprox": false,
     "prodTxt": "",
@@ -587,7 +593,10 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_597_Jagdwagen_1958_(14492685283).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_597_Jagdwagen_1958_(14492685283).jpg",
       "histo": "https://en.wikipedia.org/wiki/Porsche_597_Jagdwagen",
-      "prod": "https://en.wikipedia.org/wiki/Porsche_597_Jagdwagen"
+      "prod": "https://en.wikipedia.org/wiki/Porsche_597_Jagdwagen",
+      "puissance": "https://newsroom.porsche.com/de/historie/porsche-typ-597-jagdwagen-50er-bundeswehr-gelaende-allrad-schwimmen-16072.html",
+      "vmax": "https://newsroom.porsche.com/de/historie/porsche-typ-597-jagdwagen-50er-bundeswehr-gelaende-allrad-schwimmen-16072.html",
+      "poids": "https://newsroom.porsche.com/de/historie/porsche-typ-597-jagdwagen-50er-bundeswehr-gelaende-allrad-schwimmen-16072.html"
     },
     "sil": "suv",
     "image_a_verifier": true,
@@ -902,11 +911,17 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      110,
+      190
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1020,
+      1150
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -942,7 +957,9 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
+      "puissance": "https://www.porsche.com/germany/accessoriesandservice/classic/models/911-f/911-f-911/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/911/ur-elfer/"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -1057,9 +1074,14 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      210
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      260,
+      280
+    ],
     "acc": [],
     "poids": [
       580,
@@ -1102,7 +1124,9 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_906",
       "poids": "https://en.wikipedia.org/wiki/Porsche_906",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_906",
-      "prod": "https://fr.wikipedia.org/wiki/Porsche_906"
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_906",
+      "puissance": "https://www.classicdriver.com/de/node/1077313",
+      "vmax": "https://www.wikiwand.com/en/articles/Porsche_906"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -1132,12 +1156,16 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      210
+    ],
     "couple": [],
     "vmax": [],
-    "acc": [],
+    "acc": [
+      5.9
+    ],
     "poids": [],
-    "prod": null,
+    "prod": 19,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "",
@@ -1164,7 +1192,10 @@
     "sources": {
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_(8721652965).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_(8721652965).jpg",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_911_R"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_R",
+      "puissance": "https://newsroom.porsche.com/en/history/porsche-911-r-geneva-motorshow-racing-history-12282.html",
+      "acc": "https://newsroom.porsche.com/en/history/porsche-911-r-geneva-motorshow-racing-history-12282.html",
+      "prod": "https://newsroom.porsche.com/de/historie/porsche-911-r-auto-salon-genf-geschichte-12280.html"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -1187,7 +1218,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      130,
+      160
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -1227,7 +1261,8 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
+      "puissance": "https://www.porsche.com/germany/accessoriesandservice/classic/models/911-f/911-f-911/"
     },
     "sil": "sport",
     "logo": "",
@@ -1428,11 +1463,21 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      80,
+      100
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      178,
+      186
+    ],
+    "acc": [
+      12.5
+    ],
+    "poids": [
+      950
+    ],
     "prod": 118978,
     "prodApprox": false,
     "prodTxt": "",
@@ -1470,7 +1515,11 @@
       "trans": "https://fr.wikipedia.org/wiki/Porsche_914",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_914",
       "position": "https://en.wikipedia.org/wiki/Porsche_914",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_914"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_914",
+      "puissance": "https://www.autoscout24.at/auto/porsche/porsche-914/",
+      "vmax": "https://www.autoscout24.at/auto/porsche/porsche-914/",
+      "acc": "https://www.encycarpedia.com/de/porsche/74-914-1-8-targa",
+      "poids": "https://www.encycarpedia.com/de/porsche/74-914-1-8-targa"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -1502,9 +1551,14 @@
       "concept"
     ],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      260,
+      300
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      250
+    ],
     "acc": [],
     "poids": [],
     "prod": 2,
@@ -1544,7 +1598,9 @@
       "trans": "https://fr.wikipedia.org/wiki/Porsche_914",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_914",
       "position": "https://en.wikipedia.org/wiki/Porsche_914",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_914"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_914",
+      "puissance": "https://guideautoweb.com/en/galleries/44420/porsche-museum-the-road-cars/?im=15",
+      "vmax": "https://guideautoweb.com/en/galleries/44420/porsche-museum-the-road-cars/?im=15"
     },
     "sil": "sport",
     "logo": "",
@@ -1579,7 +1635,9 @@
       110
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      207
+    ],
     "acc": [],
     "poids": [],
     "prod": 3300,
@@ -1620,7 +1678,8 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_914",
       "position": "https://en.wikipedia.org/wiki/Porsche_914",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_914",
-      "puissance": "https://fr.wikipedia.org/wiki/Porsche_914"
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_914",
+      "vmax": "https://www.autoscout24.at/auto/porsche/porsche-914/"
     },
     "sil": "sport",
     "logo": "",
@@ -1728,11 +1787,20 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      150,
+      231
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      210,
+      245
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1060,
+      1365
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -1768,7 +1836,10 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
       "boite": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
+      "puissance": "https://newsroom.porsche.com/de/pressemappen/60-Jahre-Porsche-911/50-Jahre-Porsche-911-%28G-Serie%29-%E2%80%93-Der-Dauerbrenner-von-Porsche-33398.html",
+      "vmax": "https://newsroom.porsche.com/de/pressemappen/60-Jahre-Porsche-911/50-Jahre-Porsche-911-%28G-Serie%29-%E2%80%93-Der-Dauerbrenner-von-Porsche-33398.html",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/911/g-modell/"
     },
     "sil": "sport",
     "logo": "",
@@ -1877,9 +1948,15 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      590,
+      845
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      295,
+      366
+    ],
     "acc": [],
     "poids": [
       970
@@ -1921,7 +1998,9 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_935",
       "poids": "https://en.wikipedia.org/wiki/Porsche_935",
       "position": "https://en.wikipedia.org/wiki/Porsche_935",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_935"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_935",
+      "puissance": "https://www.autoexpress.co.uk/best-cars-vans/361827/best-porsche-cars-ever-porsche-935",
+      "vmax": "https://media.porsche.com/mediakit/porsche-museum/en/the-porsche-museum/exhibitions/cars/93578-coup-moby-dick"
     },
     "sil": "proto",
     "logo": "",
@@ -2037,11 +2116,23 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      125,
+      177
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      200,
+      230
+    ],
+    "acc": [
+      7.7,
+      11.0
+    ],
+    "poids": [
+      1080,
+      1205
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -2078,7 +2169,11 @@
       "trans": "https://fr.wikipedia.org/wiki/Porsche_924",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_924",
       "position": "https://en.wikipedia.org/wiki/Porsche_924",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_924"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_924",
+      "puissance": "https://www.encycarpedia.com/de/porsche/76-924-coupe",
+      "vmax": "https://www.encycarpedia.com/de/porsche/76-924-coupe",
+      "acc": "https://www.encycarpedia.com/de/porsche/76-924-coupe",
+      "poids": "https://www.encycarpedia.com/de/porsche/76-924-coupe"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2108,11 +2203,20 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      240,
+      350
+    ],
     "couple": [],
     "vmax": [],
-    "acc": [],
-    "poids": [],
+    "acc": [
+      6.2,
+      7.2
+    ],
+    "poids": [
+      1470,
+      1640
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -2149,7 +2253,10 @@
       "trans": "https://fr.wikipedia.org/wiki/Porsche_928",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_928",
       "position": "https://en.wikipedia.org/wiki/Porsche_928",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_928"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_928",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/928/",
+      "acc": "https://www.encycarpedia.com/de/porsche/84-928-s-coupe",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/928/"
     },
     "sil": "sport",
     "logo": "",
@@ -2250,7 +2357,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      210
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -2292,7 +2401,8 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_924",
       "position": "https://en.wikipedia.org/wiki/Porsche_924",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_924",
-      "prod": "https://fr.wikipedia.org/wiki/Porsche_924"
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_924",
+      "puissance": "https://newsroom.porsche.com/pdf/14ec993d-ae6d-4dc1-8d72-898138d6876c"
     },
     "sil": "sport",
     "logo": "",
@@ -2329,7 +2439,10 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1200,
+      1390
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -2367,7 +2480,8 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_944",
       "position": "https://en.wikipedia.org/wiki/Porsche_944",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_944",
-      "puissance": "https://de.wikipedia.org/wiki/Porsche_944"
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_944",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/944/"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -2402,11 +2516,13 @@
     ],
     "couple": [],
     "vmax": [
-      350
+      352,
+      360
     ],
     "acc": [],
     "poids": [
-      800
+      840,
+      850
     ],
     "prod": 28,
     "prodApprox": false,
@@ -2439,7 +2555,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:Porsche956WBrun19850802.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche956WBrun19850802.jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
+      "vmax": "https://media.porsche.com/mediakit/40-years-group-c/003-datenblaetter/Datenblatt-Porsche-956_1983.pdf",
+      "poids": "https://media.porsche.com/mediakit/40-years-group-c/003-datenblaetter/Datenblatt-Porsche-956_1983.pdf"
     },
     "sil": "proto",
     "image_a_verifier": true,
@@ -3131,9 +3249,18 @@
       381
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      260,
+      280
+    ],
+    "acc": [
+      4.8,
+      5.7
+    ],
+    "poids": [
+      1210,
+      1470
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3166,7 +3293,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_(13935019191).jpg",
       "boite": "https://en.wikipedia.org/wiki/Porsche_964",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_964",
-      "puissance": "https://de.wikipedia.org/wiki/Porsche_964"
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_964",
+      "vmax": "https://www.autoscout24.at/auto/porsche/porsche-964/",
+      "acc": "https://www.autoscout24.at/auto/porsche/porsche-964/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/911/964/"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3404,9 +3534,15 @@
       260
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      260
+    ],
+    "acc": [
+      5.3
+    ],
+    "poids": [
+      1240
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3439,7 +3575,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Porsche_911_Carrera_RS_-_1992_-_002.jpg",
       "boite": "https://en.wikipedia.org/wiki/Porsche_964",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_964",
-      "puissance": "https://fr.wikipedia.org/wiki/Porsche_964"
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_964",
+      "vmax": "https://www.ultimatespecs.com/car-specs/Porsche/3564/Porsche-911-Coupe-(964-series)-Carrera-RS.html",
+      "acc": "https://www.ultimatespecs.com/car-specs/Porsche/3564/Porsche-911-Coupe-(964-series)-Carrera-RS.html",
+      "poids": "https://www.auto-data.net/de/porsche-911-964-carrera-rs-3.6-260hp-6628"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3545,8 +3684,13 @@
       300
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
+    "vmax": [
+      270
+    ],
+    "acc": [
+      5.4,
+      5.6
+    ],
     "poids": [],
     "prod": null,
     "prodApprox": false,
@@ -3583,7 +3727,9 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_993",
       "position": "https://en.wikipedia.org/wiki/Porsche_993",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_993",
-      "puissance": "https://de.wikipedia.org/wiki/Porsche_993"
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_993",
+      "vmax": "https://www.mobile.de/auto/porsche/911/1993/modell/daten-fakten/",
+      "acc": "https://www.mobile.de/auto/porsche/911/1993/modell/daten-fakten/"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3690,9 +3836,15 @@
       408
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      290
+    ],
+    "acc": [
+      4.5
+    ],
+    "poids": [
+      1500
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3728,7 +3880,10 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_993",
       "position": "https://en.wikipedia.org/wiki/Porsche_993",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_993",
-      "puissance": "https://fr.wikipedia.org/wiki/Porsche_993"
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_993",
+      "vmax": "https://newsroom.porsche.com/pdf/c6c37f88-5c8f-488e-8d9f-037df221dc82",
+      "acc": "https://newsroom.porsche.com/pdf/c6c37f88-5c8f-488e-8d9f-037df221dc82",
+      "poids": "https://newsroom.porsche.com/pdf/c6c37f88-5c8f-488e-8d9f-037df221dc82"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3763,9 +3918,15 @@
       450
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      295
+    ],
+    "acc": [
+      4.4
+    ],
+    "poids": [
+      1295
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3801,7 +3962,10 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "vmax": "https://newsroom.porsche.com/pdf/be2650b9-eed2-43b1-a9f1-0f71399bea9d",
+      "acc": "https://newsroom.porsche.com/pdf/be2650b9-eed2-43b1-a9f1-0f71399bea9d",
+      "poids": "https://newsroom.porsche.com/pdf/be2650b9-eed2-43b1-a9f1-0f71399bea9d"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -3836,9 +4000,15 @@
       300
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      277
+    ],
+    "acc": [
+      5.0
+    ],
+    "poids": [
+      1270
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -3874,7 +4044,10 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_993",
       "position": "https://en.wikipedia.org/wiki/Porsche_993",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_993",
-      "puissance": "https://fr.wikipedia.org/wiki/Porsche_993"
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_993",
+      "vmax": "https://www.auto-data.net/de/porsche-911-993-carrera-rs-3.8-300hp-6614",
+      "acc": "https://www.auto-data.net/de/porsche-911-993-carrera-rs-3.8-300hp-6614",
+      "poids": "https://www.auto-data.net/de/porsche-911-993-carrera-rs-3.8-300hp-6614"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3974,11 +4147,18 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      204,
+      266
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      250
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1250
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4013,7 +4193,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburg_Germany_Fahrsicherheitszentrum-N%C3%BCrburgring-10.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "puissance": "https://media.porsche.com/mediakit/boxster-25years/technical-data/DE/Boxster_Generationen_Tabelle_einzeln_DE.pdf",
+      "vmax": "https://www.mobile.de/magazin/artikel/porsche-boxster-986-test-47238",
+      "poids": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/porsche/boxster/986/984146"
     },
     "sil": "sport",
     "logo": "",
@@ -4048,8 +4231,12 @@
       544
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
+    "vmax": [
+      309
+    ],
+    "acc": [
+      3.9
+    ],
     "poids": [],
     "prod": null,
     "prodApprox": false,
@@ -4084,7 +4271,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT1",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT1"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT1",
+      "vmax": "https://www.porsche.com/stories/innovation/what-is-the-porsche-911-gt1-strassenversion/",
+      "acc": "https://www.porsche.com/stories/innovation/what-is-the-porsche-911-gt1-strassenversion/"
     },
     "sil": "proto",
     "logo": "",
@@ -4115,11 +4304,22 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      300,
+      345
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      280,
+      285
+    ],
+    "acc": [
+      5.0,
+      5.4
+    ],
+    "poids": [
+      1375
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4154,7 +4354,11 @@
       "trans": "https://fr.wikipedia.org/wiki/Porsche_996",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_996",
       "position": "https://en.wikipedia.org/wiki/Porsche_996",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_996"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_996",
+      "puissance": "https://www.autobild.de/marken-modelle/porsche/911/996/",
+      "vmax": "https://www.autobild.de/marken-modelle/porsche/911/996/",
+      "acc": "https://www.autobild.de/marken-modelle/porsche/911/996/",
+      "poids": "https://www.mobile.de/auto/porsche/911/1997/coupe/modell/daten-fakten/"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -4189,9 +4393,15 @@
       381
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      302
+    ],
+    "acc": [
+      4.8
+    ],
+    "poids": [
+      1350
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4227,7 +4437,10 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "vmax": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/porsche/911/996/990353/",
+      "acc": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/porsche/911/996/990353/",
+      "poids": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/porsche/911/996/990353/"
     },
     "sil": "sport",
     "logo": "",
@@ -4262,9 +4475,15 @@
       450
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      305
+    ],
+    "acc": [
+      4.2
+    ],
+    "poids": [
+      1540
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4300,7 +4519,10 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_996",
       "position": "https://en.wikipedia.org/wiki/Porsche_996",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_996",
-      "puissance": "https://fr.wikipedia.org/wiki/Porsche_996"
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_996",
+      "vmax": "https://www.porsche.com/japan/jp/accessoriesandservice/classic/models/996/996-turbo/",
+      "acc": "https://media.porsche.com/mediakit/911-turbo-s/downloads/infografik-history.pdf",
+      "poids": "https://auto-data.net/en/porsche-911-996-facelift-2001-turbo-3.6-420hp-6600"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -4424,9 +4646,17 @@
       483
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      315,
+      319
+    ],
+    "acc": [
+      4.0,
+      4.1
+    ],
+    "poids": [
+      1440
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4462,7 +4692,10 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "vmax": "https://porsche.com/pap/accessoriesandservice/classic/models/996/996-gt2",
+      "acc": "https://porsche.com/pap/accessoriesandservice/classic/models/996/996-gt2",
+      "poids": "https://www.supercars.net/blog/2001%E2%86%922003-porsche-911-gt2/"
     },
     "sil": "sport",
     "logo": "",
@@ -4653,11 +4886,17 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      240,
+      320
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1350,
+      1455
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4692,7 +4931,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_(987,_2006)_(54856807102).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/boxster/987/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/boxster/987/"
     },
     "sil": "sport",
     "logo": "",
@@ -4722,7 +4963,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      325,
+      408
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -4761,7 +5005,8 @@
       "trans": "https://fr.wikipedia.org/wiki/Porsche_997",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_997",
       "position": "https://en.wikipedia.org/wiki/Porsche_997",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_997"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_997",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/911/997/"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -4791,11 +5036,17 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      245,
+      330
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1395,
+      1450
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -4830,7 +5081,9 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayman",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Cayman",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_Cayman"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Cayman",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/cayman/typ-987c/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/cayman/typ-987c/"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -5080,11 +5333,19 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      299,
+      570
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      306
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1835,
+      2170
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -5119,7 +5380,10 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Panamera",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_Panamera"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Panamera",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/panamera/970/",
+      "vmax": "https://www.mobile.de/auto/porsche/panamera/2009/limousine/modell/daten-fakten/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/panamera/970/"
     },
     "sil": "sport",
     "logo": "",
@@ -5149,11 +5413,23 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      240,
+      570
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      218,
+      284
+    ],
+    "acc": [
+      4.1,
+      7.8
+    ],
+    "poids": [
+      2070,
+      2425
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -5188,7 +5464,11 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_0540_(12951759663).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_Cayenne"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Cayenne",
+      "puissance": "https://www.autobild.de/marken-modelle/porsche/cayenne/ii/",
+      "vmax": "https://www.autobild.de/marken-modelle/porsche/cayenne/ii/",
+      "acc": "https://www.autobild.de/marken-modelle/porsche/cayenne/ii/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/cayenne/92a/"
     },
     "sil": "suv",
     "logo": "",
@@ -5222,9 +5502,15 @@
       620
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      330
+    ],
+    "acc": [
+      3.5
+    ],
+    "poids": [
+      1370
+    ],
     "prod": 500,
     "prodApprox": false,
     "prodTxt": "",
@@ -5261,7 +5547,10 @@
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
       "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
-      "prod": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
+      "prod": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "vmax": "https://www.kfz-auskunft.de/news/8942.html",
+      "acc": "https://www.kfz-auskunft.de/news/8942.html",
+      "poids": "https://www.kfz-auskunft.de/news/8942.html"
     },
     "sil": "sport",
     "logo": "",
@@ -5381,9 +5670,15 @@
       500
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      310
+    ],
+    "acc": [
+      3.9
+    ],
+    "poids": [
+      1360
+    ],
     "prod": 600,
     "prodApprox": false,
     "prodTxt": "",
@@ -5420,7 +5715,10 @@
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
-      "prod": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+      "prod": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "vmax": "https://www.auto-motor-und-sport.de/test/porsche-911-gt3-rs-4-0-im-supertest-koenigs-elfer-mit-rennsport-genen/technische-daten/",
+      "acc": "https://www.auto-motor-und-sport.de/test/porsche-911-gt3-rs-4-0-im-supertest-koenigs-elfer-mit-rennsport-genen/technische-daten/",
+      "poids": "https://www.auto-motor-und-sport.de/test/porsche-911-gt3-rs-4-0-im-supertest-koenigs-elfer-mit-rennsport-genen/technische-daten/"
     },
     "sil": "sport",
     "logo": "",
@@ -5451,7 +5749,10 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      350,
+      450
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -5489,7 +5790,8 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_991",
       "trans": "https://en.wikipedia.org/wiki/Porsche_991",
       "boite": "https://en.wikipedia.org/wiki/Porsche_991",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_991"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_991",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/911/991/"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -5518,11 +5820,17 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      265,
+      375
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1390,
+      1425
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -5557,7 +5865,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2012-2016_Porsche_Boxster,_front-right.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Boxster",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Boxster",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Boxster",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/boxster/981/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/boxster/981/"
     },
     "sil": "sport",
     "logo": "",
@@ -5658,11 +5968,17 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      275,
+      385
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1415,
+      1450
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -5697,7 +6013,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2014_Lone_Star_Le_Mans_(15111062869).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayman",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Cayman",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_Cayman"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_Cayman",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/cayman/typ-981c/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/cayman/typ-981c/"
     },
     "sil": "sport",
     "logo": "",
@@ -5733,9 +6051,14 @@
       580
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      318,
+      330
+    ],
+    "acc": [
+      2.9,
+      3.1
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -5770,7 +6093,9 @@
       "trans": "https://en.wikipedia.org/wiki/Porsche_991",
       "boite": "https://en.wikipedia.org/wiki/Porsche_991",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_991",
-      "puissance": "https://fr.wikipedia.org/wiki/Porsche_991"
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_991",
+      "vmax": "https://www.mobile.de/auto/porsche/911-turbo/2011/coupe/modell/daten-fakten/",
+      "acc": "https://www.supercars.net/blog/2013-porsche-911-turbo-s"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -6024,9 +6349,12 @@
       385
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      295
+    ],
+    "acc": [
+      4.4
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6062,7 +6390,9 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayman",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Cayman",
       "histo": "https://en.wikipedia.org/wiki/Porsche_Cayman",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_Cayman"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_Cayman",
+      "vmax": "https://newsroom.porsche.com/en/products/the-new-porsche-cayman-gt4-2015.html",
+      "acc": "https://newsroom.porsche.com/en/products/the-new-porsche-cayman-gt4-2015.html"
     },
     "sil": "sport",
     "logo": "",
@@ -6098,9 +6428,17 @@
       520
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      310
+    ],
+    "acc": [
+      3.2,
+      3.3
+    ],
+    "poids": [
+      1420,
+      1430
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6136,7 +6474,10 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "vmax": "https://www.porsche.com/stories/mobility/how-fast-porsche-911-gt3-rs/",
+      "acc": "https://www.porsche.com/stories/mobility/how-fast-porsche-911-gt3-rs/",
+      "poids": "https://www.autoscout24.at/auto/porsche/porsche-911/porsche-911-gt3-rs/"
     },
     "sil": "sport",
     "logo": "",
@@ -6240,9 +6581,15 @@
       500
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      323
+    ],
+    "acc": [
+      3.8
+    ],
+    "poids": [
+      1370
+    ],
     "prod": 991,
     "prodApprox": false,
     "prodTxt": "",
@@ -6272,7 +6619,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Campbell_Olsen_Werner_2019_Bathurst_12_Hour.jpg",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_R",
       "puissance": "https://en.wikipedia.org/wiki/Porsche_911_R",
-      "prod": "https://en.wikipedia.org/wiki/Porsche_911_R"
+      "prod": "https://en.wikipedia.org/wiki/Porsche_911_R",
+      "vmax": "https://newsroom.porsche.com/en/products/porsche-911-r-geneva-international-motor-show-12266.doc",
+      "acc": "https://newsroom.porsche.com/de/produkte/porsche-911-r-autosalon-genf-12261.html",
+      "poids": "https://newsroom.porsche.com/de/produkte/porsche-911-r-autosalon-genf-12261.html"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -6295,11 +6645,23 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      300,
+      400
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      275,
+      293
+    ],
+    "acc": [
+      4.5,
+      5.1
+    ],
+    "poids": [
+      1410,
+      1525
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6331,7 +6693,11 @@
       "image": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Boxster_S_S-A_2.5_Front.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Boxster_S_S-A_2.5_Front.jpg",
       "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman",
+      "puissance": "https://www.porsche.com/pap/models/718/718-models/",
+      "vmax": "https://www.porsche.com/pap/models/718/718-models/",
+      "acc": "https://www.porsche.com/pap/models/718/718-models/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/718/"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -6360,11 +6726,22 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      300,
+      420
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      275,
+      304
+    ],
+    "acc": [
+      4.6,
+      5.1
+    ],
+    "poids": [
+      1365
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6396,7 +6773,11 @@
       "image": "https://commons.wikimedia.org/wiki/File:17_Porsche_718_Boxster_Base.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:17_Porsche_718_Boxster_Base.jpg",
       "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman",
-      "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman"
+      "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman",
+      "puissance": "https://www.mobile.de/auto/porsche/718-cayman/2016/coupe/modell/daten-fakten/",
+      "vmax": "https://www.mobile.de/auto/porsche/718-cayman/2016/coupe/modell/daten-fakten/",
+      "acc": "https://www.porsche.com/uk/_ireland_/models/718/718-models/718-cayman/",
+      "poids": "https://www.mobile.de/auto/porsche/718-cayman/2016/coupe/modell/daten-fakten/"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -6426,11 +6807,19 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      330,
+      630
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      315
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1890,
+      2520
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6465,7 +6854,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:PORSCHE_PANAMERA_FIRST_GENEGRATION_China_(3).jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Panamera",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_Panamera"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Panamera",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/panamera/971/",
+      "vmax": "https://media.porsche.com/mediakit/panamera/Infografiken/Infografik_Panamera_Turbo_S_DE.pdf",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/panamera/971/"
     },
     "sil": "sport",
     "logo": "",
@@ -6500,9 +6892,15 @@
       700
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      340
+    ],
+    "acc": [
+      2.8
+    ],
+    "poids": [
+      1470
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6538,7 +6936,10 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "vmax": "https://newsroom.porsche.com/de/produkte/porsche-911-gt2-rs-weltpremiere-festival-of-speed-2017-goodwood-13891.html",
+      "acc": "https://newsroom.porsche.com/de/produkte/porsche-911-gt2-rs-weltpremiere-festival-of-speed-2017-goodwood-13891.html",
+      "poids": "https://newsroom.porsche.com/de/produkte/porsche-911-gt2-rs-weltpremiere-festival-of-speed-2017-goodwood-13891.html"
     },
     "sil": "sport",
     "logo": "",
@@ -6569,11 +6970,17 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      304,
+      640
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      2095,
+      2670
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6608,7 +7015,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(Medical_Car)_at_the_2025_Adelaide_Grand_Final_Parade_-_02.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_Cayenne"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Cayenne",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/cayenne/9ya/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/cayenne/9ya/"
     },
     "sil": "suv",
     "logo": "",
@@ -6710,11 +7119,23 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      385,
+      480
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      293,
+      306
+    ],
+    "acc": [
+      3.3,
+      4.2
+    ],
+    "poids": [
+      1580,
+      1640
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6748,7 +7169,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_992",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_992",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "puissance": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/911/992/",
+      "vmax": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/911/992/",
+      "acc": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/911/992/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/911/992/"
     },
     "sil": "sport",
     "image_a_verifier": true,
@@ -6911,9 +7336,15 @@
       711
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      330
+    ],
+    "acc": [
+      2.7
+    ],
+    "poids": [
+      1640
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -6948,7 +7379,10 @@
       "trans": "https://fr.wikipedia.org/wiki/Porsche_992",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "puissance": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "vmax": "https://media.porsche.com/mediakit/911-turbo-s-models/en/911-turbo-s/summary",
+      "acc": "https://media.porsche.com/mediakit/911-turbo-s-models/en/911-turbo-s/summary",
+      "poids": "https://www.autobild.de/artikel/porsche-911-992-turbo-s-2020-preis-ps-marktstart-test-daten-16472235.html"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7029,9 +7463,17 @@
       510
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      318,
+      320
+    ],
+    "acc": [
+      3.4
+    ],
+    "poids": [
+      1418,
+      1435
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -7067,7 +7509,10 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "vmax": "https://media.porsche.com/mediakit/911-gt3/en/the-new-911-gt3/summary",
+      "acc": "https://media.porsche.com/mediakit/911-gt3/en/the-new-911-gt3/summary",
+      "poids": "https://media.porsche.com/mediakit/911-gt3/en/the-new-911-gt3/summary"
     },
     "sil": "sport",
     "logo": "",
@@ -7243,9 +7688,15 @@
       500
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      315
+    ],
+    "acc": [
+      3.4
+    ],
+    "poids": [
+      1415
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -7278,7 +7729,10 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GT4_RS_SCD24.jpg",
       "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman",
       "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman",
+      "vmax": "https://www.porsche.com/uk/_ireland_/models/718/718-models/718-cayman/",
+      "acc": "https://www.porsche.com/uk/_ireland_/models/718/718-models/718-cayman/",
+      "poids": "https://newsroom.porsche.com/en_AE/2023/products/porsche-718-spyder-rs-world-premiere-32257.html"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7391,9 +7845,15 @@
       480
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      240
+    ],
+    "acc": [
+      3.4
+    ],
+    "poids": [
+      1605
+    ],
     "prod": 2500,
     "prodApprox": false,
     "prodTxt": "",
@@ -7429,7 +7889,10 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_992",
       "puissance": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "prod": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "vmax": "https://newsroom.porsche.com/dam/jcr:5cac90b3-71ec-4021-b0fd-ec1e4bbfc087/pag-911-dakar-td-en.pdf.PDF",
+      "acc": "https://newsroom.porsche.com/dam/jcr:5cac90b3-71ec-4021-b0fd-ec1e4bbfc087/pag-911-dakar-td-en.pdf.PDF",
+      "poids": "https://newsroom.porsche.com/dam/jcr:5cac90b3-71ec-4021-b0fd-ec1e4bbfc087/pag-911-dakar-td-en.pdf.PDF"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7463,9 +7926,15 @@
       550
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      315
+    ],
+    "acc": [
+      4.1
+    ],
+    "poids": [
+      1570
+    ],
     "prod": 1250,
     "prodApprox": false,
     "prodTxt": "",
@@ -7501,7 +7970,10 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_992",
       "puissance": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "prod": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "vmax": "https://www.carexpert.com.au/porsche/911/2022/sport-classic/features-and-specs",
+      "acc": "https://www.carexpert.com.au/porsche/911/2022/sport-classic/features-and-specs",
+      "poids": "https://www.carexpert.com.au/porsche/911/2022/sport-classic/features-and-specs"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7606,9 +8078,15 @@
       525
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      300
+    ],
+    "acc": [
+      3.7
+    ],
+    "poids": [
+      1380
+    ],
     "prod": 1963,
     "prodApprox": false,
     "prodTxt": "",
@@ -7642,7 +8120,10 @@
       "boite": "https://fr.wikipedia.org/wiki/Porsche_992",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_992",
       "puissance": "https://fr.wikipedia.org/wiki/Porsche_992",
-      "prod": "https://fr.wikipedia.org/wiki/Porsche_992"
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_992",
+      "vmax": "https://porsche.com/pap/models/911/911-st",
+      "acc": "https://porsche.com/pap/models/911/911-st",
+      "poids": "https://porsche.com/pap/models/911/911-st"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7671,9 +8152,15 @@
       500
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      308
+    ],
+    "acc": [
+      3.4
+    ],
+    "poids": [
+      1410
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -7704,7 +8191,10 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_718_Boxster%2FCayman/monthly/20251201/20261130",
       "boite": "https://en.wikipedia.org/wiki/Porsche_718_Boxster%2FCayman",
       "histo": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman",
-      "puissance": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman"
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_718_Boxster/Cayman",
+      "vmax": "https://newsroom.porsche.com/en_AE/2023/products/porsche-718-spyder-rs-world-premiere-32257.html",
+      "acc": "https://newsroom.porsche.com/en_AE/2023/products/porsche-718-spyder-rs-world-premiere-32257.html",
+      "poids": "https://newsroom.porsche.com/en_AE/2023/products/porsche-718-spyder-rs-world-premiere-32257.html"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -7729,11 +8219,21 @@
     "course": "",
     "etiq": [],
     "energie": "Hybride",
-    "puissance": [],
+    "puissance": [
+      353,
+      500
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      272
+    ],
+    "acc": [
+      5.3
+    ],
+    "poids": [
+      1960,
+      2535
+    ],
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
@@ -7768,7 +8268,11 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Moscow,_Porsche_Panamera,_Aug_2025_02.jpg",
       "position": "https://en.wikipedia.org/wiki/Porsche_Panamera",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Panamera",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_Panamera"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Panamera",
+      "puissance": "https://www.porsche.com/latin-america-en/models/panamera/panamera-models/Panamera/",
+      "vmax": "https://www.porsche.com/latin-america-en/models/panamera/panamera-models/Panamera/",
+      "acc": "https://www.porsche.com/latin-america-en/models/panamera/panamera-models/Panamera/",
+      "poids": "https://www.auto-motor-und-sport.de/marken-modelle/porsche/panamera/972/"
     },
     "sil": "sport",
     "logo": "",
@@ -7924,10 +8428,19 @@
     "course": "",
     "etiq": [],
     "energie": "Électrique",
-    "puissance": [],
+    "puissance": [
+      360,
+      639
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
+    "vmax": [
+      220,
+      260
+    ],
+    "acc": [
+      3.3,
+      5.2
+    ],
     "poids": [],
     "prod": null,
     "prodApprox": false,
@@ -7957,7 +8470,10 @@
       "wikidata": "https://www.wikidata.org/wiki/Q128285777",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q128285777",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Macan/monthly/20251201/20261130",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_Macan"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Macan",
+      "puissance": "https://newsroom.porsche.com/pdf/0bd9f3a0-db53-4b91-a7f2-6ea327a4a869",
+      "vmax": "https://newsroom.porsche.com/en/2024/products/porsche-the-all-electric-macan-35086.html",
+      "acc": "https://newsroom.porsche.com/en/2024/products/porsche-macan-world-premiere-singapore-34975.html"
     },
     "sil": "suv"
   },
@@ -7975,10 +8491,18 @@
     "course": "",
     "etiq": [],
     "energie": "Électrique",
-    "puissance": [],
+    "puissance": [
+      1034
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
+    "vmax": [
+      290,
+      305
+    ],
+    "acc": [
+      2.2,
+      2.3
+    ],
     "poids": [],
     "prod": null,
     "prodApprox": false,
@@ -8015,7 +8539,10 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
       "boite": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
-      "histo": "https://fr.wikipedia.org/wiki/Porsche_Taycan"
+      "histo": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
+      "puissance": "https://newsroom.porsche.com/it/ppdb/2024/03/la-porsche-di-serie-pi-potente-di-sempre-stabilisce-tempi-record-a-laguna-seca-e-al-nuerburgring.html",
+      "vmax": "https://www.porsche.com/stories/innovation/gamechanger-porsche-taycan-turbo-gt/",
+      "acc": "https://www.porsche.com/stories/innovation/gamechanger-porsche-taycan-turbo-gt/"
     },
     "sil": "sport",
     "logo": "",
@@ -8051,7 +8578,9 @@
     ],
     "couple": [],
     "vmax": [],
-    "acc": [],
+    "acc": [
+      2.5
+    ],
     "poids": [],
     "prod": null,
     "prodApprox": false,
@@ -8088,7 +8617,8 @@
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
       "histo": "https://fr.wikipedia.org/wiki/Porsche_Cayenne",
-      "puissance": "https://newsroom.porsche.com/en_AU/2025/products/porsche-cayenne-electric-technological-milestone-41140.html"
+      "puissance": "https://newsroom.porsche.com/en_AU/2025/products/porsche-cayenne-electric-technological-milestone-41140.html",
+      "acc": "https://newsroom.porsche.com/en_AU/2025/products/porsche-cayenne-electric-technological-milestone-41140.html"
     },
     "sil": "suv",
     "logo": "",
