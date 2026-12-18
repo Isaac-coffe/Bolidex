@@ -368,7 +368,16 @@ def brand_logos(manufacturer_id, brand):
                 result[kind] = logo
                 print(f"  Logo {brand} ({'emblème carré' if kind == 'embleme' else 'logo en longueur'}) : {filename}")
     if "embleme" not in result:
-        print(f"Aucun emblème carré trouvé pour {brand} : la carte affichera ses initiales", file=sys.stderr)
+        print(f"Aucun emblème carré trouvé pour {brand} : badge d'initiales", file=sys.stderr)
+        texte = result.get("texte", {}).get("image", "")
+        if texte.endswith(".svg"):
+            try:
+                from initiales import make
+                target = f"images/logos/{slug}-initiales.svg"
+                make(ROOT / texte, ROOT / target)
+                result["initiales"] = {"image": target}
+            except Exception as error:  # un logo inhabituel ne doit pas arrêter le robot
+                print(f"Initiales impossibles pour {brand} : {error}", file=sys.stderr)
     return result
 
 
@@ -600,6 +609,8 @@ def recover(brand):
                 elif str(card.get("logo", "")).startswith("images/logos/") and not logos.get("embleme"):
                     # Un logo en longueur n'est pas un emblème : la carte affiche les initiales en attendant.
                     card["logo"] = ""
+                if logos.get("initiales"):
+                    card["logo_initiales"] = logos["initiales"]["image"]
                 if logos.get("texte"):
                     card["logo_texte"] = logos["texte"]["image"]
                     card["credit_logo_texte"] = logos["texte"]["credit"]
