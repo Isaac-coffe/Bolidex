@@ -22,6 +22,8 @@ h1 b{color:var(--acc)}
 .mq-sel{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
 .mq-sel select{height:40px;border:1px solid var(--line);background:#15171d;color:#eef0f4;border-radius:8px;padding:0 10px;font:600 14px Inter,sans-serif}
 .opt.vide .img{display:flex;align-items:center;justify-content:center;color:#9aa3b2;font:700 15px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:repeating-linear-gradient(135deg,#14161c 0 10px,#191c23 10px 20px)}
+.search{flex:1 1 220px;height:40px;border:1px solid var(--line);background:#15171d;color:#eef0f4;border-radius:8px;padding:0 12px;font:15px Inter,sans-serif}
+.search:focus{border-color:var(--acc);outline:none}
 .filters{display:flex;gap:6px;flex-wrap:wrap}
 .filters button{height:40px;padding:0 14px;border:1px solid var(--line);background:#15171d;color:#e8eaf0;cursor:pointer;font:600 14px Inter,sans-serif;border-radius:8px}
 .filters button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
@@ -59,6 +61,7 @@ main{max-width:1100px;margin:0 auto;padding:12px 16px}
 <a class="back" href="./?admin">← Bolidex admin</a>
 <h1><b>Bolidex</b> · Choix des photos</h1>
 <label class="mq-sel"><span>Marque</span><select id="marque" aria-label="Marque"></select></label>
+<input type="search" id="recherche" class="search" placeholder="Rechercher un modèle…" aria-label="Rechercher un modèle" autocomplete="off">
 <div class="filters" role="group" aria-label="Cartes affichées">
 <button type="button" data-f="verifier" aria-pressed="true">À vérifier</button>
 <button type="button" data-f="sans" aria-pressed="false">Sans photo</button>

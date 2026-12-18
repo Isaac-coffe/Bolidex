@@ -51,6 +51,9 @@ function doublon(id, v) {
 }
 
 let filtre = 'verifier';
+const champRecherche = document.getElementById('recherche');
+const sansAccents = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+champRecherche.addEventListener('input', () => rendre());
 const liste = document.getElementById('list');
 const envoyer = document.getElementById('send');
 
@@ -67,8 +70,10 @@ function option(id, valeur, img, note, titre, texte, credit) {
 }
 
 function rendre() {
-  const vues = cartes.map((c, i) => ({...c, num: i + 1})).filter(c =>
-    filtre === 'toutes' ? true : filtre === 'sans' ? !c.image : ((!c.image && c.image_choix !== 'aucune') || c.image_a_verifier));
+  // Une recherche cherche dans toutes les cartes de la marque, quel que soit le filtre : pratique pour revenir sur un choix.
+  const q = sansAccents(champRecherche.value.trim());
+  const vues = cartes.filter(c => q ? sansAccents([c.nom, c.modele, c.code, c.id, String(c.num).padStart(3, '0')].join(' ')).includes(q)
+    : filtre === 'toutes' ? true : filtre === 'sans' ? !c.image : ((!c.image && c.image_choix !== 'aucune') || c.image_a_verifier));
   liste.innerHTML = vues.length ? vues.map(c => {
     const cands = (candidats[c.id] || []);
     const actuelle = c.image ? option(c.id, 'garder', c.image, c.note_photo ?? null, 'Actuelle',
@@ -79,7 +84,7 @@ function rendre() {
 <div class="row">${actuelle}${autres}${option(c.id, 'aucune')}</div>
 ${!cands.length ? '<p class="none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>' : ''}
 <label class="rem"><span>Remarque pour Claude (facultatif)</span><input type="text" data-rem="${esc(c.id)}" value="${esc(remarques[c.id] || '')}" placeholder="ex. mauvaise génération, recadrer plus large…"></label></section>`;
-  }).join('') : '<p class="none">Rien à vérifier pour cette marque.</p>';
+  }).join('') : (champRecherche.value.trim() ? '<p class="none">Aucune voiture ne correspond à cette recherche.</p>' : '<p class="none">Rien à vérifier pour cette marque.</p>');
   const n = nbEnvois();
   envoyer.disabled = !n;
   envoyer.textContent = n ? `Envoyer mes choix (${n})` : 'Envoyer mes choix';
