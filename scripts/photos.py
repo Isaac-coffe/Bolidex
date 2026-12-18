@@ -264,7 +264,7 @@ def main(marque):
             if meilleure:
                 action = f"meilleure : {meilleure['note']}/100"
                 force = bool((row.get("image_commons") or "").strip()) or card.get("verifie") is True \
-                    or card.get("image_choix") == "manuel"
+                    or card.get("image_choix") in ("manuel", "aucune")
                 actuelle = None
                 if card.get("image") and not force:
                     chemin = R.ROOT / card["image"]

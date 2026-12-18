@@ -44,7 +44,7 @@ jobs:
             noté les photos avec l'IA de détection et posé la meilleure quand c'était utile.
 
             - Le détail carte par carte est dans `data/rapport-photos.md`.
-            - Les candidates se choisissent dans la page de choix : https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/admin.html
+            - Les candidates se choisissent dans la page de choix : https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/photos.html
           add-paths: |
             data/cartes.json
             data/candidats/

@@ -34,6 +34,18 @@ const LOGOS = {};
 CARS.forEach(c => { const l = LOGOS[c.marque] ||= {}; if (c.logo && !l.logo) l.logo = c.logo; if (c.logo_initiales && !l.ini) l.ini = c.logo_initiales; });
 CARS.forEach(c => { if (!c.logo && LOGOS[c.marque].logo) c.logo = LOGOS[c.marque].logo; if (!c.logo_initiales && LOGOS[c.marque].ini) c.logo_initiales = LOGOS[c.marque].ini; });
 const N = CARS.length;
+// Version admin (adresse …/admin.html ou …/?admin) : toutes les cartes, sans rien de caché, et les outils.
+// Quand la collection à débloquer existera, la version normale masquera des cartes ; celle-ci jamais.
+const ADMIN = new URLSearchParams(location.search).has('admin');
+if (ADMIN) {
+  document.title = 'Bolidex · Admin';
+  document.body.classList.add('admin');
+  const nav = document.createElement('nav');
+  nav.className = 'adm';
+  nav.setAttribute('aria-label', 'Outils admin');
+  nav.innerHTML = '<span class="adm-t">Mode admin</span><a href="./?admin" aria-current="page">Toutes les cartes</a><a id="adm-photos" href="./photos.html">Choix des photos</a>';
+  document.body.prepend(nav);
+}
 
 const fr = n => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -174,9 +186,10 @@ function render() {
   $('dir').innerHTML = dirAsc ? '<b>↑</b>Croissant' : '<b>↓</b>Décroissant';
   $('grid').innerHTML = list.map(tile).join('');
   $('empty').hidden = list.length > 0;
-  $('count').innerHTML = `Collection <b>${list.length}</b> / ${N}`;
+  $('count').innerHTML = `${ADMIN ? 'Toutes les cartes' : 'Collection'} <b>${list.length}</b> / ${N}`;
   $('hud').innerHTML = `<span><b>${N}</b>cartes</span><span><b>${CARS.filter(c => c.rar === 'leg').length}</b>légendaires</span><span><b>${BRANDS.length}</b>marques</span><span><b>${favs.size}</b>favoris</span>`;
   $('mq-cur').textContent = brand || 'Toutes';
+  if (ADMIN) { const l = brand && CARS.find(c => c.marque === brand); $('adm-photos').href = './photos.html' + (l ? '?marque=' + (l.liste || 'porsche') : ''); }
   $('active').innerHTML = brand ? `<button class="pill" aria-label="Retirer le filtre marque">${esc(brand)} ✕</button>` : '';
 }
 // Sens du tri : chaque critère a son sens naturel, que le bouton inverse.

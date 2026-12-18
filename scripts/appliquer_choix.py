@@ -4,6 +4,7 @@
 Il lit le texte de la demande GitHub (issue) envoyée par la page de choix :
     - 993gt2 : File:Porsche 993 GT2.jpg     → télécharge cette photo pour la carte
     - 956 : garder                          → valide la photo actuelle
+    - 99x : aucune                          → retire la photo : aucune ne montre le bon modèle
 Chaque choix est aussi écrit dans la colonne `image_commons` du CSV, pour qu'aucun robot
 ne le change plus jamais.
 """
@@ -19,7 +20,7 @@ from urllib.parse import unquote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
 
-LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|File:[^\n|<>]+?)\s*$", re.M)
+LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|aucune|File:[^\n|<>]+?)\s*$", re.M)
 
 
 def main():
@@ -47,6 +48,19 @@ def main():
         card, row = by_id.get(cid), par_id.get(cid)
         if not card or not row:
             print(f"Carte inconnue, ignorée : {cid}", file=sys.stderr)
+            continue
+        if valeur == "aucune":
+            # Carte volontairement sans photo : on retire l'actuelle, et « aucune » dans le CSV
+            # empêche les robots d'en reposer une.
+            if card.get("image"):
+                (R.ROOT / card["image"]).unlink(missing_ok=True)
+            for cle in ("image", "credit_image", "note_photo", "empreinte_photo", "photo_preparee", "image_a_verifier"):
+                card.pop(cle, None)
+            for cle in ("image", "credit_image"):
+                card.get("sources", {}).pop(cle, None)
+            card["image_choix"] = "aucune"
+            row["image_commons"] = "aucune"
+            faits.append(f"{cid} → pas de photo")
             continue
         if valeur == "garder":
             if not card.get("image"):
