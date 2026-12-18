@@ -56,6 +56,15 @@ if (ADMIN) {
   nav.setAttribute('aria-label', 'Outils admin');
   nav.innerHTML = '<span class="adm-t">Mode admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-photos" href="./photos.html">Choix des photos</a>';
   document.body.prepend(nav);
+  // Jauge de motivation : où en est le Bolidex sur les ~30 000 voitures visées (estimation).
+  const OBJECTIF = 30000, pct = Math.min(100, CARS.length / OBJECTIF * 100);
+  const jauge = document.createElement('div');
+  jauge.className = 'adm-prog';
+  jauge.setAttribute('role', 'progressbar');
+  jauge.setAttribute('aria-valuemin', '0'); jauge.setAttribute('aria-valuemax', OBJECTIF); jauge.setAttribute('aria-valuenow', CARS.length);
+  jauge.setAttribute('aria-label', 'Avancement du Bolidex');
+  jauge.innerHTML = `<span class="adm-prog-l">Bolidex</span><span class="adm-prog-t"><i style="width:${Math.max(pct, 0.6).toFixed(2)}%"></i></span><span class="adm-prog-n"><b>${CARS.length.toLocaleString('fr-FR')}</b> / ${OBJECTIF.toLocaleString('fr-FR')} · ${pct.toLocaleString('fr-FR', {maximumFractionDigits: 1})} %</span>`;
+  nav.append(jauge);
   // Le bandeau reste en haut : la barre de filtres, l'écran des marques et la carte ouverte se placent juste dessous.
   const hauteur = () => document.documentElement.style.setProperty('--adm-h', nav.offsetHeight + 'px');
   hauteur(); addEventListener('resize', hauteur);
@@ -76,7 +85,7 @@ const STATS = [
  {k:'acc', lb:'0-100', u:'s', best:'min', pct:v => (15 - v) / 13},
  {k:'poids', lb:'Poids', u:'kg', best:'min', pct:v => (2500 - v) / 2000}
 ];
-const bestOf = (c, s) => c[s.k].length ? (s.best === 'max' ? Math.max(...c[s.k]) : Math.min(...c[s.k])) : null;
+const bestOf = (c, s) => (c[s.k] || []).length ? (s.best === 'max' ? Math.max(...c[s.k]) : Math.min(...c[s.k])) : null;
 const A = 122.5, C = 163.4;
 function dial(val, unit, label, pct, stroke, range) {
   const p = val === null ? 0 : Math.max(0.03, Math.min(1, pct));
@@ -89,7 +98,7 @@ ${val === null ? '' : `<circle cx="32" cy="32" r="26" fill="none" stroke="${stro
 function dials(c) {
   const r = RAR[c.rar];
   const out = STATS.map(s => {
-    const v = bestOf(c, s), arr = c[s.k];
+    const v = bestOf(c, s), arr = c[s.k] || [];
     const range = arr.length > 1 ? `${s.best === 'max' ? 'dès' : "jusqu'à"} ${fr(s.best === 'max' ? Math.min(...arr) : Math.max(...arr))}` : '';
     return dial(v === null ? null : fr(v), s.u, s.lb, v === null ? 0 : s.pct(v), r.stroke, range);
   });
@@ -185,13 +194,16 @@ $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
 $('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
 fill($('f-cat'), [...new Set(CARS.map(c => c.cat))].sort());
-fill($('f-trans'), [...new Set(CARS.map(c => c.trans).filter(t => t && t !== '—'))].sort());
+// Transmission : trois catégories fixes. Une carte « Propulsion ou intégrale » apparaît dans les deux.
+const TRANSMISSIONS = [['Propulsion', /propulsion|roues? arri[eè]re/i], ['Traction', /\btraction\b|roues? avant/i], ['Intégrale', /int[ée]grale|4\s*x\s*4/i]];
+CARS.forEach(c => { c.transCats = TRANSMISSIONS.filter(([, re]) => re.test(c.trans || '')).map(([n]) => n); });
+fill($('f-trans'), TRANSMISSIONS.map(([n]) => n));
 
 let onlyFav = false, list = [];
 function render() {
   const q = $('q').value.trim().toLowerCase(), fc = $('f-cat').value, ft = $('f-trans').value, fe = $('f-epoque').value, so = $('sort').value;
   list = CARS.filter(c => (!q || (c.nom + ' ' + c.cat + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
-    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc) && (!ft || c.trans === ft)
+    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc) && (!ft || c.transCats.includes(ft))
     && (!fe || (c.debut >= +fe.split('-')[0] && c.debut <= +fe.split('-')[1])) && (!onlyFav || favs.has(c.id)));
   const key = {
     num: ordreSerie, annee: c => c.debut, nom: c => c.nom, rar: c => RAR[c.rar].ord,
@@ -212,6 +224,8 @@ function render() {
   $('mq-cur').textContent = brand || 'Toutes';
   if (ADMIN) { const l = brand && CARS.find(c => c.marque === brand); $('adm-photos').href = './photos.html' + (l ? '?marque=' + (l.liste || 'porsche') : ''); }
   $('active').innerHTML = brand ? `<button class="pill" aria-label="Retirer le filtre marque">${esc(brand)} ✕</button>` : '';
+  const filtres = q || fc || ft || fe || brand || rarSel.size || onlyFav || so !== 'num' || !dirAsc;
+  $('reset').hidden = !filtres;
 }
 // Sens du tri : chaque critère a son sens naturel, que le bouton inverse.
 const DIR0 = {num: 1, annee: 0, nom: 1, rar: 0, puissance: 0, vmax: 0, acc: 1, poids: 1, prod: 1};
@@ -220,6 +234,13 @@ let dirAsc = true;
 $('sort').addEventListener('input', () => { dirAsc = !!DIR0[$('sort').value]; render(); });
 $('dir').addEventListener('click', () => { dirAsc = !dirAsc; render(); });
 $('favs').addEventListener('click', () => { onlyFav = !onlyFav; $('favs').setAttribute('aria-pressed', onlyFav); render(); });
+// Un seul bouton pour tout remettre à zéro : recherche, filtres, marque, rareté, favoris et tri.
+$('reset').addEventListener('click', () => {
+  ['q', 'f-cat', 'f-trans', 'f-epoque'].forEach(id => { $(id).value = ''; });
+  $('sort').value = 'num'; dirAsc = true; brand = ''; rarSel.clear(); drawRars();
+  onlyFav = false; $('favs').setAttribute('aria-pressed', 'false');
+  render();
+});
 
 // Carte ouverte en grand, qui se retourne d'un tap.
 let cur = -1;
