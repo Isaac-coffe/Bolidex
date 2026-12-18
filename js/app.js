@@ -45,8 +45,11 @@ if (ADMIN) {
   const nav = document.createElement('nav');
   nav.className = 'adm';
   nav.setAttribute('aria-label', 'Outils admin');
-  nav.innerHTML = '<span class="adm-t">Mode admin</span><a href="./?admin" aria-current="page">Toutes les cartes</a><a id="adm-photos" href="./photos.html">Choix des photos</a>';
+  nav.innerHTML = '<span class="adm-t">Mode admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-photos" href="./photos.html">Choix des photos</a>';
   document.body.prepend(nav);
+  // Le bandeau reste en haut : la barre de filtres, l'écran des marques et la carte ouverte se placent juste dessous.
+  const hauteur = () => document.documentElement.style.setProperty('--adm-h', nav.offsetHeight + 'px');
+  hauteur(); addEventListener('resize', hauteur);
 }
 
 const fr = n => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
@@ -212,7 +215,7 @@ $('favs').addEventListener('click', () => { onlyFav = !onlyFav; $('favs').setAtt
 // Carte ouverte en grand, qui se retourne d'un tap.
 let cur = -1;
 function fit() {
-  const s = Math.min((innerWidth - 24) / 360, (innerHeight - 90) / 560, 1.4);
+  const s = Math.min((innerWidth - 24) / 360, (innerHeight - 90 - (ADMIN ? document.querySelector('.adm').offsetHeight : 0)) / 560, 1.4);
   $('flip').style.transform = `scale(${s})`;
   $('stage').style.width = 360 * s + 'px'; $('stage').style.height = 560 * s + 'px';
 }
