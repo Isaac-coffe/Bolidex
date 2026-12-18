@@ -290,11 +290,12 @@ def download_vehicle_image(card, filename, width=800):
     if response.headers.get("Content-Type", "").split(";", 1)[0].lower() != "image/jpeg":
         print(f"Miniature non JPEG, image ignorée : {filename}", file=sys.stderr)
         return None
-    path = ROOT / "images" / "voitures" / f"{card['id']}.jpg"
+    relatif = f"images/voitures/{card.get('liste') or 'porsche'}/{card['id']}.jpg"  # un dossier par marque
+    path = ROOT / relatif
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(response.content)
     return {
-        "image": f"images/voitures/{card['id']}.jpg",
+        "image": relatif,
         "credit": {"auteur": commons["auteur"], "licence": commons["licence"], "lien": commons["lien"]},
         "source": commons["lien"] or info.get("descriptionurl", ""),
     }
@@ -612,11 +613,10 @@ def recover(brand):
             if forced_image.lower().startswith("file:") or forced_image.lower().startswith("fichier:"):
                 forced_image = forced_image.split(":", 1)[1]
             # « aucune » : tu as choisi de laisser cette carte sans photo.
-            image_values = [] if forced_image.lower() == "aucune" else [forced_image] if forced_image else claim_values(entity, "P18")
-            if image_values and not forced_image and image_values[0].replace("_", " ") in used_images:
-                print(f"Photo déjà utilisée par une autre carte, ignorée pour {card['id']} : {image_values[0]}", file=sys.stderr)
-                image_values = []
-            if is_missing(card.get("image")) and image_values:
+            image_values = [forced_image] if forced_image and forced_image.lower() != "aucune" else []
+            # Les photos sont l'affaire du robot « Chercher les photos » : ce robot ne pose plus que
+            # la photo imposée à la main dans la colonne image_commons de la liste.
+            if is_missing(card.get("image")) and image_values and forced_image:
                 image = download_vehicle_image(card, image_values[0])
                 if image:
                     card["image"] = image["image"]

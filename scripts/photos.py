@@ -153,7 +153,7 @@ def preparer_carte(card):
 
 
 def poser(card, cand):
-    """Télécharge la photo choisie dans images/voitures, la prépare et met à jour la carte."""
+    """Télécharge la photo choisie dans images/voitures/<marque>, la prépare et met à jour la carte."""
     image = R.download_vehicle_image(card, cand["fichier"], width=1600)
     if not image:
         return False
