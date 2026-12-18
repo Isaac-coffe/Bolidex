@@ -29,6 +29,10 @@ if (!response.ok) throw new Error('Chargement des cartes impossible : ' + respon
 const CARS = await response.json();
 if (!Array.isArray(CARS)) throw new Error('Le fichier des cartes doit contenir un tableau.');
 CARS.forEach((c, i) => { c.num = i + 1; c.fond = fondDe(c); c.marque = c.marque || 'Porsche'; c.pays = c.pays || 'Allemagne'; });
+// Une marque partage son emblème ou ses initiales sur toutes ses cartes.
+const LOGOS = {};
+CARS.forEach(c => { const l = LOGOS[c.marque] ||= {}; if (c.logo && !l.logo) l.logo = c.logo; if (c.logo_initiales && !l.ini) l.ini = c.logo_initiales; });
+CARS.forEach(c => { if (!c.logo && LOGOS[c.marque].logo) c.logo = LOGOS[c.marque].logo; if (!c.logo_initiales && LOGOS[c.marque].ini) c.logo_initiales = LOGOS[c.marque].ini; });
 const N = CARS.length;
 
 const fr = n => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
@@ -76,7 +80,11 @@ const chips = c => {
 };
 
 const PIXB = cls => `<svg class="${cls}" viewBox="0 0 5 7" aria-hidden="true"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1z" fill="currentColor"/></svg>`;
-const brandMark = (c, cls) => c.logo ? `<img class="${cls}" src="${esc(c.logo)}" alt="" title="${esc([c.credit_logo?.auteur, c.credit_logo?.licence].filter(Boolean).join(' · '))}">` : `<span class="${cls} nologo">${esc((c.marque || '').slice(0, 2).toUpperCase())}</span>`;
+const brandMark = (c, cls) => c.logo
+  ? `<img class="${cls}" src="${esc(c.logo)}" alt="" title="${esc([c.credit_logo?.auteur, c.credit_logo?.licence].filter(Boolean).join(' · '))}">`
+  : c.logo_initiales
+    ? `<span class="${cls} plate"><img src="${esc(c.logo_initiales)}" alt=""></span>`
+    : `<span class="${cls} nologo">${esc((c.marque || '').slice(0, 2).toUpperCase())}</span>`;
 function recto(c) {
   const r = RAR[c.rar];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">${r.shine ? '<div class="shine"></div>' : ''}
