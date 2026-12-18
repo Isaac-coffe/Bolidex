@@ -1,0 +1,52 @@
+name: Chercher les photos
+
+on:
+  workflow_dispatch:
+    inputs:
+      marque:
+        description: Marque correspondant à data/sources/<marque>.csv
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les outils (requêtes, IA de détection)
+        run: |
+          python -m pip install requests pillow numpy
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install ultralytics
+      - name: Chercher, noter et choisir les photos
+        env:
+          MARQUE: ${{ inputs.marque }}
+        run: python scripts/photos.py "$MARQUE"
+      - name: Ouvrir une pull request de relecture
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: photos/recherche
+          delete-branch: true
+          commit-message: "Photos : candidates et choix automatiques pour ${{ inputs.marque }}"
+          title: "Photos : candidates et choix automatiques pour ${{ inputs.marque }}"
+          body: |
+            Le robot « Chercher les photos » a parcouru les galeries Wikimedia Commons,
+            noté les photos avec l'IA de détection et posé la meilleure quand c'était utile.
+
+            - Le détail carte par carte est dans `data/rapport-photos.md`.
+            - Les candidates se choisissent dans la page de choix : https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/admin.html
+          add-paths: |
+            data/cartes.json
+            data/candidats/
+            data/rapport-photos.md
+            images/voitures/
