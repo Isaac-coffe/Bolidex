@@ -14,9 +14,11 @@ try {
   if (r.ok) candidats = await r.json();
 } catch (e) { /* pas encore de candidates : on affiche les photos actuelles */ }
 
-let choix = {};
+let choix = {}, remarques = {};
 try { choix = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) {}
-const sauver = () => { try { localStorage.setItem(CLE, JSON.stringify(choix)); } catch (e) {} };
+try { remarques = JSON.parse(localStorage.getItem(CLE + '-remarques') || '{}'); } catch (e) {}
+const sauver = () => { try { localStorage.setItem(CLE, JSON.stringify(choix)); localStorage.setItem(CLE + '-remarques', JSON.stringify(remarques)); } catch (e) {} };
+const nbEnvois = () => new Set([...Object.keys(choix), ...Object.keys(remarques)]).size;
 
 // Doublons : même fichier, ou photo presque identique (empreinte visuelle proche).
 const nomFichier = c => decodeURIComponent((c.sources?.image || '').split('File:').pop()).replace(/_/g, ' ');
@@ -60,9 +62,10 @@ function rendre() {
       (k.raisons || []).join(' · '), `${k.auteur || 'Auteur inconnu'} · ${k.licence}`)).join('');
     return `<section class="car"><h2>${esc(c.nom)} <small>N° ${String(c.num).padStart(3, '0')} · ${esc(c.marque || '')} · ${c.debut ?? ''}</small></h2>
 <div class="row">${actuelle}${autres || (c.image ? '' : '')}</div>
-${!cands.length ? '<p class="none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>' : ''}</section>`;
+${!cands.length ? '<p class="none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>' : ''}
+<label class="rem"><span>Remarque pour Claude (facultatif)</span><input type="text" data-rem="${esc(c.id)}" value="${esc(remarques[c.id] || '')}" placeholder="ex. mauvaise génération, recadrer plus large…"></label></section>`;
   }).join('') : '<p class="none">Rien à vérifier ici.</p>';
-  const n = Object.keys(choix).length;
+  const n = nbEnvois();
   envoyer.disabled = !n;
   envoyer.textContent = n ? `Envoyer mes choix (${n})` : 'Envoyer mes choix';
 }
@@ -79,21 +82,30 @@ liste.addEventListener('click', e => {
   }
   sauver(); rendre();
 });
+liste.addEventListener('change', e => {
+  const champ = e.target.closest('input[data-rem]');
+  if (!champ) return;
+  const t = champ.value.trim().replace(/\s+/g, ' ').slice(0, 300);
+  if (t) remarques[champ.dataset.rem] = t; else delete remarques[champ.dataset.rem];
+  sauver(); rendre();
+});
 document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
   filtre = b.dataset.f;
   document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   rendre();
 }));
 document.getElementById('clear').addEventListener('click', () => {
-  if (!Object.keys(choix).length || confirm('Effacer tous tes choix en attente ?')) { choix = {}; sauver(); rendre(); }
+  if (!nbEnvois() || confirm('Effacer tous tes choix et remarques en attente ?')) { choix = {}; remarques = {}; sauver(); rendre(); }
 });
 envoyer.addEventListener('click', () => {
-  const lignes = Object.entries(choix).map(([id, v]) => `- ${id} : ${v}`);
+  const ids = [...new Set([...Object.keys(choix), ...Object.keys(remarques)])];
+  const lignes = ids.map(id => (choix[id] ? `- ${id} : ${choix[id]}` : `- ${id} : (pas de changement)`)
+    + (remarques[id] ? `\n  remarque : ${remarques[id]}` : ''));
   const corps = `<!-- bolidex-choix marque=${marque} -->\nChoix faits dans la page de choix des photos.\n\n${lignes.join('\n')}\n`;
   const url = `https://github.com/${DEPOT}/issues/new?title=${encodeURIComponent(`Choix de photos (${marque})`)}&body=${encodeURIComponent(corps)}`;
   window.open(url, '_blank', 'noopener');
   if (confirm('La demande GitHub est ouverte dans un nouvel onglet. Une fois que tu l\'as créée (bouton « Create »), effacer les choix ici ?')) {
-    choix = {}; sauver(); rendre();
+    choix = {}; remarques = {}; sauver(); rendre();
   }
 });
 rendre();
