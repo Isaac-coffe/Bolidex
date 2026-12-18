@@ -88,8 +88,12 @@ def notoriete(cartes):
     partages = Counter(c.get("wikidata") for c in cartes if c.get("wikidata"))
     avec = [c for c in cartes if (c.get("scoreRarete") or {}).get("langues")]
     langues = [c["scoreRarete"]["langues"] for c in avec]
+    # Les visites ne sont comparables que mesurées de la même façon : on n'utilise le nouveau chiffre
+    # (toutes langues, moyenne sur 3 ans) que lorsque toutes les cartes l'ont, sinon l'ancien partout.
+    tous_vues_an = all(c["scoreRarete"].get("vuesAn") is not None for c in avec)
+
     def nb_vues(sc):
-        return sc.get("vuesAn") if sc.get("vuesAn") is not None else (sc.get("vues12m") or 0)
+        return sc.get("vuesAn") if tous_vues_an else (sc.get("vues12m") or 0)
     vues = [math.log10(1 + nb_vues(c["scoreRarete"])) for c in avec]
     res = {}
     for c in cartes:
