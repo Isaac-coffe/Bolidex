@@ -85,7 +85,7 @@ function recto(c) {
 <div><div class="brand">${brandMark(c, 'logo')}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
 <div class="name">${esc(c.nom)}</div><div class="chips">${chips(c)}</div></div>
 <div class="gauges">${dials(c)}</div>
-<div class="foot"><span>${c.marque}${c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : ''}</span><span class="num">${PIXB('pixb')}N° ${String(c.num).padStart(3, '0')} / ${N}</span></div></div></div></div>`;
+<div class="foot"><span>${c.marque}${c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : ''}</span><span class="num">N° ${String(c.num).padStart(3, '0')} / ${N}${PIXB('pixb')}</span></div></div></div></div>`;
 }
 function verso(c) {
   const r = RAR[c.rar];
@@ -95,7 +95,7 @@ function verso(c) {
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
 ${c.histo ? `<p class="histo">${esc(c.histo)}</p>` : '<p class="histo" style="color:#8d95a3">Historique à venir.</p>'}
 ${c.info ? `<div class="info" style="border:1px solid ${r.chipB}"><b style="color:${r.chip}">INFO</b>${esc(c.info)}</div>` : ''}
-<div class="foot"><a href="https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(c.wiki_fr || c.nom)}">Wikipédia ↗</a><span>${c.credit_image?.auteur ? `Photo : ${esc(c.credit_image.auteur)}` : 'Photo : à venir'}</span></div></div></div></div>`;
+<div class="foot"><a href="https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(c.wiki_fr || c.nom)}">Wikipédia ↗</a><span>${c.credit_image?.auteur ? `Photo : ${esc(c.credit_image.auteur)}` : c.image ? 'Photo : Wikimedia Commons' : 'Photo : à venir'}</span></div></div></div></div>`;
 }
 function tile(c) {
   const r = RAR[c.rar], pw = bestOf(c, STATS[0]);
@@ -104,7 +104,7 @@ function tile(c) {
 <div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async">` : sil(c.sil)}</div></div>
 <div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}</div>
 <div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
-<div class="t-foot">${PIXB('pixb')}<span>N° ${String(c.num).padStart(3, '0')}</span></div></div></button>`;
+<div class="t-foot"><span>N° ${String(c.num).padStart(3, '0')}</span>${PIXB('pixb')}</div></div></button>`;
 }
 
 // Favoris : gardés dans ce navigateur seulement.
