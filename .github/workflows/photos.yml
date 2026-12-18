@@ -12,6 +12,11 @@ on:
         required: false
         type: string
         default: ""
+      branche:
+        description: "Facultatif : branche de travail d'une série (ex. serie/ferrari). Le robot y dépose son travail au lieu d'ouvrir une pull request."
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -24,6 +29,8 @@ jobs:
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branche || github.ref }}
       - name: Installer Python
         uses: actions/setup-python@v5
         with:
@@ -39,6 +46,7 @@ jobs:
           CARTES: ${{ inputs.cartes }}
         run: python scripts/photos.py "$MARQUE" "$CARTES"
       - name: Ouvrir une pull request de relecture
+        if: ${{ inputs.branche == '' }}
         uses: peter-evans/create-pull-request@v7
         with:
           branch: photos/recherche
@@ -56,3 +64,15 @@ jobs:
             data/candidats/
             data/rapport-photos.md
             images/voitures/
+      - name: Déposer sur la branche de travail
+        if: ${{ inputs.branche != '' }}
+        env:
+          BRANCHE: ${{ inputs.branche }}
+        run: |
+          case "$BRANCHE" in serie/*) ;; *) echo "La branche de travail doit commencer par serie/"; exit 1;; esac
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A -- data images
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Photos : ${{ inputs.marque }} ${{ inputs.cartes }}"
+          git push origin "HEAD:$BRANCHE"
