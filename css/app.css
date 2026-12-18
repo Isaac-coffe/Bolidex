@@ -60,9 +60,9 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .tile-in>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tile-in>*:not(.bg){position:relative}
 .tile .badge{align-self:flex-start;font:700 9px 'Space Grotesk',sans-serif;letter-spacing:.12em;color:#0a0b12;border-radius:99px;padding:3px 8px}
-.tile .pic{flex:1;display:flex;align-items:center;justify-content:center}
+.tile .pic{flex:1;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;border-radius:8px;overflow:hidden}
 .tile .pic svg{width:100%;height:auto}
-.tile .pic img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(0,0,0,.5))}
+.tile .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
 .tile .nm{font:700 17px/1.1 Rajdhani,'Space Grotesk',sans-serif;letter-spacing:.01em}
 .tile .sub{font-size:12px;color:#c3c7d2}
 .tile .star{position:absolute;top:8px;right:8px;color:var(--acc);font-size:14px}
@@ -111,7 +111,8 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .yrs{font-size:13px;color:#c3c7d2}
 .photo{height:204px;border-radius:12px;padding:1.5px}
 .photo>div{height:100%;border-radius:10.5px;display:flex;align-items:center;justify-content:center}
-.photo img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(0,0,0,.5))}
+.photo>div{overflow:hidden;position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
 .brand{display:flex;align-items:center;gap:8px;font-size:13px;color:#c3c7d2}
 .logo{width:22px;height:22px;border:1px dashed #6b7282;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:7px;color:#8d95a3}
 .brand img.logo{object-fit:contain;border-style:none}
@@ -139,3 +140,4 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .info{border-radius:10px;background:rgba(12,13,20,.7);padding:9px 12px;font-size:12px;line-height:1.45}
 .info b{display:block;font:700 10px 'Space Grotesk',sans-serif;letter-spacing:.14em}
 .foot a{color:#e8eaf0}
+
