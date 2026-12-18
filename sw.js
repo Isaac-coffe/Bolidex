@@ -1,0 +1,122 @@
+// À augmenter à chaque changement des fonds, des icônes ou de l'interface,
+// pour que les téléphones téléchargent la nouvelle version.
+const VERSION = 9;
+const CACHE_NAME = `bolidex-v${VERSION}`;
+const FILES = [
+  './',
+  './index.html',
+  './css/app.css',
+  './js/app.js',
+  './manifest.json',
+  './data/cartes.json',
+  './images/icon-192.png',
+  './images/icon-512.png',
+  './fonds/defaut.jpg',
+  './fonds/records.jpg',
+  './fonds/f1.jpg',
+  './fonds/concept.jpg',
+  './fonds/utilitaire.jpg',
+  './fonds/carbone.jpg',
+  './fonds/rallye.jpg',
+  './fonds/dunes.jpg',
+  './fonds/electrique.jpg',
+  './fonds/avantguerre.jpg',
+  './fonds/prestige.jpg',
+  './fonds/toutterrain.jpg'
+];
+const FONT_STYLESHEETS = [
+  'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap'
+];
+
+async function cacheFonts(cache) {
+  for (const stylesheet of FONT_STYLESHEETS) {
+    try {
+      const response = await fetch(stylesheet);
+      if (!response.ok) throw new Error(`Chargement des polices impossible : ${response.status}`);
+      await cache.put(stylesheet, response.clone());
+      const fontUrls = [...(await response.text()).matchAll(/url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\)/g)]
+        .map(match => match[1]);
+      await Promise.all(fontUrls.map(async url => {
+        const font = await fetch(url);
+        if (font.ok) await cache.put(url, font);
+      }));
+    } catch (error) {
+      console.warn('Polices distantes non précachées', error);
+    }
+  }
+}
+
+self.addEventListener('install', event => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.addAll(FILES.map(path => new URL(path, self.registration.scope)));
+    await cacheFonts(cache);
+
+    const dataResponse = await fetch(new URL('./data/cartes.json', self.registration.scope));
+    if (!dataResponse.ok) throw new Error(`Impossible de précacher les cartes : ${dataResponse.status}`);
+    const cards = await dataResponse.json();
+    const media = new Set(cards.flatMap(card => [card.image, card.logo]).filter(Boolean));
+    await Promise.all([...media].map(async path => {
+      const url = new URL(path, self.registration.scope);
+      try {
+        const response = await fetch(url);
+        if (response.ok) await cache.put(url, response);
+        else console.warn(`Média introuvable pendant la mise en cache : ${url}`);
+      } catch (error) {
+        console.warn(`Média non précaché : ${url}`, error);
+      }
+    }));
+
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil((async () => {
+    const names = await caches.keys();
+    await Promise.all(names.filter(name => name.startsWith('bolidex-') && name !== CACHE_NAME)
+      .map(name => caches.delete(name)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  if (request.method !== 'GET') return;
+
+  const url = new URL(request.url);
+  const sameOrigin = url.origin === self.location.origin;
+  const dataRequest = sameOrigin && url.pathname.endsWith('/data/cartes.json');
+  const appShell = sameOrigin && /\/(css\/app\.css|js\/app\.js|manifest\.json)$/.test(url.pathname);
+  const mediaRequest = sameOrigin && /\/images\/(voitures|logos)\//.test(url.pathname);
+  const navigation = request.mode === 'navigate';
+  const googleFont = url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
+
+  if (navigation || dataRequest || appShell || mediaRequest) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE_NAME);
+      try {
+        const response = await fetch(request);
+        if (response.ok) await cache.put(request, response.clone());
+        return response;
+      } catch (error) {
+        const cached = await cache.match(request) || (navigation
+          ? await cache.match(new URL('./index.html', self.registration.scope))
+          : null);
+        if (cached) return cached;
+        throw error;
+      }
+    })());
+    return;
+  }
+
+  if (!sameOrigin && !googleFont) return;
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    const cached = await cache.match(request);
+    if (cached) return cached;
+    const response = await fetch(request);
+    if (response.ok) await cache.put(request, response.clone());
+    return response;
+  })());
+});
