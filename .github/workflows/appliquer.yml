@@ -3,6 +3,17 @@ name: Appliquer les choix de photos
 on:
   issues:
     types: [opened]
+  # Lancement direct par Claude pendant le travail sur une série : les choix arrivent sur la branche de travail.
+  workflow_dispatch:
+    inputs:
+      choix:
+        description: "Les choix, au format de la page de choix (marqueur bolidex-choix + lignes « - id : File:… »)"
+        required: true
+        type: string
+      branche:
+        description: "Branche de travail de la série (ex. serie/ferrari)"
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -12,11 +23,13 @@ permissions:
 jobs:
   appliquer:
     # Seulement pour une demande « Choix de photos » ouverte par le propriétaire du dépôt.
-    if: startsWith(github.event.issue.title, 'Choix de photos') && github.event.issue.user.login == github.repository_owner
+    if: github.event_name == 'workflow_dispatch' || (startsWith(github.event.issue.title, 'Choix de photos') && github.event.issue.user.login == github.repository_owner)
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branche || github.ref }}
       - name: Installer Python
         uses: actions/setup-python@v5
         with:
@@ -28,9 +41,10 @@ jobs:
           python -m pip install ultralytics
       - name: Appliquer les choix
         env:
-          CORPS: ${{ github.event.issue.body }}
+          CORPS: ${{ github.event.issue.body || inputs.choix }}
         run: python scripts/appliquer_choix.py
       - name: Ouvrir une pull request de relecture
+        if: ${{ github.event_name == 'issues' }}
         uses: peter-evans/create-pull-request@v7
         with:
           branch: photos/choix-${{ github.event.issue.number }}
@@ -46,3 +60,15 @@ jobs:
             data/cartes.json
             data/sources/
             images/voitures/
+      - name: Déposer sur la branche de travail
+        if: ${{ github.event_name == 'workflow_dispatch' }}
+        env:
+          BRANCHE: ${{ inputs.branche }}
+        run: |
+          case "$BRANCHE" in serie/*) ;; *) echo "La branche de travail doit commencer par serie/"; exit 1;; esac
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A -- data images
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Photos : choix appliqués"
+          git push origin "HEAD:$BRANCHE"
