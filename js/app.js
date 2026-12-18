@@ -28,7 +28,16 @@ const response = await fetch('./data/cartes.json');
 if (!response.ok) throw new Error('Chargement des cartes impossible : ' + response.status);
 const CARS = await response.json();
 if (!Array.isArray(CARS)) throw new Error('Le fichier des cartes doit contenir un tableau.');
-CARS.forEach((c, i) => { c.num = i + 1; c.fond = fondDe(c); c.marque = c.marque || 'Porsche'; c.pays = c.pays || 'Allemagne'; });
+CARS.forEach(c => { c.fond = fondDe(c); c.marque = c.marque || 'Porsche'; c.pays = c.pays || 'Allemagne'; });
+// Numérotation par série, comme les séries de cartes à collectionner : une série par liste de marque
+// (la série Porsche contient aussi Lohner-Porsche, Cisitalia…). « N° 019 / 114 » = 19e carte d'une série de 114.
+const SERIES = {};
+CARS.forEach(c => { const s = SERIES[c.liste || 'porsche'] ||= {cartes: [], marques: {}}; s.cartes.push(c); s.marques[c.marque] = (s.marques[c.marque] || 0) + 1; });
+Object.values(SERIES).forEach(s => {
+  const nom = Object.entries(s.marques).sort((a, b) => b[1] - a[1])[0][0];
+  s.cartes.forEach((c, i) => { c.num = i + 1; c.serieN = s.cartes.length; c.serie = nom; });
+});
+const ordreSerie = c => c.serie + ' ' + String(c.num).padStart(5, '0');
 // Une marque partage son emblème ou ses initiales sur toutes ses cartes.
 const LOGOS = {};
 CARS.forEach(c => { const l = LOGOS[c.marque] ||= {}; if (c.logo && !l.logo) l.logo = c.logo; if (c.logo_initiales && !l.ini) l.ini = c.logo_initiales; });
@@ -110,7 +119,7 @@ function recto(c) {
 <div><div class="brand">${brandMark(c, 'logo')}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
 <div class="name">${esc(c.nom)}</div><div class="chips">${chips(c)}</div></div>
 <div class="gauges">${dials(c)}</div>
-<div class="foot"><span>${c.marque}${c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : ''}</span><span class="num">N° ${String(c.num).padStart(3, '0')} / ${N}${PIXB('pixb')}</span></div></div></div></div>`;
+<div class="foot"><span>${c.marque}${c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : ''}</span><span class="num">N° ${String(c.num).padStart(3, '0')} / ${c.serieN}${PIXB('pixb')}</span></div></div></div></div>`;
 }
 function verso(c) {
   const r = RAR[c.rar];
@@ -185,15 +194,15 @@ function render() {
     && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc) && (!ft || c.trans === ft)
     && (!fe || (c.debut >= +fe.split('-')[0] && c.debut <= +fe.split('-')[1])) && (!onlyFav || favs.has(c.id)));
   const key = {
-    num: c => c.num, annee: c => c.debut, nom: c => c.nom, rar: c => RAR[c.rar].ord,
+    num: ordreSerie, annee: c => c.debut, nom: c => c.nom, rar: c => RAR[c.rar].ord,
     puissance: c => bestOf(c, STATS[0]), vmax: c => bestOf(c, STATS[2]),
     acc: c => bestOf(c, STATS[3]), poids: c => bestOf(c, STATS[4]), prod: c => c.prod || null
   }[so];
   const sign = dirAsc ? 1 : -1;
   list.sort((a, b) => {
     const x = key(a), y = key(b);
-    if (x === null || y === null) return x === y ? a.num - b.num : x === null ? 1 : -1; // les données manquantes toujours à la fin
-    return sign * (typeof x === 'string' ? x.localeCompare(y, 'fr') : x - y) || a.num - b.num;
+    if (x === null || y === null) return x === y ? ordreSerie(a).localeCompare(ordreSerie(b)) : x === null ? 1 : -1; // les données manquantes toujours à la fin
+    return sign * (typeof x === 'string' ? x.localeCompare(y, 'fr') : x - y) || ordreSerie(a).localeCompare(ordreSerie(b));
   });
   $('dir').innerHTML = dirAsc ? '<b>↑</b>Croissant' : '<b>↓</b>Décroissant';
   $('grid').innerHTML = list.map(tile).join('');
