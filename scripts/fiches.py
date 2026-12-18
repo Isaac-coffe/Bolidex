@@ -20,6 +20,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
+import normes  # noqa: E402
 
 TEXTES_DIR = R.ROOT / "data" / "textes"
 RAPPORT = R.ROOT / "data" / "rapport-fiches.md"
@@ -239,6 +240,13 @@ def lire(champs, langue):
             t = brut(nom)
             if t:
                 res[nom] = t[:90]
+    # Normes communes (scripts/normes.py) : transmission et boîte écrites partout pareil.
+    # Ce qui ne rentre pas dans la norme est laissé vide, pour que Claude le complète à la main.
+    for nom, norme in (("trans", normes.transmission), ("boite", normes.boite)):
+        if nom in res:
+            res[nom] = norme(res[nom])
+            if not res[nom]:
+                del res[nom]
     return res
 
 
