@@ -5,20 +5,20 @@
 | légendaire | 12 | 11 % | 6 % |
 | ultra rare | 22 | 19 % | 12 % |
 | rare | 27 | 24 % | 20 % |
-| peu commune | 31 | 27 % | 27 % |
-| commune | 22 | 19 % | 35 % |
+| peu commune | 32 | 28 % | 27 % |
+| commune | 21 | 18 % | 35 % |
 
 ## Par série
 
 | Série | légendaire | ultra rare | rare | peu commune | commune |
 | --- | --- | --- | --- | --- | --- |
-| porsche | 12 | 22 | 27 | 31 | 22 |
+| porsche | 12 | 22 | 27 | 32 | 21 |
 
 ## Ajustements de Claude
 
 | Carte | Algorithme | Retenu | Raison |
 | --- | --- | --- | --- |
-| 356 | peu commune | ultra rare | Premier modèle de série Porsche, produit à plus de 76 000 exemplaires. |
+| 356 | rare | ultra rare | Premier modèle de série Porsche, produit à plus de 76 000 exemplaires. |
 | 356 « No. 1 » Roadster | rare | légendaire | La première voiture portant le nom Porsche, exemplaire unique. |
 | 356 Speedster | rare | ultra rare | Icône des années 1950. |
 | 718 Cayman GT4 RS | commune | rare | Version la plus radicale du Cayman. |
