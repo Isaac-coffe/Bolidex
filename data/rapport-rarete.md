@@ -4,15 +4,15 @@
 | --- | --- | --- | --- |
 | légendaire | 12 | 11 % | 6 % |
 | ultra rare | 22 | 19 % | 12 % |
-| rare | 26 | 23 % | 20 % |
+| rare | 27 | 24 % | 20 % |
 | peu commune | 32 | 28 % | 27 % |
-| commune | 22 | 19 % | 35 % |
+| commune | 21 | 18 % | 35 % |
 
 ## Par série
 
 | Série | légendaire | ultra rare | rare | peu commune | commune |
 | --- | --- | --- | --- | --- | --- |
-| porsche | 12 | 22 | 26 | 32 | 22 |
+| porsche | 12 | 22 | 27 | 32 | 21 |
 
 ## Ajustements de Claude
 
@@ -30,6 +30,7 @@
 | 912 | commune | peu commune | Version 4 cylindres historique de la 911. |
 | 918 Spyder | ultra rare | légendaire | Hypercar hybride de la « sainte trinité », 918 exemplaires. |
 | 919 Hybrid | ultra rare | légendaire | Trois victoires d'affilée au Mans, 2015 à 2017. |
+| 924 | commune | peu commune | Première Porsche à moteur avant refroidi par eau, carte mythique. |
 | 924 Carrera GT | peu commune | rare | 406 exemplaires d'homologation. |
 | 911 Turbo (930) | commune | ultra rare | La première 911 Turbo, icône des années 1970-1980. |
 | 944 Turbo | commune | peu commune | Version la plus recherchée de la 944. |
@@ -66,13 +67,13 @@
 | Panamericana | peu commune | peu commune | Concept unique de 1989. |
 | 911 Carrera RS 2.7 | peu commune | légendaire | Icône absolue de la 911, première « RS ». |
 | 911 SC RS | rare | ultra rare | 20 exemplaires d'homologation pour le rallye. |
+| Taycan Turbo GT | peu commune | rare | Porsche de série la plus puissante, records de circuit en 2024. |
 | Vision Gran Turismo | commune | peu commune | Concept virtuel pour jeu vidéo. |
 
 ## À relire en priorité
 
 Production inconnue et article partagé : l'algorithme a peu d'informations sur ces cartes.
 
-- 924 : commune (score 27.4)
 - 911 SC Safari : rare (score 51.6)
 - 944 : commune (score 26.4)
 - 959 Paris-Dakar : ultra rare (score 57.4)
@@ -103,5 +104,4 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - 911 GT3 (992) : peu commune (score 33.8)
 - Panamera (3e génération) : commune (score 25.7)
 - Macan électrique : commune (score 14.3)
-- Taycan Turbo GT : peu commune (score 35.7)
 - Cayenne Electric : commune (score 24.2)
