@@ -346,16 +346,16 @@ if (!ADMIN) {
   document.body.classList.add('jeu');
   // Barre du bas, comme les applis de téléphone : Paquets · Bolidex · Paramètres.
   document.body.insertAdjacentHTML('beforeend', `
-<section class="page" id="p-paquets" hidden><h2 class="pg-t">Paquets</h2><div class="pile" id="pile"></div><p class="minuteur" id="minuteur"></p></section>
+<section class="page" id="p-paquets" hidden><div class="pile" id="pile"></div><p class="minuteur" id="minuteur"></p></section>
 <section class="page" id="p-param" hidden><h2 class="pg-t">Paramètres</h2>
 <div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
 <label class="verrou"><input type="checkbox" id="verrou" checked> Verrouiller la réinitialisation</label>
 <button class="danger" id="reinit" disabled>Réinitialiser</button></div></section>
-<nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l-1 2 1 2-1 2 1 2v8l-1 2 1 2H6l1-2-1-2v-8l-1-2 1-2-1-2 1-2-1-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
+<nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
-<button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Paramètres</span></button></nav>
+<button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Paramètres</span></button></nav>
 <div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
-<div class="ouverture" id="ouv" hidden role="dialog" aria-modal="true" aria-label="Ouverture d'un paquet"><div class="ouv-scene" id="ouv-scene"></div><p class="ouv-aide" id="ouv-aide"></p></div>`);
+<div class="ouverture" id="ouv" hidden role="dialog" aria-modal="true" aria-label="Ouverture d'un paquet"><div class="ouv-scene" id="ouv-scene"></div></div>`);
 
   let page = 'bolidex', tick = 0;
   const aller = p => {
@@ -377,7 +377,7 @@ if (!ADMIN) {
     $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
     const fini = !POOL().length;
     $('pile').innerHTML = stock.n && !fini
-      ? `<button class="pile-in" id="ouvrir" aria-label="Ouvrir un paquet (${stock.n} en réserve)">${Array.from({length: stock.n}, (_, i) => `<span class="pile-p" style="--i:${stock.n - 1 - i}">${PACK_SVG()}</span>`).join('')}</button><p class="pile-n">${stock.n} paquet${stock.n > 1 ? 's' : ''} · touche pour ouvrir</p>`
+      ? `<button class="pile-in" id="ouvrir" aria-label="Ouvrir un paquet (${stock.n} en réserve)">${Array.from({length: stock.n}, (_, i) => `<span class="pile-p" style="--i:${stock.n - 1 - i}">${PACK_SVG()}</span>`).join('')}</button><p class="pile-n">${stock.n} paquet${stock.n > 1 ? 's' : ''}</p>`
       : `<div class="pile-vide">${PACK_SVG()}</div><p class="pile-n">${fini ? 'Tu as découvert toutes les cartes disponibles. De nouvelles arrivent bientôt !' : 'Aucun paquet pour le moment.'}</p>`;
     $('minuteur').innerHTML = stock.n >= PAQUET.max ? `Réserve pleine (${PAQUET.max} / ${PAQUET.max}) : ouvre un paquet pour relancer le compte à rebours.`
       : `Prochain paquet dans <b>${duree(stock.prochain - Date.now())}</b>`;
@@ -386,9 +386,14 @@ if (!ADMIN) {
   $('pile').addEventListener('click', e => { if (e.target.closest('#ouvrir')) ouvrir(); });
 
   // ----- Ouverture d'un paquet -----
+  // Le paquet se déchire, les 5 cartes sortent en pile. La carte du dessus se dévoile (fondu depuis le noir,
+  // effet irisé si légendaire) ; on la balaie vers la droite pour passer à la suivante. Les cartes du dessous
+  // gardent un contour gris : on ne devine pas leur rareté. À la fin, les 5 cartes : un tap les retourne,
+  // un tap ailleurs referme et revient aux paquets. (Demandes d'Isaac, Claude IA.)
   let tirage = [], idx = -1, etape = '';
   const scene = () => $('ouv-scene');
-  const echelle = () => Math.min((innerWidth - 40) / 360, (innerHeight - 140) / 560, 1);
+  const echelle = () => Math.min((innerWidth - 48) / 360, (innerHeight - 120) / 560, 1);
+  const boite = (s, html, cls = '', st = '') => `<div class="${cls}" style="width:${360 * s}px;height:${560 * s}px;${st}"><div style="transform:scale(${s});transform-origin:top left">${html}</div></div>`;
   function ouvrir() {
     majStock(); if (!stock.n) return;
     tirage = nouveauPaquet(); if (!tirage.length) return;
@@ -399,35 +404,45 @@ if (!ADMIN) {
     idx = -1; etape = 'paquet';
     $('ouv').hidden = false; document.body.classList.add('fige');
     scene().innerHTML = `<div class="ouv-pack">${PACK_SVG()}</div>`;
-    $('ouv-aide').textContent = 'Touche le paquet pour l\'ouvrir';
   }
-  function carteSuivante() {
+  function devoile() {
     idx++;
     if (idx >= tirage.length) return resume();
-    const c = tirage[idx], s = echelle(), leg = c.rar === 'leg', ultra = c.rar === 'ultra';
-    etape = 'dos';
-    scene().innerHTML = `<div class="tas">${tirage.slice(idx + 1).map((_, i) => `<div class="tas-c" style="--k:${i + 1};width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${dosCarte()}</div></div>`).reverse().join('')}
-<div class="revele${leg ? ' leg' : ultra ? ' ultra' : ''}" style="width:${360 * s}px;height:${560 * s}px"><div class="flip" style="transform:scale(${s})"><div class="flip-in" id="rv"><div class="face">${dosCarte()}</div><div class="face verso">${recto(c)}</div></div></div>${leg ? '<div class="eclat"></div>' : ''}</div></div>`;
-    $('ouv-aide').textContent = `${idx + 1} / ${tirage.length} · touche pour retourner`;
+    const c = tirage[idx], s = echelle(), reste = tirage.length - idx - 1;
+    etape = 'carte';
+    scene().innerHTML = `<div class="tas">${Array.from({length: reste}, (_, i) => boite(s, dosCarte(), 'tas-c', '--k:' + (reste - i))).join('')}
+${boite(s, recto(c), 'revele ' + c.rar + (idx === 0 ? ' sort' : ''))}${c.rar === 'leg' ? '<div class="eclat"></div>' : ''}</div>`;
+    if (c.rar === 'leg') setTimeout(() => { try { navigator.vibrate?.([60, 40, 120]); } catch (e) {} }, 500);
+    glisser(scene().querySelector('.revele'));
   }
-  function retourner() {
-    const c = tirage[idx]; etape = 'face';
-    const rv = $('rv'); rv.classList.add('back');
-    if (c.rar === 'leg') { scene().querySelector('.revele').classList.add('boum'); try { navigator.vibrate?.([60, 40, 120]); } catch (e) {} }
-    $('ouv-aide').textContent = (c.rar === 'leg' ? 'Légendaire ! · ' : '') + (idx + 1 < tirage.length ? 'touche pour la carte suivante' : 'touche pour terminer');
+  // Balayer la carte vers la droite (un simple tap marche aussi).
+  function glisser(el) {
+    let x0 = null, dx = 0;
+    el.addEventListener('pointerdown', e => { x0 = e.clientX; dx = 0; el.setPointerCapture(e.pointerId); el.style.transition = 'none'; });
+    el.addEventListener('pointermove', e => { if (x0 === null) return; dx = Math.max(0, e.clientX - x0); el.style.transform = `translateX(${dx}px) rotate(${dx / 25}deg)`; });
+    const fin = () => {
+      if (x0 === null) return; x0 = null; el.style.transition = '';
+      if (dx > 70 || dx < 6) suivante(el); else el.style.transform = '';
+    };
+    el.addEventListener('pointerup', fin); el.addEventListener('pointercancel', () => { x0 = null; el.style.transform = ''; });
+  }
+  function suivante(el) {
+    if (etape !== 'carte') return; etape = 'anim';
+    el.style.transform = ''; el.classList.add('part');
+    setTimeout(devoile, 260);
   }
   function resume() {
     etape = 'fin';
-    const s = Math.min((innerWidth - 40) / (3 * 360 + 24), 0.42);
-    scene().innerHTML = `<div class="resume"><h3>Nouvelles cartes</h3><div class="res-g">${tirage.map(c => `<div style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${recto(c)}</div></div>`).join('')}</div><button class="go" id="vers-bolidex">Voir mon Bolidex</button></div>`;
-    $('ouv-aide').textContent = '';
+    const s = Math.min((innerWidth - 48) / (2 * 360 + 12), (innerHeight - 140) / (3 * 560 + 24), 0.42);
+    scene().innerHTML = `<div class="resume"><div class="res-g">${tirage.map(c => `<div class="res-c" style="width:${360 * s}px;height:${560 * s}px"><div class="flip" style="transform:scale(${s})"><div class="flip-in"><div class="face">${recto(c)}</div><div class="face verso">${verso(c)}</div></div></div></div>`).join('')}</div></div>`;
   }
-  const fermer = p => { $('ouv').hidden = true; document.body.classList.remove('fige'); majGal(); majBrands(); majCats(); render(); aller(p); };
+  const fermer = () => { $('ouv').hidden = true; document.body.classList.remove('fige'); majGal(); majBrands(); majCats(); render(); aller('paquets'); };
   $('ouv').addEventListener('click', e => {
-    if (e.target.id === 'vers-bolidex') return fermer('bolidex');
-    if (etape === 'paquet') { scene().querySelector('.ouv-pack').classList.add('dechire'); etape = 'anim'; setTimeout(carteSuivante, 650); }
-    else if (etape === 'dos') retourner();
-    else if (etape === 'face') { const r = scene().querySelector('.revele'); r.classList.add('part'); etape = 'anim'; setTimeout(carteSuivante, 280); }
+    if (etape === 'paquet') { scene().querySelector('.ouv-pack').classList.add('dechire'); etape = 'anim'; setTimeout(devoile, 650); }
+    else if (etape === 'fin') {
+      const carte = e.target.closest('.res-c');
+      if (carte) carte.querySelector('.flip-in').classList.toggle('back'); else fermer();
+    }
   });
 
   // ----- Paramètres : réinitialisation verrouillée + confirmation -----
