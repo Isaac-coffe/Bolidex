@@ -282,15 +282,16 @@ if (VERIF !== null) {
   try { vus = new Set(JSON.parse(localStorage.getItem('bolidex-vus-' + serie) || '[]')); } catch (e) {}
   const VIDES = [['prod', 'production'], ['puissance', 'puissance'], ['couple', 'couple'], ['vmax', 'Vmax'], ['acc', '0-100'], ['poids', 'poids'], ['moteur', 'moteur'], ['boite', 'boîte']];
   const vides = c => VIDES.filter(([k]) => c[k] == null || c[k] === '' || (Array.isArray(c[k]) && !c[k].length)).map(([, n]) => n);
-  let seulDoutes = false;
+  let seulDoutes = false, masquerVus = false;
+  try { masquerVus = localStorage.getItem('bolidex-masquer-vus') === '1'; } catch (e) {}
   const dessine = () => {
     const cartes = CARS.filter(c => (c.liste || 'porsche') === serie).sort((a, b) => ordreSerie(a).localeCompare(ordreSerie(b)))
-      .filter(c => !seulDoutes || c.doute);
+      .filter(c => (!seulDoutes || c.doute) && (!masquerVus || !vus.has(c.id)));
     const s = Math.min(1, (innerWidth - 32) / 360);
     $('count').innerHTML = `Vérification · ${esc(serie)} <b>${vus.size}</b> / ${CARS.filter(c => (c.liste || 'porsche') === serie).length} vues`;
     $('grid').className = 'vf';
-    $('grid').innerHTML = `<div class="vf-bar">${series.map(x => `<a href="./?admin&verif=${esc(x)}"${x === serie ? ' aria-current="page"' : ''}>${esc(x)}</a>`).join('')}<button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button></div>`
-      + cartes.map(c => `<section class="vf-c${vus.has(c.id) ? ' vu' : ''}" data-id="${c.id}"><div class="vf-h"><b>${esc(c.nom)}</b><span>${c.id}</span>
+    $('grid').innerHTML = `<div class="vf-bar">${series.map(x => `<a href="./?admin&verif=${esc(x)}"${x === serie ? ' aria-current="page"' : ''}>${esc(x)}</a>`).join('')}<button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button><button id="vf-vus" aria-pressed="${masquerVus}">Masquer les vues</button></div>`
+      + (!cartes.length ? '<p class="empty">Plus aucune carte à vérifier ici. Bravo !</p>' : '') + cartes.map(c => `<section class="vf-c${vus.has(c.id) ? ' vu' : ''}" data-id="${c.id}"><div class="vf-h"><b>${esc(c.nom)}</b><span>${c.id}</span>
 <label><input type="checkbox"${vus.has(c.id) ? ' checked' : ''}> vue</label></div>
 ${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length ? `<p class="vf-vide">Vide : ${vides(c).join(', ')}</p>` : ''}
 <div class="vf-cartes">${[recto(c), verso(c)].map(h => `<div class="vf-k" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${h}</div></div>`).join('')}</div></section>`).join('');
@@ -304,8 +305,17 @@ ${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length
     sec.classList.toggle('vu', e.target.checked);
     try { localStorage.setItem('bolidex-vus-' + serie, JSON.stringify([...vus])); } catch (er) {}
     $('count').querySelector('b').textContent = vus.size;
+    // Filtre « Masquer les vues » : la carte cochée quitte la liste après un court instant.
+    if (masquerVus && e.target.checked) setTimeout(dessine, 600);
   });
-  $('grid').addEventListener('click', e => { if (e.target.id === 'vf-doutes') { seulDoutes = !seulDoutes; dessine(); } }, true);
+  $('grid').addEventListener('click', e => {
+    if (e.target.id === 'vf-doutes') { seulDoutes = !seulDoutes; dessine(); }
+    if (e.target.id === 'vf-vus') {
+      masquerVus = !masquerVus;
+      try { localStorage.setItem('bolidex-masquer-vus', masquerVus ? '1' : '0'); } catch (er) {}
+      dessine();
+    }
+  }, true);
   addEventListener('resize', dessine);
   dessine();
 }
