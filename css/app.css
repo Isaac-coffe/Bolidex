@@ -381,3 +381,5 @@ body.fige{overflow:hidden}
 .t-q{background:none;color:#9aa3b2;border-color:#3a3f4a}
 /* Sur les paquets, le logo sans ses fins reflets clairs, qui ressortaient en pixels isolés (Isaac, Claude IA) */
 .pack .wordmark path[fill="#fffbe9"]{display:none}
+/* Mention discrète en bas à droite du paquet (Isaac, Claude IA) */
+.pack-mention{position:absolute;right:12px;bottom:28px;z-index:2;text-align:right;white-space:nowrap;font:italic 600 5px/1 Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:rgba(232,198,106,.6);pointer-events:none}
