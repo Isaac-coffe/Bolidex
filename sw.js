@@ -1,6 +1,6 @@
 // À augmenter à chaque changement des fonds, des icônes ou de l'interface,
 // pour que les téléphones téléchargent la nouvelle version.
-const VERSION = 53;
+const VERSION = 54;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 const FILES = [
   './',
