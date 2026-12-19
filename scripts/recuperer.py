@@ -634,7 +634,11 @@ def recover(brand):
                         card["image_a_verifier"] = True
 
             # Logo choisi à la main (logo_manuel) : le robot n'y touche plus.
-            if manufacturer_id and not card.get("logo_manuel"):
+            # Constructeur différent de la marque de la carte (ex. Lancia pour la Lancia-Ferrari D50) :
+            # on ne prend pas son logo, sinon il écraserait celui de la marque.
+            fabricant = (label_for(manufacturer_id) or "").lower() if manufacturer_id else ""
+            meme_marque = not card.get("marque") or card["marque"].lower() in fabricant or fabricant in card["marque"].lower()
+            if manufacturer_id and meme_marque and not card.get("logo_manuel"):
                 if manufacturer_id not in logo_cache:
                     logo_cache[manufacturer_id] = brand_logos(manufacturer_id, card.get("marque") or label_for(manufacturer_id))
                 logos = logo_cache[manufacturer_id]
