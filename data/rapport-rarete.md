@@ -2,11 +2,11 @@
 
 | Niveau | Cartes | Part | Repère |
 | --- | --- | --- | --- |
-| légendaire | 28 | 12 % | 6 % |
-| ultra rare | 46 | 19 % | 12 % |
-| rare | 67 | 28 % | 20 % |
-| peu commune | 67 | 28 % | 27 % |
-| commune | 34 | 14 % | 35 % |
+| légendaire | 29 | 8 % | 6 % |
+| ultra rare | 46 | 13 % | 12 % |
+| rare | 81 | 23 % | 20 % |
+| peu commune | 96 | 28 % | 27 % |
+| commune | 94 | 27 % | 35 % |
 
 ## Par série
 
@@ -15,13 +15,14 @@
 | alpine | 2 | 4 | 8 | 10 | 7 |
 | ferrari | 14 | 20 | 32 | 25 | 6 |
 | porsche | 12 | 22 | 27 | 32 | 21 |
+| renault | 1 | 0 | 14 | 29 | 60 |
 
 ## Ajustements de Claude
 
 | Carte | Algorithme | Retenu | Raison |
 | --- | --- | --- | --- |
 | 356 | rare | ultra rare | Premier modèle de série Porsche, produit à plus de 76 000 exemplaires. |
-| 356 « No. 1 » Roadster | rare | légendaire | La première voiture portant le nom Porsche, exemplaire unique. |
+| 356 « No. 1 » Roadster | ultra rare | légendaire | La première voiture portant le nom Porsche, exemplaire unique. |
 | 356 Speedster | rare | ultra rare | Icône des années 1950. |
 | 718 Cayman GT4 RS | commune | rare | Version la plus radicale du Cayman. |
 | 718 RSK | ultra rare | ultra rare | Barquette de course rare, peu connue du grand public. |
@@ -58,7 +59,7 @@
 | A106 | peu commune | rare | Première Alpine de l'histoire, environ 250 exemplaires. |
 | A108 | commune | peu commune | Fondatrice du châssis-poutre, mais restée dans l'ombre de l'A110. |
 | A110 Berlinette | peu commune | ultra rare | Icône absolue de la marque, connue bien au-delà des passionnés. |
-| A110-50 | commune | peu commune | Concept annonçant le retour de la marque. |
+| A110-50 | peu commune | peu commune | Concept annonçant le retour de la marque. |
 | A110 1600 S Groupe 4 | rare | légendaire | Premier champion du monde des rallyes de l'histoire (1973). |
 | A110 GT4 | rare | peu commune | Version 2+2 méconnue, mais rare. |
 | A110 R | commune | peu commune | Version extrême de l'A110, petite série. |
@@ -88,7 +89,7 @@
 | 12Cilindri | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 166 MM | ultra rare | légendaire | Première victoire Ferrari au Mans (1949) et seule voiture à avoir gagné Targa Florio, Mille Miglia et Le Mans : fondatrice. |
 | 246 F1 | ultra rare | rare | F1 championne 1958, mais moins mythique que les grandes légendes de la marque. |
-| 250 GT Lusso | peu commune | rare | 351 exemplaires, l'une des plus belles Ferrari : plus rare que ne le dit l'algorithme. |
+| 250 GT Lusso | rare | rare | 351 exemplaires, l'une des plus belles Ferrari : plus rare que ne le dit l'algorithme. |
 | 296 GTB | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 308 GTB | rare | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
 | Dino 308 GT4 | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
@@ -115,7 +116,7 @@
 | 750 Monza | ultra rare | rare | Barquette de course réussie, moins célèbre que les 250. |
 | 812 Superfast | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 849 Testarossa | peu commune | rare | Supercar de série récente, sans série limitée annoncée. |
-| California | peu commune | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
+| California | rare | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
 | D50 | légendaire | ultra rare | Voiture du titre de Fangio 1956, mais conçue par Lancia. |
 | Dino 246 GT | peu commune | rare | Icône des années 70 très recherchée, même si produite à 3 569 exemplaires. |
 | F12berlinetta | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
@@ -133,7 +134,7 @@
 | Monza SP1 / SP2 | ultra rare | rare | Série Icona à 499 exemplaires, trop récente pour être ultra rare. |
 | Mythos | rare | ultra rare | Concept construit à 3 exemplaires plus le prototype. |
 | Pinin | rare | ultra rare | Concept unique (1 exemplaire), première Ferrari à 4 portes. |
-| Sergio | rare | ultra rare | 6 exemplaires seulement. |
+| Sergio | ultra rare | ultra rare | 6 exemplaires seulement. |
 | SF90 Stradale | légendaire | rare | Supercar hybride de série (production non limitée). |
 | Daytona SP3 | ultra rare | rare | Série Icona à 599 exemplaires, trop récente pour être ultra rare. |
 | Testarossa | peu commune | rare | Près de 10 000 exemplaires avec ses évolutions : icône des années 80 mais pas rare. L'algorithme ne connaissait pas sa production. |
@@ -147,41 +148,60 @@
 | 911 Carrera RS 2.7 | peu commune | légendaire | Icône absolue de la 911, première « RS ». |
 | 911 SC RS | rare | ultra rare | 20 exemplaires d'homologation pour le rallye. |
 | Taycan Turbo GT | peu commune | rare | Porsche de série la plus puissante, records de circuit en 2024. |
-| Vision Gran Turismo | commune | peu commune | Concept virtuel pour jeu vidéo. |
+| Vision Gran Turismo | peu commune | peu commune | Concept virtuel pour jeu vidéo. |
 
 ## À relire en priorité
 
 Production inconnue et article partagé : l'algorithme a peu d'informations sur ces cartes.
 
-- 911 SC Safari : rare (score 52.2)
-- 944 : commune (score 26.0)
-- 959 Paris-Dakar : ultra rare (score 57.5)
-- 911 (964) : peu commune (score 28.1)
-- 911 GT1 : légendaire (score 59.1)
-- Boxster (986) : commune (score 20.1)
-- 911 GT1 Strassenversion : ultra rare (score 54.7)
-- 911 (996) : commune (score 20.9)
-- 911 GT2 (996) : peu commune (score 32.3)
-- Boxster (987) : commune (score 19.3)
-- Cayman (987) : commune (score 20.2)
-- 911 GT3 R : rare (score 47.1)
-- Panamera (970) : peu commune (score 28.3)
-- Cayenne (2e génération) : commune (score 24.2)
-- 918 Spyder Concept : rare (score 42.0)
-- 911 (991) : commune (score 24.2)
-- Boxster (981) : commune (score 19.6)
-- Cayman (981) : commune (score 20.9)
-- 911 Turbo S (991) : peu commune (score 29.8)
-- Mission E : peu commune (score 34.2)
-- 718 Boxster (982) : commune (score 12.0)
-- 718 Cayman (982) : commune (score 12.4)
-- Panamera (971) : peu commune (score 30.1)
-- Cayenne (3e génération) : commune (score 24.2)
-- 911 (992) : commune (score 16.4)
-- Taycan : commune (score 21.6)
-- 911 Turbo S (992) : peu commune (score 26.4)
-- 911 GT3 (992) : peu commune (score 30.6)
-- Panamera (3e génération) : commune (score 23.8)
+- 911 SC Safari : rare (score 52.6)
+- 944 : commune (score 26.4)
+- 959 Paris-Dakar : ultra rare (score 57.7)
+- 911 (964) : peu commune (score 28.5)
+- 911 GT1 : légendaire (score 59.5)
+- Boxster (986) : commune (score 20.2)
+- 911 GT1 Strassenversion : ultra rare (score 55.1)
+- 911 (996) : commune (score 21.0)
+- 911 GT2 (996) : peu commune (score 32.7)
+- Boxster (987) : commune (score 19.5)
+- Cayman (987) : commune (score 20.5)
+- 911 GT3 R : rare (score 47.2)
+- Panamera (970) : peu commune (score 28.4)
+- Cayenne (2e génération) : commune (score 24.3)
+- 918 Spyder Concept : rare (score 42.2)
+- 911 (991) : commune (score 24.4)
+- Boxster (981) : commune (score 19.7)
+- Cayman (981) : commune (score 21.1)
+- 911 Turbo S (991) : peu commune (score 30.0)
+- Mission E : peu commune (score 34.5)
+- 718 Boxster (982) : commune (score 12.8)
+- 718 Cayman (982) : commune (score 13.2)
+- Panamera (971) : peu commune (score 30.2)
+- Cayenne (3e génération) : commune (score 24.3)
+- 911 (992) : commune (score 16.7)
+- Taycan : commune (score 21.8)
+- 911 Turbo S (992) : peu commune (score 26.8)
+- 911 GT3 (992) : peu commune (score 30.8)
+- Panamera (3e génération) : commune (score 23.9)
 - Macan électrique : commune (score 14.3)
-- Cayenne Electric : commune (score 24.2)
-- A110 : commune (score 17.3)
+- Cayenne Electric : commune (score 24.3)
+- A110 : commune (score 18.2)
+- 8 : peu commune (score 28.7)
+- 8 Gordini : rare (score 41.7)
+- 12 : peu commune (score 29.9)
+- 12 Gordini : peu commune (score 42.9)
+- 11 : commune (score 21.6)
+- 9 : commune (score 21.6)
+- Clio I : commune (score 16.4)
+- Clio Williams : peu commune (score 29.4)
+- Clio II : commune (score 18.1)
+- Clio RS II : commune (score 25.9)
+- Mégane II : commune (score 16.8)
+- Clio S1600 : rare (score 46.8)
+- Mégane RS II : peu commune (score 27.8)
+- Mégane III : commune (score 16.6)
+- Mégane R26.R : commune (score 26.9)
+- Mégane RS III : peu commune (score 27.6)
+- Clio RS IV : commune (score 25.9)
+- Mégane RS IV : commune (score 26.9)
+- Mégane RS Trophy-R : commune (score 26.9)

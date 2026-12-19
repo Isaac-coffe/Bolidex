@@ -155,7 +155,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **fer-212inter — 212 Inter** : `couple`, `acc`
 - **fer-500f2 — 500 F2** : `couple`, `acc`, `prod`
 - **fer-375mm — 375 MM** : `couple`, `vmax`, `acc`
-- **fer-375plus — 375 Plus** : `couple`, `acc`
+- **fer-375plus — 375 Plus** : `couple`, `acc`, `credit_image`
 - **fer-750monza — 750 Monza** : `couple`, `vmax`, `acc`, `prod`
 - **fer-d50 — D50** : `couple`, `vmax`, `acc`
 - **fer-250tdf — 250 GT Tour de France** : `couple`, `vmax`, `acc`, `poids`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
@@ -244,6 +244,110 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **fer-849 — 849 Testarossa** : `prod`
 - **fer-amalfi — Amalfi** : `poids`, `prod`
 - **fer-sf25 — SF-25** : `puissance`, `couple`, `vmax`, `acc`, `prod`
+- **ren-typea — Type A** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-typeag — Type AG « Taxi de la Marne »** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-40cv — 40 CV** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-nn — NN** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-reinastella — Reinastella** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-nervasport — Nervasport** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-juvaquatre — Juvaquatre** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-4cv — 4CV** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-colorale — Colorale** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-fregate — Frégate** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-dauphine — Dauphine** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-etoilefilante — Étoile Filante** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-floride — Floride / Caravelle** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-estafette — Estafette** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r4 — 4L** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r8 — 8** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r8gordini — 8 Gordini** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-r10 — 10** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r16 — 16** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r6 — 6** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r12 — 12** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r12gordini — 12 Gordini** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-r15r17 — 15 / 17** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-r5 — 5** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-r20 — 20** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r30 — 30** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r14 — 14** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r5alpine — 5 Alpine** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-rs01 — RS01** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r18 — 18** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-fuego — Fuego** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-master1 — Master I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r5turbo — 5 Turbo** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-trafic1 — Trafic I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r11 — 11** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r9 — 9** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-re30 — RE30** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r20dakar — 20 Turbo 4x4 Dakar** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ren-espace1 — Espace I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r25 — 25** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-super5 — Super 5** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-maxi5turbo — Maxi 5 Turbo** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ren-r5gtturbo — 5 GT Turbo** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-r21 — 21** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r19 — 19** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clio1 — Clio I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-espace2 — Espace II** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-racoon — Racoon** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-safrane — Safrane** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clioWilliams — Clio Williams** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-twingo1 — Twingo I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-laguna1 — Laguna I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-espacef1 — Espace F1** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-megane1 — Mégane I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-spider — Spider** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-espace3 — Espace III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-meganemaxi — Mégane Maxi** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-scenic1 — Scénic I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-kangoo1 — Kangoo I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clio2 — Clio II** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clio2rs — Clio RS II** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-clioV6 — Clio V6** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-avantime — Avantime** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-laguna2 — Laguna II** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-espace4 — Espace IV** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-megane2 — Mégane II** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-velsatis — Vel Satis** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clios1600 — Clio S1600** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-meganers2 — Mégane RS II** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-modus — Modus** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clio3 — Clio III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r25f1 — R25** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clio3rs — Clio RS III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-r26f1 — R26** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-laguna3 — Laguna III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-twingo2 — Twingo II** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-megane3 — Mégane III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-meganer26r — Mégane R26.R** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-dezir — DeZir** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-meganers3 — Mégane RS III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-clio4 — Clio IV** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-twizy — Twizy** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-zoe — Zoe** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-captur1 — Captur I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clio4rs — Clio RS IV** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-twingo3 — Twingo III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-espace5 — Espace V** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-kadjar — Kadjar** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-talisman — Talisman** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-megane4 — Mégane IV** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-trezor — Trezor** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-meganers4 — Mégane RS IV** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-arkana — Arkana** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-captur2 — Captur II** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clio5 — Clio V** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-meganetrophyr — Mégane RS Trophy-R** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **ren-austral — Austral** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-meganeetech — Mégane E-Tech** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-espace6 — Espace VI** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-r5etech — 5 E-Tech** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-rafale — Rafale** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-scenicetech — Scénic E-Tech** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ren-r4etech — 4 E-Tech** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ren-clio6 — Clio VI** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
 
 ## Photos à vérifier
 
@@ -340,49 +444,33 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **alp-a424 — A424** : https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54093435127).jpg
 - **alp-a290 — A290** : https://commons.wikimedia.org/wiki/File:2024_Alpine_A290_GTS_(42230).jpg
 - **fer-125s — 125 S** : https://commons.wikimedia.org/wiki/File:1947_Ferrari_125_S_Petersen_Automotive_Museum.jpg
-- **fer-125f1 — 125 F1** : https://commons.wikimedia.org/wiki/File:Ferrari_125_166_(34880052384).jpg
 - **fer-166inter — 166 Inter** : https://commons.wikimedia.org/wiki/File:1949_Ferrari_166_Inter_Coup%C3%A9_Touring,_2litre_12cylinder_110hp_pic6.JPG
 - **fer-166mm — 166 MM** : https://commons.wikimedia.org/wiki/File:1948-05-01_Ferrari_166_001S_fotoshoot.jpg
-- **fer-375f1 — 375 F1** : https://commons.wikimedia.org/wiki/File:Ferrari_375_F1_noBG.jpg
 - **fer-212inter — 212 Inter** : https://commons.wikimedia.org/wiki/File:Ferrari_212_Inter_00.jpg
-- **fer-500f2 — 500 F2** : https://commons.wikimedia.org/wiki/File:Ferrari_500_noBG.jpg
 - **fer-375mm — 375 MM** : https://commons.wikimedia.org/wiki/File:Ferrari_375MM_Berlinetta_-_Flickr_-_exfordy_(1).jpg
-- **fer-375plus — 375 Plus** : https://commons.wikimedia.org/wiki/File:1954_Ferrari_375_Plus_IMG_6370_(3800731491).jpg
 - **fer-d50 — D50** : https://commons.wikimedia.org/wiki/File:Lancia_Ferrari_Type_D50_1955_noBG.jpg
 - **fer-250tdf — 250 GT Tour de France** : https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_Tour_de_France_Circuit_de_Dijon_Prenois_02.jpg
 - **fer-290mm — 290 MM** : https://commons.wikimedia.org/wiki/File:Salon_de_l%27auto_de_Gen%C3%A8ve_2014_-_20140305_-_Expo_Le_Mans_4.jpg
 - **fer-250california — 250 GT California Spyder** : https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_SWB_in_SF.jpg
-- **fer-250tr — 250 Testa Rossa** : https://commons.wikimedia.org/wiki/File:1961_Ferrari_250_TR_61_Spyder_Fantuzzi_34_left_2.jpg
-- **fer-246f1 — 246 F1** : https://commons.wikimedia.org/wiki/File:DSC_0281_(35675719255).jpg
 - **fer-250gte — 250 GT/E 2+2** : https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Ferrari_250_GTE_2%2B2_Serie_I_-_1963_-_001.jpg
-- **fer-156f1 — 156 F1** : https://commons.wikimedia.org/wiki/File:Ferrari_156_Sharknose_noBG.jpg
-- **fer-250gto — 250 GTO** : https://commons.wikimedia.org/wiki/File:250_GTO.jpg
 - **fer-250lusso — 250 GT Lusso** : https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Lusso_1962_MEF.jpg
 - **fer-158f1 — 158** : https://commons.wikimedia.org/wiki/File:John_Surtees_Ferrari_158_at_Goodwood_2014_001.jpg
-- **fer-275gtb — 275 GTB** : https://commons.wikimedia.org/wiki/File:DSC_4998_(17960771680).jpg
-- **fer-330p4 — 330 P4** : https://commons.wikimedia.org/wiki/File:DSC_0324_(34866683583).jpg
 - **fer-365daytona — 365 GTB/4 Daytona** : https://commons.wikimedia.org/wiki/File:1971_Ferrari_%22Daytona%22_365_GTB4_Competizione.jpg
-- **fer-dino246 — Dino 246 GT** : https://commons.wikimedia.org/wiki/File:DSC_4955_(17960099829).jpg
 - **fer-312b — 312 B** : https://commons.wikimedia.org/wiki/File:1972_French_Grand_Prix_Galli_(5225605605)_(cropped).jpg
 - **fer-modulo — Modulo** : https://commons.wikimedia.org/wiki/File:Ferrari_Modulo_and_wooden_frame_Museo_Ferrari.jpg
 - **fer-312pb — 312 PB** : https://commons.wikimedia.org/wiki/File:Ferrari312PB_sn0886_frontale_LMStory07.jpg
 - **fer-308gt4 — Dino 308 GT4** : https://commons.wikimedia.org/wiki/File:Ferrari_Dino_308_GT4_(1978)_Solitude_Revival_2022_1X7A0131.jpg
-- **fer-bb — Berlinetta Boxer** : https://commons.wikimedia.org/wiki/File:Ferrari_Berlinetta_Boxer-terabass.jpg
-- **fer-308 — 308 GTB** : https://commons.wikimedia.org/wiki/File:550Challenge4297_(51565818336).jpg
 - **fer-400 — 400** : https://commons.wikimedia.org/wiki/File:Ferrari_400_GTA_1979_Rallye_Rudolf_Caracciola-20190914-RM-165336.jpg
 - **fer-mondial — Mondial** : https://commons.wikimedia.org/wiki/File:1978_Ferrari_Mondial_shipped_to_Cape_Town,_South_Africa_by_Wavecrest_Ltd,_Gravesend,_Kent_-_23_August_2011.jpg
 - **fer-pinin — Pinin** : https://commons.wikimedia.org/wiki/File:Ferrari_Pinin_by_Pininfarina_1980_MEF_front.jpg
 - **fer-288gto — 288 GTO** : https://commons.wikimedia.org/wiki/File:DSC_5062_(17962930720).jpg
-- **fer-testarossa — Testarossa** : https://commons.wikimedia.org/wiki/File:1988_Ferrari_Testarossa_(30567369747).jpg
 - **fer-328 — 328** : https://commons.wikimedia.org/wiki/File:1989_Ferrari_328_GTB_(43233380804).jpg
 - **fer-f40 — F40** : https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg
 - **fer-348 — 348** : https://commons.wikimedia.org/wiki/File:Ferrari_348_-_Flickr_-_Alexandre_Pr%C3%A9vot_(2).jpg
 - **fer-mythos — Mythos** : https://commons.wikimedia.org/wiki/File:Ferrari_Mythos_Museo_Dell%27Automobile_Torino_2019_03.jpg
 - **fer-456 — 456** : https://commons.wikimedia.org/wiki/File:1994_Ferrari_456_GT_(54221987036).jpg
-- **fer-333sp — 333 SP** : https://commons.wikimedia.org/wiki/File:1994_333_SP_at_Casa_Ferrari_2022_(bearb_Sp_2).jpg
 - **fer-f355 — F355** : https://commons.wikimedia.org/wiki/File:1998_Ferrari_355_GTS_F1_in_Giallo_Fly,_front_left.jpg
 - **fer-360 — 360 Modena** : https://commons.wikimedia.org/wiki/File:2011_PVGP_Ferrari.jpg
-- **fer-575m — 575M Maranello** : https://commons.wikimedia.org/wiki/File:1998_Ferrari_575M.jpg
 - **fer-enzo — Enzo** : https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg
 - **fer-f2002 — F2002** : https://commons.wikimedia.org/wiki/File:Ferrari_F2002_with_Gerhard_Berger_(2024).jpg
 - **fer-360cs — 360 Challenge Stradale** : https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg
@@ -393,10 +481,8 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **fer-california — California** : https://commons.wikimedia.org/wiki/File:Ferrari_California_(17271655712).jpg
 - **fer-458 — 458 Italia** : https://commons.wikimedia.org/wiki/File:2009_Ferrari_458_Italia_Museo_Nazionale_dell%27Automobile_Torino_01.jpg
 - **fer-599gto — 599 GTO** : https://commons.wikimedia.org/wiki/File:2010_Ferrari_599_GTO_Blackhawk_Museum.jpg
-- **fer-ff — FF** : https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Ferrari_FF_side_view_supercar.jpg
 - **fer-f12 — F12berlinetta** : https://commons.wikimedia.org/wiki/File:2014_Ferrari_F12_Berlinetta_in_Red,_front_right_(Brooklyn).jpg
 - **fer-458speciale — 458 Speciale** : https://commons.wikimedia.org/wiki/File:2014_Ferrari_458_Speciale_3.jpg
-- **fer-sergio — Sergio** : https://commons.wikimedia.org/wiki/File:Paolo_Pininfarina_-_Ferrari_Pininfarina_Sergio_Concept_(2013).jpg
 - **fer-488 — 488 GTB** : https://commons.wikimedia.org/wiki/File:2017_Ferrari_488_2.jpg
 - **fer-488gte — 488 GTE** : https://commons.wikimedia.org/wiki/File:2017_6_Hours_of_COTA_No_54.jpg
 - **fer-gtc4lusso — GTC4Lusso** : https://commons.wikimedia.org/wiki/File:Ferrari_GTC4_Lusso_2.jpg
@@ -409,14 +495,30 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **fer-sf90 — SF90 Stradale** : https://commons.wikimedia.org/wiki/File:2022_Ferrari_SF90_Ispirazioni.jpg
 - **fer-296 — 296 GTB** : https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_8.jpg
 - **fer-812comp — 812 Competizione** : https://commons.wikimedia.org/wiki/File:2024_Ferrari_812_Competizione_2.jpg
-- **fer-sp3 — Daytona SP3** : https://commons.wikimedia.org/wiki/File:2022-08-21_Monterrey_Ferrari_SP3.jpg
 - **fer-purosangue — Purosangue** : https://commons.wikimedia.org/wiki/File:2024_Ferrari_Purosangue_4.jpg
 - **fer-296gt3 — 296 GT3** : https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54094299686).jpg
 - **fer-499p — 499P** : https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Ferrari_AF_Corse_Ferrari_499P_No.51_(DSC08770).jpg
 - **fer-12cilindri — 12Cilindri** : https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_5.jpg
 - **fer-f80 — F80** : https://commons.wikimedia.org/wiki/File:2025_Ferrari_F80.jpg
-- **fer-849 — 849 Testarossa** : https://commons.wikimedia.org/wiki/File:Ferrari_849_Testarossa_Spider_Auto_Zuerich_2026_IMG_9192.jpg
 - **fer-amalfi — Amalfi** : https://commons.wikimedia.org/wiki/File:Ferrari_Amalfi,_Berkeley_Square_2025-12-23.jpg
+- **ren-40cv — 40 CV** : https://commons.wikimedia.org/wiki/File:1922_Renault_40CV_(19339752928).jpg
+- **ren-r8gordini — 8 Gordini** : https://commons.wikimedia.org/wiki/File:2017_Rally_de_Portugal_-_80.jpg
+- **ren-r12gordini — 12 Gordini** : https://commons.wikimedia.org/wiki/File:R12_Gordini_2009-05-21.jpg
+- **ren-r15r17 — 15 / 17** : https://commons.wikimedia.org/wiki/File:1973_Renault_15.jpg
+- **ren-r5 — 5** : https://commons.wikimedia.org/wiki/File:Mondial_de_l%27Automobile_2010,_Paris_-_France_(5058825908).jpg
+- **ren-r5alpine — 5 Alpine** : https://commons.wikimedia.org/wiki/File:Renault_5_Alpine_(49528957156).jpg
+- **ren-r5turbo — 5 Turbo** : https://commons.wikimedia.org/wiki/File:1981_Renault_5_Turbo_1.jpg
+- **ren-r20dakar — 20 Turbo 4x4 Dakar** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2016_-_Renault_20_Turbo_4X4_Paris-Dakar_-_1982_-_001.jpg
+- **ren-super5 — Super 5** : https://commons.wikimedia.org/wiki/File:1988_Renault_5_GTS_1.4.jpg
+- **ren-maxi5turbo — Maxi 5 Turbo** : https://commons.wikimedia.org/wiki/File:1985_Renault_5_Maxi_Turbo_HSH_Collection.jpg
+- **ren-r5gtturbo — 5 GT Turbo** : https://commons.wikimedia.org/wiki/File:Renault_5_GT_Turbo_(13168943335).jpg
+- **ren-clio2rs — Clio RS II** : https://commons.wikimedia.org/wiki/File:2001_Renault_Sport_Clio_(X65)_3-door_hatchback_(2015-07-24)_01.jpg
+- **ren-meganers2 — Mégane RS II** : https://commons.wikimedia.org/wiki/File:2009_Renault_Megane_RS_R26.R_6.jpg
+- **ren-clio3rs — Clio RS III** : https://commons.wikimedia.org/wiki/File:2011_Renault_Clio_RS_(54134).jpg
+- **ren-meganers3 — Mégane RS III** : https://commons.wikimedia.org/wiki/File:2015_Renault_Megane_RS_Trophy_R_(43884).jpg
+- **ren-clio4rs — Clio RS IV** : https://commons.wikimedia.org/wiki/File:Clio_RS_(8094058215).jpg
+- **ren-meganers4 — Mégane RS IV** : https://commons.wikimedia.org/wiki/File:IMGP4845_(45295096435).jpg
+- **ren-meganetrophyr — Mégane RS Trophy-R** : https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2020_(163)_-_Renault_MEGANE_R.S._TROPHY_R_(ABA-BBM5P).jpg
 
 ## Valeurs ignorées (unité inconnue)
 
