@@ -360,3 +360,10 @@ body.fige{overflow:hidden}
 .pc.leg.devoile .voile{transition-duration:2s}
 .pack-body::before{inset:-60% -20%;background:linear-gradient(165deg,transparent 40%,rgba(255,243,207,.08) 45%,rgba(255,243,207,.32) 50%,rgba(255,243,207,.08) 55%,transparent 60%);background-size:100% 100%;animation:reflet2 9s cubic-bezier(.45,0,.55,1) infinite;will-change:transform}
 @keyframes reflet2{0%{transform:translateY(45%)}66%,100%{transform:translateY(-45%)}}
+/* Halo de la légendaire sans « cadre » : lumière diffuse qui épouse exactement la carte (pas de décalage,
+   pas d'épaisseur), trois couleurs qui se relaient. (Isaac, Claude IA) */
+.pc.leg.devoile{box-shadow:0 0 50px rgba(167,123,255,.55)}
+.pc.leg.devoile::before,.pc.leg.devoile::after{inset:0;border-radius:inherit}
+.pc.leg.devoile::before{box-shadow:0 0 55px rgba(94,231,255,.75)}
+.pc.leg.devoile::after{box-shadow:0 0 55px rgba(255,106,213,.75)}
+.pc.ultra.devoile{box-shadow:0 0 45px rgba(232,198,106,.55)}
