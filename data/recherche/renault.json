@@ -2066,10 +2066,16 @@
    "energie": "Électrique",
    "position": "Avant",
    "trans": "Traction",
-   "histo": "Le Scénic E-Tech, lancé en 2024, transforme le Scénic en SUV familial 100 % électrique. Il est la version de série du concept Scénic Vision. Son autonomie dépasse les 600 km avec la grande batterie.",
+   "histo": "Le Scénic E-Tech, lancé en 2024 et fabriqué à Douai, transforme le Scénic en SUV familial 100 % électrique. Il est la version de série du concept Scénic Vision. Avec sa grande batterie de 87 kWh et son moteur de 220 ch, son autonomie atteint 625 km.",
    "info": "Il a été élu Voiture européenne de l'année 2024.",
-   "puissance": [],
-   "couple": [],
+   "puissance": [
+    170,
+    220
+   ],
+   "couple": [
+    280,
+    300
+   ],
    "vmax": [],
    "acc": [],
    "poids": []
@@ -2078,7 +2084,9 @@
    "position": "https://en.wikipedia.org/wiki/Renault_Scénic",
    "trans": "https://en.wikipedia.org/wiki/Renault_Scénic",
    "histo": "https://en.wikipedia.org/wiki/Renault_Scénic",
-   "info": "https://en.wikipedia.org/wiki/Renault_Scénic"
+   "info": "https://en.wikipedia.org/wiki/Renault_Scénic",
+   "puissance": "https://fr.motor1.com/news/685117/propose-renault-scenic-etech/",
+   "couple": "https://fr.motor1.com/news/685117/propose-renault-scenic-etech/"
   },
   "notes": "Version de série du concept Scénic Vision (2022) ; le Scénic devient 100 % électrique en 2024"
  },
@@ -3073,5 +3081,71 @@
    "info": "https://fr.wikipedia.org/wiki/Renault_16"
   },
   "notes": "Lancée en 1965, 1re berline française de sa catégorie à hayon (berline-break) ; Voiture européenne de l'année 1966 ; moteur Cléon-Alu ; la TX de 1974 est la 1re française à fermeture centralisée ; plus de 1,8 million d'exemplaires jusqu'en 1980"
+ },
+ "ren-wind": {
+  "valeurs": {
+   "moteur": "4 cylindres en ligne 1,2 à 1,6 L",
+   "position": "Avant",
+   "trans": "Traction",
+   "boite": "Manuelle 5 rapports",
+   "puissance": [
+    100,
+    135
+   ],
+   "poids": [
+    1206,
+    1248
+   ],
+   "histo": "La Wind est un petit roadster biplace fabriqué en Slovénie de 2010 à 2013, sur la base de la Twingo. Son toit en métal d'une seule pièce pivote de 180 degrés vers l'arrière pour se ranger au-dessus du coffre. Sa silhouette trapue et sa poupe haute en font l'une des Renault les plus étonnantes.",
+   "info": "Son toit pivotant, qui se ferme en 12 secondes, s'inspire d'une technologie rachetée à Ferrari pour la 575 Superamerica.",
+   "couple": [],
+   "vmax": [],
+   "acc": []
+  },
+  "sources": {
+   "moteur": "https://en.wikipedia.org/wiki/Renault_Wind",
+   "position": "https://en.wikipedia.org/wiki/Renault_Wind",
+   "trans": "https://en.wikipedia.org/wiki/Renault_Wind",
+   "boite": "https://en.wikipedia.org/wiki/Renault_Wind",
+   "puissance": "https://en.wikipedia.org/wiki/Renault_Wind",
+   "poids": "https://en.wikipedia.org/wiki/Renault_Wind",
+   "histo": "https://en.wikipedia.org/wiki/Renault_Wind",
+   "info": "https://en.wikipedia.org/wiki/Renault_Wind"
+  },
+  "notes": "Roadster Twingo/Clio II, Novo Mesto, toit tournant 180° (Ferrari Superamerica), 100 ou 135 ch, 2010-2013"
+ },
+ "ren-fluenceze": {
+  "valeurs": {
+   "moteur": "1 moteur électrique",
+   "position": "Avant",
+   "trans": "Traction",
+   "puissance": [
+    95
+   ],
+   "couple": [
+    226
+   ],
+   "poids": [
+    1543
+   ],
+   "prod": 3935,
+   "prodApprox": true,
+   "histo": "La Fluence Z.E. est la version 100 % électrique de la berline Fluence, fabriquée en Turquie de 2011 à 2014. Sa batterie de 22 kWh, logée derrière la banquette, pouvait être échangée en quelques minutes par un robot dans les stations Better Place, en Israël et au Danemark.",
+   "info": "La faillite de Better Place en 2013 a mis fin à l'échange de batteries, et la Fluence Z.E. n'a été vendue qu'à environ 4 000 exemplaires.",
+   "vmax": [],
+   "acc": []
+  },
+  "sources": {
+   "moteur": "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E.",
+   "position": "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E.",
+   "trans": "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E.",
+   "puissance": "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E.",
+   "couple": "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E.",
+   "poids": "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E.",
+   "prod": "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E.",
+   "histo": "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E.",
+   "info": "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E."
+  },
+  "notes": "70 kW, 226 Nm, 22 kWh, 185 km NEDC, 1543 kg, Bursa 2011-2014, 3935 Fluence vendues jusqu'en oct. 2014, Better Place (faillite mai 2013)"
  }
 }
