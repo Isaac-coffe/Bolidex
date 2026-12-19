@@ -61,7 +61,9 @@ def controler(carte):
             erreurs.append(f"{champ} sans source")
         bas, haut = BORNES[champ]
         for v in valeurs:
-            if not isinstance(v, (int, float)) or not bas <= v <= haut:
+            # Hors bornes mais relevé à la main avec sa source (fardier de Cugnot à 4 km/h,
+            # VBB-3 à 549 km/h…) : ce n'est pas une erreur de robot. Ajouté par Claude (IA).
+            if not isinstance(v, (int, float)) or (not bas <= v <= haut and champ not in VERIFIES.get(carte["id"], ())):
                 erreurs.append(f"{champ} invraisemblable : {v}")
         # Un grand écart vérifié par Claude dans data/recherche (ex. Twizy 5 ou 17 ch selon la version)
         # n'est pas une erreur de robot. Ajouté par Claude (IA).
