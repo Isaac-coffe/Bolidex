@@ -73,7 +73,7 @@ if (ADMIN) {
 const fr = n => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const years = c => c.fin === null ? `depuis ${c.debut}` : c.fin === c.debut ? `${c.debut}` : `${c.debut} – ${c.fin}`;
-const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135']};
+const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135'], Monaco:['#ce1126','#fff']}; // Monaco ajouté par Claude (IA) pour Venturi
 const VERT = ['Italie', 'France'];
 const flag = p => FLAGS[p] ? `<div class="flag" style="${VERT.includes(p) ? 'flex-direction:row' : ''}">${FLAGS[p].map(x => `<i style="background:${x}"></i>`).join('')}</div>` : '';
 

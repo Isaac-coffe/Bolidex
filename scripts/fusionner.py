@@ -28,7 +28,7 @@ CARTES = RACINE / "data" / "cartes.json"
 RECHERCHE = RACINE / "data" / "recherche"
 
 # Champs que la recherche a le droit de remplir.
-CHAMPS = {"nom", "modele", "code", "debut", "fin", "cat", "carro", "course", "etiq", "energie",
+CHAMPS = {"pays", "nom", "modele", "code", "debut", "fin", "cat", "carro", "course", "etiq", "energie",
           "puissance", "couple", "vmax", "acc", "poids", "prod", "prodApprox", "prodTxt",
           "moteur", "position", "trans", "boite", "histo", "info", "wiki_fr", "wiki_en", "wikidata"}
 LISTES = {"puissance", "couple", "vmax", "acc", "poids"}  # toujours des listes, jamais null
