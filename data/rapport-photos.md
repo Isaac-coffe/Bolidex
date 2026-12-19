@@ -1,103 +1,110 @@
 # Rapport du robot Photos
 
-228 cartes sur 242 ont une photo.
+252 cartes sur 346 ont une photo.
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| fer-125s — 125 S | Ferrari 125 S | photo posée (96/100) |
-| fer-125f1 — 125 F1 | Ferrari 125 F1 | photo posée (70/100) |
-| fer-166inter — 166 Inter | Ferrari 166 Inter | photo posée (99/100) |
-| fer-166mm — 166 MM | Ferrari 166 S | photo posée (98/100) |
-| fer-375f1 — 375 F1 | Ferrari 375 F1 | photo posée (100/100) |
-| fer-212inter — 212 Inter | Ferrari 212 Inter | photo posée (88/100) |
-| fer-500f2 — 500 F2 | Ferrari 500 | photo posée (100/100) |
-| fer-375mm — 375 MM | Ferrari 375 MM | photo posée (89/100) |
-| fer-375plus — 375 Plus | Ferrari 375 Plus | photo posée (89/100) |
-| fer-750monza — 750 Monza | Ferrari Monza | photo posée (84/100) |
-| fer-d50 — D50 | Lancia D50 | photo posée (100/100) |
-| fer-250tdf — 250 GT Tour de France | Ferrari 250 GT Berlinetta Tour de France | photo posée (99/100) |
-| fer-290mm — 290 MM | Ferrari 290 MM | photo posée (84/100) |
-| fer-250california — 250 GT California Spyder | Ferrari 250 GT California Spyder | photo posée (85/100) |
-| fer-250tr — 250 Testa Rossa | Ferrari 250 Testa Rossa | photo posée (99/100) |
-| fer-335s — 335 S | Ferrari 335 S | photo posée (84/100) |
-| fer-246f1 — 246 F1 | Ferrari 246 F1 | photo posée (91/100) |
-| fer-250swb — 250 GT SWB | Ferrari 250 GT Berlinetta SWB | photo posée (83/100) |
-| fer-250gte — 250 GT/E 2+2 | 1961 Ferrari 250 GT 2+2 S1 s/n 2889GT | photo posée (77/100) |
-| fer-156f1 — 156 F1 | Ferrari 156 | photo posée (68/100) |
-| fer-250gto — 250 GTO | Ferrari 250 GTO | photo posée (99/100) |
-| fer-250lusso — 250 GT Lusso | Ferrari 250 GT Lusso | photo posée (80/100) |
-| fer-250lm — 250 LM | Ferrari 250 LM | photo posée (100/100) |
-| fer-250p — 250 P | Ferrari 250 P | photo posée (98/100) |
-| fer-158f1 — 158 | Ferrari 158 F1 | photo posée (77/100) |
-| fer-275gtb — 275 GTB | Ferrari 275 | photo posée (100/100) |
-| fer-330p4 — 330 P4 | Ferrari 330 P4 | photo posée (100/100) |
-| fer-365daytona — 365 GTB/4 Daytona | Ferrari 365 GTB/4 "Daytona" | photo posée (100/100) |
-| fer-dino246 — Dino 246 GT | Dino 206 GT | photo posée (100/100) |
-| fer-312b — 312 B | Ferrari 312 B2 | photo posée (77/100) |
-| fer-512s — 512 S | Ferrari 512 | photo posée (86/100) |
-| fer-modulo — Modulo | Ferrari Modulo | photo posée (82/100) |
-| fer-312pb — 312 PB | Ferrari 312 PB | photo posée (97/100) |
-| fer-308gt4 — Dino 308 GT4 | Ferrari Dino 308 GT4 | photo posée (100/100) |
-| fer-bb — Berlinetta Boxer | Ferrari Berlinetta Boxer | photo posée (92/100) |
-| fer-308 — 308 GTB | Ferrari 308 | photo posée (100/100) |
-| fer-312t — 312 T | Ferrari 312 T | photo posée (89/100) |
-| fer-400 — 400 | Ferrari 400 | photo posée (70/100) |
-| fer-mondial — Mondial | Ferrari Mondial | photo posée (100/100) |
-| fer-pinin — Pinin | 1980 Ferrari Pinin s/n 20263 | photo posée (100/100) |
-| fer-126c2 — 126 C2 | Ferrari 126CK | meilleure : 40/100 |
-| fer-288gto — 288 GTO | Ferrari 288 GTO | photo posée (81/100) |
-| fer-testarossa — Testarossa | Ferrari Testarossa | photo posée (90/100) |
-| fer-328 — 328 | Ferrari 328 | photo posée (95/100) |
-| fer-f40 — F40 | Ferrari F40 | photo posée (100/100) |
-| fer-348 — 348 | Ferrari 348 | photo posée (83/100) |
-| fer-mythos — Mythos | Ferrari Mythos | photo posée (100/100) |
-| fer-641 — 641 | Ferrari 641 | photo posée (73/100) |
-| fer-456 — 456 | Ferrari 456 | photo posée (67/100) |
-| fer-333sp — 333 SP | Ferrari 333 SP | photo posée (100/100) |
-| fer-f355 — F355 | Ferrari F355 | photo posée (87/100) |
-| fer-f50 — F50 | Ferrari F50 | photo posée (87/100) |
-| fer-550 — 550 Maranello | Ferrari 550 | photo posée (70/100) |
-| fer-360 — 360 Modena | Ferrari 360 | photo posée (86/100) |
-| fer-575m — 575M Maranello | Ferrari 575 | photo posée (79/100) |
-| fer-enzo — Enzo | Enzo Ferrari (automobile) | photo posée (100/100) |
-| fer-f2002 — F2002 | Ferrari F2002 | photo posée (95/100) |
-| fer-360cs — 360 Challenge Stradale | Ferrari 360 Challenge Stradale | photo posée (95/100) |
-| fer-612 — 612 Scaglietti | Ferrari 612 Scaglietti | photo posée (96/100) |
-| fer-f2004 — F2004 | Ferrari F2004 | photo posée (100/100) |
-| fer-f430 — F430 | Ferrari F430 | photo posée (100/100) |
-| fer-fxx — FXX | — | aucune galerie Commons trouvée |
-| fer-599 — 599 GTB Fiorano | Ferrari 599 GTB | photo posée (93/100) |
-| fer-p45 — P4/5 by Pininfarina | Ferrari P4/5 | photo posée (91/100) |
-| fer-430scuderia — 430 Scuderia | — | aucune galerie Commons trouvée |
-| fer-f2007 — F2007 | Ferrari F2007 | photo posée (71/100) |
-| fer-california — California | Ferrari California | photo posée (82/100) |
-| fer-458 — 458 Italia | Ferrari 458 Italia | photo posée (100/100) |
-| fer-599xx — 599XX | — | aucune galerie Commons trouvée |
-| fer-599gto — 599 GTO | Ferrari 599 GTO | photo posée (98/100) |
-| fer-ff — FF | Ferrari FF | photo posée (63/100) |
-| fer-f12 — F12berlinetta | Ferrari F12berlinetta | photo posée (88/100) |
-| fer-458speciale — 458 Speciale | Ferrari 458 Speciale | photo posée (80/100) |
-| fer-laferrari — LaFerrari | Ferrari LaFerrari | photo posée (97/100) |
-| fer-sergio — Sergio | Pininfarina Sergio | photo posée (82/100) |
-| fer-fxxk — FXX-K | — | aucune galerie Commons trouvée |
-| fer-488 — 488 GTB | Ferrari 488 | photo posée (89/100) |
-| fer-488gte — 488 GTE | Ferrari 488 GTE | photo posée (100/100) |
-| fer-gtc4lusso — GTC4Lusso | Ferrari GTC4Lusso | photo posée (100/100) |
-| fer-812 — 812 Superfast | Ferrari 812 Superfast | photo posée (95/100) |
-| fer-portofino — Portofino | Ferrari Portofino | photo posée (99/100) |
-| fer-488pista — 488 Pista | Ferrari 488 Pista | photo posée (86/100) |
-| fer-monza — Monza SP1 / SP2 | Ferrari Monza SP | photo posée (86/100) |
-| fer-f8 — F8 Tributo | Ferrari F8 | photo posée (80/100) |
-| fer-roma — Roma | Ferrari Roma | photo posée (92/100) |
-| fer-sf90 — SF90 Stradale | Ferrari SF90 Stradale | photo posée (83/100) |
-| fer-296 — 296 GTB | Ferrari 296 | photo posée (96/100) |
-| fer-812comp — 812 Competizione | Ferrari 812 Competizione | photo posée (78/100) |
-| fer-sp3 — Daytona SP3 | Ferrari Daytona SP3 | photo posée (81/100) |
-| fer-purosangue — Purosangue | Ferrari Purosangue | photo posée (90/100) |
-| fer-296gt3 — 296 GT3 | Ferrari 296 GT3 | photo posée (100/100) |
-| fer-499p — 499P | Ferrari 499P | photo posée (100/100) |
-| fer-12cilindri — 12Cilindri | Ferrari 12Cilindri | photo posée (100/100) |
-| fer-f80 — F80 | Ferrari F80 | photo posée (100/100) |
-| fer-849 — 849 Testarossa | Ferrari 849 Testarossa | photo posée (86/100) |
-| fer-amalfi — Amalfi | Ferrari Amalfi | photo posée (99/100) |
-| fer-sf25 — SF-25 | Ferrari SF-25 | meilleure : 29/100 |
+| ren-typea — Type A | — | aucune galerie Commons trouvée |
+| ren-typeag — Type AG « Taxi de la Marne » | — | aucune galerie Commons trouvée |
+| ren-40cv — 40 CV | Renault 40CV | photo posée (100/100) |
+| ren-nn — NN | — | aucune galerie Commons trouvée |
+| ren-reinastella — Reinastella | — | aucune galerie Commons trouvée |
+| ren-nervasport — Nervasport | — | aucune galerie Commons trouvée |
+| ren-juvaquatre — Juvaquatre | — | aucune galerie Commons trouvée |
+| ren-4cv — 4CV | — | aucune galerie Commons trouvée |
+| ren-colorale — Colorale | — | aucune galerie Commons trouvée |
+| ren-fregate — Frégate | — | aucune galerie Commons trouvée |
+| ren-dauphine — Dauphine | — | aucune galerie Commons trouvée |
+| ren-etoilefilante — Étoile Filante | — | aucune galerie Commons trouvée |
+| ren-floride — Floride / Caravelle | — | aucune galerie Commons trouvée |
+| ren-estafette — Estafette | — | aucune galerie Commons trouvée |
+| ren-r4 — 4L | — | aucune galerie Commons trouvée |
+| ren-r8 — 8 | — | aucune galerie Commons trouvée |
+| ren-r8gordini — 8 Gordini | Renault 8 Gordini | photo posée (71/100) |
+| ren-r10 — 10 | — | aucune galerie Commons trouvée |
+| ren-r16 — 16 | — | aucune galerie Commons trouvée |
+| ren-r6 — 6 | — | aucune galerie Commons trouvée |
+| ren-r12 — 12 | — | aucune galerie Commons trouvée |
+| ren-r12gordini — 12 Gordini | Renault 12 Gordini | photo posée (100/100) |
+| ren-r15r17 — 15 / 17 | Renault 15 | photo posée (75/100) |
+| ren-r5 — 5 | Renault 5 (first generation) | photo posée (85/100) |
+| ren-r20 — 20 | — | aucune galerie Commons trouvée |
+| ren-r30 — 30 | — | aucune galerie Commons trouvée |
+| ren-r14 — 14 | — | aucune galerie Commons trouvée |
+| ren-r5alpine — 5 Alpine | Renault 5 Alpine | photo posée (87/100) |
+| ren-rs01 — RS01 | — | aucune galerie Commons trouvée |
+| ren-r18 — 18 | — | aucune galerie Commons trouvée |
+| ren-fuego — Fuego | — | aucune galerie Commons trouvée |
+| ren-master1 — Master I | — | aucune galerie Commons trouvée |
+| ren-r5turbo — 5 Turbo | Renault 5 Turbo | photo posée (76/100) |
+| ren-trafic1 — Trafic I | — | aucune galerie Commons trouvée |
+| ren-r11 — 11 | — | aucune galerie Commons trouvée |
+| ren-r9 — 9 | — | aucune galerie Commons trouvée |
+| ren-re30 — RE30 | — | aucune galerie Commons trouvée |
+| ren-r20dakar — 20 Turbo 4x4 Dakar | Renault 20 Turbo 4x4 | photo posée (100/100) |
+| ren-espace1 — Espace I | — | aucune galerie Commons trouvée |
+| ren-r25 — 25 | — | aucune galerie Commons trouvée |
+| ren-super5 — Super 5 | Renault 5 (second generation) | photo posée (74/100) |
+| ren-maxi5turbo — Maxi 5 Turbo | Renault 5 Maxi Turbo | photo posée (100/100) |
+| ren-r5gtturbo — 5 GT Turbo | Renault 5 GT Turbo | photo posée (72/100) |
+| ren-r21 — 21 | — | aucune galerie Commons trouvée |
+| ren-r19 — 19 | — | aucune galerie Commons trouvée |
+| ren-clio1 — Clio I | — | aucune galerie Commons trouvée |
+| ren-espace2 — Espace II | — | aucune galerie Commons trouvée |
+| ren-racoon — Racoon | — | aucune galerie Commons trouvée |
+| ren-safrane — Safrane | — | aucune galerie Commons trouvée |
+| ren-clioWilliams — Clio Williams | — | aucune galerie Commons trouvée |
+| ren-twingo1 — Twingo I | — | aucune galerie Commons trouvée |
+| ren-laguna1 — Laguna I | — | aucune galerie Commons trouvée |
+| ren-espacef1 — Espace F1 | — | aucune galerie Commons trouvée |
+| ren-megane1 — Mégane I | — | aucune galerie Commons trouvée |
+| ren-spider — Spider | — | aucune galerie Commons trouvée |
+| ren-espace3 — Espace III | — | aucune galerie Commons trouvée |
+| ren-meganemaxi — Mégane Maxi | — | aucune galerie Commons trouvée |
+| ren-scenic1 — Scénic I | — | aucune galerie Commons trouvée |
+| ren-kangoo1 — Kangoo I | — | aucune galerie Commons trouvée |
+| ren-clio2 — Clio II | — | aucune galerie Commons trouvée |
+| ren-clio2rs — Clio RS II | Renault Clio RS II | photo posée (95/100) |
+| ren-clioV6 — Clio V6 | — | aucune galerie Commons trouvée |
+| ren-avantime — Avantime | — | aucune galerie Commons trouvée |
+| ren-laguna2 — Laguna II | — | aucune galerie Commons trouvée |
+| ren-espace4 — Espace IV | — | aucune galerie Commons trouvée |
+| ren-megane2 — Mégane II | — | aucune galerie Commons trouvée |
+| ren-velsatis — Vel Satis | — | aucune galerie Commons trouvée |
+| ren-clios1600 — Clio S1600 | — | aucune galerie Commons trouvée |
+| ren-meganers2 — Mégane RS II | Renault Mégane RS | photo posée (82/100) |
+| ren-modus — Modus | — | aucune galerie Commons trouvée |
+| ren-clio3 — Clio III | — | aucune galerie Commons trouvée |
+| ren-r25f1 — R25 | — | aucune galerie Commons trouvée |
+| ren-clio3rs — Clio RS III | Renault Clio RS III | photo posée (86/100) |
+| ren-r26f1 — R26 | — | aucune galerie Commons trouvée |
+| ren-laguna3 — Laguna III | — | aucune galerie Commons trouvée |
+| ren-twingo2 — Twingo II | — | aucune galerie Commons trouvée |
+| ren-megane3 — Mégane III | — | aucune galerie Commons trouvée |
+| ren-meganer26r — Mégane R26.R | — | aucune galerie Commons trouvée |
+| ren-dezir — DeZir | — | aucune galerie Commons trouvée |
+| ren-meganers3 — Mégane RS III | Renault Mégane III RS | photo posée (79/100) |
+| ren-clio4 — Clio IV | — | aucune galerie Commons trouvée |
+| ren-twizy — Twizy | — | aucune galerie Commons trouvée |
+| ren-zoe — Zoe | — | aucune galerie Commons trouvée |
+| ren-captur1 — Captur I | — | aucune galerie Commons trouvée |
+| ren-clio4rs — Clio RS IV | Renault Clio RS IV | photo posée (96/100) |
+| ren-twingo3 — Twingo III | — | aucune galerie Commons trouvée |
+| ren-espace5 — Espace V | — | aucune galerie Commons trouvée |
+| ren-kadjar — Kadjar | — | aucune galerie Commons trouvée |
+| ren-talisman — Talisman | — | aucune galerie Commons trouvée |
+| ren-megane4 — Mégane IV | — | aucune galerie Commons trouvée |
+| ren-trezor — Trezor | — | aucune galerie Commons trouvée |
+| ren-meganers4 — Mégane RS IV | Renault Mégane IV RS | photo posée (89/100) |
+| ren-arkana — Arkana | — | aucune galerie Commons trouvée |
+| ren-captur2 — Captur II | — | aucune galerie Commons trouvée |
+| ren-clio5 — Clio V | — | aucune galerie Commons trouvée |
+| ren-meganetrophyr — Mégane RS Trophy-R | Renault Mégane IV RS Trophy-R | photo posée (97/100) |
+| ren-austral — Austral | — | aucune galerie Commons trouvée |
+| ren-meganeetech — Mégane E-Tech | — | aucune galerie Commons trouvée |
+| ren-espace6 — Espace VI | — | aucune galerie Commons trouvée |
+| ren-r5etech — 5 E-Tech | Renault 5 E-Tech | aucune candidate |
+| ren-rafale — Rafale | — | aucune galerie Commons trouvée |
+| ren-scenicetech — Scénic E-Tech | — | aucune galerie Commons trouvée |
+| ren-r4etech — 4 E-Tech | Renault 4 E-Tech | aucune candidate |
+| ren-clio6 — Clio VI | — | aucune galerie Commons trouvée |
