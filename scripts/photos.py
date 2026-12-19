@@ -263,7 +263,7 @@ def main(marque, cibles=None):
                 except Exception as error:
                     print(f"  miniature indisponible : {cand['fichier']} ({error})", file=sys.stderr)
                     continue
-                cand.update(noter(fichier, cand["qualite"], cand["largeur"]))
+                cand.update(noter(fichier, cand["qualite"], cand["largeur"], card.get("debut")))
                 cand["galerie"] = cat
                 cand["empreinte"] = empreinte(fichier)
                 if cand["note"] > 0:
@@ -288,7 +288,7 @@ def main(marque, cibles=None):
                 actuelle = None
                 if card.get("image") and not force:
                     chemin = R.ROOT / card["image"]
-                    actuelle = noter(chemin)["note"] if chemin.exists() else 0
+                    actuelle = noter(chemin, annee=card.get("debut"))["note"] if chemin.exists() else 0
                     if autre_generation(nom_fichier(card) or "", card):
                         actuelle = max(0, actuelle - 40)  # photo actuelle d'une autre génération : à remplacer
                     card["note_photo"] = actuelle

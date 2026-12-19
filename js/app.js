@@ -54,7 +54,7 @@ if (ADMIN) {
   const nav = document.createElement('nav');
   nav.className = 'adm';
   nav.setAttribute('aria-label', 'Outils admin');
-  nav.innerHTML = '<span class="adm-t"><span class="adm-long">Mode </span>admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-photos" href="./photos.html">Choix des photos</a>';
+  nav.innerHTML = '<span class="adm-t"><span class="adm-long">Mode </span>admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-photos" href="./photos.html"><span class="adm-long">Choix des p</span><span class="adm-court">P</span>hotos</a><a id="adm-verif" href="./?admin&verif">Vérif<span class="adm-long">ication</span></a>';
   document.body.prepend(nav);
   // Jauge de motivation : où en est le Bolidex sur les ~30 000 voitures visées (estimation).
   const OBJECTIF = 30000, pct = Math.min(100, CARS.length / OBJECTIF * 100);
@@ -222,7 +222,7 @@ function render() {
   $('count').innerHTML = `${ADMIN ? 'Toutes les cartes' : 'Collection'} <b>${list.length}</b> / ${N}`;
   $('hud').innerHTML = `<span><b>${N}</b>cartes</span><span><b>${CARS.filter(c => c.rar === 'leg').length}</b>légendaires</span><span><b>${BRANDS.length}</b>marques</span><span><b>${favs.size}</b>favoris</span>`;
   $('mq-cur').textContent = brand || 'Toutes';
-  if (ADMIN) { const l = brand && CARS.find(c => c.marque === brand); $('adm-photos').href = './photos.html' + (l ? '?marque=' + (l.liste || 'porsche') : ''); }
+  if (ADMIN) { const l = brand && CARS.find(c => c.marque === brand); $('adm-photos').href = './photos.html' + (l ? '?marque=' + (l.liste || 'porsche') : ''); $('adm-verif').href = './?admin&verif' + (l ? '=' + (l.liste || 'porsche') : ''); }
   $('active').innerHTML = brand ? `<button class="pill" aria-label="Retirer le filtre marque">${esc(brand)} ✕</button>` : '';
   const filtres = q || fc || ft || fe || brand || rarSel.size || onlyFav || so !== 'num' || !dirAsc;
   $('reset').hidden = !filtres;
@@ -270,6 +270,45 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && !$('bs').hidden) { 
 addEventListener('resize', () => { if (!$('ov').hidden) fit(); });
 
 render();
+
+// Page de vérification (admin, …/?admin&verif=ferrari) : toutes les cartes d'une série, recto et verso côte à côte,
+// avec les doutes signalés par Claude et les cases vides. Chaque carte peut être cochée « vue » (gardé dans ce navigateur).
+// Ajoutée par Claude (IA) pour accélérer la vérification finale d'une série.
+const VERIF = ADMIN ? new URLSearchParams(location.search).get('verif') : null;
+if (VERIF !== null) {
+  const series = [...new Set(CARS.map(c => c.liste || 'porsche'))];
+  const serie = series.includes(VERIF) ? VERIF : series[series.length - 1];
+  let vus = new Set();
+  try { vus = new Set(JSON.parse(localStorage.getItem('bolidex-vus-' + serie) || '[]')); } catch (e) {}
+  const VIDES = [['prod', 'production'], ['puissance', 'puissance'], ['couple', 'couple'], ['vmax', 'Vmax'], ['acc', '0-100'], ['poids', 'poids'], ['moteur', 'moteur'], ['boite', 'boîte']];
+  const vides = c => VIDES.filter(([k]) => c[k] == null || c[k] === '' || (Array.isArray(c[k]) && !c[k].length)).map(([, n]) => n);
+  let seulDoutes = false;
+  const dessine = () => {
+    const cartes = CARS.filter(c => (c.liste || 'porsche') === serie).sort((a, b) => ordreSerie(a).localeCompare(ordreSerie(b)))
+      .filter(c => !seulDoutes || c.doute);
+    const s = Math.min(1, (innerWidth - 32) / 360);
+    $('count').innerHTML = `Vérification · ${esc(serie)} <b>${vus.size}</b> / ${CARS.filter(c => (c.liste || 'porsche') === serie).length} vues`;
+    $('grid').className = 'vf';
+    $('grid').innerHTML = `<div class="vf-bar">${series.map(x => `<a href="./?admin&verif=${esc(x)}"${x === serie ? ' aria-current="page"' : ''}>${esc(x)}</a>`).join('')}<button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button></div>`
+      + cartes.map(c => `<section class="vf-c${vus.has(c.id) ? ' vu' : ''}" data-id="${c.id}"><div class="vf-h"><b>${esc(c.nom)}</b><span>${c.id}</span>
+<label><input type="checkbox"${vus.has(c.id) ? ' checked' : ''}> vue</label></div>
+${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length ? `<p class="vf-vide">Vide : ${vides(c).join(', ')}</p>` : ''}
+<div class="vf-cartes">${[recto(c), verso(c)].map(h => `<div class="vf-k" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${h}</div></div>`).join('')}</div></section>`).join('');
+  };
+  ['bar', 'empty'].forEach(k => { const e = document.querySelector('.' + k) || $(k); if (e) e.hidden = true; });
+  document.querySelector('.bar').style.display = 'none';
+  $('adm-verif').setAttribute('aria-current', 'page'); document.querySelector('.adm a[href="./?admin"]').removeAttribute('aria-current');
+  $('grid').addEventListener('change', e => {
+    const sec = e.target.closest('.vf-c'); if (!sec) return;
+    e.target.checked ? vus.add(sec.dataset.id) : vus.delete(sec.dataset.id);
+    sec.classList.toggle('vu', e.target.checked);
+    try { localStorage.setItem('bolidex-vus-' + serie, JSON.stringify([...vus])); } catch (er) {}
+    $('count').querySelector('b').textContent = vus.size;
+  });
+  $('grid').addEventListener('click', e => { if (e.target.id === 'vf-doutes') { seulDoutes = !seulDoutes; dessine(); } }, true);
+  addEventListener('resize', dessine);
+  dessine();
+}
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(error => console.error('Installation hors ligne indisponible', error));
 }

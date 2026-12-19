@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""Contrôle qualité d'une série avant sa pull request (écrit par Claude, IA).
+
+Erreurs (bloquantes, le script répond 1) :
+  - valeur hors norme (moteur, transmission, boîte : voir normes.py) ;
+  - chiffre présent sans source ;
+  - chiffre invraisemblable (bornes larges, ou incohérent avec le type de voiture) ;
+  - carte sans photo, sans histoire ou sans anecdote, ou texte trop court.
+Avertissements (à regarder, non bloquants) :
+  - case vide (production, couple…) : parfois la donnée n'existe pas, il faut le vérifier ;
+  - concept-car sans nombre d'exemplaires ;
+  - texte sans source.
+Le détail est écrit dans data/rapport-controle.md.
+
+Usage : python scripts/controle.py <marque>   (ou « tout » pour toutes les séries)
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import normes  # noqa: E402
+
+RACINE = Path(__file__).resolve().parent.parent
+CARTES = RACINE / "data" / "cartes.json"
+RAPPORT = RACINE / "data" / "rapport-controle.md"
+
+CHIFFRES = ("puissance", "couple", "vmax", "acc", "poids")
+# Bornes larges : en dehors, c'est presque toujours une erreur de lecture ou d'unité.
+BORNES = {"puissance": (5, 2000), "couple": (20, 2500), "vmax": (30, 500), "acc": (1.5, 40), "poids": (300, 3500)}
+SPORTIVES = {"Supercar", "Sportive", "Course"}
+
+
+def cylindree(moteur):
+    """Plus grande cylindrée lue dans le moteur (« V12 3,0 L », « 1 296 cm³ »), en litres."""
+    litres = [float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:,\d+)?) ?L\b", moteur)]
+    litres += [int(x.replace(" ", "").replace("\u202f", "")) / 1000 for x in re.findall(r"(\d[\d \u202f]*) ?cm³", moteur)]
+    return max(litres) if litres else None
+
+
+def controler(carte):
+    erreurs, avertissements = [], []
+    sources = carte.get("sources") or {}
+    for champ in CHIFFRES:
+        valeurs = carte.get(champ)
+        if valeurs is None or not isinstance(valeurs, list):
+            erreurs.append(f"{champ} doit être une liste (même vide)")
+            continue
+        if not valeurs:
+            avertissements.append(f"{champ} vide")
+            continue
+        if not sources.get(champ):
+            erreurs.append(f"{champ} sans source")
+        bas, haut = BORNES[champ]
+        for v in valeurs:
+            if not isinstance(v, (int, float)) or not bas <= v <= haut:
+                erreurs.append(f"{champ} invraisemblable : {v}")
+        if len(valeurs) > 1 and min(valeurs) > 0 and max(valeurs) / min(valeurs) > 3:
+            erreurs.append(f"{champ} : écart trop grand entre versions {valeurs}")
+    cat, debut = carte.get("cat"), carte.get("debut") or 0
+    acc = carte.get("acc") or []
+    if cat in SPORTIVES and debut >= 1980 and acc and max(acc) > 10:
+        erreurs.append(f"0-100 de {max(acc)} s pour une {cat.lower()} récente")
+    puissance = carte.get("puissance") or []
+    litres = cylindree(carte.get("moteur") or "")
+    if cat == "Course" and debut >= 1955 and puissance and litres and max(puissance) / litres < 60:
+        erreurs.append(f"{max(puissance)} ch pour {litres:g} L : trop peu pour une voiture de course d'après 1955")
+    prod = carte.get("prod")
+    if prod in (None, ""):
+        if cat == "Concept":
+            avertissements.append("concept sans nombre d'exemplaires (souvent 1)")
+        else:
+            avertissements.append("production vide")
+    elif not sources.get("prod"):
+        erreurs.append("production sans source")
+    for champ in ("moteur", "position", "trans", "boite"):
+        if not carte.get(champ):
+            avertissements.append(f"{champ} vide")
+    if not carte.get("image"):
+        erreurs.append("pas de photo")
+    for champ, minimum in (("histo", 150), ("info", 40)):
+        texte = carte.get(champ) or ""
+        if len(texte) < minimum:
+            erreurs.append(f"{champ} absent ou trop court ({len(texte)} caractères)")
+        elif not sources.get(champ):
+            avertissements.append(f"{champ} sans source")
+    return erreurs, avertissements
+
+
+def main(serie):
+    cartes = json.loads(CARTES.read_text(encoding="utf-8"))
+    choix = [c for c in cartes if serie == "tout" or (c.get("liste") or "porsche") == serie]
+    if not choix:
+        raise SystemExit(f"Aucune carte pour la série {serie}")
+    lignes = [f"# Contrôle qualité : {serie}", ""]
+    hors = normes.hors_norme(choix)
+    total_err = len(hors)
+    if hors:
+        lignes += ["## Valeurs hors norme", ""] + [f"- {h}" for h in hors] + [""]
+    blocs_err, blocs_av = [], []
+    for c in choix:
+        err, av = controler(c)
+        total_err += len(err)
+        if err:
+            blocs_err.append(f"- **{c['id']}** ({c.get('nom')}) : " + " ; ".join(err))
+        if av:
+            blocs_av.append(f"- {c['id']} : " + " ; ".join(av))
+    lignes += ["## Erreurs", ""] + (blocs_err or ["Aucune."]) + ["", "## Avertissements", ""] + (blocs_av or ["Aucun."])
+    RAPPORT.write_text("\n".join(lignes) + "\n", encoding="utf-8")
+    print(f"{len(choix)} cartes contrôlées : {total_err} erreur(s), {len(blocs_av)} carte(s) avec avertissements.")
+    print(f"Détail : {RAPPORT.relative_to(RACINE)}")
+    return 1 if total_err else 0
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit("Usage : python scripts/controle.py <marque|tout>")
+    sys.exit(main(sys.argv[1].strip().lower()))

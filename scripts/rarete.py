@@ -185,6 +185,17 @@ def planchers(cartes):
     return res
 
 
+def plafond_serie(c):
+    """Voiture de route récente (1970 et après) dont on ne connaît pas la production : c'est presque
+    toujours une voiture de série produite à des milliers d'exemplaires (les séries limitées annoncent
+    leur nombre). Elle ne monte pas au-dessus de « peu commune », sauf ajustement écrit de Claude.
+    Ajouté par Claude (IA) après la série Ferrari, où ce cas faisait passer 30 cartes de série en « rare »."""
+    prod = c.get("prod")
+    inconnue = prod in (None, "", []) or prod == 0
+    return (inconnue and c.get("cat") not in ("Course", "Concept", "Curiosité")
+            and (c.get("debut") or 0) >= 1970 and not SPECIALES.search(c.get("nom") or ""))
+
+
 def calculer(cartes, ajustements):
     noto, perf, mini = notoriete(cartes), performance(cartes), planchers(cartes)
     for c in cartes:
@@ -198,6 +209,9 @@ def calculer(cartes, ajustements):
         if c["id"] in mini and ORDRE.index(mini[c["id"]][0]) > ORDRE.index(c["rar_algo"]):
             c["rar_algo"] = mini[c["id"]][0]
             c["scoreRarete"]["detail"] += f", plancher : {mini[c['id']][1]}"
+        if plafond_serie(c) and ORDRE.index(c["rar_algo"]) > ORDRE.index("peu"):
+            c["rar_algo"] = "peu"
+            c["scoreRarete"]["detail"] += ", plafond : voiture de série à production inconnue"
         if c.get("verifie") is True or c.get("rar_fige") is True:
             continue  # rareté figée : elle ne change plus jamais
         aj = ajustements.get(c["id"])

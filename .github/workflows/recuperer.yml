@@ -12,6 +12,11 @@ on:
         required: false
         type: string
         default: ""
+      leger:
+        description: "Mode léger : liens, dates et notoriété seulement (les chiffres techniques sont remplis par Claude)."
+        required: false
+        type: boolean
+        default: true
       branche:
         description: "Facultatif : branche de travail d'une série (ex. serie/ferrari). Le robot y dépose son travail au lieu d'ouvrir une pull request."
         required: false
@@ -40,8 +45,10 @@ jobs:
         env:
           MARQUE: ${{ inputs.marque }}
           CARTES: ${{ inputs.cartes }}
+          LEGER: ${{ inputs.leger && '1' || '0' }}
         run: python scripts/recuperer.py "$MARQUE" "$CARTES"
       - name: Lire les fiches techniques Wikipédia
+        if: ${{ !inputs.leger }}
         env:
           MARQUE: ${{ inputs.marque }}
           CARTES: ${{ inputs.cartes }}

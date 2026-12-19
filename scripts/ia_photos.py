@@ -2,6 +2,8 @@
 """IA des photos de voitures : note une photo, puis la prépare pour la carte.
 
 Notation (0 à 100), critères tirés des retours d'Isaac :
+- photo d'époque en noir et blanc : bonus pour une voiture d'avant 1970, malus après ;
+- fond blanc uni (effet catalogue ou jouet) : malus ;
 - angle de vue : trois-quarts avant idéal, profil correct, de dos ou gros plan pénalisés
   (modèle image-texte CLIP, s'il est disponible) ;
 - voiture nette sur fond flou (photo de course, bokeh) et bon contraste avec le fond ;
@@ -34,7 +36,9 @@ ANGLES = [  # (description, points)
 ]
 CONTEXTES = [
     ("a professional photo of a car driving on a race track", 10),
-    ("a professional studio photo of a car on a clean background", 10),
+    # Fond studio uni : plus de bonus (retour d'Isaac : « on dirait un catalogue de jouets »).
+    ("a professional studio photo of a car on a plain white background", 0),
+    ("a photo of a car displayed in a museum or an exhibition hall", 5),
     ("a photo of a car parked outdoors in nice scenery", 4),
     ("a photo of a car at a crowded motor show", -8),
     ("a photo of a car in a parking lot", -6),
@@ -91,6 +95,23 @@ def est_devant(o, car):
     return o["boite"][3] > car[1] + 0.75 * (car[3] - car[1])
 
 
+def _lab(img):
+    """Image en L*a*b* avec a et b signés (0 = gris). Pillow range a et b dans des octets non signés
+    (-1 devient 255) : sans cette conversion, verts et bleus paraissaient très colorés et le gris
+    d'une photo noir et blanc aussi. Corrigé par Claude (IA)."""
+    brut = np.asarray(img.convert("RGB").convert("LAB"))
+    lab = brut.astype(np.float32)
+    lab[:, :, 1:] = brut[:, :, 1:].view(np.int8).astype(np.float32)
+    return lab
+
+
+def est_pilote(o, car):
+    """Personne qui chevauche nettement la voiture : le pilote (sa tête dépasse souvent du cockpit
+    d'une voiture ouverte). Avant, il fallait 80 % de chevauchement et le visage du pilote d'une
+    125 F1 était flouté à tort."""
+    return _inter(o["boite"], car) > 0.3 * _area(o["boite"])
+
+
 def analyser(path):
     """Détecte la voiture principale, les gêneurs et leurs contours."""
     img = Image.open(path).convert("RGB")
@@ -137,7 +158,7 @@ def _angle_contexte_clip(img):
     return res
 
 
-def noter(path, qualite=False, largeur_origine=None):
+def noter(path, qualite=False, largeur_origine=None, annee=None):
     img, W, H, objets, voitures, voiture = analyser(path)
     if not voiture:
         return {"note": 0, "raisons": ["aucune voiture détectée"], "boite": None}
@@ -192,7 +213,7 @@ def noter(path, qualite=False, largeur_origine=None):
     genants = [o for o in objets if o["classe"] in GENANTS and o["conf"] > 0.3]
     devant = [o for o in genants if est_devant(o, car)]
     loin = [o for o in genants if o["classe"] == 0 and o not in devant
-            and not _inter(o["boite"], car) > 0.8 * _area(o["boite"])]  # le pilote dans l'habitacle ne compte pas
+            and not est_pilote(o, car)]  # le pilote dans l'habitacle ne compte pas
     if devant:
         score -= 35; raisons.append("sur la voiture : " + ", ".join(sorted({GENANTS[o["classe"]] for o in devant})))
     elif len(loin) > 5:
@@ -213,7 +234,7 @@ def noter(path, qualite=False, largeur_origine=None):
             score += 15; raisons.append("voiture nette sur fond flou")
         elif ratio > 1.8:
             score += 7; raisons.append("fond plus doux que la voiture")
-    lab = np.asarray(img.convert("LAB"), dtype=np.float32)
+    lab = _lab(img)
     x0, y0, x1, y1 = [int(v) for v in car]
     cw, ch = x1 - x0, y1 - y0
     coeur = lab[y0 + ch // 5:y1 - ch // 5, x0 + cw // 5:x1 - cw // 5].reshape(-1, 3)
@@ -222,12 +243,28 @@ def noter(path, qualite=False, largeur_origine=None):
                              lab[y1:y1 + my, max(0, x0 - mx):x1 + mx].reshape(-1, 3),
                              lab[y0:y1, max(0, x0 - mx):x0].reshape(-1, 3),
                              lab[y0:y1, x1:x1 + mx].reshape(-1, 3)])
-    if len(coeur) and len(autour):
+    # Photo en noir et blanc (ou presque sans couleur) : le contraste de couleurs n'a pas de sens.
+    # Retour d'Isaac : une voiture ancienne est souvent mieux représentée par une photo d'époque.
+    chroma = float(np.mean(np.abs(lab[:, :, 1:])))
+    noir_blanc = chroma < 4
+    if noir_blanc:
+        if annee and annee < 1970:
+            score += 10; raisons.append("photo d'époque en noir et blanc")
+        else:
+            score -= 10; raisons.append("noir et blanc pour une voiture récente")
+    elif len(coeur) and len(autour):
         ecart = float(np.linalg.norm(np.median(coeur, 0) - np.median(autour, 0)))
         if ecart > 45:
             score += 8; raisons.append("bon contraste avec le fond")
         elif ecart < 15:
             score -= 8; raisons.append("peu de contraste avec le fond")
+    # Fond uni très clair : effet catalogue ou voiture-jouet (retour d'Isaac sur la 156 F1 et la 333 SP).
+    if len(autour):
+        clair, ecart_type = float(np.mean(autour[:, 0])), float(np.std(autour[:, 0]))
+        if ecart_type < 25 and clair > 170:
+            score -= 15; raisons.append("fond blanc uni, effet catalogue")
+        elif ecart_type < 8:
+            score -= 6; raisons.append("fond trop uni")
 
     # Angle de vue et contexte (CLIP).
     ac = _angle_contexte(img.crop((max(0, x0 - mx), max(0, y0 - my), min(W, x1 + mx), min(H, y1 + my))))
@@ -237,8 +274,9 @@ def noter(path, qualite=False, largeur_origine=None):
         noms = {ANGLES[0][0]: "trois-quarts avant", ANGLES[1][0]: "profil", ANGLES[2][0]: "de face",
                 ANGLES[3][0]: "trois-quarts arrière", ANGLES[4][0]: "de dos", ANGLES[5][0]: "gros plan"}
         raisons.append("vue " + noms[angle])
-        ctxs = {CONTEXTES[0][0]: "sur circuit", CONTEXTES[1][0]: "fond studio", CONTEXTES[2][0]: "beau décor",
-                CONTEXTES[3][0]: "salon bondé", CONTEXTES[4][0]: "parking", CONTEXTES[5][0]: "voiture sale ou abîmée"}
+        ctxs = {CONTEXTES[0][0]: "sur circuit", CONTEXTES[1][0]: "fond studio", CONTEXTES[2][0]: "musée ou exposition",
+                CONTEXTES[3][0]: "beau décor", CONTEXTES[4][0]: "salon bondé", CONTEXTES[5][0]: "parking",
+                CONTEXTES[6][0]: "voiture sale ou abîmée"}
         raisons.append(ctxs[ctx])
 
     if qualite:
@@ -318,7 +356,7 @@ def preparer(src, dest, largeur_max=1200):
         masque = np.zeros((H, W), dtype=np.float32)
         for o in objets:
             if o["classe"] == 0 and o["masque"] is not None and len(o["masque"]) > 2 and not est_devant(o, car) \
-                    and not (_inter(o["boite"], car) > 0.8 * _area(o["boite"])):  # pas le pilote
+                    and not est_pilote(o, car):  # jamais le pilote
                 calque = Image.new("L", (W, H), 0)
                 ImageDraw.Draw(calque).polygon([tuple(pt) for pt in o["masque"]], fill=255)
                 masque = np.maximum(masque, np.asarray(calque, dtype=np.float32) / 255)

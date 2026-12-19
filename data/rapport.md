@@ -147,103 +147,103 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **alp-a424 — A424** : `couple`, `vmax`, `acc`, `prod`
 - **alp-a290 — A290** : `code`, `couple`, `poids`, `prod`
 - **alp-a390 — A390** : `code`, `couple`, `prod`
-- **fer-125s — 125 S** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-125f1 — 125 F1** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-166inter — 166 Inter** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-166mm — 166 MM** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-375f1 — 375 F1** : `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-212inter — 212 Inter** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-500f2 — 500 F2** : `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-375mm — 375 MM** : `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-375plus — 375 Plus** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-750monza — 750 Monza** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-d50 — D50** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-250tdf — 250 GT Tour de France** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-290mm — 290 MM** : `couple`, `acc`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-250california — 250 GT California Spyder** : `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-250tr — 250 Testa Rossa** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-335s — 335 S** : `puissance`, `couple`, `vmax`, `acc`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-246f1 — 246 F1** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-250swb — 250 GT SWB** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-250gte — 250 GT/E 2+2** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-156f1 — 156 F1** : `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-250gto — 250 GTO** : `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-250lusso — 250 GT Lusso** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-250lm — 250 LM** : `puissance`, `acc`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-250p — 250 P** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-158f1 — 158** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-275gtb — 275 GTB** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-330p4 — 330 P4** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-365daytona — 365 GTB/4 Daytona** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-dino246 — Dino 246 GT** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-312b — 312 B** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-512s — 512 S** : `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-modulo — Modulo** : `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-312pb — 312 PB** : `couple`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-308gt4 — Dino 308 GT4** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-bb — Berlinetta Boxer** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-308 — 308 GTB** : `puissance`, `couple`, `vmax`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-312t — 312 T** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-400 — 400** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-mondial — Mondial** : `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-pinin — Pinin** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-126c2 — 126 C2** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-288gto — 288 GTO** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-testarossa — Testarossa** : `puissance`, `couple`, `vmax`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-328 — 328** : `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-f40 — F40** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-348 — 348** : `puissance`, `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-mythos — Mythos** : `puissance`, `couple`, `vmax`, `acc`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-641 — 641** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-456 — 456** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-333sp — 333 SP** : `acc`, `prod`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-f355 — F355** : `puissance`, `couple`, `vmax`, `prod`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-f50 — F50** : `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-550 — 550 Maranello** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-360 — 360 Modena** : `puissance`, `couple`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-575m — 575M Maranello** : `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-enzo — Enzo** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-f2002 — F2002** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-360cs — 360 Challenge Stradale** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-612 — 612 Scaglietti** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-f2004 — F2004** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-f430 — F430** : `puissance`, `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-fxx — FXX** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-599 — 599 GTB Fiorano** : `puissance`, `couple`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-p45 — P4/5 by Pininfarina** : `puissance`, `couple`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-430scuderia — 430 Scuderia** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-f2007 — F2007** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-california — California** : `puissance`, `couple`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-458 — 458 Italia** : `puissance`, `couple`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-599xx — 599XX** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-599gto — 599 GTO** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-ff — FF** : `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-f12 — F12berlinetta** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-458speciale — 458 Speciale** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-laferrari — LaFerrari** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-sergio — Sergio** : `puissance`, `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-fxxk — FXX-K** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-488 — 488 GTB** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-488gte — 488 GTE** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-gtc4lusso — GTC4Lusso** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-812 — 812 Superfast** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-portofino — Portofino** : `puissance`, `couple`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-488pista — 488 Pista** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-monza — Monza SP1 / SP2** : `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-f8 — F8 Tributo** : `puissance`, `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-roma — Roma** : `puissance`, `couple`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-sf90 — SF90 Stradale** : `puissance`, `couple`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-296 — 296 GTB** : `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-812comp — 812 Competizione** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-sp3 — Daytona SP3** : `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-purosangue — Purosangue** : `vmax`, `prod`, `moteur`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-296gt3 — 296 GT3** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fer-499p — 499P** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-12cilindri — 12Cilindri** : `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-f80 — F80** : `puissance`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-849 — 849 Testarossa** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-amalfi — Amalfi** : `couple`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
-- **fer-sf25 — SF-25** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-125s — 125 S** : `couple`, `vmax`, `acc`
+- **fer-125f1 — 125 F1** : `couple`, `vmax`, `acc`, `prod`, `boite`
+- **fer-166inter — 166 Inter** : `couple`, `acc`
+- **fer-166mm — 166 MM** : `couple`, `acc`
+- **fer-375f1 — 375 F1** : `couple`, `acc`, `prod`
+- **fer-212inter — 212 Inter** : `couple`, `acc`
+- **fer-500f2 — 500 F2** : `couple`, `acc`, `prod`
+- **fer-375mm — 375 MM** : `couple`, `vmax`, `acc`
+- **fer-375plus — 375 Plus** : `couple`, `acc`
+- **fer-750monza — 750 Monza** : `couple`, `vmax`, `acc`, `prod`
+- **fer-d50 — D50** : `couple`, `vmax`, `acc`
+- **fer-250tdf — 250 GT Tour de France** : `couple`, `vmax`, `acc`, `poids`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-290mm — 290 MM** : `couple`, `acc`
+- **fer-250california — 250 GT California Spyder** : `couple`, `vmax`, `acc`
+- **fer-250tr — 250 Testa Rossa** : `couple`, `vmax`, `acc`
+- **fer-335s — 335 S** : `couple`, `acc`
+- **fer-246f1 — 246 F1** : `couple`, `vmax`, `acc`, `prod`
+- **fer-250swb — 250 GT SWB** : `couple`, `vmax`, `acc`, `poids`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-250gte — 250 GT/E 2+2** : `couple`, `vmax`, `acc`, `poids`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-156f1 — 156 F1** : `couple`, `acc`, `prod`
+- **fer-250gto — 250 GTO** : `vmax`
+- **fer-250lusso — 250 GT Lusso** : aucun champ manquant
+- **fer-250lm — 250 LM** : `couple`, `acc`
+- **fer-250p — 250 P** : `couple`, `vmax`, `acc`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-158f1 — 158** : `couple`, `vmax`, `acc`, `prod`, `boite`
+- **fer-275gtb — 275 GTB** : aucun champ manquant
+- **fer-330p4 — 330 P4** : `couple`, `acc`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-365daytona — 365 GTB/4 Daytona** : aucun champ manquant
+- **fer-dino246 — Dino 246 GT** : `couple`, `vmax`, `acc`, `poids`
+- **fer-312b — 312 B** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`
+- **fer-512s — 512 S** : `couple`, `vmax`, `acc`
+- **fer-modulo — Modulo** : `couple`, `vmax`, `acc`
+- **fer-312pb — 312 PB** : `couple`, `acc`, `prod`
+- **fer-308gt4 — Dino 308 GT4** : `couple`, `vmax`, `acc`
+- **fer-bb — Berlinetta Boxer** : `acc`
+- **fer-308 — 308 GTB** : `couple`, `vmax`
+- **fer-312t — 312 T** : `couple`, `vmax`, `acc`, `prod`
+- **fer-400 — 400** : `couple`, `acc`, `poids`
+- **fer-mondial — Mondial** : aucun champ manquant
+- **fer-pinin — Pinin** : `puissance`, `couple`, `vmax`, `acc`, `poids`
+- **fer-126c2 — 126 C2** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **fer-288gto — 288 GTO** : aucun champ manquant
+- **fer-testarossa — Testarossa** : `poids`, `prod`
+- **fer-328 — 328** : `acc`
+- **fer-f40 — F40** : aucun champ manquant
+- **fer-348 — 348** : aucun champ manquant
+- **fer-mythos — Mythos** : `acc`
+- **fer-641 — 641** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **fer-456 — 456** : `couple`
+- **fer-333sp — 333 SP** : `acc`
+- **fer-f355 — F355** : `couple`, `vmax`
+- **fer-f50 — F50** : aucun champ manquant
+- **fer-550 — 550 Maranello** : aucun champ manquant
+- **fer-360 — 360 Modena** : `couple`
+- **fer-575m — 575M Maranello** : aucun champ manquant
+- **fer-enzo — Enzo** : aucun champ manquant
+- **fer-f2002 — F2002** : `couple`, `vmax`, `acc`, `prod`
+- **fer-360cs — 360 Challenge Stradale** : `vmax`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-612 — 612 Scaglietti** : aucun champ manquant
+- **fer-f2004 — F2004** : `couple`, `vmax`, `acc`, `prod`
+- **fer-f430 — F430** : aucun champ manquant
+- **fer-fxx — FXX** : `vmax`, `acc`, `wikidata`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-599 — 599 GTB Fiorano** : `prod`
+- **fer-p45 — P4/5 by Pininfarina** : `couple`
+- **fer-430scuderia — 430 Scuderia** : `acc`, `poids`, `prod`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-f2007 — F2007** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **fer-california — California** : `poids`
+- **fer-458 — 458 Italia** : `prod`
+- **fer-599xx — 599XX** : `vmax`, `acc`, `prod`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-599gto — 599 GTO** : `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-ff — FF** : aucun champ manquant
+- **fer-f12 — F12berlinetta** : `prod`
+- **fer-458speciale — 458 Speciale** : `vmax`, `poids`, `prod`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-laferrari — LaFerrari** : aucun champ manquant
+- **fer-sergio — Sergio** : aucun champ manquant
+- **fer-fxxk — FXX-K** : `vmax`, `acc`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-488 — 488 GTB** : `prod`
+- **fer-488gte — 488 GTE** : `couple`, `vmax`, `acc`, `prod`
+- **fer-gtc4lusso — GTC4Lusso** : `prod`
+- **fer-812 — 812 Superfast** : `prod`
+- **fer-portofino — Portofino** : `prod`
+- **fer-488pista — 488 Pista** : `prod`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-monza — Monza SP1 / SP2** : aucun champ manquant
+- **fer-f8 — F8 Tributo** : `prod`
+- **fer-roma — Roma** : `prod`
+- **fer-sf90 — SF90 Stradale** : `prod`
+- **fer-296 — 296 GTB** : `prod`
+- **fer-812comp — 812 Competizione** : `vmax`, `acc`, `poids`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-sp3 — Daytona SP3** : aucun champ manquant
+- **fer-purosangue — Purosangue** : `prod`
+- **fer-296gt3 — 296 GT3** : `vmax`, `acc`, `prod`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-499p — 499P** : `couple`, `vmax`, `acc`, `prod`
+- **fer-12cilindri — 12Cilindri** : `prod`
+- **fer-f80 — F80** : aucun champ manquant
+- **fer-849 — 849 Testarossa** : `prod`
+- **fer-amalfi — Amalfi** : `poids`, `prod`
+- **fer-sf25 — SF-25** : `puissance`, `couple`, `vmax`, `acc`, `prod`
 
 ## Photos à vérifier
 
@@ -339,6 +339,84 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **alp-a110rally — A110 Rally** : https://commons.wikimedia.org/wiki/File:2023_Bohemia_Rally_Mlad%C3%A1_Boleslav_-_Jirovec.jpg
 - **alp-a424 — A424** : https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54093435127).jpg
 - **alp-a290 — A290** : https://commons.wikimedia.org/wiki/File:2024_Alpine_A290_GTS_(42230).jpg
+- **fer-125s — 125 S** : https://commons.wikimedia.org/wiki/File:1947_Ferrari_125_S_Petersen_Automotive_Museum.jpg
+- **fer-125f1 — 125 F1** : https://commons.wikimedia.org/wiki/File:Ferrari_125_166_(34880052384).jpg
+- **fer-166inter — 166 Inter** : https://commons.wikimedia.org/wiki/File:1949_Ferrari_166_Inter_Coup%C3%A9_Touring,_2litre_12cylinder_110hp_pic6.JPG
+- **fer-166mm — 166 MM** : https://commons.wikimedia.org/wiki/File:1948-05-01_Ferrari_166_001S_fotoshoot.jpg
+- **fer-375f1 — 375 F1** : https://commons.wikimedia.org/wiki/File:Ferrari_375_F1_noBG.jpg
+- **fer-212inter — 212 Inter** : https://commons.wikimedia.org/wiki/File:Ferrari_212_Inter_00.jpg
+- **fer-500f2 — 500 F2** : https://commons.wikimedia.org/wiki/File:Ferrari_500_noBG.jpg
+- **fer-375mm — 375 MM** : https://commons.wikimedia.org/wiki/File:Ferrari_375MM_Berlinetta_-_Flickr_-_exfordy_(1).jpg
+- **fer-375plus — 375 Plus** : https://commons.wikimedia.org/wiki/File:1954_Ferrari_375_Plus_IMG_6370_(3800731491).jpg
+- **fer-d50 — D50** : https://commons.wikimedia.org/wiki/File:Lancia_Ferrari_Type_D50_1955_noBG.jpg
+- **fer-250tdf — 250 GT Tour de France** : https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_Tour_de_France_Circuit_de_Dijon_Prenois_02.jpg
+- **fer-290mm — 290 MM** : https://commons.wikimedia.org/wiki/File:Salon_de_l%27auto_de_Gen%C3%A8ve_2014_-_20140305_-_Expo_Le_Mans_4.jpg
+- **fer-250california — 250 GT California Spyder** : https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_SWB_in_SF.jpg
+- **fer-250tr — 250 Testa Rossa** : https://commons.wikimedia.org/wiki/File:1961_Ferrari_250_TR_61_Spyder_Fantuzzi_34_left_2.jpg
+- **fer-246f1 — 246 F1** : https://commons.wikimedia.org/wiki/File:DSC_0281_(35675719255).jpg
+- **fer-250gte — 250 GT/E 2+2** : https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Ferrari_250_GTE_2%2B2_Serie_I_-_1963_-_001.jpg
+- **fer-156f1 — 156 F1** : https://commons.wikimedia.org/wiki/File:Ferrari_156_Sharknose_noBG.jpg
+- **fer-250gto — 250 GTO** : https://commons.wikimedia.org/wiki/File:250_GTO.jpg
+- **fer-250lusso — 250 GT Lusso** : https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Lusso_1962_MEF.jpg
+- **fer-158f1 — 158** : https://commons.wikimedia.org/wiki/File:John_Surtees_Ferrari_158_at_Goodwood_2014_001.jpg
+- **fer-275gtb — 275 GTB** : https://commons.wikimedia.org/wiki/File:DSC_4998_(17960771680).jpg
+- **fer-330p4 — 330 P4** : https://commons.wikimedia.org/wiki/File:DSC_0324_(34866683583).jpg
+- **fer-365daytona — 365 GTB/4 Daytona** : https://commons.wikimedia.org/wiki/File:1971_Ferrari_%22Daytona%22_365_GTB4_Competizione.jpg
+- **fer-dino246 — Dino 246 GT** : https://commons.wikimedia.org/wiki/File:DSC_4955_(17960099829).jpg
+- **fer-312b — 312 B** : https://commons.wikimedia.org/wiki/File:1972_French_Grand_Prix_Galli_(5225605605)_(cropped).jpg
+- **fer-modulo — Modulo** : https://commons.wikimedia.org/wiki/File:Ferrari_Modulo_and_wooden_frame_Museo_Ferrari.jpg
+- **fer-312pb — 312 PB** : https://commons.wikimedia.org/wiki/File:Ferrari312PB_sn0886_frontale_LMStory07.jpg
+- **fer-308gt4 — Dino 308 GT4** : https://commons.wikimedia.org/wiki/File:Ferrari_Dino_308_GT4_(1978)_Solitude_Revival_2022_1X7A0131.jpg
+- **fer-bb — Berlinetta Boxer** : https://commons.wikimedia.org/wiki/File:Ferrari_Berlinetta_Boxer-terabass.jpg
+- **fer-308 — 308 GTB** : https://commons.wikimedia.org/wiki/File:550Challenge4297_(51565818336).jpg
+- **fer-400 — 400** : https://commons.wikimedia.org/wiki/File:Ferrari_400_GTA_1979_Rallye_Rudolf_Caracciola-20190914-RM-165336.jpg
+- **fer-mondial — Mondial** : https://commons.wikimedia.org/wiki/File:1978_Ferrari_Mondial_shipped_to_Cape_Town,_South_Africa_by_Wavecrest_Ltd,_Gravesend,_Kent_-_23_August_2011.jpg
+- **fer-pinin — Pinin** : https://commons.wikimedia.org/wiki/File:Ferrari_Pinin_by_Pininfarina_1980_MEF_front.jpg
+- **fer-288gto — 288 GTO** : https://commons.wikimedia.org/wiki/File:DSC_5062_(17962930720).jpg
+- **fer-testarossa — Testarossa** : https://commons.wikimedia.org/wiki/File:1988_Ferrari_Testarossa_(30567369747).jpg
+- **fer-328 — 328** : https://commons.wikimedia.org/wiki/File:1989_Ferrari_328_GTB_(43233380804).jpg
+- **fer-f40 — F40** : https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg
+- **fer-348 — 348** : https://commons.wikimedia.org/wiki/File:Ferrari_348_-_Flickr_-_Alexandre_Pr%C3%A9vot_(2).jpg
+- **fer-mythos — Mythos** : https://commons.wikimedia.org/wiki/File:Ferrari_Mythos_Museo_Dell%27Automobile_Torino_2019_03.jpg
+- **fer-456 — 456** : https://commons.wikimedia.org/wiki/File:1994_Ferrari_456_GT_(54221987036).jpg
+- **fer-333sp — 333 SP** : https://commons.wikimedia.org/wiki/File:1994_333_SP_at_Casa_Ferrari_2022_(bearb_Sp_2).jpg
+- **fer-f355 — F355** : https://commons.wikimedia.org/wiki/File:1998_Ferrari_355_GTS_F1_in_Giallo_Fly,_front_left.jpg
+- **fer-360 — 360 Modena** : https://commons.wikimedia.org/wiki/File:2011_PVGP_Ferrari.jpg
+- **fer-575m — 575M Maranello** : https://commons.wikimedia.org/wiki/File:1998_Ferrari_575M.jpg
+- **fer-enzo — Enzo** : https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg
+- **fer-f2002 — F2002** : https://commons.wikimedia.org/wiki/File:Ferrari_F2002_with_Gerhard_Berger_(2024).jpg
+- **fer-360cs — 360 Challenge Stradale** : https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg
+- **fer-612 — 612 Scaglietti** : https://commons.wikimedia.org/wiki/File:2006_Ferrari_612_Scaglietti.jpg
+- **fer-f2004 — F2004** : https://commons.wikimedia.org/wiki/File:Michael_Schumacher_Ferrari_2004.jpg
+- **fer-599 — 599 GTB Fiorano** : https://commons.wikimedia.org/wiki/File:Ferrari599_A6_1.JPG
+- **fer-p45 — P4/5 by Pininfarina** : https://commons.wikimedia.org/wiki/File:Ferrari_P4_%E2%88%95_5_by_Pininfarina,_front_right.jpg
+- **fer-california — California** : https://commons.wikimedia.org/wiki/File:Ferrari_California_(17271655712).jpg
+- **fer-458 — 458 Italia** : https://commons.wikimedia.org/wiki/File:2009_Ferrari_458_Italia_Museo_Nazionale_dell%27Automobile_Torino_01.jpg
+- **fer-599gto — 599 GTO** : https://commons.wikimedia.org/wiki/File:2010_Ferrari_599_GTO_Blackhawk_Museum.jpg
+- **fer-ff — FF** : https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Ferrari_FF_side_view_supercar.jpg
+- **fer-f12 — F12berlinetta** : https://commons.wikimedia.org/wiki/File:2014_Ferrari_F12_Berlinetta_in_Red,_front_right_(Brooklyn).jpg
+- **fer-458speciale — 458 Speciale** : https://commons.wikimedia.org/wiki/File:2014_Ferrari_458_Speciale_3.jpg
+- **fer-sergio — Sergio** : https://commons.wikimedia.org/wiki/File:Paolo_Pininfarina_-_Ferrari_Pininfarina_Sergio_Concept_(2013).jpg
+- **fer-488 — 488 GTB** : https://commons.wikimedia.org/wiki/File:2017_Ferrari_488_2.jpg
+- **fer-488gte — 488 GTE** : https://commons.wikimedia.org/wiki/File:2017_6_Hours_of_COTA_No_54.jpg
+- **fer-gtc4lusso — GTC4Lusso** : https://commons.wikimedia.org/wiki/File:Ferrari_GTC4_Lusso_2.jpg
+- **fer-812 — 812 Superfast** : https://commons.wikimedia.org/wiki/File:2018_Ferrari_812_Superfast_6.5_Front.jpg
+- **fer-portofino — Portofino** : https://commons.wikimedia.org/wiki/File:Ferrari_Portofino_(2017)_(54719529246).jpg
+- **fer-488pista — 488 Pista** : https://commons.wikimedia.org/wiki/File:2020_Ferrari_488_Pista_12.jpg
+- **fer-monza — Monza SP1 / SP2** : https://commons.wikimedia.org/wiki/File:2020_Ferrari_Monza_SP1_Blackhawk_Museum.jpg
+- **fer-f8 — F8 Tributo** : https://commons.wikimedia.org/wiki/File:Ferrari_7BA-F142CE_F8_Spider_(22080709391).jpg
+- **fer-roma — Roma** : https://commons.wikimedia.org/wiki/File:2025_Ferrari_Roma_gfos25.jpg
+- **fer-sf90 — SF90 Stradale** : https://commons.wikimedia.org/wiki/File:2022_Ferrari_SF90_Ispirazioni.jpg
+- **fer-296 — 296 GTB** : https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_8.jpg
+- **fer-812comp — 812 Competizione** : https://commons.wikimedia.org/wiki/File:2024_Ferrari_812_Competizione_2.jpg
+- **fer-sp3 — Daytona SP3** : https://commons.wikimedia.org/wiki/File:2022-08-21_Monterrey_Ferrari_SP3.jpg
+- **fer-purosangue — Purosangue** : https://commons.wikimedia.org/wiki/File:2024_Ferrari_Purosangue_4.jpg
+- **fer-296gt3 — 296 GT3** : https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54094299686).jpg
+- **fer-499p — 499P** : https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Ferrari_AF_Corse_Ferrari_499P_No.51_(DSC08770).jpg
+- **fer-12cilindri — 12Cilindri** : https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_5.jpg
+- **fer-f80 — F80** : https://commons.wikimedia.org/wiki/File:2025_Ferrari_F80.jpg
+- **fer-849 — 849 Testarossa** : https://commons.wikimedia.org/wiki/File:Ferrari_849_Testarossa_Spider_Auto_Zuerich_2026_IMG_9192.jpg
+- **fer-amalfi — Amalfi** : https://commons.wikimedia.org/wiki/File:Ferrari_Amalfi,_Berkeley_Square_2025-12-23.jpg
 
 ## Valeurs ignorées (unité inconnue)
 

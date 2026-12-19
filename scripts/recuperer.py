@@ -4,6 +4,8 @@
 import csv
 import html
 import json
+from concurrent.futures import ThreadPoolExecutor
+import os
 import re
 import sys
 import time
@@ -451,11 +453,10 @@ def pageviews_all(entity, years=3):
     end = today.replace(day=1) - timedelta(days=1)
     start = end.replace(year=end.year - years, day=1) + timedelta(days=32)
     start = start.replace(day=1)
-    total, lues = 0, []
-    for language in LANGUES_VUES:
+    def vues(language):
         title = (links.get(f"{language}wiki") or {}).get("title")
         if not title:
-            continue
+            return None
         article = quote(title.replace(" ", "_"), safe="")
         url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{language}.wikipedia.org/"
                f"all-access/user/{article}/monthly/{start:%Y%m%d}/{end:%Y%m%d}")
@@ -463,9 +464,15 @@ def pageviews_all(entity, years=3):
             data = get_json(url)
         except requests.RequestException as error:
             print(f"Vues indisponibles pour {language}:{title} : {error}", file=sys.stderr)
-            continue
-        total += sum(item.get("views", 0) for item in data.get("items", []))
-        lues.append(language)
+            return None
+        return sum(item.get("views", 0) for item in data.get("items", []))
+
+    # Claude (IA) : 4 requêtes à la fois (chacune garde sa pause d'une seconde) au lieu d'une par une :
+    # c'était l'essentiel de la durée du robot (une vingtaine de langues par carte).
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        resultats = list(pool.map(vues, LANGUES_VUES))
+    lues = [lang for lang, v in zip(LANGUES_VUES, resultats) if v is not None]
+    total = sum(v for v in resultats if v is not None)
     return (round(total / years), lues) if lues else None
 
 
@@ -628,15 +635,18 @@ def recover(brand, cibles=None):
             if end_years and card.get("fin") == "":
                 fill(card, "fin", max(end_years), source_url(qid, "P2032"))
 
-            fill_claim(card, entity, qid, "puissance", "P2109",
-                       lambda item, prop: numeric_values(item, prop, "power"))
-            fill_claim(card, entity, qid, "vmax", "P2052",
-                       lambda item, prop: numeric_values(item, prop, "speed"))
-            fill_claim(card, entity, qid, "poids", "P2067",
-                       lambda item, prop: numeric_values(item, prop, "mass"))
-            production = numeric_values(entity, "P1092", "count")
-            if production:
-                fill(card, "prod", production[0], source_url(qid, "P1092"))
+            # Mode léger (LEGER=1) : Claude remplit lui-même les chiffres techniques à partir des sources
+            # (data/recherche/<marque>.json) ; le robot ne garde que les liens, les dates et la notoriété.
+            if os.environ.get("LEGER") != "1":
+                fill_claim(card, entity, qid, "puissance", "P2109",
+                           lambda item, prop: numeric_values(item, prop, "power"))
+                fill_claim(card, entity, qid, "vmax", "P2052",
+                           lambda item, prop: numeric_values(item, prop, "speed"))
+                fill_claim(card, entity, qid, "poids", "P2067",
+                           lambda item, prop: numeric_values(item, prop, "mass"))
+                production = numeric_values(entity, "P1092", "count")
+                if production:
+                    fill(card, "prod", production[0], source_url(qid, "P1092"))
 
             score = card.setdefault("scoreRarete", {})
             update_score(card, entity, row)

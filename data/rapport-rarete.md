@@ -85,11 +85,11 @@
 | Porsche-Diesel Junior | rare | peu commune | Tracteur produit en série, curiosité. |
 | 125 F1 | légendaire | ultra rare | Première F1 Ferrari : historique, mais peu connue du grand public. |
 | 126 C2 | légendaire | rare | Titre constructeurs 1982, moins iconique que les F1 championnes du monde pilotes. |
-| 12Cilindri | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 12Cilindri | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 166 MM | ultra rare | légendaire | Première victoire Ferrari au Mans (1949) et seule voiture à avoir gagné Targa Florio, Mille Miglia et Le Mans : fondatrice. |
 | 246 F1 | ultra rare | rare | F1 championne 1958, mais moins mythique que les grandes légendes de la marque. |
 | 250 GT Lusso | peu commune | rare | 351 exemplaires, l'une des plus belles Ferrari : plus rare que ne le dit l'algorithme. |
-| 296 GTB | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 296 GTB | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 308 GTB | rare | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
 | Dino 308 GT4 | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 312 PB | ultra rare | rare | Prototype dominateur en 1972, mais peu connu du grand public. |
@@ -101,30 +101,30 @@
 | 375 Plus | légendaire | ultra rare | Gagnante du Mans 1954 à 8 exemplaires, moins connue que la 250 GTO ou la 250 TR. |
 | 430 Scuderia | commune | peu commune | Version spéciale de la F430, produite sans limite annoncée ; l'algorithme la sous-notait faute d'article propre. |
 | 456 | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
-| 458 Italia | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 458 Italia | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 458 Speciale | commune | rare | Dernière V8 atmosphérique spéciale, environ 1 300 exemplaires ; sous-notée faute d'article propre. |
-| 488 GTB | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 488 GTB | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 488 Pista | commune | peu commune | Version spéciale de la 488 ; sous-notée faute d'article propre. |
 | 512 S | légendaire | ultra rare | 25 exemplaires, rivale de la 917, mais une seule victoire en championnat. |
 | 550 Maranello | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 575M Maranello | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
-| 599 GTB Fiorano | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
-| 599XX | rare | ultra rare | Une trentaine d'exemplaires réservés au circuit. |
+| 599 GTB Fiorano | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 599XX | peu commune | ultra rare | Une trentaine d'exemplaires réservés au circuit. |
 | 612 Scaglietti | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 641 | légendaire | rare | F1 marquante (titre perdu en 1990) mais sans titre mondial. |
 | 750 Monza | ultra rare | rare | Barquette de course réussie, moins célèbre que les 250. |
-| 812 Superfast | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
-| 849 Testarossa | ultra rare | rare | Supercar de série récente, sans série limitée annoncée. |
+| 812 Superfast | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 849 Testarossa | peu commune | rare | Supercar de série récente, sans série limitée annoncée. |
 | California | peu commune | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
 | D50 | légendaire | ultra rare | Voiture du titre de Fangio 1956, mais conçue par Lancia. |
 | Dino 246 GT | peu commune | rare | Icône des années 70 très recherchée, même si produite à 3 569 exemplaires. |
-| F12berlinetta | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| F12berlinetta | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | F2002 | légendaire | ultra rare | F1 très dominatrice, mais on garde le niveau légendaire pour les voitures fondatrices. |
 | F2004 | légendaire | ultra rare | F1 du 7e titre de Schumacher : très célèbre mais une monoplace parmi d'autres, pas une légende absolue. |
 | F2007 | légendaire | rare | F1 championne 2007, moins marquante que les F2002/F2004. |
 | F355 | peu commune | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
 | F430 | rare | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
-| F8 Tributo | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| F8 Tributo | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | F80 | légendaire | ultra rare | Hypercar à 799 exemplaires, trop récente pour être légendaire. |
 | FF | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | FXX | légendaire | ultra rare | 30 exemplaires réservés au circuit : très rare, mais dérivée de l'Enzo. |
@@ -136,7 +136,7 @@
 | Sergio | rare | ultra rare | 6 exemplaires seulement. |
 | SF90 Stradale | légendaire | rare | Supercar hybride de série (production non limitée). |
 | Daytona SP3 | ultra rare | rare | Série Icona à 599 exemplaires, trop récente pour être ultra rare. |
-| Testarossa | légendaire | rare | Près de 10 000 exemplaires avec ses évolutions : icône des années 80 mais pas rare. L'algorithme ne connaissait pas sa production. |
+| Testarossa | peu commune | rare | Près de 10 000 exemplaires avec ses évolutions : icône des années 80 mais pas rare. L'algorithme ne connaissait pas sa production. |
 | 911 GT3 RS (992) | peu commune | rare | Version la plus radicale de la 992. |
 | Lohner-Porsche | peu commune | ultra rare | Pionnière de la voiture hybride en 1900. |
 | Mission E Cross Turismo | rare | peu commune | Concept proche du modèle de série. |

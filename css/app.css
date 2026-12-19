@@ -180,3 +180,17 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 @media (prefers-reduced-motion:reduce){.adm-prog-t i{animation:none}}
 .adm-court{display:none}
 @media (max-width:640px){.adm-prog{gap:5px;margin-left:2px}.adm-prog-l,.adm-prog-p,.adm .adm-long{display:none}.adm .adm-court{display:inline}.adm-prog-n{font-size:11px}}
+
+/* Page de vérification (admin) */
+.grid.vf{display:block}
+.vf-bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.vf-bar a,.vf-bar button{padding:6px 12px;border:1px solid #5a4a24;border-radius:8px;color:#e8c66a;background:#16120a;font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.vf-bar a[aria-current],.vf-bar button[aria-pressed=true]{background:#e8c66a;color:#16120a}
+.vf-c{margin:0 0 28px;padding:12px;border:1px solid #2a2d3a;border-radius:14px;background:#0f1119}
+.vf-c.vu{opacity:.55}
+.vf-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;font:14px Inter,sans-serif;color:#c9ced8}
+.vf-h b{color:#fff;font-size:16px}.vf-h span{color:#8d95a3}.vf-h label{margin-left:auto;display:flex;gap:6px;align-items:center}
+.vf-doute{margin:0 0 8px;padding:8px 10px;border-radius:8px;background:#3a1d12;color:#ffb38a;font:14px Inter,sans-serif}
+.vf-vide{margin:0 0 8px;color:#8d95a3;font:13px Inter,sans-serif}
+.vf-cartes{display:flex;flex-wrap:wrap;gap:12px}
+.vf-k{overflow:hidden;flex:none}
