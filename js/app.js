@@ -345,18 +345,29 @@ function tirer(pool, poids) {
 // Paquet spécial (idée d'Isaac) : environ 1 paquet sur 10, hors premier paquet du jour, on choisit entre
 // 5 cartes au hasard et 3 cartes d'une catégorie. Une catégorie n'est proposée que si elle compte au
 // moins 10 cartes en jeu et qu'il en reste au moins 3 à gagner. (Claude, IA)
-const THEMES = {
+const THEMES = { // liste choisie par Isaac (décembre 2026)
   gt: {nom: 'GT et endurance', fond: 'carbone', t: c => c.course === 'GT/Endurance'},
-  rallye: {nom: 'Rallye', fond: 'rallye', t: c => c.course === 'Rallye' || c.course === 'Rallye-raid'},
-  mono: {nom: 'Monoplaces', fond: 'f1', t: c => c.course === 'Formule 1' || c.course === 'Formule E'},
+  rallye: {nom: 'Rallye', fond: 'rallye', t: c => c.course === 'Rallye'},
+  raid: {nom: 'Rallye-raid', fond: 'dunes', t: c => c.course === 'Rallye-raid'},
+  mono: {nom: 'Formule 1 et Formule E', fond: 'f1', t: c => c.course === 'Formule 1' || c.course === 'Formule E'},
   supercar: {nom: 'Supercars', fond: 'records', t: c => c.cat === 'Supercar'},
+  gtroute: {nom: 'Grand tourisme', fond: 'prestige', t: c => c.cat === 'Grand tourisme'},
   concept: {nom: 'Concepts', fond: 'concept', t: c => c.cat === 'Concept'},
+  citadine: {nom: 'Citadines', fond: 'defaut', t: c => c.cat === 'Citadine'},
+  berline: {nom: 'Berlines', fond: 'defaut', t: c => c.cat === 'Berline'},
+  suv: {nom: 'SUV', fond: 'toutterrain', t: c => c.cat === 'SUV'},
+  monospace: {nom: 'Monospaces', fond: 'defaut', t: c => c.cat === 'Monospace'},
+  utilitaire: {nom: 'Utilitaires', fond: 'utilitaire', t: c => c.cat === 'Utilitaire'},
+  curiosite: {nom: 'Curiosités', fond: 'concept', t: c => c.cat === 'Curiosité'},
   prestige: {nom: 'Prestige', fond: 'prestige', t: c => (c.etiq || []).includes('prestige')},
-  avantguerre: {nom: 'Avant-guerre', fond: 'avantguerre', t: c => c.debut < 1940},
+  record: {nom: 'Records', fond: 'records', t: c => (c.etiq || []).includes('record')},
+  toutterrain: {nom: 'Tout-terrain', fond: 'toutterrain', t: c => (c.etiq || []).includes('tout-terrain')},
   electrique: {nom: 'Électriques', fond: 'electrique', t: c => c.energie === 'Électrique'},
-  toutterrain: {nom: 'Tout-terrain', fond: 'toutterrain', t: c => (c.etiq || []).includes('tout-terrain')}
+  hybride: {nom: 'Hybrides', fond: 'electrique', t: c => c.energie === 'Hybride'},
+  cabriolet: {nom: 'Cabriolets et roadsters', fond: 'defaut', t: c => ['Cabriolet', 'Roadster', 'Targa', 'Barquette'].includes(c.carro)},
+  ancienne: {nom: 'Voitures anciennes', fond: 'avantguerre', t: c => c.debut < 1950}
 };
-const SPECIAL = {chance: 1 / 10, cartes: 3, min: 10};
+const SPECIAL = {chance: 1 / 6, cartes: 3, min: 10};
 const themesPossibles = () => Object.keys(THEMES).filter(k => CARS.filter(c => c.validee && THEMES[k].t(c)).length >= SPECIAL.min
   && POOL().filter(THEMES[k].t).length >= SPECIAL.cartes);
 function nouveauPaquet(marque = '', theme = '') {
