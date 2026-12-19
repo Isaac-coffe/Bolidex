@@ -372,6 +372,92 @@ def perte_au_recadrage(W, H, car):
     return perdu_l, perdu_h
 
 
+def agrandir_fond(img, W, H, car, marge_max=0.10):
+    """Prolonge le fond (bords étirés puis floutés) pour que toute la voiture tienne au format carte.
+
+    On n'ajoute au plus que marge_max de la hauteur (ou de la largeur) de chaque côté : au-delà,
+    le faux fond se verrait. Renvoie l'image, ses nouvelles dimensions et la boîte décalée."""
+    perdu_l, perdu_h = perte_au_recadrage(W, H, car)
+    if perdu_l < 0.01 and perdu_h < 0.01:  # la voiture tient déjà en entier : on ne touche à rien
+        return img, W, H, car
+    lw, lh = car[2] - car[0], car[3] - car[1]
+    cw = max(lw / 0.92, lh / 0.85 * RATIO_CARTE)  # cadre qui montre toute la voiture, avec juste un peu d'air
+    haut = bas = gauche = droite = 0
+    if H * RATIO_CARTE < min(cw, W):  # trop basse : on ajoute du fond en haut et en bas
+        manque = min(min(cw, W) / RATIO_CARTE - H, 2 * marge_max * H)
+        cy = (car[1] + car[3]) / 2
+        haut = int(max(0, min(manque, manque / 2 + (H / 2 - cy))))
+        bas = int(max(0, manque - haut))
+        # Voiture déjà coupée en haut (ou en bas) : tout le fond ajouté va de l'autre côté, pour
+        # au moins ne pas lui couper l'avant et l'arrière.
+        if car[1] < 0.01 * H:
+            haut, bas = 0, int(manque) if car[3] < 0.99 * H else 0
+        elif car[3] > 0.99 * H:
+            haut, bas = int(manque), 0
+    H2 = H + haut + bas
+    if cw > W and H2 * RATIO_CARTE > W:  # trop étroite : on ajoute du fond sur les côtés
+        manque = min(min(cw, H2 * RATIO_CARTE) - W, 2 * marge_max * W)
+        cx = (car[0] + car[2]) / 2
+        gauche = int(max(0, min(manque, manque / 2 + (W / 2 - cx))))
+        droite = int(max(0, manque - gauche))
+        if car[0] < 0.01 * W:  # voiture déjà coupée à gauche : le fond va à droite
+            gauche, droite = 0, int(manque) if car[2] < 0.99 * W else 0
+        elif car[2] > 0.99 * W:
+            gauche, droite = int(manque), 0
+    if not (haut or bas or gauche or droite):
+        return img, W, H, car
+    a = np.asarray(img)
+    # On étire le dernier rang de pixels, puis on le floute très fort : une couleur de fond douce,
+    # sans rayures. (Un miroir recopiait la voiture elle-même quand elle était près du bord.)
+    # Mais on préfère recopier en miroir la bande de fond voisine (sol, mur) qui ne contient pas la
+    # voiture, répétée si besoin : la texture continue et le raccord ne se voit presque pas.
+    def bande(morceau, n, vers_haut):
+        if len(morceau) < 6:
+            return None
+        sortie, sens = [], True
+        while sum(len(m) for m in sortie) < n:
+            sortie.append(morceau[::-1] if sens else morceau)
+            sens = not sens
+        b = np.concatenate(sortie, 0)[:n]
+        return b[::-1] if vers_haut else b
+    miroir = True
+    if haut:
+        h_ = bande(a[:max(0, int(car[1]) - 2)], haut, True)
+        miroir &= h_ is not None
+    if bas:
+        b_ = bande(a[min(H, int(car[3]) + 2):][::-1], bas, False)
+        miroir &= b_ is not None
+    if miroir and not (gauche or droite):
+        a = np.concatenate([x for x in (h_ if haut else None, a, b_ if bas else None) if x is not None], 0)
+    else:
+        miroir = False
+        a = np.pad(a, ((haut, bas), (gauche, droite), (0, 0)), mode="edge")
+    neuf = Image.fromarray(a)
+    # Les bandes ajoutées sont floutées, avec un fondu vers la vraie photo.
+    flou = neuf.filter(ImageFilter.GaussianBlur(max(4, max(W, H) / 160) if miroir else max(10, max(W, H) / 22)))
+    alpha = np.zeros(a.shape[:2], dtype=np.float32)
+    fondu = max(8, int(min(W, H) * 0.04))
+    if haut:
+        alpha[:haut] = 1
+        alpha[haut:haut + fondu] = np.linspace(1, 0, fondu)[:, None][:alpha[haut:haut + fondu].shape[0]]
+    if bas:
+        alpha[-bas:] = 1
+        z = alpha[-bas - fondu:-bas]
+        alpha[-bas - fondu:-bas] = np.maximum(z, np.linspace(0, 1, fondu)[:, None][:z.shape[0]])
+    if gauche:
+        alpha[:, :gauche] = 1
+        alpha[:, gauche:gauche + fondu] = np.linspace(1, 0, fondu)[None, :][:, :alpha[:, gauche:gauche + fondu].shape[1]]
+    if droite:
+        alpha[:, -droite:] = 1
+        z = alpha[:, -droite - fondu:-droite]
+        alpha[:, -droite - fondu:-droite] = np.maximum(z, np.linspace(0, 1, fondu)[None, :][:, :z.shape[1]])
+    m = alpha[..., None]
+    grain = np.random.default_rng(1).normal(0, 3.5, alpha.shape)[..., None] * m
+    sortie = np.asarray(neuf, dtype=np.float32) * (1 - m) + np.asarray(flou, dtype=np.float32) * m + grain
+    car = [car[0] + gauche, car[1] + haut, car[2] + gauche, car[3] + haut]
+    return Image.fromarray(np.clip(sortie, 0, 255).astype("uint8")), a.shape[1], a.shape[0], car
+
+
 def preparer(src, dest, largeur_max=1200):
     """Floute les personnes du fond et recadre au format carte, centré sur la voiture."""
     img, W, H, objets, voitures, voiture = analyser(src)
@@ -429,6 +515,10 @@ def preparer(src, dest, largeur_max=1200):
         if gens:
             img = Image.fromarray(np.clip(sortie, 0, 255).astype("uint8"))
         # 2. Recadrage : la voiture occupe environ 78 % de la largeur, au format de la carte.
+        # Si la photo est trop étroite (ou trop basse) pour montrer toute la voiture au format de
+        # la carte, on prolonge doucement le fond en haut et en bas (ou sur les côtés) au lieu de
+        # couper la voiture — retour d'Isaac sur la FXX et la FXX K. (Claude, IA.)
+        img, W, H, car = agrandir_fond(img, W, H, car)
         img = img.crop(tuple(round(v) for v in fenetre(W, H, car)))
     if img.width > largeur_max:
         img = img.resize((largeur_max, round(img.height * largeur_max / img.width)), Image.LANCZOS)
