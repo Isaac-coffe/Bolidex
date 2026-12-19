@@ -249,7 +249,11 @@ def main():
     avant = {c["id"]: c.get("rar") for c in cartes}
     ajustements = json.loads(AJUSTEMENTS.read_text(encoding="utf-8")) if AJUSTEMENTS.exists() else {}
     ajustements = {k: v for k, v in ajustements.items() if not k.startswith("_")}
+    # Une série figée ne bouge plus du tout, même sa note interne : sinon chaque nouvelle série
+    # réécrit les scores de tout le catalogue et crée des conflits (vu avec Renault). Ajouté par Claude (IA).
+    figees_avant = {c["id"]: json.loads(json.dumps(c)) for c in cartes if c.get("rar_fige")}
     calculer(cartes, ajustements)
+    cartes[:] = [figees_avant.get(c["id"], c) for c in cartes]
     if "--figer" in sys.argv:
         liste = sys.argv[sys.argv.index("--figer") + 1]
         figees = [c for c in cartes if (c.get("liste") or "porsche") == liste]
