@@ -4,4 +4,6 @@
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| ds-fe — E-Tense FE20 | — | aucune galerie Commons trouvée |
+| bug-type18 — Type 18 « Garros » | Bugatti Type 18 | meilleure : 37/100 |
+| bug-type55 — Type 55 | Bugatti Type 55 | meilleure : 25/100 |
+| bug-57tank — Type 57G « Tank » | Bugatti Type 57G | aucune candidate |
