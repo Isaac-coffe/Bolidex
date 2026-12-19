@@ -1,14 +1,29 @@
 # Rapport du robot Photos
 
-621 cartes sur 665 ont une photo.
+618 cartes sur 665 ont une photo.
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| pg-type3 — Type 3 | Peugeot Type 3 | meilleure : 46/100 |
-| pg-301 — 301 | Peugeot 301 | photo posée (81/100) |
-| pg-107 — 107 | Peugeot 107 | photo posée (80/100) |
-| pg-30081 — 3008 I | — | aucune galerie Commons trouvée |
-| pg-4008 — 4008 | — | aucune galerie Commons trouvée |
-| pg-108 — 108 | Peugeot 108 | photo posée (80/100) |
-| pg-408 — 408 | Peugeot 408 (crossover) | meilleure : 52/100 |
-| pg-proxima — Proxima | Peugeot Proxima | meilleure : 52/100 |
+| fr-cugnot — Fardier de Cugnot | Nicolas-Joseph Cugnot | meilleure : 14/100 |
+| fr-plevassor — Type A | Panhard & Levassor with engines System Daimler | meilleure : 0/100 |
+| fr-dedion — Vis-à-vis | De Dion-Bouton | meilleure : 48/100 |
+| fr-serpollet — Œuf de Pâques | Gardner-Serpollet | meilleure : 0/100 |
+| fr-sizaire — Sizaire-Naudin | Sizaire-Naudin | meilleure : 49/100 |
+| fr-voisinc25 — C25 Aérodyne | — | aucune galerie Commons trouvée |
+| fr-salmson — Salmson GP | Salmson | meilleure : 31/100 |
+| fr-tractafeu — Mathis EMY | — | aucune galerie Commons trouvée |
+| fr-delage15s8 — 15 S8 | — | aucune galerie Commons trouvée |
+| fr-talbott150 — T150 C SS « Goutte d'eau » | — | aucune galerie Commons trouvée |
+| fr-talbott26 — T26 Grand Sport | — | aucune galerie Commons trouvée |
+| fr-gordinit15 — Type 15 | Simca-Gordini T15 | meilleure : 0/100 |
+| fr-velam — Isetta Velam | — | aucune galerie Commons trouvée |
+| fr-ligierjs5 — JS5 | Ligier JS5 | meilleure : 24/100 |
+| fr-ligierjs11 — JS11 | Ligier JS11 | meilleure : 0/100 |
+| fr-wmp88 — P88 | WM P88 | meilleure : 44/100 |
+| fr-vbb3 — VBB-3 | — | aucune galerie Commons trouvée |
+| fr-hommell — Berlinette | — | aucune galerie Commons trouvée |
+| fr-pgo — Cévennes | — | aucune galerie Commons trouvée |
+| fr-macross — Épique GT1 | Macross | meilleure : 0/100 |
+| fr-ligierjs50 — JS50 | — | aucune galerie Commons trouvée |
+| fr-microcar — M.Go | — | aucune galerie Commons trouvée |
+| fr-bellier — Docker | — | aucune galerie Commons trouvée |
