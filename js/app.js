@@ -45,11 +45,15 @@ CARS.forEach(c => { if (!c.logo && LOGOS[c.marque].logo) c.logo = LOGOS[c.marque
 // Seules les cartes validées par Isaac (case « vue » de la page Vérification) apparaissent dans le
 // Bolidex et dans l'onglet Cartes de l'admin : une série en préparation reste invisible.
 // Les pages Vérification et Choix des photos montrent toujours tout. Ajouté par Claude (IA).
-const GAL = CARS.filter(c => c.validee);
-const N = GAL.length;
-// Version admin (adresse …/admin.html ou …/?admin) : toutes les cartes, sans rien de caché, et les outils.
-// Quand la collection à débloquer existera, la version normale masquera des cartes ; celle-ci jamais.
+// Version admin (adresse …/admin.html ou …/?admin) : toutes les cartes validées, et les outils.
+// Version joueur : seulement les cartes gagnées dans les paquets, gardées sur le téléphone. Claude (IA).
 const ADMIN = new URLSearchParams(location.search).has('admin');
+const lire = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } };
+const ecrire = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+const COLL = new Set(lire('bolidex-collection', []));
+let GAL = [], N = 0;
+const majGal = () => { GAL = CARS.filter(c => c.validee && (ADMIN || COLL.has(c.id))); N = GAL.length; };
+majGal();
 if (ADMIN) {
   document.title = 'Bolidex · Admin';
   document.body.classList.add('admin');
@@ -194,7 +198,9 @@ const EPOQUES = [['1885-1919', 'Les pionnières (avant 1920)'], ['1920-1939', 'E
 fill($('f-epoque'), EPOQUES.map(e => e[0]).reverse(), v => EPOQUES.find(e => e[0] === v)[1]);
 // Marques : écran de sélection façon jeu de course.
 let brand = '';
-const BRANDS = [...new Set(GAL.map(c => c.marque))].map(m => ({m, pays: GAL.find(c => c.marque === m).pays, n: GAL.filter(c => c.marque === m).length}));
+let BRANDS = [];
+const majBrands = () => { BRANDS = [...new Set(GAL.map(c => c.marque))].map(m => ({m, pays: GAL.find(c => c.marque === m).pays, n: GAL.filter(c => c.marque === m).length})); };
+majBrands();
 const initials = m => m.split(/[\s-]+/).map(w => w[0]).join('').slice(0, 3).toUpperCase();
 const SOON = ['Alpine', 'BMW', 'Citroën', 'Ferrari', 'Lamborghini', 'Mercedes-Benz', 'Peugeot', 'Renault'];
 // Écran des marques : l'emblème, sinon le badge d'initiales découpé dans le vrai logo, sinon les initiales.
@@ -205,7 +211,7 @@ function brandLogo(m) {
   return `<span class="lg ring">${esc(initials(m))}</span>`;
 }
 function drawBrands() {
-  const all = [...BRANDS.map(b => ({...b, on: 1})), ...SOON.filter(m => !BRANDS.some(b => b.m === m)).map(m => ({m, n: 0}))].sort((x, y) => x.m.localeCompare(y.m, 'fr'));
+  const all = [...BRANDS.map(b => ({...b, on: 1})), ...(ADMIN ? SOON : []).filter(m => !BRANDS.some(b => b.m === m)).map(m => ({m, n: 0}))].sort((x, y) => x.m.localeCompare(y.m, 'fr'));
   $('bgrid').innerHTML = `<button class="bt" data-b="" aria-pressed="${!brand}"><span class="all">Toutes</span></button>`
     + all.map(b => `<button class="bt" data-b="${esc(b.m)}" aria-pressed="${brand === b.m}" ${b.on ? '' : 'disabled'} aria-label="${esc(b.m)}${b.on ? ', ' + b.n + ' cartes' : ', à venir'}">${b.on ? `<span class="nb">${b.n}</span>` : ''}${brandLogo(b.m)}<span class="bn">${esc(b.m)}</span></button>`).join('');
 }
@@ -213,7 +219,8 @@ $('brands-btn').addEventListener('click', () => { drawBrands(); $('bs').hidden =
 $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
 $('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
-fill($('f-cat'), [...new Set(GAL.map(c => c.cat))].sort());
+const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.map(c => c.cat))].sort()); $('f-cat').value = v; };
+majCats();
 // Transmission : trois catégories fixes. Une carte « Propulsion ou intégrale » apparaît dans les deux.
 const TRANSMISSIONS = [['Propulsion', /propulsion|roues? arri[eè]re/i], ['Traction', /\btraction\b|roues? avant/i], ['Intégrale', /int[ée]grale|4\s*x\s*4/i]];
 CARS.forEach(c => { c.transCats = TRANSMISSIONS.filter(([, re]) => re.test(c.trans || '')).map(([n]) => n); });
@@ -239,6 +246,8 @@ function render() {
   $('dir').innerHTML = dirAsc ? '<b>↑</b>Croissant' : '<b>↓</b>Décroissant';
   $('grid').innerHTML = list.map(tile).join('');
   $('empty').hidden = list.length > 0;
+  if (!ADMIN && !N) $('empty').innerHTML = 'Ton Bolidex est vide pour l\'instant.<br><button class="go-paquets" type="button">Ouvrir mon premier paquet</button>';
+  else $('empty').textContent = 'Aucune carte ne correspond à ces filtres.';
   $('count').innerHTML = `${ADMIN ? 'Cartes validées' : 'Collection'} <b>${list.length}</b> / ${N}`;
   $('hud').innerHTML = `<span><b>${N}</b>cartes</span><span><b>${GAL.filter(c => c.rar === 'leg').length}</b>légendaires</span><span><b>${BRANDS.length}</b>marques</span><span><b>${favs.size}</b>favoris</span>`;
   $('mq-cur').textContent = brand || 'Toutes';
@@ -288,6 +297,153 @@ $('ov').addEventListener('click', e => { if (e.target === $('ov')) hide(); });
 $('star').addEventListener('click', () => { const id = list[cur].id; favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); const k = cur; render(); show(Math.max(0, Math.min(k, list.length - 1))); if (!list.length) hide(); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && !$('bs').hidden) { $('bs').hidden = true; return; } if ($('ov').hidden) return; if (e.key === 'Escape') hide(); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); if (e.key === ' ') { e.preventDefault(); $('flipin').classList.toggle('back'); } });
 addEventListener('resize', () => { if (!$('ov').hidden) fit(); });
+
+// ===== Jeu (version joueur) : barre du bas, paquets, paramètres. Écrit par Claude (IA), décembre 2026. =====
+// Tout est gardé sur le téléphone (localStorage) : la collection, les paquets en réserve, l'heure du suivant.
+const PAQUET = {cartes: 5, delai: 4 * 3600e3, max: 3, offerts: 3};
+// Chances de tirage par carte (sans doublon). Si une rareté est épuisée, son poids se répartit sur les autres.
+const CHANCES = {com: 60, peu: 25, rare: 10, ultra: 4, leg: 1};
+const RARES = ['rare', 'ultra', 'leg'];
+let stock = lire('bolidex-paquets', null);
+if (!stock || typeof stock.n !== 'number') stock = {n: PAQUET.offerts, prochain: null};
+const saveStock = () => ecrire('bolidex-paquets', stock);
+const saveColl = () => ecrire('bolidex-collection', [...COLL]);
+function majStock() {
+  const now = Date.now();
+  if (stock.n >= PAQUET.max) { stock.n = PAQUET.max; stock.prochain = null; }
+  else if (!stock.prochain) stock.prochain = now + PAQUET.delai;
+  while (stock.n < PAQUET.max && stock.prochain && now >= stock.prochain) {
+    stock.n++; stock.prochain = stock.n < PAQUET.max ? stock.prochain + PAQUET.delai : null;
+  }
+  saveStock();
+}
+const POOL = () => CARS.filter(c => c.validee && !COLL.has(c.id));
+function tirer(pool, poids) {
+  const par = {}; pool.forEach(c => (par[c.rar] ||= []).push(c));
+  const dispo = Object.keys(poids).filter(r => par[r]?.length);
+  if (!dispo.length) return null;
+  let x = Math.random() * dispo.reduce((t, r) => t + poids[r], 0);
+  const r = dispo.find(k => (x -= poids[k]) < 0) || dispo[dispo.length - 1];
+  return par[r][Math.floor(Math.random() * par[r].length)];
+}
+function nouveauPaquet() {
+  const pool = POOL(), out = [];
+  for (let i = 0; i < PAQUET.cartes && pool.length; i++) {
+    const c = tirer(pool, CHANCES); out.push(c); pool.splice(pool.indexOf(c), 1);
+  }
+  // Au moins une rare ou mieux par paquet, tant qu'il en reste à découvrir.
+  if (out.length && !out.some(c => RARES.includes(c.rar))) {
+    const c = tirer(pool, {rare: CHANCES.rare, ultra: CHANCES.ultra, leg: CHANCES.leg});
+    if (c) out[out.length - 1] = c;
+  }
+  return out.sort((a, b) => RAR[a.rar].ord - RAR[b.rar].ord); // la plus rare à la fin, pour le suspense
+}
+
+const PACK_SVG = () => `<div class="pack"><div class="pack-crimp"></div><div class="pack-body">${document.querySelector('.wordmark')?.outerHTML || '<b>BOLIDEX</b>'}<span class="pack-n">${PAQUET.cartes} cartes</span></div><div class="pack-crimp bas"></div></div>`;
+const dosCarte = () => `<div class="card dos"><div class="card-in">${PIXB('dos-b')}</div></div>`;
+
+if (!ADMIN) {
+  document.body.classList.add('jeu');
+  // Barre du bas, comme les applis de téléphone : Paquets · Bolidex · Paramètres.
+  document.body.insertAdjacentHTML('beforeend', `
+<section class="page" id="p-paquets" hidden><h2 class="pg-t">Paquets</h2><div class="pile" id="pile"></div><p class="minuteur" id="minuteur"></p></section>
+<section class="page" id="p-param" hidden><h2 class="pg-t">Paramètres</h2>
+<div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
+<label class="verrou"><input type="checkbox" id="verrou" checked> Verrouiller la réinitialisation</label>
+<button class="danger" id="reinit" disabled>Réinitialiser</button></div></section>
+<nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l-1 2 1 2-1 2 1 2v8l-1 2 1 2H6l1-2-1-2v-8l-1-2 1-2-1-2 1-2-1-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
+<button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
+<button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Paramètres</span></button></nav>
+<div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
+<div class="ouverture" id="ouv" hidden role="dialog" aria-modal="true" aria-label="Ouverture d'un paquet"><div class="ouv-scene" id="ouv-scene"></div><p class="ouv-aide" id="ouv-aide"></p></div>`);
+
+  let page = 'bolidex', tick = 0;
+  const aller = p => {
+    page = p;
+    document.querySelectorAll('.nav-bas button').forEach(b => b.toggleAttribute('aria-current', b.dataset.p === p));
+    document.body.dataset.page = p;
+    majStock(); $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
+    $('p-paquets').hidden = p !== 'paquets'; $('p-param').hidden = p !== 'param';
+    clearInterval(tick);
+    if (p === 'paquets') { dessinePile(); tick = setInterval(dessinePile, 1000); }
+    scrollTo(0, 0);
+  };
+  document.querySelector('.nav-bas').addEventListener('click', e => { const b = e.target.closest('button'); if (b) aller(b.dataset.p); });
+  $('empty').addEventListener('click', e => { if (e.target.closest('.go-paquets')) aller('paquets'); });
+
+  const duree = ms => { const m = Math.ceil(ms / 60e3), h = Math.floor(m / 60); return h ? `${h} h ${String(m % 60).padStart(2, '0')} min` : `${m} min`; };
+  function dessinePile() {
+    majStock();
+    $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
+    const fini = !POOL().length;
+    $('pile').innerHTML = stock.n && !fini
+      ? `<button class="pile-in" id="ouvrir" aria-label="Ouvrir un paquet (${stock.n} en réserve)">${Array.from({length: stock.n}, (_, i) => `<span class="pile-p" style="--i:${stock.n - 1 - i}">${PACK_SVG()}</span>`).join('')}</button><p class="pile-n">${stock.n} paquet${stock.n > 1 ? 's' : ''} · touche pour ouvrir</p>`
+      : `<div class="pile-vide">${PACK_SVG()}</div><p class="pile-n">${fini ? 'Tu as découvert toutes les cartes disponibles. De nouvelles arrivent bientôt !' : 'Aucun paquet pour le moment.'}</p>`;
+    $('minuteur').innerHTML = stock.n >= PAQUET.max ? `Réserve pleine (${PAQUET.max} / ${PAQUET.max}) : ouvre un paquet pour relancer le compte à rebours.`
+      : `Prochain paquet dans <b>${duree(stock.prochain - Date.now())}</b>`;
+  }
+  majStock(); $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
+  $('pile').addEventListener('click', e => { if (e.target.closest('#ouvrir')) ouvrir(); });
+
+  // ----- Ouverture d'un paquet -----
+  let tirage = [], idx = -1, etape = '';
+  const scene = () => $('ouv-scene');
+  const echelle = () => Math.min((innerWidth - 40) / 360, (innerHeight - 140) / 560, 1);
+  function ouvrir() {
+    majStock(); if (!stock.n) return;
+    tirage = nouveauPaquet(); if (!tirage.length) return;
+    // Les cartes rejoignent la collection dès l'ouverture : rien n'est perdu si l'appli se ferme.
+    stock.n--; if (!stock.prochain) stock.prochain = Date.now() + PAQUET.delai; saveStock();
+    tirage.forEach(c => COLL.add(c.id)); saveColl();
+    clearInterval(tick);
+    idx = -1; etape = 'paquet';
+    $('ouv').hidden = false; document.body.classList.add('fige');
+    scene().innerHTML = `<div class="ouv-pack">${PACK_SVG()}</div>`;
+    $('ouv-aide').textContent = 'Touche le paquet pour l\'ouvrir';
+  }
+  function carteSuivante() {
+    idx++;
+    if (idx >= tirage.length) return resume();
+    const c = tirage[idx], s = echelle(), leg = c.rar === 'leg', ultra = c.rar === 'ultra';
+    etape = 'dos';
+    scene().innerHTML = `<div class="tas">${tirage.slice(idx + 1).map((_, i) => `<div class="tas-c" style="--k:${i + 1};width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${dosCarte()}</div></div>`).reverse().join('')}
+<div class="revele${leg ? ' leg' : ultra ? ' ultra' : ''}" style="width:${360 * s}px;height:${560 * s}px"><div class="flip" style="transform:scale(${s})"><div class="flip-in" id="rv"><div class="face">${dosCarte()}</div><div class="face verso">${recto(c)}</div></div></div>${leg ? '<div class="eclat"></div>' : ''}</div></div>`;
+    $('ouv-aide').textContent = `${idx + 1} / ${tirage.length} · touche pour retourner`;
+  }
+  function retourner() {
+    const c = tirage[idx]; etape = 'face';
+    const rv = $('rv'); rv.classList.add('back');
+    if (c.rar === 'leg') { scene().querySelector('.revele').classList.add('boum'); try { navigator.vibrate?.([60, 40, 120]); } catch (e) {} }
+    $('ouv-aide').textContent = (c.rar === 'leg' ? 'Légendaire ! · ' : '') + (idx + 1 < tirage.length ? 'touche pour la carte suivante' : 'touche pour terminer');
+  }
+  function resume() {
+    etape = 'fin';
+    const s = Math.min((innerWidth - 40) / (3 * 360 + 24), 0.42);
+    scene().innerHTML = `<div class="resume"><h3>Nouvelles cartes</h3><div class="res-g">${tirage.map(c => `<div style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${recto(c)}</div></div>`).join('')}</div><button class="go" id="vers-bolidex">Voir mon Bolidex</button></div>`;
+    $('ouv-aide').textContent = '';
+  }
+  const fermer = p => { $('ouv').hidden = true; document.body.classList.remove('fige'); majGal(); majBrands(); majCats(); render(); aller(p); };
+  $('ouv').addEventListener('click', e => {
+    if (e.target.id === 'vers-bolidex') return fermer('bolidex');
+    if (etape === 'paquet') { scene().querySelector('.ouv-pack').classList.add('dechire'); etape = 'anim'; setTimeout(carteSuivante, 650); }
+    else if (etape === 'dos') retourner();
+    else if (etape === 'face') { const r = scene().querySelector('.revele'); r.classList.add('part'); etape = 'anim'; setTimeout(carteSuivante, 280); }
+  });
+
+  // ----- Paramètres : réinitialisation verrouillée + confirmation -----
+  $('verrou').addEventListener('change', e => { $('reinit').disabled = e.target.checked; });
+  $('reinit').addEventListener('click', () => {
+    $('mod-p').innerHTML = `Tu es sûr de vouloir réinitialiser le Bolidex ? Tu vas perdre <b>toutes tes cartes</b> (${COLL.size}), tes favoris et tes paquets en réserve. C'est définitif.`;
+    $('modale').hidden = false;
+  });
+  $('mod-non').addEventListener('click', () => { $('modale').hidden = true; });
+  $('mod-oui').addEventListener('click', () => {
+    COLL.clear(); saveColl(); favs.clear(); saveFavs();
+    stock = {n: PAQUET.offerts, prochain: null}; saveStock();
+    $('modale').hidden = true; $('verrou').checked = true; $('reinit').disabled = true;
+    majGal(); majBrands(); majCats(); brand = ''; render(); aller('paquets');
+  });
+}
 
 render();
 

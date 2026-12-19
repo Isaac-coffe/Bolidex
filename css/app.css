@@ -198,3 +198,89 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .vf-vide{margin:0 0 8px;color:#8d95a3;font:13px Inter,sans-serif}
 .vf-cartes{display:flex;flex-wrap:wrap;gap:12px}
 .vf-k{overflow:hidden;flex:none}
+/* ===== Jeu : barre du bas, paquets, paramètres (Claude, IA, décembre 2026) ===== */
+body.jeu{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+body.jeu[data-page=paquets] header,body.jeu[data-page=paquets] .bar,body.jeu[data-page=paquets] main,
+body.jeu[data-page=param] header,body.jeu[data-page=param] .bar,body.jeu[data-page=param] main{display:none}
+body.fige{overflow:hidden}
+.nav-bas{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:repeat(3,1fr);background:rgba(12,13,17,.96);border-top:1px solid #2a2f3a;padding:6px 8px calc(6px + env(safe-area-inset-bottom));backdrop-filter:blur(8px)}
+.nav-bas button{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:#8d95a3;font:600 11px Inter,sans-serif;padding:6px 0;cursor:pointer}
+.nav-bas svg{width:26px;height:26px}
+.nav-bas .nav-b{width:20px;height:28px}
+.nav-bas button[aria-current]{color:#e8c66a}
+.pastille{position:absolute;top:2px;left:calc(50% + 6px);min-width:18px;height:18px;border-radius:9px;background:#e8573a;color:#fff;font:700 11px/18px Inter,sans-serif;font-style:normal;text-align:center;padding:0 4px}
+.page{max-width:520px;margin:0 auto;padding:24px 18px 30px;min-height:calc(100vh - 80px)}
+.pg-t{font:700 26px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#e8c66a;margin:0 0 18px}
+.pile{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:44px}
+.pile-in{position:relative;width:220px;height:330px;background:none;border:0;padding:0;cursor:pointer}
+.pile-p{position:absolute;left:0;top:0;transform:translate(calc(var(--i) * 12px),calc(var(--i) * -10px)) rotate(calc(var(--i) * 4deg));transition:transform .2s}
+.pile-in:active .pile-p:last-child{transform:scale(.97)}
+.pile-vide{opacity:.25;filter:grayscale(1)}
+.pile-n{color:#c3c7d2;font-size:14px;text-align:center;margin:0}
+.minuteur{color:#9aa3b2;text-align:center;font-size:14px;margin-top:18px}
+.minuteur b{color:#e8c66a;font:700 18px 'Space Grotesk',sans-serif}
+/* La pochette (provisoire, en attendant les maquettes) : feuille métallisée sombre, bords sertis en dents de scie. */
+.pack{position:relative;width:220px;height:330px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.6))}
+.pack-body{position:absolute;inset:18px 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;overflow:hidden;
+ background:linear-gradient(160deg,#2a2210 0%,#0f1016 35%,#1a1630 65%,#3a2c10 100%)}
+.pack-body::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,243,207,.18) 45%,transparent 60%);background-size:250% 100%;animation:reflet 3.5s linear infinite}
+.pack-body::after{content:"";position:absolute;inset:10px;border:1px solid rgba(232,198,106,.45);border-radius:6px}
+.pack-body .wordmark{width:170px;height:auto;position:relative}
+.pack-n{position:relative;font:700 12px Rajdhani,sans-serif;letter-spacing:.3em;color:#e8c66a;text-transform:uppercase}
+.pack-crimp{position:absolute;left:0;right:0;top:0;height:20px;background:linear-gradient(90deg,#b98a2e,#fff3cf,#8f6a1f,#e8c66a);
+ -webkit-mask:linear-gradient(-45deg,transparent 6px,#000 0) 0 100%/12px 12px repeat-x,linear-gradient(#000,#000) 0 0/100% 10px no-repeat;
+ mask:linear-gradient(-45deg,transparent 6px,#000 0) 0 100%/12px 12px repeat-x,linear-gradient(#000,#000) 0 0/100% 10px no-repeat}
+.pack-crimp.bas{top:auto;bottom:0;transform:scaleY(-1)}
+@keyframes reflet{from{background-position:120% 0}to{background-position:-120% 0}}
+/* Ouverture */
+.ouverture{position:fixed;inset:0;z-index:30;background:radial-gradient(ellipse at 50% 40%,#1b1d28,#06070a 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;user-select:none}
+.ouv-scene{position:relative;display:flex;align-items:center;justify-content:center;min-height:60vh}
+.ouv-aide{color:#9aa3b2;font-size:14px;min-height:20px;margin:0}
+.ouv-pack{transform:scale(1.25);cursor:pointer;animation:flotte 2.4s ease-in-out infinite}
+.ouv-pack.dechire{animation:none}
+.ouv-pack.dechire .pack-crimp:first-child{animation:arrache .45s ease-in forwards}
+.ouv-pack.dechire .pack-body,.ouv-pack.dechire .pack-crimp.bas{animation:glisse .6s .2s ease-in forwards}
+@keyframes flotte{50%{transform:scale(1.25) translateY(-8px)}}
+@keyframes arrache{to{transform:translate(60px,-80px) rotate(25deg);opacity:0}}
+@keyframes glisse{to{transform:translateY(120%);opacity:0}}
+.tas{position:relative;display:grid}
+.tas>*{grid-area:1/1}
+.tas-c{transform:translate(calc(var(--k) * 4px),calc(var(--k) * 4px));opacity:.9}
+.revele{position:relative;cursor:pointer;animation:arrive .35s ease-out}
+.revele .flip{width:360px;height:560px;transform-origin:top left}
+@keyframes arrive{from{transform:translateY(30px) scale(.94);opacity:0}}
+.revele.part{animation:part .28s ease-in forwards}
+@keyframes part{to{transform:translateX(-120%) rotate(-8deg);opacity:0}}
+.card.dos{background:linear-gradient(150deg,#e8c66a,#6b4a14 50%,#e8c66a)}
+.card.dos .card-in{display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,#11131a 0 10px,#0c0d14 10px 20px)}
+.dos-b{width:90px;height:126px;color:#e8c66a;opacity:.85}
+/* Ultra rare : halo doré avant le retournement. Légendaire : halo irisé qui pulse, puis éclat de lumière. */
+.revele.ultra:not(.boum) .face:first-child{box-shadow:0 0 30px 6px rgba(232,198,106,.55);border-radius:20px}
+.revele.leg .face:first-child{border-radius:20px;animation:irise 1.2s ease-in-out infinite}
+@keyframes irise{0%,100%{box-shadow:0 0 26px 6px rgba(94,231,255,.6)}33%{box-shadow:0 0 34px 10px rgba(167,123,255,.7)}66%{box-shadow:0 0 34px 10px rgba(255,106,213,.7)}}
+.eclat{position:absolute;inset:-40%;pointer-events:none;opacity:0;background:radial-gradient(circle,rgba(255,255,255,.95) 0%,rgba(255,211,106,.6) 18%,rgba(167,123,255,.35) 35%,transparent 60%)}
+.revele.boum .eclat{animation:eclat .9s ease-out}
+@keyframes eclat{0%{opacity:0;transform:scale(.4)}25%{opacity:1}100%{opacity:0;transform:scale(1.4)}}
+.revele.boum{animation:secousse .4s ease-out}
+@keyframes secousse{30%{transform:scale(1.04)}}
+.resume{text-align:center}
+.resume h3{font:700 22px Rajdhani,sans-serif;letter-spacing:.08em;color:#e8c66a;text-transform:uppercase;margin:0 0 14px}
+.res-g{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:560px}
+.go,.go-paquets{margin-top:18px;padding:12px 22px;border:0;border-radius:10px;background:#e8c66a;color:#16120a;font:700 15px Inter,sans-serif;cursor:pointer}
+/* Paramètres */
+.reglage{background:#12141b;border:1px solid #2a2f3a;border-radius:14px;padding:16px}
+.reglage h3{margin:0 0 6px;font:700 17px Inter,sans-serif;color:#eef0f4}
+.reglage p{margin:0 0 14px;color:#a3abb9;font-size:14px;line-height:1.45}
+.reglage p b{color:#ff8a73}
+.verrou{display:flex;align-items:center;gap:8px;color:#c3c7d2;font-size:14px;margin-bottom:14px}
+.verrou input{width:20px;height:20px;accent-color:#e8c66a}
+.danger{padding:10px 18px;border:1px solid #a33a2a;border-radius:10px;background:#3a1410;color:#ffb3a5;font:700 14px Inter,sans-serif;cursor:pointer}
+.danger:disabled{opacity:.35;cursor:not-allowed}
+.modale{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;padding:20px}
+.mod-in{max-width:360px;background:#15171f;border:1px solid #a33a2a;border-radius:14px;padding:20px}
+.mod-in h3{margin:0 0 8px;color:#ff8a73;font:700 19px Inter,sans-serif}
+.mod-in p{color:#c3c7d2;font-size:14px;line-height:1.5;margin:0 0 18px}
+.mod-b{display:flex;gap:10px;justify-content:flex-end}
+.mod-b button:first-child{padding:10px 16px;border:1px solid #3a3f4a;border-radius:10px;background:none;color:#c3c7d2;font:600 14px Inter,sans-serif;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.ouv-pack,.pack-body::before,.revele.leg .face:first-child{animation:none}}
+.modale[hidden],.ouverture[hidden],.page[hidden],.pastille[hidden]{display:none!important}
