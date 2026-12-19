@@ -52,14 +52,18 @@ def main():
             print(f"Carte inconnue, ignorée : {cid}", file=sys.stderr)
             continue
         if valeur == "validee":
-            # Ajouté par Claude (IA) : la case « vue » de la page Vérification vaut validation de la photo.
+            # Ajouté par Claude (IA) : la case « vue » de la page Vérification valide la carte, qui
+            # apparaît alors dans le Bolidex (champ validee), et fige sa photo si elle en a une.
+            card["validee"] = True
             if card.get("image"):
                 card["photo_validee"] = True
                 fichier = unquote(card.get("sources", {}).get("image", "")).rsplit("File:", 1)[-1].replace("_", " ")
                 if fichier:
                     row["image_commons"] = fichier
                 card.pop("image_a_verifier", None)
-                faits.append(f"{cid} → photo validée")
+                faits.append(f"{cid} → carte et photo validées")
+            else:
+                faits.append(f"{cid} → carte validée (sans photo)")
             continue
         if valeur == "aucune":
             # Carte volontairement sans photo : on retire l'actuelle, et « aucune » dans le CSV

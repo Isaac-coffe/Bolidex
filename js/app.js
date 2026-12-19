@@ -42,7 +42,11 @@ const ordreSerie = c => c.serie + ' ' + String(c.num).padStart(5, '0');
 const LOGOS = {};
 CARS.forEach(c => { const l = LOGOS[c.marque] ||= {}; if (c.logo && !l.logo) l.logo = c.logo; if (c.logo_initiales && !l.ini) l.ini = c.logo_initiales; });
 CARS.forEach(c => { if (!c.logo && LOGOS[c.marque].logo) c.logo = LOGOS[c.marque].logo; if (!c.logo_initiales && LOGOS[c.marque].ini) c.logo_initiales = LOGOS[c.marque].ini; });
-const N = CARS.length;
+// Seules les cartes validées par Isaac (case « vue » de la page Vérification) apparaissent dans le
+// Bolidex et dans l'onglet Cartes de l'admin : une série en préparation reste invisible.
+// Les pages Vérification et Choix des photos montrent toujours tout. Ajouté par Claude (IA).
+const GAL = CARS.filter(c => c.validee);
+const N = GAL.length;
 // Version admin (adresse …/admin.html ou …/?admin) : toutes les cartes, sans rien de caché, et les outils.
 // Quand la collection à débloquer existera, la version normale masquera des cartes ; celle-ci jamais.
 const ADMIN = new URLSearchParams(location.search).has('admin');
@@ -176,7 +180,7 @@ const EPOQUES = [['1885-1919', 'Les pionnières (avant 1920)'], ['1920-1939', 'E
 fill($('f-epoque'), EPOQUES.map(e => e[0]).reverse(), v => EPOQUES.find(e => e[0] === v)[1]);
 // Marques : écran de sélection façon jeu de course.
 let brand = '';
-const BRANDS = [...new Set(CARS.map(c => c.marque))].map(m => ({m, pays: CARS.find(c => c.marque === m).pays, n: CARS.filter(c => c.marque === m).length}));
+const BRANDS = [...new Set(GAL.map(c => c.marque))].map(m => ({m, pays: GAL.find(c => c.marque === m).pays, n: GAL.filter(c => c.marque === m).length}));
 const initials = m => m.split(/[\s-]+/).map(w => w[0]).join('').slice(0, 3).toUpperCase();
 const SOON = ['Alpine', 'BMW', 'Citroën', 'Ferrari', 'Lamborghini', 'Mercedes-Benz', 'Peugeot', 'Renault'];
 // Écran des marques : l'emblème, sinon le badge d'initiales découpé dans le vrai logo, sinon les initiales.
@@ -195,7 +199,7 @@ $('brands-btn').addEventListener('click', () => { drawBrands(); $('bs').hidden =
 $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
 $('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
-fill($('f-cat'), [...new Set(CARS.map(c => c.cat))].sort());
+fill($('f-cat'), [...new Set(GAL.map(c => c.cat))].sort());
 // Transmission : trois catégories fixes. Une carte « Propulsion ou intégrale » apparaît dans les deux.
 const TRANSMISSIONS = [['Propulsion', /propulsion|roues? arri[eè]re/i], ['Traction', /\btraction\b|roues? avant/i], ['Intégrale', /int[ée]grale|4\s*x\s*4/i]];
 CARS.forEach(c => { c.transCats = TRANSMISSIONS.filter(([, re]) => re.test(c.trans || '')).map(([n]) => n); });
@@ -204,7 +208,7 @@ fill($('f-trans'), TRANSMISSIONS.map(([n]) => n));
 let onlyFav = false, list = [];
 function render() {
   const q = $('q').value.trim().toLowerCase(), fc = $('f-cat').value, ft = $('f-trans').value, fe = $('f-epoque').value, so = $('sort').value;
-  list = CARS.filter(c => (!q || (c.nom + ' ' + c.cat + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
+  list = GAL.filter(c => (!q || (c.nom + ' ' + c.cat + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
     && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc) && (!ft || c.transCats.includes(ft))
     && (!fe || (c.debut >= +fe.split('-')[0] && c.debut <= +fe.split('-')[1])) && (!onlyFav || favs.has(c.id)));
   const key = {
@@ -221,10 +225,10 @@ function render() {
   $('dir').innerHTML = dirAsc ? '<b>↑</b>Croissant' : '<b>↓</b>Décroissant';
   $('grid').innerHTML = list.map(tile).join('');
   $('empty').hidden = list.length > 0;
-  $('count').innerHTML = `${ADMIN ? 'Toutes les cartes' : 'Collection'} <b>${list.length}</b> / ${N}`;
-  $('hud').innerHTML = `<span><b>${N}</b>cartes</span><span><b>${CARS.filter(c => c.rar === 'leg').length}</b>légendaires</span><span><b>${BRANDS.length}</b>marques</span><span><b>${favs.size}</b>favoris</span>`;
+  $('count').innerHTML = `${ADMIN ? 'Cartes validées' : 'Collection'} <b>${list.length}</b> / ${N}`;
+  $('hud').innerHTML = `<span><b>${N}</b>cartes</span><span><b>${GAL.filter(c => c.rar === 'leg').length}</b>légendaires</span><span><b>${BRANDS.length}</b>marques</span><span><b>${favs.size}</b>favoris</span>`;
   $('mq-cur').textContent = brand || 'Toutes';
-  if (ADMIN) { const l = brand && CARS.find(c => c.marque === brand); $('adm-photos').href = './photos.html' + (l ? '?marque=' + (l.liste || 'porsche') : ''); $('adm-verif').href = './?admin&verif' + (l ? '=' + (l.liste || 'porsche') : ''); }
+  if (ADMIN) { const l = brand && GAL.find(c => c.marque === brand); $('adm-photos').href = './photos.html' + (l ? '?marque=' + (l.liste || 'porsche') : ''); $('adm-verif').href = './?admin&verif' + (l ? '=' + (l.liste || 'porsche') : ''); }
   $('active').innerHTML = brand ? `<button class="pill" aria-label="Retirer le filtre marque">${esc(brand)} ✕</button>` : '';
   const filtres = q || fc || ft || fe || brand || rarSel.size || onlyFav || so !== 'num' || !dirAsc;
   $('reset').hidden = !filtres;
@@ -285,8 +289,8 @@ if (VERIF !== null) {
   // Une photo déjà validée dans le dépôt compte comme vue. « Envoyer les vues » enregistre les autres
   // dans le dépôt (demande GitHub lue par le robot « Appliquer les choix ») : Claude et les robots
   // savent alors que ces photos sont validées et n'y touchent plus. Ajouté par Claude (IA).
-  CARS.forEach(c => { if ((c.liste || 'porsche') === serie && c.photo_validee) vus.add(c.id); });
-  const aEnvoyer = () => CARS.filter(c => (c.liste || 'porsche') === serie && vus.has(c.id) && !c.photo_validee && c.image).map(c => c.id);
+  CARS.forEach(c => { if ((c.liste || 'porsche') === serie && c.validee) vus.add(c.id); });
+  const aEnvoyer = () => CARS.filter(c => (c.liste || 'porsche') === serie && vus.has(c.id) && !c.validee).map(c => c.id);
   const VIDES = [['prod', 'production'], ['puissance', 'puissance'], ['couple', 'couple'], ['vmax', 'Vmax'], ['acc', '0-100'], ['poids', 'poids'], ['moteur', 'moteur'], ['boite', 'boîte']];
   const vides = c => VIDES.filter(([k]) => c[k] == null || c[k] === '' || (Array.isArray(c[k]) && !c[k].length)).map(([, n]) => n);
   let seulDoutes = false, masquerVus = false;
