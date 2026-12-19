@@ -273,6 +273,26 @@ def commons_file(filename, width=None):
     }
 
 
+
+def en_jpeg(donnees):
+    """Convertit une image PNG/WebP en JPEG (fond blanc pour la transparence). None si impossible."""
+    try:
+        from io import BytesIO
+        from PIL import Image
+        image = Image.open(BytesIO(donnees))
+        if image.mode in ("RGBA", "LA", "P"):
+            image = image.convert("RGBA")
+            fond = Image.new("RGB", image.size, "white")
+            fond.paste(image, mask=image.split()[-1])
+            image = fond
+        else:
+            image = image.convert("RGB")
+        sortie = BytesIO()
+        image.save(sortie, "JPEG", quality=90)
+        return sortie.getvalue()
+    except Exception:
+        return None
+
 def download_vehicle_image(card, filename, width=800):
     try:
         commons = commons_file(filename, width=width)
@@ -287,13 +307,18 @@ def download_vehicle_image(card, filename, width=800):
     except requests.RequestException as error:
         print(f"Téléchargement de la photo impossible pour {card['id']} : {error}", file=sys.stderr)
         return None
-    if response.headers.get("Content-Type", "").split(";", 1)[0].lower() != "image/jpeg":
-        print(f"Miniature non JPEG, image ignorée : {filename}", file=sys.stderr)
-        return None
+    contenu = response.content
+    type_image = response.headers.get("Content-Type", "").split(";", 1)[0].lower()
+    if type_image != "image/jpeg":
+        # Claude (IA) : une photo PNG ou WebP (fréquente sur Commons) est convertie en JPEG au lieu d'être refusée.
+        contenu = en_jpeg(contenu)
+        if contenu is None:
+            print(f"Miniature non JPEG ({type_image}), image ignorée : {filename}", file=sys.stderr)
+            return None
     relatif = f"images/voitures/{card.get('liste') or 'porsche'}/{card['id']}.jpg"  # un dossier par marque
     path = ROOT / relatif
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(response.content)
+    path.write_bytes(contenu)
     return {
         "image": relatif,
         "credit": {"auteur": commons["auteur"], "licence": commons["licence"], "lien": commons["lien"]},
