@@ -48870,10 +48870,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
+    "moteur": "V2 (×2)",
     "position": "Arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle",
     "wiki_fr": "L'Obéissante",
     "wiki_en": "",
     "wikidata": "Q79847656",
@@ -48892,7 +48892,9 @@
       "vmax": "https://fr.wikipedia.org/wiki/L'Obéissante",
       "energie": "https://fr.wikipedia.org/wiki/L'Obéissante",
       "histo": "https://fr.wikipedia.org/wiki/L'Obéissante",
-      "info": "https://fr.wikipedia.org/wiki/L'Obéissante"
+      "info": "https://fr.wikipedia.org/wiki/L'Obéissante",
+      "moteur": "https://fr.wikipedia.org/wiki/L'Ob%C3%A9issante",
+      "boite": "https://fr.wikipedia.org/wiki/L'Ob%C3%A9issante"
     },
     "scoreRarete": {
       "langues": 2,
@@ -49042,11 +49044,13 @@
       105
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1450
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
+    "moteur": "2 moteurs électriques",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
@@ -49068,7 +49072,9 @@
       "energie": "https://fr.wikipedia.org/wiki/La_Jamais_contente",
       "vmax": "https://fr.wikipedia.org/wiki/La_Jamais_contente",
       "histo": "https://fr.wikipedia.org/wiki/La_Jamais_contente",
-      "info": "https://fr.wikipedia.org/wiki/La_Jamais_contente"
+      "info": "https://fr.wikipedia.org/wiki/La_Jamais_contente",
+      "moteur": "https://fr.wikipedia.org/wiki/La_Jamais_contente",
+      "poids": "https://en.wikipedia.org/wiki/La_Jamais_Contente"
     },
     "scoreRarete": {
       "langues": 19,
@@ -49220,12 +49226,17 @@
     "puissance": [
       135
     ],
-    "couple": [],
+    "couple": [
+      441,
+      475
+    ],
     "vmax": [
       137
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1583
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -49253,7 +49264,9 @@
       "puissance": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6",
       "vmax": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6",
       "histo": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6",
-      "info": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6"
+      "info": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "poids": "https://es.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "couple": "https://de.wikipedia.org/wiki/Hispano-Suiza_H_6"
     },
     "scoreRarete": {
       "langues": 11,
@@ -49357,7 +49370,7 @@
     "moteur": "6 cylindres en ligne 3,4 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Lorraine-Dietrich B3-6",
     "wiki_en": "",
     "wikidata": "Q21055524",
@@ -49376,7 +49389,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Lorraine-Dietrich_B3-6",
       "puissance": "https://fr.wikipedia.org/wiki/Lorraine-Dietrich_B3-6",
       "histo": "https://fr.wikipedia.org/wiki/Lorraine-Dietrich_B3-6",
-      "info": "https://fr.wikipedia.org/wiki/Lorraine-Dietrich_B3-6"
+      "info": "https://fr.wikipedia.org/wiki/Lorraine-Dietrich_B3-6",
+      "boite": "https://fr.wikipedia.org/wiki/Lorraine-Dietrich_B3-6"
     },
     "scoreRarete": {
       "langues": 1,
@@ -49794,7 +49808,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      935
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -49821,7 +49837,8 @@
       "boite": "https://fr.wikipedia.org/wiki/Delahaye_135",
       "puissance": "https://fr.wikipedia.org/wiki/Delahaye_135",
       "histo": "https://fr.wikipedia.org/wiki/Delahaye_135",
-      "info": "https://fr.wikipedia.org/wiki/Delahaye_135"
+      "info": "https://fr.wikipedia.org/wiki/Delahaye_135",
+      "poids": "https://en.wikipedia.org/wiki/Delahaye_135"
     },
     "scoreRarete": {
       "langues": 10,
@@ -49863,14 +49880,16 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      989
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V12 4,5 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Delahaye 145",
     "wiki_en": "",
     "wikidata": "Q3021434",
@@ -49888,7 +49907,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Delahaye_145",
       "puissance": "https://fr.wikipedia.org/wiki/Delahaye_145",
       "histo": "https://fr.wikipedia.org/wiki/Delahaye_145",
-      "info": "https://fr.wikipedia.org/wiki/Delahaye_145"
+      "info": "https://fr.wikipedia.org/wiki/Delahaye_145",
+      "poids": "https://en.wikipedia.org/wiki/Delahaye_145",
+      "boite": "https://en.wikipedia.org/wiki/Delahaye_145"
     },
     "scoreRarete": {
       "langues": 6,
@@ -49938,7 +49959,7 @@
     "moteur": "6 cylindres en ligne 4,5 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Delahaye 175",
     "wiki_en": "",
     "wikidata": "Q1140973",
@@ -49956,7 +49977,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Delahaye_175",
       "puissance": "https://fr.wikipedia.org/wiki/Delahaye_175",
       "histo": "https://fr.wikipedia.org/wiki/Delahaye_175",
-      "info": "https://fr.wikipedia.org/wiki/Delahaye_175"
+      "info": "https://fr.wikipedia.org/wiki/Delahaye_175",
+      "boite": "https://en.wikipedia.org/wiki/Delahaye_175"
     },
     "scoreRarete": {
       "langues": 6,
@@ -50296,14 +50318,17 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      550,
+      615
+    ],
+    "prod": 47049,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Bicylindre à plat 0,6 à 0,85 L",
     "position": "Avant",
     "trans": "Traction",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Panhard Dyna X",
     "wiki_en": "",
     "wikidata": "Q2003667",
@@ -50322,7 +50347,10 @@
       "moteur": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X",
       "puissance": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X",
       "histo": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X",
-      "info": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X"
+      "info": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X",
+      "boite": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X",
+      "poids": "https://en.wikipedia.org/wiki/Panhard_Dyna_X",
+      "prod": "https://en.wikipedia.org/wiki/Panhard_Dyna_X"
     },
     "scoreRarete": {
       "langues": 13,
@@ -50367,14 +50395,17 @@
       130
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      710,
+      850
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Bicylindre à plat 0,85 L",
     "position": "Avant",
     "trans": "Traction",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Panhard Dyna Z",
     "wiki_en": "",
     "wikidata": "Q1277375",
@@ -50394,7 +50425,9 @@
       "puissance": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
       "vmax": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
       "histo": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
-      "info": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z"
+      "info": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "boite": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "poids": "https://en.wikipedia.org/wiki/Panhard_Dyna_Z"
     },
     "scoreRarete": {
       "langues": 14,
@@ -50437,14 +50470,17 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      805,
+      830
+    ],
     "prod": 130000,
     "prodTxt": "",
     "prodApprox": true,
     "moteur": "Bicylindre à plat 0,85 L",
     "position": "Avant",
     "trans": "Traction",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Panhard PL 17",
     "wiki_en": "",
     "wikidata": "Q639916",
@@ -50465,7 +50501,9 @@
       "prod": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
       "prodApprox": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
       "histo": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
-      "info": "https://fr.wikipedia.org/wiki/Panhard_PL_17"
+      "info": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+      "boite": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+      "poids": "https://en.wikipedia.org/wiki/Panhard_PL_17"
     },
     "scoreRarete": {
       "langues": 8,
@@ -50508,14 +50546,16 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      795
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Bicylindre à plat 0,85 L",
     "position": "Avant",
     "trans": "Traction",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Panhard 24",
     "wiki_en": "",
     "wikidata": "Q430623",
@@ -50534,7 +50574,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Panhard_24",
       "puissance": "https://fr.wikipedia.org/wiki/Panhard_24",
       "histo": "https://fr.wikipedia.org/wiki/Panhard_24",
-      "info": "https://fr.wikipedia.org/wiki/Panhard_24"
+      "info": "https://fr.wikipedia.org/wiki/Panhard_24",
+      "poids": "https://fr.wikipedia.org/wiki/Panhard_24",
+      "boite": "https://en.wikipedia.org/wiki/Panhard_24"
     },
     "scoreRarete": {
       "langues": 9,
@@ -50650,7 +50692,7 @@
     "moteur": "Bicylindre à plat 0,85 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "CD Panhard",
     "wiki_en": "",
     "wikidata": "Q2049462",
@@ -50667,7 +50709,8 @@
       "trans": "https://fr.wikipedia.org/wiki/CD_Panhard",
       "moteur": "https://fr.wikipedia.org/wiki/CD_Panhard",
       "histo": "https://fr.wikipedia.org/wiki/CD_Panhard",
-      "info": "https://fr.wikipedia.org/wiki/CD_Panhard"
+      "info": "https://fr.wikipedia.org/wiki/CD_Panhard",
+      "boite": "https://en.wikipedia.org/wiki/Panhard_CD"
     },
     "scoreRarete": {
       "langues": 6,
@@ -50717,7 +50760,7 @@
     "moteur": "4 cylindres en ligne 0,57 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Simca 5",
     "wiki_en": "",
     "wikidata": "Q2536465",
@@ -50739,7 +50782,8 @@
       "puissance": "https://fr.wikipedia.org/wiki/Simca_5",
       "vmax": "https://fr.wikipedia.org/wiki/Simca_5",
       "histo": "https://fr.wikipedia.org/wiki/Simca_5",
-      "info": "https://fr.wikipedia.org/wiki/Simca_5"
+      "info": "https://fr.wikipedia.org/wiki/Simca_5",
+      "boite": "https://fr.wikipedia.org/wiki/Simca_5"
     },
     "scoreRarete": {
       "langues": 9,
@@ -50794,7 +50838,7 @@
     "moteur": "4 cylindres en ligne 1,1 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle",
     "wiki_fr": "Simca 8",
     "wiki_en": "",
     "wikidata": "Q2553638",
@@ -50815,7 +50859,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Simca_8",
       "puissance": "https://fr.wikipedia.org/wiki/Simca_8",
       "histo": "https://fr.wikipedia.org/wiki/Simca_8",
-      "info": "https://fr.wikipedia.org/wiki/Simca_8"
+      "info": "https://fr.wikipedia.org/wiki/Simca_8",
+      "boite": "https://fr.wikipedia.org/wiki/Simca_8"
     },
     "scoreRarete": {
       "langues": 11,
@@ -50944,7 +50989,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1175
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -50973,7 +51020,8 @@
       "boite": "https://fr.wikipedia.org/wiki/Simca_Vedette",
       "puissance": "https://fr.wikipedia.org/wiki/Simca_Vedette",
       "histo": "https://fr.wikipedia.org/wiki/Simca_Vedette",
-      "info": "https://fr.wikipedia.org/wiki/Simca_Vedette"
+      "info": "https://fr.wikipedia.org/wiki/Simca_Vedette",
+      "poids": "https://fr.wikipedia.org/wiki/Simca_Vedette"
     },
     "scoreRarete": {
       "langues": 18,
@@ -51022,7 +51070,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      730
+    ],
     "prod": 1642091,
     "prodTxt": "",
     "prodApprox": false,
@@ -51053,7 +51103,8 @@
       "prod": "https://fr.wikipedia.org/wiki/Simca_1000",
       "histo": "https://fr.wikipedia.org/wiki/Simca_1000",
       "info": "https://fr.wikipedia.org/wiki/Simca_1000",
-      "prodApprox": "https://fr.wikipedia.org/wiki/Simca_1000"
+      "prodApprox": "https://fr.wikipedia.org/wiki/Simca_1000",
+      "poids": "https://es.wikipedia.org/wiki/Simca_1000"
     },
     "scoreRarete": {
       "langues": 25,
@@ -51180,7 +51231,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      918
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -51207,7 +51260,8 @@
       "boite": "https://fr.wikipedia.org/wiki/Simca_1100",
       "puissance": "https://fr.wikipedia.org/wiki/Simca_1100",
       "histo": "https://fr.wikipedia.org/wiki/Simca_1100",
-      "info": "https://fr.wikipedia.org/wiki/Simca_1100"
+      "info": "https://fr.wikipedia.org/wiki/Simca_1100",
+      "poids": "https://en.wikipedia.org/wiki/Simca_1100"
     },
     "scoreRarete": {
       "langues": 23,
@@ -51323,10 +51377,16 @@
       125,
       138
     ],
-    "couple": [],
-    "vmax": [],
+    "couple": [
+      131
+    ],
+    "vmax": [
+      230
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      635
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -51351,7 +51411,10 @@
       "moteur": "https://fr.wikipedia.org/wiki/Simca-Abarth_1300",
       "puissance": "https://fr.wikipedia.org/wiki/Simca-Abarth_1300",
       "histo": "https://fr.wikipedia.org/wiki/Simca-Abarth_1300",
-      "info": "https://fr.wikipedia.org/wiki/Simca-Abarth_1300"
+      "info": "https://fr.wikipedia.org/wiki/Simca-Abarth_1300",
+      "couple": "https://de.wikipedia.org/wiki/Abarth-Simca_1300_Bialbero",
+      "poids": "https://de.wikipedia.org/wiki/Abarth-Simca_1300_Bialbero",
+      "vmax": "https://de.wikipedia.org/wiki/Abarth-Simca_1300_Bialbero"
     },
     "scoreRarete": {
       "langues": 3,
@@ -51544,7 +51607,9 @@
       240
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1880
+    ],
     "prod": 180,
     "prodTxt": "",
     "prodApprox": true,
@@ -51574,7 +51639,8 @@
       "prod": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
       "prodApprox": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
       "histo": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
-      "info": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II"
+      "info": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "poids": "https://en.wikipedia.org/wiki/Facel_Vega_Facel_II"
     },
     "scoreRarete": {
       "langues": 7,
@@ -51623,7 +51689,7 @@
     "moteur": "4 cylindres en ligne 1,6 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Facel Vega Facellia",
     "wiki_en": "",
     "wikidata": "Q3064118",
@@ -51642,7 +51708,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
       "puissance": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
       "histo": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
-      "info": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia"
+      "info": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
+      "boite": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia"
     },
     "scoreRarete": {
       "langues": 4,
@@ -51815,14 +51882,16 @@
       85
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      360
+    ],
     "prod": 28000,
     "prodTxt": "",
     "prodApprox": true,
     "moteur": "Bicylindre en ligne 0,4 L deux temps",
     "position": "Arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 3 ou 4 rapports",
     "wiki_fr": "Vespa 400",
     "wiki_en": "",
     "wikidata": "Q1856900",
@@ -51844,7 +51913,9 @@
       "prod": "https://fr.wikipedia.org/wiki/Vespa_400",
       "prodApprox": "https://fr.wikipedia.org/wiki/Vespa_400",
       "histo": "https://fr.wikipedia.org/wiki/Vespa_400",
-      "info": "https://fr.wikipedia.org/wiki/Vespa_400"
+      "info": "https://fr.wikipedia.org/wiki/Vespa_400",
+      "boite": "https://fr.wikipedia.org/wiki/Vespa_400",
+      "poids": "https://en.wikipedia.org/wiki/Vespa_400"
     },
     "scoreRarete": {
       "langues": 11,
@@ -51938,7 +52009,7 @@
     "moteur": "4 cylindres en ligne 1,1 L Renault",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Matra Djet",
     "wiki_en": "",
     "wikidata": "Q1908950",
@@ -51957,7 +52028,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Matra_Djet",
       "puissance": "https://fr.wikipedia.org/wiki/Matra_Djet",
       "histo": "https://fr.wikipedia.org/wiki/Matra_Djet",
-      "info": "https://fr.wikipedia.org/wiki/Matra_Djet"
+      "info": "https://fr.wikipedia.org/wiki/Matra_Djet",
+      "boite": "https://fr.wikipedia.org/wiki/Matra_Djet"
     },
     "scoreRarete": {
       "langues": 10,
@@ -52007,7 +52079,7 @@
     "moteur": "V4 1,7 L Ford",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Matra 530",
     "wiki_en": "",
     "wikidata": "Q1698418",
@@ -52028,7 +52100,8 @@
       "prod": "https://fr.wikipedia.org/wiki/Matra_530",
       "histo": "https://fr.wikipedia.org/wiki/Matra_530",
       "info": "https://fr.wikipedia.org/wiki/Matra_530",
-      "prodApprox": "https://fr.wikipedia.org/wiki/Matra_530"
+      "prodApprox": "https://fr.wikipedia.org/wiki/Matra_530",
+      "boite": "https://fr.wikipedia.org/wiki/Matra_530"
     },
     "scoreRarete": {
       "langues": 10,
@@ -52068,17 +52141,28 @@
       84,
       90
     ],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "couple": [
+      105,
+      123
+    ],
+    "vmax": [
+      185
+    ],
+    "acc": [
+      12.0,
+      12.5
+    ],
+    "poids": [
+      980,
+      1015
+    ],
     "prod": 47802,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 1,3 à 1,4 L Simca",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Matra-Simca Bagheera",
     "wiki_en": "",
     "wikidata": "Q1757770",
@@ -52099,7 +52183,12 @@
       "prod": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
       "histo": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
       "info": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
-      "prodApprox": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera"
+      "prodApprox": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "boite": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "couple": "https://de.wikipedia.org/wiki/Simca_Matra_Bagheera",
+      "poids": "https://de.wikipedia.org/wiki/Simca_Matra_Bagheera",
+      "vmax": "https://de.wikipedia.org/wiki/Simca_Matra_Bagheera",
+      "acc": "https://de.wikipedia.org/wiki/Simca_Matra_Bagheera"
     },
     "scoreRarete": {
       "langues": 17,
@@ -52143,14 +52232,16 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1130
+    ],
     "prod": 56700,
     "prodTxt": "",
     "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,4 L",
     "position": "Avant",
     "trans": "Traction",
-    "boite": "",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Matra Rancho",
     "wiki_en": "",
     "wikidata": "Q777782",
@@ -52171,7 +52262,9 @@
       "prod": "https://fr.wikipedia.org/wiki/Matra_Rancho",
       "prodApprox": "https://fr.wikipedia.org/wiki/Matra_Rancho",
       "histo": "https://fr.wikipedia.org/wiki/Matra_Rancho",
-      "info": "https://fr.wikipedia.org/wiki/Matra_Rancho"
+      "info": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+      "boite": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+      "poids": "https://en.wikipedia.org/wiki/Matra_Rancho"
     },
     "scoreRarete": {
       "langues": 17,
@@ -52221,7 +52314,7 @@
     "moteur": "4 cylindres en ligne 1,6 à 2,2 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "Talbot-Matra Murena",
     "wiki_en": "",
     "wikidata": "Q285278",
@@ -52242,7 +52335,8 @@
       "prod": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
       "histo": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
       "info": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
-      "prodApprox": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena"
+      "prodApprox": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "boite": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena"
     },
     "scoreRarete": {
       "langues": 14,
@@ -52284,7 +52378,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      540
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -52310,7 +52406,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Matra_MS80",
       "puissance": "https://fr.wikipedia.org/wiki/Matra_MS80",
       "histo": "https://fr.wikipedia.org/wiki/Matra_MS80",
-      "info": "https://fr.wikipedia.org/wiki/Matra_MS80"
+      "info": "https://fr.wikipedia.org/wiki/Matra_MS80",
+      "poids": "https://en.wikipedia.org/wiki/Matra_MS80"
     },
     "scoreRarete": {
       "langues": 12,
@@ -52352,7 +52449,10 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      675,
+      700
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -52377,7 +52477,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Matra_MS670",
       "puissance": "https://fr.wikipedia.org/wiki/Matra_MS670",
       "histo": "https://fr.wikipedia.org/wiki/Matra_MS670",
-      "info": "https://fr.wikipedia.org/wiki/Matra_MS670"
+      "info": "https://fr.wikipedia.org/wiki/Matra_MS670",
+      "poids": "https://en.wikipedia.org/wiki/Matra-Simca_MS670"
     },
     "scoreRarete": {
       "langues": 7,
@@ -52419,14 +52520,16 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      850
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 1,0 à 1,4 L",
     "position": "Avant",
     "trans": "Traction",
-    "boite": "",
+    "boite": "Manuelle 4 ou 5 rapports",
     "wiki_fr": "Talbot Samba",
     "wiki_en": "",
     "wikidata": "Q629268",
@@ -52445,7 +52548,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Talbot_Samba",
       "puissance": "https://fr.wikipedia.org/wiki/Talbot_Samba",
       "histo": "https://fr.wikipedia.org/wiki/Talbot_Samba",
-      "info": "https://fr.wikipedia.org/wiki/Talbot_Samba"
+      "info": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+      "boite": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+      "poids": "https://es.wikipedia.org/wiki/Talbot_Samba"
     },
     "scoreRarete": {
       "langues": 18,
@@ -52487,8 +52592,13 @@
     ],
     "couple": [],
     "vmax": [],
-    "acc": [],
-    "poids": [],
+    "acc": [
+      8.3
+    ],
+    "poids": [
+      818,
+      960
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -52515,7 +52625,9 @@
       "boite": "https://fr.wikipedia.org/wiki/Talbot_Sunbeam_Lotus",
       "puissance": "https://fr.wikipedia.org/wiki/Talbot_Sunbeam_Lotus",
       "histo": "https://fr.wikipedia.org/wiki/Talbot_Sunbeam_Lotus",
-      "info": "https://fr.wikipedia.org/wiki/Talbot_Sunbeam_Lotus"
+      "info": "https://fr.wikipedia.org/wiki/Talbot_Sunbeam_Lotus",
+      "acc": "https://es.wikipedia.org/wiki/Chrysler_Sunbeam",
+      "poids": "https://en.wikipedia.org/wiki/Chrysler_Sunbeam"
     },
     "scoreRarete": {
       "langues": 15,
@@ -52625,16 +52737,22 @@
       165
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      154,
+      195
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1255,
+      1345
+    ],
     "prod": 19389,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 2,2 L ou V6 2,7 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 ou 5 rapports ou automatique",
     "wiki_fr": "Talbot Tagora",
     "wiki_en": "",
     "wikidata": "Q1502075",
@@ -52655,7 +52773,10 @@
       "prod": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
       "histo": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
       "info": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
-      "prodApprox": "https://fr.wikipedia.org/wiki/Talbot_Tagora"
+      "prodApprox": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
+      "boite": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
+      "poids": "https://en.wikipedia.org/wiki/Talbot_Tagora",
+      "vmax": "https://de.wikipedia.org/wiki/Talbot_Tagora"
     },
     "scoreRarete": {
       "langues": 20,
@@ -52698,7 +52819,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1050
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -52726,7 +52849,8 @@
       "boite": "https://fr.wikipedia.org/wiki/Simca_1307",
       "puissance": "https://fr.wikipedia.org/wiki/Simca_1307",
       "histo": "https://fr.wikipedia.org/wiki/Simca_1307",
-      "info": "https://fr.wikipedia.org/wiki/Simca_1307"
+      "info": "https://fr.wikipedia.org/wiki/Simca_1307",
+      "poids": "https://en.wikipedia.org/wiki/Chrysler_Alpine"
     },
     "scoreRarete": {
       "langues": 19,
@@ -52781,7 +52905,7 @@
     "moteur": "V6 2,7 à 3,0 L Maserati",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "Ligier JS2",
     "wiki_en": "",
     "wikidata": "Q1824740",
@@ -52800,7 +52924,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Ligier_JS2",
       "puissance": "https://fr.wikipedia.org/wiki/Ligier_JS2",
       "histo": "https://fr.wikipedia.org/wiki/Ligier_JS2",
-      "info": "https://fr.wikipedia.org/wiki/Ligier_JS2"
+      "info": "https://fr.wikipedia.org/wiki/Ligier_JS2",
+      "boite": "https://fr.wikipedia.org/wiki/Ligier_JS2"
     },
     "scoreRarete": {
       "langues": 10,
@@ -52960,14 +53085,16 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      760
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V8 3,0 L Ford Cosworth",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "Rondeau M379",
     "wiki_en": "",
     "wikidata": "Q3441717",
@@ -52986,7 +53113,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Rondeau_M379",
       "puissance": "https://fr.wikipedia.org/wiki/Rondeau_M379",
       "histo": "https://fr.wikipedia.org/wiki/Rondeau_M379",
-      "info": "https://fr.wikipedia.org/wiki/Rondeau_M379"
+      "info": "https://fr.wikipedia.org/wiki/Rondeau_M379",
+      "boite": "https://fr.wikipedia.org/wiki/Rondeau_M379",
+      "poids": "https://en.wikipedia.org/wiki/Rondeau_M379"
     },
     "scoreRarete": {
       "langues": 5,
@@ -53289,13 +53418,20 @@
       210,
       310
     ],
-    "couple": [],
+    "couple": [
+      300
+    ],
     "vmax": [
       245,
       275
     ],
-    "acc": [],
-    "poids": [],
+    "acc": [
+      4.9
+    ],
+    "poids": [
+      1350,
+      1400
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -53323,7 +53459,10 @@
       "puissance": "https://fr.wikipedia.org/wiki/Venturi_Atlantique",
       "vmax": "https://fr.wikipedia.org/wiki/Venturi_Atlantique",
       "histo": "https://fr.wikipedia.org/wiki/Venturi_Atlantique",
-      "info": "https://fr.wikipedia.org/wiki/Venturi_Atlantique"
+      "info": "https://fr.wikipedia.org/wiki/Venturi_Atlantique",
+      "couple": "https://de.wikipedia.org/wiki/Venturi_300_Atlantique",
+      "poids": "https://de.wikipedia.org/wiki/Venturi_300_Atlantique",
+      "acc": "https://de.wikipedia.org/wiki/Venturi_300_Atlantique"
     },
     "scoreRarete": {
       "langues": 6,
@@ -53362,12 +53501,18 @@
     "puissance": [
       408
     ],
-    "couple": [],
+    "couple": [
+      520
+    ],
     "vmax": [
       291
     ],
-    "acc": [],
-    "poids": [],
+    "acc": [
+      4.7
+    ],
+    "poids": [
+      1000
+    ],
     "prod": 86,
     "prodTxt": "",
     "prodApprox": false,
@@ -53397,7 +53542,10 @@
       "prod": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
       "histo": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
       "info": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
-      "prodApprox": "https://fr.wikipedia.org/wiki/Venturi_400_GT"
+      "prodApprox": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+      "couple": "https://de.wikipedia.org/wiki/Venturi_400_GT",
+      "poids": "https://de.wikipedia.org/wiki/Venturi_400_GT",
+      "acc": "https://de.wikipedia.org/wiki/Venturi_400_GT"
     },
     "scoreRarete": {
       "langues": 6,
@@ -53441,14 +53589,16 @@
       200
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1100
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
+    "moteur": "Electrique de 220 kW",
     "position": "Arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 9 rapports",
     "wiki_fr": "Venturi Fétish",
     "wiki_en": "",
     "wikidata": "Q1062745",
@@ -53469,7 +53619,10 @@
       "vmax": "https://fr.wikipedia.org/wiki/Venturi_Fétish",
       "histo": "https://fr.wikipedia.org/wiki/Venturi_Fétish",
       "info": "https://fr.wikipedia.org/wiki/Venturi_Fétish",
-      "pays": "https://en.wikipedia.org/wiki/Venturi_(company)"
+      "pays": "https://en.wikipedia.org/wiki/Venturi_(company)",
+      "moteur": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+      "boite": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+      "poids": "https://es.wikipedia.org/wiki/Venturi_F%C3%A9tish"
     },
     "scoreRarete": {
       "langues": 8,
