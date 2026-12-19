@@ -169,7 +169,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **fer-156f1 — 156 F1** : `couple`, `acc`, `prod`
 - **fer-250gto — 250 GTO** : `vmax`
 - **fer-250lusso — 250 GT Lusso** : aucun champ manquant
-- **fer-250lm — 250 LM** : `couple`, `acc`
+- **fer-250lm — 250 LM** : `acc`
 - **fer-250p — 250 P** : `couple`, `vmax`, `acc`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **fer-158f1 — 158** : `couple`, `vmax`, `acc`, `prod`, `boite`
 - **fer-275gtb — 275 GTB** : aucun champ manquant
@@ -247,34 +247,34 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ren-typea — Type A** : `puissance`, `couple`, `acc`, `poids`, `prod`
 - **ren-typeag — Type AG « Taxi de la Marne »** : `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`
 - **ren-40cv — 40 CV** : `couple`, `acc`, `poids`, `prod`, `position`, `trans`
-- **ren-nn — NN** : `couple`, `vmax`, `acc`, `position`, `trans`
+- **ren-nn — NN** : `couple`, `vmax`, `acc`, `position`
 - **ren-reinastella — Reinastella** : `couple`, `acc`, `prod`, `position`, `trans`
-- **ren-nervasport — Nervasport** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `position`, `trans`, `boite`
-- **ren-juvaquatre — Juvaquatre** : `couple`, `acc`, `poids`, `prod`
-- **ren-4cv — 4CV** : `couple`, `acc`, `poids`
-- **ren-colorale — Colorale** : `couple`, `acc`, `boite`
-- **ren-fregate — Frégate** : `couple`, `acc`, `poids`
-- **ren-dauphine — Dauphine** : `couple`, `acc`, `poids`
-- **ren-etoilefilante — Étoile Filante** : `couple`, `acc`, `poids`, `position`, `trans`, `boite`
-- **ren-floride — Floride / Caravelle** : `couple`, `vmax`, `acc`, `poids`
-- **ren-estafette — Estafette** : `couple`, `vmax`, `acc`, `poids`, `boite`
+- **ren-nervasport — Nervasport** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `position`
+- **ren-juvaquatre — Juvaquatre** : `couple`, `acc`, `prod`
+- **ren-4cv — 4CV** : `couple`, `acc`
+- **ren-colorale — Colorale** : `couple`, `acc`
+- **ren-fregate — Frégate** : `couple`, `acc`
+- **ren-dauphine — Dauphine** : `couple`, `acc`
+- **ren-etoilefilante — Étoile Filante** : `couple`, `acc`, `position`, `trans`, `boite`
+- **ren-floride — Floride / Caravelle** : `couple`, `vmax`, `acc`
+- **ren-estafette — Estafette** : `couple`, `vmax`, `acc`, `poids`
 - **ren-r4 — 4L** : `couple`, `acc`
-- **ren-r8 — 8** : `puissance`, `couple`, `acc`, `poids`, `prod`
+- **ren-r8 — 8** : `couple`, `acc`, `poids`
 - **ren-r8gordini — 8 Gordini** : `couple`, `acc`, `poids`
-- **ren-r10 — 10** : `puissance`, `couple`, `vmax`, `acc`, `prod`
+- **ren-r10 — 10** : `couple`, `vmax`, `acc`, `prod`
 - **ren-r16 — 16** : `couple`, `acc`, `poids`
-- **ren-r6 — 6** : `puissance`, `couple`, `acc`, `poids`, `boite`
+- **ren-r6 — 6** : `couple`, `acc`, `poids`
 - **ren-r12 — 12** : `couple`, `acc`, `poids`, `prod`
-- **ren-r12gordini — 12 Gordini** : `couple`, `acc`, `poids`, `prod`
+- **ren-r12gordini — 12 Gordini** : `couple`, `poids`, `prod`
 - **ren-r15r17 — 15 / 17** : `couple`, `acc`, `poids`, `prod`
 - **ren-r5 — 5** : `couple`, `acc`, `poids`
 - **ren-r20 — 20** : `couple`, `vmax`, `acc`
 - **ren-r30 — 30** : `couple`, `acc`
-- **ren-r14 — 14** : `couple`, `vmax`, `acc`
+- **ren-r14 — 14** : `acc`
 - **ren-r5alpine — 5 Alpine** : `couple`, `acc`, `poids`, `prod`
 - **ren-rs01 — RS01** : `vmax`, `acc`, `prod`
-- **ren-r18 — 18** : `couple`, `acc`, `prod`
-- **ren-fuego — Fuego** : `couple`, `acc`, `poids`
+- **ren-r18 — 18** : `couple`, `prod`
+- **ren-fuego — Fuego** : `couple`, `poids`
 - **ren-master1 — Master I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
 - **ren-r5turbo — 5 Turbo** : `couple`
 - **ren-trafic1 — Trafic I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`
@@ -282,465 +282,737 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ren-r9 — 9** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
 - **ren-re30 — RE30** : `couple`, `vmax`, `acc`, `prod`
 - **ren-r20dakar — 20 Turbo 4x4 Dakar** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **ren-espace1 — Espace I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`
-- **ren-r25 — 25** : `couple`, `acc`
-- **ren-super5 — Super 5** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-espace1 — Espace I** : `puissance`, `vmax`, `acc`, `poids`, `prod`, `moteur`
+- **ren-r25 — 25** : `couple`
+- **ren-super5 — Super 5** : `couple`, `vmax`, `acc`, `prod`
 - **ren-maxi5turbo — Maxi 5 Turbo** : `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **ren-r5gtturbo — 5 GT Turbo** : `couple`, `prod`
 - **ren-r21 — 21** : `couple`
-- **ren-r19 — 19** : `couple`, `acc`, `prod`
-- **ren-clio1 — Clio I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
-- **ren-espace2 — Espace II** : `couple`, `vmax`, `acc`, `poids`, `boite`
+- **ren-r19 — 19** : `couple`, `prod`
+- **ren-clio1 — Clio I** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-espace2 — Espace II** : `couple`, `vmax`, `acc`, `poids`
 - **ren-racoon — Racoon** : `vmax`, `acc`, `poids`, `prod`, `credit_image`
 - **ren-safrane — Safrane** : `couple`, `vmax`, `acc`, `poids`, `boite`
 - **ren-clioWilliams — Clio Williams** : `acc`, `poids`
 - **ren-twingo1 — Twingo I** : `couple`, `vmax`, `acc`, `poids`
-- **ren-laguna1 — Laguna I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
-- **ren-espacef1 — Espace F1** : `couple`, `acc`, `poids`, `boite`
+- **ren-laguna1 — Laguna I** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-espacef1 — Espace F1** : `couple`, `acc`, `poids`
 - **ren-megane1 — Mégane I** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-spider — Spider** : `vmax`, `acc`
-- **ren-espace3 — Espace III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `boite`
+- **ren-espace3 — Espace III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`
 - **ren-meganemaxi — Mégane Maxi** : `couple`, `acc`, `poids`, `prod`
-- **ren-scenic1 — Scénic I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
-- **ren-kangoo1 — Kangoo I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
-- **ren-clio2 — Clio II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
+- **ren-scenic1 — Scénic I** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-kangoo1 — Kangoo I** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-clio2 — Clio II** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-clio2rs — Clio RS II** : `couple`, `vmax`, `acc`, `prod`
-- **ren-clioV6 — Clio V6** : `couple`, `acc`, `poids`
+- **ren-clioV6 — Clio V6** : `couple`, `acc`
 - **ren-avantime — Avantime** : `couple`, `vmax`, `acc`, `poids`
-- **ren-laguna2 — Laguna II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
+- **ren-laguna2 — Laguna II** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-espace4 — Espace IV** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`
-- **ren-megane2 — Mégane II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `credit_image`
-- **ren-velsatis — Vel Satis** : `puissance`, `couple`, `vmax`, `acc`, `poids`
+- **ren-megane2 — Mégane II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `credit_image`
+- **ren-velsatis — Vel Satis** : `puissance`, `couple`, `vmax`, `acc`
 - **ren-clios1600 — Clio S1600** : `couple`, `vmax`, `acc`, `poids`
 - **ren-meganers2 — Mégane RS II** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-modus — Modus** : `couple`, `vmax`, `acc`, `poids`, `prod`
-- **ren-clio3 — Clio III** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
+- **ren-clio3 — Clio III** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-r25f1 — R25** : `couple`, `vmax`, `acc`, `prod`
 - **ren-clio3rs — Clio RS III** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-r26f1 — R26** : `couple`, `vmax`, `acc`, `prod`
 - **ren-laguna3 — Laguna III** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-twingo2 — Twingo II** : `couple`, `vmax`, `acc`, `poids`, `prod`
-- **ren-megane3 — Mégane III** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-megane3 — Mégane III** : `couple`, `vmax`, `acc`, `prod`
 - **ren-meganer26r — Mégane R26.R** : `couple`, `vmax`, `acc`, `poids`, `prod`
-- **ren-dezir — DeZir** : `acc`, `boite`
+- **ren-dezir — DeZir** : `acc`
 - **ren-meganers3 — Mégane RS III** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-wind — Wind** : `couple`, `vmax`, `acc`, `prod`
-- **ren-fluenceze — Fluence Z.E.** : `vmax`, `acc`, `boite`
-- **ren-clio4 — Clio IV** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
-- **ren-twizy — Twizy** : `couple`, `acc`, `boite`
-- **ren-zoe — Zoe** : `couple`, `acc`, `boite`
+- **ren-fluenceze — Fluence Z.E.** : `vmax`, `acc`
+- **ren-clio4 — Clio IV** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-twizy — Twizy** : `couple`, `acc`
+- **ren-zoe — Zoe** : `couple`, `acc`
 - **ren-captur1 — Captur I** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-clio4rs — Clio RS IV** : `prod`
 - **ren-twingo3 — Twingo III** : `couple`, `vmax`, `acc`, `poids`, `prod`
-- **ren-espace5 — Espace V** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`
+- **ren-espace5 — Espace V** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`
 - **ren-kadjar — Kadjar** : `couple`, `vmax`, `acc`, `poids`
 - **ren-talisman — Talisman** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-megane4 — Mégane IV** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`
-- **ren-trezor — Trezor** : `vmax`, `boite`
+- **ren-trezor — Trezor** : `vmax`
 - **ren-meganers4 — Mégane RS IV** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-arkana — Arkana** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`
-- **ren-captur2 — Captur II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
-- **ren-clio5 — Clio V** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
+- **ren-captur2 — Captur II** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-clio5 — Clio V** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **ren-meganetrophyr — Mégane RS Trophy-R** : `couple`, `vmax`, `acc`, `poids`, `prod`
-- **ren-austral — Austral** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-austral — Austral** : `couple`, `vmax`, `acc`, `prod`
 - **ren-meganeetech — Mégane E-Tech** : `vmax`, `prod`, `boite`
 - **ren-espace6 — Espace VI** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
-- **ren-r5etech — 5 E-Tech** : `couple`, `vmax`, `acc`, `prod`, `boite`
+- **ren-r5etech — 5 E-Tech** : `couple`, `vmax`, `acc`, `prod`
 - **ren-rafale — Rafale** : `prod`
 - **ren-scenicetech — Scénic E-Tech** : `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`
-- **ren-r4etech — 4 E-Tech** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `boite`
-- **ren-clio6 — Clio VI** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`
-- **pg-type3 — Type 3** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-bebe — Bébé** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-l76 — L76** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-201 — 201** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-301 — 301** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-601 — 601** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-401 — 401** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-402 — 402** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-402darlmat — 402 Darl'mat** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-302 — 302** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-202 — 202** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-vlv — VLV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-203 — 203** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-403 — 403** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-404 — 404** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-204 — 204** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-504 — 504** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-504coupe — 504 Coupé et Cabriolet** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-304 — 304** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-104 — 104** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-604 — 604** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-305 — 305** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-505 — 505** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-205 — 205** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-205gti — 205 GTI** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-205t16 — 205 Turbo 16** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-205rallye — 205 Rallye** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-309 — 309** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-405 — 405** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-405t16 — 405 Turbo 16 Grand Raid** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-605 — 605** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-106 — 106** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-905 — 905** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-306 — 306** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-306maxi — 306 Maxi** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-806 — 806** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-406 — 406** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-406coupe — 406 Coupé** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-206 — 206** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-206wrc — 206 WRC** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-607 — 607** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-307 — 307** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-307wrc — 307 WRC** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-807 — 807** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-407 — 407** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-1007 — 1007** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-107 — 107** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-207 — 207** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-207s2000 — 207 S2000** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-908hdi — 908 HDi FAP** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-4007 — 4007** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-3081 — 308 I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-rcz — RCZ** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-30081 — 3008 I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-50081 — 5008 I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-ion — iOn** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-5081 — 508 I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-908 — 908 (2011)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-4008 — 4008** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-2081 — 208 I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-208t16 — 208 T16 Pikes Peak** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-20081 — 2008 I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-3082 — 308 II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-108 — 108** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-2008dkr — 2008 DKR** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-30082 — 3008 II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-50082 — 5008 II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-3008dkr — 3008 DKR** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-5082 — 508 II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-508pse — 508 PSE** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-2082 — 208 II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-20082 — 2008 II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-9x8 — 9X8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-3083 — 308 III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-408 — 408** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-30083 — 3008 III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-50083 — 5008 III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-d4 — D4** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-404pickup — 404 Pick-up** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-504pickup — 504 Pick-up** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-j7 — J7** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-j9 — J9** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-j5 — J5** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-boxer1 — Boxer I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-boxer2 — Boxer II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-expert1 — Expert I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-expert2 — Expert II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-expert3 — Expert III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-partner1 — Partner I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-partner2 — Partner II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-rifter — Partner III et Rifter** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-bipper — Bipper** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-quasar — Quasar** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-oxia — Oxia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-proxima — Proxima** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-asphalte — Asphalte** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-907 — 907** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-ex1 — EX1** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-onyx — Onyx** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-quartz — Quartz** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-instinct — Instinct** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-inception — Inception** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-104zs — 104 ZS** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-309gti — 309 GTI 16** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-405mi16 — 405 Mi16** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-106rallye — 106 Rallye** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-106gti — 106 GTI** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-306s16 — 306 S16** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-206rc — 206 RC** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-208gti — 208 GTi** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-308gti — 308 GTi** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **pg-rczr — RCZ R** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-typea — Type A** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-5hp — 5HP** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-b14 — B14** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-kegresse — Autochenille Kégresse** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **cit-c61928 — C6 (1928)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-rosalie — Rosalie** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-petiterosalie — Petite Rosalie** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-traction — Traction Avant** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-15six — Traction 15-Six** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-tub — TUB** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-2cv — 2 CV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-typeh — Type H** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-2cvfourgonnette — 2 CV Fourgonnette** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ds — DS** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-2cvsahara — 2 CV Sahara** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ami6 — Ami 6** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-dyane — Dyane** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-mehari — Méhari** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ami8 — Ami 8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-sm — SM** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-gs — GS** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-gsbirotor — GS Birotor** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-cx — CX** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ln — LN** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-visa — Visa** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-visa1000pistes — Visa 1000 Pistes** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c25 — C25** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-bx — BX** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-bx4tc — BX 4TC** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c15 — C15** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ax — AX** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-xm — XM** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-zx — ZX** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-zxrr — ZX Rallye-Raid** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-xantia — Xantia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-jumper1 — Jumper I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-jumper2 — Jumper II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-jumpy1 — Jumpy I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-jumpy2 — Jumpy II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-jumpy3 — Jumpy III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-evasion — Evasion** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-saxo — Saxo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-berlingo1 — Berlingo I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-berlingo2 — Berlingo II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-berlingo3 — Berlingo III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-xsara — Xsara** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-xsarawrc — Xsara WRC** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-picasso — Xsara Picasso** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c51 — C5 I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c31 — C3 I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-pluriel — C3 Pluriel** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c8 — C8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c2 — C2** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c41 — C4 I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c4wrc — C4 WRC** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c1 — C1** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c6 — C6** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c4picasso1 — C4 Picasso I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ccrosser — C-Crosser** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c52 — C5 II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-nemo — Nemo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c32 — C3 II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ds3 — DS3** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ds3wrc — DS3 WRC** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-czero — C-Zero** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ds4 — DS4** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ds5 — DS5** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c42 — C4 II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c4picasso2 — C4 Picasso II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-cactus — C4 Cactus** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-celysee — C-Elysée** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-celyseewtcc — C-Elysée WTCC** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c33 — C3 III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c3wrc — C3 WRC** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c3aircross — C3 Aircross** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c5aircross — C5 Aircross** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ami — Ami (2020)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c43 — C4 III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c5x — C5 X** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-c34 — C3 IV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-karin — Karin** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-activa — Activa** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-gt — GT by Citroën** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-survolt — Survolt** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-1919 — 19_19 Concept** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-oli — Oli** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-visagti — Visa GTi** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-cxgti — CX GTi Turbo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-bxgti — BX GTi 16S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-axgti — AX GTI** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-saxovts — Saxo VTS** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-saxokit — Saxo Kit Car** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **cit-ds3racing — DS3 Racing** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **ds-ds7 — DS 7** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **ds-ds3 — DS 3 Crossback** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **ds-ds9 — DS 9** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **ds-ds4 — DS 4 (2021)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **ds-n8 — N°8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **ds-etense — E-Tense** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **ds-fe — E-Tense FE20** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **bug-type13 — Type 13 « Brescia »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type18 — Type 18 « Garros »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type32 — Type 32 « Tank »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type35 — Type 35** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type41 — Type 41 « Royale »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type43 — Type 43** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type51 — Type 51** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type55 — Type 55** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type50 — Type 50** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type59 — Type 59** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type57 — Type 57** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-atlantic — Type 57SC Atlantic** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-57tank — Type 57G « Tank »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type100 — Type 100 (avion)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type101 — Type 101** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-type251 — Type 251** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-eb110 — EB110** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-eb112 — EB 112** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-veyron — Veyron 16.4** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-galibier — 16C Galibier** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-chiron — Chiron** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-ss300 — Chiron Super Sport 300+** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-divo — Divo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-noire — La Voiture Noire** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-centodieci — Centodieci** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-bolide — Bolide** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-mistral — W16 Mistral** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-tourbillon — Tourbillon** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-cugnot — Fardier de Cugnot** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-obeissante — L'Obéissante** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-plevassor — Type A** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-dedion — Vis-à-vis** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-jamaiscontente — La Jamais Contente** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-serpollet — Œuf de Pâques** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **fr-sizaire — Sizaire-Naudin** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-hispanoh6 — H6** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-voisinc25 — C25 Aérodyne** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fr-lorraine — B3-6 Sport** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-amilcar — CGSs** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-salmson — Salmson GP** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-rosengart — LR2** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-tractafeu — Mathis EMY** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-delaged8 — D8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-delage15s8 — 15 S8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fr-delahaye135 — 135** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-delahaye145 — 145** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-delahaye175 — 175** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-talbott150 — T150 C SS « Goutte d'eau »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fr-talbott26 — T26 Grand Sport** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fr-talbott26c — T26 C** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **fr-hotchkiss686 — 686** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fr-gregoire — Grégoire Sport** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-panharddynax — Dyna X** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-panharddynaz — Dyna Z** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-panhardpl17 — PL 17** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-panhard24 — 24 CT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-dbhbr5 — HBR5** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **fr-cdpanhard — CD Panhard** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-simca5 — 5** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-simca8 — 8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-aronde — Aronde** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-vedette — Vedette** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-simca1000 — 1000** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-simcarallye — 1000 Rallye** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-simca1100 — 1100** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-simca1301 — 1301 et 1501** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-simcaabarth — Abarth 1300** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-facelvega — FVS** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **fr-hk500 — HK500** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **fr-facel2 — Facel II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-facellia — Facellia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-gordinit15 — Type 15** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-gordinit24s — Type 24S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **fr-vespa400 — 400** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-velam — Isetta Velam** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fr-matradjet — Djet** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-matra530 — 530** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-bagheera — Bagheera** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-rancho — Rancho** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-murena — Murena** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-ms80 — MS80** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-ms670 — MS670** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-talbotsamba — Samba** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-sunbeamlotus — Sunbeam Lotus** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-horizon — Horizon** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-tagora — Tagora** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-solara — 1307 et 1308** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-ligierjs2 — JS2** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-ligierjs5 — JS5** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-ligierjs11 — JS11** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-rondeau — M379** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-wmp88 — P88** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-prostap01 — AP01** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-courage — C60** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-oreca07 — 07** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-venturi260 — 260 Atlantique** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **fr-venturi400 — 400 GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-fetish — Fétish** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-vbb3 — VBB-3** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fr-hommell — Berlinette** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-pgo — Cévennes** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-macross — Épique GT1** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
-- **fr-ligierjs50 — JS50** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fr-aixam — City** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **fr-microcar — M.Go** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **fr-bellier — Docker** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ren-r4etech — 4 E-Tech** : `couple`, `vmax`, `prod`
+- **ren-clio6 — Clio VI** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`
+- **pg-type3 — Type 3** : `fin`, `couple`, `acc`, `poids`, `boite`, `wiki_en`, `image`, `credit_image`
+- **pg-bebe — Bébé** : `fin`, `couple`, `acc`, `wiki_en`
+- **pg-l76 — L76** : `fin`, `couple`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-201 — 201** : `fin`, `couple`, `acc`, `wiki_en`
+- **pg-301 — 301** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-601 — 601** : `fin`, `couple`, `acc`, `wiki_en`
+- **pg-401 — 401** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-402 — 402** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-402darlmat — 402 Darl'mat** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-302 — 302** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-202 — 202** : `fin`, `couple`, `acc`, `wiki_en`
+- **pg-vlv — VLV** : `fin`, `couple`, `acc`, `moteur`, `boite`, `wiki_en`
+- **pg-203 — 203** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-403 — 403** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-404 — 404** : `fin`, `couple`, `acc`, `wiki_en`
+- **pg-204 — 204** : `fin`, `couple`, `acc`, `wiki_en`
+- **pg-504 — 504** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-504coupe — 504 Coupé et Cabriolet** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-304 — 304** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-104 — 104** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-604 — 604** : `fin`, `couple`, `acc`, `wiki_en`
+- **pg-305 — 305** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-505 — 505** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-205 — 205** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-205gti — 205 GTI** : `fin`, `couple`, `prod`, `wiki_en`
+- **pg-205t16 — 205 Turbo 16** : `fin`, `couple`, `vmax`, `wiki_en`
+- **pg-205rallye — 205 Rallye** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **pg-309 — 309** : `fin`, `couple`, `poids`, `wiki_en`
+- **pg-405 — 405** : `fin`, `couple`, `wiki_en`
+- **pg-405t16 — 405 Turbo 16 Grand Raid** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-605 — 605** : `fin`, `couple`, `wiki_en`
+- **pg-106 — 106** : `fin`, `couple`, `acc`, `wiki_en`
+- **pg-905 — 905** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-306 — 306** : `fin`, `couple`, `acc`, `wiki_en`
+- **pg-306maxi — 306 Maxi** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **pg-806 — 806** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-406 — 406** : `fin`, `couple`, `poids`, `wiki_en`
+- **pg-406coupe — 406 Coupé** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-206 — 206** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **pg-206wrc — 206 WRC** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **pg-607 — 607** : `fin`, `couple`, `vmax`, `poids`, `wiki_en`
+- **pg-307 — 307** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **pg-307wrc — 307 WRC** : `fin`, `vmax`, `acc`, `prod`, `boite`, `wiki_en`
+- **pg-807 — 807** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-407 — 407** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **pg-1007 — 1007** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **pg-107 — 107** : `fin`, `couple`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-207 — 207** : `fin`, `couple`, `vmax`, `wiki_en`
+- **pg-207s2000 — 207 S2000** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **pg-908hdi — 908 HDi FAP** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-4007 — 4007** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-3081 — 308 I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-rcz — RCZ** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **pg-30081 — 3008 I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-50081 — 5008 I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-ion — iOn** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **pg-5081 — 508 I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-908 — 908 (2011)** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-4008 — 4008** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **pg-2081 — 208 I** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **pg-208t16 — 208 T16 Pikes Peak** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **pg-20081 — 2008 I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-3082 — 308 II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-108 — 108** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-2008dkr — 2008 DKR** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-30082 — 3008 II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-50082 — 5008 II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-3008dkr — 3008 DKR** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-5082 — 508 II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-508pse — 508 PSE** : `fin`, `poids`, `prod`, `wiki_en`
+- **pg-2082 — 208 II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-20082 — 2008 II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-9x8 — 9X8** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **pg-3083 — 308 III** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-408 — 408** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`, `image`, `credit_image`
+- **pg-30083 — 3008 III** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `wiki_en`
+- **pg-50083 — 5008 III** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `wiki_en`
+- **pg-d4 — D4** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-404pickup — 404 Pick-up** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-504pickup — 504 Pick-up** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-j7 — J7** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-j9 — J9** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-j5 — J5** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-boxer1 — Boxer I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-boxer2 — Boxer II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-expert1 — Expert I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-expert2 — Expert II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-expert3 — Expert III** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`, `image`, `credit_image`
+- **pg-partner1 — Partner I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-partner2 — Partner II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-rifter — Partner III et Rifter** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-bipper — Bipper** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`, `image`, `credit_image`
+- **pg-quasar — Quasar** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-oxia — Oxia** : `fin`, `couple`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `credit_image`
+- **pg-proxima — Proxima** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **pg-asphalte — Asphalte** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_en`
+- **pg-907 — 907** : `fin`, `couple`, `vmax`, `prod`, `wiki_en`
+- **pg-ex1 — EX1** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-onyx — Onyx** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **pg-quartz — Quartz** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-instinct — Instinct** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **pg-inception — Inception** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **pg-104zs — 104 ZS** : `fin`, `couple`, `poids`, `prod`, `wiki_en`
+- **pg-309gti — 309 GTI 16** : `fin`, `couple`, `poids`, `prod`, `wiki_en`
+- **pg-405mi16 — 405 Mi16** : `fin`, `couple`, `prod`, `wiki_en`
+- **pg-106rallye — 106 Rallye** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **pg-106gti — 106 GTI** : `fin`, `couple`, `prod`, `wiki_en`
+- **pg-306s16 — 306 S16** : `fin`, `couple`, `acc`, `poids`, `prod`, `wiki_en`
+- **pg-206rc — 206 RC** : `fin`, `couple`, `poids`, `prod`, `wiki_en`
+- **pg-208gti — 208 GTi** : `fin`, `couple`, `poids`, `prod`, `wiki_en`
+- **pg-308gti — 308 GTi** : `fin`, `couple`, `poids`, `prod`, `wiki_en`
+- **pg-rczr — RCZ R** : `fin`, `couple`, `prod`, `wiki_en`
+- **cit-typea — Type A** : `fin`, `couple`, `acc`, `wiki_en`
+- **cit-5hp — 5HP** : `fin`, `couple`, `acc`, `wiki_en`
+- **cit-b14 — B14** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **cit-kegresse — Autochenille Kégresse** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **cit-c61928 — C6 (1928)** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **cit-rosalie — Rosalie** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-petiterosalie — Petite Rosalie** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-traction — Traction Avant** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **cit-15six — Traction 15-Six** : `fin`, `couple`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-tub — TUB** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-2cv — 2 CV** : `fin`, `couple`, `acc`, `wiki_en`
+- **cit-typeh — Type H** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **cit-2cvfourgonnette — 2 CV Fourgonnette** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`, `image`, `credit_image`
+- **cit-ds — DS** : `fin`, `couple`, `acc`, `wiki_en`
+- **cit-2cvsahara — 2 CV Sahara** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **cit-ami6 — Ami 6** : `fin`, `couple`, `acc`, `wiki_en`
+- **cit-dyane — Dyane** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **cit-mehari — Méhari** : `fin`, `couple`, `acc`, `wiki_en`
+- **cit-ami8 — Ami 8** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **cit-sm — SM** : `fin`, `couple`, `wiki_en`
+- **cit-gs — GS** : `fin`, `couple`, `acc`, `wiki_en`
+- **cit-gsbirotor — GS Birotor** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **cit-cx — CX** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **cit-ln — LN** : `fin`, `couple`, `vmax`, `prod`, `wiki_en`
+- **cit-visa — Visa** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-visa1000pistes — Visa 1000 Pistes** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **cit-c25 — C25** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-bx — BX** : `fin`, `couple`, `acc`, `wiki_en`
+- **cit-bx4tc — BX 4TC** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **cit-c15 — C15** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **cit-ax — AX** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **cit-xm — XM** : `fin`, `couple`, `acc`, `wiki_en`
+- **cit-zx — ZX** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-zxrr — ZX Rallye-Raid** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **cit-xantia — Xantia** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **cit-jumper1 — Jumper I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`, `image`, `credit_image`
+- **cit-jumper2 — Jumper II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-jumpy1 — Jumpy I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-jumpy2 — Jumpy II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-jumpy3 — Jumpy III** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-evasion — Evasion** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-saxo — Saxo** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **cit-berlingo1 — Berlingo I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-berlingo2 — Berlingo II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-berlingo3 — Berlingo III** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-xsara — Xsara** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-xsarawrc — Xsara WRC** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-picasso — Xsara Picasso** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-c51 — C5 I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c31 — C3 I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-pluriel — C3 Pluriel** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c8 — C8** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c2 — C2** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-c41 — C4 I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c4wrc — C4 WRC** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c1 — C1** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c6 — C6** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **cit-c4picasso1 — C4 Picasso I** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-ccrosser — C-Crosser** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **cit-c52 — C5 II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-nemo — Nemo** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`, `image`, `credit_image`
+- **cit-c32 — C3 II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-ds3 — DS3** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-ds3wrc — DS3 WRC** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-czero — C-Zero** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **cit-ds4 — DS4** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-ds5 — DS5** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-c42 — C4 II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c4picasso2 — C4 Picasso II** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-cactus — C4 Cactus** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-celysee — C-Elysée** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-celyseewtcc — C-Elysée WTCC** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c33 — C3 III** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c3wrc — C3 WRC** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c3aircross — C3 Aircross** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c5aircross — C5 Aircross** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-ami — Ami (2020)** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **cit-c43 — C4 III** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c5x — C5 X** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-c34 — C3 IV** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-karin — Karin** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_en`
+- **cit-activa — Activa** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **cit-gt — GT by Citroën** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-survolt — Survolt** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **cit-1919 — 19_19 Concept** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_en`, `image`, `credit_image`
+- **cit-oli — Oli** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **cit-visagti — Visa GTi** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **cit-cxgti — CX GTi Turbo** : `fin`, `couple`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-bxgti — BX GTi 16S** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **cit-axgti — AX GTI** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **cit-saxovts — Saxo VTS** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **cit-saxokit — Saxo Kit Car** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **cit-ds3racing — DS3 Racing** : `fin`, `couple`, `poids`, `prod`, `wiki_en`
+- **ds-ds7 — DS 7** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **ds-ds3 — DS 3 Crossback** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **ds-ds9 — DS 9** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **ds-ds4 — DS 4 (2021)** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ds-n8 — N°8** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`
+- **ds-etense — E-Tense** : `fin`, `couple`, `poids`, `prod`, `boite`, `wiki_en`
+- **ds-fe — E-Tense FE20** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **bug-type13 — Type 13 « Brescia »** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **bug-type18 — Type 18 « Garros »** : `fin`, `couple`, `acc`, `poids`, `wiki_en`, `image`, `credit_image`
+- **bug-type32 — Type 32 « Tank »** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **bug-type35 — Type 35** : `fin`, `couple`, `acc`, `wiki_en`
+- **bug-type41 — Type 41 « Royale »** : `fin`, `couple`, `acc`, `wiki_en`
+- **bug-type43 — Type 43** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **bug-type51 — Type 51** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **bug-type55 — Type 55** : `fin`, `couple`, `acc`, `poids`, `wiki_en`, `image`, `credit_image`
+- **bug-type50 — Type 50** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **bug-type59 — Type 59** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **bug-type57 — Type 57** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **bug-atlantic — Type 57SC Atlantic** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **bug-57tank — Type 57G « Tank »** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`, `image`, `credit_image`
+- **bug-type101 — Type 101** : `fin`, `couple`, `acc`, `poids`, `wiki_en`
+- **bug-type251 — Type 251** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **bug-eb110 — EB110** : `fin`, `wiki_en`
+- **bug-eb112 — EB 112** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **bug-veyron — Veyron 16.4** : `fin`, `wiki_en`
+- **bug-galibier — 16C Galibier** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **bug-chiron — Chiron** : `fin`, `wiki_en`
+- **bug-ss300 — Chiron Super Sport 300+** : `fin`, `poids`, `wiki_en`
+- **bug-divo — Divo** : `fin`, `wiki_en`
+- **bug-noire — La Voiture Noire** : `fin`, `vmax`, `acc`, `poids`, `wiki_en`
+- **bug-centodieci — Centodieci** : `fin`, `couple`, `poids`, `wiki_en`
+- **bug-bolide — Bolide** : `fin`, `poids`, `wiki_en`
+- **bug-mistral — W16 Mistral** : `fin`, `couple`, `acc`, `wiki_en`
+- **bug-tourbillon — Tourbillon** : `fin`, `couple`, `poids`, `wiki_en`
+- **fr-cugnot — Fardier de Cugnot** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-obeissante — L'Obéissante** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `wiki_en`
+- **fr-plevassor — Type A** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-dedion — Vis-à-vis** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-jamaiscontente — La Jamais Contente** : `fin`, `puissance`, `couple`, `acc`, `prod`, `boite`, `wiki_en`
+- **fr-serpollet — Œuf de Pâques** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `moteur`, `boite`, `image`, `credit_image`
+- **fr-sizaire — Sizaire-Naudin** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-hispanoh6 — H6** : `fin`, `acc`, `prod`, `wiki_en`
+- **fr-voisinc25 — C25 Aérodyne** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fr-lorraine — B3-6 Sport** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **fr-amilcar — CGSs** : `fin`, `couple`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `scoreRarete.vues12m`
+- **fr-salmson — Salmson GP** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-rosengart — LR2** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **fr-tractafeu — Mathis EMY** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
+- **fr-delaged8 — D8** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **fr-delage15s8 — 15 S8** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fr-delahaye135 — 135** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **fr-delahaye145 — 145** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`, `scoreRarete.vues12m`
+- **fr-delahaye175 — 175** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`, `scoreRarete.vues12m`
+- **fr-talbott150 — T150 C SS « Goutte d'eau »** : `fin`, `couple`, `acc`, `poids`, `prod`, `boite`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fr-talbott26 — T26 Grand Sport** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fr-talbott26c — T26 C** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
+- **fr-hotchkiss686 — 686** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fr-gregoire — Grégoire Sport** : `fin`, `couple`, `vmax`, `acc`, `poids`, `boite`, `wiki_en`, `scoreRarete.vues12m`
+- **fr-panharddynax — Dyna X** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **fr-panharddynaz — Dyna Z** : `fin`, `couple`, `acc`, `prod`, `wiki_en`
+- **fr-panhardpl17 — PL 17** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **fr-panhard24 — 24 CT** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **fr-dbhbr5 — HBR5** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
+- **fr-cdpanhard — CD Panhard** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`, `scoreRarete.vues12m`
+- **fr-simca5 — 5** : `fin`, `couple`, `acc`, `poids`, `prod`, `wiki_en`
+- **fr-simca8 — 8** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **fr-aronde — Aronde** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **fr-vedette — Vedette** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **fr-simca1000 — 1000** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **fr-simcarallye — 1000 Rallye** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **fr-simca1100 — 1100** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **fr-simca1301 — 1301 et 1501** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`, `scoreRarete.vues12m`
+- **fr-simcaabarth — Abarth 1300** : `fin`, `acc`, `prod`, `boite`, `scoreRarete.vues12m`
+- **fr-facelvega — FVS** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`
+- **fr-hk500 — HK500** : `fin`, `couple`, `acc`, `poids`, `prod`
+- **fr-facel2 — Facel II** : `fin`, `couple`, `acc`, `wiki_en`
+- **fr-facellia — Facellia** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **fr-gordinit15 — Type 15** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-gordinit24s — Type 24S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`
+- **fr-vespa400 — 400** : `fin`, `couple`, `acc`, `wiki_en`
+- **fr-velam — Isetta Velam** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fr-matradjet — Djet** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **fr-matra530 — 530** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **fr-bagheera — Bagheera** : `fin`, `wiki_en`
+- **fr-rancho — Rancho** : `fin`, `couple`, `vmax`, `acc`, `wiki_en`
+- **fr-murena — Murena** : `fin`, `couple`, `vmax`, `acc`, `poids`, `wiki_en`
+- **fr-ms80 — MS80** : `fin`, `couple`, `vmax`, `acc`, `prod`, `boite`, `wiki_en`
+- **fr-ms670 — MS670** : `fin`, `couple`, `vmax`, `acc`, `prod`, `boite`, `wiki_en`, `scoreRarete.vues12m`
+- **fr-talbotsamba — Samba** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **fr-sunbeamlotus — Sunbeam Lotus** : `fin`, `couple`, `vmax`, `prod`, `wiki_en`
+- **fr-horizon — Horizon** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **fr-tagora — Tagora** : `fin`, `couple`, `acc`, `wiki_en`
+- **fr-solara — 1307 et 1308** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`, `scoreRarete.vues12m`
+- **fr-ligierjs2 — JS2** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_en`
+- **fr-ligierjs5 — JS5** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-ligierjs11 — JS11** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-rondeau — M379** : `fin`, `couple`, `vmax`, `acc`, `prod`, `wiki_en`
+- **fr-wmp88 — P88** : `fin`, `couple`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-prostap01 — AP01** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **fr-courage — C60** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **fr-oreca07 — 07** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **fr-venturi260 — 260 Atlantique** : `fin`, `prod`
+- **fr-venturi400 — 400 GT** : `fin`, `wiki_en`
+- **fr-fetish — Fétish** : `fin`, `couple`, `acc`, `prod`, `boite`, `wiki_en`
+- **fr-vbb3 — VBB-3** : `fin`, `couple`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fr-hommell — Berlinette** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-pgo — Cévennes** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`
+- **fr-macross — Épique GT1** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `image`, `credit_image`, `scoreRarete.vues12m`
+- **fr-ligierjs50 — JS50** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fr-aixam — City** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `boite`, `wiki_en`
+- **fr-microcar — M.Go** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fr-bellier — Docker** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `boite`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-trattori — Trattori** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-350gt — 350 GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-400gt — 400 GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-miura — Miura** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-marzal — Marzal** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-islero — Islero** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-espada — Espada** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-jarama — Jarama** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-jota — Jota** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-urraco — Urraco** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-bravo — Bravo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-countach — Countach** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-silhouette — Silhouette** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-cheetah — Cheetah** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-athon — Athon** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-jalpa — Jalpa** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-lm002 — LM002** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-portofino — Portofino** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-genesis — Genesis** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-diablo — Diablo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-291 — Lambo 291** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-cala — Calà** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-murcielago — Murciélago** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-gallardo — Gallardo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-miuraconcept — Miura Concept** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-reventon — Reventón** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-estoque — Estoque** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-sesto — Sesto Elemento** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-aventador — Aventador** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-veneno — Veneno** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-egoista — Egoista** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-huracan — Huracán** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-asterion — Asterion** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-huracangt3 — Huracán GT3** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-centenario — Centenario** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-terzo — Terzo Millennio** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-urus — Urus** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-sian — Sián** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-essenza — Essenza SCV12** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-countach21 — Countach LPI 800-4** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-revuelto — Revuelto** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-sterrato — Huracán Sterrato** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-lanzador — Lanzador** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-sc63 — SC63** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **lb-temerario — Temerario** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-tipo26 — Tipo 26** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-v4 — V4** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-8ctf — 8CTF** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-4cl — 4CL** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-a6 — A6** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-a6gcs — A6GCS** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-250f — 250F** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-300s — 300S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-450s — 450S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-3500gt — 3500 GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-eldorado — Eldorado** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-birdcage — Tipo 61 Birdcage** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-5000gt — 5000 GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-sebring — Sebring** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-tipo151 — Tipo 151** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-mistral — Mistral** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-qp1 — Quattroporte I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-mexico — Mexico** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-ghibli67 — Ghibli (1967)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-indy — Indy** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-bora — Bora** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-boomerang — Boomerang** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-merak — Merak** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-khamsin — Khamsin** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-kyalami — Kyalami** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-qp3 — Quattroporte III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-biturbo — Biturbo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-shamal — Shamal** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-chubasco — Chubasco** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-barchetta — Barchetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-ghibli92 — Ghibli (1992)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-3200gt — 3200 GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-coupe — Coupé et Spyder** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-kubang — Kubang** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-mc12 — MC12** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-mc12gt1 — MC12 GT1** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-qp5 — Quattroporte V** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-birdcage75 — Birdcage 75th** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-granturismo — GranTurismo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-qp6 — Quattroporte VI** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-ghibli13 — Ghibli (2013)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-alfieri — Alfieri** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-levante — Levante** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-mc20 — MC20** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-grecale — Grecale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-folgore — GranTurismo Folgore** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-mcxtrema — MCXtrema** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-24hp — 24 HP** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-rl — RL** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-p2 — P2** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-6c — 6C** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-8c2300 — 8C 2300** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-p3 — P3 (Tipo B)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-bimotore — Bimotore** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-8c2900 — 8C 2900** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-158 — 158 Alfetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-159 — 159 Alfetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-1900 — 1900** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-matta — 1900 M « Matta »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-disco — Disco Volante** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-bat — BAT 5, 7 et 9** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-romeo — Romeo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-giulietta54 — Giulietta (1954)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-2600 — 2600 Sprint** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-giulia62 — Giulia (1962)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-tz — Giulia TZ** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-sprintgt — Giulia Sprint GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-gta — Giulia Sprint GTA** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-spider — Spider (Duetto)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-33stradale — 33 Stradale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-tipo33 — Tipo 33** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-carabo — Carabo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-montreal — Montreal** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-alfasud — Alfasud** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-alfetta — Alfetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-gtv — Alfetta GT et GTV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-alfa6 — Alfa 6** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-179 — 179** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-33 — 33** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-arna — Arna** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-75 — 75** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-164 — 164** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-sz — SZ** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-155 — 155** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-155dtm — 155 V6 TI** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-145 — 145 et 146** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-gtv916 — GTV et Spider (1995)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-nuvola — Nuvola** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-156 — 156** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-166 — 166** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-147 — 147** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-gt — GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-brera — Brera** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-159b — 159** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-8c — 8C Competizione** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-mito — MiTo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-giulietta10 — Giulietta (2010)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-4c — 4C** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-giulia15 — Giulia (2015)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-stelvio — Stelvio** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-c42 — C42** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-tonale — Tonale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-33s23 — 33 Stradale (2023)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-junior — Junior** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-3hp — 3½ HP** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-s76 — S76 « La Bête de Turin »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-501 — 501** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-mefisto — Mefistofele** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-805 — 805** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-509 — 509** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-balilla — 508 Balilla** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-topolino — 500 Topolino** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-1100 — 1100** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-1400 — 1400** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-campagnola — Campagnola** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-615 — 615** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-8v — 8V** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-turbina — Turbina** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-600 — 600** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-600multipla — 600 Multipla** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-500 — Nuova 500** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-850 — 850** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-124 — 124** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-124spider — 124 Sport Spider** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-dino — Dino** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-125 — 125** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-238 — 238** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-128 — 128** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-130 — 130** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-127 — 127** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-126 — 126** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-124abarth — 124 Abarth Rally** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-x19 — X1/9** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-131 — 131** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-campagnola74 — Nuova Campagnola** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-131abarth — 131 Abarth Rally** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-fiorino1 — Fiorino I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-ritmo — Ritmo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-panda — Panda (1980)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-ducato1 — Ducato I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-uno — Uno** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-panda4x4 — Panda 4x4** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-croma — Croma** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-tipo88 — Tipo (1988)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-fiorino2 — Fiorino II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-cinquecento — Cinquecento** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-punto1 — Punto I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-coupe — Coupé** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-ducato2 — Ducato II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-ulysse — Ulysse** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-barchetta — Barchetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-bravo — Bravo et Brava** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-scudo1 — Scudo I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-strada — Strada** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-multipla98 — Multipla (1998)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-seicento — Seicento** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-ecobasic — Ecobasic** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-doblo1 — Doblò I** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-stilo — Stilo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-panda2 — Panda (2003)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-trepiuno — Trepiùno** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-grandepunto — Grande Punto** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-ducato3 — Ducato III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-500b — 500 (2007)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-fiorino3 — Fiorino III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-scudo2 — Scudo II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-doblo2 — Doblò II** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-panda3 — Panda (2011)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-500l — 500L** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-500x — 500X** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-tipo15 — Tipo (2015)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-124s16 — 124 Spider (2016)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-centoventi — Centoventi** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-500e — 500e** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-600b — 600 (2023)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fi-grandepanda — Grande Panda** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-alpha — Alpha** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-theta — Theta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-lambda — Lambda** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-dilambda — Dilambda** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-astura — Astura** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-augusta — Augusta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-aprilia — Aprilia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-ardea — Ardea** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-aurelia — Aurelia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-b20 — Aurelia B20 GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-d24 — D24** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-appia — Appia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-b24 — Aurelia B24 Spider** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-d50 — D50** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-flaminia — Flaminia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-flavia — Flavia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-fulvia — Fulvia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-fulviacoupe — Fulvia Coupé HF** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-stratoszero — Stratos Zero** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-beta — Beta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-stratos — Stratos HF** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-montecarlo — Beta Montecarlo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-gamma — Gamma** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-sibilo — Sibilo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-megagamma — Megagamma** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-delta1 — Delta (1979)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-lc1 — LC1** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-037 — Rally 037** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-lc2 — LC2** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-thema — Thema** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-y10 — Y10** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-s4 — Delta S4** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-ecv — ECV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-integrale — Delta HF Integrale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-dedra — Dedra** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-hyena — Hyena** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-kappa — Kappa** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-y — Y** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-lybra — Lybra** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-thesis — Thesis** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-phedra — Phedra** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-ypsilon03 — Ypsilon (2003)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-musa — Musa** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-delta08 — Delta (2008)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **la-newstratos — New Stratos** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-ypsilon11 — Ypsilon (2011)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-purazero — Pu+Ra Zero** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-ypsilon24 — Ypsilon (2024)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-itala — 35/45 HP (Pékin-Paris)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-isotta8 — Tipo 8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-815 — 815** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-d46 — D46** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-cisitalia202 — 202** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-ape — Ape** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-oscamt4 — MT4** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-750zagato — 750 Zagato** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-208s — 208 S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-isetta — Isetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-bianchina — Bianchina** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-abarth1000 — 1000 Bialbero** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-950spider — 950 Spider** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-ir300 — Rivolta IR 300** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-ats2500 — 2500 GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-595 — 595 et 695** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-vallelunga — Vallelunga** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-primula — Primula** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-bizzarrini — 5300 GT Strada** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-grifo — Grifo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-innocentimini — Mini** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-mangusta — Mangusta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-a112 — A112** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-modulo — Modulo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-505 — 505** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-pantera — Pantera** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-daily — Daily** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-aztec — Aztec** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-guara — Guarà** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-zonda — Zonda** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-ps01 — PS01** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-covini — C6W** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-abarth500 — 500 (2008)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-huayra — Huayra** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-dw12 — DW12** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-evantra — Evantra** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-zerouno — Zerouno** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-dallara — Stradale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-battista — Battista** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-p72 — P72** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-evo37 — EVO37** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-utopia — Utopia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-abarth600e — 600e** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
 
 ## Photos à vérifier
 
 Photos prises sur l'article général du modèle : elles peuvent montrer une autre version ou génération. Pour imposer une photo, remplir la colonne image_commons du fichier source.
 
 - **missionr — Mission R** : https://commons.wikimedia.org/wiki/File:Porsche_Mission_R_(10).jpg
-- **ren-typea — Type A** : https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2013_-_Renault_voiturette_type_A_version_course_-_1898_-_104.jpg
-- **ren-typeag — Type AG « Taxi de la Marne »** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2018_-_Renault_Classic_02.jpg
-- **ren-40cv — 40 CV** : https://commons.wikimedia.org/wiki/File:1922_Renault_40CV_(19339752928).jpg
 - **ren-nn — NN** : https://commons.wikimedia.org/wiki/File:Renault_NN_(1925)_-_Muzeum_w_Nieborowie.jpg
 - **ren-nervasport — Nervasport** : https://commons.wikimedia.org/wiki/File:Renault_Nervasport_(52687383100).jpg
-- **ren-juvaquatre — Juvaquatre** : https://commons.wikimedia.org/wiki/File:Renault_Juvaquatre_commerciale.jpg
 - **ren-4cv — 4CV** : https://commons.wikimedia.org/wiki/File:Renault-4CV-1.jpg
-- **ren-colorale — Colorale** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2018_-_Renault_Colorale_Pick_Up_-_1952_-_001.jpg
-- **ren-fregate — Frégate** : https://commons.wikimedia.org/wiki/File:Renault_Fr%C3%A9gate_2.jpg
-- **ren-dauphine — Dauphine** : https://commons.wikimedia.org/wiki/File:1958_Renault_Dauphine.jpg
-- **ren-floride — Floride / Caravelle** : https://commons.wikimedia.org/wiki/File:Renault_Caravelle_IMG_3151.jpg
-- **ren-estafette — Estafette** : https://commons.wikimedia.org/wiki/File:1969_Renault_Estafette_1000_1.3.jpg
-- **ren-r4 — 4L** : https://commons.wikimedia.org/wiki/File:Renault_4L_(32351275657).jpg
-- **ren-r8 — 8** : https://commons.wikimedia.org/wiki/File:1971_Renault_8_(6686369985).jpg
-- **ren-r10 — 10** : https://commons.wikimedia.org/wiki/File:1969_Renault_10_sedan_(2015-11-11)_01.jpg
-- **ren-r16 — 16** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2015_-_Renault_16_TA_-_1970_-_004.jpg
-- **ren-r6 — 6** : https://commons.wikimedia.org/wiki/File:Renault_6_GTL_-_2025_-_Madrid_01.jpg
-- **ren-r12 — 12** : https://commons.wikimedia.org/wiki/File:1973_Renault_12_TS_(9722783768).jpg
-- **ren-r12gordini — 12 Gordini** : https://commons.wikimedia.org/wiki/File:R12_Gordini_2009-05-21.jpg
-- **ren-r15r17 — 15 / 17** : https://commons.wikimedia.org/wiki/File:1973_Renault_15.jpg
-- **ren-r5 — 5** : https://commons.wikimedia.org/wiki/File:1973_Renault_5_950_(6023543268).jpg
 - **ren-r20 — 20** : https://commons.wikimedia.org/wiki/File:Renault_20.jpg
 - **ren-r30 — 30** : https://commons.wikimedia.org/wiki/File:Renault_30_(39209474302).jpg
-- **ren-r14 — 14** : https://commons.wikimedia.org/wiki/File:Renault_14_GTL_1980_-_Spain._Lateral.jpg
-- **ren-r5alpine — 5 Alpine** : https://commons.wikimedia.org/wiki/File:2015_Rally_Bohemia_Historic_-_Rand%C3%BDsek.jpg
 - **ren-rs01 — RS01** : https://commons.wikimedia.org/wiki/File:Renault_RS01_Donington_Arnoux_2007.jpg
-- **ren-r18 — 18** : https://commons.wikimedia.org/wiki/File:Renault_18_(vert)_en_Espagne.jpg
 - **ren-fuego — Fuego** : https://commons.wikimedia.org/wiki/File:1984_Renault_Fuego_2.2_Litre,_front_right.jpg
 - **ren-master1 — Master I** : https://commons.wikimedia.org/wiki/File:Renault_Master_(51117930383).jpg
 - **ren-r5turbo — 5 Turbo** : https://commons.wikimedia.org/wiki/File:1981_Renault_5_Turbo_1.jpg
 - **ren-r11 — 11** : https://commons.wikimedia.org/wiki/File:Renault_9_1981-2_TL_1.4_Phase_1_(10444505973).jpg
-- **ren-r9 — 9** : https://commons.wikimedia.org/wiki/File:R9_-_34AV.jpg
-- **ren-re30 — RE30** : https://commons.wikimedia.org/wiki/File:Grand_Prix_van_Nederland_op_circuit_van_Zandvoort_nr._2_Rene_Arnoux_voorop_in,_Bestanddeelnr_253-8579.jpg
-- **ren-r20dakar — 20 Turbo 4x4 Dakar** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2016_-_Renault_20_Turbo_4X4_Paris-Dakar_-_1982_-_001.jpg
-- **ren-espace1 — Espace I** : https://commons.wikimedia.org/wiki/File:Renault_Espace_2000_TSE_-_1987_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg
 - **ren-r25 — 25** : https://commons.wikimedia.org/wiki/File:1989_Renault_25_GTX_sedan_(28206494683).jpg
 - **ren-super5 — Super 5** : https://commons.wikimedia.org/wiki/File:1990_Renault_5_1.4_Auto_(9743019740).jpg
-- **ren-maxi5turbo — Maxi 5 Turbo** : https://commons.wikimedia.org/wiki/File:1985_Renault_5_Maxi_Turbo_HSH_Collection.jpg
 - **ren-r5gtturbo — 5 GT Turbo** : https://commons.wikimedia.org/wiki/File:Renault_5_GT_Turbo_(13168943335).jpg
 - **ren-r21 — 21** : https://commons.wikimedia.org/wiki/File:Lanzarote_Aeronautical_Museum_2022_007.jpg
 - **ren-r19 — 19** : https://commons.wikimedia.org/wiki/File:Auto_Renault_19_Kaliningrad_Mussorgskogo_street_%D0%9D527%D0%9E%D0%9539_2021-08_538.jpg
-- **ren-clio1 — Clio I** : https://commons.wikimedia.org/wiki/File:Clio_fase_1.jpg
 - **ren-espace2 — Espace II** : https://commons.wikimedia.org/wiki/File:Renault_Espace_(49787605321).jpg
 - **ren-twingo1 — Twingo I** : https://commons.wikimedia.org/wiki/File:Aubigny-au-Bac_-_Twingo_I_de_couleur_orange_tropic_(01).JPG
-- **ren-laguna1 — Laguna I** : https://commons.wikimedia.org/wiki/File:Renault_Laguna_I_2.2dT.jpg
-- **ren-espacef1 — Espace F1** : https://commons.wikimedia.org/wiki/File:1995_Renault_Espace_F1_Matra.jpg
 - **ren-spider — Spider** : https://commons.wikimedia.org/wiki/File:1997_Renault_Sport_Spider_7.jpg
 - **ren-espace3 — Espace III** : https://commons.wikimedia.org/wiki/File:Renault_Espace_III_en_Valencia.jpg
-- **ren-scenic1 — Scénic I** : https://commons.wikimedia.org/wiki/File:Renault_Sc%C3%A9nic_I_Phase_II.jpg
 - **ren-kangoo1 — Kangoo I** : https://commons.wikimedia.org/wiki/File:2006_Renault_Kangoo_Expression_dCi_-_1461cc_1.5_(86PS)_Diesel_-_Jaune_Citron_-_11-2023,_Front.jpg
 - **ren-clio2 — Clio II** : https://commons.wikimedia.org/wiki/File:Renault_Clio_dCi.jpg
 - **ren-clio2rs — Clio RS II** : https://commons.wikimedia.org/wiki/File:2001_Renault_Sport_Clio_(X65)_3-door_hatchback_(2015-07-24)_01.jpg
-- **ren-clioV6 — Clio V6** : https://commons.wikimedia.org/wiki/File:2003_Renault_Clio_V6_(7157885442).jpg
 - **ren-avantime — Avantime** : https://commons.wikimedia.org/wiki/File:2003_Renault_Avantime_3.0_V6_Privilege_Auto_-_Flickr_-_kieranwhite599.jpg
-- **ren-laguna2 — Laguna II** : https://commons.wikimedia.org/wiki/File:2005_Renault_Laguna_(X74)_Privilege_LX_hatchback_(2015-06-03)_01.jpg
-- **ren-megane2 — Mégane II** : https://commons.wikimedia.org/wiki/File:Renault-Megane-IMG_1910.jpg
-- **ren-velsatis — Vel Satis** : https://commons.wikimedia.org/wiki/File:Renault_Vel_Satis_3.0_dCi_V6_%E2%80%93_Frontansicht,_5._Mai_2012,_Ratingen.jpg
-- **ren-clios1600 — Clio S1600** : https://commons.wikimedia.org/wiki/File:40._ADAC_Stormarn_Rallye,_Luetjensee_(20250405-TR256906).jpg
-- **ren-meganers2 — Mégane RS II** : https://commons.wikimedia.org/wiki/File:2009_Renault_Megane_RS_R26.R_6.jpg
 - **ren-modus — Modus** : https://commons.wikimedia.org/wiki/File:2005_Renault_Modus_Dynamique_dCi_1.5_Front.jpg
-- **ren-r25f1 — R25** : https://commons.wikimedia.org/wiki/File:Renault_R25_(2005)_Fernando_Alonso.jpg
 - **ren-clio3rs — Clio RS III** : https://commons.wikimedia.org/wiki/File:2011_Renault_Clio_RS_(54134).jpg
-- **ren-r26f1 — R26** : https://commons.wikimedia.org/wiki/File:Fernando_Alonso_2006_Brazil.jpg
 - **ren-laguna3 — Laguna III** : https://commons.wikimedia.org/wiki/File:14-02-04-Parlement-europ%C3%A9en-Strasbourg-RalfR-012.jpg
 - **ren-twingo2 — Twingo II** : https://commons.wikimedia.org/wiki/File:Renault_Twingo_RS_Gordini_Edition_(2013)_(54728784947).jpg
 - **ren-megane3 — Mégane III** : https://commons.wikimedia.org/wiki/File:2011_Renault_M%C3%A9gane_(B32)_Privilege_hatchback_(2015-07-15)_01.jpg
-- **ren-meganer26r — Mégane R26.R** : https://commons.wikimedia.org/wiki/File:M%C3%A9gane_RS_-_Renault_Sport_-_Circuit_Val_de_Vienne_-_15-11-2014_-_Image_Picture_Photography_-_Organisateur_-_Club_AGC86_Vienne_-_www.agc86.fr_(15618353649).jpg
 - **ren-dezir — DeZir** : https://commons.wikimedia.org/wiki/File:DSC_5337_(7285569426).jpg
 - **ren-meganers3 — Mégane RS III** : https://commons.wikimedia.org/wiki/File:2015_Renault_Megane_RS_Trophy_R_(43884).jpg
 - **ren-wind — Wind** : https://commons.wikimedia.org/wiki/File:2010_Renault_Wind_1.6_16V_133_Exception.jpg
@@ -748,22 +1020,281 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **ren-twizy — Twizy** : https://commons.wikimedia.org/wiki/File:00-renault-twizy.JPG
 - **ren-zoe — Zoe** : https://commons.wikimedia.org/wiki/File:Renault_-_Zoe_-_Mondial_de_l%27Automobile_de_Paris_2012_-_202.jpg
 - **ren-clio4rs — Clio RS IV** : https://commons.wikimedia.org/wiki/File:Clio_RS_(8094058215).jpg
-- **ren-twingo3 — Twingo III** : https://commons.wikimedia.org/wiki/File:Renault_Twingo_(23033444306).jpg
 - **ren-espace5 — Espace V** : https://commons.wikimedia.org/wiki/File:2022-07-08_-_TDF_-_Belonchamp_-_254.jpg
 - **ren-kadjar — Kadjar** : https://commons.wikimedia.org/wiki/File:RENAULT_KADJAR_China_(2).jpg
 - **ren-talisman — Talisman** : https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2016_-_Renault_Talisman_-_001.jpg
 - **ren-trezor — Trezor** : https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2017_-_Renault_TreZor_-_010.jpg
-- **ren-meganers4 — Mégane RS IV** : https://commons.wikimedia.org/wiki/File:2018_Renault_M%C3%A9gane_R.S._(1).jpg
 - **ren-captur2 — Captur II** : https://commons.wikimedia.org/wiki/File:2020_Renault_Captur_S_Edition_Front_(1).jpg
-- **ren-clio5 — Clio V** : https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_Front.jpg
-- **ren-meganetrophyr — Mégane RS Trophy-R** : https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_IV_RS_Trophy-R_-_R%C3%A9trosport_2025.jpg
 - **ren-austral — Austral** : https://commons.wikimedia.org/wiki/File:2025_Renault_Austral_01.jpg
 - **ren-meganeetech — Mégane E-Tech** : https://commons.wikimedia.org/wiki/File:IAA_Summit_2025,_Munich_(20250908-P1049661).jpg
-- **ren-espace6 — Espace VI** : https://commons.wikimedia.org/wiki/File:Renault_Espace_VI_Auto_Zuerich_2023_1X7A0947.jpg
 - **ren-rafale — Rafale** : https://commons.wikimedia.org/wiki/File:2024_Renault_Rafale_Techno_esprit_Alpine_HEV_-_1199cc_1.2_(200PS)_Petrol_Hybrid_-_Flame_Red_-_07-2024,_Front.jpg
 - **ren-scenicetech — Scénic E-Tech** : https://commons.wikimedia.org/wiki/File:Renault_Sc%C3%A9nic_E-Tech_Electric_220_Long_Range_Techno_%E2%80%93_f_30062024.jpg
 - **ren-r4etech — 4 E-Tech** : https://commons.wikimedia.org/wiki/File:Renault_4_E-Tech_Electric_IMG_3530.jpg
 - **ren-clio6 — Clio VI** : https://commons.wikimedia.org/wiki/File:Renault_Clio_VI_Auto_Zuerich_2025_DSC_3201.jpg
+- **pg-bebe — Bébé** : https://commons.wikimedia.org/wiki/File:20250318_Museum_of_Special_Purpose_Garage_03.jpg
+- **pg-l76 — L76** : https://commons.wikimedia.org/wiki/File:Jules_Goux_in_his_Peugeot_at_the_1912_French_Grand_Prix_at_Dieppe_(4).jpg
+- **pg-201 — 201** : https://commons.wikimedia.org/wiki/File:Peugeot_201_Saloon_(1930)_Classic-Gala_2022_1X7A0267.jpg
+- **pg-301 — 301** : https://commons.wikimedia.org/wiki/File:Moscow,_Peugeot_301,_Feb_2026_01.jpg
+- **pg-601 — 601** : https://commons.wikimedia.org/wiki/File:Black_and_Blue_Peugeot_601.jpg
+- **pg-401 — 401** : https://commons.wikimedia.org/wiki/File:1935_Peugeot_401_D_Coach_Coup%C3%A9_by_Meulemeester.jpg
+- **pg-402 — 402** : https://commons.wikimedia.org/wiki/File:1940_Peugeot_402B_Limousine_%C3%A0_Gazog%C3%A8ne_photo_1.JPG
+- **pg-402darlmat — 402 Darl'mat** : https://commons.wikimedia.org/wiki/File:Stahls_Automotive_Collection_December_2021_095_(1938_Peugeot_402_Darl%27mat_Special_Sport_Roadster).jpg
+- **pg-302 — 302** : https://commons.wikimedia.org/wiki/File:3_Pourtout_designs_from_the_late_1930s-_Bentley_4_1-4_litre_Embiricos,_Peugeot_302-402_Darl%27Mat_coupe_%26_Delage_D8-120S_Aero_Coupe_(11732908674).jpg
+- **pg-202 — 202** : https://commons.wikimedia.org/wiki/File:Ch%C3%A2telais_-_La_Petite_Cou%C3%A8re_241.jpg
+- **pg-vlv — VLV** : https://commons.wikimedia.org/wiki/File:2018-12-28_11-56-58_ILCE-6500_DSC09217_(31563199797).jpg
+- **pg-203 — 203** : https://commons.wikimedia.org/wiki/File:Peugeot_203_1954_-_Circuit_de_Dijon_Prenois_05.jpg
+- **pg-403 — 403** : https://commons.wikimedia.org/wiki/File:Peugeot_403_Break_1961-ben,_Sz%C3%A9p_utca,_Budapest._-_Fortepan_104365.jpg
+- **pg-404 — 404** : https://commons.wikimedia.org/wiki/File:Peugeot_404_Champs.jpg
+- **pg-204 — 204** : https://commons.wikimedia.org/wiki/File:Peugeot_204_Break.jpg
+- **pg-504 — 504** : https://commons.wikimedia.org/wiki/File:ProCar_2000_2024_Gran_Premio_Coronaci%C3%B3n_-_16.jpg
+- **pg-504coupe — 504 Coupé et Cabriolet** : https://commons.wikimedia.org/wiki/File:Peugeot_504_-_Flickr_-_Joost_J._Bakker_IJmuiden_(2).jpg
+- **pg-304 — 304** : https://commons.wikimedia.org/wiki/File:1972-79_Peugeot_304_SL_saloon_(10409222205).jpg
+- **pg-104 — 104** : https://commons.wikimedia.org/wiki/File:1972_Peugeot_104.jpg
+- **pg-604 — 604** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2011_-_Peugeot_604_GRDT_Limousine_Heuliez_-_1982_-_003.jpg
+- **pg-305 — 305** : https://commons.wikimedia.org/wiki/File:Peugeot_305_GRD_estate_(10823279333).jpg
+- **pg-505 — 505** : https://commons.wikimedia.org/wiki/File:TC2000_Platense_2026_Fecha_9,_La_Plata_-_21.jpg
+- **pg-205 — 205** : https://commons.wikimedia.org/wiki/File:Peugeot_205_front_20080121.jpg
+- **pg-205gti — 205 GTI** : https://commons.wikimedia.org/wiki/File:1984-1993_Peugeot_205_GTI_(31488915491).jpg
+- **pg-205t16 — 205 Turbo 16** : https://commons.wikimedia.org/wiki/File:Peugeot_Talbot_Sport_205_T16_(28504430670).jpg
+- **pg-205rallye — 205 Rallye** : https://commons.wikimedia.org/wiki/File:Peugeot_205_Rallye_-_VHC_-_ES5_-_Rallye_de_l%27Ard%C3%A8che_2024.jpg
+- **pg-309 — 309** : https://commons.wikimedia.org/wiki/File:Peugeot309_17D.jpg
+- **pg-605 — 605** : https://commons.wikimedia.org/wiki/File:Peugeot_605_(4615748348).jpg
+- **pg-306maxi — 306 Maxi** : https://commons.wikimedia.org/wiki/File:2014_Rally_Bohemia_Legend_-_Peugeot_306_S16_Maxi.jpg
+- **pg-806 — 806** : https://commons.wikimedia.org/wiki/File:2001_Peugeot_806,_Nusa_Dua.jpg
+- **pg-406 — 406** : https://commons.wikimedia.org/wiki/File:406_TCT_1.JPG
+- **pg-406coupe — 406 Coupé** : https://commons.wikimedia.org/wiki/File:Peugeot_coup%C3%A9_406_gris_Hades_2002.jpg
+- **pg-206wrc — 206 WRC** : https://commons.wikimedia.org/wiki/File:Rallye_Cardabelles.jpg
+- **pg-607 — 607** : https://commons.wikimedia.org/wiki/File:Peugeot_607_(46907617195).jpg
+- **pg-307 — 307** : https://commons.wikimedia.org/wiki/File:2002_Peugeot_307_Rapier_16V_1.6_Front.jpg
+- **pg-407 — 407** : https://commons.wikimedia.org/wiki/File:BONGO_TAKSO_Peugeot_407.jpg
+- **pg-107 — 107** : https://commons.wikimedia.org/wiki/File:Toyota_Aygo_front.JPG
+- **pg-30081 — 3008 I** : https://commons.wikimedia.org/wiki/File:Peugeot_3008_Hybrid_136_(2024)_(54718677245).jpg
+- **pg-50081 — 5008 I** : https://commons.wikimedia.org/wiki/File:Peugeot_5008_I_(Bleu_Philae)_in_Yogyakarta,_Indonesia_01.jpg
+- **pg-ion — iOn** : https://commons.wikimedia.org/wiki/File:2010_Mitsubishi_i-MiEV_(GA_MY10)_hatchback,_Positive_Charge,_using_ChargePoint_station,_1_David_Street,_Brunswick,_Victoria_(2015-07-15)_01.jpg
+- **pg-5081 — 508 I** : https://commons.wikimedia.org/wiki/File:Peugeot_508_facelift_China_2015-04-10.jpg
+- **pg-908 — 908 (2011)** : https://commons.wikimedia.org/wiki/File:2011_Peugeot_908_Donington_Park_2023_01b.jpg
+- **pg-4008 — 4008** : https://commons.wikimedia.org/wiki/File:2014_Peugeot_4008_(MY14)_Active_wagon_(2015-11-11)_01.jpg
+- **pg-2081 — 208 I** : https://commons.wikimedia.org/wiki/File:2012_Peugeot_208_(A9_MY12)_Allure_5-door_hatchback_(2015-06-27).jpg
+- **pg-208t16 — 208 T16 Pikes Peak** : https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2014_-_Peugeot_208_T16_Pikes_Peak_-_001.jpg
+- **pg-20081 — 2008 I** : https://commons.wikimedia.org/wiki/File:Peugeot_2008_-_prz%C3%B3d_(MSP15).JPG
+- **pg-3082 — 308 II** : https://commons.wikimedia.org/wiki/File:2020_-_Peugeot_308_II_(B)_-_04.jpg
+- **pg-108 — 108** : https://commons.wikimedia.org/wiki/File:2017_Peugeot_108_Allure_TOP_1.2_Front.jpg
+- **pg-2008dkr — 2008 DKR** : https://commons.wikimedia.org/wiki/File:Peugeot_2008_DKR_(51972647637).jpg
+- **pg-30082 — 3008 II** : https://commons.wikimedia.org/wiki/File:2019_Peugeot_3008_1.6_THP_Allure_Plus_(6).jpg
+- **pg-50082 — 5008 II** : https://commons.wikimedia.org/wiki/File:2019_Peugeot_5008_1.6_THP_Allure_Plus_(1).jpg
+- **pg-3008dkr — 3008 DKR** : https://commons.wikimedia.org/wiki/File:Peugeot_3008_DKR_Dakar_2019.jpg
+- **pg-5082 — 508 II** : https://commons.wikimedia.org/wiki/File:2019_Peugeot_508_First_Edition_Front.jpg
+- **pg-508pse — 508 PSE** : https://commons.wikimedia.org/wiki/File:2020_Peugeot_508_GT_Hybrid.jpg
+- **pg-2082 — 208 II** : https://commons.wikimedia.org/wiki/File:2020_Peugeot_208_GT_Line_Front.jpg
+- **pg-20082 — 2008 II** : https://commons.wikimedia.org/wiki/File:2019_Peugeot_2008_Front.jpg
+- **pg-9x8 — 9X8** : https://commons.wikimedia.org/wiki/File:2023_24_Hours_of_Le_Mans_(53272110039).jpg
+- **pg-3083 — 308 III** : https://commons.wikimedia.org/wiki/File:2022_-_Peugeot_308_III_(C)_-_196.jpg
+- **pg-30083 — 3008 III** : https://commons.wikimedia.org/wiki/File:Peugeot_3008,_BAS_24,_Brussels_(P1170251-RR).jpg
+- **pg-50083 — 5008 III** : https://commons.wikimedia.org/wiki/File:Peugeot_5008_en_Visby.jpg
+- **pg-d4 — D4** : https://commons.wikimedia.org/wiki/File:1950_Peugeot_D3A_photo_1.JPG
+- **pg-404pickup — 404 Pick-up** : https://commons.wikimedia.org/wiki/File:Peugeot_404_Camionette_B%C3%A0ch%C3%A9e_photo_1.JPG
+- **pg-504pickup — 504 Pick-up** : https://commons.wikimedia.org/wiki/File:ProCar_2000,_Gran_Premio_FAD_Medical_2023_(13).jpg
+- **pg-j7 — J7** : https://commons.wikimedia.org/wiki/File:1965-1980_Peugeot_J7.JPG
+- **pg-j9 — J9** : https://commons.wikimedia.org/wiki/File:Peugeot_J7_01.jpg
+- **pg-j5 — J5** : https://commons.wikimedia.org/wiki/File:Fiat_Ducato_Turbo_D_front.JPG
+- **pg-boxer1 — Boxer I** : https://commons.wikimedia.org/wiki/File:Fiat_Ducato_(48556239862).jpg
+- **pg-boxer2 — Boxer II** : https://commons.wikimedia.org/wiki/File:Fiat_Ducato_III_n%C2%B0512_(v%C3%A9hicule_atelier)_-_CarPostal_Interurbain_(Agde).jpg
+- **pg-expert1 — Expert I** : https://commons.wikimedia.org/wiki/File:Ni%C3%A8vre-bagnole_%C3%A0_sarl_Bonnot-1.jpg
+- **pg-expert2 — Expert II** : https://commons.wikimedia.org/wiki/File:Peugeot_Expert_2,0_HDI_en_Visby.jpg
+- **pg-partner1 — Partner I** : https://commons.wikimedia.org/wiki/File:1999_Citro%C3%ABn_Berlingo_(M59)_van_(2015-07-03).jpg
+- **pg-partner2 — Partner II** : https://commons.wikimedia.org/wiki/File:Peugeot_Partner_Tepee_(II)_%E2%80%93_Frontansicht,_17._September_2011,_Hilden.jpg
+- **pg-rifter — Partner III et Rifter** : https://commons.wikimedia.org/wiki/File:2020_Peugeot_Rifter_GT_Line_Long_BlueHDi_1.5.jpg
+- **pg-quasar — Quasar** : https://commons.wikimedia.org/wiki/File:1984_Peugeot_Quasar_photo_7.JPG
+- **pg-oxia — Oxia** : https://commons.wikimedia.org/wiki/File:Peugeot_Oxia.jpg
+- **pg-asphalte — Asphalte** : https://commons.wikimedia.org/wiki/File:1996_Peugeot_Asphalte,_1587cc_200kmh_photo_4.JPG
+- **pg-907 — 907** : https://commons.wikimedia.org/wiki/File:Peugeot_907_UnterdenLinden.JPG
+- **pg-ex1 — EX1** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2018_-_Peugeot_EX1_-_001.jpg
+- **pg-onyx — Onyx** : https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2014_-_Peugeot_Onyx_-_003.jpg
+- **pg-quartz — Quartz** : https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Peugeot_Quartz_-_003.jpg
+- **pg-instinct — Instinct** : https://commons.wikimedia.org/wiki/File:Peugeot_Instinct_Concept_-_2017_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg
+- **pg-104zs — 104 ZS** : https://commons.wikimedia.org/wiki/File:2014_Rally_Bohemia_Legend_-_Peugeot_104_ZS.jpg
+- **pg-309gti — 309 GTI 16** : https://commons.wikimedia.org/wiki/File:1989_Peugeot_309_(Helsinki,_Finland)_(1).jpg
+- **pg-405mi16 — 405 Mi16** : https://commons.wikimedia.org/wiki/File:1991_Peugeot_405_Mi16_V_(12441575305).jpg
+- **pg-106rallye — 106 Rallye** : https://commons.wikimedia.org/wiki/File:106_RALLYE_S2.jpg
+- **pg-106gti — 106 GTI** : https://commons.wikimedia.org/wiki/File:Peugeot_106_-_Circuit_Val_de_Vienne_-_15-11-2014_-_Image_Picture_Photography_-_Organisateur_-_Club_AGC86_Vienne_-_www.agc86.fr_(15802198255).jpg
+- **pg-306s16 — 306 S16** : https://commons.wikimedia.org/wiki/File:Peugeot_306_Break_front_20071026.jpg
+- **pg-206rc — 206 RC** : https://commons.wikimedia.org/wiki/File:2000_Peugeot_206_LX_1.4_Front.jpg
+- **pg-208gti — 208 GTi** : https://commons.wikimedia.org/wiki/File:Peugeot_208_GTi,_Auto_2025,_Zurich_(20251029-P1073704).jpg
+- **pg-308gti — 308 GTi** : https://commons.wikimedia.org/wiki/File:Peugeot_308_GTI.jpg
+- **pg-rczr — RCZ R** : https://commons.wikimedia.org/wiki/File:RCZR_(8093766672).jpg
+- **cit-typea — Type A** : https://commons.wikimedia.org/wiki/File:Ch%C3%A2telais_-_La_Petite_Cou%C3%A8re_204.jpg
+- **cit-5hp — 5HP** : https://commons.wikimedia.org/wiki/File:1923_Citro%C3%ABn_Type_C_5HP.jpg
+- **cit-b14 — B14** : https://commons.wikimedia.org/wiki/File:Carrosserie_Lemaitre,_cabriolet_Citro%C3%ABn_10_CV_4_cyl._(salon_de_l%27auto_1927_%C3%A0_l%27int%C3%A9rieur_du_Grand_Palais)_-_btv1b531901102.jpg
+- **cit-c61928 — C6 (1928)** : https://commons.wikimedia.org/wiki/File:Mondial_de_l%27Automobile_2012,_Paris_-_France_(8666467170).jpg
+- **cit-rosalie — Rosalie** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Rosalie_7UB_-_1935_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg
+- **cit-petiterosalie — Petite Rosalie** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Rosalie_(1).jpg
+- **cit-traction — Traction Avant** : https://commons.wikimedia.org/wiki/File:20231211_108_Dar_Zaghouan.jpg
+- **cit-15six — Traction 15-Six** : https://commons.wikimedia.org/wiki/File:20151108_163828ok.jpg
+- **cit-tub — TUB** : https://commons.wikimedia.org/wiki/File:Citroen_TUB_1941_(8608872897).jpg
+- **cit-2cv — 2 CV** : https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2013_-_Citro%C3%ABn_2CV_A_-_1950_-_002.jpg
+- **cit-typeh — Type H** : https://commons.wikimedia.org/wiki/File:Citroen_HY_(14512786379).jpg
+- **cit-ds — DS** : https://commons.wikimedia.org/wiki/File:1972_Citro%C3%ABn_DS_1EWA604_@_UWA_Car_Park_9,Crawley.jpg
+- **cit-2cvsahara — 2 CV Sahara** : https://commons.wikimedia.org/wiki/File:Back_In_France_(16779093405).jpg
+- **cit-ami6 — Ami 6** : https://commons.wikimedia.org/wiki/File:Ami6_(52897082567).jpg
+- **cit-dyane — Dyane** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Dyane_6._(1977).jpg
+- **cit-mehari — Méhari** : https://commons.wikimedia.org/wiki/File:1987_Citroen_Mehari_600cc_Front.jpg
+- **cit-ami8 — Ami 8** : https://commons.wikimedia.org/wiki/File:Citroen_AMI_6.jpg
+- **cit-sm — SM** : https://commons.wikimedia.org/wiki/File:1970_Citroen_SM.jpg
+- **cit-gs — GS** : https://commons.wikimedia.org/wiki/File:50_ans_de_la_GS.jpg
+- **cit-gsbirotor — GS Birotor** : https://commons.wikimedia.org/wiki/File:1974_Citroen_GS_Birotor.jpg
+- **cit-cx — CX** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_CX_2500D_20131222_874.jpeg
+- **cit-ln — LN** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_LN_Bleu_Myosotis.jpg
+- **cit-visa — Visa** : https://commons.wikimedia.org/wiki/File:1984_Citroen_Visa_11_RE_(40180467512).jpg
+- **cit-visa1000pistes — Visa 1000 Pistes** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2017_-_Citro%C3%ABn_Visa_1000_pistes_-_1984_-_001.jpg
+- **cit-c25 — C25** : https://commons.wikimedia.org/wiki/File:Fiat_Ducato_Turbo_D_front.JPG
+- **cit-bx — BX** : https://commons.wikimedia.org/wiki/File:1989_Citroen_BX_14E_Leader_1.4_Front.jpg
+- **cit-bx4tc — BX 4TC** : https://commons.wikimedia.org/wiki/File:Citroen_BX_4TC_BS_J26.jpg
+- **cit-c15 — C15** : https://commons.wikimedia.org/wiki/File:1995_LWB_Citroen_C15D.jpg
+- **cit-ax — AX** : https://commons.wikimedia.org/wiki/File:1990_Citroen_AX_11_TE_(8074031770).jpg
+- **cit-xm — XM** : https://commons.wikimedia.org/wiki/File:20171210_Retro_Classics_Bavaria_D5C_0731-Bearbeitet.jpg
+- **cit-zx — ZX** : https://commons.wikimedia.org/wiki/File:Citroen_ZX_(31787518467).jpg
+- **cit-zxrr — ZX Rallye-Raid** : https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2014_-_Citro%C3%ABn_ZX_Rallye-Raid_%C3%A9quip%C3%A9e_usine_-_1994_-_001.jpg
+- **cit-xantia — Xantia** : https://commons.wikimedia.org/wiki/File:Citroen_Xantia_front_20071030.jpg
+- **cit-jumper2 — Jumper II** : https://commons.wikimedia.org/wiki/File:Ambulance_de_la_protection_civile,_Tunisie,_mai_2013.jpg
+- **cit-jumpy1 — Jumpy I** : https://commons.wikimedia.org/wiki/File:Citroen_Jumpy_1.9_D_(16834751037).jpg
+- **cit-jumpy2 — Jumpy II** : https://commons.wikimedia.org/wiki/File:20150803_liege107.jpg
+- **cit-jumpy3 — Jumpy III** : https://commons.wikimedia.org/wiki/File:2017_Citroen_Spacetourer_(K01)_1.6_Front.jpg
+- **cit-evasion — Evasion** : https://commons.wikimedia.org/wiki/File:Citroen_Evasion_HDI_Facelift.JPG
+- **cit-saxo — Saxo** : https://commons.wikimedia.org/wiki/File:2000_Citro%C3%ABn_Saxo_Cup.jpg
+- **cit-berlingo1 — Berlingo I** : https://commons.wikimedia.org/wiki/File:1999_Citro%C3%ABn_Berlingo_(M59)_van_(2015-07-03).jpg
+- **cit-berlingo2 — Berlingo II** : https://commons.wikimedia.org/wiki/File:Aquitaine_Rail_-_Maintenance_de_voie_ferr%C3%A9e,_Dordogne.jpg
+- **cit-berlingo3 — Berlingo III** : https://commons.wikimedia.org/wiki/File:2020_Peugeot_Rifter_GT_Line_Long_BlueHDi_1.5.jpg
+- **cit-xsara — Xsara** : https://commons.wikimedia.org/wiki/File:2002_Citroen_Xsara_LX_16v_Auto.jpg
+- **cit-xsarawrc — Xsara WRC** : https://commons.wikimedia.org/wiki/File:Citroen_Xsara_WRC_RETROMOBILE_2024_(53557870793).jpg
+- **cit-picasso — Xsara Picasso** : https://commons.wikimedia.org/wiki/File:Citroen_Xsara_Picasso_SX_2009_(54258294029).jpg
+- **cit-c51 — C5 I** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C5_2.0_HDi_(2002)_(54731465672).jpg
+- **cit-c31 — C3 I** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_en_Mar%C3%ADn.jpg
+- **cit-pluriel — C3 Pluriel** : https://commons.wikimedia.org/wiki/File:2004_Citro%C3%ABn_C3_Pluriel_convertible_(2016-01-04)_01.jpg
+- **cit-c8 — C8** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_-_C8_-_Mondial_de_l%27Automobile_de_Paris_2012_-_201.jpg
+- **cit-c2 — C2** : https://commons.wikimedia.org/wiki/File:Citroen_C2_VTR_2005.jpg
+- **cit-c41 — C4 I** : https://commons.wikimedia.org/wiki/File:2007_Citro%C3%ABn_C4_HDi_hatchback_(2015-07-09)_01.jpg
+- **cit-c4wrc — C4 WRC** : https://commons.wikimedia.org/wiki/File:Conrad_Rautenbach_-_Rally_Finland_2009.JPG
+- **cit-c1 — C1** : https://commons.wikimedia.org/wiki/File:Techno-Classica_2025,_Essen_(P1046000).jpg
+- **cit-c6 — C6** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C6E_MnW_01.jpg
+- **cit-c4picasso1 — C4 Picasso I** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C4_Picasso.jpg
+- **cit-ccrosser — C-Crosser** : https://commons.wikimedia.org/wiki/File:Peugeot_4007_-_Citro%C3%ABn_C-Crosser_(1).jpg
+- **cit-c52 — C5 II** : https://commons.wikimedia.org/wiki/File:Alx_Danielsson_TTA_Anderstorp_2012.jpg
+- **cit-c32 — C3 II** : https://commons.wikimedia.org/wiki/File:2nd_generation_Citro%C3%ABn_C3.jpg
+- **cit-ds3 — DS3** : https://commons.wikimedia.org/wiki/File:2010_Citro%C3%ABn_DS3_(4540511171).jpg
+- **cit-ds3wrc — DS3 WRC** : https://commons.wikimedia.org/wiki/File:Acr2011_352.jpg
+- **cit-czero — C-Zero** : https://commons.wikimedia.org/wiki/File:2010_Mitsubishi_i-MiEV_(GA_MY10)_hatchback,_Positive_Charge,_using_ChargePoint_station,_1_David_Street,_Brunswick,_Victoria_(2015-07-15)_01.jpg
+- **cit-ds4 — DS4** : https://commons.wikimedia.org/wiki/File:DS_4_Crossback_Concept.jpg
+- **cit-ds5 — DS5** : https://commons.wikimedia.org/wiki/File:11-09-04-iaa-by-RalfR-031.jpg
+- **cit-c42 — C4 II** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C4_Visby.jpg
+- **cit-c4picasso2 — C4 Picasso II** : https://commons.wikimedia.org/wiki/File:CITROEN_GRAND_C4_PICASSO_China.jpg
+- **cit-cactus — C4 Cactus** : https://commons.wikimedia.org/wiki/File:2016_Citroen_C4_Cactus_Flair_BlueHDi_-_1560cc_1.6_(100PS)_Diesel_-_White_-_05-2024,_Front.jpg
+- **cit-celysee — C-Elysée** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C_Elys%C3%A9e.jpg
+- **cit-celyseewtcc — C-Elysée WTCC** : https://commons.wikimedia.org/wiki/File:WTCC_Shanghai,_China_2016.jpg
+- **cit-c33 — C3 III** : https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_1718.jpg
+- **cit-c3wrc — C3 WRC** : https://commons.wikimedia.org/wiki/File:2023_Bohemia_Rally_Mlad%C3%A1_Boleslav_-_Sk%C3%A1la_02.jpg
+- **cit-c3aircross — C3 Aircross** : https://commons.wikimedia.org/wiki/File:2017-09-12_CITR%C3%96N_Internationale_Automobil-Ausstellung_1524.jpg
+- **cit-c5aircross — C5 Aircross** : https://commons.wikimedia.org/wiki/File:2022_Citroen_C5_Aircross_SUV_blue_front_view_in_Brunei.jpg
+- **cit-ami — Ami (2020)** : https://commons.wikimedia.org/wiki/File:CITRO%C3%8BN_Ami_(50989981641).jpg
+- **cit-c43 — C4 III** : https://commons.wikimedia.org/wiki/File:2025_Citro%C3%ABn_C4_Auto_Zuerich_2024_DSC_6108.jpg
+- **cit-c5x — C5 X** : https://commons.wikimedia.org/wiki/File:2022-07-08_-_TDF_-_Belonchamp_-_30.jpg
+- **cit-c34 — C3 IV** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_(4th_generation)_DSC_7101.jpg
+- **cit-karin — Karin** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Karin_(rear).jpg
+- **cit-gt — GT by Citroën** : https://commons.wikimedia.org/wiki/File:Mondial_de_l%27automobile_-_Paris_-_Dimanche_5_Octobre_2008_(2915659106).jpg
+- **cit-survolt — Survolt** : https://commons.wikimedia.org/wiki/File:Citroen_Survolt_(5207252463).jpg
+- **cit-oli — Oli** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Oli_Auto_Zuerich_2023_1X7A0915.jpg
+- **cit-visagti — Visa GTi** : https://commons.wikimedia.org/wiki/File:1978-82_(%3F)_Citroen_Visa_10E_(10333644623).jpg
+- **cit-cxgti — CX GTi Turbo** : https://commons.wikimedia.org/wiki/File:1978_Citro%C3%ABn_CX_2400_Palas_(4538420672).jpg
+- **cit-bxgti — BX GTi 16S** : https://commons.wikimedia.org/wiki/File:1984_Citroen_BX_14_1.4.jpg
+- **cit-axgti — AX GTI** : https://commons.wikimedia.org/wiki/File:1989_Citroen_AX_GT.jpg
+- **cit-saxovts — Saxo VTS** : https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Saxo_en_Mar%C3%ADn.jpg
+- **cit-saxokit — Saxo Kit Car** : https://commons.wikimedia.org/wiki/File:1998_Citroen_Saxo_SX_Automatic_1.4.jpg
+- **cit-ds3racing — DS3 Racing** : https://commons.wikimedia.org/wiki/File:2013_Citro%C3%ABn_DS3_DSport_e-HDi_115_in_Polar_White,_front_right.jpg
+- **ds-ds7 — DS 7** : https://commons.wikimedia.org/wiki/File:2018_DS_DS7_Crossback_Ultra_Prestige_BHD_2.0_Front.jpg
+- **ds-ds3 — DS 3 Crossback** : https://commons.wikimedia.org/wiki/File:DS_3_Crossback_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg
+- **ds-ds9 — DS 9** : https://commons.wikimedia.org/wiki/File:2021_DS_9_Performance_Line_Plus_E-Tense.jpg
+- **ds-ds4 — DS 4 (2021)** : https://commons.wikimedia.org/wiki/File:DS4_Crossback_BlueHDi_120_So_Chic_2018_(42354515181).jpg
+- **ds-n8 — N°8** : https://commons.wikimedia.org/wiki/File:DS_No_8_Classic-Gala_2025_DSC_0771_(retouched).jpg
+- **ds-etense — E-Tense** : https://commons.wikimedia.org/wiki/File:DS_E-Tense_Concept_-_Mondial_de_l%27Automobile_de_Paris_2016_-_001.jpg
+- **bug-type13 — Type 13 « Brescia »** : https://commons.wikimedia.org/wiki/File:22-10-21,_course_(automobile)_de_200_miles_de_Brooklands_(Jacques_Mones-Maury)_sur_Bugatti_-_btv1b53073436v.jpg
+- **bug-type32 — Type 32 « Tank »** : https://commons.wikimedia.org/wiki/File:29-6-23,_Tours_(i.e._Semblan%C3%A7ay),_grand_prix_de_l%27ACF,_prince_de_Cystria_sur_Bugatti_(lors_de_la_journ%C3%A9e_de_pesage)_-_btv1b53110147z.jpg
+- **bug-type35 — Type 35** : https://commons.wikimedia.org/wiki/File:Bugatti_Type_35,_Pau_2015.jpg
+- **bug-type41 — Type 41 « Royale »** : https://commons.wikimedia.org/wiki/File:Bugatti_Royale_Coach_Weymann_(51440935195).jpg
+- **bug-type43 — Type 43** : https://commons.wikimedia.org/wiki/File:Bugatti_Type_43_Grand_Sport_(1930)_-_31170919682.jpg
+- **bug-type51 — Type 51** : https://commons.wikimedia.org/wiki/File:Bugatti_Type_51A.jpg
+- **bug-type50 — Type 50** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2018_-_Bugatti_Type_50_-_1931_-_004_noBG.jpg
+- **bug-type59 — Type 59** : https://commons.wikimedia.org/wiki/File:FoS20162016_0625_093006AA_(27867859316).jpg
+- **bug-type101 — Type 101** : https://commons.wikimedia.org/wiki/File:Bugatti_(10676286023).jpg
+- **bug-type251 — Type 251** : https://commons.wikimedia.org/wiki/File:BUGATTI_TYPE_251_PREMIER_PROTOTYPE_1956_RETROMOBILE_2026_(55133768029).jpg
+- **bug-eb110 — EB110** : https://commons.wikimedia.org/wiki/File:1994_Bugatti_EB_110_GT_Petersen_Automotive_Museum.jpg
+- **bug-eb112 — EB 112** : https://commons.wikimedia.org/wiki/File:Bugatti_EB112_(52687424383).jpg
+- **bug-veyron — Veyron 16.4** : https://commons.wikimedia.org/wiki/File:2007_Bugatti_Veyron_16.4_VF9SA15C28M795079_1.jpg
+- **bug-galibier — 16C Galibier** : https://commons.wikimedia.org/wiki/File:Bugatti_16C_Galibier.jpg
+- **bug-chiron — Chiron** : https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_%225%22.jpg
+- **bug-ss300 — Chiron Super Sport 300+** : https://commons.wikimedia.org/wiki/File:2020_Bugatti_Chiron_Super_Sport_300%2B_Prototype.jpg
+- **bug-divo — Divo** : https://commons.wikimedia.org/wiki/File:2020_Bugatti_Divo.jpg
+- **bug-noire — La Voiture Noire** : https://commons.wikimedia.org/wiki/File:Bugatti-La-Voiture-Noire.jpg
+- **bug-centodieci — Centodieci** : https://commons.wikimedia.org/wiki/File:2022_Bugatti_Centodieci_in_Grigio_Chiaro,_frontal.jpg
+- **bug-bolide — Bolide** : https://commons.wikimedia.org/wiki/File:2024_Bugatti_Bolide_4.jpg
+- **bug-mistral — W16 Mistral** : https://commons.wikimedia.org/wiki/File:Bugatti_Mistral_2.jpg
+- **bug-tourbillon — Tourbillon** : https://commons.wikimedia.org/wiki/File:Bugatti_Tourbillon_-_03.jpg
+- **fr-obeissante — L'Obéissante** : https://commons.wikimedia.org/wiki/File:%27L%27Ob%C3%A9issante%27_pilot%C3%A9e_par_Am%C3%A9d%C3%A9e_Boll%C3%A9e_fils_en_septembre_1923_%C3%A0_la_Coupe_mancelle_de_l%27ACO_(circuit_de_la_Sarthe).jpg
+- **fr-jamaiscontente — La Jamais Contente** : https://commons.wikimedia.org/wiki/File:La_Jamais_Contente_replica_1993_-_1899_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg
+- **fr-hispanoh6 — H6** : https://commons.wikimedia.org/wiki/File:Salon_(de_l%27automobile)_1926,_voiture_Hispano-Suiza,_32-35_cv_6_cylindres,_carosserie_Binder_-_btv1b53168024q.jpg
+- **fr-voisinc25 — C25 Aérodyne** : https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2012_-_Voisin_type_C25_a%C3%A9rodyne_-_1934_-_005.jpg
+- **fr-lorraine — B3-6 Sport** : https://commons.wikimedia.org/wiki/File:1925_Lorraine-Dietrich_B3-6_at_Goodwood_Revival_2012.jpg
+- **fr-amilcar — CGSs** : https://commons.wikimedia.org/wiki/File:1927_Amilcar_CGS_1.1_litre_(6319931984).jpg
+- **fr-rosengart — LR2** : https://commons.wikimedia.org/wiki/File:(4-10-28,_22e_salon_de_l%27automobile_au_Grand_Palais,_voiture)_Rosengart,_5_cv,_4_cylindres,_carrosserie_Rosengart_-_btv1b532047608.jpg
+- **fr-delaged8 — D8** : https://commons.wikimedia.org/wiki/File:Delage_D8_(55110370353).jpg
+- **fr-delahaye135 — 135** : https://commons.wikimedia.org/wiki/File:1948_Delahaye_Type_135_Chapron_Convertible_(43837408725).jpg
+- **fr-delahaye145 — 145** : https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2012_-_Delahaye_V12_type_145_-_1938_-_003.jpg
+- **fr-delahaye175 — 175** : https://commons.wikimedia.org/wiki/File:Delahaye_175M.JPG
+- **fr-talbott26c — T26 C** : https://commons.wikimedia.org/wiki/File:Talbot_Lago_Type_26C_of_Ron_Townley.jpg
+- **fr-hotchkiss686 — 686** : https://commons.wikimedia.org/wiki/File:Hotchkiss_Monte-Carlo_Coach_Decouvrable_1939_(15650432218).jpg
+- **fr-gregoire — Grégoire Sport** : https://commons.wikimedia.org/wiki/File:Hotchkiss-Gr%C3%A9goire_JAG_(1953)_pic1.JPG
+- **fr-panharddynax — Dyna X** : https://commons.wikimedia.org/wiki/File:Panhard_Dyna_X_01.jpg
+- **fr-panharddynaz — Dyna Z** : https://commons.wikimedia.org/wiki/File:Panhard_Dyna_Z.jpg
+- **fr-panhardpl17 — PL 17** : https://commons.wikimedia.org/wiki/File:ICCCR_2012_Harrogate_3078_Citroen_Heritage_-_1961_Panhard_PL_17_2.jpg
+- **fr-panhard24 — 24 CT** : https://commons.wikimedia.org/wiki/File:W0716-Panhar_24ct_66208.JPG
+- **fr-dbhbr5 — HBR5** : https://commons.wikimedia.org/wiki/File:DB_HBR5_Classic-Days_2022_IMG_6921.jpg
+- **fr-cdpanhard — CD Panhard** : https://commons.wikimedia.org/wiki/File:Cit%C3%A9Auto_-_Panhard_CD.jpg
+- **fr-simca5 — 5** : https://commons.wikimedia.org/wiki/File:Simca_5.jpg
+- **fr-simca8 — 8** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2015_-_Simca_8_1200_Cabriolet_-_1950_-_004.jpg
+- **fr-aronde — Aronde** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2011_-_Simca_9_Aronde_-_1952_-_001.jpg
+- **fr-vedette — Vedette** : https://commons.wikimedia.org/wiki/File:Simca_Chambord_(4636698318).jpg
+- **fr-simca1000 — 1000** : https://commons.wikimedia.org/wiki/File:1966_Simca_1000_Coup%C3%A9_in_Red,_front_right_high_(Lime_Rock).jpg
+- **fr-simcarallye — 1000 Rallye** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2018_-_Simca_1000_Rallye_2_-_1973_-_001.jpg
+- **fr-simca1100 — 1100** : https://commons.wikimedia.org/wiki/File:Simca_1100_(22548121699).jpg
+- **fr-simca1301 — 1301 et 1501** : https://commons.wikimedia.org/wiki/File:2021-08-29_10-22-02_fete-cabriolet-Belfort.jpg
+- **fr-simcaabarth — Abarth 1300** : https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2015_-_Abarth_Simca_GT_Corsa_-_1965_-_002.jpg
+- **fr-facelvega — FVS** : https://commons.wikimedia.org/wiki/File:1955_Facel_Vega_FV1_-_fvlL.jpg
+- **fr-hk500 — HK500** : https://commons.wikimedia.org/wiki/File:1955_Facel_Vega_FV1_-_fvr.jpg
+- **fr-facel2 — Facel II** : https://commons.wikimedia.org/wiki/File:Facel_Vega_Facel_II_(40477381904).jpg
+- **fr-facellia — Facellia** : https://commons.wikimedia.org/wiki/File:Facel-Vega-Facellia-F2-coupe-Saint-Briac-sur-Mer-byRundvald.jpg
+- **fr-gordinit24s — Type 24S** : https://commons.wikimedia.org/wiki/File:Paris_-_RM_Auctions_-_5_f%C3%A9vrier_2014_-_Gordini_Type_24_S_-_1953_-_011.jpg
+- **fr-vespa400 — 400** : https://commons.wikimedia.org/wiki/File:1958_ACMA_Vespa_400_Museo_Nazionale_dell%27Automobile_Torino_01.jpg
+- **fr-velam — Isetta Velam** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2018_-_Isetta_Velam_-_1957_-_001.jpg
+- **fr-matradjet — Djet** : https://commons.wikimedia.org/wiki/File:1963_Rene_Bonnet_Missile_%26_1967_Matra_Djet_(16592789041).jpg
+- **fr-matra530 — 530** : https://commons.wikimedia.org/wiki/File:1970_Matra_530_LX_(6637391211).jpg
+- **fr-bagheera — Bagheera** : https://commons.wikimedia.org/wiki/File:1976_Matra_Bagheera_S_pic5.JPG
+- **fr-rancho — Rancho** : https://commons.wikimedia.org/wiki/File:GIMS_2024,_Le_Grand-Saconnex_(GIMS0194).jpg
+- **fr-murena — Murena** : https://commons.wikimedia.org/wiki/File:Talbot-Matra_Murena_(1).jpg
+- **fr-ms80 — MS80** : https://commons.wikimedia.org/wiki/File:Matra_Cosworth_MS80_1969_2.jpg
+- **fr-ms670 — MS670** : https://commons.wikimedia.org/wiki/File:1974_Matra-Simca_MS670C.jpg
+- **fr-talbotsamba — Samba** : https://commons.wikimedia.org/wiki/File:1982_Talbot_Samba_GL_(5324928422).jpg
+- **fr-sunbeamlotus — Sunbeam Lotus** : https://commons.wikimedia.org/wiki/File:Chrysler_Sunbeam_back_on_the_shelf_in_Glasgow.JPG
+- **fr-horizon — Horizon** : https://commons.wikimedia.org/wiki/File:Coventry_Transport_Museum_(April_2025)_(17).jpg
+- **fr-tagora — Tagora** : https://commons.wikimedia.org/wiki/File:Talbot_Tagora_Superproduction_(Replik)_-_front_side_view.jpg
+- **fr-solara — 1307 et 1308** : https://commons.wikimedia.org/wiki/File:B780DGO_1985_Talbot_1.6_Solara_Rapier.jpg
+- **fr-ligierjs2 — JS2** : https://commons.wikimedia.org/wiki/File:1974_Ligier_JS2_pic3.JPG
+- **fr-rondeau — M379** : https://commons.wikimedia.org/wiki/File:1977_Inaltera_LM_built_by_Rondeau,_Ford_V8_Cosworth,_2993cc_460hp_330kmh_photo_1.jpg
+- **fr-prostap01 — AP01** : https://commons.wikimedia.org/wiki/File:Prost_AP01_(31457991535).jpg
+- **fr-courage — C60** : https://commons.wikimedia.org/wiki/File:Courage_C60_-_Jean-Marc_Gounon,_Stephane_Gregoire_%26_Jonahtan_Cochet_enters_the_Esses_during_the_2003_Le_Mans_(40364317960).jpg
+- **fr-oreca07 — 07** : https://commons.wikimedia.org/wiki/File:AO_LMP2_WGI25_04_(cropped).jpg
+- **fr-venturi260 — 260 Atlantique** : https://commons.wikimedia.org/wiki/File:Venturi_300_Atlantique_3.4_front.jpg
+- **fr-venturi400 — 400 GT** : https://commons.wikimedia.org/wiki/File:Venturi_400_trophy_(13114624795).jpg
+- **fr-fetish — Fétish** : https://commons.wikimedia.org/wiki/File:Venturi_F%C3%A9tish_2010.jpg
+- **fr-ligierjs50 — JS50** : https://commons.wikimedia.org/wiki/File:Ligier_JS50_-_prz%C3%B3d_(MSP16).jpg
+- **fr-aixam — City** : https://commons.wikimedia.org/wiki/File:Aixam_City_GTO_2025.jpg
 
 ## Valeurs ignorées (unité inconnue)
 
