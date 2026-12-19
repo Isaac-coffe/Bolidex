@@ -47,6 +47,10 @@ Object.entries(SERIES).forEach(([liste, s]) => {
 });
 const ordreSerie = c => c.serie + ' ' + String(c.num).padStart(5, '0');
 // Une marque partage son emblème ou ses initiales sur toutes ses cartes.
+// Peugeot : son emblème au lion n'est pas sous licence libre, et ses initiales « PE » ressemblaient au « PO »
+// de Porsche. Le badge montre donc le nom entier, dans l'écriture de la marque. (Isaac, Claude IA)
+const NOM_ENTIER = ['Peugeot'];
+CARS.forEach(c => { if (NOM_ENTIER.includes(c.marque) && c.logo_texte) c.logo_initiales = c.logo_texte; });
 const LOGOS = {};
 CARS.forEach(c => { const l = LOGOS[c.marque] ||= {}; if (c.logo && !l.logo) l.logo = c.logo; if (c.logo_initiales && !l.ini) l.ini = c.logo_initiales; });
 CARS.forEach(c => { if (!c.logo && LOGOS[c.marque].logo) c.logo = LOGOS[c.marque].logo; if (!c.logo_initiales && LOGOS[c.marque].ini) c.logo_initiales = LOGOS[c.marque].ini; });
@@ -56,8 +60,13 @@ CARS.forEach(c => { if (!c.logo && LOGOS[c.marque].logo) c.logo = LOGOS[c.marque
 // Version admin (adresse …/admin.html ou …/?admin) : toutes les cartes validées, et les outils.
 // Version joueur : seulement les cartes gagnées dans les paquets, gardées sur le téléphone. Claude (IA).
 const ADMIN = new URLSearchParams(location.search).has('admin');
-const lire = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } };
-const ecrire = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+// Mode test (adresse …/?test) : tout ce que le jeu enregistre va dans des cases à part (« bolidex-test:… »),
+// la collection normale du téléphone n'est jamais touchée. Quitter le mode test efface ces cases. (Isaac, Claude IA)
+const TEST = new URLSearchParams(location.search).has('test');
+const cle = k => TEST ? 'bolidex-test:' + k : k;
+try { localStorage.removeItem('bolidex-test'); } catch (e) {} // ancien interrupteur du mode test, plus utilisé
+const lire = (k, d) => { try { const v = JSON.parse(localStorage.getItem(cle(k))); return v ?? d; } catch (e) { return d; } };
+const ecrire = (k, v) => { try { localStorage.setItem(cle(k), JSON.stringify(v)); } catch (e) {} };
 const COLL = new Set(lire('bolidex-collection', []));
 let GAL = [], N = 0;
 const majGal = () => { GAL = CARS.filter(c => c.validee && (ADMIN || COLL.has(c.id))); N = GAL.length; };
@@ -184,8 +193,8 @@ function tile(c) {
 
 // Favoris : gardés dans ce navigateur seulement.
 let favs = new Set();
-try { favs = new Set(JSON.parse(localStorage.getItem('bolidex-favoris') || '[]')); } catch (e) {}
-const saveFavs = () => { try { localStorage.setItem('bolidex-favoris', JSON.stringify([...favs])); } catch (e) {} };
+try { favs = new Set(JSON.parse(localStorage.getItem(cle('bolidex-favoris')) || '[]')); } catch (e) {}
+const saveFavs = () => { try { localStorage.setItem(cle('bolidex-favoris'), JSON.stringify([...favs])); } catch (e) {} };
 
 const $ = id => document.getElementById(id);
 const fill = (sel, vals, fmt) => sel.insertAdjacentHTML('beforeend', vals.map(v => `<option value="${esc(v)}">${esc(fmt ? fmt(v) : v)}</option>`).join(''));
@@ -434,7 +443,7 @@ if (!ADMIN) {
 <div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
 <label class="verrou"><input type="checkbox" id="verrou" checked> Verrouiller la réinitialisation</label>
 <button class="danger" id="reinit" disabled>Réinitialiser</button></div>
-<div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Les cartes gagnées en test restent dans la collection (réinitialise ensuite).</p>
+<div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Le test a sa propre collection, séparée de la vraie, effacée quand tu quittes le mode test.</p>
 <div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button></div>
 <div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div>
 <button class="t-q" data-t="quitter">Quitter le mode test</button></div></section>
@@ -497,7 +506,7 @@ if (!ADMIN) {
       // Paquet spécial : tiré une fois, il reste proposé jusqu'à ce que le joueur ait choisi.
       let sp = lire('bolidex-special', '');
       const ok = themesPossibles(), legOk = POOL().some(THEMES.legende.t);
-      if (sp && !(sp === 'legende' ? legOk : ok.includes(sp) || (lire('bolidex-test', false) && POOL().filter(THEMES[sp].t).length >= SPECIAL.cartes))) sp = '';
+      if (sp && !(sp === 'legende' ? legOk : ok.includes(sp) || (TEST && POOL().filter(THEMES[sp].t).length >= SPECIAL.cartes))) sp = '';
       if (!sp && legOk && Math.random() < LEGENDE.chance) { sp = 'legende'; ecrire('bolidex-special', sp); }
       if (!sp && ok.length && Math.random() < SPECIAL.chance) { sp = ok[Math.floor(Math.random() * ok.length)]; ecrire('bolidex-special', sp); }
       if (!sp) return ouvrir();
@@ -638,8 +647,7 @@ if (!ADMIN) {
   });
 
   // ----- Mode test (adresse …/?test, ou lien « Test du jeu » de l'admin) : déclenche les événements rares. Claude (IA)
-  if (new URLSearchParams(location.search).has('test')) ecrire('bolidex-test', true);
-  if (lire('bolidex-test', false)) {
+  if (TEST) {
     $('mode-test').hidden = false;
     $('t-theme').innerHTML = Object.keys(THEMES).filter(k => k !== 'legende').map(k => `<option value="${k}">${esc(THEMES[k].nom)} (${POOL().filter(THEMES[k].t).length} à gagner)</option>`).join('');
     $('mode-test').addEventListener('click', e => {
@@ -649,7 +657,7 @@ if (!ADMIN) {
       if (t === 'legende') ecrire('bolidex-special', 'legende');
       if (t === 'special') ecrire('bolidex-special', $('t-theme').value);
       if (t === 'leg') ecrire('bolidex-test-leg', true);
-      if (t === 'quitter') { ecrire('bolidex-test', false); location.href = './?admin'; return; } // retour au menu admin (Isaac, Claude IA)
+      if (t === 'quitter') { try { Object.keys(localStorage).filter(k => k.startsWith('bolidex-test:')).forEach(k => localStorage.removeItem(k)); } catch (e) {} location.href = './?admin'; return; } // retour au menu admin (Isaac, Claude IA)
       if (t !== 'leg' && t !== 'paquets' && stock.n < 1) stock.n = 1;
       saveStock(); aller('paquets');
     });
