@@ -354,3 +354,9 @@ body.fige{overflow:hidden}
 #pile.efface .pile-p:last-child{visibility:hidden}
 /* Correctif : les cartes reprennent toute leur taille une fois sorties du paquet (compense l'agrandissement du paquet). */
 .pose .dedans{transform:translate(-50%,-50%) scale(calc(1 / var(--g)))}
+/* Dévoilement 1 s (légendaire : 2 s). Reflet de la pochette : une bande de lumière douce qui traverse tout le
+   paquet de bas en haut, lentement (6 s), puis une pause : un objet de luxe, pas pressé. (Isaac, Claude IA) */
+.voile{transition:opacity 1s ease-in}
+.pc.leg.devoile .voile{transition-duration:2s}
+.pack-body::before{inset:-60% -20%;background:linear-gradient(165deg,transparent 40%,rgba(255,243,207,.08) 45%,rgba(255,243,207,.32) 50%,rgba(255,243,207,.08) 55%,transparent 60%);background-size:100% 100%;animation:reflet2 9s cubic-bezier(.45,0,.55,1) infinite;will-change:transform}
+@keyframes reflet2{0%{transform:translateY(45%)}66%,100%{transform:translateY(-45%)}}
