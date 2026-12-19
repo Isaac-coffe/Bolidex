@@ -378,7 +378,9 @@ def agrandir_fond(img, W, H, car, marge_max=0.10):
     On n'ajoute au plus que marge_max de la hauteur (ou de la largeur) de chaque côté : au-delà,
     le faux fond se verrait. Renvoie l'image, ses nouvelles dimensions et la boîte décalée."""
     perdu_l, perdu_h = perte_au_recadrage(W, H, car)
-    if perdu_l < 0.01 and perdu_h < 0.01:  # la voiture tient déjà en entier : on ne touche à rien
+    # Seulement si la voiture serait vraiment coupée (plus de 8 %) : pour un petit bout de pare-chocs,
+    # les bandes de fond ajoutées se voient plus que la coupe (vu sur les Renault, décembre 2026).
+    if perdu_l < 0.08 and perdu_h < 0.08:
         return img, W, H, car
     lw, lh = car[2] - car[0], car[3] - car[1]
     cw = max(lw / 0.92, lh / 0.85 * RATIO_CARTE)  # cadre qui montre toute la voiture, avec juste un peu d'air
