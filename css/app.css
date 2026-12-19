@@ -282,3 +282,8 @@ body.fige{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.ouv-pack,.pack-body::before{animation:none}}
 .modale[hidden],.ouverture[hidden],.page[hidden],.pastille[hidden]{display:none!important}
 .go-paquets{margin-top:18px;padding:12px 22px;border:0;border-radius:10px;background:#e8c66a;color:#16120a;font:700 15px Inter,sans-serif;cursor:pointer}
+.zoom{position:fixed;inset:0;z-index:35;display:flex;align-items:center;justify-content:center;background:rgba(6,7,10,.85);animation:zoomin .3s ease-out}
+.zoom .flip{width:360px;height:560px;transform-origin:top left;perspective:1400px}
+.zoom.sort{animation:zoomout .3s .55s ease-in forwards}
+@keyframes zoomin{from{opacity:0;transform:scale(.5)}}
+@keyframes zoomout{to{opacity:0;transform:scale(.5)}}
