@@ -300,7 +300,7 @@ addEventListener('resize', () => { if (!$('ov').hidden) fit(); });
 
 // ===== Jeu (version joueur) : barre du bas, paquets, paramètres. Écrit par Claude (IA), décembre 2026. =====
 // Tout est gardé sur le téléphone (localStorage) : la collection, les paquets en réserve, l'heure du suivant.
-const PAQUET = {cartes: 5, delai: 4 * 3600e3, max: 3, offerts: 3};
+const PAQUET = {cartes: 5, delai: 1 * 3600e3, max: 3, offerts: 3}; // 1 paquet par heure (décembre 2026)
 // Chances de tirage par carte (sans doublon). Si une rareté est épuisée, son poids se répartit sur les autres.
 const CHANCES = {com: 60, peu: 25, rare: 10, ultra: 4, leg: 1};
 const RARES = ['rare', 'ultra', 'leg'];
@@ -353,7 +353,7 @@ if (!ADMIN) {
 <button class="danger" id="reinit" disabled>Réinitialiser</button></div></section>
 <nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
-<button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Paramètres</span></button></nav>
+<button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
 <div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
 <div class="ouverture" id="ouv" hidden role="dialog" aria-modal="true" aria-label="Ouverture d'un paquet"><div class="ouv-scene" id="ouv-scene"></div></div>`);
 
@@ -437,11 +437,24 @@ ${boite(s, recto(c), 'revele ' + c.rar + (idx === 0 ? ' sort' : ''))}${c.rar ===
     scene().innerHTML = `<div class="resume"><div class="res-g">${tirage.map(c => `<div class="res-c" style="width:${360 * s}px;height:${560 * s}px"><div class="flip" style="transform:scale(${s})"><div class="flip-in"><div class="face">${recto(c)}</div><div class="face verso">${verso(c)}</div></div></div></div>`).join('')}</div></div>`;
   }
   const fermer = () => { $('ouv').hidden = true; document.body.classList.remove('fige'); majGal(); majBrands(); majCats(); render(); aller('paquets'); };
+  // Récapitulatif : 1er tap = la carte s'agrandit, 2e = elle se retourne, 3e = elle revient et se rétrécit.
+  let zoom = null;
+  function zoomer(i) {
+    const c = tirage[i], s = echelle();
+    zoom = {etape: 1};
+    $('ouv').insertAdjacentHTML('beforeend', `<div class="zoom" id="zoom"><div style="width:${360 * s}px;height:${560 * s}px"><div class="flip" style="transform:scale(${s})"><div class="flip-in" id="zoom-f"><div class="face">${recto(c)}</div><div class="face verso">${verso(c)}</div></div></div></div></div>`);
+  }
   $('ouv').addEventListener('click', e => {
+    if (e.target.closest('a')) return;
     if (etape === 'paquet') { scene().querySelector('.ouv-pack').classList.add('dechire'); etape = 'anim'; setTimeout(devoile, 650); }
     else if (etape === 'fin') {
+      if (zoom) {
+        if (zoom.etape === 1) { $('zoom-f').classList.add('back'); zoom.etape = 2; }
+        else { $('zoom-f').classList.remove('back'); zoom.etape = 3; const z = $('zoom'); z.classList.add('sort'); zoom = null; setTimeout(() => z.remove(), 600); }
+        return;
+      }
       const carte = e.target.closest('.res-c');
-      if (carte) carte.querySelector('.flip-in').classList.toggle('back'); else fermer();
+      if (carte) zoomer([...scene().querySelectorAll('.res-c')].indexOf(carte)); else fermer();
     }
   });
 
