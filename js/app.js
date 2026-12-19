@@ -649,7 +649,7 @@ if (!ADMIN) {
       if (t === 'legende') ecrire('bolidex-special', 'legende');
       if (t === 'special') ecrire('bolidex-special', $('t-theme').value);
       if (t === 'leg') ecrire('bolidex-test-leg', true);
-      if (t === 'quitter') { ecrire('bolidex-test', false); $('mode-test').hidden = true; return; }
+      if (t === 'quitter') { ecrire('bolidex-test', false); location.href = './?admin'; return; } // retour au menu admin (Isaac, Claude IA)
       if (t !== 'leg' && t !== 'paquets' && stock.n < 1) stock.n = 1;
       saveStock(); aller('paquets');
     });
