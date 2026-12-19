@@ -378,49 +378,54 @@ def preparer(src, dest, largeur_max=1200):
     if voiture:
         car = voiture["boite"]
         # 1. Flou des personnes qui ne touchent pas la voiture.
-        # Retours d'Isaac (décembre 2026) : l'ancien flou faisait « coup de pinceau sous Paint ».
-        # Maintenant on ne floute plus toute la silhouette : seulement la tête de chaque personne,
-        # juste assez pour qu'on ne la reconnaisse pas, avec un bord très progressif. Le corps et le
-        # décor restent nets, la foule fait partie du décor sans tache floue. Un léger grain est
-        # remis par-dessus pour que la zone floue ne paraisse pas lisse. (Claude, IA.)
+        # Retours d'Isaac (décembre 2026) : l'ancien flou faisait « coup de pinceau sous Paint »,
+        # puis le flou des têtes seules restait trop fort et trop contrasté avec le fond.
+        # Maintenant : un flou léger sur toute la silhouette (on regarde la voiture, pas la chemise
+        # des gens), un peu plus marqué sur la tête, juste assez pour qu'on ne reconnaisse pas
+        # le visage. Les bords sont très progressifs et un léger grain est remis par-dessus.
+        # (Claude, IA — fonction preparer de scripts/ia_photos.py.)
         protege = None
         if voiture["masque"] is not None and len(voiture["masque"]) > 2:  # on ne floute jamais la voiture
             calque = Image.new("L", (W, H), 0)
             ImageDraw.Draw(calque).polygon([tuple(pt) for pt in voiture["masque"]], fill=255)
             protege = np.asarray(calque.filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.GaussianBlur(3)), dtype=np.float32) / 255
-        # Seule la tête est floutée et la voiture est protégée : on peut donc flouter aussi les
-        # personnes collées à la voiture. Jamais le pilote.
+        # Le flou est léger : on peut flouter aussi les personnes collées à la voiture
+        # (la voiture est protégée). Jamais le pilote.
         cm = masque_voiture(voiture, W, H)
         gens = [o for o in objets if o["classe"] == 0 and o["masque"] is not None and len(o["masque"]) > 2
                 and not est_pilote(o, car, cm)]
-        base = np.asarray(img, dtype=np.float32)
-        sortie = base.copy()
+        sortie = np.asarray(img, dtype=np.float32).copy()
         for o in gens:
             x0, y0, x1, y1 = o["boite"]
-            ph = max(12.0, y1 - y0)
+            # Taille de la personne : sa hauteur, ou d'après sa largeur quand le bas du corps est caché
+            # (derrière une voiture, seuls la tête et les épaules dépassent : sans ça, la zone de la tête
+            # était trop petite et le visage restait net — retour d'Isaac sur l'A441).
+            ph = max(12.0, y1 - y0, 2.5 * (x1 - x0))
             calque = Image.new("L", (W, H), 0)
             ImageDraw.Draw(calque).polygon([tuple(pt) for pt in o["masque"]], fill=255)
-            # Zone de la tête : le haut de la silhouette (environ un cinquième de sa hauteur).
+            plume = max(2.0, ph * 0.05)  # bord qui s'efface doucement
+            corps = np.asarray(calque.filter(ImageFilter.MaxFilter(max(3, int(ph * 0.03) | 1)))
+                               .filter(ImageFilter.GaussianBlur(plume)), dtype=np.float32) / 255
             tete = np.zeros((H, W), dtype=np.float32)
             ht0, ht1 = max(0, int(y0 - ph * 0.03)), min(H, int(y0 + ph * 0.22))
-            tete[ht0:ht1, max(0, int(x0)):min(W, int(x1) + 1)] = 1
-            silhouette = np.asarray(calque.filter(ImageFilter.MaxFilter(max(3, int(ph * 0.03) | 1))), dtype=np.float32) / 255
-            plume = max(2.0, ph * 0.035)  # bord qui s'efface doucement
-            alpha = np.asarray(Image.fromarray((silhouette * tete * 255).astype("uint8"))
-                               .filter(ImageFilter.GaussianBlur(plume)), dtype=np.float32) / 255
-            alpha = np.clip(alpha * 1.6, 0, 1)  # plein flou au centre du visage, fondu sur les bords
+            tete[ht0:ht1, :] = 1
+            tete = np.asarray(Image.fromarray((tete * corps * 255).astype("uint8"))
+                              .filter(ImageFilter.GaussianBlur(plume)), dtype=np.float32) / 255
+            tete = np.clip(tete * 1.5, 0, 1)
             if protege is not None:
-                alpha *= 1 - protege
-            rayon = min(max(2.5, ph / 24), W / 80)  # assez pour effacer les traits du visage, pas plus
-            # On ne floute que la zone utile (plus rapide sur les grandes photos).
-            m = int(plume * 3 + rayon * 3)
-            bx0, by0 = max(0, int(x0) - m), max(0, ht0 - m)
-            bx1, by1 = min(W, int(x1) + m), min(H, ht1 + m)
-            zone = img.crop((bx0, by0, bx1, by1)).filter(ImageFilter.GaussianBlur(rayon))
-            flou = np.asarray(zone, dtype=np.float32)
-            grain = np.random.default_rng(0).normal(0, 2.2, flou.shape[:2])[..., None]
-            a = alpha[by0:by1, bx0:bx1, None]
-            sortie[by0:by1, bx0:bx1] = sortie[by0:by1, bx0:bx1] * (1 - a) + (flou + grain) * a
+                corps *= 1 - protege
+                tete *= 1 - protege
+            r_corps = min(max(1.2, ph / 110), W / 250)  # à peine flou : la silhouette se fond dans le fond
+            r_tete = min(max(2.0, ph / 38), W / 110)  # le visage n'est plus reconnaissable
+            m = int(plume * 3 + r_tete * 3)
+            bx0, by0 = max(0, int(x0) - m), max(0, int(y0) - m)
+            bx1, by1 = min(W, int(x1) + m), min(H, int(y1) + m)
+            zone = img.crop((bx0, by0, bx1, by1))
+            grain = np.random.default_rng(0).normal(0, 1.8, (by1 - by0, bx1 - bx0))[..., None]
+            for rayon, alpha in ((r_corps, corps), (r_tete, tete)):
+                flou = np.asarray(zone.filter(ImageFilter.GaussianBlur(rayon)), dtype=np.float32) + grain
+                a = alpha[by0:by1, bx0:bx1, None]
+                sortie[by0:by1, bx0:bx1] = sortie[by0:by1, bx0:bx1] * (1 - a) + flou * a
         if gens:
             img = Image.fromarray(np.clip(sortie, 0, 255).astype("uint8"))
         # 2. Recadrage : la voiture occupe environ 78 % de la largeur, au format de la carte.
