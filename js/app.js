@@ -464,8 +464,10 @@ if (!ADMIN) {
   }
   // Charge les 5 photos avant de les montrer, pour qu'elles ne s'affichent jamais en retard.
   const charge = cs => Promise.all(cs.filter(c => c.image).map(c => new Promise(ok => { const i = new Image(); i.onload = i.onerror = ok; i.src = c.image; i.decode?.().then(ok, ok); })));
-  function ouvrir(marque = '', theme = '') {
+  function ouvrir(marque = '', theme = '', source = null) {
     majStock(); if (!stock.n) return;
+    source = source || document.querySelector('#pile .pile-p:last-child .pack');
+    document.querySelector('#pile')?.classList.add('efface');
     tirage = nouveauPaquet(marque, theme); if (!tirage.length) return;
     // Les cartes rejoignent la collection dès l'ouverture : rien n'est perdu si l'appli se ferme.
     stock.n--; if (!stock.prochain) stock.prochain = Date.now() + PAQUET.delai; saveStock();
@@ -481,11 +483,27 @@ if (!ADMIN) {
     // Seules les 2 cartes du dessus sont dessinées en entier : les autres, cachées sous leur voile, sont
     // complétées au fur et à mesure (beaucoup moins de travail pour le téléphone pendant l'animation).
     const pile = tirage.map((c, i) => `<div class="pc" data-i="${i}" style="--k:${i};width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${i < 2 ? recto(c) : ''}</div><div class="voile"></div></div>`).reverse().join('');
-    scene().innerHTML = `<div class="ouv-pack" style="width:${PACK_W}px;height:${PACK_H}px;--k0:${k}">
+    const G = Math.min(1.35, innerHeight * 0.55 / PACK_H, (innerWidth - 60) / PACK_W);
+    scene().innerHTML = `<div class="vol" style="--g:${G}"><div class="ouv-pack" style="width:${PACK_W}px;height:${PACK_H}px;--k0:${k}">
 <div class="dedans" style="width:${360 * s}px;height:${560 * s}px">${pile}${''}</div>
 <div class="pk-bas" style="clip-path:polygon(${poly},100% 100%,0 100%)">${PACK_SVG(marque, false, theme)}</div>
 <div class="pk-haut" style="clip-path:polygon(0 0,100% 0,${[...d].reverse().map(([x, y]) => `${x}% ${y}%`).join(',')})">${PACK_SVG(marque, false, theme)}</div>
-<svg class="fissure" viewBox="0 0 ${PACK_W} ${PACK_H}"><polyline points="${d.map(([x, y]) => `${(x * PACK_W / 100).toFixed(1)},${(y * PACK_H / 100).toFixed(1)}`).join(' ')}" pathLength="100"/></svg></div>`;
+<svg class="fissure" viewBox="0 0 ${PACK_W} ${PACK_H}"><polyline points="${d.map(([x, y]) => `${(x * PACK_W / 100).toFixed(1)},${(y * PACK_H / 100).toFixed(1)}`).join(' ')}" pathLength="100"/></svg></div></div>`;
+    envol(source, G);
+  }
+  // Le paquet touché glisse et grandit jusqu'au centre pendant que les autres s'effacent et que le fond
+  // s'assombrit, au lieu d'apparaître d'un coup. (Isaac, Claude IA)
+  function envol(source, G) {
+    const vol = scene().querySelector('.vol'), r = source?.getBoundingClientRect();
+    $('ouv').classList.add('arrive');
+    if (r && r.width) {
+      const v = vol.getBoundingClientRect(), cx = v.left + v.width / 2, cy = v.top + v.height / 2;
+      vol.style.transition = 'none';
+      vol.style.transform = `translate(${r.left + r.width / 2 - cx}px,${r.top + r.height / 2 - cy}px) scale(${r.width / PACK_W})`;
+      vol.getBoundingClientRect();
+      vol.style.transition = '';
+    }
+    requestAnimationFrame(() => requestAnimationFrame(() => { $('ouv').classList.remove('arrive'); vol.style.transform = ''; }));
   }
   function dechirer() {
     const p = scene().querySelector('.ouv-pack'); etape = 'anim';
@@ -550,7 +568,7 @@ if (!ADMIN) {
   $('ouv').addEventListener('click', e => {
     if (e.target.closest('a')) return;
     if (etape === 'intro') { if (Date.now() - afficheChoix.t0 > 800) afficheChoix.suite(); return; }
-    if (etape === 'choix') { const b = e.target.closest('.choix-p'); if (!b || Date.now() < choixPret) return; if (b.closest('.duo')) { ecrire('bolidex-special', ''); ouvrir('', b.dataset.th || ''); } else { choixFait(); ouvrir(b.dataset.m); } return; }
+    if (etape === 'choix') { const b = e.target.closest('.choix-p'); if (!b || Date.now() < choixPret) return; if (b.closest('.duo')) { ecrire('bolidex-special', ''); ouvrir('', b.dataset.th || '', b.querySelector('.pack')); } else { choixFait(); ouvrir(b.dataset.m, '', b.querySelector('.pack')); } return; }
     if (etape === 'paquet') return dechirer();
     if (etape !== 'fin') return;
     if (zoom) {
