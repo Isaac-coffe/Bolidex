@@ -20,6 +20,13 @@ permissions:
   pull-requests: write
   issues: write
 
+# Deux robots sur la même branche attendent leur tour au lieu de se marcher dessus
+# (le 19/12/2026, le robot des données a perdu 14 minutes de travail : le robot des photos
+# avait poussé sur serie/renault juste avant lui). Ajouté par Claude (IA).
+concurrency:
+  group: branche-${{ inputs.branche || github.ref }}
+  cancel-in-progress: false
+
 jobs:
   appliquer:
     # Seulement pour une demande « Choix de photos » ouverte par le propriétaire du dépôt.
