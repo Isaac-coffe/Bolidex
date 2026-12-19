@@ -63,7 +63,8 @@ def categorie_pour(card, row, qids_partages):
         cats = R.claim_values(R.entity_data(qid), "P373")
         generale = cats[0] if cats else None
     # Plusieurs cartes partagent la même fiche (964, 964 RS, 964 Turbo…) : on cherche une galerie au nom de la version.
-    if not qid or qids_partages.get(qid, 0) > 1:
+    # Aussi quand la fiche Wikidata n'indique aucune galerie (Peugeot 107, Citroën C6…). Claude (IA).
+    if not qid or qids_partages.get(qid, 0) > 1 or not generale:
         marque = card.get("marque") or "Porsche"
         nom = re.sub(r"[«»()]", " ", card.get("nom") or "")
         requete = f"{marque} {nom}".strip()
