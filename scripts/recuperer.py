@@ -273,6 +273,26 @@ def commons_file(filename, width=None):
     }
 
 
+
+def en_jpeg(donnees):
+    """Convertit une image PNG/WebP en JPEG (fond blanc pour la transparence). None si impossible."""
+    try:
+        from io import BytesIO
+        from PIL import Image
+        image = Image.open(BytesIO(donnees))
+        if image.mode in ("RGBA", "LA", "P"):
+            image = image.convert("RGBA")
+            fond = Image.new("RGB", image.size, "white")
+            fond.paste(image, mask=image.split()[-1])
+            image = fond
+        else:
+            image = image.convert("RGB")
+        sortie = BytesIO()
+        image.save(sortie, "JPEG", quality=90)
+        return sortie.getvalue()
+    except Exception:
+        return None
+
 def download_vehicle_image(card, filename, width=800):
     try:
         commons = commons_file(filename, width=width)
@@ -287,13 +307,18 @@ def download_vehicle_image(card, filename, width=800):
     except requests.RequestException as error:
         print(f"Téléchargement de la photo impossible pour {card['id']} : {error}", file=sys.stderr)
         return None
-    if response.headers.get("Content-Type", "").split(";", 1)[0].lower() != "image/jpeg":
-        print(f"Miniature non JPEG, image ignorée : {filename}", file=sys.stderr)
-        return None
+    contenu = response.content
+    type_image = response.headers.get("Content-Type", "").split(";", 1)[0].lower()
+    if type_image != "image/jpeg":
+        # Claude (IA) : une photo PNG ou WebP (fréquente sur Commons) est convertie en JPEG au lieu d'être refusée.
+        contenu = en_jpeg(contenu)
+        if contenu is None:
+            print(f"Miniature non JPEG ({type_image}), image ignorée : {filename}", file=sys.stderr)
+            return None
     relatif = f"images/voitures/{card.get('liste') or 'porsche'}/{card['id']}.jpg"  # un dossier par marque
     path = ROOT / relatif
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(response.content)
+    path.write_bytes(contenu)
     return {
         "image": relatif,
         "credit": {"auteur": commons["auteur"], "licence": commons["licence"], "lien": commons["lien"]},
@@ -377,7 +402,7 @@ def brand_logos(manufacturer_id, brand):
                 target = f"images/logos/{slug}-initiales.svg"
                 make(ROOT / texte, ROOT / target)
                 result["initiales"] = {"image": target}
-            except Exception as error:  # un logo inhabituel ne doit pas arrêter le robot
+            except (Exception, SystemExit) as error:  # un logo inhabituel ne doit pas arrêter le robot
                 print(f"Initiales impossibles pour {brand} : {error}", file=sys.stderr)
     return result
 
@@ -520,7 +545,7 @@ def write_report(cards):
     REPORT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def recover(brand):
+def recover(brand, cibles=None):
     if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", brand):
         raise ValueError("Le nom de marque doit contenir uniquement des lettres minuscules, chiffres, tirets ou underscores.")
     source_path = SOURCES_DIR / f"{brand}.csv"
@@ -533,6 +558,13 @@ def recover(brand):
         if not reader.fieldnames or not required.issubset(reader.fieldnames):
             raise ValueError(f"Le CSV doit contenir les colonnes : {', '.join(sorted(required))}")
         rows = list(reader)
+    if cibles:
+        # Relance ciblée : seules ces cartes sont traitées, les autres ne bougent pas.
+        inconnues = set(cibles) - {(r.get("id") or "").strip() for r in rows}
+        if inconnues:
+            raise SystemExit(f"Cartes absentes du CSV : {', '.join(sorted(inconnues))}")
+        rows = [r for r in rows if (r.get("id") or "").strip() in cibles]
+        print(f"Relance ciblée sur {len(rows)} carte(s) : {', '.join(cibles)}")
 
     cards = json.loads(CARDS_PATH.read_text(encoding="utf-8"))
     by_id = {card["id"]: card for card in cards}
@@ -634,7 +666,11 @@ def recover(brand):
                         card["image_a_verifier"] = True
 
             # Logo choisi à la main (logo_manuel) : le robot n'y touche plus.
-            if manufacturer_id and not card.get("logo_manuel"):
+            # Constructeur différent de la marque de la carte (ex. Lancia pour la Lancia-Ferrari D50) :
+            # on ne prend pas son logo, sinon il écraserait celui de la marque.
+            fabricant = (label_for(manufacturer_id) or "").lower() if manufacturer_id else ""
+            meme_marque = not card.get("marque") or card["marque"].lower() in fabricant or fabricant in card["marque"].lower()
+            if manufacturer_id and meme_marque and not card.get("logo_manuel"):
                 if manufacturer_id not in logo_cache:
                     logo_cache[manufacturer_id] = brand_logos(manufacturer_id, card.get("marque") or label_for(manufacturer_id))
                 logos = logo_cache[manufacturer_id]
@@ -666,9 +702,10 @@ def recover(brand):
 
 
 def main():
-    if len(sys.argv) != 2:
-        raise SystemExit("Usage : python scripts/recuperer.py <marque>")
-    recover(sys.argv[1].strip().lower())
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("Usage : python scripts/recuperer.py <marque> [carte1,carte2,...]")
+    cibles = [c.strip() for c in (sys.argv[2] if len(sys.argv) == 3 else "").split(",") if c.strip()]
+    recover(sys.argv[1].strip().lower(), cibles)
 
 
 if __name__ == "__main__":

@@ -3,151 +3,247 @@
 Champs encore vides après la dernière récupération (les valeurs manuelles sont conservées).
 
 - **lohner — Lohner-Porsche** : `modele`, `code`, `couple`, `vmax`, `acc`, `prod`
-- **typ64 — Typ 64** : `couple`, `acc`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
-- **cisitalia360 — Cisitalia 360** : `couple`, `acc`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **356no1 — 356 « No. 1 » Roadster** : `couple`, `position`, `trans`, `boite`, `wiki_fr`
+- **typ64 — Typ 64** : `couple`, `acc`, `wiki_fr`
+- **cisitalia360 — Cisitalia 360** : `couple`, `acc`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **356no1 — 356 « No. 1 » Roadster** : `couple`, `wiki_fr`
 - **356 — 356** : `couple`, `vmax`, `acc`
-- **550 — 550 Spyder** : `acc`, `position`
+- **550 — 550 Spyder** : `acc`
 - **356speedster — 356 Speedster** : `couple`, `prod`
-- **597 — 597 Jagdwagen** : `couple`, `acc`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **dieseljunior — Porsche-Diesel Junior** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **718rsk — 718 RSK** : `acc`, `prod`, `position`, `info`
-- **804 — 804** : `acc`, `prod`, `moteur`, `position`, `trans`, `boite`
+- **597 — 597 Jagdwagen** : `couple`, `acc`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **dieseljunior — Porsche-Diesel Junior** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **718rsk — 718 RSK** : `acc`, `prod`, `info`
+- **804 — 804** : `acc`, `prod`
 - **904 — 904 Carrera GTS** : `couple`, `vmax`, `acc`, `poids`
-- **911-901 — 911 (901)** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **912 — 912** : `prod`, `position`, `trans`, `boite`
-- **906 — 906** : `couple`, `acc`, `position`
-- **911r — 911 R** : `couple`, `vmax`, `poids`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **911targa — 911 Targa (origine)** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **908 — 908** : `acc`, `prod`, `position`, `trans`, `boite`
-- **917 — 917** : `acc`, `prod`, `moteur`, `boite`
+- **911-901 — 911 (901)** : `couple`, `vmax`, `acc`, `prod`, `wiki_fr`
+- **912 — 912** : `prod`
+- **906 — 906** : `couple`, `acc`
+- **911r — 911 R** : `couple`, `vmax`, `poids`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **911targa — 911 Targa (origine)** : `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`
+- **908 — 908** : `acc`, `prod`, `boite`
+- **917 — 917** : `acc`, `prod`
 - **914 — 914** : `couple`, `credit_image`
 - **9148 — 914/8** : `couple`, `acc`, `poids`
 - **9146 — 914/6** : `couple`, `acc`, `poids`
 - **rs27 — 911 Carrera RS 2.7** : `modele`, `code`
-- **911g — 911 série G** : `couple`, `acc`, `prod`, `moteur`, `boite`, `wiki_fr`
+- **911g — 911 série G** : `couple`, `acc`, `prod`, `wiki_fr`
 - **930 — 911 Turbo (930)** : `modele`, `code`
 - **935 — 935** : `couple`, `acc`, `prod`
 - **936 — 936** : `acc`, `prod`, `boite`
 - **924 — 924** : `couple`, `prod`
 - **928 — 928** : `couple`, `vmax`, `prod`
-- **911safari — 911 SC Safari** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_fr`
+- **911safari — 911 SC Safari** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`
 - **924cgt — 924 Carrera GT** : `couple`, `vmax`, `acc`, `poids`
 - **944 — 944** : `couple`, `vmax`, `acc`, `prod`
 - **956 — 956** : `modele`, `code`, `couple`, `acc`
-- **953 — 953 (911 Paris-Dakar)** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
+- **953 — 953 (911 Paris-Dakar)** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_fr`
 - **scrs — 911 SC RS** : `modele`, `code`, `couple`, `vmax`, `acc`
-- **962 — 962** : `couple`, `acc`, `prod`, `position`
-- **984 — 984** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **962 — 962** : `couple`, `acc`, `prod`
+- **984 — 984** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **944turbo — 944 Turbo** : `couple`, `vmax`, `acc`, `poids`, `prod`
 - **959dakar — 959 Paris-Dakar** : `prod`
 - **959 — 959** : `modele`, `code`
-- **961 — 961** : `acc`, `position`, `trans`, `boite`
-- **989 — 989** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`
-- **964 — 911 (964)** : `couple`, `prod`, `moteur`, `position`, `trans`
+- **961 — 961** : `acc`
+- **989 — 989** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `boite`
+- **964 — 911 (964)** : `couple`, `prod`
 - **panamericana — Panamericana** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `info`, `wiki_fr`
-- **911cup — 911 GT3 Cup** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
+- **911cup — 911 GT3 Cup** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`
 - **968 — 968** : `couple`, `vmax`, `acc`, `poids`, `prod`
-- **964rs — 911 Carrera RS (964)** : `couple`, `prod`, `moteur`, `position`, `trans`
-- **boxsterconcept — Boxster Concept** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_fr`
+- **964rs — 911 Carrera RS (964)** : `couple`, `prod`
+- **boxsterconcept — Boxster Concept** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_fr`
 - **993 — 911 (993)** : `couple`, `poids`, `prod`
 - **c88 — C88** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`
 - **993turbo — 911 Turbo (993)** : `couple`, `prod`
-- **993gt2 — 911 GT2 (993)** : `couple`, `prod`, `moteur`, `boite`, `wiki_fr`
+- **993gt2 — 911 GT2 (993)** : `couple`, `prod`, `wiki_fr`
 - **993rs — 911 Carrera RS (993)** : `couple`, `prod`
-- **911gt1 — 911 GT1** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
-- **986 — Boxster (986)** : `couple`, `acc`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **911gt1route — 911 GT1 Strassenversion** : `couple`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
+- **911gt1 — 911 GT1** : `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`
+- **986 — Boxster (986)** : `couple`, `acc`, `prod`, `wiki_fr`
+- **911gt1route — 911 GT1 Strassenversion** : `couple`, `poids`, `prod`, `wiki_fr`
 - **996 — 911 (996)** : `couple`, `prod`
-- **996gt3 — 911 GT3 (996)** : `couple`, `prod`, `moteur`, `boite`, `wiki_fr`
+- **996gt3 — 911 GT3 (996)** : `couple`, `prod`, `wiki_fr`
 - **996turbo — 911 Turbo (996)** : `couple`, `prod`
 - **cgtconcept — Carrera GT Concept** : `code`, `wiki_fr`
-- **996gt2 — 911 GT2 (996)** : `couple`, `prod`, `moteur`, `boite`, `wiki_fr`
+- **996gt2 — 911 GT2 (996)** : `couple`, `prod`, `wiki_fr`
 - **cayenne1 — Cayenne (1re génération)** : `modele`, `code`
 - **cgt — Carrera GT** : `modele`, `code`
-- **987 — Boxster (987)** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `boite`, `wiki_fr`
+- **987 — Boxster (987)** : `couple`, `vmax`, `acc`, `prod`, `wiki_fr`
 - **997 — 911 (997)** : `couple`, `vmax`, `acc`, `poids`, `prod`
-- **987c — Cayman (987)** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `boite`, `info`, `wiki_fr`
-- **rsspyder — RS Spyder** : `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
-- **911rsr — 911 RSR** : `code`, `vmax`, `acc`, `prod`, `boite`, `wiki_fr`
-- **911gt3r — 911 GT3 R** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **panamera1 — Panamera (970)** : `couple`, `acc`, `prod`, `moteur`, `boite`
-- **cayenne2 — Cayenne (2e génération)** : `couple`, `prod`, `moteur`, `boite`
-- **997gt2rs — 911 GT2 RS (997)** : `couple`, `moteur`, `boite`, `wiki_fr`
-- **918concept — 918 Spyder Concept** : `code`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
-- **997rs40 — 911 GT3 RS 4.0 (997)** : `couple`, `moteur`, `boite`, `wiki_fr`
-- **991 — 911 (991)** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`
-- **981 — Boxster (981)** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **panameraconcept — Panamera Sport Turismo Concept** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `info`, `wiki_fr`
-- **981c — Cayman (981)** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **991turbos — 911 Turbo S (991)** : `couple`, `poids`, `prod`, `moteur`, `boite`
+- **987c — Cayman (987)** : `couple`, `vmax`, `acc`, `prod`, `info`, `wiki_fr`
+- **rsspyder — RS Spyder** : `acc`, `prod`, `wiki_fr`
+- **911rsr — 911 RSR** : `code`, `vmax`, `acc`, `prod`, `wiki_fr`
+- **911gt3r — 911 GT3 R** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`
+- **panamera1 — Panamera (970)** : `couple`, `acc`, `prod`
+- **cayenne2 — Cayenne (2e génération)** : `couple`, `prod`
+- **997gt2rs — 911 GT2 RS (997)** : `couple`, `wiki_fr`
+- **918concept — 918 Spyder Concept** : `code`, `prod`, `boite`, `wiki_fr`
+- **997rs40 — 911 GT3 RS 4.0 (997)** : `couple`, `wiki_fr`
+- **991 — 911 (991)** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **981 — Boxster (981)** : `couple`, `vmax`, `acc`, `prod`, `wiki_fr`
+- **panameraconcept — Panamera Sport Turismo Concept** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `info`, `wiki_fr`
+- **981c — Cayman (981)** : `couple`, `vmax`, `acc`, `prod`, `wiki_fr`
+- **991turbos — 911 Turbo S (991)** : `couple`, `poids`, `prod`
 - **918 — 918 Spyder** : `modele`, `code`
 - **macan — Macan (95B)** : `modele`, `code`, `image`, `credit_image`
-- **919 — 919 Hybrid** : `couple`, `vmax`, `prod`, `position`
-- **caymangt4 — Cayman GT4 (981)** : `couple`, `poids`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **991gt3rs — 911 GT3 RS (991)** : `couple`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **missione — Mission E** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `boite`, `wiki_fr`
-- **991r — 911 R (991)** : `couple`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **718boxster — 718 Boxster (982)** : `couple`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
-- **718cayman — 718 Cayman (982)** : `couple`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
-- **panamera2 — Panamera (971)** : `couple`, `acc`, `prod`, `moteur`, `boite`
-- **991gt2rs — 911 GT2 RS (991)** : `couple`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **cayenne3 — Cayenne (3e génération)** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `boite`
-- **missionect — Mission E Cross Turismo** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `boite`, `wiki_fr`
-- **992 — 911 (992)** : `couple`, `prod`, `position`
-- **99x — 99X Electric** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **919 — 919 Hybrid** : `couple`, `vmax`, `prod`
+- **caymangt4 — Cayman GT4 (981)** : `couple`, `poids`, `prod`, `wiki_fr`
+- **991gt3rs — 911 GT3 RS (991)** : `couple`, `prod`, `wiki_fr`
+- **missione — Mission E** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`
+- **991r — 911 R (991)** : `couple`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **718boxster — 718 Boxster (982)** : `couple`, `prod`, `wiki_fr`
+- **718cayman — 718 Cayman (982)** : `couple`, `prod`, `wiki_fr`
+- **panamera2 — Panamera (971)** : `couple`, `acc`, `prod`
+- **991gt2rs — 911 GT2 RS (991)** : `couple`, `prod`, `wiki_fr`
+- **cayenne3 — Cayenne (3e génération)** : `couple`, `vmax`, `acc`, `prod`
+- **missionect — Mission E Cross Turismo** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`
+- **992 — 911 (992)** : `couple`, `prod`
+- **99x — 99X Electric** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **taycan — Taycan** : `modele`, `code`, `prod`
-- **992turbos — 911 Turbo S (992)** : `couple`, `prod`, `position`
+- **992turbos — 911 Turbo S (992)** : `couple`, `prod`
 - **unseen — Concepts « Porsche Unseen »** : `modele`, `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **992gt3 — 911 GT3 (992)** : `couple`, `prod`, `moteur`, `boite`, `wiki_fr`
-- **missionr — Mission R** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
-- **visiongt — Vision Gran Turismo** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `boite`, `wiki_fr`
-- **718gt4rs — 718 Cayman GT4 RS** : `couple`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
+- **992gt3 — 911 GT3 (992)** : `couple`, `prod`, `wiki_fr`
+- **missionr — Mission R** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`
+- **visiongt — Vision Gran Turismo** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_fr`
+- **718gt4rs — 718 Cayman GT4 RS** : `couple`, `prod`, `wiki_fr`
 - **gt3rs992 — 911 GT3 RS (992)** : `modele`, `code`, `prod`
-- **992dakar — 911 Dakar (992)** : `couple`, `position`
-- **992sportclassic — 911 Sport Classic (992)** : `couple`, `position`
-- **963 — 963** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`
-- **992st — 911 S/T (992)** : `couple`, `position`, `image`, `credit_image`
-- **718spyderrs — 718 Spyder RS** : `couple`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `image`, `credit_image`
-- **panamera3 — Panamera (3e génération)** : `code`, `couple`, `prod`, `moteur`, `boite`
+- **992dakar — 911 Dakar (992)** : `couple`
+- **992sportclassic — 911 Sport Classic (992)** : `couple`
+- **963 — 963** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `wiki_fr`
+- **992st — 911 S/T (992)** : `couple`, `image`, `credit_image`
+- **718spyderrs — 718 Spyder RS** : `couple`, `prod`, `wiki_fr`, `image`, `credit_image`
+- **panamera3 — Panamera (3e génération)** : `code`, `couple`, `prod`
 - **vision357 — Vision 357** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **missionx — Mission X** : `modele`, `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`
-- **macanev — Macan électrique** : `code`, `couple`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `image`, `credit_image`
-- **taycanturbogt — Taycan Turbo GT** : `couple`, `poids`, `prod`, `position`
-- **cayenneev — Cayenne Electric** : `code`, `couple`, `vmax`, `poids`, `prod`, `moteur`, `boite`
+- **missionx — Mission X** : `modele`, `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `boite`
+- **macanev — Macan électrique** : `code`, `couple`, `poids`, `prod`, `image`, `credit_image`
+- **taycanturbogt — Taycan Turbo GT** : `couple`, `poids`, `prod`
+- **cayenneev — Cayenne Electric** : `code`, `couple`, `vmax`, `poids`, `prod`
 - **missions — Mission S** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `wiki_fr`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **alp-a106 — A106** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a108 — A108** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-interlagos — Willys Interlagos** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a110 — A110 Berlinette** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a110gt4 — A110 GT4** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-m64 — M64** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a210 — A210** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-a220 — A220** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a110gr4 — A110 1600 S Groupe 4** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-a310 — A310** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a441 — A441** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-a442 — A442** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a500 — A500** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a310v6 — A310 V6** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-a310gr4 — A310 V6 Groupe 4** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-a443 — A443** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-gta — GTA V6 Turbo** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-gtalemans — GTA Le Mans** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-a610 — A610** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a11050 — A110-50** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-visiongt — Vision Gran Turismo** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **alp-vision — Alpine Vision** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a460 — A460** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a110n — A110** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a110rally — A110 Rally** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-a480 — A480** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a521 — A521** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-alpenglow — Alpenglow** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a110r — A110 R** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
-- **alp-a424 — A424** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a290 — A290** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
-- **alp-a390 — A390** : `code`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
+- **alp-a106 — A106** : `couple`, `acc`, `poids`
+- **alp-a108 — A108** : `couple`, `acc`, `credit_image`
+- **alp-interlagos — Willys Interlagos** : `couple`, `acc`
+- **alp-a110 — A110 Berlinette** : aucun champ manquant
+- **alp-a110gt4 — A110 GT4** : aucun champ manquant
+- **alp-m64 — M64** : `couple`, `acc`
+- **alp-a210 — A210** : `couple`, `acc`, `prod`
+- **alp-a220 — A220** : `couple`, `vmax`, `acc`, `poids`
+- **alp-a110gr4 — A110 1600 S Groupe 4** : `prod`
+- **alp-a310 — A310** : `puissance`, `couple`, `vmax`, `acc`
+- **alp-a441 — A441** : `couple`, `vmax`, `acc`, `prod`
+- **alp-a442 — A442** : `couple`, `acc`, `prod`
+- **alp-a500 — A500** : `couple`, `vmax`, `acc`, `poids`
+- **alp-a310v6 — A310 V6** : `couple`
+- **alp-a310gr4 — A310 V6 Groupe 4** : `couple`, `vmax`, `acc`, `prod`
+- **alp-a443 — A443** : `couple`, `acc`, `poids`
+- **alp-gta — GTA V6 Turbo** : `couple`
+- **alp-gtalemans — GTA Le Mans** : `couple`, `poids`
+- **alp-a610 — A610** : aucun champ manquant
+- **alp-a11050 — A110-50** : `couple`, `vmax`, `acc`, `prod`
+- **alp-vision — Alpine Vision** : `code`, `puissance`, `couple`, `vmax`, `poids`, `prod`, `boite`
+- **alp-a460 — A460** : `couple`, `vmax`, `acc`, `prod`
+- **alp-a110n — A110** : `couple`, `prod`
+- **alp-a110rally — A110 Rally** : `couple`, `vmax`, `acc`, `prod`
+- **alp-a480 — A480** : `couple`, `vmax`, `acc`, `prod`
+- **alp-a521 — A521** : `couple`, `vmax`, `acc`, `prod`
+- **alp-alpenglow — Alpenglow** : `code`, `couple`, `acc`, `poids`
+- **alp-a110r — A110 R** : `couple`, `vmax`, `prod`
+- **alp-a424 — A424** : `couple`, `vmax`, `acc`, `prod`
+- **alp-a290 — A290** : `code`, `couple`, `poids`, `prod`
+- **alp-a390 — A390** : `code`, `couple`, `prod`
+- **fer-125s — 125 S** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-125f1 — 125 F1** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-166inter — 166 Inter** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-166mm — 166 MM** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-375f1 — 375 F1** : `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-212inter — 212 Inter** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-500f2 — 500 F2** : `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-375mm — 375 MM** : `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-375plus — 375 Plus** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-750monza — 750 Monza** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-d50 — D50** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-250tdf — 250 GT Tour de France** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-290mm — 290 MM** : `couple`, `acc`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-250california — 250 GT California Spyder** : `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-250tr — 250 Testa Rossa** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-335s — 335 S** : `puissance`, `couple`, `vmax`, `acc`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-246f1 — 246 F1** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-250swb — 250 GT SWB** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-250gte — 250 GT/E 2+2** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-156f1 — 156 F1** : `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-250gto — 250 GTO** : `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-250lusso — 250 GT Lusso** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-250lm — 250 LM** : `puissance`, `acc`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-250p — 250 P** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-158f1 — 158** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-275gtb — 275 GTB** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-330p4 — 330 P4** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-365daytona — 365 GTB/4 Daytona** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-dino246 — Dino 246 GT** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-312b — 312 B** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-512s — 512 S** : `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-modulo — Modulo** : `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-312pb — 312 PB** : `couple`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-308gt4 — Dino 308 GT4** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-bb — Berlinetta Boxer** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-308 — 308 GTB** : `puissance`, `couple`, `vmax`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-312t — 312 T** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-400 — 400** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-mondial — Mondial** : `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-pinin — Pinin** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-126c2 — 126 C2** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-288gto — 288 GTO** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-testarossa — Testarossa** : `puissance`, `couple`, `vmax`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-328 — 328** : `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-f40 — F40** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-348 — 348** : `puissance`, `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-mythos — Mythos** : `puissance`, `couple`, `vmax`, `acc`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-641 — 641** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-456 — 456** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-333sp — 333 SP** : `acc`, `prod`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-f355 — F355** : `puissance`, `couple`, `vmax`, `prod`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-f50 — F50** : `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-550 — 550 Maranello** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-360 — 360 Modena** : `puissance`, `couple`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-575m — 575M Maranello** : `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-enzo — Enzo** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-f2002 — F2002** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-360cs — 360 Challenge Stradale** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-612 — 612 Scaglietti** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-f2004 — F2004** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-f430 — F430** : `puissance`, `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-fxx — FXX** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-599 — 599 GTB Fiorano** : `puissance`, `couple`, `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-p45 — P4/5 by Pininfarina** : `puissance`, `couple`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-430scuderia — 430 Scuderia** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-f2007 — F2007** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-california — California** : `puissance`, `couple`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-458 — 458 Italia** : `puissance`, `couple`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-599xx — 599XX** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-599gto — 599 GTO** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-ff — FF** : `acc`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-f12 — F12berlinetta** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-458speciale — 458 Speciale** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-laferrari — LaFerrari** : `puissance`, `couple`, `vmax`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-sergio — Sergio** : `puissance`, `couple`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-fxxk — FXX-K** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-488 — 488 GTB** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-488gte — 488 GTE** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-gtc4lusso — GTC4Lusso** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-812 — 812 Superfast** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-portofino — Portofino** : `puissance`, `couple`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-488pista — 488 Pista** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-monza — Monza SP1 / SP2** : `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-f8 — F8 Tributo** : `puissance`, `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-roma — Roma** : `puissance`, `couple`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-sf90 — SF90 Stradale** : `puissance`, `couple`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-296 — 296 GTB** : `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-812comp — 812 Competizione** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-sp3 — Daytona SP3** : `vmax`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-purosangue — Purosangue** : `vmax`, `prod`, `moteur`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-296gt3 — 296 GT3** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **fer-499p — 499P** : `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-12cilindri — 12Cilindri** : `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-f80 — F80** : `puissance`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-849 — 849 Testarossa** : `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-amalfi — Amalfi** : `couple`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **fer-sf25 — SF-25** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
 
 ## Photos à vérifier
 
@@ -228,27 +324,21 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **vision357 — Vision 357** : https://commons.wikimedia.org/wiki/File:Porsche_Vision_357_(10).jpg
 - **missionx — Mission X** : https://commons.wikimedia.org/wiki/File:Porsche_Mission_X_IAA_2023_1X7A0014.jpg
 - **taycanturbogt — Taycan Turbo GT** : https://commons.wikimedia.org/wiki/File:Porsche_9J1.2_Taycan_Turbo_GT_Purple_Sky_Metallic_(5).jpg
-- **alp-a106 — A106** : https://commons.wikimedia.org/wiki/File:Alpine_A106.jpeg
-- **alp-a108 — A108** : https://commons.wikimedia.org/wiki/File:Alpine_108_02.jpg
-- **alp-interlagos — Willys Interlagos** : https://commons.wikimedia.org/wiki/File:Willys_Interlagos_(1964),_Paris_Motor_Show_2018,_IMG_0471.jpg
-- **alp-a110 — A110 Berlinette** : https://commons.wikimedia.org/wiki/File:Alpine_A110.jpg
-- **alp-m64 — M64** : https://commons.wikimedia.org/wiki/File:Alpinea210.jpg
-- **alp-a220 — A220** : https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2013_-_Alpine_Renault_A220_-_1968_-_103.jpg
-- **alp-a310 — A310** : https://commons.wikimedia.org/wiki/File:Renault_Alpine_A310_BW_2016-09-03_13-21-47.jpg
-- **alp-a442 — A442** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2018_-_Renault_Alpine_A442_-_1978_-_002.jpg
-- **alp-a500 — A500** : https://commons.wikimedia.org/wiki/File:Alpine_A500_-_R%C3%A9tromobile_2025_(cropped).jpg
-- **alp-gta — GTA V6 Turbo** : https://commons.wikimedia.org/wiki/File:Alpine_GTA_V6_Turbo_1989.jpg
+- **alp-interlagos — Willys Interlagos** : https://commons.wikimedia.org/wiki/File:Willys_Interlagos_-_1964_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg
+- **alp-a110 — A110 Berlinette** : https://commons.wikimedia.org/wiki/File:Renault_Alpine_A_110_(Sp).JPG
+- **alp-a210 — A210** : https://commons.wikimedia.org/wiki/File:1967_Alpine_A210_Classic-Gala_2025_DSC_1227.jpg
+- **alp-a220 — A220** : https://commons.wikimedia.org/wiki/File:Alpine_A220.jpg
+- **alp-a310 — A310** : https://commons.wikimedia.org/wiki/File:Alpine_A_310_-_Circuit_Val_de_Vienne_-_15-11-2014_-_Image_Picture_Photography_-_Organisateur_-_Club_AGC86_Vienne_-_www.agc86.fr_(15806924612).jpg
+- **alp-a442 — A442** : https://commons.wikimedia.org/wiki/File:Renault_Alpine_A442_at_LeMans_24_hours_1977.jpg
+- **alp-a310v6 — A310 V6** : https://commons.wikimedia.org/wiki/File:Renault_Alpine_A310_BW_2016-09-03_13-21-47.jpg
+- **alp-gta — GTA V6 Turbo** : https://commons.wikimedia.org/wiki/File:Alpine_E-D501_V6_Turbo_(24041411262).jpg
 - **alp-a610 — A610** : https://commons.wikimedia.org/wiki/File:Alpine_A610_Classic-Gala_2025_DSC_0933.jpg
-- **alp-a11050 — A110-50** : https://commons.wikimedia.org/wiki/File:Renault_Alpine_A110-50_(01).JPG
+- **alp-a11050 — A110-50** : https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2013_-_Concept_Renault_Alpine_A110_50_-_004.jpg
 - **alp-vision — Alpine Vision** : https://commons.wikimedia.org/wiki/File:Alpine_Vision_Geneva_Motor_Show_2016.jpg
-- **alp-a460 — A460** : https://commons.wikimedia.org/wiki/File:ELMS_4_Horas_Estoril_2016_DSC_4137_(30631125726).jpg
-- **alp-a110n — A110** : https://commons.wikimedia.org/wiki/File:Alpine_A110_Automesse_Ludwigsburg_2024_IMG_1563.jpg
-- **alp-a480 — A480** : https://commons.wikimedia.org/wiki/File:Rebellion_Racing%27s_Rebellion_R13_Gibson_No._1_driven_by_Neel_Jani,_Andr%C3%A9_Lotterer_and_Bruno_Senna.jpg
-- **alp-a521 — A521** : https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2021_Nr._14_Alonso_(side).jpg
-- **alp-alpenglow — Alpenglow** : https://commons.wikimedia.org/wiki/File:Alpine_Alpenglow_et_Fiche_de_pr%C3%A9sentation.jpg
-- **alp-a424 — A424** : https://commons.wikimedia.org/wiki/File:AlpineA424bShowcar.jpg
-- **alp-a290 — A290** : https://commons.wikimedia.org/wiki/File:2024_Alpine_A290_GTS_(19127).jpg
-- **alp-a390 — A390** : https://commons.wikimedia.org/wiki/File:Alpine_A390_IMG_4939.jpg
+- **alp-a110n — A110** : https://commons.wikimedia.org/wiki/File:2023_24_Hours_of_Le_Mans_(53272042883).jpg
+- **alp-a110rally — A110 Rally** : https://commons.wikimedia.org/wiki/File:2023_Bohemia_Rally_Mlad%C3%A1_Boleslav_-_Jirovec.jpg
+- **alp-a424 — A424** : https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54093435127).jpg
+- **alp-a290 — A290** : https://commons.wikimedia.org/wiki/File:2024_Alpine_A290_GTS_(42230).jpg
 
 ## Valeurs ignorées (unité inconnue)
 
