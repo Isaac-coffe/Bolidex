@@ -71,6 +71,8 @@ def categorie_pour(card, row, qids_partages):
         nom = re.sub(r"[«»()]", " ", card.get("nom") or "")
         requete = f"{marque} {nom}".strip()
         cles = {m.group(0).lower() for m in MOTS_CLES.finditer(nom)}
+        if not cles:  # « C6 », « C5 Aircross », « Vis-à-vis » : on exige alors tous les mots du nom. Claude (IA).
+            cles = {m.lower() for m in re.findall(r"[0-9A-Za-zÀ-ÿ]+", nom) if len(m) > 1 or m.isdigit()}
         if "911" in cles and any(c.isdigit() and c != "911" for c in cles):
             cles.discard("911")  # « 911 (964) » : la galerie s'appelle souvent juste « Porsche 964 … »
         data = api({"action": "query", "list": "search", "srnamespace": 14, "srsearch": requete, "srlimit": 15})
