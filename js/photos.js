@@ -28,8 +28,17 @@ try {
 let choix = {}, remarques = {};
 try { choix = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) {}
 try { remarques = JSON.parse(localStorage.getItem(CLE + '-remarques') || '{}'); } catch (e) {}
+// « Vues » cochées dans la page Vérification (même navigateur) : pour Isaac, une carte vue = photo validée.
+// Les cartes déjà validées dans le dépôt (photo_validee) comptent aussi. Ajouté par Claude (IA).
+let vus = new Set();
+try { vus = new Set(JSON.parse(localStorage.getItem('bolidex-vus-' + marque) || '[]')); } catch (e) {}
+cartes.forEach(c => { if (c.photo_validee) vus.add(c.id); });
+let masquerVus = false;
+try { masquerVus = localStorage.getItem('bolidex-masquer-vus') === '1'; } catch (e) {}
+// Vues pas encore enregistrées dans le dépôt : elles partent avec le prochain envoi.
+const aValider = () => cartes.filter(c => vus.has(c.id) && !c.photo_validee && !choix[c.id]).map(c => c.id);
 const sauver = () => { try { localStorage.setItem(CLE, JSON.stringify(choix)); localStorage.setItem(CLE + '-remarques', JSON.stringify(remarques)); } catch (e) {} };
-const nbEnvois = () => new Set([...Object.keys(choix), ...Object.keys(remarques)]).size;
+const nbEnvois = () => new Set([...Object.keys(choix), ...Object.keys(remarques), ...aValider()]).size;
 
 // Doublons : même fichier, ou photo presque identique (empreinte visuelle proche).
 const nomFichier = c => decodeURIComponent((c.sources?.image || '').split('File:').pop()).replace(/_/g, ' ');
@@ -89,6 +98,7 @@ function rendre() {
   // Une recherche cherche dans toutes les cartes de la marque, quel que soit le filtre : pratique pour revenir sur un choix.
   const q = sansAccents(champRecherche.value.trim());
   const vues = cartes.filter(c => q ? sansAccents([c.nom, c.modele, c.code, c.id, String(c.num).padStart(3, '0')].join(' ')).includes(q)
+    : (masquerVus && vus.has(c.id)) ? false
     : filtre === 'toutes' ? true : filtre === 'sans' ? !c.image : ((!c.image && c.image_choix !== 'aucune') || c.image_a_verifier));
   liste.innerHTML = vues.length ? vues.map(c => {
     const cands = (candidats[c.id] || []);
@@ -96,7 +106,7 @@ function rendre() {
       'Garder cette photo', c.credit_image?.auteur ? `Photo : ${c.credit_image.auteur}` : '') : '';
     const autres = cands.map(k => option(c.id, 'File:' + k.fichier, k.miniature, k.note, k.qualite ? 'Qualité' : '',
       (k.raisons || []).join(' · '), `${k.auteur || 'Auteur inconnu'} · ${k.licence}`, k.boite)).join('');
-    return `<section class="car"><h2>${esc(c.nom)} <small>N° ${String(c.num).padStart(3, '0')} · ${esc(c.marque || '')} · ${c.debut ?? ''}</small></h2>
+    return `<section class="car"><h2>${esc(c.nom)}${vus.has(c.id) ? ' <span class="vu">✓ vue</span>' : ''} <small>N° ${String(c.num).padStart(3, '0')} · ${esc(c.marque || '')} · ${c.debut ?? ''}</small></h2>
 <div class="row">${actuelle}${autres}${option(c.id, 'aucune')}</div>
 ${!cands.length ? '<p class="none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>' : ''}
 <label class="rem"><span>Remarque pour Claude (facultatif)</span><input type="text" data-rem="${esc(c.id)}" value="${esc(remarques[c.id] || '')}" placeholder="ex. mauvaise génération, recadrer plus large…"></label></section>`;
@@ -125,17 +135,25 @@ liste.addEventListener('change', e => {
   if (t) remarques[champ.dataset.rem] = t; else delete remarques[champ.dataset.rem];
   sauver(); rendre();
 });
-document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+document.querySelectorAll('.filters button[data-f]').forEach(b => b.addEventListener('click', () => {
   filtre = b.dataset.f;
-  document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  document.querySelectorAll('.filters button[data-f]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   rendre();
 }));
+const boutonVus = document.getElementById('masquer-vus');
+boutonVus.setAttribute('aria-pressed', String(masquerVus));
+boutonVus.addEventListener('click', () => {
+  masquerVus = !masquerVus;
+  boutonVus.setAttribute('aria-pressed', String(masquerVus));
+  try { localStorage.setItem('bolidex-masquer-vus', masquerVus ? '1' : '0'); } catch (e) {}
+  rendre();
+});
 document.getElementById('clear').addEventListener('click', () => {
   if (!nbEnvois() || confirm('Effacer tous tes choix et remarques en attente ?')) { choix = {}; remarques = {}; sauver(); rendre(); }
 });
 envoyer.addEventListener('click', () => {
-  const ids = [...new Set([...Object.keys(choix), ...Object.keys(remarques)])];
-  const lignes = ids.map(id => (choix[id] ? `- ${id} : ${choix[id]}` : `- ${id} : (pas de changement)`)
+  const ids = [...new Set([...Object.keys(choix), ...Object.keys(remarques), ...aValider()])];
+  const lignes = ids.map(id => (choix[id] ? `- ${id} : ${choix[id]}` : vus.has(id) && !cartes.find(c => c.id === id)?.photo_validee ? `- ${id} : validee` : `- ${id} : (pas de changement)`)
     + (remarques[id] ? `\n  remarque : ${remarques[id]}` : ''));
   const corps = `<!-- bolidex-choix marque=${marque} -->\nChoix faits dans la page de choix des photos.\n\n${lignes.join('\n')}\n`;
   const url = `https://github.com/${DEPOT}/issues/new?title=${encodeURIComponent(`Choix de photos (${marque})`)}&body=${encodeURIComponent(corps)}`;
