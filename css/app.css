@@ -186,6 +186,9 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .grid.vf{display:block}
 .vf-bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
 .vf-bar a,.vf-bar button{padding:6px 12px;border:1px solid #5a4a24;border-radius:8px;color:#e8c66a;background:#16120a;font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.vf-serie{display:flex;align-items:center;gap:6px;color:#e8c66a;font:600 14px Inter,sans-serif}
+.vf-serie select,#vf-q{height:34px;border:1px solid #5a4a24;background:#16120a;color:#eef0f4;border-radius:8px;padding:0 10px;font:600 14px Inter,sans-serif}
+#vf-q{flex:1 1 180px;min-width:150px} /* recherche et menu des séries (Claude, IA) */
 .vf-bar a[aria-current],.vf-bar button[aria-pressed=true]{background:#e8c66a;color:#16120a}
 .vf-c{margin:0 0 28px;padding:12px;border:1px solid #2a2d3a;border-radius:14px;background:#0f1119}
 .vf-c.vu{opacity:.55}
