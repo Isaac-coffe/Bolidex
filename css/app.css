@@ -138,6 +138,7 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .g .dial{position:relative;width:64px;height:54px}
 .g .val{position:absolute;left:0;right:0;top:17px;text-align:center;line-height:1}
 .g .val b{font:700 15px 'Space Grotesk',sans-serif}
+.g .val b.plage{font-size:11px;letter-spacing:-.3px} /* « 40–150 » : plage de versions (Claude, IA) */
 .g .val small{display:block;font-size:9px;color:#9aa3b2;margin-top:2px}
 .g .lb{font-size:11px;color:#c3c7d2;line-height:1.2;text-align:center}
 .g .rg{font-size:9px;color:#8d95a3;text-align:center;line-height:1.2;min-height:11px}

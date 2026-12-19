@@ -91,20 +91,41 @@ const STATS = [
 ];
 const bestOf = (c, s) => (c[s.k] || []).length ? (s.best === 'max' ? Math.max(...c[s.k]) : Math.min(...c[s.k])) : null;
 const A = 122.5, C = 163.4;
-function dial(val, unit, label, pct, stroke, range) {
+// Jauge à deux niveaux pour une carte qui couvre plusieurs versions (idée d'Isaac, décembre 2026) :
+// trait plein jusqu'à la version la plus modeste, puis trait plus clair jusqu'à la plus forte,
+// et « 40–150 » écrit au centre. Écrit par Claude (IA).
+const JAUGE_DELTA = new URLSearchParams(location.search).get('jauge') || 'clair';
+function dial(val, unit, label, pct, stroke, range, pctMax) {
   const p = val === null ? 0 : Math.max(0.03, Math.min(1, pct));
+  const q = pctMax === undefined ? p : Math.max(p, Math.min(1, pctMax));
+  const delta = q > p + 0.005
+    ? `<circle cx="32" cy="32" r="26" fill="none" stroke="${stroke}" stroke-width="4" stroke-linecap="round" stroke-opacity=".45" stroke-dasharray="${(A * q).toFixed(1)} ${C}" transform="rotate(135 32 32)"/>`
+    : '';
+  const long = String(val).length > 6;
   return `<div class="g"><div class="dial"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
 <circle cx="32" cy="32" r="26" fill="none" stroke="#262b36" stroke-width="4" stroke-dasharray="${A} ${C}" transform="rotate(135 32 32)"/>
+${JAUGE_DELTA === 'hachure' ? hachure(p, q, stroke) : delta}
 ${val === null ? '' : `<circle cx="32" cy="32" r="26" fill="none" stroke="${stroke}" stroke-width="4" stroke-linecap="round" stroke-dasharray="${(A * p).toFixed(1)} ${C}" transform="rotate(135 32 32)"/>`}
-</svg><div class="val"><b>${val === null ? '?' : esc(val)}</b><small>${val === null ? 'inconnu' : unit}</small></div></div>
+</svg><div class="val"><b${long ? ' class="plage"' : ''}>${val === null ? '?' : esc(val)}</b><small>${val === null ? 'inconnu' : unit}</small></div></div>
 <span class="lb">${label}</span><span class="rg">${range || ''}</span></div>`;
+}
+// Variante « hachurée » du delta : petits traits espacés le long de l'arc.
+function hachure(p, q, stroke) {
+  if (!(q > p + 0.005)) return '';
+  const traits = Array.from({length: Math.max(1, Math.round(A * (q - p) / 3))}, () => '1.4 1.6').join(' ');
+  return `<circle cx="32" cy="32" r="26" fill="none" stroke="${stroke}" stroke-width="4" stroke-dasharray="0 ${(A * p).toFixed(1)} ${traits} 0 ${C}" transform="rotate(135 32 32)"/>`;
 }
 function dials(c) {
   const r = RAR[c.rar];
   const out = STATS.map(s => {
-    const v = bestOf(c, s), arr = c[s.k] || [];
-    const range = arr.length > 1 ? `${s.best === 'max' ? 'dès' : "jusqu'à"} ${fr(s.best === 'max' ? Math.min(...arr) : Math.max(...arr))}` : '';
-    return dial(v === null ? null : fr(v), s.u, s.lb, v === null ? 0 : s.pct(v), r.stroke, range);
+    const arr = (c[s.k] || []).filter(x => typeof x === 'number');
+    if (!arr.length) return dial(null, s.u, s.lb, 0, r.stroke, '');
+    const lo = Math.min(...arr), hi = Math.max(...arr);
+    if (arr.length > 1 && hi > lo) {
+      const modeste = s.best === 'max' ? lo : hi, fort = s.best === 'max' ? hi : lo;
+      return dial(`${fr(lo)}–${fr(hi)}`, s.u, s.lb, s.pct(modeste), r.stroke, 'selon version', s.pct(fort));
+    }
+    return dial(fr(lo), s.u, s.lb, s.pct(lo), r.stroke, '');
   });
   const pv = c.prod ? (c.prodApprox ? '≈ ' : '') + fr(c.prod) : null;
   out.push(c.prod
