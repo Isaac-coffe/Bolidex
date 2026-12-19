@@ -81,7 +81,7 @@ if (ADMIN) {
 const fr = n => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const years = c => c.fin === null ? `depuis ${c.debut}` : c.fin === c.debut ? `${c.debut}` : `${c.debut} – ${c.fin}`;
-const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135'], Monaco:['#ce1126','#fff']}; // Monaco ajouté par Claude (IA) pour Venturi
+const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135'], Monaco:['#ce1126','#fff'], 'États-Unis':['#b22234','#fff','#3c3b6e'], Japon:['#fff','#bc002d','#fff'], Chine:['#de2910','#ffde00','#de2910'], 'Royaume-Uni':['#012169','#fff','#c8102e']}; // Monaco ajouté par Claude (IA) pour Venturi ; autres pays pour les paquets par pays
 const VERT = ['Italie', 'France'];
 const flag = p => FLAGS[p] ? `<div class="flag" style="${VERT.includes(p) ? 'flex-direction:row' : ''}">${FLAGS[p].map(x => `<i style="background:${x}"></i>`).join('')}</div>` : '';
 
@@ -365,13 +365,24 @@ const THEMES = { // liste choisie par Isaac (décembre 2026)
   electrique: {nom: 'Électriques', fond: 'electrique', t: c => c.energie === 'Électrique'},
   hybride: {nom: 'Hybrides', fond: 'electrique', t: c => c.energie === 'Hybride'},
   cabriolet: {nom: 'Cabriolets et roadsters', fond: 'defaut', t: c => ['Cabriolet', 'Roadster', 'Targa', 'Barquette'].includes(c.carro)},
-  ancienne: {nom: 'Voitures anciennes', fond: 'avantguerre', t: c => c.debut < 1950}
+  ancienne: {nom: 'Voitures anciennes', fond: 'avantguerre', t: c => c.debut < 1950},
+  // Paquets par pays (grands pays constructeurs ; Isaac, décembre 2026) : fond aux couleurs du drapeau.
+  allemagne: {nom: 'Voitures allemandes', pays: 'Allemagne', t: c => c.pays === 'Allemagne'},
+  france: {nom: 'Voitures françaises', pays: 'France', t: c => c.pays === 'France'},
+  italie: {nom: 'Voitures italiennes', pays: 'Italie', t: c => c.pays === 'Italie'},
+  usa: {nom: 'Voitures américaines', pays: 'États-Unis', t: c => c.pays === 'États-Unis'},
+  japon: {nom: 'Voitures japonaises', pays: 'Japon', t: c => c.pays === 'Japon'},
+  chine: {nom: 'Voitures chinoises', pays: 'Chine', t: c => c.pays === 'Chine'},
+  ru: {nom: 'Voitures britanniques', pays: 'Royaume-Uni', t: c => c.pays === 'Royaume-Uni'},
+  // Paquet légendaire : 1 seule carte, forcément légendaire (événement rare, voir LEGENDE).
+  legende: {nom: 'Légendaire', cartes: 1, t: c => c.rar === 'leg'}
 };
+const LEGENDE = {chance: 1 / 40};
 const SPECIAL = {chance: 1 / 6, cartes: 3, min: 10};
-const themesPossibles = () => Object.keys(THEMES).filter(k => CARS.filter(c => c.validee && THEMES[k].t(c)).length >= SPECIAL.min
+const themesPossibles = () => Object.keys(THEMES).filter(k => k !== 'legende' && CARS.filter(c => c.validee && THEMES[k].t(c)).length >= SPECIAL.min
   && POOL().filter(THEMES[k].t).length >= SPECIAL.cartes);
 function nouveauPaquet(marque = '', theme = '') {
-  const pool = POOL(marque).filter(c => !theme || THEMES[theme].t(c)), out = [], n = theme ? SPECIAL.cartes : PAQUET.cartes;
+  const pool = POOL(marque).filter(c => !theme || THEMES[theme].t(c)), out = [], n = theme ? (THEMES[theme].cartes || SPECIAL.cartes) : PAQUET.cartes;
   for (let i = 0; i < n && pool.length; i++) {
     const c = tirer(pool, CHANCES); out.push(c); pool.splice(pool.indexOf(c), 1);
   }
@@ -383,7 +394,13 @@ function nouveauPaquet(marque = '', theme = '') {
   return out.sort((a, b) => RAR[a.rar].ord - RAR[b.rar].ord); // la plus rare à la fin, pour le suspense
 }
 
-const PACK_SVG = (m = '', surprise = false, theme = '') => `<div class="pack${m ? ' marque' : ''}${theme ? ' theme' : ''}"><div class="pack-crimp"></div><div class="pack-body"${theme ? ` style="background-image:linear-gradient(rgba(8,9,12,.35),rgba(8,9,12,.55)),url(fonds/${THEMES[theme].fond}.jpg)"` : ''}>${m ? brandLogo(m) : ''}${document.querySelector('.wordmark')?.outerHTML || '<b>BOLIDEX</b>'}${theme ? `<span class="pack-th">${esc(THEMES[theme].nom)}</span><span class="pack-n">${SPECIAL.cartes} cartes</span>` : (surprise && !m ? `<span class="pack-th">Surprise</span><span class="pack-n">${PAQUET.cartes} cartes</span>` : `<span class="pack-n">${m ? esc(m) : PAQUET.cartes + ' cartes'}</span>`)}</div><div class="pack-crimp bas"></div></div>`;
+function fondPaquet(theme) {
+  const T = THEMES[theme];
+  if (theme === 'legende') return '';
+  if (T.pays) { const f = FLAGS[T.pays] || ['#333', '#555', '#333']; return `background-image:linear-gradient(rgba(8,9,12,.55),rgba(8,9,12,.7)),linear-gradient(135deg,${f.map((c, i) => `${c} ${i * 100 / f.length}% ${(i + 1) * 100 / f.length}%`).join(',')})`; }
+  return `background-image:linear-gradient(rgba(8,9,12,.35),rgba(8,9,12,.55)),url(fonds/${T.fond}.jpg)`;
+}
+const PACK_SVG = (m = '', surprise = false, theme = '') => `<div class="pack${m ? ' marque' : ''}${theme ? ' theme' : ''}${theme === 'legende' ? ' legende' : ''}"><div class="pack-crimp"></div><div class="pack-body"${theme ? ` style="${fondPaquet(theme)}"` : ''}>${m ? brandLogo(m) : ''}${document.querySelector('.wordmark')?.outerHTML || '<b>BOLIDEX</b>'}${theme ? `<span class="pack-th">${esc(THEMES[theme].nom)}</span><span class="pack-n">${THEMES[theme].cartes || SPECIAL.cartes} carte${(THEMES[theme].cartes || SPECIAL.cartes) > 1 ? 's' : ''}</span>` : (surprise && !m ? `<span class="pack-th">Surprise</span><span class="pack-n">${PAQUET.cartes} cartes</span>` : `<span class="pack-n">${m ? esc(m) : PAQUET.cartes + ' cartes'}</span>`)}</div><div class="pack-crimp bas"></div></div>`;
 const dosCarte = () => `<div class="card dos"><div class="card-in">${PIXB('dos-b')}</div></div>`;
 
 if (!ADMIN) {
@@ -452,11 +469,12 @@ if (!ADMIN) {
     if (!ms.length) {
       // Paquet spécial : tiré une fois, il reste proposé jusqu'à ce que le joueur ait choisi.
       let sp = lire('bolidex-special', '');
-      const ok = themesPossibles();
-      if (sp && !ok.includes(sp)) sp = '';
+      const ok = themesPossibles(), legOk = POOL().some(THEMES.legende.t);
+      if (sp && !(sp === 'legende' ? legOk : ok.includes(sp))) sp = '';
+      if (!sp && legOk && Math.random() < LEGENDE.chance) { sp = 'legende'; ecrire('bolidex-special', sp); }
       if (!sp && ok.length && Math.random() < SPECIAL.chance) { sp = ok[Math.floor(Math.random() * ok.length)]; ecrire('bolidex-special', sp); }
       if (!sp) return ouvrir();
-      return afficheChoix('Paquet spécial', `<div class="choix duo"><button class="choix-p" data-m="" aria-label="Paquet surprise de ${PAQUET.cartes} cartes">${PACK_SVG('', true)}</button><button class="choix-p" data-th="${sp}" aria-label="Paquet ${esc(THEMES[sp].nom)} de ${SPECIAL.cartes} cartes">${PACK_SVG('', false, sp)}</button></div>`);
+      return afficheChoix(sp === 'legende' ? 'Paquet légendaire' : 'Paquet spécial', `<div class="choix duo"><button class="choix-p" data-m="" aria-label="Paquet surprise de ${PAQUET.cartes} cartes">${PACK_SVG('', true)}</button><button class="choix-p" data-th="${sp}" aria-label="Paquet ${esc(THEMES[sp].nom)} de ${THEMES[sp].cartes || SPECIAL.cartes} cartes">${PACK_SVG('', false, sp)}</button></div>`);
     }
     // Moins de 3 grandes marques disponibles : un paquet surprise (toutes marques) complète le choix.
     const offre = [...ms, ...(ms.length < 3 && POOL().length >= PAQUET.cartes ? [''] : [])];

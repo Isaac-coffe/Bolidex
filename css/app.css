@@ -367,3 +367,9 @@ body.fige{overflow:hidden}
 .pc.leg.devoile::before{box-shadow:0 0 55px rgba(94,231,255,.75)}
 .pc.leg.devoile::after{box-shadow:0 0 55px rgba(255,106,213,.75)}
 .pc.ultra.devoile{box-shadow:0 0 45px rgba(232,198,106,.55)}
+/* Paquet légendaire : fond irisé qui ondule lentement (Claude, IA) */
+.pack.legende .pack-body{background:linear-gradient(135deg,#1a2a4a,#3a2470 35%,#6a2a5a 65%,#1a3a4a);background-size:300% 300%;animation:legende 8s ease-in-out infinite}
+.pack.legende .pack-body::after{border-color:rgba(167,123,255,.7)}
+.pack.legende .pack-th{color:#fff;text-shadow:0 0 12px rgba(167,123,255,.9),0 0 24px rgba(94,231,255,.6)}
+@keyframes legende{50%{background-position:100% 100%}}
+.ouverture .pack.legende .pack-body{animation:none}
