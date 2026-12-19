@@ -2,18 +2,18 @@
 
 | Niveau | Cartes | Part | Repère |
 | --- | --- | --- | --- |
-| légendaire | 25 | 10 % | 6 % |
-| ultra rare | 42 | 17 % | 12 % |
+| légendaire | 24 | 10 % | 6 % |
+| ultra rare | 44 | 18 % | 12 % |
 | rare | 72 | 30 % | 20 % |
-| peu commune | 68 | 28 % | 27 % |
-| commune | 35 | 14 % | 35 % |
+| peu commune | 64 | 26 % | 27 % |
+| commune | 38 | 16 % | 35 % |
 
 ## Par série
 
 | Série | légendaire | ultra rare | rare | peu commune | commune |
 | --- | --- | --- | --- | --- | --- |
 | alpine | 2 | 4 | 8 | 10 | 7 |
-| ferrari | 11 | 16 | 37 | 26 | 7 |
+| ferrari | 10 | 18 | 37 | 22 | 10 |
 | porsche | 12 | 22 | 27 | 32 | 21 |
 
 ## Ajustements de Claude
@@ -99,54 +99,35 @@
 
 Production inconnue et article partagé : l'algorithme a peu d'informations sur ces cartes.
 
-- 911 SC Safari : rare (score 52.1)
-- 944 : commune (score 27.3)
-- 959 Paris-Dakar : ultra rare (score 56.4)
-- 911 (964) : peu commune (score 29.7)
-- 911 GT1 : légendaire (score 60.4)
-- Boxster (986) : commune (score 20.9)
-- 911 GT1 Strassenversion : ultra rare (score 55.9)
-- 911 (996) : commune (score 22.7)
-- 911 GT2 (996) : peu commune (score 34.3)
-- Boxster (987) : commune (score 19.8)
-- Cayman (987) : commune (score 20.6)
-- 911 GT3 R : rare (score 46.9)
-- Panamera (970) : peu commune (score 30.7)
+- 911 SC Safari : rare (score 52.2)
+- 944 : commune (score 27.6)
+- 959 Paris-Dakar : ultra rare (score 56.8)
+- 911 (964) : peu commune (score 30.0)
+- 911 GT1 : légendaire (score 60.6)
+- Boxster (986) : commune (score 21.0)
+- 911 GT1 Strassenversion : ultra rare (score 56.1)
+- 911 (996) : commune (score 23.0)
+- 911 GT2 (996) : peu commune (score 34.5)
+- Boxster (987) : commune (score 19.9)
+- Cayman (987) : commune (score 20.8)
+- 911 GT3 R : rare (score 47.1)
+- Panamera (970) : peu commune (score 31.0)
 - Cayenne (2e génération) : commune (score 24.2)
-- 918 Spyder Concept : rare (score 41.9)
-- 911 (991) : commune (score 25.2)
-- Boxster (981) : commune (score 20.0)
-- Cayman (981) : commune (score 21.3)
-- 911 Turbo S (991) : peu commune (score 31.2)
-- Mission E : peu commune (score 34.1)
-- 718 Boxster (982) : commune (score 12.5)
-- 718 Cayman (982) : commune (score 13.0)
-- Panamera (971) : peu commune (score 29.9)
+- 918 Spyder Concept : rare (score 42.0)
+- 911 (991) : commune (score 25.7)
+- Boxster (981) : commune (score 20.2)
+- Cayman (981) : commune (score 21.6)
+- 911 Turbo S (991) : peu commune (score 32.1)
+- Mission E : peu commune (score 34.2)
+- 718 Boxster (982) : commune (score 12.7)
+- 718 Cayman (982) : commune (score 13.2)
+- Panamera (971) : peu commune (score 30.6)
 - Cayenne (3e génération) : commune (score 24.2)
-- 911 (992) : commune (score 17.1)
-- Taycan : commune (score 21.4)
-- 911 Turbo S (992) : peu commune (score 26.2)
-- 911 GT3 (992) : peu commune (score 31.5)
-- Panamera (3e génération) : commune (score 24.7)
+- 911 (992) : commune (score 17.5)
+- Taycan : commune (score 21.6)
+- 911 Turbo S (992) : peu commune (score 27.0)
+- 911 GT3 (992) : peu commune (score 32.1)
+- Panamera (3e génération) : commune (score 25.1)
 - Macan électrique : commune (score 14.3)
 - Cayenne Electric : commune (score 24.2)
-- A110 : commune (score 16.9)
-- 250 GT SWB : rare (score 43.3)
-- 250 GT/E 2+2 : rare (score 39.6)
-- 250 P : rare (score 50.3)
-- 330 P4 : rare (score 50.3)
-- 360 Modena : peu commune (score 30.9)
-- 360 Challenge Stradale : rare (score 37.9)
-- F430 : peu commune (score 31.9)
-- 599 GTB Fiorano : peu commune (score 28.5)
-- 430 Scuderia : peu commune (score 31.9)
-- 458 Italia : peu commune (score 32.3)
-- 599XX : rare (score 49.7)
-- 599 GTO : rare (score 49.7)
-- 458 Speciale : peu commune (score 32.3)
-- 488 GTB : rare (score 36.6)
-- 812 Superfast : rare (score 36.7)
-- 488 Pista : rare (score 36.5)
-- 296 GTB : rare (score 36.4)
-- 812 Competizione : ultra rare (score 57.7)
-- 296 GT3 : légendaire (score 60.9)
+- A110 : commune (score 17.4)
