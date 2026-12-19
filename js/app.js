@@ -401,15 +401,23 @@ if (!ADMIN) {
   majStock(); $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
   $('pile').addEventListener('click', e => { if (e.target.closest('#ouvrir')) choisir(); });
 
-  // ----- Ouverture d'un paquet -----
-  // Le paquet se déchire, les 5 cartes sortent en pile. La carte du dessus se dévoile (fondu depuis le noir,
-  // effet irisé si légendaire) ; on la balaie vers la droite pour passer à la suivante. Les cartes du dessous
-  // gardent un contour gris : on ne devine pas leur rareté. À la fin, les 5 cartes : un tap les retourne,
-  // un tap ailleurs referme et revient aux paquets. (Demandes d'Isaac, Claude IA.)
-  let tirage = [], idx = -1, etape = '';
+  // ----- Ouverture d'un paquet (version 3, retours d'Isaac) -----
+  // 1. Une fissure lumineuse court en haut du paquet, le haut se détache.
+  // 2. Les 5 cartes, rangées DANS le paquet (même largeur), en sortent ; le paquet glisse vers le bas.
+  // 3. Les cartes sont déjà prêtes (photos chargées) mais couvertes d'un voile noir au contour gris :
+  //    le voile s'efface pour dévoiler la carte du dessus. On la balaie vers la droite pour la suivante.
+  // 4. Récapitulatif : tap = la carte s'agrandit depuis sa place, tap = verso, tap = recto,
+  //    tap = elle se rétrécit et retourne à sa place ; tap ailleurs = retour aux paquets. (Claude, IA)
+  let tirage = [], idx = -1, etape = '', pret = null;
   const scene = () => $('ouv-scene');
   const echelle = () => Math.min((innerWidth - 48) / 360, (innerHeight - 120) / 560, 1);
-  const boite = (s, html, cls = '', st = '') => `<div class="${cls}" style="width:${360 * s}px;height:${560 * s}px;${st}"><div style="transform:scale(${s});transform-origin:top left">${html}</div></div>`;
+  const PACK_W = 220, PACK_H = 330, HAUT = 0.2;
+  // Ligne de déchirure en dents irrégulières, la même pour la fissure et la découpe des deux morceaux.
+  function dents() {
+    const pts = []; let x = 0;
+    while (x < 100) { pts.push([x, HAUT * 100 + (pts.length % 2 ? 2.2 : -1.6) + (Math.random() - .5) * 1.6]); x += 5 + Math.random() * 4; }
+    pts.push([100, HAUT * 100]); return pts;
+  }
   function choisir() {
     majStock(); if (!stock.n) return;
     const ms = marquesDuJour();
@@ -420,69 +428,98 @@ if (!ADMIN) {
     const offre = [...ms, ...(ms.length < 3 && POOL().length >= PAQUET.cartes ? [''] : [])];
     scene().innerHTML = `<div class="choix">${offre.map(m => `<button class="choix-p" data-m="${esc(m)}" aria-label="Paquet ${esc(m || 'surprise')}">${PACK_SVG(m, !m)}</button>`).join('')}</div>`;
   }
+  // Charge les 5 photos avant de les montrer, pour qu'elles ne s'affichent jamais en retard.
+  const charge = cs => Promise.all(cs.filter(c => c.image).map(c => new Promise(ok => { const i = new Image(); i.onload = i.onerror = ok; i.src = c.image; i.decode?.().then(ok, ok); })));
   function ouvrir(marque = '') {
     majStock(); if (!stock.n) return;
     tirage = nouveauPaquet(marque); if (!tirage.length) return;
     // Les cartes rejoignent la collection dès l'ouverture : rien n'est perdu si l'appli se ferme.
     stock.n--; if (!stock.prochain) stock.prochain = Date.now() + PAQUET.delai; saveStock();
     tirage.forEach(c => COLL.add(c.id)); saveColl();
+    pret = charge(tirage);
     clearInterval(tick);
     idx = -1; etape = 'paquet';
     $('ouv').hidden = false; document.body.classList.add('fige');
-    scene().innerHTML = `<div class="ouv-pack">${PACK_SVG(marque)}</div>`;
+    const s = echelle(), d = dents();
+    const poly = d.map(([x, y]) => `${x}% ${y}%`).join(',');
+    const k = (PACK_W - 40) / (360 * s); // les cartes rangées dans le paquet, un peu plus étroites que lui
+    // La pile (cartes voilées, la plus rare en dessous) : elle reste la même du paquet jusqu'à la fin.
+    const pile = tirage.map((c, i) => `<div class="pc" data-i="${i}" style="--k:${i};width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${recto(c)}</div><div class="voile"></div></div>`).reverse().join('');
+    scene().innerHTML = `<div class="ouv-pack" style="width:${PACK_W}px;height:${PACK_H}px;--k0:${k}">
+<div class="dedans" style="width:${360 * s}px;height:${560 * s}px">${pile}${''}</div>
+<div class="pk-bas" style="clip-path:polygon(${poly},100% 100%,0 100%)">${PACK_SVG(marque)}</div>
+<div class="pk-haut" style="clip-path:polygon(0 0,100% 0,${[...d].reverse().map(([x, y]) => `${x}% ${y}%`).join(',')})">${PACK_SVG(marque)}</div>
+<svg class="fissure" viewBox="0 0 ${PACK_W} ${PACK_H}"><polyline points="${d.map(([x, y]) => `${(x * PACK_W / 100).toFixed(1)},${(y * PACK_H / 100).toFixed(1)}`).join(' ')}" pathLength="100"/></svg></div>`;
+  }
+  function dechirer() {
+    const p = scene().querySelector('.ouv-pack'); etape = 'anim';
+    p.classList.add('fissure-on');
+    setTimeout(() => p.classList.add('ouvert'), 650);
+    setTimeout(() => p.classList.add('sortie'), 1000);
+    setTimeout(async () => { p.classList.add('pose'); await pret; setTimeout(devoile, 250); }, 1550);
   }
   function devoile() {
     idx++;
     if (idx >= tirage.length) return resume();
-    const c = tirage[idx], s = echelle(), reste = tirage.length - idx - 1;
+    const c = tirage[idx], el = scene().querySelector(`.pc[data-i="${idx}"]`);
     etape = 'carte';
-    scene().innerHTML = `<div class="tas">${Array.from({length: reste}, (_, i) => boite(s, dosCarte(), 'tas-c', '--k:' + (reste - i))).join('')}
-${boite(s, recto(c), 'revele ' + c.rar + (idx === 0 ? ' sort' : ''))}${c.rar === 'leg' ? '<div class="eclat"></div>' : ''}</div>`;
-    if (c.rar === 'leg') setTimeout(() => { try { navigator.vibrate?.([60, 40, 120]); } catch (e) {} }, 500);
-    glisser(scene().querySelector('.revele'));
+    el.classList.add('dessus', 'devoile', c.rar);
+    if (c.rar === 'leg') {
+      el.insertAdjacentHTML('beforeend', '<div class="eclat"></div>');
+      setTimeout(() => { try { navigator.vibrate?.([60, 40, 120]); } catch (e) {} }, 900);
+    }
+    glisser(el);
   }
-  // Balayer la carte vers la droite (un simple tap marche aussi).
+  // Balayer la carte vers la droite (un simple tap marche aussi, même pendant le dévoilement).
   function glisser(el) {
     let x0 = null, dx = 0;
-    el.addEventListener('pointerdown', e => { x0 = e.clientX; dx = 0; el.setPointerCapture(e.pointerId); el.style.transition = 'none'; });
+    el.addEventListener('pointerdown', e => { if (etape !== 'carte') return; x0 = e.clientX; dx = 0; el.setPointerCapture(e.pointerId); el.style.transition = 'none'; });
     el.addEventListener('pointermove', e => { if (x0 === null) return; dx = Math.max(0, e.clientX - x0); el.style.transform = `translateX(${dx}px) rotate(${dx / 25}deg)`; });
-    const fin = () => {
+    el.addEventListener('pointerup', () => {
       if (x0 === null) return; x0 = null; el.style.transition = '';
       if (dx > 70 || dx < 6) suivante(el); else el.style.transform = '';
-    };
-    el.addEventListener('pointerup', fin); el.addEventListener('pointercancel', () => { x0 = null; el.style.transform = ''; });
+    });
+    el.addEventListener('pointercancel', () => { x0 = null; el.style.transition = ''; el.style.transform = ''; });
   }
   function suivante(el) {
     if (etape !== 'carte') return; etape = 'anim';
     el.style.transform = ''; el.classList.add('part');
-    setTimeout(devoile, 260);
+    setTimeout(() => { el.remove(); devoile(); }, 280);
   }
   function resume() {
     etape = 'fin';
     const s = Math.min((innerWidth - 48) / (2 * 360 + 12), (innerHeight - 140) / (3 * 560 + 24), 0.42);
-    scene().innerHTML = `<div class="resume"><div class="res-g">${tirage.map(c => `<div class="res-c" style="width:${360 * s}px;height:${560 * s}px"><div class="flip" style="transform:scale(${s})"><div class="flip-in"><div class="face">${recto(c)}</div><div class="face verso">${verso(c)}</div></div></div></div>`).join('')}</div></div>`;
+    scene().innerHTML = `<div class="resume"><div class="res-g">${tirage.map(c => `<div class="res-c" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${recto(c)}</div></div>`).join('')}</div></div>`;
   }
   const fermer = () => { $('ouv').hidden = true; document.body.classList.remove('fige'); majGal(); majBrands(); majCats(); render(); aller('paquets'); };
-  // Récapitulatif : 1er tap = la carte s'agrandit, 2e = elle se retourne, 3e = elle revient et se rétrécit.
+  // Zoom du récapitulatif : la grande carte part exactement de la vignette et y revient (même position, même taille).
   let zoom = null;
-  function zoomer(i) {
-    const c = tirage[i], s = echelle();
-    zoom = {etape: 1};
-    $('ouv').insertAdjacentHTML('beforeend', `<div class="zoom" id="zoom"><div style="width:${360 * s}px;height:${560 * s}px"><div class="flip" style="transform:scale(${s})"><div class="flip-in" id="zoom-f"><div class="face">${recto(c)}</div><div class="face verso">${verso(c)}</div></div></div></div></div>`);
+  function zoomer(vignette, i) {
+    const c = tirage[i], s = echelle(), r = vignette.getBoundingClientRect();
+    const W = 360 * s, H = 560 * s, x = (innerWidth - W) / 2, y = (innerHeight - H) / 2;
+    const depuis = `translate(${r.left - x}px,${r.top - y}px) scale(${r.width / W})`;
+    $('ouv').insertAdjacentHTML('beforeend', `<div class="zoom" id="zoom"><div class="zoom-c" id="zoom-c" style="left:${x}px;top:${y}px;width:${W}px;height:${H}px;transform:${depuis}"><div class="flip" style="transform:scale(${s})"><div class="flip-in" id="zoom-f"><div class="face">${recto(c)}</div><div class="face verso">${verso(c)}</div></div></div></div></div>`);
+    vignette.style.visibility = 'hidden';
+    zoom = {etape: 1, depuis, vignette};
+    requestAnimationFrame(() => requestAnimationFrame(() => { $('zoom').classList.add('on'); $('zoom-c').style.transform = 'none'; }));
+  }
+  function dezoomer() {
+    const z = zoom; zoom = null;
+    $('zoom').classList.remove('on'); $('zoom-c').style.transform = z.depuis;
+    setTimeout(() => { z.vignette.style.visibility = ''; $('zoom')?.remove(); }, 420);
   }
   $('ouv').addEventListener('click', e => {
     if (e.target.closest('a')) return;
     if (etape === 'choix') { const b = e.target.closest('.choix-p'); if (b) { choixFait(); ouvrir(b.dataset.m); } return; }
-    if (etape === 'paquet') { scene().querySelector('.ouv-pack').classList.add('dechire'); etape = 'anim'; setTimeout(devoile, 650); }
-    else if (etape === 'fin') {
-      if (zoom) {
-        if (zoom.etape === 1) { $('zoom-f').classList.add('back'); zoom.etape = 2; }
-        else { $('zoom-f').classList.remove('back'); zoom.etape = 3; const z = $('zoom'); z.classList.add('sort'); zoom = null; setTimeout(() => z.remove(), 600); }
-        return;
-      }
-      const carte = e.target.closest('.res-c');
-      if (carte) zoomer([...scene().querySelectorAll('.res-c')].indexOf(carte)); else fermer();
+    if (etape === 'paquet') return dechirer();
+    if (etape !== 'fin') return;
+    if (zoom) {
+      if (zoom.etape === 1 || zoom.etape === 2) { $('zoom-f').classList.toggle('back'); zoom.etape++; }
+      else dezoomer();
+      return;
     }
+    const v = e.target.closest('.res-c');
+    if (v) zoomer(v, [...scene().querySelectorAll('.res-c')].indexOf(v)); else fermer();
   });
 
   // ----- Paramètres : réinitialisation verrouillée + confirmation -----
