@@ -4,15 +4,11 @@
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| cit-visa1000pistes — Visa 1000 Pistes | Citroën Visa 1000 Pistes | photo posée (80/100) |
-| cit-jumper1 — Jumper I | Fiat Ducato (1994-2006) | meilleure : 47/100 |
-| cit-jumper2 — Jumper II | Fiat Ducato (2006) | photo posée (72/100) |
-| cit-berlingo2 — Berlingo II | Peugeot Partner Mk2 | photo posée (56/100) |
-| cit-c4picasso1 — C4 Picasso I | Citroën C4 Picasso | photo posée (91/100) |
-| cit-ccrosser — C-Crosser | Peugeot 4007 | photo posée (70/100) |
-| cit-c52 — C5 II | Citroën C5 (2nd generation - 2008) | photo posée (80/100) |
-| cit-nemo — Nemo | Fiat Qubo | meilleure : 44/100 |
-| cit-celysee — C-Elysée | Citroën Elysée | photo posée (67/100) |
-| cit-celyseewtcc — C-Elysée WTCC | Citroën C-Elysée WTCC | photo posée (78/100) |
-| cit-c3wrc — C3 WRC | Citroën C3 WRC | photo posée (95/100) |
-| cit-saxokit — Saxo Kit Car | Citroën Saxo | photo posée (68/100) |
+| pg-504coupe — 504 Coupé et Cabriolet | Peugeot 504 | photo posée (70/100) |
+| pg-2008dkr — 2008 DKR | Peugeot 2008 DKR | photo posée (85/100) |
+| pg-3008dkr — 3008 DKR | Peugeot 3008 DKR | photo posée (96/100) |
+| pg-504pickup — 504 Pick-up | Peugeot 504 | photo posée (58/100) |
+| pg-expert3 — Expert III | Citroën Spacetourer | meilleure : 28/100 |
+| pg-bipper — Bipper | Fiat Qubo | meilleure : 44/100 |
+| pg-306s16 — 306 S16 | Peugeot 306 S16 | photo posée (83/100) |
+| pg-208gti — 208 GTi | Peugeot 208 GTi | photo posée (98/100) |
