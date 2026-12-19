@@ -342,9 +342,26 @@ function tirer(pool, poids) {
   const r = dispo.find(k => (x -= poids[k]) < 0) || dispo[dispo.length - 1];
   return par[r][Math.floor(Math.random() * par[r].length)];
 }
-function nouveauPaquet(marque = '') {
-  const pool = POOL(marque), out = [];
-  for (let i = 0; i < PAQUET.cartes && pool.length; i++) {
+// Paquet spécial (idée d'Isaac) : environ 1 paquet sur 10, hors premier paquet du jour, on choisit entre
+// 5 cartes au hasard et 3 cartes d'une catégorie. Une catégorie n'est proposée que si elle compte au
+// moins 10 cartes en jeu et qu'il en reste au moins 3 à gagner. (Claude, IA)
+const THEMES = {
+  gt: {nom: 'GT et endurance', fond: 'carbone', t: c => c.course === 'GT/Endurance'},
+  rallye: {nom: 'Rallye', fond: 'rallye', t: c => c.course === 'Rallye' || c.course === 'Rallye-raid'},
+  mono: {nom: 'Monoplaces', fond: 'f1', t: c => c.course === 'Formule 1' || c.course === 'Formule E'},
+  supercar: {nom: 'Supercars', fond: 'records', t: c => c.cat === 'Supercar'},
+  concept: {nom: 'Concepts', fond: 'concept', t: c => c.cat === 'Concept'},
+  prestige: {nom: 'Prestige', fond: 'prestige', t: c => (c.etiq || []).includes('prestige')},
+  avantguerre: {nom: 'Avant-guerre', fond: 'avantguerre', t: c => c.debut < 1940},
+  electrique: {nom: 'Électriques', fond: 'electrique', t: c => c.energie === 'Électrique'},
+  toutterrain: {nom: 'Tout-terrain', fond: 'toutterrain', t: c => (c.etiq || []).includes('tout-terrain')}
+};
+const SPECIAL = {chance: 1 / 10, cartes: 3, min: 10};
+const themesPossibles = () => Object.keys(THEMES).filter(k => CARS.filter(c => c.validee && THEMES[k].t(c)).length >= SPECIAL.min
+  && POOL().filter(THEMES[k].t).length >= SPECIAL.cartes);
+function nouveauPaquet(marque = '', theme = '') {
+  const pool = POOL(marque).filter(c => !theme || THEMES[theme].t(c)), out = [], n = theme ? SPECIAL.cartes : PAQUET.cartes;
+  for (let i = 0; i < n && pool.length; i++) {
     const c = tirer(pool, CHANCES); out.push(c); pool.splice(pool.indexOf(c), 1);
   }
   // Au moins une rare ou mieux par paquet, tant qu'il en reste à découvrir.
@@ -355,7 +372,7 @@ function nouveauPaquet(marque = '') {
   return out.sort((a, b) => RAR[a.rar].ord - RAR[b.rar].ord); // la plus rare à la fin, pour le suspense
 }
 
-const PACK_SVG = (m = '', surprise = false) => `<div class="pack${m ? ' marque' : ''}"><div class="pack-crimp"></div><div class="pack-body">${m ? brandLogo(m) : ''}${document.querySelector('.wordmark')?.outerHTML || '<b>BOLIDEX</b>'}<span class="pack-n">${m ? esc(m) : surprise ? 'Surprise' : PAQUET.cartes + ' cartes'}</span></div><div class="pack-crimp bas"></div></div>`;
+const PACK_SVG = (m = '', surprise = false, theme = '') => `<div class="pack${m ? ' marque' : ''}${theme ? ' theme' : ''}"><div class="pack-crimp"></div><div class="pack-body"${theme ? ` style="background-image:linear-gradient(rgba(8,9,12,.35),rgba(8,9,12,.55)),url(fonds/${THEMES[theme].fond}.jpg)"` : ''}>${m ? brandLogo(m) : ''}${document.querySelector('.wordmark')?.outerHTML || '<b>BOLIDEX</b>'}${theme ? `<span class="pack-th">${esc(THEMES[theme].nom)}</span><span class="pack-n">${SPECIAL.cartes} cartes</span>` : (surprise && !m ? `<span class="pack-th">Surprise</span><span class="pack-n">${PAQUET.cartes} cartes</span>` : `<span class="pack-n">${m ? esc(m) : PAQUET.cartes + ' cartes'}</span>`)}</div><div class="pack-crimp bas"></div></div>`;
 const dosCarte = () => `<div class="card dos"><div class="card-in">${PIXB('dos-b')}</div></div>`;
 
 if (!ADMIN) {
@@ -421,18 +438,35 @@ if (!ADMIN) {
   function choisir() {
     majStock(); if (!stock.n) return;
     const ms = marquesDuJour();
-    if (!ms.length) return ouvrir();
-    clearInterval(tick); etape = 'choix';
-    $('ouv').hidden = false; document.body.classList.add('fige');
+    if (!ms.length) {
+      // Paquet spécial : tiré une fois, il reste proposé jusqu'à ce que le joueur ait choisi.
+      let sp = lire('bolidex-special', '');
+      const ok = themesPossibles();
+      if (sp && !ok.includes(sp)) sp = '';
+      if (!sp && ok.length && Math.random() < SPECIAL.chance) { sp = ok[Math.floor(Math.random() * ok.length)]; ecrire('bolidex-special', sp); }
+      if (!sp) return ouvrir();
+      return afficheChoix('Paquet spécial', `<div class="choix duo"><button class="choix-p" data-m="" aria-label="Paquet surprise de ${PAQUET.cartes} cartes">${PACK_SVG('', true)}</button><button class="choix-p" data-th="${sp}" aria-label="Paquet ${esc(THEMES[sp].nom)} de ${SPECIAL.cartes} cartes">${PACK_SVG('', false, sp)}</button></div>`);
+    }
     // Moins de 3 grandes marques disponibles : un paquet surprise (toutes marques) complète le choix.
     const offre = [...ms, ...(ms.length < 3 && POOL().length >= PAQUET.cartes ? [''] : [])];
-    scene().innerHTML = `<p class="choix-t">Premier paquet de la journée</p><div class="choix">${offre.map(m => `<button class="choix-p" data-m="${esc(m)}" aria-label="Paquet ${esc(m || 'surprise')}">${PACK_SVG(m, !m)}</button>`).join('')}</div>`;
+    afficheChoix('Premier paquet de la journée', `<div class="choix">${offre.map(m => `<button class="choix-p" data-m="${esc(m)}" aria-label="Paquet ${esc(m || 'surprise')}">${PACK_SVG(m, !m)}</button>`).join('')}</div>`);
+  }
+  // Un paquet à choix s'annonce d'abord par un titre plein écran, pour casser le rythme et éviter de choisir
+  // par réflexe ; puis le titre monte, les paquets apparaissent avec « Choisis ton paquet ». (Isaac, Claude IA)
+  let choixPret = 0;
+  function afficheChoix(titre, paquets) {
+    clearInterval(tick); etape = 'intro'; choixPret = Infinity; afficheChoix.t0 = Date.now();
+    $('ouv').hidden = false; document.body.classList.add('fige');
+    scene().innerHTML = `<div class="intro"><p class="intro-t">${titre}</p><p class="intro-s">Choisis ton paquet</p>${paquets}</div>`;
+    const suite = () => { if (etape !== 'intro') return; etape = 'choix'; scene().querySelector('.intro').classList.add('pret'); choixPret = Date.now() + 700; };
+    setTimeout(suite, 1600);
+    afficheChoix.suite = suite;
   }
   // Charge les 5 photos avant de les montrer, pour qu'elles ne s'affichent jamais en retard.
   const charge = cs => Promise.all(cs.filter(c => c.image).map(c => new Promise(ok => { const i = new Image(); i.onload = i.onerror = ok; i.src = c.image; i.decode?.().then(ok, ok); })));
-  function ouvrir(marque = '') {
+  function ouvrir(marque = '', theme = '') {
     majStock(); if (!stock.n) return;
-    tirage = nouveauPaquet(marque); if (!tirage.length) return;
+    tirage = nouveauPaquet(marque, theme); if (!tirage.length) return;
     // Les cartes rejoignent la collection dès l'ouverture : rien n'est perdu si l'appli se ferme.
     stock.n--; if (!stock.prochain) stock.prochain = Date.now() + PAQUET.delai; saveStock();
     tirage.forEach(c => COLL.add(c.id)); saveColl();
@@ -447,8 +481,8 @@ if (!ADMIN) {
     const pile = tirage.map((c, i) => `<div class="pc" data-i="${i}" style="--k:${i};width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${recto(c)}</div><div class="voile"></div></div>`).reverse().join('');
     scene().innerHTML = `<div class="ouv-pack" style="width:${PACK_W}px;height:${PACK_H}px;--k0:${k}">
 <div class="dedans" style="width:${360 * s}px;height:${560 * s}px">${pile}${''}</div>
-<div class="pk-bas" style="clip-path:polygon(${poly},100% 100%,0 100%)">${PACK_SVG(marque)}</div>
-<div class="pk-haut" style="clip-path:polygon(0 0,100% 0,${[...d].reverse().map(([x, y]) => `${x}% ${y}%`).join(',')})">${PACK_SVG(marque)}</div>
+<div class="pk-bas" style="clip-path:polygon(${poly},100% 100%,0 100%)">${PACK_SVG(marque, false, theme)}</div>
+<div class="pk-haut" style="clip-path:polygon(0 0,100% 0,${[...d].reverse().map(([x, y]) => `${x}% ${y}%`).join(',')})">${PACK_SVG(marque, false, theme)}</div>
 <svg class="fissure" viewBox="0 0 ${PACK_W} ${PACK_H}"><polyline points="${d.map(([x, y]) => `${(x * PACK_W / 100).toFixed(1)},${(y * PACK_H / 100).toFixed(1)}`).join(' ')}" pathLength="100"/></svg></div>`;
   }
   function dechirer() {
@@ -510,7 +544,8 @@ if (!ADMIN) {
   }
   $('ouv').addEventListener('click', e => {
     if (e.target.closest('a')) return;
-    if (etape === 'choix') { const b = e.target.closest('.choix-p'); if (b) { choixFait(); ouvrir(b.dataset.m); } return; }
+    if (etape === 'intro') { if (Date.now() - afficheChoix.t0 > 800) afficheChoix.suite(); return; }
+    if (etape === 'choix') { const b = e.target.closest('.choix-p'); if (!b || Date.now() < choixPret) return; if (b.closest('.duo')) { ecrire('bolidex-special', ''); ouvrir('', b.dataset.th || ''); } else { choixFait(); ouvrir(b.dataset.m); } return; }
     if (etape === 'paquet') return dechirer();
     if (etape !== 'fin') return;
     if (zoom) {

@@ -304,4 +304,16 @@ body.fige{overflow:hidden}
 .pack .lg img{max-width:76%;max-height:76%}
 .pack .lg.ring{font:700 30px Rajdhani,sans-serif;color:#16120a}
 .pack.marque .pack-n{font-size:15px;letter-spacing:.18em}
-.choix-t{position:absolute;top:calc(6vh + env(safe-area-inset-top));left:0;right:0;text-align:center;margin:0;font:700 22px Rajdhani,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e8c66a} /* Claude (IA) */
+.choix.duo{grid-template-columns:repeat(2,auto)}
+.choix.duo .choix-p:first-child{grid-column:auto}
+.pack.theme .pack-body{background-size:cover;background-position:center}
+.pack-th{position:relative;font:700 22px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.8);text-align:center;padding:0 12px}
+/* Annonce d'un paquet à choix (Claude, IA) */
+.intro{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.intro-t{position:absolute;left:16px;right:16px;top:50%;margin:0;text-align:center;font:700 34px/1.1 Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#e8c66a;text-shadow:0 0 24px rgba(232,198,106,.45);transform:translateY(-50%);animation:pop .6s cubic-bezier(.2,1.4,.4,1) both;transition:top .5s ease,font-size .5s ease,transform .5s ease}
+@keyframes pop{0%{opacity:0;transform:translateY(-50%) scale(.4)}100%{opacity:1;transform:translateY(-50%) scale(1)}}
+.intro-s{position:absolute;left:0;right:0;top:calc(6vh + 64px);margin:0;text-align:center;color:#c3c7d2;font:600 15px Inter,sans-serif;opacity:0;transition:opacity .4s .3s}
+.intro .choix{opacity:0;pointer-events:none;transform:translateY(30px);transition:opacity .45s .25s,transform .45s .25s}
+.intro.pret .intro-t{top:6vh;font-size:22px;transform:none;animation:none}
+.intro.pret .intro-s{opacity:1}
+.intro.pret .choix{opacity:1;pointer-events:auto;transform:none}
