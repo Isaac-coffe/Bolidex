@@ -109,6 +109,16 @@ jobs:
           for essai in 1 2 3 4 5; do
             git push origin "HEAD:$BRANCHE" && exit 0
             echo "Branche modifiée entre-temps par un autre robot : on récupère son travail et on réessaie."
-            git pull --rebase origin "$BRANCHE" || { git rebase --abort; echo "Conflit impossible à résoudre automatiquement"; exit 1; }
+            if ! git pull --rebase origin "$BRANCHE"; then
+              # Les rapports (data/rapport-*.md) sont réécrits à chaque passage : en cas de conflit,
+              # on garde simplement celui de ce robot. Tout autre conflit arrête le dépôt.
+              # (Le 19/12/2026, 40 minutes de photos Renault ont été perdues sur un simple conflit
+              # de rapport.) Ajouté par Claude (IA).
+              autres=$(git diff --name-only --diff-filter=U | grep -v '^data/rapport-.*\.md$' || true)
+              if [ -n "$autres" ]; then git rebase --abort; echo "Conflit impossible à résoudre automatiquement : $autres"; exit 1; fi
+              git diff --name-only --diff-filter=U | xargs -r git checkout --theirs --
+              git add -A -- data
+              GIT_EDITOR=true git rebase --continue || { git rebase --abort; exit 1; }
+            fi
           done
           exit 1
