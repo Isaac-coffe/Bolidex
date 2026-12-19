@@ -17,6 +17,11 @@ on:
         required: false
         type: string
         default: ""
+      recadrer:
+        description: "Refaire seulement le flou et le cadrage des photos déjà choisies (aucune recherche, quelques minutes)"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -53,6 +58,7 @@ jobs:
         env:
           MARQUE: ${{ inputs.marque }}
           CARTES: ${{ inputs.cartes }}
+          RECADRER_SEULEMENT: ${{ inputs.recadrer && '1' || '0' }}
         run: python scripts/photos.py "$MARQUE" "$CARTES"
       - name: Ouvrir une pull request de relecture
         if: ${{ inputs.branche == '' }}

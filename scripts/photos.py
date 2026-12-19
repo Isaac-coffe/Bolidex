@@ -16,6 +16,7 @@ Usage : python scripts/photos.py porsche
 """
 import csv
 import json
+import os
 import re
 import sys
 import tempfile
@@ -186,6 +187,35 @@ def main(marque, cibles=None):
             raise SystemExit(f"Cartes absentes de {marque}.csv : {', '.join(sorted(inconnues))}")
         rows = [r for r in rows if r.get("id", "").strip() in cibles]
         print(f"Relance ciblée sur {len(rows)} carte(s) : {', '.join(cibles)}")
+    if os.environ.get("RECADRER_SEULEMENT") == "1":
+        # Mode rapide (demandé par Isaac, décembre 2026) : on ne cherche aucune nouvelle photo.
+        # On reprend seulement la photo déjà choisie de chaque carte, en grand, pour refaire le
+        # flou et le cadrage avec la dernière version de l'IA. Les photos validées ne bougent pas.
+        # Quelques secondes par carte au lieu d'une demi-minute. (Claude, IA.)
+        journal = []
+        for row in rows:
+            card = by_id.get(row.get("id", "").strip())
+            if not card or not card.get("image"):
+                continue
+            if card.get("photo_validee"):
+                journal.append((card, None, "photo validée : pas touchée"))
+                continue
+            fichier = nom_fichier(card)
+            try:
+                image = R.download_vehicle_image(card, fichier, width=1600) if fichier else None
+            except R.requests.RequestException as error:
+                journal.append((card, None, f"erreur réseau ({error})"))
+                continue
+            if image:
+                preparer_carte(card)
+                journal.append((card, None, "flou et cadrage refaits"))
+                print(f"{card['id']} : flou et cadrage refaits")
+        R.CARDS_PATH.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        lignes = ["# Rapport du robot Photos (flou et cadrage seulement)", "",
+                  "| Carte | Résultat |", "| --- | --- |"]
+        lignes += [f"| {c['id']} — {c.get('nom', '')} | {a} |" for c, _, a in journal]
+        RAPPORT.write_text("\n".join(lignes) + "\n", encoding="utf-8")
+        return
     qids = {}
     for c in cards:
         if c.get("wikidata"):
