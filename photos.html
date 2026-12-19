@@ -27,6 +27,7 @@ h1 b{color:var(--acc)}
 .filters{display:flex;gap:6px;flex-wrap:wrap}
 .filters button{height:40px;padding:0 14px;border:1px solid var(--line);background:#15171d;color:#e8eaf0;cursor:pointer;font:600 14px Inter,sans-serif;border-radius:8px}
 .filters button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+h2 .vu{font:600 12px Inter,sans-serif;color:#7ee0a1;border:1px solid #7ee0a1;border-radius:6px;padding:1px 6px;vertical-align:middle}
 main{max-width:1100px;margin:0 auto;padding:12px 16px}
 .help{color:var(--mute);font-size:13px;margin:4px 0 14px}
 .car{border:1px solid var(--line);background:#121419;border-radius:12px;padding:12px;margin-bottom:14px}
@@ -66,6 +67,9 @@ main{max-width:1100px;margin:0 auto;padding:12px 16px}
 <button type="button" data-f="verifier" aria-pressed="true">À vérifier</button>
 <button type="button" data-f="sans" aria-pressed="false">Sans photo</button>
 <button type="button" data-f="toutes" aria-pressed="false">Toutes</button>
+</div>
+<div class="filters" role="group" aria-label="Cartes vues">
+<button type="button" id="masquer-vus" aria-pressed="false">Masquer les vues</button>
 </div>
 </div></header>
 <main>

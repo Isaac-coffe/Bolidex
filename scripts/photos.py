@@ -283,7 +283,7 @@ def main(marque, cibles=None):
             action = "aucune candidate"
             if meilleure:
                 action = f"meilleure : {meilleure['note']}/100"
-                force = bool((row.get("image_commons") or "").strip()) or card.get("verifie") is True \
+                force = bool((row.get("image_commons") or "").strip()) or card.get("verifie") is True or card.get("photo_validee") \
                     or card.get("image_choix") in ("manuel", "aucune")
                 actuelle = None
                 if card.get("image") and not force:
@@ -306,7 +306,8 @@ def main(marque, cibles=None):
                             utilisees.discard(ancienne)
                         action = (f"photo remplacée ({actuelle} → {meilleure['note']})" if actuelle is not None
                                   else f"photo posée ({meilleure['note']}/100)")
-            if card.get("image") and card.get("photo_preparee") != nom_fichier(card):
+            if card.get("image") and card.get("photo_preparee") != nom_fichier(card) and not card.get("photo_validee"):
+                # (Une photo validée par Isaac — case « vue » — n'est plus jamais retouchée.)
                 # Photo déjà en place (même choisie par toi) : on la reprend en grand pour la flouter et la recadrer.
                 fichier = nom_fichier(card)
                 image = R.download_vehicle_image(card, fichier, width=1600) if fichier else None

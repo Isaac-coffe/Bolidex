@@ -5,6 +5,8 @@ Il lit le texte de la demande GitHub (issue) envoyée par la page de choix :
     - 993gt2 : File:Porsche 993 GT2.jpg     → télécharge cette photo pour la carte
     - 956 : garder                          → valide la photo actuelle
     - 99x : aucune                          → retire la photo : aucune ne montre le bon modèle
+    - 911 : validee                         → carte cochée « vue » par Isaac : photo validée, plus
+                                              aucun robot n'y touche (ni remplacement, ni nouveau flou)
 Chaque choix est aussi écrit dans la colonne `image_commons` du CSV, pour qu'aucun robot
 ne le change plus jamais.
 """
@@ -20,7 +22,7 @@ from urllib.parse import unquote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
 
-LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|aucune|File:[^\n|<>]+?)\s*$", re.M)
+LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|aucune|validee|File:[^\n|<>]+?)\s*$", re.M)
 
 
 def main():
@@ -48,6 +50,16 @@ def main():
         card, row = by_id.get(cid), par_id.get(cid)
         if not card or not row:
             print(f"Carte inconnue, ignorée : {cid}", file=sys.stderr)
+            continue
+        if valeur == "validee":
+            # Ajouté par Claude (IA) : la case « vue » de la page Vérification vaut validation de la photo.
+            if card.get("image"):
+                card["photo_validee"] = True
+                fichier = unquote(card.get("sources", {}).get("image", "")).rsplit("File:", 1)[-1].replace("_", " ")
+                if fichier:
+                    row["image_commons"] = fichier
+                card.pop("image_a_verifier", None)
+                faits.append(f"{cid} → photo validée")
             continue
         if valeur == "aucune":
             # Carte volontairement sans photo : on retire l'actuelle, et « aucune » dans le CSV
@@ -90,6 +102,8 @@ def main():
             except Exception as error:
                 print(f"Préparation impossible pour {cid} : {error}", file=sys.stderr)
         card["image_choix"] = "manuel"
+        if valeur != "garder":
+            card.pop("photo_validee", None)  # nouvelle photo : à revoir
         card.pop("image_a_verifier", None)
         faits.append(f"{cid} → {fichier or 'photo actuelle'}")
     R.CARDS_PATH.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
