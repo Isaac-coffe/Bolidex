@@ -290,13 +290,20 @@ def tableau_de(titre):
     return {k: sorted({min(v), max(v)}) for k, v in res.items()}
 
 
-def main(marque):
+def main(marque, cibles=None):
     if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", marque):
         raise SystemExit("Nom de marque invalide")
     cards = json.loads(R.CARDS_PATH.read_text(encoding="utf-8"))
     by_id = {c["id"]: c for c in cards}
     with (R.SOURCES_DIR / f"{marque}.csv").open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
+    if cibles:
+        # Relance ciblée : seules ces cartes sont traitées, les autres ne bougent pas.
+        inconnues = set(cibles) - {(r.get("id") or "").strip() for r in rows}
+        if inconnues:
+            raise SystemExit(f"Cartes absentes du CSV : {', '.join(sorted(inconnues))}")
+        rows = [r for r in rows if (r.get("id") or "").strip() in cibles]
+        print(f"Relance ciblée sur {len(rows)} carte(s) : {', '.join(cibles)}")
     TEXTES_DIR.mkdir(parents=True, exist_ok=True)
     textes_path = TEXTES_DIR / f"{marque}.json"
     textes = json.loads(textes_path.read_text(encoding="utf-8")) if textes_path.exists() else {}
@@ -354,6 +361,7 @@ def main(marque):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("Usage : python scripts/fiches.py <marque>")
-    main(sys.argv[1].strip().lower())
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("Usage : python scripts/fiches.py <marque> [carte1,carte2,...]")
+    cibles = [c.strip() for c in (sys.argv[2] if len(sys.argv) == 3 else "").split(",") if c.strip()]
+    main(sys.argv[1].strip().lower(), cibles)

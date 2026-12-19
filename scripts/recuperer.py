@@ -520,7 +520,7 @@ def write_report(cards):
     REPORT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def recover(brand):
+def recover(brand, cibles=None):
     if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", brand):
         raise ValueError("Le nom de marque doit contenir uniquement des lettres minuscules, chiffres, tirets ou underscores.")
     source_path = SOURCES_DIR / f"{brand}.csv"
@@ -533,6 +533,13 @@ def recover(brand):
         if not reader.fieldnames or not required.issubset(reader.fieldnames):
             raise ValueError(f"Le CSV doit contenir les colonnes : {', '.join(sorted(required))}")
         rows = list(reader)
+    if cibles:
+        # Relance ciblée : seules ces cartes sont traitées, les autres ne bougent pas.
+        inconnues = set(cibles) - {(r.get("id") or "").strip() for r in rows}
+        if inconnues:
+            raise SystemExit(f"Cartes absentes du CSV : {', '.join(sorted(inconnues))}")
+        rows = [r for r in rows if (r.get("id") or "").strip() in cibles]
+        print(f"Relance ciblée sur {len(rows)} carte(s) : {', '.join(cibles)}")
 
     cards = json.loads(CARDS_PATH.read_text(encoding="utf-8"))
     by_id = {card["id"]: card for card in cards}
@@ -670,9 +677,10 @@ def recover(brand):
 
 
 def main():
-    if len(sys.argv) != 2:
-        raise SystemExit("Usage : python scripts/recuperer.py <marque>")
-    recover(sys.argv[1].strip().lower())
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("Usage : python scripts/recuperer.py <marque> [carte1,carte2,...]")
+    cibles = [c.strip() for c in (sys.argv[2] if len(sys.argv) == 3 else "").split(",") if c.strip()]
+    recover(sys.argv[1].strip().lower(), cibles)
 
 
 if __name__ == "__main__":

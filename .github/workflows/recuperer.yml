@@ -7,6 +7,11 @@ on:
         description: Marque correspondant à data/sources/<marque>.csv
         required: true
         type: string
+      cartes:
+        description: "Facultatif : identifiants des cartes à traiter, séparés par des virgules. Vide = toute la marque."
+        required: false
+        type: string
+        default: ""
       branche:
         description: "Facultatif : branche de travail d'une série (ex. serie/ferrari). Le robot y dépose son travail au lieu d'ouvrir une pull request."
         required: false
@@ -34,11 +39,13 @@ jobs:
       - name: Récupérer les données Wikidata et Commons
         env:
           MARQUE: ${{ inputs.marque }}
-        run: python scripts/recuperer.py "$MARQUE"
+          CARTES: ${{ inputs.cartes }}
+        run: python scripts/recuperer.py "$MARQUE" "$CARTES"
       - name: Lire les fiches techniques Wikipédia
         env:
           MARQUE: ${{ inputs.marque }}
-        run: python scripts/fiches.py "$MARQUE"
+          CARTES: ${{ inputs.cartes }}
+        run: python scripts/fiches.py "$MARQUE" "$CARTES"
       - name: Calculer la rareté de toutes les cartes
         run: python scripts/rarete.py
       - name: Ouvrir une pull request de relecture
