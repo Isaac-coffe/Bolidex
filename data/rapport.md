@@ -573,8 +573,8 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **bug-type50 — Type 50** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-type59 — Type 59** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-type57 — Type 57** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-atlantic — Type 57SC Atlantic** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **bug-57tank — Type 57G « Tank »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **bug-atlantic — Type 57SC Atlantic** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
+- **bug-57tank — Type 57G « Tank »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-type100 — Type 100 (avion)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-type101 — Type 101** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-type251 — Type 251** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
@@ -583,7 +583,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **bug-veyron — Veyron 16.4** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-galibier — 16C Galibier** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-chiron — Chiron** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **bug-ss300 — Chiron Super Sport 300+** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **bug-ss300 — Chiron Super Sport 300+** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-divo — Divo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-noire — La Voiture Noire** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **bug-centodieci — Centodieci** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
