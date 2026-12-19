@@ -32,10 +32,15 @@ CARS.forEach(c => { c.fond = fondDe(c); c.marque = c.marque || 'Porsche'; c.pays
 // Numérotation par série, comme les séries de cartes à collectionner : une série par liste de marque
 // (la série Porsche contient aussi Lohner-Porsche, Cisitalia…). « N° 019 / 114 » = 19e carte d'une série de 114.
 const SERIES = {};
-CARS.forEach(c => { const s = SERIES[c.liste || 'porsche'] ||= {cartes: [], marques: {}}; s.cartes.push(c); s.marques[c.marque] = (s.marques[c.marque] || 0) + 1; });
 // Les séries qui mélangent plusieurs marques portent le nom de leur pays, pas celui de la marque la plus
 // nombreuse (avant : « série Simca » pour toutes les autres marques françaises). (Isaac, Claude IA)
 const NOMS_SERIE = {france: 'France', italie: 'Italie'};
+// Dans une liste multi-marques (France, Italie), une marque de plus de 6 cartes forme sa propre série
+// (Simca, Matra…). (Isaac, Claude IA)
+const NB_LISTE = {};
+CARS.forEach(c => { const k = (c.liste || 'porsche') + '|' + c.marque; NB_LISTE[k] = (NB_LISTE[k] || 0) + 1; });
+const cleSerie = c => { const l = c.liste || 'porsche'; return NOMS_SERIE[l] && NB_LISTE[l + '|' + c.marque] > 6 ? l + '|' + c.marque : l; };
+CARS.forEach(c => { const s = SERIES[cleSerie(c)] ||= {cartes: [], marques: {}}; s.cartes.push(c); s.marques[c.marque] = (s.marques[c.marque] || 0) + 1; });
 Object.entries(SERIES).forEach(([liste, s]) => {
   const nom = NOMS_SERIE[liste] || Object.entries(s.marques).sort((a, b) => b[1] - a[1])[0][0];
   s.cartes.forEach((c, i) => { c.num = i + 1; c.serieN = s.cartes.length; c.serie = nom; });
