@@ -97,6 +97,12 @@ def controler(carte):
             erreurs.append(f"{champ} absent ou trop court ({len(texte)} caractères)")
         elif not sources.get(champ):
             avertissements.append(f"{champ} sans source")
+    # Place sur le verso (mesurée en décembre 2026) : environ 650 caractères d'historique avec une
+    # anecdote de 100 caractères. Au-delà, le texte sort de la carte. Ajouté par Claude (IA).
+    histo, info = len(carte.get("histo") or ""), len(carte.get("info") or "")
+    if histo > 560 or info > 200 or histo + info > 720:
+        erreurs.append(f"texte trop long pour la carte (historique {histo}, anecdote {info} caractères ; "
+                       "maximum 560 et 200, 720 à eux deux)")
     return erreurs, avertissements
 
 
