@@ -478,7 +478,9 @@ if (!ADMIN) {
     const poly = d.map(([x, y]) => `${x}% ${y}%`).join(',');
     const k = (PACK_W - 40) / (360 * s); // les cartes rangées dans le paquet, un peu plus étroites que lui
     // La pile (cartes voilées, la plus rare en dessous) : elle reste la même du paquet jusqu'à la fin.
-    const pile = tirage.map((c, i) => `<div class="pc" data-i="${i}" style="--k:${i};width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${recto(c)}</div><div class="voile"></div></div>`).reverse().join('');
+    // Seules les 2 cartes du dessus sont dessinées en entier : les autres, cachées sous leur voile, sont
+    // complétées au fur et à mesure (beaucoup moins de travail pour le téléphone pendant l'animation).
+    const pile = tirage.map((c, i) => `<div class="pc" data-i="${i}" style="--k:${i};width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${i < 2 ? recto(c) : ''}</div><div class="voile"></div></div>`).reverse().join('');
     scene().innerHTML = `<div class="ouv-pack" style="width:${PACK_W}px;height:${PACK_H}px;--k0:${k}">
 <div class="dedans" style="width:${360 * s}px;height:${560 * s}px">${pile}${''}</div>
 <div class="pk-bas" style="clip-path:polygon(${poly},100% 100%,0 100%)">${PACK_SVG(marque, false, theme)}</div>
@@ -489,13 +491,15 @@ if (!ADMIN) {
     const p = scene().querySelector('.ouv-pack'); etape = 'anim';
     p.classList.add('fissure-on');
     setTimeout(() => p.classList.add('ouvert'), 650);
-    setTimeout(() => p.classList.add('sortie'), 1000);
-    setTimeout(async () => { p.classList.add('pose'); await pret; setTimeout(devoile, 250); }, 1550);
+    setTimeout(() => p.classList.add('sortie'), 950);
+    setTimeout(async () => { p.classList.add('pose'); await pret; setTimeout(devoile, 300); }, 1650);
   }
   function devoile() {
     idx++;
     if (idx >= tirage.length) return resume();
     const c = tirage[idx], el = scene().querySelector(`.pc[data-i="${idx}"]`);
+    const apres = scene().querySelector(`.pc[data-i="${idx + 1}"] > div`);
+    if (apres && !apres.innerHTML) apres.innerHTML = recto(tirage[idx + 1]);
     etape = 'carte';
     el.classList.add('dessus', 'devoile', c.rar);
     if (c.rar === 'leg') {
@@ -508,7 +512,8 @@ if (!ADMIN) {
   function glisser(el) {
     let x0 = null, dx = 0;
     el.addEventListener('pointerdown', e => { if (etape !== 'carte') return; x0 = e.clientX; dx = 0; el.setPointerCapture(e.pointerId); el.style.transition = 'none'; });
-    el.addEventListener('pointermove', e => { if (x0 === null) return; dx = Math.max(0, e.clientX - x0); el.style.transform = `translateX(${dx}px) rotate(${dx / 25}deg)`; });
+    let image = 0;
+    el.addEventListener('pointermove', e => { if (x0 === null) return; dx = Math.max(0, e.clientX - x0); if (!image) image = requestAnimationFrame(() => { image = 0; if (x0 !== null) el.style.transform = `translate3d(${dx}px,0,0) rotate(${dx / 25}deg)`; }); });
     el.addEventListener('pointerup', () => {
       if (x0 === null) return; x0 = null; el.style.transition = '';
       if (dx > 70 || dx < 6) suivante(el); else el.style.transform = '';
