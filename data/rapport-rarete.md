@@ -2,11 +2,11 @@
 
 | Niveau | Cartes | Part | Repère |
 | --- | --- | --- | --- |
-| légendaire | 32 | 9 % | 6 % |
-| ultra rare | 48 | 14 % | 12 % |
-| rare | 77 | 22 % | 20 % |
-| peu commune | 81 | 23 % | 27 % |
-| commune | 110 | 32 % | 35 % |
+| légendaire | 34 | 10 % | 6 % |
+| ultra rare | 54 | 16 % | 12 % |
+| rare | 80 | 23 % | 20 % |
+| peu commune | 87 | 25 % | 27 % |
+| commune | 93 | 27 % | 35 % |
 
 ## Par série
 
@@ -15,7 +15,7 @@
 | alpine | 2 | 4 | 8 | 10 | 7 |
 | ferrari | 14 | 20 | 32 | 25 | 6 |
 | porsche | 12 | 22 | 27 | 32 | 21 |
-| renault | 4 | 2 | 10 | 14 | 76 |
+| renault | 6 | 8 | 13 | 20 | 59 |
 
 ## Ajustements de Claude
 
@@ -145,6 +145,64 @@
 | Mission X | peu commune | peu commune | Concept récent. |
 | Panamera Sport Turismo Concept | rare | peu commune | Concept assez peu connu. |
 | Panamericana | peu commune | peu commune | Concept unique de 1989. |
+| 40 CV | commune | rare | Haut de gamme d'avant 1928, devenu très rare. |
+| 4CV | rare | commune | Plus d'un million d'exemplaires. |
+| Avantime | peu commune | rare | 8 557 exemplaires seulement. |
+| Captur I | peu commune | commune | Modèle de grande série. |
+| Clio RS II | commune | peu commune | Sportive produite en petite série. |
+| Clio RS III | commune | peu commune | Sportive produite en petite série. |
+| Clio RS IV | commune | peu commune | Sportive produite en petite série. |
+| Clio V6 | commune | rare | 2 940 exemplaires à moteur central. |
+| Clio Williams | commune | peu commune | Plus de 12 000 exemplaires, mais très recherchée. |
+| Clio S1600 | rare | ultra rare | Voiture de rallye, 103 exemplaires. |
+| Colorale | commune | rare | Environ 38 000 exemplaires, peu ont survécu. |
+| Dauphine | rare | commune | Plus de 2 millions d'exemplaires. |
+| DeZir | rare | ultra rare | Concept unique. |
+| Espace F1 | rare | ultra rare | Exemplaire unique à moteur de Formule 1. |
+| Étoile Filante | légendaire | légendaire | Record du monde des voitures à turbine, 2 exemplaires seulement. |
+| Floride / Caravelle | commune | peu commune | 117 039 exemplaires, devenue rare. |
+| Fluence Z.E. | peu commune | rare | Environ 4 000 exemplaires. |
+| Frégate | commune | peu commune | Devenue rare. |
+| Juvaquatre | peu commune | peu commune | Avant-guerre devenue rare. |
+| Master I | peu commune | commune | Utilitaire de grande série. |
+| Maxi 5 Turbo | rare | légendaire | R5 Turbo groupe B, quelques exemplaires de course, victoire au Tour de Corse 1985. |
+| Mégane Maxi | légendaire | ultra rare | Kit Car de rallye d'usine, très peu d'exemplaires. |
+| Mégane R26.R | commune | rare | Série limitée allégée pour le circuit. |
+| Mégane RS II | commune | peu commune | Sportive produite en petite série. |
+| Mégane RS III | commune | peu commune | Sportive produite en petite série. |
+| Mégane RS IV | commune | peu commune | Sportive produite en petite série. |
+| Mégane RS Trophy-R | commune | rare | Série limitée de quelques centaines d'exemplaires. |
+| Nervasport | commune | ultra rare | Huit cylindres d'avant-guerre, 899 exemplaires. |
+| NN | commune | peu commune | Voiture des années 20. |
+| 12 | peu commune | commune | Modèle de grande série. |
+| 12 Gordini | peu commune | peu commune | Version sportive produite en petite série. |
+| 15 / 17 | commune | peu commune | Coupés des années 70 devenus rares. |
+| 18 | peu commune | commune | Plus de 2 millions d'exemplaires. |
+| 19 | peu commune | commune | Modèle de grande série. |
+| 20 Turbo 4x4 Dakar | rare | légendaire | Exemplaire unique préparé, première victoire française au Dakar (1982). |
+| R25 | légendaire | légendaire | Formule 1 du premier titre mondial de Renault avec Alonso (2005). |
+| R26 | légendaire | légendaire | Formule 1 du doublé des titres 2006. |
+| 30 | commune | peu commune | Environ 145 000 exemplaires. |
+| 4L | peu commune | commune | Plus de 8 millions d'exemplaires. |
+| 5 | peu commune | commune | Plus de 5 millions d'exemplaires. |
+| 5 Alpine | commune | peu commune | Sportive des années 70, peu ont survécu. |
+| 5 GT Turbo | commune | peu commune | Sportive des années 80, beaucoup ont été accidentées. |
+| 5 Turbo | rare | rare | 4 987 exemplaires, très recherchée. |
+| 8 | peu commune | commune | Modèle de grande série. |
+| 8 Gordini | rare | rare | 11 607 exemplaires, icône des rallyes. |
+| Racoon | commune | ultra rare | Concept amphibie unique. |
+| RE30 | ultra rare | ultra rare | Formule 1 de la première victoire d'Alain Prost, quelques châssis. |
+| Reinastella | commune | rare | Limousine présidentielle d'avant-guerre, production confidentielle. |
+| RS01 | ultra rare | légendaire | Première Formule 1 turbo de l'histoire. |
+| Safrane | commune | peu commune | Haut de gamme peu vendu, devenu rare. |
+| Spider | peu commune | rare | Environ 1 640 exemplaires. |
+| Trafic I | peu commune | commune | Utilitaire de grande série. |
+| Trezor | rare | ultra rare | Concept unique. |
+| Twizy | commune | peu commune | Environ 29 000 exemplaires. |
+| Type A | commune | rare | Toute première Renault (1898), quelques exemplaires survivants. |
+| Type AG « Taxi de la Marne » | commune | rare | Taxi de la Marne, rarissime aujourd'hui. |
+| Vel Satis | commune | peu commune | Environ 62 000 exemplaires. |
+| Wind | commune | peu commune | Roadster peu vendu. |
 | 911 Carrera RS 2.7 | peu commune | légendaire | Icône absolue de la 911, première « RS ». |
 | 911 SC RS | rare | ultra rare | 20 exemplaires d'homologation pour le rallye. |
 | Taycan Turbo GT | peu commune | rare | Porsche de série la plus puissante, records de circuit en 2024. |
@@ -186,19 +244,9 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - Macan électrique : commune (score 14.3)
 - Cayenne Electric : commune (score 24.3)
 - A110 : commune (score 23.1)
-- 8 : peu commune (score 28.7)
-- 12 : peu commune (score 29.9)
-- 12 Gordini : peu commune (score 39.3)
 - 11 : commune (score 21.6)
 - 9 : commune (score 21.6)
 - Clio I : commune (score 16.4)
 - Clio II : commune (score 18.0)
-- Clio RS II : commune (score 21.5)
 - Mégane II : commune (score 16.8)
-- Mégane RS II : commune (score 25.2)
 - Mégane III : commune (score 16.6)
-- Mégane R26.R : commune (score 23.8)
-- Mégane RS III : commune (score 25.3)
-- Clio RS IV : commune (score 21.1)
-- Mégane RS IV : commune (score 24.0)
-- Mégane RS Trophy-R : commune (score 23.5)

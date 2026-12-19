@@ -39,6 +39,13 @@ def cylindree(moteur):
     return max(litres) if litres else None
 
 
+VERIFIES = {}  # id -> champs relevés à la main par Claude (data/recherche/<marque>.json)
+for _f in (Path(__file__).resolve().parent.parent / "data" / "recherche").glob("*.json"):
+    for _id, _e in json.loads(_f.read_text(encoding="utf-8")).items():
+        if isinstance(_e, dict):
+            VERIFIES[_id] = set(_e.get("valeurs", {}))
+
+
 def controler(carte):
     erreurs, avertissements = [], []
     sources = carte.get("sources") or {}
@@ -56,7 +63,10 @@ def controler(carte):
         for v in valeurs:
             if not isinstance(v, (int, float)) or not bas <= v <= haut:
                 erreurs.append(f"{champ} invraisemblable : {v}")
-        if len(valeurs) > 1 and min(valeurs) > 0 and max(valeurs) / min(valeurs) > 3:
+        # Un grand écart vérifié par Claude dans data/recherche (ex. Twizy 5 ou 17 ch selon la version)
+        # n'est pas une erreur de robot. Ajouté par Claude (IA).
+        if len(valeurs) > 1 and min(valeurs) > 0 and max(valeurs) / min(valeurs) > 3 \
+                and champ not in VERIFIES.get(carte["id"], ()):
             erreurs.append(f"{champ} : écart trop grand entre versions {valeurs}")
     cat, debut = carte.get("cat"), carte.get("debut") or 0
     acc = carte.get("acc") or []
