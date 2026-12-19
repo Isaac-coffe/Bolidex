@@ -476,6 +476,7 @@ if (!ADMIN) {
   const echelle = () => Math.min((innerWidth - 48) / 360, (innerHeight - 120) / 560, 1);
   const PACK_W = 220, PACK_H = 330, HAUT = 0.2;
   // Ligne de déchirure en dents irrégulières, la même pour la fissure et la découpe des deux morceaux.
+  // La fissure lumineuse s'arrête aux bords du sachet (bombé, un peu plus étroit que sa largeur totale). (Isaac, Claude IA)
   function dents() {
     const pts = []; let x = 0;
     while (x < 100) { pts.push([x, HAUT * 100 + (pts.length % 2 ? 2.2 : -1.6) + (Math.random() - .5) * 1.6]); x += 5 + Math.random() * 4; }
@@ -535,7 +536,7 @@ if (!ADMIN) {
 <div class="dedans" style="width:${360 * s}px;height:${560 * s}px">${pile}${''}</div>
 <div class="pk-bas" style="clip-path:polygon(${poly},100% 100%,0 100%)">${PACK_SVG(marque, false, theme)}</div>
 <div class="pk-haut" style="clip-path:polygon(0 0,100% 0,${[...d].reverse().map(([x, y]) => `${x}% ${y}%`).join(',')})">${PACK_SVG(marque, false, theme)}</div>
-<svg class="fissure" viewBox="0 0 ${PACK_W} ${PACK_H}"><polyline points="${d.map(([x, y]) => `${(x * PACK_W / 100).toFixed(1)},${(y * PACK_H / 100).toFixed(1)}`).join(' ')}" pathLength="100"/></svg></div></div>`;
+<svg class="fissure" viewBox="0 0 ${PACK_W} ${PACK_H}"><polyline points="${d.map(([x, y]) => [Math.min(97.4, Math.max(2.6, x)), y]).map(([x, y]) => `${(x * PACK_W / 100).toFixed(1)},${(y * PACK_H / 100).toFixed(1)}`).join(' ')}" pathLength="100"/></svg></div></div>`;
     envol(source, G);
   }
   // Le paquet touché glisse et grandit jusqu'au centre pendant que les autres s'effacent et que le fond
