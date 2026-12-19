@@ -204,6 +204,20 @@ def qid_from_wikipedia(value, language):
     for qid, entity in data.get("entities", {}).items():
         if re.fullmatch(r"Q\d+", qid) and "missing" not in entity:
             return qid
+    # Titre inexact (Claude écrit les listes sans accès direct à Wikipédia) : on cherche l'article.
+    # Un résultat n'est gardé que si son titre contient tous les mots du titre demandé, pour ne
+    # jamais prendre un article voisin (« Peugeot 106 » pour « Peugeot 106 GTI »). Ajouté par Claude (IA).
+    def mots(texte):
+        texte = unicodedata.normalize("NFKD", texte.lower())
+        texte = "".join(ch for ch in texte if not unicodedata.combining(ch))
+        return {m for m in re.findall(r"[a-z0-9]+", texte) if m not in {"de", "la", "le", "et", "des", "du", "l", "d"}}
+    voulu = mots(title)
+    data = get_json(f"https://{language}.wikipedia.org/w/api.php", {
+        "action": "query", "list": "search", "srsearch": title, "srlimit": 5, "format": "json"})
+    for hit in data.get("query", {}).get("search", []):
+        if voulu and voulu <= mots(hit.get("title", "")):
+            print(f"  {language} : « {title} » introuvable, article trouvé par recherche : « {hit['title']} »")
+            return qid_from_wikipedia(hit["title"], language) if hit["title"] != title else None
     return None
 
 
