@@ -1,6 +1,6 @@
 // À augmenter à chaque changement des fonds, des icônes ou de l'interface,
 // pour que les téléphones téléchargent la nouvelle version.
-const VERSION = 32;
+const VERSION = 33;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 const FILES = [
   './',
@@ -58,7 +58,9 @@ self.addEventListener('install', event => {
     const dataResponse = await fetch(new URL('./data/cartes.json', self.registration.scope));
     if (!dataResponse.ok) throw new Error(`Impossible de précacher les cartes : ${dataResponse.status}`);
     const cards = await dataResponse.json();
-    const media = new Set(cards.flatMap(card => [card.image, card.logo]).filter(Boolean));
+    // Seuls les logos sont préchargés : les photos d'une carte ne se téléchargent qu'une fois la carte gagnée
+    // (puis restent en cache pour le hors-ligne). Modifié par Claude (IA).
+    const media = new Set(cards.map(card => card.logo).filter(Boolean));
     await Promise.all([...media].map(async path => {
       const url = new URL(path, self.registration.scope);
       try {
