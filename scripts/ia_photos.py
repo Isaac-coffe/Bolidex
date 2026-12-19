@@ -372,58 +372,155 @@ def perte_au_recadrage(W, H, car):
     return perdu_l, perdu_h
 
 
+def agrandir_fond(img, W, H, car, marge_max=0.10):
+    """Prolonge le fond (bords étirés puis floutés) pour que toute la voiture tienne au format carte.
+
+    On n'ajoute au plus que marge_max de la hauteur (ou de la largeur) de chaque côté : au-delà,
+    le faux fond se verrait. Renvoie l'image, ses nouvelles dimensions et la boîte décalée."""
+    perdu_l, perdu_h = perte_au_recadrage(W, H, car)
+    # Seulement si la voiture serait vraiment coupée (plus de 8 %) : pour un petit bout de pare-chocs,
+    # les bandes de fond ajoutées se voient plus que la coupe (vu sur les Renault, décembre 2026).
+    if perdu_l < 0.08 and perdu_h < 0.08:
+        return img, W, H, car
+    lw, lh = car[2] - car[0], car[3] - car[1]
+    cw = max(lw / 0.92, lh / 0.85 * RATIO_CARTE)  # cadre qui montre toute la voiture, avec juste un peu d'air
+    haut = bas = gauche = droite = 0
+    if H * RATIO_CARTE < min(cw, W):  # trop basse : on ajoute du fond en haut et en bas
+        manque = min(min(cw, W) / RATIO_CARTE - H, 2 * marge_max * H)
+        cy = (car[1] + car[3]) / 2
+        haut = int(max(0, min(manque, manque / 2 + (H / 2 - cy))))
+        bas = int(max(0, manque - haut))
+        # Voiture déjà coupée en haut (ou en bas) : tout le fond ajouté va de l'autre côté, pour
+        # au moins ne pas lui couper l'avant et l'arrière.
+        if car[1] < 0.01 * H:
+            haut, bas = 0, int(manque) if car[3] < 0.99 * H else 0
+        elif car[3] > 0.99 * H:
+            haut, bas = int(manque), 0
+    H2 = H + haut + bas
+    if cw > W and H2 * RATIO_CARTE > W:  # trop étroite : on ajoute du fond sur les côtés
+        manque = min(min(cw, H2 * RATIO_CARTE) - W, 2 * marge_max * W)
+        cx = (car[0] + car[2]) / 2
+        gauche = int(max(0, min(manque, manque / 2 + (W / 2 - cx))))
+        droite = int(max(0, manque - gauche))
+        if car[0] < 0.01 * W:  # voiture déjà coupée à gauche : le fond va à droite
+            gauche, droite = 0, int(manque) if car[2] < 0.99 * W else 0
+        elif car[2] > 0.99 * W:
+            gauche, droite = int(manque), 0
+    if not (haut or bas or gauche or droite):
+        return img, W, H, car
+    a = np.asarray(img)
+    # On étire le dernier rang de pixels, puis on le floute très fort : une couleur de fond douce,
+    # sans rayures. (Un miroir recopiait la voiture elle-même quand elle était près du bord.)
+    # Mais on préfère recopier en miroir la bande de fond voisine (sol, mur) qui ne contient pas la
+    # voiture, répétée si besoin : la texture continue et le raccord ne se voit presque pas.
+    def bande(morceau, n, vers_haut):
+        if len(morceau) < 6:
+            return None
+        sortie, sens = [], True
+        while sum(len(m) for m in sortie) < n:
+            sortie.append(morceau[::-1] if sens else morceau)
+            sens = not sens
+        b = np.concatenate(sortie, 0)[:n]
+        return b[::-1] if vers_haut else b
+    miroir = True
+    if haut:
+        h_ = bande(a[:max(0, int(car[1]) - 2)], haut, True)
+        miroir &= h_ is not None
+    if bas:
+        b_ = bande(a[min(H, int(car[3]) + 2):][::-1], bas, False)
+        miroir &= b_ is not None
+    if miroir and not (gauche or droite):
+        a = np.concatenate([x for x in (h_ if haut else None, a, b_ if bas else None) if x is not None], 0)
+    else:
+        miroir = False
+        a = np.pad(a, ((haut, bas), (gauche, droite), (0, 0)), mode="edge")
+    neuf = Image.fromarray(a)
+    # Les bandes ajoutées sont floutées, avec un fondu vers la vraie photo.
+    flou = neuf.filter(ImageFilter.GaussianBlur(max(4, max(W, H) / 160) if miroir else max(10, max(W, H) / 22)))
+    alpha = np.zeros(a.shape[:2], dtype=np.float32)
+    fondu = max(8, int(min(W, H) * 0.04))
+    if haut:
+        alpha[:haut] = 1
+        alpha[haut:haut + fondu] = np.linspace(1, 0, fondu)[:, None][:alpha[haut:haut + fondu].shape[0]]
+    if bas:
+        alpha[-bas:] = 1
+        z = alpha[-bas - fondu:-bas]
+        alpha[-bas - fondu:-bas] = np.maximum(z, np.linspace(0, 1, fondu)[:, None][:z.shape[0]])
+    if gauche:
+        alpha[:, :gauche] = 1
+        alpha[:, gauche:gauche + fondu] = np.linspace(1, 0, fondu)[None, :][:, :alpha[:, gauche:gauche + fondu].shape[1]]
+    if droite:
+        alpha[:, -droite:] = 1
+        z = alpha[:, -droite - fondu:-droite]
+        alpha[:, -droite - fondu:-droite] = np.maximum(z, np.linspace(0, 1, fondu)[None, :][:, :z.shape[1]])
+    m = alpha[..., None]
+    grain = np.random.default_rng(1).normal(0, 3.5, alpha.shape)[..., None] * m
+    sortie = np.asarray(neuf, dtype=np.float32) * (1 - m) + np.asarray(flou, dtype=np.float32) * m + grain
+    car = [car[0] + gauche, car[1] + haut, car[2] + gauche, car[3] + haut]
+    return Image.fromarray(np.clip(sortie, 0, 255).astype("uint8")), a.shape[1], a.shape[0], car
+
+
 def preparer(src, dest, largeur_max=1200):
     """Floute les personnes du fond et recadre au format carte, centré sur la voiture."""
     img, W, H, objets, voitures, voiture = analyser(src)
     if voiture:
         car = voiture["boite"]
         # 1. Flou des personnes qui ne touchent pas la voiture.
-        # Retours d'Isaac (décembre 2026) : l'ancien flou faisait « coup de pinceau sous Paint ».
-        # Maintenant on ne floute plus toute la silhouette : seulement la tête de chaque personne,
-        # juste assez pour qu'on ne la reconnaisse pas, avec un bord très progressif. Le corps et le
-        # décor restent nets, la foule fait partie du décor sans tache floue. Un léger grain est
-        # remis par-dessus pour que la zone floue ne paraisse pas lisse. (Claude, IA.)
+        # Retours d'Isaac (décembre 2026) : l'ancien flou faisait « coup de pinceau sous Paint »,
+        # puis le flou des têtes seules restait trop fort et trop contrasté avec le fond.
+        # Maintenant : un flou léger sur toute la silhouette (on regarde la voiture, pas la chemise
+        # des gens), un peu plus marqué sur la tête, juste assez pour qu'on ne reconnaisse pas
+        # le visage. Les bords sont très progressifs et un léger grain est remis par-dessus.
+        # (Claude, IA — fonction preparer de scripts/ia_photos.py.)
         protege = None
         if voiture["masque"] is not None and len(voiture["masque"]) > 2:  # on ne floute jamais la voiture
             calque = Image.new("L", (W, H), 0)
             ImageDraw.Draw(calque).polygon([tuple(pt) for pt in voiture["masque"]], fill=255)
             protege = np.asarray(calque.filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.GaussianBlur(3)), dtype=np.float32) / 255
-        # Seule la tête est floutée et la voiture est protégée : on peut donc flouter aussi les
-        # personnes collées à la voiture. Jamais le pilote.
+        # Le flou est léger : on peut flouter aussi les personnes collées à la voiture
+        # (la voiture est protégée). Jamais le pilote.
         cm = masque_voiture(voiture, W, H)
         gens = [o for o in objets if o["classe"] == 0 and o["masque"] is not None and len(o["masque"]) > 2
                 and not est_pilote(o, car, cm)]
-        base = np.asarray(img, dtype=np.float32)
-        sortie = base.copy()
+        sortie = np.asarray(img, dtype=np.float32).copy()
         for o in gens:
             x0, y0, x1, y1 = o["boite"]
-            ph = max(12.0, y1 - y0)
+            # Taille de la personne : sa hauteur, ou d'après sa largeur quand le bas du corps est caché
+            # (derrière une voiture, seuls la tête et les épaules dépassent : sans ça, la zone de la tête
+            # était trop petite et le visage restait net — retour d'Isaac sur l'A441).
+            ph = max(12.0, y1 - y0, 2.5 * (x1 - x0))
             calque = Image.new("L", (W, H), 0)
             ImageDraw.Draw(calque).polygon([tuple(pt) for pt in o["masque"]], fill=255)
-            # Zone de la tête : le haut de la silhouette (environ un cinquième de sa hauteur).
+            plume = max(2.0, ph * 0.05)  # bord qui s'efface doucement
+            corps = np.asarray(calque.filter(ImageFilter.MaxFilter(max(3, int(ph * 0.03) | 1)))
+                               .filter(ImageFilter.GaussianBlur(plume)), dtype=np.float32) / 255
             tete = np.zeros((H, W), dtype=np.float32)
             ht0, ht1 = max(0, int(y0 - ph * 0.03)), min(H, int(y0 + ph * 0.22))
-            tete[ht0:ht1, max(0, int(x0)):min(W, int(x1) + 1)] = 1
-            silhouette = np.asarray(calque.filter(ImageFilter.MaxFilter(max(3, int(ph * 0.03) | 1))), dtype=np.float32) / 255
-            plume = max(2.0, ph * 0.035)  # bord qui s'efface doucement
-            alpha = np.asarray(Image.fromarray((silhouette * tete * 255).astype("uint8"))
-                               .filter(ImageFilter.GaussianBlur(plume)), dtype=np.float32) / 255
-            alpha = np.clip(alpha * 1.6, 0, 1)  # plein flou au centre du visage, fondu sur les bords
+            tete[ht0:ht1, :] = 1
+            tete = np.asarray(Image.fromarray((tete * corps * 255).astype("uint8"))
+                              .filter(ImageFilter.GaussianBlur(plume)), dtype=np.float32) / 255
+            tete = np.clip(tete * 1.5, 0, 1)
             if protege is not None:
-                alpha *= 1 - protege
-            rayon = min(max(2.5, ph / 24), W / 80)  # assez pour effacer les traits du visage, pas plus
-            # On ne floute que la zone utile (plus rapide sur les grandes photos).
-            m = int(plume * 3 + rayon * 3)
-            bx0, by0 = max(0, int(x0) - m), max(0, ht0 - m)
-            bx1, by1 = min(W, int(x1) + m), min(H, ht1 + m)
-            zone = img.crop((bx0, by0, bx1, by1)).filter(ImageFilter.GaussianBlur(rayon))
-            flou = np.asarray(zone, dtype=np.float32)
-            grain = np.random.default_rng(0).normal(0, 2.2, flou.shape[:2])[..., None]
-            a = alpha[by0:by1, bx0:bx1, None]
-            sortie[by0:by1, bx0:bx1] = sortie[by0:by1, bx0:bx1] * (1 - a) + (flou + grain) * a
+                corps *= 1 - protege
+                tete *= 1 - protege
+            r_corps = min(max(1.2, ph / 110), W / 250)  # à peine flou : la silhouette se fond dans le fond
+            r_tete = min(max(2.0, ph / 38), W / 110)  # le visage n'est plus reconnaissable
+            m = int(plume * 3 + r_tete * 3)
+            bx0, by0 = max(0, int(x0) - m), max(0, int(y0) - m)
+            bx1, by1 = min(W, int(x1) + m), min(H, int(y1) + m)
+            zone = img.crop((bx0, by0, bx1, by1))
+            grain = np.random.default_rng(0).normal(0, 1.8, (by1 - by0, bx1 - bx0))[..., None]
+            for rayon, alpha in ((r_corps, corps), (r_tete, tete)):
+                flou = np.asarray(zone.filter(ImageFilter.GaussianBlur(rayon)), dtype=np.float32) + grain
+                a = alpha[by0:by1, bx0:bx1, None]
+                sortie[by0:by1, bx0:bx1] = sortie[by0:by1, bx0:bx1] * (1 - a) + flou * a
         if gens:
             img = Image.fromarray(np.clip(sortie, 0, 255).astype("uint8"))
         # 2. Recadrage : la voiture occupe environ 78 % de la largeur, au format de la carte.
+        # Si la photo est trop étroite (ou trop basse) pour montrer toute la voiture au format de
+        # la carte, on prolonge doucement le fond en haut et en bas (ou sur les côtés) au lieu de
+        # couper la voiture — retour d'Isaac sur la FXX et la FXX K. (Claude, IA.)
+        img, W, H, car = agrandir_fond(img, W, H, car)
         img = img.crop(tuple(round(v) for v in fenetre(W, H, car)))
     if img.width > largeur_max:
         img = img.resize((largeur_max, round(img.height * largeur_max / img.width)), Image.LANCZOS)

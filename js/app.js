@@ -120,6 +120,8 @@ const brandMark = (c, cls) => c.logo
   : c.logo_initiales
     ? `<span class="${cls} plate"><img src="${esc(c.logo_initiales)}" alt=""></span>`
     : `<span class="${cls} nologo">${esc((c.marque || '').slice(0, 2).toUpperCase())}</span>`;
+// Bas du recto : si la marque de la carte n’est pas celle de sa série (Cisitalia ou Lohner-Porsche dans la série Porsche),
+// on écrit « Cisitalia · série Porsche » pour que le numéro « N° 003 / 114 » se comprenne. (Claude, IA, décembre 2026.)
 function recto(c) {
   const r = RAR[c.rar];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">${r.shine ? '<div class="shine"></div>' : ''}
@@ -128,7 +130,7 @@ function recto(c) {
 <div><div class="brand">${brandMark(c, 'logo')}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
 <div class="name">${esc(c.nom)}</div><div class="chips">${chips(c)}</div></div>
 <div class="gauges">${dials(c)}</div>
-<div class="foot"><span>${c.marque}${c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : ''}</span><span class="num">N° ${String(c.num).padStart(3, '0')} / ${c.serieN}${PIXB('pixb')}</span></div></div></div></div>`;
+<div class="foot"><span>${c.marque}${c.marque !== c.serie ? ' · série ' + esc(c.serie) : (c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : '')}</span><span class="num">N° ${String(c.num).padStart(3, '0')} / ${c.serieN}${PIXB('pixb')}</span></div></div></div></div>`;
 }
 function verso(c) {
   const r = RAR[c.rar];

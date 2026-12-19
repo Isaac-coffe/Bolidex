@@ -125,7 +125,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **alp-a210 — A210** : `couple`, `acc`, `prod`
 - **alp-a220 — A220** : `couple`, `vmax`, `acc`, `poids`
 - **alp-a110gr4 — A110 1600 S Groupe 4** : `prod`
-- **alp-a310 — A310** : `puissance`, `couple`, `vmax`, `acc`
+- **alp-a310 — A310** : `couple`, `vmax`, `acc`
 - **alp-a441 — A441** : `couple`, `vmax`, `acc`, `prod`
 - **alp-a442 — A442** : `couple`, `acc`, `prod`
 - **alp-a500 — A500** : `couple`, `vmax`, `acc`, `poids`
@@ -155,7 +155,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **fer-212inter — 212 Inter** : `couple`, `acc`
 - **fer-500f2 — 500 F2** : `couple`, `acc`, `prod`
 - **fer-375mm — 375 MM** : `couple`, `vmax`, `acc`
-- **fer-375plus — 375 Plus** : `couple`, `acc`
+- **fer-375plus — 375 Plus** : `couple`, `acc`, `credit_image`
 - **fer-750monza — 750 Monza** : `couple`, `vmax`, `acc`, `prod`
 - **fer-d50 — D50** : `couple`, `vmax`, `acc`
 - **fer-250tdf — 250 GT Tour de France** : `couple`, `vmax`, `acc`, `poids`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
@@ -244,86 +244,132 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **fer-849 — 849 Testarossa** : `prod`
 - **fer-amalfi — Amalfi** : `poids`, `prod`
 - **fer-sf25 — SF-25** : `puissance`, `couple`, `vmax`, `acc`, `prod`
+- **ren-typea — Type A** : `puissance`, `couple`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-typeag — Type AG « Taxi de la Marne »** : `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`, `image`, `credit_image`
+- **ren-40cv — 40 CV** : `couple`, `acc`, `poids`, `prod`, `position`, `trans`
+- **ren-nn — NN** : `couple`, `vmax`, `acc`, `position`, `trans`, `image`, `credit_image`
+- **ren-reinastella — Reinastella** : `couple`, `acc`, `prod`, `position`, `trans`, `image`, `credit_image`
+- **ren-nervasport — Nervasport** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `position`, `trans`, `boite`, `image`, `credit_image`
+- **ren-juvaquatre — Juvaquatre** : `couple`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-4cv — 4CV** : `couple`, `acc`, `poids`, `image`, `credit_image`
+- **ren-colorale — Colorale** : `couple`, `acc`, `boite`, `image`, `credit_image`
+- **ren-fregate — Frégate** : `couple`, `acc`, `poids`, `image`, `credit_image`
+- **ren-dauphine — Dauphine** : `couple`, `acc`, `poids`, `image`, `credit_image`
+- **ren-etoilefilante — Étoile Filante** : `couple`, `acc`, `poids`, `position`, `trans`, `boite`, `image`, `credit_image`
+- **ren-floride — Floride / Caravelle** : `couple`, `vmax`, `acc`, `poids`, `image`, `credit_image`
+- **ren-estafette — Estafette** : `couple`, `vmax`, `acc`, `poids`, `boite`, `image`, `credit_image`
+- **ren-r4 — 4L** : `couple`, `acc`, `image`, `credit_image`
+- **ren-r8 — 8** : `puissance`, `couple`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-r8gordini — 8 Gordini** : `couple`, `acc`, `poids`
+- **ren-r10 — 10** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `image`, `credit_image`
+- **ren-r16 — 16** : `couple`, `acc`, `poids`, `image`, `credit_image`
+- **ren-r6 — 6** : `puissance`, `couple`, `acc`, `poids`, `boite`, `image`, `credit_image`
+- **ren-r12 — 12** : `couple`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-r12gordini — 12 Gordini** : `couple`, `acc`, `poids`, `prod`
+- **ren-r15r17 — 15 / 17** : `couple`, `acc`, `poids`, `prod`
+- **ren-r5 — 5** : `couple`, `acc`, `poids`
+- **ren-r20 — 20** : `couple`, `vmax`, `acc`, `image`, `credit_image`
+- **ren-r30 — 30** : `couple`, `acc`, `image`, `credit_image`
+- **ren-r14 — 14** : `couple`, `vmax`, `acc`, `image`, `credit_image`
+- **ren-r5alpine — 5 Alpine** : `couple`, `acc`, `poids`, `prod`
+- **ren-rs01 — RS01** : `vmax`, `acc`, `prod`, `image`, `credit_image`
+- **ren-r18 — 18** : `couple`, `acc`, `prod`, `image`, `credit_image`
+- **ren-fuego — Fuego** : `couple`, `acc`, `poids`, `image`, `credit_image`
+- **ren-master1 — Master I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-r5turbo — 5 Turbo** : `couple`
+- **ren-trafic1 — Trafic I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `image`, `credit_image`
+- **ren-r11 — 11** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-r9 — 9** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-re30 — RE30** : `couple`, `vmax`, `acc`, `prod`, `image`, `credit_image`
+- **ren-r20dakar — 20 Turbo 4x4 Dakar** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ren-espace1 — Espace I** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `image`, `credit_image`
+- **ren-r25 — 25** : `couple`, `acc`, `image`, `credit_image`
+- **ren-super5 — Super 5** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-maxi5turbo — Maxi 5 Turbo** : `couple`, `vmax`, `acc`, `poids`, `prod`, `wiki_fr`, `wiki_en`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ren-r5gtturbo — 5 GT Turbo** : `couple`, `prod`
+- **ren-r21 — 21** : `couple`, `image`, `credit_image`
+- **ren-r19 — 19** : `couple`, `acc`, `prod`, `image`, `credit_image`
+- **ren-clio1 — Clio I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-espace2 — Espace II** : `couple`, `vmax`, `acc`, `poids`, `boite`, `image`, `credit_image`
+- **ren-racoon — Racoon** : `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-safrane — Safrane** : `couple`, `vmax`, `acc`, `poids`, `boite`, `image`, `credit_image`
+- **ren-clioWilliams — Clio Williams** : `acc`, `poids`, `image`, `credit_image`
+- **ren-twingo1 — Twingo I** : `couple`, `vmax`, `acc`, `poids`, `image`, `credit_image`
+- **ren-laguna1 — Laguna I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-espacef1 — Espace F1** : `couple`, `acc`, `poids`, `boite`, `image`, `credit_image`
+- **ren-megane1 — Mégane I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-spider — Spider** : `vmax`, `acc`, `image`, `credit_image`
+- **ren-espace3 — Espace III** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `moteur`, `boite`, `image`, `credit_image`
+- **ren-meganemaxi — Mégane Maxi** : `couple`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-scenic1 — Scénic I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-kangoo1 — Kangoo I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-clio2 — Clio II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-clio2rs — Clio RS II** : `couple`, `vmax`, `acc`, `prod`
+- **ren-clioV6 — Clio V6** : `couple`, `acc`, `poids`, `image`, `credit_image`
+- **ren-avantime — Avantime** : `couple`, `vmax`, `acc`, `poids`, `image`, `credit_image`
+- **ren-laguna2 — Laguna II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-espace4 — Espace IV** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `image`, `credit_image`
+- **ren-megane2 — Mégane II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-velsatis — Vel Satis** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `image`, `credit_image`
+- **ren-clios1600 — Clio S1600** : `couple`, `vmax`, `acc`, `poids`, `image`, `credit_image`
+- **ren-meganers2 — Mégane RS II** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-modus — Modus** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-clio3 — Clio III** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-r25f1 — R25** : `couple`, `vmax`, `acc`, `prod`, `image`, `credit_image`
+- **ren-clio3rs — Clio RS III** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-r26f1 — R26** : `couple`, `vmax`, `acc`, `prod`, `image`, `credit_image`
+- **ren-laguna3 — Laguna III** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-twingo2 — Twingo II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-megane3 — Mégane III** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-meganer26r — Mégane R26.R** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-dezir — DeZir** : `acc`, `boite`, `image`, `credit_image`
+- **ren-meganers3 — Mégane RS III** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-wind — Wind** : `couple`, `vmax`, `acc`, `prod`, `image`, `credit_image`
+- **ren-fluenceze — Fluence Z.E.** : `vmax`, `acc`, `boite`, `image`, `credit_image`
+- **ren-clio4 — Clio IV** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-twizy — Twizy** : `couple`, `acc`, `boite`, `image`, `credit_image`
+- **ren-zoe — Zoe** : `couple`, `acc`, `boite`, `image`, `credit_image`
+- **ren-captur1 — Captur I** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-clio4rs — Clio RS IV** : `prod`
+- **ren-twingo3 — Twingo III** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-espace5 — Espace V** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `image`, `credit_image`
+- **ren-kadjar — Kadjar** : `couple`, `vmax`, `acc`, `poids`, `image`, `credit_image`
+- **ren-talisman — Talisman** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-megane4 — Mégane IV** : `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `image`, `credit_image`
+- **ren-trezor — Trezor** : `vmax`, `boite`, `image`, `credit_image`
+- **ren-meganers4 — Mégane RS IV** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-arkana — Arkana** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-captur2 — Captur II** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-clio5 — Clio V** : `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-meganetrophyr — Mégane RS Trophy-R** : `couple`, `vmax`, `acc`, `poids`, `prod`
+- **ren-austral — Austral** : `couple`, `vmax`, `acc`, `poids`, `prod`, `image`, `credit_image`
+- **ren-meganeetech — Mégane E-Tech** : `vmax`, `prod`, `boite`, `image`, `credit_image`
+- **ren-espace6 — Espace VI** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `image`, `credit_image`
+- **ren-r5etech — 5 E-Tech** : `couple`, `vmax`, `acc`, `prod`, `boite`, `image`, `credit_image`
+- **ren-rafale — Rafale** : `prod`, `image`, `credit_image`
+- **ren-scenicetech — Scénic E-Tech** : `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `image`, `credit_image`
+- **ren-r4etech — 4 E-Tech** : `puissance`, `couple`, `vmax`, `acc`, `prod`, `boite`, `image`, `credit_image`
+- **ren-clio6 — Clio VI** : `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `image`, `credit_image`
 
 ## Photos à vérifier
 
 Photos prises sur l'article général du modèle : elles peuvent montrer une autre version ou génération. Pour imposer une photo, remplir la colonne image_commons du fichier source.
 
-- **cisitalia360 — Cisitalia 360** : https://commons.wikimedia.org/wiki/File:Porsche_Museum_150.jpg
-- **356no1 — 356 « No. 1 » Roadster** : https://commons.wikimedia.org/wiki/File:Porsche_356_No._1_Roadster_Showcar_1X7A6624.jpg
-- **356 — 356** : https://commons.wikimedia.org/wiki/File:1959_Porsche_356_A_Cabriolet_Paul_Pietsch_Classic_2025_DSC_9001.jpg
-- **550 — 550 Spyder** : https://commons.wikimedia.org/wiki/File:1954_Porsche_550_RS_Spyder_Le_Mans.jpg
-- **356speedster — 356 Speedster** : https://commons.wikimedia.org/wiki/File:Porsche_Museum_Stuttgart_-_2022-10-15_14_50_33_993000.jpeg
-- **597 — 597 Jagdwagen** : https://commons.wikimedia.org/wiki/File:Porsche_597_Jagdwagen_1958_(14492685283).jpg
-- **718rsk — 718 RSK** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2015_-_Porsche_718_RSK_-_1959_-_002.jpg
-- **904 — 904 Carrera GTS** : https://commons.wikimedia.org/wiki/File:Porsche_904_Carrera_GTS_in_the_Porsche-Museum_(2009)_IMG_7409.jpg
-- **911-901 — 911 (901)** : https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg
-- **912 — 912** : https://commons.wikimedia.org/wiki/File:Roter_Porsche_912_Baujahr_1968.jpg
-- **906 — 906** : https://commons.wikimedia.org/wiki/File:Porsche_906_mit_J._Siffert_am_03.06.1966.jpg
 - **911r — 911 R** : https://commons.wikimedia.org/wiki/File:Porsche_(8721652965).jpg
-- **911targa — 911 Targa (origine)** : https://commons.wikimedia.org/wiki/File:1969_Porsche_911.jpg
-- **908 — 908** : https://commons.wikimedia.org/wiki/File:1971-05-29_Vic_Elford,_Porsche_908-3_(Hatzenbach).jpg
-- **917 — 917** : https://commons.wikimedia.org/wiki/File:Porsche_917-30_Spyder_(1973)_Solitude_Revival_2022_1X7A0123.jpg
-- **914 — 914** : https://commons.wikimedia.org/wiki/File:VW-Porsche_914_am_17.06.2007.jpg
-- **9148 — 914/8** : https://commons.wikimedia.org/wiki/File:Porsche_914_8_im_Porsche_Museum_Stuttgart_September_2019.jpg
 - **9146 — 914/6** : https://commons.wikimedia.org/wiki/File:Estoril_Classic_Week_2018_16_-_Porsche_914_6_(1970)_(44569843644).jpg
-- **rs27 — 911 Carrera RS 2.7** : https://commons.wikimedia.org/wiki/File:1973_Porsche_911_Carrera_RS_2.7_CHP.jpg
-- **911g — 911 série G** : https://commons.wikimedia.org/wiki/File:1987_Ruf_BTR_Cabriolet_Flachbau_in_Red,_front_right.jpg
-- **930 — 911 Turbo (930)** : https://commons.wikimedia.org/wiki/File:Porsche_930_coupes_IMG_5451.jpg
-- **936 — 936** : https://commons.wikimedia.org/wiki/File:1976_Porsche_936_Goodwood,_2009_(01).jpg
-- **924 — 924** : https://commons.wikimedia.org/wiki/File:Porsche_924_in_the_Porsche-Museum_(2009)_1X7A0347.jpg
-- **911safari — 911 SC Safari** : https://commons.wikimedia.org/wiki/File:Porsche_911_SC_Rally_(6843697397).jpg
-- **944 — 944** : https://commons.wikimedia.org/wiki/File:Porsche_944_Frontansicht.jpg
-- **956 — 956** : https://commons.wikimedia.org/wiki/File:Porsche956WBrun19850802.jpg
-- **953 — 953 (911 Paris-Dakar)** : https://commons.wikimedia.org/wiki/File:Porsche_953_front_side.JPG
-- **scrs — 911 SC RS** : https://commons.wikimedia.org/wiki/File:1984_Porsche_911_SCRS_-_Flickr_-_exfordy.jpg
-- **984 — 984** : https://commons.wikimedia.org/wiki/File:MG_1353_(52509990866).jpg
-- **959dakar — 959 Paris-Dakar** : https://commons.wikimedia.org/wiki/File:Porsche_959_GIMS_2024_1X7A2269.jpg
-- **961 — 961** : https://commons.wikimedia.org/wiki/File:Porsche_961_Coupe_1986_frontleft_2009-03-14_A.jpg
-- **989 — 989** : https://commons.wikimedia.org/wiki/File:Porsche_989_Prototyp_Seitenansicht.jpg
-- **911cup — 911 GT3 Cup** : https://commons.wikimedia.org/wiki/File:BTCC_Round_5_@_Oulton_Park_2013_(9049406911).jpg
-- **964rs — 911 Carrera RS (964)** : https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Porsche_911_Carrera_RS_-_1992_-_002.jpg
 - **993 — 911 (993)** : https://commons.wikimedia.org/wiki/File:DSC03903_(23219676666).jpg
-- **993turbo — 911 Turbo (993)** : https://commons.wikimedia.org/wiki/File:1998_Porsche_993_Turbo_WLS2_in_Polar_Silver_Metallic,_front_left.jpg
 - **993gt2 — 911 GT2 (993)** : https://commons.wikimedia.org/wiki/File:1995_Porsche_911_GT2_2.jpg
 - **986 — Boxster (986)** : https://commons.wikimedia.org/wiki/File:N%C3%BCrburg_Germany_Fahrsicherheitszentrum-N%C3%BCrburgring-10.jpg
-- **911gt1route — 911 GT1 Strassenversion** : https://commons.wikimedia.org/wiki/File:MG_1336_(52510468350).jpg
 - **996 — 911 (996)** : https://commons.wikimedia.org/wiki/File:Porsche_996_(1999_model_year).JPG
-- **cgtconcept — Carrera GT Concept** : https://commons.wikimedia.org/wiki/File:Porsche_Carrera_GT_(39995187763).jpg
 - **996gt2 — 911 GT2 (996)** : https://commons.wikimedia.org/wiki/File:MG_1368_(52510266264).jpg
-- **cgt — Carrera GT** : https://commons.wikimedia.org/wiki/File:Auto_2025,_Zurich_(20251029-P1074329).jpg
-- **997 — 911 (997)** : https://commons.wikimedia.org/wiki/File:GIMS_2019,_Le_Grand-Saconnex_(GIMS1289).jpg
-- **987c — Cayman (987)** : https://commons.wikimedia.org/wiki/File:2020_Pirelli_World_Challenge_Road_America_(50307189116).jpg
-- **rsspyder — RS Spyder** : https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed_2021_(51308222564).jpg
-- **911rsr — 911 RSR** : https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_RSR,_Tour_Auto_2014_Circuit_de_Dijon_Prenois_12.jpg
-- **918concept — 918 Spyder Concept** : https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg
-- **997rs40 — 911 GT3 RS 4.0 (997)** : https://commons.wikimedia.org/wiki/File:2006_Porsche_911_997_R-GT_Art_Car_Ice_Race_Car_(80065).jpg
-- **991 — 911 (991)** : https://commons.wikimedia.org/wiki/File:2013_Porsche_911_Carrera_4S_(991)_(9626546987).jpg
-- **981c — Cayman (981)** : https://commons.wikimedia.org/wiki/File:2014_Lone_Star_Le_Mans_(15111062869).jpg
-- **918 — 918 Spyder** : https://commons.wikimedia.org/wiki/File:Porsche918Spyder_IAA2015.JPG
 - **caymangt4 — Cayman GT4 (981)** : https://commons.wikimedia.org/wiki/File:DSC_6129_(17651311026).jpg
-- **991gt3rs — 911 GT3 RS (991)** : https://commons.wikimedia.org/wiki/File:Porsche_991_GT3_RS_(55553269317).jpg
 - **missione — Mission E** : https://commons.wikimedia.org/wiki/File:2022_Porsche_Taycan_GTS_Sport_Turismo.jpg
-- **991r — 911 R (991)** : https://commons.wikimedia.org/wiki/File:Campbell_Olsen_Werner_2019_Bathurst_12_Hour.jpg
 - **718boxster — 718 Boxster (982)** : https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Boxster_S_S-A_2.5_Front.jpg
-- **718cayman — 718 Cayman (982)** : https://commons.wikimedia.org/wiki/File:17_Porsche_718_Boxster_Base.jpg
 - **panamera2 — Panamera (971)** : https://commons.wikimedia.org/wiki/File:PORSCHE_PANAMERA_FIRST_GENEGRATION_China_(3).jpg
-- **991gt2rs — 911 GT2 RS (991)** : https://commons.wikimedia.org/wiki/File:2019_Porsche_991.2_GT2_RS_at_Lime_Rock,_front_left.jpg
-- **missionect — Mission E Cross Turismo** : https://commons.wikimedia.org/wiki/File:2020s_Porsche_Taycan.jpg
-- **992 — 911 (992)** : https://commons.wikimedia.org/wiki/File:Porsche_992_Carrera_S_coupe_IMG_5838.jpg
-- **taycan — Taycan** : https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_Turbo_GT_Weissach.jpg
-- **992gt3 — 911 GT3 (992)** : https://commons.wikimedia.org/wiki/File:24h_Le_Mans_2025_-_WGI_(34).jpg
 - **missionr — Mission R** : https://commons.wikimedia.org/wiki/File:Porsche_Mission_R_(10).jpg
-- **visiongt — Vision Gran Turismo** : https://commons.wikimedia.org/wiki/File:Porsche_Vision_Gran_Turismo_-_Stuttgart_Museum.jpg
 - **718gt4rs — 718 Cayman GT4 RS** : https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GT4_RS_SCD24.jpg
-- **gt3rs992 — 911 GT3 RS (992)** : https://commons.wikimedia.org/wiki/File:2023_Porsche_911_GT3_RS_HCC23.jpg
 - **992dakar — 911 Dakar (992)** : https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_(992,_2022)_(52574988933).jpg
 - **992sportclassic — 911 Sport Classic (992)** : https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_(992,_2022)_(52573993407).jpg
-- **963 — 963** : https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Porsche_Penske_Motorsport_Porsche_963_No.5_(DSC03039).jpg
-- **panamera3 — Panamera (3e génération)** : https://commons.wikimedia.org/wiki/File:Moscow,_Porsche_Panamera,_Aug_2025_02.jpg
-- **vision357 — Vision 357** : https://commons.wikimedia.org/wiki/File:Porsche_Vision_357_(10).jpg
-- **missionx — Mission X** : https://commons.wikimedia.org/wiki/File:Porsche_Mission_X_IAA_2023_1X7A0014.jpg
-- **taycanturbogt — Taycan Turbo GT** : https://commons.wikimedia.org/wiki/File:Porsche_9J1.2_Taycan_Turbo_GT_Purple_Sky_Metallic_(5).jpg
 - **alp-interlagos — Willys Interlagos** : https://commons.wikimedia.org/wiki/File:Willys_Interlagos_-_1964_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg
 - **alp-a110 — A110 Berlinette** : https://commons.wikimedia.org/wiki/File:Renault_Alpine_A_110_(Sp).JPG
 - **alp-a210 — A210** : https://commons.wikimedia.org/wiki/File:1967_Alpine_A210_Classic-Gala_2025_DSC_1227.jpg
@@ -340,49 +386,33 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **alp-a424 — A424** : https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54093435127).jpg
 - **alp-a290 — A290** : https://commons.wikimedia.org/wiki/File:2024_Alpine_A290_GTS_(42230).jpg
 - **fer-125s — 125 S** : https://commons.wikimedia.org/wiki/File:1947_Ferrari_125_S_Petersen_Automotive_Museum.jpg
-- **fer-125f1 — 125 F1** : https://commons.wikimedia.org/wiki/File:Ferrari_125_166_(34880052384).jpg
 - **fer-166inter — 166 Inter** : https://commons.wikimedia.org/wiki/File:1949_Ferrari_166_Inter_Coup%C3%A9_Touring,_2litre_12cylinder_110hp_pic6.JPG
 - **fer-166mm — 166 MM** : https://commons.wikimedia.org/wiki/File:1948-05-01_Ferrari_166_001S_fotoshoot.jpg
-- **fer-375f1 — 375 F1** : https://commons.wikimedia.org/wiki/File:Ferrari_375_F1_noBG.jpg
 - **fer-212inter — 212 Inter** : https://commons.wikimedia.org/wiki/File:Ferrari_212_Inter_00.jpg
-- **fer-500f2 — 500 F2** : https://commons.wikimedia.org/wiki/File:Ferrari_500_noBG.jpg
 - **fer-375mm — 375 MM** : https://commons.wikimedia.org/wiki/File:Ferrari_375MM_Berlinetta_-_Flickr_-_exfordy_(1).jpg
-- **fer-375plus — 375 Plus** : https://commons.wikimedia.org/wiki/File:1954_Ferrari_375_Plus_IMG_6370_(3800731491).jpg
 - **fer-d50 — D50** : https://commons.wikimedia.org/wiki/File:Lancia_Ferrari_Type_D50_1955_noBG.jpg
 - **fer-250tdf — 250 GT Tour de France** : https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_Tour_de_France_Circuit_de_Dijon_Prenois_02.jpg
 - **fer-290mm — 290 MM** : https://commons.wikimedia.org/wiki/File:Salon_de_l%27auto_de_Gen%C3%A8ve_2014_-_20140305_-_Expo_Le_Mans_4.jpg
 - **fer-250california — 250 GT California Spyder** : https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_SWB_in_SF.jpg
-- **fer-250tr — 250 Testa Rossa** : https://commons.wikimedia.org/wiki/File:1961_Ferrari_250_TR_61_Spyder_Fantuzzi_34_left_2.jpg
-- **fer-246f1 — 246 F1** : https://commons.wikimedia.org/wiki/File:DSC_0281_(35675719255).jpg
 - **fer-250gte — 250 GT/E 2+2** : https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Ferrari_250_GTE_2%2B2_Serie_I_-_1963_-_001.jpg
-- **fer-156f1 — 156 F1** : https://commons.wikimedia.org/wiki/File:Ferrari_156_Sharknose_noBG.jpg
-- **fer-250gto — 250 GTO** : https://commons.wikimedia.org/wiki/File:250_GTO.jpg
 - **fer-250lusso — 250 GT Lusso** : https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Lusso_1962_MEF.jpg
 - **fer-158f1 — 158** : https://commons.wikimedia.org/wiki/File:John_Surtees_Ferrari_158_at_Goodwood_2014_001.jpg
-- **fer-275gtb — 275 GTB** : https://commons.wikimedia.org/wiki/File:DSC_4998_(17960771680).jpg
-- **fer-330p4 — 330 P4** : https://commons.wikimedia.org/wiki/File:DSC_0324_(34866683583).jpg
 - **fer-365daytona — 365 GTB/4 Daytona** : https://commons.wikimedia.org/wiki/File:1971_Ferrari_%22Daytona%22_365_GTB4_Competizione.jpg
-- **fer-dino246 — Dino 246 GT** : https://commons.wikimedia.org/wiki/File:DSC_4955_(17960099829).jpg
 - **fer-312b — 312 B** : https://commons.wikimedia.org/wiki/File:1972_French_Grand_Prix_Galli_(5225605605)_(cropped).jpg
 - **fer-modulo — Modulo** : https://commons.wikimedia.org/wiki/File:Ferrari_Modulo_and_wooden_frame_Museo_Ferrari.jpg
 - **fer-312pb — 312 PB** : https://commons.wikimedia.org/wiki/File:Ferrari312PB_sn0886_frontale_LMStory07.jpg
 - **fer-308gt4 — Dino 308 GT4** : https://commons.wikimedia.org/wiki/File:Ferrari_Dino_308_GT4_(1978)_Solitude_Revival_2022_1X7A0131.jpg
-- **fer-bb — Berlinetta Boxer** : https://commons.wikimedia.org/wiki/File:Ferrari_Berlinetta_Boxer-terabass.jpg
-- **fer-308 — 308 GTB** : https://commons.wikimedia.org/wiki/File:550Challenge4297_(51565818336).jpg
 - **fer-400 — 400** : https://commons.wikimedia.org/wiki/File:Ferrari_400_GTA_1979_Rallye_Rudolf_Caracciola-20190914-RM-165336.jpg
 - **fer-mondial — Mondial** : https://commons.wikimedia.org/wiki/File:1978_Ferrari_Mondial_shipped_to_Cape_Town,_South_Africa_by_Wavecrest_Ltd,_Gravesend,_Kent_-_23_August_2011.jpg
 - **fer-pinin — Pinin** : https://commons.wikimedia.org/wiki/File:Ferrari_Pinin_by_Pininfarina_1980_MEF_front.jpg
 - **fer-288gto — 288 GTO** : https://commons.wikimedia.org/wiki/File:DSC_5062_(17962930720).jpg
-- **fer-testarossa — Testarossa** : https://commons.wikimedia.org/wiki/File:1988_Ferrari_Testarossa_(30567369747).jpg
 - **fer-328 — 328** : https://commons.wikimedia.org/wiki/File:1989_Ferrari_328_GTB_(43233380804).jpg
 - **fer-f40 — F40** : https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg
 - **fer-348 — 348** : https://commons.wikimedia.org/wiki/File:Ferrari_348_-_Flickr_-_Alexandre_Pr%C3%A9vot_(2).jpg
 - **fer-mythos — Mythos** : https://commons.wikimedia.org/wiki/File:Ferrari_Mythos_Museo_Dell%27Automobile_Torino_2019_03.jpg
 - **fer-456 — 456** : https://commons.wikimedia.org/wiki/File:1994_Ferrari_456_GT_(54221987036).jpg
-- **fer-333sp — 333 SP** : https://commons.wikimedia.org/wiki/File:1994_333_SP_at_Casa_Ferrari_2022_(bearb_Sp_2).jpg
 - **fer-f355 — F355** : https://commons.wikimedia.org/wiki/File:1998_Ferrari_355_GTS_F1_in_Giallo_Fly,_front_left.jpg
 - **fer-360 — 360 Modena** : https://commons.wikimedia.org/wiki/File:2011_PVGP_Ferrari.jpg
-- **fer-575m — 575M Maranello** : https://commons.wikimedia.org/wiki/File:1998_Ferrari_575M.jpg
 - **fer-enzo — Enzo** : https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg
 - **fer-f2002 — F2002** : https://commons.wikimedia.org/wiki/File:Ferrari_F2002_with_Gerhard_Berger_(2024).jpg
 - **fer-360cs — 360 Challenge Stradale** : https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg
@@ -393,10 +423,8 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **fer-california — California** : https://commons.wikimedia.org/wiki/File:Ferrari_California_(17271655712).jpg
 - **fer-458 — 458 Italia** : https://commons.wikimedia.org/wiki/File:2009_Ferrari_458_Italia_Museo_Nazionale_dell%27Automobile_Torino_01.jpg
 - **fer-599gto — 599 GTO** : https://commons.wikimedia.org/wiki/File:2010_Ferrari_599_GTO_Blackhawk_Museum.jpg
-- **fer-ff — FF** : https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Ferrari_FF_side_view_supercar.jpg
 - **fer-f12 — F12berlinetta** : https://commons.wikimedia.org/wiki/File:2014_Ferrari_F12_Berlinetta_in_Red,_front_right_(Brooklyn).jpg
 - **fer-458speciale — 458 Speciale** : https://commons.wikimedia.org/wiki/File:2014_Ferrari_458_Speciale_3.jpg
-- **fer-sergio — Sergio** : https://commons.wikimedia.org/wiki/File:Paolo_Pininfarina_-_Ferrari_Pininfarina_Sergio_Concept_(2013).jpg
 - **fer-488 — 488 GTB** : https://commons.wikimedia.org/wiki/File:2017_Ferrari_488_2.jpg
 - **fer-488gte — 488 GTE** : https://commons.wikimedia.org/wiki/File:2017_6_Hours_of_COTA_No_54.jpg
 - **fer-gtc4lusso — GTC4Lusso** : https://commons.wikimedia.org/wiki/File:Ferrari_GTC4_Lusso_2.jpg
@@ -409,14 +437,30 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **fer-sf90 — SF90 Stradale** : https://commons.wikimedia.org/wiki/File:2022_Ferrari_SF90_Ispirazioni.jpg
 - **fer-296 — 296 GTB** : https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_8.jpg
 - **fer-812comp — 812 Competizione** : https://commons.wikimedia.org/wiki/File:2024_Ferrari_812_Competizione_2.jpg
-- **fer-sp3 — Daytona SP3** : https://commons.wikimedia.org/wiki/File:2022-08-21_Monterrey_Ferrari_SP3.jpg
 - **fer-purosangue — Purosangue** : https://commons.wikimedia.org/wiki/File:2024_Ferrari_Purosangue_4.jpg
 - **fer-296gt3 — 296 GT3** : https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54094299686).jpg
 - **fer-499p — 499P** : https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Ferrari_AF_Corse_Ferrari_499P_No.51_(DSC08770).jpg
 - **fer-12cilindri — 12Cilindri** : https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_5.jpg
 - **fer-f80 — F80** : https://commons.wikimedia.org/wiki/File:2025_Ferrari_F80.jpg
-- **fer-849 — 849 Testarossa** : https://commons.wikimedia.org/wiki/File:Ferrari_849_Testarossa_Spider_Auto_Zuerich_2026_IMG_9192.jpg
 - **fer-amalfi — Amalfi** : https://commons.wikimedia.org/wiki/File:Ferrari_Amalfi,_Berkeley_Square_2025-12-23.jpg
+- **ren-40cv — 40 CV** : https://commons.wikimedia.org/wiki/File:1922_Renault_40CV_(19339752928).jpg
+- **ren-r8gordini — 8 Gordini** : https://commons.wikimedia.org/wiki/File:2017_Rally_de_Portugal_-_80.jpg
+- **ren-r12gordini — 12 Gordini** : https://commons.wikimedia.org/wiki/File:R12_Gordini_2009-05-21.jpg
+- **ren-r15r17 — 15 / 17** : https://commons.wikimedia.org/wiki/File:1973_Renault_15.jpg
+- **ren-r5 — 5** : https://commons.wikimedia.org/wiki/File:Mondial_de_l%27Automobile_2010,_Paris_-_France_(5058825908).jpg
+- **ren-r5alpine — 5 Alpine** : https://commons.wikimedia.org/wiki/File:Renault_5_Alpine_(49528957156).jpg
+- **ren-r5turbo — 5 Turbo** : https://commons.wikimedia.org/wiki/File:1981_Renault_5_Turbo_1.jpg
+- **ren-r20dakar — 20 Turbo 4x4 Dakar** : https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2016_-_Renault_20_Turbo_4X4_Paris-Dakar_-_1982_-_001.jpg
+- **ren-super5 — Super 5** : https://commons.wikimedia.org/wiki/File:1988_Renault_5_GTS_1.4.jpg
+- **ren-maxi5turbo — Maxi 5 Turbo** : https://commons.wikimedia.org/wiki/File:1985_Renault_5_Maxi_Turbo_HSH_Collection.jpg
+- **ren-r5gtturbo — 5 GT Turbo** : https://commons.wikimedia.org/wiki/File:Renault_5_GT_Turbo_(13168943335).jpg
+- **ren-clio2rs — Clio RS II** : https://commons.wikimedia.org/wiki/File:2001_Renault_Sport_Clio_(X65)_3-door_hatchback_(2015-07-24)_01.jpg
+- **ren-meganers2 — Mégane RS II** : https://commons.wikimedia.org/wiki/File:2009_Renault_Megane_RS_R26.R_6.jpg
+- **ren-clio3rs — Clio RS III** : https://commons.wikimedia.org/wiki/File:2011_Renault_Clio_RS_(54134).jpg
+- **ren-meganers3 — Mégane RS III** : https://commons.wikimedia.org/wiki/File:2015_Renault_Megane_RS_Trophy_R_(43884).jpg
+- **ren-clio4rs — Clio RS IV** : https://commons.wikimedia.org/wiki/File:Clio_RS_(8094058215).jpg
+- **ren-meganers4 — Mégane RS IV** : https://commons.wikimedia.org/wiki/File:IMGP4845_(45295096435).jpg
+- **ren-meganetrophyr — Mégane RS Trophy-R** : https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2020_(163)_-_Renault_MEGANE_R.S._TROPHY_R_(ABA-BBM5P).jpg
 
 ## Valeurs ignorées (unité inconnue)
 
