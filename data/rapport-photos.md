@@ -2,7 +2,7 @@
 
 | Carte | Résultat |
 | --- | --- |
-| fer-375f1 — 375 F1 | flou et cadrage refaits |
-| fer-fxx — FXX | flou et cadrage refaits |
-| fer-430scuderia — 430 Scuderia | flou et cadrage refaits |
-| fer-fxxk — FXX-K | flou et cadrage refaits |
+| alp-a441 — A441 | flou et cadrage refaits |
+| alp-a310gr4 — A310 V6 Groupe 4 | flou et cadrage refaits |
+| alp-a443 — A443 | flou et cadrage refaits |
+| alp-alpenglow — Alpenglow | flou et cadrage refaits |
