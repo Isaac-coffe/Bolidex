@@ -19,7 +19,7 @@ const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Formule 1', 
 // Le fond est choisi automatiquement à partir des données, par ordre de priorité.
 const fondDe = c => c.etiq.includes('concept') ? 'concept'
   : c.debut < 1940 ? 'avantguerre'
-  : c.course === 'GT/Endurance' || c.course === 'Endurance' ? 'carbone' : c.course === 'Formule 1' ? 'f1' : c.course === 'Rallye' ? 'rallye' : c.course === 'Rallye-raid' ? 'dunes'
+  : c.course === 'GT/Endurance' || c.course === 'Endurance' ? 'carbone' : c.course === 'Formule 1' || c.course === 'Formule E' ? 'f1' : c.course === 'Rallye' ? 'rallye' : c.course === 'Rallye-raid' ? 'dunes'
   : c.energie === 'Électrique' ? 'electrique'
   : c.etiq.includes('record') ? 'records' : c.etiq.includes('prestige') ? 'prestige' : c.etiq.includes('utilitaire') ? 'utilitaire' : c.etiq.includes('tout-terrain') ? 'toutterrain'
   : 'defaut';

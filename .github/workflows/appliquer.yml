@@ -88,7 +88,7 @@ jobs:
               # on garde simplement celui de ce robot. Tout autre conflit arrête le dépôt.
               # (Le 19/12/2026, 40 minutes de photos Renault ont été perdues sur un simple conflit
               # de rapport.) Ajouté par Claude (IA).
-              autres=$(git diff --name-only --diff-filter=U | grep -v '^data/rapport-.*\.md$' || true)
+              autres=$(git diff --name-only --diff-filter=U | grep -v '^data/rapport\(-.*\)\?\.md$' || true)
               if [ -n "$autres" ]; then git rebase --abort; echo "Conflit impossible à résoudre automatiquement : $autres"; exit 1; fi
               git diff --name-only --diff-filter=U | xargs -r git checkout --theirs --
               git add -A -- data
