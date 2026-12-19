@@ -57,7 +57,23 @@ champRecherche.addEventListener('input', () => rendre());
 const liste = document.getElementById('list');
 const envoyer = document.getElementById('send');
 
-function option(id, valeur, img, note, titre, texte, credit) {
+// Aperçu au format de la carte : la photo est montrée recadrée exactement comme le robot le fera
+// (même calcul que fenetre() dans scripts/ia_photos.py). Ajouté par Claude (IA) : sur la 375 F1,
+// la miniature entière semblait bonne mais le recadrage se centrait sur un camion du fond.
+const RATIO = 330 / 204;
+function recadrer(img) {
+  const b = JSON.parse(img.dataset.boite || 'null'), W = img.naturalWidth, H = img.naturalHeight;
+  if (!b || !W) return;
+  const cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2;
+  let cw = Math.max((b[2] - b[0]) / 0.78, (b[3] - b[1]) / 0.70 * RATIO, 600);
+  cw = Math.min(cw, W, H * RATIO);
+  const ch = cw / RATIO;
+  const x0 = Math.min(Math.max(0, cx - cw / 2), W - cw), y0 = Math.min(Math.max(0, cy - ch / 2 - 0.04 * ch), H - ch);
+  Object.assign(img.style, {objectFit: 'fill', inset: 'auto', width: W / cw * 100 + '%', height: H / ch * 100 + '%',
+    left: -x0 / cw * 100 + '%', top: -y0 / ch * 100 + '%'});
+}
+window.recadrer = recadrer;
+function option(id, valeur, img, note, titre, texte, credit, boite) {
   const on = choix[id] === valeur;
   if (valeur === 'aucune') return `<button type="button" class="opt vide" data-id="${esc(id)}" data-v="aucune" aria-pressed="${on}">
 <div class="img">Pas de photo<span class="pick">Choisi</span></div>
@@ -65,7 +81,7 @@ function option(id, valeur, img, note, titre, texte, credit) {
   const deja = doublon(id, valeur);
   if (deja) texte = `⚠ Déjà utilisée pour ${deja} · ${texte}`;
   return `<button type="button" class="opt" data-id="${esc(id)}" data-v="${esc(valeur)}" aria-pressed="${on}">
-<div class="img">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ''}${note != null ? `<span class="note" style="background:${couleur(note)}">${note}</span>` : ''}${titre ? `<span class="tag">${esc(titre)}</span>` : ''}<span class="pick">Choisie</span></div>
+<div class="img">${img ? `<img src="${esc(img)}" alt="" loading="lazy"${boite ? ` data-boite="${esc(JSON.stringify(boite))}" onload="recadrer(this)"` : ''}>` : ''}${note != null ? `<span class="note" style="background:${couleur(note)}">${note}</span>` : ''}${titre ? `<span class="tag">${esc(titre)}</span>` : ''}<span class="pick">Choisie</span></div>
 <div class="txt${texte.startsWith('⚠') ? ' warn' : ''}">${esc(texte)}${credit ? `<span class="cr">${esc(credit)}</span>` : ''}</div></button>`;
 }
 
@@ -79,7 +95,7 @@ function rendre() {
     const actuelle = c.image ? option(c.id, 'garder', c.image, c.note_photo ?? null, 'Actuelle',
       'Garder cette photo', c.credit_image?.auteur ? `Photo : ${c.credit_image.auteur}` : '') : '';
     const autres = cands.map(k => option(c.id, 'File:' + k.fichier, k.miniature, k.note, k.qualite ? 'Qualité' : '',
-      (k.raisons || []).join(' · '), `${k.auteur || 'Auteur inconnu'} · ${k.licence}`)).join('');
+      (k.raisons || []).join(' · '), `${k.auteur || 'Auteur inconnu'} · ${k.licence}`, k.boite)).join('');
     return `<section class="car"><h2>${esc(c.nom)} <small>N° ${String(c.num).padStart(3, '0')} · ${esc(c.marque || '')} · ${c.debut ?? ''}</small></h2>
 <div class="row">${actuelle}${autres}${option(c.id, 'aucune')}</div>
 ${!cands.length ? '<p class="none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>' : ''}
@@ -105,7 +121,7 @@ liste.addEventListener('click', e => {
 liste.addEventListener('change', e => {
   const champ = e.target.closest('input[data-rem]');
   if (!champ) return;
-  const t = champ.value.trim().replace(/\s+/g, ' ').slice(0, 300);
+  const t = champ.value.trim().replace(/\s+/g, ' ').slice(0, 1000);
   if (t) remarques[champ.dataset.rem] = t; else delete remarques[champ.dataset.rem];
   sauver(); rendre();
 });

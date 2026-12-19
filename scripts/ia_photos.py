@@ -109,7 +109,12 @@ def est_pilote(o, car):
     """Personne qui chevauche nettement la voiture : le pilote (sa tête dépasse souvent du cockpit
     d'une voiture ouverte). Avant, il fallait 80 % de chevauchement et le visage du pilote d'une
     125 F1 était flouté à tort."""
-    return _inter(o["boite"], car) > 0.3 * _area(o["boite"])
+    x0, y0, x1, y1 = o["boite"]
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    centre_dans = car[0] <= cx <= car[2] and car[1] <= cy <= car[3]
+    # Le centre de la personne doit être dans la voiture : sinon c'est un passant derrière elle
+    # (sur la Dino 246, des passants debout derrière le toit n'étaient plus floutés).
+    return centre_dans and _inter(o["boite"], car) > 0.3 * _area(o["boite"])
 
 
 def analyser(path):
