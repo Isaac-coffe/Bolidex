@@ -4,6 +4,7 @@
 import csv
 import html
 import json
+from concurrent.futures import ThreadPoolExecutor
 import os
 import re
 import sys
@@ -452,11 +453,10 @@ def pageviews_all(entity, years=3):
     end = today.replace(day=1) - timedelta(days=1)
     start = end.replace(year=end.year - years, day=1) + timedelta(days=32)
     start = start.replace(day=1)
-    total, lues = 0, []
-    for language in LANGUES_VUES:
+    def vues(language):
         title = (links.get(f"{language}wiki") or {}).get("title")
         if not title:
-            continue
+            return None
         article = quote(title.replace(" ", "_"), safe="")
         url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{language}.wikipedia.org/"
                f"all-access/user/{article}/monthly/{start:%Y%m%d}/{end:%Y%m%d}")
@@ -464,9 +464,15 @@ def pageviews_all(entity, years=3):
             data = get_json(url)
         except requests.RequestException as error:
             print(f"Vues indisponibles pour {language}:{title} : {error}", file=sys.stderr)
-            continue
-        total += sum(item.get("views", 0) for item in data.get("items", []))
-        lues.append(language)
+            return None
+        return sum(item.get("views", 0) for item in data.get("items", []))
+
+    # Claude (IA) : 4 requêtes à la fois (chacune garde sa pause d'une seconde) au lieu d'une par une :
+    # c'était l'essentiel de la durée du robot (une vingtaine de langues par carte).
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        resultats = list(pool.map(vues, LANGUES_VUES))
+    lues = [lang for lang, v in zip(LANGUES_VUES, resultats) if v is not None]
+    total = sum(v for v in resultats if v is not None)
     return (round(total / years), lues) if lues else None
 
 
