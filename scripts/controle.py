@@ -61,7 +61,9 @@ def controler(carte):
             erreurs.append(f"{champ} sans source")
         bas, haut = BORNES[champ]
         for v in valeurs:
-            if not isinstance(v, (int, float)) or not bas <= v <= haut:
+            # Hors bornes mais relevé à la main avec sa source (fardier de Cugnot à 4 km/h,
+            # VBB-3 à 549 km/h…) : ce n'est pas une erreur de robot. Ajouté par Claude (IA).
+            if not isinstance(v, (int, float)) or (not bas <= v <= haut and champ not in VERIFIES.get(carte["id"], ())):
                 erreurs.append(f"{champ} invraisemblable : {v}")
         # Un grand écart vérifié par Claude dans data/recherche (ex. Twizy 5 ou 17 ch selon la version)
         # n'est pas une erreur de robot. Ajouté par Claude (IA).
@@ -95,6 +97,12 @@ def controler(carte):
             erreurs.append(f"{champ} absent ou trop court ({len(texte)} caractères)")
         elif not sources.get(champ):
             avertissements.append(f"{champ} sans source")
+    # Place sur le verso (mesurée en décembre 2026) : environ 650 caractères d'historique avec une
+    # anecdote de 100 caractères. Au-delà, le texte sort de la carte. Ajouté par Claude (IA).
+    histo, info = len(carte.get("histo") or ""), len(carte.get("info") or "")
+    if histo > 560 or info > 200 or histo + info > 720:
+        erreurs.append(f"texte trop long pour la carte (historique {histo}, anecdote {info} caractères ; "
+                       "maximum 560 et 200, 720 à eux deux)")
     return erreurs, avertissements
 
 

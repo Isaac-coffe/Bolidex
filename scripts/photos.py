@@ -18,6 +18,7 @@ import csv
 import json
 import os
 import re
+import unicodedata
 import sys
 import tempfile
 import time
@@ -44,7 +45,8 @@ EXCLUS = re.compile(
     r"zeichnung|plan\b|sketch|brochure|prospekt|key\b|gearbox|getriebe|exhaust|auspuff|chassis",
     re.I)
 QUALITE = ("Quality images", "Featured pictures", "Valued images")
-MOTS_CLES = re.compile(r"\b(RS|R|GT\d?|GTS|Turbo|S/T|Targa|Speedster|Spyder|Cup|Dakar|Safari|Sport Classic|"
+MOTS_CLES = re.compile(r"\b(RS|R|GT\d?|GTS|GTI|Turbo|S/T|Targa|Speedster|Spyder|Cup|Dakar|Safari|Sport Classic|"
+                       r"DKR|WRC|WTCC|S16|S2000|T16|Mi16|VTS|Maxi|Rallye|Pistes|Picasso|Racing|Pick-up|Sahara|"
                        r"Carrera|Cabriolet|Coupé|\d{3}[A-Z]?)\b", re.I)
 
 
@@ -63,11 +65,14 @@ def categorie_pour(card, row, qids_partages):
         cats = R.claim_values(R.entity_data(qid), "P373")
         generale = cats[0] if cats else None
     # Plusieurs cartes partagent la même fiche (964, 964 RS, 964 Turbo…) : on cherche une galerie au nom de la version.
-    if not qid or qids_partages.get(qid, 0) > 1:
+    # Aussi quand la fiche Wikidata n'indique aucune galerie (Peugeot 107, Citroën C6…). Claude (IA).
+    if not qid or qids_partages.get(qid, 0) > 1 or not generale:
         marque = card.get("marque") or "Porsche"
         nom = re.sub(r"[«»()]", " ", card.get("nom") or "")
         requete = f"{marque} {nom}".strip()
         cles = {m.group(0).lower() for m in MOTS_CLES.finditer(nom)}
+        if not cles:  # « C6 », « C5 Aircross », « Vis-à-vis » : on exige alors tous les mots du nom. Claude (IA).
+            cles = {m.lower() for m in re.findall(r"[0-9A-Za-zÀ-ÿ]+", nom) if len(m) > 1 or m.isdigit()}
         if "911" in cles and any(c.isdigit() and c != "911" for c in cles):
             cles.discard("911")  # « 911 (964) » : la galerie s'appelle souvent juste « Porsche 964 … »
         data = api({"action": "query", "list": "search", "srnamespace": 14, "srsearch": requete, "srlimit": 15})
@@ -235,8 +240,21 @@ def main(marque, cibles=None):
     def compact(t):
         return re.sub(r"[^a-z0-9]", "", (t or "").lower())
 
+    MARQUES_CONNUES = ["peugeot", "citroen", "fiat", "toyota", "opel", "mitsubishi", "renault", "dacia", "lancia",
+                       "nissan", "volkswagen", "ford", "alfa romeo", "porsche", "ferrari", "alpine", "talbot", "simca"]
+
     def verifier(card, chemin, cand):
         """Signale une photo qui ressemble nettement plus à un autre modèle d'une autre époque ou catégorie."""
+        # Voitures jumelles (Peugeot Expert / Citroën Jumpy / Fiat Scudo…) : le nom du fichier cite une
+        # autre marque et pas celle de la carte → presque toujours la jumelle. Ajouté par Claude (IA).
+        fichier = unicodedata.normalize("NFKD", cand["fichier"].lower()).encode("ascii", "ignore").decode()
+        marque = unicodedata.normalize("NFKD", (card.get("marque") or "").lower()).encode("ascii", "ignore").decode()
+        autres = [m for m in MARQUES_CONNUES if m != marque and re.search(rf"\b{m}\b", fichier)]
+        if autres and marque and not re.search(rf"\b{re.escape(marque)}\b", fichier):
+            cand["note"] = max(0, cand["note"] - 50)
+            cand["raisons"].append(f"autre marque dans le nom du fichier ({autres[0]})")
+            cand["modele_douteux"] = f"marque {autres[0]}"
+            return
         gen = autre_generation(cand["fichier"], card)
         if gen:  # le nom du fichier annonce une autre génération : presque toujours la mauvaise voiture
             cand["note"] = max(0, cand["note"] - 40)

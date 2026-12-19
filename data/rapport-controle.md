@@ -1,114 +1,108 @@
-# Contrôle qualité : renault
+# Contrôle qualité : france
 
 ## Erreurs
 
-Aucune.
+- **fr-cugnot** (Fardier de Cugnot) : pas de photo
+- **fr-plevassor** (Type A) : pas de photo
+- **fr-dedion** (Vis-à-vis) : pas de photo
+- **fr-serpollet** (Œuf de Pâques) : pas de photo
+- **fr-sizaire** (Sizaire-Naudin) : pas de photo
+- **fr-voisinc25** (C25 Aérodyne) : pas de photo
+- **fr-salmson** (Salmson GP) : pas de photo
+- **fr-tractafeu** (Mathis EMY) : pas de photo
+- **fr-delage15s8** (15 S8) : pas de photo
+- **fr-talbott150** (T150 C SS « Goutte d'eau ») : pas de photo
+- **fr-talbott26** (T26 Grand Sport) : pas de photo
+- **fr-gordinit15** (Type 15) : pas de photo
+- **fr-velam** (Isetta Velam) : pas de photo
+- **fr-ligierjs5** (JS5) : pas de photo
+- **fr-ligierjs11** (JS11) : pas de photo
+- **fr-wmp88** (P88) : pas de photo
+- **fr-vbb3** (VBB-3) : pas de photo
+- **fr-hommell** (Berlinette) : pas de photo
+- **fr-pgo** (Cévennes) : pas de photo
+- **fr-macross** (Épique GT1) : pas de photo
+- **fr-ligierjs50** (JS50) : pas de photo
+- **fr-microcar** (M.Go) : pas de photo
+- **fr-bellier** (Docker) : pas de photo
 
 ## Avertissements
 
-- ren-typea : puissance vide ; couple vide ; acc vide ; poids vide ; production vide
-- ren-typeag : couple vide ; vmax vide ; acc vide ; production vide ; position vide ; trans vide ; boite vide
-- ren-40cv : couple vide ; acc vide ; poids vide ; production vide ; position vide ; trans vide
-- ren-nn : couple vide ; vmax vide ; acc vide ; position vide ; trans vide
-- ren-reinastella : couple vide ; acc vide ; production vide ; position vide ; trans vide
-- ren-nervasport : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; position vide ; trans vide ; boite vide
-- ren-juvaquatre : couple vide ; acc vide ; poids vide ; production vide
-- ren-4cv : couple vide ; acc vide ; poids vide
-- ren-colorale : couple vide ; acc vide ; boite vide
-- ren-fregate : couple vide ; acc vide ; poids vide
-- ren-dauphine : couple vide ; acc vide ; poids vide
-- ren-etoilefilante : couple vide ; acc vide ; poids vide ; position vide ; trans vide ; boite vide
-- ren-floride : couple vide ; vmax vide ; acc vide ; poids vide
-- ren-estafette : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
-- ren-r4 : couple vide ; acc vide
-- ren-r8 : puissance vide ; couple vide ; acc vide ; poids vide ; production vide
-- ren-r8gordini : couple vide ; acc vide ; poids vide
-- ren-r10 : puissance vide ; couple vide ; vmax vide ; acc vide ; production vide
-- ren-r16 : couple vide ; acc vide ; poids vide
-- ren-r6 : puissance vide ; couple vide ; acc vide ; poids vide ; boite vide
-- ren-r12 : couple vide ; acc vide ; poids vide ; production vide
-- ren-r12gordini : couple vide ; acc vide ; poids vide ; production vide
-- ren-r15r17 : couple vide ; acc vide ; poids vide ; production vide
-- ren-r5 : couple vide ; acc vide ; poids vide
-- ren-r20 : couple vide ; vmax vide ; acc vide
-- ren-r30 : couple vide ; acc vide
-- ren-r14 : couple vide ; vmax vide ; acc vide
-- ren-r5alpine : couple vide ; acc vide ; poids vide ; production vide
-- ren-rs01 : vmax vide ; acc vide ; production vide
-- ren-r18 : couple vide ; acc vide ; production vide
-- ren-fuego : couple vide ; acc vide ; poids vide
-- ren-master1 : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-r5turbo : couple vide
-- ren-trafic1 : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
-- ren-r11 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-r9 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-re30 : couple vide ; vmax vide ; acc vide ; production vide
-- ren-r20dakar : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-espace1 : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
-- ren-r25 : couple vide ; acc vide
-- ren-super5 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-maxi5turbo : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-r5gtturbo : couple vide ; production vide
-- ren-r21 : couple vide
-- ren-r19 : couple vide ; acc vide ; production vide
-- ren-clio1 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-espace2 : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
-- ren-racoon : vmax vide ; acc vide ; poids vide ; concept sans nombre d'exemplaires (souvent 1)
-- ren-safrane : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
-- ren-clioWilliams : acc vide ; poids vide
-- ren-twingo1 : couple vide ; vmax vide ; acc vide ; poids vide
-- ren-laguna1 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-espacef1 : couple vide ; acc vide ; poids vide ; boite vide
-- ren-megane1 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-spider : vmax vide ; acc vide
-- ren-espace3 : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; moteur vide ; boite vide
-- ren-meganemaxi : couple vide ; acc vide ; poids vide ; production vide
-- ren-scenic1 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-kangoo1 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-clio2 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-clio2rs : couple vide ; vmax vide ; acc vide ; production vide
-- ren-clioV6 : couple vide ; acc vide ; poids vide
-- ren-avantime : couple vide ; vmax vide ; acc vide ; poids vide
-- ren-laguna2 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-espace4 : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; moteur vide
-- ren-megane2 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-velsatis : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide
-- ren-clios1600 : couple vide ; vmax vide ; acc vide ; poids vide
-- ren-meganers2 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-modus : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-clio3 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-r25f1 : couple vide ; vmax vide ; acc vide ; production vide
-- ren-clio3rs : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-r26f1 : couple vide ; vmax vide ; acc vide ; production vide
-- ren-laguna3 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-twingo2 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-megane3 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-meganer26r : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-dezir : acc vide ; boite vide
-- ren-meganers3 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-wind : couple vide ; vmax vide ; acc vide ; production vide
-- ren-fluenceze : vmax vide ; acc vide ; boite vide
-- ren-clio4 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-twizy : couple vide ; acc vide ; boite vide
-- ren-zoe : couple vide ; acc vide ; boite vide
-- ren-captur1 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-clio4rs : production vide
-- ren-twingo3 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-espace5 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
-- ren-kadjar : couple vide ; vmax vide ; acc vide ; poids vide
-- ren-talisman : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-megane4 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; moteur vide
-- ren-trezor : vmax vide ; boite vide
-- ren-meganers4 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-arkana : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-captur2 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-clio5 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-meganetrophyr : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-austral : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
-- ren-meganeetech : vmax vide ; production vide ; boite vide
-- ren-espace6 : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
-- ren-r5etech : couple vide ; vmax vide ; acc vide ; production vide ; boite vide
-- ren-rafale : production vide
-- ren-scenicetech : vmax vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
-- ren-r4etech : puissance vide ; couple vide ; vmax vide ; acc vide ; production vide ; boite vide
-- ren-clio6 : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
+- fr-cugnot : puissance vide ; couple vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
+- fr-obeissante : puissance vide ; couple vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
+- fr-plevassor : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-dedion : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-jamaiscontente : puissance vide ; couple vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
+- fr-serpollet : puissance vide ; couple vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
+- fr-sizaire : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-hispanoh6 : couple vide ; acc vide ; poids vide ; production vide
+- fr-voisinc25 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-lorraine : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-amilcar : couple vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-salmson : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-rosengart : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-tractafeu : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-delaged8 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fr-delage15s8 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-delahaye135 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fr-delahaye145 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-delahaye175 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-talbott150 : couple vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-talbott26 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-talbott26c : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-hotchkiss686 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-gregoire : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
+- fr-panharddynax : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-panharddynaz : couple vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-panhardpl17 : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
+- fr-panhard24 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-dbhbr5 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-cdpanhard : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-simca5 : couple vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-simca8 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-aronde : couple vide ; vmax vide ; acc vide ; poids vide
+- fr-vedette : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fr-simca1000 : couple vide ; vmax vide ; acc vide ; poids vide
+- fr-simcarallye : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fr-simca1100 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fr-simca1301 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fr-simcaabarth : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-facelvega : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fr-hk500 : couple vide ; acc vide ; poids vide ; production vide
+- fr-facel2 : couple vide ; acc vide ; poids vide
+- fr-facellia : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-gordinit15 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-gordinit24s : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-vespa400 : couple vide ; acc vide ; poids vide ; boite vide
+- fr-velam : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-matradjet : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-matra530 : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
+- fr-bagheera : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
+- fr-rancho : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
+- fr-murena : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
+- fr-ms80 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-ms670 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-talbotsamba : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-sunbeamlotus : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fr-horizon : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-tagora : couple vide ; vmax vide ; acc vide ; poids vide ; boite vide
+- fr-solara : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fr-ligierjs2 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-ligierjs5 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-ligierjs11 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-rondeau : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-wmp88 : couple vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-prostap01 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-courage : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-oreca07 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-venturi260 : couple vide ; acc vide ; poids vide ; production vide
+- fr-venturi400 : couple vide ; acc vide ; poids vide
+- fr-fetish : couple vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
+- fr-vbb3 : couple vide ; acc vide ; poids vide ; production vide ; moteur vide ; boite vide
+- fr-hommell : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-pgo : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-macross : couple vide ; vmax vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-ligierjs50 : puissance vide ; couple vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-aixam : puissance vide ; couple vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-microcar : puissance vide ; couple vide ; acc vide ; poids vide ; production vide ; boite vide
+- fr-bellier : puissance vide ; couple vide ; acc vide ; poids vide ; production vide ; boite vide

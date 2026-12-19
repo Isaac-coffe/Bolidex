@@ -17,6 +17,11 @@ on:
         required: false
         type: boolean
         default: true
+      fiches:
+        description: "Seulement compléter les cases vides (couple, puissance…) avec les fiches techniques de Wikipédia, sans rien d'autre."
+        required: false
+        type: boolean
+        default: false
       branche:
         description: "Facultatif : branche de travail d'une série (ex. serie/ferrari). Le robot y dépose son travail au lieu d'ouvrir une pull request."
         required: false
@@ -55,18 +60,25 @@ jobs:
       - name: Installer requests
         run: python -m pip install requests cairosvg numpy pillow
       - name: Récupérer les données Wikidata et Commons
+        if: ${{ !inputs.fiches }}
         env:
           MARQUE: ${{ inputs.marque }}
           CARTES: ${{ inputs.cartes }}
           LEGER: ${{ inputs.leger && '1' || '0' }}
         run: python scripts/recuperer.py "$MARQUE" "$CARTES"
       - name: Lire les fiches techniques Wikipédia
-        if: ${{ !inputs.leger }}
+        # Mode « fiches » (ajouté par Claude, IA) : ne remplit que les cases vides, jamais une valeur
+        # déjà relevée à la main. Sert à compléter le couple, souvent absent.
+        if: ${{ !inputs.leger || inputs.fiches }}
         env:
           MARQUE: ${{ inputs.marque }}
           CARTES: ${{ inputs.cartes }}
         run: python scripts/fiches.py "$MARQUE" "$CARTES"
       - name: Calculer la rareté de toutes les cartes
+        # Sur une branche de série, Claude calcule la rareté une seule fois à la fin : sinon plusieurs
+        # robots lancés en parallèle (un par marque) réécrivent tous les mêmes cartes et se bloquent.
+        # Ajouté par Claude (IA).
+        if: ${{ inputs.branche == '' }}
         run: python scripts/rarete.py
       - name: Ouvrir une pull request de relecture
         if: ${{ inputs.branche == '' }}
@@ -114,7 +126,7 @@ jobs:
               # on garde simplement celui de ce robot. Tout autre conflit arrête le dépôt.
               # (Le 19/12/2026, 40 minutes de photos Renault ont été perdues sur un simple conflit
               # de rapport.) Ajouté par Claude (IA).
-              autres=$(git diff --name-only --diff-filter=U | grep -v '^data/rapport-.*\.md$' || true)
+              autres=$(git diff --name-only --diff-filter=U | grep -v '^data/rapport\(-.*\)\?\.md$' || true)
               if [ -n "$autres" ]; then git rebase --abort; echo "Conflit impossible à résoudre automatiquement : $autres"; exit 1; fi
               git diff --name-only --diff-filter=U | xargs -r git checkout --theirs --
               git add -A -- data

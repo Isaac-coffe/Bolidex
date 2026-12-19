@@ -5,6 +5,7 @@ Il lit le texte de la demande GitHub (issue) envoyée par la page de choix :
     - 993gt2 : File:Porsche 993 GT2.jpg     → télécharge cette photo pour la carte
     - 956 : garder                          → valide la photo actuelle
     - 99x : aucune                          → retire la photo : aucune ne montre le bon modèle
+    - 911 : retiree                         → carte décochée : retirée du jeu (sa photo reste validée)
     - 911 : validee                         → carte cochée « vue » par Isaac : photo validée, plus
                                               aucun robot n'y touche (ni remplacement, ni nouveau flou)
 Chaque choix est aussi écrit dans la colonne `image_commons` du CSV, pour qu'aucun robot
@@ -22,7 +23,7 @@ from urllib.parse import unquote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
 
-LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|aucune|validee|File:[^\n|<>]+?)\s*$", re.M)
+LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|aucune|validee|retiree|File:[^\n|<>]+?)\s*$", re.M)
 
 
 def main():
@@ -50,6 +51,12 @@ def main():
         card, row = by_id.get(cid), par_id.get(cid)
         if not card or not row:
             print(f"Carte inconnue, ignorée : {cid}", file=sys.stderr)
+            continue
+        if valeur == "retiree":
+            # Carte décochée dans la page Vérification : elle sort du jeu (plus affichée dans le
+            # Bolidex) mais garde sa photo validée. Ajouté par Claude (IA).
+            card.pop("validee", None)
+            faits.append(f"{cid} → retirée du jeu")
             continue
         if valeur == "validee":
             # Ajouté par Claude (IA) : la case « vue » de la page Vérification valide la carte, qui

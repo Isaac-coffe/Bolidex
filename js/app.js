@@ -19,7 +19,7 @@ const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Formule 1', 
 // Le fond est choisi automatiquement à partir des données, par ordre de priorité.
 const fondDe = c => c.etiq.includes('concept') ? 'concept'
   : c.debut < 1940 ? 'avantguerre'
-  : c.course === 'GT/Endurance' || c.course === 'Endurance' ? 'carbone' : c.course === 'Formule 1' ? 'f1' : c.course === 'Rallye' ? 'rallye' : c.course === 'Rallye-raid' ? 'dunes'
+  : c.course === 'GT/Endurance' || c.course === 'Endurance' ? 'carbone' : c.course === 'Formule 1' || c.course === 'Formule E' ? 'f1' : c.course === 'Rallye' ? 'rallye' : c.course === 'Rallye-raid' ? 'dunes'
   : c.energie === 'Électrique' ? 'electrique'
   : c.etiq.includes('record') ? 'records' : c.etiq.includes('prestige') ? 'prestige' : c.etiq.includes('utilitaire') ? 'utilitaire' : c.etiq.includes('tout-terrain') ? 'toutterrain'
   : 'defaut';
@@ -77,7 +77,7 @@ if (ADMIN) {
 const fr = n => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const years = c => c.fin === null ? `depuis ${c.debut}` : c.fin === c.debut ? `${c.debut}` : `${c.debut} – ${c.fin}`;
-const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135']};
+const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135'], Monaco:['#ce1126','#fff']}; // Monaco ajouté par Claude (IA) pour Venturi
 const VERT = ['Italie', 'France'];
 const flag = p => FLAGS[p] ? `<div class="flag" style="${VERT.includes(p) ? 'flex-direction:row' : ''}">${FLAGS[p].map(x => `<i style="background:${x}"></i>`).join('')}</div>` : '';
 
@@ -91,20 +91,34 @@ const STATS = [
 ];
 const bestOf = (c, s) => (c[s.k] || []).length ? (s.best === 'max' ? Math.max(...c[s.k]) : Math.min(...c[s.k])) : null;
 const A = 122.5, C = 163.4;
-function dial(val, unit, label, pct, stroke, range) {
+// Jauge à deux niveaux pour une carte qui couvre plusieurs versions (idée d'Isaac, décembre 2026) :
+// trait plein jusqu'à la version la plus modeste, puis trait plus clair jusqu'à la plus forte,
+// et « 40–150 » écrit au centre. Écrit par Claude (IA).
+function dial(val, unit, label, pct, stroke, range, pctMax) {
   const p = val === null ? 0 : Math.max(0.03, Math.min(1, pct));
+  const q = pctMax === undefined ? p : Math.max(p, Math.min(1, pctMax));
+  const delta = q > p + 0.005
+    ? `<circle cx="32" cy="32" r="26" fill="none" stroke="${stroke}" stroke-width="4" stroke-linecap="round" stroke-opacity=".45" stroke-dasharray="${(A * q).toFixed(1)} ${C}" transform="rotate(135 32 32)"/>`
+    : '';
+  const long = String(val).length > 6;
   return `<div class="g"><div class="dial"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
 <circle cx="32" cy="32" r="26" fill="none" stroke="#262b36" stroke-width="4" stroke-dasharray="${A} ${C}" transform="rotate(135 32 32)"/>
+${delta}
 ${val === null ? '' : `<circle cx="32" cy="32" r="26" fill="none" stroke="${stroke}" stroke-width="4" stroke-linecap="round" stroke-dasharray="${(A * p).toFixed(1)} ${C}" transform="rotate(135 32 32)"/>`}
-</svg><div class="val"><b>${val === null ? '?' : esc(val)}</b><small>${val === null ? 'inconnu' : unit}</small></div></div>
+</svg><div class="val"><b${long ? ' class="plage"' : ''}>${val === null ? '?' : esc(val)}</b><small>${val === null ? 'inconnu' : unit}</small></div></div>
 <span class="lb">${label}</span><span class="rg">${range || ''}</span></div>`;
 }
 function dials(c) {
   const r = RAR[c.rar];
   const out = STATS.map(s => {
-    const v = bestOf(c, s), arr = c[s.k] || [];
-    const range = arr.length > 1 ? `${s.best === 'max' ? 'dès' : "jusqu'à"} ${fr(s.best === 'max' ? Math.min(...arr) : Math.max(...arr))}` : '';
-    return dial(v === null ? null : fr(v), s.u, s.lb, v === null ? 0 : s.pct(v), r.stroke, range);
+    const arr = (c[s.k] || []).filter(x => typeof x === 'number');
+    if (!arr.length) return dial(null, s.u, s.lb, 0, r.stroke, '');
+    const lo = Math.min(...arr), hi = Math.max(...arr);
+    if (arr.length > 1 && hi > lo) {
+      const modeste = s.best === 'max' ? lo : hi, fort = s.best === 'max' ? hi : lo;
+      return dial(`${fr(lo)}–${fr(hi)}`, s.u, s.lb, s.pct(modeste), r.stroke, 'selon version', s.pct(fort));
+    }
+    return dial(fr(lo), s.u, s.lb, s.pct(lo), r.stroke, '');
   });
   const pv = c.prod ? (c.prodApprox ? '≈ ' : '') + fr(c.prod) : null;
   out.push(c.prod
@@ -291,6 +305,16 @@ if (VERIF !== null) {
   // savent alors que ces photos sont validées et n'y touchent plus. Ajouté par Claude (IA).
   CARS.forEach(c => { if ((c.liste || 'porsche') === serie && c.validee) vus.add(c.id); });
   const aEnvoyer = () => CARS.filter(c => (c.liste || 'porsche') === serie && vus.has(c.id) && !c.validee).map(c => c.id);
+  // Décocher une carte déjà validée la retire du jeu au prochain envoi (demande d'Isaac). Claude (IA).
+  const aRetirer = () => CARS.filter(c => (c.liste || 'porsche') === serie && !vus.has(c.id) && c.validee).map(c => c.id);
+  const nEnvoi = () => aEnvoyer().length + aRetirer().length;
+  const libelleEnvoi = () => { const v = aEnvoyer().length, r = aRetirer().length; return `Envoyer (${[v || !r ? `${v} vue${v > 1 ? 's' : ''}` : '', r ? `${r} retirée${r > 1 ? 's' : ''}` : ''].filter(Boolean).join(', ')})`; };
+  let recherche = '';
+  const norm = t => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const filtre = () => document.querySelectorAll('.vf-c').forEach(sec => {
+    const c = CARS.find(x => x.id === sec.dataset.id);
+    sec.hidden = !!recherche && !norm(`${c.nom} ${c.id} ${c.marque} ${c.modele || ''}`).includes(norm(recherche));
+  });
   const VIDES = [['prod', 'production'], ['puissance', 'puissance'], ['couple', 'couple'], ['vmax', 'Vmax'], ['acc', '0-100'], ['poids', 'poids'], ['moteur', 'moteur'], ['boite', 'boîte']];
   const vides = c => VIDES.filter(([k]) => c[k] == null || c[k] === '' || (Array.isArray(c[k]) && !c[k].length)).map(([, n]) => n);
   let seulDoutes = false, masquerVus = false;
@@ -301,30 +325,34 @@ if (VERIF !== null) {
     const s = Math.min(1, (innerWidth - 32) / 360);
     $('count').innerHTML = `Vérification · ${esc(serie)} <b>${vus.size}</b> / ${CARS.filter(c => (c.liste || 'porsche') === serie).length} vues`;
     $('grid').className = 'vf';
-    $('grid').innerHTML = `<div class="vf-bar">${series.map(x => `<a href="./?admin&verif=${esc(x)}"${x === serie ? ' aria-current="page"' : ''}>${esc(x)}</a>`).join('')}<button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button><button id="vf-vus" aria-pressed="${masquerVus}">Masquer les vues</button><button id="vf-envoi"${aEnvoyer().length ? '' : ' disabled'}>Envoyer les vues (${aEnvoyer().length})</button></div>`
+    $('grid').innerHTML = `<div class="vf-bar"><label class="vf-serie"><span>Série</span><select id="vf-serie" aria-label="Série">${series.map(x => `<option value="${esc(x)}"${x === serie ? ' selected' : ''}>${esc(x)}</option>`).join('')}</select></label><button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button><button id="vf-vus" aria-pressed="${masquerVus}">Masquer les vues</button><button id="vf-envoi"${nEnvoi() ? '' : ' disabled'}>${libelleEnvoi()}</button><input id="vf-q" type="search" placeholder="Rechercher une carte" aria-label="Rechercher une carte" value="${esc(recherche)}"></div>`
       + (!cartes.length ? '<p class="empty">Plus aucune carte à vérifier ici. Bravo !</p>' : '') + cartes.map(c => `<section class="vf-c${vus.has(c.id) ? ' vu' : ''}" data-id="${c.id}"><div class="vf-h"><b>${esc(c.nom)}</b><span>${c.id}</span>
 <label><input type="checkbox"${vus.has(c.id) ? ' checked' : ''}> vue</label></div>
 ${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length ? `<p class="vf-vide">Vide : ${vides(c).join(', ')}</p>` : ''}
 <div class="vf-cartes">${[recto(c), verso(c)].map(h => `<div class="vf-k" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${h}</div></div>`).join('')}</div></section>`).join('');
+
+    filtre();
   };
   ['bar', 'empty'].forEach(k => { const e = document.querySelector('.' + k) || $(k); if (e) e.hidden = true; });
   document.querySelector('.bar').style.display = 'none';
   $('adm-verif').setAttribute('aria-current', 'page'); document.querySelector('.adm a[href="./?admin"]').removeAttribute('aria-current');
+  $('grid').addEventListener('input', e => { if (e.target.id === 'vf-q') { recherche = e.target.value; filtre(); } });
   $('grid').addEventListener('change', e => {
+    if (e.target.id === 'vf-serie') { location.href = './?admin&verif=' + encodeURIComponent(e.target.value); return; }
     const sec = e.target.closest('.vf-c'); if (!sec) return;
     e.target.checked ? vus.add(sec.dataset.id) : vus.delete(sec.dataset.id);
     sec.classList.toggle('vu', e.target.checked);
     try { localStorage.setItem('bolidex-vus-' + serie, JSON.stringify([...vus])); } catch (er) {}
     $('count').querySelector('b').textContent = vus.size;
-    const envoi = $('vf-envoi'); if (envoi) { const n = aEnvoyer().length; envoi.disabled = !n; envoi.textContent = `Envoyer les vues (${n})`; }
+    const envoi = $('vf-envoi'); if (envoi) { envoi.disabled = !nEnvoi(); envoi.textContent = libelleEnvoi(); }
     // Filtre « Masquer les vues » : la carte cochée quitte la liste après un court instant.
     if (masquerVus && e.target.checked) setTimeout(dessine, 600);
   });
   $('grid').addEventListener('click', e => {
     if (e.target.id === 'vf-doutes') { seulDoutes = !seulDoutes; dessine(); }
     if (e.target.id === 'vf-envoi') {
-      const ids = aEnvoyer(); if (!ids.length) return;
-      const corps = `<!-- bolidex-choix marque=${serie} -->\nPhotos validées dans la page Vérification (cartes cochées « vue »).\n\n${ids.map(id => `- ${id} : validee`).join('\n')}\n`;
+      const ids = aEnvoyer(), retraits = aRetirer(); if (!ids.length && !retraits.length) return;
+      const corps = `<!-- bolidex-choix marque=${serie} -->\nPage Vérification : cartes cochées « vue » (validées) et cartes décochées (retirées du jeu).\n\n${[...ids.map(id => `- ${id} : validee`), ...retraits.map(id => `- ${id} : retiree`)].join('\n')}\n`;
       window.open(`https://github.com/Isaac-coffe/Bolidex/issues/new?title=${encodeURIComponent(`Choix de photos (${serie})`)}&body=${encodeURIComponent(corps)}`, '_blank', 'noopener');
     }
     if (e.target.id === 'vf-vus') {
@@ -333,7 +361,7 @@ ${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length
       dessine();
     }
   }, true);
-  addEventListener('resize', dessine);
+  addEventListener('resize', () => { dessine(); filtre(); });
   dessine();
 }
 if ('serviceWorker' in navigator) {
