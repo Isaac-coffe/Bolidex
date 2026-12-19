@@ -94,7 +94,6 @@ const A = 122.5, C = 163.4;
 // Jauge à deux niveaux pour une carte qui couvre plusieurs versions (idée d'Isaac, décembre 2026) :
 // trait plein jusqu'à la version la plus modeste, puis trait plus clair jusqu'à la plus forte,
 // et « 40–150 » écrit au centre. Écrit par Claude (IA).
-const JAUGE_DELTA = new URLSearchParams(location.search).get('jauge') || 'clair';
 function dial(val, unit, label, pct, stroke, range, pctMax) {
   const p = val === null ? 0 : Math.max(0.03, Math.min(1, pct));
   const q = pctMax === undefined ? p : Math.max(p, Math.min(1, pctMax));
@@ -104,16 +103,10 @@ function dial(val, unit, label, pct, stroke, range, pctMax) {
   const long = String(val).length > 6;
   return `<div class="g"><div class="dial"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
 <circle cx="32" cy="32" r="26" fill="none" stroke="#262b36" stroke-width="4" stroke-dasharray="${A} ${C}" transform="rotate(135 32 32)"/>
-${JAUGE_DELTA === 'hachure' ? hachure(p, q, stroke) : delta}
+${delta}
 ${val === null ? '' : `<circle cx="32" cy="32" r="26" fill="none" stroke="${stroke}" stroke-width="4" stroke-linecap="round" stroke-dasharray="${(A * p).toFixed(1)} ${C}" transform="rotate(135 32 32)"/>`}
 </svg><div class="val"><b${long ? ' class="plage"' : ''}>${val === null ? '?' : esc(val)}</b><small>${val === null ? 'inconnu' : unit}</small></div></div>
 <span class="lb">${label}</span><span class="rg">${range || ''}</span></div>`;
-}
-// Variante « hachurée » du delta : petits traits espacés le long de l'arc.
-function hachure(p, q, stroke) {
-  if (!(q > p + 0.005)) return '';
-  const traits = Array.from({length: Math.max(1, Math.round(A * (q - p) / 3))}, () => '1.4 1.6').join(' ');
-  return `<circle cx="32" cy="32" r="26" fill="none" stroke="${stroke}" stroke-width="4" stroke-dasharray="0 ${(A * p).toFixed(1)} ${traits} 0 ${C}" transform="rotate(135 32 32)"/>`;
 }
 function dials(c) {
   const r = RAR[c.rar];
