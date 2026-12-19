@@ -1,18 +1,14 @@
 # Rapport du robot Photos
 
-622 cartes sur 665 ont une photo.
+624 cartes sur 665 ont une photo.
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| fr-voisinc25 — C25 Aérodyne | Paris - Retromobile 2012 - Voisin type C25 aérodyne - 1934 | photo posée (89/100) |
-| fr-tractafeu — Mathis EMY | — | aucune galerie Commons trouvée |
-| fr-delage15s8 — 15 S8 | Delage 15 S8 | aucune candidate |
-| fr-talbott150 — T150 C SS « Goutte d'eau » | — | aucune galerie Commons trouvée |
-| fr-talbott26 — T26 Grand Sport | Talbot-Lago T26 Grand Sport | meilleure : 29/100 |
-| fr-velam — Isetta Velam | Velam Isetta | photo posée (86/100) |
-| fr-vbb3 — VBB-3 | — | aucune galerie Commons trouvée |
-| fr-hommell — Berlinette | — | aucune galerie Commons trouvée |
-| fr-pgo — Cévennes | — | aucune galerie Commons trouvée |
-| fr-ligierjs50 — JS50 | Ligier JS50 | photo posée (76/100) |
-| fr-microcar — M.Go | — | aucune galerie Commons trouvée |
-| fr-bellier — Docker | — | aucune galerie Commons trouvée |
+| cit-kegresse — Autochenille Kégresse | — | aucune galerie Commons trouvée |
+| cit-2cvfourgonnette — 2 CV Fourgonnette | — | aucune galerie Commons trouvée |
+| cit-c51 — C5 I | Citroën C5 | photo posée (85/100) |
+| cit-c6 — C6 | Citroën C6 | photo posée (67/100) |
+| cit-c4picasso2 — C4 Picasso II | Citroën C4 Picasso (2nd generation) | photo posée (89/100) |
+| cit-c3aircross — C3 Aircross | Citroën C3 Aircross | photo posée (74/100) |
+| cit-c5aircross — C5 Aircross | Citroën C5 Aircross | photo posée (100/100) |
+| cit-1919 — 19_19 Concept | — | aucune galerie Commons trouvée |
