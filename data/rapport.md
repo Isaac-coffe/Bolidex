@@ -558,8 +558,8 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ds-ds7 — DS 7** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **ds-ds3 — DS 3 Crossback** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **ds-ds9 — DS 9** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
-- **ds-ds4 — DS 4 (2021)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **ds-n8 — N°8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ds-ds4 — DS 4 (2021)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
+- **ds-n8 — N°8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `image`, `credit_image`
 - **ds-etense — E-Tense** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **ds-fe — E-Tense FE20** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **bug-type13 — Type 13 « Brescia »** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
