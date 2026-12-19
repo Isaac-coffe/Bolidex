@@ -581,7 +581,9 @@ def recover(brand, cibles=None):
                    for card in cards if card.get("image")}
 
     echecs = []
-    for row in rows:
+    debut_suivi = time.time()
+    for numero, row in enumerate(rows, 1):
+        avancement(numero, len(rows), debut_suivi, (row.get("nom") or row.get("id") or "").strip())
         try:
             card_id = (row.get("id") or "").strip()
             if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", card_id):
@@ -710,6 +712,15 @@ def recover(brand, cibles=None):
     write_report(cards)
     print(f"Rapport écrit : {REPORT_PATH.relative_to(ROOT)}")
 
+
+
+def avancement(n, total, debut, nom=""):
+    """Ligne de suivi pour Isaac dans l'onglet Actions de GitHub (journal en direct) :
+    « Carte 12/104 (12 %) — Clio IV — encore environ 8 min ». Ajouté par Claude (IA), décembre 2026."""
+    ecoule = time.time() - debut
+    reste = ecoule / n * (total - n) if n else 0
+    duree = f"encore environ {round(reste / 60)} min" if reste >= 90 else ("presque fini" if n < total else "fini")
+    print(f"▶ Carte {n}/{total} ({round(100 * n / total) if total else 100} %) — {nom} — {duree}", flush=True)
 
 def main():
     if len(sys.argv) not in (2, 3):

@@ -36,6 +36,10 @@ concurrency:
   group: ${{ github.workflow }}-${{ inputs.branche || github.ref }}-${{ inputs.marque || 'choix' }}
   cancel-in-progress: false
 
+# Journal en direct dans l'onglet Actions (sinon Python garde ses lignes en mémoire jusqu'à la fin).
+env:
+  PYTHONUNBUFFERED: "1"
+
 jobs:
   recuperer:
     runs-on: ubuntu-latest

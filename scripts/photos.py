@@ -193,7 +193,9 @@ def main(marque, cibles=None):
         # flou et le cadrage avec la dernière version de l'IA. Les photos validées ne bougent pas.
         # Quelques secondes par carte au lieu d'une demi-minute. (Claude, IA.)
         journal = []
-        for row in rows:
+        debut_suivi = time.time()
+        for numero, row in enumerate(rows, 1):
+            R.avancement(numero, len(rows), debut_suivi, (row.get("nom") or row.get("id") or "").strip())
             card = by_id.get(row.get("id", "").strip())
             if not card or not card.get("image"):
                 continue
@@ -268,7 +270,9 @@ def main(marque, cibles=None):
     journal = []
     tmp = Path(tempfile.mkdtemp())
 
-    for row in rows:
+    debut_suivi = time.time()
+    for numero, row in enumerate(rows, 1):
+        R.avancement(numero, len(rows), debut_suivi, (row.get("nom") or row.get("id") or "").strip())
         card = by_id.get((row.get("id") or "").strip())
         if not card:
             continue
