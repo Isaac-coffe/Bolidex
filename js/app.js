@@ -62,7 +62,7 @@ if (ADMIN) {
   const nav = document.createElement('nav');
   nav.className = 'adm';
   nav.setAttribute('aria-label', 'Outils admin');
-  nav.innerHTML = '<span class="adm-t"><span class="adm-long">Mode </span>admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-photos" href="./photos.html"><span class="adm-long">Choix des p</span><span class="adm-court">P</span>hotos</a><a id="adm-verif" href="./?admin&verif">Vérif<span class="adm-long">ication</span></a>';
+  nav.innerHTML = '<span class="adm-t"><span class="adm-long">Mode </span>admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-photos" href="./photos.html"><span class="adm-long">Choix des p</span><span class="adm-court">P</span>hotos</a><a id="adm-verif" href="./?admin&verif">Vérif<span class="adm-long">ication</span></a><a href="./?test">Test<span class="adm-long"> du jeu</span></a>';
   document.body.prepend(nav);
   // Jauge de motivation : où en est le Bolidex sur les ~30 000 voitures visées (estimation).
   const OBJECTIF = 30000, pct = Math.min(100, CARS.length / OBJECTIF * 100);
@@ -81,7 +81,7 @@ if (ADMIN) {
 const fr = n => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const years = c => c.fin === null ? `depuis ${c.debut}` : c.fin === c.debut ? `${c.debut}` : `${c.debut} – ${c.fin}`;
-const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135'], Monaco:['#ce1126','#fff'], 'États-Unis':['#b22234','#fff','#3c3b6e'], Japon:['#fff','#bc002d','#fff'], Chine:['#de2910','#ffde00','#de2910'], 'Royaume-Uni':['#012169','#fff','#c8102e']}; // Monaco ajouté par Claude (IA) pour Venturi ; autres pays pour les paquets par pays
+const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135'], Monaco:['#ce1126','#fff'], 'États-Unis':['#b22234','#fff','#3c3b6e'], Japon:['#fff','#bc002d','#fff'], Chine:['#de2910','#ffde00','#de2910'], 'Royaume-Uni':['#012169','#fff','#c8102e'], 'Corée du Sud':['#fff','#cd2e3a','#0047a0'], 'Suède':['#006aa7','#fecc00','#006aa7']}; // Monaco ajouté par Claude (IA) pour Venturi ; autres pays pour les paquets par pays
 const VERT = ['Italie', 'France'];
 const flag = p => FLAGS[p] ? `<div class="flag" style="${VERT.includes(p) ? 'flex-direction:row' : ''}">${FLAGS[p].map(x => `<i style="background:${x}"></i>`).join('')}</div>` : '';
 
@@ -374,6 +374,8 @@ const THEMES = { // liste choisie par Isaac (décembre 2026)
   japon: {nom: 'Voitures japonaises', pays: 'Japon', t: c => c.pays === 'Japon'},
   chine: {nom: 'Voitures chinoises', pays: 'Chine', t: c => c.pays === 'Chine'},
   ru: {nom: 'Voitures britanniques', pays: 'Royaume-Uni', t: c => c.pays === 'Royaume-Uni'},
+  coree: {nom: 'Voitures coréennes', pays: 'Corée du Sud', t: c => c.pays === 'Corée du Sud'},
+  suede: {nom: 'Voitures suédoises', pays: 'Suède', t: c => c.pays === 'Suède'},
   // Paquet légendaire : 1 seule carte, forcément légendaire (événement rare, voir LEGENDE).
   legende: {nom: 'Légendaire', cartes: 1, t: c => c.rar === 'leg'}
 };
@@ -391,6 +393,11 @@ function nouveauPaquet(marque = '', theme = '') {
     const c = tirer(pool, {rare: CHANCES.rare, ultra: CHANCES.ultra, leg: CHANCES.leg});
     if (c) out[out.length - 1] = c;
   }
+  // Mode test : « une légendaire dans le prochain paquet ».
+  if (lire('bolidex-test-leg', false) && out.length && !out.some(c => c.rar === 'leg')) {
+    const l = pool.filter(c => c.rar === 'leg'); if (l.length) out[out.length - 1] = l[Math.floor(Math.random() * l.length)];
+  }
+  ecrire('bolidex-test-leg', false);
   return out.sort((a, b) => RAR[a.rar].ord - RAR[b.rar].ord); // la plus rare à la fin, pour le suspense
 }
 
@@ -411,7 +418,11 @@ if (!ADMIN) {
 <section class="page" id="p-param" hidden><h2 class="pg-t">Paramètres</h2>
 <div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
 <label class="verrou"><input type="checkbox" id="verrou" checked> Verrouiller la réinitialisation</label>
-<button class="danger" id="reinit" disabled>Réinitialiser</button></div></section>
+<button class="danger" id="reinit" disabled>Réinitialiser</button></div>
+<div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Les cartes gagnées en test restent dans la collection (réinitialise ensuite).</p>
+<div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button></div>
+<div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div>
+<button class="t-q" data-t="quitter">Quitter le mode test</button></div></section>
 <nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
@@ -470,7 +481,7 @@ if (!ADMIN) {
       // Paquet spécial : tiré une fois, il reste proposé jusqu'à ce que le joueur ait choisi.
       let sp = lire('bolidex-special', '');
       const ok = themesPossibles(), legOk = POOL().some(THEMES.legende.t);
-      if (sp && !(sp === 'legende' ? legOk : ok.includes(sp))) sp = '';
+      if (sp && !(sp === 'legende' ? legOk : ok.includes(sp) || (lire('bolidex-test', false) && POOL().filter(THEMES[sp].t).length >= SPECIAL.cartes))) sp = '';
       if (!sp && legOk && Math.random() < LEGENDE.chance) { sp = 'legende'; ecrire('bolidex-special', sp); }
       if (!sp && ok.length && Math.random() < SPECIAL.chance) { sp = ok[Math.floor(Math.random() * ok.length)]; ecrire('bolidex-special', sp); }
       if (!sp) return ouvrir();
@@ -609,6 +620,24 @@ if (!ADMIN) {
     const v = e.target.closest('.res-c');
     if (v) zoomer(v, [...scene().querySelectorAll('.res-c')].indexOf(v)); else fermer();
   });
+
+  // ----- Mode test (adresse …/?test, ou lien « Test du jeu » de l'admin) : déclenche les événements rares. Claude (IA)
+  if (new URLSearchParams(location.search).has('test')) ecrire('bolidex-test', true);
+  if (lire('bolidex-test', false)) {
+    $('mode-test').hidden = false;
+    $('t-theme').innerHTML = Object.keys(THEMES).filter(k => k !== 'legende').map(k => `<option value="${k}">${esc(THEMES[k].nom)} (${POOL().filter(THEMES[k].t).length} à gagner)</option>`).join('');
+    $('mode-test').addEventListener('click', e => {
+      const t = e.target.closest('button')?.dataset.t; if (!t) return;
+      if (t === 'paquets') stock = {n: PAQUET.max, prochain: null};
+      if (t === 'jour') ecrire('bolidex-choix', null);
+      if (t === 'legende') ecrire('bolidex-special', 'legende');
+      if (t === 'special') ecrire('bolidex-special', $('t-theme').value);
+      if (t === 'leg') ecrire('bolidex-test-leg', true);
+      if (t === 'quitter') { ecrire('bolidex-test', false); $('mode-test').hidden = true; return; }
+      if (t !== 'leg' && t !== 'paquets' && stock.n < 1) stock.n = 1;
+      saveStock(); aller('paquets');
+    });
+  }
 
   // ----- Paramètres : réinitialisation verrouillée + confirmation -----
   $('verrou').addEventListener('change', e => { $('reinit').disabled = e.target.checked; });

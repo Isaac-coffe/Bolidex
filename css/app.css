@@ -373,3 +373,8 @@ body.fige{overflow:hidden}
 .pack.legende .pack-th{color:#fff;text-shadow:0 0 12px rgba(167,123,255,.9),0 0 24px rgba(94,231,255,.6)}
 @keyframes legende{50%{background-position:100% 100%}}
 .ouverture .pack.legende .pack-body{animation:none}
+.reglage.test{margin-top:16px;border-color:#5a4a24}
+.t-g{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.t-g button,.t-q{padding:9px 12px;border:1px solid #5a4a24;border-radius:9px;background:#1a1810;color:#e8c66a;font:600 13px Inter,sans-serif;cursor:pointer}
+.t-g select{flex:1 1 180px;height:36px;border:1px solid #3a3f4a;border-radius:9px;background:#15171d;color:#eef0f4;padding:0 8px}
+.t-q{background:none;color:#9aa3b2;border-color:#3a3f4a}
