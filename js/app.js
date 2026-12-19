@@ -548,7 +548,8 @@ if (!ADMIN) {
     const s = Math.min((innerWidth - 48) / (2 * 360 + 12), (innerHeight - 140) / (3 * 560 + 24), 0.42);
     scene().innerHTML = `<div class="resume"><div class="res-g">${tirage.map(c => `<div class="res-c" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${recto(c)}</div></div>`).join('')}</div></div>`;
   }
-  const fermer = () => { $('ouv').hidden = true; document.body.classList.remove('fige'); majGal(); majBrands(); majCats(); render(); aller('paquets'); };
+  // Correctif : la pile effacée pendant l'ouverture doit réapparaître au retour (sinon paquets invisibles). Claude (IA)
+  const fermer = () => { $('pile').classList.remove('efface'); $('ouv').hidden = true; document.body.classList.remove('fige'); majGal(); majBrands(); majCats(); render(); aller('paquets'); };
   // Zoom du récapitulatif : la grande carte part exactement de la vignette et y revient (même position, même taille).
   let zoom = null;
   function zoomer(vignette, i) {
