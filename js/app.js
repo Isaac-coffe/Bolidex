@@ -317,7 +317,23 @@ function majStock() {
   }
   saveStock();
 }
-const POOL = () => CARS.filter(c => c.validee && !COLL.has(c.id));
+const POOL = (m = '') => CARS.filter(c => c.validee && !COLL.has(c.id) && (!m || c.marque === m));
+// Paquet choisi (idée d'Isaac) : une fois par jour, le premier paquet propose 3 paquets de marque.
+// Seulement les grandes marques (au moins MARQUE_MIN cartes en jeu) où il reste au moins 5 cartes à gagner.
+// Les 3 marques du jour sont tirées au hasard et ne changent pas avant le lendemain.
+const MARQUE_MIN = 50;
+const jour = () => new Date().toLocaleDateString('fr-CA');
+function marquesDuJour() {
+  let ch = lire('bolidex-choix', null);
+  if (!ch || ch.jour !== jour()) {
+    const n = {}; CARS.forEach(c => { if (c.validee) n[c.marque] = (n[c.marque] || 0) + 1; });
+    const ok = Object.keys(n).filter(m => n[m] >= MARQUE_MIN && POOL(m).length >= PAQUET.cartes);
+    for (let i = ok.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ok[i], ok[j]] = [ok[j], ok[i]]; }
+    ch = {jour: jour(), marques: ok.slice(0, 3), fait: false}; ecrire('bolidex-choix', ch);
+  }
+  return ch.fait ? [] : ch.marques.filter(m => POOL(m).length >= PAQUET.cartes);
+}
+const choixFait = () => { const ch = lire('bolidex-choix', {}); ch.fait = true; ecrire('bolidex-choix', ch); };
 function tirer(pool, poids) {
   const par = {}; pool.forEach(c => (par[c.rar] ||= []).push(c));
   const dispo = Object.keys(poids).filter(r => par[r]?.length);
@@ -326,8 +342,8 @@ function tirer(pool, poids) {
   const r = dispo.find(k => (x -= poids[k]) < 0) || dispo[dispo.length - 1];
   return par[r][Math.floor(Math.random() * par[r].length)];
 }
-function nouveauPaquet() {
-  const pool = POOL(), out = [];
+function nouveauPaquet(marque = '') {
+  const pool = POOL(marque), out = [];
   for (let i = 0; i < PAQUET.cartes && pool.length; i++) {
     const c = tirer(pool, CHANCES); out.push(c); pool.splice(pool.indexOf(c), 1);
   }
@@ -339,7 +355,7 @@ function nouveauPaquet() {
   return out.sort((a, b) => RAR[a.rar].ord - RAR[b.rar].ord); // la plus rare à la fin, pour le suspense
 }
 
-const PACK_SVG = () => `<div class="pack"><div class="pack-crimp"></div><div class="pack-body">${document.querySelector('.wordmark')?.outerHTML || '<b>BOLIDEX</b>'}<span class="pack-n">${PAQUET.cartes} cartes</span></div><div class="pack-crimp bas"></div></div>`;
+const PACK_SVG = (m = '', surprise = false) => `<div class="pack${m ? ' marque' : ''}"><div class="pack-crimp"></div><div class="pack-body">${m ? brandLogo(m) : ''}${document.querySelector('.wordmark')?.outerHTML || '<b>BOLIDEX</b>'}<span class="pack-n">${m ? esc(m) : surprise ? 'Surprise' : PAQUET.cartes + ' cartes'}</span></div><div class="pack-crimp bas"></div></div>`;
 const dosCarte = () => `<div class="card dos"><div class="card-in">${PIXB('dos-b')}</div></div>`;
 
 if (!ADMIN) {
@@ -383,7 +399,7 @@ if (!ADMIN) {
       : `Prochain paquet dans <b>${duree(stock.prochain - Date.now())}</b>`;
   }
   majStock(); $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
-  $('pile').addEventListener('click', e => { if (e.target.closest('#ouvrir')) ouvrir(); });
+  $('pile').addEventListener('click', e => { if (e.target.closest('#ouvrir')) choisir(); });
 
   // ----- Ouverture d'un paquet -----
   // Le paquet se déchire, les 5 cartes sortent en pile. La carte du dessus se dévoile (fondu depuis le noir,
@@ -394,16 +410,26 @@ if (!ADMIN) {
   const scene = () => $('ouv-scene');
   const echelle = () => Math.min((innerWidth - 48) / 360, (innerHeight - 120) / 560, 1);
   const boite = (s, html, cls = '', st = '') => `<div class="${cls}" style="width:${360 * s}px;height:${560 * s}px;${st}"><div style="transform:scale(${s});transform-origin:top left">${html}</div></div>`;
-  function ouvrir() {
+  function choisir() {
     majStock(); if (!stock.n) return;
-    tirage = nouveauPaquet(); if (!tirage.length) return;
+    const ms = marquesDuJour();
+    if (!ms.length) return ouvrir();
+    clearInterval(tick); etape = 'choix';
+    $('ouv').hidden = false; document.body.classList.add('fige');
+    // Moins de 3 grandes marques disponibles : un paquet surprise (toutes marques) complète le choix.
+    const offre = [...ms, ...(ms.length < 3 && POOL().length >= PAQUET.cartes ? [''] : [])];
+    scene().innerHTML = `<div class="choix">${offre.map(m => `<button class="choix-p" data-m="${esc(m)}" aria-label="Paquet ${esc(m || 'surprise')}">${PACK_SVG(m, !m)}</button>`).join('')}</div>`;
+  }
+  function ouvrir(marque = '') {
+    majStock(); if (!stock.n) return;
+    tirage = nouveauPaquet(marque); if (!tirage.length) return;
     // Les cartes rejoignent la collection dès l'ouverture : rien n'est perdu si l'appli se ferme.
     stock.n--; if (!stock.prochain) stock.prochain = Date.now() + PAQUET.delai; saveStock();
     tirage.forEach(c => COLL.add(c.id)); saveColl();
     clearInterval(tick);
     idx = -1; etape = 'paquet';
     $('ouv').hidden = false; document.body.classList.add('fige');
-    scene().innerHTML = `<div class="ouv-pack">${PACK_SVG()}</div>`;
+    scene().innerHTML = `<div class="ouv-pack">${PACK_SVG(marque)}</div>`;
   }
   function devoile() {
     idx++;
@@ -446,6 +472,7 @@ ${boite(s, recto(c), 'revele ' + c.rar + (idx === 0 ? ' sort' : ''))}${c.rar ===
   }
   $('ouv').addEventListener('click', e => {
     if (e.target.closest('a')) return;
+    if (etape === 'choix') { const b = e.target.closest('.choix-p'); if (b) { choixFait(); ouvrir(b.dataset.m); } return; }
     if (etape === 'paquet') { scene().querySelector('.ouv-pack').classList.add('dechire'); etape = 'anim'; setTimeout(devoile, 650); }
     else if (etape === 'fin') {
       if (zoom) {
