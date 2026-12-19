@@ -33,8 +33,11 @@ CARS.forEach(c => { c.fond = fondDe(c); c.marque = c.marque || 'Porsche'; c.pays
 // (la série Porsche contient aussi Lohner-Porsche, Cisitalia…). « N° 019 / 114 » = 19e carte d'une série de 114.
 const SERIES = {};
 CARS.forEach(c => { const s = SERIES[c.liste || 'porsche'] ||= {cartes: [], marques: {}}; s.cartes.push(c); s.marques[c.marque] = (s.marques[c.marque] || 0) + 1; });
-Object.values(SERIES).forEach(s => {
-  const nom = Object.entries(s.marques).sort((a, b) => b[1] - a[1])[0][0];
+// Les séries qui mélangent plusieurs marques portent le nom de leur pays, pas celui de la marque la plus
+// nombreuse (avant : « série Simca » pour toutes les autres marques françaises). (Isaac, Claude IA)
+const NOMS_SERIE = {france: 'France', italie: 'Italie'};
+Object.entries(SERIES).forEach(([liste, s]) => {
+  const nom = NOMS_SERIE[liste] || Object.entries(s.marques).sort((a, b) => b[1] - a[1])[0][0];
   s.cartes.forEach((c, i) => { c.num = i + 1; c.serieN = s.cartes.length; c.serie = nom; });
 });
 const ordreSerie = c => c.serie + ' ' + String(c.num).padStart(5, '0');
