@@ -445,16 +445,22 @@ if (!ADMIN) {
       if (sp && !ok.includes(sp)) sp = '';
       if (!sp && ok.length && Math.random() < SPECIAL.chance) { sp = ok[Math.floor(Math.random() * ok.length)]; ecrire('bolidex-special', sp); }
       if (!sp) return ouvrir();
-      clearInterval(tick); etape = 'choix';
-      $('ouv').hidden = false; document.body.classList.add('fige');
-      scene().innerHTML = `<p class="choix-t">Paquet spécial</p><div class="choix duo"><button class="choix-p" data-m="" aria-label="Paquet surprise de ${PAQUET.cartes} cartes">${PACK_SVG('', true)}</button><button class="choix-p" data-th="${sp}" aria-label="Paquet ${esc(THEMES[sp].nom)} de ${SPECIAL.cartes} cartes">${PACK_SVG('', false, sp)}</button></div>`;
-      return;
+      return afficheChoix('Paquet spécial', `<div class="choix duo"><button class="choix-p" data-m="" aria-label="Paquet surprise de ${PAQUET.cartes} cartes">${PACK_SVG('', true)}</button><button class="choix-p" data-th="${sp}" aria-label="Paquet ${esc(THEMES[sp].nom)} de ${SPECIAL.cartes} cartes">${PACK_SVG('', false, sp)}</button></div>`);
     }
-    clearInterval(tick); etape = 'choix';
-    $('ouv').hidden = false; document.body.classList.add('fige');
     // Moins de 3 grandes marques disponibles : un paquet surprise (toutes marques) complète le choix.
     const offre = [...ms, ...(ms.length < 3 && POOL().length >= PAQUET.cartes ? [''] : [])];
-    scene().innerHTML = `<p class="choix-t">Premier paquet de la journée</p><div class="choix">${offre.map(m => `<button class="choix-p" data-m="${esc(m)}" aria-label="Paquet ${esc(m || 'surprise')}">${PACK_SVG(m, !m)}</button>`).join('')}</div>`;
+    afficheChoix('Premier paquet de la journée', `<div class="choix">${offre.map(m => `<button class="choix-p" data-m="${esc(m)}" aria-label="Paquet ${esc(m || 'surprise')}">${PACK_SVG(m, !m)}</button>`).join('')}</div>`);
+  }
+  // Un paquet à choix s'annonce d'abord par un titre plein écran, pour casser le rythme et éviter de choisir
+  // par réflexe ; puis le titre monte, les paquets apparaissent avec « Choisis ton paquet ». (Isaac, Claude IA)
+  let choixPret = 0;
+  function afficheChoix(titre, paquets) {
+    clearInterval(tick); etape = 'intro'; choixPret = Infinity; afficheChoix.t0 = Date.now();
+    $('ouv').hidden = false; document.body.classList.add('fige');
+    scene().innerHTML = `<div class="intro"><p class="intro-t">${titre}</p><p class="intro-s">Choisis ton paquet</p>${paquets}</div>`;
+    const suite = () => { if (etape !== 'intro') return; etape = 'choix'; scene().querySelector('.intro').classList.add('pret'); choixPret = Date.now() + 700; };
+    setTimeout(suite, 1600);
+    afficheChoix.suite = suite;
   }
   // Charge les 5 photos avant de les montrer, pour qu'elles ne s'affichent jamais en retard.
   const charge = cs => Promise.all(cs.filter(c => c.image).map(c => new Promise(ok => { const i = new Image(); i.onload = i.onerror = ok; i.src = c.image; i.decode?.().then(ok, ok); })));
@@ -538,7 +544,8 @@ if (!ADMIN) {
   }
   $('ouv').addEventListener('click', e => {
     if (e.target.closest('a')) return;
-    if (etape === 'choix') { const b = e.target.closest('.choix-p'); if (!b) return; if (b.closest('.duo')) { ecrire('bolidex-special', ''); ouvrir('', b.dataset.th || ''); } else { choixFait(); ouvrir(b.dataset.m); } return; }
+    if (etape === 'intro') { if (Date.now() - afficheChoix.t0 > 800) afficheChoix.suite(); return; }
+    if (etape === 'choix') { const b = e.target.closest('.choix-p'); if (!b || Date.now() < choixPret) return; if (b.closest('.duo')) { ecrire('bolidex-special', ''); ouvrir('', b.dataset.th || ''); } else { choixFait(); ouvrir(b.dataset.m); } return; }
     if (etape === 'paquet') return dechirer();
     if (etape !== 'fin') return;
     if (zoom) {
