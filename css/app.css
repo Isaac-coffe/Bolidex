@@ -305,3 +305,7 @@ body.fige{overflow:hidden}
 .pack .lg.ring{font:700 30px Rajdhani,sans-serif;color:#16120a}
 .pack.marque .pack-n{font-size:15px;letter-spacing:.18em}
 .choix-t{position:absolute;top:calc(6vh + env(safe-area-inset-top));left:0;right:0;text-align:center;margin:0;font:700 22px Rajdhani,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e8c66a} /* Claude (IA) */
+.choix.duo{grid-template-columns:repeat(2,auto)}
+.choix.duo .choix-p:first-child{grid-column:auto}
+.pack.theme .pack-body{background-size:cover;background-position:center}
+.pack-th{position:relative;font:700 22px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.8);text-align:center;padding:0 12px}
