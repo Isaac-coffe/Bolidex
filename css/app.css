@@ -214,7 +214,7 @@ body.fige{overflow:hidden}
 .pg-t{font:700 26px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#e8c66a;margin:0 0 18px}
 .pile{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:10px}
 .pile-in{position:relative;width:220px;height:330px;background:none;border:0;padding:0;cursor:pointer}
-.pile-p{position:absolute;left:0;top:0;transform:translate(calc(var(--i) * 12px),calc(var(--i) * -10px)) rotate(calc(var(--i) * 4deg));transition:transform .2s}
+.pile-p{position:absolute;left:0;top:0;transform:translate(calc(var(--i) * 7px - 14px),calc(var(--i) * -7px)) rotate(calc(var(--i) * 2.5deg));transition:transform .2s}
 .pile-in:active .pile-p:last-child{transform:scale(.97)}
 .pile-vide{opacity:.25;filter:grayscale(1)}
 .pile-n{color:#c3c7d2;font-size:14px;text-align:center;margin:0}

@@ -300,7 +300,7 @@ addEventListener('resize', () => { if (!$('ov').hidden) fit(); });
 
 // ===== Jeu (version joueur) : barre du bas, paquets, paramètres. Écrit par Claude (IA), décembre 2026. =====
 // Tout est gardé sur le téléphone (localStorage) : la collection, les paquets en réserve, l'heure du suivant.
-const PAQUET = {cartes: 5, delai: 1 * 3600e3, max: 3, offerts: 3}; // 1 paquet par heure (décembre 2026)
+const PAQUET = {cartes: 5, delai: 1 * 3600e3, max: 5, offerts: 3}; // 1 paquet par heure (décembre 2026)
 // Chances de tirage par carte (sans doublon). Si une rareté est épuisée, son poids se répartit sur les autres.
 const CHANCES = {com: 60, peu: 25, rare: 10, ultra: 4, leg: 1};
 const RARES = ['rare', 'ultra', 'leg'];
