@@ -234,7 +234,7 @@ body.fige{overflow:hidden}
 .pack-crimp.bas{top:auto;bottom:0;transform:scaleY(-1)}
 @keyframes reflet{from{background-position:120% 0}to{background-position:-120% 0}}
 /* Ouverture (version 3) */
-.ouverture{position:fixed;inset:0;z-index:30;background:radial-gradient(ellipse at 50% 40%,#1b1d28,#06070a 70%);display:flex;align-items:center;justify-content:center;overflow:hidden;user-select:none;touch-action:pan-y}
+.ouverture{position:fixed;inset:0;z-index:30;background:none;display:flex;align-items:center;justify-content:center;overflow:hidden;user-select:none;touch-action:pan-y}
 .ouv-scene{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%}
 .ouv-pack{position:relative;cursor:pointer;animation:flotte 2.4s ease-in-out infinite}
 .ouv-pack.fissure-on{animation:none}
@@ -345,3 +345,12 @@ body.fige{overflow:hidden}
 .pc.leg.devoile{box-shadow:0 0 34px 10px rgba(167,123,255,.55)}
 .pc.leg.devoile::before{animation:halo 2.4s ease-in-out infinite}
 .pc.leg.devoile::after{animation:halo 2.4s 1.2s ease-in-out infinite}
+/* Entrée du paquet (Claude, IA) : fond qui s'assombrit, autres paquets qui s'effacent, paquet qui grandit. */
+.ouverture::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#1b1d28,#06070a 70%);animation:fond .5s ease both}
+@keyframes fond{from{opacity:0}}
+.vol{position:relative;transform:scale(var(--g));transition:transform .55s cubic-bezier(.22,1,.36,1);will-change:transform}
+#pile.efface .pile-p{transition:opacity .3s ease}
+#pile.efface .pile-p:not(:last-child){opacity:0}
+#pile.efface .pile-p:last-child{visibility:hidden}
+/* Correctif : les cartes reprennent toute leur taille une fois sorties du paquet (compense l'agrandissement du paquet). */
+.pose .dedans{transform:translate(-50%,-50%) scale(calc(1 / var(--g)))}
