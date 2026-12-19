@@ -129,10 +129,10 @@
 | FF | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | FXX | légendaire | ultra rare | 30 exemplaires réservés au circuit : très rare, mais dérivée de l'Enzo. |
 | FXX-K | légendaire | ultra rare | 40 exemplaires réservés au circuit, dérivée de la LaFerrari. |
-| Modulo | peu commune | ultra rare | Concept unique (1 exemplaire), célèbre pour son design. |
+| Modulo | rare | ultra rare | Concept unique (1 exemplaire), célèbre pour son design. |
 | Monza SP1 / SP2 | ultra rare | rare | Série Icona à 499 exemplaires, trop récente pour être ultra rare. |
 | Mythos | rare | ultra rare | Concept construit à 3 exemplaires plus le prototype. |
-| Pinin | commune | ultra rare | Concept unique (1 exemplaire), première Ferrari à 4 portes. |
+| Pinin | rare | ultra rare | Concept unique (1 exemplaire), première Ferrari à 4 portes. |
 | Sergio | rare | ultra rare | 6 exemplaires seulement. |
 | SF90 Stradale | légendaire | rare | Supercar hybride de série (production non limitée). |
 | Daytona SP3 | ultra rare | rare | Série Icona à 599 exemplaires, trop récente pour être ultra rare. |
