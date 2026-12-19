@@ -1,0 +1,85 @@
+# Contrôle qualité : ferrari
+
+## Erreurs
+
+Aucune.
+
+## Avertissements
+
+- fer-125s : couple vide ; vmax vide ; acc vide
+- fer-125f1 : couple vide ; vmax vide ; acc vide ; production vide ; boite vide
+- fer-166inter : couple vide ; acc vide
+- fer-166mm : couple vide ; acc vide
+- fer-375f1 : couple vide ; acc vide ; production vide
+- fer-212inter : couple vide ; acc vide
+- fer-500f2 : couple vide ; acc vide ; production vide
+- fer-375mm : couple vide ; vmax vide ; acc vide
+- fer-375plus : couple vide ; acc vide
+- fer-750monza : couple vide ; vmax vide ; acc vide ; production vide
+- fer-d50 : couple vide ; vmax vide ; acc vide
+- fer-250tdf : couple vide ; vmax vide ; acc vide ; poids vide
+- fer-290mm : couple vide ; acc vide
+- fer-250california : couple vide ; vmax vide ; acc vide
+- fer-250tr : couple vide ; vmax vide ; acc vide
+- fer-335s : couple vide ; acc vide
+- fer-246f1 : couple vide ; vmax vide ; acc vide ; production vide
+- fer-250swb : couple vide ; vmax vide ; acc vide ; poids vide
+- fer-250gte : couple vide ; vmax vide ; acc vide ; poids vide
+- fer-156f1 : couple vide ; acc vide ; production vide
+- fer-250gto : vmax vide
+- fer-250lm : couple vide ; acc vide
+- fer-250p : couple vide ; vmax vide ; acc vide
+- fer-158f1 : couple vide ; vmax vide ; acc vide ; production vide ; boite vide
+- fer-330p4 : couple vide ; acc vide
+- fer-dino246 : couple vide ; vmax vide ; acc vide ; poids vide
+- fer-312b : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fer-512s : couple vide ; vmax vide ; acc vide
+- fer-modulo : couple vide ; vmax vide ; acc vide
+- fer-312pb : couple vide ; acc vide ; production vide
+- fer-308gt4 : couple vide ; vmax vide ; acc vide
+- fer-bb : acc vide
+- fer-308 : couple vide ; vmax vide
+- fer-312t : couple vide ; vmax vide ; acc vide ; production vide
+- fer-400 : couple vide ; acc vide ; poids vide
+- fer-pinin : puissance vide ; couple vide ; vmax vide ; acc vide ; poids vide
+- fer-126c2 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fer-testarossa : poids vide ; production vide
+- fer-328 : acc vide
+- fer-mythos : acc vide
+- fer-641 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fer-456 : couple vide
+- fer-333sp : acc vide
+- fer-f355 : couple vide ; vmax vide
+- fer-360 : couple vide
+- fer-f2002 : couple vide ; vmax vide ; acc vide ; production vide
+- fer-360cs : vmax vide
+- fer-f2004 : couple vide ; vmax vide ; acc vide ; production vide
+- fer-fxx : vmax vide ; acc vide
+- fer-599 : production vide
+- fer-p45 : couple vide
+- fer-430scuderia : acc vide ; poids vide ; production vide
+- fer-f2007 : couple vide ; vmax vide ; acc vide ; poids vide ; production vide
+- fer-california : poids vide
+- fer-458 : production vide
+- fer-599xx : vmax vide ; acc vide ; production vide
+- fer-f12 : production vide
+- fer-458speciale : vmax vide ; poids vide ; production vide
+- fer-fxxk : vmax vide ; acc vide
+- fer-488 : production vide
+- fer-488gte : couple vide ; vmax vide ; acc vide ; production vide
+- fer-gtc4lusso : production vide
+- fer-812 : production vide
+- fer-portofino : production vide
+- fer-488pista : production vide
+- fer-f8 : production vide
+- fer-roma : production vide
+- fer-sf90 : production vide
+- fer-296 : production vide
+- fer-812comp : vmax vide ; acc vide ; poids vide
+- fer-purosangue : production vide
+- fer-296gt3 : vmax vide ; acc vide ; production vide
+- fer-499p : couple vide ; vmax vide ; acc vide ; production vide
+- fer-12cilindri : production vide
+- fer-849 : production vide
+- fer-amalfi : poids vide ; production vide
+- fer-sf25 : puissance vide ; couple vide ; vmax vide ; acc vide ; production vide

@@ -4,6 +4,7 @@
 import csv
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -628,15 +629,18 @@ def recover(brand, cibles=None):
             if end_years and card.get("fin") == "":
                 fill(card, "fin", max(end_years), source_url(qid, "P2032"))
 
-            fill_claim(card, entity, qid, "puissance", "P2109",
-                       lambda item, prop: numeric_values(item, prop, "power"))
-            fill_claim(card, entity, qid, "vmax", "P2052",
-                       lambda item, prop: numeric_values(item, prop, "speed"))
-            fill_claim(card, entity, qid, "poids", "P2067",
-                       lambda item, prop: numeric_values(item, prop, "mass"))
-            production = numeric_values(entity, "P1092", "count")
-            if production:
-                fill(card, "prod", production[0], source_url(qid, "P1092"))
+            # Mode léger (LEGER=1) : Claude remplit lui-même les chiffres techniques à partir des sources
+            # (data/recherche/<marque>.json) ; le robot ne garde que les liens, les dates et la notoriété.
+            if os.environ.get("LEGER") != "1":
+                fill_claim(card, entity, qid, "puissance", "P2109",
+                           lambda item, prop: numeric_values(item, prop, "power"))
+                fill_claim(card, entity, qid, "vmax", "P2052",
+                           lambda item, prop: numeric_values(item, prop, "speed"))
+                fill_claim(card, entity, qid, "poids", "P2067",
+                           lambda item, prop: numeric_values(item, prop, "mass"))
+                production = numeric_values(entity, "P1092", "count")
+                if production:
+                    fill(card, "prod", production[0], source_url(qid, "P1092"))
 
             score = card.setdefault("scoreRarete", {})
             update_score(card, entity, row)
