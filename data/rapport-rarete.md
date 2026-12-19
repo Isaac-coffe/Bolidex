@@ -4,8 +4,8 @@
 | --- | --- | --- | --- |
 | légendaire | 24 | 10 % | 6 % |
 | ultra rare | 44 | 18 % | 12 % |
-| rare | 72 | 30 % | 20 % |
-| peu commune | 64 | 26 % | 27 % |
+| rare | 73 | 30 % | 20 % |
+| peu commune | 63 | 26 % | 27 % |
 | commune | 38 | 16 % | 35 % |
 
 ## Par série
@@ -13,7 +13,7 @@
 | Série | légendaire | ultra rare | rare | peu commune | commune |
 | --- | --- | --- | --- | --- | --- |
 | alpine | 2 | 4 | 8 | 10 | 7 |
-| ferrari | 10 | 18 | 37 | 22 | 10 |
+| ferrari | 10 | 18 | 38 | 21 | 10 |
 | porsche | 12 | 22 | 27 | 32 | 21 |
 
 ## Ajustements de Claude

@@ -11980,19 +11980,21 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      120
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [
       650
     ],
-    "prod": null,
+    "prod": 2,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "1.5 L (1496.77 cc) Colombo V12",
-    "position": "",
-    "trans": "",
+    "moteur": "V12 1,5 L",
+    "position": "Avant",
+    "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 125 S",
@@ -12007,7 +12009,11 @@
       "boite": "https://en.wikipedia.org/wiki/Ferrari_125_S",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1947_Ferrari_125_S_Petersen_Automotive_Museum.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1947_Ferrari_125_S_Petersen_Automotive_Museum.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1947_Ferrari_125_S_Petersen_Automotive_Museum.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_125_S",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_125_S",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_125_S",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_125_S"
     },
     "scoreRarete": {
       "langues": 20,
@@ -12060,7 +12066,10 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      230,
+      280
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -12070,9 +12079,9 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
+    "moteur": "V12 1,5 L à compresseur",
+    "position": "Avant",
+    "trans": "Propulsion",
     "boite": "",
     "wiki_fr": "",
     "wiki_en": "Ferrari 125 F1",
@@ -12085,7 +12094,11 @@
       "poids": "https://en.wikipedia.org/wiki/Ferrari_125_F1",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_125_166_(34880052384).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_125_166_(34880052384).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_125_166_(34880052384).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_125_F1",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_125_F1",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_125_F1",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_125_F1"
     },
     "scoreRarete": {
       "langues": 17,
@@ -12138,16 +12151,22 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      90
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      150
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      900
+    ],
     "prod": 38,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 2,0 L (Colombo)",
-    "position": "",
+    "moteur": "V12 2,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
@@ -12159,12 +12178,16 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, es, ru, pt, nl, pl, tr, ar",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_166_Inter/monthly/20251201/20261130",
       "prod": "https://fr.wikipedia.org/wiki/Ferrari_166_Inter",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_166_Inter",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_166_Inter",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_166_Inter",
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_166_Inter",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1949_Ferrari_166_Inter_Coup%C3%A9_Touring,_2litre_12cylinder_110hp_pic6.JPG",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1949_Ferrari_166_Inter_Coup%C3%A9_Touring,_2litre_12cylinder_110hp_pic6.JPG"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1949_Ferrari_166_Inter_Coup%C3%A9_Touring,_2litre_12cylinder_110hp_pic6.JPG",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_166_Inter",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_166_Inter",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_166_Inter",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_166_Inter"
     },
     "scoreRarete": {
       "langues": 13,
@@ -12217,18 +12240,22 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      140
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      220
+    ],
     "acc": [],
     "poids": [
-      800
+      650
     ],
-    "prod": null,
+    "prod": 47,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 Colombo",
-    "position": "",
+    "moteur": "V12 2,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
@@ -12239,13 +12266,17 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2147481",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, pt, nl, pl, tr, ar, fa",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_166_MM/monthly/20251201/20261130",
-      "poids": "https://fr.wikipedia.org/wiki/Ferrari_166_S",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_166_S",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_166_MM",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_166_MM",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_166_S",
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_166_S",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1948-05-01_Ferrari_166_001S_fotoshoot.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1948-05-01_Ferrari_166_001S_fotoshoot.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1948-05-01_Ferrari_166_001S_fotoshoot.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_166_MM",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_166_MM",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_166_MM",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_166_MM"
     },
     "scoreRarete": {
       "langues": 13,
@@ -12312,10 +12343,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 4,5 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 375 F1",
     "wikidata": "Q173487",
@@ -12329,7 +12360,11 @@
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_375F1",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_375_F1_noBG.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_375_F1_noBG.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_375_F1_noBG.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_375_F1",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_375_F1",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_375_F1",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_375_F1"
     },
     "scoreRarete": {
       "langues": 12,
@@ -12382,18 +12417,23 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      150,
+      165
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      187
+    ],
     "acc": [],
     "poids": [
       1000
     ],
-    "prod": null,
+    "prod": 82,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "2.6 L (2562.51 cc) Colombo V12",
-    "position": "",
+    "moteur": "V12 2,6 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
@@ -12410,7 +12450,11 @@
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_212",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_212_Inter_00.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_212_Inter_00.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_212_Inter_00.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_212_Inter",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_212_Inter",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_212_Inter",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_212_Inter"
     },
     "scoreRarete": {
       "langues": 14,
@@ -12477,10 +12521,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "4 cylindres en ligne 2,0 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 500",
     "wikidata": "Q1407704",
@@ -12494,7 +12538,11 @@
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_500",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_500_noBG.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_500_noBG.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_500_noBG.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_500",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_500",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_500",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_500"
     },
     "scoreRarete": {
       "langues": 14,
@@ -12556,11 +12604,11 @@
     "poids": [
       900
     ],
-    "prod": null,
+    "prod": 26,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 de 4.5 L",
-    "position": "Centrale arrière",
+    "moteur": "V12 4,5 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
@@ -12576,10 +12624,11 @@
       "position": "https://en.wikipedia.org/wiki/Ferrari_375_MM",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_375_MM",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_375_MM",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_375_MM",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_375_MM",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_375MM_Berlinetta_-_Flickr_-_exfordy_(1).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_375MM_Berlinetta_-_Flickr_-_exfordy_(1).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_375MM_Berlinetta_-_Flickr_-_exfordy_(1).jpg",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_375_MM"
     },
     "scoreRarete": {
       "langues": 10,
@@ -12632,20 +12681,25 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      330,
+      345
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      280
+    ],
     "acc": [],
     "poids": [
       1030
     ],
-    "prod": null,
+    "prod": 8,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "5.0 L (4954.34 cc) Tipo 113 Lampredi V12",
-    "position": "Centrale arrière",
+    "moteur": "V12 5,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 4 ou 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 375 Plus",
     "wikidata": "Q1407694",
@@ -12660,7 +12714,11 @@
       "trans": "https://en.wikipedia.org/wiki/Ferrari_375_Plus",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1954_Ferrari_375_Plus_IMG_6370_(3800731491).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1954_Ferrari_375_Plus_IMG_6370_(3800731491).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1954_Ferrari_375_Plus_IMG_6370_(3800731491).jpg",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_375_Plus",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_375_Plus",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_375_Plus",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_375_Plus"
     },
     "scoreRarete": {
       "langues": 5,
@@ -12713,16 +12771,20 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      260
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      760
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Lampredi I4",
-    "position": "Centrale arrière",
+    "moteur": "4 cylindres en ligne 3,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
@@ -12733,13 +12795,15 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1126922",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, sv, ko",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_750_Monza/monthly/20251201/20261130",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_Monza",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_750_Monza",
       "position": "https://en.wikipedia.org/wiki/Ferrari_750_Monza",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_750_Monza",
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_Monza",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_750_Monza_Scaglietti_Spyder_-_front_right_(Crown_Casino,_Melbourne,_Australia,_3_March_2007).JPG",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_750_Monza_Scaglietti_Spyder_-_front_right_(Crown_Casino,_Melbourne,_Australia,_3_March_2007).JPG"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_750_Monza_Scaglietti_Spyder_-_front_right_(Crown_Casino,_Melbourne,_Australia,_3_March_2007).JPG",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_750_Monza",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_750_Monza"
     },
     "scoreRarete": {
       "langues": 9,
@@ -12791,18 +12855,23 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      264,
+      289
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      620
+    ],
+    "prod": 6,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V8 2,5 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Lancia D50",
     "wikidata": "Q173634",
@@ -12813,7 +12882,14 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Lancia_D50/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Lancia_Ferrari_Type_D50_1955_noBG.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Lancia_Ferrari_Type_D50_1955_noBG.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Lancia_Ferrari_Type_D50_1955_noBG.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Lancia_D50",
+      "position": "https://en.wikipedia.org/wiki/Lancia_D50",
+      "trans": "https://en.wikipedia.org/wiki/Lancia_D50",
+      "boite": "https://en.wikipedia.org/wiki/Lancia_D50",
+      "puissance": "https://en.wikipedia.org/wiki/Lancia_D50",
+      "poids": "https://en.wikipedia.org/wiki/Lancia_D50",
+      "prod": "https://en.wikipedia.org/wiki/Lancia_D50"
     },
     "scoreRarete": {
       "langues": 13,
@@ -12866,25 +12942,34 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      240,
+      260
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 77,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 3,0 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 250 GT Berlinetta Tour de France",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_Tour_de_France_Circuit_de_Dijon_Prenois_02.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_Tour_de_France_Circuit_de_Dijon_Prenois_02.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_Tour_de_France_Circuit_de_Dijon_Prenois_02.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta"
     },
     "scoreRarete": {
       "score": 27.8,
@@ -12948,8 +13033,8 @@
     "prod": 4,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3490 cc Tipo 130 Jano V12",
-    "position": "Centrale arrière",
+    "moteur": "V12 3,5 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
@@ -13024,7 +13109,8 @@
     "rar": "peu",
     "verifie": false,
     "puissance": [
-      280
+      243,
+      284
     ],
     "couple": [],
     "vmax": [],
@@ -13032,11 +13118,11 @@
     "poids": [
       1100
     ],
-    "prod": null,
+    "prod": 106,
     "prodTxt": "",
-    "prodApprox": false,
-    "moteur": "V12 à 60°, 24s",
-    "position": "Centrale arrière",
+    "prodApprox": true,
+    "moteur": "V12 3,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
@@ -13047,15 +13133,16 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q595955",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, pt, sv",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_250_GT_California_Spyder/monthly/20251201/20261130",
-      "puissance": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_California_Spyder",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_California_Spyder",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_250_GT_California_Spyder",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_250_GT_California_Spyder",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_California_Spyder",
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_California_Spyder",
       "poids": "https://en.wikipedia.org/wiki/Ferrari_250_GT_California_Spyder",
       "position": "https://en.wikipedia.org/wiki/Ferrari_250_GT_California_Spyder",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_SWB_in_SF.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_SWB_in_SF.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_SWB_in_SF.jpg",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_250_GT_California_Spyder"
     },
     "scoreRarete": {
       "langues": 5,
@@ -13108,18 +13195,20 @@
     "liste": "ferrari",
     "rar": "leg",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      304
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [
       800
     ],
-    "prod": null,
+    "prod": 33,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3.0 L (2953.21 cc) Tipo 128 Colombo V12",
-    "position": "Centrale arrière",
+    "moteur": "V12 3,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 4 ou 5 rapports",
     "wiki_fr": "",
@@ -13137,7 +13226,9 @@
       "boite": "https://en.wikipedia.org/wiki/Ferrari_250_Testa_Rossa",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1961_Ferrari_250_TR_61_Spyder_Fantuzzi_34_left_2.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1961_Ferrari_250_TR_61_Spyder_Fantuzzi_34_left_2.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1961_Ferrari_250_TR_61_Spyder_Fantuzzi_34_left_2.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_250_Testa_Rossa",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_250_Testa_Rossa"
     },
     "scoreRarete": {
       "langues": 22,
@@ -13190,9 +13281,13 @@
     "liste": "ferrari",
     "rar": "leg",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      400
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      300
+    ],
     "acc": [],
     "poids": [
       880
@@ -13200,8 +13295,8 @@
     "prod": 4,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Tipo 141 Jano V12",
-    "position": "Centrale arrière",
+    "moteur": "V12 4,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
@@ -13220,7 +13315,9 @@
       "boite": "https://en.wikipedia.org/wiki/Ferrari_335_S",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1957_Ferrari_335_Sport_Spider_Scaglietti_no_0674,_Greenwich_2018.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1957_Ferrari_335_Sport_Spider_Scaglietti_no_0674,_Greenwich_2018.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1957_Ferrari_335_Sport_Spider_Scaglietti_no_0674,_Greenwich_2018.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_335_S",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_335_S"
     },
     "scoreRarete": {
       "langues": 8,
@@ -13273,8 +13370,7 @@
     "rar": "rare",
     "verifie": false,
     "puissance": [
-      116,
-      119
+      280
     ],
     "couple": [],
     "vmax": [],
@@ -13285,10 +13381,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V6 2,4 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 246 F1",
     "wikidata": "Q172705",
@@ -13297,11 +13393,15 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q172705",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, ja, ru, pt, sv, cs, hu",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_246_F1/monthly/20251201/20261130",
-      "puissance": "https://de.wikipedia.org/wiki/Ferrari_Dino_246F1",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_246_F1",
       "poids": "https://de.wikipedia.org/wiki/Ferrari_Dino_246F1",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:DSC_0281_(35675719255).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_0281_(35675719255).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_0281_(35675719255).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_246_F1",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_246_F1",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_246_F1",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_246_F1"
     },
     "scoreRarete": {
       "langues": 11,
@@ -13354,25 +13454,34 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      240,
+      280
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 176,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 3,0 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 250 GT SWB",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_SWB_(1962)_(52569609412).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_SWB_(1962)_(52569609412).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_SWB_(1962)_(52569609412).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta"
     },
     "rar_algo": "peu",
     "scoreRarete": {
@@ -13421,25 +13530,33 @@
     "liste": "ferrari",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      240
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 955,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 3,0 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 250 GTE",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Ferrari_250_GTE_2%2B2_Serie_I_-_1963_-_001.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Ferrari_250_GTE_2%2B2_Serie_I_-_1963_-_001.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_auctions_-_20150204_-_Ferrari_250_GTE_2%2B2_Serie_I_-_1963_-_001.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_250_GTE",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_250_GTE",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_250_GTE",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_250_GTE",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_250_GTE",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_250_GTE"
     },
     "rar_algo": "com",
     "scoreRarete": {
@@ -13490,8 +13607,7 @@
     "rar": "ultra",
     "verifie": false,
     "puissance": [
-      134,
-      200
+      190
     ],
     "couple": [],
     "vmax": [
@@ -13504,10 +13620,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V6 1,5 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 156 F1",
     "wikidata": "Q172686",
@@ -13517,11 +13633,15 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, pl, sv, hu",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_156_F1/monthly/20251201/20261130",
       "poids": "https://es.wikipedia.org/wiki/Ferrari_156_F1",
-      "puissance": "https://de.wikipedia.org/wiki/Ferrari_156",
+      "puissance": "https://www.ferrari.com/formula1/156-f1",
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_156",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_156_Sharknose_noBG.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_156_Sharknose_noBG.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_156_Sharknose_noBG.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_156_F1",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_156_F1",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_156_F1",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_156_F1"
     },
     "scoreRarete": {
       "langues": 13,
@@ -13575,14 +13695,12 @@
     "rar": "leg",
     "verifie": false,
     "puissance": [
-      297
+      300
     ],
     "couple": [
-      343
+      294
     ],
-    "vmax": [
-      250
-    ],
+    "vmax": [],
     "acc": [
       5.6
     ],
@@ -13592,8 +13710,8 @@
     "prod": 36,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Moteur V12 3 L",
-    "position": "",
+    "moteur": "V12 3,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
@@ -13607,15 +13725,15 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, ko, cs, tr, ar, fa, uk, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_250_GTO/monthly/20251201/20261130",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_250_GTO",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_250_GTO",
-      "puissance": "https://de.wikipedia.org/wiki/Ferrari_250_GTO",
-      "couple": "https://de.wikipedia.org/wiki/Ferrari_250_GTO",
-      "vmax": "https://de.wikipedia.org/wiki/Ferrari_250_GTO",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
       "acc": "https://de.wikipedia.org/wiki/Ferrari_250_GTO",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:250_GTO.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:250_GTO.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:250_GTO.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_250_GTO"
     },
     "scoreRarete": {
       "langues": 30,
@@ -13668,16 +13786,26 @@
     "liste": "ferrari",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
-    "prod": null,
+    "puissance": [
+      243
+    ],
+    "couple": [
+      242
+    ],
+    "vmax": [
+      240
+    ],
+    "acc": [
+      7.5
+    ],
+    "poids": [
+      1020
+    ],
+    "prod": 351,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 « Colombo » 60°",
-    "position": "",
+    "moteur": "V12 3,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
     "wiki_fr": "",
@@ -13688,12 +13816,19 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3069666",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, tr, ar, fa, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_250_GT_Lusso/monthly/20251201/20261130",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Lusso_1962_MEF.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Lusso_1962_MEF.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Lusso_1962_MEF.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso"
     },
     "scoreRarete": {
       "langues": 7,
@@ -13746,22 +13881,22 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [
-      294
+    "puissance": [
+      320
     ],
+    "couple": [],
     "vmax": [
       290
     ],
     "acc": [],
     "poids": [
-      1000
+      820
     ],
     "prod": 32,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 à 60° « Colombo »",
-    "position": "",
+    "moteur": "V12 3,3 L",
+    "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
@@ -13773,15 +13908,16 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1407624",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, nl",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_250_LM/monthly/20251201/20261130",
-      "couple": "https://fr.wikipedia.org/wiki/Ferrari_250_LM",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_250_LM",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_250_LM",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_250_LM",
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_250_LM",
-      "poids": "https://de.wikipedia.org/wiki/Ferrari_250LM",
+      "poids": "https://www.conceptcarz.com/s11847/view/racing.aspx",
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_250LM",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_Berlinette_275_LM_(1965),_Paris_Motor_Show_2018,_IMG_0331.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Berlinette_275_LM_(1965),_Paris_Motor_Show_2018,_IMG_0331.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Berlinette_275_LM_(1965),_Paris_Motor_Show_2018,_IMG_0331.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_250_LM",
+      "puissance": "https://www.conceptcarz.com/s11847/view/racing.aspx"
     },
     "scoreRarete": {
       "langues": 7,
@@ -13833,25 +13969,36 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      310
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      820
+    ],
+    "prod": 4,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 3,0 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 250 P",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1963_Ferrari_250_P_Simeone_(50144775837).png",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1963_Ferrari_250_P_Simeone_(50144775837).png"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1963_Ferrari_250_P_Simeone_(50144775837).png",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_250_P",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_250_P",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_250_P",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_250_P",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_250_P",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_250_P",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_250_P"
     },
     "rar_algo": "rare",
     "scoreRarete": {
@@ -13900,17 +14047,21 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      210
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      468
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
+    "moteur": "V8 1,5 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
     "boite": "",
     "wiki_fr": "",
     "wiki_en": "Ferrari 158",
@@ -13922,7 +14073,12 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_158/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:John_Surtees_Ferrari_158_at_Goodwood_2014_001.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:John_Surtees_Ferrari_158_at_Goodwood_2014_001.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:John_Surtees_Ferrari_158_at_Goodwood_2014_001.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_158",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_158",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_158",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_158",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_158"
     },
     "scoreRarete": {
       "langues": 13,
@@ -13992,11 +14148,11 @@
     "poids": [
       1098
     ],
-    "prod": null,
+    "prod": 772,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3.3 L Colombo V12 ; • Con dos árboles de levas en cabeza (275 GTB, GTB/C y GTS) ; • Con cu",
-    "position": "Centrale arrière",
+    "moteur": "V12 3,3 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
@@ -14008,7 +14164,7 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, es, ja, ru, pt, nl, pl, sv, ko, tr, ar, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_275/monthly/20251201/20261130",
       "poids": "https://es.wikipedia.org/wiki/Ferrari_275",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_275",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_275",
       "position": "https://en.wikipedia.org/wiki/Ferrari_275",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_275",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_275",
@@ -14018,7 +14174,8 @@
       "acc": "https://de.wikipedia.org/wiki/Ferrari_275",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:DSC_4998_(17960771680).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_4998_(17960771680).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_4998_(17960771680).jpg",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_275"
     },
     "scoreRarete": {
       "langues": 18,
@@ -14071,25 +14228,39 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      450
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      320
+    ],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      792
+    ],
+    "prod": 3,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 4,0 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 330 P4",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:DSC_0324_(34866683583).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_0324_(34866683583).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_0324_(34866683583).jpg",
+      "moteur": "https://www.ultimatecarpage.com/spec/708/Ferrari-330-P4.html",
+      "position": "https://www.ultimatecarpage.com/spec/708/Ferrari-330-P4.html",
+      "trans": "https://www.ultimatecarpage.com/spec/708/Ferrari-330-P4.html",
+      "boite": "https://www.ultimatecarpage.com/spec/708/Ferrari-330-P4.html",
+      "puissance": "https://www.ultimatecarpage.com/spec/708/Ferrari-330-P4.html",
+      "vmax": "https://www.ultimatecarpage.com/spec/708/Ferrari-330-P4.html",
+      "poids": "https://www.ultimatecarpage.com/spec/708/Ferrari-330-P4.html",
+      "prod": "https://www.ultimatecarpage.com/spec/708/Ferrari-330-P4.html"
     },
     "rar_algo": "rare",
     "scoreRarete": {
@@ -14139,9 +14310,15 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      352
+    ],
+    "couple": [
+      431
+    ],
+    "vmax": [
+      280
+    ],
     "acc": [
       5.4
     ],
@@ -14151,8 +14328,8 @@
     "prod": 1284,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4.4 L (4390.35 cc) Tipo 251 Colombo V12",
-    "position": "Centrale arrière",
+    "moteur": "V12 4,4 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
@@ -14172,7 +14349,10 @@
       "acc": "https://es.wikipedia.org/wiki/Ferrari_Daytona",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1971_Ferrari_%22Daytona%22_365_GTB4_Competizione.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1971_Ferrari_%22Daytona%22_365_GTB4_Competizione.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1971_Ferrari_%22Daytona%22_365_GTB4_Competizione.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_Daytona",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_Daytona",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_Daytona"
     },
     "scoreRarete": {
       "langues": 22,
@@ -14225,15 +14405,17 @@
     "liste": "ferrari",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      195
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 3569,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Dino 65° V6",
+    "moteur": "V6 2,4 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -14245,13 +14427,15 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3743115",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, ja, nl",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Dino_206_GT_and_246_GT/monthly/20251201/20261130",
-      "moteur": "https://en.wikipedia.org/wiki/Dino_206_GT_and_246_GT",
+      "moteur": "https://www.ferrari.com/en-EN/auto/dino-246-gt",
       "position": "https://en.wikipedia.org/wiki/Dino_206_GT_and_246_GT",
       "trans": "https://en.wikipedia.org/wiki/Dino_206_GT_and_246_GT",
       "boite": "https://fr.wikipedia.org/wiki/Dino_206_GT",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:DSC_4955_(17960099829).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_4955_(17960099829).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_4955_(17960099829).jpg",
+      "puissance": "https://www.ferrari.com/en-EN/auto/dino-246-gt",
+      "prod": "https://www.ferrari.com/en-EN/auto/dino-246-gt"
     },
     "scoreRarete": {
       "langues": 7,
@@ -14312,10 +14496,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "12 cylindres à plat 3,0 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 312B",
     "wikidata": "Q173490",
@@ -14326,7 +14510,11 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_312B/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1972_French_Grand_Prix_Galli_(5225605605)_(cropped).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1972_French_Grand_Prix_Galli_(5225605605)_(cropped).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1972_French_Grand_Prix_Galli_(5225605605)_(cropped).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_312B",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_312B",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_312B",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_312B"
     },
     "scoreRarete": {
       "langues": 12,
@@ -14380,38 +14568,39 @@
     "rar": "leg",
     "verifie": false,
     "puissance": [
-      549,
-      618
+      560
     ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [
-      930
+      815
     ],
-    "prod": null,
+    "prod": 25,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 5.0",
-    "position": "",
+    "moteur": "V12 5,0 L",
+    "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "Manuelle",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 512",
     "wikidata": "Q1407710",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1407710",
-      "poids": "https://www.wikidata.org/wiki/Q1407710#P2067",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_512",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1407710",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, sv",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_512/monthly/20251201/20261130",
       "puissance": "https://en.wikipedia.org/wiki/Ferrari_512",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_512_S",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_512",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_512_S",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_512_S",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_512",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1970_Ferrari_512S.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1970_Ferrari_512S.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1970_Ferrari_512S.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_512",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_512"
     },
     "scoreRarete": {
       "langues": 8,
@@ -14477,7 +14666,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 de Ferrari 512 S",
+    "moteur": "V12 5,0 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -14489,7 +14678,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1295958",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, pl, fa",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_Modulo/monthly/20251201/20261130",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
       "puissance": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
@@ -14564,10 +14753,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "12 cylindres à plat de 3 litres",
-    "position": "",
+    "moteur": "12 cylindres à plat 3,0 L",
+    "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "Manuelle",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 312 PB",
     "wikidata": "Q750486",
@@ -14578,13 +14767,14 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_312_PB/monthly/20251201/20261130",
       "puissance": "https://en.wikipedia.org/wiki/Ferrari_312_PB",
       "poids": "https://en.wikipedia.org/wiki/Ferrari_312_PB",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_312_PB",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_312_PB",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_312_PB",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_312_PB",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_312_PB",
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_312PB",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari312PB_sn0886_frontale_LMStory07.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari312PB_sn0886_frontale_LMStory07.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari312PB_sn0886_frontale_LMStory07.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_312_PB"
     },
     "scoreRarete": {
       "langues": 6,
@@ -14637,17 +14827,20 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      208,
+      255
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [
       1330
     ],
-    "prod": null,
+    "prod": 2826,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 à 90°",
+    "moteur": "V8 2,9 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -14663,10 +14856,12 @@
       "position": "https://en.wikipedia.org/wiki/Ferrari_GT4",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_GT4",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_GT4",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_308_GT4",
+      "moteur": "https://www.ferrari.com/en-EN/auto/dino-308-gt4",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_Dino_308_GT4_(1978)_Solitude_Revival_2022_1X7A0131.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Dino_308_GT4_(1978)_Solitude_Revival_2022_1X7A0131.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Dino_308_GT4_(1978)_Solitude_Revival_2022_1X7A0131.jpg",
+      "puissance": "https://www.ferrari.com/en-EN/auto/dino-308-gt4",
+      "prod": "https://www.ferrari.com/en-EN/auto/dino-308-gt4"
     },
     "scoreRarete": {
       "score": 38.3,
@@ -14719,15 +14914,25 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      340,
+      344
+    ],
+    "couple": [
+      409,
+      451
+    ],
+    "vmax": [
+      302
+    ],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1235
+    ],
+    "prod": 2323,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Motor plano 12",
+    "moteur": "12 cylindres à plat 4,4 à 4,9 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -14742,10 +14947,15 @@
       "position": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_Berlinetta_Boxer-terabass.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Berlinetta_Boxer-terabass.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Berlinetta_Boxer-terabass.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer"
     },
     "scoreRarete": {
       "langues": 19,
@@ -14798,20 +15008,25 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      214,
+      255
+    ],
     "couple": [],
     "vmax": [],
     "acc": [
       6.5
     ],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1050
+    ],
+    "prod": 12143,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 a 90° Tipo F106 AB de",
+    "moteur": "V8 2,9 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 308 GTB/GTS",
     "wikidata": "Q1407659",
@@ -14823,10 +15038,14 @@
       "position": "https://en.wikipedia.org/wiki/Ferrari_308_GTB%2FGTS",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_308_GTB%2FGTS",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_308_GTB",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_308_GTB",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:550Challenge4297_(51565818336).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:550Challenge4297_(51565818336).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:550Challenge4297_(51565818336).jpg",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS"
     },
     "scoreRarete": {
       "langues": 22,
@@ -14891,10 +15110,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "12 cylindres à plat 3,0 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 312T",
     "wikidata": "Q173480",
@@ -14907,7 +15126,11 @@
       "poids": "https://de.wikipedia.org/wiki/Ferrari_312T",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Niki_Lauda_Ferrari_312T_JPGP_S_75_2.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Niki_Lauda_Ferrari_312T_JPGP_S_75_2.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Niki_Lauda_Ferrari_312T_JPGP_S_75_2.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_312T",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_312T",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_312T",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_312T"
     },
     "scoreRarete": {
       "langues": 16,
@@ -14959,18 +15182,23 @@
     "liste": "ferrari",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      310,
+      340
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      240
+    ],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1807,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
+    "moteur": "V12 4,8 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Automatique 3 rapports ou manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 400",
     "wikidata": "Q16268440",
@@ -14983,7 +15211,12 @@
       "trans": "https://en.wikipedia.org/wiki/Ferrari_400",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_400_GTA_1979_Rallye_Rudolf_Caracciola-20190914-RM-165336.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_400_GTA_1979_Rallye_Rudolf_Caracciola-20190914-RM-165336.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_400_GTA_1979_Rallye_Rudolf_Caracciola-20190914-RM-165336.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_400",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_400",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_400",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_400",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_400"
     },
     "scoreRarete": {
       "langues": 2,
@@ -15059,10 +15292,10 @@
     "prod": 6149,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 a 90° \"Tipo F106B\" FI de",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V8 3,0 à 3,4 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari Mondial",
     "wikidata": "Q268935",
@@ -15072,7 +15305,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q268935",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, pt, nl, pl, sv, tr, ar, fa, uk, hu, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_Mondial/monthly/20251201/20261130",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_Mondial",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_Mondial",
       "puissance": "https://de.wikipedia.org/wiki/Ferrari_Mondial",
       "couple": "https://de.wikipedia.org/wiki/Ferrari_Mondial",
       "poids": "https://de.wikipedia.org/wiki/Ferrari_Mondial",
@@ -15080,7 +15313,10 @@
       "acc": "https://de.wikipedia.org/wiki/Ferrari_Mondial",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1978_Ferrari_Mondial_shipped_to_Cape_Town,_South_Africa_by_Wavecrest_Ltd,_Gravesend,_Kent_-_23_August_2011.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1978_Ferrari_Mondial_shipped_to_Cape_Town,_South_Africa_by_Wavecrest_Ltd,_Gravesend,_Kent_-_23_August_2011.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1978_Ferrari_Mondial_shipped_to_Cape_Town,_South_Africa_by_Wavecrest_Ltd,_Gravesend,_Kent_-_23_August_2011.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_Mondial",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_Mondial",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_Mondial"
     },
     "scoreRarete": {
       "langues": 17,
@@ -15143,9 +15379,9 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4.9 L Tipo F102 B flat 12 engine",
-    "position": "",
-    "trans": "",
+    "moteur": "12 cylindres à plat 4,9 L",
+    "position": "Avant",
+    "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari Pinin",
@@ -15159,7 +15395,9 @@
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_Pinin",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_Pinin_by_Pininfarina_1980_MEF_front.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Pinin_by_Pininfarina_1980_MEF_front.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Pinin_by_Pininfarina_1980_MEF_front.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_Pinin",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_Pinin"
     },
     "scoreRarete": {
       "langues": 7,
@@ -15212,7 +15450,10 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      568,
+      689
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -15220,10 +15461,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V6 1,5 L turbo",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Manuelle 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 126C2",
     "wikidata": "Q173598",
@@ -15234,7 +15475,12 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_126C2/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Grand_Prix_op_Zandvoort_autos_onderweg,_Bestanddeelnr_253-8755_(cropped).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Grand_Prix_op_Zandvoort_autos_onderweg,_Bestanddeelnr_253-8755_(cropped).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Grand_Prix_op_Zandvoort_autos_onderweg,_Bestanddeelnr_253-8755_(cropped).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_126C2",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_126C2",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_126C2",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_126C2",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_126C2"
     },
     "scoreRarete": {
       "langues": 15,
@@ -15285,9 +15531,15 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      400
+    ],
+    "couple": [
+      496
+    ],
+    "vmax": [
+      304
+    ],
     "acc": [
       4.9
     ],
@@ -15297,7 +15549,7 @@
     "prod": 272,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "2855 cc F114 B 000 twin turbo V8",
+    "moteur": "V8 2,9 L biturbo",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -15318,7 +15570,10 @@
       "acc": "https://es.wikipedia.org/wiki/Ferrari_288_GTO",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:DSC_5062_(17962930720).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_5062_(17962930720).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:DSC_5062_(17962930720).jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_288_GTO",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_288_GTO",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_288_GTO"
     },
     "scoreRarete": {
       "langues": 30,
@@ -15371,17 +15626,23 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      390
+    ],
+    "couple": [
+      490
+    ],
+    "vmax": [
+      290
+    ],
     "acc": [
-      4.7
+      5.8
     ],
     "poids": [],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4.9 L Tipo F113 flat-12",
+    "moteur": "12 cylindres à plat 4,9 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -15397,10 +15658,13 @@
       "position": "https://en.wikipedia.org/wiki/Ferrari_Testarossa",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_Testarossa",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_Testarossa",
-      "acc": "https://es.wikipedia.org/wiki/Ferrari_Testarossa",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_Testarossa",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1988_Ferrari_Testarossa_(30567369747).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1988_Ferrari_Testarossa_(30567369747).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1988_Ferrari_Testarossa_(30567369747).jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_Testarossa",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_Testarossa",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_Testarossa"
     },
     "scoreRarete": {
       "langues": 29,
@@ -15456,16 +15720,20 @@
     "puissance": [
       270
     ],
-    "couple": [],
-    "vmax": [],
+    "couple": [
+      304
+    ],
+    "vmax": [
+      267
+    ],
     "acc": [],
     "poids": [
       1273
     ],
-    "prod": null,
+    "prod": 7412,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3.2 L Tipo F105CB V8",
+    "moteur": "V8 3,2 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -15485,7 +15753,10 @@
       "poids": "https://es.wikipedia.org/wiki/Ferrari_328",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1989_Ferrari_328_GTB_(43233380804).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1989_Ferrari_328_GTB_(43233380804).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1989_Ferrari_328_GTB_(43233380804).jpg",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_328",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_328",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_328"
     },
     "scoreRarete": {
       "langues": 19,
@@ -15538,9 +15809,15 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      478
+    ],
+    "couple": [
+      577
+    ],
+    "vmax": [
+      321
+    ],
     "acc": [
       4.1
     ],
@@ -15550,7 +15827,7 @@
     "prod": 1337,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "twin-turbocharged Tipo F120A/F120D 90° V8",
+    "moteur": "V8 2,9 L biturbo",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -15564,14 +15841,17 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q463627",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, cs, tr, ar, fa, uk, hu, fi, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_F40/monthly/20251201/20261130",
-      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F40",
+      "moteur": "Ferrari F40",
       "position": "https://en.wikipedia.org/wiki/Ferrari_F40",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_F40",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_F40",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_F40",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_F40",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_F40",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_F40"
     },
     "scoreRarete": {
       "langues": 38,
@@ -15624,9 +15904,16 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      300,
+      320
+    ],
+    "couple": [
+      324
+    ],
+    "vmax": [
+      267
+    ],
     "acc": [
       5.3,
       6.0
@@ -15635,10 +15922,10 @@
       1370,
       1393
     ],
-    "prod": null,
+    "prod": 8844,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3.4 L Tipo F119 V8",
+    "moteur": "V8 3,4 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -15658,7 +15945,11 @@
       "acc": "https://es.wikipedia.org/wiki/Ferrari_348",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_348_-_Flickr_-_Alexandre_Pr%C3%A9vot_(2).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_348_-_Flickr_-_Alexandre_Pr%C3%A9vot_(2).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_348_-_Flickr_-_Alexandre_Pr%C3%A9vot_(2).jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_348",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_348",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_348",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_348"
     },
     "scoreRarete": {
       "langues": 23,
@@ -15713,9 +16004,15 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      395
+    ],
+    "couple": [
+      354
+    ],
+    "vmax": [
+      290
+    ],
     "acc": [],
     "poids": [
       1250
@@ -15723,7 +16020,7 @@
     "prod": 3,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4.9 L Tipo F113 B Flat-12",
+    "moteur": "12 cylindres à plat 4,9 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -15743,7 +16040,10 @@
       "poids": "https://es.wikipedia.org/wiki/Ferrari_Mythos",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_Mythos_Museo_Dell%27Automobile_Torino_2019_03.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Mythos_Museo_Dell%27Automobile_Torino_2019_03.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Mythos_Museo_Dell%27Automobile_Torino_2019_03.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_Mythos",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_Mythos",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_Mythos"
     },
     "scoreRarete": {
       "langues": 10,
@@ -15806,10 +16106,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 3,5 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Robotisée 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 641",
     "wikidata": "Q172672",
@@ -15821,7 +16121,11 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_641/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_641_(35721371395).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_641_(35721371395).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_641_(35721371395).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_641",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_641",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_641",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_641"
     },
     "scoreRarete": {
       "langues": 14,
@@ -15873,15 +16177,23 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      442
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
-    "prod": null,
+    "vmax": [
+      309
+    ],
+    "acc": [
+      5.2
+    ],
+    "poids": [
+      1690
+    ],
+    "prod": 3289,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "5.5 L F116 B/C V12",
+    "moteur": "V12 5,5 L",
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 6 rapports ou automatique 4 rapports",
@@ -15899,7 +16211,12 @@
       "boite": "https://en.wikipedia.org/wiki/Ferrari_456",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1994_Ferrari_456_GT_(54221987036).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1994_Ferrari_456_GT_(54221987036).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1994_Ferrari_456_GT_(54221987036).jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_456",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_456",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_456",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_456",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_456"
     },
     "scoreRarete": {
       "langues": 22,
@@ -15965,13 +16282,13 @@
     "poids": [
       860
     ],
-    "prod": null,
+    "prod": 40,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Ferrari F130E V12 4L",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 4,0 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Séquentielle 5 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 333 SP",
     "wikidata": "Q2733044",
@@ -15981,13 +16298,17 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, pt, nl, sv, uk",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_333_SP/monthly/20251201/20261130",
       "poids": "https://es.wikipedia.org/wiki/Ferrari_333_SP",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_333_SP",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_333_SP",
       "puissance": "https://de.wikipedia.org/wiki/Ferrari_333SP",
       "couple": "https://de.wikipedia.org/wiki/Ferrari_333SP",
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_333SP",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1994_333_SP_at_Casa_Ferrari_2022_(bearb_Sp_2).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1994_333_SP_at_Casa_Ferrari_2022_(bearb_Sp_2).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1994_333_SP_at_Casa_Ferrari_2022_(bearb_Sp_2).jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_333_SP",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_333_SP",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_333_SP",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_333_SP"
     },
     "scoreRarete": {
       "langues": 11,
@@ -16040,7 +16361,9 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      380
+    ],
     "couple": [],
     "vmax": [],
     "acc": [
@@ -16049,13 +16372,13 @@
     "poids": [
       1350
     ],
-    "prod": null,
+    "prod": 11273,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3.5-litre 5V F129 B/C V8",
+    "moteur": "V8 3,5 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Manuelle 6 rapports ou robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari F355",
     "wikidata": "Q1146729",
@@ -16071,7 +16394,10 @@
       "acc": "https://es.wikipedia.org/wiki/Ferrari_F355",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1998_Ferrari_355_GTS_F1_in_Giallo_Fly,_front_left.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1998_Ferrari_355_GTS_F1_in_Giallo_Fly,_front_left.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1998_Ferrari_355_GTS_F1_in_Giallo_Fly,_front_left.jpg",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_F355",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_F355",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_F355"
     },
     "scoreRarete": {
       "langues": 30,
@@ -16130,17 +16456,19 @@
     "couple": [
       471
     ],
-    "vmax": [],
+    "vmax": [
+      325
+    ],
     "acc": [
       3.9
     ],
     "poids": [
       1230
     ],
-    "prod": 377,
+    "prod": 349,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 DOHC 4,7 L ; 60 soupapes",
+    "moteur": "V12 4,7 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 6 rapports",
@@ -16151,11 +16479,11 @@
       "wikidata": "https://www.wikidata.org/wiki/Q748461",
       "puissance": "https://www.wikidata.org/wiki/Q748461#P2109",
       "poids": "https://www.wikidata.org/wiki/Q748461#P2067",
-      "prod": "https://www.wikidata.org/wiki/Q748461#P1092",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_F50",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q748461",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, cs, tr, ar, fa, uk, hu, fi, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_F50/monthly/20251201/20261130",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_F50",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F50",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_F50",
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_F50",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_F50",
@@ -16163,7 +16491,8 @@
       "couple": "https://de.wikipedia.org/wiki/Ferrari_F50",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1996_Ferrari_F50_2.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1996_Ferrari_F50_2.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1996_Ferrari_F50_2.jpg",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_F50"
     },
     "scoreRarete": {
       "langues": 32,
@@ -16215,17 +16544,25 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
+    "puissance": [
+      485
+    ],
+    "couple": [
+      568
+    ],
+    "vmax": [
+      320
+    ],
+    "acc": [
+      4.4
+    ],
     "poids": [
       1690
     ],
-    "prod": null,
+    "prod": 3083,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "5.5 L F133 A/C V12",
+    "moteur": "V12 5,5 L",
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 6 rapports",
@@ -16244,7 +16581,12 @@
       "boite": "https://en.wikipedia.org/wiki/Ferrari_550",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1998_Ferrari_550_Maranello.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1998_Ferrari_550_Maranello.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1998_Ferrari_550_Maranello.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_550",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_550",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_550",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_550",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_550"
     },
     "scoreRarete": {
       "langues": 22,
@@ -16296,32 +16638,33 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      400
+    ],
     "couple": [],
     "vmax": [
-      304
+      295
     ],
     "acc": [
       4.1,
       4.6
     ],
     "poids": [
-      1255,
-      1425
+      1493
     ],
-    "prod": null,
+    "prod": 8800,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Tipo F131 V8",
+    "moteur": "V8 3,6 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "Manuelle 6 rapports",
+    "boite": "Manuelle 6 rapports ou robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 360",
     "wikidata": "Q117235",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q117235",
-      "vmax": "https://www.wikidata.org/wiki/Q117235#P2052",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_360",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q117235",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, cs, tr, ar, fa, uk, fi, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_360/monthly/20251201/20261130",
@@ -16330,10 +16673,12 @@
       "trans": "https://en.wikipedia.org/wiki/Ferrari_360",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_360",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_360",
-      "poids": "https://de.wikipedia.org/wiki/Ferrari_360",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_360",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2011_PVGP_Ferrari.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2011_PVGP_Ferrari.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2011_PVGP_Ferrari.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_360"
     },
     "scoreRarete": {
       "langues": 34,
@@ -16393,7 +16738,9 @@
     "couple": [
       589
     ],
-    "vmax": [],
+    "vmax": [
+      325
+    ],
     "acc": [
       4.2
     ],
@@ -16401,13 +16748,13 @@
       1853,
       1905
     ],
-    "prod": null,
+    "prod": 2056,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "5.7 L F133 E/G V12",
+    "moteur": "V12 5,7 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "Manuelle 6 rapports",
+    "boite": "Manuelle 6 rapports ou robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 575M Maranello",
     "wikidata": "Q1249123",
@@ -16426,7 +16773,9 @@
       "couple": "https://de.wikipedia.org/wiki/Ferrari_575",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1998_Ferrari_575M.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1998_Ferrari_575M.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1998_Ferrari_575M.jpg",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_575M_Maranello",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_575M_Maranello"
     },
     "scoreRarete": {
       "langues": 19,
@@ -16479,9 +16828,15 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      660
+    ],
+    "couple": [
+      657
+    ],
+    "vmax": [
+      355
+    ],
     "acc": [
       3.1
     ],
@@ -16491,10 +16846,10 @@
     "prod": 498,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "6.0 L Tipo F140 B V12",
+    "moteur": "V12 6,0 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "Manuelle 6 rapports",
+    "boite": "Robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Enzo Ferrari (automobile)",
     "wikidata": "Q269880",
@@ -16512,7 +16867,10 @@
       "acc": "https://es.wikipedia.org/wiki/Ferrari_Enzo",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Enzo_Ferrari_(automobile)",
+      "couple": "https://en.wikipedia.org/wiki/Enzo_Ferrari_(automobile)",
+      "vmax": "https://en.wikipedia.org/wiki/Enzo_Ferrari_(automobile)"
     },
     "scoreRarete": {
       "langues": 40,
@@ -16565,7 +16923,9 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      835
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -16575,10 +16935,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V10 3,0 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Séquentielle 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari F2002",
     "wikidata": "Q172163",
@@ -16590,7 +16950,12 @@
       "poids": "https://es.wikipedia.org/wiki/Ferrari_F2002",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_F2002_with_Gerhard_Berger_(2024).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_F2002_with_Gerhard_Berger_(2024).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_F2002_with_Gerhard_Berger_(2024).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F2002",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_F2002",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_F2002",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_F2002",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_F2002"
     },
     "scoreRarete": {
       "langues": 18,
@@ -16643,25 +17008,42 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      425
+    ],
+    "couple": [
+      373
+    ],
     "vmax": [],
-    "acc": [],
-    "poids": [],
-    "prod": null,
+    "acc": [
+      4.1
+    ],
+    "poids": [
+      1180
+    ],
+    "prod": 1288,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V8 3,6 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 360",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_360_Challenge_(18964877690).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_360"
     },
     "rar_algo": "peu",
     "scoreRarete": {
@@ -16718,7 +17100,7 @@
       588
     ],
     "vmax": [
-      315
+      320
     ],
     "acc": [
       4.0
@@ -16726,19 +17108,19 @@
     "poids": [
       1875
     ],
-    "prod": null,
+    "prod": 3025,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "5.7 L F133 F/H V12",
-    "position": "Centrale arrière",
+    "moteur": "V12 5,7 L",
+    "position": "Avant",
     "trans": "Propulsion",
-    "boite": "Manuelle 6 rapports ou séquentielle 6 rapports",
+    "boite": "Manuelle 6 rapports ou robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 612 Scaglietti",
     "wikidata": "Q951004",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q951004",
-      "vmax": "https://www.wikidata.org/wiki/Q951004#P2052",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_612_Scaglietti",
       "poids": "https://www.wikidata.org/wiki/Q951004#P2067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q951004",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, ko, cs, tr, ar, fa, uk, fi, no",
@@ -16746,13 +17128,14 @@
       "moteur": "https://en.wikipedia.org/wiki/Ferrari_612_Scaglietti",
       "position": "https://en.wikipedia.org/wiki/Ferrari_612_Scaglietti",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_612_Scaglietti",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_612_Scaglietti",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_612_Scaglietti",
       "puissance": "https://de.wikipedia.org/wiki/Ferrari_612_Scaglietti",
       "couple": "https://de.wikipedia.org/wiki/Ferrari_612_Scaglietti",
       "acc": "https://de.wikipedia.org/wiki/Ferrari_612_Scaglietti",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2006_Ferrari_612_Scaglietti.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2006_Ferrari_612_Scaglietti.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2006_Ferrari_612_Scaglietti.jpg",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_612_Scaglietti"
     },
     "scoreRarete": {
       "langues": 24,
@@ -16805,18 +17188,22 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      877
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      605
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V10 3,0 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Séquentielle 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari F2004",
     "wikidata": "Q172060",
@@ -16827,7 +17214,13 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_F2004/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher_Ferrari_2004.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher_Ferrari_2004.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher_Ferrari_2004.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F2004",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_F2004",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_F2004",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_F2004",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_F2004",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_F2004"
     },
     "scoreRarete": {
       "langues": 22,
@@ -16880,9 +17273,15 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      490
+    ],
+    "couple": [
+      465
+    ],
+    "vmax": [
+      315
+    ],
     "acc": [
       3.6,
       4.1
@@ -16890,13 +17289,13 @@
     "poids": [
       1450
     ],
-    "prod": null,
+    "prod": 16750,
     "prodTxt": "",
-    "prodApprox": false,
-    "moteur": "4.3 L Ferrari F136 E V8",
+    "prodApprox": true,
+    "moteur": "V8 4,3 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "Manuelle ou automatique 6 rapports",
+    "boite": "Manuelle 6 rapports ou robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari F430",
     "wikidata": "Q239793",
@@ -16909,11 +17308,15 @@
       "moteur": "https://en.wikipedia.org/wiki/Ferrari_F430",
       "position": "https://en.wikipedia.org/wiki/Ferrari_F430",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_F430",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_F430",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_F430",
       "acc": "https://de.wikipedia.org/wiki/Ferrari_F430",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Ferrari_F430_coupe.JPG",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Ferrari_F430_coupe.JPG"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Ferrari_F430_coupe.JPG",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_F430"
     },
     "scoreRarete": {
       "langues": 38,
@@ -16965,25 +17368,39 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      800
+    ],
+    "couple": [
+      686
+    ],
     "vmax": [],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1155
+    ],
+    "prod": 30,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 6,3 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari FXX",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_FXX.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_FXX.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_FXX.jpg",
+      "moteur": "https://www.ferrari.com/en-BG/history/moments/2006/exclusive-xx-programme",
+      "position": "https://www.ferrari.com/en-BG/history/moments/2006/exclusive-xx-programme",
+      "trans": "https://www.ferrari.com/en-BG/history/moments/2006/exclusive-xx-programme",
+      "boite": "https://www.ferrari.com/en-BG/history/moments/2006/exclusive-xx-programme",
+      "puissance": "https://www.ferrari.com/en-BG/history/moments/2006/exclusive-xx-programme",
+      "couple": "https://www.ferrari.com/en-BG/history/moments/2006/exclusive-xx-programme",
+      "poids": "https://www.ferrari.com/en-BG/history/moments/2006/exclusive-xx-programme",
+      "prod": "https://www.ferrari.com/en-BG/history/moments/2006/exclusive-xx-programme"
     },
     "rar_algo": "rare",
     "scoreRarete": {
@@ -17031,22 +17448,28 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      620
+    ],
+    "couple": [
+      608
+    ],
     "vmax": [
       330
     ],
-    "acc": [],
+    "acc": [
+      3.7
+    ],
     "poids": [
       1688
     ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "5999 cc F140 C/CE V12",
-    "position": "Centrale arrière",
+    "moteur": "V12 6,0 L",
+    "position": "Avant",
     "trans": "Propulsion",
-    "boite": "Manuelle 6 rapports",
+    "boite": "Manuelle 6 rapports ou robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 599",
     "wikidata": "Q385268",
@@ -17063,7 +17486,10 @@
       "boite": "https://en.wikipedia.org/wiki/Ferrari_599",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari599_A6_1.JPG",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari599_A6_1.JPG"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari599_A6_1.JPG",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_599"
     },
     "scoreRarete": {
       "langues": 33,
@@ -17114,24 +17540,28 @@
     "energie": "Essence",
     "sil": "sport",
     "liste": "ferrari",
-    "rar": "peu",
+    "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      661
+    ],
     "couple": [],
     "vmax": [
       362
     ],
-    "acc": [],
+    "acc": [
+      3.0
+    ],
     "poids": [
       1200
     ],
-    "prod": null,
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 à 65°",
-    "position": "",
+    "moteur": "V12 6,0 L",
+    "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "Séquentielle 6 rapports",
+    "boite": "Robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari P4/5 by Pininfarina",
     "wikidata": "Q1000739",
@@ -17141,22 +17571,26 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1000739",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ru, pt, nl, pl, fa, uk, hu",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_P4%2F5_by_Pininfarina/monthly/20251201/20261130",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_P4%2F5_by_Pininfarina",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_P4/5_by_Pininfarina",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_P4%2F5_by_Pininfarina",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_P4%2F5_by_Pininfarina",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_P4/5_by_Pininfarina",
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_P4%2F5",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_P4_%E2%88%95_5_by_Pininfarina,_front_right.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_P4_%E2%88%95_5_by_Pininfarina,_front_right.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_P4_%E2%88%95_5_by_Pininfarina,_front_right.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_P4/5_by_Pininfarina",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_P4/5_by_Pininfarina",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_P4/5_by_Pininfarina",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_P4/5_by_Pininfarina"
     },
     "scoreRarete": {
       "langues": 15,
       "vuesAn": 62488,
       "vues12m": 28284,
-      "score": 33.8,
+      "score": 45.1,
       "detail": "production estimée (type), article propre"
     },
-    "rar_algo": "peu",
+    "rar_algo": "rare",
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
       "auteur": "Ferrari",
@@ -17200,25 +17634,38 @@
     "liste": "ferrari",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      510
+    ],
+    "couple": [
+      471
+    ],
+    "vmax": [
+      319
+    ],
     "acc": [],
     "poids": [],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V8 4,3 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari F430",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_430_Scuderia_Nahr.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_430_Scuderia_Nahr.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_430_Scuderia_Nahr.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_F430"
     },
     "rar_algo": "com",
     "scoreRarete": {
@@ -17266,7 +17713,9 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      811
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -17274,10 +17723,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V8 2,4 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Séquentielle 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari F2007",
     "wikidata": "Q173364",
@@ -17288,7 +17737,12 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_F2007/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2007_Ferrari_F2007_-_chassis_no._259_(cropped).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2007_Ferrari_F2007_-_chassis_no._259_(cropped).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2007_Ferrari_F2007_-_chassis_no._259_(cropped).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F2007",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_F2007",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_F2007",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_F2007",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_F2007"
     },
     "scoreRarete": {
       "langues": 21,
@@ -17340,22 +17794,29 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      460,
+      560
+    ],
+    "couple": [
+      485,
+      755
+    ],
     "vmax": [
       310
     ],
     "acc": [
-      3.6
+      3.6,
+      4.0
     ],
     "poids": [],
-    "prod": null,
+    "prod": 17349,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 a 90° F136 de",
-    "position": "Centrale arrière",
+    "moteur": "V8 4,3 L ou 3,9 L biturbo",
+    "position": "Avant",
     "trans": "Propulsion",
-    "boite": "",
+    "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari California",
     "wikidata": "Q744792",
@@ -17367,11 +17828,15 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_California/monthly/20251201/20261130",
       "position": "https://en.wikipedia.org/wiki/Ferrari_California",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_California",
-      "acc": "https://es.wikipedia.org/wiki/Ferrari_California",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_California",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_California",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_California_(17271655712).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_California_(17271655712).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_California_(17271655712).jpg",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_California"
     },
     "scoreRarete": {
       "langues": 35,
@@ -17424,8 +17889,12 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      570
+    ],
+    "couple": [
+      540
+    ],
     "vmax": [
       325
     ],
@@ -17438,7 +17907,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4.5 L Ferrari F136 F V8",
+    "moteur": "V8 4,5 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Double embrayage 7 rapports",
@@ -17459,7 +17928,9 @@
       "acc": "https://es.wikipedia.org/wiki/Ferrari_458_Italia",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2009_Ferrari_458_Italia_Museo_Nazionale_dell%27Automobile_Torino_01.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2009_Ferrari_458_Italia_Museo_Nazionale_dell%27Automobile_Torino_01.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2009_Ferrari_458_Italia_Museo_Nazionale_dell%27Automobile_Torino_01.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_458"
     },
     "scoreRarete": {
       "langues": 38,
@@ -17512,25 +17983,38 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      730
+    ],
+    "couple": [
+      686
+    ],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1345
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 6,0 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 599XX",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_Auctions_-_5_f%C3%A9vrier_2014_-_Ferrari_599XX_-_2010_-_008.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_Auctions_-_5_f%C3%A9vrier_2014_-_Ferrari_599XX_-_2010_-_008.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Paris_-_RM_Auctions_-_5_f%C3%A9vrier_2014_-_Ferrari_599XX_-_2010_-_008.jpg",
+      "moteur": "https://www.ferrari.com/corse-clienti/599xx",
+      "position": "https://www.ferrari.com/corse-clienti/599xx",
+      "trans": "https://www.ferrari.com/corse-clienti/599xx",
+      "boite": "https://www.ferrari.com/corse-clienti/599xx",
+      "puissance": "https://www.ferrari.com/corse-clienti/599xx",
+      "couple": "https://www.ferrari.com/corse-clienti/599xx",
+      "poids": "https://www.ferrari.com/corse-clienti/599xx"
     },
     "rar_algo": "rare",
     "scoreRarete": {
@@ -17578,25 +18062,45 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
-    "prod": null,
+    "puissance": [
+      670
+    ],
+    "couple": [
+      620
+    ],
+    "vmax": [
+      335
+    ],
+    "acc": [
+      3.35
+    ],
+    "poids": [
+      1605
+    ],
+    "prod": 599,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 6,0 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Robotisée 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 599",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2010_Ferrari_599_GTO_Blackhawk_Museum.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2010_Ferrari_599_GTO_Blackhawk_Museum.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2010_Ferrari_599_GTO_Blackhawk_Museum.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_599"
     },
     "rar_algo": "rare",
     "scoreRarete": {
@@ -17655,15 +18159,17 @@
     "vmax": [
       335
     ],
-    "acc": [],
+    "acc": [
+      3.7
+    ],
     "poids": [
       1880
     ],
-    "prod": null,
+    "prod": 2291,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "6262 cc F140 EB V12",
-    "position": "Centrale arrière",
+    "moteur": "V12 6,3 L",
+    "position": "Avant",
     "trans": "Intégrale",
     "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
@@ -17684,7 +18190,9 @@
       "couple": "https://de.wikipedia.org/wiki/Ferrari_FF",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Ferrari_FF_side_view_supercar.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Ferrari_FF_side_view_supercar.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Ferrari_FF_side_view_supercar.jpg",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_FF",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_FF"
     },
     "scoreRarete": {
       "langues": 30,
@@ -17757,8 +18265,8 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 a 65° F140 FC de",
-    "position": "Centrale arrière",
+    "moteur": "V12 6,3 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
@@ -17772,7 +18280,7 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, cs, tr, ar, fa, uk, hu, fi, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_F12berlinetta/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_F12berlinetta",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_F12berlinetta",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F12berlinetta",
       "position": "https://en.wikipedia.org/wiki/Ferrari_F12berlinetta",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_F12berlinetta",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_F12berlinetta",
@@ -17833,25 +18341,38 @@
     "liste": "ferrari",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      605
+    ],
+    "couple": [
+      540
+    ],
     "vmax": [],
-    "acc": [],
+    "acc": [
+      3.0
+    ],
     "poids": [],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V8 4,5 L",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 458",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2014_Ferrari_458_Speciale_3.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2014_Ferrari_458_Speciale_3.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2014_Ferrari_458_Speciale_3.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_458"
     },
     "rar_algo": "com",
     "scoreRarete": {
@@ -17901,9 +18422,15 @@
     "liste": "ferrari",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      963
+    ],
+    "couple": [
+      900
+    ],
+    "vmax": [
+      350
+    ],
     "acc": [
       2.4
     ],
@@ -17913,7 +18440,7 @@
     "prod": 499,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "6.3 L F140 FE V12",
+    "moteur": "V12 6,3 L et 1 moteur électrique",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Double embrayage 7 rapports",
@@ -17934,7 +18461,10 @@
       "acc": "https://es.wikipedia.org/wiki/Ferrari_LaFerrari",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2015_Ferrari_LaFerrari_Petersen_Automotive_Museum.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2015_Ferrari_LaFerrari_Petersen_Automotive_Museum.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2015_Ferrari_LaFerrari_Petersen_Automotive_Museum.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/LaFerrari",
+      "couple": "https://en.wikipedia.org/wiki/LaFerrari",
+      "vmax": "https://en.wikipedia.org/wiki/LaFerrari"
     },
     "scoreRarete": {
       "langues": 37,
@@ -17986,22 +18516,28 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      605
+    ],
+    "couple": [
+      540
+    ],
     "vmax": [
       320
     ],
-    "acc": [],
+    "acc": [
+      3.0
+    ],
     "poids": [
       1280
     ],
     "prod": 6,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Moteur Ferrari-Maserati F136 V8 de Ferrari 458 spider Speciale A",
+    "moteur": "V8 4,5 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
-    "boite": "Séquentielle",
+    "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari Sergio",
     "wikidata": "Q7195904",
@@ -18012,17 +18548,20 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q7195904",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, nl, pl, ko",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Pininfarina_Sergio/monthly/20251201/20261130",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_Pininfarina_Sergio_Concept",
+      "moteur": "https://www.topgear.com/car-news/supercar/meet-first-production-ferrari-sergio",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_Pininfarina_Sergio_Concept",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_Pininfarina_Sergio_Concept",
+      "boite": "https://www.topgear.com/car-news/supercar/meet-first-production-ferrari-sergio",
       "prod": "https://en.wikipedia.org/wiki/Pininfarina_Sergio",
       "position": "https://en.wikipedia.org/wiki/Pininfarina_Sergio",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Paolo_Pininfarina_-_Ferrari_Pininfarina_Sergio_Concept_(2013).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Paolo_Pininfarina_-_Ferrari_Pininfarina_Sergio_Concept_(2013).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Paolo_Pininfarina_-_Ferrari_Pininfarina_Sergio_Concept_(2013).jpg",
+      "couple": "https://www.topgear.com/car-news/supercar/meet-first-production-ferrari-sergio",
+      "acc": "https://www.topgear.com/car-news/supercar/meet-first-production-ferrari-sergio",
+      "puissance": "https://www.topgear.com/car-news/supercar/meet-first-production-ferrari-sergio"
     },
     "scoreRarete": {
-      "score": 36.5,
+      "score": 49.5,
       "detail": "production connue, article propre",
       "langues": 7,
       "vuesAn": 19947,
@@ -18072,25 +18611,39 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      1050
+    ],
+    "couple": [
+      900
+    ],
     "vmax": [],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1255
+    ],
+    "prod": 40,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 6,3 L et 1 moteur électrique",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari FXX-K",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2015_Ferrari_FXX-K_in_Shanghai.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2015_Ferrari_FXX-K_in_Shanghai.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2015_Ferrari_FXX-K_in_Shanghai.jpg",
+      "moteur": "https://ferrari.com/en-US/auto/fxx-k",
+      "position": "https://ferrari.com/en-US/auto/fxx-k",
+      "trans": "https://ferrari.com/en-US/auto/fxx-k",
+      "boite": "https://ferrari.com/en-US/auto/fxx-k",
+      "puissance": "https://ferrari.com/en-US/auto/fxx-k",
+      "couple": "https://ferrari.com/en-US/auto/fxx-k",
+      "poids": "https://ferrari.com/en-US/auto/fxx-k",
+      "prod": "https://ferrari.com/en-US/auto/fxx-k"
     },
     "rar_algo": "rare",
     "scoreRarete": {
@@ -18139,19 +18692,16 @@
     "rar": "rare",
     "verifie": false,
     "puissance": [
-      670,
-      720
+      670
     ],
     "couple": [
-      760,
-      770
+      760
     ],
     "vmax": [
       330
     ],
     "acc": [
-      2.9,
-      18.9
+      3.0
     ],
     "poids": [
       1475
@@ -18159,7 +18709,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3902 cc F154 CB twin-turbo V8",
+    "moteur": "V8 3,9 L biturbo",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Double embrayage 7 rapports",
@@ -18177,9 +18727,9 @@
       "position": "https://en.wikipedia.org/wiki/Ferrari_488",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_488",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_488",
-      "puissance": "https://de.wikipedia.org/wiki/Ferrari_488",
-      "couple": "https://de.wikipedia.org/wiki/Ferrari_488",
-      "acc": "https://de.wikipedia.org/wiki/Ferrari_488",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_488",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2017_Ferrari_488_2.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2017_Ferrari_488_2.jpg"
@@ -18235,18 +18785,22 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      608
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1245
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V8 4,0 L biturbo",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Séquentielle 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 488 GTE",
     "wikidata": "Q23887504",
@@ -18257,7 +18811,13 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_488_GTE/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2017_6_Hours_of_COTA_No_54.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2017_6_Hours_of_COTA_No_54.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2017_6_Hours_of_COTA_No_54.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_488_GTE",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_488_GTE",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_488_GTE",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_488_GTE",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_488_GTE",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_488_GTE"
     },
     "scoreRarete": {
       "langues": 6,
@@ -18333,9 +18893,9 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3.9 L F154 V8 doble turbo (GTC4Lusso T) 6.3 L F140 V12 (GTC4Lusso)",
-    "position": "Centrale arrière",
-    "trans": "Intégrale",
+    "moteur": "V12 6,3 L ou V8 3,9 L biturbo",
+    "position": "Avant",
+    "trans": "Intégrale ou propulsion",
     "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari GTC4Lusso",
@@ -18349,7 +18909,7 @@
       "trans": "https://en.wikipedia.org/wiki/Ferrari_GTC4Lusso",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_GTC4Lusso",
       "poids": "https://es.wikipedia.org/wiki/Ferrari_GTC4Lusso",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_GTC4Lusso",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_GTC4Lusso",
       "puissance": "https://de.wikipedia.org/wiki/Ferrari_GTC4Lusso",
       "couple": "https://de.wikipedia.org/wiki/Ferrari_GTC4Lusso",
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_GTC4Lusso",
@@ -18410,14 +18970,13 @@
     "rar": "rare",
     "verifie": false,
     "puissance": [
-      799
+      800
     ],
     "couple": [
-      692,
       718
     ],
     "vmax": [
-      350
+      340
     ],
     "acc": [
       2.9
@@ -18428,8 +18987,8 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 a 65° F140 GA de",
-    "position": "Centrale arrière",
+    "moteur": "V12 6,5 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
@@ -18437,18 +18996,18 @@
     "wikidata": "Q28790462",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q28790462",
-      "puissance": "https://www.wikidata.org/wiki/Q28790462#P2109",
-      "vmax": "https://www.wikidata.org/wiki/Q28790462#P2052",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
       "poids": "https://www.wikidata.org/wiki/Q28790462#P2067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q28790462",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, nl, pl, sv, zh, ko, ar, fa, uk, hu, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_812_Superfast/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_812_Superfast",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_812_Superfast",
-      "position": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "moteur": "Ferrari 812 Superfast",
+      "position": "Ferrari 812 Superfast",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
-      "couple": "https://de.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2018_Ferrari_812_Superfast_6.5_Front.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2018_Ferrari_812_Superfast_6.5_Front.jpg"
@@ -18504,13 +19063,18 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      600,
+      620
+    ],
+    "couple": [
+      760
+    ],
     "vmax": [
       320
     ],
     "acc": [
-      3.2
+      3.5
     ],
     "poids": [
       1664
@@ -18518,8 +19082,8 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 a 90° Biturbo F154BD de",
-    "position": "Centrale arrière",
+    "moteur": "V8 3,9 L biturbo",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Double embrayage 7 ou 8 rapports",
     "wiki_fr": "",
@@ -18532,14 +19096,16 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q37806207",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, nl, pl, sv, ko, tr, ar, fa, uk, fi, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_Portofino/monthly/20251201/20261130",
-      "acc": "https://es.wikipedia.org/wiki/Ferrari_Portofino",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_Portofino",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_Portofino",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_Portofino",
       "position": "https://en.wikipedia.org/wiki/Ferrari_Portofino",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_Portofino",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_Portofino",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_Portofino_(2017)_(54719529246).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Portofino_(2017)_(54719529246).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Portofino_(2017)_(54719529246).jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_Portofino",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_Portofino"
     },
     "scoreRarete": {
       "langues": 20,
@@ -18592,25 +19158,44 @@
     "liste": "ferrari",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      720
+    ],
+    "couple": [
+      770
+    ],
+    "vmax": [
+      340
+    ],
+    "acc": [
+      2.85
+    ],
+    "poids": [
+      1500
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V8 3,9 L biturbo",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 488",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_488_Pista_12.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_488_Pista_12.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_488_Pista_12.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "acc": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_488"
     },
     "rar_algo": "com",
     "scoreRarete": {
@@ -18667,7 +19252,7 @@
       719
     ],
     "vmax": [
-      299
+      300
     ],
     "acc": [
       2.9
@@ -18678,24 +19263,24 @@
     "prod": 499,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12, F140, 65°, 48 soupapes",
+    "moteur": "V12 6,5 L",
     "position": "Avant",
     "trans": "Propulsion",
-    "boite": "Robotisée 7 rapports ou double embrayage",
+    "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari Monza SP",
     "wikidata": "Q56669338",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q56669338",
-      "vmax": "https://www.wikidata.org/wiki/Q56669338#P2052",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_Monza_SP",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56669338",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pl, sv, ko, ar, fa, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_Monza_SP/monthly/20251201/20261130",
       "poids": "https://it.wikipedia.org/wiki/Ferrari_Monza_SP",
       "acc": "https://fr.wikipedia.org/wiki/Ferrari_Monza_SP1_et_SP2",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_Monza_SP1_et_SP2",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_Monza_SP",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_Monza_SP1_et_SP2",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_Monza_SP1_et_SP2",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_Monza_SP",
       "prod": "https://en.wikipedia.org/wiki/Ferrari_Monza_SP",
       "position": "https://en.wikipedia.org/wiki/Ferrari_Monza_SP",
       "puissance": "https://de.wikipedia.org/wiki/Ferrari_Monza_SP",
@@ -18755,9 +19340,15 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      720
+    ],
+    "couple": [
+      770
+    ],
+    "vmax": [
+      340
+    ],
     "acc": [
       2.9
     ],
@@ -18767,7 +19358,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 a 90° F154CD Biturbo de",
+    "moteur": "V8 3,9 L biturbo",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Double embrayage 7 rapports",
@@ -18780,14 +19371,17 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, nl, pl, sv, ko, cs, tr, ar, fa, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_F8/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_F8",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_F8",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F8",
       "poids": "https://en.wikipedia.org/wiki/Ferrari_F8",
       "position": "https://en.wikipedia.org/wiki/Ferrari_F8",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_F8",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_F8",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_7BA-F142CE_F8_Spider_(22080709391).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_7BA-F142CE_F8_Spider_(22080709391).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_7BA-F142CE_F8_Spider_(22080709391).jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_F8",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_F8",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_F8"
     },
     "scoreRarete": {
       "langues": 22,
@@ -18840,8 +19434,12 @@
     "liste": "ferrari",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      620
+    ],
+    "couple": [
+      761
+    ],
     "vmax": [
       320
     ],
@@ -18854,8 +19452,8 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3.9 L F154 BH twin-turbo V8",
-    "position": "Centrale arrière",
+    "moteur": "V8 3,9 L biturbo",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Double embrayage 8 rapports",
     "wiki_fr": "",
@@ -18875,7 +19473,9 @@
       "acc": "https://es.wikipedia.org/wiki/Ferrari_Roma",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_Roma_gfos25.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_Roma_gfos25.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_Roma_gfos25.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_Roma",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_Roma"
     },
     "scoreRarete": {
       "langues": 22,
@@ -18928,8 +19528,12 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      1000
+    ],
+    "couple": [
+      800
+    ],
     "vmax": [
       340
     ],
@@ -18942,7 +19546,7 @@
     "prod": 799,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 a 90° Biturbo de ; y 3 eléctricos",
+    "moteur": "V8 4,0 L biturbo et 3 moteurs électriques",
     "position": "Centrale arrière",
     "trans": "Intégrale",
     "boite": "Double embrayage 8 rapports",
@@ -18957,14 +19561,16 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, es, ja, ru, pt, nl, pl, sv, ko, tr, ar, fa, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_SF90_Stradale/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_SF90_Stradale",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_SF90_Stradale",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_SF90_Stradale",
       "prod": "https://en.wikipedia.org/wiki/Ferrari_SF90_Stradale",
       "position": "https://en.wikipedia.org/wiki/Ferrari_SF90_Stradale",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_SF90_Stradale",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_SF90_Stradale",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_SF90_Ispirazioni.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_SF90_Ispirazioni.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_SF90_Ispirazioni.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_SF90_Stradale",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_SF90_Stradale"
     },
     "scoreRarete": {
       "langues": 21,
@@ -19020,8 +19626,12 @@
     "puissance": [
       830
     ],
-    "couple": [],
-    "vmax": [],
+    "couple": [
+      740
+    ],
+    "vmax": [
+      330
+    ],
     "acc": [
       2.9
     ],
@@ -19031,7 +19641,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V6 a 120° biturbo F163 de ; y 2 eléctricos de flujo axial de rotor doble y estator sencill",
+    "moteur": "V6 3,0 L biturbo et 1 moteur électrique",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Double embrayage 8 rapports",
@@ -19046,13 +19656,15 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pl, sv, ko, tr, ar, fa, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_296/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_296_GTB",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_296_GTB",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_296",
       "position": "https://en.wikipedia.org/wiki/Ferrari_296",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_296",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_296",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_8.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_8.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_8.jpg",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_296",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_296"
     },
     "scoreRarete": {
       "langues": 17,
@@ -19105,25 +19717,36 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      830
+    ],
+    "couple": [
+      692
+    ],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1598,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V12 6,5 L",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Double embrayage 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 812 Superfast",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2024_Ferrari_812_Competizione_2.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2024_Ferrari_812_Competizione_2.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2024_Ferrari_812_Competizione_2.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast"
     },
     "rar_algo": "rare",
     "scoreRarete": {
@@ -19179,17 +19802,19 @@
     "couple": [
       697
     ],
-    "vmax": [],
+    "vmax": [
+      340
+    ],
     "acc": [
       2.9
     ],
     "poids": [
       1485
     ],
-    "prod": null,
+    "prod": 599,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 a 65° F140 HC de",
+    "moteur": "V12 6,5 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Double embrayage 7 rapports",
@@ -19203,7 +19828,7 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, pl, sv, zh, ko, ar, fa, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_Daytona_SP3/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_Daytona_SP3",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_Daytona_SP3",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_Daytona_SP3",
       "position": "https://en.wikipedia.org/wiki/Ferrari_Daytona_SP3",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_Daytona_SP3",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_Daytona_SP3",
@@ -19211,7 +19836,9 @@
       "couple": "https://de.wikipedia.org/wiki/Ferrari_Daytona_SP3",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2022-08-21_Monterrey_Ferrari_SP3.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2022-08-21_Monterrey_Ferrari_SP3.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2022-08-21_Monterrey_Ferrari_SP3.jpg",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_Daytona_SP3",
+      "prod": "https://en.wikipedia.org/wiki/Ferrari_Daytona_SP3"
     },
     "scoreRarete": {
       "langues": 15,
@@ -19270,7 +19897,9 @@
     "couple": [
       716
     ],
-    "vmax": [],
+    "vmax": [
+      310
+    ],
     "acc": [
       3.3
     ],
@@ -19280,8 +19909,8 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "Centrale arrière",
+    "moteur": "V12 6,5 L",
+    "position": "Avant",
     "trans": "Intégrale",
     "boite": "Double embrayage 8 rapports",
     "wiki_fr": "",
@@ -19301,7 +19930,9 @@
       "acc": "https://de.wikipedia.org/wiki/Ferrari_Purosangue",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2024_Ferrari_Purosangue_4.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2024_Ferrari_Purosangue_4.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2024_Ferrari_Purosangue_4.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_Purosangue",
+      "vmax": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
     },
     "scoreRarete": {
       "langues": 20,
@@ -19354,25 +19985,38 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      600
+    ],
+    "couple": [
+      710
+    ],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1250
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V6 3,0 L biturbo",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Séquentielle 6 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 296 GT3",
     "wikidata": "",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54094299686).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54094299686).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54094299686).jpg",
+      "moteur": "https://www.ferrari.com/en-EN/competizioni-gt/ferrari-296-gt3-evo",
+      "position": "https://www.ferrari.com/en-EN/competizioni-gt/ferrari-296-gt3-evo",
+      "trans": "https://www.ferrari.com/en-EN/competizioni-gt/ferrari-296-gt3-evo",
+      "boite": "https://www.ferrari.com/en-EN/competizioni-gt/ferrari-296-gt3-evo",
+      "puissance": "https://www.ferrari.com/en-EN/competizioni-gt/ferrari-296-gt3-evo",
+      "couple": "https://www.ferrari.com/en-EN/competizioni-gt/ferrari-296-gt3-evo",
+      "poids": "https://www.ferrari.com/en-EN/competizioni-gt/ferrari-296-gt3-evo"
     },
     "rar_algo": "rare",
     "scoreRarete": {
@@ -19423,7 +20067,6 @@
     "rar": "ultra",
     "verifie": false,
     "puissance": [
-      272,
       680
     ],
     "couple": [],
@@ -19435,10 +20078,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V6 3,0 L biturbo et 1 moteur électrique",
+    "position": "Centrale arrière",
+    "trans": "Intégrale",
+    "boite": "Séquentielle 7 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari 499P",
     "wikidata": "Q114925087",
@@ -19451,7 +20094,11 @@
       "poids": "https://en.wikipedia.org/wiki/Ferrari_499P",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Ferrari_AF_Corse_Ferrari_499P_No.51_(DSC08770).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Ferrari_AF_Corse_Ferrari_499P_No.51_(DSC08770).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Ferrari_AF_Corse_Ferrari_499P_No.51_(DSC08770).jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_499P",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_499P",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_499P",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_499P"
     },
     "scoreRarete": {
       "langues": 14,
@@ -19516,12 +20163,14 @@
     "acc": [
       2.9
     ],
-    "poids": [],
+    "poids": [
+      1560
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 a 65° F140 HD de",
-    "position": "Centrale arrière",
+    "moteur": "V12 6,5 L",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Double embrayage 8 rapports",
     "wiki_fr": "",
@@ -19533,7 +20182,7 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, tr, fa, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_12Cilindri/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_12Cilindri",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_12Cilindri",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_12Cilindri",
       "position": "https://en.wikipedia.org/wiki/Ferrari_12Cilindri",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_12Cilindri",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_12Cilindri",
@@ -19542,7 +20191,8 @@
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_12Cilindri",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_5.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_5.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_5.jpg",
+      "poids": "https://en.wikipedia.org/wiki/Ferrari_12Cilindri"
     },
     "scoreRarete": {
       "langues": 17,
@@ -19595,7 +20245,9 @@
     "liste": "ferrari",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      1200
+    ],
     "couple": [
       850
     ],
@@ -19611,10 +20263,10 @@
     "prod": 799,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V6 a 120° Tipo F163 CF biturbo de ; y 3 eléctricos",
+    "moteur": "V6 3,0 L biturbo et 3 moteurs électriques",
     "position": "Centrale arrière",
     "trans": "Intégrale",
-    "boite": "Manuelle 8 rapports ou double embrayage",
+    "boite": "Double embrayage 8 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari F80",
     "wikidata": "Q130549590",
@@ -19627,14 +20279,15 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, fa, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_F80/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_F80",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_F80",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F80",
       "couple": "https://fr.wikipedia.org/wiki/Ferrari_F80",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_F80",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_F80",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_F80",
       "position": "https://en.wikipedia.org/wiki/Ferrari_F80",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_F80.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_F80.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_F80.jpg",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_F80"
     },
     "scoreRarete": {
       "langues": 20,
@@ -19688,8 +20341,7 @@
     "rar": "ultra",
     "verifie": false,
     "puissance": [
-      220,
-      830
+      1050
     ],
     "couple": [
       842
@@ -19707,7 +20359,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 a 90° F154FC biturbo de y 3 eléctricos",
+    "moteur": "V8 4,0 L biturbo et 3 moteurs électriques",
     "position": "Centrale arrière",
     "trans": "Intégrale",
     "boite": "Double embrayage 8 rapports",
@@ -19720,11 +20372,11 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, nl, pl, sv, ko, fa, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_849_Testarossa/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_849_Testarossa",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_849_Testarossa",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_849_Testarossa",
       "position": "https://en.wikipedia.org/wiki/Ferrari_849_Testarossa",
       "trans": "https://en.wikipedia.org/wiki/Ferrari_849_Testarossa",
       "boite": "https://en.wikipedia.org/wiki/Ferrari_849_Testarossa",
-      "puissance": "https://de.wikipedia.org/wiki/Ferrari_849_Testarossa",
+      "puissance": "https://en.wikipedia.org/wiki/Ferrari_849_Testarossa",
       "couple": "https://de.wikipedia.org/wiki/Ferrari_849_Testarossa",
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_849_Testarossa",
       "poids": "https://de.wikipedia.org/wiki/Ferrari_849_Testarossa",
@@ -19786,7 +20438,9 @@
     "puissance": [
       640
     ],
-    "couple": [],
+    "couple": [
+      761
+    ],
     "vmax": [
       320
     ],
@@ -19797,8 +20451,8 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 a 90° F154BE biturbo de",
-    "position": "",
+    "moteur": "V8 3,9 L biturbo",
+    "position": "Avant",
     "trans": "Propulsion",
     "boite": "Double embrayage 8 rapports",
     "wiki_fr": "",
@@ -19810,14 +20464,16 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, nl, pl, sv, ko, fa, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_Amalfi/monthly/20251201/20261130",
       "acc": "https://es.wikipedia.org/wiki/Ferrari_Amalfi",
-      "moteur": "https://es.wikipedia.org/wiki/Ferrari_Amalfi",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_Amalfi",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_Amalfi",
       "boite": "https://fr.wikipedia.org/wiki/Ferrari_Amalfi",
       "puissance": "https://de.wikipedia.org/wiki/Ferrari_Amalfi",
       "vmax": "https://de.wikipedia.org/wiki/Ferrari_Amalfi",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_Amalfi,_Berkeley_Square_2025-12-23.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Amalfi,_Berkeley_Square_2025-12-23.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_Amalfi,_Berkeley_Square_2025-12-23.jpg",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_Amalfi",
+      "couple": "https://en.wikipedia.org/wiki/Ferrari_Amalfi"
     },
     "scoreRarete": {
       "langues": 14,
@@ -19880,10 +20536,10 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V6 1,6 L turbo hybride",
+    "position": "Centrale arrière",
+    "trans": "Propulsion",
+    "boite": "Séquentielle 8 rapports",
     "wiki_fr": "",
     "wiki_en": "Ferrari SF-25",
     "wikidata": "Q132192418",
@@ -19895,7 +20551,11 @@
       "poids": "https://en.wikipedia.org/wiki/Ferrari_SF-25",
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Charles_Leclerc_-_FP1.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Charles_Leclerc_-_FP1.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Charles_Leclerc_-_FP1.jpg",
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_SF-25",
+      "position": "https://en.wikipedia.org/wiki/Ferrari_SF-25",
+      "trans": "https://en.wikipedia.org/wiki/Ferrari_SF-25",
+      "boite": "https://en.wikipedia.org/wiki/Ferrari_SF-25"
     },
     "scoreRarete": {
       "langues": 15,
