@@ -138,7 +138,7 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .g .dial{position:relative;width:64px;height:54px}
 .g .val{position:absolute;left:0;right:0;top:17px;text-align:center;line-height:1}
 .g .val b{font:700 15px 'Space Grotesk',sans-serif}
-.g .val b.mot{font-size:12px;letter-spacing:.2px}
+.g .val .mot{display:block;margin-top:8px;font:600 9.5px/1.2 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#d7dbe3} /* « en cours », « concept » (Isaac, Claude IA) */
 .g .val b.plage{font-size:11px;letter-spacing:-.3px} /* « 40–150 » : plage de versions (Claude, IA) */
 .g .val small{display:block;font-size:9px;color:#9aa3b2;margin-top:2px}
 .g .lb{font-size:11px;color:#c3c7d2;line-height:1.2;text-align:center}
@@ -394,7 +394,7 @@ body.fige{overflow:hidden}
 .rc{height:32px;min-width:40px;padding:0 8px;font-size:16px}
 .rars::before{font-size:11px;margin-right:4px}
 }
-body.grille-3 .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media (max-width:640px){body.grille-3 .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 body.grille-3 .tile{border-radius:10px;padding:1.5px}
 body.grille-3 .tile-in{padding:6px;gap:4px;border-radius:9px}
 body.grille-3 .tile .badge{font-size:7px;padding:2px 5px;letter-spacing:.08em}
@@ -403,9 +403,21 @@ body.grille-3 .tile .sub{font-size:9.5px}
 body.grille-3 .tlogo{height:16px;max-width:44px}
 body.grille-3 .t-mq{display:none}
 body.grille-3 .t-foot{font-size:8.5px}
+}
 .reglage.apropos p{font-size:13px;color:#a9b0bd;line-height:1.5;margin:0 0 8px}
 /* Nom de marque entier (Peugeot) : plaque allongée, plus lisible sur les cartes (Isaac, Claude IA) */
 .logo.plate.long{width:104px;height:28px;padding:5px 9px;border-radius:6px}
 .tlogo.plate.long{width:64px;height:20px;padding:3px 6px;border-radius:4px}
-body.grille-3 .tlogo.plate.long{width:48px;height:16px;padding:2px 4px}
+@media (max-width:640px){body.grille-3 .tlogo.plate.long{width:48px;height:16px;padding:2px 4px}}
 .pose .dedans{transition:transform .8s cubic-bezier(.45,.05,.25,1)} /* rapprochement fluide (Isaac, Claude IA) */
+/* Réglage 2 / 3 cartes par ligne : interrupteur qui glisse, téléphone seulement (Isaac, Claude IA) */
+@media (min-width:641px){.reglage.tel{display:none}}
+.bascule-l{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:15px;color:#d7dbe3}
+.bascule{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font:700 15px Rajdhani,sans-serif;color:#7d8696}
+.bascule input{position:absolute;opacity:0;width:1px;height:1px}
+.bascule i{position:relative;width:48px;height:26px;border-radius:99px;background:#2a2e38;border:1px solid #3a3f4a;transition:background .2s}
+.bascule i::after{content:"";position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#e8c66a;transition:transform .22s cubic-bezier(.3,.7,.3,1)}
+.bascule input:checked+i{background:#3a3220}
+.bascule input:checked+i::after{transform:translateX(22px)}
+.bascule input:focus-visible+i{outline:2px solid #e8c66a;outline-offset:2px}
+.bascule b:first-of-type{color:#e8c66a}.bascule:has(input:checked) b:first-of-type{color:#7d8696}.bascule:has(input:checked) b:last-of-type{color:#e8c66a}
