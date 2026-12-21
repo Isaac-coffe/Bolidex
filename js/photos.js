@@ -6,7 +6,9 @@ const slug = m => String(m || 'Porsche').normalize('NFD').replace(/[\u0300-\u036
 const toutes = (await (await fetch('./data/cartes.json', {cache: 'no-store'})).json()).map((c, i) => ({...c, num: i + 1}));
 // On trie par liste de marque (Porsche contient aussi Lohner-Porsche, Cisitalia…) : la liste porte le nom de sa marque principale.
 const listeDe = c => c.liste || 'porsche'; // les cartes d'avant le champ « liste » sont toutes dans la liste Porsche
-const nomListe = l => { const n = {}; toutes.filter(c => listeDe(c) === l).forEach(c => { n[c.marque] = (n[c.marque] || 0) + 1; }); return Object.entries(n).sort((a, b) => b[1] - a[1])[0][0]; };
+// Les listes multi-marques portent le nom de leur pays (Isaac, Claude IA).
+const NOMS_LISTE = {france: 'France', italie: 'Italie'};
+const nomListe = l => { if (NOMS_LISTE[l]) return NOMS_LISTE[l]; const n = {}; toutes.filter(c => listeDe(c) === l).forEach(c => { n[c.marque] = (n[c.marque] || 0) + 1; }); return Object.entries(n).sort((a, b) => b[1] - a[1])[0][0]; };
 const MARQUES = [...new Set(toutes.map(listeDe))].map(l => [l, nomListe(l)]).sort((a, b) => a[1].localeCompare(b[1], 'fr'));
 const demandee = (new URLSearchParams(location.search).get('marque') || '').replace(/[^a-z0-9_-]/g, '');
 const marque = MARQUES.some(([s]) => s === demandee) ? demandee : MARQUES[0][0];
