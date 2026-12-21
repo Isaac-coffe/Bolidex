@@ -138,6 +138,7 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .g .dial{position:relative;width:64px;height:54px}
 .g .val{position:absolute;left:0;right:0;top:17px;text-align:center;line-height:1}
 .g .val b{font:700 15px 'Space Grotesk',sans-serif}
+.g .val b.mot{font-size:12px;letter-spacing:.2px}
 .g .val b.plage{font-size:11px;letter-spacing:-.3px} /* « 40–150 » : plage de versions (Claude, IA) */
 .g .val small{display:block;font-size:9px;color:#9aa3b2;margin-top:2px}
 .g .lb{font-size:11px;color:#c3c7d2;line-height:1.2;text-align:center}
@@ -384,3 +385,27 @@ body.fige{overflow:hidden}
 .pack .wordmark path[fill="#fffbe9"]{display:none}
 /* Mention discrète en bas à droite du paquet (Isaac, Claude IA) */
 .pack-mention{position:absolute;right:12px;bottom:28px;z-index:2;text-align:right;white-space:nowrap;font:italic 600 5px/1 Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:rgba(232,198,106,.6);pointer-events:none}
+/* Retours de test d'Isaac (Claude IA) : filtres plus compacts sur téléphone, option 3 cartes par ligne, à propos */
+@media (max-width:640px){
+.bar-in{padding:8px 12px;gap:6px}
+.bar input,.bar select{height:36px;padding:0 10px}
+.bar select{padding-right:28px;flex:1 1 40%;max-width:none;background-position:right 10px center}
+.fav-btn,.dir-btn,.rst{height:36px;font-size:14px;padding:0 12px}
+.rc{height:32px;min-width:40px;padding:0 8px;font-size:16px}
+.rars::before{font-size:11px;margin-right:4px}
+}
+body.grille-3 .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+body.grille-3 .tile{border-radius:10px;padding:1.5px}
+body.grille-3 .tile-in{padding:6px;gap:4px;border-radius:9px}
+body.grille-3 .tile .badge{font-size:7px;padding:2px 5px;letter-spacing:.08em}
+body.grille-3 .tile .nm{font-size:13px}
+body.grille-3 .tile .sub{font-size:9.5px}
+body.grille-3 .tlogo{height:16px;max-width:44px}
+body.grille-3 .t-mq{display:none}
+body.grille-3 .t-foot{font-size:8.5px}
+.reglage.apropos p{font-size:13px;color:#a9b0bd;line-height:1.5;margin:0 0 8px}
+/* Nom de marque entier (Peugeot) : plaque allongée, plus lisible sur les cartes (Isaac, Claude IA) */
+.logo.plate.long{width:104px;height:28px;padding:5px 9px;border-radius:6px}
+.tlogo.plate.long{width:64px;height:20px;padding:3px 6px;border-radius:4px}
+body.grille-3 .tlogo.plate.long{width:48px;height:16px;padding:2px 4px}
+.pose .dedans{transition:transform .8s cubic-bezier(.45,.05,.25,1)} /* rapprochement fluide (Isaac, Claude IA) */
