@@ -111,7 +111,7 @@ const STATS = [
  {k:'puissance', lb:'Puissance', u:'ch', best:'max', pct:v => v / 1000},
  {k:'couple', lb:'Couple', u:'Nm', best:'max', pct:v => v / 1400},
  {k:'vmax', lb:'Vmax', u:'km/h', best:'max', pct:v => v / 400},
- {k:'acc', lb:'0-100', u:'s', best:'min', pct:v => (15 - v) / 13},
+ {k:'acc', lb:'0-100', u:'s', best:'min', pct:v => Math.log(15 / v) / Math.log(10)}, // échelle logarithmique : 1,5 s pleine, 15 s vide ; 1,5 s et 2,5 s bien distinctes, les voitures lentes restent basses (Isaac, Claude IA)
  {k:'poids', lb:'Poids', u:'kg', best:'min', pct:v => (2500 - v) / 2000}
 ];
 const bestOf = (c, s) => (c[s.k] || []).length ? (s.best === 'max' ? Math.max(...c[s.k]) : Math.min(...c[s.k])) : null;
@@ -135,7 +135,8 @@ ${val === null ? '' : `<circle cx="32" cy="32" r="26" fill="none" stroke="${stro
 }
 // « en production », « concept »… écrits comme les autres compteurs : un mot en gros, la suite en petit
 // à la place de l'unité, toujours sur deux lignes au même endroit. (Isaac, Claude IA)
-const prodVal = t => { const [a, ...b] = (t || '').split(' '); return `<b class="mot">${esc(a)}</b><small>${esc(b.join(' '))}</small>`; };
+const PROD_MOTS = {'en production': 'en cours'}; // « Production : en cours » (le mot Production est déjà sous la jauge)
+const prodVal = t => `<span class="mot">${esc(PROD_MOTS[t] || t || '')}</span>`;
 function dials(c) {
   const r = RAR[c.rar];
   const out = STATS.map(s => {
@@ -447,7 +448,7 @@ if (!ADMIN) {
   document.body.insertAdjacentHTML('beforeend', `
 <section class="page" id="p-paquets" hidden><div class="pile" id="pile"></div><p class="minuteur" id="minuteur"></p></section>
 <section class="page" id="p-param" hidden><h2 class="pg-t">Paramètres</h2>
-<div class="reglage"><h3>Affichage</h3><label class="verrou"><input type="checkbox" id="grille3"> 3 cartes par ligne dans le Bolidex</label></div>
+<div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
 <div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
 <label class="verrou"><input type="checkbox" id="verrou" checked> Verrouiller la réinitialisation</label>
 <button class="danger" id="reinit" disabled>Réinitialiser</button></div>
