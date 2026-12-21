@@ -6,7 +6,9 @@ const slug = m => String(m || 'Porsche').normalize('NFD').replace(/[\u0300-\u036
 const toutes = (await (await fetch('./data/cartes.json', {cache: 'no-store'})).json()).map((c, i) => ({...c, num: i + 1}));
 // On trie par liste de marque (Porsche contient aussi Lohner-Porsche, Cisitalia…) : la liste porte le nom de sa marque principale.
 const listeDe = c => c.liste || 'porsche'; // les cartes d'avant le champ « liste » sont toutes dans la liste Porsche
-const nomListe = l => { const n = {}; toutes.filter(c => listeDe(c) === l).forEach(c => { n[c.marque] = (n[c.marque] || 0) + 1; }); return Object.entries(n).sort((a, b) => b[1] - a[1])[0][0]; };
+// Les listes multi-marques portent le nom de leur pays (Isaac, Claude IA).
+const NOMS_LISTE = {france: 'France', italie: 'Italie'};
+const nomListe = l => { if (NOMS_LISTE[l]) return NOMS_LISTE[l]; const n = {}; toutes.filter(c => listeDe(c) === l).forEach(c => { n[c.marque] = (n[c.marque] || 0) + 1; }); return Object.entries(n).sort((a, b) => b[1] - a[1])[0][0]; };
 const MARQUES = [...new Set(toutes.map(listeDe))].map(l => [l, nomListe(l)]).sort((a, b) => a[1].localeCompare(b[1], 'fr'));
 const demandee = (new URLSearchParams(location.search).get('marque') || '').replace(/[^a-z0-9_-]/g, '');
 const marque = MARQUES.some(([s]) => s === demandee) ? demandee : MARQUES[0][0];
@@ -28,17 +30,21 @@ try {
 let choix = {}, remarques = {};
 try { choix = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) {}
 try { remarques = JSON.parse(localStorage.getItem(CLE + '-remarques') || '{}'); } catch (e) {}
-// « Vues » cochées dans la page Vérification (même navigateur) : pour Isaac, une carte vue = photo validée.
-// Les cartes déjà validées dans le dépôt (photo_validee) comptent aussi. Ajouté par Claude (IA).
+// Case « vue », la même que dans la page Vérification (mêmes cases enregistrées dans le navigateur) :
+// cochée, la carte part avec l'envoi comme validée (publiée dans le jeu, photo figée) ; décochée alors
+// qu'elle était validée, elle sort du jeu. Une photo choisie et la case cochée partent dans le même envoi.
+// Les cartes déjà validées dans le dépôt sont cochées d'office. (Isaac, Claude IA)
 let vus = new Set();
 try { vus = new Set(JSON.parse(localStorage.getItem('bolidex-vus-' + marque) || '[]')); } catch (e) {}
-cartes.forEach(c => { if (c.photo_validee) vus.add(c.id); });
+cartes.forEach(c => { if (c.validee) vus.add(c.id); });
+const sauverVus = () => { try { localStorage.setItem('bolidex-vus-' + marque, JSON.stringify([...vus])); } catch (e) {} };
 let masquerVus = false;
 try { masquerVus = localStorage.getItem('bolidex-masquer-vus') === '1'; } catch (e) {}
 // Vues pas encore enregistrées dans le dépôt : elles partent avec le prochain envoi.
-const aValider = () => cartes.filter(c => vus.has(c.id) && !c.photo_validee && !choix[c.id]).map(c => c.id);
+const aValider = () => cartes.filter(c => vus.has(c.id) && !c.validee).map(c => c.id);
+const aRetirer = () => cartes.filter(c => !vus.has(c.id) && c.validee).map(c => c.id);
 const sauver = () => { try { localStorage.setItem(CLE, JSON.stringify(choix)); localStorage.setItem(CLE + '-remarques', JSON.stringify(remarques)); } catch (e) {} };
-const nbEnvois = () => new Set([...Object.keys(choix), ...Object.keys(remarques), ...aValider()]).size;
+const nbEnvois = () => new Set([...Object.keys(choix), ...Object.keys(remarques), ...aValider(), ...aRetirer()]).size;
 
 // Doublons : même fichier, ou photo presque identique (empreinte visuelle proche).
 const nomFichier = c => decodeURIComponent((c.sources?.image || '').split('File:').pop()).replace(/_/g, ' ');
@@ -106,7 +112,7 @@ function rendre() {
       'Garder cette photo', c.credit_image?.auteur ? `Photo : ${c.credit_image.auteur}` : '') : '';
     const autres = cands.map(k => option(c.id, 'File:' + k.fichier, k.miniature, k.note, k.qualite ? 'Qualité' : '',
       (k.raisons || []).join(' · '), `${k.auteur || 'Auteur inconnu'} · ${k.licence}`, k.boite)).join('');
-    return `<section class="car"><h2>${esc(c.nom)}${vus.has(c.id) ? ' <span class="vu">✓ vue</span>' : ''} <small>N° ${String(c.num).padStart(3, '0')} · ${esc(c.marque || '')} · ${c.debut ?? ''}</small></h2>
+    return `<section class="car"><h2>${esc(c.nom)} <label class="vue-c"><input type="checkbox" data-vu="${esc(c.id)}"${vus.has(c.id) ? ' checked' : ''}> vue</label> <small>N° ${String(c.num).padStart(3, '0')} · ${esc(c.marque || '')} · ${c.debut ?? ''}</small></h2>
 <div class="row">${actuelle}${autres}${option(c.id, 'aucune')}</div>
 ${!cands.length ? '<p class="none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>' : ''}
 <label class="rem"><span>Remarque pour Claude (facultatif)</span><input type="text" data-rem="${esc(c.id)}" value="${esc(remarques[c.id] || '')}" placeholder="ex. mauvaise génération, recadrer plus large…"></label></section>`;
@@ -129,6 +135,8 @@ liste.addEventListener('click', e => {
   sauver(); rendre();
 });
 liste.addEventListener('change', e => {
+  const vu = e.target.closest('input[data-vu]');
+  if (vu) { if (vu.checked) vus.add(vu.dataset.vu); else vus.delete(vu.dataset.vu); sauverVus(); rendre(); return; }
   const champ = e.target.closest('input[data-rem]');
   if (!champ) return;
   const t = champ.value.trim().replace(/\s+/g, ' ').slice(0, 1000);
@@ -152,9 +160,16 @@ document.getElementById('clear').addEventListener('click', () => {
   if (!nbEnvois() || confirm('Effacer tous tes choix et remarques en attente ?')) { choix = {}; remarques = {}; sauver(); rendre(); }
 });
 envoyer.addEventListener('click', () => {
-  const ids = [...new Set([...Object.keys(choix), ...Object.keys(remarques), ...aValider()])];
-  const lignes = ids.map(id => (choix[id] ? `- ${id} : ${choix[id]}` : vus.has(id) && !cartes.find(c => c.id === id)?.photo_validee ? `- ${id} : validee` : `- ${id} : (pas de changement)`)
-    + (remarques[id] ? `\n  remarque : ${remarques[id]}` : ''));
+  const ids = [...new Set([...Object.keys(choix), ...Object.keys(remarques), ...aValider(), ...aRetirer()])];
+  // La photo d'abord, puis la validation : le robot fige alors la nouvelle photo.
+  const lignes = ids.map(id => {
+    const c = cartes.find(x => x.id === id) || {}, l = [];
+    if (choix[id]) l.push(`- ${id} : ${choix[id]}`);
+    if (vus.has(id) && !c.validee) l.push(`- ${id} : validee`);
+    if (!vus.has(id) && c.validee) l.push(`- ${id} : retiree`);
+    if (!l.length) l.push(`- ${id} : (pas de changement)`);
+    return l.join('\n') + (remarques[id] ? `\n  remarque : ${remarques[id]}` : '');
+  });
   const corps = `<!-- bolidex-choix marque=${marque} -->\nChoix faits dans la page de choix des photos.\n\n${lignes.join('\n')}\n`;
   const url = `https://github.com/${DEPOT}/issues/new?title=${encodeURIComponent(`Choix de photos (${marque})`)}&body=${encodeURIComponent(corps)}`;
   window.open(url, '_blank', 'noopener');

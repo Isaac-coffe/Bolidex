@@ -185,6 +185,27 @@ def planchers(cartes):
     return res
 
 
+# Standing (règles d'Isaac, décembre 2026, écrites par Claude IA) : une voiture de sport ou de luxe
+# n'est jamais « commune », même produite en nombre ; « commune » reste pour les voitures qu'on croise
+# tous les jours dans la rue. Ces planchers passent avant le plafond des voitures de série et avant les
+# ajustements de Claude, sauf ajustement marqué « exception » (cas particulier écrit et justifié).
+SPORT = {"Sportive", "Supercar", "Grand tourisme", "Course"}
+LUXE = {"Ferrari", "Lamborghini", "Maserati", "Bugatti", "Pagani", "McLaren", "Aston Martin",
+        "Rolls-Royce", "Bentley", "Koenigsegg", "Facel Vega"}
+
+
+def plancher_standing(c):
+    """Niveau minimal lié au standing de la voiture, avec sa raison (ou None)."""
+    res = None
+    if c.get("cat") in SPORT:
+        res = ("peu", "voiture de sport")
+        if (puissance_max(c) or 0) >= 600:
+            res = ("rare", f"voiture de sport de {puissance_max(c)} ch")
+    if c.get("marque") in LUXE and (c.get("debut") or 0) >= 1950 and c.get("cat") != "Concept":
+        res = ("rare", f"marque de luxe ({c['marque']})")
+    return res
+
+
 def plafond_serie(c):
     """Voiture de route récente (1970 et après) dont on ne connaît pas la production : c'est presque
     toujours une voiture de série produite à des milliers d'exemplaires (les séries limitées annoncent
@@ -212,10 +233,16 @@ def calculer(cartes, ajustements):
         if plafond_serie(c) and ORDRE.index(c["rar_algo"]) > ORDRE.index("peu"):
             c["rar_algo"] = "peu"
             c["scoreRarete"]["detail"] += ", plafond : voiture de série à production inconnue"
+        st = plancher_standing(c)
+        if st and ORDRE.index(st[0]) > ORDRE.index(c["rar_algo"]):
+            c["rar_algo"] = st[0]
+            c["scoreRarete"]["detail"] += f", plancher : {st[1]}"
         if c.get("verifie") is True or c.get("rar_fige") is True:
             continue  # rareté figée : elle ne change plus jamais
         aj = ajustements.get(c["id"])
         c["rar"] = aj["niveau"] if aj and aj.get("niveau") in NOMS else c["rar_algo"]
+        if st and not (aj and aj.get("exception")) and ORDRE.index(st[0]) > ORDRE.index(c["rar"]):
+            c["rar"] = st[0]
     return cartes
 
 
