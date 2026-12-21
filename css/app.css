@@ -447,10 +447,10 @@ body.grille-3 .t-foot{font-size:8.5px}
 header{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t m" "h h";align-items:center;gap:10px 10px;padding:16px 12px 10px}
 .ht{display:contents}
 header h1{grid-area:t}
-header h1 .wordmark{width:min(200px,52vw)}
+header h1 .wordmark{width:min(220px,57vw)}
 .hud{grid-area:h}
-.mq{grid-area:m;align-self:center;height:56px;padding:0 16px 0 14px;gap:9px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
-.mq svg{width:22px;height:22px}
-.mq small{font-size:11px}
-.mq b{font-size:21px}
+.mq{grid-area:m;align-self:center;height:50px;padding:0 14px 0 12px;gap:8px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.mq svg{width:20px;height:20px}
+.mq small{font-size:10px}
+.mq b{font-size:19px}
 }
