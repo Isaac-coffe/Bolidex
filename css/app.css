@@ -441,19 +441,16 @@ body.grille-3 .t-foot{font-size:8.5px}
 .bascule input:checked+i::after{transform:translateX(22px)}
 .bascule input:focus-visible+i{outline:2px solid #e8c66a;outline-offset:2px}
 .bascule b:first-of-type{color:#e8c66a}.bascule:has(input:checked) b:first-of-type{color:#7d8696}.bascule:has(input:checked) b:last-of-type{color:#e8c66a}
-/* En-tête compact sur téléphone (Isaac, Claude IA) : logo et bouton Marques sur la même ligne,
-   les 4 compteurs sur une seule ligne en dessous. */
+/* En-tête sur téléphone (Isaac, Claude IA) : logo et compteurs à gauche (compteurs comme avant),
+   bouton Marques à droite du logo, un peu plus grand. */
 @media (max-width:640px){
-header{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t m" "h h";align-items:center;gap:8px 10px;padding:14px 12px 8px}
+header{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t m" "h h";align-items:center;gap:10px 10px;padding:16px 12px 10px}
 .ht{display:contents}
 header h1{grid-area:t}
-header h1 .wordmark{width:min(180px,48vw)}
-.mq{grid-area:m;height:40px;padding:0 14px 0 12px;gap:8px;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
-.mq svg{width:18px;height:18px}
-.mq small{font-size:9px}
-.mq b{font-size:17px}
-.hud{grid-area:h;flex-wrap:nowrap;gap:5px;font-size:10.5px;letter-spacing:.05em;overflow-x:auto;scrollbar-width:none}
-.hud::-webkit-scrollbar{display:none}
-.hud span{padding:2px 6px;white-space:nowrap;flex:1 1 auto;text-align:center}
-.hud b{font-size:12.5px;margin-right:3px}
+header h1 .wordmark{width:min(200px,52vw)}
+.hud{grid-area:h}
+.mq{grid-area:m;align-self:center;height:56px;padding:0 16px 0 14px;gap:9px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.mq svg{width:22px;height:22px}
+.mq small{font-size:11px}
+.mq b{font-size:21px}
 }
