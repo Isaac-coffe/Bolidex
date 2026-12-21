@@ -2,107 +2,58 @@
 
 | Stat | Cartes remplies |
 | --- | --- |
-| puissance | 608 / 665 |
-| couple | 115 / 665 |
-| vmax | 303 / 665 |
-| acc | 172 / 665 |
-| poids | 274 / 665 |
+| puissance | 618 / 981 |
+| couple | 111 / 981 |
+| vmax | 306 / 981 |
+| acc | 167 / 981 |
+| poids | 351 / 981 |
 
 | Carte | Champs ajoutés |
 | --- | --- |
-| pg-bebe — Bébé | boite (fr) — articles lus : fr (7 ko), it (7 ko) |
-| pg-l76 — L76 | rien de nouveau — articles lus : fr (13 ko), es (8 ko) |
-| pg-201 — 201 | poids (en) — articles lus : fr (18 ko), it (21 ko), en (7 ko), ja (3 ko) |
-| pg-601 — 601 | poids (en) — articles lus : fr (3 ko), es (7 ko), en (7 ko), it (4 ko) |
-| pg-401 — 401 | rien de nouveau — articles lus : fr (2 ko), en (5 ko), es (4 ko), it (3 ko) |
-| pg-402 — 402 | rien de nouveau — articles lus : fr (26 ko), en (29 ko), it (22 ko), es (18 ko) |
-| pg-402darlmat — 402 Darl'mat | boite (fr) — articles lus : fr (26 ko), en (29 ko), it (22 ko), es (18 ko) |
-| pg-302 — 302 | rien de nouveau — articles lus : fr (2 ko), es (7 ko), en (5 ko), it (4 ko) |
-| pg-202 — 202 | acc (es), poids (en) — articles lus : fr (16 ko), es (12 ko), en (10 ko), it (8 ko) |
-| pg-vlv — VLV | rien de nouveau — articles lus : fr (4 ko), it (4 ko), en (3 ko) |
-| pg-203 — 203 | rien de nouveau — articles lus : fr (26 ko), it (31 ko), en (15 ko), ja (6 ko) |
-| pg-403 — 403 | rien de nouveau — articles lus : fr (21 ko), it (21 ko), en (15 ko), es (8 ko) |
-| pg-404 — 404 | poids (fr) — articles lus : fr (62 ko), it (46 ko), en (44 ko), es (12 ko) |
-| pg-204 — 204 | poids (en) — articles lus : fr (11 ko), en (22 ko), it (19 ko), es (6 ko) |
-| pg-504 — 504 | rien de nouveau — articles lus : fr (23 ko), en (47 ko), it (36 ko), es (34 ko) |
-| pg-304 — 304 | rien de nouveau — articles lus : fr (17 ko), en (22 ko), it (18 ko), ja (4 ko) |
-| pg-104 — 104 | acc (es) — articles lus : fr (11 ko), it (37 ko), en (17 ko), es (9 ko) |
-| pg-604 — 604 | poids (en) — articles lus : fr (24 ko), en (37 ko), it (29 ko), es (5 ko) |
-| pg-305 — 305 | rien de nouveau — articles lus : fr (13 ko), it (27 ko), en (14 ko), es (8 ko) |
-| pg-505 — 505 | rien de nouveau — articles lus : fr (22 ko), it (37 ko), en (31 ko), es (11 ko) |
-| pg-205 — 205 | acc (es) — articles lus : fr (64 ko), en (53 ko), it (46 ko), es (23 ko) |
-| pg-205gti — 205 GTI | prod (en) — articles lus : fr (64 ko), en (53 ko), it (46 ko), es (23 ko) |
-| pg-205t16 — 205 Turbo 16 | acc (es) — articles lus : fr (22 ko), es (74 ko), it (33 ko), ja (15 ko) |
-| pg-205rallye — 205 Rallye | prod (en), acc (es) — articles lus : fr (64 ko), en (53 ko), it (46 ko), es (23 ko) |
-| pg-309 — 309 | acc (es) — articles lus : fr (32 ko), en (36 ko), it (29 ko), es (12 ko) |
-| pg-405 — 405 | acc (es), poids (en) — articles lus : fr (38 ko), es (39 ko), it (38 ko), en (26 ko) |
-| pg-405t16 — 405 Turbo 16 Grand Raid | rien de nouveau — articles lus : fr (4 ko), it (9 ko), en (2 ko) |
-| pg-605 — 605 | poids (en), acc (es) — articles lus : fr (14 ko), it (17 ko), en (13 ko), es (9 ko) |
-| pg-106 — 106 | poids (es) — articles lus : fr (17 ko), es (33 ko), it (26 ko), en (21 ko) |
-| pg-905 — 905 | rien de nouveau — articles lus : fr (16 ko), en (18 ko), it (15 ko), ja (13 ko) |
-| pg-306 — 306 | poids (es) — articles lus : fr (67 ko), es (103 ko), en (33 ko), it (30 ko) |
-| pg-306maxi — 306 Maxi | rien de nouveau — articles lus : fr (67 ko), es (103 ko), en (33 ko), it (30 ko) |
-| pg-806 — 806 | rien de nouveau — articles lus : fr (13 ko), it (7 ko) |
-| pg-406 — 406 | acc (es) — articles lus : fr (31 ko), it (32 ko), es (28 ko), en (19 ko) |
-| pg-406coupe — 406 Coupé | rien de nouveau — articles lus : fr (70 ko) |
-| pg-206 — 206 | rien de nouveau — articles lus : fr (65 ko), en (65 ko), it (34 ko), es (19 ko) |
-| pg-206wrc — 206 WRC | poids (en) — articles lus : fr (9 ko), es (85 ko), en (17 ko), it (16 ko) |
-| pg-607 — 607 | acc (es) — articles lus : fr (18 ko), it (19 ko), en (11 ko), es (9 ko) |
-| pg-307 — 307 | rien de nouveau — articles lus : fr (31 ko), es (54 ko), it (25 ko), en (23 ko) |
-| pg-307wrc — 307 WRC | poids (en), couple (de) — articles lus : fr (15 ko), en (17 ko), ja (13 ko), es (8 ko) |
-| pg-807 — 807 | rien de nouveau — articles lus : fr (40 ko), en (26 ko), it (9 ko) |
-| pg-407 — 407 | poids (fr) — articles lus : fr (21 ko), en (22 ko), it (21 ko), es (15 ko) |
-| pg-1007 — 1007 | poids (en) — articles lus : fr (14 ko), en (16 ko), it (10 ko), ja (4 ko) |
-| pg-207 — 207 | poids (it), acc (es) — articles lus : fr (38 ko), it (32 ko), en (19 ko), es (12 ko) |
-| pg-207s2000 — 207 S2000 | poids (en) — articles lus : fr (3 ko), es (13 ko), en (13 ko), it (10 ko) |
-| pg-908hdi — 908 HDi FAP | rien de nouveau — articles lus : fr (20 ko), en (31 ko), it (30 ko), ja (20 ko) |
-| pg-4007 — 4007 | boite (fr) — articles lus : fr (14 ko), en (9 ko), it (6 ko), ja (2 ko) |
-| pg-3081 — 308 I | rien de nouveau — articles lus : fr (34 ko), it (25 ko) |
-| pg-rcz — RCZ | poids (en), acc (es) — articles lus : fr (97 ko), en (22 ko), it (14 ko), es (7 ko) |
-| pg-50081 — 5008 I | rien de nouveau — articles lus : fr (14 ko), it (16 ko) |
-| pg-ion — iOn | prod (fr), moteur (fr), boite (fr), poids (es) — articles lus : fr (11 ko), en (134 ko), ja (55 ko), es (22 ko) |
-| pg-5081 — 508 I | rien de nouveau — articles lus : fr (23 ko), it (19 ko) |
-| pg-908 — 908 (2011) | rien de nouveau — articles lus : fr (22 ko), it (11 ko), ja (10 ko), en (10 ko) |
-| pg-2081 — 208 I | poids (fr) — articles lus : fr (57 ko), en (58 ko), ja (41 ko), es (28 ko) |
-| pg-208t16 — 208 T16 Pikes Peak | rien de nouveau — articles lus : fr (57 ko), en (58 ko), ja (41 ko), es (28 ko) |
-| pg-20081 — 2008 I | rien de nouveau — articles lus : fr (25 ko), it (20 ko) |
-| pg-3082 — 308 II | rien de nouveau — articles lus : fr (58 ko), it (24 ko) |
-| pg-30082 — 3008 II | rien de nouveau — articles lus : fr (63 ko), it (14 ko) |
-| pg-50082 — 5008 II | rien de nouveau — articles lus : fr (29 ko), it (7 ko) |
-| pg-5082 — 508 II | rien de nouveau — articles lus : fr (37 ko), it (14 ko) |
-| pg-508pse — 508 PSE | rien de nouveau — articles lus : fr (37 ko), it (14 ko) |
-| pg-2082 — 208 II | rien de nouveau — articles lus : fr (59 ko), it (14 ko) |
-| pg-20082 — 2008 II | rien de nouveau — articles lus : fr (22 ko), it (14 ko) |
-| pg-9x8 — 9X8 | poids (es) — articles lus : fr (24 ko), es (34 ko), en (33 ko), it (24 ko) |
-| pg-3083 — 308 III | rien de nouveau — articles lus : fr (25 ko), it (15 ko) |
-| pg-30083 — 3008 III | moteur (fr), boite (fr) — articles lus : fr (18 ko), it (4 ko) |
-| pg-50083 — 5008 III | moteur (fr), boite (fr) — articles lus : fr (10 ko), it (3 ko) |
-| pg-d4 — D4 | rien de nouveau — articles lus : fr (7 ko), en (6 ko), it (3 ko) |
-| pg-404pickup — 404 Pick-up | rien de nouveau — articles lus : fr (13 ko) |
-| pg-j7 — J7 | rien de nouveau — articles lus : fr (9 ko), it (4 ko), en (1 ko) |
-| pg-j9 — J9 | boite (fr) — articles lus : fr (4 ko), en (3 ko) |
-| pg-j5 — J5 | rien de nouveau — articles lus : fr (23 ko) |
-| pg-boxer1 — Boxer I | rien de nouveau — articles lus : fr (13 ko) |
-| pg-boxer2 — Boxer II | rien de nouveau — articles lus : fr (36 ko) |
-| pg-expert1 — Expert I | rien de nouveau — articles lus : fr (1 ko), en (54 ko), it (9 ko), ja (7 ko) |
-| pg-expert2 — Expert II | rien de nouveau — articles lus : fr (1 ko), en (54 ko), it (9 ko), ja (7 ko) |
-| pg-partner1 — Partner I | rien de nouveau — articles lus : fr (41 ko) |
-| pg-partner2 — Partner II | rien de nouveau — articles lus : fr (21 ko) |
-| pg-rifter — Partner III et Rifter | rien de nouveau — articles lus : fr (30 ko), en (44 ko), it (21 ko), ja (15 ko) |
-| pg-quasar — Quasar | boite (fr) — articles lus : fr (5 ko), en (7 ko), it (5 ko), ja (4 ko) |
-| pg-oxia — Oxia | rien de nouveau — articles lus : fr (3 ko), ja (4 ko), it (4 ko), es (2 ko) |
-| pg-asphalte — Asphalte | moteur (fr), boite (fr) — articles lus : fr (3 ko) |
-| pg-907 — 907 | acc (es), poids (en) — articles lus : fr (6 ko), es (5 ko), en (4 ko), ja (3 ko) |
-| pg-ex1 — EX1 | moteur (fr), boite (en) — articles lus : fr (3 ko), en (4 ko), ja (3 ko), es (2 ko) |
-| pg-onyx — Onyx | boite (fr), poids (en) — articles lus : fr (6 ko), en (6 ko), es (6 ko), it (2 ko) |
-| pg-quartz — Quartz | moteur (fr), boite (fr) — articles lus : fr (6 ko) |
-| pg-instinct — Instinct | moteur (fr) — articles lus : fr (7 ko) |
-| pg-inception — Inception | moteur (fr) — articles lus : fr (5 ko), en (3 ko) |
-| pg-104zs — 104 ZS | acc (es) — articles lus : fr (11 ko), it (37 ko), en (17 ko), es (9 ko) |
-| pg-309gti — 309 GTI 16 | acc (es) — articles lus : fr (32 ko), en (36 ko), it (29 ko), es (12 ko) |
-| pg-405mi16 — 405 Mi16 | acc (es), poids (en) — articles lus : fr (38 ko), es (39 ko), it (38 ko), en (26 ko) |
-| pg-106rallye — 106 Rallye | prod (en) — articles lus : fr (17 ko), es (33 ko), it (26 ko), en (21 ko) |
-| pg-106gti — 106 GTI | prod (en) — articles lus : fr (17 ko), es (33 ko), it (26 ko), en (21 ko) |
-| pg-206rc — 206 RC | rien de nouveau — articles lus : fr (65 ko), en (65 ko), it (34 ko), es (19 ko) |
-| pg-308gti — 308 GTi | rien de nouveau — articles lus : fr (58 ko), it (24 ko) |
-| pg-rczr — RCZ R | poids (en), prod (en) — articles lus : fr (97 ko), en (22 ko), it (14 ko), es (7 ko) |
+| it-itala — 35/45 HP (Pékin-Paris) | moteur (fr), boite (fr) — articles lus : it (7 ko), fr (14 ko) |
+| it-isotta8 — Tipo 8 | moteur (en), boite (en) — articles lus : it (4 ko), fr (8 ko), en (4 ko) |
+| it-815 — 815 | poids (en), moteur (en) — articles lus : it (6 ko), en (11 ko), fr (5 ko) |
+| it-d46 — D46 | moteur (fr), trans (fr), boite (fr) — articles lus : it (7 ko), en (10 ko), fr (7 ko) |
+| it-cisitalia202 — 202 | moteur (fr), trans (fr), boite (fr) — articles lus : it (18 ko), fr (12 ko) |
+| it-ape — Ape | moteur (fr), trans (fr) — articles lus : it (11 ko), en (13 ko), fr (10 ko), es (4 ko) |
+| it-oscamt4 — MT4 | boite (en) — articles lus : it (12 ko), en (20 ko), fr (0 ko) |
+| it-750zagato — 750 Zagato | rien de nouveau — articles lus : fr (0 ko) |
+| it-208s — 208 S | moteur (es), poids (en), boite (en) — articles lus : it (4 ko), es (3 ko), en (3 ko), fr (0 ko) |
+| it-isetta — Isetta | rien de nouveau — articles lus : it (31 ko), en (35 ko), ja (6 ko), es (4 ko) |
+| it-bianchina — Bianchina | moteur (fr), poids (en), boite (en) — articles lus : it (15 ko), fr (19 ko), en (8 ko), ja (3 ko) |
+| it-abarth1000 — 1000 Bialbero | rien de nouveau — articles lus : fr (0 ko), en (0 ko) |
+| it-950spider — 950 Spider | rien de nouveau — articles lus : it (5 ko), es (32 ko), en (28 ko), fr (0 ko) |
+| it-ir300 — Rivolta IR 300 | poids (en), moteur (en), position (en), trans (en), puissance (de), couple (de), acc (de), vmax (de) — articles lus : it (9 ko), en (9 ko), ja (2 ko), fr (0 ko) |
+| it-ats2500 — 2500 GT | moteur (en), position (en), trans (en), boite (en) — articles lus : it (3 ko), en (5 ko), fr (0 ko) |
+| it-595 — 595 et 695 | moteur (fr), trans (fr), boite (fr) — articles lus : it (5 ko), fr (11 ko) |
+| it-vallelunga — Vallelunga | poids (en), moteur (en), position (en), trans (en), boite (en) — articles lus : it (7 ko), en (8 ko), ja (5 ko), fr (2 ko) |
+| it-primula — Primula | acc (es), moteur (es), trans (fr), boite (fr), position (en), puissance (de), poids (de), vmax (de) — articles lus : it (10 ko), es (19 ko), fr (15 ko), en (11 ko) |
+| it-bizzarrini — 5300 GT Strada | rien de nouveau — articles lus : fr (0 ko), en (0 ko) |
+| it-grifo — Grifo | position (en), trans (en), poids (es), moteur (fr), boite (fr) — articles lus : it (7 ko), en (12 ko), es (11 ko), fr (5 ko) |
+| it-innocentimini — Mini | moteur (fr), trans (fr) — articles lus : fr (6 ko) |
+| it-mangusta — Mangusta | poids (en), position (en), trans (en), boite (en), moteur (fr) — articles lus : it (11 ko), ja (13 ko), en (9 ko), fr (7 ko) |
+| it-a112 — A112 | poids (en), moteur (fr), trans (fr), boite (fr) — articles lus : it (32 ko), en (22 ko), fr (13 ko), ja (10 ko) |
+| it-modulo — Modulo | moteur (fr), trans (fr), boite (fr), puissance (en), poids (en), position (en) — articles lus : it (6 ko), fr (6 ko), ja (4 ko), en (4 ko) |
+| it-505 — 505 | poids (ja) — articles lus : it (5 ko), fr (6 ko), ja (5 ko), en (4 ko) |
+| it-pantera — Pantera | position (en), boite (en), acc (es), moteur (es) — articles lus : it (39 ko), en (32 ko), ja (16 ko), es (14 ko) |
+| it-daily — Daily | position (en), trans (en) — articles lus : it (19 ko), fr (41 ko), en (31 ko), ja (14 ko) |
+| it-aztec — Aztec | moteur (en), position (en), trans (en), boite (en) — articles lus : it (2 ko), en (7 ko), ja (6 ko), fr (0 ko) |
+| it-guara — Guarà | poids (it), acc (es), moteur (es), position (en), trans (en), boite (en) — articles lus : it (11 ko), es (13 ko), en (11 ko), fr (7 ko) |
+| it-zonda — Zonda | acc (es), moteur (es), position (en), trans (en), puissance (de), couple (de), poids (de) — articles lus : it (31 ko), es (42 ko), fr (38 ko), en (29 ko) |
+| it-ps01 — PS01 | puissance (en), poids (en) — articles lus : it (18 ko), en (41 ko), fr (10 ko), es (6 ko) |
+| it-covini — C6W | poids (es), moteur (en), boite (en), puissance (fr), trans (fr) — articles lus : it (3 ko), es (4 ko), en (2 ko), fr (1 ko) |
+| it-abarth500 — 500 (2008) | moteur (fr), trans (fr), boite (fr), puissance (es), couple (es), vmax (es) — articles lus : it (103 ko), fr (47 ko), ja (41 ko), es (13 ko) |
+| it-huayra — Huayra | acc (es), moteur (es), position (en), trans (en), boite (fr), puissance (de), couple (de), poids (de) — articles lus : it (24 ko), es (56 ko), en (40 ko), fr (23 ko) |
+| it-dw12 — DW12 | puissance (en), poids (en) — articles lus : it (6 ko), en (48 ko), es (35 ko), ja (5 ko) |
+| it-evantra — Evantra | position (en), trans (en), puissance (fr), poids (fr), moteur (fr), boite (fr) — articles lus : it (7 ko), en (22 ko), fr (12 ko), ja (7 ko) |
+| it-zerouno — Zerouno | moteur (en), position (en), trans (en), boite (en) — articles lus : it (4 ko), en (4 ko), ja (4 ko), fr (4 ko) |
+| it-dallara — Stradale | moteur (fr), trans (fr), boite (fr), poids (en), position (en) — articles lus : it (6 ko), fr (15 ko), es (11 ko), en (10 ko) |
+| it-battista — Battista | acc (es), moteur (es), trans (fr) — articles lus : it (7 ko), es (21 ko), fr (12 ko), en (11 ko) |
+| it-p72 — P72 | moteur (es), prod (en), position (en), trans (en), boite (en) — articles lus : it (6 ko), es (13 ko), en (7 ko), fr (4 ko) |
+| it-evo37 — EVO37 | rien de nouveau — articles lus : fr (0 ko), en (0 ko) |
+| it-utopia — Utopia | moteur (es), trans (fr), boite (fr), poids (en), position (en) — articles lus : it (8 ko), es (23 ko), fr (13 ko), en (7 ko) |
+| it-abarth600e — 600e | boite (en), moteur (fr), trans (fr) — articles lus : it (7 ko), en (12 ko), fr (4 ko) |
+| it-zondar — Zonda R | acc (es), moteur (es), position (en), trans (en), puissance (de), couple (de), poids (de) — articles lus : it (31 ko), es (42 ko), en (29 ko), ja (25 ko) |
+| it-huayrar — Huayra R | acc (es), moteur (es), position (en), trans (en), boite (fr), puissance (de), couple (de), poids (de) — articles lus : it (24 ko), es (56 ko), en (40 ko), fr (23 ko) |
+| it-lele — Lele | poids (en), position (en), trans (en) — articles lus : it (10 ko), en (9 ko), ja (1 ko), fr (0 ko) |
+| it-fidia — Fidia | poids (en), boite (en) — articles lus : it (4 ko), en (6 ko), ja (1 ko), fr (0 ko) |
