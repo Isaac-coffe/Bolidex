@@ -83,7 +83,7 @@ if (ADMIN) {
   const nav = document.createElement('nav');
   nav.className = 'adm';
   nav.setAttribute('aria-label', 'Outils admin');
-  nav.innerHTML = '<span class="adm-t"><span class="adm-long">Mode </span>admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-photos" href="./photos.html"><span class="adm-long">Choix des p</span><span class="adm-court">P</span>hotos</a><a id="adm-verif" href="./?admin&verif">Vérif<span class="adm-long">ication</span></a><a href="./?test">Test<span class="adm-long"> du jeu</span></a>';
+  nav.innerHTML = '<span class="adm-t"><span class="adm-long">Mode </span>admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-verif" href="./?admin&verif">Vérif<span class="adm-long">ication</span></a><a href="./?test">Test<span class="adm-long"> du jeu</span></a>';
   document.body.prepend(nav);
   // Jauge de motivation : où en est le Bolidex sur les ~30 000 voitures visées (estimation).
   const OBJECTIF = 30000, pct = Math.min(100, CARS.length / OBJECTIF * 100);
@@ -275,7 +275,7 @@ function render() {
   $('count').innerHTML = `${ADMIN ? 'Cartes validées' : 'Collection'} <b>${list.length}</b> / ${N}`;
   $('hud').innerHTML = `<span><b>${N}</b>cartes</span><span><b>${GAL.filter(c => c.rar === 'leg').length}</b>légendaires</span><span><b>${BRANDS.length}</b>marques</span><span><b>${favs.size}</b>favoris</span>`;
   $('mq-cur').textContent = brand || 'Toutes';
-  if (ADMIN) { const l = brand && GAL.find(c => c.marque === brand); $('adm-photos').href = './photos.html' + (l ? '?marque=' + (l.liste || 'porsche') : ''); $('adm-verif').href = './?admin&verif' + (l ? '=' + (l.liste || 'porsche') : ''); }
+  if (ADMIN) { const l = brand && GAL.find(c => c.marque === brand); $('adm-verif').href = './?admin&verif' + (l ? '=' + (l.liste || 'porsche') : ''); }
   $('active').innerHTML = brand ? `<button class="pill" aria-label="Retirer le filtre marque">${esc(brand)} ✕</button>` : '';
   const filtres = q || fc || ft || fe || brand || rarSel.size || onlyFav || so !== 'num' || !dirAsc;
   $('reset').hidden = !filtres;
@@ -711,8 +711,63 @@ if (VERIF !== null) {
   const aEnvoyer = () => CARS.filter(c => (c.liste || 'porsche') === serie && vus.has(c.id) && !c.validee).map(c => c.id);
   // Décocher une carte déjà validée la retire du jeu au prochain envoi (demande d'Isaac). Claude (IA).
   const aRetirer = () => CARS.filter(c => (c.liste || 'porsche') === serie && !vus.has(c.id) && c.validee).map(c => c.id);
-  const nEnvoi = () => aEnvoyer().length + aRetirer().length;
-  const libelleEnvoi = () => { const v = aEnvoyer().length, r = aRetirer().length; return `Envoyer (${[v || !r ? `${v} vue${v > 1 ? 's' : ''}` : '', r ? `${r} retirée${r > 1 ? 's' : ''}` : ''].filter(Boolean).join(', ')})`; };
+  // Fusion avec l'ancienne page « Choix des photos » (demande d'Isaac, Claude IA) : sous chaque carte, une
+  // remarque pour Claude et un sélecteur de photos dépliable ; un seul envoi pour les vues, les retraits,
+  // les photos choisies et les remarques. Les choix sont gardés dans ce navigateur (mêmes clés qu'avant).
+  const CLE = 'bolidex-choix-photos-' + serie;
+  let choix = {}, remarques = {}, candidats = {};
+  try { choix = JSON.parse(localStorage.getItem(CLE) || '{}'); remarques = JSON.parse(localStorage.getItem(CLE + '-remarques') || '{}'); } catch (e) {}
+  try { const r = await fetch(`./data/candidats/${serie}.json`, {cache: 'no-store'}); if (r.ok) candidats = await r.json(); } catch (e) {}
+  const sauverChoix = () => { try { localStorage.setItem(CLE, JSON.stringify(choix)); localStorage.setItem(CLE + '-remarques', JSON.stringify(remarques)); } catch (e) {} };
+  const nEnvoi = () => aEnvoyer().length + aRetirer().length + Object.keys(choix).length + Object.keys(remarques).length;
+  const pl = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
+  const libelleEnvoi = () => {
+    const v = aEnvoyer().length, r = aRetirer().length, p = Object.keys(choix).length, m = Object.keys(remarques).length;
+    const parts = [v ? pl(v, 'vue') : '', r ? pl(r, 'retirée') : '', p ? pl(p, 'photo') : '', m ? pl(m, 'remarque') : ''].filter(Boolean);
+    return `Envoyer (${parts.join(', ') || '0 vue'})`;
+  };
+  // Sélecteur de photos (repris de l'ancienne page) : photo actuelle, candidates notées par l'IA, « aucune ».
+  const couleurNote = n => n >= 75 ? '#7ee0a1' : n >= 55 ? '#e8c66a' : n >= 35 ? '#f0a35e' : '#ef7a7a';
+  const nomFichier = c => decodeURIComponent((c.sources?.image || '').split('File:').pop()).replace(/_/g, ' ');
+  const dist = (a, b) => { let x = BigInt('0x' + a) ^ BigInt('0x' + b), n = 0; while (x) { n += Number(x & 1n); x >>= 1n; } return n; };
+  const empreinteDe = (id, v) => v === 'aucune' ? null : v === 'garder' ? CARS.find(c => c.id === id)?.empreinte_photo : (candidats[id] || []).find(k => 'File:' + k.fichier === v)?.empreinte;
+  const doublon = (id, v) => {
+    if (v === 'aucune') return null;
+    const fichier = v === 'garder' ? nomFichier(CARS.find(c => c.id === id) || {}) : v.slice(5), emp = empreinteDe(id, v);
+    for (const c of CARS) {
+      if (c.id === id) continue;
+      const att = choix[c.id];
+      const sienne = att === 'aucune' ? null : att && att !== 'garder' ? att.slice(5) : (c.image ? nomFichier(c) : null);
+      const sienneEmp = att ? empreinteDe(c.id, att) : c.empreinte_photo;
+      if ((sienne && sienne === fichier) || (emp && sienneEmp && dist(emp, sienneEmp) < 10)) return c.nom;
+    }
+    return null;
+  };
+  // Aperçu recadré comme le fera le robot (même calcul que fenetre() dans scripts/ia_photos.py).
+  window.recadrer = img => {
+    const b = JSON.parse(img.dataset.boite || 'null'), W = img.naturalWidth, H = img.naturalHeight, RATIO = 330 / 204;
+    if (!b || !W) return;
+    const cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2;
+    let cw = Math.max((b[2] - b[0]) / 0.78, (b[3] - b[1]) / 0.70 * RATIO, 600);
+    cw = Math.min(cw, W, H * RATIO);
+    const ch = cw / RATIO, x0 = Math.min(Math.max(0, cx - cw / 2), W - cw), y0 = Math.min(Math.max(0, cy - ch / 2 - 0.04 * ch), H - ch);
+    Object.assign(img.style, {objectFit: 'fill', inset: 'auto', width: W / cw * 100 + '%', height: H / ch * 100 + '%', left: -x0 / cw * 100 + '%', top: -y0 / ch * 100 + '%'});
+  };
+  const option = (id, valeur, img, note, titre, texte, credit, boite) => {
+    const on = choix[id] === valeur;
+    if (valeur === 'aucune') return `<button type="button" class="opt vide" data-id="${esc(id)}" data-v="aucune" aria-pressed="${on}"><div class="img">Pas de photo<span class="pick">Choisie</span></div><div class="txt">Aucune photo ne montre le bon modèle : la carte reste sans photo.</div></button>`;
+    const deja = doublon(id, valeur);
+    if (deja) texte = `⚠ Déjà utilisée pour ${deja} · ${texte}`;
+    return `<button type="button" class="opt" data-id="${esc(id)}" data-v="${esc(valeur)}" aria-pressed="${on}"><div class="img">${img ? `<img src="${esc(img)}" alt="" loading="lazy"${boite ? ` data-boite="${esc(JSON.stringify(boite))}" onload="recadrer(this)"` : ''}>` : ''}${note != null ? `<span class="note" style="background:${couleurNote(note)}">${note}</span>` : ''}${titre ? `<span class="tag">${esc(titre)}</span>` : ''}<span class="pick">Choisie</span></div><div class="txt${texte.startsWith('⚠') ? ' warn' : ''}">${esc(texte)}${credit ? `<span class="cr">${esc(credit)}</span>` : ''}</div></button>`;
+  };
+  const selecteur = c => {
+    const cands = candidats[c.id] || [];
+    const actuelle = c.image ? option(c.id, 'garder', c.image, c.note_photo ?? null, 'Actuelle', 'Garder cette photo', c.credit_image?.auteur ? `Photo : ${c.credit_image.auteur}` : '') : '';
+    const autres = cands.map(k => option(c.id, 'File:' + k.fichier, k.miniature, k.note, k.qualite ? 'Qualité' : '', (k.raisons || []).join(' · '), `${k.auteur || 'Auteur inconnu'} · ${k.licence}`, k.boite)).join('');
+    return `<div class="row">${actuelle}${autres}${option(c.id, 'aucune')}</div>${cands.length ? '' : '<p class="vf-none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>'}`;
+  };
+  const majEnvoi = () => { const envoi = $('vf-envoi'); if (envoi) { envoi.disabled = !nEnvoi(); envoi.textContent = libelleEnvoi(); } };
+  const ouverts = new Set();
   let recherche = '';
   const norm = t => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const filtre = () => document.querySelectorAll('.vf-c').forEach(sec => {
@@ -733,31 +788,72 @@ if (VERIF !== null) {
       + (!cartes.length ? '<p class="empty">Plus aucune carte à vérifier ici. Bravo !</p>' : '') + cartes.map(c => `<section class="vf-c${vus.has(c.id) ? ' vu' : ''}" data-id="${c.id}"><div class="vf-h"><b>${esc(c.nom)}</b><span>${c.id}</span>
 <label><input type="checkbox"${vus.has(c.id) ? ' checked' : ''}> vue</label></div>
 ${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length ? `<p class="vf-vide">Vide : ${vides(c).join(', ')}</p>` : ''}
-<div class="vf-cartes">${[recto(c), verso(c)].map(h => `<div class="vf-k" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${h}</div></div>`).join('')}</div></section>`).join('');
+<div class="vf-cartes">${[recto(c), verso(c)].map(h => `<div class="vf-k" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${h}</div></div>`).join('')}</div>
+<div class="vf-act"><input class="vf-rem" data-rem="${c.id}" type="text" placeholder="Remarque pour Claude (ce qu'il faut corriger)…" value="${esc(remarques[c.id] || '')}" aria-label="Remarque pour Claude"><button type="button" class="vf-ph" data-ph="${c.id}" aria-expanded="${ouverts.has(c.id)}">${choix[c.id] ? '📷 Photo choisie' : '📷 Changer la photo'}</button></div>
+<div class="vf-pick"${ouverts.has(c.id) ? '' : ' hidden'}>${ouverts.has(c.id) ? selecteur(c) : ''}</div></section>`).join('');
 
     filtre();
   };
   ['bar', 'empty'].forEach(k => { const e = document.querySelector('.' + k) || $(k); if (e) e.hidden = true; });
   document.querySelector('.bar').style.display = 'none';
   $('adm-verif').setAttribute('aria-current', 'page'); document.querySelector('.adm a[href="./?admin"]').removeAttribute('aria-current');
-  $('grid').addEventListener('input', e => { if (e.target.id === 'vf-q') { recherche = e.target.value; filtre(); } });
+  $('grid').addEventListener('input', e => {
+    if (e.target.id === 'vf-q') { recherche = e.target.value; filtre(); }
+    if (e.target.dataset.rem) { const t = e.target.value.trim().replace(/\s+/g, ' ').slice(0, 1000); if (t) remarques[e.target.dataset.rem] = t; else delete remarques[e.target.dataset.rem]; sauverChoix(); majEnvoi(); }
+  });
   $('grid').addEventListener('change', e => {
     if (e.target.id === 'vf-serie') { location.href = './?admin&verif=' + encodeURIComponent(e.target.value); return; }
-    const sec = e.target.closest('.vf-c'); if (!sec) return;
+    const sec = e.target.closest('.vf-c'); if (!sec || e.target.type !== 'checkbox') return;
     e.target.checked ? vus.add(sec.dataset.id) : vus.delete(sec.dataset.id);
     sec.classList.toggle('vu', e.target.checked);
     try { localStorage.setItem('bolidex-vus-' + serie, JSON.stringify([...vus])); } catch (er) {}
     $('count').querySelector('b').textContent = vus.size;
-    const envoi = $('vf-envoi'); if (envoi) { envoi.disabled = !nEnvoi(); envoi.textContent = libelleEnvoi(); }
+    majEnvoi();
     // Filtre « Masquer les vues » : la carte cochée quitte la liste après un court instant.
     if (masquerVus && e.target.checked) setTimeout(dessine, 600);
   });
   $('grid').addEventListener('click', e => {
     if (e.target.id === 'vf-doutes') { seulDoutes = !seulDoutes; dessine(); }
+    const ph = e.target.closest('.vf-ph');
+    if (ph) {
+      const id = ph.dataset.ph, boite = ph.closest('.vf-c').querySelector('.vf-pick');
+      if (ouverts.has(id)) { ouverts.delete(id); boite.hidden = true; } else { ouverts.add(id); boite.innerHTML = selecteur(CARS.find(c => c.id === id)); boite.hidden = false; }
+      ph.setAttribute('aria-expanded', String(ouverts.has(id)));
+      return;
+    }
+    const opt = e.target.closest('.vf-pick .opt');
+    if (opt) {
+      const {id, v} = opt.dataset;
+      if (choix[id] === v) delete choix[id];
+      else {
+        const deja = doublon(id, v);
+        if (deja && !confirm(`Cette photo est déjà utilisée pour « ${deja} ». La prendre quand même ? Elle apparaîtrait sur deux cartes.`)) return;
+        choix[id] = v;
+      }
+      sauverChoix();
+      const sec = opt.closest('.vf-c');
+      sec.querySelectorAll('.vf-pick .opt').forEach(o => o.setAttribute('aria-pressed', String(choix[id] === o.dataset.v)));
+      sec.querySelector('.vf-ph').textContent = choix[id] ? '📷 Photo choisie' : '📷 Changer la photo';
+      majEnvoi();
+      return;
+    }
     if (e.target.id === 'vf-envoi') {
-      const ids = aEnvoyer(), retraits = aRetirer(); if (!ids.length && !retraits.length) return;
-      const corps = `<!-- bolidex-choix marque=${serie} -->\nPage Vérification : cartes cochées « vue » (validées) et cartes décochées (retirées du jeu).\n\n${[...ids.map(id => `- ${id} : validee`), ...retraits.map(id => `- ${id} : retiree`)].join('\n')}\n`;
+      if (!nEnvoi()) return;
+      const ids = [...new Set([...Object.keys(choix), ...aEnvoyer(), ...aRetirer(), ...Object.keys(remarques)])];
+      // Par carte : la photo d'abord, puis la validation (le robot fige alors la nouvelle photo), puis la remarque.
+      const lignes = ids.map(id => {
+        const c = CARS.find(x => x.id === id) || {}, l = [];
+        if (choix[id]) l.push(`- ${id} : ${choix[id]}`);
+        if (vus.has(id) && !c.validee) l.push(`- ${id} : validee`);
+        if (!vus.has(id) && c.validee) l.push(`- ${id} : retiree`);
+        if (!l.length) l.push(`- ${id} : (pas de changement)`);
+        return l.join('\n') + (remarques[id] ? `\n  remarque : ${remarques[id]}` : '');
+      });
+      const corps = `<!-- bolidex-choix marque=${serie} -->\nPage Vérification : cartes validées ou retirées, photos choisies et remarques pour Claude.\n\n${lignes.join('\n')}\n`;
       window.open(`https://github.com/Isaac-coffe/Bolidex/issues/new?title=${encodeURIComponent(`Choix de photos (${serie})`)}&body=${encodeURIComponent(corps)}`, '_blank', 'noopener');
+      if (confirm('La demande GitHub est ouverte dans un nouvel onglet. Une fois créée (bouton « Create »), effacer ici les photos choisies et les remarques ? (les cases « vue » restent cochées)')) {
+        choix = {}; remarques = {}; sauverChoix(); ouverts.clear(); dessine();
+      }
     }
     if (e.target.id === 'vf-vus') {
       masquerVus = !masquerVus;
