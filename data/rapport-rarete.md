@@ -3,24 +3,26 @@
 | Niveau | Cartes | Part | Repère |
 | --- | --- | --- | --- |
 | légendaire | 64 | 10 % | 6 % |
-| ultra rare | 78 | 12 % | 12 % |
-| rare | 123 | 18 % | 20 % |
-| peu commune | 143 | 22 % | 27 % |
-| commune | 257 | 39 % | 35 % |
+| ultra rare | 79 | 12 % | 12 % |
+| rare | 159 | 24 % | 20 % |
+| peu commune | 164 | 25 % | 27 % |
+| commune | 199 | 30 % | 35 % |
 
 ## Par série
 
 | Série | légendaire | ultra rare | rare | peu commune | commune |
 | --- | --- | --- | --- | --- | --- |
-| alpine | 2 | 4 | 8 | 10 | 7 |
+| alpine | 2 | 4 | 9 | 14 | 2 |
 | bugatti | 17 | 2 | 4 | 3 | 1 |
-| citroen | 1 | 1 | 16 | 22 | 53 |
+| citroen | 1 | 1 | 16 | 26 | 49 |
 | ds | 0 | 0 | 1 | 0 | 6 |
-| ferrari | 14 | 20 | 32 | 25 | 6 |
-| france | 7 | 15 | 14 | 12 | 30 |
-| peugeot | 5 | 6 | 8 | 19 | 74 |
-| porsche | 12 | 22 | 27 | 32 | 21 |
-| renault | 6 | 8 | 13 | 20 | 59 |
+| ferrari | 14 | 21 | 62 | 0 | 0 |
+| france | 7 | 13 | 14 | 13 | 14 |
+| matra | 0 | 2 | 0 | 4 | 1 |
+| peugeot | 5 | 6 | 9 | 29 | 63 |
+| porsche | 12 | 22 | 29 | 45 | 6 |
+| renault | 6 | 8 | 14 | 26 | 52 |
+| simca | 0 | 0 | 1 | 4 | 5 |
 
 ## Ajustements de Claude
 
@@ -67,12 +69,13 @@
 | A110-50 | peu commune | peu commune | Concept annonçant le retour de la marque. |
 | A110 1600 S Groupe 4 | légendaire | légendaire | Premier champion du monde des rallyes de l'histoire (1973). |
 | A110 GT4 | rare | peu commune | Version 2+2 méconnue, mais rare. |
+| A110 | peu commune | rare | Renaissance d'Alpine saluée dans le monde entier, ligne d'icône ; jamais croisée tous les jours. |
 | A110 R | peu commune | peu commune | Version extrême de l'A110, petite série. |
 | A110 Rally | rare | peu commune | Version rallye client récente, palmarès modeste. |
 | A220 | légendaire | peu commune | Programme V8 sans grand succès. |
-| A310 | peu commune | commune | Modèle de série 4 cylindres sans palmarès marquant. |
+| A310 | peu commune | peu commune | Modèle de série 4 cylindres sans palmarès marquant. |
 | A310 V6 Groupe 4 | ultra rare | rare | Championne de France des rallyes 1977, mais pas de titre mondial. |
-| A310 V6 | peu commune | commune | Alpine la plus produite de son époque (plus de 9 000). |
+| A310 V6 | peu commune | peu commune | Alpine la plus produite de son époque (plus de 9 000). |
 | A424 | ultra rare | ultra rare | Hypercar du Mans, victoire en championnat du monde à Fuji en 2025. |
 | A442 | ultra rare | légendaire | Seule victoire d'Alpine au classement général du Mans (1978). |
 | A443 | légendaire | ultra rare | Exemplaire unique, la plus rapide au Mans 1978. |
@@ -92,53 +95,54 @@
 | Carrera GT | ultra rare | légendaire | Supercar culte à moteur V10 de course, 1 270 exemplaires. |
 | Typ 360 « Cisitalia » | légendaire | ultra rare | Monoplace historique unique, mais confidentielle. |
 | Ami (2020) | rare | commune | Quadricycle électrique produit en grande série. |
+| CX | commune | peu commune | Ligne et suspension hydropneumatique marquantes, voiture d'une époque. |
 | GS Birotor | commune | rare | 847 exemplaires, la plupart rachetés et détruits par Citroën. |
 | Saxo Kit Car | ultra rare | rare | Voiture de rallye nationale, moins marquante que les WRC. |
 | Porsche-Diesel Junior | rare | peu commune | Tracteur produit en série, curiosité. |
 | 125 F1 | légendaire | ultra rare | Première F1 Ferrari : historique, mais peu connue du grand public. |
 | 126 C2 | légendaire | rare | Titre constructeurs 1982, moins iconique que les F1 championnes du monde pilotes. |
-| 12Cilindri | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 12Cilindri | peu commune | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 166 MM | ultra rare | légendaire | Première victoire Ferrari au Mans (1949) et seule voiture à avoir gagné Targa Florio, Mille Miglia et Le Mans : fondatrice. |
 | 246 F1 | ultra rare | rare | F1 championne 1958, mais moins mythique que les grandes légendes de la marque. |
 | 250 GT Lusso | peu commune | rare | 351 exemplaires, l'une des plus belles Ferrari : plus rare que ne le dit l'algorithme. |
-| 296 GTB | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
-| 308 GTB | rare | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
-| Dino 308 GT4 | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 296 GTB | peu commune | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 308 GTB | rare | rare | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
+| Dino 308 GT4 | rare | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 312 PB | ultra rare | rare | Prototype dominateur en 1972, mais peu connu du grand public. |
 | 312 T | légendaire | ultra rare | F1 des titres de Lauda, très connue, mais monoplace d'une longue lignée. |
-| 360 Modena | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 360 Modena | rare | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 360 Challenge Stradale | commune | rare | 1 288 exemplaires, version spéciale recherchée ; sous-notée faute d'article propre. |
 | 375 F1 | légendaire | ultra rare | Première victoire Ferrari en championnat du monde de F1 : grande valeur historique, sans être une icône du grand public. |
 | 375 MM | légendaire | ultra rare | 26 exemplaires de course, moins célèbre que les grandes légendes. |
 | 375 Plus | légendaire | ultra rare | Gagnante du Mans 1954 à 8 exemplaires, moins connue que la 250 GTO ou la 250 TR. |
-| 430 Scuderia | commune | peu commune | Version spéciale de la F430, produite sans limite annoncée ; l'algorithme la sous-notait faute d'article propre. |
-| 456 | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
-| 458 Italia | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 430 Scuderia | commune | rare | Version spéciale de la F430, produite sans limite annoncée ; l'algorithme la sous-notait faute d'article propre. |
+| 456 | rare | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 458 Italia | peu commune | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 458 Speciale | commune | rare | Dernière V8 atmosphérique spéciale, environ 1 300 exemplaires ; sous-notée faute d'article propre. |
-| 488 GTB | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
-| 488 Pista | commune | peu commune | Version spéciale de la 488 ; sous-notée faute d'article propre. |
+| 488 GTB | peu commune | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 488 Pista | commune | rare | Version spéciale de la 488 ; sous-notée faute d'article propre. |
 | 512 S | légendaire | ultra rare | 25 exemplaires, rivale de la 917, mais une seule victoire en championnat. |
-| 550 Maranello | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
-| 575M Maranello | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
-| 599 GTB Fiorano | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 550 Maranello | rare | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 575M Maranello | rare | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 599 GTB Fiorano | peu commune | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 599XX | peu commune | ultra rare | Une trentaine d'exemplaires réservés au circuit. |
-| 612 Scaglietti | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 612 Scaglietti | rare | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 641 | légendaire | rare | F1 marquante (titre perdu en 1990) mais sans titre mondial. |
 | 750 Monza | ultra rare | rare | Barquette de course réussie, moins célèbre que les 250. |
-| 812 Superfast | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| 812 Superfast | peu commune | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 849 Testarossa | peu commune | rare | Supercar de série récente, sans série limitée annoncée. |
-| California | peu commune | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
+| California | peu commune | rare | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
 | D50 | légendaire | ultra rare | Voiture du titre de Fangio 1956, mais conçue par Lancia. |
 | Dino 246 GT | peu commune | rare | Icône des années 70 très recherchée, même si produite à 3 569 exemplaires. |
-| F12berlinetta | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| F12berlinetta | peu commune | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | F2002 | légendaire | ultra rare | F1 très dominatrice, mais on garde le niveau légendaire pour les voitures fondatrices. |
 | F2004 | légendaire | ultra rare | F1 du 7e titre de Schumacher : très célèbre mais une monoplace parmi d'autres, pas une légende absolue. |
 | F2007 | légendaire | rare | F1 championne 2007, moins marquante que les F2002/F2004. |
-| F355 | peu commune | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
-| F430 | rare | commune | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
-| F8 Tributo | peu commune | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| F355 | peu commune | rare | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
+| F430 | rare | rare | Ferrari parmi les plus produites de l'histoire (plus de 10 000 exemplaires) : la plus courante de la série. |
+| F8 Tributo | peu commune | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | F80 | légendaire | ultra rare | Hypercar à 799 exemplaires, trop récente pour être légendaire. |
-| FF | rare | peu commune | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
+| FF | rare | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | FXX | légendaire | ultra rare | 30 exemplaires réservés au circuit : très rare, mais dérivée de l'Enzo. |
 | FXX-K | légendaire | ultra rare | 40 exemplaires réservés au circuit, dérivée de la LaFerrari. |
 | Modulo | rare | ultra rare | Concept unique (1 exemplaire), célèbre pour son design. |
@@ -148,17 +152,17 @@
 | Sergio | rare | ultra rare | 6 exemplaires seulement. |
 | SF90 Stradale | légendaire | rare | Supercar hybride de série (production non limitée). |
 | Daytona SP3 | ultra rare | rare | Série Icona à 599 exemplaires, trop récente pour être ultra rare. |
-| Testarossa | peu commune | rare | Près de 10 000 exemplaires avec ses évolutions : icône des années 80 mais pas rare. L'algorithme ne connaissait pas sa production. |
+| Testarossa | peu commune | ultra rare | Icône de style des années 1980 (flancs à ouïes, posters de chambre), image d'une époque. |
 | CGSs | commune | peu commune | Petit roadster sportif populaire des années 1920. |
 | Docker | peu commune | commune | Voiture sans permis courante. |
 | Fardier de Cugnot | ultra rare | légendaire | Le tout premier véhicule automobile de l'histoire, 1770. |
-| HBR5 | commune | peu commune | Petit coupé de course produit en série limitée. |
+| HBR5 | peu commune | peu commune | Petit coupé de course produit en série limitée. |
 | D8 | commune | rare | Grande voiture de luxe d'avant-guerre, carrossée à la main. |
 | 135 | commune | rare | Gagnante du Mans 1938 et du Monte-Carlo. |
 | H6 | commune | rare | Voiture de grand luxe à moteur d'avion, l'une des plus prestigieuses de son temps. |
 | JS50 | peu commune | commune | Voiture sans permis produite en grande série. |
 | Épique GT1 | légendaire | rare | Prototype unique peu connu : la puissance annoncée ne suffit pas à en faire une légende. |
-| Djet | commune | peu commune | Premier coupé de série à moteur central, produit en petite série. |
+| Djet | peu commune | peu commune | Premier coupé de série à moteur central, produit en petite série. |
 | M.Go | peu commune | commune | Voiture sans permis produite en grande série. |
 | L'Obéissante | peu commune | ultra rare | Véhicule à vapeur de 1873, exemplaire unique. |
 | Type A | commune | ultra rare | L'une des toutes premières automobiles à essence, inventrice du « système Panhard ». |
@@ -174,25 +178,28 @@
 | Mission X | peu commune | peu commune | Concept récent. |
 | Panamera Sport Turismo Concept | rare | peu commune | Concept assez peu connu. |
 | Panamericana | peu commune | peu commune | Concept unique de 1989. |
+| 205 GTI | peu commune | rare | La « GTI » de référence des années 1980, icône d'une génération. |
 | 205 Turbo 16 | ultra rare | légendaire | Double championne du monde des rallyes et du Dakar, 200 routières. |
+| 504 | commune | peu commune | Légende des routes et rallyes africains, dessin Pininfarina. |
 | Type 3 | rare | ultra rare | Première Peugeot de série : 64 exemplaires en 1891. |
 | VLV | peu commune | rare | Électrique de l'Occupation : 377 exemplaires. |
 | 40 CV | commune | rare | Haut de gamme d'avant 1928, devenu très rare. |
-| 4CV | rare | commune | Plus d'un million d'exemplaires. |
+| 4CV | rare | peu commune | Première voiture française produite à un million d'exemplaires, symbole de la reconstruction. |
 | Avantime | peu commune | rare | 8 557 exemplaires seulement. |
 | Captur I | peu commune | commune | Modèle de grande série. |
-| Clio RS II | commune | peu commune | Sportive produite en petite série. |
-| Clio RS III | commune | peu commune | Sportive produite en petite série. |
-| Clio RS IV | commune | peu commune | Sportive produite en petite série. |
+| Clio RS II | peu commune | peu commune | Sportive produite en petite série. |
+| Clio RS III | peu commune | peu commune | Sportive produite en petite série. |
+| Clio RS IV | peu commune | peu commune | Sportive produite en petite série. |
 | Clio V6 | peu commune | rare | 2 940 exemplaires à moteur central. |
 | Clio Williams | peu commune | peu commune | Plus de 12 000 exemplaires, mais très recherchée. |
 | Clio S1600 | rare | ultra rare | Voiture de rallye, 103 exemplaires. |
 | Colorale | commune | rare | Environ 38 000 exemplaires, peu ont survécu. |
-| Dauphine | rare | commune | Plus de 2 millions d'exemplaires. |
+| Dauphine | rare | peu commune | Succès populaire des années 1950-1960, image de son époque. |
 | DeZir | rare | ultra rare | Concept unique. |
+| Espace I | commune | peu commune | Invente le monospace en Europe : importance historique. |
 | Espace F1 | rare | ultra rare | Exemplaire unique à moteur de Formule 1. |
 | Étoile Filante | légendaire | légendaire | Record du monde des voitures à turbine, 2 exemplaires seulement. |
-| Floride / Caravelle | commune | peu commune | 117 039 exemplaires, devenue rare. |
+| Floride / Caravelle | peu commune | peu commune | 117 039 exemplaires, devenue rare. |
 | Fluence Z.E. | peu commune | rare | Environ 4 000 exemplaires. |
 | Frégate | commune | peu commune | Devenue rare. |
 | Juvaquatre | peu commune | peu commune | Avant-guerre devenue rare. |
@@ -203,7 +210,7 @@
 | Mégane RS II | peu commune | peu commune | Sportive produite en petite série. |
 | Mégane RS III | peu commune | peu commune | Sportive produite en petite série. |
 | Mégane RS IV | peu commune | peu commune | Sportive produite en petite série. |
-| Mégane RS Trophy-R | commune | rare | Série limitée de quelques centaines d'exemplaires. |
+| Mégane RS Trophy-R | peu commune | rare | Série limitée de quelques centaines d'exemplaires. |
 | Nervasport | commune | ultra rare | Huit cylindres d'avant-guerre, 899 exemplaires. |
 | NN | commune | peu commune | Voiture des années 20. |
 | 12 | peu commune | commune | Modèle de grande série. |
@@ -215,10 +222,10 @@
 | R25 | légendaire | légendaire | Formule 1 du premier titre mondial de Renault avec Alonso (2005). |
 | R26 | légendaire | légendaire | Formule 1 du doublé des titres 2006. |
 | 30 | commune | peu commune | Environ 145 000 exemplaires. |
-| 4L | peu commune | commune | Plus de 8 millions d'exemplaires. |
-| 5 | peu commune | commune | Plus de 5 millions d'exemplaires. |
-| 5 Alpine | commune | peu commune | Sportive des années 70, peu ont survécu. |
-| 5 GT Turbo | commune | peu commune | Sportive des années 80, beaucoup ont été accidentées. |
+| 4L | peu commune | rare | Voiture populaire mythique (plus de 8 millions), icône culturelle au même titre que la 2 CV. |
+| 5 | peu commune | peu commune | Icône de style des années 1970, reprise par la 5 E-Tech. |
+| 5 Alpine | peu commune | peu commune | Sportive des années 70, peu ont survécu. |
+| 5 GT Turbo | peu commune | peu commune | Sportive des années 80, beaucoup ont été accidentées. |
 | 5 Turbo | rare | rare | 4 987 exemplaires, très recherchée. |
 | 8 | commune | commune | Modèle de grande série. |
 | 8 Gordini | rare | rare | 11 607 exemplaires, icône des rallyes. |
@@ -230,11 +237,12 @@
 | Spider | peu commune | rare | Environ 1 640 exemplaires. |
 | Trafic I | peu commune | commune | Utilitaire de grande série. |
 | Trezor | rare | ultra rare | Concept unique. |
+| Twingo I | commune | peu commune | Design culte et très reconnaissable des années 1990. |
 | Twizy | peu commune | peu commune | Environ 29 000 exemplaires. |
 | Type A | commune | rare | Toute première Renault (1898), quelques exemplaires survivants. |
 | Type AG « Taxi de la Marne » | commune | rare | Taxi de la Marne, rarissime aujourd'hui. |
 | Vel Satis | commune | peu commune | Environ 62 000 exemplaires. |
-| Wind | commune | peu commune | Roadster peu vendu. |
+| Wind | peu commune | peu commune | Roadster peu vendu. |
 | 911 Carrera RS 2.7 | peu commune | légendaire | Icône absolue de la 911, première « RS ». |
 | 911 SC RS | rare | ultra rare | 20 exemplaires d'homologation pour le rallye. |
 | Taycan Turbo GT | peu commune | rare | Porsche de série la plus puissante, records de circuit en 2024. |
@@ -245,45 +253,43 @@
 Production inconnue et article partagé : l'algorithme a peu d'informations sur ces cartes.
 
 - 911 SC Safari : rare (score 52.2)
-- 944 : commune (score 26.0)
+- 944 : peu commune (score 26.0)
 - 959 Paris-Dakar : ultra rare (score 57.5)
 - 911 (964) : peu commune (score 28.1)
 - 911 GT1 : légendaire (score 59.1)
-- Boxster (986) : commune (score 20.1)
+- Boxster (986) : peu commune (score 20.1)
 - 911 GT1 Strassenversion : ultra rare (score 54.7)
-- 911 (996) : commune (score 20.9)
+- 911 (996) : peu commune (score 20.9)
 - 911 GT2 (996) : peu commune (score 32.3)
-- Boxster (987) : commune (score 19.3)
-- Cayman (987) : commune (score 20.2)
+- Boxster (987) : peu commune (score 19.3)
+- Cayman (987) : peu commune (score 20.2)
 - 911 GT3 R : rare (score 47.1)
 - Panamera (970) : peu commune (score 28.3)
 - Cayenne (2e génération) : commune (score 24.2)
 - 918 Spyder Concept : rare (score 42.0)
-- 911 (991) : commune (score 24.2)
-- Boxster (981) : commune (score 19.6)
-- Cayman (981) : commune (score 20.9)
+- 911 (991) : peu commune (score 24.2)
+- Boxster (981) : peu commune (score 19.6)
+- Cayman (981) : peu commune (score 20.9)
 - 911 Turbo S (991) : peu commune (score 29.8)
 - Mission E : peu commune (score 34.2)
-- 718 Boxster (982) : commune (score 12.0)
-- 718 Cayman (982) : commune (score 12.4)
-- Panamera (971) : peu commune (score 30.1)
+- 718 Boxster (982) : peu commune (score 12.0)
+- 718 Cayman (982) : peu commune (score 12.4)
+- Panamera (971) : rare (score 30.1)
 - Cayenne (3e génération) : commune (score 24.2)
-- 911 (992) : commune (score 16.4)
+- 911 (992) : peu commune (score 16.4)
 - Taycan : commune (score 21.6)
-- 911 Turbo S (992) : peu commune (score 26.4)
+- 911 Turbo S (992) : rare (score 26.4)
 - 911 GT3 (992) : peu commune (score 30.6)
-- Panamera (3e génération) : commune (score 23.8)
+- Panamera (3e génération) : peu commune (score 23.8)
 - Macan électrique : commune (score 14.3)
 - Cayenne Electric : commune (score 24.2)
-- A110 : commune (score 26.8)
 - 11 : commune (score 22.3)
 - 9 : commune (score 22.3)
 - Clio I : commune (score 17.4)
 - Clio II : commune (score 18.8)
 - Mégane II : commune (score 17.6)
 - Mégane III : commune (score 17.6)
-- 205 GTI : commune (score 27.4)
-- 205 Rallye : commune (score 24.3)
+- 205 Rallye : peu commune (score 24.2)
 - 306 Maxi : ultra rare (score 57.1)
 - 806 : commune (score 18.3)
 - 807 : commune (score 19.7)
@@ -297,7 +303,7 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - 3008 II : commune (score 16.1)
 - 3008 DKR : rare (score 46.2)
 - 508 II : commune (score 16.8)
-- 508 PSE : commune (score 22.2)
+- 508 PSE : peu commune (score 22.2)
 - 504 Pick-up : peu commune (score 28.7)
 - J5 : commune (score 12.7)
 - Boxer I : commune (score 13.1)
@@ -310,14 +316,14 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - Partner III et Rifter : commune (score 18.6)
 - Bipper : commune (score 15.3)
 - 104 ZS : peu commune (score 27.7)
-- 309 GTI 16 : commune (score 27.3)
-- 405 Mi16 : peu commune (score 30.6)
-- 106 Rallye : commune (score 22.4)
-- 106 GTI : commune (score 24.0)
-- 306 S16 : commune (score 27.5)
+- 309 GTI 16 : peu commune (score 27.3)
+- 405 Mi16 : peu commune (score 30.5)
+- 106 Rallye : peu commune (score 22.3)
+- 106 GTI : peu commune (score 23.9)
+- 306 S16 : peu commune (score 27.4)
 - 206 RC : peu commune (score 31.7)
 - 208 GTi : peu commune (score 28.3)
-- 308 GTi : commune (score 22.8)
+- 308 GTi : peu commune (score 22.8)
 - RCZ R : rare (score 36.6)
 - Rosalie : commune (score 25.4)
 - Petite Rosalie : ultra rare (score 55.4)
@@ -345,11 +351,11 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - C-Elysée WTCC : rare (score 51.9)
 - C3 III : commune (score 15.6)
 - C3 WRC : rare (score 46.8)
-- Visa GTi : commune (score 23.2)
+- Visa GTi : peu commune (score 23.1)
 - CX GTi Turbo : peu commune (score 31.0)
 - BX GTi 16S : peu commune (score 29.2)
-- AX GTI : commune (score 22.9)
-- Saxo VTS : commune (score 22.8)
+- AX GTI : peu commune (score 22.8)
+- Saxo VTS : peu commune (score 22.7)
 - DS3 Racing : peu commune (score 29.3)
 - FVS : rare (score 38.1)
 - HK500 : rare (score 38.9)
