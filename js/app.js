@@ -327,7 +327,12 @@ addEventListener('resize', () => { if (!$('ov').hidden) fit(); });
 // Tout est gardé sur le téléphone (localStorage) : la collection, les paquets en réserve, l'heure du suivant.
 const PAQUET = {cartes: 5, delai: 20 * 60e3, max: 3, offerts: 3}; // 1 paquet toutes les 20 min, réserve de 3, 3 offerts au départ (Isaac, décembre 2026)
 // Chances de tirage par carte (sans doublon). Si une rareté est épuisée, son poids se répartit sur les autres.
-const CHANCES = {com: 60, peu: 25, rare: 10, ultra: 4, leg: 1};
+// Poids de tirage PAR CARTE selon son niveau (Isaac, Claude IA, décembre 2026) : une légendaire donnée sort
+// 5 fois moins souvent qu'une commune donnée, quel que soit le nombre de cartes de chaque niveau. Les chances
+// par paquet suivent donc la composition réelle du catalogue (avec 37 % de communes, environ 49 % des
+// cartes tirées sont communes) et restent cohérentes de 700 à 30 000 cartes. Détail et simulation : document
+// « Bolidex – rareté : méthode et cartes étalons ».
+const POIDS_CARTE = {com: 1, peu: 0.8, rare: 0.55, ultra: 0.35, leg: 0.2};
 const RARES = ['rare', 'ultra', 'leg'];
 let stock = lire('bolidex-paquets', null);
 if (!stock || typeof stock.n !== 'number') stock = {n: PAQUET.offerts, prochain: null};
@@ -359,13 +364,11 @@ function marquesDuJour() {
   return ch.fait ? [] : ch.marques.filter(m => POOL(m).length >= PAQUET.cartes);
 }
 const choixFait = () => { const ch = lire('bolidex-choix', {}); ch.fait = true; ecrire('bolidex-choix', ch); };
-function tirer(pool, poids) {
-  const par = {}; pool.forEach(c => (par[c.rar] ||= []).push(c));
-  const dispo = Object.keys(poids).filter(r => par[r]?.length);
-  if (!dispo.length) return null;
-  let x = Math.random() * dispo.reduce((t, r) => t + poids[r], 0);
-  const r = dispo.find(k => (x -= poids[k]) < 0) || dispo[dispo.length - 1];
-  return par[r][Math.floor(Math.random() * par[r].length)];
+function tirer(pool, niveaux = Object.keys(POIDS_CARTE)) {
+  const cand = pool.filter(c => niveaux.includes(c.rar));
+  if (!cand.length) return null;
+  let x = Math.random() * cand.reduce((t, c) => t + POIDS_CARTE[c.rar], 0);
+  return cand.find(c => (x -= POIDS_CARTE[c.rar]) < 0) || cand[cand.length - 1];
 }
 // Paquet spécial (idée d'Isaac) : environ 1 paquet sur 10, hors premier paquet du jour, on choisit entre
 // 5 cartes au hasard et 3 cartes d'une catégorie. Une catégorie n'est proposée que si elle compte au
@@ -411,11 +414,11 @@ const themesPossibles = () => Object.keys(THEMES).filter(k => k !== 'legende' &&
 function nouveauPaquet(marque = '', theme = '') {
   const pool = POOL(marque).filter(c => !theme || THEMES[theme].t(c)), out = [], n = theme ? (THEMES[theme].cartes || SPECIAL.cartes) : PAQUET.cartes;
   for (let i = 0; i < n && pool.length; i++) {
-    const c = tirer(pool, CHANCES); out.push(c); pool.splice(pool.indexOf(c), 1);
+    const c = tirer(pool); if (!c) break; out.push(c); pool.splice(pool.indexOf(c), 1);
   }
   // Au moins une rare ou mieux par paquet, tant qu'il en reste à découvrir.
   if (out.length && !out.some(c => RARES.includes(c.rar))) {
-    const c = tirer(pool, {rare: CHANCES.rare, ultra: CHANCES.ultra, leg: CHANCES.leg});
+    const c = tirer(pool, RARES);
     if (c) out[out.length - 1] = c;
   }
   // Mode test : « une légendaire dans le prochain paquet ».
