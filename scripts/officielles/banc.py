@@ -26,12 +26,18 @@ SORTIE = RACINE / "data" / "officielles" / "rapport-banc.md"
 LISTES = ["porsche", "alpine", "ferrari", "renault"]
 
 
-def note(trouve, ref, tol):
+def note(trouve, ref, tol, sens=0):
+    """sens = +1 pour un maximum, -1 pour un minimum : une base qui couvre moins d'années ou de pays donne un
+    maximum plus bas (ou un minimum plus haut) que la référence ; c'est « partiel », pas « faux »."""
     if ref is None:
         return None
     if trouve is None:
         return "raté"
-    return "juste" if abs(trouve - ref) / ref <= tol else "faux"
+    if abs(trouve - ref) / ref <= tol:
+        return "juste"
+    if sens and (ref - trouve) * sens > 0:
+        return "partiel"
+    return "faux"
 
 
 def main(listes):
@@ -52,17 +58,19 @@ def main(listes):
         for src in sorted({*r["bases"]} | {s for s in journal if "lignes" in journal[s]}):
             d = r["bases"].get(src, {})
             p, k = d.get("puissance"), d.get("poids")
-            n_max = note(p[1] if p else None, pref[1], 0.05)
-            n_min = note(p[0] if p else None, pref[0], 0.05)
+            n_max = note(p[1] if p else None, pref[1], 0.05, +1)
+            n_min = note(p[0] if p else None, pref[0], 0.05, -1)
             n_kg = note(k[0] if k else None, kref[0], 0.10) if src in {"ademe", "ademe_archives", "eee", "rdw"} else None
             for n in (n_max, n_min, n_kg):
                 if n:
                     score[src][n] += 1
-            cell = lambda v, rf, n: "–" if n is None else f"{v if v is not None else '∅'} ({rf}) {'✅' if n == 'juste' else '❌' if n == 'faux' else '·'}"
+            cell = lambda v, rf, n: "–" if n is None else f"{v if v is not None else '∅'} ({rf}) " + \
+                {"juste": "✅", "faux": "❌", "partiel": "◐", "raté": "·"}[n]
             L.append(f"| {nom.get(i, i)} | {src} | {cell(p[1] if p else None, pref[1], n_max)} | "
                      f"{cell(p[0] if p else None, pref[0], n_min)} | {cell(k[0] if k else None, kref[0], n_kg)} |")
-    L += ["", "### Score par base", "", "| Base | Juste | Faux | Raté |", "| --- | --- | --- | --- |",
-          *[f"| {s} | {c['juste']} | {c['faux']} | {c['raté']} |" for s, c in sorted(score.items())], "",
+    L += ["", "### Score par base", "", "Partiel = plage plus courte que la référence (base qui couvre moins d'années ou de pays).", "",
+          "| Base | Juste | Partiel | Faux | Raté |", "| --- | --- | --- | --- | --- |",
+          *[f"| {s} | {c['juste']} | {c['partiel']} | {c['faux']} | {c['raté']} |" for s, c in sorted(score.items())], "",
           "### Décision du robot sur ces cartes", "", "| Carte | Puissance | Poids |", "| --- | --- | --- |"]
     for i in refs:
         d = res.get(i, {}).get("decisions", {})

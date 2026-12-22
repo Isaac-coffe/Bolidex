@@ -6,37 +6,40 @@ Les bases utilisées et leurs règles sont dans data/officielles/catalogue.json 
 organisme, années couvertes, ce qu'elle donne, licence, adresse). Chaque base a son traducteur dans
 scripts/officielles/sources/. Ajouter une base = écrire son traducteur et sa fiche ; rien d'autre à changer.
 
-Pour chaque carte de route (pas de course ni de concept) :
-1. chaque base rend les lignes de la marque ; correspondance.py garde celles de la carte ;
+Le robot ne va pas sur internet : il lit l'ENTREPÔT (scripts/officielles/entrepot.py), notre base épurée
+reconstruite chaque mois. Pour chaque carte de route (pas de course ni de concept) :
+1. correspondance.py garde les lignes de l'entrepôt qui sont celles de la carte ;
 2. pour la puissance (ch) et le poids (kg), chaque base donne une plage [min, max] ;
-3. les bases sont comparées entre elles : elles « s'accordent » si leurs maximums sont à moins de 10 % ;
-4. CASE VIDE : remplie seulement si au moins un CATALOGUE officiel (homologation, pas un registre
-   d'immatriculations) donne la valeur et qu'aucune base ne la contredit ; la plage du catalogue le plus
-   fiable est reprise, avec son adresse comme source ;
-5. CASE REMPLIE : jamais remplacée. Un écart de plus de 10 % avec les bases est signalé dans le rapport,
-   Claude le tranche ensuite à la main ;
-6. une carte vérifiée ou publiée n'est jamais modifiée : elle apparaît seulement dans le rapport.
+3. CASE VIDE : remplie seulement si au moins un CATALOGUE officiel (homologation, pas un registre
+   d'immatriculations) donne la valeur ; on reprend la réunion des plages des catalogues, avec leurs
+   adresses comme source. Deux catalogues qui ne se recouvrent pas du tout = désaccord, case laissée vide ;
+4. CASE REMPLIE : jamais remplacée. Une base qui montre une version hors de la plage de la carte (plus de
+   10 % au-dessus du maximum ou en dessous du minimum ; pour le poids, un minimum à plus de 10 %) est
+   signalée dans le rapport, et Claude tranche ensuite à la main. Une base qui couvre moins d'années ou de
+   pays donne une plage plus courte : ce n'est pas un écart ;
+5. une carte vérifiée ou publiée n'est jamais modifiée : elle apparaît seulement dans le rapport.
 Le détail (lignes reconnues, nombre d'immatriculations par pays) va dans data/officielles/<liste>.json et
 le résumé dans data/rapport-officielles.md. Une base en panne n'arrête pas les autres : elle est notée.
 
 Usage : python scripts/officielles/robot.py <liste> [id1,id2,...] [--rapport-seul]
 """
-import importlib
-import inspect
 import json
+import os
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from officielles.commun import RACINE, BaseIndisponible, norm  # noqa: E402
+from officielles.commun import RACINE, norm  # noqa: E402
 from officielles.correspondance import correspond, preparer  # noqa: E402
+from officielles.entrepot import lire  # noqa: E402
 
 CARTES = RACINE / "data" / "cartes.json"
 CATALOGUE = RACINE / "data" / "officielles" / "catalogue.json"
 DOSSIER = RACINE / "data" / "officielles"
 RAPPORT = RACINE / "data" / "rapport-officielles.md"
 ECART = 0.10
+ENTREPOT = Path(os.environ.get("ENTREPOT", RACINE / ".entrepot"))
 EXCLUS = {"Course", "Concept"}
 CHAMPS = {"puissance": "ch", "poids": "kg"}
 
@@ -46,42 +49,34 @@ def catalogue():
 
 
 def charger_lignes(bases, marques, cartes, journal):
-    """Toutes les lignes de toutes les bases actives ; une base en panne est notée et sautée."""
+    """Lignes de l'entrepôt (aucun accès à internet) pour les marques des cartes traitées."""
+    etat_f = ENTREPOT / "etat.json"
+    etat = json.loads(etat_f.read_text(encoding="utf-8")) if etat_f.exists() else {}
     lignes = []
     for b in bases:
         if not b.get("actif"):
             continue
-        try:
-            mod = importlib.import_module(f"officielles.sources.{b['id']}")
-            args = (marques, cartes) if len(inspect.signature(mod.lignes).parameters) == 2 else (marques,)
-            l = mod.lignes(*args)
-            journal[b["id"]] = f"{len(l)} lignes"
-            lignes += l
-        except BaseIndisponible as e:
-            journal[b["id"]] = f"indisponible : {e}"
-        except Exception as e:  # un traducteur cassé ne doit pas bloquer les autres : on le note
-            journal[b["id"]] = f"ERREUR {type(e).__name__} : {e}"
+        ls = [l for l in lire(ENTREPOT, b["id"]) if norm(l["marque"]) in marques]
+        for l in ls:
+            l["url"] = b["adresse"]
+        e = etat.get(b["id"], {})
+        journal[b["id"]] = f"{len(ls)} lignes ; entrepôt : {e.get('statut', 'absent')}" + (f", données du {e['date']}" if e.get("date") else "")
         print(f"  {b['id']} : {journal[b['id']]}")
+        lignes += ls
     return lignes
 
 
-def plage(valeurs):
-    """[(valeur, nombre)] → [min, max]. Pour un registre (nombres > 1), les 2 % extrêmes de chaque côté
-    sont écartés : erreurs de saisie, voitures modifiées."""
-    valeurs = sorted((v, n) for v, n in valeurs if v)
-    if not valeurs:
+def plage(lignes, champ, registre):
+    """Plage [min, max] d'un champ sur les lignes reconnues. Registre bien fourni : on écarte les noms
+    rares (moins de 0,5 % des véhicules), où se cachent les erreurs de saisie."""
+    ls = [l for l in lignes if l.get(f"{champ}_min")]
+    if registre:
+        total = sum(l["n"] for l in ls)
+        if total >= 30:
+            ls = [l for l in ls if l["n"] / total >= 0.005] or ls
+    if not ls:
         return None
-    total = sum(n for _, n in valeurs)
-    if total >= 30:
-        bas, haut, cumul = None, None, 0
-        for v, n in valeurs:
-            cumul += n
-            if bas is None and cumul / total > 0.02:
-                bas = v
-            if cumul / total >= 0.98 and haut is None:
-                haut = v
-        return [round(bas), round(haut)]
-    return [round(valeurs[0][0]), round(valeurs[-1][0])]
+    return [round(min(l[f"{champ}_min"] for l in ls)), round(max(l[f"{champ}_max"] for l in ls))]
 
 
 def ecart(a, b):
@@ -103,34 +98,46 @@ def analyser(c, lignes, bases):
                         max((l["annee"] for l in ls if l["annee"]), default=None)],
              "url": ls[0]["url"]}
         for champ, cle in CHAMPS.items():
-            p = plage([(l[cle], l["n"]) for l in ls if l[cle]])
+            p = plage(ls, cle, genre.get(src) == "registre")
             if p:
                 d[champ] = p
         if genre.get(src) == "registre" or src == "eee":
-            d["vehicules"] = sum(l["n"] for l in ls if l["kg"] or src != "rdw")
+            d["vehicules"] = sum(l["n"] for l in ls)
         res["bases"][src] = d
     for champ in CHAMPS:
         avec = [(s, d[champ]) for s, d in res["bases"].items() if champ in d]
         actuel = c.get(champ) if isinstance(c.get(champ), list) and c.get(champ) else None
         dec = {"actuel": actuel}
+        cats = [(s, p) for s, p in avec if genre.get(s) == "catalogue"]
         if not avec:
             dec["verdict"] = "introuvable"
+        elif actuel:
+            # Une base qui couvre moins d'années ou de pays donne une plage plus courte : c'est normal.
+            # Écart = la base montre une version HORS de la plage de la carte (plus de 10 % au-dessus du
+            # maximum ou en dessous du minimum) ; pour le poids, minimum à plus de 10 % de celui de la carte.
+            hors = {}
+            for s, p in avec:
+                if champ == "poids":
+                    e = ecart(min(actuel), p[0])
+                else:
+                    e = max((p[1] - max(actuel)) / max(actuel), (min(actuel) - p[0]) / min(actuel), 0)
+                hors[s] = round(100 * e)
+            dec.update({"valeurs": dict(avec), "ecarts_pct": hors})
+            dec["verdict"] = "divergence" if any(e > 100 * ECART for e in hors.values()) else "confirme"
+        elif not cats:
+            dec.update({"valeurs": dict(avec), "verdict": "registre seul"})
         else:
-            ref_src, ref = next(((s, p) for s, p in avec if genre.get(s) == "catalogue"), (None, None))
-            contre = [s for s, p in avec if ref and ecart(p[1], ref[1]) > ECART]
-            dec.update({"valeurs": dict(avec), "reference": ref_src, "contre": contre})
-            if actuel:
-                ecarts = {s: round(100 * ecart(max(actuel), p[1])) for s, p in avec}
-                dec["verdict"] = "divergence" if any(e > 100 * ECART for e in ecarts.values()) else "confirme"
-                dec["ecarts_pct"] = ecarts
-            elif not ref:
-                dec["verdict"] = "registre seul"
-            elif contre:
+            # Case vide : réunion des plages des catalogues officiels ; refus si deux catalogues ne se
+            # recouvrent pas du tout (signe d'une mauvaise reconnaissance).
+            bas, haut = min(p[0] for _, p in cats), max(p[1] for _, p in cats)
+            disjoints = any(p[1] < 0.9 * q[0] for _, p in cats for _, q in cats)
+            dec.update({"valeurs": dict(avec), "reference": [s for s, _ in cats]})
+            if disjoints:
                 dec["verdict"] = "desaccord"
             else:
-                dec["verdict"] = "a remplir"
-                dec["valeur"] = ref
-                dec["source"] = res["bases"][ref_src]["url"]
+                dec.update({"verdict": "a remplir", "valeur": [bas, haut],
+                            "source": " ; ".join(res["bases"][s]["url"] for s, _ in cats)})
+                dec["registres_au_dessus"] = [s for s, p in avec if genre.get(s) == "registre" and p[1] > 1.1 * haut]
         res["decisions"][champ] = dec
     return res
 

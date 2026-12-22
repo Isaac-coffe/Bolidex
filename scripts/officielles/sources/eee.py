@@ -3,7 +3,8 @@ immatriculées dans l'UE depuis 2010 (règlement (UE) 2019/631).
 
 Claude (IA), décembre 2026. Service SQL public « Discodata » ; une table par année et par version
 (ex. co2cars_2023Fv28 définitive, co2cars_2025Pv31 provisoire) : le traducteur lit la liste des tables,
-garde la plus récente version de chaque année, et regroupe par nom commercial, année et puissance.
+garde la plus récente version de chaque année, et regroupe chaque table par marque, nom commercial,
+année, puissance et masse, lue par pages de 20 000 lignes.
 Colonnes : Mk (marque), Cn (nom commercial), year, ep (KW) (puissance), m (kg) (masse en ordre de marche,
 75 kg de conducteur retirés), r (nombre d'immatriculations). Données réutilisables en citant l'AEE.
 """
@@ -15,10 +16,21 @@ ID = "eee"
 API = "https://discodata.eea.europa.eu/sql"
 PAGE = "https://www.eea.europa.eu/en/datahub/datahubitem-view/fa8b1229-3db6-495d-b18e-9c9b3267c02b"
 CONDUCTEUR_KG = 75
+PAR_PAGE = 20000
 
 
-def _sql(q, garder=True):
-    return json_de(API, {"query": q, "p": 1, "nrOfHits": 20000}, garder).get("results", [])
+def _sql(q, garder=True, page=1):
+    return json_de(API, {"query": q, "p": page, "nrOfHits": PAR_PAGE}, garder).get("results", [])
+
+
+def _toutes(q):
+    res, page = [], 1
+    while True:
+        lot = _sql(q, page=page)
+        res += lot
+        if len(lot) < PAR_PAGE:
+            return res
+        page += 1
 
 
 def _tables():
@@ -43,21 +55,21 @@ def _col(ligne, *motifs):
     raise BaseIndisponible(f"colonne {motifs} introuvable parmi {list(ligne)}")
 
 
-def lignes(marques):
+def extraire(marques):
     res = []
     for t in _tables():
         table = f"[CO2Emission].[latest].[{t}]"
         ex = _sql(f"SELECT TOP 1 * FROM {table}")[0]
         mk, cn, an = _col(ex, r"mk"), _col(ex, r"cn"), _col(ex, r"year")
         kw, kg, r = _col(ex, r"ep.*kw.*", r"ep"), _col(ex, r"m \(kg\)", r"m"), _col(ex, r"r")
-        for marque in marques:
-            q = (f"SELECT [{cn}] AS cn, [{an}] AS an, [{kw}] AS kw, [{kg}] AS kg, SUM([{r}]) AS n FROM {table} "
-                 f"WHERE UPPER([{mk}]) LIKE '%{marque.replace(chr(39), '')}%' GROUP BY [{cn}], [{an}], [{kw}], [{kg}]")
-            for l in _sql(q):
-                if not l.get("cn"):
-                    continue
-                res.append({"source": ID, "marque": marque, "annee": int(l["an"]) if l.get("an") else None,
-                            "texte": str(l["cn"]), "ch": l["kw"] * KW_EN_CH if l.get("kw") else None,
-                            "kg": l["kg"] - CONDUCTEUR_KG if l.get("kg") else None,
-                            "n": int(l.get("n") or 1), "url": PAGE})
+        q = (f"SELECT [{mk}] AS mk, [{cn}] AS cn, [{an}] AS an, [{kw}] AS kw, [{kg}] AS kg, SUM([{r}]) AS n "
+             f"FROM {table} GROUP BY [{mk}], [{cn}], [{an}], [{kw}], [{kg}] ORDER BY [{mk}], [{cn}]")
+        for l in _toutes(q):
+            if not l.get("cn") or norm(l.get("mk")) not in marques:
+                continue
+            res.append({"source": ID, "marque": l["mk"], "annee": int(l["an"]) if l.get("an") else None,
+                        "texte": str(l["cn"]), "ch": l["kw"] * KW_EN_CH if l.get("kw") else None,
+                        "kg": l["kg"] - CONDUCTEUR_KG if l.get("kg") else None,
+                        "n": int(l.get("n") or 1), "url": PAGE})
+        print(f"  eee {t} : {len(res)} lignes au total")
     return res

@@ -15,7 +15,7 @@ URL = "https://data.ademe.fr/data-fair/api/v1/datasets/ademe-car-labelling/raw"
 PAGE = "https://www.data.gouv.fr/datasets/ademe-car-labelling"
 
 
-def lignes(marques):
+def extraire(marques):
     texte = telecharger(URL).decode("utf-8-sig")
     annee = datetime.date.today().year
     res = []

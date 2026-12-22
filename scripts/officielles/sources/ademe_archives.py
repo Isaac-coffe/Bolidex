@@ -22,7 +22,7 @@ CONDUCTEUR_KG = 75
 PUISSANCE = (r"puiss.*max.*", r"puissance reelle", r"puiss", r"puissance max")
 
 
-def lignes(marques):
+def extraire(marques):
     res = []
     for ressource in json_de(JEU).get("resources", []):
         m = re.search(r"\[(\d{4})\]", ressource.get("title") or "")

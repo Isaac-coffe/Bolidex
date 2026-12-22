@@ -18,6 +18,8 @@ except ImportError:
 from ..commun import HP_EN_CH, colonne, nombre, norm, tables_fichier, telecharger
 
 ID = "epa"
+# Colonne de puissance : « Rated Horsepower » (récents), abréviations des fichiers 2000-2009 (RTD_HP…).
+HP = (r"rated horsepower", r".*horse.*power.*", r"rated hp", r"rtd hp", r"hp", r".* rtd hp", r"etw rtd hp")
 PAGE = "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
 
 
@@ -37,7 +39,7 @@ def _fichiers(url):
     return [(url.rsplit("/", 1)[-1], contenu)]
 
 
-def lignes(marques):
+def extraire(marques):
     page = telecharger(PAGE).decode("utf-8", "replace")
     liens = sorted(set(re.findall(r'href="([^"]+\.(?:csv|xlsx|zip))"', page)))
     res = []
@@ -46,16 +48,25 @@ def lignes(marques):
         annee = _annee(url)
         if not annee:
             continue
-        for nom, contenu in _fichiers(url):
-            table = tables_fichier(contenu, nom)
-            i0 = next((i for i, t in enumerate(table[:10]) if colonne(t, r".*horse.*power.*", r"rated hp", r"hp") is not None), None)
+        try:
+            fichiers = _fichiers(url)
+        except Exception as e:  # un fichier abîmé ou compressé autrement ne doit pas arrêter les autres années
+            print(f"  epa {annee} {url.rsplit('/', 1)[-1]} : illisible ({type(e).__name__} : {e}), ignoré")
+            continue
+        for nom, contenu in fichiers:
+            try:
+                table = tables_fichier(contenu, nom)
+            except Exception as e:
+                print(f"  epa {annee} {nom} : illisible ({type(e).__name__} : {e}), ignoré")
+                continue
+            i0 = next((i for i, t in enumerate(table[:10]) if colonne(t, *HP) is not None), None)
             if i0 is None:
-                print(f"  epa {annee} {nom} : pas de colonne de puissance, ignoré ({table[0][:10] if table else 'vide'})")
+                print(f"  epa {annee} {nom} : pas de colonne de puissance, ignoré (colonnes : {table[0] if table else 'vide'})")
                 continue
             e = table[i0]
-            cm = colonne(e, r"represented test veh make", r"veh mfr.*", r".*make.*", r"division.*", r"mfr.*name")
-            cmod = colonne(e, r"represented test veh model", r".*model.*", r"carline.*")
-            chp = colonne(e, r"rated horsepower", r".*horse.*power.*", r"rated hp", r"hp")
+            cm = colonne(e, r"represented test veh make", r"vi mfr nm", r"veh mfr.*", r".*make.*", r"division.*", r"mfr.*name")
+            cmod = colonne(e, r"represented test veh model", r"cl nm", r".*model.*", r"carline.*")
+            chp = colonne(e, *HP)
             if cm is None or cmod is None:
                 print(f"  epa {annee} {nom} : colonnes marque/modèle introuvables : {e[:12]}")
                 continue
