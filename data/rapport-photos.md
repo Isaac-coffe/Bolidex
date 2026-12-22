@@ -1,63 +1,78 @@
 # Rapport du robot Photos
 
-683 cartes sur 981 ont une photo.
+700 cartes sur 981 ont une photo.
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| ar-24hp — 24 HP | A.L.F.A 24 HP | photo posée (78/100) |
-| ar-rl — RL | Alfa Romeo RL | photo posée (100/100) |
-| ar-p2 — P2 | Alfa Romeo P2 | photo posée (75/100) |
-| ar-6c — 6C | Alfa Romeo 6C | photo posée (100/100) |
-| ar-8c2300 — 8C 2300 | Alfa Romeo 8C 2300 | photo posée (69/100) |
-| ar-p3 — P3 (Tipo B) | Alfa Romeo P3 | photo posée (98/100) |
-| ar-bimotore — Bimotore | Alfa Romeo 8C | photo posée (67/100) |
-| ar-8c2900 — 8C 2900 | Alfa Romeo 8C 2900 | photo posée (97/100) |
-| ar-158 — 158 Alfetta | Alfa Romeo 158 Alfetta | photo posée (90/100) |
-| ar-159 — 159 Alfetta | Alfa Romeo 159 Alfetta | photo posée (100/100) |
-| ar-1900 — 1900 | Alfa Romeo 1900 | photo posée (97/100) |
-| ar-matta — 1900 M « Matta » | Alfa Romeo Matta | photo posée (98/100) |
-| ar-disco — Disco Volante | Alfa Romeo Disco Volante | photo posée (90/100) |
-| ar-bat — BAT 5, 7 et 9 | Alfa Romeo BAT | photo posée (76/100) |
-| ar-romeo — Romeo | Alfa Romeo vans | photo posée (90/100) |
-| ar-giulietta54 — Giulietta (1954) | Alfa Romeo Giulietta (1954) | photo posée (100/100) |
-| ar-2600 — 2600 Sprint | Alfa Romeo 2600 | photo posée (91/100) |
-| ar-giulia62 — Giulia (1962) | Alfa Romeo Giulia | photo posée (82/100) |
-| ar-tz — Giulia TZ | Alfa Romeo Giulia TZ | photo posée (100/100) |
-| ar-sprintgt — Giulia Sprint GT | Alfa Romeo Giulia GT | photo posée (93/100) |
-| ar-gta — Giulia Sprint GTA | — | aucune galerie Commons trouvée |
-| ar-spider — Spider (Duetto) | Alfa Romeo Spider (2006) | photo posée (96/100) |
-| ar-33stradale — 33 Stradale | Alfa Romeo 33 Stradale | photo posée (100/100) |
-| ar-tipo33 — Tipo 33 | Alfa Romeo 33 racing car | photo posée (100/100) |
-| ar-carabo — Carabo | Alfa Romeo Carabo | photo posée (93/100) |
-| ar-montreal — Montreal | Alfa Romeo Montreal | photo posée (92/100) |
-| ar-alfasud — Alfasud | Alfa Romeo Alfasud | photo posée (94/100) |
-| ar-alfetta — Alfetta | Alfa Romeo Alfetta | photo posée (84/100) |
-| ar-gtv — Alfetta GT et GTV | — | aucune galerie Commons trouvée |
-| ar-alfa6 — Alfa 6 | Alfa Romeo Alfa 6 | photo posée (97/100) |
-| ar-179 — 179 | Alfa Romeo 179 | photo posée (73/100) |
-| ar-33 — 33 | Alfa Romeo 33 | photo posée (76/100) |
-| ar-arna — Arna | Alfa Romeo Arna | photo posée (77/100) |
-| ar-75 — 75 | Alfa Romeo 75 | photo posée (77/100) |
-| ar-164 — 164 | Alfa Romeo 164 | photo posée (68/100) |
-| ar-sz — SZ | Alfa Romeo SZ | photo posée (90/100) |
-| ar-155 — 155 | Alfa Romeo 155 | photo posée (69/100) |
-| ar-155dtm — 155 V6 TI | Alfa Romeo 155 V6 TI | photo posée (78/100) |
-| ar-145 — 145 et 146 | Alfa Romeo 145 | photo posée (86/100) |
-| ar-gtv916 — GTV et Spider (1995) | — | aucune galerie Commons trouvée |
-| ar-nuvola — Nuvola | Alfa Romeo Nuvola | photo posée (96/100) |
-| ar-156 — 156 | Alfa Romeo 156 | photo posée (91/100) |
-| ar-166 — 166 | Alfa Romeo 166 | photo posée (74/100) |
-| ar-147 — 147 | Alfa Romeo 147 | photo posée (95/100) |
-| ar-gt — GT | Alfa Romeo GT | photo posée (72/100) |
-| ar-brera — Brera | Alfa Romeo Brera | photo posée (95/100) |
-| ar-159b — 159 | Alfa Romeo 159 | photo posée (85/100) |
-| ar-8c — 8C Competizione | Alfa Romeo 8C Competizione | photo posée (84/100) |
-| ar-mito — MiTo | Alfa Romeo MiTo | photo posée (87/100) |
-| ar-giulietta10 — Giulietta (2010) | Alfa Romeo Giulietta (2010) | photo posée (58/100) |
-| ar-4c — 4C | Alfa Romeo 4C | photo posée (77/100) |
-| ar-giulia15 — Giulia (2015) | Alfa Romeo Giulia (type 952) | photo posée (100/100) |
-| ar-stelvio — Stelvio | Alfa Romeo Stelvio | photo posée (91/100) |
-| ar-c42 — C42 | Alfa Romeo C42 | photo posée (55/100) |
-| ar-tonale — Tonale | Alfa Romeo Tonale | photo posée (100/100) |
-| ar-33s23 — 33 Stradale (2023) | Alfa Romeo 33 Stradale (2023) | photo posée (85/100) |
-| ar-junior — Junior | Alfa Romeo Junior | photo posée (72/100) |
+| fi-3hp — 3½ HP | Fiat 3,5 HP | photo posée (76/100) |
+| fi-s76 — S76 « La Bête de Turin » | Fiat S76 | photo posée (79/100) |
+| fi-501 — 501 | Fiat 501 | photo posée (67/100) |
+| fi-mefisto — Mefistofele | Fiat Mefistofele | photo posée (70/100) |
+| fi-805 — 805 | Fiat 805 | photo posée (69/100) |
+| fi-509 — 509 | Fiat 509 | photo posée (76/100) |
+| fi-balilla — 508 Balilla | Fiat 508 | photo posée (99/100) |
+| fi-topolino — 500 Topolino | Fiat 500 Topolino | aucune candidate |
+| fi-1100 — 1100 | Fiat 1100 | photo posée (100/100) |
+| fi-1400 — 1400 | Fiat 1400 | photo posée (74/100) |
+| fi-campagnola — Campagnola | Fiat Campagnola | photo posée (76/100) |
+| fi-615 — 615 | Fiat 615 | photo posée (88/100) |
+| fi-8v — 8V | Fiat 8V | photo posée (75/100) |
+| fi-turbina — Turbina | Fiat Turbina | photo posée (90/100) |
+| fi-600 — 600 | Fiat 600 | photo posée (84/100) |
+| fi-600multipla — 600 Multipla | Fiat 600 Multipla | photo posée (83/100) |
+| fi-500 — Nuova 500 | Fiat 500 | photo posée (90/100) |
+| fi-850 — 850 | Fiat 850 | photo posée (95/100) |
+| fi-124 — 124 | Fiat 124 | photo posée (83/100) |
+| fi-124spider — 124 Sport Spider | Fiat 124 Sport Spider | photo posée (84/100) |
+| fi-dino — Dino | Fiat Dino | photo posée (80/100) |
+| fi-125 — 125 | Fiat 125 | photo posée (86/100) |
+| fi-238 — 238 | Fiat 238 | photo posée (95/100) |
+| fi-128 — 128 | Fiat 128 | photo posée (79/100) |
+| fi-130 — 130 | Fiat 130 | photo posée (83/100) |
+| fi-127 — 127 | Fiat 127 | photo posée (87/100) |
+| fi-126 — 126 | Fiat 126 | photo posée (75/100) |
+| fi-124abarth — 124 Abarth Rally | Fiat Abarth 124 Rally | photo posée (90/100) |
+| fi-x19 — X1/9 | Fiat X1/9 | photo posée (74/100) |
+| fi-131 — 131 | Fiat 131 | photo posée (85/100) |
+| fi-campagnola74 — Nuova Campagnola | Fiat 1107 Nuova Campagnola popemobile | photo posée (94/100) |
+| fi-131abarth — 131 Abarth Rally | Fiat 131 Abarth | photo posée (83/100) |
+| fi-fiorino1 — Fiorino I | Fiat Fiorino | photo posée (74/100) |
+| fi-ritmo — Ritmo | Fiat Ritmo | photo posée (84/100) |
+| fi-panda — Panda (1980) | Fiat Panda (1980) | photo posée (78/100) |
+| fi-ducato1 — Ducato I | Fiat Ducato (1981) | photo posée (72/100) |
+| fi-uno — Uno | Fiat Uno | photo posée (83/100) |
+| fi-panda4x4 — Panda 4x4 | Fiat Panda | photo posée (73/100) |
+| fi-croma — Croma | Fiat Croma | photo posée (75/100) |
+| fi-tipo88 — Tipo (1988) | Fiat Tipo (type 160) | photo posée (80/100) |
+| fi-fiorino2 — Fiorino II | Fiat Qubo | photo posée (94/100) |
+| fi-cinquecento — Cinquecento | Fiat Cinquecento | photo posée (85/100) |
+| fi-punto1 — Punto I | Fiat Punto | photo posée (73/100) |
+| fi-coupe — Coupé | Fiat Coupé | photo posée (72/100) |
+| fi-ducato2 — Ducato II | Fiat Ducato (1994-2006) | photo posée (74/100) |
+| fi-ulysse — Ulysse | Fiat Ulysse | photo posée (80/100) |
+| fi-barchetta — Barchetta | Fiat Barchetta | photo posée (81/100) |
+| fi-bravo — Bravo et Brava | Fiat Bravo | photo posée (75/100) |
+| fi-scudo1 — Scudo I | Fiat Scudo (1995) | photo posée (77/100) |
+| fi-strada — Strada | Fiat Strada | photo posée (75/100) |
+| fi-multipla98 — Multipla (1998) | Fiat Multipla (1998) | photo posée (84/100) |
+| fi-seicento — Seicento | Fiat Seicento | photo posée (86/100) |
+| fi-ecobasic — Ecobasic | Fiat Ecobasic | photo posée (100/100) |
+| fi-doblo1 — Doblò I | Fiat Doblò Mk1 | photo posée (77/100) |
+| fi-stilo — Stilo | Fiat Stilo | photo posée (75/100) |
+| fi-panda2 — Panda (2003) | Fiat Panda (type 169) | photo posée (82/100) |
+| fi-trepiuno — Trepiùno | Fiat Trepiùno | photo posée (79/100) |
+| fi-grandepunto — Grande Punto | Fiat Grande Punto | photo posée (79/100) |
+| fi-ducato3 — Ducato III | Fiat Ducato (2006) | photo posée (60/100) |
+| fi-500b — 500 (2007) | Fiat 500 (type 312) | photo posée (80/100) |
+| fi-fiorino3 — Fiorino III | Fiat Qubo | photo posée (84/100) |
+| fi-scudo2 — Scudo II | Fiat Scudo | photo posée (69/100) |
+| fi-doblo2 — Doblò II | Fiat Doblò | photo posée (72/100) |
+| fi-panda3 — Panda (2011) | Fiat Panda (type 319) | photo posée (86/100) |
+| fi-500l — 500L | Fiat 500L | photo posée (96/100) |
+| fi-500x — 500X | Fiat 500X | photo posée (89/100) |
+| fi-tipo15 — Tipo (2015) | Fiat Tipo (type 356) | photo posée (79/100) |
+| fi-124s16 — 124 Spider (2016) | Fiat 124 Spider (2016) | photo posée (89/100) |
+| fi-centoventi — Centoventi | Fiat Centoventi | photo posée (79/100) |
+| fi-500e — 500e | Fiat 500e (type 332) | photo posée (81/100) |
+| fi-600b — 600 (2023) | Fiat 600 (2023) | photo posée (100/100) |
+| fi-grandepanda — Grande Panda | Fiat Grande Panda | photo posée (88/100) |
