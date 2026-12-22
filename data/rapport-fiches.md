@@ -10,4 +10,7 @@
 
 | Carte | Champs ajoutés |
 | --- | --- |
-| ms-eldorado — Eldorado | poids (en) — articles lus : en (15 ko), fr (0 ko) |
+| la-alpha — Alpha | poids (en), moteur (en), boite (en) — articles lus : en (1 ko), fr (0 ko) |
+| la-ypsilon03 — Ypsilon (2003) | position (en), trans (en) — articles lus : en (55 ko), fr (0 ko) |
+| la-ypsilon11 — Ypsilon (2011) | position (en), trans (en) — articles lus : en (55 ko), fr (0 ko) |
+| la-ypsilon24 — Ypsilon (2024) | position (en), trans (en) — articles lus : en (55 ko), fr (0 ko) |
