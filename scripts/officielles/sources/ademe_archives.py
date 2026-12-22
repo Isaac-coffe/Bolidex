@@ -3,8 +3,9 @@
 Claude (IA), décembre 2026. Jeu « Emissions de CO2 et de polluants des véhicules commercialisés en
 France » sur data.gouv.fr, Licence Ouverte (Etalab). Un fichier par édition (zip contenant un CSV ou un
 XLS). Colonnes reconnues par leur nom (elles varient selon les années) :
-  marque  lib_mrq_doss / lib_mrq / mrq_utac ; modèle  lib_mod_doss / lib_mod / mod_utac ;
-  version dscom ; puissance puiss_max (kW) ; masse masse_ordma_min et _max (« en ordre de marche »,
+  marque  lib_mrq_doss / Marque(s) ; modèle  lib_mod_doss / « Modèle dossier » / « Modèle(s) version(s) » ;
+  version dscom / « Désignation commerciale » ; puissance puiss_max / « puissance réelle » / « PUISS. » (kW) ;
+  l'édition de janvier 2006 n'a pas de ligne d'en-tête : elle est sautée (signalé dans le journal) ; masse masse_ordma_min et _max (« en ordre de marche »,
   qui compte 75 kg de conducteur : retirés pour obtenir la masse à vide).
 """
 import io
@@ -17,6 +18,8 @@ ID = "ademe_archives"
 JEU = "https://www.data.gouv.fr/api/1/datasets/53ba4c07a3a729219b7bead3/"
 PAGE = "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
 CONDUCTEUR_KG = 75
+# Noms de la colonne de puissance réelle (kW) selon les années ; jamais la puissance fiscale.
+PUISSANCE = (r"puiss.*max.*", r"puissance reelle", r"puiss", r"puissance max")
 
 
 def lignes(marques):
@@ -36,15 +39,15 @@ def lignes(marques):
             if not table:
                 continue
             # La ligne d'en-tête est la première qui contient une colonne de puissance.
-            i0 = next((i for i, l in enumerate(table[:15]) if colonne(l, r"puiss.*max.*") is not None), None)
+            i0 = next((i for i, l in enumerate(table[:15]) if colonne(l, *PUISSANCE) is not None), None)
             if i0 is None:
                 print(f"  ademe_archives {annee} {nom} : en-tête introuvable : {table[0][:12]}")
                 continue
             e = table[i0]
-            cm = colonne(e, r"lib mrq.*", r"mrq utac", r"marque")
-            cmod = colonne(e, r"lib mod.*", r"mod utac", r"modele")
+            cm = colonne(e, r"lib mrq.*", r"mrq utac", r"marques?")
+            cmod = colonne(e, r"lib mod doss", r"modele dossier", r"modeles? versions?", r"lib mod.*", r"modele", r"mod utac")
             cds = colonne(e, r"dscom", r"designation.*", r"description.*")
-            cp = colonne(e, r"puiss.*max.*")
+            cp = colonne(e, *PUISSANCE)
             cmin = colonne(e, r"masse ordma min", r"masse.*min.*", r"masse")
             cmax = colonne(e, r"masse ordma max", r"masse.*max.*")
             if cm is None or cmod is None:

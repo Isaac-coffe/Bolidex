@@ -70,6 +70,8 @@ def main(listes):
             (f" (écarts {x['ecarts_pct']} %)" if x and x.get("ecarts_pct") else "")
         L.append(f"| {nom.get(i, i)} | {f(d.get('puissance'))} | {f(d.get('poids'))} |")
     L += ["", "## 2. Listes entières (rapport seulement)", ""]
+    SORTIE.write_text("\n".join(L), encoding="utf-8")
+    print("\n".join(L))
     for liste in listes:
         cartes, res, journal = traiter(liste, rapport_seul=True)
         trouve = Counter(s for r in res.values() for s in r["bases"])
@@ -86,6 +88,7 @@ def main(listes):
                     vals = " ; ".join(f"{s} {p[0]}–{p[1]}" for s, p in d.get("valeurs", {}).items())
                     L.append(f"- {nm}, {ch} : carte {d['actuel']} / {vals}")
         L.append("")
+        SORTIE.write_text("\n".join(L), encoding="utf-8")  # rapport partiel gardé si le passage est coupé
     texte = "\n".join(L)
     SORTIE.write_text(texte, encoding="utf-8")
     print(texte)

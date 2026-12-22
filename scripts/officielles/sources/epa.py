@@ -10,6 +10,11 @@ import io
 import re
 import zipfile
 
+try:  # certains ZIP de l'EPA utilisent la compression « Deflate64 », que Python ne lit pas seul
+    import zipfile_deflate64  # noqa: F401
+except ImportError:
+    pass
+
 from ..commun import HP_EN_CH, colonne, nombre, norm, tables_fichier, telecharger
 
 ID = "epa"
