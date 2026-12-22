@@ -1,53 +1,53 @@
 # Rapport du robot Photos
 
-676 cartes sur 981 ont une photo.
+666 cartes sur 981 ont une photo.
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| ms-tipo26 — Tipo 26 | Maserati Tipo 26 | photo posée (64/100) |
-| ms-v4 — V4 | Maserati Tipo V4 | photo posée (78/100) |
-| ms-8ctf — 8CTF | Maserati 8CTF | photo posée (80/100) |
-| ms-4cl — 4CL | Maserati 4CL | photo posée (91/100) |
-| ms-a6 — A6 | Maserati A6 | photo posée (92/100) |
-| ms-a6gcs — A6GCS | Maserati A6GCS | photo posée (94/100) |
-| ms-250f — 250F | Maserati 250F | photo posée (90/100) |
-| ms-300s — 300S | Maserati 300S | photo posée (100/100) |
-| ms-450s — 450S | Maserati 450S | photo posée (100/100) |
-| ms-3500gt — 3500 GT | Maserati 3500 GT | photo posée (91/100) |
-| ms-eldorado — Eldorado | Festival automobile international 2017 - Maserati Tipo 420 M58 Eldorado | photo posée (93/100) |
-| ms-birdcage — Tipo 61 Birdcage | Maserati Tipo 61 | photo posée (98/100) |
-| ms-5000gt — 5000 GT | Maserati 5000 GT | photo posée (100/100) |
-| ms-sebring — Sebring | Maserati Sebring | photo posée (100/100) |
-| ms-tipo151 — Tipo 151 | Maserati Tipo 151 | photo posée (89/100) |
-| ms-mistral — Mistral | Maserati Mistral | photo posée (95/100) |
-| ms-qp1 — Quattroporte I | Maserati Quattroporte I | photo posée (96/100) |
-| ms-mexico — Mexico | Maserati Mexico | photo posée (81/100) |
-| ms-ghibli67 — Ghibli (1967) | Maserati Ghibli I | photo posée (80/100) |
-| ms-indy — Indy | Maserati Indy | photo posée (80/100) |
-| ms-bora — Bora | Maserati Bora | photo posée (86/100) |
-| ms-boomerang — Boomerang | Maserati Boomerang | photo posée (70/100) |
-| ms-merak — Merak | Maserati Merak | photo posée (74/100) |
-| ms-khamsin — Khamsin | Maserati Khamsin | photo posée (100/100) |
-| ms-kyalami — Kyalami | Maserati Kyalami | photo posée (88/100) |
-| ms-qp3 — Quattroporte III | Maserati Quattroporte III | photo posée (86/100) |
-| ms-biturbo — Biturbo | Maserati Biturbo | photo posée (88/100) |
-| ms-shamal — Shamal | Maserati Shamal | photo posée (96/100) |
-| ms-chubasco — Chubasco | Maserati Chubasco | photo posée (87/100) |
-| ms-barchetta — Barchetta | Maserati Barchetta | photo posée (95/100) |
-| ms-ghibli92 — Ghibli (1992) | Maserati Ghibli II | photo posée (66/100) |
-| ms-3200gt — 3200 GT | Maserati 3200 GT | photo posée (86/100) |
-| ms-coupe — Coupé et Spyder | Maserati Coupé | photo posée (79/100) |
-| ms-kubang — Kubang | Maserati Kubang | photo posée (79/100) |
-| ms-mc12 — MC12 | Maserati MC12 | photo posée (100/100) |
-| ms-mc12gt1 — MC12 GT1 | Maserati MC12 in competition | photo posée (88/100) |
-| ms-qp5 — Quattroporte V | Maserati Quattroporte V | photo posée (67/100) |
-| ms-birdcage75 — Birdcage 75th | Maserati Birdcage 75th | photo posée (55/100) |
-| ms-granturismo — GranTurismo | Maserati GranTurismo | photo posée (78/100) |
-| ms-qp6 — Quattroporte VI | Maserati Quattroporte VI | photo posée (95/100) |
-| ms-ghibli13 — Ghibli (2013) | Maserati Ghibli III | photo posée (82/100) |
-| ms-alfieri — Alfieri | Maserati Alfieri Concept | photo posée (82/100) |
-| ms-levante — Levante | Maserati Levante | photo posée (89/100) |
-| ms-mc20 — MC20 | Maserati MC20 | photo posée (100/100) |
-| ms-grecale — Grecale | Maserati Grecale | photo posée (96/100) |
-| ms-folgore — GranTurismo Folgore | Maserati GranTurismo II | photo posée (91/100) |
-| ms-mcxtrema — MCXtrema | Maserati MCXtrema | photo posée (74/100) |
+| it-itala — 35/45 HP (Pékin-Paris) | Itala 35/45 HP | photo posée (80/100) |
+| it-isotta8 — Tipo 8 | Isotta Fraschini Tipo 8 | meilleure : 31/100 |
+| it-815 — 815 | Auto Avio Costruzioni 815 | meilleure : 50/100 |
+| it-d46 — D46 | Cisitalia D46 | photo posée (68/100) |
+| it-cisitalia202 — 202 | Cisitalia 202 | photo posée (98/100) |
+| it-ape — Ape | Piaggio Ape | photo posée (75/100) |
+| it-oscamt4 — MT4 | OSCA MT4 | photo posée (78/100) |
+| it-750zagato — 750 Zagato | Abarth 750 | photo posée (80/100) |
+| it-208s — 208 S | Siata 208 | photo posée (67/100) |
+| it-isetta — Isetta | Isetta | photo posée (92/100) |
+| it-bianchina — Bianchina | Autobianchi Bianchina | photo posée (90/100) |
+| it-abarth1000 — 1000 Bialbero | Abarth 1000 Bialbero | aucune candidate |
+| it-950spider — 950 Spider | Austin-Healey Sprite | photo posée (74/100) |
+| it-ir300 — Rivolta IR 300 | Iso Rivolta 300 | photo posée (69/100) |
+| it-ats2500 — 2500 GT | ATS 2500 GT | meilleure : 53/100 |
+| it-595 — 595 et 695 | Fiat Abarth 500 | photo posée (90/100) |
+| it-vallelunga — Vallelunga | De Tomaso Vallelunga | photo posée (100/100) |
+| it-primula — Primula | Autobianchi Primula | photo posée (95/100) |
+| it-bizzarrini — 5300 GT Strada | Bizzarrini 5300 GT Strada | photo posée (85/100) |
+| it-grifo — Grifo | Iso Grifo | photo posée (100/100) |
+| it-innocentimini — Mini | Innocenti Mini (Issigonis) | meilleure : 54/100 |
+| it-mangusta — Mangusta | De Tomaso Mangusta | photo posée (82/100) |
+| it-a112 — A112 | Autobianchi A112 | photo posée (96/100) |
+| it-modulo — Modulo | Ferrari Modulo | meilleure : 18/100 |
+| it-505 — 505 | De Tomaso 505 | meilleure : 47/100 |
+| it-pantera — Pantera | De Tomaso Pantera | photo posée (97/100) |
+| it-daily — Daily | Iveco Daily | photo posée (88/100) |
+| it-aztec — Aztec | Italdesign Aztec | photo posée (91/100) |
+| it-guara — Guarà | De Tomaso Guarà | photo posée (64/100) |
+| it-zonda — Zonda | Pagani Zonda | photo posée (73/100) |
+| it-ps01 — PS01 | Minardi PS01 | meilleure : 39/100 |
+| it-covini — C6W | Covini C6W | photo posée (80/100) |
+| it-abarth500 — 500 (2008) | Abarth 500 | photo posée (81/100) |
+| it-huayra — Huayra | Pagani Huayra | photo posée (96/100) |
+| it-dw12 — DW12 | Dallara DW12 | photo posée (87/100) |
+| it-evantra — Evantra | Mazzanti Evantra | photo posée (94/100) |
+| it-zerouno — Zerouno | Italdesign Zerouno | meilleure : 52/100 |
+| it-dallara — Stradale | Dallara Stradale | photo posée (68/100) |
+| it-battista — Battista | Pininfarina Battista | photo posée (92/100) |
+| it-p72 — P72 | De Tomaso P72 | photo posée (91/100) |
+| it-evo37 — EVO37 | — | aucune galerie Commons trouvée |
+| it-utopia — Utopia | Pagani Utopia | photo posée (68/100) |
+| it-abarth600e — 600e | Abarth 600e | photo posée (87/100) |
+| it-zondar — Zonda R | Pagani Zonda R | photo posée (88/100) |
+| it-huayrar — Huayra R | Pagani Huayra R | photo posée (96/100) |
+| it-lele — Lele | Iso Lele | photo posée (81/100) |
+| it-fidia — Fidia | Iso Fidia | photo posée (98/100) |
