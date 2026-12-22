@@ -32,7 +32,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - run: python -m pip install requests openpyxl
+      - run: python -m pip install requests openpyxl xlrd
       - name: Garder les fichiers téléchargés d'un passage à l'autre
         uses: actions/cache@v4
         with:
@@ -40,6 +40,7 @@ jobs:
           key: officielles-${{ github.run_id }}
           restore-keys: officielles-
       - name: Sonder les bases
+        if: ${{ github.event_name == 'workflow_dispatch' }}
         env:
           SONDES: ${{ inputs.sondes }}
         run: python scripts/officielles/sonde.py $SONDES
