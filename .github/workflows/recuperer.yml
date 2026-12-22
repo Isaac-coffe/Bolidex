@@ -1,4 +1,6 @@
 name: Récupérer les données
+# Titre de chaque lancement : la marque (et la branche) traitées, pour savoir ce qui tourne (Isaac, Claude IA)
+run-name: "Données : ${{ inputs.marque }}${{ inputs.fiches && ' (articles)' || '' }}${{ inputs.branche && format(' → {0}', inputs.branche) || '' }}"
 
 on:
   workflow_dispatch:
