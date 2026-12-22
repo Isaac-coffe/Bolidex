@@ -36,13 +36,13 @@ Seuils de note : légendaire ≥ 66.8, ultra rare ≥ 55.0, rare ≥ 29.0, peu c
 | Renault Espace I | peu commune | peu commune | peu commune | 25 | 0.15 | 0.36 | 0.30 | 0.00 | 0.00 |
 | Renault 5 | peu commune | peu commune | peu commune | 26 | 0.00 | 0.81 | 0.00 | 0.20 | 0.00 |
 | Porsche Boxster (986) | peu commune | peu commune | peu commune | 33 | 0.15 | 0.44 | 0.43 | 0.00 | 0.00 |
+| Peugeot 206 | peu commune | peu commune | peu commune | 29 | 0.00 | 0.67 | 0.22 | 0.00 | 0.00 |
+| Citroën Xsara Picasso | peu commune | peu commune | peu commune | 27 | 0.15 | 0.70 | 0.09 | 0.00 | 0.00 |
 | Renault Clio II | commune | commune | commune | 15 | 0.15 | 0.43 | 0.00 | 0.00 | 0.00 |
-| Peugeot 206 | commune | peu commune | peu commune ⚠ | 29 | 0.00 | 0.67 | 0.22 | 0.00 | 0.00 |
 | Peugeot 807 | commune | commune | peu commune ⚠ | 27 | 0.15 | 0.47 | 0.26 | 0.00 | 0.00 |
-| Citroën Xsara Picasso | commune | peu commune | peu commune ⚠ | 27 | 0.15 | 0.70 | 0.09 | 0.00 | 0.00 |
 | Renault Kangoo I | commune | commune | commune | 12 | 0.15 | 0.32 | 0.00 | 0.00 | 0.00 |
 
-Étalons respectés : 17 sur 23 (version 1 : 16).
+Étalons respectés : 19 sur 23 (version 1 : 18).
 
 ## Répartition
 
