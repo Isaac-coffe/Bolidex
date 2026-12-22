@@ -69,7 +69,12 @@ def notoriete(c, partages):
 
 
 def performance(c):
-    p, an = V1.puissance_max(c), c.get("debut")
+    """Voitures de sport ou de marque de luxe : la version la plus puissante. Voitures de tous les jours
+    (citadines, familiales, monospaces, SUV…) : la version de base, la plus courante, pour qu'un gros
+    moteur rare ne fasse pas passer une familiale pour une sportive (décision d'Isaac, 22 décembre 2026)."""
+    pu = c.get("puissance") if isinstance(c.get("puissance"), list) else []
+    sport = c.get("cat") in V1.SPORT or c.get("marque") in V1.LUXE
+    p, an = (max(pu) if sport else min(pu)) if pu else None, c.get("debut")
     if not p or not an:
         return 0.3
     return borne(math.log2(max(p, 1) / reference(an)) / 3)
