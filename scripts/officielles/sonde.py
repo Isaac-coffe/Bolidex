@@ -99,15 +99,20 @@ def ademe():
 
 
 def epa():
-    r = get("https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip")
-    z = zipfile.ZipFile(io.BytesIO(r.content))
-    nom = z.namelist()[0]
-    entete_csv(z.read(nom).decode("utf-8", "replace")[:20000])
     r = get("https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy")
     liens = sorted(set(re.findall(r'href="([^"]+\.(?:csv|xlsx|zip))"', r.text)))
     print("  liens « test car list » :", len(liens))
     for l in liens[:40]:
         print("   ", l)
+    if liens:
+        u = liens[-1] if liens[-1].startswith("http") else "https://www.epa.gov" + liens[-1]
+        r = get(u)
+        if u.endswith(".csv"):
+            entete_csv(r.content.decode("utf-8", "replace")[:5000], 2)
+    r = get("https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip")
+    z = zipfile.ZipFile(io.BytesIO(r.content))
+    nom = z.namelist()[0]
+    entete_csv(z.read(nom).decode("utf-8", "replace")[:20000])
 
 
 def canada():
@@ -146,17 +151,36 @@ def rdw():
 def nz():
     r = get("https://hub.arcgis.com/api/search/v1/collections/all/items",
             params={"q": "Motor Vehicle Register", "filter": "owner = 'Open.Data_NZTA'", "limit": 10})
-    print("  ", r.text[:3000])
-    r = get("https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services?f=json")
-    print("  ", r.text[:2000])
+    for f in r.json().get("features", []):
+        p = f["properties"]
+        print("   ", p.get("title"), "|", p.get("type"), "|", p.get("url"), "|", p.get("licenseInfo", "")[:200])
+    urls = [f["properties"].get("url") for f in r.json().get("features", []) if f["properties"].get("type") == "Feature Service"]
+    if urls:
+        u = urls[0].rstrip("/") + "/0"
+        r = get(u, params={"f": "json"})
+        print("   champs :", [c.get("name") for c in r.json().get("fields", [])])
+        r = get(u + "/query", params={"where": "MAKE = 'PORSCHE' AND MODEL LIKE '911%'", "outFields": "*",
+                                     "resultRecordCount": 2, "f": "json"})
+        print("  ", r.text[:2000])
 
 
 def japon():
     r = get("https://www.mlit.go.jp/jidosha/jidosha_tk10_000050.html")
     r.encoding = r.apparent_encoding
     print("   titre :", re.findall(r"<title>(.*?)</title>", r.text, re.S)[:1])
-    for l in sorted(set(re.findall(r'href="([^"]+\.(?:xlsx|xls|pdf|csv|zip))"', r.text)))[:40]:
+    liens = sorted(set(re.findall(r'href="([^"]+\.(?:xlsx|xls|pdf|csv|zip))"', r.text)))
+    for l in liens[:40]:
         print("   ", l)
+    import openpyxl
+    for l in [x for x in liens if re.search(r"/0019869(23|37|40)\.xlsx$", x)]:
+        r = get("https://www.mlit.go.jp" + l)
+        wb = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True, data_only=True)
+        for ws in wb.worksheets[:2]:
+            print("   feuille :", ws.title, ws.max_row, "lignes")
+            for i, row in enumerate(ws.iter_rows(values_only=True)):
+                if i >= 12:
+                    break
+                print("   |", [c for c in row][:30])
 
 
 def dgt():
