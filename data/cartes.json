@@ -60664,23 +60664,29 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
+    "moteur": "V8 biturbo 3,2 L",
+    "position": "Centrale",
     "trans": "",
-    "boite": "",
+    "boite": "Manuelle 6 rapports",
     "wiki_fr": "Maserati Chubasco",
     "wiki_en": "Maserati Chubasco",
     "wikidata": "",
-    "histo": "",
-    "info": "",
+    "histo": "Prototype de supercar dessiné par Marcello Gandini et présenté en décembre 1990. Son V8 biturbo de 3,2 litres, dérivé de celui de la Shamal, devait donner 430 ch. Le projet a été abandonné car la voiture aurait coûté trop cher à produire.",
+    "info": "Son châssis a servi de base à la Maserati Barchetta de course. L'unique prototype est exposé au musée Panini, à Modène.",
     "image": "images/voitures/maserati/ms-chubasco.jpg",
     "sources": {
       "wiki_en": "https://fr.wikipedia.org/wiki/Maserati_Chubasco",
       "image": "https://commons.wikimedia.org/wiki/File:Collection_Panini_Maserati_0088.JPG",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Collection_Panini_Maserati_0088.JPG"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Collection_Panini_Maserati_0088.JPG",
+      "moteur": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "position": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "boite": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "prod": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "histo": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "info": "https://it.wikipedia.org/wiki/Maserati_Chubasco"
     },
     "credit_image": {
       "auteur": "Arnaud 25",
@@ -60691,7 +60697,8 @@
     "image_choix": "auto",
     "empreinte_photo": "983b9dfa66f0b1f2",
     "photo_preparee": "Collection Panini Maserati 0088.JPG",
-    "note_photo": 87
+    "note_photo": 87,
+    "doute": "Prototype qui n'a jamais été produit ; l'article ne dit pas s'il a roulé."
   },
   {
     "id": "ms-barchetta",
@@ -64407,28 +64414,47 @@
     "liste": "alfaromeo",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      420,
+      490
+    ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "vmax": [
+      265
+    ],
+    "acc": [
+      3.7
+    ],
+    "poids": [
+      1060
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "V6 2,5 L",
+    "position": "Avant",
+    "trans": "Intégrale",
+    "boite": "Séquentielle 6 rapports",
     "wiki_fr": "Alfa Romeo 155 V6 TI",
     "wiki_en": "Alfa Romeo 155 V6 TI",
     "wikidata": "",
-    "histo": "",
-    "info": "",
+    "histo": "Voiture de course d'Alfa Corse pour le championnat allemand DTM, la 155 V6 TI ne garde de la berline que la silhouette : quatre roues motrices, boîte séquentielle et V6 de 2,5 L. En 1993, elle gagne 12 des 20 courses et Nicola Larini remporte le titre.",
+    "info": "Entre 1993 et 1996, elle a remporté 38 courses de championnat.",
     "image": "images/voitures/alfaromeo/ar-155dtm.jpg",
     "sources": {
       "wiki_en": "https://fr.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
       "image": "https://commons.wikimedia.org/wiki/File:Auto_Italia_Spring_car_day_Brooklands_May_2010_IMG_9151_(4570950874)_(2).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Auto_Italia_Spring_car_day_Brooklands_May_2010_IMG_9151_(4570950874)_(2).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Auto_Italia_Spring_car_day_Brooklands_May_2010_IMG_9151_(4570950874)_(2).jpg",
+      "moteur": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "position": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "trans": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "boite": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "puissance": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "vmax": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "acc": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "poids": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "histo": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "info": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI"
     },
     "credit_image": {
       "auteur": "Tony Harrison from Farnborough, UK",
@@ -64439,7 +64465,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c090b131581be6f2",
     "photo_preparee": "Auto Italia Spring car day Brooklands May 2010 IMG 9151 (4570950874) (2).jpg",
-    "note_photo": 78
+    "note_photo": 78,
+    "doute": "Pas d'article Wikipédia en français ni en anglais : notoriété mesurée seulement sur l'article italien."
   },
   {
     "id": "ar-145",
@@ -74349,16 +74376,16 @@
     }
   },
   {
-    "id": "la-purazero",
+    "id": "la-purahpe",
     "marque": "Lancia",
     "pays": "Italie",
-    "nom": "Pu+Ra Zero",
-    "modele": "Pu+Ra Zero",
+    "nom": "Pu+Ra HPE",
+    "modele": "Pu+Ra HPE",
     "code": "Pu+Ra Zero",
     "debut": 2023,
     "fin": "",
     "cat": "Concept",
-    "carro": "Berline",
+    "carro": "Coupé",
     "course": "",
     "etiq": [
       "concept"
@@ -74380,14 +74407,14 @@
     "position": "",
     "trans": "",
     "boite": "",
-    "wiki_fr": "Lancia Pu+Ra Zero",
-    "wiki_en": "Lancia Pu+Ra Zero",
+    "wiki_fr": "",
+    "wiki_en": "Lancia Pu+Ra HPE",
     "wikidata": "",
     "histo": "",
     "info": "",
     "image": "",
     "sources": {
-      "wiki_en": "https://fr.wikipedia.org/wiki/Lancia_Pu%2BRa_Zero"
+      "wiki_en": "https://en.wikipedia.org/wiki/Lancia_Pu%2BRa_HPE"
     }
   },
   {
@@ -75191,19 +75218,25 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
+    "moteur": "4 cylindres en ligne 982 cm³",
+    "position": "Arrière",
     "trans": "",
-    "boite": "",
+    "boite": "Manuelle 5 rapports",
     "wiki_fr": "Abarth 1000 Bialbero",
     "wiki_en": "Abarth 1000 Bialbero",
     "wikidata": "",
-    "histo": "",
-    "info": "",
+    "histo": "Petite sportive de course construite par Abarth de 1960 à 1966, avec un moteur arrière à double arbre à cames (« bialbero ») de 982 cm³. Sa première carrosserie, dessinée par Zagato, a reçu le Compas d'or du design.",
+    "info": "En 1962, elle remporte les 500 km du Nürburgring et la division jusqu'à un litre du championnat international des voitures de grand tourisme.",
     "image": "",
     "sources": {
-      "wiki_en": "https://fr.wikipedia.org/wiki/Abarth_1000_Bialbero"
-    }
+      "wiki_en": "https://fr.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "moteur": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "position": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "boite": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "histo": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "info": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero"
+    },
+    "doute": "Puissance, vitesse et poids manquent : aucune source de bon niveau trouvée pour l'instant."
   },
   {
     "id": "it-950spider",
