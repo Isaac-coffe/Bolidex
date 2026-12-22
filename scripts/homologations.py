@@ -83,6 +83,9 @@ def requete(sql, essais=4):
                              headers={"User-Agent": "Bolidex/1.0 (https://github.com/Isaac-coffe/Bolidex)"})
             if not r.ok:
                 print(f"  réponse {r.status_code} : {r.text[:300]}")
+            # 503 = site en maintenance : inutile d'insister, on s'arrête tout de suite (Claude, IA, 22/12/2026).
+            if r.status_code == 503:
+                raise SystemExit("La base européenne est en maintenance (503) : relancer le robot plus tard.")
             r.raise_for_status()
             return r.json().get("results", [])
         except Exception as e:  # le service public est parfois lent : on réessaie
