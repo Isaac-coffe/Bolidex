@@ -722,7 +722,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ms-300s — 300S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **ms-450s — 450S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
 - **ms-3500gt — 3500 GT** : `fin`, `acc`, `prod`, `histo`, `info`, `wiki_en`
-- **ms-eldorado — Eldorado** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
+- **ms-eldorado — Eldorado** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **ms-birdcage — Tipo 61 Birdcage** : `fin`, `couple`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ms-5000gt — 5000 GT** : `fin`, `couple`, `acc`, `boite`, `histo`, `info`, `wiki_en`
 - **ms-sebring — Sebring** : `fin`, `couple`, `acc`, `prod`, `histo`, `info`, `wiki_en`
@@ -779,7 +779,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ar-giulia62 — Giulia (1962)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-tz — Giulia TZ** : `fin`, `puissance`, `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-sprintgt — Giulia Sprint GT** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `histo`, `info`
-- **ar-gta — Giulia Sprint GTA** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-gta — Giulia Sprint GTA** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
 - **ar-spider — Spider (Duetto)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-33stradale — 33 Stradale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-tipo33 — Tipo 33** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
@@ -787,7 +787,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ar-montreal — Montreal** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-alfasud — Alfasud** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-alfetta — Alfetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
-- **ar-gtv — Alfetta GT et GTV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-gtv — Alfetta GT et GTV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
 - **ar-alfa6 — Alfa 6** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-179 — 179** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-33 — 33** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `histo`, `info`, `wiki_en`
