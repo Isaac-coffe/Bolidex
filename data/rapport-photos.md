@@ -1,8 +1,8 @@
 # Rapport du robot Photos
 
-922 cartes sur 981 ont une photo.
+921 cartes sur 981 ont une photo.
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| ar-gta — Giulia Sprint GTA | Alfa Romeo Giulia GTA | photo posée (92/100) |
-| ar-gtv — Alfetta GT et GTV | Alfa Romeo Alfetta | photo posée (78/100) |
+| it-abarth1000 — 1000 Bialbero | Abarth 1000 Bialbero | aucune candidate |
+| it-evo37 — EVO37 | Kimera Evo 37 | photo posée (91/100) |
