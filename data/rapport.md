@@ -722,7 +722,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ms-300s — 300S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **ms-450s — 450S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
 - **ms-3500gt — 3500 GT** : `fin`, `acc`, `prod`, `histo`, `info`, `wiki_en`
-- **ms-eldorado — Eldorado** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-eldorado — Eldorado** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
 - **ms-birdcage — Tipo 61 Birdcage** : `fin`, `couple`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ms-5000gt — 5000 GT** : `fin`, `couple`, `acc`, `boite`, `histo`, `info`, `wiki_en`
 - **ms-sebring — Sebring** : `fin`, `couple`, `acc`, `prod`, `histo`, `info`, `wiki_en`
@@ -954,7 +954,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **it-595 — 595 et 695** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **it-vallelunga — Vallelunga** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **it-primula — Primula** : `fin`, `couple`, `prod`, `histo`, `info`, `wiki_en`
-- **it-bizzarrini — 5300 GT Strada** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `histo`, `info`, `wiki_fr`
+- **it-bizzarrini — 5300 GT Strada** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **it-grifo — Grifo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **it-innocentimini — Mini** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **it-mangusta — Mangusta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
@@ -976,7 +976,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **it-dallara — Stradale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **it-battista — Battista** : `fin`, `puissance`, `couple`, `vmax`, `poids`, `prod`, `position`, `boite`, `histo`, `info`, `wiki_en`
 - **it-p72 — P72** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `histo`, `info`, `wiki_en`
-- **it-evo37 — EVO37** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **it-evo37 — EVO37** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **it-utopia — Utopia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **it-abarth600e — 600e** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **it-zondar — Zonda R** : `fin`, `vmax`, `prod`, `boite`, `histo`, `info`
