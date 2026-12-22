@@ -55,6 +55,32 @@ def eee():
             print("  ", r.text[:1500])
 
 
+def ademe_archives():
+    d = get("https://www.data.gouv.fr/api/1/datasets/53ba4c07a3a729219b7bead3/").json()
+    for res in d.get("resources", []):
+        t = res.get("title") or ""
+        if not any(a in t for a in ("[2015]", "[2010]", "[2005]", "[2001]")):
+            continue
+        r = get(res["url"])
+        try:
+            z = zipfile.ZipFile(io.BytesIO(r.content))
+        except Exception as e:
+            print("   pas un zip :", e)
+            continue
+        for nom in z.namelist():
+            print("   fichier :", nom, z.getinfo(nom).file_size)
+            if nom.lower().endswith((".csv", ".txt")):
+                brut = z.read(nom)
+                for enc in ("utf-8", "cp1252"):
+                    try:
+                        texte = brut.decode(enc)
+                        break
+                    except UnicodeDecodeError:
+                        continue
+                for l in texte.splitlines()[:3]:
+                    print("   |", l[:700])
+
+
 def ademe():
     for ident in ("ademe-car-labelling", "53ba4c07a3a729219b7bead3"):
         r = get(f"https://www.data.gouv.fr/api/1/datasets/{ident}/")
@@ -85,7 +111,12 @@ def epa():
 
 
 def canada():
-    ckan("https://open.canada.ca/data", "98f1a129-f628-4ce4-b24d-6f16bf24dd64")
+    p = ckan("https://open.canada.ca/data", "98f1a129-f628-4ce4-b24d-6f16bf24dd64")
+    for res in p["resources"]:
+        if res["url"].endswith("my1995-2014-fuel-consumption-ratings-5-cycle.csv"):
+            r = get(res["url"])
+            r.encoding = r.apparent_encoding
+            entete_csv(r.text[:5000], 3)
 
 
 def vca():
@@ -100,9 +131,11 @@ def vca():
 
 def rdw():
     r = get("https://opendata.rdw.nl/resource/m9d7-ebf2.json", params={"$limit": 1, "merk": "PORSCHE"})
-    print("  ", r.text[:2500])
-    r = get("https://opendata.rdw.nl/resource/8ys7-d773.json", params={"$limit": 1})
-    print("  ", r.text[:1500])
+    print("   champs véhicule :", sorted(r.json()[0]))
+    print("   exemple :", r.json()[0])
+    k = r.json()[0]["kenteken"]
+    r = get("https://opendata.rdw.nl/resource/8ys7-d773.json", params={"kenteken": k})
+    print("   champs carburant :", r.text[:1500])
     q = {"$select": "handelsbenaming, count(*) AS n, min(massa_ledig_voertuig) AS mmin, max(massa_ledig_voertuig) AS mmax",
          "$where": "merk = 'PORSCHE' AND voertuigsoort = 'Personenauto'", "$group": "handelsbenaming",
          "$order": "n DESC", "$limit": 15}
@@ -111,16 +144,19 @@ def rdw():
 
 
 def nz():
-    r = get("https://opendata-nzta.opendata.arcgis.com/api/v3/datasets/900045c553c245e7830f65ee2c947640_0")
-    print("  ", r.text[:2500])
+    r = get("https://hub.arcgis.com/api/search/v1/collections/all/items",
+            params={"q": "Motor Vehicle Register", "filter": "owner = 'Open.Data_NZTA'", "limit": 10})
+    print("  ", r.text[:3000])
+    r = get("https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services?f=json")
+    print("  ", r.text[:2000])
 
 
 def japon():
-    r = get("https://www.mlit.go.jp/jidosha/jidosha_mn10_000002.html")
+    r = get("https://www.mlit.go.jp/jidosha/jidosha_tk10_000050.html")
     r.encoding = r.apparent_encoding
-    for l in sorted(set(re.findall(r'href="([^"]+)"', r.text))):
-        if "jidosha" in l and ("fr10" in l or "tk10" in l or "mn10" in l):
-            print("   ", l)
+    print("   titre :", re.findall(r"<title>(.*?)</title>", r.text, re.S)[:1])
+    for l in sorted(set(re.findall(r'href="([^"]+\.(?:xlsx|xls|pdf|csv|zip))"', r.text)))[:40]:
+        print("   ", l)
 
 
 def dgt():
@@ -134,7 +170,7 @@ def australie():
     ckan("https://data.gov.au/data", "green-vehicle-guide")
 
 
-SONDES = {"eee": eee, "ademe": ademe, "epa": epa, "canada": canada, "vca": vca, "rdw": rdw, "nz": nz,
+SONDES = {"eee": eee, "ademe": ademe, "ademe_archives": ademe_archives, "epa": epa, "canada": canada, "vca": vca, "rdw": rdw, "nz": nz,
           "japon": japon, "dgt": dgt, "australie": australie}
 
 if __name__ == "__main__":
