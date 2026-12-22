@@ -1,4 +1,6 @@
 name: Chercher les photos
+# Titre de chaque lancement : la marque (et la branche) traitées, pour savoir ce qui tourne (Isaac, Claude IA)
+run-name: "Photos : ${{ inputs.marque }}${{ inputs.branche && format(' → {0}', inputs.branche) || '' }}"
 
 on:
   workflow_dispatch:

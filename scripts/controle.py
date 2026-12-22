@@ -5,11 +5,13 @@ Erreurs (bloquantes, le script répond 1) :
   - valeur hors norme (moteur, transmission, boîte : voir normes.py) ;
   - chiffre présent sans source ;
   - chiffre invraisemblable (bornes larges, ou incohérent avec le type de voiture) ;
-  - carte sans photo, sans histoire ou sans anecdote, ou texte trop court.
+  - carte sans photo, sans histoire ou sans anecdote, ou texte trop court ;
+  - histoire, anecdote, moteur, position, transmission ou boîte sans source (règle « rien sans source »,
+    décidée par Isaac en décembre 2026 : une information sans source n'est pas publiée).
 Avertissements (à regarder, non bloquants) :
   - case vide (production, couple…) : parfois la donnée n'existe pas, il faut le vérifier ;
   - concept-car sans nombre d'exemplaires ;
-  - texte sans source.
+  - année de début sans source.
 Le détail est écrit dans data/rapport-controle.md.
 
 Usage : python scripts/controle.py <marque>   (ou « tout » pour toutes les séries)
@@ -89,6 +91,10 @@ def controler(carte):
     for champ in ("moteur", "position", "trans", "boite"):
         if not carte.get(champ):
             avertissements.append(f"{champ} vide")
+        elif not sources.get(champ):
+            erreurs.append(f"{champ} sans source")
+    if not sources.get("debut"):
+        avertissements.append("année de début sans source")
     if not carte.get("image"):
         erreurs.append("pas de photo")
     for champ, minimum in (("histo", 150), ("info", 40)):
@@ -96,7 +102,7 @@ def controler(carte):
         if len(texte) < minimum:
             erreurs.append(f"{champ} absent ou trop court ({len(texte)} caractères)")
         elif not sources.get(champ):
-            avertissements.append(f"{champ} sans source")
+            erreurs.append(f"{champ} sans source")
     # Place sur le verso (mesurée en décembre 2026) : environ 650 caractères d'historique avec une
     # anecdote de 100 caractères. Au-delà, le texte sort de la carte. Ajouté par Claude (IA).
     histo, info = len(carte.get("histo") or ""), len(carte.get("info") or "")
