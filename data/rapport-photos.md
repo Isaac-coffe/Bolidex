@@ -1,51 +1,54 @@
 # Rapport du robot Photos
 
-667 cartes sur 981 ont une photo.
+673 cartes sur 981 ont une photo.
 
 | Carte | Galerie Commons | Résultat |
 | --- | --- | --- |
-| lb-trattori — Trattori | Lamborghini tractors | photo posée (55/100) |
-| lb-350gt — 350 GT | Lamborghini 350 GT | photo posée (93/100) |
-| lb-400gt — 400 GT | Lamborghini 400 GT | photo posée (81/100) |
-| lb-miura — Miura | Lamborghini Miura | photo posée (100/100) |
-| lb-marzal — Marzal | Lamborghini Marzal | photo posée (97/100) |
-| lb-islero — Islero | Lamborghini Islero | photo posée (92/100) |
-| lb-espada — Espada | Lamborghini Espada | photo posée (100/100) |
-| lb-jarama — Jarama | Lamborghini Jarama | photo posée (95/100) |
-| lb-jota — Jota | Lamborghini Miura Jota | photo posée (77/100) |
-| lb-urraco — Urraco | Lamborghini Urraco | photo posée (100/100) |
-| lb-bravo — Bravo | Lamborghini Bravo | meilleure : 16/100 |
-| lb-countach — Countach | Lamborghini Countach | photo posée (91/100) |
-| lb-silhouette — Silhouette | Lamborghini Silhouette | photo posée (96/100) |
-| lb-cheetah — Cheetah | MTI-Lamborghini Cheetah | aucune candidate |
-| lb-athon — Athon | Lamborghini Athon | meilleure : 0/100 |
-| lb-jalpa — Jalpa | Lamborghini Jalpa | photo posée (79/100) |
-| lb-lm002 — LM002 | Lamborghini LM 002 | photo posée (94/100) |
-| lb-portofino — Portofino | Lamborghini Portofino | aucune candidate |
-| lb-genesis — Genesis | Bertone Genesis | photo posée (76/100) |
-| lb-diablo — Diablo | Lamborghini Diablo | photo posée (62/100) |
-| lb-291 — Lambo 291 | Lambo 291 | meilleure : 14/100 |
-| lb-cala — Calà | Lamborghini Calà | photo posée (90/100) |
-| lb-murcielago — Murciélago | Lamborghini Murciélago | photo posée (56/100) |
-| lb-gallardo — Gallardo | Lamborghini Gallardo | photo posée (69/100) |
-| lb-miuraconcept — Miura Concept | Lamborghini Miura Concept | photo posée (100/100) |
-| lb-reventon — Reventón | Lamborghini Reventón | photo posée (86/100) |
-| lb-estoque — Estoque | Lamborghini Estoque | photo posée (96/100) |
-| lb-sesto — Sesto Elemento | Lamborghini Sesto Elemento | photo posée (80/100) |
-| lb-aventador — Aventador | Lamborghini Aventador | photo posée (99/100) |
-| lb-veneno — Veneno | Lamborghini Veneno | photo posée (77/100) |
-| lb-egoista — Egoista | Lamborghini Egoista | meilleure : 0/100 |
-| lb-huracan — Huracán | Lamborghini Huracán | photo posée (86/100) |
-| lb-asterion — Asterion | Lamborghini Asterion LPI910/4 | photo posée (84/100) |
-| lb-huracangt3 — Huracán GT3 | Lamborghini Huracán GT3 | photo posée (97/100) |
-| lb-centenario — Centenario | Lamborghini Centenario | photo posée (91/100) |
-| lb-terzo — Terzo Millennio | Lamborghini Terzo Millennio | photo posée (78/100) |
-| lb-urus — Urus | Lamborghini Urus | photo posée (74/100) |
-| lb-sian — Sián | Lamborghini Sián | photo posée (96/100) |
-| lb-essenza — Essenza SCV12 | Lamborghini Essenza SCV12 | photo posée (90/100) |
-| lb-countach21 — Countach LPI 800-4 | Lamborghini Countach LPI 800-4 | photo posée (99/100) |
-| lb-revuelto — Revuelto | Lamborghini Revuelto | photo posée (76/100) |
-| lb-sterrato — Huracán Sterrato | Lamborghini Huracán Sterrato | photo posée (88/100) |
-| lb-lanzador — Lanzador | Lamborghini Lanzador | meilleure : 49/100 |
-| lb-sc63 — SC63 | Lamborghini SC63 | photo posée (90/100) |
-| lb-temerario — Temerario | Lamborghini Temerario | photo posée (98/100) |
+| la-alpha — Alpha | Lancia tipo 51 Alpha | meilleure : 38/100 |
+| la-theta — Theta | Lancia Theta | photo posée (84/100) |
+| la-lambda — Lambda | Lancia Lambda | photo posée (100/100) |
+| la-dilambda — Dilambda | Lancia Dilambda | photo posée (94/100) |
+| la-astura — Astura | Lancia Astura | photo posée (95/100) |
+| la-augusta — Augusta | Lancia Augusta | photo posée (90/100) |
+| la-aprilia — Aprilia | Lancia Aprilia | photo posée (90/100) |
+| la-ardea — Ardea | Lancia Ardea | photo posée (81/100) |
+| la-aurelia — Aurelia | Lancia Aurelia | photo posée (100/100) |
+| la-b20 — Aurelia B20 GT | Lancia Aurelia B20 GT | photo posée (100/100) |
+| la-d24 — D24 | Lancia D24 | photo posée (100/100) |
+| la-appia — Appia | Lancia Appia | photo posée (84/100) |
+| la-b24 — Aurelia B24 Spider | Lancia Aurelia B24 Spider | photo posée (100/100) |
+| la-d50 — D50 | Lancia D50 | photo posée (93/100) |
+| la-flaminia — Flaminia | Lancia Flaminia | photo posée (100/100) |
+| la-flavia — Flavia | Lancia Flavia | photo posée (91/100) |
+| la-fulvia — Fulvia | Lancia Fulvia | photo posée (100/100) |
+| la-fulviacoupe — Fulvia Coupé HF | Lancia Fulvia Coupé | photo posée (81/100) |
+| la-stratoszero — Stratos Zero | Lancia Stratos Zero | photo posée (96/100) |
+| la-beta — Beta | Lancia Beta | photo posée (81/100) |
+| la-stratos — Stratos HF | Lancia Stratos HF (1978 Rallye Sanremo, No.4) | photo posée (72/100) |
+| la-montecarlo — Beta Montecarlo | Lancia Beta Montecarlo | photo posée (71/100) |
+| la-gamma — Gamma | Lancia Gamma | photo posée (80/100) |
+| la-sibilo — Sibilo | Lancia Sibilo | photo posée (73/100) |
+| la-megagamma — Megagamma | — | aucune galerie Commons trouvée |
+| la-delta1 — Delta (1979) | Lancia Delta (1979) | photo posée (95/100) |
+| la-lc1 — LC1 | Lancia LC1 | photo posée (83/100) |
+| la-037 — Rally 037 | Lancia 037 | photo posée (100/100) |
+| la-lc2 — LC2 | Lancia LC2 | photo posée (93/100) |
+| la-thema — Thema | Lancia Thema (1984) | photo posée (68/100) |
+| la-y10 — Y10 | Autobianchi Y10 | photo posée (82/100) |
+| la-s4 — Delta S4 | Lancia Delta S4 | photo posée (90/100) |
+| la-ecv — ECV | Lancia ECV | meilleure : 51/100 |
+| la-integrale — Delta HF Integrale | Lancia Delta HF Integrale | photo posée (90/100) |
+| la-dedra — Dedra | Lancia Dedra | photo posée (61/100) |
+| la-hyena — Hyena | Lancia Hyena | photo posée (81/100) |
+| la-kappa — Kappa | Lancia Kappa | photo posée (66/100) |
+| la-y — Y | Lancia Y | photo posée (83/100) |
+| la-lybra — Lybra | Lancia Lybra | photo posée (85/100) |
+| la-thesis — Thesis | Lancia Thesis | photo posée (77/100) |
+| la-phedra — Phedra | Lancia Phedra | photo posée (87/100) |
+| la-ypsilon03 — Ypsilon (2003) | Lancia Ypsilon (2003) | photo posée (75/100) |
+| la-musa — Musa | Lancia Musa | photo posée (69/100) |
+| la-delta08 — Delta (2008) | Lancia Delta (2008) | photo posée (90/100) |
+| la-newstratos — New Stratos | Lancia Stratos | photo posée (84/100) |
+| la-ypsilon11 — Ypsilon (2011) | Lancia Ypsilon (2011) | photo posée (88/100) |
+| la-purazero — Pu+Ra Zero | — | aucune galerie Commons trouvée |
+| la-ypsilon24 — Ypsilon (2024) | Lancia Ypsilon (2024) | photo posée (67/100) |
