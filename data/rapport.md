@@ -779,7 +779,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ar-giulia62 — Giulia (1962)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-tz — Giulia TZ** : `fin`, `puissance`, `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-sprintgt — Giulia Sprint GT** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `histo`, `info`
-- **ar-gta — Giulia Sprint GTA** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **ar-gta — Giulia Sprint GTA** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **ar-spider — Spider (Duetto)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-33stradale — 33 Stradale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-tipo33 — Tipo 33** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
@@ -787,7 +787,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ar-montreal — Montreal** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-alfasud — Alfasud** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-alfetta — Alfetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
-- **ar-gtv — Alfetta GT et GTV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
+- **ar-gtv — Alfetta GT et GTV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **ar-alfa6 — Alfa 6** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-179 — 179** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-33 — 33** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `histo`, `info`, `wiki_en`
@@ -888,7 +888,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **fi-500e — 500e** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **fi-600b — 600 (2023)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **fi-grandepanda — Grande Panda** : `fin`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
-- **la-alpha — Alpha** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-alpha — Alpha** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
 - **la-theta — Theta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **la-lambda — Lambda** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **la-dilambda — Dilambda** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `histo`, `info`, `wiki_en`
@@ -929,13 +929,13 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **la-lybra — Lybra** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_en`
 - **la-thesis — Thesis** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_en`
 - **la-phedra — Phedra** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
-- **la-ypsilon03 — Ypsilon (2003)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-ypsilon03 — Ypsilon (2003)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **la-musa — Musa** : `fin`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **la-delta08 — Delta (2008)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **la-newstratos — New Stratos** : `fin`, `puissance`, `couple`, `vmax`, `poids`, `prod`, `histo`, `info`
-- **la-ypsilon11 — Ypsilon (2011)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-ypsilon11 — Ypsilon (2011)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **la-purazero — Pu+Ra Zero** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
-- **la-ypsilon24 — Ypsilon (2024)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-ypsilon24 — Ypsilon (2024)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **it-itala — 35/45 HP (Pékin-Paris)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_en`
 - **it-isotta8 — Tipo 8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **it-815 — 815** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
