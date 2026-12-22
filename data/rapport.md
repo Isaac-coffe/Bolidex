@@ -722,7 +722,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ms-300s — 300S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **ms-450s — 450S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
 - **ms-3500gt — 3500 GT** : `fin`, `acc`, `prod`, `histo`, `info`, `wiki_en`
-- **ms-eldorado — Eldorado** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-eldorado — Eldorado** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`
 - **ms-birdcage — Tipo 61 Birdcage** : `fin`, `couple`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ms-5000gt — 5000 GT** : `fin`, `couple`, `acc`, `boite`, `histo`, `info`, `wiki_en`
 - **ms-sebring — Sebring** : `fin`, `couple`, `acc`, `prod`, `histo`, `info`, `wiki_en`
@@ -740,7 +740,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ms-qp3 — Quattroporte III** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
 - **ms-biturbo — Biturbo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_en`
 - **ms-shamal — Shamal** : `fin`, `puissance`, `couple`, `vmax`, `poids`, `prod`, `histo`, `info`, `wiki_en`
-- **ms-chubasco — Chubasco** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ms-chubasco — Chubasco** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `trans`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **ms-barchetta — Barchetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `histo`, `info`, `wiki_en`
 - **ms-ghibli92 — Ghibli (1992)** : `fin`, `vmax`, `prod`, `histo`, `info`, `wiki_en`
 - **ms-3200gt — 3200 GT** : `fin`, `vmax`, `prod`, `boite`, `histo`, `info`, `wiki_en`
@@ -779,7 +779,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ar-giulia62 — Giulia (1962)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-tz — Giulia TZ** : `fin`, `puissance`, `couple`, `vmax`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-sprintgt — Giulia Sprint GT** : `fin`, `puissance`, `couple`, `acc`, `poids`, `prod`, `histo`, `info`
-- **ar-gta — Giulia Sprint GTA** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-gta — Giulia Sprint GTA** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`
 - **ar-spider — Spider (Duetto)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-33stradale — 33 Stradale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-tipo33 — Tipo 33** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
@@ -787,7 +787,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ar-montreal — Montreal** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-alfasud — Alfasud** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-alfetta — Alfetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
-- **ar-gtv — Alfetta GT et GTV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-gtv — Alfetta GT et GTV** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **ar-alfa6 — Alfa 6** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-179 — 179** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-33 — 33** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `histo`, `info`, `wiki_en`
@@ -796,7 +796,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **ar-164 — 164** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_en`
 - **ar-sz — SZ** : `fin`, `puissance`, `couple`, `vmax`, `poids`, `prod`, `histo`, `info`, `wiki_en`, `scoreRarete.vues12m`
 - **ar-155 — 155** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `boite`, `histo`, `info`, `wiki_en`
-- **ar-155dtm — 155 V6 TI** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **ar-155dtm — 155 V6 TI** : `fin`, `couple`, `prod`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **ar-145 — 145 et 146** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **ar-gtv916 — GTV et Spider (1995)** : `fin`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **ar-nuvola — Nuvola** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_en`
@@ -934,7 +934,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **la-delta08 — Delta (2008)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **la-newstratos — New Stratos** : `fin`, `puissance`, `couple`, `vmax`, `poids`, `prod`, `histo`, `info`
 - **la-ypsilon11 — Ypsilon (2011)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
-- **la-purazero — Pu+Ra Zero** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **la-purahpe — Pu+Ra HPE** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wiki_fr`, `image`, `credit_image`
 - **la-ypsilon24 — Ypsilon (2024)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `boite`, `histo`, `info`, `wiki_fr`
 - **it-itala — 35/45 HP (Pékin-Paris)** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_en`
 - **it-isotta8 — Tipo 8** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
@@ -947,14 +947,14 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **it-208s — 208 S** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `histo`, `info`
 - **it-isetta — Isetta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
 - **it-bianchina — Bianchina** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `position`, `trans`, `histo`, `info`, `wiki_en`
-- **it-abarth1000 — 1000 Bialbero** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-abarth1000 — 1000 Bialbero** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `trans`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
 - **it-950spider — 950 Spider** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `moteur`, `position`, `trans`, `boite`, `histo`, `info`
 - **it-ir300 — Rivolta IR 300** : `fin`, `prod`, `boite`, `histo`, `info`
 - **it-ats2500 — 2500 GT** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `image`, `credit_image`
 - **it-595 — 595 et 695** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **it-vallelunga — Vallelunga** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **it-primula — Primula** : `fin`, `couple`, `prod`, `histo`, `info`, `wiki_en`
-- **it-bizzarrini — 5300 GT Strada** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `histo`, `info`, `wiki_fr`, `wikidata`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-bizzarrini — 5300 GT Strada** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `histo`, `info`, `wiki_fr`
 - **it-grifo — Grifo** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **it-innocentimini — Mini** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `boite`, `histo`, `info`, `wiki_en`, `image`, `credit_image`
 - **it-mangusta — Mangusta** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
@@ -976,7 +976,7 @@ Champs encore vides après la dernière récupération (les valeurs manuelles so
 - **it-dallara — Stradale** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **it-battista — Battista** : `fin`, `puissance`, `couple`, `vmax`, `poids`, `prod`, `position`, `boite`, `histo`, `info`, `wiki_en`
 - **it-p72 — P72** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `histo`, `info`, `wiki_en`
-- **it-evo37 — EVO37** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`, `wikidata`, `image`, `credit_image`, `scoreRarete.langues`, `scoreRarete.vues12m`
+- **it-evo37 — EVO37** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `histo`, `info`, `wiki_fr`
 - **it-utopia — Utopia** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `prod`, `histo`, `info`, `wiki_en`
 - **it-abarth600e — 600e** : `fin`, `puissance`, `couple`, `vmax`, `acc`, `poids`, `prod`, `position`, `histo`, `info`, `wiki_en`
 - **it-zondar — Zonda R** : `fin`, `vmax`, `prod`, `boite`, `histo`, `info`
@@ -1376,6 +1376,7 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **ar-giulia62 — Giulia (1962)** : https://commons.wikimedia.org/wiki/File:Italian_police_car,_Alfa_Romeo,_polizia_43485_photo-2.JPG
 - **ar-tz — Giulia TZ** : https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_TZ_Tour_Auto_2014_Circuit_de_Dijon_Prenois_01.jpg
 - **ar-sprintgt — Giulia Sprint GT** : https://commons.wikimedia.org/wiki/File:Alfa_Romeo,_Techno-Classica_2018,_Essen_(IMG_9221).jpg
+- **ar-gta — Giulia Sprint GTA** : https://commons.wikimedia.org/wiki/File:Alfa_Romeo_(41114594661).jpg
 - **ar-spider — Spider (Duetto)** : https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Spider_(Type_939).jpg
 - **ar-33stradale — 33 Stradale** : https://commons.wikimedia.org/wiki/File:1968_Alfa_Romeo_33_Stradale,_front_right_(Miller).jpg
 - **ar-tipo33 — Tipo 33** : https://commons.wikimedia.org/wiki/File:Arese_Museo_Storico_Alfa_Romeo_1977_Tipo_33_SC_12_Turbo_3.jpg
@@ -1383,6 +1384,7 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **ar-montreal — Montreal** : https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Montreal_GIMS_2024_mod.jpg
 - **ar-alfasud — Alfasud** : https://commons.wikimedia.org/wiki/File:1980_Alfa_Romeo_Alfasud_5-Door_Liftback.jpg
 - **ar-alfetta — Alfetta** : https://commons.wikimedia.org/wiki/File:1979_Alfa_Romeo_Alfetta_2000L_GLE_sedan_(2015-06-03)_01.jpg
+- **ar-gtv — Alfetta GT et GTV** : https://commons.wikimedia.org/wiki/File:Alfa_Romeo_-_Circuit_du_Val_de_Vienne_-_15-11-2014_-_Image_Picture_Photography_-_Organisateur_-_Club_AGC86_Vienne_-_www.agc86.fr_(15781740546).jpg
 - **ar-alfa6 — Alfa 6** : https://commons.wikimedia.org/wiki/File:Arese_Museo_Storico_Alfa_Romeo_01.jpg
 - **ar-179 — 179** : https://commons.wikimedia.org/wiki/File:Alfa_Romeo_179B_Formula_One_1980_BLACK_(cropped).jpg
 - **ar-33 — 33** : https://commons.wikimedia.org/wiki/File:Alfa_Romeo_33_6.jpg
@@ -1556,6 +1558,7 @@ Photos prises sur l'article général du modèle : elles peuvent montrer une aut
 - **it-dallara — Stradale** : https://commons.wikimedia.org/wiki/File:2019_Dallara_Stradale_2.3_Front.jpg
 - **it-battista — Battista** : https://commons.wikimedia.org/wiki/File:Pininfarina_Battista_001.jpg
 - **it-p72 — P72** : https://commons.wikimedia.org/wiki/File:RKR_7637_(52140575587).jpg
+- **it-evo37 — EVO37** : https://commons.wikimedia.org/wiki/File:Kimera_EVO37_Martini_7_5.jpg
 - **it-utopia — Utopia** : https://commons.wikimedia.org/wiki/File:2024_Pagani_Utopia_MF.jpg
 - **it-abarth600e — 600e** : https://commons.wikimedia.org/wiki/File:Abarth_600e_Scorpionissima_Autofr%C3%BChling_Ulm_2025_DSC_8702.jpg
 - **it-zondar — Zonda R** : https://commons.wikimedia.org/wiki/File:Pagani_Zonda_R_Liquid_(53552123149).jpg
