@@ -39,7 +39,11 @@ CARTES = RACINE / "data" / "cartes.json"
 DOSSIER = RACINE / "data" / "homologations"
 RAPPORT = RACINE / "data" / "rapport-homologations.md"
 API = "https://discodata.eea.europa.eu/sql"
-TABLE = "[CO2Emission].[latest].[co2cars]"
+# La base n'a pas une table unique : une table par année et par version, par exemple
+# [co2cars_2023Fv28] (2023, définitive) ou [co2cars_2025Pv31] (2025, provisoire). Corrigé par Claude (IA)
+# le 22/12/2026 : la première version visait une table [co2cars] qui n'existe pas.
+SCHEMA = "[CO2Emission].[latest]"
+TABLES_CONNUES = ["co2cars_2025Pv31", "co2cars_2023Fv28"]
 SOURCE = "https://www.eea.europa.eu/en/datahub/datahubitem-view/fa8b1229-3db6-495d-b18e-9c9b3267c02b"
 PREMIERE_ANNEE = 2010
 KW_EN_CH = 1.35962
@@ -77,6 +81,8 @@ def requete(sql, essais=4):
         try:
             r = requests.get(API, params={"query": sql, "p": 1, "nrOfHits": 5000}, timeout=120,
                              headers={"User-Agent": "Bolidex/1.0 (https://github.com/Isaac-coffe/Bolidex)"})
+            if not r.ok:
+                print(f"  réponse {r.status_code} : {r.text[:300]}")
             r.raise_for_status()
             return r.json().get("results", [])
         except Exception as e:  # le service public est parfois lent : on réessaie
@@ -85,9 +91,29 @@ def requete(sql, essais=4):
     raise RuntimeError("Discodata ne répond pas")
 
 
-def colonnes():
+def tables():
+    """Les tables des voitures neuves : lues dans le catalogue de la base, sinon la liste connue."""
+    try:
+        noms = [l["TABLE_NAME"] for l in requete("SELECT TABLE_NAME FROM [CO2Emission].INFORMATION_SCHEMA.TABLES "
+                                                   "WHERE TABLE_SCHEMA = 'latest' AND TABLE_NAME LIKE 'co2cars[_]20%'", essais=2)]
+    except Exception:
+        noms = []
+    # Une seule version par année : la plus récente (les définitives « F » passent avant les provisoires « P »).
+    par_an = {}
+    for n in sorted(set(noms) or TABLES_CONNUES):
+        m = re.fullmatch(r"co2cars_(\d{4})([FP])v(\d+)", n)
+        if m:
+            cle = (m[2] == "F", int(m[3]))
+            if m[1] not in par_an or cle > par_an[m[1]][0]:
+                par_an[m[1]] = (cle, n)
+    res = [f"{SCHEMA}.[{n}]" for _, (_, n) in sorted(par_an.items())]
+    print("Tables :", res)
+    return res
+
+
+def colonnes(table):
     """Noms exacts des colonnes de la table (ils changent selon les versions de la base)."""
-    ligne = requete(f"SELECT TOP 1 * FROM {TABLE}")[0]
+    ligne = requete(f"SELECT TOP 1 * FROM {table}")[0]
     def trouve(*motifs):
         for k in ligne:
             if any(re.fullmatch(m, k, re.I) for m in motifs):
@@ -98,7 +124,18 @@ def colonnes():
             "r": trouve(r"r"), "st": next((k for k in ligne if k.lower() == "status"), None)}
 
 
-def lignes_marque(col, marque):
+def lignes_marque(sources, marque):
+    """Toutes les tables réunies (une par année)."""
+    res = []
+    for table, col in sources:
+        try:
+            res += lignes_table(table, col, marque)
+        except Exception as e:
+            print(f"  table {table} ignorée : {e}")
+    return res
+
+
+def lignes_table(TABLE, col, marque):
     """Toutes les combinaisons nom commercial × année × motorisation d'une marque, déjà regroupées."""
     mk = MARQUES_AEE.get(marque, norm(marque))
     q = lambda c: f"[{c}]"
@@ -143,14 +180,21 @@ def traiter(liste, ids=None):
     if not cibles:
         print("Aucune carte moderne de route dans cette liste.")
         return
-    col = colonnes()
-    print("Colonnes :", col)
+    sources = []
+    for t in tables():
+        try:
+            sources.append((t, colonnes(t)))
+        except Exception as e:
+            print(f"Table {t} illisible : {e}")
+    if not sources:
+        raise RuntimeError("Aucune table de la base européenne n'a pu être lue")
+    print("Colonnes :", sources[0][1])
     par_marque, resultats, rapport = {}, {}, []
     for c in cibles:
         m = c["marque"]
         if m not in par_marque:
             print(f"Lecture de la marque {m}…")
-            par_marque[m] = lignes_marque(col, m)
+            par_marque[m] = lignes_marque(sources, m)
             print(f"  {len(par_marque[m])} combinaisons nom × année")
         autres = [set((nom_modele(a) if a["marque"] == m else norm(a["marque"]) + " " + nom_modele(a)).split())
                   for a in cartes if a["id"] != c["id"]]
