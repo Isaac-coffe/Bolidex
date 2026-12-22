@@ -91,7 +91,7 @@ def main(listes):
         for i, r in res.items():
             for ch in ("puissance", "poids"):
                 d = r["decisions"][ch]
-                if d["verdict"] in ("divergence", "desaccord"):
+                if d["verdict"] in ("divergence", "desaccord"):  # les écarts « à vérifier » sont comptés, pas listés
                     nm = next(f"{c['marque']} {c['nom']}" for c in cartes if c["id"] == i)
                     vals = " ; ".join(f"{s} {p[0]}–{p[1]}" for s, p in d.get("valeurs", {}).items())
                     L.append(f"- {nm}, {ch} : carte {d['actuel']} / {vals}")

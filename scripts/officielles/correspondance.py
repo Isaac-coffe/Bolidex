@@ -8,8 +8,8 @@ Règles, les mêmes pour toutes les bases :
    elle, pas à la carte générale ;
 4. les carrosseries qui ont leur propre nom (break, cabriolet, utilitaire) sont écartées quand la carte
    n'en est pas une ;
-5. l'année de la ligne doit tomber dans les années de production de la carte (un an de marge pour les
-   catalogues, deux pour les registres, où l'immatriculation suit la fabrication) ; si la fin de
+5. l'année de la ligne doit tomber dans les années de production de la carte (aucune marge pour les
+   catalogues, un an pour les registres, où l'immatriculation suit la fabrication) ; si la fin de
    production est inconnue, on s'arrête 12 ans après le début.
 """
 import re
@@ -26,6 +26,17 @@ CARRO_VARIANTE = {"Break": "break", "Berline et break": "break", "Break de chass
                   "Ludospace": "utilitaire"}
 REGISTRES = {"rdw", "nz"}
 SANS_FIN = 12
+
+
+# Écritures équivalentes dans les bases (« CLIO RENAULT SPORT » = « CLIO RS »).
+SYNONYMES = [(r"\bRENAULT SPORT\b", "RS"), (r"\bR S\b", "RS")]
+
+
+def norm_texte(t):
+    t = norm(t)
+    for motif, rempl in SYNONYMES:
+        t = re.sub(motif, rempl, t)
+    return t
 
 
 def nom_modele(c):
@@ -48,11 +59,21 @@ def annees(c):
     return debut, fin
 
 
+ROMAINS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+
+
+def generation(c):
+    """Numéro de génération écrit dans le nom de la carte (« Clio III » → « III »), sinon None."""
+    mots = norm(re.sub(r"\(.*?\)", " ", c.get("nom") or "")).split()
+    return next((m for m in mots[1:] if m in ROMAINS), None)
+
+
 def preparer(cartes):
     """Ajoute à chaque carte ce qu'il faut pour la reconnaissance (mots du modèle, mots des autres cartes)."""
     for c in cartes:
         c["_marques"] = marques_possibles(c.get("marque"))
         c["_mots"] = set(nom_modele(c).split())
+        c["_gen"] = generation(c)
     for c in cartes:
         c["_autres"] = [a["_mots"] if a["_marques"] & c["_marques"] else set(norm(a["marque"]).split()) | a["_mots"]
                         for a in cartes if a is not c and a["_mots"]]
@@ -61,12 +82,17 @@ def preparer(cartes):
 def correspond(c, ligne):
     if not {norm(p) for p in str(ligne["marque"]).split("/")} & c["_marques"]:
         return False
-    texte = norm(ligne["texte"])
+    texte = norm_texte(ligne["texte"])
     modele = nom_modele(c)
     if not modele or not (re.search(rf"(^| ){re.escape(modele)}( |$)", texte) or colle(modele, texte)):
         return False
     mots_texte = set(texte.split())
     if any(a > c["_mots"] and a <= mots_texte for a in c["_autres"]):
+        return False
+    # La ligne écrit une génération juste après le nom (« LAGUNA III BERLINE ») : elle doit être la même
+    # que celle de la carte.
+    g = re.search(rf"(?:^| ){re.escape(modele)} ({'|'.join(ROMAINS)})(?: |$)", texte)
+    if g and c.get("_gen") and g.group(1) != c["_gen"]:
         return False
     variante = CARRO_VARIANTE.get(c.get("carro"))
     for nom, motif in VARIANTES.items():
@@ -75,7 +101,9 @@ def correspond(c, ligne):
     a = ligne.get("annee")
     debut, fin = annees(c)
     if a and debut:
-        marge = 2 if ligne["source"] in REGISTRES else 1
+        # Catalogue : l'édition d'une année ne contient que les voitures en vente cette année-là (pas de
+        # marge, sinon la génération suivante, de même nom, s'y mêle). Registre : un an de marge.
+        marge = 1 if ligne["source"] in REGISTRES else 0
         # Fin inconnue : on ne suppose pas la voiture encore produite, on s'arrête 12 ans après le début.
         if a < debut or a > (fin if fin else debut + SANS_FIN) + marge:
             return False

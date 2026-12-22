@@ -1,8 +1,12 @@
-name: Homologations
-# Robot « Homologations » (Claude, IA, décembre 2026, demande d'Isaac) : complète les cases vides
-# (puissance, poids) des cartes modernes de route avec la base officielle européenne des voitures
-# neuves, et liste les écarts avec les valeurs déjà présentes. À lancer après le robot Photos.
-run-name: "Homologations : ${{ inputs.marque }}${{ inputs.branche && format(' → {0}', inputs.branche) || '' }}"
+name: Bases officielles
+# Robot « Bases officielles » (Claude, IA, décembre 2026, demande d'Isaac). Remplace l'ancien robot
+# « Homologations ». Lit l'ENTREPÔT (branche « entrepot », bases officielles ouvertes du monde entier,
+# épurées chaque mois par le robot « Entrepôt des bases officielles ») : aucune visite sur internet.
+# Complète les cases VIDES de puissance et de poids des cartes de route quand un catalogue officiel les
+# donne, ne remplace JAMAIS une valeur, et liste les écarts dans data/rapport-officielles.md (Claude les
+# tranche à la main). À lancer après le robot Photos, jamais en même temps qu'un autre robot sur la même
+# branche.
+run-name: "Bases officielles : ${{ inputs.marque }}${{ inputs.branche && format(' → {0}', inputs.branche) || '' }}"
 
 on:
   workflow_dispatch:
@@ -34,7 +38,7 @@ env:
   PYTHONUNBUFFERED: "1"
 
 jobs:
-  homologations:
+  officielles:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le dépôt
@@ -47,26 +51,32 @@ jobs:
           python-version: "3.x"
       - name: Installer requests
         run: python -m pip install requests
-      - name: Interroger la base européenne
+      - name: Récupérer l'entrepôt (branche entrepot)
+        run: |
+          git fetch --depth 1 origin entrepot
+          git worktree add .entrepot FETCH_HEAD
+          cat .entrepot/etat.json
+      - name: Chercher dans l'entrepôt
         env:
           MARQUE: ${{ inputs.marque }}
           CARTES: ${{ inputs.cartes }}
-        run: python scripts/homologations.py "$MARQUE" "$CARTES"
+          ENTREPOT: ${{ github.workspace }}/.entrepot
+        run: python scripts/officielles/robot.py "$MARQUE" "$CARTES"
       - name: Ouvrir une pull request de relecture
         if: ${{ inputs.branche == '' }}
         uses: peter-evans/create-pull-request@v7
         with:
-          branch: homologations/${{ inputs.marque }}
+          branch: officielles/${{ inputs.marque }}
           delete-branch: true
-          commit-message: "Homologations : ${{ inputs.marque }}"
-          title: "Homologations : ${{ inputs.marque }}"
+          commit-message: "Bases officielles : ${{ inputs.marque }}"
+          title: "Bases officielles : ${{ inputs.marque }}"
           body: |
-            Robot Homologations : cases vides complétées avec la base européenne des voitures neuves (AEE).
-            Les écarts avec les valeurs déjà présentes sont listés dans `data/rapport-homologations.md` : Claude les tranche, rien n'est remplacé automatiquement.
+            Robot Bases officielles : cases vides de puissance et de poids complétées avec les catalogues officiels de l'entrepôt (ADEME, agences européenne et américaine…), chaque valeur avec sa source.
+            Rien n'est remplacé : les écarts sont listés dans `data/rapport-officielles.md` et Claude les tranche.
           add-paths: |
             data/cartes.json
-            data/homologations/
-            data/rapport-homologations.md
+            data/officielles/
+            data/rapport-officielles.md
       - name: Déposer sur la branche de travail
         if: ${{ inputs.branche != '' }}
         env:
@@ -77,7 +87,7 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add -A -- data images
           git diff --cached --quiet && echo "Rien de nouveau" && exit 0
-          git commit -m "Homologations : ${{ inputs.marque }}"
+          git commit -m "Bases officielles : ${{ inputs.marque }}"
           for essai in 1 2 3 4 5; do
             git push origin "HEAD:$BRANCHE" && exit 0
             echo "Branche modifiée entre-temps par un autre robot : on récupère son travail et on réessaie."

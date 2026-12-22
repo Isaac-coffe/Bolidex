@@ -136,9 +136,11 @@ def tables_fichier(contenu, nom):
 
 
 def colonne(entete, *motifs):
-    """Indice de la première colonne dont le nom (normalisé, en minuscules) correspond à un motif."""
-    for i, c in enumerate(entete):
-        c = norm(c).lower()
-        if any(re.fullmatch(m, c) for m in motifs):
-            return i
+    """Indice de la colonne dont le nom (normalisé, en minuscules) correspond au premier motif possible :
+    les motifs sont essayés dans l'ordre, du plus précis au plus large."""
+    noms = [norm(c).lower() for c in entete]
+    for m in motifs:
+        for i, c in enumerate(noms):
+            if re.fullmatch(m, c):
+                return i
     return None

@@ -19,7 +19,7 @@ from ..commun import HP_EN_CH, colonne, nombre, norm, tables_fichier, telecharge
 
 ID = "epa"
 # Colonne de puissance : « Rated Horsepower » (récents), abréviations des fichiers 2000-2009 (RTD_HP…).
-HP = (r"rated horsepower", r".*horse.*power.*", r"rated hp", r"rtd hp", r"hp", r".* rtd hp", r"etw rtd hp")
+HP = (r"rated horsepower", r"vc rtd hp msr", r".*horse.*power.*", r"rated hp", r".*rtd hp.*", r"hp")
 PAGE = "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
 
 
@@ -46,7 +46,9 @@ def extraire(marques):
     for l in liens:
         url = l if l.startswith("http") else "https://www.epa.gov" + l
         annee = _annee(url)
-        if not annee:
+        if not annee or annee < 2000:
+            # 1984-1999 : fichiers texte à colonnes fixes dans des ZIP anciens (compression « implode ») ;
+            # pas encore lus (noté dans le catalogue).
             continue
         try:
             fichiers = _fichiers(url)
