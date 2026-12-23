@@ -220,9 +220,12 @@ def corps(texte):
         if ligne.startswith(("{{", "|", "!", "{|", "*", "[[File", "[[Image", "[[Fichier", "[[File")):
             continue
         propre = nettoyer(ligne)
+        # « de 0 à 100 km/h », « 0-60 mph », « da 0 a 100 km/h » : une accélération, pas une vitesse maxi.
+        propre = re.sub(r"\b0\s*(?:-|–|à|a|to|/)\s*(?:100|60|62|160|200)\s*(?:km/h|km h|mph)", " ", propre, flags=re.I)
         for champ, motif in ANNONCES.items():
             for m in re.finditer(motif, propre, re.I):
-                v = valeurs(champ, propre[m.end():m.end() + 90])
+                fenetre = re.split(r"(?<=[a-zà-ÿ\)])\.\s", propre[m.end():m.end() + 90])[0]  # jusqu'à la fin de la phrase
+                v = valeurs(champ, fenetre)
                 if v:
                     res.setdefault(champ, []).extend(v[:2])
     return {k: sorted({min(v), max(v)}) for k, v in res.items() if v and max(v) <= 3 * min(v)}
@@ -258,7 +261,10 @@ def lire(champs, langue):
             or re.fullmatch(r"\s*(?:circa|environ|ca\.?)?\s*" + NB + r"\s*", t, re.I)  # « esemplari = 2.049 »
         if m:
             try:
-                res["prod"] = int(nombre(m.group(1)))
+                n = int(nombre(m.group(1)))
+                # Un nombre seul entre 1880 et 2030 est sans doute une année (« production = 1962 »).
+                if not (m.re.pattern.startswith(r"\s*(?:circa") and 1880 <= n <= 2030):
+                    res["prod"] = n
             except ValueError:
                 pass
     t = brut("moteur")
@@ -391,13 +397,27 @@ def main(marque, cibles=None):
                         rempli.append(f"{champ} (de)")
             # En dernier recours, le texte des articles (infobox de toutes les langues et tableaux allemands
             # d'abord) : seulement les cases encore vides. Ajouté par Claude (IA), 23/12/2026.
-            if card.get("verifie") is not True:
-                for langue, url, trouve in en_texte:
-                    for champ, valeur in trouve.items():
-                        if R.is_missing(card.get(champ)):
-                            card[champ] = valeur
-                            card.setdefault("sources", {})[champ] = url
-                            rempli.append(f"{champ} (texte {langue})")
+            # Pas pour un article partagé par plusieurs cartes (générations de la Quattroporte, Stratos et
+            # New Stratos…) : le texte mélange toutes les versions.
+            partage = any(a is not card and any(a.get(k) and a.get(k) == card.get(k) for k in ("wikidata", "wiki_fr", "wiki_en"))
+                          for a in cards)
+            if card.get("verifie") is not True and not partage:
+                # Le texte seul se trompe trop souvent (autre version, voiture concurrente citée) : une valeur
+                # n'est reprise que si deux articles de langues différentes donnent la même à 10 % près.
+                # Sinon elle est seulement signalée dans le rapport, pour que Claude la vérifie.
+                for champ in ANNONCES:
+                    vus = [(l, u, t[champ]) for l, u, t in en_texte if champ in t]
+                    if not vus or not R.is_missing(card.get(champ)):
+                        continue
+                    proches = lambda p, q: all(abs(a - b) <= 0.1 * max(a, b) for a, b in zip((p[0], p[-1]), (q[0], q[-1])))
+                    accord = next(((a, b) for i, a in enumerate(vus) for b in vus[i + 1:] if proches(a[2], b[2])), None)
+                    if accord:
+                        (l1, u1, v1), (l2, u2, v2) = accord
+                        card[champ] = sorted({min(v1[0], v2[0]), max(v1[-1], v2[-1])})
+                        card.setdefault("sources", {})[champ] = u1
+                        rempli.append(f"{champ} (texte {l1}+{l2})")
+                    else:
+                        rempli.append(f"{champ} à vérifier, texte seul : " + " ; ".join(f"{l} {'–'.join(map(str, v))}" for l, _, v in vus))
             if sources_txt:
                 textes[card["id"]] = {"nom": card.get("nom"), **sources_txt}
             langues_lues = "articles lus : " + (", ".join(f"{l} ({t // 1000} ko)" for l, _, t in lus) or "aucun")

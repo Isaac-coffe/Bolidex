@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       marque:
-        description: Marque correspondant à data/sources/<marque>.csv
+        description: "Liste correspondant à data/sources/<liste>.csv ; plusieurs séparées par des virgules (lamborghini,maserati), traitées en parallèle"
         required: true
         type: string
       cartes:
@@ -43,9 +43,29 @@ env:
   PYTHONUNBUFFERED: "1"
 
 jobs:
-  photos:
+  listes:
+    # Robots en parallèle (Claude, IA, 23/12/2026) : une copie du robot par liste, en même temps ; aucune
+    # ne dépose rien, chacune emballe son travail (scripts/paquet.py) ; l'étape « assembler » déballe tous
+    # les paquets et dépose une seule fois. Jamais deux robots qui écrivent data/cartes.json en même temps.
+    runs-on: ubuntu-latest
+    outputs:
+      listes: ${{ steps.l.outputs.listes }}
+    steps:
+      - id: l
+        env:
+          MARQUE: ${{ inputs.marque }}
+        run: |
+          echo "listes=$(python3 -c 'import json,sys; print(json.dumps([l.strip().lower() for l in sys.argv[1].split(",") if l.strip()]))' "$MARQUE")" >> "$GITHUB_OUTPUT"
+  travail:
+    needs: listes
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        liste: ${{ fromJSON(needs.listes.outputs.listes) }}
+    env:
+      AVANCEMENT_LISTE: ${{ matrix.liste }}
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
@@ -62,10 +82,45 @@ jobs:
           python -m pip install ultralytics open_clip_torch
       - name: Chercher, noter et choisir les photos
         env:
-          MARQUE: ${{ inputs.marque }}
+          MARQUE: ${{ matrix.liste }}
           CARTES: ${{ inputs.cartes }}
           RECADRER_SEULEMENT: ${{ inputs.recadrer && '1' || '0' }}
-        run: python scripts/photos.py "$MARQUE" "$CARTES"
+        run: |
+          # Cartes demandées : seulement celles de cette liste ; aucune → rien à faire pour cette copie.
+          if [ -n "$CARTES" ]; then CARTES=$(python scripts/paquet.py cartes "$MARQUE" "$CARTES"); [ -z "$CARTES" ] && echo "Aucune carte demandée dans $MARQUE" && exit 0; fi
+          python scripts/photos.py "$MARQUE" "$CARTES"
+      - name: Emballer le travail de cette liste
+        env:
+          LISTE: ${{ matrix.liste }}
+        run: python scripts/paquet.py emballer "$LISTE" "paquet-$LISTE"
+      - name: Transmettre le paquet à l'étape finale
+        uses: actions/upload-artifact@v4
+        with:
+          name: paquet-${{ matrix.liste }}
+          path: paquet-${{ matrix.liste }}
+          retention-days: 3
+  assembler:
+    needs: [listes, travail]
+    if: ${{ !cancelled() && needs.listes.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branche || github.ref }}
+      - name: Recevoir les paquets de chaque liste
+        uses: actions/download-artifact@v4
+        with:
+          pattern: paquet-*
+          path: paquets
+      - name: Déballer tous les paquets sur une seule copie
+        env:
+          MARQUE: ${{ inputs.marque }}
+        run: |
+          dossiers=()
+          for l in ${MARQUE//,/ }; do dossiers+=("paquets/paquet-$(echo "$l" | tr 'A-Z' 'a-z')"); done
+          python scripts/paquet.py deballer "${dossiers[@]}"
+          rm -rf paquets
       - name: Ouvrir une pull request de relecture
         if: ${{ inputs.branche == '' }}
         uses: peter-evans/create-pull-request@v7
