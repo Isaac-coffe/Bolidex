@@ -51,7 +51,7 @@ ELECTRIFIEES = {"Électrique", "Hybride"}
 # trop bruité pour le minimum (hybrides, arrondis) ; son minimum de puissance n'est pas utilisé.
 SANS_MINIMUM = {"rdw"}
 # Lignes hybrides ou électriques (ADEME : « 94CH PLUS 24KW ») : leur puissance n'est pas reprise.
-HYBRIDE = re.compile(r"\b(PLUS [1-9][0-9]* ?KW|HYBRID|HYBRIDE|E TECH|PHEV|HEV|PLUG IN|ELECTRIC|ELECTRIQUE)\b")
+HYBRIDE = re.compile(r"\b(PLUS [1-9][0-9]* ?KW|HYBRID|HYBRIDE|E TECH|PHEV|HEV|PLUG IN|ELECTRIC|ELECTRIQUE|ELETTRICA|FOLGORE|EV)\b")  # FOLGORE : Maserati électrique
 
 
 def catalogue():
