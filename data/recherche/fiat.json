@@ -2,11 +2,15 @@
   "fi-3hp": {
     "valeurs": {
       "histo": "La 3½ HP est le tout premier modèle de la Fabbrica Italiana Automobili Torino, la FIAT, construit en 1899 et 1900. C'est une petite voiture à deux ou trois places en vis-à-vis, avec un moteur bicylindre placé à l'arrière.",
-      "info": "On la confond souvent avec la 4 HP, sa version suivante. Seuls 26 exemplaires ont été produits."
+      "info": "On la confond souvent avec la 4 HP, sa version suivante. Seuls 26 exemplaires ont été produits.",
+      "puissance": [
+        4
+      ]
     },
     "sources": {
       "histo": "https://it.wikipedia.org/wiki/FIAT_3_%C2%BD_HP",
-      "info": "https://fr.wikipedia.org/wiki/Fiat_3%C2%BD_HP"
+      "info": "https://fr.wikipedia.org/wiki/Fiat_3%C2%BD_HP",
+      "puissance": "https://fr.wikipedia.org/wiki/Fiat_3%C2%BD_HP"
     }
   },
   "fi-s76": {
@@ -502,11 +506,16 @@
   "fi-grandepunto": {
     "valeurs": {
       "histo": "Vendue en Italie à partir du 10 septembre 2005, la Grande Punto est la troisième génération de la Punto. Elle arrive à côté de la Punto II, sans la remplacer tout de suite, et sa production dure jusqu'en 2018.",
-      "info": "Son prix de lancement était de 11 111 euros."
+      "info": "Son prix de lancement était de 11 111 euros.",
+      "puissance": [
+        52,
+        179
+      ]
     },
     "sources": {
       "histo": "https://it.wikipedia.org/wiki/Fiat_Grande_Punto",
-      "info": "https://it.wikipedia.org/wiki/Fiat_Grande_Punto"
+      "info": "https://it.wikipedia.org/wiki/Fiat_Grande_Punto",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     }
   },
   "fi-ducato3": {

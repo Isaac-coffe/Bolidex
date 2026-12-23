@@ -499,21 +499,31 @@
   "ar-giulia15": {
     "valeurs": {
       "histo": "Dévoilée en juin 2015, la Giulia est une berline compacte haut de gamme, la première berline d'Alfa Romeo depuis la fin de la 159 en 2011. C'est aussi la première Alfa de grande série à propulsion depuis plus de vingt ans.",
-      "info": "Sa production a démarré le 19 avril 2016."
+      "info": "Sa production a démarré le 19 avril 2016.",
+      "puissance": [
+        160,
+        512
+      ]
     },
     "sources": {
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
-      "info": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2016)"
+      "info": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2016)",
+      "puissance": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
     }
   },
   "ar-stelvio": {
     "valeurs": {
       "histo": "Dévoilé au salon de Los Angeles 2016, le Stelvio est le premier SUV d'Alfa Romeo. Ce grand SUV de luxe est fabriqué dans l'usine de Cassino depuis la fin 2016, au-dessus du Tonale dans la gamme.",
-      "info": "En 2018, c'était le modèle Alfa Romeo le plus vendu, avec environ 43 000 exemplaires."
+      "info": "En 2018, c'était le modèle Alfa Romeo le plus vendu, avec environ 43 000 exemplaires.",
+      "puissance": [
+        160,
+        510
+      ]
     },
     "sources": {
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
-      "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
+      "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "puissance": "https://www.largus.fr/fiche-technique/Alfa-Romeo/Stelvio/2020.html"
     }
   },
   "ar-c42": {
