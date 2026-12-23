@@ -63089,15 +63089,22 @@
     "liste": "alfaromeo",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      540
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      320,
+      321
+    ],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1030
+    ],
+    "prod": 3,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
+    "moteur": "2 × 8 cyl. de 6330 cm3",
     "position": "",
     "trans": "",
     "boite": "",
@@ -63110,14 +63117,19 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1472912",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1472912",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, sv, cs, ar, fa, uk, fi, no",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it, sv",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Alfa_Romeo_Bimotore/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:11-6-33,_Montlh%C3%A9ry,_Grand_Prix_de_l%27ACF,_Chiron_sur_Alfa_Romeo_-_btv1b532748546.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:11-6-33,_Montlh%C3%A9ry,_Grand_Prix_de_l%27ACF,_Chiron_sur_Alfa_Romeo_-_btv1b532748546.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:11-6-33,_Montlh%C3%A9ry,_Grand_Prix_de_l%27ACF,_Chiron_sur_Alfa_Romeo_-_btv1b532748546.jpg",
+      "puissance": "https://fr.wikipedia.org/wiki/Alfa_Romeo_16C_Bimoteur",
+      "prod": "https://fr.wikipedia.org/wiki/Alfa_Romeo_16C_Bimoteur",
+      "moteur": "https://fr.wikipedia.org/wiki/Alfa_Romeo_16C_Bimoteur",
+      "poids": "https://de.wikipedia.org/wiki/Alfa_Romeo_16C_Bimotore",
+      "vmax": "https://de.wikipedia.org/wiki/Alfa_Romeo_16C_Bimotore"
     },
     "scoreRarete": {
       "langues": 19,
-      "vuesAn": 102323,
+      "vuesAn": 5275,
       "vues12m": 658
     },
     "credit_image": {
@@ -64217,13 +64229,15 @@
       250
     ],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      990
+    ],
+    "prod": 110128,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Essence / Diesel",
-    "position": "",
-    "trans": "",
+    "position": "Avant",
+    "trans": "Propulsion",
     "boite": "",
     "wiki_fr": "",
     "wiki_en": "Alfa Romeo Spider",
@@ -64234,18 +64248,22 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2393950",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2393950",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, it, pl, fi",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, cs, tr, ar, fa, uk, fi, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alfa_Romeo_Spider/monthly/20251201/20261130",
       "moteur": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Spider",
       "image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Spider_(Type_939).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Spider_(Type_939).jpg",
       "puissance": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Spider",
       "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Spider",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Spider"
+      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Spider",
+      "prod": "https://www.wikidata.org/wiki/Q1477201#P1092",
+      "poids": "https://it.wikipedia.org/wiki/Alfa_Romeo_Spider_(Duetto)",
+      "position": "https://en.wikipedia.org/wiki/Alfa_Romeo_Spider",
+      "trans": "https://en.wikipedia.org/wiki/Alfa_Romeo_Spider"
     },
     "scoreRarete": {
       "langues": 4,
-      "vuesAn": 22097,
+      "vuesAn": 244162,
       "vues12m": 4489
     },
     "credit_image": {
@@ -67589,18 +67607,26 @@
     "liste": "fiat",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      13,
+      16
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      70
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      535,
+      610
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "Fiat 500 - 4 cylindres essence 569 cm3",
+    "position": "Avant",
+    "trans": "Propulsion",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Fiat 500 Topolino",
     "wiki_en": "Fiat 500 \"Topolino\"",
     "wikidata": "Q636082",
@@ -67610,15 +67636,36 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3071289",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3071289",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, ja, ru, pl, fi",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_Topolino/monthly/20251201/20261130"
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ru, pt, nl, pl, sv, cs, tr, ar, uk, fi, no",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_Topolino/monthly/20251201/20261130",
+      "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
+      "puissance": "https://fr.wikipedia.org/wiki/Fiat_500_Topolino",
+      "vmax": "https://fr.wikipedia.org/wiki/Fiat_500_Topolino",
+      "poids": "https://fr.wikipedia.org/wiki/Fiat_500_Topolino",
+      "moteur": "https://fr.wikipedia.org/wiki/Fiat_500_Topolino",
+      "trans": "https://fr.wikipedia.org/wiki/Fiat_500_Topolino",
+      "position": "https://en.wikipedia.org/wiki/Fiat_500_%22Topolino%22",
+      "boite": "https://en.wikipedia.org/wiki/Fiat_500_%22Topolino%22"
     },
     "scoreRarete": {
       "langues": 8,
-      "vuesAn": 22144,
+      "vuesAn": 224220,
       "vues12m": 309
     },
-    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA)."
+    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA).",
+    "logo": "images/logos/fiat.svg",
+    "credit_logo": {
+      "auteur": "FIAT",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg"
+    },
+    "logo_texte": "images/logos/fiat-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
+    }
   },
   {
     "id": "fi-1100",
@@ -68165,18 +68212,23 @@
     "liste": "fiat",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      19,
+      25
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      580
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "4 cylindres FIAT Type 100 / 100.D",
+    "position": "Arrière",
+    "trans": "Propulsion",
+    "boite": "Manuelle 4 rapports",
     "wiki_fr": "Fiat 600 (1955)",
     "wiki_en": "Fiat 600",
     "wikidata": "Q1125433",
@@ -68186,14 +68238,22 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q118175851",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q118175851",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it, nl, pl, sv, fi, da",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, cs, tr, ar, fa, uk, fi, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_600/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:1955_Fiat_600_Museo_Nazionale_dell%27Automobile_Torino.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1955_Fiat_600_Museo_Nazionale_dell%27Automobile_Torino.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1955_Fiat_600_Museo_Nazionale_dell%27Automobile_Torino.jpg",
+      "poids": "https://www.wikidata.org/wiki/Q1125433#P2067",
+      "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
+      "puissance": "https://fr.wikipedia.org/wiki/Fiat_600_(1955)",
+      "moteur": "https://fr.wikipedia.org/wiki/Fiat_600_(1955)",
+      "trans": "https://fr.wikipedia.org/wiki/Fiat_600_(1955)",
+      "position": "https://en.wikipedia.org/wiki/Fiat_600",
+      "boite": "https://en.wikipedia.org/wiki/Fiat_600"
     },
     "scoreRarete": {
       "langues": 8,
-      "vuesAn": 35582,
+      "vuesAn": 292571,
       "vues12m": 3488
     },
     "credit_image": {
@@ -68206,7 +68266,19 @@
     "empreinte_photo": "b787933858d8ced8",
     "photo_preparee": "1955 Fiat 600 Museo Nazionale dell'Automobile Torino.jpg",
     "note_photo": 84,
-    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA)."
+    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA).",
+    "logo": "images/logos/fiat.svg",
+    "credit_logo": {
+      "auteur": "FIAT",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg"
+    },
+    "logo_texte": "images/logos/fiat-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
+    }
   },
   {
     "id": "fi-600multipla",
@@ -69286,7 +69358,10 @@
     "liste": "fiat",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      120,
+      150
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -69307,16 +69382,17 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1533908",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1533908",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, es, ja, nl, pl, cs, ar, fa, uk, hu, fi",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, it, nl",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Fiat_Abarth_124_Rallye/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "image": "https://commons.wikimedia.org/wiki/File:2020_Rally_Bohemia_Legend_-_%C5%A0ipka_-_Fiat_124_Abarth_Rally.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2020_Rally_Bohemia_Legend_-_%C5%A0ipka_-_Fiat_124_Abarth_Rally.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2020_Rally_Bohemia_Legend_-_%C5%A0ipka_-_Fiat_124_Abarth_Rally.jpg",
+      "puissance": "https://it.wikipedia.org/wiki/Fiat_124_Abarth_Rally"
     },
     "scoreRarete": {
       "langues": 16,
-      "vuesAn": 138024,
+      "vuesAn": 9052,
       "vues12m": 504
     },
     "logo": "images/logos/fiat.svg",
@@ -70197,18 +70273,30 @@
     "liste": "fiat",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      83,
+      159
+    ],
+    "couple": [
+      130,
+      257
+    ],
+    "vmax": [
+      163,
+      211
+    ],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1095,
+      1240
+    ],
+    "prod": 438000,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
-    "boite": "",
+    "moteur": "Essence : ; 4 cyl. 1.6 83 ch ; 4 cyl. 1.9 90 ch ; 4 cyl. 2.0 90/100/120/140/155 ch ; V6 2.",
+    "position": "Avant",
+    "trans": "Traction",
+    "boite": "Manuelle",
     "wiki_fr": "Fiat Croma (1985)",
     "wiki_en": "Fiat Croma",
     "wikidata": "Q1132608",
@@ -70218,14 +70306,25 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q21296973",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q21296973",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, pt, pl, da",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, ko, cs, tr, fa, uk, fi, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_Croma/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:1988_Fiat_Croma_turbo_i.e._(5755937340).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1988_Fiat_Croma_turbo_i.e._(5755937340).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1988_Fiat_Croma_turbo_i.e._(5755937340).jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
+      "poids": "https://it.wikipedia.org/wiki/Fiat_Croma",
+      "position": "https://en.wikipedia.org/wiki/Fiat_Croma",
+      "trans": "https://en.wikipedia.org/wiki/Fiat_Croma",
+      "puissance": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+      "couple": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+      "vmax": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+      "prod": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+      "moteur": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+      "boite": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)"
     },
     "scoreRarete": {
       "langues": 5,
-      "vuesAn": 6804,
+      "vuesAn": 163163,
       "vues12m": 442
     },
     "credit_image": {
@@ -70238,7 +70337,19 @@
     "empreinte_photo": "6130b0385d151383",
     "photo_preparee": "1988 Fiat Croma turbo i.e. (5755937340).jpg",
     "note_photo": 75,
-    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA)."
+    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA).",
+    "logo": "images/logos/fiat.svg",
+    "credit_logo": {
+      "auteur": "FIAT",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg"
+    },
+    "logo_texte": "images/logos/fiat-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
+    }
   },
   {
     "id": "fi-tipo88",
@@ -70347,17 +70458,22 @@
     "liste": "fiat",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      45,
+      50
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      880
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
+    "moteur": "FIAT 4 cylindres 100GL.000 - 127A.000 / 127A.5000",
     "position": "",
-    "trans": "",
+    "trans": "Traction",
     "boite": "",
     "wiki_fr": "Fiat Fiorino",
     "wiki_en": "Fiat Fiorino",
@@ -70368,16 +70484,20 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1445667",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1445667",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, it, ru, tr, uk",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, cs, tr, fa, uk, fi, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_Fiorino_II/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "image": "https://commons.wikimedia.org/wiki/File:Fiat_Qubo_1.4_Dynamic_2018_(24896491148).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_Qubo_1.4_Dynamic_2018_(24896491148).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_Qubo_1.4_Dynamic_2018_(24896491148).jpg",
+      "puissance": "https://fr.wikipedia.org/wiki/Fiat_Fiorino",
+      "poids": "https://fr.wikipedia.org/wiki/Fiat_Fiorino",
+      "moteur": "https://fr.wikipedia.org/wiki/Fiat_Fiorino",
+      "trans": "https://fr.wikipedia.org/wiki/Fiat_Fiorino"
     },
     "scoreRarete": {
       "langues": 5,
-      "vuesAn": 23521,
+      "vuesAn": 151889,
       "vues12m": 189
     },
     "logo": "images/logos/fiat.svg",
@@ -70770,18 +70890,33 @@
     "liste": "fiat",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
+    "puissance": [
+      90,
+      150
+    ],
+    "couple": [
+      147,
+      250
+    ],
+    "vmax": [
+      160,
+      195
+    ],
+    "acc": [
+      10.1,
+      15.8
+    ],
+    "poids": [
+      1485,
+      1590
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
+    "moteur": "Essence : ; 1,8 PSA 98 ch ; 2,0 PSA 123/138/150 ch ; ; Diesel : ; 1,9 TD PSA 90/92 ch ; 2,",
     "position": "",
-    "trans": "",
-    "boite": "",
+    "trans": "Traction",
+    "boite": "Manuelle 5 rapports ou automatique 4 rapports",
     "wiki_fr": "Citroën Évasion",
     "wiki_en": "",
     "wikidata": "Q602785",
@@ -70791,14 +70926,24 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q26288920",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q26288920",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, pl, fi",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, it, ru, nl, pl, sv, cs, tr, uk, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_Ulysse/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Fiat_Ulysse_IMG_6238.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_Ulysse_IMG_6238.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_Ulysse_IMG_6238.jpg",
+      "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
+      "puissance": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+      "couple": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+      "vmax": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+      "acc": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+      "poids": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+      "moteur": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+      "trans": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+      "boite": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion"
     },
     "scoreRarete": {
       "langues": 3,
-      "vuesAn": 5586,
+      "vuesAn": 53912,
       "vues12m": 1630
     },
     "credit_image": {
@@ -70811,7 +70956,19 @@
     "empreinte_photo": "44190c1e8d2f1903",
     "photo_preparee": "Fiat Ulysse IMG 6238.jpg",
     "note_photo": 80,
-    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA)."
+    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA).",
+    "logo": "images/logos/fiat.svg",
+    "credit_logo": {
+      "auteur": "FIAT",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg"
+    },
+    "logo_texte": "images/logos/fiat-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
+    }
   },
   {
     "id": "fi-barchetta",
@@ -74731,17 +74888,26 @@
     "liste": "lancia",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      116,
+      140
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      180,
+      195
+    ],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1290,
+      1320
+    ],
+    "prod": 22054,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
-    "position": "",
-    "trans": "",
+    "moteur": "4 cylindres",
+    "position": "Avant",
+    "trans": "Traction",
     "boite": "",
     "wiki_fr": "Lancia Gamma (1975)",
     "wiki_en": "Lancia Gamma",
@@ -74752,14 +74918,21 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q133734262",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q133734262",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, pl",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, cs, tr, fa, uk, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Lancia_Gamma/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:20250605_191314_Krakowskie_Klasyki_Noc%C4%85_2025,_Tauron_Arena,_Krak%C3%B3w_12.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:20250605_191314_Krakowskie_Klasyki_Noc%C4%85_2025,_Tauron_Arena,_Krak%C3%B3w_12.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:20250605_191314_Krakowskie_Klasyki_Noc%C4%85_2025,_Tauron_Arena,_Krak%C3%B3w_12.jpg",
+      "prod": "https://www.wikidata.org/wiki/Q1542937#P1092",
+      "poids": "https://it.wikipedia.org/wiki/Lancia_Gamma",
+      "position": "https://en.wikipedia.org/wiki/Lancia_Gamma",
+      "trans": "https://en.wikipedia.org/wiki/Lancia_Gamma",
+      "moteur": "https://fr.wikipedia.org/wiki/Lancia_Gamma_(1975)",
+      "vmax": "https://de.wikipedia.org/wiki/Lancia_Gamma",
+      "puissance": "https://it.wikipedia.org/wiki/Lancia_Gamma"
     },
     "scoreRarete": {
       "langues": 2,
-      "vuesAn": 7515,
+      "vuesAn": 99478,
       "vues12m": 1408
     },
     "credit_image": {
@@ -74924,13 +75097,16 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      955,
+      1340
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
     "position": "",
-    "trans": "",
+    "trans": "Traction",
     "boite": "",
     "wiki_fr": "Lancia Delta (1979)",
     "wiki_en": "",
@@ -74941,14 +75117,16 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q345730",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q345730",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, it, es, da",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Lancia_Delta/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:1982_Lancia_Delta_1500_01.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1982_Lancia_Delta_1500_01.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1982_Lancia_Delta_1500_01.jpg",
+      "poids": "https://it.wikipedia.org/wiki/Lancia_Delta_(1979)",
+      "trans": "https://fr.wikipedia.org/wiki/Lancia_Delta_(1979)"
     },
     "scoreRarete": {
       "langues": 4,
-      "vuesAn": 5181,
+      "vuesAn": 68989,
       "vues12m": 4196
     },
     "credit_image": {
@@ -74961,7 +75139,14 @@
     "empreinte_photo": "98f1c8651b30e0c1",
     "photo_preparee": "1982 Lancia Delta 1500 01.jpg",
     "note_photo": 95,
-    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA)."
+    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : aucune (Claude, IA).",
+    "logo_initiales": "images/logos/lancia-initiales.svg",
+    "logo_texte": "images/logos/lancia-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Gruppo Stellantis N.V. - upload: Giov.c",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lancia_Logo_2023.svg"
+    }
   },
   {
     "id": "la-lc1",
@@ -76372,8 +76557,10 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1247
+    ],
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -76389,14 +76576,16 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q931380",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q931380",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, ko, cs, tr, ar, fa, uk, fi, no, da",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, it, pl",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/New_Stratos/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:1977_Lancia_Stratos_HF_Petersen_Museum_June_2026.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1977_Lancia_Stratos_HF_Petersen_Museum_June_2026.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1977_Lancia_Stratos_HF_Petersen_Museum_June_2026.jpg",
+      "poids": "https://www.wikidata.org/wiki/Q3905212#P2067",
+      "prod": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos"
     },
     "scoreRarete": {
       "langues": 25,
-      "vuesAn": 372903,
+      "vuesAn": 11467,
       "vues12m": 3345
     },
     "credit_image": {
@@ -77457,17 +77646,25 @@
     "liste": "italie",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      48
+    ],
+    "couple": [
+      72
+    ],
+    "vmax": [
+      140
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      695
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "",
+    "moteur": "Essence 4 cylindres 948 /",
     "position": "",
-    "trans": "",
+    "trans": "Propulsion",
     "boite": "",
     "wiki_fr": "",
     "wiki_en": "",
@@ -77478,14 +77675,22 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q780868",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q780868",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, pt, nl, pl, sv, cs, uk, da",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it, ru",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Innocenti_Spider/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Austin_Healey_Sprite_with_Lenham_front.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Austin_Healey_Sprite_with_Lenham_front.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Austin_Healey_Sprite_with_Lenham_front.jpg",
+      "poids": "https://www.wikidata.org/wiki/Q1664130#P2067",
+      "logo": "https://commons.wikimedia.org/wiki/File:Innocenti_1976.svg",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Innocenti_1976.svg",
+      "moteur": "https://fr.wikipedia.org/wiki/Innocenti_950_S",
+      "trans": "https://fr.wikipedia.org/wiki/Innocenti_950_S",
+      "puissance": "https://de.wikipedia.org/wiki/Innocenti_950_Sport",
+      "couple": "https://de.wikipedia.org/wiki/Innocenti_950_Sport",
+      "vmax": "https://de.wikipedia.org/wiki/Innocenti_950_Sport"
     },
     "scoreRarete": {
       "langues": 13,
-      "vuesAn": 86958,
+      "vuesAn": 5865,
       "vues12m": 1269
     },
     "credit_image": {
@@ -77498,7 +77703,13 @@
     "empreinte_photo": "ea9cf0f3a3671e1c",
     "photo_preparee": "Austin Healey Sprite with Lenham front.jpg",
     "note_photo": 74,
-    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : wiki_en (Claude, IA)."
+    "doute": "Lien Wikipédia corrigé le 23/12/2026 (l'ancien menait à une page d'homonymie ou à une autre voiture) ; valeurs tirées de l'ancien article retirées : wiki_en (Claude, IA).",
+    "logo": "images/logos/innocenti.svg",
+    "credit_logo": {
+      "auteur": "Innocenti",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Innocenti_1976.svg"
+    }
   },
   {
     "id": "it-ir300",
