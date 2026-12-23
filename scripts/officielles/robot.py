@@ -42,6 +42,7 @@ CATALOGUE = RACINE / "data" / "officielles" / "catalogue.json"
 DOSSIER = RACINE / "data" / "officielles"
 RAPPORT = RACINE / "data" / "rapport-officielles.md"
 ECART = 0.10
+COUVERTURE = 3  # années : un catalogue doit voir la voiture dans ses 3 premières années pour remplir une case
 ENTREPOT = Path(os.environ.get("ENTREPOT", RACINE / ".entrepot"))
 EXCLUS = {"Course", "Concept"}
 CHAMPS = {"puissance": "ch", "poids": "kg"}
@@ -104,6 +105,10 @@ def plage(lignes, champ, registre):
 
 def ecart(a, b):
     return abs(a - b) / max(a, b) if a and b else 0
+
+
+def epa_confirmee(champ, p, nz):
+    return bool(nz) and all(abs(a - b) <= 0.1 * max(a, b) for a, b in zip(p, nz))
 
 
 def analyser(c, lignes, bases, voisines=()):
@@ -173,8 +178,20 @@ def analyser(c, lignes, bases, voisines=()):
             bas, haut = min(p[0] for _, p in cats), max(p[1] for _, p in cats)
             disjoints = any(p[1] < 0.9 * q[0] for _, p in cats for _, q in cats)
             dec.update({"valeurs": dict(avec), "reference": [s for s, _ in cats]})
+            premiere = min((res["bases"][s]["annees"][0] for s, _ in cats if res["bases"][s]["annees"][0]), default=None)
+            debut = c.get("debut") if isinstance(c.get("debut"), int) else None
             if disjoints:
                 dec["verdict"] = "desaccord"
+            elif [x for x, _ in cats] == ["epa"] and not epa_confirmee(champ, dict(cats)["epa"], dict(avec).get("nz")):
+                # L'EPA décrit les versions américaines, parfois d'autres moteurs (Fiat 500X : 162-182 ch aux
+                # États-Unis, 95 à 170 ch en Europe). Seule, elle ne remplit une case que si le registre
+                # néo-zélandais montre la même plage à 10 % près. Ajouté par Claude (IA), série Italie.
+                dec["verdict"] = "desaccord"
+            elif debut and premiere and premiere > debut + COUVERTURE:
+                # Les catalogues ne commencent que des années après le lancement (archives ADEME depuis 2001,
+                # EPA depuis 2000) : ils ne voient que les dernières versions, la plage serait fausse.
+                # Ajouté par Claude (IA) après la série Italie (Diablo 1990 rempli à 547 ch seulement).
+                dec["verdict"] = "couverture partielle"
             else:
                 dec.update({"verdict": "a remplir", "valeur": [bas, haut],
                             "source": " ; ".join(res["bases"][s]["url"] for s, _ in cats)})
@@ -215,7 +232,7 @@ def traiter(liste, ids=None, rapport_seul=False, cartes_imposees=None):
                 dec["rempli"] = True
     if not rapport_seul:
         for c in toutes:
-            for k in ("_marques", "_mots", "_autres"):
+            for k in ("_marques", "_mots", "_autres", "_gen", "_fin"):
                 c.pop(k, None)
         CARTES.write_text(json.dumps(toutes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         DOSSIER.mkdir(parents=True, exist_ok=True)
@@ -237,6 +254,7 @@ def rapport(liste, cibles, resultats, journal):
                                ("divergence", f"{champ.capitalize()} : écarts de plus de 10 % confirmés par au moins deux bases"),
                                ("a verifier", f"{champ.capitalize()} : écarts vus par une seule base (moins sûrs)"),
                                ("desaccord", f"{champ.capitalize()} : bases en désaccord, case laissée vide"),
+                               ("couverture partielle", f"{champ.capitalize()} : bases qui ne couvrent pas les premières années, case laissée vide"),
                                ("registre seul", f"{champ.capitalize()} : seulement dans un registre, case laissée vide")):
             lignes = [(i, r["decisions"][champ]) for i, r in resultats.items() if r["decisions"][champ]["verdict"] == verdict]
             if not lignes:

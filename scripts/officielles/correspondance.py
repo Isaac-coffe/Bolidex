@@ -55,7 +55,7 @@ def colle(modele, texte):
 
 def annees(c):
     debut = c.get("debut") if isinstance(c.get("debut"), int) else None
-    fin = c.get("fin") if isinstance(c.get("fin"), int) else None
+    fin = c.get("fin") if isinstance(c.get("fin"), int) else c.get("_fin")
     return debut, fin
 
 
@@ -74,6 +74,14 @@ def preparer(cartes):
         c["_marques"] = marques_possibles(c.get("marque"))
         c["_mots"] = set(nom_modele(c).split())
         c["_gen"] = generation(c)
+    # Fin de production inconnue : la génération suivante de même nom (« Punto I » → « Punto II »,
+    # « Panda (2003) » → « Panda (2012) ») donne la fin ; sinon on garde la règle des 12 ans.
+    # Ajouté par Claude (IA) : la Punto I recevait les moteurs de la Punto II.
+    for c in cartes:
+        d = c.get("debut") if isinstance(c.get("debut"), int) else None
+        suivants = [a["debut"] for a in cartes if a is not c and isinstance(a.get("debut"), int) and d and a["debut"] > d
+                    and a["_marques"] & c["_marques"] and nom_modele(a) == nom_modele(c) and nom_modele(c)]
+        c["_fin"] = min(suivants) if suivants else None
     for c in cartes:
         c["_autres"] = [a["_mots"] if a["_marques"] & c["_marques"] else set(norm(a["marque"]).split()) | a["_mots"]
                         for a in cartes if a is not c and a["_mots"]]
