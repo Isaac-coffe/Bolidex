@@ -165,6 +165,14 @@
    "ancienne_valeur": [
     6.5
    ]
+  },
+  "poids": {
+   "verdict": "confirmé",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "registre néerlandais 1 630-1 680 kg (masse en ordre de marche) ; Wikipédia donne 1 480 kg (à sec)",
+   "ancienne_valeur": [
+    1630
+   ]
   }
  },
  "lb-jarama": {
@@ -343,6 +351,15 @@
    "url": "https://www.italpassion.fr/en/cars/lamborghini-murcielago/",
    "note": "",
    "ancienne_valeur": 4099
+  },
+  "poids": {
+   "verdict": "confirmé",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "registre néerlandais 1 630-1 730 kg, cohérent avec la fourchette en tenant compte du conducteur",
+   "ancienne_valeur": [
+    1565,
+    1665
+   ]
   }
  },
  "lb-gallardo": {
@@ -362,6 +379,14 @@
    "ancienne_valeur": [
     309,
     325
+   ]
+  },
+  "acc": {
+   "verdict": "corrigé",
+   "url": "https://www.italpassion.fr/en/cars/lamborghini-gallardo/",
+   "note": "4,2 s (Gallardo 5.0 de 2003) à 3,4 s (LP 570-4 Superleggera) ; 3,4 s seul ne valait que pour les dernières versions",
+   "ancienne_valeur": [
+    3.4
    ]
   }
  },
@@ -455,6 +480,14 @@
    "note": "",
    "ancienne_valeur": [
     2.5
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "url": "https://www.lamborghini.com/en-en/models/revuelto",
+   "note": "plus de 350 km/h selon Lamborghini ; 370 km/h ne figure dans aucune source",
+   "ancienne_valeur": [
+    370
    ]
   }
  },
@@ -741,6 +774,14 @@
    "url": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/mexico",
    "note": "300 + 182 (Maserati)",
    "ancienne_valeur": 482
+  },
+  "poids": {
+   "verdict": "corrigé",
+   "url": "https://www.italpassion.fr/it/auto/maserati-messico/",
+   "note": "1 650 kg (4.2) et 1 680 kg (4.7) ; 1 830 kg ne figure dans aucune source",
+   "ancienne_valeur": [
+    1830
+   ]
   }
  },
  "ms-indy": {
@@ -883,6 +924,15 @@
    "url": "https://www.maserati.com/sg/en/brand/maserati-classic-cars/gran-turismo/sebring-first-series",
    "note": "Maserati donne 351 pour la seule première série",
    "ancienne_valeur": 591
+  },
+  "vmax": {
+   "verdict": "confirmé",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/gran-turismo/sebring-second-series",
+   "note": "235 km/h (3500, Maserati) ; Wikipédia donne 220",
+   "ancienne_valeur": [
+    235,
+    245
+   ]
   }
  },
  "ms-biturbo": {
@@ -928,6 +978,14 @@
    "url": "https://www.maserati.com/in/en/brand/maserati-classic-cars/biturbo-and-derivates/ghibli",
    "note": "Maserati compte 1 157 (2.0) + 1 063 (2.8) = 2 220, sans préciser si les Cup et Primatist sont dedans",
    "ancienne_valeur": 2679
+  },
+  "couple": {
+   "verdict": "confirmé",
+   "url": "https://www.supercars.net/blog/?p=198654",
+   "note": "373 Nm pour la 2.0 (supercars.net, italpassion) ; 413 Nm (Wikipédia française) correspond sans doute à la 2.8",
+   "ancienne_valeur": [
+    373
+   ]
   }
  },
  "ms-3200gt": {
@@ -1117,8 +1175,7 @@
    "url": "https://www.carscoops.com/2021/05/maserati-tipo-61-birdcage-won-the-nurburgring-1000-km-exactly-60-years-ago/",
    "note": "285 km/h pour la Tipo 61 (Maserati : 270 pour la Tipo 60, 285 pour la 61)",
    "ancienne_valeur": [
-    285,
-    300
+    285
    ]
   },
   "poids": {
@@ -1148,6 +1205,12 @@
    "ancienne_valeur": [
     5.0
    ]
+  },
+  "prod": {
+   "verdict": "confirmé",
+   "url": "https://www.supercars.net/blog/1955%E2%86%921959-maserati-300s",
+   "note": "26 exemplaires (supercars.net, classic-trader) ; Wikipédia française dit 28",
+   "ancienne_valeur": 26
   }
  },
  "ms-450s": {
@@ -1158,6 +1221,12 @@
    "ancienne_valeur": [
     400
    ]
+  },
+  "prod": {
+   "verdict": "source unique",
+   "url": "https://www.ultimatecarpage.com//txt/535/2/Maserati-450S.html",
+   "note": "désaccord : 10 (ultimatecarpage), 9 (Wikipédia anglaise), 11 (Wikipédia française)",
+   "ancienne_valeur": 10
   }
  },
  "ms-4cl": {
@@ -1245,6 +1314,14 @@
    "note": "0-100 non retrouvé ailleurs ; concept unique",
    "ancienne_valeur": [
     6.2
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "url": "https://www.media.stellantis.com/it-it/maserati/press/maserati-boomerang-compie-50-anni",
+   "note": "environ 300 km/h (Stellantis, motor1, supercars.net) ; 280 non recoupé",
+   "ancienne_valeur": [
+    280
    ]
   }
  },
@@ -1401,6 +1478,14 @@
     973,
     981
    ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "url": "https://www.goodwood.com/grr/event-coverage/members-meeting/goodwood-greats-maserati-tipo-151/",
+   "note": "300 km/h mesurés au Mans en 1964 (Goodwood) ; 310 km/h en 1963 (Wikipédia) ; 330 non recoupé",
+   "ancienne_valeur": [
+    330
+   ]
   }
  },
  "ar-montreal": {
@@ -1495,6 +1580,15 @@
     8.0,
     10.5
    ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "url": "https://www.italpassion.fr/it/auto/alfa-romeo-alfetta-gt-gtv/",
+   "note": "185 km/h (1.6) à 220 km/h (GTV6) ; 177 km/h ne figure dans aucune source",
+   "ancienne_valeur": [
+    177,
+    185
+   ]
   }
  },
  "ar-33": {
@@ -1524,6 +1618,12 @@
     8.2,
     12.5
    ]
+  },
+  "prod": {
+   "verdict": "confirmé",
+   "url": "https://es.motor1.com/news/670929/alfa-romeo-33-1983-historia/",
+   "note": "près d'un million (motor1) ; Wikipédia française donne 866 958",
+   "ancienne_valeur": 989324
   }
  },
  "ar-75": {
@@ -1882,6 +1982,15 @@
     6.2,
     10.9
    ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "url": "https://zeperfs.com/it/duel10036-11000.htm",
+   "note": "194 km/h (1.6 Multijet) à 212 km/h (1.5 Hybrid 160 ch, auto.it) ; bornes 181 et 202 non recoupées",
+   "ancienne_valeur": [
+    181,
+    202
+   ]
   }
  },
  "ar-junior": {
@@ -2011,6 +2120,15 @@
    "url": "https://www.goodcarbadcar.net/alfa-romeo-gt-sales-figures/",
    "note": "80 832",
    "ancienne_valeur": 80832
+  },
+  "poids": {
+   "verdict": "confirmé",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "registre néerlandais 1 265-1 430 kg et Wikipédia 1 395-1 485 kg recouvrent la fourchette",
+   "ancienne_valeur": [
+    1290,
+    1410
+   ]
   }
  },
  "ar-2600": {
@@ -2103,6 +2221,14 @@
     62,
     93
    ]
+  },
+  "vmax": {
+   "verdict": "source unique",
+   "url": "https://en.wikipedia.com/wiki/Alfa_Romeo_33",
+   "note": "désaccord : un texte anglais donne 170-175 km/h ; non tranché",
+   "ancienne_valeur": [
+    162
+   ]
   }
  },
  "ar-166": {
@@ -2137,6 +2263,14 @@
    "url": "https://stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-8C-2300-le-mans",
    "note": "188",
    "ancienne_valeur": 188
+  },
+  "puissance": {
+   "verdict": "corrigé",
+   "url": "https://www.conceptcarz.com/w10255/alfa-romeo-8c-2300.aspx",
+   "note": "142 ch (route) à plus de 165 ch (Monza)",
+   "ancienne_valeur": [
+    142
+   ]
   }
  },
  "ar-gta": {
@@ -2183,6 +2317,14 @@
     630,
     700
    ]
+  },
+  "vmax": {
+   "verdict": "confirmé",
+   "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-alfetta-gp-158",
+   "note": "290 km/h (Stellantis Heritage, ultimatecarpage)",
+   "ancienne_valeur": [
+    290
+   ]
   }
  },
  "ar-159": {
@@ -2200,6 +2342,14 @@
    "note": "710 kg (musée Alfa Romeo)",
    "ancienne_valeur": [
     710
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "url": "https://www.autorevue.at/autowelt/1938-alfa-romeo-tipo-158-alfetta",
+   "note": "plus de 290 km/h (Stellantis Heritage) ; 305 km/h (autorevue, zagato-cars)",
+   "ancienne_valeur": [
+    290
    ]
   }
  },
@@ -2252,6 +2402,14 @@
    "note": "5,5 s",
    "ancienne_valeur": [
     5.5
+   ]
+  },
+  "poids": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : Wikipédia française donne 700 kg (sans doute la 33 Stradale) ; non tranché",
+   "ancienne_valeur": [
+    580
    ]
   }
  },
@@ -2492,6 +2650,15 @@
    "ancienne_valeur": [
     614
    ]
+  },
+  "puissance": {
+   "verdict": "source unique",
+   "url": "https://www.stellantisheritage.com",
+   "note": "désaccord : un texte italien donne 175 ch ; non tranché",
+   "ancienne_valeur": [
+    140,
+    155
+   ]
   }
  },
  "ar-8c2900": {
@@ -2509,6 +2676,14 @@
    "note": "deuxième source non trouvée",
    "ancienne_valeur": [
     1150
+   ]
+  },
+  "vmax": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : un texte français donne 193 km/h ; non tranché",
+   "ancienne_valeur": [
+    185
    ]
   }
  },
@@ -2536,6 +2711,14 @@
    "note": "deuxième source non trouvée",
    "ancienne_valeur": [
     94
+   ]
+  },
+  "poids": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : le registre néerlandais donne 895-1 024 kg ; 1 400 kg est peut-être un poids en charge ; non tranché",
+   "ancienne_valeur": [
+    1400
    ]
   }
  },
@@ -2690,7 +2873,7 @@
    "url": "https://auto-data.net/en/lancia-delta-i-831-1300-1.3-75hp-5061",
    "note": "155 km/h pour la 1300 à 4 vitesses (auto-data), jusqu'à 215 km/h pour la HF Turbo (italpassion)",
    "ancienne_valeur": [
-    165,
+    155,
     215
    ]
   }
@@ -2766,6 +2949,14 @@
    "url": "https://www.italpassion.fr/en/cars/lancia-037/",
    "note": "262",
    "ancienne_valeur": 262
+  },
+  "acc": {
+   "verdict": "confirmé",
+   "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/lancia-rally-037",
+   "note": "moins de 7 s (Stellantis Heritage, auto-data 7 s) ; essais d'époque 5,9 à 6,2 s",
+   "ancienne_valeur": [
+    7.0
+   ]
   }
  },
  "la-fulvia": {
@@ -2802,6 +2993,15 @@
    "ancienne_valeur": [
     160,
     210
+   ]
+  },
+  "poids": {
+   "verdict": "confirmé",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "registre néerlandais 1 180-1 579 kg, quasi identique",
+   "ancienne_valeur": [
+    1200,
+    1560
    ]
   }
  },
@@ -2881,6 +3081,12 @@
     1150,
     1350
    ]
+  },
+  "prod": {
+   "verdict": "corrigé",
+   "url": "https://wikipedia.com/wiki/Lancia_Dedra",
+   "note": "418 084 exemplaires (Wikipédia anglaise et française) ; 462 638 non recoupé",
+   "ancienne_valeur": 462638
   }
  },
  "la-kappa": {
@@ -2996,6 +3202,15 @@
    "ancienne_valeur": [
     72
    ]
+  },
+  "poids": {
+   "verdict": "confirmé",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "registre néerlandais 1 280-1 746 kg et Wikipédia française 1 050-1 750 kg recouvrent la fourchette",
+   "ancienne_valeur": [
+    1250,
+    1750
+   ]
   }
  },
  "la-augusta": {
@@ -3041,6 +3256,14 @@
    "note": "non retrouvé ailleurs",
    "ancienne_valeur": [
     110
+   ]
+  },
+  "puissance": {
+   "verdict": "source unique",
+   "url": "https://en.wikipedia.com/wiki/Lancia_Ardea",
+   "note": "désaccord : 29-30 ch selon les textes de Wikipédia ; non tranché",
+   "ancienne_valeur": [
+    28
    ]
   }
  },
@@ -3189,6 +3412,12 @@
     9.9,
     15.4
    ]
+  },
+  "prod": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : Wikipédia française donne 207 458 ; non tranché",
+   "ancienne_valeur": 237505
   }
  },
  "la-phedra": {
@@ -3254,6 +3483,28 @@
     1070,
     1350
    ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "url": "https://www.autoscout24.de/auto/pagani/pagani-zonda/",
+   "note": "298 à 350 km/h selon versions (autoscout24) ; 300 km/h seul ne couvrait pas les Zonda S et F",
+   "ancienne_valeur": [
+    300
+   ]
+  },
+  "acc": {
+   "verdict": "corrigé",
+   "url": "https://www.autoscout24.de/auto/pagani/pagani-zonda/",
+   "note": "2,7 à 3,9 s selon versions ; 2,6 s ne figure dans aucune source",
+   "ancienne_valeur": [
+    2.6
+   ]
+  },
+  "prod": {
+   "verdict": "confirmé",
+   "url": "https://www.italpassion.fr/it/auto/pagani-zonda/",
+   "note": "moins de 140 exemplaires toutes versions (italpassion) ; Wikipédia française parle des 5 C12 seulement",
+   "ancienne_valeur": 140
   }
  },
  "it-zondar": {
@@ -3324,6 +3575,14 @@
    "url": "https://www.italpassion.fr/en/cars/pagani-huayra/",
    "note": "100 coupés Huayra (2011-2016)",
    "ancienne_valeur": 100
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "url": "https://www.italpassion.fr/it/auto/pagani-huayra/",
+   "note": "plus de 370 km/h selon Pagani (alvolante, italpassion) ; environ 383 km/h selon Wikipédia ; 385 non recoupé",
+   "ancienne_valeur": [
+    385
+   ]
   }
  },
  "it-utopia": {
@@ -3376,6 +3635,14 @@
    "url": "",
    "note": "nombre non retrouvé ailleurs",
    "ancienne_valeur": 402
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "url": "https://www.italpassion.fr/it/auto/da-tomaso-mangusta/",
+   "note": "250 km/h (italpassion, Wikipédia) ; 260 non recoupé",
+   "ancienne_valeur": [
+    260
+   ]
   }
  },
  "it-huayrar": {
@@ -3548,6 +3815,14 @@
    "ancienne_valeur": [
     1600,
     1640
+   ]
+  },
+  "puissance": {
+   "verdict": "corrigé",
+   "url": "https://www.media.stellantis.com/em-en/abarth/press/the-new-abarth-600e-the-most-powerful-abarth-ever-tested-on-the-racetrack-and-ready-for-daily-driving-fun",
+   "note": "240 ch (Turismo) et 280 ch (Scorpionissima), communiqué Abarth",
+   "ancienne_valeur": [
+    240
    ]
   }
  },
@@ -3774,7 +4049,8 @@
    "url": "https://Www.Wikipedia.org/wiki/Fiat_1900",
    "note": "1 120 kg à vide pour la 1400 (Wikipedia) ; 1 150 à 1 250 kg selon versions (motor-car) ; 1 130 kg non recoupé",
    "ancienne_valeur": [
-    1130
+    1120,
+    1250
    ]
   }
  },
@@ -3784,8 +4060,8 @@
    "url": "https://www.wikipedia.org/wiki/Fiat_Campagnola",
    "note": "essence 53 à 63 ch, diesel 40 à 47 ch (Wikipedia, motor1 : diesel 39-40 ch)",
    "ancienne_valeur": [
-    47,
-    61
+    40,
+    63
    ]
   },
   "poids": {
@@ -3795,6 +4071,15 @@
    "ancienne_valeur": [
     1250,
     1350
+   ]
+  },
+  "vmax": {
+   "verdict": "confirmé",
+   "url": "https://www.esercito.difesa.it/comunicazione/attivita_promozionali/1000-Miglia/Documents/FIAT-AR-51-CAMPAGNOLA.pdf",
+   "note": "100 km/h (Armée italienne, Stellantis Heritage) ; 115 km/h pour les versions plus puissantes",
+   "ancienne_valeur": [
+    100,
+    110
    ]
   }
  },
@@ -3815,8 +4100,8 @@
    "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/fiat-600",
    "note": "21,5 ch (1955) à 24,5 ch (1959), puis 29 ch pour la 600D (Stellantis Heritage, motor1)",
    "ancienne_valeur": [
-    19,
-    25
+    21,
+    29
    ]
   },
   "vmax": {
@@ -3843,6 +4128,7 @@
    "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/fiat-500-n",
    "note": "85 km/h pour la 500 de 1957, 95 km/h pour les 500 D et F",
    "ancienne_valeur": [
+    85,
     95
    ]
   },
@@ -3851,8 +4137,15 @@
    "url": "https://www.sicurauto.it/news/fiat-500-compie-60-anni-curiosita-e-leggenda-di-un-mito-intramontabile/",
    "note": "470 kg en 1957 (sicurauto, topspeed) ; 530 kg pour la 500 F (auto motor und sport) ; Wikipedia donne 499 kg",
    "ancienne_valeur": [
-    499
+    470,
+    530
    ]
+  },
+  "prod": {
+   "verdict": "confirmé",
+   "url": "https://mobileapps.wikiwand.com/en/Fiat_500",
+   "note": "3 893 294 (Wikipédia anglaise) ; motor1 parle de près de 4 millions ; les chiffres plus hauts comptent les fabrications sous licence",
+   "ancienne_valeur": 3893294
   }
  },
  "fi-850": {
@@ -3869,8 +4162,8 @@
    "url": "https://www.uniquecarsandparts.com.au/specifications/fiat/1967_fiat_dino_spider_2.0",
    "note": "172 Nm (2.0) et 216 Nm (2.4, encycarpedia)",
    "ancienne_valeur": [
-    179,
-    229
+    172,
+    216
    ]
   },
   "vmax": {
@@ -3917,6 +4210,14 @@
     105,
     110
    ]
+  },
+  "poids": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : le registre néerlandais donne 1 056-1 948 kg selon carrosserie ; 975 kg non tranché",
+   "ancienne_valeur": [
+    975
+   ]
   }
  },
  "fi-128": {
@@ -3925,7 +4226,8 @@
    "url": "https://www.autocentrum.pl/dane-techniczne/fiat/128/sedan/silnik-benzynowy-1.1-55km-1969-1985/",
    "note": "19,2 s (1.1 berline) et 17,5 s (break, ultimatespecs) ; 10,0 s ne correspondait à aucune version",
    "ancienne_valeur": [
-    10.0
+    17.5,
+    19.2
    ]
   }
  },
@@ -3944,7 +4246,8 @@
    "url": "https://www.automoto.it/prove/la-storia-della-fiat-127-quando-l-italia-dell-auto-era-avanti-anni-luce-video.html",
    "note": "705 kg (première série, handwiki/Wikipedia) à 905 kg selon versions (automoto) ; 800 kg ne correspondait à aucune source",
    "ancienne_valeur": [
-    800
+    705,
+    905
    ]
   },
   "prod": {
@@ -3989,8 +4292,8 @@
    "url": "https://www.iveco.com/SouthAfrica/press-room/Kit/Pages/Heir-to-the-Tradition-Fiat-offroad.aspx",
    "note": "1 570 kg à vide (Iveco) ; 1 750 kg (Wikipedia) ; 1 250-1 350 était le poids de l'ancienne Campagnola",
    "ancienne_valeur": [
-    1250,
-    1350
+    1570,
+    1750
    ]
   }
  },
@@ -4019,8 +4322,8 @@
    "url": "https://www.diariomotor.com/imagenes/2017/01/Depliant_panda_1980.pdf",
    "note": "115 km/h (Panda 30, dépliant Fiat 1980) à 147 km/h (1.1, fiches-auto)",
    "ancienne_valeur": [
-    118,
-    140
+    115,
+    147
    ]
   },
   "acc": {
@@ -4030,6 +4333,15 @@
    "ancienne_valeur": [
     17.1,
     28.1
+   ]
+  },
+  "puissance": {
+   "verdict": "corrigé",
+   "url": "https://www.fiches-auto.fr/fiche-technique-fiat/specs-39-technique-fiat-panda.php",
+   "note": "30 ch (Panda 30) à 54 ch (1.1), cohérent avec la vitesse déjà corrigée",
+   "ancienne_valeur": [
+    30,
+    45
    ]
   }
  },
@@ -4047,6 +4359,15 @@
    "url": "https://www.media.stellantis.com/de-de/fiat-professional/press/23-oktober-1981-die-geburtsstunde-des-fiat-ducato",
    "note": "total non recoupé ; Fiat cite seulement le 500 000e exemplaire en octobre 1991",
    "ancienne_valeur": 1085136
+  },
+  "poids": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : le registre néerlandais donne 1 620-2 933 kg selon carrosserie ; non tranché",
+   "ancienne_valeur": [
+    1380,
+    1524
+   ]
   }
  },
  "fi-croma": {
@@ -4098,11 +4419,19 @@
  "fi-fiorino2": {
   "puissance": {
    "verdict": "source unique",
-   "url": "https://www.italpassion.fr",
+   "url": "data/confirmations (robot Confirmations)",
    "note": "non trouvé dans une deuxième source",
    "ancienne_valeur": [
     45,
     50
+   ]
+  },
+  "poids": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : le registre néerlandais donne 1 040-1 055 kg ; 880 kg non tranché",
+   "ancienne_valeur": [
+    880
    ]
   }
  },
@@ -4150,6 +4479,14 @@
    "url": "https://www.media.stellantis.com/em-en/fiat-professional/press/fiat-ducato-achieves-two-million-units",
    "note": "total par génération non trouvé",
    "ancienne_valeur": 1985659
+  },
+  "poids": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : le registre néerlandais donne 1 780-3 641 kg selon carrosserie ; non tranché",
+   "ancienne_valeur": [
+    1500
+   ]
   }
  },
  "fi-ulysse": {
@@ -4255,7 +4592,9 @@
    "verdict": "corrigé",
    "url": "https://fr.motor1.com/news/282156/concept-oublie-fiat-ecobasic-1999/",
    "note": "160 Nm (motor1, km77)",
-   "ancienne_valeur": []
+   "ancienne_valeur": [
+    160
+   ]
   },
   "acc": {
    "verdict": "confirmé",
@@ -4443,6 +4782,15 @@
    "url": "https://origin-production.wikiwand.com/en/Fiat_Tipo_(2015)",
    "note": "total non recoupé ; le millionième exemplaire est sorti en novembre 2022",
    "ancienne_valeur": 1417047
+  },
+  "poids": {
+   "verdict": "confirmé",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "registre néerlandais 1 125-1 375 kg, quasi identique",
+   "ancienne_valeur": [
+    1150,
+    1350
+   ]
   }
  },
  "fi-124s16": {
@@ -4529,6 +4877,15 @@
     1275,
     1595
    ]
+  },
+  "puissance": {
+   "verdict": "confirmé",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "le 280 ch relevé est celui de l'Abarth 600e (carte à part) ; 100 à 156 ch pour la Fiat 600",
+   "ancienne_valeur": [
+    100,
+    156
+   ]
   }
  },
  "fi-grandepanda": {
@@ -4604,7 +4961,8 @@
    "url": "https://www.conceptcarz.com/s8849/Cisitalia-D46.aspx",
    "note": "170 km/h (conceptcarz, ultimatecarpage) ; 182 km/h (fiche du musée Prototyp de Hambourg)",
    "ancienne_valeur": [
-    175
+    170,
+    182
    ]
   },
   "poids": {
@@ -4622,9 +4980,15 @@
    "url": "https://www.auto.it/amp/news/youngtimer/2020/03/25-2868723/cisitalia_202_la_sua_storia",
    "note": "environ 160 km/h (supercars.net) à 175 km/h (auto.it)",
    "ancienne_valeur": [
-    168,
+    160,
     175
    ]
+  },
+  "prod": {
+   "verdict": "corrigé",
+   "url": "https://www.conceptcarz.com/s6449/cisitalia-202sc.aspx",
+   "note": "environ 170 exemplaires (Wikipédia, conceptcarz, dossier Pininfarina) ; 188 était le chiffre de l'Alfa Romeo 8C 2300",
+   "ancienne_valeur": 188
   }
  },
  "it-oscamt4": {
@@ -4653,12 +5017,21 @@
    "url": "https://it.motor1.com/news/221439/autobianchi-bianchina-la-sorella-nobile-della-fiat-500/",
    "note": "désaccord : motor1 parle de moins de 70 000 Bianchina vendues ; 301 300 non recoupé",
    "ancienne_valeur": 301300
+  },
+  "puissance": {
+   "verdict": "corrigé",
+   "url": "https://www.motor-car.net/italian-makes/autobianchi/item/16152-bianchina",
+   "note": "15 ch (1957) à 21-22 ch (Special et Panoramica), Wikipédia et motor-car",
+   "ancienne_valeur": [
+    20,
+    25
+   ]
   }
  },
  "it-950spider": {
   "couple": {
    "verdict": "source unique",
-   "url": "https://www.italpassion.fr",
+   "url": "data/confirmations (robot Confirmations)",
    "note": "non trouvé dans une deuxième source",
    "ancienne_valeur": [
     72
@@ -4666,10 +5039,18 @@
   },
   "vmax": {
    "verdict": "source unique",
-   "url": "https://www.italpassion.fr",
+   "url": "data/confirmations (robot Confirmations)",
    "note": "non trouvé dans une deuxième source",
    "ancienne_valeur": [
     140
+   ]
+  },
+  "puissance": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : un texte français donne 50 ch ; non tranché",
+   "ancienne_valeur": [
+    48
    ]
   }
  },
@@ -4695,8 +5076,8 @@
    "url": "https://www.media.stellantis.com/em-en/abarth/press/the-abarth-595-sixty-years-of-the-small-but-wicked",
    "note": "120 km/h (595), 130 km/h (595 SS), 140 km/h (695 SS) ; 95 km/h était la Fiat 500 de série",
    "ancienne_valeur": [
-    95,
-    150
+    120,
+    140
    ]
   }
  },
@@ -4791,12 +5172,20 @@
    "ancienne_valeur": [
     147
    ]
+  },
+  "puissance": {
+   "verdict": "confirmé",
+   "url": "https://spareto.com/products/valeo-sealing-cap-fuel-tank/247607",
+   "note": "72 ch pour le Daily de première série (catalogue de pièces, 53 kW) ; les valeurs plus hautes sont des Daily récents",
+   "ancienne_valeur": [
+    72
+   ]
   }
  },
  "it-guara": {
   "poids": {
    "verdict": "source unique",
-   "url": "https://www.italpassion.fr",
+   "url": "data/confirmations (robot Confirmations)",
    "note": "non trouvé dans une deuxième source",
    "ancienne_valeur": [
     1050,
@@ -4859,7 +5248,7 @@
    "url": "https://es.motor1.com/news/182205/primer-italdesign-zerouno-entregado-cliente/",
    "note": "560 Nm (motor1, auto-data, topspeed) ; 520 Nm venait de Wikipedia anglaise seule",
    "ancienne_valeur": [
-    520
+    560
    ]
   },
   "vmax": {
@@ -4905,6 +5294,111 @@
    "note": "environ 1 100 kg (Kimera, Wikipedia)",
    "ancienne_valeur": [
     1100
+   ]
+  }
+ },
+ "ar-p3": {
+  "puissance": {
+   "verdict": "corrigé",
+   "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-p3",
+   "note": "215 ch en 1932 (Stellantis Heritage, Wikipédia) puis jusqu'à 330 ch ; 140-155 ch était la puissance de la P2",
+   "ancienne_valeur": [
+    140,
+    155
+   ]
+  }
+ },
+ "ar-spider": {
+  "prod": {
+   "verdict": "source unique",
+   "url": "https://www.wikipedia.org/wiki/Alfa_Romeo_Spider",
+   "note": "désaccord : Wikipédia donne 124 105 à 124 115 ; 110 128 non recoupé",
+   "ancienne_valeur": 110128
+  }
+ },
+ "la-flavia": {
+  "prod": {
+   "verdict": "source unique",
+   "url": "https://www.conceptcarz.com/w32834/lancia-flavia.aspx",
+   "note": "Flavia et 2000 ensemble : 105 848 (Wikipédia, conceptcarz) ; 63 543 pour la Flavia seule non recoupé",
+   "ancienne_valeur": 63543
+  }
+ },
+ "la-alpha": {
+  "prod": {
+   "verdict": "confirmé",
+   "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/lancia-alpha-12-hp-sport",
+   "note": "108 exemplaires (Stellantis Heritage, techno-science) ; Wikipédia française donne 137",
+   "ancienne_valeur": 108
+  }
+ },
+ "fi-uno": {
+  "poids": {
+   "verdict": "confirmé",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "registre néerlandais 700-920 kg, quasi identique",
+   "ancienne_valeur": [
+    710,
+    945
+   ]
+  }
+ },
+ "fi-grandepunto": {
+  "poids": {
+   "verdict": "confirmé",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "registre néerlandais 990-1 015 kg et Wikipédia italienne 1 015-1 220 kg recouvrent la fourchette",
+   "ancienne_valeur": [
+    1015,
+    1040
+   ]
+  }
+ },
+ "fi-mefisto": {
+  "poids": {
+   "verdict": "confirmé",
+   "url": "https://motor-car.net/fiat/item/25257-fiat-mefistofele",
+   "note": "1 780 kg (motor-car), environ 1 800 kg (autopapo) ; le 3 175 de Wikipédia anglaise n'est pas recoupé",
+   "ancienne_valeur": [
+    1780
+   ]
+  }
+ },
+ "lb-reventon": {
+  "acc": {
+   "verdict": "confirmé",
+   "url": "https://www.lamborghini.com/en-en/history/reventon",
+   "note": "3,4 s (Lamborghini, autobild, auto-data)",
+   "ancienne_valeur": [
+    3.4
+   ]
+  }
+ },
+ "ms-kubang": {
+  "prod": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "concept : 1 selon Wikipédia française, 2 sur la carte (versions 2003 et 2011) ; non tranché",
+   "ancienne_valeur": 2
+  }
+ },
+ "it-ps01": {
+  "puissance": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : un texte italien donne 840 ch ; non tranché",
+   "ancienne_valeur": [
+    745
+   ]
+  }
+ },
+ "it-fidia": {
+  "poids": {
+   "verdict": "source unique",
+   "url": "data/confirmations (robot Confirmations)",
+   "note": "désaccord : Wikipédia italienne donne 1 500 kg ; non tranché",
+   "ancienne_valeur": [
+    1580
    ]
   }
  }
