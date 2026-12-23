@@ -56113,7 +56113,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -56123,8 +56123,8 @@
     "wiki_fr": "Lamborghini Jota",
     "wiki_en": "Lamborghini Jota",
     "wikidata": "Q135236233",
-    "histo": "",
-    "info": "",
+    "histo": "En 1970, Bob Wallace, le célèbre pilote d'essai de Lamborghini, construit à l'usine une Miura bien plus extrême, pensée pour la piste. Il n'en existe qu'un seul exemplaire. Ferruccio Lamborghini, peu attiré par la course, veut abandonner le projet, mais le prototype est finalement vendu à un client.",
+    "info": "Son nom vient de l'annexe J du règlement de la FIA : « Jota » est la façon de prononcer la lettre J en espagnol.",
     "image": "images/voitures/lamborghini/lb-jota.jpg",
     "sources": {
       "wiki_en": "https://fr.wikipedia.org/wiki/Lamborghini_Jota",
@@ -56133,7 +56133,10 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Lamborghini_Jota/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Lamborghini_miura_svj_spider_4808.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Lamborghini_miura_svj_spider_4808.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Lamborghini_miura_svj_spider_4808.jpg",
+      "prod": "https://www.lambocars.com/?p=35757",
+      "histo": "https://it.motor1.com/news/520082/lamborghini-miura-svj-vendita-kidston/",
+      "info": "https://en.wikipedia.org/wiki/Lamborghini_Miura"
     },
     "scoreRarete": {
       "langues": 1,
@@ -57298,8 +57301,7 @@
     "image_choix": "auto",
     "empreinte_photo": "1612668dcf4c2106",
     "photo_preparee": "Orange Lamborghini Gallardo LP560 fl.JPG",
-    "note_photo": 69,
-    "doute": "Désaccord de sources sur acc (carte : [3.4]) : wikipedia fr 3.8 (robot Confirmations, 23/12/2026)."
+    "note_photo": 69
   },
   {
     "id": "lb-miuraconcept",
@@ -57456,8 +57458,7 @@
     "image_choix": "auto",
     "empreinte_photo": "080d1c7a3a1d8107",
     "photo_preparee": "2008 Lamborghini Reventon SCD 24.jpg",
-    "note_photo": 86,
-    "doute": "Désaccord de sources sur acc (carte : [3.4]) : wikipedia fr 3.1 (robot Confirmations, 23/12/2026)."
+    "note_photo": 86
   },
   {
     "id": "lb-estoque",
@@ -58703,8 +58704,7 @@
     "image_choix": "auto",
     "empreinte_photo": "cf63e4b03c259903",
     "photo_preparee": "2023 Lamborghini Revuelto 7.jpg",
-    "note_photo": 76,
-    "doute": "Désaccord de sources sur vmax (carte : [370]) : texte it 350 (robot Confirmations, 23/12/2026)."
+    "note_photo": 76
   },
   {
     "id": "lb-sterrato",
@@ -58726,16 +58726,20 @@
     "liste": "lamborghini",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      610
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      260
+    ],
     "acc": [
-      2.9
+      3.4
     ],
     "poids": [
-      1422
+      1470
     ],
-    "prod": null,
+    "prod": 1499,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V10 a 90° de",
@@ -58745,8 +58749,8 @@
     "wiki_fr": "Lamborghini Huracán Sterrato",
     "wiki_en": "Lamborghini Huracán Sterrato",
     "wikidata": "Q15396270",
-    "histo": "",
-    "info": "",
+    "histo": "La Huracán Sterrato est la version tout-terrain de la Huracán : garde au sol relevée de 44 mm, pneus spéciaux et quatre roues motrices. Son V10 atmosphérique de 5,2 litres développe 610 ch. Produite à partir de février 2023, elle est limitée à 1 499 exemplaires.",
+    "info": "Ses pneus de tout-terrain font baisser sa vitesse maxi de 326 à 260 km/h, mais elle garde un 0 à 100 km/h en 3,4 secondes.",
     "image": "images/voitures/lamborghini/lb-sterrato.jpg",
     "sources": {
       "wiki_en": "https://fr.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n_Sterrato",
@@ -58754,11 +58758,16 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15396270",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, cs, tr, ar, fa, uk, fi, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Lamborghini_Hurac%C3%A1n_Sterrato/monthly/20251201/20261130",
-      "acc": "https://es.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "acc": "https://lamborghini.com/en-en/models/huracan/huracan-sterrato",
       "moteur": "https://es.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
       "image": "https://commons.wikimedia.org/wiki/File:2023_Lamborghini_Huracan_Sterrato_3.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2023_Lamborghini_Huracan_Sterrato_3.jpg",
-      "poids": "https://it.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n"
+      "poids": "https://www.autobild.de/artikel/lamborghini-hurac-n-sterrato-v10-sportwagen-allrad-gelaende-22268781.html",
+      "puissance": "https://lamborghini.com/en-en/models/huracan/huracan-sterrato",
+      "vmax": "https://lamborghini.com/en-en/models/huracan/huracan-sterrato",
+      "prod": "https://www.autobild.de/artikel/lamborghini-hurac-n-sterrato-v10-sportwagen-allrad-gelaende-22268781.html",
+      "histo": "https://www.autobild.de/artikel/lamborghini-hurac-n-sterrato-v10-sportwagen-allrad-gelaende-22268781.html",
+      "info": "https://it.motor1.com/news/623500/lamborghini-huracan-sterrato-caratteristiche-motore/"
     },
     "scoreRarete": {
       "langues": 39,
@@ -77270,8 +77279,7 @@
     "image_choix": "auto",
     "empreinte_photo": "7273341e6a374767",
     "photo_preparee": "1950 Cisitalia 202 Cabriolet HSH.jpg",
-    "note_photo": 98,
-    "doute": "Désaccord de sources sur prod (carte : 188) : wikipedia fr 172 (robot Confirmations, 23/12/2026)."
+    "note_photo": 98
   },
   {
     "id": "it-ape",
@@ -77690,8 +77698,7 @@
     "image_choix": "auto",
     "empreinte_photo": "611230f45c098f4c",
     "photo_preparee": "Autobianchi Bianchina Berlina at the Old Time Show in Italy (edited).jpg",
-    "note_photo": 90,
-    "doute": "Désaccord de sources sur puissance (carte : [20, 25]) : texte it 17; texte en 15–16 (robot Confirmations, 23/12/2026)."
+    "note_photo": 90
   },
   {
     "id": "it-abarth1000",
@@ -77821,8 +77828,7 @@
       "auteur": "Innocenti",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Innocenti_1976.svg"
-    },
-    "doute": "Désaccord de sources sur puissance (carte : [48]) : texte fr 50 (robot Confirmations, 23/12/2026)."
+    }
   },
   {
     "id": "it-ir300",
@@ -78492,8 +78498,7 @@
     "image_choix": "auto",
     "empreinte_photo": "f26ec6c2c561190f",
     "photo_preparee": "1970 DeTomaso Mangusta in Silver, front left (Greenwich 2024).jpg",
-    "note_photo": 82,
-    "doute": "Désaccord de sources sur vmax (carte : [260]) : texte en 249–250 (robot Confirmations, 23/12/2026)."
+    "note_photo": 82
   },
   {
     "id": "it-a112",
@@ -78851,8 +78856,7 @@
     "image_choix": "auto",
     "empreinte_photo": "e9cece60d3979d41",
     "photo_preparee": "Busworld Europe 2025, Brussels (20251003-P1052288).jpg",
-    "note_photo": 88,
-    "doute": "Désaccord de sources sur puissance (carte : [72]) : texte it 82–136; texte fr 205–210 (robot Confirmations, 23/12/2026)."
+    "note_photo": 88
   },
   {
     "id": "it-aztec",
@@ -79105,8 +79109,7 @@
     "image_choix": "auto",
     "empreinte_photo": "e6672f1bee0e1e3f",
     "photo_preparee": "2025 International Automotive Supply Chain Expo (Hong Kong) exhibition transport 14-06-2025(67).jpg",
-    "note_photo": 73,
-    "doute": "Désaccord de sources sur vmax (carte : [300]) : texte it 350; texte fr 330; texte en 335–345 (robot Confirmations, 23/12/2026). Désaccord de sources sur acc (carte : [2.6]) : wikipedia fr 4.2 (robot Confirmations, 23/12/2026). Désaccord de sources sur prod (carte : 140) : wikipedia fr 5 (robot Confirmations, 23/12/2026)."
+    "note_photo": 73
   },
   {
     "id": "it-ps01",
@@ -79162,8 +79165,7 @@
       "langues": 13,
       "vuesAn": 17854,
       "vues12m": 1280
-    },
-    "doute": "Désaccord de sources sur puissance (carte : [745]) : texte it 840 (robot Confirmations, 23/12/2026)."
+    }
   },
   {
     "id": "it-covini",
@@ -79322,8 +79324,7 @@
     "image_choix": "auto",
     "empreinte_photo": "ed7a636767670f1f",
     "photo_preparee": "2015 Abarth 500 (Black).jpg",
-    "note_photo": 81,
-    "doute": "Vérifié à la main le 23/12/2026 : puissance [180] → [135, 180] (de la 1.4 T-Jet de 135 ch (L'argus 2008) à la 595 Competizione de 180 ch) (Claude, IA)."
+    "note_photo": 81
   },
   {
     "id": "it-huayra",
@@ -79414,8 +79415,7 @@
     "image_choix": "auto",
     "empreinte_photo": "8bc4ad33262c3c9a",
     "photo_preparee": "Pagani Huayra (53537319949).jpg",
-    "note_photo": 96,
-    "doute": "Désaccord de sources sur vmax (carte : [385]) : texte fr 350 (robot Confirmations, 23/12/2026)."
+    "note_photo": 96
   },
   {
     "id": "it-dw12",
@@ -79486,8 +79486,7 @@
     "image_choix": "auto",
     "empreinte_photo": "dfe8928362c4c2d4",
     "photo_preparee": "2012 Grand Prix of Long Beach IMG 5870 (6935543982).jpg",
-    "note_photo": 87,
-    "doute": "Vérifié à la main le 23/12/2026 : puissance [51, 659] → [558, 710] (550 à 700 hp annoncés selon le circuit et la pression du turbo) (Claude, IA)."
+    "note_photo": 87
   },
   {
     "id": "it-evantra",
@@ -80118,8 +80117,7 @@
     "image_choix": "auto",
     "empreinte_photo": "3c3bb2b2ec637f38",
     "photo_preparee": "Abarth 600e Scorpionissima Autofrühling Ulm 2025 DSC 8702.jpg",
-    "note_photo": 87,
-    "doute": "Désaccord de sources sur puissance (carte : [240]) : texte en 280 (robot Confirmations, 23/12/2026)."
+    "note_photo": 87
   },
   {
     "id": "it-zondar",
@@ -80207,8 +80205,7 @@
     "image_choix": "auto",
     "empreinte_photo": "b0bc0f7b0dcd6353",
     "photo_preparee": "Pagani Zonda R Liquid (53552123149).jpg",
-    "note_photo": 88,
-    "doute": "Vérifié le 23/12/2026 : prod 140 → 15 (140 était la production de toutes les Zonda) (Claude, IA)."
+    "note_photo": 88
   },
   {
     "id": "it-huayrar",
@@ -80228,12 +80225,18 @@
     "liste": "italie",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      850
+    ],
+    "couple": [
+      750
+    ],
     "vmax": [],
     "acc": [],
-    "poids": [],
-    "prod": null,
+    "poids": [
+      1050
+    ],
+    "prod": 30,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -80243,8 +80246,8 @@
     "wiki_fr": "Pagani Huayra",
     "wiki_en": "",
     "wikidata": "Q1414821",
-    "histo": "",
-    "info": "",
+    "histo": "La Huayra R est une hypercar Pagani réservée à la piste, sans homologation pour la route. Inspirée de la Zonda R, elle reçoit un nouveau V12 de 850 ch, développé avec le préparateur allemand HWA. Présentée en mars 2021, elle n'est produite qu'à 30 exemplaires.",
+    "info": "Son moteur V12 de course ne pèse que 198 kg.",
     "image": "images/voitures/italie/it-huayrar.jpg",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1414821",
@@ -80252,7 +80255,13 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, tr, ar, fa, uk, fi",
       "image": "https://commons.wikimedia.org/wiki/File:2022_Pagani_Huayra_R_in_Matte_Exposed_Carbon_(no._232),_front_left.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2022_Pagani_Huayra_R_in_Matte_Exposed_Carbon_(no._232),_front_left.jpg",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Pagani_Huayra/monthly/20251201/20261130"
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Pagani_Huayra/monthly/20251201/20261130",
+      "puissance": "https://www.businesswire.com/news/home/20210318005363/en/Pagani-Huayra-R---Sculpted-in-Performance",
+      "poids": "https://www.businesswire.com/news/home/20210318005363/en/Pagani-Huayra-R---Sculpted-in-Performance",
+      "prod": "https://www.pagani.com/huayra-r/",
+      "couple": "https://www.businesswire.com/news/home/20210318005363/en/Pagani-Huayra-R---Sculpted-in-Performance",
+      "histo": "https://forbes.it/2021/03/23/pagani-huayra-r-850-cv-per-estrema-hypercar-da-26-milioni-di-euro/",
+      "info": "https://www.pagani.com/?p=8886"
     },
     "scoreRarete": {
       "langues": 24,
@@ -80274,8 +80283,7 @@
     "image_choix": "auto",
     "empreinte_photo": "2c3d96b161671e98",
     "photo_preparee": "2022 Pagani Huayra R in Matte Exposed Carbon (no. 232), front left.jpg",
-    "note_photo": 96,
-    "doute": "Chiffres retirés le 23/12/2026 : ils venaient de l'article de la Huayra de route (wiki_en, scoreRarete.vues12m, acc, moteur, position, trans, boite, puissance, couple, poids, vmax, prod) (Claude, IA)."
+    "note_photo": 96
   },
   {
     "id": "it-lele",
@@ -80416,7 +80424,6 @@
     "image_choix": "auto",
     "empreinte_photo": "3b2b2d33330f9c6d",
     "photo_preparee": "Iso Rivera Fidia (52576366554).jpg",
-    "note_photo": 98,
-    "doute": "Désaccord de sources sur poids (carte : [1580]) : wikipedia it 1500 (robot Confirmations, 23/12/2026)."
+    "note_photo": 98
   }
 ]
