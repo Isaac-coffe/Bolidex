@@ -1,39 +1,49 @@
-"""Sonde temporaire (Claude, IA, 23/12/2026) : retrouver les bons articles Wikipédia de cartes dont le lien
-mène à une page d'homonymie ou à une autre voiture. Ne modifie rien : affiche les candidats."""
+"""Sonde temporaire (Claude, IA, 23/12/2026) : chercher, dans quatre Wikipédia, des articles propres à des cartes
+dont l'article actuel est partagé ou trop maigre, et afficher leur introduction. Ne modifie rien."""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
 
 CAS = {
-    "fi-topolino": ["Fiat 500 Topolino", "Fiat 500 (1936)"],
-    "fi-600": ["Fiat 600 (1955)", "Fiat 600"],
-    "fi-croma": ["Fiat Croma (1985)", "Fiat Croma I", "Fiat Croma"],
-    "fi-ulysse": ["Fiat Ulysse (1994)", "Fiat Ulysse I", "Fiat Ulysse"],
-    "fi-124abarth": ["Fiat Abarth 124 Rallye", "Fiat 124 Abarth Rally", "Fiat 124 Abarth"],
-    "fi-fiorino2": ["Fiat Fiorino II", "Fiat Fiorino (1988)", "Fiat Fiorino"],
-    "fi-scudo2": ["Fiat Scudo II", "Fiat Scudo (2007)", "Fiat Scudo"],
-    "la-gamma": ["Lancia Gamma (1976)", "Lancia Gamma (1975)", "Lancia Gamma"],
-    "la-delta1": ["Lancia Delta (1979)", "Lancia Delta I", "Lancia Delta"],
-    "la-newstratos": ["New Stratos", "Lancia New Stratos", "Fenomenon Stratos"],
-    "ar-spider": ["Alfa Romeo Spider (1966)", "Alfa Romeo Spider", "Alfa Romeo Duetto", "Alfa Romeo Spider (Typ 105/115)"],
-    "ar-bimotore": ["Alfa Romeo Bimotore", "Alfa Romeo 16C Bimotore"],
-    "it-950spider": ["Innocenti 950 Spider", "Innocenti Spider", "Innocenti 950"],
+    "lb-jota": ["Lamborghini Miura Jota", "Lamborghini Jota"],
+    "lb-huracangt3": ["Lamborghini Huracán GT3"],
+    "lb-sterrato": ["Lamborghini Huracán Sterrato"],
+    "ms-v4": ["Maserati V4", "Maserati Tipo V4"],
+    "ms-qp1": ["Maserati Quattroporte I", "Maserati Quattroporte (1963)"],
+    "ms-qp3": ["Maserati Quattroporte III"],
+    "ms-qp5": ["Maserati Quattroporte V"],
+    "ms-qp6": ["Maserati Quattroporte VI"],
+    "ms-granturismo": ["Maserati GranTurismo (2007)", "Maserati GranTurismo I"],
+    "ms-alfieri": ["Maserati Alfieri"],
+    "ar-gtv": ["Alfa Romeo Alfetta GT", "Alfa Romeo GTV6"],
+    "fi-campagnola74": ["Fiat Nuova Campagnola", "Fiat Campagnola"],
+    "la-b20": ["Lancia Aurelia B20 GT", "Lancia Aurelia B20"],
+    "la-b24": ["Lancia Aurelia B24 Spider", "Lancia Aurelia B24"],
+    "la-fulviacoupe": ["Lancia Fulvia Coupé", "Lancia Fulvia HF"],
+    "la-ypsilon03": ["Lancia Ypsilon (2003)"],
+    "la-ypsilon11": ["Lancia Ypsilon (2011)"],
+    "la-ypsilon24": ["Lancia Ypsilon (2024)"],
+    "it-750zagato": ["Fiat-Abarth 750 Zagato", "Abarth 750 Zagato", "Fiat Abarth 750"],
+    "it-zondar": ["Pagani Zonda R"],
+    "it-huayrar": ["Pagani Huayra R"],
 }
-for cid, titres in CAS.items():
+for cid, termes in CAS.items():
     print(f"\n===== {cid}")
-    for langue in ("fr", "en", "it", "de"):
-        for titre in titres:
+    for langue in ("de", "it", "fr", "en"):
+        vus = []
+        for terme in termes:
+            s = R.get_json(f"https://{langue}.wikipedia.org/w/api.php", {
+                "action": "opensearch", "search": terme, "limit": 4, "format": "json"})
+            for t in (s[1] if len(s) > 1 else []):
+                if t not in vus:
+                    vus.append(t)
+        for titre in vus[:3]:
             d = R.get_json(f"https://{langue}.wikipedia.org/w/api.php", {
-                "action": "query", "titles": titre, "redirects": 1, "prop": "pageprops|extracts|info",
-                "exintro": 1, "explaintext": 1, "exchars": 220, "format": "json"})
+                "action": "query", "titles": titre, "redirects": 1, "prop": "extracts|pageprops",
+                "exintro": 1, "explaintext": 1, "format": "json"})
             for p in d.get("query", {}).get("pages", {}).values():
                 if "missing" in p:
                     continue
-                pp = p.get("pageprops", {})
-                homo = " [HOMONYMIE]" if "disambiguation" in pp else ""
-                print(f"  {langue} « {titre} » → « {p.get('title')} » {pp.get('wikibase_item', '?')} {p.get('length', 0)}o{homo}")
-                print(f"      {(p.get('extract') or '').replace(chr(10), ' ')[:220]}")
-        s = R.get_json(f"https://{langue}.wikipedia.org/w/api.php", {
-            "action": "opensearch", "search": titres[0], "limit": 6, "format": "json"})
-        print(f"  {langue} recherche « {titres[0]} » : {s[1] if len(s) > 1 else []}")
+                texte = (p.get("extract") or "").replace("\n", " ")
+                print(f"  [{langue}] {p.get('title')} ({p.get('pageprops', {}).get('wikibase_item', '?')}) : {texte[:1400]}")
