@@ -55519,19 +55519,17 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      280,
-      360
+      280
     ],
     "couple": [
       309,
-      355
+      325
     ],
     "vmax": [
-      258,
-      280
+      250
     ],
     "acc": [
-      6.4
+      6.8
     ],
     "poids": [
       1450
@@ -55558,10 +55556,10 @@
       "prod": "https://en.wikipedia.org/wiki/Lamborghini_350_GT",
       "moteur": "https://en.wikipedia.org/wiki/Lamborghini_350_GT",
       "boite": "https://en.wikipedia.org/wiki/Lamborghini_350_GT",
-      "puissance": "https://de.wikipedia.org/wiki/Lamborghini_350_GT",
-      "couple": "https://de.wikipedia.org/wiki/Lamborghini_350_GT",
-      "vmax": "https://de.wikipedia.org/wiki/Lamborghini_350_GT",
-      "acc": "https://de.wikipedia.org/wiki/Lamborghini_350_GT",
+      "puissance": "https://www.italpassion.fr/en/cars/lamborghini-350-gt/",
+      "couple": "https://www.italpassion.fr/en/cars/lamborghini-350-gt/",
+      "vmax": "https://www.lamborghini.com/en-en/history/350-GT",
+      "acc": "https://www.italpassion.fr/en/cars/lamborghini-350-gt/",
       "image": "https://commons.wikimedia.org/wiki/File:ATMS_13_-_Lamborghini.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:ATMS_13_-_Lamborghini.jpg",
       "histo": "https://en.wikipedia.org/wiki/Lamborghini_350_GT",
@@ -55587,7 +55585,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a3bbbc5d3955d7c7",
     "photo_preparee": "ATMS 13 - Lamborghini.jpg",
-    "note_photo": 93
+    "note_photo": 93,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [280, 360] → [280] : une seule version de 280 ch ; 360 venait du prototype ; couple [309, 355] → [309, 325] : 325 Nm (italpassion, auto-data), 309 Nm (encycarpedia) ; vmax [258, 280] → [250] : 250 km/h annoncés (italpassion, supercars.net) ; acc [6.4] → [6.8] : 6,8 s (italpassion, lambocars, auto-data) ; 6,4 s était le 0-60 mph."
   },
   {
     "id": "lb-400gt",
@@ -55608,16 +55607,15 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      280,
-      360
+      320
     ],
     "couple": [
-      309,
-      355
+      369,
+      374
     ],
     "vmax": [
-      258,
-      280
+      240,
+      270
     ],
     "acc": [
       6.4
@@ -55646,9 +55644,9 @@
       "poids": "https://en.wikipedia.org/wiki/Lamborghini_400_GT",
       "moteur": "https://en.wikipedia.org/wiki/Lamborghini_400_GT",
       "boite": "https://en.wikipedia.org/wiki/Lamborghini_400_GT",
-      "puissance": "https://de.wikipedia.org/wiki/Lamborghini_400_GT",
-      "couple": "https://de.wikipedia.org/wiki/Lamborghini_400_GT",
-      "vmax": "https://de.wikipedia.org/wiki/Lamborghini_400_GT",
+      "puissance": "https://www.lamborghini.com/en-en/history/400-gt",
+      "couple": "https://www.auto-data.net/en/lamborghini-400-gt-2-2-3.9-v12-320hp-43842",
+      "vmax": "https://www.auto-data.net/en/lamborghini-400-gt-2-2-3.9-v12-320hp-43842",
       "acc": "https://de.wikipedia.org/wiki/Lamborghini_400_GT",
       "image": "https://commons.wikimedia.org/wiki/File:1967_Lamborghini_400_GT_at_Broad_Arrow.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1967_Lamborghini_400_GT_at_Broad_Arrow.jpg",
@@ -55675,7 +55673,8 @@
     "image_choix": "auto",
     "empreinte_photo": "2d0c0f9ba1c3573c",
     "photo_preparee": "1967 Lamborghini 400 GT at Broad Arrow.jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [280, 360] → [320] : 320 ch (Lamborghini) ; couple [309, 355] → [369, 374] : 374 Nm (auto-data), 369 Nm (encycarpedia) ; vmax [258, 280] → [240, 270] : 270 km/h (auto-data), 240 km/h (encycarpedia)."
   },
   {
     "id": "lb-miura",
@@ -55860,12 +55859,12 @@
       350
     ],
     "couple": [
-      378,
-      392
+      355,
+      375
     ],
     "vmax": [
-      260,
-      270
+      250,
+      260
     ],
     "acc": [
       6.5
@@ -55896,8 +55895,8 @@
       "boite": "https://en.wikipedia.org/wiki/Lamborghini_Islero",
       "trans": "https://fr.wikipedia.org/wiki/Lamborghini_Islero",
       "puissance": "https://de.wikipedia.org/wiki/Lamborghini_Islero",
-      "couple": "https://de.wikipedia.org/wiki/Lamborghini_Islero",
-      "vmax": "https://de.wikipedia.org/wiki/Lamborghini_Islero",
+      "couple": "https://www.italpassion.fr/it/auto/lamborghini-islero/",
+      "vmax": "https://media.lamborghini.com/english/models/contemporary-and-historical-models/islero",
       "image": "https://commons.wikimedia.org/wiki/File:Lamborghini_(41033103761).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Lamborghini_(41033103761).jpg",
       "histo": "https://fr.wikipedia.org/wiki/Lamborghini_Islero",
@@ -55925,7 +55924,8 @@
     "image_choix": "auto",
     "empreinte_photo": "bca9809331261e1c",
     "photo_preparee": "Lamborghini (41033103761).jpg",
-    "note_photo": 92
+    "note_photo": 92,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [378, 392] → [355, 375] : 355 et 370 Nm (italpassion), 277 lb-ft = 375 Nm (lambocars) ; vmax [260, 270] → [250, 260] : Islero 250 km/h, Islero S 260 km/h (Lamborghini)."
   },
   {
     "id": "lb-espada",
@@ -56182,7 +56182,7 @@
     "acc": [],
     "poids": [
       1100,
-      1308
+      1300
     ],
     "prod": 791,
     "prodTxt": "",
@@ -56210,7 +56210,7 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urraco_(15323162146)_(2).jpg",
       "histo": "https://fr.wikipedia.org/wiki/Lamborghini_Urraco",
       "info": "https://en.wikipedia.org/wiki/Lamborghini_Urraco",
-      "poids": "https://it.wikipedia.org/wiki/Lamborghini_Urraco",
+      "poids": "https://en.wikipedia.org/wiki/Lamborghini_Urraco",
       "prod": "https://it.wikipedia.org/wiki/Lamborghini_Urraco"
     },
     "scoreRarete": {
@@ -56233,7 +56233,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c51bb8d4e6f8f033",
     "photo_preparee": "Lamborghini Urraco (15323162146) (2).jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1100, 1308] → [1100, 1300] : 1 100 kg (encycarpedia), 1 250 à 1 300 kg (Wikipédia)."
   },
   {
     "id": "lb-bravo",
@@ -56323,13 +56324,15 @@
     "puissance": [],
     "couple": [],
     "vmax": [
-      288,
-      298
+      290,
+      309
     ],
     "acc": [
-      4.9
+      4.9,
+      5.9
     ],
     "poids": [
+      1065,
       1500
     ],
     "prod": 2049,
@@ -56354,13 +56357,13 @@
       "position": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
       "trans": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
       "boite": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
-      "acc": "https://es.wikipedia.org/wiki/Lamborghini_Countach",
-      "vmax": "https://de.wikipedia.org/wiki/Lamborghini_Countach",
+      "acc": "https://www.italpassion.fr/en/cars/lamborghini-countach/",
+      "vmax": "https://www.italpassion.fr/en/cars/lamborghini-countach/",
       "image": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_LP400_IMG_2827b.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_LP400_IMG_2827b.jpg",
       "histo": "https://it.wikipedia.org/wiki/Lamborghini_Countach",
       "info": "https://it.wikipedia.org/wiki/Lamborghini_Countach",
-      "poids": "https://it.wikipedia.org/wiki/Lamborghini_Countach",
+      "poids": "https://media.lamborghini.com/english/latest-news/1974---2024--50-years-since-production-of-the-first-lamborghini-countach/s/a229b49b-9c6c-4c3e-b4b7-501bf421ec0c",
       "prod": "https://it.wikipedia.org/wiki/Lamborghini_Countach"
     },
     "scoreRarete": {
@@ -56383,7 +56386,8 @@
     "image_choix": "auto",
     "empreinte_photo": "2cb4399ad4f11e9c",
     "photo_preparee": "Lamborghini Countach LP400 IMG 2827b.jpg",
-    "note_photo": 91
+    "note_photo": 91,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [288, 298] → [290, 309] : 309 km/h LP400 à 290 km/h LP400 S (italpassion, motor1) ; acc [4.9] → [4.9, 5.9] : 4,9 s (5000 QV) à 5,9 s (LP400 S) ; poids [1500] → [1065, 1500] : 1 065 kg LP400 (Lamborghini) à 1 490-1 500 kg 5000 QV."
   },
   {
     "id": "lb-silhouette",
@@ -56483,7 +56487,7 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      360
+      180
     ],
     "couple": [],
     "vmax": [],
@@ -56515,7 +56519,7 @@
       "trans": "https://en.wikipedia.org/wiki/Lamborghini_Cheetah",
       "histo": "https://it.wikipedia.org/wiki/Lamborghini_Cheetah",
       "info": "https://en.wikipedia.org/wiki/Lamborghini_LM002",
-      "puissance": "https://fr.wikipedia.org/wiki/Lamborghini_Cheetah",
+      "puissance": "https://en.wikipedia.org/wiki/Lamborghini_Cheetah",
       "prod": "https://fr.wikipedia.org/wiki/Lamborghini_Cheetah"
     },
     "scoreRarete": {
@@ -56528,7 +56532,8 @@
       "auteur": "Self made",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark%2Bpayoff_(Italy,_1963-).svg"
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [360] → [180] : V8 Chrysler 5,9 l de 180 ch ; 360 était sa cylindrée en pouces cubes."
   },
   {
     "id": "lb-athon",
@@ -56922,7 +56927,8 @@
     ],
     "couple": [],
     "vmax": [
-      325
+      325,
+      340
     ],
     "acc": [
       3.9
@@ -56961,7 +56967,7 @@
       "info": "https://en.wikipedia.org/wiki/Lamborghini_Diablo",
       "poids": "https://it.wikipedia.org/wiki/Lamborghini_Diablo",
       "puissance": "https://fr.wikipedia.org/wiki/Lamborghini_Diablo",
-      "vmax": "https://fr.wikipedia.org/wiki/Lamborghini_Diablo"
+      "vmax": "https://www.italpassion.fr/en/cars/lamborghini-diablo/"
     },
     "scoreRarete": {
       "langues": 39,
@@ -56983,7 +56989,8 @@
     "image_choix": "auto",
     "empreinte_photo": "50a59911336a2c1c",
     "photo_preparee": "1993 Lamborghini Diablo SCD 24.jpg",
-    "note_photo": 62
+    "note_photo": 62,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [325] → [325, 340] : 325 km/h (5.7) à 340 km/h (GT)."
   },
   {
     "id": "lb-291",
@@ -57153,7 +57160,8 @@
       358
     ],
     "acc": [
-      3.2
+      3.2,
+      3.8
     ],
     "poids": [
       1565,
@@ -57179,7 +57187,7 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Lamborghini_Murci%C3%A9lago/monthly/20251201/20261130",
       "moteur": "https://en.wikipedia.org/wiki/Lamborghini_Murci%C3%A9lago",
       "position": "https://en.wikipedia.org/wiki/Lamborghini_Murci%C3%A9lago",
-      "acc": "https://es.wikipedia.org/wiki/Lamborghini_Murci%C3%A9lago",
+      "acc": "https://www.italpassion.fr/en/cars/lamborghini-murcielago/",
       "image": "https://commons.wikimedia.org/wiki/File:2005_Lamborghini_Murcielago_SCD_24.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2005_Lamborghini_Murcielago_SCD_24.jpg",
       "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
@@ -57209,7 +57217,8 @@
     "image_choix": "auto",
     "empreinte_photo": "332524f87c690987",
     "photo_preparee": "2005 Lamborghini Murcielago SCD 24.jpg",
-    "note_photo": 56
+    "note_photo": 56,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [3.2] → [3.2, 3.8] : 3,8 s (6.2) à 3,2 s (SV)."
   },
   {
     "id": "lb-gallardo",
@@ -57238,7 +57247,8 @@
       540
     ],
     "vmax": [
-      315
+      309,
+      325
     ],
     "acc": [
       3.4
@@ -57277,7 +57287,7 @@
       "poids": "https://it.wikipedia.org/wiki/Lamborghini_Gallardo",
       "prod": "https://it.wikipedia.org/wiki/Lamborghini_Gallardo",
       "couple": "https://fr.wikipedia.org/wiki/Lamborghini_Gallardo",
-      "vmax": "https://fr.wikipedia.org/wiki/Lamborghini_Gallardo"
+      "vmax": "https://www.italpassion.fr/en/cars/lamborghini-gallardo/"
     },
     "scoreRarete": {
       "langues": 43,
@@ -57299,7 +57309,8 @@
     "image_choix": "auto",
     "empreinte_photo": "1612668dcf4c2106",
     "photo_preparee": "Orange Lamborghini Gallardo LP560 fl.JPG",
-    "note_photo": 69
+    "note_photo": 69,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [315] → [309, 325] : 309 km/h (5.0) à 325 km/h (LP 560-4)."
   },
   {
     "id": "lb-miuraconcept",
@@ -57539,7 +57550,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b2f6ce5719c3e2f0",
     "photo_preparee": "Lamborghini Estoque Concept (14416951489).jpg",
-    "note_photo": 96
+    "note_photo": 96,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [560] : deuxième source non trouvée (pas encore recoupé) ; vmax [320] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "lb-sesto",
@@ -57615,7 +57627,8 @@
     "image_choix": "auto",
     "empreinte_photo": "ceac16531b9d4766",
     "photo_preparee": "Lamborghini Sesto Elemento (16107850781).jpg",
-    "note_photo": 80
+    "note_photo": 80,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 20 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "lb-aventador",
@@ -57889,14 +57902,16 @@
       639
     ],
     "couple": [
-      560
+      540,
+      600
     ],
     "vmax": [
       320,
       335
     ],
     "acc": [
-      2.9
+      2.9,
+      3.4
     ],
     "poids": [
       1532
@@ -57919,7 +57934,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15396270",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, cs, tr, ar, fa, uk, fi, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Lamborghini_Hurac%C3%A1n/monthly/20251201/20261130",
-      "acc": "https://es.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "acc": "https://www.italpassion.fr/en/cars/lamborghini-huracan/",
       "moteur": "https://es.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
       "trans": "https://fr.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
       "boite": "https://fr.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
@@ -57929,7 +57944,7 @@
       "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "histo": "https://fr.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
       "info": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
-      "couple": "https://fr.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "couple": "https://www.italpassion.fr/en/cars/lamborghini-huracan/",
       "vmax": "https://fr.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n"
     },
     "scoreRarete": {
@@ -57952,7 +57967,8 @@
     "image_choix": "auto",
     "empreinte_photo": "ea6bc4a362dafaf6",
     "photo_preparee": "2018 01 31 Lancement Urus Lamborghini Paris(3) ©Laurine Paumard Photographe.jpg",
-    "note_photo": 86
+    "note_photo": 86,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [560] → [540, 600] : 540 Nm (LP580-2) à 600 Nm (EVO) ; acc [2.9] → [2.9, 3.4] : 2,9 s (EVO) à 3,4 s (LP580-2)."
   },
   {
     "id": "lb-asterion",
@@ -58039,7 +58055,8 @@
     "image_choix": "auto",
     "empreinte_photo": "2d3c0d1f4b2183e7",
     "photo_preparee": "Lamborghini Asterion - Mondial de l'Automobile de Paris 2014 - 001.jpg",
-    "note_photo": 84
+    "note_photo": 84,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [320] : deuxième source non trouvée (pas encore recoupé) ; acc [3.0] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "lb-huracangt3",
@@ -58527,7 +58544,8 @@
     "image_choix": "auto",
     "empreinte_photo": "189e97caf878018b",
     "photo_preparee": "2022 Lamborghini Essenza SCV12 White.jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [720] : deuxième source non trouvée (couple non retrouvé ailleurs : Lamborghini ne donne que 830 ch) ; vmax [305] : deuxième source non trouvée (vitesse non retrouvée ailleurs)."
   },
   {
     "id": "lb-countach21",
@@ -58639,7 +58657,7 @@
       1015
     ],
     "couple": [
-      807
+      725
     ],
     "vmax": [
       370
@@ -58678,7 +58696,7 @@
       "info": "https://fr.wikipedia.org/wiki/Lamborghini_Revuelto",
       "poids": "https://it.wikipedia.org/wiki/Lamborghini_Revuelto",
       "puissance": "https://fr.wikipedia.org/wiki/Lamborghini_Revuelto",
-      "couple": "https://fr.wikipedia.org/wiki/Lamborghini_Revuelto",
+      "couple": "https://www.italpassion.fr/en/cars/lamborghini-revuelto/",
       "vmax": "https://fr.wikipedia.org/wiki/Lamborghini_Revuelto",
       "acc": "https://fr.wikipedia.org/wiki/Lamborghini_Revuelto"
     },
@@ -58702,7 +58720,8 @@
     "image_choix": "auto",
     "empreinte_photo": "cf63e4b03c259903",
     "photo_preparee": "2023 Lamborghini Revuelto 7.jpg",
-    "note_photo": 76
+    "note_photo": 76,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [807] → [725] : 725 Nm pour le V12 (807 Nm ne se retrouve pas)."
   },
   {
     "id": "lb-sterrato",
@@ -58925,7 +58944,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e000638a99433830",
     "photo_preparee": "2024 6 Hours of Spa-Francorchamps Lamborghini Iron Lynx Lamborghini SC63 No.63 (DSC02437).jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1030] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "lb-temerario",
@@ -59040,7 +59060,8 @@
     "vmax": [],
     "acc": [],
     "poids": [
-      800
+      720,
+      780
     ],
     "prod": null,
     "prodTxt": "",
@@ -59060,7 +59081,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15141119",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, cs, fa",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Maserati_Tipo_26/monthly/20251201/20261130",
-      "poids": "https://en.wikipedia.org/wiki/Maserati_Tipo_26M",
+      "poids": "https://en.wikipedia.org/wiki/Maserati_Tipo_26",
       "boite": "https://en.wikipedia.org/wiki/Maserati_Tipo_26M",
       "image": "https://commons.wikimedia.org/wiki/File:1932_Maserati_8C_3000_p7.JPG",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1932_Maserati_8C_3000_p7.JPG",
@@ -59088,7 +59109,8 @@
     "image_choix": "auto",
     "empreinte_photo": "95da43cd5f1e9c4c",
     "photo_preparee": "1932 Maserati 8C 3000 p7.JPG",
-    "note_photo": 64
+    "note_photo": 64,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [800] → [720, 780] : 720 à 780 kg (Wikipédia), 722 kg (goldenera.fi)."
   },
   {
     "id": "ms-v4",
@@ -59311,7 +59333,8 @@
     "image_choix": "auto",
     "empreinte_photo": "ade96161e4534f1f",
     "photo_preparee": "Maserati 4CL (51330237663).jpg",
-    "note_photo": 91
+    "note_photo": 91,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 9 : deuxième source non trouvée (nombre d'exemplaires non retrouvé ailleurs)."
   },
   {
     "id": "ms-a6",
@@ -59332,18 +59355,19 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      65,
-      200
+      65
     ],
     "couple": [],
     "vmax": [
-      210
+      150
     ],
     "acc": [],
     "poids": [
       1100
     ],
-    "prod": 139,
+    "prod": [
+      61
+    ],
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "1.5 L I6 ; 2.0 L I6",
@@ -59368,9 +59392,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Maserati_A6G_2000_Zagato_white_vl_TCE.jpg",
       "histo": "https://en.wikipedia.org/wiki/Maserati_A6",
       "info": "https://it.wikipedia.org/wiki/Maserati_A6",
-      "puissance": "https://fr.wikipedia.org/wiki/Maserati_A6",
-      "vmax": "https://fr.wikipedia.org/wiki/Maserati_A6",
-      "prod": "https://fr.wikipedia.org/wiki/Maserati_A6"
+      "puissance": "https://www.supercars.net/blog/1946→1950-maserati-a6-1500/",
+      "vmax": "https://museonicolis.com/en/maserati-a6-1500",
+      "prod": "https://www.maserati.com/maserati/ua/uk/brand/our-story/maserati-classic-cars/gran-turismo/1500-gran-turismo"
     },
     "scoreRarete": {
       "langues": 12,
@@ -59386,7 +59410,8 @@
     "image_choix": "auto",
     "empreinte_photo": "3c32f0ccf09aea2a",
     "photo_preparee": "Maserati A6G 2000 Zagato white vl TCE.jpg",
-    "note_photo": 92
+    "note_photo": 92,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [65, 200] → [65] : A6 1500 : 65 ch (supercars.net, motor1) ; 200 ch était l'A6GCS de course ; vmax [210] → [150] : 150 km/h (musée Nicolis, motor1) ; Maserati dit 141 ; prod 139 → [61] : 61 selon Maserati."
   },
   {
     "id": "ms-a6gcs",
@@ -59411,7 +59436,7 @@
     "vmax": [],
     "acc": [],
     "poids": [
-      1100
+      740
     ],
     "prod": null,
     "prodTxt": "",
@@ -59433,7 +59458,7 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ru, pt, nl, sv, uk, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Maserati_A6GCS/monthly/20251201/20261130",
       "moteur": "https://en.wikipedia.org/wiki/Maserati_A6GCS",
-      "poids": "https://es.wikipedia.org/wiki/Maserati_A6",
+      "poids": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/post-war-racing-cars/a6gcs",
       "image": "https://commons.wikimedia.org/wiki/File:1948_Maserati_A6GCS_Monofaro.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1948_Maserati_A6GCS_Monofaro.jpg",
       "histo": "https://en.wikipedia.org/wiki/Maserati_A6GCS",
@@ -59453,7 +59478,8 @@
     "image_choix": "auto",
     "empreinte_photo": "6dc4c581521a1c0c",
     "photo_preparee": "1948 Maserati A6GCS Monofaro.jpg",
-    "note_photo": 94
+    "note_photo": 94,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1100] → [740] : 740 kg à sec (A6GCS/53, Maserati) ; 1 100 kg était le poids de l'A6 routière."
   },
   {
     "id": "ms-250f",
@@ -59621,7 +59647,7 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      420
+      400
     ],
     "couple": [],
     "vmax": [
@@ -59659,7 +59685,7 @@
       "info": "https://fr.wikipedia.org/wiki/Maserati_450S",
       "poids": "https://it.wikipedia.org/wiki/Maserati_450S",
       "prod": "https://it.wikipedia.org/wiki/Maserati_450S",
-      "puissance": "https://fr.wikipedia.org/wiki/Maserati_450S",
+      "puissance": "https://www.supercars.net/blog/1957-maserati-450s",
       "vmax": "https://fr.wikipedia.org/wiki/Maserati_450S"
     },
     "scoreRarete": {
@@ -59676,7 +59702,8 @@
     "image_choix": "auto",
     "empreinte_photo": "6d4c585d37672f1d",
     "photo_preparee": "Maserati 450S Prototype front-left Enzo Ferrari Museum.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [420] → [400] : 400 ch (supercars.net, conceptcarz)."
   },
   {
     "id": "ms-3500gt",
@@ -59701,12 +59728,12 @@
       235
     ],
     "couple": [
-      314,
-      343
+      309,
+      323
     ],
     "vmax": [
-      215,
-      245
+      230,
+      240
     ],
     "acc": [],
     "poids": [
@@ -59736,8 +59763,8 @@
       "boite": "https://fr.wikipedia.org/wiki/Maserati_3500_GT",
       "position": "https://en.wikipedia.org/wiki/Maserati_3500_GT",
       "puissance": "https://de.wikipedia.org/wiki/Maserati_3500_GT",
-      "couple": "https://de.wikipedia.org/wiki/Maserati_3500_GT",
-      "vmax": "https://de.wikipedia.org/wiki/Maserati_3500_GT",
+      "couple": "https://www.italpassion.fr/en/cars/maserati-3500-gt/",
+      "vmax": "https://www.italpassion.fr/en/cars/maserati-3500-gt/",
       "image": "https://commons.wikimedia.org/wiki/File:Maserati_3500GT_1.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Maserati_3500GT_1.jpg",
       "histo": "https://fr.wikipedia.org/wiki/Maserati_3500_GT",
@@ -59758,7 +59785,8 @@
     "image_choix": "auto",
     "empreinte_photo": "5d5da7ff37331fbe",
     "photo_preparee": "Maserati 3500GT 1.jpg",
-    "note_photo": 91
+    "note_photo": 91,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [314, 343] → [309, 323] : 309 à 323 Nm ; vmax [215, 245] → [230, 240] : 230 à 240 km/h."
   },
   {
     "id": "ms-eldorado",
@@ -59898,7 +59926,8 @@
     "image_choix": "auto",
     "empreinte_photo": "f2ecde94a1e3463e",
     "photo_preparee": "MaseratiTipo61TheStreamlinerBirdcage.jpg",
-    "note_photo": 98
+    "note_photo": 98,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [285, 300] : deuxième source non trouvée (pas encore recoupé) ; poids [600] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "ms-5000gt",
@@ -60010,8 +60039,8 @@
       245
     ],
     "acc": [
-      6.6,
-      6.9
+      7.5,
+      8.5
     ],
     "poids": [
       1520
@@ -60046,7 +60075,7 @@
       "histo": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
       "info": "https://en.wikipedia.org/wiki/Maserati_Sebring",
       "couple": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
-      "acc": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
+      "acc": "https://www.italpassion.fr/en/cars/maserati-sebring/",
       "prod": "https://fr.wikipedia.org/wiki/Maserati_Sebring"
     },
     "scoreRarete": {
@@ -60069,7 +60098,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b0af8b07bbbb0307",
     "photo_preparee": "Maserati Sebring, Auto 2025, Zurich (20251029-P1074343).jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [6.6, 6.9] → [7.5, 8.5] : 7,5 à 8,5 s ; prod 591 : deuxième source non trouvée (Maserati donne 351 pour la seule première série)."
   },
   {
     "id": "ms-tipo151",
@@ -60099,7 +60129,8 @@
     ],
     "acc": [],
     "poids": [
-      895
+      973,
+      981
     ],
     "prod": null,
     "prodTxt": "",
@@ -60124,7 +60155,7 @@
       "trans": "https://en.wikipedia.org/wiki/Maserati_Tipo_151",
       "boite": "https://en.wikipedia.org/wiki/Maserati_Tipo_151",
       "puissance": "https://de.wikipedia.org/wiki/Maserati_Tipo_151",
-      "poids": "https://de.wikipedia.org/wiki/Maserati_Tipo_151",
+      "poids": "https://en.wikipedia.org/wiki/Maserati_Tipo_151",
       "vmax": "https://de.wikipedia.org/wiki/Maserati_Tipo_151",
       "image": "https://commons.wikimedia.org/wiki/File:1962_Maserati_Tipo_151_(151.006),_front_right_at_Greenwich_2018.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1962_Maserati_Tipo_151_(151.006),_front_right_at_Greenwich_2018.jpg",
@@ -60145,7 +60176,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c9a0a4f4b83982c3",
     "photo_preparee": "1962 Maserati Tipo 151 (151.006), front right at Greenwich 2018.jpg",
-    "note_photo": 89
+    "note_photo": 89,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [895] → [973, 981] : 973 à 981 kg selon les trois châssis."
   },
   {
     "id": "ms-mistral",
@@ -60166,12 +60198,13 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
+      235,
       255
     ],
     "couple": [],
     "vmax": [
-      230,
-      245
+      245,
+      255
     ],
     "acc": [
       7.0
@@ -60203,8 +60236,8 @@
       "trans": "https://en.wikipedia.org/wiki/Maserati_Mistral",
       "boite": "https://en.wikipedia.org/wiki/Maserati_Mistral",
       "prod": "https://fr.wikipedia.org/wiki/Maserati_Mistral",
-      "puissance": "https://de.wikipedia.org/wiki/Maserati_Mistral",
-      "vmax": "https://de.wikipedia.org/wiki/Maserati_Mistral",
+      "puissance": "https://www.italpassion.fr/en/cars/maserati-mistral/",
+      "vmax": "https://www.italpassion.fr/en/cars/maserati-mistral/",
       "image": "https://commons.wikimedia.org/wiki/File:Maserati_(27121536358).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Maserati_(27121536358).jpg",
       "histo": "https://en.wikipedia.org/wiki/Maserati_Mistral",
@@ -60225,7 +60258,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e6fafe6224271f0f",
     "photo_preparee": "Maserati (27121536358).jpg",
-    "note_photo": 95
+    "note_photo": 95,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [255] → [235, 255] : 3.5 à 4.0 : 235 à 255 ch ; vmax [230, 245] → [245, 255] : ."
   },
   {
     "id": "ms-qp1",
@@ -60314,11 +60348,12 @@
     ],
     "couple": [],
     "vmax": [
-      230,
+      240,
       250
     ],
     "acc": [
-      6.5
+      6.8,
+      7.2
     ],
     "poids": [
       1830
@@ -60351,8 +60386,8 @@
       "histo": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
       "info": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
       "puissance": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
-      "vmax": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
-      "acc": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
+      "vmax": "https://www.italpassion.fr/en/cars/maserati-mexico/",
+      "acc": "https://www.italpassion.fr/en/cars/maserati-mexico/",
       "prod": "https://fr.wikipedia.org/wiki/Maserati_Mexico"
     },
     "scoreRarete": {
@@ -60369,7 +60404,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a9a901305e1d0b8f",
     "photo_preparee": "Rétromobile 2015 - Maserati Mexico Frua Prototype - 1968 - 002.jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [230, 250] → [240, 250] :  ; acc [6.5] → [6.8, 7.2] : ."
   },
   {
     "id": "ms-ghibli67",
@@ -60477,11 +60513,12 @@
     ],
     "couple": [],
     "vmax": [
-      250,
-      285
+      240,
+      265
     ],
     "acc": [
-      5.2
+      6.2,
+      7.0
     ],
     "poids": [
       1680
@@ -60514,8 +60551,8 @@
       "histo": "https://fr.wikipedia.org/wiki/Maserati_Indy",
       "info": "https://fr.wikipedia.org/wiki/Maserati_Indy",
       "puissance": "https://fr.wikipedia.org/wiki/Maserati_Indy",
-      "vmax": "https://fr.wikipedia.org/wiki/Maserati_Indy",
-      "acc": "https://fr.wikipedia.org/wiki/Maserati_Indy",
+      "vmax": "https://www.italpassion.fr/en/cars/maserati-indy/",
+      "acc": "https://www.italpassion.fr/en/cars/maserati-indy/",
       "prod": "https://fr.wikipedia.org/wiki/Maserati_Indy"
     },
     "scoreRarete": {
@@ -60538,7 +60575,8 @@
     "image_choix": "auto",
     "empreinte_photo": "676664230b1f3d1c",
     "photo_preparee": "Maserati Indy (53662932987).jpg",
-    "note_photo": 80
+    "note_photo": 80,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [250, 285] → [240, 265] :  ; acc [5.2] → [6.2, 7.0] : 5,2 s ne se retrouve nulle part."
   },
   {
     "id": "ms-bora",
@@ -60568,7 +60606,7 @@
     "poids": [
       1535
     ],
-    "prod": 1128,
+    "prod": 564,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V8 a 90° de",
@@ -60595,7 +60633,7 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:RM_Sotheby%E2%80%99s_2017_-_Maserati_Bora_4.9_-_1973_-_002.jpg",
       "histo": "https://en.wikipedia.org/wiki/Maserati_Bora",
       "info": "https://en.wikipedia.org/wiki/Maserati_Bora",
-      "prod": "https://it.wikipedia.org/wiki/Maserati_Bora",
+      "prod": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/bora",
       "vmax": "https://it.wikipedia.org/wiki/Maserati_Bora"
     },
     "scoreRarete": {
@@ -60618,7 +60656,8 @@
     "image_choix": "auto",
     "empreinte_photo": "777763783e3e2f06",
     "photo_preparee": "RM Sotheby’s 2017 - Maserati Bora 4.9 - 1973 - 002.jpg",
-    "note_photo": 86
+    "note_photo": 86,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 1128 → 564 : 314 + 250 selon Maserati ; 1 128 était le double."
   },
   {
     "id": "ms-boomerang",
@@ -60699,7 +60738,8 @@
     "image_choix": "auto",
     "empreinte_photo": "f08e4fe1e7271cd1",
     "photo_preparee": "Maserati Boomerang fl.jpg",
-    "note_photo": 70
+    "note_photo": 70,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [6.2] : deuxième source non trouvée (0-100 non retrouvé ailleurs ; concept unique)."
   },
   {
     "id": "ms-merak",
@@ -60720,7 +60760,8 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      190
+      170,
+      220
     ],
     "couple": [
       255
@@ -60729,12 +60770,14 @@
       240
     ],
     "acc": [
-      29.5
+      7.0,
+      7.9
     ],
     "poids": [
-      1552
+      1380,
+      1420
     ],
-    "prod": 630,
+    "prod": 1830,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Essence V6 de 2965 cm 3 d'origine Citroën SM",
@@ -60759,12 +60802,12 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2011_-_Vente_aux_ench%C3%A8res_-_Maserati_Merak_-_003.jpg",
       "histo": "https://en.wikipedia.org/wiki/Maserati_Merak",
       "info": "https://fr.wikipedia.org/wiki/Maserati_Merak",
-      "poids": "https://it.wikipedia.org/wiki/Maserati_Merak",
-      "puissance": "https://fr.wikipedia.org/wiki/Maserati_Merak",
+      "poids": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/merak",
+      "puissance": "https://www.italpassion.fr/en/cars/maserati-merak/",
       "couple": "https://fr.wikipedia.org/wiki/Maserati_Merak",
       "vmax": "https://fr.wikipedia.org/wiki/Maserati_Merak",
-      "acc": "https://fr.wikipedia.org/wiki/Maserati_Merak",
-      "prod": "https://fr.wikipedia.org/wiki/Maserati_Merak",
+      "acc": "https://www.italpassion.fr/en/cars/maserati-merak/",
+      "prod": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/merak",
       "moteur": "https://fr.wikipedia.org/wiki/Maserati_Merak"
     },
     "scoreRarete": {
@@ -60781,7 +60824,8 @@
     "image_choix": "auto",
     "empreinte_photo": "1d7ef8f0e12f1f1f",
     "photo_preparee": "Festival automobile international 2011 - Vente aux enchères - Maserati Merak - 003.jpg",
-    "note_photo": 74
+    "note_photo": 74,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [190] → [170, 220] : 170 ch (2000 GT) à 220 ch (SS) ; acc [29.5] → [7.0, 7.9] : 29,5 s était un temps au kilomètre départ arrêté ; poids [1552] → [1380, 1420] : 1 420 kg à sec (Maserati), 1 380-1 400 kg (italpassion) ; prod 630 → 1830 : environ 1 830 en tout selon Maserati ; 630 ne se retrouve pas."
   },
   {
     "id": "ms-khamsin",
@@ -60863,7 +60907,8 @@
     "image_choix": "auto",
     "empreinte_photo": "703c37379198cbcf",
     "photo_preparee": "1979 Maserati Khamsin.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [486] : deuxième source non trouvée (italpassion donne 430 Nm) ; acc [7.3] : deuxième source non trouvée (italpassion donne 6,2 s)."
   },
   {
     "id": "ms-kyalami",
@@ -60945,7 +60990,8 @@
     "image_choix": "auto",
     "empreinte_photo": "67272c6c49759706",
     "photo_preparee": "Maserati Kyalami (6873484859).jpg",
-    "note_photo": 88
+    "note_photo": 88,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [422] : deuxième source non trouvée (italpassion donne 373 à 392 Nm)."
   },
   {
     "id": "ms-qp3",
@@ -61076,7 +61122,8 @@
     "image_choix": "auto",
     "empreinte_photo": "9df359f878330b86",
     "photo_preparee": "1989 Maserati 222 in silver, right front.jpg",
-    "note_photo": 88
+    "note_photo": 88,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1086, 1410] : deuxième source non trouvée (italpassion donne 1 200 à 1 350 kg)."
   },
   {
     "id": "ms-shamal",
@@ -61293,7 +61340,8 @@
     "image_choix": "auto",
     "empreinte_photo": "4e4b90531b8b6608",
     "photo_preparee": "1991 Maserati Barchetta.jpg",
-    "note_photo": 95
+    "note_photo": 95,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [4.5] : deuxième source non trouvée (0-100 non retrouvé ailleurs)."
   },
   {
     "id": "ms-ghibli92",
@@ -61314,7 +61362,8 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      306
+      284,
+      330
     ],
     "couple": [
       373
@@ -61349,7 +61398,7 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Maserati_Ghibli_II/monthly/20251201/20261130",
       "position": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM336)",
       "trans": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM336)",
-      "puissance": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
+      "puissance": "https://www.italpassion.fr/en/cars/maserati-ghibli-ii/",
       "acc": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
       "moteur": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
       "boite": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
@@ -61382,7 +61431,8 @@
     "image_choix": "auto",
     "empreinte_photo": "9973797c792b2707",
     "photo_preparee": "Maserati E-MG Ghibli (No.29) (23051409180).jpg",
-    "note_photo": 66
+    "note_photo": 66,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [306] → [284, 330] : 284 ch (2.8) à 330 ch (Cup) ; prod 2679 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "ms-3200gt",
@@ -61769,7 +61819,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e6fca3a5331b87c2",
     "photo_preparee": "Maserati MC12 Corsa Street Legal... or not (17253724929).jpg",
-    "note_photo": 88
+    "note_photo": 88,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1497] : deuxième source non trouvée (poids de la version course non retrouvé ailleurs)."
   },
   {
     "id": "ms-qp5",
@@ -62078,15 +62129,15 @@
       580
     ],
     "couple": [
-      500,
-      600
+      450,
+      730
     ],
     "vmax": [
-      240,
-      285
+      255,
+      326
     ],
     "acc": [
-      4.8,
+      4.3,
       6.3
     ],
     "poids": [
@@ -62121,9 +62172,9 @@
       "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "histo": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
       "info": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
-      "couple": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
-      "vmax": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
-      "acc": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III"
+      "couple": "https://www.italpassion.fr/en/cars/maserati-ghibli-iii/",
+      "vmax": "https://www.italpassion.fr/en/cars/maserati-ghibli-iii/",
+      "acc": "https://www.italpassion.fr/en/cars/maserati-ghibli-iii/"
     },
     "scoreRarete": {
       "langues": 13,
@@ -62145,7 +62196,8 @@
     "image_choix": "auto",
     "empreinte_photo": "6c7166e08465772e",
     "photo_preparee": "2014 Maserati Ghibli III Q4 fL.jpg",
-    "note_photo": 82
+    "note_photo": 82,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [500, 600] → [450, 730] : 450 Nm (hybride) à 730 Nm (Trofeo) ; vmax [240, 285] → [255, 326] : 255 à 326 km/h (Trofeo) ; acc [4.8, 6.3] → [4.3, 6.3] : ."
   },
   {
     "id": "ms-alfieri",
@@ -62172,9 +62224,7 @@
     "vmax": [
       300
     ],
-    "acc": [
-      2.0
-    ],
+    "acc": [],
     "poids": [],
     "prod": null,
     "prodTxt": "",
@@ -62197,7 +62247,6 @@
       "image": "https://commons.wikimedia.org/wiki/File:Maserati_Alfieri_-_2015_NAIAS_(16087661039).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Maserati_Alfieri_-_2015_NAIAS_(16087661039).jpg",
       "vmax": "https://fr.wikipedia.org/wiki/Maserati_Alfieri",
-      "acc": "https://fr.wikipedia.org/wiki/Maserati_Alfieri",
       "histo": "https://de.wikipedia.org/wiki/Maserati_Alfieri",
       "info": "https://fr.wikipedia.org/wiki/Maserati_Alfieri_concept"
     },
@@ -62215,7 +62264,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a4e46ea63199c3c7",
     "photo_preparee": "Maserati Alfieri - 2015 NAIAS (16087661039).jpg",
-    "note_photo": 82
+    "note_photo": 82,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [2.0] retiré : 2,0 s pour un concept de 2014 n'est confirmé nulle part : retiré ; vmax [300] : deuxième source non trouvée (vitesse non retrouvée ailleurs)."
   },
   {
     "id": "ms-levante",
@@ -62236,11 +62286,11 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      250,
-      590
+      275,
+      580
     ],
     "couple": [
-      500,
+      450,
       730
     ],
     "vmax": [
@@ -62281,8 +62331,8 @@
       "histo": "https://en.wikipedia.org/wiki/Maserati_Levante",
       "info": "https://en.wikipedia.org/wiki/Maserati_Levante",
       "poids": "https://it.wikipedia.org/wiki/Maserati_Levante",
-      "puissance": "https://fr.wikipedia.org/wiki/Maserati_Levante",
-      "couple": "https://fr.wikipedia.org/wiki/Maserati_Levante",
+      "puissance": "https://www.italpassion.fr/en/cars/maserati-levante/",
+      "couple": "https://www.italpassion.fr/en/cars/maserati-levante/",
       "vmax": "https://fr.wikipedia.org/wiki/Maserati_Levante",
       "acc": "https://fr.wikipedia.org/wiki/Maserati_Levante"
     },
@@ -62300,7 +62350,8 @@
     "image_choix": "auto",
     "empreinte_photo": "7d7c72616531171e",
     "photo_preparee": "2018 Maserati Levante Q4 3.0 Front.jpg",
-    "note_photo": 89
+    "note_photo": 89,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [250, 590] → [275, 580] : 275 ch (diesel) à 580 ch (Trofeo) ; couple [500, 730] → [450, 730] : ."
   },
   {
     "id": "ms-mc20",
@@ -62477,7 +62528,8 @@
     "image_choix": "auto",
     "empreinte_photo": "dacc2cbcd9533107",
     "photo_preparee": "MASERATI GRECALE China.jpg",
-    "note_photo": 96
+    "note_photo": 96,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1870] : deuxième source non trouvée (italpassion donne 1 980 à 2 030 kg (avec conducteur ?))."
   },
   {
     "id": "ms-folgore",
@@ -62498,11 +62550,9 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      490,
       761
     ],
     "couple": [
-      600,
       1350
     ],
     "vmax": [
@@ -62510,11 +62560,9 @@
       325
     ],
     "acc": [
-      3.5,
-      3.9
+      2.7
     ],
     "poids": [
-      1795,
       2260
     ],
     "prod": null,
@@ -62542,11 +62590,11 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2024_Maserati_GranTurismo_Trofeo_in_Grigio_Cangiante,_front_right.jpg",
       "histo": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
       "info": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
-      "poids": "https://it.wikipedia.org/wiki/Maserati_GranTurismo_(2022)",
-      "puissance": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
-      "couple": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "poids": "https://www.italpassion.fr/en/cars/maserati-granturismo-ii/",
+      "puissance": "https://www.italpassion.fr/en/cars/maserati-granturismo-ii/",
+      "couple": "https://www.italpassion.fr/en/cars/maserati-granturismo-ii/",
       "vmax": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
-      "acc": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore"
+      "acc": "https://www.italpassion.fr/en/cars/maserati-granturismo-ii/"
     },
     "scoreRarete": {
       "langues": 2,
@@ -62562,7 +62610,8 @@
     "image_choix": "auto",
     "empreinte_photo": "77d3d8c44181412c",
     "photo_preparee": "2024 Maserati GranTurismo Trofeo in Grigio Cangiante, front right.jpg",
-    "note_photo": 91
+    "note_photo": 91,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [490, 761] → [761] : la carte est la Folgore électrique : 761 ch ; 490 ch était la version essence ; couple [600, 1350] → [1350] :  ; acc [3.5, 3.9] → [2.7] :  ; poids [1795, 2260] → [2260] : ."
   },
   {
     "id": "ms-mcxtrema",
@@ -62722,7 +62771,8 @@
     "image_choix": "auto",
     "empreinte_photo": "7838f8fcc6cc88e6",
     "photo_preparee": "Alfa Romeo Alfa 24 HP.jpg",
-    "note_photo": 78
+    "note_photo": 78,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 302 : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-rl",
@@ -62801,7 +62851,8 @@
     "image_choix": "auto",
     "empreinte_photo": "ec2824360e0d158d",
     "photo_preparee": "AR-RL1925-1.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [110, 130] : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-p2",
@@ -62871,7 +62922,8 @@
     "image_choix": "auto",
     "empreinte_photo": "84c39323673c1913",
     "photo_preparee": "Arese Museo Storico Alfa Romeo 1925 Grand Prix Tipo P2.jpg",
-    "note_photo": 75
+    "note_photo": 75,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [614] : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-6c",
@@ -62949,7 +63001,8 @@
     "image_choix": "auto",
     "empreinte_photo": "cfe3f33705098d1e",
     "photo_preparee": "Alfa Romeo 6C 1500 Sport (1928) (55078848098).jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [44, 84] : deuxième source non trouvée (non retrouvé ailleurs) ; vmax [110, 155] : deuxième source non trouvée (non retrouvé ailleurs) ; poids [1000] : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "ar-8c2300",
@@ -62975,7 +63028,7 @@
     "couple": [],
     "vmax": [
       170,
-      215
+      200
     ],
     "acc": [],
     "poids": [
@@ -63005,7 +63058,7 @@
       "image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_8C_Monza_(19708056306).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_8C_Monza_(19708056306).jpg",
       "puissance": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
+      "vmax": "https://stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-8C-2300-le-mans",
       "poids": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
       "prod": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
@@ -63025,7 +63078,8 @@
     "image_choix": "auto",
     "empreinte_photo": "46422135373f3f3e",
     "photo_preparee": "Alfa Romeo 8C Monza (19708056306).jpg",
-    "note_photo": 69
+    "note_photo": 69,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [170, 215] → [170, 200] : 170 km/h (conceptcarz) à 200 km/h (Le Mans, Stellantis Heritage)."
   },
   {
     "id": "ar-p3",
@@ -63126,7 +63180,7 @@
     "poids": [
       1030
     ],
-    "prod": 3,
+    "prod": 2,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "2 × 8 cyl. de 6330 cm3",
@@ -63147,7 +63201,7 @@
       "image": "https://commons.wikimedia.org/wiki/File:11-6-33,_Montlh%C3%A9ry,_Grand_Prix_de_l%27ACF,_Chiron_sur_Alfa_Romeo_-_btv1b532748546.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:11-6-33,_Montlh%C3%A9ry,_Grand_Prix_de_l%27ACF,_Chiron_sur_Alfa_Romeo_-_btv1b532748546.jpg",
       "puissance": "https://fr.wikipedia.org/wiki/Alfa_Romeo_16C_Bimoteur",
-      "prod": "https://fr.wikipedia.org/wiki/Alfa_Romeo_16C_Bimoteur",
+      "prod": "https://www.supercars.net/blog/1935%E2%86%921935-alfa-romeo-bimotore/",
       "moteur": "https://fr.wikipedia.org/wiki/Alfa_Romeo_16C_Bimoteur",
       "poids": "https://de.wikipedia.org/wiki/Alfa_Romeo_16C_Bimotore",
       "vmax": "https://de.wikipedia.org/wiki/Alfa_Romeo_16C_Bimotore",
@@ -63168,7 +63222,8 @@
     "image_choix": "auto",
     "empreinte_photo": "f280e0ac98b8e6d0",
     "photo_preparee": "11-6-33, Montlhéry, Grand Prix de l'ACF, Chiron sur Alfa Romeo - btv1b532748546.jpg",
-    "note_photo": 67
+    "note_photo": 67,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 3 → 2 : deux voitures construites (une détruite, l'autre vendue)."
   },
   {
     "id": "ar-8c2900",
@@ -63243,7 +63298,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d8d23025e1671cfc",
     "photo_preparee": "1938 Alfa Romeo 8C 2900 B Lungo.jpg",
-    "note_photo": 97
+    "note_photo": 97,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [225] : deuxième source non trouvée (deuxième source non trouvée) ; poids [1150] : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-158",
@@ -63264,6 +63320,7 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
+      190,
       350
     ],
     "couple": [],
@@ -63293,7 +63350,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q172397",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, pl, sv, cs, tr, uk, hu, fi",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alfa_Romeo_158/monthly/20251201/20261130",
-      "puissance": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
+      "puissance": "https://www.wikiwand.com/en/Alfa_Romeo_158",
       "poids": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
       "vmax": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
       "image": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed_2008_(2691500473).jpg",
@@ -63315,7 +63372,8 @@
     "image_choix": "auto",
     "empreinte_photo": "adc8c6f0534b87b0",
     "photo_preparee": "Goodwood Festival of Speed 2008 (2691500473).jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [350] → [190, 350] : 190 ch (1938) à 350 ch (1950)."
   },
   {
     "id": "ar-159",
@@ -63336,7 +63394,7 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      350
+      425
     ],
     "couple": [],
     "vmax": [
@@ -63365,7 +63423,7 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, pl, sv, cs, tr, uk, hu, fi",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Alfa_Romeo_158%2F159_Alfetta/monthly/20251201/20261130",
       "poids": "https://es.wikipedia.org/wiki/Alfa_Romeo_158%2F159_Alfetta",
-      "puissance": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
+      "puissance": "https://www.stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-159",
       "vmax": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_158%2F159_Alfetta",
       "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_158%2F159_Alfetta",
@@ -63383,7 +63441,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Arese_Museo_Storico_Alfa_Romeo_1951_GP_Tipo_159_Alfetta_2.jpg"
     },
     "image": "images/voitures/alfaromeo/ar-159.jpg",
-    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA).",
+    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 23/12/2026 (Claude, IA) : puissance [350] → [425] : 425 ch ; 350 ch était la 158.",
     "empreinte_photo": "3030d24e348f8ed6",
     "photo_preparee": "Arese Museo Storico Alfa Romeo 1951 GP Tipo 159 Alfetta 2.jpg"
   },
@@ -63410,10 +63468,12 @@
     ],
     "couple": [],
     "vmax": [
-      170
+      150,
+      180
     ],
     "acc": [
-      36.6
+      12,
+      15
     ],
     "poids": [
       1100
@@ -63444,8 +63504,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Arese_Museo_Storico_Alfa_Romeo_1950_1900_2.jpg",
       "poids": "https://it.wikipedia.org/wiki/Alfa_Romeo_1900",
       "puissance": "https://fr.wikipedia.org/wiki/Alfa_Romeo_1900",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_1900",
-      "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_1900",
+      "vmax": "https://www.italpassion.fr/en/cars/alfa-romeo-1900/",
+      "acc": "https://www.italpassion.fr/en/cars/alfa-romeo-1900/",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_1900",
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_1900"
     },
@@ -63463,7 +63523,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d43364f859380e8e",
     "photo_preparee": "Arese Museo Storico Alfa Romeo 1950 1900 2.jpg",
-    "note_photo": 97
+    "note_photo": 97,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [170] → [150, 180] : 150 km/h (1.9) à 180 km/h (Super) ; acc [36.6] → [12, 15] : 12 à 15 s ; 36,6 s était un temps au kilomètre ; poids [1100] : deuxième source non trouvée (italpassion donne 1 200 à 1 250 kg)."
   },
   {
     "id": "ar-matta",
@@ -63612,7 +63673,8 @@
     "image_choix": "auto",
     "empreinte_photo": "441af9e3233e1cdc",
     "photo_preparee": "Alfa Romeo museum - Alfa Romeo C52 Disco Volante.jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 5 : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-bat",
@@ -63752,7 +63814,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a2060ee626a60e1e",
     "photo_preparee": "Alfa Romeo Romeo F12 (40324584864).jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [30, 37] : deuxième source non trouvée (deuxième source non trouvée) ; vmax [94] : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-giulietta54",
@@ -63831,7 +63894,8 @@
     "image_choix": "auto",
     "empreinte_photo": "2563709ab79b8fce",
     "photo_preparee": "1956 Alfa Romeo Giulietta Sprint Lusso Bertone Museo Nazionale dell'Automobile Torino 02.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [140, 215] : deuxième source non trouvée (italpassion donne 140 à 165 km/h (berline, Sprint, Veloce, Spider) ; 215 non retrouvé) ; prod 131806 : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-2600",
@@ -63913,7 +63977,8 @@
     "image_choix": "auto",
     "empreinte_photo": "323b6797b737170f",
     "photo_preparee": "Alfa Romeo 2600 1.jpg",
-    "note_photo": 91
+    "note_photo": 91,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 11453 : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-giulia62",
@@ -63939,10 +64004,12 @@
     ],
     "couple": [],
     "vmax": [
-      177
+      155,
+      180
     ],
     "acc": [
-      11.8
+      10.5,
+      12
     ],
     "poids": [
       978,
@@ -63975,8 +64042,8 @@
       "poids": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia",
       "prod": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia",
       "puissance": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
-      "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
+      "vmax": "https://www.museonicolis.com/en/?p=77569",
+      "acc": "https://www.italpassion.fr/voitures/alfa-romeo-giulia-ii/",
       "histo": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia",
       "info": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia"
     },
@@ -63994,7 +64061,8 @@
     "image_choix": "auto",
     "empreinte_photo": "1a8687c97337ad0d",
     "photo_preparee": "Italian police car, Alfa Romeo, polizia 43485 photo-2.JPG",
-    "note_photo": 82
+    "note_photo": 82,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [177] → [155, 180] : 155 km/h (1300) à 180 km/h (Super) ; acc [11.8] → [10.5, 12] : 10,5 à 12 s."
   },
   {
     "id": "ar-tz",
@@ -64090,8 +64158,8 @@
     "puissance": [],
     "couple": [],
     "vmax": [
-      175,
-      230
+      180,
+      200
     ],
     "acc": [],
     "poids": [
@@ -64120,7 +64188,7 @@
       "position": "https://en.wikipedia.org/wiki/Alfa_Romeo_105%2F115_Series_Coup%C3%A9s",
       "trans": "https://en.wikipedia.org/wiki/Alfa_Romeo_105%2F115_Series_Coup%C3%A9s",
       "boite": "https://en.wikipedia.org/wiki/Alfa_Romeo_105%2F115_Series_Coup%C3%A9s",
-      "vmax": "https://de.wikipedia.org/wiki/Alfa_Romeo_Giulia_GT",
+      "vmax": "https://it.motor1.com/news/186842/alfa-romeo-giulia-gt/",
       "image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo,_Techno-Classica_2018,_Essen_(IMG_9221).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo,_Techno-Classica_2018,_Essen_(IMG_9221).jpg",
       "poids": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_GT",
@@ -64142,7 +64210,8 @@
     "image_choix": "auto",
     "empreinte_photo": "32cec3c539134f2c",
     "photo_preparee": "Alfa Romeo, Techno-Classica 2018, Essen (IMG 9221).jpg",
-    "note_photo": 93
+    "note_photo": 93,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [175, 230] → [180, 200] : plus de 180 km/h (Sprint GT) à 200 km/h (2000 GTV) ; poids [950] : deuxième source non trouvée (poids non retrouvé ailleurs)."
   },
   {
     "id": "ar-gta",
@@ -64163,19 +64232,19 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      112,
+      115,
       170
     ],
     "couple": [],
     "vmax": [
-      216,
-      245
+      185,
+      220
     ],
     "acc": [],
     "poids": [
       795
     ],
-    "prod": 124,
+    "prod": 500,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Alfa Romeo Twin Cam I4",
@@ -64201,9 +64270,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_(41114594661).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_(41114594661).jpg",
       "poids": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
-      "puissance": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
-      "prod": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
+      "puissance": "https://www.stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-giulia-sprint-gta",
+      "vmax": "https://www.stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-giulia-sprint-gta",
+      "prod": "https://it.motor1.com/news/401991/alfa-romeo-giulia-gta-confronto-vecchia-nuova/",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_GTA",
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA"
     },
@@ -64221,7 +64290,8 @@
     "image_choix": "auto",
     "empreinte_photo": "fe67f4f8582b8783",
     "photo_preparee": "Alfa Romeo (41114594661).jpg",
-    "note_photo": 92
+    "note_photo": 92,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [112, 170] → [115, 170] : 115 ch (route) à 170 ch (course) ; vmax [216, 245] → [185, 220] : 185 km/h (route) ; plus de 220 km/h en course (motor1) ; prod 124 → 500 : 500 Giulia Sprint GTA (1 043 GTA en tout) ; 124 ne se retrouve pas."
   },
   {
     "id": "ar-spider",
@@ -64503,7 +64573,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b661e8d85cec6133",
     "photo_preparee": "Alfa Romeo 33-2 Carabo.jpg",
-    "note_photo": 93
+    "note_photo": 93,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [183] : deuxième source non trouvée (couple non retrouvé pour la Carabo) ; acc [6.4] : deuxième source non trouvée (0-100 non retrouvé pour la Carabo)."
   },
   {
     "id": "ar-montreal",
@@ -64685,8 +64756,8 @@
       180
     ],
     "vmax": [
-      177,
-      185
+      165,
+      195
     ],
     "acc": [
       10.2,
@@ -64723,7 +64794,7 @@
       "poids": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
       "prod": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
       "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "vmax": "https://www.italpassion.fr/en/cars/alfa-romeo-alfetta/",
       "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
       "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta"
@@ -64742,7 +64813,8 @@
     "image_choix": "auto",
     "empreinte_photo": "531209e078380f87",
     "photo_preparee": "1979 Alfa Romeo Alfetta 2000L GLE sedan (2015-06-03) 01.jpg",
-    "note_photo": 84
+    "note_photo": 84,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [177, 185] → [165, 195] : 165 km/h (diesel) à 195 km/h (2.0)."
   },
   {
     "id": "ar-gtv",
@@ -64765,15 +64837,15 @@
     "puissance": [],
     "couple": [
       140,
-      180
+      210
     ],
     "vmax": [
       177,
       185
     ],
     "acc": [
-      10.2,
-      11.8
+      8.0,
+      10.5
     ],
     "poids": [
       1060,
@@ -64804,9 +64876,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_-_Circuit_du_Val_de_Vienne_-_15-11-2014_-_Image_Picture_Photography_-_Organisateur_-_Club_AGC86_Vienne_-_www.agc86.fr_(15781740546).jpg",
       "poids": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
       "prod": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta_GT",
-      "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "couple": "https://www.italpassion.fr/en/cars/alfa-romeo-alfetta-gt/",
       "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
-      "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "acc": "https://www.italpassion.fr/en/cars/alfa-romeo-alfetta-gt/",
       "moteur": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
       "boite": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
       "histo": "https://de.wikipedia.org/wiki/Alfa_Romeo_GTV",
@@ -64826,7 +64898,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d3ddc9c3e0c99307",
     "photo_preparee": "Alfa Romeo - Circuit du Val de Vienne - 15-11-2014 - Image Picture Photography - Organisateur - Club AGC86 Vienne - www.agc86.fr (15781740546).jpg",
-    "note_photo": 78
+    "note_photo": 78,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [140, 180] → [140, 210] : 140 Nm (1.6) à 210 Nm (GTV6) ; reprenait les chiffres de la berline ; acc [10.2, 11.8] → [8.0, 10.5] : 8 s (GTV6) à 10,5 s (1.6)."
   },
   {
     "id": "ar-alfa6",
@@ -65200,7 +65273,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a6b6b6971d3909e3",
     "photo_preparee": "AR-75-01.jpg",
-    "note_photo": 77
+    "note_photo": 77,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 548370 : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-164",
@@ -65422,7 +65496,8 @@
     "image_choix": "auto",
     "empreinte_photo": "92d6471b1303cc30",
     "photo_preparee": "Alfa Romeo 155 (11571381835).jpg",
-    "note_photo": 69
+    "note_photo": 69,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 195526 : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-155dtm",
@@ -65451,7 +65526,7 @@
       265
     ],
     "acc": [
-      3.7
+      2.5
     ],
     "poids": [
       1060
@@ -65479,7 +65554,7 @@
       "boite": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
       "puissance": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
       "vmax": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
-      "acc": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+      "acc": "https://www.automoto.it/news/dtm-quando-c-era-l-alfa-e-la-155-dettava-legge.html",
       "poids": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
       "histo": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
       "info": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI"
@@ -65494,7 +65569,7 @@
     "empreinte_photo": "c090b131581be6f2",
     "photo_preparee": "Auto Italia Spring car day Brooklands May 2010 IMG 9151 (4570950874) (2).jpg",
     "note_photo": 78,
-    "doute": "Pas d'article Wikipédia en français ni en anglais : notoriété mesurée seulement sur l'article italien."
+    "doute": "Pas d'article Wikipédia en français ni en anglais : notoriété mesurée seulement sur l'article italien. Recoupement du 23/12/2026 (Claude, IA) : acc [3.7] → [2.5] : 2,5 s (automoto, classicdriver)."
   },
   {
     "id": "ar-145",
@@ -65523,7 +65598,8 @@
       255
     ],
     "vmax": [
-      178
+      178,
+      210
     ],
     "acc": [
       8.3,
@@ -65561,7 +65637,7 @@
       "prod": "https://it.wikipedia.org/wiki/Alfa_Romeo_145",
       "puissance": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
       "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
+      "vmax": "https://www.italpassion.fr/en/cars/alfa-romeo-145/",
       "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146",
       "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146"
@@ -65580,7 +65656,8 @@
     "image_choix": "auto",
     "empreinte_photo": "5343d83c7c588cc7",
     "photo_preparee": "Alfa Romeo 145 1.6 T.Spark - front view.jpg",
-    "note_photo": 86
+    "note_photo": 86,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [178] → [178, 210] : 178 km/h (1.9 TD) à 210 km/h (2.0 TS)."
   },
   {
     "id": "ar-gtv916",
@@ -65724,7 +65801,8 @@
     "image_choix": "auto",
     "empreinte_photo": "4e5e6e2eb06c36e7",
     "photo_preparee": "AR-Nuvola-1.jpg",
-    "note_photo": 96
+    "note_photo": 96,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [5.1] : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-156",
@@ -66056,11 +66134,12 @@
       400
     ],
     "vmax": [
-      218,
-      250
+      220,
+      240
     ],
     "acc": [
-      7.0
+      6.8,
+      8.8
     ],
     "poids": [
       1430,
@@ -66084,7 +66163,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1133424",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, cs, tr, ar, fa, uk, fi, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alfa_Romeo_Brera/monthly/20251201/20261130",
-      "acc": "https://es.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "acc": "https://www.italpassion.fr/en/cars/alfa-romeo-brera/",
       "moteur": "https://es.wikipedia.org/wiki/Alfa_Romeo_Brera",
       "trans": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
       "image": "https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Alfa_Romeo_Brera_Milan_Design_Week.JPG",
@@ -66093,7 +66172,7 @@
       "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "prod": "https://it.wikipedia.org/wiki/Alfa_Romeo_Brera",
       "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "vmax": "https://www.italpassion.fr/en/cars/alfa-romeo-brera/",
       "histo": "https://it.wikipedia.org/wiki/Alfa_Romeo_Brera",
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera"
     },
@@ -66111,7 +66190,8 @@
     "image_choix": "auto",
     "empreinte_photo": "6989193b270f1f59",
     "photo_preparee": "\" 12 - ITALY - Alfa Romeo Brera Milan Design Week.JPG",
-    "note_photo": 95
+    "note_photo": 95,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [218, 250] → [220, 240] : 220 à 240 km/h ; acc [7.0] → [6.8, 8.8] : 6,8 s (3.2 V6) à 8,8 s (2.0 JTDM)."
   },
   {
     "id": "ar-159b",
@@ -66140,8 +66220,8 @@
       400
     ],
     "vmax": [
-      193,
-      250
+      190,
+      240
     ],
     "acc": [
       7.1,
@@ -66179,7 +66259,7 @@
       "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "prod": "https://it.wikipedia.org/wiki/Alfa_Romeo_159",
       "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
+      "vmax": "https://www.italpassion.fr/en/cars/alfa-romeo-159/",
       "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_159",
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159"
@@ -66198,7 +66278,8 @@
     "image_choix": "auto",
     "empreinte_photo": "f3bb3b37292b42e4",
     "photo_preparee": "200? Alfa Romeo 159 (6322065709).jpg",
-    "note_photo": 85
+    "note_photo": 85,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [193, 250] → [190, 240] : 190 à 240 km/h."
   },
   {
     "id": "ar-8c",
@@ -66234,7 +66315,7 @@
       1585,
       1675
     ],
-    "prod": 829,
+    "prod": 500,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4691 cc Ferrari/Maserati F136 YC DOHC 32v V8",
@@ -66261,7 +66342,7 @@
       "image": "https://commons.wikimedia.org/wiki/File:2009_Alfa_Romeo_8C_Competizione_FOS25.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2009_Alfa_Romeo_8C_Competizione_FOS25.jpg",
       "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-      "prod": "https://it.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "prod": "https://www.italpassion.fr/en/cars/alfa-romeo-8c/",
       "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
       "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
       "histo": "https://it.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
@@ -66281,7 +66362,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a6e7c3a5655a3c39",
     "photo_preparee": "2009 Alfa Romeo 8C Competizione FOS25.jpg",
-    "note_photo": 84
+    "note_photo": 84,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 829 → 500 : 500 coupés Competizione (et 500 Spider à part) ; 829 ne se retrouve pas."
   },
   {
     "id": "ar-mito",
@@ -66314,7 +66396,8 @@
       219
     ],
     "acc": [
-      7.3
+      7.3,
+      13.0
     ],
     "poids": [
       1080,
@@ -66338,7 +66421,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1137305",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, cs, tr, ar, fa, uk, fi, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alfa_Romeo_MiTo/monthly/20251201/20261130",
-      "acc": "https://es.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "acc": "https://www.italpassion.fr/en/cars/alfa-romeo-mito/",
       "moteur": "https://es.wikipedia.org/wiki/Alfa_Romeo_MiTo",
       "position": "https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo",
       "trans": "https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo",
@@ -66367,7 +66450,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e8e2030163533c80",
     "photo_preparee": "Alfa Romeo MiTo en Marín.jpg",
-    "note_photo": 87
+    "note_photo": 87,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [7.3] → [7.3, 13.0] : 7,5 s (QV) à 13 s (1.4 78 ch)."
   },
   {
     "id": "ar-giulietta10",
@@ -66478,12 +66562,11 @@
       241
     ],
     "couple": [
-      350,
-      435
+      350
     ],
     "vmax": [
-      258,
-      301
+      257,
+      258
     ],
     "acc": [
       4.5
@@ -66519,8 +66602,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:W9755_AlfaRomeo_4C_DT_MuseoVivo2026_20260719_082425021PXL.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:W9755_AlfaRomeo_4C_DT_MuseoVivo2026_20260719_082425021PXL.jpg",
       "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-      "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "couple": "https://www.italpassion.fr/en/cars/alfa-romeo-4c/",
+      "vmax": "https://www.italpassion.fr/en/cars/alfa-romeo-4c/",
       "prod": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_4C",
       "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_4C"
@@ -66539,7 +66622,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d91d1db3f3e9ebf6",
     "photo_preparee": "W9755 AlfaRomeo 4C DT MuseoVivo2026 20260719 082425021PXL.jpg",
-    "note_photo": 77
+    "note_photo": 77,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [350, 435] → [350] : 350 Nm ; vmax [258, 301] → [257, 258] :  ; prod 9195 : deuxième source non trouvée (deuxième source non trouvée)."
   },
   {
     "id": "ar-giulia15",
@@ -66566,7 +66650,8 @@
     "couple": [],
     "vmax": [],
     "acc": [
-      3.6
+      3.6,
+      9.0
     ],
     "poids": [
       1449,
@@ -66593,7 +66678,7 @@
       "moteur": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
       "position": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
       "trans": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
-      "acc": "https://es.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
+      "acc": "https://www.italpassion.fr/en/cars/alfa-romeo-giulia/",
       "image": "https://commons.wikimedia.org/wiki/File:550Challenge4312_(51566508704).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:550Challenge4312_(51566508704).jpg",
       "puissance": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
@@ -66615,7 +66700,8 @@
     "image_choix": "auto",
     "empreinte_photo": "1d3c382cf4545c80",
     "photo_preparee": "550Challenge4312 (51566508704).jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [3.6] → [3.6, 9.0] : 3,9 s (Quadrifoglio) à 9 s (136 ch) ; 3,6 s pour la GTA."
   },
   {
     "id": "ar-stelvio",
@@ -66950,6 +67036,7 @@
     ],
     "couple": [],
     "vmax": [
+      150,
       206
     ],
     "acc": [
@@ -66985,7 +67072,7 @@
       "image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Junior_IMG_0462.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Junior_IMG_0462.jpg",
       "puissance": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
-      "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
+      "vmax": "https://www.italpassion.fr/en/cars/alfa-romeo-junior/",
       "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_Junior_(2024)",
       "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_Junior_(2024)"
@@ -67004,7 +67091,8 @@
     "image_choix": "auto",
     "empreinte_photo": "53333153495103c3",
     "photo_preparee": "Alfa Romeo Junior IMG 0462.jpg",
-    "note_photo": 72
+    "note_photo": 72,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [206] → [150, 206] : 150 km/h (électrique 156 ch) à 206 km/h (hybride)."
   },
   {
     "id": "fi-3hp",
@@ -67173,7 +67261,8 @@
     "image_choix": "auto",
     "empreinte_photo": "6b29db693c1f1fb6",
     "photo_preparee": "Fiat S76 (28002483026).jpg",
-    "note_photo": 79
+    "note_photo": 79,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 2 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-501",
@@ -67424,7 +67513,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d8020a32361a02c0",
     "photo_preparee": "1-8-24, Lyon (circuit de Givors), Grand prix d'Europe (automobile, pesage) (Onesimo) Marchisio sur Fiat - btv1b531339985.jpg",
-    "note_photo": 69
+    "note_photo": 69,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [680] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-509",
@@ -67511,7 +67601,8 @@
     "image_choix": "auto",
     "empreinte_photo": "3614534b4f0e0f4c",
     "photo_preparee": "Châtelais - La Petite Couère 238.jpg",
-    "note_photo": 76
+    "note_photo": 76,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [22, 30] : deuxième source non trouvée (pas encore recoupé) ; poids [650, 800] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-balilla",
@@ -67681,7 +67772,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:1936Fiat500CoupeTopolino.jpg"
     },
     "image": "images/voitures/fiat/fi-topolino.jpg",
-    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA).",
+    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 23/12/2026 (Claude, IA) : poids [535, 610] : deuxième source non trouvée (pas encore recoupé).",
     "empreinte_photo": "6099f970707030d3",
     "photo_preparee": "1936Fiat500CoupeTopolino.jpg"
   },
@@ -67769,7 +67860,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c7c70e1b2a0c86f2",
     "photo_preparee": "Payana Museum, Karnataka (2025) 190.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [110] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-1400",
@@ -67852,7 +67944,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c3d3b68f132f3f4e",
     "photo_preparee": "Fiat 1400, anteriore sinistra (Rovigo).JPG",
-    "note_photo": 74
+    "note_photo": 74,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1130] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-campagnola",
@@ -67944,7 +68037,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a74f8659192f7f73",
     "photo_preparee": "Fiat Campagnola HT version.jpg",
-    "note_photo": 76
+    "note_photo": 76,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [47, 61] : deuxième source non trouvée (pas encore recoupé) ; poids [1250, 1350] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-615",
@@ -68029,7 +68123,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e0e589e96331c347",
     "photo_preparee": "Fiat 615.jpg",
-    "note_photo": 88
+    "note_photo": 88,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1560, 1657] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-8v",
@@ -68302,7 +68397,8 @@
       "auteur": "Unknown author Unknown author",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [19, 25] : deuxième source non trouvée (pas encore recoupé) ; vmax [95, 110] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-600multipla",
@@ -68384,7 +68480,8 @@
     "image_choix": "auto",
     "empreinte_photo": "f3f0a8f66ce97639",
     "photo_preparee": "Fiat 600 Multipla.JPG",
-    "note_photo": 83
+    "note_photo": 83,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 240000 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-500",
@@ -68471,7 +68568,8 @@
     "image_choix": "auto",
     "empreinte_photo": "0c5d99d871138307",
     "photo_preparee": "Fiat 500 en Bunge 01.jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [95] : deuxième source non trouvée (pas encore recoupé) ; poids [499] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-850",
@@ -68558,7 +68656,8 @@
     "image_choix": "auto",
     "empreinte_photo": "338571f06a0b130d",
     "photo_preparee": "2017 Rally Bohemia Legend - Fiat 850 Coupé 01.jpg",
-    "note_photo": 95
+    "note_photo": 95,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 2203380 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-124",
@@ -68823,7 +68922,8 @@
     "image_choix": "auto",
     "empreinte_photo": "925ac86632392b0b",
     "photo_preparee": "1967 Fiat Dino Spider.jpg",
-    "note_photo": 80
+    "note_photo": 80,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [179, 229] : deuxième source non trouvée (pas encore recoupé) ; vmax [210] : deuxième source non trouvée (pas encore recoupé) ; acc [8.0, 9.0] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-125",
@@ -68998,7 +69098,8 @@
     "image_choix": "auto",
     "empreinte_photo": "f8f0e0acc9513387",
     "photo_preparee": "Fiat 238 (40204290141).jpg",
-    "note_photo": 95
+    "note_photo": 95,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [43, 52] : deuxième source non trouvée (pas encore recoupé) ; couple [98] : deuxième source non trouvée (pas encore recoupé) ; vmax [105, 110] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-128",
@@ -69085,7 +69186,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c560eaf833d14d26",
     "photo_preparee": "Fiat 128 3P (ca 1980) at Schaffen-Diest Fly-drive 2017.jpg",
-    "note_photo": 79
+    "note_photo": 79,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [10.0] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-130",
@@ -69188,7 +69290,8 @@
     "image_choix": "auto",
     "empreinte_photo": "99bdadb4feb8567e",
     "photo_preparee": "FIAT 130 Coupe 3.2 Auto.jpg",
-    "note_photo": 83
+    "note_photo": 83,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [9.9, 10.9] : deuxième source non trouvée (0-100 non retrouvé ailleurs)."
   },
   {
     "id": "fi-127",
@@ -69276,7 +69379,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c2c9899cd9591387",
     "photo_preparee": "1978 Fiat 127 L 1.05 Front.jpg",
-    "note_photo": 87
+    "note_photo": 87,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [45, 75] : deuxième source non trouvée (pas encore recoupé) ; poids [800] : deuxième source non trouvée (pas encore recoupé) ; prod 5124289 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-126",
@@ -69706,7 +69810,8 @@
     "image_choix": "auto",
     "empreinte_photo": "9d88b6f464251a0d",
     "photo_preparee": "Fiat \"Campagnola\" attempted murder of Pope John Paul II.jpg",
-    "note_photo": 94
+    "note_photo": 94,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1250, 1350] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-131abarth",
@@ -69727,6 +69832,7 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
+      140,
       215
     ],
     "couple": [],
@@ -69757,7 +69863,7 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "image": "https://commons.wikimedia.org/wiki/File:Fiat_131_Abarth_(35681722216).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_131_Abarth_(35681722216).jpg",
-      "puissance": "https://fr.wikipedia.org/wiki/Fiat_131_Abarth",
+      "puissance": "https://en.wikipedia.com/wiki/Fiat_131",
       "poids": "https://fr.wikipedia.org/wiki/Fiat_131_Abarth",
       "moteur": "https://fr.wikipedia.org/wiki/Fiat_131_Abarth",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_131_Abarth",
@@ -69790,7 +69896,8 @@
     "image_choix": "auto",
     "empreinte_photo": "5ccce8e4c4b2f0f0",
     "photo_preparee": "Fiat 131 Abarth (35681722216).jpg",
-    "note_photo": 83
+    "note_photo": 83,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [215] → [140, 215] : 140 ch (Stradale) à 215 ch (course)."
   },
   {
     "id": "fi-fiorino1",
@@ -70044,7 +70151,8 @@
     "image_choix": "auto",
     "empreinte_photo": "879932e2f63c5b1f",
     "photo_preparee": "Fiat Panda 750 CL (17019290421).jpg",
-    "note_photo": 78
+    "note_photo": 78,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [118, 140] : deuxième source non trouvée (pas encore recoupé) ; acc [17.1, 28.1] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-ducato1",
@@ -70119,7 +70227,8 @@
     "image_choix": "auto",
     "empreinte_photo": "2130b09098626280",
     "photo_preparee": "1989 Bürstner on Ducato 14 TD basis.jpg",
-    "note_photo": 72
+    "note_photo": 72,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [84] : deuxième source non trouvée (pas encore recoupé) ; prod 1085136 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-uno",
@@ -70368,7 +70477,8 @@
       "auteur": "Unknown author Unknown author",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 438000 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-tipo88",
@@ -70455,7 +70565,8 @@
     "image_choix": "auto",
     "empreinte_photo": "9c2f274363773e2e",
     "photo_preparee": "1990 ish Battered first generation Fiat Tipo (10242719063).jpg",
-    "note_photo": 80
+    "note_photo": 80,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [56, 145] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-fiorino2",
@@ -70538,7 +70649,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Fiat_Fiorino_1988.JPG"
     },
     "image": "images/voitures/fiat/fi-fiorino2.jpg",
-    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA).",
+    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 23/12/2026 (Claude, IA) : puissance [45, 50] : deuxième source non trouvée (pas encore recoupé).",
     "empreinte_photo": "f4ecf8dac4e12f3c",
     "photo_preparee": "Fiat Fiorino 1988.JPG"
   },
@@ -70562,16 +70673,16 @@
     "verifie": false,
     "puissance": [
       30,
-      41
+      54
     ],
     "couple": [],
     "vmax": [
-      130,
-      140
+      126,
+      150
     ],
     "acc": [
-      19.1,
-      36.2
+      13.8,
+      30
     ],
     "poids": [
       740
@@ -70596,8 +70707,8 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_Cinquecento/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "puissance": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
-      "acc": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
+      "puissance": "https://cararac.com/spec/fiat/cinquecento/hatchback-1993/",
+      "acc": "https://www.auto-abc.eu/Fiat-Cinquecento",
       "moteur": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
       "prod": "https://en.wikipedia.org/wiki/Fiat_Cinquecento",
@@ -70605,7 +70716,7 @@
       "image": "https://commons.wikimedia.org/wiki/File:20260604_164752_Rajd_Koguta_2026,_%C5%BByciny_52.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:20260604_164752_Rajd_Koguta_2026,_%C5%BByciny_52.jpg",
       "poids": "https://it.wikipedia.org/wiki/Fiat_Cinquecento",
-      "vmax": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
+      "vmax": "https://www.auto-abc.eu/Fiat-Cinquecento",
       "histo": "https://en.wikipedia.org/wiki/Fiat_Cinquecento",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento"
     },
@@ -70635,7 +70746,8 @@
     "image_choix": "auto",
     "empreinte_photo": "ca9dfe9623131ed8",
     "photo_preparee": "20260604 164752 Rajd Koguta 2026, Życiny 52.jpg",
-    "note_photo": 85
+    "note_photo": 85,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [30, 41] → [30, 54] : 30 ch (704) à 54 ch (Sporting) ; vmax [130, 140] → [126, 150] : 126 km/h (704) à 150 km/h (Sporting) ; acc [19.1, 36.2] → [13.8, 30] : 13,8 s (Sporting) à 30 s (704) ; 36,2 s ne se retrouve pas."
   },
   {
     "id": "fi-punto1",
@@ -70805,7 +70917,8 @@
     "image_choix": "auto",
     "empreinte_photo": "38928ae8e32b2f3f",
     "photo_preparee": "2000 Fiat Coupe 20v Turbo (40559350843).jpg",
-    "note_photo": 72
+    "note_photo": 72,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [130, 220] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-ducato2",
@@ -70888,7 +71001,8 @@
     "image_choix": "auto",
     "empreinte_photo": "0ff1b9dcc44327c0",
     "photo_preparee": "Fiat Ducato II Bianco (2).jpg",
-    "note_photo": 74
+    "note_photo": 74,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [68, 146] : deuxième source non trouvée (pas encore recoupé) ; couple [110, 310] : deuxième source non trouvée (pas encore recoupé) ; vmax [120, 159] : deuxième source non trouvée (pas encore recoupé) ; prod 1985659 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-ulysse",
@@ -71081,7 +71195,8 @@
     "image_choix": "auto",
     "empreinte_photo": "6c23654d33af0f1a",
     "photo_preparee": "Berlin 20260323 29.jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [164] : deuxième source non trouvée (pas encore recoupé) ; prod 57791 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-bravo",
@@ -71167,7 +71282,8 @@
     "image_choix": "auto",
     "empreinte_photo": "4cec94982d3b1347",
     "photo_preparee": "FIAT BRAVO (TYPE 198) China (2).jpg",
-    "note_photo": 75
+    "note_photo": 75,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 1300780 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-scudo1",
@@ -71393,7 +71509,8 @@
     "image_choix": "auto",
     "empreinte_photo": "9cf29ab0379f9fb6",
     "photo_preparee": "Fiat Multipla I in Alberobello, Italy (1).jpg",
-    "note_photo": 84
+    "note_photo": 84,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 343841 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-seicento",
@@ -71482,7 +71599,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b3b3bb1be6d8cb2f",
     "photo_preparee": "Fiat-seicento-50th-anniversary-2007-front 01.jpg",
-    "note_photo": 86
+    "note_photo": 86,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [39, 54] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-ecobasic",
@@ -71576,7 +71694,8 @@
     "image_choix": "auto",
     "empreinte_photo": "87c7cb1b3e3e1c98",
     "photo_preparee": "Fiat Ecobasic.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [61] : deuxième source non trouvée (pas encore recoupé) ; couple [] : deuxième source non trouvée (pas encore recoupé) ; acc [13.0] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-doblo1",
@@ -71748,7 +71867,8 @@
     "image_choix": "auto",
     "empreinte_photo": "66648be85c908347",
     "photo_preparee": "Fiat120 TrojaPalace L03. FIAT Stilo 1,4 Racing 16V.jpg",
-    "note_photo": 75
+    "note_photo": 75,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [8.5] : deuxième source non trouvée (pas encore recoupé) ; poids [1090, 1430] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-panda2",
@@ -71847,7 +71967,8 @@
     "image_choix": "auto",
     "empreinte_photo": "6c6532b4f8581987",
     "photo_preparee": "2004 Fiat Panda Dynamic 1.2.jpg",
-    "note_photo": 82
+    "note_photo": 82,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [840, 1090] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-trepiuno",
@@ -71931,7 +72052,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c7e4a49cd4598bc7",
     "photo_preparee": "2004 Fiat Trepiuno concept.jpg",
-    "note_photo": 79
+    "note_photo": 79,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [980] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-grandepunto",
@@ -72291,7 +72413,8 @@
     "image_choix": "auto",
     "empreinte_photo": "6c6ee3454f273e7b",
     "photo_preparee": "\" 12 - ITALY - A Fiat Qubo - profile.jpg",
-    "note_photo": 84
+    "note_photo": 84,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [104, 200] : deuxième source non trouvée (pas encore recoupé) ; vmax [149, 170] : deuxième source non trouvée (pas encore recoupé) ; acc [12.2, 18.2] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-scudo2",
@@ -72562,7 +72685,8 @@
     "image_choix": "auto",
     "empreinte_photo": "9393b191794f3507",
     "photo_preparee": "2012 Fiat Panda Easy 1.2 Front.jpg",
-    "note_photo": 86
+    "note_photo": 86,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [88, 200] : deuxième source non trouvée (pas encore recoupé) ; vmax [160, 182] : deuxième source non trouvée (pas encore recoupé) ; acc [11.0, 15.3] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-500l",
@@ -72584,7 +72708,7 @@
     "verifie": false,
     "puissance": [
       85,
-      105
+      120
     ],
     "couple": [
       127,
@@ -72629,7 +72753,7 @@
       "moteur": "https://fr.wikipedia.org/wiki/Fiat_500L",
       "image": "https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Fiat_500_L_Fiera_di_Milano_01.JPG",
       "credit_image": "https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Fiat_500_L_Fiera_di_Milano_01.JPG",
-      "puissance": "https://fr.wikipedia.org/wiki/Fiat_500L",
+      "puissance": "https://www.media.stellantis.com/be-fr/download-model-document/115",
       "couple": "https://fr.wikipedia.org/wiki/Fiat_500L",
       "vmax": "https://fr.wikipedia.org/wiki/Fiat_500L",
       "histo": "https://en.wikipedia.org/wiki/Fiat_500L",
@@ -72661,7 +72785,8 @@
     "image_choix": "auto",
     "empreinte_photo": "83868f31272e1c38",
     "photo_preparee": "\" 12 - ITALY - Fiat 500 L Fiera di Milano 01.JPG",
-    "note_photo": 96
+    "note_photo": 96,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [85, 105] → [85, 120] : 85 ch (1.3 MultiJet) à 120 ch (1.4 T-Jet, 1.6 MultiJet) ; vmax [160, 175] : deuxième source non trouvée (non retrouvé ailleurs) ; acc [12.0, 15.3] : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "fi-500x",
@@ -72690,8 +72815,8 @@
       350
     ],
     "vmax": [
-      186,
-      190
+      172,
+      200
     ],
     "acc": [
       8.6,
@@ -72730,7 +72855,7 @@
       "poids": "https://it.wikipedia.org/wiki/Fiat_500X",
       "puissance": "https://fr.wikipedia.org/wiki/Fiat_500X",
       "couple": "https://fr.wikipedia.org/wiki/Fiat_500X",
-      "vmax": "https://fr.wikipedia.org/wiki/Fiat_500X",
+      "vmax": "https://www.media.stellantis.com/it-it/fiat/press/esordio-della-nuova-fiat-500x-1-3-multijet-ii-da-95-cv",
       "acc": "https://fr.wikipedia.org/wiki/Fiat_500X",
       "histo": "https://en.wikipedia.org/wiki/Fiat_500X",
       "info": "https://it.wikipedia.org/wiki/Fiat_500X"
@@ -72761,7 +72886,8 @@
     "image_choix": "auto",
     "empreinte_photo": "768e97710d3515c3",
     "photo_preparee": "2016 Fiat 500X (334) Lounge AWD wagon (2018-10-01) 01.jpg",
-    "note_photo": 89
+    "note_photo": 89,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [186, 190] → [172, 200] : 172 km/h (95 ch) à 200 km/h (1.4 Turbo)."
   },
   {
     "id": "fi-tipo15",
@@ -72849,7 +72975,8 @@
     "image_choix": "auto",
     "empreinte_photo": "18a60bd92a3ce6f6",
     "photo_preparee": "PETLAS TYA 2(1).jpg",
-    "note_photo": 79
+    "note_photo": 79,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [9.7] : deuxième source non trouvée (pas encore recoupé) ; prod 1417047 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-124s16",
@@ -72938,7 +73065,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d8d9c98c3b3b1f1e",
     "photo_preparee": "Fiat 124 Spider (50392415533).jpg",
-    "note_photo": 89
+    "note_photo": 89,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [140, 170] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-centoventi",
@@ -73094,7 +73222,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c0c828a18d232307",
     "photo_preparee": "2025 Cleveland Auto Show (54383562016).jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [95, 118] : deuxième source non trouvée (pas encore recoupé) ; couple [220] : deuxième source non trouvée (pas encore recoupé) ; vmax [135, 150] : deuxième source non trouvée (pas encore recoupé) ; acc [9.0, 9.5] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "fi-600b",
@@ -73119,6 +73248,7 @@
       156
     ],
     "couple": [
+      205,
       260
     ],
     "vmax": [
@@ -73130,8 +73260,8 @@
       10.0
     ],
     "poids": [
-      1182,
-      1536
+      1275,
+      1595
     ],
     "prod": null,
     "prodTxt": "",
@@ -73158,9 +73288,9 @@
       "trans": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
       "image": "https://commons.wikimedia.org/wiki/File:Auto_2024,_Zurich_(PANA0120).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Auto_2024,_Zurich_(PANA0120).jpg",
-      "poids": "https://it.wikipedia.org/wiki/Fiat_600_(2023)",
+      "poids": "https://www.hdmotori.it/car/fiat-600-600-hybrid/",
       "puissance": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
-      "couple": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
+      "couple": "https://www.italpassion.fr/it/auto/fiat-600/",
       "vmax": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
       "acc": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
       "histo": "https://en.wikipedia.org/wiki/Fiat_600_(2023)",
@@ -73192,7 +73322,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d9b13b1f0d1b07ce",
     "photo_preparee": "Auto 2024, Zurich (PANA0120).jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [260] → [205, 260] : 205 à 230 Nm (hybride), 260 Nm (600e) ; poids [1182, 1536] → [1275, 1595] : 1 275 kg (hybride, hdmotori) à 1 595 kg (600e, automoto)."
   },
   {
     "id": "fi-grandepanda",
@@ -73217,7 +73348,8 @@
       113
     ],
     "couple": [
-      122
+      120,
+      205
     ],
     "vmax": [
       160
@@ -73251,7 +73383,7 @@
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "puissance": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
-      "couple": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
+      "couple": "https://www.italpassion.fr/en/cars/fiat-grande-panda/",
       "moteur": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
       "boite": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
@@ -73289,7 +73421,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b9b9a6a1d86445c3",
     "photo_preparee": "Auto 2024, Zurich (PANA0469).jpg",
-    "note_photo": 88
+    "note_photo": 88,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [122] → [120, 205] : 120 Nm (électrique) à 205 Nm (hybride)."
   },
   {
     "id": "la-alpha",
@@ -73426,7 +73559,8 @@
     "image_choix": "auto",
     "empreinte_photo": "7635502b07834f4f",
     "photo_preparee": "110 ans de l'automobile au Grand Palais - Lancia Theta Hydraplane Runabout - 1915 - 003.jpg",
-    "note_photo": 84
+    "note_photo": 84,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [70] : deuxième source non trouvée (non retrouvé ailleurs) ; vmax [120] : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "la-lambda",
@@ -73496,7 +73630,8 @@
     "image_choix": "auto",
     "empreinte_photo": "20c83e27150d1908",
     "photo_preparee": "Lancia Lambda - L'evoluzione dell'automobile (3800411693).jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1200, 1350] : deuxième source non trouvée (poids non retrouvé ailleurs)."
   },
   {
     "id": "la-dilambda",
@@ -73573,7 +73708,8 @@
     "image_choix": "auto",
     "empreinte_photo": "fdfcf8e839737bff",
     "photo_preparee": "Vettura Lancia Dilambda 227, 1928-1933 - san dl SAN IMG-00001304.jpg",
-    "note_photo": 94
+    "note_photo": 94,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [2100] : deuxième source non trouvée (le musée Nicolis donne 2 650 kg pour un coupé de ville Castagna)."
   },
   {
     "id": "la-astura",
@@ -73719,7 +73855,8 @@
     "image_choix": "auto",
     "empreinte_photo": "fc11832775575e1c",
     "photo_preparee": "Fobello 0833 (cropped).JPG",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 14108 : deuxième source non trouvée (nombre non retrouvé ailleurs)."
   },
   {
     "id": "la-aprilia",
@@ -73793,7 +73930,8 @@
     "image_choix": "auto",
     "empreinte_photo": "f0c282206b4e98b2",
     "photo_preparee": "1939 Lancia Aprilia.jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [900] : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "la-ardea",
@@ -73870,7 +74008,7 @@
     "empreinte_photo": "f6f6b030140cc8c0",
     "photo_preparee": "Lancia Ardea furgoncino 1939 - Lesa.jpg",
     "note_photo": 81,
-    "doute": "Désaccord de sources sur puissance (carte : [28]) : texte it 29–30; texte fr 29–30 (robot Confirmations, 23/12/2026)."
+    "doute": "Désaccord de sources sur puissance (carte : [28]) : texte it 29–30; texte fr 29–30 (robot Confirmations, 23/12/2026). Recoupement du 23/12/2026 (Claude, IA) : vmax [110] : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "la-aurelia",
@@ -73978,7 +74116,7 @@
       1070,
       1215
     ],
-    "prod": 18201,
+    "prod": 3871,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -74003,7 +74141,7 @@
       "boite": "https://en.wikipedia.org/wiki/Lancia_Aurelia",
       "image": "https://commons.wikimedia.org/wiki/File:1958_Lancia_Aurelia_B20_GT_Museo_Nazionale_dell%27Automobile_Torino.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1958_Lancia_Aurelia_B20_GT_Museo_Nazionale_dell%27Automobile_Torino.jpg",
-      "prod": "https://it.wikipedia.org/wiki/Lancia_Aurelia",
+      "prod": "https://www.autobild.de/klassik/artikel/lancia-aurelia-b20-gt-4412406.html",
       "histo": "https://it.wikipedia.org/wiki/Lancia_Aurelia_B20",
       "info": "https://en.wikipedia.org/wiki/Lancia_Aurelia"
     },
@@ -74021,7 +74159,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e3e363e0cccc38b3",
     "photo_preparee": "1958 Lancia Aurelia B20 GT Museo Nazionale dell'Automobile Torino.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 18201 → 3871 : 3 871 B20 GT (Auto Bild ; 3 872 selon motor1) ; 18 201 était le total des Aurelia ; poids [1070, 1215] : deuxième source non trouvée (poids du coupé non retrouvé ailleurs)."
   },
   {
     "id": "la-d24",
@@ -74088,7 +74227,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e8e9d97c729e8cf9",
     "photo_preparee": "1953 Lancia D24 Spider Pinin Farina Museo Nazionale dell'Automobile di Torino 02.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [750] : deuxième source non trouvée (non retrouvé ailleurs) ; prod 9 : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "la-appia",
@@ -74186,7 +74326,7 @@
       1070,
       1215
     ],
-    "prod": 18201,
+    "prod": 761,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -74211,7 +74351,7 @@
       "boite": "https://en.wikipedia.org/wiki/Lancia_Aurelia",
       "image": "https://commons.wikimedia.org/wiki/File:1955_Lancia_Aurelia_B24S_Spider_BAP26.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1955_Lancia_Aurelia_B24S_Spider_BAP26.jpg",
-      "prod": "https://it.wikipedia.org/wiki/Lancia_Aurelia",
+      "prod": "https://www.conceptcarz.com/vehicle/z16052/news.aspx",
       "histo": "https://de.wikipedia.org/wiki/Lancia_Aurelia_B24_Spider",
       "info": "https://it.wikipedia.org/wiki/Lancia_Aurelia_B24"
     },
@@ -74229,7 +74369,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d0992f2f170be619",
     "photo_preparee": "1955 Lancia Aurelia B24S Spider BAP26.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 18201 → 761 : 240 Spider + 521 Convertible ; 18 201 était le total des Aurelia."
   },
   {
     "id": "la-d50",
@@ -74376,7 +74517,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d0696933a3239fcf",
     "photo_preparee": "Lancia Flaminia presidenziale 1961 MAUTO.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [160, 210] : deuxième source non trouvée (italpassion donne 160 à 190 km/h ; 210 km/h non retrouvé)."
   },
   {
     "id": "la-flavia",
@@ -74587,7 +74729,8 @@
     "image_choix": "auto",
     "empreinte_photo": "373e7b31375f0fa6",
     "photo_preparee": "Autoitalia Brooklands 30th April 2011 DSC 5857 (5674130490).jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [825, 1050] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "la-stratoszero",
@@ -74658,7 +74801,8 @@
     "image_choix": "auto",
     "empreinte_photo": "cdcdeb4516096f56",
     "photo_preparee": "Petersen Museum (48880276877).jpg",
-    "note_photo": 96
+    "note_photo": 96,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [115] : deuxième source non trouvée (puissance non retrouvée ailleurs)."
   },
   {
     "id": "la-beta",
@@ -74679,8 +74823,8 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      110,
-      122
+      90,
+      135
     ],
     "couple": [],
     "vmax": [],
@@ -74714,7 +74858,7 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Beta-Berlina-1.Jpg",
       "poids": "https://it.wikipedia.org/wiki/Lancia_Beta",
       "prod": "https://it.wikipedia.org/wiki/Lancia_Beta",
-      "puissance": "https://en.wikipedia.org/wiki/Lancia_Beta",
+      "puissance": "https://www.italpassion.fr/en/cars/lancia-beta/",
       "histo": "https://en.wikipedia.org/wiki/Lancia_Beta",
       "info": "https://en.wikipedia.org/wiki/Lancia_Beta"
     },
@@ -74732,7 +74876,8 @@
     "image_choix": "auto",
     "empreinte_photo": "ffc6d9ded1c32f98",
     "photo_preparee": "Beta-Berlina-1.Jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [110, 122] → [90, 135] : 90 ch (1.4) à 135 ch (2.0 Volumex)."
   },
   {
     "id": "la-stratos",
@@ -74756,7 +74901,7 @@
     "couple": [],
     "vmax": [],
     "acc": [
-      6.0
+      6.8
     ],
     "poids": [
       980
@@ -74783,7 +74928,7 @@
       "position": "https://en.wikipedia.org/wiki/Lancia_Stratos",
       "trans": "https://en.wikipedia.org/wiki/Lancia_Stratos",
       "boite": "https://en.wikipedia.org/wiki/Lancia_Stratos",
-      "acc": "https://es.wikipedia.org/wiki/Lancia_Stratos",
+      "acc": "https://www.italpassion.fr/en/cars/lancia-stratos/",
       "image": "https://commons.wikimedia.org/wiki/File:Lancia_Stratos_HF_001.JPG",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Lancia_Stratos_HF_001.JPG",
       "poids": "https://it.wikipedia.org/wiki/Lancia_Stratos",
@@ -74805,7 +74950,8 @@
     "image_choix": "auto",
     "empreinte_photo": "0f49f9fa773d1b0f",
     "photo_preparee": "Lancia Stratos HF 001.JPG",
-    "note_photo": 72
+    "note_photo": 72,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [6.0] → [6.8] : 6,8 s pour la Stradale (6 s ne se retrouve pas)."
   },
   {
     "id": "la-montecarlo",
@@ -74882,7 +75028,8 @@
     "image_choix": "auto",
     "empreinte_photo": "00d113c1c13b1e98",
     "photo_preparee": "Lancia Montecarlo (24750084830).jpg",
-    "note_photo": 71
+    "note_photo": 71,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [120] : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "la-gamma",
@@ -75171,7 +75318,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Lancia_Logo_2023.svg"
     },
-    "doute": "Vérifié à la main le 23/12/2026 : puissance [] → [75, 165] (de la 1.3 de 75 ch à la HF 4WD de 165 ch ; l'Integrale a sa propre carte) (Claude, IA). Vérifié à la main le 23/12/2026 : vmax [] → [165, 215] (de la 1.3 à la HF 4WD) (Claude, IA)."
+    "doute": "Vérifié à la main le 23/12/2026 : puissance [] → [75, 165] (de la 1.3 de 75 ch à la HF 4WD de 165 ch ; l'Integrale a sa propre carte) (Claude, IA). Vérifié à la main le 23/12/2026 : vmax [] → [165, 215] (de la 1.3 à la HF 4WD) (Claude, IA). Recoupement du 23/12/2026 (Claude, IA) : puissance [75, 165] : deuxième source non trouvée (pas encore recoupé) ; vmax [165, 215] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "la-lc1",
@@ -75419,12 +75566,12 @@
       298
     ],
     "vmax": [
-      190,
-      230
+      180,
+      240
     ],
     "acc": [
-      7.2,
-      11.4
+      6.8,
+      12.5
     ],
     "poids": [
       1230,
@@ -75451,8 +75598,8 @@
       "puissance": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
       "couple": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
       "poids": "https://www.vehiclesizes.com/cars/lancia/thema/thema-834-sedan-1984",
-      "vmax": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
-      "acc": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
+      "vmax": "https://www.italpassion.fr/en/cars/lancia-thema/",
+      "acc": "https://www.italpassion.fr/en/cars/lancia-thema/",
       "image": "https://commons.wikimedia.org/wiki/File:2010_NEC_Classic_Car_Show_Lancia_Thema_Turbo_DSC_1395_-_Flickr_-_tonylanciabeta.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2010_NEC_Classic_Car_Show_Lancia_Thema_Turbo_DSC_1395_-_Flickr_-_tonylanciabeta.jpg",
       "histo": "https://en.wikipedia.org/wiki/Lancia_Thema",
@@ -75473,7 +75620,7 @@
     "empreinte_photo": "f9f4377161e30a9c",
     "photo_preparee": "2010 NEC Classic Car Show Lancia Thema Turbo DSC 1395 - Flickr - tonylanciabeta.jpg",
     "note_photo": 68,
-    "doute": "Vérifié à la main le 23/12/2026 : poids [1750, 2030] → [1230, 1400] (l'ancienne valeur était le poids total autorisé, pas le poids à vide) (Claude, IA)."
+    "doute": "Vérifié à la main le 23/12/2026 : poids [1750, 2030] → [1230, 1400] (l'ancienne valeur était le poids total autorisé, pas le poids à vide) (Claude, IA). Recoupement du 23/12/2026 (Claude, IA) : vmax [190, 230] → [180, 240] : 180 km/h (diesel) à 240 km/h (8.32) ; acc [7.2, 11.4] → [6.8, 12.5] : ."
   },
   {
     "id": "la-y10",
@@ -75559,7 +75706,8 @@
     "image_choix": "auto",
     "empreinte_photo": "260e24b2781c9386",
     "photo_preparee": "Autobianchi Y10 second generation.jpg",
-    "note_photo": 82
+    "note_photo": 82,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 1133774 : deuxième source non trouvée (nombre non retrouvé ailleurs)."
   },
   {
     "id": "la-s4",
@@ -75635,7 +75783,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b2385c9cc87138c1",
     "photo_preparee": "1985 Lancia Delta S4 (ex-Toivonen), front right - Greenwich 2021.jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [6.0] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "la-ecv",
@@ -75694,7 +75843,8 @@
       "langues": 4,
       "vuesAn": 29216,
       "vues12m": 1321
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 2 : deuxième source non trouvée (ECV et ECV2 sont deux prototypes distincts : nombre non confirmé)."
   },
   {
     "id": "la-integrale",
@@ -75784,7 +75934,8 @@
     "vmax": [],
     "acc": [],
     "poids": [
-      1330
+      1150,
+      1350
     ],
     "prod": 462638,
     "prodTxt": "",
@@ -75804,7 +75955,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q276832",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, nl, pl, sv, cs, tr, fa, uk, fi, no, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Lancia_Dedra/monthly/20251201/20261130",
-      "poids": "https://es.wikipedia.org/wiki/Lancia_Dedra",
+      "poids": "https://www.italpassion.fr/en/cars/lancia-dedra/",
       "prod": "https://en.wikipedia.org/wiki/Lancia_Dedra",
       "puissance": "https://fr.wikipedia.org/wiki/Lancia_Dedra",
       "moteur": "https://fr.wikipedia.org/wiki/Lancia_Dedra",
@@ -75829,7 +75980,7 @@
     "empreinte_photo": "c8f09afc360b81f1",
     "photo_preparee": "1996 Lancia Dedra SW 1.6 LS, front right (Portugal).jpg",
     "note_photo": 61,
-    "doute": "Désaccord de sources sur prod (carte : 462638) : wikipedia fr 418084 (robot Confirmations, 23/12/2026)."
+    "doute": "Désaccord de sources sur prod (carte : 462638) : wikipedia fr 418084 (robot Confirmations, 23/12/2026). Recoupement du 23/12/2026 (Claude, IA) : poids [1330] → [1150, 1350] : 1 150 kg (1.6) à 1 350 kg (Integrale)."
   },
   {
     "id": "la-hyena",
@@ -76151,7 +76302,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e7bc76c1b2d117ce",
     "photo_preparee": "Lancia-lybra-20150531-ba-unreg-alx.jpg",
-    "note_photo": 85
+    "note_photo": 85,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 164660 : deuxième source non trouvée (nombre non retrouvé ailleurs)."
   },
   {
     "id": "la-thesis",
@@ -76230,7 +76382,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a5b02e3f1807c3f2",
     "photo_preparee": "FCC Poděbrady 2017 49a. Lancia Thesis Dimensione.jpg",
-    "note_photo": 77
+    "note_photo": 77,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 15941 : deuxième source non trouvée (nombre non retrouvé ailleurs)."
   },
   {
     "id": "la-phedra",
@@ -76312,7 +76465,8 @@
     "image_choix": "auto",
     "empreinte_photo": "7372521b5d2d0783",
     "photo_preparee": "2005 Lancia Phedra 2.0 JTD.JPG",
-    "note_photo": 87
+    "note_photo": 87,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [190, 370] : deuxième source non trouvée (non retrouvé ailleurs) ; vmax [174, 205] : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "la-ypsilon03",
@@ -76471,7 +76625,7 @@
     "empreinte_photo": "6379bc7c7a38a9cb",
     "photo_preparee": "Lancia Musa Platino Facelift front.JPG",
     "note_photo": 69,
-    "doute": "Désaccord de sources sur prod (carte : 237505) : wikipedia fr 207458 (robot Confirmations, 23/12/2026)."
+    "doute": "Désaccord de sources sur prod (carte : 237505) : wikipedia fr 207458 (robot Confirmations, 23/12/2026). Recoupement du 23/12/2026 (Claude, IA) : acc [9.9, 15.4] : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "la-delta08",
@@ -76564,7 +76718,8 @@
     "image_choix": "auto",
     "empreinte_photo": "d6929a9bc7f62c1f",
     "photo_preparee": "Lancia Delta (Thurgau, 2021).jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 115986 : deuxième source non trouvée (nombre non retrouvé ailleurs)."
   },
   {
     "id": "la-newstratos",
@@ -76637,7 +76792,7 @@
     "empreinte_photo": "e4e0e4e6e1292e3c",
     "photo_preparee": "1977 Lancia Stratos HF Petersen Museum June 2026.jpg",
     "note_photo": 84,
-    "doute": "Vérifié à la main le 23/12/2026 : puissance vide → [540] (chiffre du constructeur, Manifattura Automobili Torino) (Claude, IA). Vérifié à la main le 23/12/2026 : vmax vide → [274] (vitesse annoncée avec le rapport de pont raccourci) (Claude, IA)."
+    "doute": "Vérifié à la main le 23/12/2026 : puissance vide → [540] (chiffre du constructeur, Manifattura Automobili Torino) (Claude, IA). Vérifié à la main le 23/12/2026 : vmax vide → [274] (vitesse annoncée avec le rapport de pont raccourci) (Claude, IA). Recoupement du 23/12/2026 (Claude, IA) : puissance [540] : deuxième source non trouvée (non retrouvé ailleurs) ; prod 1 : deuxième source non trouvée (non retrouvé ailleurs)."
   },
   {
     "id": "la-ypsilon11",
@@ -76940,7 +77095,8 @@
     "image_choix": "auto",
     "empreinte_photo": "94c7032b0503cf38",
     "photo_preparee": "L'evoluzione dell'automobile winner of Paris - Beijing race (3801274170).jpg",
-    "note_photo": 80
+    "note_photo": 80,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1370] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-isotta8",
@@ -77008,7 +77164,8 @@
       "auteur": "Isotta Fraschini",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Isotta-Fraschini-Logo.svg"
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 1380 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-815",
@@ -77062,7 +77219,8 @@
       "langues": 12,
       "vuesAn": 32096,
       "vues12m": 2213
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [625] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-d46",
@@ -77133,7 +77291,8 @@
     "image_choix": "auto",
     "empreinte_photo": "90ecf0f2af2feef8",
     "photo_preparee": "Cisitalia D46 (Foto Spu 1977).jpg",
-    "note_photo": 68
+    "note_photo": 68,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [175] : deuxième source non trouvée (pas encore recoupé) ; poids [350] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-cisitalia202",
@@ -77206,7 +77365,8 @@
     "image_choix": "auto",
     "empreinte_photo": "7273341e6a374767",
     "photo_preparee": "1950 Cisitalia 202 Cabriolet HSH.jpg",
-    "note_photo": 98
+    "note_photo": 98,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [168, 175] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-ape",
@@ -77353,7 +77513,8 @@
     "image_choix": "auto",
     "empreinte_photo": "9978d094e5e36c1c",
     "photo_preparee": "1954 O.S.C.A. MT4 1500 (rear), ex-Moss & Cunningham.jpg",
-    "note_photo": 78
+    "note_photo": 78,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [600] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-750zagato",
@@ -77489,7 +77650,8 @@
     "image_choix": "auto",
     "empreinte_photo": "65a88ce25b18d9c7",
     "photo_preparee": "1953 Siata 208S Coupe HCC23.jpg",
-    "note_photo": 67
+    "note_photo": 67,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [889] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-isetta",
@@ -77625,7 +77787,8 @@
     "image_choix": "auto",
     "empreinte_photo": "611230f45c098f4c",
     "photo_preparee": "Autobianchi Bianchina Berlina at the Old Time Show in Italy (edited).jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 301300 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-abarth1000",
@@ -77755,7 +77918,8 @@
       "auteur": "Innocenti",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Innocenti_1976.svg"
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [72] : deuxième source non trouvée (pas encore recoupé) ; vmax [140] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-ir300",
@@ -77900,7 +78064,8 @@
       "langues": 6,
       "vuesAn": 7330,
       "vues12m": 5042
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [750] : deuxième source non trouvée (pas encore recoupé) ; prod 12 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-595",
@@ -77972,7 +78137,8 @@
     "image_choix": "auto",
     "empreinte_photo": "457565331b93530b",
     "photo_preparee": "Classic Moto Show 2014 (61).JPG",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [95, 150] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-vallelunga",
@@ -78052,7 +78218,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e67c5a4c9c0cbcd0",
     "photo_preparee": "Gaisbergrennen 2009 Bergfahrt 142.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 59 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-primula",
@@ -78134,7 +78301,8 @@
     "image_choix": "auto",
     "empreinte_photo": "4ccc6af0d0903424",
     "photo_preparee": "1967 Autobianchi Primula Museo Nazionale dell'Automobile di Torino 02.jpg",
-    "note_photo": 95
+    "note_photo": 95,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [58, 75] : deuxième source non trouvée (pas encore recoupé) ; vmax [135, 155] : deuxième source non trouvée (pas encore recoupé) ; acc [21.3] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-bizzarrini",
@@ -78205,7 +78373,8 @@
       "langues": 10,
       "vuesAn": 44016,
       "vues12m": 19567
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1200] : deuxième source non trouvée (pas encore recoupé) ; prod 133 : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-grifo",
@@ -78229,7 +78398,7 @@
     "couple": [],
     "vmax": [],
     "acc": [
-      4.0
+      7.8
     ],
     "poids": [
       1430,
@@ -78260,7 +78429,7 @@
       "boite": "https://fr.wikipedia.org/wiki/Iso_Grifo",
       "image": "https://commons.wikimedia.org/wiki/File:Iso_grifo.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Iso_grifo.jpg",
-      "acc": "https://fr.wikipedia.org/wiki/Iso_Grifo",
+      "acc": "https://www.encycarpedia.com/it/iso/65-grifo-300-coupe",
       "prod": "https://fr.wikipedia.org/wiki/Iso_Grifo",
       "histo": "https://en.wikipedia.org/wiki/Iso_Grifo",
       "info": "https://it.wikipedia.org/wiki/Iso_Grifo"
@@ -78279,7 +78448,8 @@
     "image_choix": "auto",
     "empreinte_photo": "700006e431330cb0",
     "photo_preparee": "Iso grifo.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [4.0] → [7.8] : 7,8 s (Grifo 300) ; 4,0 s ne se retrouve nulle part."
   },
   {
     "id": "it-innocentimini",
@@ -78343,7 +78513,8 @@
       "auteur": "Innocenti",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Innocenti_1976.svg"
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [620, 680] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-mangusta",
@@ -78425,7 +78596,8 @@
     "image_choix": "auto",
     "empreinte_photo": "f26ec6c2c561190f",
     "photo_preparee": "1970 DeTomaso Mangusta in Silver, front left (Greenwich 2024).jpg",
-    "note_photo": 82
+    "note_photo": 82,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 402 : deuxième source non trouvée (nombre non retrouvé ailleurs)."
   },
   {
     "id": "it-a112",
@@ -78502,7 +78674,8 @@
     "image_choix": "auto",
     "empreinte_photo": "8c86d76d13112125",
     "photo_preparee": "Autobianci A112 (39268425570).jpg",
-    "note_photo": 96
+    "note_photo": 96,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [42, 70] : deuxième source non trouvée (pas encore recoupé) ; vmax [138, 161] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-modulo",
@@ -78531,9 +78704,7 @@
     "vmax": [
       354
     ],
-    "acc": [
-      3.1
-    ],
+    "acc": [],
     "poids": [
       900
     ],
@@ -78563,7 +78734,6 @@
       "position": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
       "prod": "https://it.wikipedia.org/wiki/Ferrari_512_S_Pininfarina_Modulo",
       "vmax": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
-      "acc": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
       "histo": "https://it.wikipedia.org/wiki/Ferrari_512_S_Pininfarina_Modulo",
       "info": "https://en.wikipedia.org/wiki/Ferrari_Modulo"
     },
@@ -78571,7 +78741,8 @@
       "langues": 10,
       "vuesAn": 41003,
       "vues12m": 2272
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [3.1] retiré : aucune performance mesurée pour ce concept : 3,1 s retiré."
   },
   {
     "id": "it-505",
@@ -78654,7 +78825,8 @@
     "couple": [],
     "vmax": [],
     "acc": [
-      6.0
+      5.0,
+      5.5
     ],
     "poids": [
       1420,
@@ -78680,7 +78852,7 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/De_Tomaso_Pantera/monthly/20251201/20261130",
       "position": "https://en.wikipedia.org/wiki/De_Tomaso_Pantera",
       "boite": "https://en.wikipedia.org/wiki/De_Tomaso_Pantera",
-      "acc": "https://es.wikipedia.org/wiki/De_Tomaso_Pantera",
+      "acc": "https://www.italpassion.fr/en/cars/de-tomaso-pantera/",
       "moteur": "https://es.wikipedia.org/wiki/De_Tomaso_Pantera",
       "image": "https://commons.wikimedia.org/wiki/File:1971_De_Tomaso_Pantera_-_50955237527.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1971_De_Tomaso_Pantera_-_50955237527.jpg",
@@ -78709,7 +78881,8 @@
     "image_choix": "auto",
     "empreinte_photo": "32129af8d83c2923",
     "photo_preparee": "1971 De Tomaso Pantera - 50955237527.jpg",
-    "note_photo": 97
+    "note_photo": 97,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [6.0] → [5.0, 5.5] : 5 à 5,5 s ; prod 7260 : deuxième source non trouvée (nombre non retrouvé ailleurs)."
   },
   {
     "id": "it-daily",
@@ -78773,7 +78946,7 @@
     },
     "credit_image": {},
     "image": "",
-    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA)."
+    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 23/12/2026 (Claude, IA) : couple [147] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-aztec",
@@ -78935,7 +79108,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b0e2c8d8583983e4",
     "photo_preparee": "2000 De Tomaso Guara SP25 Low.jpg",
-    "note_photo": 64
+    "note_photo": 64,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1050, 1200] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-zonda",
@@ -79159,7 +79333,8 @@
     "image_choix": "auto",
     "empreinte_photo": "72d830eb69b7c0b8",
     "photo_preparee": "Covini C6W - Flickr - andrewbasterfield.jpg",
-    "note_photo": 80
+    "note_photo": 80,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [470] : deuxième source non trouvée (pas encore recoupé) ; vmax [300] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-abarth500",
@@ -79184,10 +79359,12 @@
       180
     ],
     "couple": [
+      180,
       250
     ],
     "vmax": [
-      225
+      205,
+      230
     ],
     "acc": [
       6.9,
@@ -79218,8 +79395,8 @@
       "trans": "https://fr.wikipedia.org/wiki/Abarth_500",
       "boite": "https://fr.wikipedia.org/wiki/Abarth_500",
       "puissance": "https://www.largus.fr/fiche-technique/Abarth/500/I/2017/Berline+3+Portes/14+T-Jet+180+595+Competiz-1591744.html",
-      "couple": "https://es.wikipedia.org/wiki/Abarth_500",
-      "vmax": "https://es.wikipedia.org/wiki/Abarth_500",
+      "couple": "https://www.italpassion.fr/it/auto/abarth-500-595-695/",
+      "vmax": "https://www.italpassion.fr/it/auto/abarth-500-595-695/",
       "image": "https://commons.wikimedia.org/wiki/File:2015_Abarth_500_(Black).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2015_Abarth_500_(Black).jpg",
       "poids": "https://it.wikipedia.org/wiki/Abarth_500",
@@ -79241,7 +79418,8 @@
     "image_choix": "auto",
     "empreinte_photo": "ed7a636767670f1f",
     "photo_preparee": "2015 Abarth 500 (Black).jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [250] → [180, 250] : 180 Nm (500) à 250 Nm (595 Competizione, 695) ; vmax [225] → [205, 230] : 205 km/h (500) à 230 km/h (695 Biposto)."
   },
   {
     "id": "it-huayra",
@@ -79263,23 +79441,24 @@
     "verifie": false,
     "puissance": [
       730,
-      900
+      802
     ],
     "couple": [
-      750,
+      1000,
       1100
     ],
     "vmax": [
       385
     ],
     "acc": [
-      2.8
+      3.0,
+      3.3
     ],
     "poids": [
       1050,
       1350
     ],
-    "prod": 150,
+    "prod": 100,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V12 a 60° Biturbo Mercedes-AMG M158 de",
@@ -79297,18 +79476,18 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1414821",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, ko, tr, ar, fa, uk, fi",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Pagani_Huayra/monthly/20251201/20261130",
-      "acc": "https://es.wikipedia.org/wiki/Pagani_Huayra",
+      "acc": "https://www.italpassion.fr/en/cars/pagani-huayra/",
       "moteur": "https://es.wikipedia.org/wiki/Pagani_Huayra",
       "position": "https://en.wikipedia.org/wiki/Pagani_Huayra",
       "trans": "https://en.wikipedia.org/wiki/Pagani_Huayra",
       "boite": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
-      "puissance": "https://de.wikipedia.org/wiki/Pagani_Huayra",
-      "couple": "https://de.wikipedia.org/wiki/Pagani_Huayra",
+      "puissance": "https://www.italpassion.fr/en/cars/pagani-huayra/",
+      "couple": "https://www.italpassion.fr/en/cars/pagani-huayra/",
       "poids": "https://de.wikipedia.org/wiki/Pagani_Huayra",
       "image": "https://commons.wikimedia.org/wiki/File:Pagani_Huayra_(53537319949).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Pagani_Huayra_(53537319949).jpg",
       "vmax": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
-      "prod": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
+      "prod": "https://www.italpassion.fr/en/cars/pagani-huayra/",
       "histo": "https://en.wikipedia.org/wiki/Pagani_Huayra",
       "info": "https://en.wikipedia.org/wiki/Pagani_Huayra"
     },
@@ -79332,7 +79511,8 @@
     "image_choix": "auto",
     "empreinte_photo": "8bc4ad33262c3c9a",
     "photo_preparee": "Pagani Huayra (53537319949).jpg",
-    "note_photo": 96
+    "note_photo": 96,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [730, 900] → [730, 802] : 730 ch (Huayra) à 802 ch (Roadster BC) ; 900 non retrouvé ; couple [750, 1100] → [1000, 1100] : 1 000 à 1 100 Nm ; 750 Nm était la Huayra R ; acc [2.8] → [3.0, 3.3] : 3,0 à 3,3 s ; 2,8 s non retrouvé ; prod 150 → 100 : 100 coupés Huayra (2011-2016)."
   },
   {
     "id": "it-dw12",
@@ -79403,7 +79583,8 @@
     "image_choix": "auto",
     "empreinte_photo": "dfe8928362c4c2d4",
     "photo_preparee": "2012 Grand Prix of Long Beach IMG 5870 (6935543982).jpg",
-    "note_photo": 87
+    "note_photo": 87,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [558, 710] : deuxième source non trouvée (pas encore recoupé) ; poids [748, 767] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-evantra",
@@ -79477,7 +79658,8 @@
     "image_choix": "auto",
     "empreinte_photo": "8a9371b3b38e9f9b",
     "photo_preparee": "Mazzanti evantra 771.jpg",
-    "note_photo": 94
+    "note_photo": 94,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1300, 1380] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-zerouno",
@@ -79546,7 +79728,8 @@
       "auteur": "italdesign",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Italdesign-logo.svg"
-    }
+    },
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [520] : deuxième source non trouvée (pas encore recoupé) ; vmax [330] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-dallara",
@@ -79634,7 +79817,8 @@
     "image_choix": "auto",
     "empreinte_photo": "dfdc94dcdc199bc7",
     "photo_preparee": "2019 Dallara Stradale 2.3 Front.jpg",
-    "note_photo": 68
+    "note_photo": 68,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 600 : deuxième source non trouvée (nombre non retrouvé ailleurs)."
   },
   {
     "id": "it-battista",
@@ -79720,7 +79904,8 @@
     "image_choix": "auto",
     "empreinte_photo": "c0f210d1c5563cc2",
     "photo_preparee": "Pininfarina Battista 001.jpg",
-    "note_photo": 92
+    "note_photo": 92,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [2340] : deuxième source non trouvée (pas encore recoupé) ; vmax [350, 400] : deuxième source non trouvée (pas encore recoupé) ; poids [2302] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-p72",
@@ -79808,7 +79993,8 @@
     "image_choix": "auto",
     "empreinte_photo": "8fd9ce6cf9793f0f",
     "photo_preparee": "RKR 7637 (52140575587).jpg",
-    "note_photo": 91
+    "note_photo": 91,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1500] : deuxième source non trouvée (italpassion donne 1 400 kg) ; prod 72 : deuxième source non trouvée (nombre non retrouvé ailleurs)."
   },
   {
     "id": "it-evo37",
@@ -79878,7 +80064,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e11e49d0d462f1e7",
     "photo_preparee": "Kimera EVO37 Martini 7 5.jpg",
-    "note_photo": 91
+    "note_photo": 91,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1100] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-utopia",
@@ -79988,8 +80175,8 @@
     ],
     "acc": [],
     "poids": [
-      1182,
-      1536
+      1600,
+      1640
     ],
     "prod": null,
     "prodTxt": "",
@@ -80014,7 +80201,7 @@
       "trans": "https://fr.wikipedia.org/wiki/Abarth_600e",
       "image": "https://commons.wikimedia.org/wiki/File:Abarth_600e_Scorpionissima_Autofr%C3%BChling_Ulm_2025_DSC_8702.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Abarth_600e_Scorpionissima_Autofr%C3%BChling_Ulm_2025_DSC_8702.jpg",
-      "poids": "https://it.wikipedia.org/wiki/Abarth_600e",
+      "poids": "https://autosupermarket.it/marchi/abarth/600e",
       "puissance": "https://fr.wikipedia.org/wiki/Abarth_600e",
       "vmax": "https://fr.wikipedia.org/wiki/Abarth_600e",
       "histo": "https://fr.wikipedia.org/wiki/Abarth_600e",
@@ -80034,7 +80221,8 @@
     "image_choix": "auto",
     "empreinte_photo": "3c3bb2b2ec637f38",
     "photo_preparee": "Abarth 600e Scorpionissima Autofrühling Ulm 2025 DSC 8702.jpg",
-    "note_photo": 87
+    "note_photo": 87,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1182, 1536] → [1600, 1640] : 1 624 à 1 640 kg (autosupermarket), 1 600 à 1 625 kg (italpassion) ; reprenait les poids de la Fiat 600."
   },
   {
     "id": "it-zondar",
@@ -80055,20 +80243,17 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      394,
-      800
+      750
     ],
     "couple": [
-      570,
-      780
+      710
     ],
     "vmax": [],
     "acc": [
       2.6
     ],
     "poids": [
-      1070,
-      1350
+      1070
     ],
     "prod": 15,
     "prodTxt": "",
@@ -80093,9 +80278,9 @@
       "moteur": "https://es.wikipedia.org/wiki/Pagani_Zonda",
       "position": "https://en.wikipedia.org/wiki/Pagani_Zonda",
       "trans": "https://en.wikipedia.org/wiki/Pagani_Zonda",
-      "puissance": "https://de.wikipedia.org/wiki/Pagani_Zonda",
-      "couple": "https://de.wikipedia.org/wiki/Pagani_Zonda",
-      "poids": "https://de.wikipedia.org/wiki/Pagani_Zonda",
+      "puissance": "https://www.italpassion.fr/en/cars/pagani-zonda/",
+      "couple": "https://www.italpassion.fr/en/cars/pagani-zonda/",
+      "poids": "https://www.italpassion.fr/en/cars/pagani-zonda/",
       "image": "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_R_Liquid_(53552123149).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_R_Liquid_(53552123149).jpg",
       "prod": "https://it.wikipedia.org/wiki/Pagani_Zonda_R",
@@ -80122,7 +80307,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b0bc0f7b0dcd6353",
     "photo_preparee": "Pagani Zonda R Liquid (53552123149).jpg",
-    "note_photo": 88
+    "note_photo": 88,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [394, 800] → [750] : Zonda R : 750 ch ; la carte reprenait les chiffres de toute la gamme Zonda ; couple [570, 780] → [710] : Zonda R : 710 Nm ; poids [1070, 1350] → [1070] : Zonda R : 1 070 kg."
   },
   {
     "id": "it-huayrar",
@@ -80200,7 +80386,8 @@
     "image_choix": "auto",
     "empreinte_photo": "2c3d96b161671e98",
     "photo_preparee": "2022 Pagani Huayra R in Matte Exposed Carbon (no. 232), front left.jpg",
-    "note_photo": 96
+    "note_photo": 96,
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [] : deuxième source non trouvée (pas encore recoupé)."
   },
   {
     "id": "it-lele",
