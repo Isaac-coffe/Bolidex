@@ -1,22 +1,412 @@
 {
- "ms-chubasco": {
-  "valeurs": {
-   "moteur": "V8 biturbo 3,2 L",
-   "position": "Centrale",
-   "boite": "Manuelle 6 rapports",
-   "prod": 1,
-   "histo": "Prototype de supercar dessiné par Marcello Gandini et présenté en décembre 1990. Son V8 biturbo de 3,2 litres, dérivé de celui de la Shamal, devait donner 430 ch. Le projet a été abandonné car la voiture aurait coûté trop cher à produire.",
-   "info": "Son châssis a servi de base à la Maserati Barchetta de course. L'unique prototype est exposé au musée Panini, à Modène."
+  "ms-chubasco": {
+    "valeurs": {
+      "moteur": "V8 biturbo 3,2 L",
+      "position": "Centrale",
+      "boite": "Manuelle 6 rapports",
+      "prod": 1,
+      "histo": "Prototype de supercar dessiné par Marcello Gandini et présenté en décembre 1990. Son V8 biturbo de 3,2 litres, dérivé de celui de la Shamal, devait donner 430 ch. Le projet a été abandonné car la voiture aurait coûté trop cher à produire.",
+      "info": "Son châssis a servi de base à la Maserati Barchetta de course. L'unique prototype est exposé au musée Panini, à Modène."
+    },
+    "sources": {
+      "moteur": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "position": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "boite": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "prod": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "histo": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "info": "https://it.wikipedia.org/wiki/Maserati_Chubasco"
+    },
+    "notes": "Article italien seulement. 430 ch est la puissance prévue, pas mesurée : mise dans l'histoire, pas dans la case puissance.",
+    "doute": "Prototype qui n'a jamais été produit ; l'article ne dit pas s'il a roulé."
   },
-  "sources": {
-   "moteur": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
-   "position": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
-   "boite": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
-   "prod": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
-   "histo": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
-   "info": "https://it.wikipedia.org/wiki/Maserati_Chubasco"
+  "ms-tipo26": {
+    "valeurs": {
+      "histo": "La Tipo 26 de 1926 est la première voiture de course Maserati. Elle évolue en plusieurs versions (26B, 26C, 26R), puis donne naissance en 1930 à la Tipo 26M, surtout monoplace, aussi appelée 8C 2500 pour son huit-cylindres de 2,5 litres. Treize 26M sont construites à Bologne jusqu'en 1932.",
+      "info": "La 26M gagne dès sa première course, le Grand Prix royal de Rome, le 25 mai 1930, avec Luigi Arcangeli."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Tipo_26M",
+      "info": "https://it.wikipedia.org/wiki/Maserati_Tipo_26_M"
+    }
   },
-  "notes": "Article italien seulement. 430 ch est la puissance prévue, pas mesurée : mise dans l'histoire, pas dans la case puissance.",
-  "doute": "Prototype qui n'a jamais été produit ; l'article ne dit pas s'il a roulé."
- }
+  "ms-8ctf": {
+    "valeurs": {
+      "histo": "Développée en 1938 pour la formule de Grand Prix 3 litres, la 8CTF est une monoplace à moteur suralimenté de trois litres. En Europe, elle ne bat jamais les Mercedes-Benz et les Auto Union. Mais elle gagne deux fois les 500 miles d'Indianapolis, avec Wilbur Shaw en 1939 et 1940.",
+      "info": "C'est encore aujourd'hui la seule voiture italienne victorieuse à Indianapolis, si l'on met à part les châssis Dallara."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_8CTF",
+      "info": "https://en.wikipedia.org/wiki/Maserati_8CTF"
+    }
+  },
+  "ms-4cl": {
+    "valeurs": {
+      "histo": "La 4CL est une voiture de course développée en 1939 pour la formule « voiturettes », limitée à 1,5 litre. Peu victorieuse avant la guerre, elle connaît une belle saison 1947 avec Luigi Villoresi. Améliorée en 1948, elle court ensuite en Formule 1 jusqu'en 1952.",
+      "info": "Luigi Villoresi la pilotait déjà en 1939 et c'est avec lui qu'elle brille en 1947, huit ans plus tard."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_4CL",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_4CL"
+    }
+  },
+  "ms-a6": {
+    "valeurs": {
+      "histo": "Les A6 sont une famille de voitures de grand tourisme, de sport et de course produites de 1947 à 1956. Leur six-cylindres en ligne de 1,5 litre dérive de la voiture de course 6CM d'avant-guerre. La première version de route est une berlinette dessinée par Pinin Farina, montrée en 1947.",
+      "info": "« A » rend hommage à Alfieri, l'un des frères Maserati, et « 6 » rappelle le nombre de cylindres."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_A6",
+      "info": "https://it.wikipedia.org/wiki/Maserati_A6"
+    }
+  },
+  "ms-a6gcs": {
+    "valeurs": {
+      "histo": "L'A6GCS est la version course des Maserati A6, une famille de voitures de grand tourisme, de sport et de monoplaces produite de 1947 à 1956. Son six-cylindres en ligne dérive de celui de la 6CM d'avant-guerre.",
+      "info": "Comme toutes les A6, son nom rend hommage à Alfieri Maserati et à ses six cylindres en ligne."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_A6GCS",
+      "info": "https://it.wikipedia.org/wiki/Maserati_A6"
+    }
+  },
+  "ms-250f": {
+    "valeurs": {
+      "histo": "Lancée début 1954 pour la nouvelle Formule 1 de 2,5 litres, la 250F devait d'abord s'appeler 6C 2500, pour son six-cylindres de 2 500 cm³. Conçue notamment par Gioacchino Colombo, elle court en Formule 1 de janvier 1954 à novembre 1960.",
+      "info": "Seules vingt-six 250F ont été construites."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_250F",
+      "info": "https://en.wikipedia.org/wiki/Maserati_250F"
+    }
+  },
+  "ms-300s": {
+    "valeurs": {
+      "histo": "La 300S est une voiture de sport-prototype produite par Maserati de 1955 à 1958 pour le championnat du monde des voitures de sport. Elle se forge un beau palmarès, dont une deuxième place au championnat 1956, derrière Ferrari.",
+      "info": "Elle a été construite à 26 exemplaires selon les sources italiennes et anglaises, 28 selon la française."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_300S",
+      "info": "https://it.wikipedia.org/wiki/Maserati_300S"
+    }
+  },
+  "ms-450s": {
+    "valeurs": {
+      "histo": "Produite de 1956 à 1958, la 450S (ou Type 54) est une voiture de course conçue pour affronter Ferrari en championnat du monde des voitures de sport. Elle remporte environ 31 victoires sur 119 courses entre 1956 et 1962.",
+      "info": "Avec 420 chevaux, elle est restée l'une des voitures les plus puissantes du monde jusque dans les années 1990."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_450S",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_450S"
+    }
+  },
+  "ms-3500gt": {
+    "valeurs": {
+      "histo": "Produite de 1957 à 1964, la 3500 GT est née de la collaboration entre l'ingénieur Giulio Alfieri et le carrossier Touring. Conçue pour concurrencer la Ferrari 250 GT, c'est la première Maserati produite en série de façon industrielle, et son premier grand succès commercial.",
+      "info": "Elle a existé en coupé et en cabriolet Spyder, et a ouvert à Maserati le marché du grand tourisme."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_3500_GT",
+      "info": "https://en.wikipedia.org/wiki/Maserati_3500_GT"
+    }
+  },
+  "ms-birdcage": {
+    "valeurs": {
+      "histo": "Produites de 1959 à 1961, les Tipo 60 et 61 sont des voitures de course destinées aux pilotes privés, pour des épreuves comme les 24 Heures du Mans. Leur châssis tubulaire, fait d'environ 200 petits tubes soudés, est à la fois plus rigide et plus léger que ceux de l'époque.",
+      "info": "Son surnom « Birdcage », cage à oiseaux, vient de ce châssis : il ne pesait qu'environ 30 kg."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Tipo_61",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_Tipo_61"
+    }
+  },
+  "ms-5000gt": {
+    "valeurs": {
+      "histo": "La 5000 GT est un coupé de grand tourisme produit de 1959 à 1966. Tout part du Shah d'Iran, séduit par la 3500 GT mais qui veut une voiture plus exclusive. Giulio Alfieri installe dans le châssis de la 3500 GT un V8 de 5 litres dérivé de celui de la 450S de course.",
+      "info": "Seules 34 ont été construites, habillées par huit carrossiers différents. La première s'appelait « Scia di Persia »."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_5000_GT",
+      "info": "https://en.wikipedia.org/wiki/Maserati_5000_GT"
+    }
+  },
+  "ms-sebring": {
+    "valeurs": {
+      "histo": "Présentée au salon de Genève 1962, la Sebring est un coupé 2+2 de grand tourisme carrossé par Vignale. Elle reprend la mécanique de la 3500 GTi, avec un habitacle entièrement revu, et elle est produite jusqu'en 1968.",
+      "info": "Son nom rappelle la victoire de Maserati aux 12 Heures de Sebring, en 1957."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Sebring"
+    }
+  },
+  "ms-tipo151": {
+    "valeurs": {
+      "histo": "La Tipo 151 est une voiture de course construite par Maserati pour les 24 Heures du Mans 1962, dans la catégorie expérimentale. Ce coupé à moteur avant est fabriqué à trois exemplaires.",
+      "info": "Une était rouge pour Maserati France ; les deux autres, blanches à bandes bleues, couraient pour Briggs Cunningham."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Tipo_151",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Tipo_151"
+    }
+  },
+  "ms-mistral": {
+    "valeurs": {
+      "histo": "Présentée au salon de Turin 1963, la Mistral est une biplace de grand tourisme qui succède à la 3500 GT. Dessinée par Frua, elle est produite jusqu'en 1970 en coupé et en Spyder, avant d'être remplacée par la Ghibli.",
+      "info": "C'est la première d'une longue série de Maserati portant le nom d'un vent, ici le mistral du sud de la France."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Mistral",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Mistral"
+    }
+  },
+  "ms-mexico": {
+    "valeurs": {
+      "histo": "Produite de 1966 à 1972, la Mexico est un coupé de grand tourisme à quatre places dessiné par Virginio Vairo. Montrée en prototype par Vignale au salon de Turin 1965, elle reçoit un si bon accueil que Maserati décide de la produire. La version définitive est présentée au salon de Paris 1966.",
+      "info": "Son nom vient du prototype de Vignale, vendu en 1965 à un client mexicain."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_Mexico"
+    }
+  },
+  "ms-ghibli67": {
+    "valeurs": {
+      "histo": "Produite de 1967 à 1973, la Ghibli est un coupé de grand tourisme 2+2 à moteur V8. Elle succède à la Mistral. Le magazine américain Sports Car International la classe neuvième des meilleures sportives des années 1960.",
+      "info": "Ghibli est le nom libyen d'un vent chaud et sec qui souffle sur le désert."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM115)",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM115)"
+    }
+  },
+  "ms-indy": {
+    "valeurs": {
+      "histo": "Produite de 1969 à 1974 selon la Wikipédia française, l'Indy est un coupé de grand tourisme 2+2 de luxe qui remplace la Sebring. Dessinée par Virginio Vairo et Delio Meinardi, elle est montrée sous forme de prototype par Vignale au salon de Turin 1968.",
+      "info": "Son nom rappelle les deux victoires de Maserati aux 500 miles d'Indianapolis, en 1939 et 1940."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_Indy",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_Indy"
+    }
+  },
+  "ms-bora": {
+    "valeurs": {
+      "histo": "Produite de 1971 à 1978, la Bora est la première Maserati de route à moteur central arrière et la première à quatre roues indépendantes. Elle met fin à la réputation de la marque, celle de voitures rapides mais dépassées techniquement.",
+      "info": "Comme d'autres Maserati de l'époque, elle porte le nom d'un vent : la bora souffle sur Trieste."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Bora",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Bora"
+    }
+  },
+  "ms-boomerang": {
+    "valeurs": {
+      "histo": "Dessiné par Giorgetto Giugiaro chez Italdesign, le Boomerang est d'abord une maquette non roulante au salon de Turin 1971. Au salon de Genève 1972, il devient un exemplaire unique et roulant, construit sur le châssis de la Bora.",
+      "info": "Bien que pièce unique de salon, il a été immatriculé pour la route, puis vendu à un particulier en 1974."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Boomerang",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Boomerang"
+    }
+  },
+  "ms-merak": {
+    "valeurs": {
+      "histo": "Produite de 1972 à 1983, la Merak est une sportive 2+2 à moteur central, proche cousine de la Bora. Elle en reprend une partie de la structure et de la carrosserie, mais avec un V6 de 3 litres au lieu du V8. La place gagnée permet d'ajouter deux petites places arrière.",
+      "info": "Elle a connu trois propriétaires successifs de Maserati : Citroën, l'État italien (GEPI) puis De Tomaso."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Merak",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_Merak"
+    }
+  },
+  "ms-khamsin": {
+    "valeurs": {
+      "histo": "Produite de 1974 à 1982, la Khamsin est un coupé de grand tourisme à moteur V8. À partir de 1976, elle est vendue à côté de la Kyalami, une autre Maserati V8 dérivée d'une De Tomaso.",
+      "info": "Le khamsin est un vent chaud et violent qui souffle cinquante jours par an sur le désert égyptien."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Khamsin",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Khamsin"
+    }
+  },
+  "ms-kyalami": {
+    "valeurs": {
+      "histo": "Produite de 1976 à 1983, la Kyalami est un coupé de grand tourisme de luxe à quatre places. C'est le premier modèle Maserati lancé sous la direction d'Alejandro de Tomaso.",
+      "info": "Son nom vient du circuit sud-africain de Kyalami, où une Cooper à moteur Maserati gagna le Grand Prix 1967."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_Kyalami",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Kyalami"
+    }
+  },
+  "ms-biturbo": {
+    "valeurs": {
+      "histo": "Produite de 1981 à 1994, la Biturbo est une famille de coupés et de berlines de luxe. La première est un coupé quatre places avec un V6 de 2 litres à deux turbos, d'où son nom. Toutes les Maserati lancées jusqu'en 1997 dérivent de sa base.",
+      "info": "Sa cylindrée de moins de 2 litres était voulue pour échapper aux fortes taxes italiennes sur les grosses voitures."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_Biturbo"
+    }
+  },
+  "ms-shamal": {
+    "valeurs": {
+      "histo": "Produite de 1990 à 1996, la Shamal est un coupé de grand tourisme dérivé des Biturbo. Avec son nouveau V8 à deux turbos, elle coiffe toute la gamme Maserati, en performances comme en prix.",
+      "info": "Seuls 369 exemplaires ont été construits. Le shamal est un vent chaud de Mésopotamie."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Shamal",
+      "info": "https://it.wikipedia.org/wiki/Maserati_Shamal"
+    }
+  },
+  "ms-barchetta": {
+    "valeurs": {
+      "histo": "La Barchetta est une voiture de course à moteur central dessinée par Carlo Gaino, du bureau Synthesis Design. Elle a été conçue pour une coupe monomarque, le Grantrofeo Barchetta, disputée en 1992 et 1993. Elle a un châssis poutre en aluminium et une carrosserie en fibre de carbone.",
+      "info": "Elle ne pesait qu'environ 800 kg, et seule une trentaine d'exemplaires étaient prévus au départ."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Barchetta",
+      "info": "https://it.wikipedia.org/wiki/Maserati_Barchetta"
+    }
+  },
+  "ms-ghibli92": {
+    "valeurs": {
+      "histo": "Produite de 1992 à 1998, cette Ghibli est un coupé quatre places à moteur V6 biturbo. Comme la Shamal, elle est une évolution des Biturbo, dont elle reprend l'habitacle et la caisse de base.",
+      "info": "Elle a été construite à environ 2 300 exemplaires."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM336)",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II"
+    }
+  },
+  "ms-3200gt": {
+    "valeurs": {
+      "histo": "Produite de 1998 à 2002, la 3200 GT est un coupé de grand tourisme quatre places qui remplace la Shamal en haut de gamme. Elle a été dessinée par Italdesign, la société de Giorgetto Giugiaro, qui avait déjà signé la Ghibli, la Bora et la Merak.",
+      "info": "4 795 exemplaires ont été construits avant l'arrivée de la Maserati Coupé."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_3200_GT",
+      "info": "https://en.wikipedia.org/wiki/Maserati_3200_GT"
+    }
+  },
+  "ms-coupe": {
+    "valeurs": {
+      "histo": "Produits de 2001 à 2008, le Coupé et le Spyder succèdent à la 3200 GT, dont ils reprennent les lignes de Giugiaro. Ils adoptent une boîte placée sur l'essieu arrière et un V8 Ferrari, Ferrari contrôlant alors Maserati.",
+      "info": "Comme leurs noms prêtent à confusion, on les appelle souvent 4200 GT, d'après la cylindrée de leur moteur."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9"
+    }
+  },
+  "ms-kubang": {
+    "valeurs": {
+      "histo": "Le Kubang est un concept de SUV Maserati présenté en deux versions : l'une dessinée par Giorgetto Giugiaro en 2003, l'autre par le centre de style Maserati en 2011. Il annonce le Levante, le premier SUV de série de la marque, lancé en 2016.",
+      "info": "Fidèle à la tradition, son nom est celui d'un vent, qui souffle sur l'île de Java."
+    },
+    "sources": {
+      "histo": "https://it.wikipedia.org/wiki/Maserati_Kubang",
+      "info": "https://it.wikipedia.org/wiki/Maserati_Kubang"
+    }
+  },
+  "ms-mc12": {
+    "valeurs": {
+      "histo": "Produite de 2004 à 2005, la MC12 est une supercar biplace construite pour permettre à une version course de courir en championnat FIA GT. Elle repose sur le châssis de la Ferrari Enzo. 25 exemplaires sortent en 2004, puis 25 autres en 2005.",
+      "info": "Annoncée à 600 000 euros, elle s'est vendue jusqu'à 720 000 euros à la réservation."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_MC12",
+      "info": "https://it.wikipedia.org/wiki/Maserati_MC12"
+    }
+  },
+  "ms-mc12gt1": {
+    "valeurs": {
+      "histo": "La MC12 GT1 est la version course de la Maserati MC12, développée pour la catégorie GT1 de la FIA. Engagée notamment par l'équipe Vitaphone Racing, elle remporte cinq titres en championnat FIA GT.",
+      "info": "Malgré ses titres, elle n'a jamais été autorisée à courir les 24 Heures du Mans."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_MC12_GT1",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_MC12_GT1"
+    }
+  },
+  "ms-birdcage75": {
+    "valeurs": {
+      "histo": "Présenté au salon de Genève 2005, le Birdcage 75th est un concept roulant dessiné par Pininfarina, en collaboration avec Maserati et Motorola. Il rend hommage aux Maserati Birdcage de course et aux 75 ans de Pininfarina.",
+      "info": "La voiture a été terminée en seulement deux mois, grâce à des dessins en 3D."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Birdcage_75th",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Birdcage_75th"
+    }
+  },
+  "ms-ghibli13": {
+    "valeurs": {
+      "histo": "Présentée au salon de Shanghai en avril 2013, cette Ghibli est une berline placée sous la Quattroporte. C'est la première Maserati proposée avec un moteur diesel. Elle est produite dans l'ancienne usine Bertone de Grugliasco, près de Turin.",
+      "info": "Elle a été la Maserati la plus petite de sa gamme berline ; sa production s'arrête fin 2023."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)"
+    }
+  },
+  "ms-levante": {
+    "valeurs": {
+      "histo": "Produit à partir de 2016 dans l'usine Mirafiori de Turin, le Levante est le premier SUV de Maserati. Il reprend le dessin du concept Kubang présenté en 2011 au salon de Francfort, et arrive en Europe en mai 2016.",
+      "info": "Le levante est un vent tiède d'est qui souffle sur la Méditerranée ; son nom vient du latin « levare », se lever."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Levante",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Levante"
+    }
+  },
+  "ms-mc20": {
+    "valeurs": {
+      "histo": "La MC20 est une supercar biplace à moteur central arrière, développée par le Maserati Innovation Lab. Présentée en septembre 2020 à Modène, elle est suivie en 2022 d'une version découvrable, la Cielo. Elle est fabriquée dans l'usine Maserati de Modène.",
+      "info": "MC veut dire Maserati Corse, et 20 rappelle l'année 2020."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_MC20",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_MC20"
+    }
+  },
+  "ms-grecale": {
+    "valeurs": {
+      "histo": "Produit à partir de mars 2022 à l'usine de Cassino, le Grecale est un SUV compact de luxe à moteur avant. Il partage sa plateforme Giorgio avec l'Alfa Romeo Stelvio et le Jeep Grand Cherokee.",
+      "info": "Son nom vient du grégal, un vent de la Méditerranée."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_Grecale",
+      "info": "https://en.wikipedia.org/wiki/Maserati_Grecale"
+    }
+  },
+  "ms-folgore": {
+    "valeurs": {
+      "histo": "La GranTurismo de deuxième génération est produite à partir de 2023 et succède à la première. Elle existe avec un moteur thermique ou en version 100 % électrique : c'est cette version électrique qu'on appelle GranTurismo Folgore.",
+      "info": "Folgore veut dire « foudre » en italien."
+    },
+    "sources": {
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "info": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore"
+    }
+  },
+  "ms-mcxtrema": {
+    "valeurs": {
+      "histo": "Présentée en août 2023 au concours d'élégance de Pebble Beach, la MCXtrema est une hypercar réservée à la piste, non homologuée pour la route. Elle est construite sur la base de la MC20.",
+      "info": "Elle était d'abord connue sous le nom de Project24, avant de devenir la MCXtrema."
+    },
+    "sources": {
+      "histo": "https://it.wikipedia.org/wiki/Maserati_MCXtrema",
+      "info": "https://it.wikipedia.org/wiki/Maserati_MCXtrema"
+    }
+  },
+  "ms-eldorado": {
+    "valeurs": {
+      "histo": "L'Eldorado est une monoplace unique construite par Maserati en 1958 pour les 500 miles de Monza. Son nom de code, 420/M/58, signifie 4,2 litres, monoplace et 1958.",
+      "info": "C'est la première monoplace européenne financée par une marque qui n'avait rien à voir avec l'automobile."
+    },
+    "sources": {
+      "histo": "https://en.wikipedia.org/wiki/Maserati_420M%2F58",
+      "info": "https://en.wikipedia.org/wiki/Maserati_420M%2F58"
+    }
+  }
 }
