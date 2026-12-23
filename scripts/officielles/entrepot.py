@@ -7,7 +7,7 @@ recherche (robot.py) sans retourner sur internet. Pour chaque base active du cat
 1. le traducteur extrait toutes les lignes des marques suivies (data/officielles/marques.json + marques
    du catalogue de cartes) ;
 2. ÉPURATION : on ne garde que marque, nom commercial (avec version), année, puissance (ch), masse à vide
-   (kg) et nombre de véhicules ; tout le reste (consommation, CO2, plaques, adresses…) est jeté ;
+   (kg), nombre de véhicules et, pour une base qui n'écrit pas en lettres latines, le nom d'origine ; tout le reste (consommation, CO2, plaques, adresses…) est jeté ;
 3. regroupement par marque × nom × année : plage de puissance et de masse [min, max] et nombre total.
    Pour un registre (beaucoup de véhicules), les 2 % extrêmes de chaque côté sont écartés (erreurs de
    saisie, voitures modifiées) ;
@@ -32,7 +32,7 @@ from officielles.commun import RACINE, BaseIndisponible, marques_possibles  # no
 CATALOGUE = RACINE / "data" / "officielles" / "catalogue.json"
 MARQUES = RACINE / "data" / "officielles" / "marques.json"
 CARTES = RACINE / "data" / "cartes.json"
-COLONNES = ["marque", "texte", "annee", "ch_min", "ch_max", "kg_min", "kg_max", "n"]
+COLONNES = ["marque", "texte", "annee", "ch_min", "ch_max", "kg_min", "kg_max", "n", "origine"]
 
 
 def marques_suivies():
@@ -72,7 +72,8 @@ def epurer(lignes, registre):
         ch = bornes([(l["ch"], l["n"]) for l in ls], registre)
         kg = bornes([(l["kg"], l["n"]) for l in ls], registre)
         res.append({"marque": marque, "texte": texte, "annee": annee or "", "ch_min": ch[0] or "", "ch_max": ch[1] or "",
-                    "kg_min": kg[0] or "", "kg_max": kg[1] or "", "n": sum(l["n"] for l in ls)})
+                    "kg_min": kg[0] or "", "kg_max": kg[1] or "", "n": sum(l["n"] for l in ls),
+                    "origine": next((l["origine"] for l in ls if l.get("origine")), "")})
     return sorted(res, key=lambda r: (r["marque"], r["texte"], str(r["annee"])))
 
 
@@ -123,7 +124,7 @@ def lire(dossier, base):
             res.append({"source": base, "marque": r["marque"], "texte": r["texte"],
                         "annee": int(r["annee"]) if r.get("annee") else None,
                         "ch_min": num("ch_min"), "ch_max": num("ch_max"), "kg_min": num("kg_min"),
-                        "kg_max": num("kg_max"), "n": int(r["n"] or 1)})
+                        "kg_max": num("kg_max"), "n": int(r["n"] or 1), "origine": r.get("origine") or ""})
     return res
 
 

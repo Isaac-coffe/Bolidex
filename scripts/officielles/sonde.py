@@ -165,22 +165,24 @@ def nz():
 
 
 def japon():
-    r = get("https://www.mlit.go.jp/jidosha/jidosha_tk10_000050.html")
-    r.encoding = r.apparent_encoding
-    print("   titre :", re.findall(r"<title>(.*?)</title>", r.text, re.S)[:1])
-    liens = sorted(set(re.findall(r'href="([^"]+\.(?:xlsx|xls|pdf|csv|zip))"', r.text)))
-    for l in liens[:40]:
-        print("   ", l)
+    """Structure des fichiers japonais : feuilles, en-têtes, quelques lignes, valeurs de la colonne 車名."""
     import openpyxl
-    for l in [x for x in liens if re.search(r"/0019869(23|37|40)\.xlsx$", x)]:
-        r = get("https://www.mlit.go.jp" + l)
-        wb = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True, data_only=True)
-        for ws in wb.worksheets[:2]:
-            print("   feuille :", ws.title, ws.max_row, "lignes")
-            for i, row in enumerate(ws.iter_rows(values_only=True)):
-                if i >= 12:
-                    break
-                print("   |", [c for c in row][:30])
+    html = get("https://www.mlit.go.jp/jidosha/jidosha_mn10_000002.html").content.decode("utf-8", "replace")
+    pages = re.findall(r'<a[^>]+href="([^"]+\.html)"[^>]*>([^<]*自動車燃費一覧[^<]*)</a>', html)
+    print("   pages :", pages)
+    for lien, titre in pages[:1] + pages[-2:]:
+        url = lien if lien.startswith("http") else "https://www.mlit.go.jp" + lien
+        page = get(url).content.decode("utf-8", "replace")
+        fichiers = sorted(set(re.findall(r'href="([^"]+\.(?:xlsx|xls|pdf))"', page)))
+        print("   ", titre, ":", fichiers[:30])
+        for f in [x for x in fichiers if x.endswith(".xlsx")][:3]:
+            r = get(f if f.startswith("http") else "https://www.mlit.go.jp" + f)
+            wb = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True, data_only=True)
+            for ws in wb.worksheets[:3]:
+                lignes = [list(x) for x in ws.iter_rows(values_only=True)]
+                print(f"    feuille {ws.title} : {len(lignes)} lignes")
+                for l in lignes[:10] + lignes[40:44]:
+                    print("     |", [c for c in l[:22]])
 
 
 def dgt():

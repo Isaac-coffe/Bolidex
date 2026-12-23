@@ -66,6 +66,11 @@ def charger_lignes(bases, marques, cartes, journal):
         if not b.get("actif"):
             continue
         ls = [l for l in lire(ENTREPOT, b["id"]) if norm(l["marque"]) in marques]
+        if b.get("traduction"):
+            # Base écrite dans une autre langue : seules les lignes dont le nom d'origine est dans la table de
+            # traduction (relue à la main) sont utilisées, avec le nom traduit.
+            table = json.loads((RACINE / b["traduction"]).read_text(encoding="utf-8")).get("noms", {})
+            ls = [{**l, "texte": table[l["origine"]]} for l in ls if l.get("origine") in table]
         for l in ls:
             l["url"] = b["adresse"]
         e = etat.get(b["id"], {})
