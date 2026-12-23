@@ -1,0 +1,4353 @@
+{
+ "bases": {
+  "ademe": "8 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "ademe_archives": "1813 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-23 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "58 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "rdw": "7272 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "nz": "5608 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-23"
+ },
+ "cartes": {
+  "fi-3hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      680
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fi-s76": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1650
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fi-501": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "501",
+      "501 S"
+     ],
+     "annees": [
+      1919,
+      1925
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      900,
+      1380
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "501",
+      "501 TORPEDO",
+      "TIPO 501"
+     ],
+     "annees": [
+      1920,
+      1925
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020
+     ],
+     "valeurs": {
+      "rdw": [
+       900,
+       1380
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fi-509": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "509",
+      "509 A",
+      "509 S"
+     ],
+     "annees": [
+      1926,
+      1928
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      565,
+      880
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "509",
+      "509 SPORTS TIPO"
+     ],
+     "annees": [
+      1925,
+      1926
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1085
+     ],
+     "valeurs": {
+      "rdw": [
+       565,
+       880
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 48
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fi-balilla": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "508 BALILLA"
+     ],
+     "annees": [
+      1932,
+      1934
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      685,
+      760
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      685
+     ],
+     "valeurs": {
+      "rdw": [
+       685,
+       760
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-topolino": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "500 TOPOLINO",
+      "FIAT 500 TOPOLINO"
+     ],
+     "annees": [
+      1936,
+      1949
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      490,
+      600
+     ],
+     "vehicules": 6
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "500 TOPOLINO"
+     ],
+     "annees": [
+      1938,
+      1939
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       490,
+       600
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-1100": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "1100",
+      "1100 B",
+      "1100 B BERLINA",
+      "1100 BERTONE DERBY",
+      "1100 S MM",
+      "1100 SPORT",
+      "NSU FIAT 1100 GL SER"
+     ],
+     "annees": [
+      1938,
+      1950
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      550,
+      1080
+     ],
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       550,
+       1080
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-1400": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "1400",
+      "1400 B"
+     ],
+     "annees": [
+      1954,
+      1957
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      990,
+      1160
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       990,
+       1160
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-campagnola": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "CAMPAGNOLA",
+      "CAMPAGNOLA AR 59"
+     ],
+     "annees": [
+      1957,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1260,
+      1500
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      880
+     ],
+     "valeurs": {
+      "rdw": [
+       1260,
+       1500
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 30
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fi-615": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1560,
+      1657
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fi-8v": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "8 V",
+      "8V"
+     ],
+     "annees": [
+      1952,
+      1954
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      830,
+      1080
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      997
+     ],
+     "valeurs": {
+      "rdw": [
+       830,
+       1080
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fi-turbina": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1050
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fi-600": {
+   "bases": {
+    "rdw": {
+     "lignes": 81,
+     "noms": [
+      "100 D 600 D",
+      "290 L HOBBY 600",
+      "600",
+      "600 D",
+      "600 D 100 D VIGNALE",
+      "600 D MULTIPLY",
+      "600 E",
+      "600 FM",
+      "600 JOLLY",
+      "600 JUNGLA",
+      "600 L",
+      "600 MONTEROSA"
+     ],
+     "annees": [
+      1955,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      557,
+      3210
+     ],
+     "vehicules": 241
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "600",
+      "600 D",
+      "MULITPLA 600"
+     ],
+     "annees": [
+      1956,
+      1967
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       557,
+       3210
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-600multipla": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "600 MULTIPLA",
+      "600 MULTIPLA 100",
+      "FIAT 600 MULTIPLA"
+     ],
+     "annees": [
+      1956,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      565,
+      840
+     ],
+     "vehicules": 10
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "600 MULTIPLA"
+     ],
+     "annees": [
+      1957,
+      1958
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       565,
+       840
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-500": {
+   "bases": {
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "120 NUOVA 500",
+      "120 NUOVA 500 GIARDINIERA",
+      "NUOVA 500",
+      "NUOVA 500 D",
+      "NUOVA 500 D GIARDINIERA",
+      "NUOVA 500 F",
+      "NUOVA 500 JOLLY"
+     ],
+     "annees": [
+      1957,
+      1970
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      469,
+      520
+     ],
+     "vehicules": 695
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "BAMBINA NUOVA 500",
+      "NUOVA 500"
+     ],
+     "annees": [
+      1960,
+      1969
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 18
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      499
+     ],
+     "valeurs": {
+      "rdw": [
+       469,
+       520
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-850": {
+   "bases": {
+    "rdw": {
+     "lignes": 80,
+     "noms": [
+      "100 GC COUPE 850",
+      "850",
+      "850 COUPE",
+      "850 COUPE SPORT",
+      "850 COUPE VIGNALE",
+      "850 D",
+      "850 E",
+      "850 E SPECIAL",
+      "850 FAMILIARE",
+      "850 IDRO CONVERT",
+      "850 IDROCONVERT",
+      "850 S"
+     ],
+     "annees": [
+      1964,
+      1975
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      630,
+      760
+     ],
+     "vehicules": 391
+    },
+    "nz": {
+     "lignes": 29,
+     "noms": [
+      "850",
+      "850 ABARTH 1600 COUPE",
+      "850 COUPE",
+      "850 FASTBACK",
+      "850 SPORT",
+      "850 SPORT COUPE",
+      "850 SPORTS",
+      "850 SPORTS C",
+      "850 SPORTS COUPE",
+      "850 T 850",
+      "SPORTS 850"
+     ],
+     "annees": [
+      1964,
+      1977
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 67
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       630,
+       760
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-124": {
+   "bases": {
+    "rdw": {
+     "lignes": 69,
+     "noms": [
+      "124",
+      "124 A BERLINA",
+      "124 AC COUPE 124 SPORT",
+      "124 AMERICA",
+      "124 AS",
+      "124 BC COUPE",
+      "124 BS 1",
+      "124 CS 2",
+      "124 CS2",
+      "124 D",
+      "124 FAMILIALE",
+      "124 KOMBI"
+     ],
+     "annees": [
+      1967,
+      1979
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      820,
+      1048
+     ],
+     "vehicules": 152
+    },
+    "nz": {
+     "lignes": 53,
+     "noms": [
+      "1 24 COUPE",
+      "124",
+      "124 AC",
+      "124 BC1",
+      "124 C",
+      "124 COUPE",
+      "124 COUPE 16",
+      "124 COUPE 18",
+      "124 CPE",
+      "124 S",
+      "124 S COUPE",
+      "124 SPECIAL T"
+     ],
+     "annees": [
+      1968,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 177
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       820,
+       1048
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-124spider": {
+   "bases": {
+    "rdw": {
+     "lignes": 46,
+     "noms": [
+      "124 SPORT SPIDER",
+      "124 SPORT SPIDER 1500",
+      "124 SPORT SPIDER 1600",
+      "124 SPORT SPIDER 1600 CABRIOLET",
+      "124 SPORT SPIDER 1600 US",
+      "124 SPORT SPIDER 1600US",
+      "124 SPORT SPIDER 1800",
+      "124 SPORT SPIDER 1800 US",
+      "124 SPORT SPIDER 1800 US CABRIOLET",
+      "124 SPORT SPIDER 2000 US"
+     ],
+     "annees": [
+      1967,
+      1979
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      901,
+      1015
+     ],
+     "vehicules": 436
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "124 SPORT SPIDER"
+     ],
+     "annees": [
+      1976,
+      1976
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      920
+     ],
+     "valeurs": {
+      "rdw": [
+       901,
+       1015
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-dino": {
+   "bases": {
+    "rdw": {
+     "lignes": 29,
+     "noms": [
+      "135 AC DINO COUPE 2000",
+      "COUPE DINO",
+      "COUPE FIAT DINO 2400",
+      "DINO",
+      "DINO 135 BS",
+      "DINO 2000",
+      "DINO 2400",
+      "DINO 2400 COUPE",
+      "DINO COUPE",
+      "DINO COUPE 2 0",
+      "DINO COUPE 2000",
+      "DINO COUPE 2400"
+     ],
+     "annees": [
+      1967,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1120,
+      1389
+     ],
+     "vehicules": 62
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "DINO",
+      "DINO 2418",
+      "DINO BERTONE",
+      "DINO COUPE"
+     ],
+     "annees": [
+      1967,
+      1973
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160,
+      180
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1170,
+      1400
+     ],
+     "valeurs": {
+      "rdw": [
+       1120,
+       1389
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-125": {
+   "bases": {
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "125",
+      "125 BERINA SPECIAL",
+      "125 P",
+      "125 P 1300",
+      "125 S",
+      "125 SPECIAL"
+     ],
+     "annees": [
+      1967,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      880,
+      1065
+     ],
+     "vehicules": 26
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "125",
+      "125 125T",
+      "125 D TYPE",
+      "125 S",
+      "125 SPECIAL",
+      "125 T",
+      "FIAT 125",
+      "FITA 125"
+     ],
+     "annees": [
+      1968,
+      1975
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 76
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1055
+     ],
+     "valeurs": {
+      "rdw": [
+       880,
+       1065
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fi-238": {
+   "bases": {
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "238",
+      "238 ANDAL KAMPEERAUTO",
+      "238 B1 P",
+      "238 E",
+      "238 E KAMPEERAUTO",
+      "238 KAMPEERAUTO",
+      "238 KAMPEERWAGEN",
+      "238 MICROBUS",
+      "238 PANORAMA",
+      "FIAT 238",
+      "FIAT 238 KAMPEERAUTO"
+     ],
+     "annees": [
+      1970,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1056,
+      1948
+     ],
+     "vehicules": 48
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      975
+     ],
+     "valeurs": {
+      "rdw": [
+       1056,
+       1948
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-128": {
+   "bases": {
+    "rdw": {
+     "lignes": 83,
+     "noms": [
+      "128",
+      "128 1100",
+      "128 3P",
+      "128 3P 1100",
+      "128 3P 1300",
+      "128 3P BERLINETTA GLX",
+      "128 3P1300 BERLINETTA",
+      "128 AF",
+      "128 BERLINA",
+      "128 BERLINA SPECIAL",
+      "128 CL 1100",
+      "128 CL 1300"
+     ],
+     "annees": [
+      1969,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      755,
+      860
+     ],
+     "vehicules": 161
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "128",
+      "128 3P",
+      "128 BELLO",
+      "128 COUPE",
+      "128 RALLY",
+      "128 SL",
+      "128 SL COUPE",
+      "128 SPORT",
+      "128 SPORT L",
+      "128 SUPER",
+      "FIAT 128"
+     ],
+     "annees": [
+      1972,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 60
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       755,
+       860
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-130": {
+   "bases": {
+    "rdw": {
+     "lignes": 47,
+     "noms": [
+      "130",
+      "130 2800",
+      "130 2800 AUTOMAAT",
+      "130 3200",
+      "130 3200 AUT",
+      "130 3200 AUTOMATIC",
+      "130 3200 COUPE",
+      "130 A",
+      "130 A BERLINA",
+      "130 A ELABORATO GRAZIA",
+      "130 B",
+      "130 BC"
+     ],
+     "annees": [
+      1970,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1480,
+      1644
+     ],
+     "vehicules": 85
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "130",
+      "130 AUTO",
+      "130 B",
+      "130 COUPE",
+      "130 SPORTS"
+     ],
+     "annees": [
+      1972,
+      1977
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160,
+      165
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1510,
+      1600
+     ],
+     "valeurs": {
+      "rdw": [
+       1480,
+       1644
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-127": {
+   "bases": {
+    "rdw": {
+     "lignes": 60,
+     "noms": [
+      "127",
+      "127 1050",
+      "127 1050 CONFORT LUSSO",
+      "127 1050 TOP",
+      "127 900",
+      "127 900 CONFORT LUSSO",
+      "127 900L",
+      "127 A",
+      "127 A BERLINA",
+      "127 E",
+      "127 E 900 CONFORT",
+      "127 SPECIAL"
+     ],
+     "annees": [
+      1971,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      684,
+      785
+     ],
+     "vehicules": 261
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "127",
+      "127 SPECIAL",
+      "127 SPORT"
+     ],
+     "annees": [
+      1972,
+      1981
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 26
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       684,
+       785
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-126": {
+   "bases": {
+    "rdw": {
+     "lignes": 40,
+     "noms": [
+      "126",
+      "126 A",
+      "126 A MINIMAXI MORETTI",
+      "126 A1",
+      "126 BAMBINO",
+      "126 P",
+      "126 P 650",
+      "126 PERSONAL",
+      "126 PERSONAL 4",
+      "FIAT 126",
+      "FIAT 126 A",
+      "POLSKI FIAT 126 650"
+     ],
+     "annees": [
+      1972,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      500,
+      695
+     ],
+     "vehicules": 294
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "126",
+      "126 PERSONAL"
+     ],
+     "annees": [
+      1978,
+      1983
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 26
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       500,
+       695
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-x19": {
+   "bases": {
+    "rdw": {
+     "lignes": 39,
+     "noms": [
+      "FIAT X 1 9 5 SPEED",
+      "FIAT X1 9",
+      "X 1 9",
+      "X 1 9 CABRIOLET",
+      "X 1 9 FIVE SPEED",
+      "X 1 9 US",
+      "X1 9"
+     ],
+     "annees": [
+      1973,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      840,
+      949
+     ],
+     "vehicules": 398
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "BERTONE X19",
+      "X 19",
+      "X1 9",
+      "X19",
+      "X19 BERTONE"
+     ],
+     "annees": [
+      1975,
+      1984
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 99
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       840,
+       949
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-131": {
+   "bases": {
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "131",
+      "131 A2 V2",
+      "131 AZ S",
+      "131 MIRAFIORI",
+      "131 MIRAFIORI 1300",
+      "131 MIRAFIORI 2000 CLD",
+      "131 MIRAFIORI CL 1600",
+      "131 MIRAFIORI L 1600",
+      "131 PANORAMA CL 1600",
+      "131 RACING",
+      "131 S MIRAFIORI 1300",
+      "131 S MIRAFIORI 1600"
+     ],
+     "annees": [
+      1975,
+      1983
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      870,
+      1240
+     ],
+     "vehicules": 49
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "131",
+      "131 2000",
+      "131 ABARTH",
+      "131 MIRAFIORI",
+      "131 R",
+      "131 RACING",
+      "131 SPECIAL",
+      "131 SPORT",
+      "131 SUPER",
+      "131 SUPERMIR"
+     ],
+     "annees": [
+      1976,
+      1984
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 40
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       870,
+       1240
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-campagnola74": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1250,
+      1350
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fi-fiorino1": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "FIORINO",
+      "FIORINO 900 WEEKEND KAMPEERAUTO"
+     ],
+     "annees": [
+      1979,
+      1987
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      845,
+      950
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       845,
+       950
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-ritmo": {
+   "bases": {
+    "rdw": {
+     "lignes": 66,
+     "noms": [
+      "RITMO",
+      "RITMO 105 TC",
+      "RITMO 60",
+      "RITMO 60 CL",
+      "RITMO 60 ENERGY SAVING",
+      "RITMO 60 L",
+      "RITMO 60 S",
+      "RITMO 60CL",
+      "RITMO 60L",
+      "RITMO 65 CL",
+      "RITMO 65 L",
+      "RITMO 70"
+     ],
+     "annees": [
+      1979,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      795,
+      970
+     ],
+     "vehicules": 224
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       795,
+       970
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-panda": {
+   "bases": {
+    "rdw": {
+     "lignes": 114,
+     "noms": [
+      "FIAT PANDA",
+      "FIAT PANDA 4 4",
+      "PANDA",
+      "PANDA 1 1 I E 4 X 4 U9",
+      "PANDA 1 1 I E SELECTA",
+      "PANDA 1 1 I E SELECTA E2",
+      "PANDA 1000 FIRE E2",
+      "PANDA 1000 L I E",
+      "PANDA 1000C",
+      "PANDA 1000CL",
+      "PANDA 1000CL I E U9",
+      "PANDA 1000CL S6"
+     ],
+     "annees": [
+      1981,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      600,
+      799
+     ],
+     "vehicules": 1256
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "PANDA",
+      "PANDA 1000",
+      "PANDA 1000S",
+      "PANDA 750L",
+      "PANDA S"
+     ],
+     "annees": [
+      1985,
+      1993
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 21
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       600,
+       799
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-ducato1": {
+   "bases": {
+    "rdw": {
+     "lignes": 238,
+     "noms": [
+      "280 DUCATO",
+      "280 NA4 DUCATO 14 KAMPEERAUTO",
+      "280MSX DUCATO",
+      "DUCATO",
+      "DUCATO 1 0 KAMPEERAUTO",
+      "DUCATO 1 4 KAMPEERAUTO",
+      "DUCATO 10 280 MAK KAMPEERAUTO",
+      "DUCATO 10 KAMPEERAUTO",
+      "DUCATO 13",
+      "DUCATO 13 DIESEL KAMPEERAUTO",
+      "DUCATO 13 KAMPEERAUTO",
+      "DUCATO 13 KAMPEERWAGEN"
+     ],
+     "annees": [
+      1982,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1620,
+      2933
+     ],
+     "vehicules": 541
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "DUCATO",
+      "DUCATO 1 3T",
+      "DUCATO 14 MOTOR CARAVAN",
+      "DUCATO HI TOP",
+      "DUCATO HYMER",
+      "DUCATO MAN",
+      "DUCATO MAXI",
+      "DUCATO SWBC CABDA",
+      "DUCATO TURBO"
+     ],
+     "annees": [
+      1989,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 28
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      84
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1620,
+       2933
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-uno": {
+   "bases": {
+    "rdw": {
+     "lignes": 122,
+     "noms": [
+      "UNO",
+      "UNO 1 0 I E E2",
+      "UNO 1 1",
+      "UNO 1 1 I E E2",
+      "UNO 1 1 I E U9",
+      "UNO 1 1 S I E U9",
+      "UNO 1 4 1 E E2",
+      "UNO 1 4 I E E2",
+      "UNO 45",
+      "UNO 45 ENERGY SAVING",
+      "UNO 45 I E U9",
+      "UNO 45 S"
+     ],
+     "annees": [
+      1983,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      700,
+      920
+     ],
+     "vehicules": 466
+    },
+    "nz": {
+     "lignes": 73,
+     "noms": [
+      "UNO",
+      "UNO 45",
+      "UNO 45 BREEZE",
+      "UNO 45 FIRE",
+      "UNO 45 STING",
+      "UNO 45S",
+      "UNO 45S 3DR 999CC",
+      "UNO 60",
+      "UNO 60 S",
+      "UNO 605",
+      "UNO 60S",
+      "UNO 60S 5DR"
+     ],
+     "annees": [
+      1984,
+      1994
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      46,
+      71
+     ],
+     "vehicules": 153
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "nz": [
+       46,
+       71
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       700,
+       920
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-panda4x4": {
+   "bases": {
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "FIAT PANDA 4X4",
+      "PANDA 4X4",
+      "PANDA 4X4 K6",
+      "PANDA 4X4 L",
+      "PANDA 4X4 S6",
+      "PANDA 4X4 SISLEY",
+      "PANDA4X4"
+     ],
+     "annees": [
+      1984,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      640,
+      873
+     ],
+     "vehicules": 78
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "PANDA 4X4"
+     ],
+     "annees": [
+      1985,
+      1985
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       640,
+       873
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-croma": {
+   "bases": {
+    "rdw": {
+     "lignes": 67,
+     "noms": [
+      "CROMA 1 9 TD I D",
+      "CROMA 2 0 I E 16V",
+      "CROMA 2 0 I E U9",
+      "CROMA 2 0 S",
+      "CROMA 2 0 T I E U9",
+      "CROMA 2 0 TDI D",
+      "CROMA 2 0 TI E U9",
+      "CROMA 2 0 TURBO I E",
+      "CROMA 2 5 V6",
+      "CROMA 2 5 V6 E2",
+      "CROMA BUSINESS 1 9 TD I D",
+      "CROMA BUSINESS 2 0 I E 16V E2"
+     ],
+     "annees": [
+      1986,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1094,
+      1318
+     ],
+     "vehicules": 157
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "CROMA",
+      "CROMA IE",
+      "CROMA TURBO"
+     ],
+     "annees": [
+      1986,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1094,
+       1318
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-tipo88": {
+   "bases": {
+    "rdw": {
+     "lignes": 46,
+     "noms": [
+      "TIPO",
+      "TIPO 1 4 I E",
+      "TIPO 1 4 I E E2",
+      "TIPO 1 4 U9",
+      "TIPO 1 6 57KW U9",
+      "TIPO 1 6 I E E2",
+      "TIPO 1 6 I E SELECTA E2",
+      "TIPO 1 6 U9",
+      "TIPO 1 8 I E E2",
+      "TIPO 1 9 TD",
+      "TIPO 2 0 16V U9",
+      "TIPO 2 0 8V U9"
+     ],
+     "annees": [
+      1988,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      950,
+      1150
+     ],
+     "vehicules": 197
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "TIPO",
+      "TIPO 1 7 D",
+      "TIPO 1400",
+      "TIPO 1600 DGT",
+      "TIPO 2 0 16V",
+      "TIPO DBT",
+      "TIPO DGT",
+      "TIPO DIESEL 1 9 TURB",
+      "TIPO GDT",
+      "TIPO SX 1 6 AGT",
+      "TIPO SX1 6 AGT"
+     ],
+     "annees": [
+      1989,
+      1994
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      87,
+      143
+     ],
+     "vehicules": 39
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "nz": [
+       87,
+       143
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       950,
+       1150
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-fiorino2": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "FIAT FIORINO",
+      "FIORINO 1 4 PANORAMA"
+     ],
+     "annees": [
+      1996,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1040,
+      1055
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "FIORINO",
+      "FIORINO 1 3 VAN P5M",
+      "FIORINO VAN"
+     ],
+     "annees": [
+      1990,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      67,
+      67
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "nz": [
+       67,
+       67
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1040,
+       1055
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-cinquecento": {
+   "bases": {
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "CINQUECENTO",
+      "CINQUECENTO 1 1",
+      "CINQUECENTO AIRCO E2",
+      "CINQUECENTO E2",
+      "FIAT CINQUECENTO",
+      "FIAT CINQUECENTO SPORTING"
+     ],
+     "annees": [
+      1992,
+      1999
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      610,
+      790
+     ],
+     "vehicules": 527
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      30,
+      41
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       610,
+       790
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-punto1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 34,
+     "noms": [
+      "PUNTO 3P 1 2L",
+      "PUNTO 3P 1 2L DUALOGIC",
+      "PUNTO 3P 1 3 MULTIJET 16V",
+      "PUNTO 3P 1 3 MULTIJET 16V DUALOGIC",
+      "PUNTO 3P 1 4L 16V",
+      "PUNTO 3P 1 9 JTD",
+      "PUNTO 3P 60 ACTIVE",
+      "PUNTO 3P 60 ACTIVE SOUND CLASS DYNAMIC",
+      "PUNTO 3P 80 CLASS DYNAMIC EMOTION",
+      "PUNTO 3P 80 CLASS DYNAMIC EMOTION SOUND",
+      "PUNTO 3P 80 DYNAMIC EMOTION SOUND",
+      "PUNTO 3P D 60"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      131
+     ]
+    },
+    "rdw": {
+     "lignes": 74,
+     "noms": [
+      "FIAT PUNTO",
+      "FIAT PUNTO ELX",
+      "FIAT PUNTO S",
+      "G PUNTO 1",
+      "PUNTO",
+      "PUNTO 55 ED",
+      "PUNTO 55 S",
+      "PUNTO 55 S E2",
+      "PUNTO 55 SX",
+      "PUNTO 6 SPEED",
+      "PUNTO 60 S",
+      "PUNTO 60 S E2"
+     ],
+     "annees": [
+      1993,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      832,
+      1050
+     ],
+     "vehicules": 8115
+    },
+    "nz": {
+     "lignes": 89,
+     "noms": [
+      "GRAND PUNTO",
+      "PUNTO",
+      "PUNTO 1 2ELX HA 5SPM P 3DR",
+      "PUNTO 1 2ELX HA 5SPM P 5DR",
+      "PUNTO 1 2ELX HA CV P 5DR",
+      "PUNTO 1 2HLX HA 5SPM P 5DR",
+      "PUNTO 1 2SPT HA 6SPM P 3DR",
+      "PUNTO 1 3",
+      "PUNTO 1 3L JTD",
+      "PUNTO 1 4",
+      "PUNTO 1 8HGT HA 5SPM P 3DR",
+      "PUNTO 3 DR ABARTH"
+     ],
+     "annees": [
+      1994,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      54,
+      133
+     ],
+     "vehicules": 231
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       131
+      ],
+      "nz": [
+       54,
+       133
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       832,
+       1050
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-coupe": {
+   "bases": {
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "COUPE",
+      "COUPE 2 0 20V TURBO",
+      "COUPE 2 0T 20V",
+      "COUPE FIAT",
+      "FIAT COUPE",
+      "FIAT COUPE 1 8",
+      "FIAT COUPE 16V",
+      "FIAT COUPE 16V E2",
+      "FIAT COUPE 16V TURBO E2"
+     ],
+     "annees": [
+      1994,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1155,
+      1295
+     ],
+     "vehicules": 364
+    },
+    "nz": {
+     "lignes": 34,
+     "noms": [
+      "COUPE",
+      "COUPE 16V TURBO",
+      "COUPE 16VTU",
+      "COUPE 175",
+      "COUPE 2 0 16V TURBO",
+      "COUPE 2 0 20V T 2D6MP",
+      "COUPE 2 016V",
+      "COUPE 20V TURB0",
+      "COUPE 20V TURBO",
+      "COUPE 20V TURBO PLUS",
+      "COUPE 2L 20V 5CYL",
+      "COUPE FIAT 2 016V"
+     ],
+     "annees": [
+      1995,
+      2002
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      141,
+      220
+     ],
+     "vehicules": 89
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "nz": [
+       141,
+       220
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1250,
+      1320
+     ],
+     "valeurs": {
+      "rdw": [
+       1155,
+       1295
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-ducato2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 40,
+     "noms": [
+      "DUCATO COMBI 11C 2 0JTD",
+      "DUCATO COMBI 11C 2 3JTD",
+      "DUCATO COMBI 15M 2 3JTD",
+      "DUCATO COMBI 15M1A 2 0JTD",
+      "DUCATO COMBI 15M1A 2 8JTD",
+      "DUCATO COMBI 15M1A 2 8JTD BVA",
+      "DUCATO COMBI 15M2B 2 3JTD",
+      "DUCATO COMBI 15M2B 2 8JTD",
+      "DUCATO COMBI 15M2B 2 8JTD BVA",
+      "DUCATO COMBI 2 0 JTD",
+      "DUCATO COMBI 2 0 JTD TOIT HAUT",
+      "DUCATO COMBI 2 0L"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      84,
+      127
+     ]
+    },
+    "rdw": {
+     "lignes": 327,
+     "noms": [
+      "244BSMNBAY DUCATO FT",
+      "DUCATO",
+      "DUCATO 1 5 LH 2 8 JTD",
+      "DUCATO 1 5L 2 3 JTD",
+      "DUCATO 1 8",
+      "DUCATO 1 9 TD",
+      "DUCATO 1 9D",
+      "DUCATO 1 9TD",
+      "DUCATO 10 1 9 D",
+      "DUCATO 10 1 9 TD",
+      "DUCATO 10 1 9TD",
+      "DUCATO 10 2 5 D"
+     ],
+     "annees": [
+      1996,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1780,
+      3641
+     ],
+     "vehicules": 1383
+    },
+    "nz": {
+     "lignes": 140,
+     "noms": [
+      "DUCATO",
+      "DUCATO 14",
+      "DUCATO 14 2 5 DS 5M",
+      "DUCATO 14 2 8 5M D",
+      "DUCATO 14 TDI LWB",
+      "DUCATO 15 JTD LWB",
+      "DUCATO 15 JTD MWB 2 BERTH",
+      "DUCATO 15 JTD WMB",
+      "DUCATO 15 LOW ROOF",
+      "DUCATO 18",
+      "DUCATO 18 2 3 JTD",
+      "DUCATO 18 2 5 TURBO DS"
+     ],
+     "annees": [
+      1996,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      84,
+      128
+     ],
+     "vehicules": 638
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       84,
+       127
+      ],
+      "nz": [
+       84,
+       128
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1780,
+       3641
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-ulysse": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 12,
+     "noms": [
+      "ULYSSE 1997 16V DYN PRO EMO",
+      "ULYSSE 1997 16V EMOTION",
+      "ULYSSE 1997 JTD 16V DYN PRO EMO",
+      "ULYSSE 1997 JTD 16V EMOTION",
+      "ULYSSE 2 0 JTD",
+      "ULYSSE 2 0 JTD BVA",
+      "ULYSSE 2 0L 16V",
+      "ULYSSE 2 0L 16V BVA",
+      "ULYSSE 2 2 JTD",
+      "ULYSSE 2179 JTD 16V DYN PRO EMO",
+      "ULYSSE 2179 JTD 16V EMOTION",
+      "ULYSSE JTD"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      107,
+      136
+     ]
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "FIAT ULYSSE",
+      "ULYSSE",
+      "ULYSSE 2 0 TURBO",
+      "ULYSSE TD"
+     ],
+     "annees": [
+      1994,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1478,
+      1811
+     ],
+     "vehicules": 60
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "ULYSSE 2 0"
+     ],
+     "annees": [
+      2002,
+      2002
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      1358,
+      1358
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       107,
+       136
+      ],
+      "nz": [
+       1358,
+       1358
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1478,
+       1811
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-barchetta": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "BARCHETTA",
+      "BARCHETTA 1 8L 16V"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      131,
+      131
+     ]
+    },
+    "rdw": {
+     "lignes": 34,
+     "noms": [
+      "183 BARCHETTA",
+      "183 BARCHETTA CABRIOLET",
+      "BARCHETTA",
+      "BARCHETTA CABRIOLET",
+      "BARCHETTA MAGGIOKA",
+      "FIAT BARCHETTA",
+      "FIAT BARCHETTA CABRIOLET"
+     ],
+     "annees": [
+      1995,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      960,
+      1100
+     ],
+     "vehicules": 1313
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "BARCHETTA"
+     ],
+     "annees": [
+      1996,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      131
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       131,
+       131
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1056
+     ],
+     "valeurs": {
+      "rdw": [
+       960,
+       1100
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-bravo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fi-scudo1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 15,
+     "noms": [
+      "SCUDO COMBI 2 0 JTD 94CH 8PL",
+      "SCUDO COMBI 2 0 JTD 94CH 9PL",
+      "SCUDO COMBI 5PL 1 9D",
+      "SCUDO COMBI 6PL 1 9D",
+      "SCUDO COMBI 8 9PL 1 9D",
+      "SCUDO COMBI 8 9PL 2 0 JTD W4 110CH",
+      "SCUDO COMBI 8PL 2 0JTD W4 110CH",
+      "SCUDO COMBI 8PL 2 0L 16V CEE3",
+      "SCUDO COMBI 9PL 2 0JTD W4 110CH",
+      "SCUDO COMBI COMBI LUSSO 2 0 JTD 109CH 8PL",
+      "SCUDO COMBI COMBI LUSSO 2 0 JTD 109CH 9PL",
+      "SCUDO COMBI COMBI LUSSO 2 0L 16V BVA 8PL"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      136
+     ]
+    },
+    "rdw": {
+     "lignes": 51,
+     "noms": [
+      "FIAT SCUDO",
+      "SCUDO",
+      "SCUDO 1 9 D",
+      "SCUDO 1 9 D LANG",
+      "SCUDO 1 9 D LANG DC",
+      "SCUDO 1 9 TD",
+      "SCUDO 1 9 TD LANG",
+      "SCUDO 2 0",
+      "SCUDO 2 0 16V",
+      "SCUDO 2 0 AUT",
+      "SCUDO 2 0 HDI",
+      "SCUDO 2 0 JTD"
+     ],
+     "annees": [
+      1996,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1350,
+      1915
+     ],
+     "vehicules": 149
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       136
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1350,
+       1915
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-strada": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "LA STRADA"
+     ],
+     "annees": [
+      1997,
+      1997
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1519,
+      1519
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1519,
+       1519
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-multipla98": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 14,
+     "noms": [
+      "MULTIPLA 1 6L 16V",
+      "MULTIPLA 1 9 JTD",
+      "MULTIPLA 1 9 MULTIJET 120CH",
+      "MULTIPLA 100 16V",
+      "MULTIPLA 100 16V SX",
+      "MULTIPLA BIPOWER",
+      "MULTIPLA JTD",
+      "MULTIPLA JTD 115CH ELX"
+     ],
+     "annees": [
+      2001,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      92,
+      120
+     ]
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "FIAT MULTIPLA",
+      "MULTIPLA"
+     ],
+     "annees": [
+      1999,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1275,
+      1458
+     ],
+     "vehicules": 275
+    },
+    "nz": {
+     "lignes": 21,
+     "noms": [
+      "MULTIPLA",
+      "MULTIPLA 1 6ELX 5DR 5M",
+      "MULTIPLA 1 6ELX 5DR 5M P",
+      "MULTIPLA 1 6ELXMPV 5SPM P 5DR",
+      "MULTIPLA 1 6SX MPV 5SPM P 5DR",
+      "MULTIPLA 1 9JTD 5DR 5M D",
+      "MULTIPLA 1 9JTD 5DR 5M E3",
+      "MULTIPLA 1 9JTDMPV 5SPM D 5DR",
+      "MULTIPLA DYNAMIC 1 9 JTD 5D",
+      "MULTIPLA DYNAMIC JTD",
+      "MULTIPLA ELEGANZA",
+      "MULTIPLA JTD 115 ELX"
+     ],
+     "annees": [
+      2000,
+      2007
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      103,
+      120
+     ],
+     "vehicules": 55
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       92,
+       120
+      ],
+      "nz": [
+       103,
+       120
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      92,
+      120
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1275,
+       1458
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-seicento": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 6,
+     "noms": [
+      "SEICENTO",
+      "SEICENTO 1 1L 8V",
+      "SEICENTO SPORTING",
+      "SEICENTO TEAM",
+      "SEICENTO TEAM ACTIVE"
+     ],
+     "annees": [
+      2003,
+      2008
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      54,
+      54
+     ]
+    },
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "FIAT SEICENTO",
+      "SEICENTO"
+     ],
+     "annees": [
+      1998,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      705,
+      725
+     ],
+     "vehicules": 2804
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       54,
+       54
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       705,
+       725
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-doblo1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 42,
+     "noms": [
+      "DOBLO 1 2L",
+      "DOBLO 1 2L SX",
+      "DOBLO 1 3 JTD",
+      "DOBLO 1 3 MULTIJET 16V 85CH",
+      "DOBLO 1 3 MULTIJET 16V 85CH FAMILY",
+      "DOBLO 1 3 MULTIJET 16V 85CH TOIT HAUT",
+      "DOBLO 1 4L",
+      "DOBLO 1 4L TOIT HAUT",
+      "DOBLO 1 6L 16V",
+      "DOBLO 1 6L 16V CLASS NATURAL POWER",
+      "DOBLO 1 6L 16V ELX",
+      "DOBLO 1 6L 16V TOIT HAUT"
+     ],
+     "annees": [
+      2001,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      63,
+      120
+     ]
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "DOBLO",
+      "DOBLO 1 9 JTD LANG",
+      "FIAT DOBLO",
+      "FIAT DOBLO CARGO"
+     ],
+     "annees": [
+      2001,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1195,
+      1344
+     ],
+     "vehicules": 1984
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "DOBLO",
+      "DOBLO 1 4 8V",
+      "DOBLO ACTIVE",
+      "DOBLO DYNAMIC M JET",
+      "DOBLO FREEDOM",
+      "DOBLO PANORAMA"
+     ],
+     "annees": [
+      2006,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       63,
+       120
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      63,
+      120
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1195,
+       1344
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-stilo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 41,
+     "noms": [
+      "STILO 1 9JTD 115CH",
+      "STILO 3P 1 2L 80CH ACTIVE",
+      "STILO 3P 1 4L 16V",
+      "STILO 3P 1 6L 103CH ATTRACTIVE",
+      "STILO 3P 1 6L 103CH DYNAMIC",
+      "STILO 3P 1 6L 16V",
+      "STILO 3P 1 8L 130CH DYNAMIC",
+      "STILO 3P 1 9 JTD 100CH",
+      "STILO 3P 1 9 JTD 115CH",
+      "STILO 3P 1 9 MULTIJET 126CH",
+      "STILO 3P 1 9 MULTIJET 140CH",
+      "STILO 3P 1 9JTD 115CH"
+     ],
+     "annees": [
+      2001,
+      2008
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      80,
+      170
+     ]
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "FIAT STILO",
+      "STILO"
+     ],
+     "annees": [
+      2001,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1065,
+      1295
+     ],
+     "vehicules": 712
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "STILO 1 6 16V 5D P 5M",
+      "STILO 1 8 16V 5D P 5M",
+      "STILO 1 8 5D DYNAMIC 5 SPD",
+      "STILO 16V",
+      "STILO 2 4 5DR SELESPEED",
+      "STILO 2 4 5SPD 3D 5A P",
+      "STILO 2 4 5SPD 5D 5A P",
+      "STILO 3DR 2 4 ABARTH",
+      "STILO 3DR 2 4 GT",
+      "STILO 5DR 1 8",
+      "STILO M SCHUMACHER"
+     ],
+     "annees": [
+      2002,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      103,
+      1358
+     ],
+     "vehicules": 70
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       80,
+       170
+      ],
+      "nz": [
+       103,
+       1358
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      80,
+      170
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "nz"
+     ],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1065,
+       1295
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-panda2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 40,
+     "noms": [
+      "PANDA 1 1 54CH",
+      "PANDA 1 1 8V 54CH",
+      "PANDA 1 1L 8V",
+      "PANDA 1 2 60CH",
+      "PANDA 1 2 69CH",
+      "PANDA 1 2 8V 60CH",
+      "PANDA 1 2 NATURAL POWER ESS GNV",
+      "PANDA 1 2L 8V",
+      "PANDA 1 2L 8V DUALOGIC",
+      "PANDA 1 3 JTD",
+      "PANDA 1 3 MULTIJET 16V",
+      "PANDA 1 3 MULTIJET 16V AVEC DPF"
+     ],
+     "annees": [
+      2004,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      52,
+      100
+     ]
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "FIAT PANDA",
+      "PANDA",
+      "PANDA 1 1",
+      "PANDA 1 2"
+     ],
+     "annees": [
+      2005,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      815,
+      950
+     ],
+     "vehicules": 37436
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "PANDA",
+      "PANDA 1200"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       52,
+       100
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      52,
+      100
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       815,
+       950
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-grandepunto": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 257,
+     "noms": [
+      "GRANDE GRANDE PUNTO 1 2 65CH 3P",
+      "GRANDE GRANDE PUNTO 1 2 65CH 5P",
+      "GRANDE GRANDE PUNTO 1 2 8V 65CH 3P",
+      "GRANDE GRANDE PUNTO 1 2 8V 65CH 5P",
+      "GRANDE GRANDE PUNTO 1 3 MULTIJET 120CH D P F 3P",
+      "GRANDE GRANDE PUNTO 1 3 MULTIJET 120CH D P F 5P",
+      "GRANDE GRANDE PUNTO 1 3 MULTIJET 16V 90CH DUALOGIC 3P",
+      "GRANDE GRANDE PUNTO 1 3 MULTIJET 16V 90CH DUALOGIC SPORT 3P",
+      "GRANDE GRANDE PUNTO 1 3 MULTIJET 75CH",
+      "GRANDE GRANDE PUNTO 1 3 MULTIJET 75CH 5P",
+      "GRANDE GRANDE PUNTO 1 3 MULTIJET 90CH 3P",
+      "GRANDE GRANDE PUNTO 1 3 MULTIJET 90CH 5P"
+     ],
+     "annees": [
+      2007,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      52,
+      179
+     ]
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "FIAT GRANDE PUNTO",
+      "GRANDE PUNTO",
+      "GRANDE PUNTO 1 2"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      990,
+      1015
+     ],
+     "vehicules": 7
+    },
+    "nz": {
+     "lignes": 35,
+     "noms": [
+      "GRANDE PUNTO",
+      "GRANDE PUNTO 1 3 JTD 5D 6SP",
+      "GRANDE PUNTO 1 3 JTD 5D DUALOGIC",
+      "GRANDE PUNTO 1 3 JTD DUAL LOGIC",
+      "GRANDE PUNTO 1 3 JTD DYNAMIC 5D",
+      "GRANDE PUNTO 1 3 JTD DYNAMIC 6SPD",
+      "GRANDE PUNTO 1 4 5D DUAL LOGIC",
+      "GRANDE PUNTO 1 4 DYNAMIC 5 SPEED",
+      "GRANDE PUNTO 1 4 DYNAMIC 5D 5SPD",
+      "GRANDE PUNTO 1 4 T JET SPORT 3D",
+      "GRANDE PUNTO 1 9 EMOTION 5DR 6SPD",
+      "GRANDE PUNTO 1 9 JTD 5D 6SPEED"
+     ],
+     "annees": [
+      2006,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      77,
+      131
+     ],
+     "vehicules": 161
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       52,
+       179
+      ],
+      "nz": [
+       77,
+       131
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      52,
+      179
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": [
+      1015,
+      1040
+     ],
+     "valeurs": {
+      "rdw": [
+       990,
+       1015
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-ducato3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 102,
+     "noms": [
+      "DUCATO 4X4 DUCATO COMBI 3 3 M H2 2 3 MJT 130CH 4X4 DANGEL",
+      "DUCATO 4X4 DUCATO COMBI 3 3 M H2 2 3 MJT 150CH 4X4 DANGEL",
+      "DUCATO 4X4 DUCATO COMBI 3 5 L H2 2 3 MJT 130CH FLEXFLOOR 4X4",
+      "DUCATO 4X4 DUCATO COMBI 3 5 L H2 2 3 MJT 150CH FLEXFLOOR 4X4",
+      "DUCATO 4X4 DUCATO PANORAMA 3 3 M H2 2 3 MJT 130CH 4X4 DANGEL",
+      "DUCATO 4X4 DUCATO PANORAMA 3 3 M H2 2 3 MJT 130CH FLEXFLOOR ",
+      "DUCATO 4X4 DUCATO PANORAMA 3 3 M H2 2 3 MJT 150CH 4X4 DANGEL",
+      "DUCATO 4X4 DUCATO PANORAMA 3 3 M H2 2 3 MJT 150CH FLEXFLOOR ",
+      "DUCATO COMBI 2 2JTD 100CH",
+      "DUCATO COMBI 2 2JTD 100CV",
+      "DUCATO COMBI 2 3JTD 120CH",
+      "DUCATO COMBI 2 3JTD 120CV"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      101,
+      177
+     ],
+     "poids": [
+      1935,
+      2605
+     ]
+    },
+    "rdw": {
+     "lignes": 257,
+     "noms": [
+      "CONCORDE DUCATO",
+      "DUCATO",
+      "DUCATO 15 2 3 JTD",
+      "DUCATO 160",
+      "DUCATO 2 2JTD",
+      "DUCATO 2 3 JTD 130 17 H",
+      "DUCATO 2 3 JTD 17",
+      "DUCATO 2 3 JTD 17 H",
+      "DUCATO 2 3 MJ",
+      "DUCATO 2 3 MJ DPF M H2",
+      "DUCATO 2 3 MJT 130",
+      "DUCATO 2 3 MULTI JET"
+     ],
+     "annees": [
+      2008,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1910,
+      3211
+     ],
+     "vehicules": 3489
+    },
+    "nz": {
+     "lignes": 2230,
+     "noms": [
+      "BURSTNER DUCATO",
+      "DUCATO",
+      "DUCATO 100 M JET",
+      "DUCATO 100 MULTIJET",
+      "DUCATO 100 MULTIJET 2 2 JTD",
+      "DUCATO 100 MULTIJET 2 2JTD",
+      "DUCATO 120 M",
+      "DUCATO 120 M J LWB",
+      "DUCATO 120 MULTIJET",
+      "DUCATO 120 MULTIJET ADRIA",
+      "DUCATO 130",
+      "DUCATO 130 MULITJET"
+     ],
+     "annees": [
+      2008,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      120,
+      177
+     ],
+     "vehicules": 7343
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       101,
+       177
+      ],
+      "nz": [
+       120,
+       177
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      101,
+      177
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1935,
+       2605
+      ],
+      "rdw": [
+       1910,
+       3211
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1935,
+      2605
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "rdw"
+     ],
+     "rempli": true
+    }
+   }
+  },
+  "fi-500b": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "500",
+      "500 1 2 8V",
+      "FIAT 500"
+     ],
+     "annees": [
+      2007,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      840,
+      955
+     ],
+     "vehicules": 699
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      980
+     ],
+     "valeurs": {
+      "rdw": [
+       840,
+       955
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fi-fiorino3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 41,
+     "noms": [
+      "FIORINO 1 3 JTD 75CH",
+      "FIORINO 1 3 JTD 75CV",
+      "FIORINO 1 4 IE",
+      "FIORINO FIORINO 1 3 JTD 75CH",
+      "FIORINO FIORINO 1 4 IE",
+      "FIORINO FIORINO COMBI 1 3 MULTIJET 75CH",
+      "FIORINO QUBO 1 3 16V MULTIJET 75CH",
+      "FIORINO QUBO 1 3 16V MULTIJET 75CH START STOP",
+      "FIORINO QUBO 1 3 16V MULTIJET 75CH START STOP DUALOGIC",
+      "FIORINO QUBO 1 3 16V MULTIJET 75CH START STOPO",
+      "FIORINO QUBO 1 3 16V MULTIJET 75CH START STOPO DUALOGICO",
+      "FIORINO QUBO 1 3 16V MULTIJET 95CH START STOP"
+     ],
+     "annees": [
+      2008,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      95
+     ],
+     "poids": [
+      1180,
+      1290
+     ]
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "FIAT FIORINO",
+      "FIORINO 1 4",
+      "FIORINO QUBO"
+     ],
+     "annees": [
+      2009,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1155,
+      1269
+     ],
+     "vehicules": 540
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "FIORINO"
+     ],
+     "annees": [
+      2013,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       95
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      69,
+      95
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1180,
+       1290
+      ],
+      "rdw": [
+       1155,
+       1269
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1180,
+      1290
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "fi-scudo2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 44,
+     "noms": [
+      "FIAT SCUDO SCUDO COMBI 1 6JTD",
+      "FIAT SCUDO SCUDO COMBI 2 0JTD 120CH",
+      "SCUDO 4X4 SCUDO COMBI PANORAMA 8 9P 2 0 MJT 16V 130CH CH1 4X",
+      "SCUDO 4X4 SCUDO COMBI PANORAMA 8 9P 2 0 MJT 16V 130CH LH1 4X",
+      "SCUDO COMBI 1 0 CH1 1 6 MULTIJET 90CH",
+      "SCUDO COMBI 1 0 CH1 2 0 MULTIJET 120CH",
+      "SCUDO COMBI 1 0 CH1 2 0 MULTIJET 140CH",
+      "SCUDO COMBI 1 0 LH1 2 0 MULTIJET 120CH",
+      "SCUDO COMBI 1 0 LH1 2 0 MULTIJET 140CH",
+      "SCUDO COMBI 1 6JTD",
+      "SCUDO COMBI 1 6JTD 90CH",
+      "SCUDO COMBI 2 0JTD 120CH"
+     ],
+     "annees": [
+      2008,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      163
+     ],
+     "poids": [
+      1901,
+      2000
+     ]
+    },
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "FIAT SCUDO",
+      "SCUDO",
+      "SCUDO 1000 K H1 1 6 MJ 90",
+      "SCUDO 1000 K H1 2 0 MJ 120",
+      "SCUDO 1000 K H1 2 0 MJ 120 FAP",
+      "SCUDO 1000 L H1 2 0 MJ 140",
+      "SCUDO 1200",
+      "SCUDO 1200 L H1 1 6 MJ 90",
+      "SCUDO 1200 L H1 2 0 MJ 120 FAP",
+      "SCUDO 1200 L H1 2 0 MJ 163",
+      "SCUDO 1200 L H2 1 6 MJ 90",
+      "SCUDO 1200 L H2 2 0 MJ 120"
+     ],
+     "annees": [
+      2009,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1645,
+      2134
+     ],
+     "vehicules": 145
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "SCUDO",
+      "SCUDO 2 0 JTD LWB VAN"
+     ],
+     "annees": [
+      2009,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      120,
+      120
+     ],
+     "vehicules": 124
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       163
+      ],
+      "nz": [
+       120,
+       120
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      90,
+      163
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1901,
+       2000
+      ],
+      "rdw": [
+       1645,
+       2134
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1901,
+      2000
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "fi-doblo2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 198,
+     "noms": [
+      "DOBLO DOBLO 1 3 MULTIJET 16V 85CH",
+      "DOBLO DOBLO 1 3 MULTIJET 16V 85CH FAMILY",
+      "DOBLO DOBLO 1 3 MULTIJET 16V 85CH TOIT HAUT",
+      "DOBLO DOBLO 1 3 MULTIJET 16V 90CH START STOP DPF",
+      "DOBLO DOBLO 1 3 MULTIJET 16V 90CH START STOP DPF 7PL",
+      "DOBLO DOBLO 1 3 MULTIJET 90CH",
+      "DOBLO DOBLO 1 3 MULTIJET 90CH DUALOGIC",
+      "DOBLO DOBLO 1 3 MULTIJET 90CH DUALOGIC TOIT HAUT",
+      "DOBLO DOBLO 1 4",
+      "DOBLO DOBLO 1 4 16V 120CH GNV",
+      "DOBLO DOBLO 1 4 95CH",
+      "DOBLO DOBLO 1 4 95CH 7PL"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      77,
+      135
+     ],
+     "poids": [
+      1340,
+      1540
+     ]
+    },
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "DOBLO",
+      "DOBLO COMBI 1 6 MJET",
+      "E DOBLO",
+      "FIAT DOBLO",
+      "FIAT DOBLO CAMPER",
+      "FIAT DOBLO F STYLE WAV",
+      "NUOVA DOBLO"
+     ],
+     "annees": [
+      2012,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1315,
+      1839
+     ],
+     "vehicules": 453
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "DOBLO CARGO",
+      "DOBLO CARGO MAXI 1 6 MJ",
+      "DOBLO SWB 105 MJ DIESEL 1",
+      "DOBLO SWB 90 MJ DIESEL 1 6",
+      "DOBLO SWB PETROL 1 4P 5MT"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      90,
+      105
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       77,
+       135
+      ],
+      "nz": [
+       90,
+       105
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      77,
+      135
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1340,
+       1540
+      ],
+      "rdw": [
+       1315,
+       1839
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1340,
+      1540
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "rdw"
+     ],
+     "rempli": true
+    }
+   }
+  },
+  "fi-panda3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 64,
+     "noms": [
+      "PANDA PANDA 1 2 69CH",
+      "PANDA PANDA 1 2 69CH 5PL",
+      "PANDA PANDA 1 4 GNV 77 70CH",
+      "PANDA PANDA III 0 9 TWINAIR TURBO 85CH START STOP",
+      "PANDA PANDA III 0 9 TWINAIR TURBO 85CH START STOP 5PL",
+      "PANDA PANDA III 0 9 TWINAIR TURBO GNV 80CH",
+      "PANDA PANDA III 0 9 TWINAIR TURBO GNV 80CH 5PL",
+      "PANDA PANDA III 0 9 TWINAIR TURBO GNV 80CH 5PL EURO 6",
+      "PANDA PANDA III 0 9 TWINAIR TURBO GNV 80CH EURO 6",
+      "PANDA PANDA III 1 2 69CH",
+      "PANDA PANDA III 1 2 69CH 5PL",
+      "PANDA PANDA III 1 2 GPL 69CH"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      85
+     ],
+     "poids": [
+      860,
+      1108
+     ]
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "FIAT PANDA",
+      "PANDA",
+      "PANDA 1 2",
+      "PANDA 1 2 8V",
+      "PANDA TWINAIR"
+     ],
+     "annees": [
+      2013,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      915,
+      993
+     ],
+     "vehicules": 20789
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "PANDA",
+      "PANDA CROSS TRAINER",
+      "PANDA EASY 0 9P 5AM HA 5DR",
+      "PANDA EASY 0 9P 5MT HA 5DR",
+      "PANDA LOUNGE TWINAIR 0 9P",
+      "PANDA LOUNGETWINAIR 0 9P 5",
+      "PANDA POP 1 2P 5MT HA 5DR",
+      "PANDA TREKKING 1 2D 5MT HA"
+     ],
+     "annees": [
+      2013,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      86,
+      86
+     ],
+     "vehicules": 172
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       85
+      ],
+      "nz": [
+       86,
+       86
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      69,
+      85
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       860,
+       1108
+      ],
+      "rdw": [
+       915,
+       993
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      860,
+      1108
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "fi-500l": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 14,
+     "noms": [
+      "500L 500L 1 3 MULTIJET 16V 85CH",
+      "500L 500L 1 4 16V EURO 6 95CH",
+      "500L 500L 1 6 MULTIJET 16V 105CH",
+      "500L 500L 1 6 MULTIJET 16V 120CH",
+      "500L 500L TWINAIR 0 9 105CH"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      84,
+      120
+     ],
+     "poids": [
+      1245,
+      1425
+     ]
+    },
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "500L"
+     ],
+     "annees": [
+      2014,
+      2020
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      162,
+      162
+     ]
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "500L",
+      "500L 1 4 16V",
+      "500L TWIN AIR",
+      "500L TWINAIR",
+      "FIAT 500L",
+      "FIAT 500L 1 4 TB 16V"
+     ],
+     "annees": [
+      2012,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1220,
+      1350
+     ],
+     "vehicules": 2709
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       84,
+       120
+      ],
+      "epa": [
+       162,
+       162
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "desaccord"
+    },
+    "poids": {
+     "actuel": [
+      1245,
+      1315
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1245,
+       1425
+      ],
+      "rdw": [
+       1220,
+       1350
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fi-500x": {
+   "bases": {
+    "epa": {
+     "lignes": 11,
+     "noms": [
+      "500X",
+      "500X AWD"
+     ],
+     "annees": [
+      2016,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      162,
+      182
+     ]
+    },
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "500X",
+      "500X EASY",
+      "500X LOUNGE",
+      "FIAT 500X"
+     ],
+     "annees": [
+      2014,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1250,
+      1405
+     ],
+     "vehicules": 6943
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "500X",
+      "500X 4X4",
+      "500X CROSS PLUS MULTIJET",
+      "500X POP 1 4P 6MT",
+      "500X POP STAR 1 4P 6AT"
+     ],
+     "annees": [
+      2015,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      140,
+      140
+     ],
+     "vehicules": 137
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       162,
+       182
+      ],
+      "nz": [
+       140,
+       140
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "desaccord"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1250,
+       1405
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-tipo15": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "FIAT TIPO",
+      "TIPO",
+      "TIPO 1 4 TB SW",
+      "TIPO 1 6 JTD SW"
+     ],
+     "annees": [
+      2017,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1125,
+      1375
+     ],
+     "vehicules": 2039
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1125,
+       1375
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-124s16": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "124 SPIDER"
+     ],
+     "annees": [
+      2017,
+      2020
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      162,
+      162
+     ]
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "124 SPIDER",
+      "124 SPIDER 1 4 TB",
+      "124 SPIDER ABARTH",
+      "ABARTH 124 SPIDER",
+      "FIAT 124 SPIDER"
+     ],
+     "annees": [
+      2016,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1025,
+      1061
+     ],
+     "vehicules": 668
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "124 SPIDER",
+      "124 SPIDER ABARTH",
+      "124 SPIDER ABARTH 1 4PT 6AT",
+      "124 SPIDER ABARTH 1 4PT 6MT",
+      "124 SPIDER PRIMA EDIZIONE",
+      "ABARTH 124 SPIDER",
+      "ABARTH ROADSTER 124 SPIDER"
+     ],
+     "annees": [
+      2017,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      170,
+      170
+     ],
+     "vehicules": 67
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       162,
+       162
+      ],
+      "nz": [
+       170,
+       170
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      162,
+      162
+     ],
+     "source": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1025,
+       1061
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-500e": {
+   "bases": {
+    "ademe": {
+     "lignes": 3,
+     "noms": [
+      "500 500 500E 3 PLUS 1 A LECTRIQUE 42 KWH",
+      "500 500 500E BERLINE A LECTRIQUE 23 8 KWH",
+      "500 500 500E BERLINE A LECTRIQUE 42 KWH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      1180,
+      1325
+     ]
+    },
+    "epa": {
+     "lignes": 8,
+     "noms": [
+      "500E",
+      "500E ALL SEASON"
+     ],
+     "annees": [
+      2024,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      88,
+      119
+     ]
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "500 E",
+      "500E",
+      "500E 500E FIAT 42KWH EV",
+      "500E 500E FIAT POP 42KWH",
+      "500E LA PRIMA",
+      "ABARTH 500E 42KWH EV CVT",
+      "ABARTH 500E SCORPIONISSIMA"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      118,
+      155
+     ],
+     "vehicules": 240
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       88,
+       119
+      ],
+      "nz": [
+       118,
+       155
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1180,
+       1325
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "fi-600b": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "600",
+      "600 HYBRID 145 SPORT"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1255,
+      1495
+     ],
+     "vehicules": 1526
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1255,
+       1495
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fi-grandepanda": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      113
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

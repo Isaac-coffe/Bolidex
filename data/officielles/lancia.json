@@ -1,0 +1,2107 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "ademe_archives": "442 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-23 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "78 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "rdw": "2591 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "nz": "2243 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-23"
+ },
+ "cartes": {
+  "la-alpha": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      700
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-theta": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1060
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-lambda": {
+   "bases": {
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "LAMBDA",
+      "LAMBDA 4",
+      "LAMBDA 8 SERIE",
+      "LAMBDA 8TH SERIES TORPEDO",
+      "LAMBDA SERIE 6 TIPO 216",
+      "LAMBDA V",
+      "LANCIA LAMBDA 3 RD",
+      "LANCIA LAMBDA M M"
+     ],
+     "annees": [
+      1924,
+      1932
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1071,
+      1375
+     ],
+     "vehicules": 14
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1200,
+      1350
+     ],
+     "valeurs": {
+      "rdw": [
+       1071,
+       1375
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "la-dilambda": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "DILAMBDA",
+      "DILAMBDA 232"
+     ],
+     "annees": [
+      1928,
+      1933
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1293,
+      2090
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2100
+     ],
+     "valeurs": {
+      "rdw": [
+       1293,
+       2090
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 38
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "la-astura": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "ASTURA",
+      "ASTURA 230",
+      "ASTURA 233L",
+      "ASTURA PININFARINA",
+      "ASTURA PININFARINA BOCCA"
+     ],
+     "annees": [
+      1932,
+      1938
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1280,
+      1746
+     ],
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      72
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1250,
+      1750
+     ],
+     "valeurs": {
+      "rdw": [
+       1280,
+       1746
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-augusta": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "AUGUSTA",
+      "LANCIA AUGUSTA"
+     ],
+     "annees": [
+      1933,
+      1934
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      800,
+      908
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      850
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       908
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-aprilia": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "APRILIA",
+      "APRILIA BERLINA SERIE 2"
+     ],
+     "annees": [
+      1938,
+      1950
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      789,
+      990
+     ],
+     "vehicules": 9
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "APRILIA SERIES 1"
+     ],
+     "annees": [
+      1939,
+      1939
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      900
+     ],
+     "valeurs": {
+      "rdw": [
+       789,
+       990
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "la-ardea": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "ARDEA"
+     ],
+     "annees": [
+      1950,
+      1951
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      780,
+      800
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      780
+     ],
+     "valeurs": {
+      "rdw": [
+       780,
+       800
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-aurelia": {
+   "bases": {
+    "rdw": {
+     "lignes": 24,
+     "noms": [
+      "AURELIA",
+      "AURELIA B12S",
+      "AURELIA B20",
+      "AURELIA B20 S",
+      "AURELIA B22",
+      "AURELIA B24S",
+      "AURELIA COUPE",
+      "AURELIA G T 2500",
+      "AURELIA GRAN TURISMO 2500",
+      "AURELIA GT 2500",
+      "LANCIA AURELIA",
+      "LANCIA AURELIA B 22 CORSA WORKS"
+     ],
+     "annees": [
+      1952,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1075,
+      1360
+     ],
+     "vehicules": 28
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "AURELIA"
+     ],
+     "annees": [
+      1958,
+      1958
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1070,
+      1215
+     ],
+     "valeurs": {
+      "rdw": [
+       1075,
+       1360
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-b20": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "AURELIA B20 GT",
+      "AURELIA B20 GT COUPE"
+     ],
+     "annees": [
+      1951,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      998,
+      1285
+     ],
+     "vehicules": 5
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "AURELIA B20 GT"
+     ],
+     "annees": [
+      1955,
+      1958
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1070,
+      1215
+     ],
+     "valeurs": {
+      "rdw": [
+       998,
+       1285
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-appia": {
+   "bases": {
+    "rdw": {
+     "lignes": 32,
+     "noms": [
+      "APPIA",
+      "APPIA 1 SERIE",
+      "APPIA 2E SERIE",
+      "APPIA 3E SERIE",
+      "APPIA C10",
+      "APPIA CONVERTIBILE",
+      "APPIA CONVERTIBILE 821 01",
+      "APPIA COUPE",
+      "APPIA COUPE SERIE 2",
+      "APPIA G T E ZAGATO",
+      "APPIA II SERIE",
+      "APPIA III"
+     ],
+     "annees": [
+      1953,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      568,
+      1000
+     ],
+     "vehicules": 44
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "APPIA",
+      "FULVIA APPIA GTE ZAGATO"
+     ],
+     "annees": [
+      1957,
+      1961
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      820
+     ],
+     "valeurs": {
+      "rdw": [
+       568,
+       1000
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 31
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "la-b24": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "AURELIA B24 SPIDER"
+     ],
+     "annees": [
+      1956,
+      1956
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1160,
+      1160
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1070,
+      1215
+     ],
+     "valeurs": {
+      "rdw": [
+       1160,
+       1160
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-flaminia": {
+   "bases": {
+    "rdw": {
+     "lignes": 55,
+     "noms": [
+      "B26 134 FLAMINIA",
+      "FLAMINIA",
+      "FLAMINIA 2 5 GT",
+      "FLAMINIA 2 8",
+      "FLAMINIA 3C CONVERTIBILE",
+      "FLAMINIA 824 10 GT",
+      "FLAMINIA CONVERTIBILE 3C 2 8",
+      "FLAMINIA COUPE",
+      "FLAMINIA COUPE FARINA",
+      "FLAMINIA COUPE FARINA 2 8",
+      "FLAMINIA COUPE FARINA 3B",
+      "FLAMINIA COVERTIBLE 2 8 3C"
+     ],
+     "annees": [
+      1957,
+      1969
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1180,
+      1579
+     ],
+     "vehicules": 80
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "COUPE FLAMINIA",
+      "COUPE FLAMINIA 3C ZAGATO",
+      "COUPE FLAMINIA GT",
+      "FLAMINIA GT"
+     ],
+     "annees": [
+      1960,
+      1966
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      150
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1200,
+      1560
+     ],
+     "valeurs": {
+      "rdw": [
+       1180,
+       1579
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-flavia": {
+   "bases": {
+    "rdw": {
+     "lignes": 69,
+     "noms": [
+      "815 430 FLAVIA COUPE",
+      "FLAVIA",
+      "FLAVIA 1 5",
+      "FLAVIA 1 8",
+      "FLAVIA 1 8 COUPE",
+      "FLAVIA 1 8 COUPE NARDI",
+      "FLAVIA 1 8 SPORT ZAGATO",
+      "FLAVIA 1 8 VIGNALE",
+      "FLAVIA 2000 COUP",
+      "FLAVIA 2000 COUPE",
+      "FLAVIA 2000 I",
+      "FLAVIA 2000 INIEZIONE"
+     ],
+     "annees": [
+      1961,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1015,
+      1251
+     ],
+     "vehicules": 114
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "FLAVIA",
+      "FLAVIA COUPE",
+      "FLAVIA PININFARINA COUPE",
+      "FLAVIA ZAGATO"
+     ],
+     "annees": [
+      1963,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1015,
+       1251
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-fulvia": {
+   "bases": {
+    "rdw": {
+     "lignes": 209,
+     "noms": [
+      "818 332 FULVIA SPORT 1 3",
+      "818 630 FULVIA COUPE",
+      "818100 FULVIA 2L",
+      "818612 FULVIA 2 SERIE",
+      "FULVIA",
+      "FULVIA 1 2",
+      "FULVIA 1 3",
+      "FULVIA 1 3 COUPE",
+      "FULVIA 1 3 RALLYE",
+      "FULVIA 1 3 S",
+      "FULVIA 1 3 S 2 S",
+      "FULVIA 1 3S"
+     ],
+     "annees": [
+      1963,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      830,
+      1086
+     ],
+     "vehicules": 447
+    },
+    "nz": {
+     "lignes": 32,
+     "noms": [
+      "FULVIA",
+      "FULVIA 1 3",
+      "FULVIA 1 3S",
+      "FULVIA COUPE",
+      "FULVIA COUPE 1 3",
+      "FULVIA COUPE 818 130",
+      "FULVIA COUPE RALLIE",
+      "FULVIA COUPE RALLYE 1 3",
+      "FULVIA COUPE RALLYE 1 3 S",
+      "FULVIA HF",
+      "FULVIA MONTE CARLO",
+      "FULVIA RALLEYS"
+     ],
+     "annees": [
+      1964,
+      1975
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 43
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       830,
+       1086
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-fulviacoupe": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "FULVIA COUPE HF"
+     ],
+     "annees": [
+      1972,
+      1972
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      895,
+      895
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      825,
+      1050
+     ],
+     "valeurs": {
+      "rdw": [
+       895,
+       895
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-beta": {
+   "bases": {
+    "rdw": {
+     "lignes": 102,
+     "noms": [
+      "1300 BETA COUPE",
+      "BETA",
+      "BETA 1300",
+      "BETA 1300 COUPE",
+      "BETA 1400",
+      "BETA 1600",
+      "BETA 1600 COUPE",
+      "BETA 1600 HPE",
+      "BETA 1600 TREVI",
+      "BETA 2000",
+      "BETA 2000 AUTOMATIC",
+      "BETA 2000 COUPE"
+     ],
+     "annees": [
+      1973,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      970,
+      1170
+     ],
+     "vehicules": 216
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "BETA",
+      "BETA 1800",
+      "BETA 2000",
+      "BETA COUPE",
+      "BETA COUPE VX",
+      "BETA COUPRUX",
+      "BETA H P E",
+      "BETA HPE",
+      "BETA IE 2000 COUPE",
+      "BETA SCORPION TURBO",
+      "BETA VOLUMEX",
+      "BETA VX"
+     ],
+     "annees": [
+      1975,
+      1985
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 33
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       970,
+       1170
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-montecarlo": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "BETA MONTECARLO",
+      "LANCIA BETA MONTECARLO"
+     ],
+     "annees": [
+      1975,
+      1978
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      880,
+      1080
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       880,
+       1080
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-gamma": {
+   "bases": {
+    "rdw": {
+     "lignes": 37,
+     "noms": [
+      "GAMMA",
+      "GAMMA 2000",
+      "GAMMA 2000 COUPE",
+      "GAMMA 2500",
+      "GAMMA 2500 COUPE",
+      "GAMMA 2500 COUPE INJECTION",
+      "GAMMA 2500 COUPE INJECTION AUT",
+      "GAMMA 2500 IE",
+      "GAMMA 2500 INJECTION",
+      "GAMMA 2500 INJECTION AUTOMATIC",
+      "GAMMA COUPE",
+      "GAMMA COUPE 2000"
+     ],
+     "annees": [
+      1976,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1210,
+      1353
+     ],
+     "vehicules": 89
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "GAMMA",
+      "GAMMA COUPE"
+     ],
+     "annees": [
+      1982,
+      1984
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 14
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1210,
+       1353
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-delta1": {
+   "bases": {
+    "rdw": {
+     "lignes": 105,
+     "noms": [
+      "83 AB027 LANCIA DELTA",
+      "831 AB 029 LANCIA DELTA",
+      "831AB027 DELTA",
+      "831AB027 LANCIA DELTA",
+      "DELTA",
+      "DELTA 1 6",
+      "DELTA 1 6 E2",
+      "DELTA 1 8",
+      "DELTA 1 8 E2",
+      "DELTA 1300",
+      "DELTA 1500",
+      "DELTA 1500 AUTOMATIC"
+     ],
+     "annees": [
+      1980,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      940,
+      1650
+     ],
+     "vehicules": 256
+    },
+    "nz": {
+     "lignes": 48,
+     "noms": [
+      "DELTA",
+      "DELTA GT",
+      "DELTA GT 1 E",
+      "DELTA GT IE",
+      "DELTA GTIE",
+      "DELTA H F TURBO",
+      "DELTA HF",
+      "DELTA HF 4WD",
+      "DELTA HF INTEGRA",
+      "DELTA HF INTEGRATE",
+      "DELTA HF INTERGRALE",
+      "DELTA HF INTGRALE 16V"
+     ],
+     "annees": [
+      1985,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      211,
+      211
+     ],
+     "vehicules": 81
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "nz": [
+       211,
+       211
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       940,
+       1650
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-thema": {
+   "bases": {
+    "rdw": {
+     "lignes": 85,
+     "noms": [
+      "LANCIA THEMA",
+      "LANCIA THEMA I E TURBO",
+      "THEMA",
+      "THEMA 16V E2",
+      "THEMA 2000 IE TU",
+      "THEMA 3 0 V6 E2",
+      "THEMA 3 0 V6 LS E2",
+      "THEMA 3 0 V6 LS LX",
+      "THEMA 3 0 V6 LX E2",
+      "THEMA 6V",
+      "THEMA 6V AUTOMATISCH",
+      "THEMA 8 32"
+     ],
+     "annees": [
+      1985,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1112,
+      1406
+     ],
+     "vehicules": 225
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "THEMA",
+      "THEMA 16V",
+      "THEMA 16V AUTO",
+      "THEMA 16VA",
+      "THEMA 1E",
+      "THEMA 6V",
+      "THEMA AUTO",
+      "THEMA IE",
+      "THEMA TURBO",
+      "THEMA TURBO 16V",
+      "THEMA TURBO 16V LS",
+      "THEMA V6"
+     ],
+     "annees": [
+      1986,
+      1994
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 48
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      201
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1750,
+      2030
+     ],
+     "valeurs": {
+      "rdw": [
+       1112,
+       1406
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 36
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "la-y10": {
+   "bases": {
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "LANCIA Y10",
+      "Y 10 FIRE",
+      "Y 10 TURBO",
+      "Y10 1 1 I E E2",
+      "Y10 1 1 IE",
+      "Y10 1 3 ELITE E2",
+      "Y10 4WD I E K6",
+      "Y10 FIRE I E E2",
+      "Y10 FIRE I E U9",
+      "Y10 FIRE S6",
+      "Y10 GT I E U9",
+      "Y10 IGLOO"
+     ],
+     "annees": [
+      1985,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      690,
+      850
+     ],
+     "vehicules": 57
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "COUPE Y10"
+     ],
+     "annees": [
+      1992,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      85
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      760,
+      850
+     ],
+     "valeurs": {
+      "rdw": [
+       690,
+       850
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-integrale": {
+   "bases": {
+    "rdw": {
+     "lignes": 29,
+     "noms": [
+      "DELTA HF INTEGRALE",
+      "DELTA HF INTEGRALE 16V",
+      "DELTA HF INTEGRALE E2",
+      "DELTA HF INTEGRALE EVOLUTION 1",
+      "DELTA HF INTEGRALE U9",
+      "LANCIA DELTA HF INTEGRALE"
+     ],
+     "annees": [
+      1987,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1160,
+      1331
+     ],
+     "vehicules": 257
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "DELTA HF INTEGRALE",
+      "DELTA HF INTEGRALE 16V",
+      "DELTA HF INTEGRALE EVO2",
+      "DELTA HF INTEGRALE EVOLL"
+     ],
+     "annees": [
+      1990,
+      1994
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1160,
+       1331
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-dedra": {
+   "bases": {
+    "rdw": {
+     "lignes": 29,
+     "noms": [
+      "DEDRA",
+      "DEDRA 1 6",
+      "DEDRA 1 6 I E E2",
+      "DEDRA 1 6 I E U9",
+      "DEDRA 1 8",
+      "DEDRA 1 8 I E E2",
+      "DEDRA 1 8 I E U9",
+      "DEDRA 2 0 1 E E2",
+      "DEDRA 2 0 16V",
+      "DEDRA 2 0 I E U9",
+      "DEDRA 2 0 TURBO DS",
+      "DEDRA 2000 TURBO U9"
+     ],
+     "annees": [
+      1990,
+      1999
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1066,
+      1350
+     ],
+     "vehicules": 63
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "DEDRA"
+     ],
+     "annees": [
+      1992,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      180
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1330
+     ],
+     "valeurs": {
+      "rdw": [
+       1066,
+       1350
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "la-hyena": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-kappa": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "KAPPA",
+      "LANCIA KAPPA"
+     ],
+     "annees": [
+      1996,
+      1999
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1400,
+      1620
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1425,
+      1580
+     ],
+     "valeurs": {
+      "rdw": [
+       1400,
+       1620
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-y": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "Y 1 2L",
+      "Y 1 2L 16V",
+      "Y 1 2L 16V LF",
+      "Y 1 2L 16V UNICA VANITY",
+      "Y 1 2L UNICA BLU",
+      "Y 1 3 MULTIJET 16V",
+      "Y 1 4L 16V"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      95
+     ]
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "LANCIA Y",
+      "LANCIA Y 1 2",
+      "LANCIA Y 1 4"
+     ],
+     "annees": [
+      1996,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      825,
+      1041
+     ],
+     "vehicules": 244
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      86
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       95
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 10
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1330,
+      1390
+     ],
+     "valeurs": {
+      "rdw": [
+       825,
+       1041
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 38
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "la-lybra": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 21,
+     "noms": [
+      "LYBRA 1 8L",
+      "LYBRA 1 9 JTD",
+      "LYBRA 1 9JTD",
+      "LYBRA 1 9JTD LX",
+      "LYBRA 2 0L",
+      "LYBRA 2 4 JTD",
+      "LYBRA 2 4JTD",
+      "LYBRA 2 4JTD LX 150CH",
+      "LYBRA SW 1 8L",
+      "LYBRA SW 1 9 JTD",
+      "LYBRA SW 1 9JTD",
+      "LYBRA SW 2 0L"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      116,
+      150
+     ]
+    },
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "LANCIA LYBRA",
+      "LANCIA LYBRA SW",
+      "LYBRA",
+      "LYBRA 1 8",
+      "LYBRA 2 0",
+      "LYBRA SW"
+     ],
+     "annees": [
+      1999,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1225,
+      1415
+     ],
+     "vehicules": 130
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      150
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       116,
+       150
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1225,
+       1415
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-thesis": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "THESIS 2 0L 20V TURBO",
+      "THESIS 2 4 JTD",
+      "THESIS 2 4 JTD 20V",
+      "THESIS 2 4 JTD 20V COMFORTRONIC",
+      "THESIS 2 4L 20V",
+      "THESIS 2 4L 20V COMFORTRONIC",
+      "THESIS 3 0L V6 24V COMFORTRONIC",
+      "THESIS 3 2L V6 24V COMFORTRONIC",
+      "THESIS 3 2L V6 24V COMFORTRONIC EMBLEMA",
+      "THESIS EMBLEMA 2 0L 20V TURBO",
+      "THESIS EMBLEMA 2 4JTD",
+      "THESIS EMBLEMA 2 4L 20V"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      150,
+      230
+     ]
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "LANCIA THESIS",
+      "THESIS",
+      "THESIS 3 0 V6 B A"
+     ],
+     "annees": [
+      2002,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1655,
+      1856
+     ],
+     "vehicules": 166
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "THESIS"
+     ],
+     "annees": [
+      2004,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       150,
+       230
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      150,
+      230
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": [
+      1680,
+      1895
+     ],
+     "valeurs": {
+      "rdw": [
+       1655,
+       1856
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-phedra": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 26,
+     "noms": [
+      "PHEDRA 2 0 DIESEL MULTIJET 16V 120CH",
+      "PHEDRA 2 0 DIESEL MULTIJET 16V 136CH D P F",
+      "PHEDRA 2 0 JTD",
+      "PHEDRA 2 0 JTD 120CH",
+      "PHEDRA 2 0 JTD BVA",
+      "PHEDRA 2 0L 16V",
+      "PHEDRA 2 0L 16V BVA",
+      "PHEDRA 2 2 DIESEL MULTIJET 16V 170CH D P F",
+      "PHEDRA 2 2 DIESEL MULTIJET 16V 170CH D P F COMFORTRONIC",
+      "PHEDRA 2 2 JTD 16V BVM6",
+      "PHEDRA 2 2 JTD 170CH",
+      "PHEDRA 2 2 JTD 170CH BVA"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      107,
+      204
+     ]
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "LANCIA PHEDRA",
+      "PHEDRA"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1545,
+      1793
+     ],
+     "vehicules": 63
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      208
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       107,
+       204
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1545,
+       1793
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-ypsilon03": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 40,
+     "noms": [
+      "YPSILON 1 2 8V 60CH",
+      "YPSILON 1 2L 8V",
+      "YPSILON 1 3 DIESEL MULTIJET 16V 75CH",
+      "YPSILON 1 3 DIESEL MULTIJET 16V 75CH D F S",
+      "YPSILON 1 3 DIESEL MULTIJET 16V 90CH",
+      "YPSILON 1 3 DIESEL MULTIJET 16V 90CH D F S",
+      "YPSILON 1 3 JTD 105 CH SPORT",
+      "YPSILON 1 3L 16V MULTIJET",
+      "YPSILON 1 3L 16V MULTIJET 90CH",
+      "YPSILON 1 3L 16V MULTIJET 90CH DFS",
+      "YPSILON 1 3L 16V MULTIJET 90CH DPF",
+      "YPSILON 1 3L 16V MULTIJET AVEC DPF"
+     ],
+     "annees": [
+      2007,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      105
+     ]
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "LANCIA YPSILON",
+      "YPSILON",
+      "YPSILON 1 4"
+     ],
+     "annees": [
+      2003,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      920,
+      1020
+     ],
+     "vehicules": 1643
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       105
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       920,
+       1020
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-musa": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 71,
+     "noms": [
+      "MUSA 1 3 DIESEL MULTIJET 16V 70CH",
+      "MUSA 1 3 DIESEL MULTIJET 16V 70CH D F S",
+      "MUSA 1 3 DIESEL MULTIJET 16V 90CH",
+      "MUSA 1 3 DIESEL MULTIJET 16V 90CH D F S",
+      "MUSA 1 3 DIESEL MULTIJET 16V 95CH DPF",
+      "MUSA 1 3 DIESEL MULTIJET 16V 95CH DPF D F S",
+      "MUSA 1 3 DIESEL MULTIJET 16V 95CH DPF STOP START D F S",
+      "MUSA 1 3 MULTIJET 16V",
+      "MUSA 1 3 MULTIJET 16V DFS",
+      "MUSA 1 3L MULTIJET 16V",
+      "MUSA 1 3L MULTIJET 16V 90CH DPF",
+      "MUSA 1 3L MULTIJET 16V DFS"
+     ],
+     "annees": [
+      2005,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      120
+     ],
+     "poids": [
+      1155,
+      1310
+     ]
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "LANCIA MUSA",
+      "MUSA"
+     ],
+     "annees": [
+      2004,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1130,
+      1180
+     ],
+     "vehicules": 823
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      120
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       120
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1155,
+      1275
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1155,
+       1310
+      ],
+      "rdw": [
+       1130,
+       1180
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "la-delta08": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 47,
+     "noms": [
+      "DELTA 1 4 T JET 120CH",
+      "DELTA 1 4 T JET 150CH",
+      "DELTA 1 6 DIESEL MULTIJET 120CH DPF",
+      "DELTA 1 6 DIESEL MULTIJET 120CH DPF SELECTRONIC",
+      "DELTA 1 6 M JET 120CH",
+      "DELTA 1 6 M JET 120CH DFS",
+      "DELTA 1 8 T JET 200CH SPORTRONIC",
+      "DELTA 1 9 DIESEL MULTIJET TWINTURBO 190CH DPF",
+      "DELTA 1 9 M JET 190CH",
+      "DELTA 2 0 DIESEL MULTIJET 16V 165CH DPF",
+      "DELTA 2 0 M JET 165CH",
+      "DELTA DELTA 1 4 M AIR 140CH"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      105,
+      200
+     ],
+     "poids": [
+      1320,
+      1430
+     ]
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "DELTA",
+      "DELTA 1 4 MULTIAIR",
+      "DELTA 1 8",
+      "DELTA 1 8 TB AUT",
+      "LANCIA DELTA",
+      "LANCIA DELTA 1 8 TB AUT"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1295,
+      1405
+     ],
+     "vehicules": 669
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       105,
+       200
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      105,
+      200
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1320,
+       1430
+      ],
+      "rdw": [
+       1295,
+       1405
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1320,
+      1430
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "la-newstratos": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-ypsilon11": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 18,
+     "noms": [
+      "YPSILON YPSILON 0 9 TWINAIR 85CH STOP START",
+      "YPSILON YPSILON 0 9 TWINAIR 85CH STOP START DFS",
+      "YPSILON YPSILON 1 2 8V EVO2 69CH",
+      "YPSILON YPSILON 1 2 8V EVO2 69CH STOP START",
+      "YPSILON YPSILON 1 3 MULTIJET 95CH STOP START"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      95
+     ],
+     "poids": [
+      965,
+      1050
+     ]
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "YPSILON"
+     ],
+     "annees": [
+      2013,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      940,
+      1065
+     ],
+     "vehicules": 972
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "YPSILON"
+     ],
+     "annees": [
+      2013,
+      2014
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       95
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      69,
+      95
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       965,
+       1050
+      ],
+      "rdw": [
+       940,
+       1065
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      965,
+      1050
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "la-ypsilon24": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "YPSILON"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1182,
+      1531
+     ],
+     "vehicules": 125
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1182,
+       1531
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  }
+ }
+}

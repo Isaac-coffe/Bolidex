@@ -1,0 +1,1039 @@
+{
+ "bases": {
+  "ademe": "8 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "ademe_archives": "1813 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-23 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "58 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "rdw": "7425 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "nz": "5629 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-23"
+ },
+ "cartes": {
+  "it-isotta8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-cisitalia202": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "202",
+      "202 COUPE",
+      "202 GRAN SPORT",
+      "202 SMM",
+      "CISITALIA 202 SC",
+      "COUPE 202"
+     ],
+     "annees": [
+      1948,
+      1950
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      700,
+      850
+     ],
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       700,
+       850
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "it-ape": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-750zagato": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "ABARTH 750 ZAGATO"
+     ],
+     "annees": [
+      1959,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      545,
+      545
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       545,
+       545
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "it-208s": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      889
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-isetta": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "ISETTA"
+     ],
+     "annees": [
+      1955,
+      1955
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      250,
+      330
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       250,
+       330
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "it-bianchina": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      510,
+      585
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-950spider": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-ir300": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "RIVOLTA IR 300"
+     ],
+     "annees": [
+      1968,
+      1968
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1500,
+      1500
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      299,
+      340
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1590
+     ],
+     "valeurs": {
+      "rdw": [
+       1500,
+       1500
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "it-ats2500": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-595": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-vallelunga": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      726
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-primula": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      58,
+      75
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      830,
+      885
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-bizzarrini": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1200
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-grifo": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "GRIFO",
+      "GRIFO 300"
+     ],
+     "annees": [
+      1966,
+      1969
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1496,
+      1530
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "GRIFO"
+     ],
+     "annees": [
+      1966,
+      1966
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1430,
+      1610
+     ],
+     "valeurs": {
+      "rdw": [
+       1496,
+       1530
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "it-innocentimini": {
+   "bases": {
+    "rdw": {
+     "lignes": 45,
+     "noms": [
+      "AUTOVEICOLI MINI",
+      "INNOCENTI MINI 1 3 COOPER",
+      "INNOCENTI MINI T G 38 1",
+      "MINI",
+      "MINI 1000",
+      "MINI 1001",
+      "MINI B 39",
+      "MINI B38",
+      "MINI B38 6",
+      "MINI COOPER",
+      "MINI COOPER 1300",
+      "MINI COOPER 1300 TIPO B"
+     ],
+     "annees": [
+      1966,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      530,
+      730
+     ],
+     "vehicules": 56
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       530,
+       730
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "it-mangusta": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1300
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-a112": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      670
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-pantera": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "PANTERA",
+      "PANTERA 874",
+      "PANTERA 874 GTS",
+      "PANTERA GR4",
+      "PANTERA GT4",
+      "PANTERA GTS",
+      "PANTERA L"
+     ],
+     "annees": [
+      1971,
+      1978
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1230,
+      1445
+     ],
+     "vehicules": 46
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "PANTERA",
+      "PANTERA GTS"
+     ],
+     "annees": [
+      1971,
+      1982
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 14
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1230,
+       1445
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "it-daily": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-guara": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "GUARA"
+     ],
+     "annees": [
+      2000,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1200,
+      1200
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1050,
+      1200
+     ],
+     "valeurs": {
+      "rdw": [
+       1200,
+       1200
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "it-zonda": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "ZONDA"
+     ],
+     "annees": [
+      2004,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1200,
+      1200
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      394,
+      800
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1070,
+      1350
+     ],
+     "valeurs": {
+      "rdw": [
+       1200,
+       1200
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "it-covini": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      380
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1150
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-abarth500": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 160,
+     "noms": [
+      "500 1 2 8V",
+      "500 1 2 8V DUAL LOGIC",
+      "500 1 2 8V DUAL LOGIC STOP START EURO 5",
+      "500 1 2 8V STOP START EURO 5",
+      "500 1 3 MULTIJET 16V",
+      "500 1 3 MULTIJET 16V 95CH START STOP D P F",
+      "500 1 4 100CH DUALOGIC",
+      "500 1 4 16V",
+      "500 1 4 16V 100CH",
+      "500 1 4 16V DUAL LOGIC",
+      "500 1 4 16V DUAL LOGIC EURO 5",
+      "500 1 4 16V EURO 5"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      65,
+      179
+     ],
+     "poids": [
+      865,
+      1045
+     ]
+    },
+    "epa": {
+     "lignes": 14,
+     "noms": [
+      "500",
+      "500 ABARTH"
+     ],
+     "annees": [
+      2012,
+      2019
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      101,
+      162
+     ]
+    },
+    "rdw": {
+     "lignes": 103,
+     "noms": [
+      "500",
+      "500 0 9 85",
+      "500 1 2",
+      "500 1 2 69",
+      "500 1 2 8V",
+      "500 1 2 8V MTA",
+      "500 1 4 16V",
+      "500 1 4 ABARTH",
+      "500 875 TB",
+      "500 ABARTH",
+      "500 C",
+      "500 C 1 2"
+     ],
+     "annees": [
+      2010,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      840,
+      1265
+     ],
+     "vehicules": 92711
+    },
+    "nz": {
+     "lignes": 127,
+     "noms": [
+      "500",
+      "500 1 2 DOLCEVITA S9 1 2",
+      "500 1 2 LOUNGE S9 1 2P",
+      "500 1 4 LOUNGE 3D",
+      "500 1 4 LOUNGE DUALOGIC",
+      "500 1 4 POP DUALOGIC",
+      "500 1 4 SPORT",
+      "500 1 4 SPORT DUALOGIC",
+      "500 500C",
+      "500 ABARTH",
+      "500 ABARTH 595",
+      "500 ABARTH 595C"
+     ],
+     "annees": [
+      2010,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      60,
+      160
+     ],
+     "vehicules": 1036
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      180
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       65,
+       179
+      ],
+      "epa": [
+       101,
+       162
+      ],
+      "nz": [
+       60,
+       160
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 64,
+      "epa": 44,
+      "nz": 67
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       865,
+       1045
+      ],
+      "rdw": [
+       840,
+       1265
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      865,
+      1045
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "rdw"
+     ],
+     "rempli": true
+    }
+   }
+  },
+  "it-huayra": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      730,
+      900
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1050,
+      1350
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-evantra": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      691,
+      1121
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1300,
+      1380
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-zerouno": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-dallara": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      855
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-battista": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-p72": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-evo37": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "it-utopia": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "UTOPIA"
+     ],
+     "annees": [
+      2024,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1385,
+      1385
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1280
+     ],
+     "valeurs": {
+      "rdw": [
+       1385,
+       1385
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "it-abarth600e": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "600E"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1495,
+      1600
+     ],
+     "vehicules": 135
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1495,
+       1600
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "it-lele": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "RIVOLTA LELE"
+     ],
+     "annees": [
+      1972,
+      1972
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1673,
+      1673
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "LELE"
+     ],
+     "annees": [
+      1971,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1610
+     ],
+     "valeurs": {
+      "rdw": [
+       1673,
+       1673
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "it-fidia": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "FIDIA"
+     ],
+     "annees": [
+      1970,
+      1970
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1580
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

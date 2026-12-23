@@ -1,0 +1,2162 @@
+{
+ "bases": {
+  "ademe": "3 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "ademe_archives": "78 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-23 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "152 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "rdw": "868 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "nz": "465 lignes ; entrepôt : à jour, données du 2026-12-23",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-23"
+ },
+ "cartes": {
+  "ms-a6": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "1500 A6",
+      "A6 1500 COUPE",
+      "A6 1500 GRAN TURISMO"
+     ],
+     "annees": [
+      1949,
+      1949
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1020,
+      1050
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1100
+     ],
+     "valeurs": {
+      "rdw": [
+       1020,
+       1050
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ms-3500gt": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "3500 G T I",
+      "3500 G T I S",
+      "3500 GT",
+      "3500 GT COUPE SPECIALE BY FRUA",
+      "3500 GT SUPER LEGGERA",
+      "3500 SERIES I 3500 GT I",
+      "3500GT",
+      "AUTOVETTURA 3500 GT COUPE"
+     ],
+     "annees": [
+      1958,
+      1967
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1100,
+      1520
+     ],
+     "vehicules": 30
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "3500 GT COUPE",
+      "3500 GT I",
+      "3500GT"
+     ],
+     "annees": [
+      1961,
+      1963
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      220,
+      235
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1420
+     ],
+     "valeurs": {
+      "rdw": [
+       1100,
+       1520
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 23
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ms-5000gt": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "5000GT"
+     ],
+     "annees": [
+      1966,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1677,
+      1677
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      325,
+      340
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1652
+     ],
+     "valeurs": {
+      "rdw": [
+       1677,
+       1677
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ms-sebring": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "3500 GTI SEBRING",
+      "3500 SEBRING",
+      "MASERATI SEBRING",
+      "SEBRING",
+      "SEBRING 1",
+      "SEBRING 3 7 GTS",
+      "SEBRING 3700",
+      "SEBRING 3700 GTIS",
+      "SEBRING 4 0",
+      "SEBRING AM 3500",
+      "SEBRING BERLINETTA 3700 GTI"
+     ],
+     "annees": [
+      1962,
+      1967
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1200,
+      1560
+     ],
+     "vehicules": 19
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "SEBRING"
+     ],
+     "annees": [
+      1966,
+      1966
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      235,
+      255
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1520
+     ],
+     "valeurs": {
+      "rdw": [
+       1200,
+       1560
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ms-mistral": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "MASERATI MISTRAL 400",
+      "MISTRAL",
+      "MISTRAL 4000",
+      "MISTRAL COUPE",
+      "MISTRAL COUPE 3700",
+      "MISTRAL COUPE 4000"
+     ],
+     "annees": [
+      1965,
+      1968
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1200,
+      1485
+     ],
+     "vehicules": 16
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "MISTRAL"
+     ],
+     "annees": [
+      1965,
+      1965
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      255
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1430
+     ],
+     "valeurs": {
+      "rdw": [
+       1200,
+       1485
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ms-qp1": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "4000 GT QUATTROPORTE",
+      "4000 QUATTROPORTE",
+      "4200 GT QUATTROPORTE",
+      "AM107 QUATTROPORTE",
+      "QUATTRO PORTE",
+      "QUATTROPORTE",
+      "QUATTROPORTE 4000",
+      "QUATTROPORTE 4200",
+      "QUATTROPORTE I 4200"
+     ],
+     "annees": [
+      1964,
+      1970
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1650,
+      1770
+     ],
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1650,
+       1770
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ms-mexico": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "4700 MEXICO",
+      "AM 112 MEXICO 4200",
+      "MASERATI AM 112 1 MEXICO 4700",
+      "MEXICO",
+      "MEXICO 42",
+      "MEXICO 4200 GT 2 PLUS 2"
+     ],
+     "annees": [
+      1968,
+      1972
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1450,
+      1680
+     ],
+     "vehicules": 15
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "MEXICO"
+     ],
+     "annees": [
+      1968,
+      1972
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1830
+     ],
+     "valeurs": {
+      "rdw": [
+       1450,
+       1680
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ms-ghibli67": {
+   "bases": {
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "GHIBLI",
+      "GHIBLI 4 7 COUPE",
+      "GHIBLI COUPE SS",
+      "GHIBLI SS",
+      "GHIBLI SS COUPE",
+      "MASERATI AM 115 GHIBLI",
+      "MASERATI GHIBLI",
+      "MASERATI GHIBLI SS"
+     ],
+     "annees": [
+      1967,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1240,
+      1680
+     ],
+     "vehicules": 21
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "GHIBLI"
+     ],
+     "annees": [
+      1968,
+      1970
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      309,
+      334
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1430,
+      1530
+     ],
+     "valeurs": {
+      "rdw": [
+       1240,
+       1680
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ms-indy": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "4200 GT INDY",
+      "4700 INDY AMERICA",
+      "AM 116 INDY",
+      "INDY",
+      "INDY 4 9",
+      "INDY 4200",
+      "INDY 4700",
+      "INDY 4900",
+      "MASERATI INDY"
+     ],
+     "annees": [
+      1969,
+      1975
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1100,
+      1700
+     ],
+     "vehicules": 27
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1680
+     ],
+     "valeurs": {
+      "rdw": [
+       1100,
+       1700
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 35
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ms-bora": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "BORA",
+      "BORA 4700",
+      "BORA 4900"
+     ],
+     "annees": [
+      1972,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1400,
+      1580
+     ],
+     "vehicules": 13
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "BORA"
+     ],
+     "annees": [
+      1972,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1535
+     ],
+     "valeurs": {
+      "rdw": [
+       1400,
+       1580
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ms-merak": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "AM 122 MERAK",
+      "AM122A MERAK SS",
+      "MASERATI MERAK",
+      "MERAK",
+      "MERAK 2000",
+      "MERAK AM 122",
+      "MERAK SS",
+      "MERAK SS 122A"
+     ],
+     "annees": [
+      1973,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1220,
+      1515
+     ],
+     "vehicules": 26
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "MERAK",
+      "MERAK SS"
+     ],
+     "annees": [
+      1973,
+      1982
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1220,
+       1515
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ms-khamsin": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "KHAMSIN",
+      "KHAMSIN AM 120",
+      "KHAMSIN SPORTS"
+     ],
+     "annees": [
+      1974,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1040,
+      1700
+     ],
+     "vehicules": 14
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "KHAMSIN"
+     ],
+     "annees": [
+      1980,
+      1980
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      320
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1550
+     ],
+     "valeurs": {
+      "rdw": [
+       1040,
+       1700
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 33
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ms-kyalami": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "KYALAMI"
+     ],
+     "annees": [
+      1977,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1550,
+      1740
+     ],
+     "vehicules": 11
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "KYALAMI"
+     ],
+     "annees": [
+      1979,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1670
+     ],
+     "valeurs": {
+      "rdw": [
+       1550,
+       1740
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ms-qp3": {
+   "bases": {
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "MASERATI QUATTROPORTE",
+      "QUATTRO PORTE",
+      "QUATTRO PORTE V6",
+      "QUATTROPORTE",
+      "QUATTROPORTE 3",
+      "QUATTROPORTE 4900",
+      "QUATTROPORTE EVOLUZIONE",
+      "QUATTROPORTE III",
+      "QUATTROPORTE ROYALE"
+     ],
+     "annees": [
+      1981,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1513,
+      2047
+     ],
+     "vehicules": 135
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "QUATTROPORTE",
+      "QUATTROPORTE 2 8 V6"
+     ],
+     "annees": [
+      1987,
+      2000
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      284,
+      284
+     ],
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "nz": [
+       284,
+       284
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1513,
+       2047
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ms-biturbo": {
+   "bases": {
+    "rdw": {
+     "lignes": 38,
+     "noms": [
+      "224 BITURBO",
+      "BI TURBO",
+      "BI TURBO 425",
+      "BI TURBO COUPE",
+      "BITURBO",
+      "BITURBO 2 24 V",
+      "BITURBO 2000",
+      "BITURBO 2000 332B201",
+      "BITURBO 222",
+      "BITURBO 224 V",
+      "BITURBO 420",
+      "BITURBO 420 I"
+     ],
+     "annees": [
+      1981,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1090,
+      1300
+     ],
+     "vehicules": 119
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "430 BI TURBO",
+      "BI TURBO",
+      "BITURBO",
+      "BITURBO 220",
+      "BITURBO 420",
+      "BITURBO COUPE",
+      "BITURBO ZAGRTO"
+     ],
+     "annees": [
+      1985,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1090,
+       1300
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ms-shamal": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "SHAMAL",
+      "SHAMAL U9"
+     ],
+     "annees": [
+      1991,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1320,
+      1440
+     ],
+     "vehicules": 11
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "3200GT SHAMAL"
+     ],
+     "annees": [
+      1991,
+      1991
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1320,
+       1440
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ms-ghibli92": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "GHIBLI",
+      "GHIBLI 2 0",
+      "GHIBLI 2 0 336 B204S",
+      "GHIBLI CUP",
+      "GHIBLI E2",
+      "GHIBLI II AUTOMATIK"
+     ],
+     "annees": [
+      1994,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1320,
+      1430
+     ],
+     "vehicules": 46
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "GHIBLI",
+      "GHIBLI 2 8 V6 GT",
+      "GHIBLI GT"
+     ],
+     "annees": [
+      1994,
+      1999
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      284,
+      284
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      306
+     ],
+     "valeurs": {
+      "nz": [
+       284,
+       284
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1365
+     ],
+     "valeurs": {
+      "rdw": [
+       1320,
+       1430
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ms-3200gt": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "3200 GT",
+      "3200GT",
+      "MASERATI 3200GT"
+     ],
+     "annees": [
+      1999,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1275,
+      1635
+     ],
+     "vehicules": 164
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "3200GT",
+      "3200GT AUTO",
+      "3200GT COUPE"
+     ],
+     "annees": [
+      1999,
+      2002
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      368,
+      368
+     ],
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      368,
+      370
+     ],
+     "valeurs": {
+      "nz": [
+       368,
+       368
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1587
+     ],
+     "valeurs": {
+      "rdw": [
+       1275,
+       1635
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ms-coupe": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      390
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1580,
+      1720
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ms-mc12": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "MC 12"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      631,
+      631
+     ]
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "MC 12"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1300,
+      1300
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       631,
+       631
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      631,
+      631
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": [
+      1497
+     ],
+     "valeurs": {
+      "rdw": [
+       1300,
+       1300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ms-qp5": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 14,
+     "noms": [
+      "QUATTROPORTE",
+      "QUATTROPORTE AUTOMATIC",
+      "QUATTROPORTE CAMBIOCORSA",
+      "QUATTROPORTE GTS",
+      "QUATTROPORTE QUATTROPORTE",
+      "QUATTROPORTE QUATTROPORTE S",
+      "QUATTROPORTE QUATTROPORTE SPORT GT S",
+      "QUATTROPORTE S",
+      "QUATTROPORTE SPORT GT S"
+     ],
+     "annees": [
+      2005,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      401,
+      450
+     ],
+     "poids": [
+      1990,
+      1990
+     ]
+    },
+    "epa": {
+     "lignes": 10,
+     "noms": [
+      "MASERATI QUATTROPORTE",
+      "QUATTROPORTE",
+      "QUATTROPORTE QP SPORT GT",
+      "QUATTROPORTE S"
+     ],
+     "annees": [
+      2005,
+      2012
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      401,
+      430
+     ]
+    },
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "MASERATI QUATTROPORTE",
+      "MASERATI QUATTROPORTE GTS",
+      "MASERATI QUATTROPORTE S",
+      "MASERATI QUATTROPORTE SPORT GT S",
+      "MASERATIE QUATTROPORTE GTS",
+      "QUATTRO PORTE",
+      "QUATTRO PORTE 4 2L AT",
+      "QUATTROPORTE",
+      "QUATTROPORTE GT S",
+      "QUATTROPORTE GTS",
+      "QUATTROPORTE S",
+      "QUATTROPORTE SPORT GT"
+     ],
+     "annees": [
+      2006,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1780,
+      2096
+     ],
+     "vehicules": 464
+    },
+    "nz": {
+     "lignes": 38,
+     "noms": [
+      "QUATTROPORTE",
+      "QUATTROPORTE 4 2L 6SP AUTO SEDAN",
+      "QUATTROPORTE 4 2L AUTO",
+      "QUATTROPORTE AB4 S A",
+      "QUATTROPORTE AUTO",
+      "QUATTROPORTE AUTO SPORT GT",
+      "QUATTROPORTE AUTOMATIC",
+      "QUATTROPORTE EXEC GT SA",
+      "QUATTROPORTE GTS V8",
+      "QUATTROPORTE PININFARINA",
+      "QUATTROPORTE S",
+      "QUATTROPORTE S 4 7L AUTO"
+     ],
+     "annees": [
+      2006,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      400,
+      450
+     ],
+     "vehicules": 104
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       401,
+       450
+      ],
+      "epa": [
+       401,
+       430
+      ],
+      "nz": [
+       400,
+       450
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      401,
+      450
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1990,
+       1990
+      ],
+      "rdw": [
+       1780,
+       2096
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1990,
+      1990
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ms-granturismo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 21,
+     "noms": [
+      "GRANTURISMO",
+      "GRANTURISMO GRANTURISMO",
+      "GRANTURISMO GRANTURISMO MC STRADALE",
+      "GRANTURISMO GRANTURISMO S",
+      "GRANTURISMO GRANTURISMO S AUTOMATIC",
+      "GRANTURISMO S",
+      "GRANTURISMO S GRANTURISMO S",
+      "GRANTURISMO SPORT GRANTURISMO SPORT"
+     ],
+     "annees": [
+      2008,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      405,
+      460
+     ],
+     "poids": [
+      1770,
+      1880
+     ]
+    },
+    "epa": {
+     "lignes": 14,
+     "noms": [
+      "GRANTURISMO",
+      "GRANTURISMO CONV",
+      "GRANTURISMO S AUTOMATIC",
+      "GRANTURISMO SPORT",
+      "MASERATI GRANTURISMO"
+     ],
+     "annees": [
+      2008,
+      2019
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      405,
+      460
+     ]
+    },
+    "rdw": {
+     "lignes": 50,
+     "noms": [
+      "GRAN TURISMO C",
+      "GRAN TURISMO S",
+      "GRANTURISMO",
+      "GRANTURISMO C",
+      "GRANTURISMO CONV SPORT",
+      "GRANTURISMO MC",
+      "GRANTURISMO MC SERIES",
+      "GRANTURISMO MC STRADALE",
+      "GRANTURISMO S",
+      "GRANTURISMO S AUT",
+      "GRANTURISMO S AUTOMATIC",
+      "GRANTURISMO SPORT"
+     ],
+     "annees": [
+      2007,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1680,
+      1965
+     ],
+     "vehicules": 293
+    },
+    "nz": {
+     "lignes": 91,
+     "noms": [
+      "GRANTURISMO",
+      "GRANTURISMO 4 2",
+      "GRANTURISMO 4 2 AUTO",
+      "GRANTURISMO 4 2 L AUTO",
+      "GRANTURISMO 4 2L AUTO",
+      "GRANTURISMO 4 7 AUTO",
+      "GRANTURISMO 4 7 S AUTO",
+      "GRANTURISMO CAMBIOCORSA",
+      "GRANTURISMO GT",
+      "GRANTURISMO MC",
+      "GRANTURISMO MC 4 7P 6AT",
+      "GRANTURISMO MC STRADALE"
+     ],
+     "annees": [
+      2007,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      405,
+      460
+     ],
+     "vehicules": 232
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       405,
+       460
+      ],
+      "epa": [
+       405,
+       460
+      ],
+      "nz": [
+       405,
+       460
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      405,
+      460
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1770,
+       1880
+      ],
+      "rdw": [
+       1680,
+       1965
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1770,
+      1880
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ms-qp6": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 12,
+     "noms": [
+      "QUATTROPORTE DIESEL QUATTROPORTE DIESEL",
+      "QUATTROPORTE GTS QUATTROPORTE GTS",
+      "QUATTROPORTE QUATTROPORTE",
+      "QUATTROPORTE QUATTROPORTE GTS",
+      "QUATTROPORTE S Q4 QUATTROPORTE S Q4",
+      "QUATTROPORTE S QUATTROPORTE S"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      250,
+      530
+     ],
+     "poids": [
+      1900,
+      1980
+     ]
+    },
+    "epa": {
+     "lignes": 22,
+     "noms": [
+      "QUATTROPORTE GTS",
+      "QUATTROPORTE MODENA RWD",
+      "QUATTROPORTE S",
+      "QUATTROPORTE S V6 RWD",
+      "QUATTROPORTE SQ4 V6"
+     ],
+     "annees": [
+      2014,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      411,
+      530
+     ]
+    },
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "QUATTROPORTE",
+      "QUATTROPORTE DIESEL",
+      "QUATTROPORTE GTS",
+      "QUATTROPORTE MODENA Q4",
+      "QUATTROPORTE S",
+      "QUATTROPORTE S Q4",
+      "QUATTROPORTE TROFEO"
+     ],
+     "annees": [
+      2015,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1875,
+      2093
+     ],
+     "vehicules": 101
+    },
+    "nz": {
+     "lignes": 30,
+     "noms": [
+      "QUATTROPORTE",
+      "QUATTROPORTE 3 8 GTS",
+      "QUATTROPORTE DIESEL 3 0D 8AT SP 4",
+      "QUATTROPORTE DV6 AUTO",
+      "QUATTROPORTE GTS",
+      "QUATTROPORTE GTS 3 8P 8AT SP 4DR",
+      "QUATTROPORTE GTS GRANSPORT 3 8P",
+      "QUATTROPORTE MODENA 3 0PT 8AT",
+      "QUATTROPORTE S",
+      "QUATTROPORTE S 3 0P 8AT SP 4DR 5S",
+      "QUATTROPORTE S GRANSPORT 3 0P 8AT",
+      "QUATTROPORTE SPORT GTS 4 7L AUTO"
+     ],
+     "annees": [
+      2015,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      275,
+      579
+     ],
+     "vehicules": 55
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       250,
+       530
+      ],
+      "epa": [
+       411,
+       530
+      ],
+      "nz": [
+       275,
+       579
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      250,
+      530
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1900,
+       1980
+      ],
+      "rdw": [
+       1875,
+       2093
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1900,
+      1980
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ms-ghibli13": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "GHIBLI DIESEL GHIBLI DIESEL",
+      "GHIBLI GHIBLI",
+      "GHIBLI S GHIBLI S",
+      "GHIBLI S Q4 GHIBLI S Q4"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      250,
+      411
+     ],
+     "poids": [
+      1850,
+      1935
+     ]
+    },
+    "epa": {
+     "lignes": 29,
+     "noms": [
+      "GHIBLI",
+      "GHIBLI MODENA AWD",
+      "GHIBLI MODENA RWD",
+      "GHIBLI S Q4",
+      "GHIBLI S Q4 V6",
+      "GHIBLI S Q4 V6 AWD",
+      "GHIBLI S RWD",
+      "GHIBLI S RWD 405HP",
+      "GHIBLI TROFEO",
+      "GHIBLI V6 RWD"
+     ],
+     "annees": [
+      2014,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      350,
+      580
+     ]
+    },
+    "rdw": {
+     "lignes": 44,
+     "noms": [
+      "GHIBLI",
+      "GHIBLI DIESEL",
+      "GHIBLI GRANLUSSO",
+      "GHIBLI GT HYBRID",
+      "GHIBLI HYBRID",
+      "GHIBLI MHEV",
+      "GHIBLI MODENA",
+      "GHIBLI MODENA S Q4",
+      "GHIBLI S",
+      "GHIBLI S Q4",
+      "GHIBLI SQ4",
+      "GHIBLI TROFEO"
+     ],
+     "annees": [
+      2015,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1810,
+      2095
+     ],
+     "vehicules": 316
+    },
+    "nz": {
+     "lignes": 63,
+     "noms": [
+      "GHIBLI",
+      "GHIBLI 3 0 DV6 AUTO",
+      "GHIBLI 3 0P 8AT SP 2DR 5S",
+      "GHIBLI 3 0PT 8AT",
+      "GHIBLI D V6",
+      "GHIBLI DAV6 AUTO",
+      "GHIBLI DIESEL 3 0D 8AT SP 2",
+      "GHIBLI DV 6 AUTO",
+      "GHIBLI DV6",
+      "GHIBLI DV6 AUTO",
+      "GHIBLI GRANLUSSO 3 0A",
+      "GHIBLI GRANLUSSO 3 0PT 8AT"
+     ],
+     "annees": [
+      2015,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      275,
+      587
+     ],
+     "vehicules": 210
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       250,
+       411
+      ],
+      "epa": [
+       350,
+       580
+      ],
+      "nz": [
+       275,
+       587
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      250,
+      580
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1850,
+       1935
+      ],
+      "rdw": [
+       1810,
+       2095
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1850,
+      1935
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ms-levante": {
+   "bases": {
+    "epa": {
+     "lignes": 18,
+     "noms": [
+      "LEVANTE",
+      "LEVANTE GTS",
+      "LEVANTE S",
+      "LEVANTE TROFEO"
+     ],
+     "annees": [
+      2017,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      350,
+      598
+     ]
+    },
+    "rdw": {
+     "lignes": 38,
+     "noms": [
+      "LEVANTE",
+      "LEVANTE DIESEL",
+      "LEVANTE GT HYBRID",
+      "LEVANTE GTS",
+      "LEVANTE HYBRID",
+      "LEVANTE MODENA",
+      "LEVANTE MODENA S",
+      "LEVANTE S",
+      "LEVANTE SQ4",
+      "LEVANTE TROFEO",
+      "MASERATI LEVANTE"
+     ],
+     "annees": [
+      2016,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      2019,
+      2260
+     ],
+     "vehicules": 289
+    },
+    "nz": {
+     "lignes": 71,
+     "noms": [
+      "LEVANTE",
+      "LEVANTE 3 0DT 4WD 8AT",
+      "LEVANTE 3 0PT 4WD 8AT",
+      "LEVANTE D 3 0DT 4WD 8AT",
+      "LEVANTE D GRANLUSSO 3 0DT",
+      "LEVANTE D GRANSPORT 3 0DT",
+      "LEVANTE D V6",
+      "LEVANTE D V6 AUTO",
+      "LEVANTE DV6",
+      "LEVANTE F TRIBUTO 3 0PT 4WD",
+      "LEVANTE GRANDSPORT Q4",
+      "LEVANTE GRANLUSSO 3 0DT 4WD"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      275,
+      590
+     ],
+     "vehicules": 336
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       350,
+       598
+      ],
+      "nz": [
+       275,
+       590
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "desaccord"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2019,
+       2260
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ms-mc20": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "MC20"
+     ],
+     "annees": [
+      2022,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      630,
+      630
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "MC20",
+      "MC20 CIELO"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1450,
+      1535
+     ],
+     "vehicules": 28
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "MC20 3 0P 8AT",
+      "MC20 CIELO 3 0P 8AT"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      639,
+      639
+     ],
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       630,
+       630
+      ],
+      "nz": [
+       639,
+       639
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      630,
+      630
+     ],
+     "source": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1450,
+       1535
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ms-grecale": {
+   "bases": {
+    "ademe": {
+     "lignes": 2,
+     "noms": [
+      "GRECALE GRECALE GT GRECALE GT 300CH PLUS 8KW",
+      "GRECALE GRECALE TROFEO GRECALE TROFEO 530CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      530,
+      530
+     ],
+     "poids": [
+      1870,
+      2032
+     ]
+    },
+    "epa": {
+     "lignes": 15,
+     "noms": [
+      "GRECALE FOLGORE",
+      "GRECALE FOLGORE 19 INCH WHEELS",
+      "GRECALE FOLGORE 21 INCH WHEELS ALL SEASON TIRES",
+      "GRECALE GT",
+      "GRECALE MODENA",
+      "GRECALE TROFEO",
+      "GRECALE V6"
+     ],
+     "annees": [
+      2023,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      300,
+      558
+     ]
+    },
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "GRECALE",
+      "GRECALE FOLGORE",
+      "GRECALE GT",
+      "GRECALE MODENA",
+      "GRECALE TROFEO"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1845,
+      2455
+     ],
+     "vehicules": 166
+    },
+    "nz": {
+     "lignes": 19,
+     "noms": [
+      "GRECALE 2 0PMHT 4WD 8AT",
+      "GRECALE GT HYBRID 2 0PMH 4WD",
+      "GRECALE GT HYBRID 2 0PMHT",
+      "GRECALE M182",
+      "GRECALE MODENA 2 0PMH 4WD",
+      "GRECALE TROFEO 3 0P 4WD 8AT",
+      "GRECALE TROFEO 3 0PMHT 4WD",
+      "GRECALE TROFEO 3 0PT 4WD 8AT"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      300,
+      530
+     ],
+     "vehicules": 110
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       530,
+       530
+      ],
+      "epa": [
+       300,
+       558
+      ],
+      "nz": [
+       300,
+       530
+      ]
+     },
+     "reference": [
+      "ademe",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      300,
+      558
+     ],
+     "source": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": [
+      1870
+     ],
+     "valeurs": {
+      "ademe": [
+       1870,
+       2032
+      ],
+      "rdw": [
+       1845,
+       2455
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ms-folgore": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "GRANTURISMO FOLGORE"
+     ],
+     "annees": [
+      2024,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      761,
+      761
+     ]
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "GRAN TURISMO FOLGORE",
+      "GRANTURISMO FOLGORE"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      2235,
+      2235
+     ],
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       761,
+       761
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2235,
+       2235
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  }
+ }
+}
