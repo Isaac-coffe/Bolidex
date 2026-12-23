@@ -114,18 +114,19 @@
   },
   {
    "id": "japon",
-   "actif": false,
+   "actif": true,
    "genre": "catalogue",
    "pays": "Japon",
    "organisme": "Ministère japonais des Transports (MLIT)",
-   "couverture": "voitures en vente au Japon chaque année, liste annuelle par constructeur",
+   "couverture": "voitures en vente au Japon en décembre de chaque année (une liste par an), constructeurs japonais et importés",
    "donne": [
     "poids"
    ],
-   "licence": "conditions du site du gouvernement japonais (à vérifier avant usage)",
+   "licence": "公共データ利用規約 PDL 1.0 du MLIT, compatible CC BY 4.0 : citer « 国土交通省 » et la page, et indiquer que les données ont été retravaillées",
    "adresse": "https://www.mlit.go.jp/jidosha/jidosha_mn10_000002.html",
-   "raison": "pas de puissance ; noms des modèles en japonais (トール, フィット…) : utile seulement avec une table de traduction, à faire quand viendront des séries japonaises",
-   "verifie": "2026-12-22"
+   "verifie": "2026-12-23",
+   "traduction": "data/officielles/traductions/japon.json",
+   "remarque": "noms en japonais : gardés tels quels avec une transcription automatique ; le robot ne s'en sert que pour les noms présents dans la table de traduction (relue à la main). Pas de puissance."
   },
   {
    "id": "royaume_uni",
