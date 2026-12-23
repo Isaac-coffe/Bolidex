@@ -79,9 +79,19 @@ jobs:
         # ne jamais avoir deux robots qui écrivent cartes.json en même temps. Ajouté par Claude (IA).
         run: |
           : > /tmp/rapport.md
-          for liste in ${MARQUE//,/ }; do
+          # Suivi de l'avancement sur tout le passage (toutes les listes) : voir scripts/avancement.py.
+          listes=(${MARQUE//,/ })
+          compte() { python -c "import csv,sys; print(sum(1 for r in csv.DictReader(open('data/sources/'+sys.argv[1]+'.csv', encoding='utf-8-sig')) if (r.get('id') or '').strip()))" "$1" 2>/dev/null || echo 0; }
+          if [ -z "$CARTES" ]; then
+            export AVANCEMENT_TOTAL=0; for l in "${listes[@]}"; do AVANCEMENT_TOTAL=$((AVANCEMENT_TOTAL + $(compte "$l"))); done
+          fi
+          export AVANCEMENT_DEBUT=$(date +%s) AVANCEMENT_DEJA=0
+          i=0
+          for liste in "${listes[@]}"; do
+            i=$((i + 1)); export AVANCEMENT_LISTE="$i/${#listes[@]} $liste"
             python scripts/fiches.py "$liste" "$CARTES"
             cat data/rapport-fiches.md >> /tmp/rapport.md
+            [ -z "$CARTES" ] && AVANCEMENT_DEJA=$((AVANCEMENT_DEJA + $(compte "$liste")))
           done
           cp /tmp/rapport.md data/rapport-fiches.md
       - name: Calculer la rareté de toutes les cartes

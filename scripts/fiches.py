@@ -15,12 +15,14 @@ Usage : python scripts/fiches.py porsche
 import csv
 import json
 import re
+import time
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
 import normes  # noqa: E402
+import avancement as A  # noqa: E402
 
 TEXTES_DIR = R.ROOT / "data" / "textes"
 RAPPORT = R.ROOT / "data" / "rapport-fiches.md"
@@ -353,7 +355,9 @@ def main(marque, cibles=None):
     textes_path = TEXTES_DIR / f"{marque}.json"
     textes = json.loads(textes_path.read_text(encoding="utf-8")) if textes_path.exists() else {}
     journal = []
-    for row in rows:
+    debut_suivi = time.time()
+    for numero, row in enumerate(rows, 1):
+        A.avancement(numero, len(rows), debut_suivi, (row.get("nom") or row.get("id") or "").strip())
         card = by_id.get((row.get("id") or "").strip())
         if not card:
             continue

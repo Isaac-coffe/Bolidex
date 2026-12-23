@@ -22,10 +22,12 @@ import datetime
 import importlib
 import json
 import sys
+import time
 from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import avancement as A  # noqa: E402  (suivi dans l'onglet Actions)
 
 from officielles.commun import RACINE, BaseIndisponible, marques_possibles  # noqa: E402
 
@@ -84,7 +86,10 @@ def construire(dossier, seulement=None):
     etat = json.loads(etat_f.read_text(encoding="utf-8")) if etat_f.exists() else {}
     marques = marques_suivies()
     print(f"{len(marques)} écritures de marques suivies")
-    for b in json.loads(CATALOGUE.read_text(encoding="utf-8"))["bases"]:
+    liste_bases = json.loads(CATALOGUE.read_text(encoding="utf-8"))["bases"]
+    debut_suivi = time.time()
+    for numero, b in enumerate(liste_bases, 1):
+        A.avancement(numero, len(liste_bases), debut_suivi, b["id"], unite="Base")
         if not b.get("actif") or (seulement and b["id"] not in seulement):
             continue
         print(f"== {b['id']} ==")
