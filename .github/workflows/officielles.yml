@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       marque:
-        description: Liste correspondant à data/sources/<liste>.csv
+        description: "Liste correspondant à data/sources/<liste>.csv (plusieurs : séparées par des virgules)"
         required: true
         type: string
       cartes:
@@ -61,7 +61,16 @@ jobs:
           MARQUE: ${{ inputs.marque }}
           CARTES: ${{ inputs.cartes }}
           ENTREPOT: ${{ github.workspace }}/.entrepot
-        run: python scripts/officielles/robot.py "$MARQUE" "$CARTES"
+        # Plusieurs listes séparées par des virgules (ex. « lamborghini,maserati ») : traitées l'une après
+        # l'autre dans le même robot, pour ne jamais avoir deux robots qui écrivent cartes.json en même
+        # temps ; les rapports de chaque liste sont mis bout à bout. Ajouté par Claude (IA).
+        run: |
+          : > /tmp/rapport.md
+          for liste in ${MARQUE//,/ }; do
+            python scripts/officielles/robot.py "$liste" "$CARTES"
+            cat data/rapport-officielles.md >> /tmp/rapport.md
+          done
+          cp /tmp/rapport.md data/rapport-officielles.md
       - name: Ouvrir une pull request de relecture
         if: ${{ inputs.branche == '' }}
         uses: peter-evans/create-pull-request@v7
