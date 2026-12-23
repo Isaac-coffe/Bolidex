@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       marque:
-        description: Marque correspondant à data/sources/<marque>.csv
+        description: "Marque correspondant à data/sources/<marque>.csv (mode fiches : plusieurs, séparées par des virgules)"
         required: true
         type: string
       cartes:
@@ -75,7 +75,15 @@ jobs:
         env:
           MARQUE: ${{ inputs.marque }}
           CARTES: ${{ inputs.cartes }}
-        run: python scripts/fiches.py "$MARQUE" "$CARTES"
+        # Plusieurs listes séparées par des virgules : traitées l'une après l'autre dans le même robot, pour
+        # ne jamais avoir deux robots qui écrivent cartes.json en même temps. Ajouté par Claude (IA).
+        run: |
+          : > /tmp/rapport.md
+          for liste in ${MARQUE//,/ }; do
+            python scripts/fiches.py "$liste" "$CARTES"
+            cat data/rapport-fiches.md >> /tmp/rapport.md
+          done
+          cp /tmp/rapport.md data/rapport-fiches.md
       - name: Calculer la rareté de toutes les cartes
         # Sur une branche de série, Claude calcule la rareté une seule fois à la fin : sinon plusieurs
         # robots lancés en parallèle (un par marque) réécrivent tous les mêmes cartes et se bloquent.
