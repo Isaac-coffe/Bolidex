@@ -153,8 +153,13 @@ def extraire(marques):
                     if norm(marque) not in marques:
                         continue
                     code = _texte(cell(col["type"]))
-                    for kg in {kg_min, kg_max}:
-                        res.append({"source": ID, "marque": marque, "texte": f"{latin(nom)} {code}".strip(),
-                                    "origine": nom, "annee": annee, "ch": None, "kg": kg, "n": 1, "url": page})
+                    # Même nom de constructeur écrit de deux façons selon les feuilles (« Mercedes », « Landrover »).
+                    marque = {"MERCEDES": "MERCEDES BENZ", "LANDROVER": "LAND ROVER"}.get(norm(marque), marque)
+                    # Une cellule peut porter deux modèles jumeaux sur deux lignes (« アルファード⏎ヴェルファイア ») :
+                    # une ligne par nom, pour qu'aucun nom collé à l'autre ne soit inventé.
+                    for un_nom in [n.strip() for n in re.split(r"[\n\r]+", nom) if n.strip()]:
+                        for kg in {kg_min, kg_max}:
+                            res.append({"source": ID, "marque": marque, "texte": f"{latin(un_nom)} {code}".strip(),
+                                        "origine": un_nom, "annee": annee, "ch": None, "kg": kg, "n": 1, "url": page})
         print(f"  japon {annee} : {len(res) - avant} lignes")
     return res
