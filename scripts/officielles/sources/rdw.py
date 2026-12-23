@@ -5,7 +5,8 @@ Jeu « Gekentekende_voertuigen » (m9d7-ebf2), voitures particulières (voertuig
   merk (marque), handelsbenaming (nom commercial), datum_eerste_toelating (première mise en circulation,
   où que ce soit dans le monde : sert d'année), massa_ledig_voertuig (masse à vide, kg),
   massa_rijklaar (masse en ordre de marche, kg) et vermogen_massarijklaar (puissance / masse en ordre de
-  marche, kW/kg) : leur produit donne la puissance en kW sans aller chercher la fiche carburant.
+  marche, kW/kg) : leur produit donne la puissance en kW sans aller chercher la fiche carburant ;
+  cilinderinhoud (cylindrée, cm3) et aantal_cilinders (nombre de cylindres), ajoutés le 24/12/2026.
 Pour l'entrepôt : une requête regroupée par marque (nom, année, masse, rapport puissance/masse, nombre),
 lue par pages de 50 000 lignes.
 """
@@ -35,9 +36,11 @@ def extraire(marques):
         merk = noms.get(m)
         if not merk:
             continue
+        # Cylindrée (cm3) et nombre de cylindres ajoutés par Claude (IA) le 24/12/2026.
         sel = ("handelsbenaming, date_extract_y(datum_eerste_toelating_dt) AS an, massa_ledig_voertuig AS kg"
-               + (", massa_rijklaar AS mr, vermogen_massarijklaar AS ratio" if ratio else "") + ", count(*) AS n")
-        grp = "handelsbenaming, an, kg" + (", mr, ratio" if ratio else "")
+               + (", massa_rijklaar AS mr, vermogen_massarijklaar AS ratio" if ratio else "")
+               + ", cilinderinhoud AS cm3, aantal_cilinders AS cyl, count(*) AS n")
+        grp = "handelsbenaming, an, kg" + (", mr, ratio" if ratio else "") + ", cm3, cyl"
         debut, avant = 0, len(res)
         while True:
             try:
@@ -53,7 +56,8 @@ def extraire(marques):
                 res.append({"source": ID, "marque": merk, "texte": g.get("handelsbenaming", ""),
                             "annee": int(nombre(g["an"])) if nombre(g.get("an")) else None,
                             "ch": kw * KW_EN_CH if kw else None, "kg": nombre(g.get("kg")),
-                            "n": int(nombre(g.get("n")) or 1), "url": PAGE})
+                            "n": int(nombre(g.get("n")) or 1), "url": PAGE,
+                            "cm3": nombre(g.get("cm3")) or None, "cyl": nombre(g.get("cyl")) or None})
             if len(page) < PAR_PAGE:
                 break
             debut += PAR_PAGE

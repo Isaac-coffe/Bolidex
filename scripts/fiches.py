@@ -9,6 +9,9 @@ infobox (puissance, couple, vitesse maxi, poids, moteur, boîte…). Pour chaque
 3. remplit SEULEMENT les champs vides, avec la source, sans toucher une carte vérifiée ;
 4. garde l'introduction des articles dans `data/textes/<marque>.json` : Claude s'en sert pour
    écrire l'historique et l'info de chaque carte avec ses propres mots.
+Ajouts du 24/12/2026 (Claude, IA, demande d'Isaac) : tableaux de motorisations dans toutes les langues
+(une ligne par version), article allemand, année de fin dans l'infobox, liens Wikipédia manquants pris dans
+Wikidata, et nombres d'exemplaires cités dans le texte (pistes seulement, jamais écrits).
 
 Usage : python scripts/fiches.py porsche
 """
@@ -99,7 +102,7 @@ def introduction(titre, langue):
 def infobox(texte):
     """Découpe l'infobox en {champ: valeur brute}."""
     debut = re.search(r"\{\{\s*(?:Infobox[ _](?:Automobile|automobile|Véhicule|Voiture|Racing car|racing car|Formula One car|[Aa]uto)"
-                      r"|Auto\d?(?=\s*[\n|])|Ficha de automóvil|基礎情報[ _]自動車)", texte)
+                      r"|PKW-Modell|PKW|Auto\d?(?=\s*[\n|])|Ficha de automóvil|基礎情報[ _]自動車)", texte)
     if not debut:
         return {}
     i, prof = debut.start(), 0
@@ -144,8 +147,10 @@ def nettoyer(v):
         # (avant le 23/12/2026, l'unité des plages était perdue et « converti », l'italien, était ignoré).
         v = re.sub(r"\{\{\s*(?:convert|converti|cvt)\s*\|\s*([\d.,]+)\s*\|\s*(?:(?:-|–|to|and|e|à)\s*\|\s*([\d.,]+)\s*\|\s*)?([^|{}]+)[^{}]*\}\}",
                    lambda m: f"{m.group(1)}{' - ' + m.group(2) if m.group(2) else ''} {m.group(3).strip()}", v, flags=re.I)
-        v = re.sub(r"\{\{\s*m\s*\|\s*([\d.,]+)\s*(?:\|\s*u\s*=\s*([^|{}]+))?[^{}]*\}\}",
-                   lambda m: f"{m.group(1)} {m.group(2) or ''}", v, flags=re.I)
+        # {{M|146|ul=N m}}, {{M|1 598|ul=cm3}} : « ul= » (unité avec lien) en plus de « u= » (Claude, IA, 24/12/2026 :
+        # sans cela, tout le couple des tableaux italiens était perdu).
+        v = re.sub(r"\{\{\s*m\s*\|\s*([\d.,  ]+?)\s*(?:\|\s*ul?\s*=\s*([^|{}]+))?(?:\|[^{}]*)?\}\}",
+                   lambda m: f"{m.group(1).strip()} {m.group(2) or ''}", v, flags=re.I)
         v = re.sub(r"\{\{\s*formatnum\s*:\s*([^{}|]+)\}\}", r"\1", v, flags=re.I)
         v = re.sub(r"\{\{[^{}]*\}\}", " ", v)
     v = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
@@ -231,6 +236,57 @@ def corps(texte):
     return {k: sorted({min(v), max(v)}) for k, v in res.items() if v and max(v) <= 3 * min(v)}
 
 
+# Production écrite dans le texte (« 673.435 esemplari », « 1 973 exemplaires », « 1,234 units ») : seulement
+# des pistes, jamais écrites sur une carte (l'article cite souvent le nombre d'une seule version). Ajouté par
+# Claude (IA) le 24/12/2026.
+PROD_TEXTE = re.compile(NB + r"\s*(?:exemplaires|esemplari|unités|unità|units|examples|cars were|vehicles|véhicules|"
+                        r"voitures (?:ont été )?(?:produites|construites|vendues)|Exemplare|Fahrzeuge|Stück|unidades|台)\b", re.I)
+
+
+def productions(texte):
+    """Nombres d'exemplaires cités dans le texte de l'article (au plus 8, du plus grand au plus petit)."""
+    vus = set()
+    for ligne in texte.split("\n"):
+        if ligne.startswith(("{{", "|", "!", "{|")):
+            continue
+        for m in PROD_TEXTE.finditer(nettoyer(ligne)):
+            try:
+                n = int(nombre(m.group(1)))
+            except ValueError:
+                continue
+            if 2 <= n <= 50_000_000 and not 1880 <= n <= 2030:
+                vus.add(n)
+    return sorted(vus, reverse=True)[:8]
+
+
+# Année de fin de production dans l'infobox (Claude, IA, 24/12/2026 : 633 cartes n'en avaient pas, le robot
+# ne la prenait que dans Wikidata). Clés « de fin » : une seule année suffit ; autres clés : il faut une plage.
+CLES_FIN = ["fine produzione", "fine_produzione", "fin de production", "fin production", "fin"]
+CLES_PERIODE = ["années de production", "annees de production", "période de production", "production", "produzione",
+                "anni di produzione", "produktionszeitraum", "bauzeitraum", "período de producción", "producción",
+                "years produced", "model years", "生産期間"]
+EN_COURS = re.compile(r"present|oggi|in produzione|heute|seit|aujourd|actuel|en cours|depuis|since|presente|actualidad|現在", re.I)
+
+
+def fin_de(champs, debut=None):
+    """Année de fin de production lue dans l'infobox, ou None (encore produite, ou rien de sûr)."""
+    an_max = time.gmtime().tm_year
+    for cles, seule in ((CLES_FIN, True), (CLES_PERIODE, False)):
+        for cle in cles:
+            t = nettoyer(champs.get(cle, ""))
+            if not t:
+                continue
+            if EN_COURS.search(t):
+                return None
+            annees = [int(a) for a in re.findall(r"(?<!\d)(18[89]\d|19\d\d|20[0-4]\d)(?!\d)", t)]
+            if not annees or (not seule and len(annees) < 2):
+                continue
+            fin = max(annees)
+            if fin <= an_max and (not debut or fin >= debut):
+                return fin
+    return None
+
+
 def boite_fr(t):
     """Traduit les boîtes de vitesses des articles anglais."""
     t = re.sub(r"(\d+)[- ]speed", r"\1 rapports", t, flags=re.I)
@@ -303,6 +359,165 @@ def lire(champs, langue):
     return res
 
 
+# ---------------------------------------------------------------------------------------------------------
+# Tableaux de motorisations (Claude, IA, 24/12/2026, demande d'Isaac après l'Alfa Romeo 156 restée vide) :
+# pour une voiture à nombreuses versions, l'infobox n'a souvent aucune puissance ; les chiffres sont dans des
+# tableaux plus bas (une ligne par version, une colonne par chiffre, en-tête « Potenza », « Coppia »…).
+# On lit ces tableaux dans toutes les langues ; on garde la plage de la version la plus faible à la plus forte.
+COLONNES_TABLEAU = [
+    (r"puissance|potenza|power|leistung|potencia|pot[eê]ncia|vermogen|moc\b|出力|\bcv\b|\bch\b|\bhp\b|\bps\b|\bkw\b", "puissance"),
+    (r"couple|coppia|torque|drehmoment|^par\b|par motor|bin[aá]rio|koppel|トルク", "couple"),
+    (r"v\.?\s*max|vitesse|velocit|top.?speed|maximum speed|h[oö]chstgeschw|velocidad|snelheid|最高速", "vmax"),
+    (r"0\s*[-–/àa]+\s*100|0\s*[-–/]\s*60|accél|accel|beschleunig|aceleraci|acelera", "acc"),
+    (r"poids|peso|massa|masse|weight|leergewicht|gewicht|gewicht|重量", "poids"),
+    (r"cylindr|cilindr|displacement|hubraum|cubic|排気量", "cylindree"),
+]
+# Sections dont les tableaux ne décrivent pas les voitures de série (course, préparateurs, prototypes).
+SECTIONS_EXCLUES = r"compet|course|racing|motorsport|rally|rallye|palmar|corse|sport automobile|tuner|tuning|prépar|prototyp|concept|record"
+
+
+def _cellules(ligne, entete):
+    """Cellules d'une ligne de tableau wiki : « |a||b », « !a!!b ». Chaque cellule : (texte, rowspan, colspan)."""
+    sep = "!!" if entete else "||"
+    morceaux, prof, courant = [], 0, ""
+    i = 0
+    while i < len(ligne):
+        d = ligne[i:i + 2]
+        if d in ("{{", "[["):
+            prof += 1; courant += d; i += 2; continue
+        if d in ("}}", "]]"):
+            prof -= 1; courant += d; i += 2; continue
+        if prof == 0 and (d == sep or (entete and d == "||")):
+            morceaux.append(courant); courant = ""; i += 2; continue
+        courant += ligne[i]; i += 1
+    morceaux.append(courant)
+    res = []
+    for m in morceaux:
+        # Attributs avant un « | » seul hors crochets : « rowspan="2" | 1 598 cm3 ».
+        attrs, texte, prof = "", m, 0
+        for j, ch in enumerate(m):
+            if m[j:j + 2] in ("{{", "[["):
+                prof += 1
+            elif m[j:j + 2] in ("}}", "]]"):
+                prof -= 1
+            elif ch == "|" and prof == 0 and m[j:j + 2] != "||":
+                if re.search(r"(?:rowspan|colspan|style|align|bgcolor|class|width)\s*=", m[:j], re.I):
+                    attrs, texte = m[:j], m[j + 1:]
+                break
+        rs = re.search(r"rowspan\s*=\s*\"?(\d+)", attrs, re.I)
+        cs = re.search(r"colspan\s*=\s*\"?(\d+)", attrs, re.I)
+        res.append((texte.strip(), int(rs.group(1)) if rs else 1, int(cs.group(1)) if cs else 1))
+    return res
+
+
+def _grille(tableau):
+    """Tableau wiki → (en-têtes, lignes de données), rowspan et colspan dépliés."""
+    lignes = re.split(r"\n\|-[^\n]*", tableau)
+    entetes, donnees, attente = [], [], {}
+    for bloc in lignes:
+        bloc = re.sub(r"^\{\|[^\n]*\n?", "", bloc.strip())
+        bloc = re.sub(r"\n?\|\}\s*$", "", bloc)
+        bloc = re.sub(r"^\|\+[^\n]*\n?", "", bloc)  # légende
+        cellules = []
+        for l in bloc.split("\n"):
+            l = l.strip()
+            if l.startswith("!"):
+                cellules += [("!", c) for c in _cellules(l[1:], True)]
+            elif l.startswith("|"):
+                cellules += [("|", c) for c in _cellules(l[1:], False)]
+            elif cellules:  # suite de la cellule précédente sur plusieurs lignes
+                g, (t, r, c) = cellules[-1]
+                cellules[-1] = (g, (t + " " + l, r, c))
+        if not cellules:
+            continue
+        if all(g == "!" for g, _ in cellules) and not donnees:
+            ligne_e = []
+            for _, (t, r, c) in cellules:
+                ligne_e += [nettoyer(t)] * c
+            entetes = [f"{a} {b}".strip() for a, b in zip(entetes, ligne_e)] + ligne_e[len(entetes):] if entetes else ligne_e
+            continue
+        ligne, col, it = [], 0, iter(cellules)
+        restantes = list(cellules)
+        while restantes or col in attente:
+            if col in attente:
+                t, n = attente[col]
+                ligne.append(t)
+                attente[col] = (t, n - 1) if n > 1 else None
+                if attente[col] is None:
+                    del attente[col]
+                col += 1
+                continue
+            _, (t, r, c) = restantes.pop(0)
+            for _ in range(c):
+                ligne.append(t)
+                if r > 1:
+                    attente[col] = (t, r - 1)
+                col += 1
+        donnees.append(ligne)
+    return entetes, donnees
+
+
+def tableaux(texte):
+    """{champ: [min, max]} lus dans les tableaux de motorisations de l'article. Un tableau n'est retenu que s'il
+    a au moins deux colonnes de performances (puissance, couple, vitesse, 0 à 100), pour écarter les tableaux
+    de palmarès ou de ventes, et s'il n'est pas dans une section sur la course ou les préparateurs."""
+    res = {}
+    for m in re.finditer(r"\{\|.*?\n\|\}", texte, flags=re.S):
+        titres = re.findall(r"^=+\s*(.*?)\s*=+\s*$", texte[:m.start()], flags=re.M)
+        if titres and re.search(SECTIONS_EXCLUES, " ".join(titres[-2:]), re.I):
+            continue
+        entetes, donnees = _grille(m.group(0))
+        champs = {}
+        for i, e in enumerate(entetes):
+            if re.search(r"bo[iî]te|cambio|getriebe|gearbox|transmission|rapport|consomm|consumo|verbrauch|co2|prix|prezzo|preis|price", e, re.I):
+                continue  # « Boîte de vitesses » n'est pas une vitesse ; « Rapport de compression » n'est pas un chiffre de carte
+            for motif, champ in COLONNES_TABLEAU:
+                if re.search(motif, sans_accents_min(e), re.I) and champ not in champs.values():
+                    champs[i] = champ
+                    break
+        if sum(1 for c in champs.values() if c in ("puissance", "couple", "vmax", "acc")) < 2:
+            # Tableau dans l'autre sens (versions en colonnes, chiffres en lignes, fréquent en allemand et en
+            # français) : l'intitulé de chaque ligne dit le chiffre.
+            par_ligne = {}
+            for ligne in donnees:
+                if len(ligne) < 2 or len(nettoyer(ligne[0])) > 45 or re.search(
+                        r"bo[iî]te|cambio|getriebe|gearbox|rapport|consomm|consumo|verbrauch|co2|prix|prezzo|preis|price", ligne[0], re.I):
+                    continue
+                for motif, champ in COLONNES_TABLEAU:
+                    if re.search(motif, sans_accents_min(nettoyer(ligne[0])), re.I):
+                        par_ligne.setdefault(champ, ligne[1:])
+                        break
+            if sum(1 for c in par_ligne if c in ("puissance", "couple", "vmax", "acc")) < 2:
+                continue
+            for champ, cellules in par_ligne.items():
+                if champ == "cylindree":
+                    continue
+                for cellule in cellules:
+                    v = valeurs(champ, nettoyer(cellule)) if champ != "acc" else []
+                    v = v or nus(champ, nettoyer(cellule))
+                    if v:
+                        res.setdefault(champ, []).extend(v)
+            continue
+        for ligne in donnees:
+            for i, champ in champs.items():
+                if i >= len(ligne) or champ == "cylindree":
+                    continue
+                cellule = nettoyer(ligne[i])
+                # Unité donnée dans l'en-tête (« Velocità max (km/h) », « 0–100 km/h (secondi) ») : on lit les
+                # nombres nus. Pour le 0 à 100, l'en-tête contient « 100 km/h », qui n'est pas l'unité.
+                v = valeurs(champ, cellule) if champ != "acc" else []
+                if not v:
+                    v = nus(champ, re.sub(r"\b(?:a|à|at|bei|@)\s*[\d .]+\s*(?:giri/min|tr/min|rpm|U/min|min-1).*", "", cellule, flags=re.I))
+                if v:
+                    res.setdefault(champ, []).extend(v)
+    return {k: sorted({min(v), max(v)}) for k, v in res.items() if v and max(v) <= 4 * min(v)}
+
+
+def sans_accents_min(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t.lower()) if unicodedata.category(c) != "Mn")
+
+
 # Tableaux « Technische Daten » de Wikipédia en allemand : intitulé de ligne → champ.
 LIGNES_DE = [
     (r"(?:max\.?\s*)?(?:Nenn)?leistung|Höchstleistung|Motorleistung", "puissance"),
@@ -371,22 +586,55 @@ def main(marque, cibles=None):
         try:
             liste = articles(card, row)
             lus = [a for a in liste if a[0] in LANGUES_INFOBOX][:MAX_ARTICLES]
-            for langue, titre, taille in lus:
+            # Liens Wikipédia manquants pris dans Wikidata (Claude, IA, 24/12/2026 : 548 cartes sans lien anglais).
+            for langue, titre_l, _ in liste:
+                if langue in ("fr", "en") and not card.get(f"wiki_{langue}") and card.get("verifie") is not True:
+                    card[f"wiki_{langue}"] = titre_l
+                    rempli.append(f"wiki_{langue}")
+            # L'article allemand est lu aussi pour ses tableaux, sa période de production et son texte.
+            lus_tout = lus + [a for a in liste if a[0] == "de"][:1]
+            partage = any(a is not card and any(a.get(k) and a.get(k) == card.get(k) for k in ("wikidata", "wiki_fr", "wiki_en"))
+                          for a in cards)
+            for langue, titre, taille in lus_tout:
                 url = R.wikipedia_url(titre, langue)
                 texte = wikitexte(titre, langue)
-                intro = introduction(titre, langue)
-                if intro:
-                    sources_txt[langue] = {"titre": titre, "lien": url, "taille": taille, "introduction": intro[:2500]}
+                if langue in LANGUES_INFOBOX:
+                    intro = introduction(titre, langue)
+                    if intro:
+                        sources_txt[langue] = {"titre": titre, "lien": url, "taille": taille, "introduction": intro[:2500]}
                 if card.get("verifie") is True:
                     continue
                 en_texte.append((langue, url, corps(texte)))
-                for champ, valeur in lire(infobox(texte), langue).items():
+                ib = infobox(texte)
+                # Année de fin (vide = inconnue ; None = encore produite, on n'y touche pas).
+                fin = fin_de(ib, card.get("debut") if isinstance(card.get("debut"), int) else None)
+                if fin and card.get("fin") == "" and card.get("prodTxt") != "en production":
+                    card["fin"] = fin
+                    card.setdefault("sources", {})["fin"] = url
+                    rempli.append(f"fin ({langue})")
+                # Production citée dans le texte : piste pour le recoupement à la main, jamais écrite.
+                if R.is_missing(card.get("prod")) or card.get("prod") in (None, 0):
+                    vus = productions(texte)
+                    if vus:
+                        rempli.append(f"prod à vérifier, texte {langue} : " + ", ".join(map(str, vus)))
+                for champ, valeur in (lire(ib, langue).items() if langue in LANGUES_INFOBOX else ()):
                     if R.is_missing(card.get(champ)) or (champ == "prod" and card.get(champ) in (None, 0)):
                         card[champ] = valeur
                         card.setdefault("sources", {})[champ] = url
                         if champ == "prod":
                             card["prodTxt"] = ""
                         rempli.append(f"{champ} ({langue})")
+                # Tableaux de motorisations (après l'infobox du même article) : seulement les cases encore vides.
+                # Article partagé par plusieurs cartes (générations) : le tableau mélange tout, piste seulement.
+                for champ, valeur in tableaux(texte).items():
+                    if not R.is_missing(card.get(champ)):
+                        continue
+                    if partage:
+                        rempli.append(f"{champ} à vérifier, tableau {langue} (article partagé) : {'–'.join(map(str, valeur))}")
+                        continue
+                    card[champ] = valeur
+                    card.setdefault("sources", {})[champ] = url
+                    rempli.append(f"{champ} (tableau {langue})")
             titre = titre_de(card) if card.get("verifie") is not True else None
             if titre:
                 url = R.wikipedia_url(titre, "de")

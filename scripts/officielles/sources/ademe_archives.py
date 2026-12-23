@@ -12,7 +12,7 @@ import io
 import re
 import zipfile
 
-from ..commun import KW_EN_CH, colonne, json_de, nombre, norm, tables_fichier, telecharger
+from ..commun import boite_de, energie_de, KW_EN_CH, colonne, json_de, nombre, norm, tables_fichier, telecharger
 
 ID = "ademe_archives"
 JEU = "https://www.data.gouv.fr/api/1/datasets/53ba4c07a3a729219b7bead3/"
@@ -50,6 +50,9 @@ def extraire(marques):
             cp = colonne(e, *PUISSANCE)
             cmin = colonne(e, r"masse ordma min", r"masse.*min.*", r"masse")
             cmax = colonne(e, r"masse ordma max", r"masse.*max.*")
+            # Ajouté par Claude (IA) le 24/12/2026 : énergie (ES, GO, EH…) et boîte (« M 6 »).
+            cen = colonne(e, r"energ", r"energie", r"carburant", r"cod cbr")
+            cbo = colonne(e, r"typ boite nb rapp", r"typ boite.*", r"boite.*")
             if cm is None or cmod is None:
                 print(f"  ademe_archives {annee} {nom} : colonnes marque/modèle introuvables : {e[:15]}")
                 continue
@@ -62,5 +65,7 @@ def extraire(marques):
                 texte = " ".join(str(l[c]) for c in (cmod, cds) if c is not None and c < len(l))
                 for kg in masses or [None]:
                     res.append({"source": ID, "marque": str(l[cm]), "annee": annee, "texte": texte,
-                                "ch": kw * KW_EN_CH if kw else None, "kg": kg, "n": 1, "url": PAGE})
+                                "ch": kw * KW_EN_CH if kw else None, "kg": kg, "n": 1, "url": PAGE,
+                                "energie": energie_de(l[cen]) if cen is not None and cen < len(l) else None,
+                                "boite": boite_de(l[cbo]) if cbo is not None and cbo < len(l) else None})
     return res

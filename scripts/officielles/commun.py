@@ -144,3 +144,75 @@ def colonne(entete, *motifs):
             if re.fullmatch(m, c):
                 return i
     return None
+
+
+# ---------------------------------------------------------------------------------------------------------
+# Champs en plus de la puissance et du poids (Claude, IA, 24/12/2026, demande d'Isaac : « exploiter les bases
+# au maximum »). Chaque traducteur peut ajouter à sa ligne : cm3 (cylindrée), cyl (nombre de cylindres),
+# energie, boite, trans (roues motrices). Ces fonctions ramènent les codes de chaque base à nos mots.
+
+def energie_de(v):
+    """Code ou libellé d'énergie d'une base → « Essence », « Diesel », « Hybride », « Électrique », « GPL »,
+    « Gaz naturel », « Hydrogène », « Éthanol » ; None si inconnu. Les hybrides rechargeables comptent comme
+    « Hybride ». Codes ADEME archives : ES essence, GO gazole, EH/GH/EE/GL hybrides, EL électrique."""
+    t = norm(v)
+    if not t:
+        return None
+    if t in {"EH", "GH", "EE", "GL", "EG", "NH"} or "HYBRID" in t or "HNR" in t or "HR" == t or "PLUGIN" in t \
+            or ("ELEC" in t and any(x in t for x in ("ESS", "GAZ", "PETROL", "DIESEL", "BENZ"))):
+        return "Hybride"
+    if t in {"EL"} or t.startswith("ELEC") or t in {"ELECTRIC", "ELEKTRICITEIT", "BEV"}:
+        return "Électrique"
+    if t in {"GO", "GAZOLE", "DIESEL", "GASOIL"}:
+        return "Diesel"
+    if t in {"ES", "ESSENCE", "PETROL", "BENZINE", "GASOLINE", "SUPER"}:
+        return "Essence"
+    if t in {"GP", "GPL", "LPG", "ES GP", "GP ES"}:
+        return "GPL"
+    if t in {"GN", "GNV", "CNG", "NG", "ES GN", "GN ES", "NG BIOMETHANE"}:
+        return "Gaz naturel"
+    if "HYDRO" in t or t in {"H2", "FUEL CELL"}:
+        return "Hydrogène"
+    if t in {"FE", "E85", "ETHANOL", "PETROL E85"}:
+        return "Éthanol"
+    return None
+
+
+def boite_de(v, rapports=None):
+    """Libellé de boîte d'une base → « Manuelle 6 », « Automatique 8 », « Variation continue »,
+    « Double embrayage 7 »… (type, puis nombre de rapports s'il est connu) ; None si inconnu.
+    ADEME archives : « M 6 », « A 7 », « V 0 » ; ADEME : « MANUELLE » + nombre de rapports ; Japon : « 6MT »,
+    « 8AT », « CVT », « 7DCT », « 6AMT »."""
+    t = norm(unicodedata.normalize("NFKC", str(v or "")))
+    if not t:
+        return None
+    n = nombre(rapports)
+    m = re.search(r"(\d+)\s*(MT|AT|DCT|AMT|EAT|DSG)\b", t) or re.search(r"\b(MT|AT|DCT|AMT|CVT)\s*(\d+)\b", t)
+    if m:
+        a, b = m.groups()
+        code, n = (b, float(a)) if a.isdigit() else (a, float(b))
+    else:
+        code = t.split()[0]
+        m2 = re.search(r"\b(\d{1,2})\b", t)
+        if n is None and m2:
+            n = float(m2.group(1))
+    nom = {"M": "Manuelle", "MT": "Manuelle", "MANUELLE": "Manuelle", "MANUAL": "Manuelle", "HANDGESCHAKELD": "Manuelle",
+           "A": "Automatique", "AT": "Automatique", "EAT": "Automatique", "AUTOMATIQUE": "Automatique", "AUTOMATIC": "Automatique",
+           "AUTO": "Automatique", "AUTOMAAT": "Automatique",
+           "V": "Variation continue", "CVT": "Variation continue", "VARIATION": "Variation continue",
+           "DCT": "Double embrayage", "DSG": "Double embrayage",
+           "AMT": "Robotisée"}.get(code)
+    if not nom:
+        return None
+    if nom == "Variation continue" or not n or n <= 1:
+        return nom
+    return f"{nom} {int(n)}"
+
+
+def trans_de(v):
+    """Roues motrices (Japon, colonne 駆動形式 : F avant, R arrière, A toutes) → « Traction », « Propulsion »,
+    « Intégrale » ; None si inconnu."""
+    t = norm(unicodedata.normalize("NFKC", str(v or "")))
+    return {"F": "Traction", "FF": "Traction", "FWD": "Traction", "R": "Propulsion", "RR": "Propulsion",
+            "FR": "Propulsion", "MR": "Propulsion", "RWD": "Propulsion", "A": "Intégrale", "4WD": "Intégrale",
+            "AWD": "Intégrale"}.get(t)

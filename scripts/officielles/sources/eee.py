@@ -10,7 +10,7 @@ Colonnes : Mk (marque), Cn (nom commercial), year, ep (KW) (puissance), m (kg) (
 """
 import re
 
-from ..commun import KW_EN_CH, BaseIndisponible, json_de, norm
+from ..commun import KW_EN_CH, BaseIndisponible, energie_de, json_de, norm
 
 ID = "eee"
 API = "https://discodata.eea.europa.eu/sql"
@@ -62,14 +62,20 @@ def extraire(marques):
         ex = _sql(f"SELECT TOP 1 * FROM {table}")[0]
         mk, cn, an = _col(ex, r"mk"), _col(ex, r"cn"), _col(ex, r"year")
         kw, kg, r = _col(ex, r"ep.*kw.*", r"ep"), _col(ex, r"m \(kg\)", r"m"), _col(ex, r"r")
-        q = (f"SELECT [{mk}] AS mk, [{cn}] AS cn, [{an}] AS an, [{kw}] AS kw, [{kg}] AS kg, SUM([{r}]) AS n "
-             f"FROM {table} GROUP BY [{mk}], [{cn}], [{an}], [{kw}], [{kg}] ORDER BY [{mk}], [{cn}]")
+        # Cylindrée « ec (cm3) » et énergie « Ft » ajoutées par Claude (IA) le 24/12/2026, si la table les a.
+        ec = next((k for k in ex if re.fullmatch(r"ec.*cm3.*|ec", k, re.I)), None)
+        ft = next((k for k in ex if re.fullmatch(r"ft", k, re.I)), None)
+        plus = "".join(f", [{c}] AS {a}" for c, a in ((ec, "cm3"), (ft, "ft")) if c)
+        grp = "".join(f", [{c}]" for c in (ec, ft) if c)
+        q = (f"SELECT [{mk}] AS mk, [{cn}] AS cn, [{an}] AS an, [{kw}] AS kw, [{kg}] AS kg{plus}, SUM([{r}]) AS n "
+             f"FROM {table} GROUP BY [{mk}], [{cn}], [{an}], [{kw}], [{kg}]{grp} ORDER BY [{mk}], [{cn}]")
         for l in _toutes(q):
             if not l.get("cn") or norm(l.get("mk")) not in marques:
                 continue
             res.append({"source": ID, "marque": l["mk"], "annee": int(l["an"]) if l.get("an") else None,
                         "texte": str(l["cn"]), "ch": l["kw"] * KW_EN_CH if l.get("kw") else None,
                         "kg": l["kg"] - CONDUCTEUR_KG if l.get("kg") else None,
-                        "n": int(l.get("n") or 1), "url": PAGE})
+                        "n": int(l.get("n") or 1), "url": PAGE,
+                        "cm3": l.get("cm3") or None, "energie": energie_de(l.get("ft"))})
         print(f"  eee {t} : {len(res)} lignes au total")
     return res
