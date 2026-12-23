@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       marque:
-        description: "Marque correspondant à data/sources/<marque>.csv (mode fiches : plusieurs, séparées par des virgules)"
+        description: "Liste correspondant à data/sources/<liste>.csv ; plusieurs séparées par des virgules (lamborghini,maserati), traitées en parallèle"
         required: true
         type: string
       cartes:
@@ -48,8 +48,29 @@ env:
   PYTHONUNBUFFERED: "1"
 
 jobs:
-  recuperer:
+  listes:
+    # Robots en parallèle (Claude, IA, 23/12/2026) : une copie du robot par liste, en même temps ; aucune
+    # ne dépose rien, chacune emballe son travail (scripts/paquet.py) ; l'étape « assembler » déballe tous
+    # les paquets et dépose une seule fois. Jamais deux robots qui écrivent data/cartes.json en même temps.
     runs-on: ubuntu-latest
+    outputs:
+      listes: ${{ steps.l.outputs.listes }}
+    steps:
+      - id: l
+        env:
+          MARQUE: ${{ inputs.marque }}
+        run: |
+          echo "listes=$(python3 -c 'import json,sys; print(json.dumps([l.strip().lower() for l in sys.argv[1].split(",") if l.strip()]))' "$MARQUE")" >> "$GITHUB_OUTPUT"
+  travail:
+    needs: listes
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        liste: ${{ fromJSON(needs.listes.outputs.listes) }}
+    env:
+      AVANCEMENT_LISTE: ${{ matrix.liste }}
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
@@ -64,36 +85,62 @@ jobs:
       - name: Récupérer les données Wikidata et Commons
         if: ${{ !inputs.fiches }}
         env:
-          MARQUE: ${{ inputs.marque }}
+          MARQUE: ${{ matrix.liste }}
           CARTES: ${{ inputs.cartes }}
           LEGER: ${{ inputs.leger && '1' || '0' }}
-        run: python scripts/recuperer.py "$MARQUE" "$CARTES"
+        run: |
+          # Cartes demandées : seulement celles de cette liste ; aucune → rien à faire pour cette copie.
+          if [ -n "$CARTES" ]; then CARTES=$(python scripts/paquet.py cartes "$MARQUE" "$CARTES"); [ -z "$CARTES" ] && echo "Aucune carte demandée dans $MARQUE" && exit 0; fi
+          python scripts/recuperer.py "$MARQUE" "$CARTES"
       - name: Lire les fiches techniques Wikipédia
         # Mode « fiches » (ajouté par Claude, IA) : ne remplit que les cases vides, jamais une valeur
         # déjà relevée à la main. Sert à compléter le couple, souvent absent.
         if: ${{ !inputs.leger || inputs.fiches }}
         env:
-          MARQUE: ${{ inputs.marque }}
+          MARQUE: ${{ matrix.liste }}
           CARTES: ${{ inputs.cartes }}
-        # Plusieurs listes séparées par des virgules : traitées l'une après l'autre dans le même robot, pour
-        # ne jamais avoir deux robots qui écrivent cartes.json en même temps. Ajouté par Claude (IA).
         run: |
-          : > /tmp/rapport.md
-          # Suivi de l'avancement sur tout le passage (toutes les listes) : voir scripts/avancement.py.
-          listes=(${MARQUE//,/ })
-          compte() { python -c "import csv,sys; print(sum(1 for r in csv.DictReader(open('data/sources/'+sys.argv[1]+'.csv', encoding='utf-8-sig')) if (r.get('id') or '').strip()))" "$1" 2>/dev/null || echo 0; }
-          if [ -z "$CARTES" ]; then
-            export AVANCEMENT_TOTAL=0; for l in "${listes[@]}"; do AVANCEMENT_TOTAL=$((AVANCEMENT_TOTAL + $(compte "$l"))); done
-          fi
-          export AVANCEMENT_DEBUT=$(date +%s) AVANCEMENT_DEJA=0
-          i=0
-          for liste in "${listes[@]}"; do
-            i=$((i + 1)); export AVANCEMENT_LISTE="$i/${#listes[@]} $liste"
-            python scripts/fiches.py "$liste" "$CARTES"
-            cat data/rapport-fiches.md >> /tmp/rapport.md
-            [ -z "$CARTES" ] && AVANCEMENT_DEJA=$((AVANCEMENT_DEJA + $(compte "$liste")))
-          done
-          cp /tmp/rapport.md data/rapport-fiches.md
+          # Cartes demandées : seulement celles de cette liste ; aucune → rien à faire pour cette copie.
+          if [ -n "$CARTES" ]; then CARTES=$(python scripts/paquet.py cartes "$MARQUE" "$CARTES"); [ -z "$CARTES" ] && echo "Aucune carte demandée dans $MARQUE" && exit 0; fi
+          python scripts/fiches.py "$MARQUE" "$CARTES"
+      - name: Emballer le travail de cette liste
+        env:
+          LISTE: ${{ matrix.liste }}
+        run: python scripts/paquet.py emballer "$LISTE" "paquet-$LISTE"
+      - name: Transmettre le paquet à l'étape finale
+        uses: actions/upload-artifact@v4
+        with:
+          name: paquet-${{ matrix.liste }}
+          path: paquet-${{ matrix.liste }}
+          retention-days: 3
+  assembler:
+    needs: [listes, travail]
+    if: ${{ !cancelled() && needs.listes.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branche || github.ref }}
+      - name: Recevoir les paquets de chaque liste
+        uses: actions/download-artifact@v4
+        with:
+          pattern: paquet-*
+          path: paquets
+      - name: Déballer tous les paquets sur une seule copie
+        env:
+          MARQUE: ${{ inputs.marque }}
+        run: |
+          dossiers=()
+          for l in ${MARQUE//,/ }; do dossiers+=("paquets/paquet-$(echo "$l" | tr 'A-Z' 'a-z')"); done
+          python scripts/paquet.py deballer "${dossiers[@]}"
+          rm -rf paquets
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Installer requests
+        run: python -m pip install requests
       - name: Calculer la rareté de toutes les cartes
         # Sur une branche de série, Claude calcule la rareté une seule fois à la fin : sinon plusieurs
         # robots lancés en parallèle (un par marque) réécrivent tous les mêmes cartes et se bloquent.
