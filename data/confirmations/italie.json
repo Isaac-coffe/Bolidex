@@ -1,0 +1,2931 @@
+{
+ "it-itala": {
+  "nom": "Itala 35/45 HP (Pékin-Paris)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     95
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Itala_35%2F45_HP",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Itala_35%2F45_HP",
+      "valeur": [
+       70.0,
+       70.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Itala_35%2F45_HP",
+      "valeur": [
+       95.0,
+       95.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1370
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Itala_35%2F45_HP",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-isotta8": {
+  "nom": "Isotta Fraschini Tipo 8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     80,
+     91
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8",
+      "valeur": [
+       80.0,
+       90.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8",
+      "valeur": [
+       90.0,
+       125.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8",
+      "valeur": [
+       81.0,
+       91.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     140
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1380,
+    "source_carte": "https://it.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-815": {
+  "nom": "Auto Avio Costruzioni 815",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     625
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Auto_Avio_Costruzioni_815",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-d46": {
+  "nom": "Cisitalia D46",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     175
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cisitalia_D46",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     350
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cisitalia_D46",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-cisitalia202": {
+  "nom": "Cisitalia 202",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     168,
+     175
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cisitalia_202",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     780
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Cisitalia_202",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Cisitalia_202",
+      "valeur": [
+       780.0,
+       780.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       700.0,
+       850.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 188,
+    "source_carte": "https://it.wikipedia.org/wiki/Cisitalia_202",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Cisitalia_202",
+      "valeur": [
+       172.0,
+       172.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-ape": {
+  "nom": "Piaggio Ape",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "it-oscamt4": {
+  "nom": "OSCA MT4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/OSCA_MT4",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-750zagato": {
+  "nom": "Abarth 750 Zagato",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "it-208s": {
+  "nom": "Siata 208 S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     889
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Siata_208S",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-isetta": {
+  "nom": "Iso Isetta",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "it-bianchina": {
+  "nom": "Autobianchi Bianchina",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     20,
+     25
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Autobianchi_Bianchina",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Autobianchi_Bianchina",
+      "valeur": [
+       17.0,
+       17.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Autobianchi_Bianchina",
+      "valeur": [
+       15.0,
+       16.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     510,
+     585
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Autobianchi_Bianchina",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Autobianchi_Bianchina",
+      "valeur": [
+       510.0,
+       585.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Autobianchi_Bianchina",
+      "valeur": [
+       515.0,
+       585.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 301300,
+    "source_carte": "https://fr.wikipedia.org/wiki/Autobianchi_Bianchina",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-abarth1000": {
+  "nom": "Abarth 1000 Bialbero",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "it-950spider": {
+  "nom": "Innocenti 950 Spider",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     48
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Innocenti_950_Sport",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Innocenti_950_S",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     72
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Innocenti_950_Sport",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     140
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Innocenti_950_Sport",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     695
+    ],
+    "source_carte": "https://www.wikidata.org/wiki/Q1664130#P2067",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Innocenti_950_Spider",
+      "valeur": [
+       695.0,
+       695.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Innocenti_950_S",
+      "valeur": [
+       695.0,
+       695.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-ir300": {
+  "nom": "Iso Rivolta IR 300",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     299,
+     340
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Iso_Rivolta_300",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Iso_Rivolta_IR_300",
+      "valeur": [
+       304.0,
+       304.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     465,
+     488
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Iso_Rivolta_300",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     218,
+     228
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Iso_Rivolta_300",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.9,
+     8.4
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Iso_Rivolta_300",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1590
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Iso_Rivolta_IR_300",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Iso_Rivolta_300",
+      "valeur": [
+       1590.0,
+       1590.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1500.0,
+       1500.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 800,
+    "source_carte": "https://it.wikipedia.org/wiki/Iso_Rivolta_300",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-ats2500": {
+  "nom": "ATS 2500 GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     750
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/ATS_2500_GT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 12,
+    "source_carte": "https://it.wikipedia.org/wiki/ATS_2500_GT",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-595": {
+  "nom": "Abarth 595 et 695",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     95,
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Abarth_595",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Nuova_500_Abarth",
+      "valeur": [
+       130.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Abarth_595",
+      "valeur": [
+       130.0,
+       130.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     470
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Nuova_500_Abarth",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Abarth_595",
+      "valeur": [
+       470.0,
+       470.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-vallelunga": {
+  "nom": "De Tomaso Vallelunga",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     104,
+     105
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/De_Tomaso_Vallelunga",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/De_Tomaso_Vallelunga",
+      "valeur": [
+       104.0,
+       104.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso_Vallelunga",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     726
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/De_Tomaso_Vallelunga",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/De_Tomaso_Vallelunga",
+      "valeur": [
+       726.0,
+       726.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/De_Tomaso_Vallelunga",
+      "valeur": [
+       726.0,
+       726.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 59,
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_Vallelunga",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-primula": {
+  "nom": "Autobianchi Primula",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     58,
+     75
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Autobianchi_Primula",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     135,
+     155
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Autobianchi_Primula",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     21.3
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Autobianchi_Primula",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     830,
+     885
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Autobianchi_Primula",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Autobianchi_Primula",
+      "valeur": [
+       835.0,
+       835.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Autobianchi_Primula",
+      "valeur": [
+       870.0,
+       870.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 74858,
+    "source_carte": "https://it.wikipedia.org/wiki/Autobianchi_Primula",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Autobianchi_Primula",
+      "valeur": [
+       74858.0,
+       74858.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-bizzarrini": {
+  "nom": "Bizzarrini 5300 GT Strada",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1200
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Bizzarrini_Strada",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 133,
+    "source_carte": "https://en.wikipedia.org/wiki/Bizzarrini_Strada",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-grifo": {
+  "nom": "Iso Grifo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "acc": {
+    "valeur": [
+     4.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Iso_Grifo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1430,
+     1610
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Iso_Grifo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Iso_Grifo",
+      "valeur": [
+       1429.0,
+       1610.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Iso_Grifo",
+      "valeur": [
+       1380.0,
+       1380.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1496.0,
+       1530.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 412,
+    "source_carte": "https://fr.wikipedia.org/wiki/Iso_Grifo",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-innocentimini": {
+  "nom": "Innocenti Mini",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     620,
+     680
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Innocenti_Mini",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       530.0,
+       730.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "it-mangusta": {
+  "nom": "De Tomaso Mangusta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     260
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_Mangusta",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso_Mangusta",
+      "valeur": [
+       249.0,
+       250.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_Mangusta",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1300
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/De_Tomaso_Mangusta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/De_Tomaso_Mangusta",
+      "valeur": [
+       1300.0,
+       1300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/De_Tomaso_Mangusta",
+      "valeur": [
+       1185.0,
+       1185.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 402,
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_Mangusta",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-a112": {
+  "nom": "Autobianchi A112",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     42,
+     70
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Autobianchi_A112",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Autobianchi_A112",
+      "valeur": [
+       42.0,
+       47.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Autobianchi_A112",
+      "valeur": [
+       59.0,
+       59.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Autobianchi_A112",
+      "valeur": [
+       45.0,
+       47.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     138,
+     161
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Autobianchi_A112",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Autobianchi_A112",
+      "valeur": [
+       160.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     670
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Autobianchi_A112",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Autobianchi_A112",
+      "valeur": [
+       670.0,
+       670.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Autobianchi_A112",
+      "valeur": [
+       630.0,
+       700.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1254178,
+    "source_carte": "https://it.wikipedia.org/wiki/Autobianchi_A112",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Autobianchi_A112",
+      "valeur": [
+       1254158.0,
+       1254158.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-modulo": {
+  "nom": "Pininfarina Modulo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     558
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
+      "valeur": [
+       557.0,
+       557.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
+      "valeur": [
+       558.0,
+       558.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     354
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
+      "valeur": [
+       354.0,
+       354.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     900
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
+      "valeur": [
+       900.0,
+       900.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Ferrari_512_S_Pininfarina_Modulo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-505": {
+  "nom": "De Tomaso 505",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     563
+    ],
+    "source_carte": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BB%E3%83%88%E3%83%9E%E3%82%BD%E3%83%BB505%2F38",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso_505%2F38",
+      "valeur": [
+       563.0,
+       563.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-pantera": {
+  "nom": "De Tomaso Pantera",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "acc": {
+    "valeur": [
+     6.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/De_Tomaso_Pantera",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1420,
+     1474
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/De_Tomaso_Pantera",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1230.0,
+       1445.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 7260,
+    "source_carte": "https://it.wikipedia.org/wiki/De_Tomaso_Pantera",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-daily": {
+  "nom": "Iveco Daily",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     72
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Iveco_Daily",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Iveco_Daily",
+      "valeur": [
+       82.0,
+       136.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Iveco_Daily",
+      "valeur": [
+       205.0,
+       210.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     147
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Iveco_Daily",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-aztec": {
+  "nom": "Italdesign Aztec",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "it-guara": {
+  "nom": "De Tomaso Guarà",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     286,
+     320
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+      "valeur": [
+       286.0,
+       430.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+      "valeur": [
+       305.0,
+       305.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+      "valeur": [
+       286.0,
+       320.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     270
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+      "valeur": [
+       274.0,
+       274.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+      "valeur": [
+       4.8,
+       5.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1050,
+     1200
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 50,
+    "source_carte": "https://it.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/De_Tomaso_Guar%C3%A0",
+      "valeur": [
+       51.0,
+       51.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-zonda": {
+  "nom": "Pagani Zonda",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     394,
+     800
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       550.0,
+       800.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       394.0,
+       394.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       550.0,
+       800.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       408.0,
+       800.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     570,
+     780
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       571.0,
+       571.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       330.0,
+       330.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       335.0,
+       345.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.6
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       4.2,
+       4.2
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1070,
+     1350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       1250.0,
+       1250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 140,
+    "source_carte": "https://it.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       5.0,
+       5.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-ps01": {
+  "nom": "Minardi PS01",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     745
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Minardi_PS01",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Minardi_PS01",
+      "valeur": [
+       840.0,
+       840.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Minardi_PS01",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Minardi_PS01",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-covini": {
+  "nom": "Covini C6W",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     380
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Covini_C6W",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Covini_C6W",
+      "valeur": [
+       440.0,
+       440.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Covini_C6W",
+      "valeur": [
+       380.0,
+       380.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     470
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Covini_C6W",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Covini_C6W",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1150
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Covini_C6W",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Covini_C6W",
+      "valeur": [
+       1150.0,
+       1150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Covini_C6W",
+      "valeur": [
+       1150.0,
+       1150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Covini_C6W",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-abarth500": {
+  "nom": "Abarth 500 (2008)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     135,
+     180
+    ],
+    "source_carte": "https://www.largus.fr/fiche-technique/Abarth/500/I/2017/Berline+3+Portes/14+T-Jet+180+595+Competiz-1591744.html",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       160.0,
+       205.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       135.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       136.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       180.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       69.0,
+       69.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Abarth_500",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       206.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     225
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Abarth_500",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       120.0,
+       225.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       205.0,
+       225.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       205.0,
+       211.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.9,
+     8.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Abarth_500",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       6.9,
+       8.1
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1035
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Abarth_500",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Abarth_500",
+      "valeur": [
+       1035.0,
+       1090.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       933.0,
+       1305.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "it-huayra": {
+  "nom": "Pagani Huayra",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     730,
+     900
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       700.0,
+       827.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       740.0,
+       802.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       730.0,
+       765.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     750,
+     1100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     385
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.8
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1050,
+     1350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       1350.0,
+       1350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 150,
+    "source_carte": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-dw12": {
+  "nom": "Dallara DW12",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     558,
+     710
+    ],
+    "source_carte": "https://www.indianapolismotorspeedway.com/news-multimedia/news/2012/03/23/dallara-dw12-specifications",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Dallara_DW12",
+      "valeur": [
+       51.0,
+       659.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     748,
+     767
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dallara_DW12",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Dallara_DW12",
+      "valeur": [
+       701.0,
+       714.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-evantra": {
+  "nom": "Mazzanti Evantra",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     691,
+     1121
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Mazzanti_Evantra",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Mazzanti_Evantra",
+      "valeur": [
+       711.0,
+       1000.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Mazzanti_Evantra",
+      "valeur": [
+       701.0,
+       1121.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Mazzanti_Evantra",
+      "valeur": [
+       691.0,
+       701.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1300,
+     1380
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Mazzanti_Evantra",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Mazzanti_Evantra",
+      "valeur": [
+       1300.0,
+       1300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-zerouno": {
+  "nom": "Italdesign Zerouno",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     610
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Italdesign_Zerouno",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Italdesign_Zerouno",
+      "valeur": [
+       610.0,
+       610.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Italdesign_Zerouno",
+      "valeur": [
+       610.0,
+       610.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     520
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Italdesign_Zerouno",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     330
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Italdesign_Zerouno",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Italdesign_Zerouno",
+      "valeur": [
+       320.0,
+       330.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Italdesign_Zerouno",
+      "valeur": [
+       97.0,
+       97.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-dallara": {
+  "nom": "Dallara Stradale",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dallara_Stradale",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dallara_Stradale",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dallara_Stradale",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     500
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dallara_Stradale",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dallara_Stradale",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dallara_Stradale",
+      "valeur": [
+       280.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dallara_Stradale",
+      "valeur": [
+       280.0,
+       286.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dallara_Stradale",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     855
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dallara_Stradale",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dallara_Stradale",
+      "valeur": [
+       855.0,
+       855.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dallara_Stradale",
+      "valeur": [
+       855.0,
+       855.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 600,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dallara_Stradale",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-battista": {
+  "nom": "Pininfarina Battista",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     1877
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Pininfarina_Battista",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pininfarina_Battista",
+      "valeur": [
+       1900.0,
+       1900.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Pininfarina_Battista",
+      "valeur": [
+       1900.0,
+       1900.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pininfarina_Battista",
+      "valeur": [
+       1903.0,
+       1903.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     2340
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Pininfarina_Battista",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     350,
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Pininfarina_Battista",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pininfarina_Battista",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Pininfarina_Battista",
+      "valeur": [
+       402.0,
+       402.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pininfarina_Battista",
+      "valeur": [
+       357.0,
+       358.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Pininfarina_Battista",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Pininfarina_Battista",
+      "valeur": [
+       1.9,
+       1.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2302
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Pininfarina_Battista",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-p72": {
+  "nom": "De Tomaso P72",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     700
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_P72",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/De_Tomaso_P72",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso_P72",
+      "valeur": [
+       760.0,
+       760.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_P72",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     360
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_P72",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     2.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_P72",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1500
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Tomaso_P72",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 72,
+    "source_carte": "https://en.wikipedia.org/wiki/De_Tomaso_P72",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-evo37": {
+  "nom": "Kimera EVO37",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1100
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Kimera_Evo_37",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-utopia": {
+  "nom": "Pagani Utopia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     864
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Pagani_Utopia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Utopia",
+      "valeur": [
+       864.0,
+       864.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Utopia",
+      "valeur": [
+       864.0,
+       864.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Utopia",
+      "valeur": [
+       864.0,
+       864.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Pagani_Utopia",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1280
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Pagani_Utopia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Utopia",
+      "valeur": [
+       1280.0,
+       1280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Utopia",
+      "valeur": [
+       1280.0,
+       1280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1385.0,
+       1385.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "it-abarth600e": {
+  "nom": "Abarth 600e",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     240
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Abarth_600e",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Abarth_600e",
+      "valeur": [
+       280.0,
+       280.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Abarth_600e",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Abarth_600e",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1182,
+     1536
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Abarth_600e",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Abarth_600e",
+      "valeur": [
+       1520.0,
+       1520.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Abarth_600e",
+      "valeur": [
+       1625.0,
+       1625.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1495.0,
+       1600.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "it-zondar": {
+  "nom": "Pagani Zonda R",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     394,
+     800
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Zonda_R",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Zonda",
+      "valeur": [
+       408.0,
+       800.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     570,
+     780
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     2.6
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Pagani_Zonda_R",
+      "valeur": [
+       2.6,
+       2.6
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1070,
+     1350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Zonda_R",
+      "valeur": [
+       1070.0,
+       1070.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 140,
+    "source_carte": "https://it.wikipedia.org/wiki/Pagani_Zonda",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Zonda_R",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-huayrar": {
+  "nom": "Pagani Huayra R",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     730,
+     900
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       700.0,
+       827.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       740.0,
+       802.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       730.0,
+       765.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     750,
+     1100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     385
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.8
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1050,
+     1350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Pagani_Huayra",
+      "valeur": [
+       1350.0,
+       1350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 150,
+    "source_carte": "https://fr.wikipedia.org/wiki/Pagani_Huayra",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "it-lele": {
+  "nom": "Iso Lele",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     330,
+     365
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Iso_Rivolta_Lele",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Iso_Rivolta_Lele",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Iso_Lele",
+      "valeur": [
+       330.0,
+       365.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1610
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Iso_Lele",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Iso_Rivolta_Lele",
+      "valeur": [
+       1610.0,
+       1610.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1673.0,
+       1673.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "it-fidia": {
+  "nom": "Iso Fidia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1580
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Iso_Fidia",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Iso_Rivolta_Fidia",
+      "valeur": [
+       1500.0,
+       1500.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ }
+}

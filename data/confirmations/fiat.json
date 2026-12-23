@@ -1,0 +1,5494 @@
+{
+ "fi-3hp": {
+  "nom": "Fiat 3½ HP",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_3%C2%BD_HP",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_3%C2%BD_HP",
+      "valeur": [
+       4.0,
+       4.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_4_HP",
+      "valeur": [
+       4.0,
+       4.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     35
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_3%C2%BD_HP",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/FIAT_3_%C2%BD_HP",
+      "valeur": [
+       35.0,
+       35.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_3%C2%BD_HP",
+      "valeur": [
+       35.0,
+       35.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_4_HP",
+      "valeur": [
+       35.0,
+       35.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     680
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_4_HP",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/FIAT_3_%C2%BD_HP",
+      "valeur": [
+       680.0,
+       680.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_3%C2%BD_HP",
+      "valeur": [
+       680.0,
+       680.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Fiat_3_%C2%BD_HP",
+      "valeur": [
+       680.0,
+       680.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-s76": {
+  "nom": "Fiat S76 « La Bête de Turin »",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1650
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_S76",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_S76_Record",
+      "valeur": [
+       1650.0,
+       1650.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2,
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_S76_Record",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-501": {
+  "nom": "Fiat 501",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1020
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_501",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_501",
+      "valeur": [
+       900.0,
+       900.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_501",
+      "valeur": [
+       1020.0,
+       1020.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_501",
+      "valeur": [
+       900.0,
+       1000.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       900.0,
+       1380.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 69618,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_501",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_501",
+      "valeur": [
+       69618.0,
+       69618.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-mefisto": {
+  "nom": "Fiat Mefistofele",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     320
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_SB4_Eldridge_%22Mefistofele%22",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_SB4_Eldridge_%22Mefistofele%22",
+      "valeur": [
+       320.0,
+       320.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Mephistopheles",
+      "valeur": [
+       320.0,
+       320.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1780
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_Mefistofele",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Mephistopheles",
+      "valeur": [
+       3175.0,
+       3175.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-805": {
+  "nom": "Fiat 805",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     680
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_805",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-509": {
+  "nom": "Fiat 509",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     22,
+     30
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_509",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_509",
+      "valeur": [
+       22.0,
+       22.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     650,
+     800
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_509",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_509",
+      "valeur": [
+       1085.0,
+       1085.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_509",
+      "valeur": [
+       1085.0,
+       1085.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       565.0,
+       880.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-balilla": {
+  "nom": "Fiat 508 Balilla",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     685
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_508",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_508_Balilla",
+      "valeur": [
+       685.0,
+       685.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_508_Balilla",
+      "valeur": [
+       685.0,
+       710.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Fiat_508",
+      "valeur": [
+       685.0,
+       710.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       685.0,
+       760.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-topolino": {
+  "nom": "Fiat 500 Topolino",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     13,
+     16
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500_Topolino",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_500_%22Topolino%22",
+      "valeur": [
+       16.0,
+       16.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_500_%22Topolino%22",
+      "valeur": [
+       13.0,
+       16.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     70
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500_Topolino",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_500_%22Topolino%22",
+      "valeur": [
+       95.0,
+       95.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500_Topolino",
+      "valeur": [
+       85.0,
+       95.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_500_%22Topolino%22",
+      "valeur": [
+       85.0,
+       85.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     535,
+     610
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500_Topolino",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_500_%22Topolino%22",
+      "valeur": [
+       550.0,
+       750.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       490.0,
+       600.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-1100": {
+  "nom": "Fiat 1100",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     110
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_1100",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_1100",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_1100",
+      "valeur": [
+       90.0,
+       135.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     890
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_1100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_1100",
+      "valeur": [
+       890.0,
+       890.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       550.0,
+       1080.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-1400": {
+  "nom": "Fiat 1400",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1130
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_1400",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_1400_and_1900",
+      "valeur": [
+       1150.0,
+       1250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_1400",
+      "valeur": [
+       1130.0,
+       1220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       990.0,
+       1160.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-campagnola": {
+  "nom": "Fiat Campagnola",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     47,
+     61
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Campagnola",
+      "valeur": [
+       40.0,
+       80.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     100,
+     110
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Campagnola",
+      "valeur": [
+       115.0,
+       115.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Campagnola",
+      "valeur": [
+       85.0,
+       85.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1250,
+     1350
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_Campagnola",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
+      "valeur": [
+       880.0,
+       880.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1260.0,
+       1500.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-615": {
+  "nom": "Fiat 615",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     80
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_615",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_615",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_615",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1560,
+     1657
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_615",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-8v": {
+  "nom": "Fiat 8V",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     105,
+     127
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_8V",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_8V",
+      "valeur": [
+       105.0,
+       127.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_8V",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_8V",
+      "valeur": [
+       115.0,
+       127.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     190
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_8V",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_8V",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_8V",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     997
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_8V",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_8V",
+      "valeur": [
+       997.0,
+       997.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_8V",
+      "valeur": [
+       930.0,
+       950.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       830.0,
+       1080.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 114,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_8V",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_8V",
+      "valeur": [
+       114.0,
+       114.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-turbina": {
+  "nom": "Fiat Turbina",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Turbina",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Turbina",
+      "valeur": [
+       150.0,
+       299.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Turbina",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Turbina",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Turbina",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Turbina",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Turbina",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1050
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_Turbina",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Turbina",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Turbina",
+      "valeur": [
+       1050.0,
+       1050.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Turbina",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Turbina",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-600": {
+  "nom": "Fiat 600",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     19,
+     25
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_600_(1955)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_600_(1955)",
+      "valeur": [
+       32.0,
+       38.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_600",
+      "valeur": [
+       22.0,
+       25.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     95,
+     110
+    ],
+    "source_carte": "https://stellantisheritage.com/en-uk/heritage/stories/fiat-600",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_600",
+      "valeur": [
+       100.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_600",
+      "valeur": [
+       80.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     580
+    ],
+    "source_carte": "https://www.wikidata.org/wiki/Q1125433#P2067",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_600",
+      "valeur": [
+       585.0,
+       585.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_600_(1955)",
+      "valeur": [
+       585.0,
+       610.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Fiat_600",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_600",
+      "valeur": [
+       585.0,
+       585.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       557.0,
+       3210.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-600multipla": {
+  "nom": "Fiat 600 Multipla",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     720
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_600_Multipla",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_600_Multipla",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       565.0,
+       840.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 240000,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_600_Multipla",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-500": {
+  "nom": "Fiat Nuova 500",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     95
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500_(1957)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Nuova_500",
+      "valeur": [
+       90.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_500",
+      "valeur": [
+       105.0,
+       140.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500_(1957)",
+      "valeur": [
+       85.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     499
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_500",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Nuova_500",
+      "valeur": [
+       470.0,
+       530.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500_(1957)",
+      "valeur": [
+       470.0,
+       470.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       469.0,
+       520.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 3893294,
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_500",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Nuova_500",
+      "valeur": [
+       5231518.0,
+       5231518.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500_(1957)",
+      "valeur": [
+       4250000.0,
+       4250000.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-850": {
+  "nom": "Fiat 850",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     47,
+     52
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_850",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_850",
+      "valeur": [
+       52.0,
+       52.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_850",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_850",
+      "valeur": [
+       47.0,
+       52.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     645
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_850",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_850",
+      "valeur": [
+       670.0,
+       670.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       630.0,
+       760.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2203380,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_850",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-124": {
+  "nom": "Fiat 124",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     855
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_124",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_124",
+      "valeur": [
+       855.0,
+       950.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_124",
+      "valeur": [
+       855.0,
+       855.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       820.0,
+       1048.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-124spider": {
+  "nom": "Fiat 124 Sport Spider",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     920
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+      "valeur": [
+       920.0,
+       920.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+      "valeur": [
+       949.0,
+       1073.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       901.0,
+       1015.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-dino": {
+  "nom": "Fiat Dino",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     160,
+     180
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_Dino",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Dino",
+      "valeur": [
+       180.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Dino",
+      "valeur": [
+       160.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Dino",
+      "valeur": [
+       160.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     179,
+     229
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_Dino",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     210
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_Dino",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     8.0,
+     9.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_Dino",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1170,
+     1400
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_Dino",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Dino",
+      "valeur": [
+       1150.0,
+       1280.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Dino",
+      "valeur": [
+       1150.0,
+       1380.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Dino",
+      "valeur": [
+       1150.0,
+       1280.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1120.0,
+       1389.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 7651,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Dino",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Dino",
+      "valeur": [
+       7651.0,
+       7651.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-125": {
+  "nom": "Fiat 125",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1055
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_125",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_125",
+      "valeur": [
+       1055.0,
+       1055.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_125",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       880.0,
+       1065.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-238": {
+  "nom": "Fiat 238",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     43,
+     52
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_238",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_238",
+      "valeur": [
+       44.0,
+       44.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_238",
+      "valeur": [
+       43.0,
+       43.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     98
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_238",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     105,
+     110
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_238",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     975
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_238",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Fiat_238",
+      "valeur": [
+       2300.0,
+       2300.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1056.0,
+       1948.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-128": {
+  "nom": "Fiat 128",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "acc": {
+    "valeur": [
+     10.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_128",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     750,
+     770
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_128",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_128",
+      "valeur": [
+       750.0,
+       770.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       755.0,
+       860.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-130": {
+  "nom": "Fiat 130",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     160,
+     165
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_130",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_130",
+      "valeur": [
+       140.0,
+       165.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_130",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     226,
+     260
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_130",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     185,
+     195
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_130",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_130",
+      "valeur": [
+       180.0,
+       195.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.9,
+     10.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_130",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1510,
+     1600
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_130",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_130",
+      "valeur": [
+       1550.0,
+       1550.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_130",
+      "valeur": [
+       1510.0,
+       1555.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_130",
+      "valeur": [
+       1550.0,
+       1550.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1480.0,
+       1644.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 19584,
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_130",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-127": {
+  "nom": "Fiat 127",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     45,
+     75
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_127",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_127",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_127",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       684.0,
+       785.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 5124289,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_127",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-126": {
+  "nom": "Fiat 126",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     580,
+     619
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_126",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_126",
+      "valeur": [
+       580.0,
+       619.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_126",
+      "valeur": [
+       580.0,
+       580.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       500.0,
+       695.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 4673655,
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_126",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_126",
+      "valeur": [
+       4600000.0,
+       4600000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_126",
+      "valeur": [
+       4673655.0,
+       4673655.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-124abarth": {
+  "nom": "Fiat 124 Abarth Rally",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     130
+    ],
+    "source_carte": "https://www.ultimatespecs.com/car-specs/Fiat/14810/Fiat-124-Sport-Spider-Abarth-Rallye.html",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_124_Abarth_Rally",
+      "valeur": [
+       120.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_124_Abarth",
+      "valeur": [
+       120.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     190
+    ],
+    "source_carte": "https://www.ultimatespecs.com/car-specs/Fiat/14810/Fiat-124-Sport-Spider-Abarth-Rallye.html",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_124_Abarth_Rally",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     939
+    ],
+    "source_carte": "https://www.ultimatespecs.com/car-specs/Fiat/14810/Fiat-124-Sport-Spider-Abarth-Rallye.html",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-x19": {
+  "nom": "Fiat X1/9",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     180
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_X1%2F9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_X1%2F9",
+      "valeur": [
+       180.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_X1%2F9",
+      "valeur": [
+       170.0,
+       210.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_X1%2F9",
+      "valeur": [
+       180.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     880,
+     914
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_X1%2F9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_X1%2F9",
+      "valeur": [
+       880.0,
+       920.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_X1%2F9",
+      "valeur": [
+       920.0,
+       920.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       840.0,
+       949.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-131": {
+  "nom": "Fiat 131",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     60,
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_131",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_131",
+      "valeur": [
+       75.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_131",
+      "valeur": [
+       95.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     180
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_131",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_131",
+      "valeur": [
+       180.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_131",
+      "valeur": [
+       180.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     965,
+     995
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_131",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_131",
+      "valeur": [
+       950.0,
+       1145.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_131",
+      "valeur": [
+       965.0,
+       995.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       870.0,
+       1240.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-campagnola74": {
+  "nom": "Fiat Nuova Campagnola",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1250,
+     1350
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_Campagnola",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-131abarth": {
+  "nom": "Fiat 131 Abarth Rally",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     215
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_131_Abarth",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_131_Abarth_Rally",
+      "valeur": [
+       140.0,
+       270.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_131_Abarth",
+      "valeur": [
+       200.0,
+       270.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     980
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_131_Abarth",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-fiorino1": {
+  "nom": "Fiat Fiorino I",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "fi-ritmo": {
+  "nom": "Fiat Ritmo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     850,
+     955
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Ritmo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Ritmo",
+      "valeur": [
+       850.0,
+       955.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Ritmo",
+      "valeur": [
+       860.0,
+       905.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       795.0,
+       970.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-panda": {
+  "nom": "Fiat Panda (1980)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     30,
+     45
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Panda_I",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_I",
+      "valeur": [
+       54.0,
+       54.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     118,
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Panda_I",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Panda_(1980)",
+      "valeur": [
+       135.0,
+       135.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     17.1,
+     28.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Panda_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     700,
+     810
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Panda_(1980)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_I",
+      "valeur": [
+       725.0,
+       820.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       600.0,
+       799.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-ducato1": {
+  "nom": "Fiat Ducato I",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     84
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
+      "valeur": [
+       74.0,
+       84.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1380,
+     1524
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1620.0,
+       2933.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1085136,
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-uno": {
+  "nom": "Fiat Uno",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     710,
+     945
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Uno",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       700.0,
+       920.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-panda4x4": {
+  "nom": "Fiat Panda 4x4",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "fi-croma": {
+  "nom": "Fiat Croma",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     83,
+     159
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Croma",
+      "valeur": [
+       84.0,
+       157.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+      "valeur": [
+       94.0,
+       94.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     130,
+     257
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     163,
+     211
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1095,
+     1240
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Croma",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+      "valeur": [
+       1095.0,
+       1370.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1094.0,
+       1318.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 438000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-tipo88": {
+  "nom": "Fiat Tipo (1988)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     56,
+     145
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Tipo_(1988)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Tipo_(1988)",
+      "valeur": [
+       69.0,
+       76.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Tipo_(Type_160)",
+      "valeur": [
+       92.0,
+       92.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       87.0,
+       143.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1030,
+     1190
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Tipo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Fiat_Tipo_(1988)",
+      "valeur": [
+       1020.0,
+       1230.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Tipo_(1988)",
+      "valeur": [
+       985.0,
+       985.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Tipo_(Type_160)",
+      "valeur": [
+       1020.0,
+       1230.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       950.0,
+       1150.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-fiorino2": {
+  "nom": "Fiat Fiorino II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     45,
+     50
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Fiorino",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Fiorino",
+      "valeur": [
+       54.0,
+       75.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Fiorino",
+      "valeur": [
+       41.0,
+       82.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       67.0,
+       67.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     880
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Fiorino",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1040.0,
+       1055.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-cinquecento": {
+  "nom": "Fiat Cinquecento",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     30,
+     41
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Cinquecento",
+      "valeur": [
+       31.0,
+       31.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
+      "valeur": [
+       30.0,
+       31.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Cinquecento",
+      "valeur": [
+       30.0,
+       39.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     130,
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Cinquecento",
+      "valeur": [
+       140.0,
+       158.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     19.1,
+     36.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     740
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Cinquecento",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Fiat_Cinquecento",
+      "valeur": [
+       675.0,
+       727.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
+      "valeur": [
+       710.0,
+       735.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Cinquecento",
+      "valeur": [
+       675.0,
+       727.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       610.0,
+       790.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1164525,
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_Cinquecento",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Cinquecento",
+      "valeur": [
+       1164525.0,
+       1164525.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Cinquecento",
+      "valeur": [
+       1164525.0,
+       1164525.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-punto1": {
+  "nom": "Fiat Punto I",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "fi-coupe": {
+  "nom": "Fiat Coupé",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     130,
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+      "valeur": [
+       220.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+      "valeur": [
+       195.0,
+       195.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       141.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     225,
+     250
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+      "valeur": [
+       225.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+      "valeur": [
+       240.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1250,
+     1320
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+      "valeur": [
+       1180.0,
+       1320.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+      "valeur": [
+       1351.0,
+       1351.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+      "valeur": [
+       1250.0,
+       1320.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1155.0,
+       1295.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 72762,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+      "valeur": [
+       72762.0,
+       72762.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-ducato2": {
+  "nom": "Fiat Ducato II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     68,
+     146
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       84.0,
+       127.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       84.0,
+       128.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     110,
+     310
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     120,
+     159
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1500
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1780.0,
+       3641.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1985659,
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-ulysse": {
+  "nom": "Fiat Ulysse",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     90,
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       107.0,
+       136.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1358.0,
+       1358.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     147,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     195
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     10.1,
+     15.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1485,
+     1590
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1478.0,
+       1811.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-barchetta": {
+  "nom": "Fiat Barchetta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     131
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_Barchetta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Barchetta",
+      "valeur": [
+       130.0,
+       130.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       131.0,
+       131.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     164
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_Barchetta",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_Barchetta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Barchetta",
+      "valeur": [
+       203.0,
+       203.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Barchetta",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.9
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Fiat_Barchetta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Barchetta",
+      "valeur": [
+       8.9,
+       8.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1056
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_Barchetta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Barchetta",
+      "valeur": [
+       1060.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Barchetta",
+      "valeur": [
+       1060.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Fiat_Barchetta",
+      "valeur": [
+       1056.0,
+       1135.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       960.0,
+       1100.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 57791,
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Barchetta",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-bravo": {
+  "nom": "Fiat Bravo et Brava",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     213,
+     218
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Bravo%2FBrava",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Bravo%2FBrava",
+      "valeur": [
+       218.0,
+       218.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Bravo",
+      "valeur": [
+       213.0,
+       213.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1010,
+     1190
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Bravo%2FBrava",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Fiat_Bravo%2FBrava%2FMarea",
+      "valeur": [
+       1010.0,
+       1385.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Bravo",
+      "valeur": [
+       1010.0,
+       1190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1300780,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Bravo%2FBrava",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-scudo1": {
+  "nom": "Fiat Scudo I",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "fi-strada": {
+  "nom": "Fiat Strada",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "fi-multipla98": {
+  "nom": "Fiat Multipla (1998)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     92,
+     120
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Multipla",
+      "valeur": [
+       120.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       92.0,
+       120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       103.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1300,
+     1490
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_Multipla",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Multipla",
+      "valeur": [
+       1300.0,
+       1490.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1275.0,
+       1458.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 343841,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Multipla_(1998)",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-seicento": {
+  "nom": "Fiat Seicento",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     39,
+     54
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Seicento",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Seicento",
+      "valeur": [
+       54.0,
+       54.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       54.0,
+       54.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     730,
+     750
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Seicento",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Seicento",
+      "valeur": [
+       735.0,
+       735.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Seicento",
+      "valeur": [
+       710.0,
+       750.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       705.0,
+       725.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1328973,
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_Seicento",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Seicento",
+      "valeur": [
+       1328973.0,
+       1328973.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Seicento",
+      "valeur": [
+       1328973.0,
+       1328973.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-ecobasic": {
+  "nom": "Fiat Ecobasic",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     61
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ecobasic",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     16
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ecobasic",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Ecobasic",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Ecobasic",
+      "valeur": [
+       160.0,
+       160.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Ecobasic",
+      "valeur": [
+       160.0,
+       160.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     13.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Ecobasic",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     750
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Ecobasic",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Ecobasic",
+      "valeur": [
+       750.0,
+       750.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Ecobasic",
+      "valeur": [
+       750.0,
+       750.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-doblo1": {
+  "nom": "Fiat Doblò I",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     63,
+     120
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
+      "valeur": [
+       111.0,
+       111.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       63.0,
+       120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-stilo": {
+  "nom": "Fiat Stilo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     80,
+     170
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Stilo",
+      "valeur": [
+       112.0,
+       114.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       80.0,
+       170.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       103.0,
+       1358.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.5
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_Stilo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1090,
+     1430
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Stilo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Stilo",
+      "valeur": [
+       1090.0,
+       1320.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1065.0,
+       1295.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-panda2": {
+  "nom": "Fiat Panda (2003)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     52,
+     100
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Panda_(2003)",
+      "valeur": [
+       41.0,
+       41.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
+      "valeur": [
+       54.0,
+       100.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
+      "valeur": [
+       41.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       52.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     88,
+     145
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     150,
+     185
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Panda_(2003)",
+      "valeur": [
+       50.0,
+       148.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
+      "valeur": [
+       110.0,
+       148.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.6,
+     15.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     840,
+     1090
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Panda_(2003)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
+      "valeur": [
+       840.0,
+       975.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       815.0,
+       950.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2168491,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Panda_(2003)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
+      "valeur": [
+       2168491.0,
+       2168491.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-trepiuno": {
+  "nom": "Fiat Trepiùno",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     980
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Trepi%C3%B9no",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-grandepunto": {
+  "nom": "Fiat Grande Punto",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     52,
+     179
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Grande_Punto",
+      "valeur": [
+       65.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       52.0,
+       179.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       77.0,
+       131.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1015,
+     1040
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_Grande_Punto",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Grande_Punto",
+      "valeur": [
+       1015.0,
+       1220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       990.0,
+       1015.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-ducato3": {
+  "nom": "Fiat Ducato III",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     101,
+     177
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       101.0,
+       177.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       120.0,
+       177.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1935,
+     2605
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1935.0,
+       2605.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1910.0,
+       3211.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-500b": {
+  "nom": "Fiat 500 (2007)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     69,
+     105
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
+      "valeur": [
+       70.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     92,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     182
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+      "valeur": [
+       97.0,
+       205.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
+      "valeur": [
+       100.0,
+       137.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.5,
+     12.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     980
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_500_(2007)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+      "valeur": [
+       865.0,
+       1149.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
+      "valeur": [
+       865.0,
+       980.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       840.0,
+       955.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-fiorino3": {
+  "nom": "Fiat Fiorino III",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     69,
+     95
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Fiorino_III",
+      "valeur": [
+       70.0,
+       95.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       69.0,
+       95.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     104,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Fiorino_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     149,
+     170
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Fiorino_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     12.2,
+     18.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Fiorino_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1180,
+     1290
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Qubo",
+      "valeur": [
+       1171.0,
+       1290.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1180.0,
+       1290.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1155.0,
+       1269.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-scudo2": {
+  "nom": "Fiat Scudo II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     90,
+     163
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Scudo",
+      "valeur": [
+       69.0,
+       136.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Scudo",
+      "valeur": [
+       168.0,
+       168.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       90.0,
+       163.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       120.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1901,
+     2000
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1901.0,
+       2000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1645.0,
+       2134.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-doblo2": {
+  "nom": "Fiat Doblò II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     77,
+     135
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
+      "valeur": [
+       111.0,
+       111.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Dobl%C3%B2_II",
+      "valeur": [
+       103.0,
+       103.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       77.0,
+       135.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       90.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1340,
+     1540
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1340.0,
+       1540.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1315.0,
+       1839.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-panda3": {
+  "nom": "Fiat Panda (2011)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     69,
+     85
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Panda_(2012)",
+      "valeur": [
+       70.0,
+       70.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
+      "valeur": [
+       65.0,
+       95.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
+      "valeur": [
+       70.0,
+       95.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       69.0,
+       85.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       86.0,
+       86.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     88,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     182
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     11.0,
+     15.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     860,
+     1108
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Panda_(2012)",
+      "valeur": [
+       945.0,
+       1155.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
+      "valeur": [
+       940.0,
+       1035.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       860.0,
+       1108.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       915.0,
+       993.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-500l": {
+  "nom": "Fiat 500L",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     85,
+     105
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500L",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_500L",
+      "valeur": [
+       165.0,
+       165.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       84.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       162.0,
+       162.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     127,
+     320
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500L",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     175
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500L",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_500L",
+      "valeur": [
+       175.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     12.0,
+     15.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500L",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1245,
+     1315
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_500L",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_500L",
+      "valeur": [
+       1245.0,
+       1315.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_500L",
+      "valeur": [
+       1245.0,
+       1365.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500L",
+      "valeur": [
+       1315.0,
+       1315.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1245.0,
+       1425.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1220.0,
+       1350.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-500x": {
+  "nom": "Fiat 500X",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     95,
+     184
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500X",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_500X",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500X",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       162.0,
+       182.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     152,
+     350
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500X",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     186,
+     190
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500X",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     8.6,
+     12.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500X",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1275,
+     1495
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_500X",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_500X",
+      "valeur": [
+       1320.0,
+       1495.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500X",
+      "valeur": [
+       1320.0,
+       1495.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1250.0,
+       1405.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-tipo15": {
+  "nom": "Fiat Tipo (2015)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "acc": {
+    "valeur": [
+     9.7
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Fiat_Tipo_(2016)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1150,
+     1350
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Tipo_(2015)",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1125.0,
+       1375.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1417047,
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_Tipo_(2015)",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fi-124s16": {
+  "nom": "Fiat 124 Spider (2016)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140,
+     170
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "valeur": [
+       140.0,
+       162.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       162.0,
+       162.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       170.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     232
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "valeur": [
+       232.0,
+       232.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "valeur": [
+       232.0,
+       232.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1050
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "valeur": [
+       1050.0,
+       1080.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1025.0,
+       1061.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-centoventi": {
+  "nom": "Fiat Centoventi",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Centoventi",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Centoventi",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-500e": {
+  "nom": "Fiat 500e",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     95,
+     118
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500e_(2020)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       88.0,
+       119.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       118.0,
+       118.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500e_(2020)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     135,
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500e_(2020)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Nuova_500_(2020)",
+      "valeur": [
+       80.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_New_500",
+      "valeur": [
+       80.0,
+       135.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.0,
+     9.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_500e_(2020)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1255,
+     1405
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Nuova_500_(2020)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_New_500",
+      "valeur": [
+       1255.0,
+       1405.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_500e_(2020)",
+      "valeur": [
+       1180.0,
+       1330.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1180.0,
+       1325.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fi-600b": {
+  "nom": "Fiat 600 (2023)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100,
+     156
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_600_(2023)",
+      "valeur": [
+       280.0,
+       280.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     260
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     150,
+     195
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_600_(2023)",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.0,
+     10.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1182,
+     1536
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_600_(2023)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_600_(2023)",
+      "valeur": [
+       1520.0,
+       1520.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1255.0,
+       1495.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fi-grandepanda": {
+  "nom": "Fiat Grande Panda",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100,
+     113
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Fiat_Grande_Panda",
+      "valeur": [
+       113.0,
+       113.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
+      "valeur": [
+       101.0,
+       113.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     122
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     10.0,
+     11.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1220,
+     1554
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Fiat_Grande_Panda",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
+      "valeur": [
+       1315.0,
+       1530.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Grande_Panda",
+      "valeur": [
+       1220.0,
+       1554.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ }
+}
