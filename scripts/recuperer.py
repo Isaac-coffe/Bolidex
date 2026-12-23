@@ -16,6 +16,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, quote, unquote, urlparse
 
 import requests
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -729,12 +730,10 @@ def recover(brand, cibles=None):
 
 
 def avancement(n, total, debut, nom=""):
-    """Ligne de suivi pour Isaac dans l'onglet Actions de GitHub (journal en direct) :
-    « Carte 12/104 (12 %) — Clio IV — encore environ 8 min ». Ajouté par Claude (IA), décembre 2026."""
-    ecoule = time.time() - debut
-    reste = ecoule / n * (total - n) if n else 0
-    duree = f"encore environ {round(reste / 60)} min" if reste >= 90 else ("presque fini" if n < total else "fini")
-    print(f"▶ Carte {n}/{total} ({round(100 * n / total) if total else 100} %) — {nom} — {duree}", flush=True)
+    """Ligne de suivi dans l'onglet Actions (voir scripts/avancement.py). Ajouté par Claude (IA), décembre 2026."""
+    import avancement as A
+    A.avancement(n, total, debut, nom)
+
 
 def main():
     if len(sys.argv) not in (2, 3):

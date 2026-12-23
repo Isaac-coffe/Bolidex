@@ -29,9 +29,11 @@ import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import avancement as A  # noqa: E402  (suivi dans l'onglet Actions)
 
 from officielles.commun import RACINE, norm  # noqa: E402
 from officielles.correspondance import correspond, preparer  # noqa: E402
@@ -202,7 +204,9 @@ def traiter(liste, ids=None, rapport_seul=False, cartes_imposees=None):
         if c.get("cat") not in EXCLUS:
             for m in c["_marques"]:
                 par_marque.setdefault(m, []).append(c)
-    for c in cibles:
+    debut_suivi = time.time()
+    for numero, c in enumerate(cibles, 1):
+        A.avancement(numero, len(cibles), debut_suivi, f"{c.get('marque')} {c.get('nom')}")
         voisines = [v for m in c["_marques"] for v in par_marque.get(m, []) if v is not c]
         r = analyser(c, lignes, bases, voisines)
         resultats[c["id"]] = r

@@ -15,12 +15,14 @@ Usage : python scripts/fiches.py porsche
 import csv
 import json
 import re
+import time
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
 import normes  # noqa: E402
+import avancement as A  # noqa: E402
 
 TEXTES_DIR = R.ROOT / "data" / "textes"
 RAPPORT = R.ROOT / "data" / "rapport-fiches.md"
@@ -31,7 +33,7 @@ CHAMPS = {
     "puissance": ["puissance", "puissance maximale", "power", "power_output", "power output",
                   "potenza", "potenza massima", "potencia", "potencia máxima", "最高出力"],
     "couple": ["couple", "couple maximal", "torque", "coppia", "coppia massima", "par motor", "par", "最大トルク"],
-    "vmax": ["vitesse maxi", "vitesse maximale", "vitesse max", "top_speed", "top speed",
+    "vmax": ["vitesse maxi", "vitesse maximale", "vitesse max", "vitesse", "top_speed", "top speed",
              "velocità massima", "velocità max", "velocità", "velocidad máxima", "最高速度"],
     "acc": ["0 à 100 km/h", "0 à 100", "accélération", "0-100 km/h", "acceleration", "accelerazione", "aceleración", "加速"],
     "poids": ["poids", "poids à vide", "masse", "masse à vide", "weight", "curb_weight", "curb weight", "kerb_weight",
@@ -78,8 +80,10 @@ def articles(card, row):
 
 
 def wikitexte(titre, langue):
+    """Article entier (avant le 23/12/2026 : seulement l'introduction, où les infobox anglaise et italienne
+    n'ont pas de puissance)."""
     data = R.get_json(f"https://{langue}.wikipedia.org/w/api.php", {
-        "action": "parse", "page": titre, "prop": "wikitext", "section": 0, "redirects": 1, "format": "json"})
+        "action": "parse", "page": titre, "prop": "wikitext", "redirects": 1, "format": "json"})
     return data.get("parse", {}).get("wikitext", {}).get("*", "")
 
 
@@ -95,7 +99,7 @@ def introduction(titre, langue):
 def infobox(texte):
     """Découpe l'infobox en {champ: valeur brute}."""
     debut = re.search(r"\{\{\s*(?:Infobox[ _](?:Automobile|automobile|Véhicule|Voiture|Racing car|racing car|Formula One car|[Aa]uto)"
-                      r"|Auto(?=\s*[\n|])|Ficha de automóvil|基礎情報[ _]自動車)", texte)
+                      r"|Auto\d?(?=\s*[\n|])|Ficha de automóvil|基礎情報[ _]自動車)", texte)
     if not debut:
         return {}
     i, prof = debut.start(), 0
@@ -136,8 +140,13 @@ def nettoyer(v):
     for _ in range(4):
         v = re.sub(r"\{\{\s*(?:unité|unit|nobr|nowrap|nombre)\s*\|([^{}]*)\}\}",
                    lambda m: " ".join(p for p in m.group(1).split("|") if "=" not in p), v, flags=re.I)
-        v = re.sub(r"\{\{\s*convert\s*\|([^|{}]*)\|([^|{}]*)(?:\|([^|{}]*))?[^{}]*\}\}",
-                   lambda m: f"{m.group(1)} {m.group(3) if m.group(2) in ('-', 'to', 'and', '–') and m.group(3) else m.group(2)}", v, flags=re.I)
+        # {{convert|375|-|385|CV|kW}}, {{converti|440|CV|kW}}, {{cvt|300|hp}} → « 375 - 385 CV », « 440 CV »
+        # (avant le 23/12/2026, l'unité des plages était perdue et « converti », l'italien, était ignoré).
+        v = re.sub(r"\{\{\s*(?:convert|converti|cvt)\s*\|\s*([\d.,]+)\s*\|\s*(?:(?:-|–|to|and|e|à)\s*\|\s*([\d.,]+)\s*\|\s*)?([^|{}]+)[^{}]*\}\}",
+                   lambda m: f"{m.group(1)}{' - ' + m.group(2) if m.group(2) else ''} {m.group(3).strip()}", v, flags=re.I)
+        v = re.sub(r"\{\{\s*m\s*\|\s*([\d.,]+)\s*(?:\|\s*u\s*=\s*([^|{}]+))?[^{}]*\}\}",
+                   lambda m: f"{m.group(1)} {m.group(2) or ''}", v, flags=re.I)
+        v = re.sub(r"\{\{\s*formatnum\s*:\s*([^{}|]+)\}\}", r"\1", v, flags=re.I)
         v = re.sub(r"\{\{[^{}]*\}\}", " ", v)
     v = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
     v = v.replace("'''", "").replace("''", "").replace("&nbsp;", " ")
@@ -182,6 +191,43 @@ def valeurs(champ, texte):
     return out
 
 
+UNITE_PAR_DEFAUT = {"puissance": "ch", "couple": "N m", "vmax": "km/h", "acc": "s", "poids": "kg"}
+
+
+def nus(champ, texte):
+    """Valeurs écrites sans unité dans une infobox (« puissance = 375 à 455 », « peso = circa 1500 ») :
+    les infobox française et italienne donnent l'unité dans le modèle, pas dans la case. Ajouté par Claude (IA),
+    23/12/2026 : sans cela, presque aucune puissance n'était lue sur Wikipédia en français et en italien."""
+    t = re.sub(r"\([^)]*\)", " ", texte)
+    if re.search(r"[a-zA-Z]{3,}", re.sub(r"\b(?:à|a|to|e|et|circa|environ|ca|da|de|from)\b", " ", t, flags=re.I)):
+        return []  # des mots : ce n'est pas une simple valeur, on ne devine pas
+    return valeurs(champ, re.sub(NB, lambda m: f"{m.group(1)} {UNITE_PAR_DEFAUT[champ]}", t))
+
+
+# Mots qui annoncent une puissance ou une vitesse maxi dans le texte des articles (pour les infobox qui n'en
+# ont pas : anglaise et italienne). On ne lit que les 90 caractères qui suivent le mot.
+ANNONCES = {
+    "puissance": r"\b(?:potenza|power(?:ed)? output|produc(?:es|ed|ing)|develop(?:s|ed|ing)|rated at|deliver(?:s|ed|ing)|sviluppa(?:va)?|eroga(?:va)?|forni(?:va|sce)|puissance)\b",
+    "vmax": r"\b(?:velocità massima|top speed|maximum speed|vitesse (?:maximale|maxi|de pointe))\b",
+}
+
+
+def corps(texte):
+    """Plage des puissances et vitesses maxi annoncées dans le corps de l'article (toutes versions confondues).
+    Refusée si l'écart est trop grand (plus de 3 fois), signe que l'article parle d'autres voitures."""
+    res = {}
+    for ligne in texte.split("\n"):
+        if ligne.startswith(("{{", "|", "!", "{|", "*", "[[File", "[[Image", "[[Fichier", "[[File")):
+            continue
+        propre = nettoyer(ligne)
+        for champ, motif in ANNONCES.items():
+            for m in re.finditer(motif, propre, re.I):
+                v = valeurs(champ, propre[m.end():m.end() + 90])
+                if v:
+                    res.setdefault(champ, []).extend(v[:2])
+    return {k: sorted({min(v), max(v)}) for k, v in res.items() if v and max(v) <= 3 * min(v)}
+
+
 def boite_fr(t):
     """Traduit les boîtes de vitesses des articles anglais."""
     t = re.sub(r"(\d+)[- ]speed", r"\1 rapports", t, flags=re.I)
@@ -203,12 +249,13 @@ def lire(champs, langue):
     for nom in ("puissance", "couple", "vmax", "acc", "poids"):
         t = brut(nom)
         if t:
-            v = valeurs(nom, t)
+            v = valeurs(nom, t) or (nus(nom, t) if langue in ("fr", "it", "es") else [])
             if v:
                 res[nom] = sorted({min(v), max(v)})
     t = brut("prod")
     if t:
-        m = re.search(NB + r"\s*(?:exemplaires|unités|units|voitures|cars|built|produits|esemplari|unità|unidades|台)", t, re.I)
+        m = re.search(NB + r"\s*(?:exemplaires|unités|units|voitures|cars|built|produits|esemplari|unità|unidades|台)", t, re.I) \
+            or re.fullmatch(r"\s*(?:circa|environ|ca\.?)?\s*" + NB + r"\s*", t, re.I)  # « esemplari = 2.049 »
         if m:
             try:
                 res["prod"] = int(nombre(m.group(1)))
@@ -308,11 +355,13 @@ def main(marque, cibles=None):
     textes_path = TEXTES_DIR / f"{marque}.json"
     textes = json.loads(textes_path.read_text(encoding="utf-8")) if textes_path.exists() else {}
     journal = []
-    for row in rows:
+    debut_suivi = time.time()
+    for numero, row in enumerate(rows, 1):
+        A.avancement(numero, len(rows), debut_suivi, (row.get("nom") or row.get("id") or "").strip())
         card = by_id.get((row.get("id") or "").strip())
         if not card:
             continue
-        rempli, sources_txt = [], {}
+        rempli, sources_txt, en_texte = [], {}, []
         try:
             liste = articles(card, row)
             lus = [a for a in liste if a[0] in LANGUES_INFOBOX][:MAX_ARTICLES]
@@ -324,6 +373,7 @@ def main(marque, cibles=None):
                     sources_txt[langue] = {"titre": titre, "lien": url, "taille": taille, "introduction": intro[:2500]}
                 if card.get("verifie") is True:
                     continue
+                en_texte.append((langue, url, corps(texte)))
                 for champ, valeur in lire(infobox(texte), langue).items():
                     if R.is_missing(card.get(champ)) or (champ == "prod" and card.get(champ) in (None, 0)):
                         card[champ] = valeur
@@ -339,6 +389,15 @@ def main(marque, cibles=None):
                         card[champ] = valeur
                         card.setdefault("sources", {})[champ] = url
                         rempli.append(f"{champ} (de)")
+            # En dernier recours, le texte des articles (infobox de toutes les langues et tableaux allemands
+            # d'abord) : seulement les cases encore vides. Ajouté par Claude (IA), 23/12/2026.
+            if card.get("verifie") is not True:
+                for langue, url, trouve in en_texte:
+                    for champ, valeur in trouve.items():
+                        if R.is_missing(card.get(champ)):
+                            card[champ] = valeur
+                            card.setdefault("sources", {})[champ] = url
+                            rempli.append(f"{champ} (texte {langue})")
             if sources_txt:
                 textes[card["id"]] = {"nom": card.get("nom"), **sources_txt}
             langues_lues = "articles lus : " + (", ".join(f"{l} ({t // 1000} ko)" for l, _, t in lus) or "aucun")
