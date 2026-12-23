@@ -1,0 +1,16 @@
+# Sonde temporaire du robot Fiches techniques (Claude, IA, 23/12/2026) : lit quelques articles et affiche
+# où sont les chiffres. Ne modifie rien ; branche à supprimer après usage.
+name: Sonde fiches techniques
+on:
+  push:
+    branches: [robots/sonde-fiches]
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install requests
+      - run: python scripts/sonde_fiches.py
