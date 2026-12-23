@@ -60359,7 +60359,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a9a901305e1d0b8f",
     "photo_preparee": "Rétromobile 2015 - Maserati Mexico Frua Prototype - 1968 - 002.jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "doute": "Vérifié le 23/12/2026 : 1 830 kg est le poids à sec donné par Maserati (maserati.com, voitures classiques) ; l'écart avec le registre néerlandais n'est pas une erreur (Claude, IA)."
   },
   {
     "id": "ms-ghibli67",
@@ -67454,7 +67455,8 @@
     "vmax": [],
     "acc": [],
     "poids": [
-      1085
+      650,
+      800
     ],
     "prod": null,
     "prodTxt": "",
@@ -67476,7 +67478,7 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_509/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "poids": "https://it.wikipedia.org/wiki/Fiat_509",
+      "poids": "https://en.wikipedia.org/wiki/Fiat_509",
       "moteur": "https://fr.wikipedia.org/wiki/Fiat_509",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_509",
       "boite": "https://en.wikipedia.org/wiki/Fiat_509",
@@ -67512,7 +67514,8 @@
     "image_choix": "auto",
     "empreinte_photo": "3614534b4f0e0f4c",
     "photo_preparee": "Châtelais - La Petite Couère 238.jpg",
-    "note_photo": 76
+    "note_photo": 76,
+    "doute": "Vérifié à la main le 23/12/2026 : poids [1085] → [650, 800] (poids à vide selon la Wikipédia anglaise) (Claude, IA)."
   },
   {
     "id": "fi-balilla",
@@ -67875,7 +67878,8 @@
     ],
     "acc": [],
     "poids": [
-      880
+      1250,
+      1350
     ],
     "prod": null,
     "prodTxt": "",
@@ -67897,7 +67901,7 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_Campagnola/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "poids": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
+      "poids": "https://en.wikipedia.org/wiki/Fiat_Campagnola",
       "moteur": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
       "image": "https://commons.wikimedia.org/wiki/File:Fiat_Campagnola_HT_version.jpg",
@@ -67933,7 +67937,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a74f8659192f7f73",
     "photo_preparee": "Fiat Campagnola HT version.jpg",
-    "note_photo": 76
+    "note_photo": 76,
+    "doute": "Vérifié à la main le 23/12/2026 : poids [880] → [1250, 1350] (poids à vide de la Campagnola 1101 selon la Wikipédia anglaise) (Claude, IA)."
   },
   {
     "id": "fi-615",
@@ -75116,9 +75121,15 @@
     "liste": "lancia",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      75,
+      165
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      165,
+      215
+    ],
     "acc": [],
     "poids": [
       955,
@@ -75147,7 +75158,9 @@
       "poids": "https://it.wikipedia.org/wiki/Lancia_Delta_(1979)",
       "trans": "https://fr.wikipedia.org/wiki/Lancia_Delta_(1979)",
       "histo": "https://it.wikipedia.org/wiki/Lancia_Delta_(1979)",
-      "info": "https://it.wikipedia.org/wiki/Lancia_Delta_(1979)"
+      "info": "https://it.wikipedia.org/wiki/Lancia_Delta_(1979)",
+      "puissance": "https://www.italpassion.fr/it/auto/lancia-delta/",
+      "vmax": "https://www.italpassion.fr/it/auto/lancia-delta/"
     },
     "scoreRarete": {
       "langues": 4,
@@ -75170,7 +75183,8 @@
       "auteur": "Gruppo Stellantis N.V. - upload: Giov.c",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Lancia_Logo_2023.svg"
-    }
+    },
+    "doute": "Vérifié à la main le 23/12/2026 : puissance [] → [75, 165] (de la 1.3 de 75 ch à la HF 4WD de 165 ch ; l'Integrale a sa propre carte) (Claude, IA). Vérifié à la main le 23/12/2026 : vmax [] → [165, 215] (de la 1.3 à la HF 4WD) (Claude, IA)."
   },
   {
     "id": "la-lc1",
@@ -75425,8 +75439,8 @@
       11.4
     ],
     "poids": [
-      1750,
-      2030
+      1230,
+      1400
     ],
     "prod": null,
     "prodTxt": "",
@@ -75448,7 +75462,7 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Lancia_Thema/monthly/20251201/20261130",
       "puissance": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
       "couple": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
-      "poids": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
+      "poids": "https://www.vehiclesizes.com/cars/lancia/thema/thema-834-sedan-1984",
       "vmax": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
       "acc": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
       "image": "https://commons.wikimedia.org/wiki/File:2010_NEC_Classic_Car_Show_Lancia_Thema_Turbo_DSC_1395_-_Flickr_-_tonylanciabeta.jpg",
@@ -75470,7 +75484,8 @@
     "image_choix": "auto",
     "empreinte_photo": "f9f4377161e30a9c",
     "photo_preparee": "2010 NEC Classic Car Show Lancia Thema Turbo DSC 1395 - Flickr - tonylanciabeta.jpg",
-    "note_photo": 68
+    "note_photo": 68,
+    "doute": "Vérifié à la main le 23/12/2026 : poids [1750, 2030] → [1230, 1400] (l'ancienne valeur était le poids total autorisé, pas le poids à vide) (Claude, IA)."
   },
   {
     "id": "la-y10",
@@ -76016,8 +76031,7 @@
       15.0
     ],
     "poids": [
-      1330,
-      1390
+      995
     ],
     "prod": 802890,
     "prodTxt": "",
@@ -76043,7 +76057,7 @@
       "boite": "https://fr.wikipedia.org/wiki/Lancia_Y",
       "puissance": "https://de.wikipedia.org/wiki/Lancia_Y",
       "couple": "https://de.wikipedia.org/wiki/Lancia_Y",
-      "poids": "https://de.wikipedia.org/wiki/Lancia_Y",
+      "poids": "https://www.largus.fr/fiche-technique/Lancia/Y/I/1996/Berline+3+Portes/14+80+LS-714982.html",
       "vmax": "https://de.wikipedia.org/wiki/Lancia_Y",
       "acc": "https://de.wikipedia.org/wiki/Lancia_Y",
       "image": "https://commons.wikimedia.org/wiki/File:TC_24,_Essen_(TCE43224).jpg",
@@ -76073,7 +76087,8 @@
     "image_choix": "auto",
     "empreinte_photo": "4d6f67d7876b2b0f",
     "photo_preparee": "TC 24, Essen (TCE43224).jpg",
-    "note_photo": 83
+    "note_photo": 83,
+    "doute": "Vérifié à la main le 23/12/2026 : poids [1330, 1390] → [995] (l'ancienne valeur était fausse ; poids à vide de la 1.4 80 ch selon L'argus, les autres versions restent à relever) (Claude, IA)."
   },
   {
     "id": "la-lybra",
@@ -79178,6 +79193,7 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
+      135,
       180
     ],
     "couple": [
@@ -79214,7 +79230,7 @@
       "moteur": "https://fr.wikipedia.org/wiki/Abarth_500",
       "trans": "https://fr.wikipedia.org/wiki/Abarth_500",
       "boite": "https://fr.wikipedia.org/wiki/Abarth_500",
-      "puissance": "https://es.wikipedia.org/wiki/Abarth_500",
+      "puissance": "https://www.largus.fr/fiche-technique/Abarth/500/I/2017/Berline+3+Portes/14+T-Jet+180+595+Competiz-1591744.html",
       "couple": "https://es.wikipedia.org/wiki/Abarth_500",
       "vmax": "https://es.wikipedia.org/wiki/Abarth_500",
       "image": "https://commons.wikimedia.org/wiki/File:2015_Abarth_500_(Black).jpg",
@@ -79238,7 +79254,8 @@
     "image_choix": "auto",
     "empreinte_photo": "ed7a636767670f1f",
     "photo_preparee": "2015 Abarth 500 (Black).jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "doute": "Vérifié à la main le 23/12/2026 : puissance [180] → [135, 180] (de la 1.4 T-Jet de 135 ch (L'argus 2008) à la 595 Competizione de 180 ch) (Claude, IA)."
   },
   {
     "id": "it-huayra",
@@ -79350,8 +79367,8 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      51,
-      659
+      558,
+      710
     ],
     "couple": [],
     "vmax": [],
@@ -79379,7 +79396,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q13510900",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, it, es, ja, pt, nl, fi",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Dallara_DW12/monthly/20251201/20261130",
-      "puissance": "https://en.wikipedia.org/wiki/Dallara_DW12",
+      "puissance": "https://www.indianapolismotorspeedway.com/news-multimedia/news/2012/03/23/dallara-dw12-specifications",
       "poids": "https://en.wikipedia.org/wiki/Dallara_DW12",
       "image": "https://commons.wikimedia.org/wiki/File:2012_Grand_Prix_of_Long_Beach_IMG_5870_(6935543982).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2012_Grand_Prix_of_Long_Beach_IMG_5870_(6935543982).jpg",
@@ -79400,7 +79417,8 @@
     "image_choix": "auto",
     "empreinte_photo": "dfe8928362c4c2d4",
     "photo_preparee": "2012 Grand Prix of Long Beach IMG 5870 (6935543982).jpg",
-    "note_photo": 87
+    "note_photo": 87,
+    "doute": "Vérifié à la main le 23/12/2026 : puissance [51, 659] → [558, 710] (550 à 700 hp annoncés selon le circuit et la pression du turbo) (Claude, IA)."
   },
   {
     "id": "it-evantra",
