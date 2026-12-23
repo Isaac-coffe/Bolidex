@@ -1,0 +1,3269 @@
+{
+ "la-alpha": {
+  "nom": "Lancia Alpha",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     90
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Alfa",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Alfa",
+      "valeur": [
+       90.0,
+       90.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     700
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Alfa",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Alfa",
+      "valeur": [
+       710.0,
+       710.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 108,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Alfa",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Alfa",
+      "valeur": [
+       137.0,
+       137.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-theta": {
+  "nom": "Lancia Theta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     70
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Theta",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     120
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Theta",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1060
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Theta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Theta",
+      "valeur": [
+       1060.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Theta",
+      "valeur": [
+       1060.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1696,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Theta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Theta",
+      "valeur": [
+       1696.0,
+       1696.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-lambda": {
+  "nom": "Lancia Lambda",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1200,
+     1350
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Lambda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Lambda",
+      "valeur": [
+       1220.0,
+       1850.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Lambda",
+      "valeur": [
+       1225.0,
+       1225.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1071.0,
+       1375.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 13000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Lambda",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-dilambda": {
+  "nom": "Lancia Dilambda",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Dilambda",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Dilambda",
+      "valeur": [
+       101.0,
+       101.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Dilambda",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Dilambda",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     2100
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Dilambda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1293.0,
+       2090.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1685,
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Dilambda",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-astura": {
+  "nom": "Lancia Astura",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     72
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Astura",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     125,
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Astura",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Astura",
+      "valeur": [
+       128.0,
+       130.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Astura",
+      "valeur": [
+       125.0,
+       125.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1250,
+     1750
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Astura",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Astura",
+      "valeur": [
+       960.0,
+       960.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Astura",
+      "valeur": [
+       1050.0,
+       1750.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1280.0,
+       1746.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2912,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Astura",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Astura",
+      "valeur": [
+       2912.0,
+       2912.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-augusta": {
+  "nom": "Lancia Augusta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     850
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Augusta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Augusta",
+      "valeur": [
+       830.0,
+       870.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Augusta",
+      "valeur": [
+       830.0,
+       830.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       800.0,
+       908.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 14108,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Augusta",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-aprilia": {
+  "nom": "Lancia Aprilia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     48
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Aprilia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Aprilia",
+      "valeur": [
+       47.0,
+       47.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     126
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Aprilia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Aprilia",
+      "valeur": [
+       124.0,
+       124.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Aprilia",
+      "valeur": [
+       125.0,
+       130.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     900
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Aprilia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Aprilia",
+      "valeur": [
+       880.0,
+       950.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Aprilia",
+      "valeur": [
+       650.0,
+       950.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       789.0,
+       990.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "la-ardea": {
+  "nom": "Lancia Ardea",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     28
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Ardea",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Ardea",
+      "valeur": [
+       29.0,
+       30.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Ardea",
+      "valeur": [
+       29.0,
+       30.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     110
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Ardea",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     780
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Ardea",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Ardea",
+      "valeur": [
+       780.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Ardea",
+      "valeur": [
+       780.0,
+       850.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Lancia_Ardea",
+      "valeur": [
+       780.0,
+       780.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       780.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 31925,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Ardea",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Ardea",
+      "valeur": [
+       31925.0,
+       31925.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-aurelia": {
+  "nom": "Lancia Aurelia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     56,
+     75
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Aurelia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Aurelia",
+      "valeur": [
+       32.0,
+       71.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Aurelia",
+      "valeur": [
+       57.0,
+       76.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Aurelia",
+      "valeur": [
+       56.0,
+       56.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     185
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Aurelia",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Aurelia",
+      "valeur": [
+       135.0,
+       135.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1070,
+     1215
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Aurelia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Aurelia",
+      "valeur": [
+       1080.0,
+       1300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Aurelia",
+      "valeur": [
+       1050.0,
+       1080.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1075.0,
+       1360.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 18201,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Aurelia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Aurelia",
+      "valeur": [
+       18419.0,
+       18419.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-b20": {
+  "nom": "Lancia Aurelia B20 GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1070,
+     1215
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Aurelia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       998.0,
+       1285.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 18201,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Aurelia",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-d24": {
+  "nom": "Lancia D24",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     750
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_D24",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 9,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_D24",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-appia": {
+  "nom": "Lancia Appia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     820
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_Appia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Appia",
+      "valeur": [
+       820.0,
+       860.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Appia",
+      "valeur": [
+       820.0,
+       920.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Appia",
+      "valeur": [
+       820.0,
+       820.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       568.0,
+       1000.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 107048,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Appia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Appia",
+      "valeur": [
+       103161.0,
+       103161.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-b24": {
+  "nom": "Lancia Aurelia B24 Spider",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1070,
+     1215
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Aurelia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1160.0,
+       1160.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 18201,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Aurelia",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-d50": {
+  "nom": "Lancia D50",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "la-flaminia": {
+  "nom": "Lancia Flaminia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100,
+     150
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Flaminia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Flaminia",
+      "valeur": [
+       121.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Flaminia",
+      "valeur": [
+       142.0,
+       142.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     210
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Flaminia",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1200,
+     1560
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Flaminia",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Flaminia",
+      "valeur": [
+       1480.0,
+       1480.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1180.0,
+       1579.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "la-flavia": {
+  "nom": "Lancia Flavia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1210
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Flavia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Flavia",
+      "valeur": [
+       1210.0,
+       1210.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1015.0,
+       1251.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 63543,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Flavia",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Flavia",
+      "valeur": [
+       102732.0,
+       102732.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-fulvia": {
+  "nom": "Lancia Fulvia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     960,
+     1045
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Fulvia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Fulvia",
+      "valeur": [
+       1055.0,
+       1055.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       830.0,
+       1086.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 338996,
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Fulvia",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-fulviacoupe": {
+  "nom": "Lancia Fulvia Coupé HF",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     825,
+     1050
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_Fulvia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       895.0,
+       895.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "la-stratoszero": {
+  "nom": "Lancia Stratos Zero",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     115
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Stratos_Zero",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Stratos_Zero",
+      "valeur": [
+       115.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Stratos_Zero",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-beta": {
+  "nom": "Lancia Beta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     110,
+     122
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Beta",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Beta",
+      "valeur": [
+       100.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Beta",
+      "valeur": [
+       110.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Beta",
+      "valeur": [
+       122.0,
+       122.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1000,
+     1195
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Beta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Beta",
+      "valeur": [
+       1000.0,
+       1195.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       970.0,
+       1170.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 436613,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Beta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Beta",
+      "valeur": [
+       439726.0,
+       439726.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-stratos": {
+  "nom": "Lancia Stratos HF",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "acc": {
+    "valeur": [
+     6.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_Stratos",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     980
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Stratos",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Stratos",
+      "valeur": [
+       880.0,
+       980.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 498,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Stratos",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-montecarlo": {
+  "nom": "Lancia Beta Montecarlo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     120
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Beta_Montecarlo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Montecarlo",
+      "valeur": [
+       81.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Montecarlo",
+      "valeur": [
+       82.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     190
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Montecarlo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Montecarlo",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Montecarlo",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     970,
+     1040
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Montecarlo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Montecarlo",
+      "valeur": [
+       970.0,
+       1040.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Beta_Montecarlo",
+      "valeur": [
+       970.0,
+       1040.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       880.0,
+       1080.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 7798,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Montecarlo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Beta_Montecarlo",
+      "valeur": [
+       7595.0,
+       7595.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-gamma": {
+  "nom": "Lancia Gamma",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     116,
+     140
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Gamma",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Gamma",
+      "valeur": [
+       116.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Gamma",
+      "valeur": [
+       120.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     180,
+     195
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Gamma",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Gamma",
+      "valeur": [
+       185.0,
+       195.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Gamma_(1975)",
+      "valeur": [
+       195.0,
+       195.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1290,
+     1320
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Gamma",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1210.0,
+       1353.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 22054,
+    "source_carte": "https://www.wikidata.org/wiki/Q1542937#P1092",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Gamma",
+      "valeur": [
+       22054.0,
+       22054.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Gamma_(1975)",
+      "valeur": [
+       22076.0,
+       22076.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-sibilo": {
+  "nom": "Lancia Sibilo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Sibilo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Bertone_Sibilo",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-megagamma": {
+  "nom": "Lancia Megagamma",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1040
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Megagamma",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Megagamma",
+      "valeur": [
+       1040.0,
+       1040.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Megagamma",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-delta1": {
+  "nom": "Lancia Delta (1979)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     75,
+     165
+    ],
+    "source_carte": "https://www.italpassion.fr/it/auto/lancia-delta/",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Delta_(1979)",
+      "valeur": [
+       165.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       211.0,
+       211.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     165,
+     215
+    ],
+    "source_carte": "https://www.italpassion.fr/it/auto/lancia-delta/",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Delta_(1979)",
+      "valeur": [
+       220.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Delta_(1979)",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     955,
+     1340
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Delta_(1979)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Delta_(1979)",
+      "valeur": [
+       955.0,
+       955.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       940.0,
+       1650.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "la-lc1": {
+  "nom": "Lancia LC1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     436,
+     466
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_LC1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_LC1",
+      "valeur": [
+       430.0,
+       460.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     640
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_LC1",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-037": {
+  "nom": "Lancia Rally 037",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     205
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_037",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Rally_037",
+      "valeur": [
+       205.0,
+       205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Rally_037",
+      "valeur": [
+       269.0,
+       284.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     225
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_037",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_037",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_037",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_037",
+      "valeur": [
+       8.0,
+       8.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     980,
+     1170
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Rally_037",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Rally_037",
+      "valeur": [
+       960.0,
+       960.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_037",
+      "valeur": [
+       1170.0,
+       1170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 262,
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_037",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-lc2": {
+  "nom": "Lancia LC2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     850
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_LC2",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-thema": {
+  "nom": "Lancia Thema",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     115,
+     201
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Thema",
+      "valeur": [
+       116.0,
+       205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Thema",
+      "valeur": [
+       117.0,
+       215.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     162,
+     298
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     190,
+     230
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Thema",
+      "valeur": [
+       230.0,
+       230.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Thema",
+      "valeur": [
+       235.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.2,
+     11.4
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Thema_(Y9)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1230,
+     1400
+    ],
+    "source_carte": "https://www.vehiclesizes.com/cars/lancia/thema/thema-834-sedan-1984",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Thema",
+      "valeur": [
+       1150.0,
+       1300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1112.0,
+       1406.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "la-y10": {
+  "nom": "Lancia Y10",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     45,
+     85
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Autobianchi_Y10",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Autobianchi_Y10",
+      "valeur": [
+       45.0,
+       85.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Autobianchi_Y10",
+      "valeur": [
+       46.0,
+       85.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     80,
+     123
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Autobianchi_Y10",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     145,
+     180
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Autobianchi_Y10",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Autobianchi_Y10",
+      "valeur": [
+       145.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Autobianchi_Y10",
+      "valeur": [
+       100.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.5,
+     17.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Autobianchi_Y10",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     760,
+     850
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Autobianchi_Y10",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Autobianchi_Y10",
+      "valeur": [
+       720.0,
+       720.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Autobianchi_Y10",
+      "valeur": [
+       780.0,
+       780.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Y10",
+      "valeur": [
+       720.0,
+       890.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       690.0,
+       850.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1133774,
+    "source_carte": "https://it.wikipedia.org/wiki/Autobianchi_Y10",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-s4": {
+  "nom": "Lancia Delta S4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Delta_S4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Delta_S4",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Delta_S4",
+      "valeur": [
+       465.0,
+       465.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_Delta_S4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1197
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Delta_S4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Delta_S4",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Delta_S4",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 200,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Delta_S4",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-ecv": {
+  "nom": "Lancia ECV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_ECV",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_ECV",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_ECV",
+      "valeur": [
+       609.0,
+       609.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     930
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_ECV",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_ECV",
+      "valeur": [
+       930.0,
+       930.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_ECV",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-integrale": {
+  "nom": "Lancia Delta HF Integrale",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "la-dedra": {
+  "nom": "Lancia Dedra",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     75,
+     180
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Dedra",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Dedra",
+      "valeur": [
+       169.0,
+       169.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Dedra",
+      "valeur": [
+       75.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1330
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_Dedra",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Dedra",
+      "valeur": [
+       1060.0,
+       1330.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Dedra",
+      "valeur": [
+       1100.0,
+       1395.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1066.0,
+       1350.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 462638,
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Dedra",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Dedra",
+      "valeur": [
+       418084.0,
+       418084.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-hyena": {
+  "nom": "Lancia Hyena",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Hyena",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     230
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Hyena",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Hyena",
+      "valeur": [
+       230.0,
+       230.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Hyena",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1148
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Delta_Zagato_Hyena",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Hyena",
+      "valeur": [
+       1148.0,
+       1148.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 25,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Delta_Zagato_Hyena",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Hyena",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-kappa": {
+  "nom": "Lancia Kappa",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1425,
+     1580
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Kappa",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_K",
+      "valeur": [
+       1425.0,
+       1610.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Kappa",
+      "valeur": [
+       1440.0,
+       1510.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1400.0,
+       1620.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 117216,
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Kappa",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-y": {
+  "nom": "Lancia Y",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     55,
+     86
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Y",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Y",
+      "valeur": [
+       55.0,
+       86.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       60.0,
+       95.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     88,
+     116
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Y",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     150,
+     177
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Y",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Y",
+      "valeur": [
+       177.0,
+       177.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.9,
+     15.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Y",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     995
+    ],
+    "source_carte": "https://www.largus.fr/fiche-technique/Lancia/Y/I/1996/Berline+3+Portes/14+80+LS-714982.html",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Y",
+      "valeur": [
+       860.0,
+       990.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Y",
+      "valeur": [
+       850.0,
+       920.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       825.0,
+       1041.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 802890,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Y",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Y",
+      "valeur": [
+       802605.0,
+       802605.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-lybra": {
+  "nom": "Lancia Lybra",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100,
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Lybra",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Lybra",
+      "valeur": [
+       100.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       116.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1250,
+     1420
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Lybra",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Lancia_Lybra",
+      "valeur": [
+       1250.0,
+       1420.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Lybra",
+      "valeur": [
+       1250.0,
+       1420.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Lybra",
+      "valeur": [
+       1300.0,
+       1410.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1225.0,
+       1415.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 164660,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Lybra",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-thesis": {
+  "nom": "Lancia Thesis",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     230
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Thesis",
+      "valeur": [
+       150.0,
+       215.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       150.0,
+       230.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     217,
+     240
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Thesis",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Thesis",
+      "valeur": [
+       217.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Thesis",
+      "valeur": [
+       230.0,
+       230.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1680,
+     1895
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Lancia_Thesis",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Thesis",
+      "valeur": [
+       1680.0,
+       1895.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Thesis",
+      "valeur": [
+       1680.0,
+       1895.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1655.0,
+       1856.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 15941,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Thesis",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-phedra": {
+  "nom": "Lancia Phedra",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     110,
+     208
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Phedra",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Phedra",
+      "valeur": [
+       110.0,
+       208.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       107.0,
+       204.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     190,
+     370
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Phedra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     174,
+     205
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Phedra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1645,
+     1783
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Citro%C3%ABn_C8",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Phedra",
+      "valeur": [
+       1645.0,
+       1825.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1545.0,
+       1793.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "la-ypsilon03": {
+  "nom": "Lancia Ypsilon (2003)",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "la-musa": {
+  "nom": "Lancia Musa",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     70,
+     120
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Musa",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       69.0,
+       120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     115,
+     300
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Musa",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Musa",
+      "valeur": [
+       114.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     159,
+     190
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Musa",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Musa",
+      "valeur": [
+       163.0,
+       192.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.9,
+     15.4
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lancia_Musa",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Musa",
+      "valeur": [
+       11.5,
+       13.5
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1155,
+     1275
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lancia_Musa",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Musa",
+      "valeur": [
+       1155.0,
+       1275.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Musa",
+      "valeur": [
+       1275.0,
+       1550.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1155.0,
+       1310.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1130.0,
+       1180.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 237505,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Musa",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Musa",
+      "valeur": [
+       207458.0,
+       207458.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "la-delta08": {
+  "nom": "Lancia Delta (2008)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     105,
+     200
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Lancia_Delta_(2008)",
+      "valeur": [
+       193.0,
+       193.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Delta_(2008)",
+      "valeur": [
+       105.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       105.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     206,
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Delta_(2008)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     187,
+     230
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Delta_(2008)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Delta_(2008)",
+      "valeur": [
+       195.0,
+       195.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.4,
+     11.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Delta_(2008)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1320,
+     1430
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Delta_(2008)",
+      "valeur": [
+       1320.0,
+       1430.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Lancia_Delta_(2008)",
+      "valeur": [
+       1320.0,
+       1430.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1320.0,
+       1430.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1295.0,
+       1405.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 115986,
+    "source_carte": "https://fr.wikipedia.org/wiki/Lancia_Delta_(2008)",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-newstratos": {
+  "nom": "Lancia New Stratos",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     540
+    ],
+    "source_carte": "https://manifatturaautomobilitorino.com/models/new-stratos/",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     274
+    ],
+    "source_carte": "https://www.carscoops.com/2010/12/new-lancia-stratos-full-tech-specs-and/",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
+      "valeur": [
+       274.0,
+       274.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1247
+    ],
+    "source_carte": "https://www.wikidata.org/wiki/Q3905212#P2067",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
+      "valeur": [
+       1240.0,
+       1240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-ypsilon11": {
+  "nom": "Lancia Ypsilon (2011)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     69,
+     95
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Ypsilon_(2011)",
+      "valeur": [
+       80.0,
+       85.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       69.0,
+       95.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     965,
+     1050
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Lancia_Ypsilon_(2011)",
+      "valeur": [
+       955.0,
+       1050.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       965.0,
+       1050.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       940.0,
+       1065.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "la-purahpe": {
+  "nom": "Lancia Pu+Ra HPE",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Lancia_Pu%2BRa_HPE",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "la-ypsilon24": {
+  "nom": "Lancia Ypsilon (2024)",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ }
+}

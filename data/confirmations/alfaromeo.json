@@ -1,0 +1,5320 @@
+{
+ "ar-24hp": {
+  "nom": "Alfa Romeo 24 HP",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     24,
+     45
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/ALFA_24_HP",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/ALFA_24_HP",
+      "valeur": [
+       24.0,
+       45.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/ALFA_24_HP",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_24_HP",
+      "valeur": [
+       24.0,
+       45.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     110,
+     115
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ALFA_24_HP",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/ALFA_24_HP",
+      "valeur": [
+       110.0,
+       115.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_24_HP",
+      "valeur": [
+       110.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1000
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ALFA_24_HP",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/ALFA_24_HP",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_24_HP",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/A.L.F.A_24_HP",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 302,
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_24_HP",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-rl": {
+  "nom": "Alfa Romeo RL",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     56,
+     125
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_RL",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_RL",
+      "valeur": [
+       56.0,
+       125.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     110,
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_RL",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1550,
+     1600
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_RL",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_RL",
+      "valeur": [
+       1550.0,
+       1550.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_RL",
+      "valeur": [
+       1750.0,
+       1750.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1650.0,
+       1650.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2640,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_RL",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_RL",
+      "valeur": [
+       2631.0,
+       2631.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-p2": {
+  "nom": "Alfa Romeo P2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140,
+     155
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_P2",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_P2",
+      "valeur": [
+       175.0,
+       175.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     614
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_P2",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-6c": {
+  "nom": "Alfa Romeo 6C",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     44,
+     84
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_6C",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_6C",
+      "valeur": [
+       120.0,
+       120.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_6C",
+      "valeur": [
+       52.0,
+       102.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     110,
+     155
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_6C",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_6C",
+      "valeur": [
+       165.0,
+       165.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_6C",
+      "valeur": [
+       110.0,
+       225.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_6C",
+      "valeur": [
+       120.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1000
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_6C",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       730.0,
+       1723.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1064,
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_6C",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-8c2300": {
+  "nom": "Alfa Romeo 8C 2300",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     142
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
+      "valeur": [
+       165.0,
+       165.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     170,
+     215
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
+      "valeur": [
+       210.0,
+       210.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1000,
+     1260
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       900.0,
+       1240.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 188,
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2300",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-p3": {
+  "nom": "Alfa Romeo P3 (Tipo B)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140,
+     155
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_P3",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_P3",
+      "valeur": [
+       215.0,
+       265.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-bimotore": {
+  "nom": "Alfa Romeo Bimotore",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     540
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_16C_Bimoteur",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_16C_Bimotore",
+      "valeur": [
+       540.0,
+       540.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_16C_Bimoteur",
+      "valeur": [
+       540.0,
+       540.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     320,
+     321
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_16C_Bimotore",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1030
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_16C_Bimotore",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 3,
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_16C_Bimoteur",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-8c2900": {
+  "nom": "Alfa Romeo 8C 2900",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     225
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2900",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2900",
+      "valeur": [
+       180.0,
+       225.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     185
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2900",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2900",
+      "valeur": [
+       193.0,
+       193.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_2900",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-158": {
+  "nom": "Alfa Romeo 158 Alfetta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_158",
+      "valeur": [
+       180.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_158%2F159_Alfetta",
+      "valeur": [
+       203.0,
+       426.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_158",
+      "valeur": [
+       180.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     290
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_158%2F159_Alfetta",
+      "valeur": [
+       305.0,
+       305.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     630,
+     700
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-159": {
+  "nom": "Alfa Romeo 159 Alfetta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_158",
+      "valeur": [
+       180.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_158%2F159_Alfetta",
+      "valeur": [
+       203.0,
+       426.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     290
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tipo_158_Alfetta",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_158%2F159_Alfetta",
+      "valeur": [
+       305.0,
+       305.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     710
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_158%2F159_Alfetta",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-1900": {
+  "nom": "Alfa Romeo 1900",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_1900",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_1900",
+      "valeur": [
+       80.0,
+       90.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_1900",
+      "valeur": [
+       117.0,
+       117.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_1900",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     170
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_1900",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_1900",
+      "valeur": [
+       160.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     36.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_1900",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1100
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_1900",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_1900",
+      "valeur": [
+       900.0,
+       1100.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       900.0,
+       1330.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "ar-matta": {
+  "nom": "Alfa Romeo 1900 M « Matta »",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_Matta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Matta",
+      "valeur": [
+       1250.0,
+       1250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-disco": {
+  "nom": "Alfa Romeo Disco Volante",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     158
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+      "valeur": [
+       227.0,
+       227.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+      "valeur": [
+       158.0,
+       158.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     220,
+     225
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+      "valeur": [
+       220.0,
+       220.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+      "valeur": [
+       220.0,
+       220.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+      "valeur": [
+       220.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     735
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+      "valeur": [
+       735.0,
+       735.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+      "valeur": [
+       735.0,
+       760.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+      "valeur": [
+       735.0,
+       735.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 5,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Disco_Volante",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-bat": {
+  "nom": "Alfa Romeo BAT 5, 7 et 9",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "ar-romeo": {
+  "nom": "Alfa Romeo Romeo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     30,
+     37
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Romeo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Romeo",
+      "valeur": [
+       35.0,
+       35.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     94
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Romeo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Romeo",
+      "valeur": [
+       75.0,
+       115.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Romeo",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       895.0,
+       1024.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "ar-giulietta54": {
+  "nom": "Alfa Romeo Giulietta (1954)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     53,
+     100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(750%2F101)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(1955)",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(1954)",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     140,
+     215
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(750%2F101)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(1954)",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     750,
+     915
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(750%2F101)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(1955)",
+      "valeur": [
+       870.0,
+       870.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(1954)",
+      "valeur": [
+       880.0,
+       880.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       841.0,
+       1186.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 131806,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(1955)",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-2600": {
+  "nom": "Alfa Romeo 2600 Sprint",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     130,
+     145
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_2600",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_2600",
+      "valeur": [
+       130.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_2600",
+      "valeur": [
+       147.0,
+       147.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_2600",
+      "valeur": [
+       145.0,
+       145.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     197,
+     209
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_2600",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     175,
+     210
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_2600",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1250,
+     1420
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_2600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_2600",
+      "valeur": [
+       1380.0,
+       1380.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_2600",
+      "valeur": [
+       1220.0,
+       1380.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1260.0,
+       1390.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 11453,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_2600",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-giulia62": {
+  "nom": "Alfa Romeo Giulia (1962)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     80,
+     98
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia",
+      "valeur": [
+       78.0,
+       98.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia",
+      "valeur": [
+       75.0,
+       112.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
+      "valeur": [
+       82.0,
+       102.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     177
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia",
+      "valeur": [
+       138.0,
+       160.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia",
+      "valeur": [
+       155.0,
+       185.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
+      "valeur": [
+       135.0,
+       170.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     11.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     978,
+     1130
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia",
+      "valeur": [
+       978.0,
+       1130.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
+      "valeur": [
+       980.0,
+       1130.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       925.0,
+       1120.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 572646,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-tz": {
+  "nom": "Alfa Romeo Giulia TZ",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "acc": {
+    "valeur": [
+     6.9
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_Giulia_TZ",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     620,
+     660
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_TZ",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_TZ",
+      "valeur": [
+       660.0,
+       660.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-sprintgt": {
+  "nom": "Alfa Romeo Giulia Sprint GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     175,
+     230
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Alfa_Romeo_Giulia_GT",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_GT",
+      "valeur": [
+       180.0,
+       195.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_105%2F115_Series_Coup%C3%A9s",
+      "valeur": [
+       161.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     950
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_GT",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       850.0,
+       1020.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 225215,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_GT",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-gta": {
+  "nom": "Alfa Romeo Giulia Sprint GTA",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     112,
+     170
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
+      "valeur": [
+       96.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_GTA",
+      "valeur": [
+       96.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
+      "valeur": [
+       170.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     216,
+     245
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
+      "valeur": [
+       185.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     795
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
+      "valeur": [
+       795.0,
+       795.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 124,
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_GTA",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-spider": {
+  "nom": "Alfa Romeo Spider (Duetto)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     990
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Spider_(Duetto)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Spider_(Duetto)",
+      "valeur": [
+       990.0,
+       1040.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       930.0,
+       1110.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 110128,
+    "source_carte": "https://www.wikidata.org/wiki/Q1477201#P1092",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Spider_(Duetto)",
+      "valeur": [
+       124105.0,
+       124105.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Spider_(Duetto)",
+      "valeur": [
+       124115.0,
+       124115.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-33stradale": {
+  "nom": "Alfa Romeo 33 Stradale",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "ar-tipo33": {
+  "nom": "Alfa Romeo Tipo 33",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     230,
+     270
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+      "valeur": [
+       273.0,
+       650.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+      "valeur": [
+       274.0,
+       649.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+      "valeur": [
+       230.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     260
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+      "valeur": [
+       260.0,
+       300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     580
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-carabo": {
+  "nom": "Alfa Romeo Carabo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     233
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Carabo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     183
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Carabo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Carabo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_33_Bertone_Carabo",
+      "valeur": [
+       260.0,
+       260.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Carabo",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Carabo",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Carabo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     700
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_Carabo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_33_Bertone_Carabo",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Carabo",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_33_Bertone_Carabo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Carabo",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-montreal": {
+  "nom": "Alfa Romeo Montreal",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+      "valeur": [
+       77.0,
+       130.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+      "valeur": [
+       200.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+      "valeur": [
+       200.0,
+       375.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     235
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1270
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+      "valeur": [
+       1270.0,
+       1270.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+      "valeur": [
+       1270.0,
+       1270.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+      "valeur": [
+       1270.0,
+       1270.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1170.0,
+       1342.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 3925,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Montreal",
+      "valeur": [
+       3925.0,
+       3925.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-alfasud": {
+  "nom": "Alfa Romeo Alfasud",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     63,
+     118
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfasud",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfasud",
+      "valeur": [
+       75.0,
+       115.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Alfasud",
+      "valeur": [
+       96.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     830,
+     865
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfasud",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Alfasud",
+      "valeur": [
+       810.0,
+       865.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfasud",
+      "valeur": [
+       830.0,
+       865.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       831.0,
+       958.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "ar-alfetta": {
+  "nom": "Alfa Romeo Alfetta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "couple": {
+    "valeur": [
+     140,
+     180
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     177,
+     185
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "valeur": [
+       185.0,
+       185.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "valeur": [
+       224.0,
+       224.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "valeur": [
+       224.0,
+       224.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.2,
+     11.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1060,
+     1120
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "valeur": [
+       1040.0,
+       1140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1028.0,
+       1240.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 475722,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "valeur": [
+       475719.0,
+       475719.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-gtv": {
+  "nom": "Alfa Romeo Alfetta GT et GTV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "couple": {
+    "valeur": [
+     140,
+     180
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     177,
+     185
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "valeur": [
+       224.0,
+       224.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta_GTV",
+      "valeur": [
+       210.0,
+       210.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta_GTV",
+      "valeur": [
+       224.0,
+       224.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.2,
+     11.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1060,
+     1120
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta_GT",
+      "valeur": [
+       1060.0,
+       1120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta_GTV",
+      "valeur": [
+       1210.0,
+       1210.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 475722,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta_GT",
+      "valeur": [
+       136275.0,
+       136275.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta_GTV",
+      "valeur": [
+       137543.0,
+       137543.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-alfa6": {
+  "nom": "Alfa Romeo Alfa 6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1480,
+     1580
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
+      "valeur": [
+       1480.0,
+       1580.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
+      "valeur": [
+       1470.0,
+       1580.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1398.0,
+       1640.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 12070,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
+      "valeur": [
+       12288.0,
+       12288.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-179": {
+  "nom": "Alfa Romeo 179",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "ar-33": {
+  "nom": "Alfa Romeo 33",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     79,
+     137
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_33",
+      "valeur": [
+       77.0,
+       107.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33",
+      "valeur": [
+       73.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33",
+      "valeur": [
+       84.0,
+       137.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       98.0,
+       133.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     167,
+     208
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33",
+      "valeur": [
+       185.0,
+       185.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.2,
+     12.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     910,
+     1040
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_33",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33",
+      "valeur": [
+       890.0,
+       1070.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33",
+      "valeur": [
+       910.0,
+       1070.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       870.0,
+       1063.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 989324,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_33",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33",
+      "valeur": [
+       866958.0,
+       866958.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-arna": {
+  "nom": "Alfa Romeo Arna",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     62,
+     93
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Arna",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     162
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Arna",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Arna",
+      "valeur": [
+       170.0,
+       175.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     850
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_Arna",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Arna",
+      "valeur": [
+       850.0,
+       850.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Arna",
+      "valeur": [
+       850.0,
+       850.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       840.0,
+       859.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 53047,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Arna",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Arna",
+      "valeur": [
+       53047.0,
+       53047.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-75": {
+  "nom": "Alfa Romeo 75",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     95,
+     192
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_75",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_75",
+      "valeur": [
+       148.0,
+       280.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_75",
+      "valeur": [
+       148.0,
+       324.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_75",
+      "valeur": [
+       82.0,
+       188.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     180,
+     218
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_75",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.5,
+     12.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_75",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1090
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_75",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_75",
+      "valeur": [
+       1060.0,
+       1300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_75",
+      "valeur": [
+       1100.0,
+       1300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Alfa_Romeo_75",
+      "valeur": [
+       1060.0,
+       1300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1070.0,
+       1329.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 548370,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_75",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-164": {
+  "nom": "Alfa Romeo 164",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     125,
+     232
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_164",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_164",
+      "valeur": [
+       117.0,
+       231.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_164",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       141.0,
+       230.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     187,
+     306
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_164",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1200,
+     1510
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_164",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_164",
+      "valeur": [
+       1200.0,
+       1510.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_164",
+      "valeur": [
+       1200.0,
+       1510.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1245.0,
+       1665.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 269894,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_164",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_164",
+      "valeur": [
+       273857.0,
+       273857.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-sz": {
+  "nom": "Alfa Romeo SZ",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "acc": {
+    "valeur": [
+     7.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_SZ%2FRZ",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1256
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_SZ",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1180.0,
+       1305.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "ar-155": {
+  "nom": "Alfa Romeo 155",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     92,
+     190
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_155",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_155",
+      "valeur": [
+       215.0,
+       490.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_155",
+      "valeur": [
+       163.0,
+       365.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       141.0,
+       222.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1204,
+     1400
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_155",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_155",
+      "valeur": [
+       1195.0,
+       1430.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_155",
+      "valeur": [
+       1204.0,
+       1400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1195.0,
+       1455.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 195526,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_155",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-155dtm": {
+  "nom": "Alfa Romeo 155 V6 TI",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     420,
+     490
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     265
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     3.7
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1060
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_155_V6_TI",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-145": {
+  "nom": "Alfa Romeo 145 et 146",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     90,
+     155
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     115,
+     255
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     178
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     8.3,
+     12.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1140,
+     1275
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_145%2F146",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_145",
+      "valeur": [
+       1110.0,
+       1240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146",
+      "valeur": [
+       1140.0,
+       1275.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
+      "valeur": [
+       1135.0,
+       1245.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 221786,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_145",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
+      "valeur": [
+       221037.0,
+       221037.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-gtv916": {
+  "nom": "Alfa Romeo GTV et Spider (1995)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     144,
+     239
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_GTV",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_GTV_and_Spider",
+      "valeur": [
+       155.0,
+       165.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     255
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_GTV",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_GTV",
+      "valeur": [
+       221.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_GTV_and_Spider",
+      "valeur": [
+       255.0,
+       255.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.3,
+     9.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_GTV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1360,
+     1445
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_GTV",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_GTV_and_Spider",
+      "valeur": [
+       1350.0,
+       1470.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_GTV",
+      "valeur": [
+       1360.0,
+       1440.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 42501,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_GTV",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-nuvola": {
+  "nom": "Alfa Romeo Nuvola",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "vmax": {
+    "valeur": [
+     280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Nuvola",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Nuvola",
+      "valeur": [
+       280.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Nuvola",
+      "valeur": [
+       280.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Nuvola",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Nuvola",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Nuvola",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-156": {
+  "nom": "Alfa Romeo 156",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "poids": {
+    "valeur": [
+     1250,
+     1485
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_156",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_156",
+      "valeur": [
+       1230.0,
+       1530.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_156",
+      "valeur": [
+       1230.0,
+       1530.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1225.0,
+       1505.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 673435,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_156",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_156",
+      "valeur": [
+       673435.0,
+       673435.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-166": {
+  "nom": "Alfa Romeo 166",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140,
+     240
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_166",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_166",
+      "valeur": [
+       150.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_166",
+      "valeur": [
+       136.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       150.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       220.0,
+       239.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1420,
+     1580
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_166",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_166",
+      "valeur": [
+       1420.0,
+       1550.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_166",
+      "valeur": [
+       1420.0,
+       1510.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1395.0,
+       1579.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 99987,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_166",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-147": {
+  "nom": "Alfa Romeo 147",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     101,
+     250
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_147",
+      "valeur": [
+       223.0,
+       406.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_147",
+      "valeur": [
+       100.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_147",
+      "valeur": [
+       120.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       101.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       150.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     185,
+     246
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_147",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_147",
+      "valeur": [
+       246.0,
+       246.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.3,
+     12.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_147",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1200,
+     1361
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_147",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_147",
+      "valeur": [
+       1265.0,
+       1385.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_147",
+      "valeur": [
+       1200.0,
+       1360.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_147",
+      "valeur": [
+       1190.0,
+       1310.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1165.0,
+       1372.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 651823,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_147",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-gt": {
+  "nom": "Alfa Romeo GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140,
+     240
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_GT",
+      "valeur": [
+       162.0,
+       165.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_GT",
+      "valeur": [
+       240.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       140.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       165.0,
+       239.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.7
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_GT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1290,
+     1410
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_GT",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_GT",
+      "valeur": [
+       1395.0,
+       1485.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1265.0,
+       1430.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 80832,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_GT",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-brera": {
+  "nom": "Alfa Romeo Brera",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     163,
+     260
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "valeur": [
+       210.0,
+       210.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider",
+      "valeur": [
+       200.0,
+       400.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "valeur": [
+       170.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "valeur": [
+       185.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       163.0,
+       260.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       185.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     230,
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     218,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_Brera",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "valeur": [
+       7.0,
+       8.8
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1430,
+     1480
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "valeur": [
+       1395.0,
+       1680.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider",
+      "valeur": [
+       1430.0,
+       1625.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "valeur": [
+       1430.0,
+       1705.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1430.0,
+       1480.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1405.0,
+       1650.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 21786,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Brera",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-159b": {
+  "nom": "Alfa Romeo 159",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     120,
+     260
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       200.0,
+       210.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       120.0,
+       260.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       120.0,
+       260.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       150.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     175,
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     193,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       228.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       235.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.1,
+     10.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1385,
+     1695
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_159",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       1460.0,
+       1825.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       1385.0,
+       1695.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       1385.0,
+       1695.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1430.0,
+       1540.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1360.0,
+       1725.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 247661,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_159",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
+      "valeur": [
+       247661.0,
+       247661.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-8c": {
+  "nom": "Alfa Romeo 8C Competizione",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     450
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "valeur": [
+       450.0,
+       450.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "valeur": [
+       450.0,
+       450.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "valeur": [
+       450.0,
+       450.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       450.0,
+       450.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     480
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     292
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "valeur": [
+       290.0,
+       292.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.2
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "valeur": [
+       4.2,
+       4.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1585,
+     1675
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "valeur": [
+       1585.0,
+       1675.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "valeur": [
+       1585.0,
+       1585.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1460.0,
+       1635.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 829,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-mito": {
+  "nom": "Alfa Romeo MiTo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     69,
+     170
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "valeur": [
+       240.0,
+       240.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "valeur": [
+       70.0,
+       170.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       69.0,
+       170.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       135.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     120,
+     320
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     219
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "valeur": [
+       198.0,
+       198.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "valeur": [
+       150.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.3
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "valeur": [
+       7.5,
+       14.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1080,
+     1205
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "valeur": [
+       1080.0,
+       1205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "valeur": [
+       1080.0,
+       1205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "valeur": [
+       1065.0,
+       1205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1080.0,
+       1205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1055.0,
+       1145.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 293428,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-giulietta10": {
+  "nom": "Alfa Romeo Giulietta (2010)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     105,
+     241
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "valeur": [
+       120.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "valeur": [
+       105.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       105.0,
+       241.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       170.0,
+       241.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     206,
+     380
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     185,
+     244
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "valeur": [
+       210.0,
+       210.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.0,
+     11.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1280,
+     1335
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "valeur": [
+       1355.0,
+       1395.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "valeur": [
+       1355.0,
+       1395.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "valeur": [
+       1310.0,
+       1395.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1280.0,
+       1335.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1255.0,
+       1310.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 482150,
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "valeur": [
+       481060.0,
+       481060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ar-4c": {
+  "nom": "Alfa Romeo 4C",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     241
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       240.0,
+       241.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       240.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       241.0,
+       313.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       313.0,
+       313.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       241.0,
+       241.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       241.0,
+       241.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     350,
+     435
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     258,
+     301
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       255.0,
+       258.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       257.0,
+       257.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       258.0,
+       258.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.5
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_4C",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       4.2,
+       4.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     940,
+     1136
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_4C",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       895.0,
+       895.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "valeur": [
+       895.0,
+       895.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       920.0,
+       920.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       895.0,
+       1043.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 9195,
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_4C",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-giulia15": {
+  "nom": "Alfa Romeo Giulia (2015)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     160,
+     512
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
+      "valeur": [
+       280.0,
+       540.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       160.0,
+       510.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       284.0,
+       512.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       200.0,
+       510.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.6
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1449,
+     1735
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2016)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
+      "valeur": [
+       1445.0,
+       1734.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1429.0,
+       1660.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1349.0,
+       1635.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "ar-stelvio": {
+  "nom": "Alfa Romeo Stelvio",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     160,
+     512
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "valeur": [
+       280.0,
+       520.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "valeur": [
+       510.0,
+       520.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "valeur": [
+       150.0,
+       520.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "valeur": [
+       575.0,
+       575.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       160.0,
+       510.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       284.0,
+       512.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       201.0,
+       510.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     198,
+     285
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     3.8,
+     8.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1660,
+     1955
+    ],
+    "source_carte": "https://www.fiches-auto.fr/fiche-technique-alfa-romeo/specs-585-technique-alfa-romeo-stelvio.php",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "valeur": [
+       1660.0,
+       1830.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "valeur": [
+       1831.0,
+       1955.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "valeur": [
+       1660.0,
+       1660.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1660.0,
+       1830.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1579.0,
+       1825.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "ar-c42": {
+  "nom": "Alfa Romeo C42",
+  "verifie_par_isaac": false,
+  "chiffres": {}
+ },
+ "ar-tonale": {
+  "nom": "Alfa Romeo Tonale",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     130,
+     280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+      "valeur": [
+       280.0,
+       280.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+      "valeur": [
+       160.0,
+       280.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+      "valeur": [
+       162.0,
+       162.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       160.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     181,
+     202
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+      "valeur": [
+       209.0,
+       209.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.2,
+     10.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1525,
+     1835
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+      "valeur": [
+       1620.0,
+       1835.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+      "valeur": [
+       1525.0,
+       1835.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1500.0,
+       1810.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "ar-33s23": {
+  "nom": "Alfa Romeo 33 Stradale (2023)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     620,
+     750
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+      "valeur": [
+       750.0,
+       750.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+      "valeur": [
+       620.0,
+       620.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     310,
+     333
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+      "valeur": [
+       333.0,
+       333.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+      "valeur": [
+       333.0,
+       333.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.5,
+     3.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1500,
+     2100
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+      "valeur": [
+       1500.0,
+       2100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+      "valeur": [
+       1500.0,
+       2100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 33,
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ar-junior": {
+  "nom": "Alfa Romeo Junior",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     136,
+     280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
+      "valeur": [
+       163.0,
+       163.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     206
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     5.9,
+     8.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1380,
+     1635
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_Junior_(2024)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Junior",
+      "valeur": [
+       1305.0,
+       1590.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1280.0,
+       1589.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ }
+}
