@@ -66652,7 +66652,7 @@
       8.8
     ],
     "poids": [
-      1831,
+      1660,
       1955
     ],
     "prod": null,
@@ -66673,7 +66673,7 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q4033699",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, zh, cs, tr, fa, uk, fi, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alfa_Romeo_Stelvio/monthly/20251201/20261130",
-      "poids": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "poids": "https://www.fiches-auto.fr/fiche-technique-alfa-romeo/specs-585-technique-alfa-romeo-stelvio.php",
       "position": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
       "trans": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
       "moteur": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
@@ -66700,7 +66700,8 @@
     "image_choix": "auto",
     "empreinte_photo": "94d4c37165517738",
     "photo_preparee": "2017 Alfa Romeo Stelvio Milano Edizione TD Automatic 2.1.jpg",
-    "note_photo": 91
+    "note_photo": 91,
+    "doute": "Vérifié à la main le 23/12/2026 : poids [1831, 1955] → [1660, 1955] (minimum : 2.2 diesel 160 ch à 1 660 kg selon fiches-auto.fr ; l'ancien minimum était trop élevé) (Claude, IA)."
   },
   {
     "id": "ar-c42",
@@ -68230,7 +68231,10 @@
       25
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      95,
+      110
+    ],
     "acc": [],
     "poids": [
       580
@@ -68264,7 +68268,8 @@
       "position": "https://en.wikipedia.org/wiki/Fiat_600",
       "boite": "https://en.wikipedia.org/wiki/Fiat_600",
       "histo": "https://en.wikipedia.org/wiki/Fiat_600",
-      "info": "https://es.wikipedia.org/wiki/Fiat_600"
+      "info": "https://es.wikipedia.org/wiki/Fiat_600",
+      "vmax": "https://stellantisheritage.com/en-uk/heritage/stories/fiat-600"
     },
     "scoreRarete": {
       "langues": 8,
@@ -68292,7 +68297,8 @@
       "auteur": "Unknown author Unknown author",
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
-    }
+    },
+    "doute": "Vérifié à la main le 23/12/2026 : vmax vide → [95, 110] (95 km/h pour la 633 cm³ de 1955, 110 km/h pour la 600D de 1960, selon Stellantis Heritage) (Claude, IA)."
   },
   {
     "id": "fi-600multipla",
@@ -69373,13 +69379,16 @@
     "rar": "com",
     "verifie": false,
     "puissance": [
-      120,
-      150
+      130
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      190
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      939
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -69402,9 +69411,11 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "image": "https://commons.wikimedia.org/wiki/File:2020_Rally_Bohemia_Legend_-_%C5%A0ipka_-_Fiat_124_Abarth_Rally.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2020_Rally_Bohemia_Legend_-_%C5%A0ipka_-_Fiat_124_Abarth_Rally.jpg",
-      "puissance": "https://it.wikipedia.org/wiki/Fiat_124_Abarth_Rally",
+      "puissance": "https://www.ultimatespecs.com/car-specs/Fiat/14810/Fiat-124-Sport-Spider-Abarth-Rallye.html",
       "histo": "https://it.wikipedia.org/wiki/Fiat_124_Abarth_Rally",
-      "info": "https://fr.wikipedia.org/wiki/Fiat_124_Abarth"
+      "info": "https://fr.wikipedia.org/wiki/Fiat_124_Abarth",
+      "vmax": "https://www.ultimatespecs.com/car-specs/Fiat/14810/Fiat-124-Sport-Spider-Abarth-Rallye.html",
+      "poids": "https://www.ultimatespecs.com/car-specs/Fiat/14810/Fiat-124-Sport-Spider-Abarth-Rallye.html"
     },
     "scoreRarete": {
       "langues": 16,
@@ -69432,7 +69443,8 @@
     "image_choix": "auto",
     "empreinte_photo": "a6a5a9b5269c84d8",
     "photo_preparee": "2020 Rally Bohemia Legend - Šipka - Fiat 124 Abarth Rally.jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "doute": "Vérifié à la main le 23/12/2026 : vmax vide → [190] (version de route, selon ultimatespecs) (Claude, IA). Vérifié à la main le 23/12/2026 : puissance [120, 150] → [130] (130 ch pour la version de route ; la version de course Gr. 4 avait 215 ch selon Stellantis Heritage) (Claude, IA). Vérifié à la main le 23/12/2026 : poids vide → [939] (version de route) (Claude, IA)."
   },
   {
     "id": "fi-x19",
@@ -76594,9 +76606,13 @@
     "liste": "lancia",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      540
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      274
+    ],
     "acc": [],
     "poids": [
       1247
@@ -76624,7 +76640,9 @@
       "poids": "https://www.wikidata.org/wiki/Q3905212#P2067",
       "prod": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
       "histo": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
-      "info": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos"
+      "info": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
+      "puissance": "https://manifatturaautomobilitorino.com/models/new-stratos/",
+      "vmax": "https://www.carscoops.com/2010/12/new-lancia-stratos-full-tech-specs-and/"
     },
     "scoreRarete": {
       "langues": 25,
@@ -76640,7 +76658,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e4e0e4e6e1292e3c",
     "photo_preparee": "1977 Lancia Stratos HF Petersen Museum June 2026.jpg",
-    "note_photo": 84
+    "note_photo": 84,
+    "doute": "Vérifié à la main le 23/12/2026 : puissance vide → [540] (chiffre du constructeur, Manifattura Automobili Torino) (Claude, IA). Vérifié à la main le 23/12/2026 : vmax vide → [274] (vitesse annoncée avec le rapport de pont raccourci) (Claude, IA)."
   },
   {
     "id": "la-ypsilon11",
