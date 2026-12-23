@@ -63,12 +63,22 @@ jobs:
           ENTREPOT: ${{ github.workspace }}/.entrepot
         # Plusieurs listes séparées par des virgules (ex. « lamborghini,maserati ») : traitées l'une après
         # l'autre dans le même robot, pour ne jamais avoir deux robots qui écrivent cartes.json en même
-        # temps ; les rapports de chaque liste sont mis bout à bout. Ajouté par Claude (IA).
+        # temps ; les rapports de chaque liste sont mis bout à bout. Avancement sur tout le passage : voir
+        # scripts/avancement.py. Ajouté par Claude (IA).
         run: |
           : > /tmp/rapport.md
-          for liste in ${MARQUE//,/ }; do
+          listes=(${MARQUE//,/ })
+          compte() { python -c "import json,sys; print(sum(1 for c in json.load(open('data/cartes.json', encoding='utf-8')) if (c.get('liste') or 'porsche') == sys.argv[1] and c.get('cat') not in ('Course', 'Concept')))" "$1" 2>/dev/null || echo 0; }
+          if [ -z "$CARTES" ]; then
+            export AVANCEMENT_TOTAL=0; for l in "${listes[@]}"; do AVANCEMENT_TOTAL=$((AVANCEMENT_TOTAL + $(compte "$l"))); done
+          fi
+          export AVANCEMENT_DEBUT=$(date +%s) AVANCEMENT_DEJA=0
+          i=0
+          for liste in "${listes[@]}"; do
+            i=$((i + 1)); export AVANCEMENT_LISTE="$i/${#listes[@]} $liste"
             python scripts/officielles/robot.py "$liste" "$CARTES"
             cat data/rapport-officielles.md >> /tmp/rapport.md
+            [ -z "$CARTES" ] && AVANCEMENT_DEJA=$((AVANCEMENT_DEJA + $(compte "$liste")))
           done
           cp /tmp/rapport.md data/rapport-officielles.md
       - name: Ouvrir une pull request de relecture
