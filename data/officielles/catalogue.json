@@ -1,0 +1,222 @@
+{
+ "_doc": "Catalogue des bases officielles ouvertes utilisées par le robot « Bases officielles » (Claude, IA, décembre 2026). Une fiche par base. genre : « catalogue » = liste officielle d'homologation ou de vente (fiable, peut remplir une case vide) ; « registre » = registre des véhicules immatriculés (très complet, anciens compris, mais avec des erreurs de saisie : sert à confirmer, jamais seul à remplir). Ordre = ordre de confiance. actif : false = base connue mais pas utilisable pour l'instant (raison donnée). verifie : date de la dernière vérification de l'accès et de la licence.",
+ "bases": [
+  {
+   "id": "ademe",
+   "actif": true,
+   "genre": "catalogue",
+   "pays": "France",
+   "organisme": "ADEME (Agence de la transition écologique), données de l'UTAC",
+   "couverture": "voitures neuves en vente en France aujourd'hui, mis à jour chaque trimestre",
+   "donne": [
+    "puissance",
+    "poids"
+   ],
+   "licence": "Licence Ouverte 2.0 (Etalab)",
+   "adresse": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "ademe_archives",
+   "actif": true,
+   "genre": "catalogue",
+   "pays": "France",
+   "organisme": "ADEME, données de l'UTAC",
+   "couverture": "voitures vendues en France, éditions 2001 à 2015",
+   "donne": [
+    "puissance",
+    "poids"
+   ],
+   "licence": "Licence Ouverte (Etalab)",
+   "adresse": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "eee",
+   "actif": true,
+   "genre": "catalogue",
+   "pays": "Union européenne",
+   "organisme": "Agence européenne pour l'environnement (AEE)",
+   "couverture": "voitures neuves immatriculées dans l'UE depuis 2010, avec le nombre d'immatriculations",
+   "donne": [
+    "puissance",
+    "poids",
+    "immatriculations"
+   ],
+   "licence": "réutilisation libre en citant l'AEE",
+   "adresse": "https://www.eea.europa.eu/en/datahub/datahubitem-view/fa8b1229-3db6-495d-b18e-9c9b3267c02b",
+   "remarque": "service en maintenance le 22/12/2026 : le robot le saute tant qu'il ne répond pas",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "epa",
+   "actif": true,
+   "genre": "catalogue",
+   "pays": "États-Unis",
+   "organisme": "EPA (agence américaine de l'environnement)",
+   "couverture": "voitures d'essai de consommation, modèles 2000 à aujourd'hui pour l'instant (versions américaines)",
+   "donne": [
+    "puissance"
+   ],
+   "licence": "données du gouvernement fédéral américain, libres de droits",
+   "adresse": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+   "remarque": "le poids de l'EPA est une classe de poids d'essai, pas la masse à vide : non repris. Les fichiers 1984-1999 (texte à colonnes fixes, ZIP anciens) ne sont pas encore lus.",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "rdw",
+   "actif": true,
+   "genre": "registre",
+   "pays": "Pays-Bas",
+   "organisme": "RDW (service néerlandais des véhicules)",
+   "couverture": "tous les véhicules immatriculés aux Pays-Bas, anciens compris",
+   "donne": [
+    "puissance",
+    "poids",
+    "immatriculations"
+   ],
+   "licence": "CC0 (domaine public)",
+   "adresse": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "verifie": "2026-12-22",
+   "remarque": "puissance calculée depuis le rapport puissance/masse arrondi au centième : bonne pour le maximum (à quelques % près), pas utilisée pour le minimum"
+  },
+  {
+   "id": "nz",
+   "actif": true,
+   "genre": "registre",
+   "pays": "Nouvelle-Zélande",
+   "organisme": "NZ Transport Agency Waka Kotahi",
+   "couverture": "tous les véhicules en circulation en Nouvelle-Zélande, anciens compris",
+   "donne": [
+    "puissance",
+    "immatriculations"
+   ],
+   "licence": "CC BY 4.0 (citer NZ Transport Agency Waka Kotahi)",
+   "adresse": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+   "remarque": "la masse donnée est la masse maximale autorisée, pas la masse à vide : non reprise",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "canada",
+   "actif": false,
+   "genre": "catalogue",
+   "pays": "Canada",
+   "organisme": "Ressources naturelles Canada",
+   "couverture": "voitures neuves vendues au Canada depuis 1995",
+   "donne": [
+    "cylindrée",
+    "boîte"
+   ],
+   "licence": "Licence du gouvernement ouvert – Canada",
+   "adresse": "https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+   "raison": "ne donne ni puissance ni poids (consommation, cylindrée, boîte seulement)",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "japon",
+   "actif": true,
+   "genre": "catalogue",
+   "pays": "Japon",
+   "organisme": "Ministère japonais des Transports (MLIT)",
+   "couverture": "voitures en vente au Japon en décembre de chaque année (une liste par an), constructeurs japonais et importés",
+   "donne": [
+    "poids"
+   ],
+   "licence": "公共データ利用規約 PDL 1.0 du MLIT, compatible CC BY 4.0 : citer « 国土交通省 » et la page, et indiquer que les données ont été retravaillées",
+   "adresse": "https://www.mlit.go.jp/jidosha/jidosha_mn10_000002.html",
+   "verifie": "2026-12-23",
+   "traduction": "data/officielles/traductions/japon.json",
+   "remarque": "noms en japonais : gardés tels quels avec une transcription automatique ; le robot ne s'en sert que pour les noms présents dans la table de traduction (relue à la main). Pas de puissance."
+  },
+  {
+   "id": "royaume_uni",
+   "actif": false,
+   "genre": "catalogue",
+   "pays": "Royaume-Uni",
+   "organisme": "Vehicle Certification Agency (VCA)",
+   "couverture": "voitures neuves vendues au Royaume-Uni, avec archives",
+   "donne": [
+    "à vérifier"
+   ],
+   "licence": "droits de la Couronne, conditions à accepter",
+   "adresse": "https://carfueldata.vehicle-certification-agency.gov.uk/downloads/default.aspx",
+   "raison": "le téléchargement passe par un formulaire de page web, pas de lien direct pour un robot",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "espagne",
+   "actif": false,
+   "genre": "registre",
+   "pays": "Espagne",
+   "organisme": "DGT (direction générale de la circulation)",
+   "couverture": "immatriculations quotidiennes et mensuelles avec caractéristiques techniques",
+   "donne": [
+    "à vérifier"
+   ],
+   "licence": "à vérifier",
+   "adresse": "https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Microdatos-de-Matriculaciones-de-Vehiculos-mensual/",
+   "raison": "fichiers proposés par une page dynamique, pas de lien direct trouvé par le robot",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "allemagne",
+   "actif": false,
+   "genre": "registre",
+   "pays": "Allemagne",
+   "organisme": "KBA (office fédéral des véhicules)",
+   "couverture": "statistiques d'immatriculations par marque et modèle",
+   "donne": [
+    "immatriculations"
+   ],
+   "licence": "à vérifier",
+   "adresse": "https://www.kba.de/DE/Statistik/statistik_node.html",
+   "raison": "comptes seulement, pas de caractéristiques techniques ; à ajouter pour la rareté",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "coree",
+   "actif": false,
+   "genre": "catalogue",
+   "pays": "Corée du Sud",
+   "organisme": "Korea Energy Agency (portail data.go.kr)",
+   "couverture": "consommation des voitures vendues en Corée",
+   "donne": [
+    "à vérifier"
+   ],
+   "licence": "KOGL",
+   "adresse": "https://www.data.go.kr",
+   "raison": "accès par clé d'API personnelle : demande à Isaac avant d'en créer une",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "chine",
+   "actif": false,
+   "genre": "catalogue",
+   "pays": "Chine",
+   "organisme": "MIIT (annonces d'homologation)",
+   "couverture": "homologations chinoises",
+   "donne": [
+    "à vérifier"
+   ],
+   "licence": "aucune licence ouverte trouvée",
+   "adresse": "https://www.miit.gov.cn",
+   "raison": "pas de téléchargement ouvert trouvé",
+   "verifie": "2026-12-22"
+  },
+  {
+   "id": "australie",
+   "actif": false,
+   "genre": "catalogue",
+   "pays": "Australie",
+   "organisme": "Green Vehicle Guide (gouvernement australien)",
+   "couverture": "voitures neuves vendues en Australie",
+   "donne": [
+    "à vérifier"
+   ],
+   "licence": "à vérifier",
+   "adresse": "https://www.greenvehicleguide.gov.au",
+   "raison": "accès aux données pas encore trouvé",
+   "verifie": "2026-12-22"
+  }
+ ]
+}

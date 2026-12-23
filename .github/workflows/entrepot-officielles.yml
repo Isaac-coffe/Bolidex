@@ -1,0 +1,103 @@
+name: Entrepôt des bases officielles
+# Robot « Bases officielles » (Claude, IA, décembre 2026, demande d'Isaac).
+# 1. CONSTRUIRE : télécharge les bases officielles ouvertes du catalogue (data/officielles/catalogue.json),
+#    les épure (marque, nom, année, puissance, masse, nombre de véhicules) et range le résultat sur la
+#    branche « entrepot » (fichiers de données seulement, jamais fusionnée dans main). Une base en panne
+#    garde sa version précédente. Tourne seul le 3 de chaque mois, ou à la main.
+# 2. BANC D'ESSAI : fait tourner le robot de recherche en mode « rapport seulement » sur les cartes de
+#    référence (data/officielles/banc.json). Ne modifie AUCUNE carte.
+run-name: "Entrepôt des bases officielles${{ inputs.bases && format(' : {0}', inputs.bases) || '' }}"
+
+on:
+  schedule:
+    - cron: "17 2 3 * *"
+  push:
+    branches: ["robots/officielles*"]
+    paths: ["scripts/officielles/**", "data/officielles/**", ".github/workflows/entrepot-officielles.yml"]
+  workflow_dispatch:
+    inputs:
+      bases:
+        description: "Facultatif : bases à reconstruire, séparées par des espaces (vide = toutes)"
+        required: false
+        type: string
+        default: ""
+      sondes:
+        description: "Facultatif : bases à sonder (affiche leur structure dans le journal, ne change rien)"
+        required: false
+        type: string
+        default: ""
+      reconstruire:
+        description: "Reconstruire l'entrepôt (sinon : banc d'essai seulement)"
+        type: boolean
+        default: true
+
+concurrency:
+  group: entrepot-officielles
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  PYTHONUNBUFFERED: "1"
+  ENTREPOT: ${{ github.workspace }}/.entrepot
+
+jobs:
+  entrepot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install requests openpyxl xlrd zipfile-deflate64 pykakasi
+      - name: Sonder des bases (structure dans le journal)
+        if: ${{ inputs.sondes != '' }}
+        env:
+          SONDES: ${{ inputs.sondes }}
+        run: python scripts/officielles/sonde.py $SONDES
+      - name: Récupérer l'entrepôt actuel (branche entrepot)
+        run: |
+          if git ls-remote --exit-code --heads origin entrepot >/dev/null; then
+            git fetch --depth 1 origin entrepot
+            git worktree add .entrepot FETCH_HEAD
+          else
+            mkdir -p .entrepot
+          fi
+      - name: Construire l'entrepôt
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.reconstruire }}
+        env:
+          BASES: ${{ inputs.bases }}
+        run: python scripts/officielles/entrepot.py .entrepot $BASES
+      - name: Ranger l'entrepôt sur la branche entrepot
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.reconstruire }}
+        run: |
+          cd .entrepot
+          git init -q 2>/dev/null || true
+          git config user.name "Claude (IA)"
+          git config user.email "noreply@anthropic.com"
+          if [ ! -e .git ] || ! git rev-parse --verify HEAD >/dev/null 2>&1; then
+            git checkout -q --orphan entrepot-tmp
+          else
+            git checkout -q -B entrepot-tmp
+          fi
+          printf "Entrepôt des bases officielles de Bolidex, construit par le robot « Entrepôt des bases officielles » (Claude, IA).\nUn fichier par base, épuré ; état et licences dans etat.json. Ne pas fusionner dans main.\n" > LISEZMOI.md
+          git add -A
+          git commit -q -m "Entrepôt des bases officielles : $(date -u +%Y-%m-%d) (Claude, IA)" || { echo "Rien de nouveau"; exit 0; }
+          for i in 1 2 3; do
+            git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/entrepot && break
+            sleep 10
+          done
+      - name: Banc d'essai (rapport seulement)
+        if: ${{ github.event_name != 'schedule' }}
+        run: python scripts/officielles/banc.py
+      - name: Garder le rapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-officielles
+          path: |
+            data/officielles/rapport-banc.md
+            .entrepot/etat.json
+          if-no-files-found: ignore

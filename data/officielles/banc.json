@@ -1,0 +1,74 @@
+{
+ "_doc": "Banc d'essai du robot « Bases officielles » (Claude, IA, décembre 2026). Cartes dont les valeurs ont été relevées à la main chez le constructeur ou dans une source de bon niveau, indépendante des bases testées. puissance : [version de base, version la plus puissante] en ch ; null = pas de référence fiable. poids : masse à vide [min, max] en kg (pas de poids « à sec »). Le robot est jugé juste si sa valeur est à moins de 5 % (puissance) ou 10 % (poids) de la référence.",
+ "cartes": [
+  {
+   "id": "alp-a110n",
+   "puissance": [
+    252,
+    300
+   ],
+   "poids": [
+    1082,
+    1119
+   ],
+   "source": "https://www.alpine-cars.co.uk/range/a110-south-beach-colorway.html (252 et 300 ch, masse à vide dès 1082 à 1119 kg selon versions)"
+  },
+  {
+   "id": "992",
+   "puissance": [
+    385,
+    541
+   ],
+   "poids": null,
+   "source": "https://newsroom.porsche.com/de/2019/produkte/porsche-911-carrera-coupe-cabriolet-achte-generation-18246.html (Carrera 385 PS) ; https://newsroom.porsche.com/en/2024/products/porsche-new-911-world-premiere-hybrid-36322.html (911 Carrera GTS T-Hybrid 2024 : 398 kW / 541 PS en tout, 485 PS sans l'électrique)"
+  },
+  {
+   "id": "718cayman",
+   "puissance": [
+    300,
+    400
+   ],
+   "poids": null,
+   "source": "https://www.porsche.com/international/models/718/718-models/718-cayman (300 PS) ; https://media.porsche.com/mediakit/718-gts-40/technische-daten-new/718-cayman-gts-4.0-pdk/PAG_718_CaymanGTS40_PDK_TD_DE.pdf (GTS 4.0, 400 PS)"
+  },
+  {
+   "id": "macan",
+   "puissance": [
+    null,
+    440
+   ],
+   "poids": null,
+   "source": "https://newsroom.porsche.com/fr_CH/ppdb/2019/08/plus-puissant-plus-rapide-plus-agile--le-nouveau-macan-turbo-et-ses-440-ch.html (Macan Turbo 2019, 440 ch)"
+  },
+  {
+   "id": "fer-f355",
+   "puissance": [
+    380,
+    380
+   ],
+   "poids": null,
+   "source": "https://www.ferrari.com/en-CA/auto/f355-berlinetta (380 hp) ; poids constructeur donné « à sec », non retenu"
+  },
+  {
+   "id": "fer-f12",
+   "puissance": [
+    740,
+    740
+   ],
+   "poids": null,
+   "source": "brochure F12berlinetta (740 CV), https://asset.moto.it/pricelist/auto/9e90bcc5d0535bce6a86ff6f3b44fcf2/f12berlinetta-brochure.PDF"
+  },
+  {
+   "id": "ren-clio4rs",
+   "puissance": [
+    200,
+    220
+   ],
+   "poids": [
+    1204,
+    1204
+   ],
+   "source": "https://www.largus.fr/actualite-automobile/renault-clio-rs-trophy-2015-la-fiche-technique-et-les-performances-6267384.html (Trophy 220 ch, poids à vide 1204 kg) ; https://www.largus.fr/mondial/renault-clio-4-rs-restylee-toutes-les-infos-et-photos-7950388.html (RS 200 ch)"
+  }
+ ]
+}
