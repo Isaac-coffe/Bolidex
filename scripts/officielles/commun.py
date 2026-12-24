@@ -151,6 +151,17 @@ def colonne(entete, *motifs):
 # au maximum »). Chaque traducteur peut ajouter à sa ligne : cm3 (cylindrée), cyl (nombre de cylindres),
 # energie, boite, trans (roues motrices). Ces fonctions ramènent les codes de chaque base à nos mots.
 
+# Valeurs qu'aucune traduction ne connaît : l'entrepôt les écrit dans son journal pour qu'on les ajoute.
+INCONNUES = {"energie": {}, "boite": {}, "trans": {}}
+
+
+def _inconnue(champ, v):
+    t = str(v or "").strip()
+    if t and t not in ("-", "―", "－"):
+        INCONNUES[champ][t] = INCONNUES[champ].get(t, 0) + 1
+    return None
+
+
 def energie_de(v):
     """Code ou libellé d'énergie d'une base → « Essence », « Diesel », « Hybride », « Électrique », « GPL »,
     « Gaz naturel », « Hydrogène », « Éthanol » ; None si inconnu. Les hybrides rechargeables comptent comme
@@ -175,7 +186,7 @@ def energie_de(v):
         return "Hydrogène"
     if t in {"FE", "E85", "ETHANOL", "PETROL E85"}:
         return "Éthanol"
-    return None
+    return _inconnue("energie", v)
 
 
 def boite_de(v, rapports=None):
@@ -197,13 +208,15 @@ def boite_de(v, rapports=None):
         if n is None and m2:
             n = float(m2.group(1))
     nom = {"M": "Manuelle", "MT": "Manuelle", "MANUELLE": "Manuelle", "MANUAL": "Manuelle", "HANDGESCHAKELD": "Manuelle",
+           "MECANIQUE": "Manuelle", "MECA": "Manuelle", "BVM": "Manuelle", "BVA": "Automatique", "SEMI": "Robotisée",
+           "ROBOTISEE": "Robotisée", "SEQUENTIELLE": "Robotisée",
            "A": "Automatique", "AT": "Automatique", "EAT": "Automatique", "AUTOMATIQUE": "Automatique", "AUTOMATIC": "Automatique",
            "AUTO": "Automatique", "AUTOMAAT": "Automatique",
            "V": "Variation continue", "CVT": "Variation continue", "VARIATION": "Variation continue",
            "DCT": "Double embrayage", "DSG": "Double embrayage",
            "AMT": "Robotisée"}.get(code)
     if not nom:
-        return None
+        return _inconnue("boite", v)
     if nom == "Variation continue" or not n or n <= 1:
         return nom
     return f"{nom} {int(n)}"
@@ -215,4 +228,4 @@ def trans_de(v):
     t = norm(unicodedata.normalize("NFKC", str(v or "")))
     return {"F": "Traction", "FF": "Traction", "FWD": "Traction", "R": "Propulsion", "RR": "Propulsion",
             "FR": "Propulsion", "MR": "Propulsion", "RWD": "Propulsion", "A": "Intégrale", "4WD": "Intégrale",
-            "AWD": "Intégrale"}.get(t)
+            "AWD": "Intégrale"}.get(t) or _inconnue("trans", v)
