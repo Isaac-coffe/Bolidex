@@ -86,7 +86,32 @@ def modeles(pays, natures, marque=None):
     # Pays d'origine (P495), pour les voitures sans constructeur renseigné.
     for b in ([] if marque else requete(f"SELECT ?m ?t WHERE {{ ?m wdt:P495 wd:{pays} ; wdt:P31|wdt:P279 ?t . ?t wdt:P279* wd:Q1420 . }}")):
         res.setdefault(q(b, "m"), {"natures": set(), "orgs": set()})["natures"].add(q(b, "t"))
-    print(f"{len(res)} modèles trouvés")
+    print(f"{len(res)} modèles trouvés en une requête")
+    return res
+
+
+def completer_par_marque(res, natures, cartes_qids):
+    """Deuxième passage, marque par marque (Claude, IA, 24/12/2026) : la grande requête par pays laissait de
+    côté des modèles pourtant bien décrits (Renault 8, Alpine A110…). Les constructeurs et marques viennent du
+    premier passage et des cartes de la série ; chaque petite requête est fiable."""
+    orgs = {o for d in res.values() for o in d["orgs"]}
+    for i in range(0, len(cartes_qids), 150):
+        valeurs = " ".join(f"wd:{x}" for x in cartes_qids[i:i + 150])
+        for b in requete(f"SELECT ?org WHERE {{ VALUES ?m {{ {valeurs} }} ?m wdt:P176|wdt:P1716 ?org . }}"):
+            orgs.add(q(b, "org"))
+    avant = len(res)
+    for n, org in enumerate(sorted(orgs), 1):
+        for b in requete(f"SELECT ?m ?t WHERE {{ ?m wdt:P176|wdt:P1716 wd:{org} ; wdt:P31|wdt:P279 ?t . }}"):
+            if q(b, "t") in natures:
+                d = res.setdefault(q(b, "m"), {"natures": set(), "orgs": set()})
+                d["natures"].add(q(b, "t"))
+                d["orgs"].add(org)
+        if n % 25 == 0:
+            print(f"  marques : {n}/{len(orgs)}", flush=True)
+    # Les cartes de la série elles-mêmes, même si Wikidata les décrit mal : elles doivent apparaître.
+    for x in cartes_qids:
+        res.setdefault(x, {"natures": set(), "orgs": set()})
+    print(f"{len(res)} modèles après le passage par marque ({len(res) - avant} de plus, {len(orgs)} marques)")
     return res
 
 
@@ -138,7 +163,10 @@ def main():
     marque = MARQUES.get(nom_pays)
     pays = PAYS.get(nom_pays, nom_pays)
     cartes = json.loads((RACINE / "data" / "cartes.json").read_text(encoding="utf-8"))
-    par_qid = {c["wikidata"]: c["id"] for c in cartes if c.get("wikidata")}
+    par_qid = {}
+    for c in cartes:
+        if c.get("wikidata"):
+            par_qid[c["wikidata"]] = ", ".join(x for x in (par_qid.get(c["wikidata"]), c["id"]) if x)
     par_titre = {c[k]: c["id"] for c in cartes for k in ("wiki_fr", "wiki_en") if c.get(k)}
     ecartees = {}
     chemin_ec = RACINE / "data" / "ecartees.csv"
@@ -146,7 +174,13 @@ def main():
         for l in csv.DictReader(chemin_ec.open(encoding="utf-8")):
             ecartees[l["qid"]] = l
 
-    trouves = modeles(pays, natures_voiture(), marque)
+    series = {"france": {"peugeot", "renault", "citroen", "alpine", "ds", "matra", "simca", "bugatti", "france"},
+              "italie": {"ferrari", "lamborghini", "maserati", "alfaromeo", "fiat", "lancia", "italie"},
+              "porsche": {"porsche"}}.get(nom_pays, set())
+    natures = natures_voiture()
+    trouves = modeles(pays, natures, marque)
+    trouves = completer_par_marque(trouves, natures, sorted({c["wikidata"] for c in cartes
+                                                              if (c.get("liste") or "porsche") in series and c.get("wikidata")}))
     infos = details(trouves.keys())
     for m, d in infos.items():
         carte = par_qid.get(m) or par_titre.get(d["wiki_fr"]) or par_titre.get(d["wiki_en"])
@@ -185,16 +219,10 @@ def main():
     lignes += ["", "## Variantes d'une carte existante (à regrouper ou à ajouter)", "",
                "| Modèle | QID | Langues | Carte liée |", "| --- | --- | --- | --- |"]
     lignes += [f"| {d['nom']} | {d['qid']} | {d['langues']} | {d['carte']} |" for d in liste if d["statut"] == "variante"]
-    absentes = sorted(set(par_qid.values()) - {d.get("carte") for d in liste})
-    lignes += ["", f"## Cartes non retrouvées dans cet inventaire ({len(absentes)})", "",
-               "Cartes d'autres pays, ou dont la fiche Wikidata n'a ni constructeur ni pays : à vérifier.", "",
-               ", ".join(absentes)]
     # Diagnostic : pour les cartes de cette série que l'inventaire n'a pas retrouvées, ce que dit Wikidata
     # (nature, constructeur, marque, pays du constructeur), pour corriger le robot ou la fiche Wikidata.
-    series = {"france": {"peugeot", "renault", "citroen", "alpine", "ds", "matra", "simca", "bugatti", "france"},
-              "italie": {"ferrari", "lamborghini", "maserati", "alfaromeo", "fiat", "lancia", "italie"},
-              "porsche": {"porsche"}}.get(nom_pays, set())
-    oubliees = [c for c in cartes if c.get("liste") in series and c["id"] not in {d.get("carte") for d in liste}]
+    vues = {x.strip() for d in liste for x in (d.get("carte") or "").split(",")}
+    oubliees = [c for c in cartes if (c.get("liste") or "porsche") in series and c["id"] not in vues]
     lignes += ["", f"## Cartes de la série non retrouvées ({len(oubliees)}) : ce que dit Wikidata", "",
                "| Carte | QID | Nature (P31/P279) | Constructeur → pays | Marque → pays |", "| --- | --- | --- | --- | --- |"]
     avec_qid = [c for c in oubliees if c.get("wikidata")]
