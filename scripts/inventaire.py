@@ -1,0 +1,191 @@
+"""Robot Inventaire (Claude, IA, 24/12/2026, demande d'Isaac).
+
+Les premières listes de cartes ont été écrites de mémoire : ce n'était pas exhaustif. Ce robot dresse,
+à partir de Wikidata, la liste de TOUS les modèles automobiles d'un pays (voitures de série, de course,
+concepts, utilitaires légers), puis la compare aux cartes du Bolidex. Il ne modifie aucune carte.
+
+Un modèle est retenu si :
+  - c'est une voiture, d'après Wikidata (nature « automobile », « modèle d'automobile », « voiture de
+    course », « concept-car », ou une sous-classe de l'une d'elles) ;
+  - et son constructeur ou sa marque est de ce pays, ou Wikidata lui donne ce pays d'origine.
+
+Sortie :
+  data/inventaire/<pays>.json  : chaque modèle (QID, nom, marque, années, articles Wikipédia, nombre de
+                                  langues, image libre ou non, modèle parent) et son statut :
+                                  « carte » (déjà une carte), « variante » (son modèle parent ou une de
+                                  ses générations a une carte), « écartée » (dans data/ecartees.csv),
+                                  « manquant » ;
+  data/rapport-inventaire-<pays>.md : les manquants par marque, du plus connu au moins connu.
+
+Usage : python scripts/inventaire.py france
+"""
+import csv
+import json
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+RACINE = Path(__file__).resolve().parent.parent
+SPARQL = "https://query.wikidata.org/sparql"
+AGENT = "BolidexInventaire/1.0 (https://github.com/Isaac-coffe/Bolidex; personal collection app) python-requests"
+PAYS = {"france": "Q142", "italie": "Q38", "allemagne": "Q183", "royaume-uni": "Q145", "etats-unis": "Q30",
+        "japon": "Q17", "espagne": "Q29", "suede": "Q34"}
+# Natures « voiture » : automobile, modèle d'automobile, voiture de course, concept-car.
+RACINES = ["Q1420", "Q3231690", "Q673687", "Q850270"]
+
+session = requests.Session()
+session.headers.update({"User-Agent": AGENT, "Accept": "application/sparql-results+json"})
+
+
+def requete(q, essais=5):
+    for i in range(essais):
+        try:
+            r = session.post(SPARQL, data={"query": q}, timeout=300)
+            if r.status_code == 200:
+                return r.json()["results"]["bindings"]
+            print(f"  … SPARQL {r.status_code}, nouvel essai", flush=True)
+            time.sleep(int(r.headers.get("Retry-After", 0) or 0) or 20 * (i + 1))
+        except (requests.RequestException, ValueError) as e:
+            print(f"  … SPARQL {e}, nouvel essai", flush=True)
+            time.sleep(20 * (i + 1))
+    raise SystemExit("Wikidata ne répond pas : inventaire impossible pour l'instant.")
+
+
+def q(b, cle):
+    v = b.get(cle, {}).get("value", "")
+    return v.rsplit("/", 1)[-1] if v.startswith("http://www.wikidata.org/entity/") else v
+
+
+def natures_voiture():
+    """Toutes les sous-classes des natures « voiture »."""
+    vus = set(RACINES)
+    for racine in RACINES:
+        for b in requete(f"SELECT ?t WHERE {{ ?t wdt:P279* wd:{racine} }}"):
+            vus.add(q(b, "t"))
+    print(f"{len(vus)} natures de voiture")
+    return vus
+
+
+def modeles(pays, natures):
+    """{QID: {"natures": set, "orgs": set}} des voitures dont le constructeur, la marque ou l'origine est du pays."""
+    res = {}
+    # Constructeur (P176) ou marque (P1716) établis dans le pays.
+    for prop in ("P176", "P1716"):
+        for b in requete(f"SELECT ?m ?t ?org WHERE {{ ?org wdt:P17 wd:{pays} . ?m wdt:{prop} ?org ; wdt:P31 ?t . }}"):
+            if q(b, "t") in natures:
+                d = res.setdefault(q(b, "m"), {"natures": set(), "orgs": set()})
+                d["natures"].add(q(b, "t"))
+                d["orgs"].add(q(b, "org"))
+    # Pays d'origine (P495), pour les voitures sans constructeur renseigné.
+    for b in requete(f"SELECT ?m ?t WHERE {{ ?m wdt:P495 wd:{pays} ; wdt:P31 ?t . ?t wdt:P279* wd:Q1420 . }}"):
+        res.setdefault(q(b, "m"), {"natures": set(), "orgs": set()})["natures"].add(q(b, "t"))
+    print(f"{len(res)} modèles trouvés")
+    return res
+
+
+def details(qids):
+    """Nom, marque, années, articles, nombre de langues, image, parent, par paquets de 150."""
+    res = {}
+    qids = sorted(qids)
+    for i in range(0, len(qids), 150):
+        valeurs = " ".join(f"wd:{x}" for x in qids[i:i + 150])
+        for b in requete(f"""
+SELECT ?m ?fr ?en ?n ?img ?debut ?fin ?parent ?marque ?marqueLabel ?constr ?constrLabel ?frwiki ?enwiki WHERE {{
+  VALUES ?m {{ {valeurs} }}
+  OPTIONAL {{ ?m rdfs:label ?fr FILTER(LANG(?fr) = "fr") }}
+  OPTIONAL {{ ?m rdfs:label ?en FILTER(LANG(?en) = "en") }}
+  OPTIONAL {{ ?m wikibase:sitelinks ?n }}
+  OPTIONAL {{ ?m wdt:P18 ?img }}
+  OPTIONAL {{ ?m wdt:P571|wdt:P580|wdt:P2031 ?debut }}
+  OPTIONAL {{ ?m wdt:P582|wdt:P2032|wdt:P576 ?fin }}
+  OPTIONAL {{ ?m wdt:P279|wdt:P361 ?parent }}
+  OPTIONAL {{ ?m wdt:P1716 ?marque }}
+  OPTIONAL {{ ?m wdt:P176 ?constr }}
+  OPTIONAL {{ ?frwiki schema:about ?m ; schema:isPartOf <https://fr.wikipedia.org/> }}
+  OPTIONAL {{ ?enwiki schema:about ?m ; schema:isPartOf <https://en.wikipedia.org/> }}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "fr,en". }}
+}}"""):
+            m = q(b, "m")
+            d = res.setdefault(m, {"qid": m, "nom": "", "marque": "", "constructeur": "", "debut": None, "fin": None,
+                                   "langues": 0, "image": False, "parents": set(), "wiki_fr": "", "wiki_en": ""})
+            d["nom"] = d["nom"] or q(b, "fr") or q(b, "en")
+            d["marque"] = d["marque"] or q(b, "marqueLabel")
+            d["constructeur"] = d["constructeur"] or q(b, "constrLabel")
+            d["langues"] = max(d["langues"], int(q(b, "n") or 0))
+            d["image"] = d["image"] or bool(q(b, "img"))
+            for cle in ("debut", "fin"):
+                an = q(b, cle)[:4]
+                if an.isdigit():
+                    d[cle] = min(d[cle] or 9999, int(an)) if cle == "debut" else max(d[cle] or 0, int(an))
+            if q(b, "parent").startswith("Q"):
+                d["parents"].add(q(b, "parent"))
+            for cle in ("frwiki", "enwiki"):
+                if q(b, cle):
+                    d["wiki_" + cle[:2]] = requests.utils.unquote(b[cle]["value"].rsplit("/wiki/", 1)[-1]).replace("_", " ")
+        print(f"  détails : {min(i + 150, len(qids))}/{len(qids)}", flush=True)
+    return res
+
+
+def main():
+    nom_pays = (sys.argv[1] if len(sys.argv) > 1 else "france").lower()
+    pays = PAYS.get(nom_pays, nom_pays)
+    cartes = json.loads((RACINE / "data" / "cartes.json").read_text(encoding="utf-8"))
+    par_qid = {c["wikidata"]: c["id"] for c in cartes if c.get("wikidata")}
+    par_titre = {c[k]: c["id"] for c in cartes for k in ("wiki_fr", "wiki_en") if c.get(k)}
+    ecartees = {}
+    chemin_ec = RACINE / "data" / "ecartees.csv"
+    if chemin_ec.exists():
+        for l in csv.DictReader(chemin_ec.open(encoding="utf-8")):
+            ecartees[l["qid"]] = l
+
+    trouves = modeles(pays, natures_voiture())
+    infos = details(trouves.keys())
+    for m, d in infos.items():
+        carte = par_qid.get(m) or par_titre.get(d["wiki_fr"]) or par_titre.get(d["wiki_en"])
+        parent_carte = next((par_qid[p] for p in d["parents"] if p in par_qid), None)
+        enfant_carte = next((par_qid[x] for x, e in infos.items() if m in e["parents"] and x in par_qid), None)
+        if carte:
+            d["statut"], d["carte"] = "carte", carte
+        elif m in ecartees:
+            d["statut"], d["raison"] = "écartée", ecartees[m].get("raison", "")
+        elif parent_carte or enfant_carte:
+            d["statut"], d["carte"] = "variante", parent_carte or enfant_carte
+        else:
+            d["statut"] = "manquant"
+        d["parents"] = sorted(d["parents"])
+
+    sortie = RACINE / "data" / "inventaire"
+    sortie.mkdir(exist_ok=True)
+    liste = sorted(infos.values(), key=lambda d: (d["marque"] or d["constructeur"] or "~", -d["langues"]))
+    (sortie / f"{nom_pays}.json").write_text(json.dumps(liste, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    compte = {}
+    for d in liste:
+        compte[d["statut"]] = compte.get(d["statut"], 0) + 1
+    lignes = [f"# Inventaire : {nom_pays}", "",
+              "Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux cartes (robot Inventaire, "
+              "scripts/inventaire.py). Aucune carte n'est modifiée.", "",
+              "| Statut | Modèles |", "| --- | --- |"]
+    lignes += [f"| {s} | {n} |" for s, n in sorted(compte.items())]
+    lignes += ["", "## Manquants, par marque (langues = nombre de Wikipédia qui ont un article)", "",
+               "| Marque | Modèle | QID | Années | Langues | Image | Article fr |", "| --- | --- | --- | --- | --- | --- | --- |"]
+    for d in liste:
+        if d["statut"] == "manquant":
+            annees = f"{d['debut'] or '?'}–{d['fin'] or ''}"
+            lignes.append(f"| {d['marque'] or d['constructeur'] or '?'} | {d['nom']} | {d['qid']} | {annees} | "
+                          f"{d['langues']} | {'oui' if d['image'] else 'non'} | {d['wiki_fr'] or '—'} |")
+    lignes += ["", "## Variantes d'une carte existante (à regrouper ou à ajouter)", "",
+               "| Modèle | QID | Langues | Carte liée |", "| --- | --- | --- | --- |"]
+    lignes += [f"| {d['nom']} | {d['qid']} | {d['langues']} | {d['carte']} |" for d in liste if d["statut"] == "variante"]
+    absentes = sorted(set(par_qid.values()) - {d.get("carte") for d in liste})
+    lignes += ["", f"## Cartes non retrouvées dans cet inventaire ({len(absentes)})", "",
+               "Cartes d'autres pays, ou dont la fiche Wikidata n'a ni constructeur ni pays : à vérifier.", "",
+               ", ".join(absentes)]
+    (RACINE / "data" / f"rapport-inventaire-{nom_pays}.md").write_text("\n".join(lignes) + "\n", encoding="utf-8")
+    print(f"{nom_pays} : " + ", ".join(f"{s} {n}" for s, n in sorted(compte.items())))
+
+
+if __name__ == "__main__":
+    main()
