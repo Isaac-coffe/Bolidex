@@ -1,0 +1,5516 @@
+{
+ "bases": {
+  "ademe": "6 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "45 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "154 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "975 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "599 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "fer-166inter": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "166 INTER"
+     ],
+     "annees": [
+      1949,
+      1949
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1080,
+      1080
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      900
+     ],
+     "valeurs": {
+      "rdw": [
+       1080,
+       1080
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fer-212inter": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "212 INTER",
+      "212 INTER GHIA"
+     ],
+     "annees": [
+      1952,
+      1952
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      163,
+      163
+     ],
+     "poids": [
+      990,
+      1240
+     ],
+     "cylindree": [
+      2563,
+      2563
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "212 INTER"
+     ],
+     "annees": [
+      1952,
+      1952
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2562,
+      2562
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      165
+     ],
+     "valeurs": {
+      "rdw": [
+       163,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1000
+     ],
+     "valeurs": {
+      "rdw": [
+       990,
+       1240
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-250tdf": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      240,
+      260
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-250california": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      243,
+      284
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1100
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-250swb": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "250 GT SWB",
+      "250 GT SWB CALIFORNIA SPYDE CONTINUATION"
+     ],
+     "annees": [
+      1960,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      224,
+      247
+     ],
+     "poids": [
+      1050,
+      1299
+     ],
+     "cylindree": [
+      2953,
+      3000
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      240,
+      280
+     ],
+     "valeurs": {
+      "rdw": [
+       224,
+       247
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1050,
+       1299
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fer-250gte": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      240
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-250lusso": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "250 GT LUSSO"
+     ],
+     "annees": [
+      1964,
+      1964
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1280,
+      1280
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      243
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020
+     ],
+     "valeurs": {
+      "rdw": [
+       1280,
+       1280
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fer-275gtb": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "275 GTB",
+      "275 GTB 4",
+      "275GTB",
+      "275GTB 2"
+     ],
+     "annees": [
+      1965,
+      1968
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      244,
+      314
+     ],
+     "poids": [
+      1000,
+      1400
+     ],
+     "cylindree": [
+      3266,
+      3300
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 19
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "275 GTB",
+      "275 GTB 4A"
+     ],
+     "annees": [
+      1965,
+      1966
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3285,
+      3285
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      260,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       244,
+       314
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1098
+     ],
+     "valeurs": {
+      "rdw": [
+       1000,
+       1400
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-365daytona": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "365 GTB 4 DAYTONA"
+     ],
+     "annees": [
+      1971,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      394,
+      394
+     ],
+     "poids": [
+      1280,
+      1580
+     ],
+     "cylindree": [
+      4390,
+      4390
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "365 GTB 4 DAYTONA"
+     ],
+     "annees": [
+      1971,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4390,
+      4390
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      352
+     ],
+     "valeurs": {
+      "rdw": [
+       394,
+       394
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1625
+     ],
+     "valeurs": {
+      "rdw": [
+       1280,
+       1580
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fer-dino246": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "DINO 246 GT",
+      "DINO 246 GT COUPE",
+      "DINO 246 GT M",
+      "DINO246GT",
+      "FERRARI DINO 246 GT"
+     ],
+     "annees": [
+      1969,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      186,
+      223
+     ],
+     "poids": [
+      1060,
+      1270
+     ],
+     "cylindree": [
+      1984,
+      2481
+     ],
+     "cylindres": [
+      3,
+      6
+     ],
+     "vehicules": 28
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "DINO 246 GT",
+      "DINO 246 GT 2 4CC",
+      "DINO 246GT"
+     ],
+     "annees": [
+      1971,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2418,
+      2418
+     ],
+     "energie": {
+      "Essence": 9
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      195
+     ],
+     "valeurs": {
+      "rdw": [
+       186,
+       223
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1060,
+       1270
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fer-308gt4": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "DINO 308 GT 4",
+      "DINO 308GT 4"
+     ],
+     "annees": [
+      1974,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      168,
+      261
+     ],
+     "poids": [
+      1270,
+      1347
+     ],
+     "cylindree": [
+      1990,
+      2927
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 30
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "DINO 308 GT4",
+      "DINO 308 GT4 LEMANS",
+      "DINO 308GT4"
+     ],
+     "annees": [
+      1974,
+      1980
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2926,
+      3000
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      208,
+      255
+     ],
+     "valeurs": {
+      "rdw": [
+       168,
+       261
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1330
+     ],
+     "valeurs": {
+      "rdw": [
+       1270,
+       1347
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-bb": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      340,
+      344
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1235
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-308": {
+   "bases": {
+    "rdw": {
+     "lignes": 24,
+     "noms": [
+      "308 GTB",
+      "308 GTB I",
+      "308 GTB QUATTROVALVOLE",
+      "308 GTB VETRORESINA",
+      "308GTB",
+      "308GTB QUATTROVALVOLE",
+      "FERRARI 308 GTB",
+      "SEFAC F106AB 308 GTB"
+     ],
+     "annees": [
+      1976,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      214,
+      326
+     ],
+     "poids": [
+      990,
+      1410
+     ],
+     "cylindree": [
+      2900,
+      3000
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 58
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "308 GTB",
+      "308GTB"
+     ],
+     "annees": [
+      1976,
+      1986
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2900,
+      2998
+     ],
+     "energie": {
+      "Essence": 13
+     },
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      214,
+      255
+     ],
+     "valeurs": {
+      "rdw": [
+       214,
+       326
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 28
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1050
+     ],
+     "valeurs": {
+      "rdw": [
+       990,
+       1410
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-400": {
+   "bases": {
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "400 AUTOMATIC",
+      "400 AUTOMATIC I",
+      "400 GT",
+      "400 GTI",
+      "400 I"
+     ],
+     "annees": [
+      1976,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      286,
+      370
+     ],
+     "poids": [
+      1700,
+      1920
+     ],
+     "cylindree": [
+      4790,
+      4900
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 35
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "400 COUPE",
+      "400 GT",
+      "400 I",
+      "400 I GT"
+     ],
+     "annees": [
+      1979,
+      1983
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4000,
+      4823
+     ],
+     "energie": {
+      "Essence": 9
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      310,
+      340
+     ],
+     "valeurs": {
+      "rdw": [
+       286,
+       370
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1700,
+       1920
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fer-mondial": {
+   "bases": {
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "3 2 MONDIAL",
+      "F108 MONDIAL",
+      "FERRARI MONDIAL",
+      "FERRARI MONDIAL T",
+      "MONDIAL",
+      "MONDIAL 3 2",
+      "MONDIAL 8",
+      "MONDIAL 8 QV",
+      "MONDIAL QUATTROVALVOLE",
+      "MONDIAL QV",
+      "MONDIAL T",
+      "MONDIAL T F108 AL D"
+     ],
+     "annees": [
+      1981,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      216,
+      314
+     ],
+     "poids": [
+      1400,
+      1590
+     ],
+     "cylindree": [
+      2925,
+      3405
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 81
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "MONDIAL",
+      "MONDIAL 308",
+      "MONDIAL QUATTROVALVOLE",
+      "MONDIAL QUATTROVAVOLE",
+      "MONDIAL QV",
+      "MONDIAL T"
+     ],
+     "annees": [
+      1981,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2920,
+      3405
+     ],
+     "energie": {
+      "Essence": 20
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      214,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       216,
+       314
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1410,
+      1503
+     ],
+     "valeurs": {
+      "rdw": [
+       1400,
+       1590
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-288gto": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "288 GTO"
+     ],
+     "annees": [
+      1985,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      397,
+      403
+     ],
+     "poids": [
+      1290,
+      1310
+     ],
+     "cylindree": [
+      2855,
+      2855
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      400
+     ],
+     "valeurs": {
+      "rdw": [
+       397,
+       403
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1160
+     ],
+     "valeurs": {
+      "rdw": [
+       1290,
+       1310
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-testarossa": {
+   "bases": {
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "512 TR TESTAROSSA",
+      "FERRARI TESTAROSSA",
+      "TESTA ROSSA",
+      "TESTAROSSA",
+      "TESTAROSSA 512TR",
+      "TESTAROSSA U9"
+     ],
+     "annees": [
+      1985,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      370,
+      401
+     ],
+     "poids": [
+      1406,
+      1742
+     ],
+     "cylindree": [
+      4900,
+      4950
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 130
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "TESTA ROSSA",
+      "TESTAROSSA",
+      "TESTAROSSA F512M"
+     ],
+     "annees": [
+      1985,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4909,
+      5000
+     ],
+     "energie": {
+      "Essence": 22
+     },
+     "vehicules": 22
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      390
+     ],
+     "valeurs": {
+      "rdw": [
+       370,
+       401
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1406,
+       1742
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fer-328": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "328",
+      "328 GTB",
+      "328 GTS"
+     ],
+     "annees": [
+      1985,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      247,
+      280
+     ],
+     "poids": [
+      1260,
+      1460
+     ],
+     "cylindree": [
+      3164,
+      3186
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 119
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "328",
+      "328 GTB",
+      "328 GTB QV",
+      "328 GTS",
+      "328 GTS COUPE",
+      "GTS 328"
+     ],
+     "annees": [
+      1985,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3158,
+      3200
+     ],
+     "energie": {
+      "Essence": 36
+     },
+     "vehicules": 36
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      270
+     ],
+     "valeurs": {
+      "rdw": [
+       247,
+       280
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1273
+     ],
+     "valeurs": {
+      "rdw": [
+       1260,
+       1460
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-f40": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "F40",
+      "FERRARI F40"
+     ],
+     "annees": [
+      1988,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      475,
+      487
+     ],
+     "poids": [
+      1135,
+      1253
+     ],
+     "cylindree": [
+      2916,
+      2936
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 20
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "F40",
+      "F40 ROSSO CORSA"
+     ],
+     "annees": [
+      1989,
+      1991
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2926,
+      2930
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      478
+     ],
+     "valeurs": {
+      "rdw": [
+       475,
+       487
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1254
+     ],
+     "valeurs": {
+      "rdw": [
+       1135,
+       1253
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-348": {
+   "bases": {
+    "rdw": {
+     "lignes": 34,
+     "noms": [
+      "348",
+      "348 GTB E2",
+      "348 GTS E2",
+      "348 TB",
+      "348 TB E2",
+      "348 TB U9",
+      "348 TS",
+      "348 TS E2",
+      "348 TS U9",
+      "FERRARI 348 SP",
+      "FERRARI 348 TB"
+     ],
+     "annees": [
+      1989,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      276,
+      312
+     ],
+     "poids": [
+      1340,
+      1484
+     ],
+     "cylindree": [
+      3403,
+      3405
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 109
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "348",
+      "348 348 TB",
+      "348 GTB",
+      "348 SP",
+      "348 TB",
+      "348 TS"
+     ],
+     "annees": [
+      1990,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3400,
+      3480
+     ],
+     "energie": {
+      "Essence": 28
+     },
+     "vehicules": 28
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300,
+      320
+     ],
+     "valeurs": {
+      "rdw": [
+       276,
+       312
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1370,
+      1393
+     ],
+     "valeurs": {
+      "rdw": [
+       1340,
+       1484
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-456": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "456 MGT",
+      "456 MGTA"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      442,
+      442
+     ],
+     "energie": {
+      "Essence": 2
+     }
+    },
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "FERRARI 456 MGT MGTA"
+     ],
+     "annees": [
+      2000,
+      2003
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      442,
+      442
+     ]
+    },
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "456",
+      "456 GT",
+      "456 GT E2",
+      "456 GTA",
+      "456 M GTA",
+      "F116CLA 456"
+     ],
+     "annees": [
+      1993,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      436,
+      446
+     ],
+     "poids": [
+      1715,
+      1950
+     ],
+     "cylindree": [
+      5474,
+      5474
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 85
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "456",
+      "456 GT",
+      "456 GT 456 GT",
+      "456 GT GT",
+      "456 GTA",
+      "456 M GT"
+     ],
+     "annees": [
+      1994,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      442,
+      442
+     ],
+     "cylindree": [
+      4500,
+      5474
+     ],
+     "energie": {
+      "Essence": 18
+     },
+     "boite": {
+      "Manuelle 6": 1
+     },
+     "vehicules": 18
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      442
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       442,
+       442
+      ],
+      "epa": [
+       442,
+       442
+      ],
+      "rdw": [
+       436,
+       446
+      ],
+      "nz": [
+       442,
+       442
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1690
+     ],
+     "valeurs": {
+      "rdw": [
+       1715,
+       1950
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-f355": {
+   "bases": {
+    "rdw": {
+     "lignes": 24,
+     "noms": [
+      "F 355",
+      "F 355 BERLINETTA",
+      "F 355 GTS",
+      "F355",
+      "F355 BERLINETTA",
+      "F355 GTS",
+      "FERRARI F355",
+      "FERRARI F355 BERLINETTA"
+     ],
+     "annees": [
+      1994,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      371,
+      389
+     ],
+     "poids": [
+      1330,
+      1471
+     ],
+     "cylindree": [
+      3495,
+      3500
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 85
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "BERLINETTA F355",
+      "F 355",
+      "F 355 BERLINETTA",
+      "F 355 GTS",
+      "F355",
+      "F355 B",
+      "F355 BERLINETTA",
+      "F355 FB",
+      "F355 GTS"
+     ],
+     "annees": [
+      1994,
+      1999
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      381,
+      381
+     ],
+     "cylindree": [
+      3490,
+      3500
+     ],
+     "energie": {
+      "Essence": 17
+     },
+     "boite": {
+      "Manuelle 6": 1
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      380
+     ],
+     "valeurs": {
+      "rdw": [
+       371,
+       389
+      ],
+      "nz": [
+       381,
+       381
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1350
+     ],
+     "valeurs": {
+      "rdw": [
+       1330,
+       1471
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-f50": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "F 50",
+      "F50"
+     ],
+     "annees": [
+      1996,
+      1997
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      512,
+      520
+     ],
+     "poids": [
+      1220,
+      1360
+     ],
+     "cylindree": [
+      4698,
+      4699
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      520
+     ],
+     "valeurs": {
+      "rdw": [
+       512,
+       520
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1230
+     ],
+     "valeurs": {
+      "rdw": [
+       1220,
+       1360
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-550": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "FERRARI 550 MARANELLO",
+      "FERRARI 550 MARANELLO BARCHETTA"
+     ],
+     "annees": [
+      2000,
+      2001
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      482,
+      482
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "550 MARANELLO",
+      "FERRARI 550 MARANELLO"
+     ],
+     "annees": [
+      1999,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      480,
+      499
+     ],
+     "poids": [
+      1665,
+      1734
+     ],
+     "cylindree": [
+      5470,
+      5474
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "550 MARANELLO"
+     ],
+     "annees": [
+      1997,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      485,
+      485
+     ],
+     "cylindree": [
+      5470,
+      5500
+     ],
+     "energie": {
+      "Essence": 17
+     },
+     "boite": {
+      "Manuelle 6": 10
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      485
+     ],
+     "valeurs": {
+      "epa": [
+       482,
+       482
+      ],
+      "rdw": [
+       480,
+       499
+      ],
+      "nz": [
+       485,
+       485
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1690
+     ],
+     "valeurs": {
+      "rdw": [
+       1665,
+       1734
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-360": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "360 MODENA",
+      "360 MODENA F1"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      400,
+      400
+     ],
+     "energie": {
+      "Essence": 4
+     }
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "360 MODENA",
+      "360 MODENA CHALLENGE",
+      "360 MODENA F1"
+     ],
+     "annees": [
+      1999,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      390,
+      408
+     ],
+     "poids": [
+      1300,
+      1600
+     ],
+     "cylindree": [
+      3586,
+      3600
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 25
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "360 MODENA",
+      "360 MODENA F1"
+     ],
+     "annees": [
+      1999,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      400,
+      400
+     ],
+     "cylindree": [
+      3586,
+      3586
+     ],
+     "energie": {
+      "Essence": 29
+     },
+     "boite": {
+      "Manuelle 6": 19
+     },
+     "vehicules": 29
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      400
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       400,
+       400
+      ],
+      "rdw": [
+       390,
+       408
+      ],
+      "nz": [
+       400,
+       400
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1493
+     ],
+     "valeurs": {
+      "rdw": [
+       1300,
+       1600
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fer-575m": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "575 M MARANELLO",
+      "575 M MARANELLO F1"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      517,
+      517
+     ],
+     "energie": {
+      "Essence": 4
+     }
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "FERRARI 575 M MARANELLO"
+     ],
+     "annees": [
+      2003,
+      2004
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      517,
+      517
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "575 M MARANELLO",
+      "575M MARANELLO",
+      "FERRARI 575M MARANELLO",
+      "FERRARI 575M MARANELLO F1"
+     ],
+     "annees": [
+      2003,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      506,
+      521
+     ],
+     "poids": [
+      1725,
+      1759
+     ],
+     "cylindree": [
+      5748,
+      5748
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 5
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "575M MARANELLO",
+      "575M MARANELLO COUPE",
+      "575M MARANELLO F1",
+      "575M MARANELLO MAN"
+     ],
+     "annees": [
+      2002,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      515,
+      515
+     ],
+     "cylindree": [
+      5740,
+      5750
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "boite": {
+      "Manuelle 6": 3
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      515,
+      540
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       517,
+       517
+      ],
+      "epa": [
+       517,
+       517
+      ],
+      "rdw": [
+       506,
+       521
+      ],
+      "nz": [
+       515,
+       515
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1853,
+      1905
+     ],
+     "valeurs": {
+      "rdw": [
+       1725,
+       1759
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-enzo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "ENZO"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      655,
+      655
+     ],
+     "energie": {
+      "Essence": 1
+     }
+    },
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "ENZO FERRARI"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      655,
+      655
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "ENZO",
+      "ENZO FERRARI"
+     ],
+     "annees": [
+      2003,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      662,
+      662
+     ],
+     "poids": [
+      1375,
+      1375
+     ],
+     "cylindree": [
+      5999,
+      5999
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      660
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       655,
+       655
+      ],
+      "epa": [
+       655,
+       655
+      ],
+      "rdw": [
+       662,
+       662
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "epa": 1,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1365
+     ],
+     "valeurs": {
+      "rdw": [
+       1375,
+       1375
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-360cs": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "360 CHALLENGE STRADALE"
+     ],
+     "annees": [
+      2004,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      408,
+      418
+     ],
+     "poids": [
+      1180,
+      1265
+     ],
+     "cylindree": [
+      3586,
+      3586
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "360 CHALLENGE STRADALE"
+     ],
+     "annees": [
+      2004,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      415,
+      415
+     ],
+     "cylindree": [
+      3586,
+      3586
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "boite": {
+      "Manuelle 6": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      425
+     ],
+     "valeurs": {
+      "rdw": [
+       408,
+       418
+      ],
+      "nz": [
+       415,
+       415
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1180
+     ],
+     "valeurs": {
+      "rdw": [
+       1180,
+       1265
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-612": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "612 SCAGLIETTI",
+      "612 SCAGLIETTI F1"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      540,
+      540
+     ],
+     "energie": {
+      "Essence": 2
+     }
+    },
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "612 SCAGLIETTI",
+      "FERRARI 612 SCAGLIETTI"
+     ],
+     "annees": [
+      2005,
+      2011
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      539,
+      539
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "612 SCAGLIETTI",
+      "612 SCAGLIETTI F1"
+     ],
+     "annees": [
+      2008,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      534,
+      538
+     ],
+     "poids": [
+      1700,
+      1966
+     ],
+     "cylindree": [
+      5748,
+      5748
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "612 SCAGLIETTI",
+      "612 SCAGLIETTI F1"
+     ],
+     "annees": [
+      2005,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      540,
+      540
+     ],
+     "cylindree": [
+      5740,
+      5748
+     ],
+     "energie": {
+      "Essence": 10
+     },
+     "boite": {
+      "Manuelle 6": 8
+     },
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      540
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       540,
+       540
+      ],
+      "epa": [
+       539,
+       539
+      ],
+      "rdw": [
+       534,
+       538
+      ],
+      "nz": [
+       540,
+       540
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1875
+     ],
+     "valeurs": {
+      "rdw": [
+       1700,
+       1966
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-f430": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "F430",
+      "F430 F1"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      485,
+      485
+     ],
+     "energie": {
+      "Essence": 2
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "F430"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      486,
+      486
+     ]
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "F 430",
+      "F430",
+      "F430 SCUDERIA",
+      "FERRARI F430"
+     ],
+     "annees": [
+      2005,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      475,
+      514
+     ],
+     "poids": [
+      1355,
+      1565
+     ],
+     "cylindree": [
+      4299,
+      4308
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 36
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "F430",
+      "F430 CHALLENGE",
+      "F430 CHALLENGE GT3 SCUD",
+      "F430 F1",
+      "F430 FI",
+      "F430 SCUDERIA"
+     ],
+     "annees": [
+      2005,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      489,
+      506
+     ],
+     "cylindree": [
+      4300,
+      4380
+     ],
+     "energie": {
+      "Essence": 60
+     },
+     "boite": {
+      "Manuelle 6": 30
+     },
+     "vehicules": 60
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      490
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       485,
+       485
+      ],
+      "epa": [
+       486,
+       486
+      ],
+      "rdw": [
+       475,
+       514
+      ],
+      "nz": [
+       489,
+       506
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "epa": 1,
+      "rdw": 5,
+      "nz": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1450
+     ],
+     "valeurs": {
+      "rdw": [
+       1355,
+       1565
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-fxx": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      800
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1155
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-599": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "599 GTB FIORANO",
+      "FERRARI 599 GTB FIORANO"
+     ],
+     "annees": [
+      2008,
+      2011
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      619,
+      619
+     ]
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "599 GTB FIORANO",
+      "599 GTB FIORANO F"
+     ],
+     "annees": [
+      2006,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      615,
+      629
+     ],
+     "poids": [
+      1515,
+      1680
+     ],
+     "cylindree": [
+      5999,
+      5999
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 6
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "599 GTB FIORANO F1"
+     ],
+     "annees": [
+      2007,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5999,
+      5999
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      620
+     ],
+     "valeurs": {
+      "epa": [
+       619,
+       619
+      ],
+      "rdw": [
+       615,
+       629
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1688
+     ],
+     "valeurs": {
+      "rdw": [
+       1515,
+       1680
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-p45": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      661
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1200
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-430scuderia": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "430 SCUDERIA",
+      "FERRARI 430 SCUDERIA"
+     ],
+     "annees": [
+      2007,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      514,
+      514
+     ],
+     "poids": [
+      1355,
+      1355
+     ],
+     "cylindree": [
+      4308,
+      4308
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 17
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "430 SCUDERIA"
+     ],
+     "annees": [
+      2008,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4308,
+      4308
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      510
+     ],
+     "valeurs": {
+      "rdw": [
+       514,
+       514
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1355,
+       1355
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fer-california": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "CALIFORNIA CALIFORNIA",
+      "CALIFORNIA CALIFORNIA T"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      489,
+      560
+     ],
+     "poids": [
+      1770,
+      1800
+     ],
+     "energie": {
+      "Essence": 56
+     }
+    },
+    "epa": {
+     "lignes": 9,
+     "noms": [
+      "CALIFORNIA",
+      "CALIFORNIA T"
+     ],
+     "annees": [
+      2009,
+      2017
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      459,
+      561
+     ]
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "CALIFORNIA",
+      "CALIFORNIA 30",
+      "CALIFORNIA T",
+      "FERRARI CALIFORNIA"
+     ],
+     "annees": [
+      2009,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      448,
+      552
+     ],
+     "poids": [
+      1745,
+      1892
+     ],
+     "cylindree": [
+      3855,
+      4297
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 262
+    },
+    "nz": {
+     "lignes": 18,
+     "noms": [
+      "CALIFORNIA",
+      "CALIFORNIA F149",
+      "CALIFORNIA T",
+      "CALIFORNIA T 3 9P 7AM CV 2DR 4S",
+      "CALIFORNIA T F149"
+     ],
+     "annees": [
+      2009,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      460,
+      560
+     ],
+     "cylindree": [
+      3855,
+      4300
+     ],
+     "energie": {
+      "Essence": 59
+     },
+     "boite": {
+      "Manuelle 7": 17,
+      "Automatique 7": 15
+     },
+     "vehicules": 59
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      460,
+      560
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       489,
+       560
+      ],
+      "epa": [
+       459,
+       561
+      ],
+      "rdw": [
+       448,
+       552
+      ],
+      "nz": [
+       460,
+       560
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1770,
+       1800
+      ],
+      "rdw": [
+       1745,
+       1892
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "fer-458": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "458 458 ITALIA"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      566,
+      566
+     ],
+     "poids": [
+      1515,
+      1515
+     ],
+     "energie": {
+      "Essence": 32
+     }
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "458 ITALIA",
+      "FERRARI 458 ITALIA"
+     ],
+     "annees": [
+      2010,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      559,
+      570
+     ],
+     "poids": [
+      1490,
+      1545
+     ],
+     "cylindree": [
+      4497,
+      4497
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "458 ITALIA",
+      "458 ITALIA 4 5L",
+      "458 ITALIA COUPE",
+      "458 ITALIA DCT S A",
+      "458 ITALIA DCTS A",
+      "458 ITALIA DET S A",
+      "458 ITALIA F142"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      578,
+      578
+     ],
+     "cylindree": [
+      4497,
+      4997
+     ],
+     "energie": {
+      "Essence": 39
+     },
+     "boite": {
+      "Manuelle 7": 23
+     },
+     "vehicules": 39
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      570
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       566,
+       566
+      ],
+      "rdw": [
+       559,
+       570
+      ],
+      "nz": [
+       578,
+       578
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 0,
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1485
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1515,
+       1515
+      ],
+      "rdw": [
+       1490,
+       1545
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-599xx": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      730
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1345
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-599gto": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "599 GTO"
+     ],
+     "annees": [
+      2011,
+      2011
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      665,
+      665
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "599 GTO"
+     ],
+     "annees": [
+      2010,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      662,
+      662
+     ],
+     "poids": [
+      1580,
+      1580
+     ],
+     "cylindree": [
+      5999,
+      5999
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 24
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "599 GTO"
+     ],
+     "annees": [
+      2011,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5999,
+      5999
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      670
+     ],
+     "valeurs": {
+      "epa": [
+       665,
+       665
+      ],
+      "rdw": [
+       662,
+       662
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1605
+     ],
+     "valeurs": {
+      "rdw": [
+       1580,
+       1580
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-ff": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 6,
+     "noms": [
+      "FF FF",
+      "NON RENSEIGN FF",
+      "NON RENSEIGNE FF"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      661,
+      661
+     ],
+     "poids": [
+      1880,
+      1880
+     ],
+     "energie": {
+      "Essence": 18
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "FF"
+     ],
+     "annees": [
+      2012,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      661,
+      661
+     ]
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "FERRARI FF",
+      "FF",
+      "FF MODEL"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      27,
+      665
+     ],
+     "poids": [
+      1855,
+      1855
+     ],
+     "cylindree": [
+      6262,
+      6262
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 68
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "FF",
+      "FF SMT"
+     ],
+     "annees": [
+      2012,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      661,
+      661
+     ],
+     "cylindree": [
+      6262,
+      6262
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "boite": {
+      "Automatique 7": 7
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      659
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       661,
+       661
+      ],
+      "epa": [
+       661,
+       661
+      ],
+      "rdw": [
+       27,
+       665
+      ],
+      "nz": [
+       661,
+       661
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1880
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1880,
+       1880
+      ],
+      "rdw": [
+       1855,
+       1855
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-f12": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "F12 F12BERLINETTA"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      736,
+      736
+     ],
+     "poids": [
+      1716,
+      1716
+     ],
+     "energie": {
+      "Essence": 14
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "F12 BERLINETTA"
+     ],
+     "annees": [
+      2013,
+      2017
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      735,
+      735
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "F12 BERLINETTA"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      731,
+      743
+     ],
+     "poids": [
+      1691,
+      1827
+     ],
+     "cylindree": [
+      6262,
+      6262
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "F12 BERLINETTA"
+     ],
+     "annees": [
+      2013,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      741,
+      741
+     ],
+     "cylindree": [
+      6200,
+      6262
+     ],
+     "energie": {
+      "Essence": 24
+     },
+     "boite": {
+      "Automatique 7": 10
+     },
+     "vehicules": 24
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      740,
+      780
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       736,
+       736
+      ],
+      "epa": [
+       735,
+       735
+      ],
+      "rdw": [
+       731,
+       743
+      ],
+      "nz": [
+       741,
+       741
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "epa": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1525
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1716,
+       1716
+      ],
+      "rdw": [
+       1691,
+       1827
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 11,
+      "rdw": 10
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fer-458speciale": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "458 458 SPECIALE",
+      "458 458 SPECIALE APERTA"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      600,
+      600
+     ],
+     "poids": [
+      1410,
+      1520
+     ],
+     "energie": {
+      "Essence": 24
+     }
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "458 SPECIALE",
+      "458 SPECIALE A",
+      "FERRARI 458 SPECIALE"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      599,
+      613
+     ],
+     "poids": [
+      1385,
+      1510
+     ],
+     "cylindree": [
+      4497,
+      4497
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 5
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "458 SPECIALE",
+      "458 SPECIALE 4 5P 7AM SP",
+      "458 SPECIALE A 4 5P 7AM"
+     ],
+     "annees": [
+      2014,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      605,
+      605
+     ],
+     "cylindree": [
+      4497,
+      4499
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "boite": {
+      "Automatique 7": 10
+     },
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      605
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       600,
+       600
+      ],
+      "rdw": [
+       599,
+       613
+      ],
+      "nz": [
+       605,
+       605
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1410,
+       1520
+      ],
+      "rdw": [
+       1385,
+       1510
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1410,
+      1520
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "fer-laferrari": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "LAFERRARI LAFERRARI"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      795,
+      795
+     ],
+     "poids": [
+      1490,
+      1490
+     ],
+     "energie": {
+      "Hybride": 12
+     }
+    },
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "LAFERRARI"
+     ],
+     "annees": [
+      2014,
+      2014
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      959,
+      959
+     ]
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "LAFERRARI"
+     ],
+     "annees": [
+      2014,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      68
+     ],
+     "poids": [
+      1465,
+      1575
+     ],
+     "cylindree": [
+      6262,
+      6262
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 14
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "LAFERRARI 6 3PH 7AM SP 2DR 2S",
+      "LAFERRARI F150"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      963,
+      963
+     ],
+     "cylindree": [
+      6260,
+      6262
+     ],
+     "energie": {
+      "Hybride": 3
+     },
+     "boite": {
+      "Automatique 7": 1
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      963
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       795,
+       795
+      ],
+      "epa": [
+       959,
+       959
+      ],
+      "rdw": [
+       64,
+       68
+      ],
+      "nz": [
+       963,
+       963
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1430
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1490,
+       1490
+      ],
+      "rdw": [
+       1465,
+       1575
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-sergio": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      605
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1280
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-fxxk": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1050
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1255
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-488": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "488 GTB"
+     ],
+     "annees": [
+      2016,
+      2019
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      670,
+      670
+     ]
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "488 GTB"
+     ],
+     "annees": [
+      2016,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      670,
+      670
+     ],
+     "poids": [
+      1490,
+      1490
+     ],
+     "cylindree": [
+      3902,
+      3902
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 19
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "488 GTB",
+      "488 GTB 3 9P 7AM SP 2DR",
+      "488 GTB S A"
+     ],
+     "annees": [
+      2016,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      670,
+      670
+     ],
+     "cylindree": [
+      3902,
+      3902
+     ],
+     "energie": {
+      "Essence": 37
+     },
+     "boite": {
+      "Automatique 7": 32
+     },
+     "vehicules": 37
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      670
+     ],
+     "valeurs": {
+      "epa": [
+       670,
+       670
+      ],
+      "rdw": [
+       670,
+       670
+      ],
+      "nz": [
+       670,
+       670
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1475
+     ],
+     "valeurs": {
+      "rdw": [
+       1490,
+       1490
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-gtc4lusso": {
+   "bases": {
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "GTC4LUSSO",
+      "GTC4LUSSO T"
+     ],
+     "annees": [
+      2017,
+      2020
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      610,
+      689
+     ]
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "FERRARI GTC4LUSSO",
+      "GTC 4 LUSSO T",
+      "GTC4 LUSSO",
+      "GTC4 LUSSO T",
+      "GTC4LUSSO",
+      "GTC4LUSSO T"
+     ],
+     "annees": [
+      2016,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      607,
+      678
+     ],
+     "poids": [
+      1840,
+      1895
+     ],
+     "cylindree": [
+      3855,
+      6262
+     ],
+     "cylindres": [
+      8,
+      12
+     ],
+     "vehicules": 71
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "GTC4 LUSSO 6 3P 4WD 7AM",
+      "GTC4 LUSSO T 3 9PT 7AM",
+      "GTC4 LUSSO T V8",
+      "GTC4 LUSSO V12"
+     ],
+     "annees": [
+      2017,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      609,
+      689
+     ],
+     "cylindree": [
+      3855,
+      6262
+     ],
+     "energie": {
+      "Essence": 14
+     },
+     "boite": {
+      "Automatique 7": 12
+     },
+     "vehicules": 14
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      610,
+      690
+     ],
+     "valeurs": {
+      "epa": [
+       610,
+       689
+      ],
+      "rdw": [
+       607,
+       678
+      ],
+      "nz": [
+       609,
+       689
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1740,
+      1790
+     ],
+     "valeurs": {
+      "rdw": [
+       1840,
+       1895
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-812": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "812 SUPERFAST"
+     ],
+     "annees": [
+      2018,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      796,
+      796
+     ]
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "812 SUPERFAST"
+     ],
+     "annees": [
+      2017,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      795,
+      803
+     ],
+     "poids": [
+      1690,
+      1727
+     ],
+     "cylindree": [
+      6496,
+      6496
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 118
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "812 SUPERFAST",
+      "812 SUPERFAST 6 5P 7AM",
+      "812 SUPERFAST GTS",
+      "812 SUPERFAST GTS 6 5P"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      799,
+      799
+     ],
+     "cylindree": [
+      6496,
+      6496
+     ],
+     "energie": {
+      "Essence": 48
+     },
+     "boite": {
+      "Automatique 7": 46
+     },
+     "vehicules": 48
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      800
+     ],
+     "valeurs": {
+      "epa": [
+       796,
+       796
+      ],
+      "rdw": [
+       795,
+       803
+      ],
+      "nz": [
+       799,
+       799
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1525
+     ],
+     "valeurs": {
+      "rdw": [
+       1690,
+       1727
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-portofino": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "PORTOFINO",
+      "PORTOFINO M"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      599,
+      620
+     ]
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "FERRARI PORTOFINO M",
+      "PORTOFINO",
+      "PORTOFINO M"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      595,
+      619
+     ],
+     "poids": [
+      1650,
+      1650
+     ],
+     "cylindree": [
+      3855,
+      3855
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 141
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "PORTOFINO 3 9PT 7AM",
+      "PORTOFINO BCB PORTOFINO M 3 9P",
+      "PORTOFINO F164"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      600,
+      620
+     ],
+     "cylindree": [
+      3855,
+      3900
+     ],
+     "energie": {
+      "Essence": 20
+     },
+     "boite": {
+      "Automatique 7": 16,
+      "Automatique 8": 2
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      600,
+      620
+     ],
+     "valeurs": {
+      "epa": [
+       599,
+       620
+      ],
+      "rdw": [
+       595,
+       619
+      ],
+      "nz": [
+       600,
+       620
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1664
+     ],
+     "valeurs": {
+      "rdw": [
+       1650,
+       1650
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-488pista": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "488 PISTA"
+     ],
+     "annees": [
+      2018,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      728,
+      728
+     ],
+     "poids": [
+      1430,
+      1430
+     ],
+     "cylindree": [
+      3902,
+      3902
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 43
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "488 PISTA",
+      "488 PISTA 3 9PT 7AM",
+      "488 PISTA PILOTI 3 9PT 7AM"
+     ],
+     "annees": [
+      2019,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      721,
+      721
+     ],
+     "cylindree": [
+      1387,
+      3902
+     ],
+     "energie": {
+      "Essence": 21
+     },
+     "boite": {
+      "Automatique 7": 19
+     },
+     "vehicules": 21
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      720
+     ],
+     "valeurs": {
+      "rdw": [
+       728,
+       728
+      ],
+      "nz": [
+       721,
+       721
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1500
+     ],
+     "valeurs": {
+      "rdw": [
+       1430,
+       1430
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-monza": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      810
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1500
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fer-f8": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "F8 TRIBUTO"
+     ],
+     "annees": [
+      2020,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      721,
+      721
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "F8 TRIBUTO"
+     ],
+     "annees": [
+      2019,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      720,
+      720
+     ],
+     "poids": [
+      1505,
+      1505
+     ],
+     "cylindree": [
+      3902,
+      3902
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 33
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "F8 TRIBUTO",
+      "F8 TRIBUTO 3 9PT 7AM",
+      "F8 TRIBUTO S A"
+     ],
+     "annees": [
+      2020,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      721,
+      721
+     ],
+     "cylindree": [
+      3902,
+      3902
+     ],
+     "energie": {
+      "Essence": 24
+     },
+     "boite": {
+      "Automatique 7": 22
+     },
+     "vehicules": 24
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      720
+     ],
+     "valeurs": {
+      "epa": [
+       721,
+       721
+      ],
+      "rdw": [
+       720,
+       720
+      ],
+      "nz": [
+       721,
+       721
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1435
+     ],
+     "valeurs": {
+      "rdw": [
+       1505,
+       1505
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-roma": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "ROMA"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      620,
+      620
+     ]
+    },
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "FERRARI ROMA",
+      "ROMA"
+     ],
+     "annees": [
+      2020,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      630,
+      630
+     ],
+     "poids": [
+      1555,
+      1555
+     ],
+     "cylindree": [
+      3855,
+      3855
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 86
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "ROMA",
+      "ROMA 3 9PT 8AT",
+      "ROMA ROMA 3 9PT 8AM F154B"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      620,
+      620
+     ],
+     "cylindree": [
+      3855,
+      3855
+     ],
+     "energie": {
+      "Essence": 14
+     },
+     "boite": {
+      "Automatique 8": 12
+     },
+     "vehicules": 14
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      620
+     ],
+     "valeurs": {
+      "epa": [
+       620,
+       620
+      ],
+      "rdw": [
+       630,
+       630
+      ],
+      "nz": [
+       620,
+       620
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1570
+     ],
+     "valeurs": {
+      "rdw": [
+       1555,
+       1555
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-sf90": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "SF90 STRADALE COUPE"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      781,
+      781
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "SF90 STRADALE"
+     ],
+     "annees": [
+      2021,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      75,
+      792
+     ],
+     "poids": [
+      1720,
+      1750
+     ],
+     "cylindree": [
+      3990,
+      3990
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 50
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "SF90 STRADALE",
+      "SF90 STRADALE STRADALE PHEV 4WD",
+      "SF90 STRADALE XX PHEV 4WD"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3990,
+      3992
+     ],
+     "energie": {
+      "Hybride": 14
+     },
+     "boite": {
+      "Variation continue": 13
+     },
+     "vehicules": 14
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1000
+     ],
+     "valeurs": {
+      "epa": [
+       781,
+       781
+      ],
+      "rdw": [
+       75,
+       792
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1570
+     ],
+     "valeurs": {
+      "rdw": [
+       1720,
+       1750
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-296": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "296 GTB"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      663,
+      663
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "296 GTB",
+      "296GTB"
+     ],
+     "annees": [
+      2022,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      94,
+      661
+     ],
+     "poids": [
+      1635,
+      1635
+     ],
+     "cylindree": [
+      2992,
+      2992
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 59
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "296 GTB PHEV 8AT"
+     ],
+     "annees": [
+      2023,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2992,
+      2992
+     ],
+     "energie": {
+      "Hybride": 20
+     },
+     "boite": {
+      "Automatique 8": 20
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      830
+     ],
+     "valeurs": {
+      "epa": [
+       663,
+       663
+      ],
+      "rdw": [
+       94,
+       661
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1470
+     ],
+     "valeurs": {
+      "rdw": [
+       1635,
+       1635
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-812comp": {
+   "bases": {
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "812 COMPETIZIONE",
+      "812 COMPETIZIONE A"
+     ],
+     "annees": [
+      2022,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      825,
+      825
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "812 COMPETIZIONE"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      828,
+      828
+     ],
+     "poids": [
+      1640,
+      1640
+     ],
+     "cylindree": [
+      6496,
+      6496
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 14
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "812 COMPETIZIONE 6 5P",
+      "812 COMPETIZIONE A 6 5P"
+     ],
+     "annees": [
+      2023,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      829,
+      829
+     ],
+     "cylindree": [
+      6496,
+      6496
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "boite": {
+      "Automatique 7": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      830
+     ],
+     "valeurs": {
+      "epa": [
+       825,
+       825
+      ],
+      "rdw": [
+       828,
+       828
+      ],
+      "nz": [
+       829,
+       829
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1640,
+       1640
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fer-sp3": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "FERRARI DAYTONA SP3"
+     ],
+     "annees": [
+      2023,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      834,
+      834
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "FERRARI DAYTONA SP3"
+     ],
+     "annees": [
+      2023,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      835,
+      835
+     ],
+     "poids": [
+      1605,
+      1605
+     ],
+     "cylindree": [
+      6496,
+      6496
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      840
+     ],
+     "valeurs": {
+      "epa": [
+       834,
+       834
+      ],
+      "rdw": [
+       835,
+       835
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1485
+     ],
+     "valeurs": {
+      "rdw": [
+       1605,
+       1605
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-purosangue": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "FERRARI PUROSANGUE"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      733,
+      733
+     ],
+     "poids": [
+      2145,
+      2145
+     ],
+     "cylindree": [
+      6496,
+      6496
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 88
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "PUROSANGUE AHA 6 5P 4WD 8AT",
+      "PUROSANGUE SUV F175"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      719,
+      719
+     ],
+     "cylindree": [
+      6496,
+      6496
+     ],
+     "energie": {
+      "Essence": 25
+     },
+     "boite": {
+      "Automatique 8": 24
+     },
+     "vehicules": 25
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      725
+     ],
+     "valeurs": {
+      "rdw": [
+       733,
+       733
+      ],
+      "nz": [
+       719,
+       719
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1,
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2170
+     ],
+     "valeurs": {
+      "rdw": [
+       2145,
+       2145
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-12cilindri": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "FERRARI 12CILINDRI"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      823,
+      823
+     ],
+     "poids": [
+      1735,
+      1735
+     ],
+     "cylindree": [
+      6496,
+      6496
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 29
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "12CILINDRI 6 5PRWD 8AM"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      825,
+      825
+     ],
+     "cylindree": [
+      6496,
+      6496
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "boite": {
+      "Automatique 8": 12
+     },
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      830
+     ],
+     "valeurs": {
+      "rdw": [
+       823,
+       823
+      ],
+      "nz": [
+       825,
+       825
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1560
+     ],
+     "valeurs": {
+      "rdw": [
+       1735,
+       1735
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-f80": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "FERRARI F80"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      73,
+      900
+     ],
+     "poids": [
+      1690,
+      1690
+     ],
+     "cylindree": [
+      2992,
+      2992
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "F80 3 0PT AWD 8HD"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      1048,
+      1048
+     ],
+     "cylindree": [
+      2992,
+      2992
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "boite": {
+      "Variation continue": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1200
+     ],
+     "valeurs": {
+      "rdw": [
+       73,
+       900
+      ],
+      "nz": [
+       1048,
+       1048
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1525
+     ],
+     "valeurs": {
+      "rdw": [
+       1690,
+       1690
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fer-849": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "FERRARI 849 TESTAROSSA"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      835,
+      835
+     ],
+     "poids": [
+      1760,
+      1760
+     ],
+     "cylindree": [
+      3990,
+      3990
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "849 TESTAROSSA PHEV AWD"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3990,
+      3990
+     ],
+     "energie": {
+      "Hybride": 2
+     },
+     "boite": {
+      "Automatique 8": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1050
+     ],
+     "valeurs": {
+      "rdw": [
+       835,
+       835
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1570,
+      1660
+     ],
+     "valeurs": {
+      "rdw": [
+       1760,
+       1760
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fer-amalfi": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "AMALFI"
+     ],
+     "annees": [
+      2027,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      641,
+      641
+     ]
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "FERRARI AMALFI"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      647,
+      647
+     ],
+     "poids": [
+      1600,
+      1600
+     ],
+     "cylindree": [
+      3855,
+      3855
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 10
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "AMALFI 3 9PT 8AM"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      640,
+      640
+     ],
+     "cylindree": [
+      3855,
+      3855
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "boite": {
+      "Automatique 8": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      640
+     ],
+     "valeurs": {
+      "epa": [
+       641,
+       641
+      ],
+      "rdw": [
+       647,
+       647
+      ],
+      "nz": [
+       640,
+       640
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1600,
+       1600
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  }
+ }
+}

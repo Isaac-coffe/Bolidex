@@ -1,0 +1,1736 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "17 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "571 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "273 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "fr-cugnot": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-obeissante": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-plevassor": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-dedion": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "3 5 PK VIS A VIS",
+      "VIS A VIS",
+      "VIS A VIS D"
+     ],
+     "annees": [
+      1900,
+      1901
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      360,
+      550
+     ],
+     "cylindree": [
+      402,
+      402
+     ],
+     "cylindres": [
+      1,
+      1
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       360,
+       550
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-sizaire": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-hispanoh6": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "H 6 B"
+     ],
+     "annees": [
+      1924,
+      1924
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      2260,
+      2260
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      135
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1583
+     ],
+     "valeurs": {
+      "rdw": [
+       2260,
+       2260
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 30
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fr-voisinc25": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-amilcar": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "CGSS"
+     ],
+     "annees": [
+      1927,
+      1929
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      18,
+      62
+     ],
+     "poids": [
+      470,
+      660
+     ],
+     "cylindree": [
+      1074,
+      1087
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      33
+     ],
+     "valeurs": {
+      "rdw": [
+       18,
+       62
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 88
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       470,
+       660
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-salmson": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-rosengart": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "LR2"
+     ],
+     "annees": [
+      1928,
+      1929
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      8,
+      8
+     ],
+     "poids": [
+      500,
+      560
+     ],
+     "cylindree": [
+      750,
+      750
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      12
+     ],
+     "valeurs": {
+      "rdw": [
+       8,
+       8
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       500,
+       560
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-tractafeu": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-delaged8": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "D8",
+      "D8 120"
+     ],
+     "annees": [
+      1931,
+      1938
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      107,
+      107
+     ],
+     "poids": [
+      1875,
+      1980
+     ],
+     "cylindree": [
+      4060,
+      4060
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "D8",
+      "D8 S"
+     ],
+     "annees": [
+      1929,
+      1930
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4060,
+      4200
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      102,
+      145
+     ],
+     "valeurs": {
+      "rdw": [
+       107,
+       107
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1875,
+       1980
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-delahaye135": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "135 M",
+      "135 MS PENNOCK CABRIOLET",
+      "135 MS WORBLAUFEN",
+      "DELAHAYE 135 SPECIALE"
+     ],
+     "annees": [
+      1936,
+      1948
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      106,
+      142
+     ],
+     "poids": [
+      1100,
+      1640
+     ],
+     "cylindree": [
+      3533,
+      3557
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      160
+     ],
+     "valeurs": {
+      "rdw": [
+       106,
+       142
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      935
+     ],
+     "valeurs": {
+      "rdw": [
+       1100,
+       1640
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fr-delahaye175": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-talbott150": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-talbott26": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "LAGO T26 GRAND SPORT COUPE CHAPRON",
+      "LAGO T26 GRAND SPORT COUPE SAOUTCHIK",
+      "T26 GRAND SPORT"
+     ],
+     "annees": [
+      1949,
+      1951
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      190,
+      191
+     ],
+     "poids": [
+      1070,
+      1450
+     ],
+     "cylindree": [
+      4482,
+      4483
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      190
+     ],
+     "valeurs": {
+      "rdw": [
+       190,
+       191
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1070,
+       1450
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-hotchkiss686": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "O 686"
+     ],
+     "annees": [
+      1949,
+      1949
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1500,
+      1500
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      125
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1500,
+       1500
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-gregoire": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      75
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-panharddynax": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "86 DYNA",
+      "DYNA",
+      "DYNA JUNIOR 750 SPORT",
+      "DYNA X",
+      "DYNA X 110",
+      "DYNA X 86",
+      "DYNA X85",
+      "DYNA X86",
+      "DYNA Z1",
+      "DYNA Z1 BL",
+      "DYNA Z12",
+      "PANHARD DYNA Z16"
+     ],
+     "annees": [
+      1950,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      29,
+      54
+     ],
+     "poids": [
+      539,
+      860
+     ],
+     "cylindree": [
+      745,
+      851
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 27
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22,
+      42
+     ],
+     "valeurs": {
+      "rdw": [
+       29,
+       54
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 29
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      550,
+      615
+     ],
+     "valeurs": {
+      "rdw": [
+       539,
+       860
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fr-panharddynaz": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "DYNA Z 12",
+      "DYNA Z 16"
+     ],
+     "annees": [
+      1956,
+      1961
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      39
+     ],
+     "poids": [
+      848,
+      850
+     ],
+     "cylindree": [
+      851,
+      851
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      42,
+      50
+     ],
+     "valeurs": {
+      "rdw": [
+       39,
+       39
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      710,
+      850
+     ],
+     "valeurs": {
+      "rdw": [
+       848,
+       850
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fr-panhardpl17": {
+   "bases": {
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "L 4 PL17",
+      "P L 17",
+      "PANHARD PL17",
+      "PL 17",
+      "PL 17 GS",
+      "PL 17 L4",
+      "PL 17 STANDARD",
+      "PL 17 TIGRE",
+      "PL17",
+      "PL17 L1",
+      "PL17 L6",
+      "PL17 TIGRE"
+     ],
+     "annees": [
+      1960,
+      1965
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      38,
+      78
+     ],
+     "poids": [
+      805,
+      905
+     ],
+     "cylindree": [
+      848,
+      1130
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 32
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      42,
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       38,
+       78
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 30
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      805,
+      830
+     ],
+     "valeurs": {
+      "rdw": [
+       805,
+       905
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fr-panhard24": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "24 CT",
+      "24 CT N1 CA2",
+      "24CT",
+      "M1 24 CT"
+     ],
+     "annees": [
+      1964,
+      1967
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      31,
+      63
+     ],
+     "poids": [
+      810,
+      1035
+     ],
+     "cylindree": [
+      848,
+      850
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 19
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       31,
+       63
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      795
+     ],
+     "valeurs": {
+      "rdw": [
+       810,
+       1035
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fr-dbhbr5": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "HBR5"
+     ],
+     "annees": [
+      1957,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      56,
+      68
+     ],
+     "poids": [
+      611,
+      728
+     ],
+     "cylindree": [
+      848,
+      851
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       56,
+       68
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       611,
+       728
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-facelvega": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "FVS"
+     ],
+     "annees": [
+      1958,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      369,
+      369
+     ],
+     "poids": [
+      1840,
+      1840
+     ],
+     "cylindree": [
+      6430,
+      6430
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      180,
+      325
+     ],
+     "valeurs": {
+      "rdw": [
+       369,
+       369
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1840,
+       1840
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-hk500": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "HK 500",
+      "HK500"
+     ],
+     "annees": [
+      1960,
+      1965
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      239,
+      399
+     ],
+     "poids": [
+      1660,
+      1880
+     ],
+     "cylindree": [
+      5910,
+      6767
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      355,
+      360
+     ],
+     "valeurs": {
+      "rdw": [
+       239,
+       399
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1660,
+       1880
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-facel2": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "FACEL 111",
+      "FACEL II"
+     ],
+     "annees": [
+      1963,
+      1964
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      106,
+      359
+     ],
+     "poids": [
+      1140,
+      1550
+     ],
+     "cylindree": [
+      2000,
+      6290
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      355,
+      390
+     ],
+     "valeurs": {
+      "rdw": [
+       106,
+       359
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1880
+     ],
+     "valeurs": {
+      "rdw": [
+       1140,
+       1550
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 39
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fr-facellia": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "FACELLIA"
+     ],
+     "annees": [
+      1960,
+      1961
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      113,
+      119
+     ],
+     "poids": [
+      990,
+      1090
+     ],
+     "cylindree": [
+      1648,
+      1648
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       113,
+       119
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       990,
+       1090
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-vespa400": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      14
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      360
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-velam": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-talbotsamba": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "SAMBA",
+      "SAMBA GL",
+      "SAMBA LS",
+      "SAMBA RALLYE",
+      "TALBOT SAMBA"
+     ],
+     "annees": [
+      1982,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      45,
+      84
+     ],
+     "poids": [
+      715,
+      847
+     ],
+     "cylindree": [
+      954,
+      1400
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 37
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       45,
+       84
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      850
+     ],
+     "valeurs": {
+      "rdw": [
+       715,
+       847
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "fr-horizon": {
+   "bases": {
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "HORIZON",
+      "HORIZON 1 1 LS",
+      "HORIZON 1 3 GL",
+      "HORIZON 1 3 LS",
+      "HORIZON 1 5 GL",
+      "HORIZON 1 5 GL AUTOMAAT",
+      "HORIZON 1 5 GLS",
+      "HORIZON 1 5 GLS AUTOMAAT",
+      "HORIZON 1 5 LS AUTOMAAT",
+      "HORIZON 1 5 S",
+      "HORIZON 1 5 SX AUTOMAAT",
+      "HORIZON GLD"
+     ],
+     "annees": [
+      1979,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      57,
+      91
+     ],
+     "poids": [
+      890,
+      1016
+     ],
+     "cylindree": [
+      1100,
+      1891
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 56
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      59,
+      83
+     ],
+     "valeurs": {
+      "rdw": [
+       57,
+       91
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       890,
+       1016
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-tagora": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "TAGORA",
+      "TAGORA 2 2 GL",
+      "TAGORA 2 2 GLS",
+      "TAGORA 2 3 DT",
+      "TAGORA 2 6 SX",
+      "TAGORA SX"
+     ],
+     "annees": [
+      1981,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      78,
+      173
+     ],
+     "poids": [
+      1165,
+      1332
+     ],
+     "cylindree": [
+      2128,
+      2664
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 16
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "TAGORA"
+     ],
+     "annees": [
+      1982,
+      1982
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2600,
+      2600
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      165
+     ],
+     "valeurs": {
+      "rdw": [
+       78,
+       173
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1255,
+      1345
+     ],
+     "valeurs": {
+      "rdw": [
+       1165,
+       1332
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fr-ligierjs2": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      195
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-venturi260": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      210,
+      310
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1350,
+      1400
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-venturi400": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      408
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1000
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-fetish": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1100
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-hommell": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "BERLINETTE RS",
+      "BERLINETTE RS2"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      163,
+      192
+     ],
+     "energie": {
+      "Essence": 4
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      167
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       163,
+       192
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 15
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-pgo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "CEVENNES"
+     ],
+     "annees": [
+      2007,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      136,
+      140
+     ],
+     "energie": {
+      "Essence": 7
+     }
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CEVENNES"
+     ],
+     "annees": [
+      2008,
+      2008
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      131,
+      131
+     ],
+     "poids": [
+      972,
+      972
+     ],
+     "cylindree": [
+      1997,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      140
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       136,
+       140
+      ],
+      "rdw": [
+       131,
+       131
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       972,
+       972
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-macross": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1600
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-ligierjs50": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-aixam": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-microcar": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-bellier": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,473 @@
+{
+ "bases": {
+  "ademe": "22 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1454 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "6982 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "1506 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "ds-ds7": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "7 CROSSBACK DS 7 CROSSBACK 7 CROSSBACK 181CH PLUS 30KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      1760,
+      1760
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Hybride": 3
+     },
+     "boite": {
+      "Automatique 8": 3
+     }
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "DS 7 CROSSBACK",
+      "DS7",
+      "DS7 CROSSBACK",
+      "DS7 CROSSBACK 2 0 BLUEHDI"
+     ],
+     "annees": [
+      2017,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      50,
+      225
+     ],
+     "poids": [
+      1393,
+      1860
+     ],
+     "cylindree": [
+      1199,
+      1997
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 2785
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      360
+     ],
+     "valeurs": {
+      "rdw": [
+       50,
+       225
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1760,
+       1760
+      ],
+      "rdw": [
+       1393,
+       1860
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "ds-ds3": {
+   "bases": {
+    "ademe": {
+     "lignes": 2,
+     "noms": [
+      "3 CROSSBACK DS 3 CROSSBACK 3 CROSSBACK 130CH",
+      "3 CROSSBACK DS 3 CROSSBACK 3 CROSSBACK E TENSE 57KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      131,
+      131
+     ],
+     "poids": [
+      1205,
+      1523
+     ],
+     "cylindree": [
+      1499,
+      1499
+     ],
+     "energie": {
+      "Électrique": 4,
+      "Diesel": 3
+     },
+     "boite": {
+      "Variation continue": 4,
+      "Automatique 8": 3
+     }
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "DS 3 CROSSBACK",
+      "DS3 CROSSBACK",
+      "DS3 CROSSBACK E TENSE"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      87,
+      157
+     ],
+     "poids": [
+      1145,
+      1498
+     ],
+     "cylindree": [
+      1199,
+      1499
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 1560
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "DS3 CROSSBACK"
+     ],
+     "annees": [
+      2021,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      155
+     ],
+     "valeurs": {
+      "ademe": [
+       131,
+       131
+      ],
+      "rdw": [
+       87,
+       157
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1205,
+       1523
+      ],
+      "rdw": [
+       1145,
+       1498
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "ds-ds9": {
+   "bases": {
+    "ademe": {
+     "lignes": 3,
+     "noms": [
+      "9 DS 9 9 181CH PLUS 30KW",
+      "9 DS 9 9 200CH PLUS 30KW",
+      "9 DS 9 9 224CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      224,
+      224
+     ],
+     "poids": [
+      1540,
+      1864
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Essence": 8,
+      "Hybride": 5
+     },
+     "boite": {
+      "Automatique 8": 13
+     }
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "DS 9"
+     ],
+     "annees": [
+      2021,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      52,
+      211
+     ],
+     "poids": [
+      1814,
+      1906
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 130
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      225,
+      360
+     ],
+     "valeurs": {
+      "ademe": [
+       224,
+       224
+      ],
+      "rdw": [
+       52,
+       211
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1540,
+       1864
+      ],
+      "rdw": [
+       1814,
+       1906
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "ds-ds4": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "4 DS 4 4 181CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      181,
+      181
+     ],
+     "poids": [
+      1420,
+      1420
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "boite": {
+      "Automatique 8": 5
+     }
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "DS4"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      47,
+      188
+     ],
+     "poids": [
+      1327,
+      1628
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 1114
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      225
+     ],
+     "valeurs": {
+      "ademe": [
+       181,
+       181
+      ],
+      "rdw": [
+       47,
+       188
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1420,
+       1420
+      ],
+      "rdw": [
+       1327,
+       1628
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "ds-n8": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "N 8",
+      "N8"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      150,
+      193
+     ],
+     "poids": [
+      2107,
+      2264
+     ],
+     "vehicules": 150
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      230,
+      350
+     ],
+     "valeurs": {
+      "rdw": [
+       150,
+       193
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2107,
+       2264
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  }
+ }
+}

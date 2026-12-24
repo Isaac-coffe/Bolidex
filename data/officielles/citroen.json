@@ -1,0 +1,7992 @@
+{
+ "bases": {
+  "ademe": "15 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1454 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "6894 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "1505 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "cit-typea": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "TYPE A",
+      "TYPE A TORPEDO"
+     ],
+     "annees": [
+      1920,
+      1921
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      13,
+      13
+     ],
+     "poids": [
+      790,
+      880
+     ],
+     "cylindree": [
+      1327,
+      1327
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      18
+     ],
+     "valeurs": {
+      "rdw": [
+       13,
+       13
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      680,
+      810
+     ],
+     "valeurs": {
+      "rdw": [
+       790,
+       880
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-5hp": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "5 HP",
+      "5 HP C3 T3 2",
+      "5HP TYPE C3",
+      "C 5 HP",
+      "C2 5HP"
+     ],
+     "annees": [
+      1923,
+      1926
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      9,
+      10
+     ],
+     "poids": [
+      580,
+      700
+     ],
+     "cylindree": [
+      850,
+      856
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      11
+     ],
+     "valeurs": {
+      "rdw": [
+       9,
+       10
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      543
+     ],
+     "valeurs": {
+      "rdw": [
+       580,
+       700
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-b14": {
+   "bases": {
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "B 14",
+      "B 14 CADDY",
+      "B 14 F",
+      "B 14 G",
+      "B 14 TORPEDO",
+      "B14",
+      "B14 F",
+      "B14 G",
+      "B14 G COMMERCIAL",
+      "B14 TORPEDO DE LUXE",
+      "B14 TORPEDO LUXE",
+      "CITROEN B14"
+     ],
+     "annees": [
+      1926,
+      1929
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      15,
+      35
+     ],
+     "poids": [
+      980,
+      1290
+     ],
+     "cylindree": [
+      1300,
+      1800
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 47
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22
+     ],
+     "valeurs": {
+      "rdw": [
+       15,
+       35
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 59
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       980,
+       1290
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-kegresse": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-c61928": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "C 6",
+      "C 6 G",
+      "C6",
+      "C6 F",
+      "C6 F TORPEDO"
+     ],
+     "annees": [
+      1928,
+      1931
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      55
+     ],
+     "poids": [
+      1080,
+      1460
+     ],
+     "cylindree": [
+      2442,
+      2650
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 8
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "C6",
+      "CITREO C6"
+     ],
+     "annees": [
+      1928,
+      1954
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2440,
+      2700
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45
+     ],
+     "valeurs": {
+      "rdw": [
+       39,
+       55
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1400
+     ],
+     "valeurs": {
+      "rdw": [
+       1080,
+       1460
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 23
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-rosalie": {
+   "bases": {
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "7U A ROSALIE",
+      "7UA ROSALIE",
+      "8 A ROSALIE",
+      "8A ROSALIE",
+      "CITROEN ROSALIE",
+      "ROSALIE",
+      "ROSALIE 10 A",
+      "ROSALIE 10 AL",
+      "ROSALIE 8",
+      "ROSALIE 8A",
+      "ROSALIE A 8",
+      "ROSALIE C8 COMMERCIALE"
+     ],
+     "annees": [
+      1932,
+      1937
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      19,
+      224
+     ],
+     "poids": [
+      970,
+      1450
+     ],
+     "cylindree": [
+      1452,
+      2997
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 29
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      30,
+      56
+     ],
+     "valeurs": {
+      "rdw": [
+       19,
+       224
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 300
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1160
+     ],
+     "valeurs": {
+      "rdw": [
+       970,
+       1450
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-traction": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      32,
+      56
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-15six": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      77
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-tub": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      35
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-2cv": {
+   "bases": {
+    "rdw": {
+     "lignes": 78,
+     "noms": [
+      "2 CV",
+      "2 CV 4",
+      "2 CV A",
+      "2 CV AZ",
+      "2 CV AZL",
+      "2 CV AZU",
+      "2C V SPORT",
+      "2CV",
+      "2CV 4",
+      "2CV A",
+      "2CV A Z U",
+      "2CV AU"
+     ],
+     "annees": [
+      1948,
+      1961
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      7,
+      106
+     ],
+     "poids": [
+      394,
+      704
+     ],
+     "cylindree": [
+      374,
+      1170
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 161
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "2CV"
+     ],
+     "annees": [
+      1955,
+      1959
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      375,
+      495
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      9,
+      29
+     ],
+     "valeurs": {
+      "rdw": [
+       7,
+       106
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 266
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      600
+     ],
+     "valeurs": {
+      "rdw": [
+       394,
+       704
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 34
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-typeh": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      35,
+      50
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1400
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-2cvfourgonnette": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      9,
+      29
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-ds": {
+   "bases": {
+    "rdw": {
+     "lignes": 72,
+     "noms": [
+      "CITROEN DS 21",
+      "DS",
+      "DS 11",
+      "DS 19",
+      "DS 19 A",
+      "DS 19 A PALLAS",
+      "DS 19 AUT",
+      "DS 19 AUTOMATIC",
+      "DS 19 BERLINE",
+      "DS 19 HYDRAULIQUE PREFECTURE",
+      "DS 19 M",
+      "DS 19 MA"
+     ],
+     "annees": [
+      1956,
+      1968
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      41,
+      140
+     ],
+     "poids": [
+      1135,
+      1456
+     ],
+     "cylindree": [
+      1900,
+      2175
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 438
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "DS",
+      "DS 19",
+      "PALLAS DS 21"
+     ],
+     "annees": [
+      1957,
+      1967
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1500,
+      2175
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      63,
+      141
+     ],
+     "valeurs": {
+      "rdw": [
+       41,
+       140
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1270,
+      1384
+     ],
+     "valeurs": {
+      "rdw": [
+       1135,
+       1456
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-2cvsahara": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "2CV SAHARA 4X4"
+     ],
+     "annees": [
+      1964,
+      1964
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      35,
+      35
+     ],
+     "poids": [
+      770,
+      770
+     ],
+     "cylindree": [
+      850,
+      850
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      24
+     ],
+     "valeurs": {
+      "rdw": [
+       35,
+       35
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 46
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       770,
+       770
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-ami6": {
+   "bases": {
+    "rdw": {
+     "lignes": 42,
+     "noms": [
+      "AM2 AMI 6",
+      "AMI 6",
+      "AMI 6 BERLINE",
+      "AMI 6 CLUB",
+      "AMI 6 COMFORT",
+      "AMI 6 CONFORT",
+      "AMI 6 GRAND CONFORT",
+      "AMI 6 GRAND LUXE",
+      "AMI 6 LUXE",
+      "AMI6",
+      "CITROEN AMI 6"
+     ],
+     "annees": [
+      1961,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      19,
+      33
+     ],
+     "poids": [
+      520,
+      990
+     ],
+     "cylindree": [
+      597,
+      602
+     ],
+     "cylindres": [
+      2,
+      4
+     ],
+     "vehicules": 164
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22,
+      35
+     ],
+     "valeurs": {
+      "rdw": [
+       19,
+       33
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      689
+     ],
+     "valeurs": {
+      "rdw": [
+       520,
+       990
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-dyane": {
+   "bases": {
+    "rdw": {
+     "lignes": 118,
+     "noms": [
+      "AY CB DYANE 6 COMMERCIAL",
+      "AY CB DYANE 6 CONFORT",
+      "AYA 2 A DYANE LUXE",
+      "AYA 3 A DYANE D6 LUXE",
+      "AYA 3 AM DYANE D6 COMMERCIAL",
+      "AYA AM DYANE",
+      "AYA2 A DYANE LUXE",
+      "AYA2A DYANE 6",
+      "AYA3 AM DYANE D6 COMFORT",
+      "AYA3 AM DYANE D6 COMMERCIAL",
+      "AYB A DYANE 6 LUXE",
+      "AYB AM DYANE 6 COMMERCIAL"
+     ],
+     "annees": [
+      1967,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      18,
+      48
+     ],
+     "poids": [
+      480,
+      685
+     ],
+     "cylindree": [
+      425,
+      603
+     ],
+     "cylindres": [
+      2,
+      4
+     ],
+     "vehicules": 591
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "DYANE",
+      "DYANE 6"
+     ],
+     "annees": [
+      1971,
+      1980
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      602,
+      1300
+     ],
+     "energie": {
+      "Essence": 19,
+      "Électrique": 1
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      18,
+      32
+     ],
+     "valeurs": {
+      "rdw": [
+       18,
+       48
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 50
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      594
+     ],
+     "valeurs": {
+      "rdw": [
+       480,
+       685
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-mehari": {
+   "bases": {
+    "rdw": {
+     "lignes": 71,
+     "noms": [
+      "2CV MEHARI",
+      "2CV6 REPLICA MEHARI",
+      "AY CA MEHARI",
+      "AYCA MEHARI",
+      "CITROEN MEHARI",
+      "DIANE 6 MEHARI",
+      "DYANA 6 MEHARI",
+      "MEHARI",
+      "MEHARI 2 PLUS 2",
+      "MEHARI 4 PLUS 2",
+      "MEHARI 4X2",
+      "MEHARI 4X4"
+     ],
+     "annees": [
+      1969,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      17,
+      45
+     ],
+     "poids": [
+      450,
+      721
+     ],
+     "cylindree": [
+      425,
+      902
+     ],
+     "cylindres": [
+      2,
+      4
+     ],
+     "vehicules": 416
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "MEHARI"
+     ],
+     "annees": [
+      1970,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      600,
+      602
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      29
+     ],
+     "valeurs": {
+      "rdw": [
+       17,
+       45
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 55
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      570
+     ],
+     "valeurs": {
+      "rdw": [
+       450,
+       721
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-ami8": {
+   "bases": {
+    "rdw": {
+     "lignes": 60,
+     "noms": [
+      "AMI 8",
+      "AMI 8 AM JB",
+      "AMI 8 BA 466 SV",
+      "AMI 8 BERLINE",
+      "AMI 8 CLUB",
+      "AMI 8 CONFORT",
+      "AMI 8 LUXE",
+      "AMI8",
+      "CITROEN AMI 8",
+      "MF8 SLV AMI 8",
+      "MI 8 BC AMI 8 CONF",
+      "MI 8 BP AMI 8 CLUB"
+     ],
+     "annees": [
+      1969,
+      1979
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      22,
+      43
+     ],
+     "poids": [
+      600,
+      746
+     ],
+     "cylindree": [
+      600,
+      625
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 176
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "AMI8"
+     ],
+     "annees": [
+      1971,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      600,
+      600
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      32
+     ],
+     "valeurs": {
+      "rdw": [
+       22,
+       43
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 34
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      689
+     ],
+     "valeurs": {
+      "rdw": [
+       600,
+       746
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-sm": {
+   "bases": {
+    "rdw": {
+     "lignes": 36,
+     "noms": [
+      "CITROEN SM",
+      "MASARATI SM",
+      "S M",
+      "S M COUPE",
+      "SB SERIE SM",
+      "SB SM",
+      "SC1CC SM INJ",
+      "SCHILDER ELECTRIC SM",
+      "SE 1CC SM INJ",
+      "SE1CC SM INJ",
+      "SEICC SM INJ",
+      "SM"
+     ],
+     "annees": [
+      1970,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      48,
+      199
+     ],
+     "poids": [
+      1140,
+      1622
+     ],
+     "cylindree": [
+      2332,
+      3000
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 268
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "SM",
+      "SM SB SD"
+     ],
+     "annees": [
+      1970,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2545,
+      3000
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      178
+     ],
+     "valeurs": {
+      "rdw": [
+       48,
+       199
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1460,
+      1520
+     ],
+     "valeurs": {
+      "rdw": [
+       1140,
+       1622
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-gs": {
+   "bases": {
+    "rdw": {
+     "lignes": 65,
+     "noms": [
+      "CITROEN GS",
+      "CITROEN GS 1220",
+      "GF2KC GS 1220 BR CONF",
+      "GF2KP GS 1220 BR CLUB",
+      "GS",
+      "GS 1220 CLUB",
+      "GS 5 JC GSX2",
+      "GS CLUB",
+      "GS CLUB C MATIC",
+      "GS CONFORT",
+      "GS PALLAS",
+      "GS PALLAS C MATIC"
+     ],
+     "annees": [
+      1970,
+      1983
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      51,
+      94
+     ],
+     "poids": [
+      800,
+      958
+     ],
+     "cylindree": [
+      1015,
+      1299
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 164
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "1220 GS",
+      "1220 GS CLUB",
+      "1220 GS PALL",
+      "CLUB GS 1220",
+      "GS",
+      "GS 1015",
+      "GS 1220",
+      "GS 1220 CLUB",
+      "GS 1274A",
+      "GS BRIOTOR",
+      "GS CLUB",
+      "GS PALLAS"
+     ],
+     "annees": [
+      1972,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1015,
+      1990
+     ],
+     "energie": {
+      "Essence": 34
+     },
+     "vehicules": 34
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      65
+     ],
+     "valeurs": {
+      "rdw": [
+       51,
+       94
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 45
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1140
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       958
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 30
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-gsbirotor": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "GS 4 BB GS BIROTOR",
+      "GS4BB GS BIROTOR"
+     ],
+     "annees": [
+      1973,
+      1975
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      101,
+      101
+     ],
+     "poids": [
+      1138,
+      1138
+     ],
+     "cylindree": [
+      1990,
+      1990
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      107
+     ],
+     "valeurs": {
+      "rdw": [
+       101,
+       101
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1138,
+       1138
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-cx": {
+   "bases": {
+    "rdw": {
+     "lignes": 307,
+     "noms": [
+      "ATHENA CX",
+      "CITROEN CX",
+      "CITROEN CX 2400 SUPER",
+      "CITROEN CX 25 GTI TURBO2",
+      "CITROEN CX 2500 DIESEL",
+      "CX",
+      "CX 20",
+      "CX 20 FAMILIALE",
+      "CX 20 PALLAS",
+      "CX 20 RE",
+      "CX 20 RE FAMILIALE",
+      "CX 20 TRE"
+     ],
+     "annees": [
+      1974,
+      1987
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      72,
+      168
+     ],
+     "poids": [
+      1175,
+      1501
+     ],
+     "cylindree": [
+      1985,
+      2500
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1145
+    },
+    "nz": {
+     "lignes": 34,
+     "noms": [
+      "CX",
+      "CX 2 4 PRESTIGE",
+      "CX 20 ATHENA",
+      "CX 22 TRS",
+      "CX 22TRS",
+      "CX 2400",
+      "CX 2400 GTI",
+      "CX 2400 REF FAMI",
+      "CX 25 D",
+      "CX 25 GT1 TURBO",
+      "CX 25 GTI",
+      "CX 25 TURBO 2"
+     ],
+     "annees": [
+      1975,
+      1987
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1995,
+      2500
+     ],
+     "energie": {
+      "Essence": 32,
+      "Diesel": 4
+     },
+     "vehicules": 36
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      102,
+      168
+     ],
+     "valeurs": {
+      "rdw": [
+       72,
+       168
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1175,
+       1501
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-ln": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "CITROEN LN",
+      "LN"
+     ],
+     "annees": [
+      1977,
+      1978
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      32,
+      44
+     ],
+     "poids": [
+      675,
+      710
+     ],
+     "cylindree": [
+      600,
+      652
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      33
+     ],
+     "valeurs": {
+      "rdw": [
+       32,
+       44
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 33
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      693,
+      749
+     ],
+     "valeurs": {
+      "rdw": [
+       675,
+       710
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-visa": {
+   "bases": {
+    "rdw": {
+     "lignes": 90,
+     "noms": [
+      "CITROEN VISA",
+      "VISA",
+      "VISA 1 1 RE",
+      "VISA 11 E",
+      "VISA 11 E S6",
+      "VISA 11 RE",
+      "VISA 11 RE OPEN KAP",
+      "VISA 11 RE S 6",
+      "VISA 11 RE S6",
+      "VISA 11RE",
+      "VISA 14 S",
+      "VISA 14 TRS"
+     ],
+     "annees": [
+      1978,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      31,
+      74
+     ],
+     "poids": [
+      655,
+      883
+     ],
+     "cylindree": [
+      650,
+      1769
+     ],
+     "cylindres": [
+      2,
+      4
+     ],
+     "vehicules": 409
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "VISA",
+      "VISA 11 RE",
+      "VISA 11RE",
+      "VISA CLUB",
+      "VISA GT"
+     ],
+     "annees": [
+      1980,
+      1986
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      650,
+      1580
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      36,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       31,
+       74
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      870
+     ],
+     "valeurs": {
+      "rdw": [
+       655,
+       883
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-c25": {
+   "bases": {
+    "rdw": {
+     "lignes": 97,
+     "noms": [
+      "C 25",
+      "C 25 1000 1400 1800TURBOD",
+      "C 25 1000 280 A10 KAMPEERAUTO",
+      "C 25 1300 280 B 20 KAMPEERAUTO",
+      "C 25 1300 280 B 50 HL KAMPEERAUTO",
+      "C 25 1300 280 B20 KAMPEERAUTO",
+      "C 25 1300 KAMPEERAUTO",
+      "C 25 2 5D 14 PILOTE",
+      "C 25 280 G 20 KAMPEERAUTO",
+      "C 25 280 G 50 KAMPEERAUTO",
+      "C 25 280 G 90 KAMPEERAUTO",
+      "C 25 280 G20 KAMPEERAUTO"
+     ],
+     "annees": [
+      1982,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      58,
+      108
+     ],
+     "poids": [
+      1650,
+      2840
+     ],
+     "cylindree": [
+      1905,
+      2500
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 117
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      95
+     ],
+     "valeurs": {
+      "rdw": [
+       58,
+       108
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1650,
+       2840
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-bx": {
+   "bases": {
+    "rdw": {
+     "lignes": 269,
+     "noms": [
+      "BX",
+      "BX 1 1",
+      "BX 1 6 TRS",
+      "BX 1 9",
+      "BX 1 9 GTI",
+      "BX 1 9 TRD",
+      "BX 14",
+      "BX 14 DEAUVILLE U9",
+      "BX 14 E",
+      "BX 14 E RE",
+      "BX 14 E S6",
+      "BX 14 RE"
+     ],
+     "annees": [
+      1982,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      155
+     ],
+     "poids": [
+      850,
+      1074
+     ],
+     "cylindree": [
+      1360,
+      1905
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1499
+    },
+    "nz": {
+     "lignes": 61,
+     "noms": [
+      "BX",
+      "BX 1 9 GTI",
+      "BX 16",
+      "BX 16 TGS",
+      "BX 16 TRS",
+      "BX 16 TRS AUTO",
+      "BX 16 VALUE",
+      "BX 16 VALVE",
+      "BX 16TGS",
+      "BX 16TZS MANUAL",
+      "BX 16V",
+      "BX 16W"
+     ],
+     "annees": [
+      1986,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1580,
+      1908
+     ],
+     "energie": {
+      "Essence": 63,
+      "Diesel": 26
+     },
+     "vehicules": 89
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      160
+     ],
+     "valeurs": {
+      "rdw": [
+       55,
+       155
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      870,
+      1220
+     ],
+     "valeurs": {
+      "rdw": [
+       850,
+       1074
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-c15": {
+   "bases": {
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "C 15 D",
+      "C 15 D 760",
+      "C 15 D KAMPEERAUTO",
+      "C 15 E",
+      "C 15 E 1 4I CLUB",
+      "C 15 E FAMILIAL",
+      "C 15 RE INJ FAM U9",
+      "C15",
+      "C15 D KAMPEERAUTO",
+      "C15 E",
+      "C15 E 14",
+      "C15 E 14 FAMILIAL"
+     ],
+     "annees": [
+      1985,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      52,
+      70
+     ],
+     "poids": [
+      845,
+      1220
+     ],
+     "cylindree": [
+      1124,
+      1769
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 26
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      48,
+      64
+     ],
+     "valeurs": {
+      "rdw": [
+       52,
+       70
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      850,
+      945
+     ],
+     "valeurs": {
+      "rdw": [
+       845,
+       1220
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-ax": {
+   "bases": {
+    "rdw": {
+     "lignes": 107,
+     "noms": [
+      "AX",
+      "AX 1 1 TRE",
+      "AX 1 1I ALLURE",
+      "AX 1 1I FIRST",
+      "AX 1 1I FIRST E2",
+      "AX 1 1I FIRST IMPRESSION E2",
+      "AX 1 1I TGE",
+      "AX 1 1I TGE E2",
+      "AX 1 1I VOLCANE",
+      "AX 1 4 4X4",
+      "AX 1 4I FURIO E2",
+      "AX 1 4I GT E2"
+     ],
+     "annees": [
+      1987,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      40,
+      98
+     ],
+     "poids": [
+      637,
+      768
+     ],
+     "cylindree": [
+      954,
+      1361
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 470
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "AX",
+      "AX 1 4 TRS",
+      "AX 1 5 DIESEL MAN",
+      "AX 10RE",
+      "AX 11TRE",
+      "AX 14 TRS",
+      "AX 15D",
+      "AX AX15 DIESEL",
+      "AX ECHO",
+      "AX GT",
+      "AX GT 3DR",
+      "AX GT 5 DOOR"
+     ],
+     "annees": [
+      1989,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      57,
+      57
+     ],
+     "cylindree": [
+      953,
+      1527
+     ],
+     "energie": {
+      "Essence": 20,
+      "Diesel": 5
+     },
+     "boite": {
+      "Manuelle 5": 3
+     },
+     "vehicules": 25
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       40,
+       98
+      ],
+      "nz": [
+       57,
+       57
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       637,
+       768
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-xm": {
+   "bases": {
+    "rdw": {
+     "lignes": 168,
+     "noms": [
+      "CITROEN XM",
+      "CITROEN XM V6",
+      "XM",
+      "XM 2 0I",
+      "XM 2 0I 16V SX",
+      "XM 2 0I 16V SX AUTOM",
+      "XM 2 0I 16V SX BR AUTOM",
+      "XM 2 0I AMBIANCE AUT U9",
+      "XM 2 0I AMBIANCE U9",
+      "XM 2 0I AUTOMATIC U9",
+      "XM 2 0I BR COMFORT U9",
+      "XM 2 0I COMFORT AUT U9"
+     ],
+     "annees": [
+      1989,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      101,
+      204
+     ],
+     "poids": [
+      1270,
+      1646
+     ],
+     "cylindree": [
+      1998,
+      2975
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 933
+    },
+    "nz": {
+     "lignes": 34,
+     "noms": [
+      "XM",
+      "XM 2 0I TURBO AUTO",
+      "XM 2 1 TD AUTO",
+      "XM 2 1 TURBO D AUTO",
+      "XM 2 5 TD VSX MANUAL",
+      "XM 2L 16V A",
+      "XM 3 0 V6",
+      "XM DIESEL TURBO",
+      "XM SEI",
+      "XM SI TURBO",
+      "XM TURBO",
+      "XM TURBO D"
+     ],
+     "annees": [
+      1990,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      109,
+      147
+     ],
+     "cylindree": [
+      1998,
+      3000
+     ],
+     "energie": {
+      "Essence": 34,
+      "Diesel": 13
+     },
+     "boite": {
+      "Automatique 4": 5,
+      "Automatique 5": 4
+     },
+     "vehicules": 47
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      200
+     ],
+     "valeurs": {
+      "rdw": [
+       101,
+       204
+      ],
+      "nz": [
+       109,
+       147
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2,
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1310,
+      1550
+     ],
+     "valeurs": {
+      "rdw": [
+       1270,
+       1646
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-zx": {
+   "bases": {
+    "rdw": {
+     "lignes": 80,
+     "noms": [
+      "CITROEN ZX",
+      "ZX",
+      "ZX 1 4 AVANTAGE",
+      "ZX 1 4I",
+      "ZX 1 4I ALLURE",
+      "ZX 1 4I AVANTAGE E2",
+      "ZX 1 4I AVANTAGE U9",
+      "ZX 1 4I REFLEX E2",
+      "ZX 1 4I REFLEX U9",
+      "ZX 1 4I TONIC",
+      "ZX 1 6I",
+      "ZX 1 6I 3D"
+     ],
+     "annees": [
+      1991,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      61,
+      156
+     ],
+     "poids": [
+      935,
+      1133
+     ],
+     "cylindree": [
+      1360,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 212
+    },
+    "nz": {
+     "lignes": 30,
+     "noms": [
+      "ZX",
+      "ZX 1 4I AVANTAGE MAN",
+      "ZX 1 4I AVANTAGE MANUAL",
+      "ZX 1 6I",
+      "ZX 1 8",
+      "ZX 1 8 AURA AUTO",
+      "ZX 1 8 AURA AUTOMATIC",
+      "ZX 1 8I",
+      "ZX 1 8I AURA MANUAL",
+      "ZX 1 8I FURIO COUPE",
+      "ZX 1 9 TURBO DIESEL",
+      "ZX 1 9 TURBO DIESEL MAN"
+     ],
+     "annees": [
+      1992,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      75,
+      125
+     ],
+     "cylindree": [
+      1360,
+      1998
+     ],
+     "energie": {
+      "Essence": 38,
+      "Diesel": 5
+     },
+     "boite": {
+      "Manuelle 5": 10,
+      "Automatique 4": 9
+     },
+     "vehicules": 43
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      167
+     ],
+     "valeurs": {
+      "rdw": [
+       61,
+       156
+      ],
+      "nz": [
+       75,
+       125
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       935,
+       1133
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-xantia": {
+   "bases": {
+    "rdw": {
+     "lignes": 76,
+     "noms": [
+      "CITROEN XANTIA",
+      "XANTIA",
+      "XANTIA 1 6I",
+      "XANTIA 1 6I HARMONIE",
+      "XANTIA 1 6I TENTATION",
+      "XANTIA 1 8I 16V HARMONIE",
+      "XANTIA 1 8I 16V SX",
+      "XANTIA 1 8I 16V TENTATION",
+      "XANTIA 1 8I 16V X",
+      "XANTIA 1 8I ALLURE",
+      "XANTIA 1 8I AUTOM",
+      "XANTIA 1 8I SX E2"
+     ],
+     "annees": [
+      1993,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      71,
+      207
+     ],
+     "poids": [
+      1170,
+      1492
+     ],
+     "cylindree": [
+      1580,
+      3000
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1088
+    },
+    "nz": {
+     "lignes": 57,
+     "noms": [
+      "XANTIA",
+      "XANTIA 1 6I X MANUAL",
+      "XANTIA 1 8I SX MANUAL",
+      "XANTIA 1 9 SX TURBO",
+      "XANTIA 1 9 SX TURBO DIESEL",
+      "XANTIA 1 9 TURBO D",
+      "XANTIA 1 9 X DIESEL",
+      "XANTIA 1 9 X DIESEL MANUAL",
+      "XANTIA 1 9 X TURBO D",
+      "XANTIA 1 9 X TURBO DIESEL",
+      "XANTIA 2 0 EX 5DR 5SP M D",
+      "XANTIA 2 0 I"
+     ],
+     "annees": [
+      1993,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      69,
+      190
+     ],
+     "cylindree": [
+      1580,
+      2946
+     ],
+     "energie": {
+      "Essence": 61,
+      "Diesel": 38
+     },
+     "boite": {
+      "Manuelle 5": 40,
+      "Automatique 4": 28
+     },
+     "vehicules": 99
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      194
+     ],
+     "valeurs": {
+      "rdw": [
+       71,
+       207
+      ],
+      "nz": [
+       69,
+       190
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7,
+      "nz": 23
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1250,
+      1430
+     ],
+     "valeurs": {
+      "rdw": [
+       1170,
+       1492
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-jumper1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "JUMPER COMBI COURT 10Q 2 0HDI",
+      "JUMPER COMBI COURT 10Q 2 8HDI",
+      "JUMPER COMBI COURT 10Q 2 8HDI 4X4",
+      "JUMPER COMBI COURT 14Q 2 8HDI",
+      "JUMPER COMBI COURT 14Q 2 8HDI 4X4",
+      "JUMPER COMBI MOYEN 14Q 2 0HDI",
+      "JUMPER COMBI MOYEN 14Q 2 8HDI",
+      "JUMPER COMBI MOYEN 14Q 2 8HDI 4X4"
+     ],
+     "annees": [
+      2001,
+      2001
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      84,
+      127
+     ]
+    },
+    "rdw": {
+     "lignes": 221,
+     "noms": [
+      "230L JUMPER 2 8HDI",
+      "CITROEN JUMPER",
+      "CITROEN JUMPER 2 2 HDI",
+      "CITROEN JUMPER 2 2 HDI LA STRADA",
+      "CITROEN JUMPER 2 8 HDI",
+      "CITROEN JUMPER 2 8 HDI LA STRADA",
+      "CITROEN JUMPER 2 8 HDI VT",
+      "CITROEN JUMPER 2 8 HDI WESTFALIA",
+      "CITROEN JUMPER 2 8 HDITD",
+      "CITROEN JUMPER HDI",
+      "CITROEN JUMPER TURBO D",
+      "EG DG 001 JUMPER"
+     ],
+     "annees": [
+      1994,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      58,
+      154
+     ],
+     "poids": [
+      1775,
+      2882
+     ],
+     "cylindree": [
+      1905,
+      2800
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 469
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "JUMPER TURBO D"
+     ],
+     "annees": [
+      2000,
+      2000
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2446,
+      2446
+     ],
+     "energie": {
+      "Diesel": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      128
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       84,
+       127
+      ],
+      "rdw": [
+       58,
+       154
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1775,
+       2882
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-jumper2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 30,
+     "noms": [
+      "JUMPER 4X4 JUMPER COMBI CONFORT 33 L2H2 9P HDI 130CH 4X4 DAN",
+      "JUMPER 4X4 JUMPER COMBI LOISIR 33 L2H2 9P HDI 150CH 4X4 DANG",
+      "JUMPER JUMPER COMBI CONFORT 30 L1H1 E HDI 130CH BVM6",
+      "JUMPER JUMPER COMBI CONFORT 30 L1H1 E HDI 150CH BVM6",
+      "JUMPER JUMPER COMBI CONFORT 30 L1H1 HDI 100CH",
+      "JUMPER JUMPER COMBI CONFORT 30 L1H1 HDI 110CH BVM6",
+      "JUMPER JUMPER COMBI CONFORT 33 L2H2 E HDI 150CH BVM6",
+      "JUMPER JUMPER COMBI CONFORT 33 L2H2 HDI 100CH",
+      "JUMPER JUMPER COMBI CONFORT 33 L2H2 HDI 110CH BVM6",
+      "JUMPER JUMPER COMBI CONFORT 33 L2H2 HDI 120CH",
+      "JUMPER JUMPER COMBI CONFORT 33 L2H2 HDI 130CH BVM6",
+      "JUMPER JUMPER COMBI LOISIR 30 L1H1 HDI 100CH"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      101,
+      177
+     ],
+     "poids": [
+      1935,
+      2440
+     ],
+     "energie": {
+      "Diesel": 44
+     },
+     "boite": {
+      "Manuelle 6": 62,
+      "Manuelle 5": 3
+     }
+    },
+    "rdw": {
+     "lignes": 139,
+     "noms": [
+      "CITROEN JUMPER",
+      "CITROEN JUMPER MINIBUS",
+      "JUMPER",
+      "JUMPER 2 2HDI",
+      "JUMPER 2 2HDI 120",
+      "JUMPER 3 0HDI",
+      "JUMPER 30",
+      "JUMPER 30 2 2HDI 100",
+      "JUMPER 30 2 2HDI 120",
+      "JUMPER 30 L1H1 2 2HDI 100",
+      "JUMPER 30 L1H1 2 2HDI 120",
+      "JUMPER 30 L1H1 2 2HDI 120 DC"
+     ],
+     "annees": [
+      2008,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      192
+     ],
+     "poids": [
+      1910,
+      3221
+     ],
+     "cylindree": [
+      1997,
+      2999
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1505
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "JUMPER",
+      "JUMPER 33 HDI 100 MWB",
+      "JUMPER ILUSION",
+      "JUMPER ILUSION 760",
+      "JUMPER ILUSION IRIUS 730",
+      "JUMPER KASTEN RELAY"
+     ],
+     "annees": [
+      2008,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1997,
+      2198
+     ],
+     "energie": {
+      "Diesel": 6
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      180
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       101,
+       177
+      ],
+      "rdw": [
+       88,
+       192
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1935,
+       2440
+      ],
+      "rdw": [
+       1910,
+       3221
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "cit-jumpy1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "JUMPY 1 9D",
+      "JUMPY 2 0HDI",
+      "JUMPY 2 0HDI 16V",
+      "JUMPY 2 0HDI 16V 110CH",
+      "JUMPY 2 0HDI 95CH",
+      "JUMPY 2 0I 16V",
+      "JUMPY 2 0I 16V BVA",
+      "JUMPY 2 0I 16V BVA 5PL",
+      "JUMPY 2 0I 16V BVA 6PL",
+      "JUMPY 2 0I 16V BVA 7PL",
+      "JUMPY 2 0I 16V BVA 8PL",
+      "JUMPY 2 0I 16V BVA 9PL"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      136
+     ],
+     "energie": {
+      "Diesel": 26,
+      "Essence": 17
+     }
+    },
+    "rdw": {
+     "lignes": 52,
+     "noms": [
+      "CITROEN JUMPY",
+      "CITROEN JUMPY 2 0 16V",
+      "CITROEN JUMPY LA STRADA",
+      "JUMPY",
+      "JUMPY 1 6I",
+      "JUMPY 1 9 D",
+      "JUMPY 1 9 TD",
+      "JUMPY 1 9D",
+      "JUMPY 1 9D 800",
+      "JUMPY 1 9D 800 LANG",
+      "JUMPY 1 9D 800 LANG DC",
+      "JUMPY 1 9D LANG"
+     ],
+     "annees": [
+      1996,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      145
+     ],
+     "poids": [
+      1360,
+      1803
+     ],
+     "cylindree": [
+      1581,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 111
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      69,
+      109
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       136
+      ],
+      "rdw": [
+       62,
+       145
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 25,
+      "rdw": 33
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1360,
+       1803
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-jumpy2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 87,
+     "noms": [
+      "JUMPY 2 0I 16V L1 8 9PL",
+      "JUMPY 2 0I 16V L2 8 9PL",
+      "JUMPY 4X4 JUMPY MULTISPACE COURT 8 9P HDI 125CH FAP 4X4 DANG",
+      "JUMPY 4X4 JUMPY MULTISPACE LONG 8 9P HDI 125CH FAP 4X4 DANGE",
+      "JUMPY HDI 120 L1 5 6PL",
+      "JUMPY HDI 120 L1 8 9PL",
+      "JUMPY HDI 120 L2 7PL",
+      "JUMPY HDI 120 L2 8 9PL",
+      "JUMPY HDI 120 L2 8 9PL CU RENFORCUE",
+      "JUMPY HDI 120CH FAP L1 5 6PL",
+      "JUMPY HDI 120CH FAP L1 8 9PL",
+      "JUMPY HDI 120CH FAP L2 5 6PL"
+     ],
+     "annees": [
+      2008,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      163
+     ],
+     "poids": [
+      1901,
+      2066
+     ],
+     "energie": {
+      "Diesel": 125,
+      "Essence": 3
+     },
+     "boite": {
+      "Manuelle 6": 97,
+      "Automatique 6": 18,
+      "Manuelle 5": 1
+     }
+    },
+    "rdw": {
+     "lignes": 32,
+     "noms": [
+      "CITROEN JUMPY",
+      "JUMPY",
+      "JUMPY 1000 L1H1 1 6HDI",
+      "JUMPY 1000 L1H1 2 0HDI 140",
+      "JUMPY 1000 L1H1 2 0HDIF 120",
+      "JUMPY 1200 2 0HDI 140",
+      "JUMPY 1200 L1H1 1 6HDI",
+      "JUMPY 1200 L1H1 2 0HDI 140",
+      "JUMPY 1200 L2H1 1 6HDI",
+      "JUMPY 1200 L2H1 2 0HDI 140",
+      "JUMPY 1200 L2H1 2 0HDIF 120",
+      "JUMPY 1200 L2H1 2 0HDIF 120 DC"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      172
+     ],
+     "poids": [
+      1585,
+      2600
+     ],
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 192
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      163
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       163
+      ],
+      "rdw": [
+       77,
+       172
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1901,
+       2066
+      ],
+      "rdw": [
+       1585,
+       2600
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1901,
+      2066
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "rdw"
+     ],
+     "rempli": true
+    }
+   }
+  },
+  "cit-jumpy3": {
+   "bases": {
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "JUMPY",
+      "JUMPY SPACETOOURER",
+      "JUMPY SPACETOURER",
+      "JUMPY SPACETOURER AMF BRUNS",
+      "JUMPY SPACETOURER TRIPOD"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      175
+     ],
+     "poids": [
+      1623,
+      2333
+     ],
+     "cylindree": [
+      1499,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2333
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      180
+     ],
+     "valeurs": {
+      "rdw": [
+       63,
+       175
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1623,
+       2333
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-evasion": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 6,
+     "noms": [
+      "EVASION 2 0HDI",
+      "EVASION 2 0HDI 16V",
+      "EVASION 2 0I 16V",
+      "EVASION 2 0I 16V BVA"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      136
+     ],
+     "energie": {
+      "Diesel": 2,
+      "Essence": 2
+     }
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "EVASION",
+      "EVASION 1 9 DTURBO",
+      "EVASION 2 0I TURBO CT SX",
+      "EVASION 2 0I X",
+      "EVASION TURBO CT"
+     ],
+     "annees": [
+      1994,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      157
+     ],
+     "poids": [
+      1472,
+      1577
+     ],
+     "cylindree": [
+      1761,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 36
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "EVASION 2 0 SX PLUS 5DR 5SP M P"
+     ],
+     "annees": [
+      1998,
+      1999
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      121,
+      121
+     ],
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "boite": {
+      "Manuelle 5": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      147
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       136
+      ],
+      "rdw": [
+       90,
+       157
+      ],
+      "nz": [
+       121,
+       121
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 7,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1472,
+       1577
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-saxo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 10,
+     "noms": [
+      "SAXO 3P 1 1I",
+      "SAXO 3P 1 4I",
+      "SAXO 3P 1 4I BVA",
+      "SAXO 3P 1 5D",
+      "SAXO 5P 1 1I",
+      "SAXO 5P 1 4I",
+      "SAXO 5P 1 4I BVA",
+      "SAXO 5P 1 5D"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      57,
+      75
+     ],
+     "energie": {
+      "Essence": 6,
+      "Diesel": 2
+     }
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "CITROEN SAXO",
+      "CITROEN SAXO ELECTRIQUE",
+      "SAXO"
+     ],
+     "annees": [
+      1996,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      48,
+      124
+     ],
+     "poids": [
+      759,
+      910
+     ],
+     "cylindree": [
+      954,
+      1587
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1546
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "SAXO15DSX SAXO 1 5D SX",
+      "SAXO16VSX SAXO 1 6 VSX AUTO"
+     ],
+     "annees": [
+      1997,
+      1999
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      57,
+      88
+     ],
+     "cylindree": [
+      1527,
+      1587
+     ],
+     "energie": {
+      "Essence": 4,
+      "Diesel": 2
+     },
+     "boite": {
+      "Automatique 3": 4,
+      "Manuelle 5": 2
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      120
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       57,
+       75
+      ],
+      "rdw": [
+       48,
+       124
+      ],
+      "nz": [
+       57,
+       88
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       759,
+       910
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-berlingo1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 20,
+     "noms": [
+      "BERLINGO 1 4I",
+      "BERLINGO 1 4I GNV",
+      "BERLINGO 1 4I GPL",
+      "BERLINGO 1 6HDI 75CH",
+      "BERLINGO 1 6HDI 90CH",
+      "BERLINGO 1 6I 16V",
+      "BERLINGO 1 9D",
+      "BERLINGO 2 0HDI",
+      "BERLINGO MODUTOP 1 9D"
+     ],
+     "annees": [
+      2001,
+      2007
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      109
+     ],
+     "energie": {
+      "Essence": 11,
+      "Diesel": 8,
+      "Gaz naturel": 2
+     }
+    },
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "BERLINGO",
+      "BERLINGO 1 4",
+      "BERLINGO 1 4I 600",
+      "BERLINGO 1 4I 800",
+      "BERLINGO 1 4I IF",
+      "BERLINGO 1 9D 800",
+      "BERLINGO 500E ELECTRIQUE",
+      "CITROEN BERLINGO",
+      "CITROEN BERLINGO FA 1 6"
+     ],
+     "annees": [
+      1996,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      69,
+      112
+     ],
+     "poids": [
+      1100,
+      1286
+     ],
+     "cylindree": [
+      1360,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4528
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "BERLINGO",
+      "BERLINGO 1 4 FG600 VAN 5SPM P",
+      "BERLINGO 1 4 FG800 3DR 5SP M"
+     ],
+     "annees": [
+      1997,
+      2007
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      69,
+      76
+     ],
+     "cylindree": [
+      1360,
+      1360
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "boite": {
+      "Manuelle 5": 15
+     },
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      110
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       109
+      ],
+      "rdw": [
+       69,
+       112
+      ],
+      "nz": [
+       69,
+       76
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1100,
+       1286
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-berlingo2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 70,
+     "noms": [
+      "BERLINGO 1 6HDI 110CH FAP",
+      "BERLINGO 1 6HDI 110CH FAP 140G",
+      "BERLINGO 1 6HDI 110CH FAP 140GR",
+      "BERLINGO 1 6HDI 110CH FAP 7PL",
+      "BERLINGO 1 6HDI 75CH",
+      "BERLINGO 1 6HDI 92CH",
+      "BERLINGO 1 6HDI 92CH 7PL",
+      "BERLINGO 1 6HDI 92CH FAP 140GR",
+      "BERLINGO 1 6HDI 92CH FAP 7PL",
+      "BERLINGO 1 6I 16V 110CH",
+      "BERLINGO 1 6I 16V 110CH 7PL",
+      "BERLINGO 1 6I 16V 90CH"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      120
+     ],
+     "poids": [
+      1320,
+      1516
+     ],
+     "energie": {
+      "Diesel": 100,
+      "Essence": 25,
+      "Gaz naturel": 6
+     },
+     "boite": {
+      "Manuelle 5": 116,
+      "Automatique 6": 16
+     }
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "BERLINGO",
+      "BERLINGO 1 6 16V",
+      "BERLINGO 1 6 I",
+      "BERLINGO 1 6I 16V",
+      "CITROEN BERLINGO"
+     ],
+     "annees": [
+      2010,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      78,
+      128
+     ],
+     "poids": [
+      1295,
+      1496
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 4144
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "BERLINGO",
+      "BERLINGO 1 6 HDI MANUAL",
+      "BERLINGO LWB 1 6L EHDI",
+      "BERLINGO MULTISPACE XTR",
+      "BERLINGO XTR"
+     ],
+     "annees": [
+      2011,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      90,
+      90
+     ],
+     "cylindree": [
+      1560,
+      1600
+     ],
+     "energie": {
+      "Diesel": 38
+     },
+     "boite": {
+      "Manuelle 5": 16
+     },
+     "vehicules": 39
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      120
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       120
+      ],
+      "rdw": [
+       78,
+       128
+      ],
+      "nz": [
+       90,
+       90
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 9,
+      "rdw": 7,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1320,
+       1516
+      ],
+      "rdw": [
+       1295,
+       1496
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1320,
+      1516
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-berlingo3": {
+   "bases": {
+    "ademe": {
+     "lignes": 3,
+     "noms": [
+      "BERLINGO BERLINGO BERLINGO M 130CH",
+      "BERLINGO E BERLINGO E BERLINGO M 57KW",
+      "BERLINGO E BERLINGO E BERLINGO XL 57KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      131,
+      131
+     ],
+     "poids": [
+      1430,
+      1738
+     ],
+     "cylindree": [
+      1499,
+      1499
+     ],
+     "energie": {
+      "Diesel": 4,
+      "Électrique": 4
+     },
+     "boite": {
+      "Manuelle 6": 4,
+      "Variation continue": 4
+     }
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "BERLINGO",
+      "BERLINGO 1 2 ISTT",
+      "BERLINGO AMF BRUNS",
+      "BERLINGO TRIPOD",
+      "E BERLINGO",
+      "E BERLINGO VAN"
+     ],
+     "annees": [
+      2020,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      46,
+      138
+     ],
+     "poids": [
+      1341,
+      1843
+     ],
+     "cylindree": [
+      1199,
+      1499
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 1228
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "E BERLINGO FLAIR XTR"
+     ],
+     "annees": [
+      2022,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      130
+     ],
+     "valeurs": {
+      "ademe": [
+       131,
+       131
+      ],
+      "rdw": [
+       46,
+       138
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 1,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1430,
+       1738
+      ],
+      "rdw": [
+       1341,
+       1843
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "cit-xsara": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 22,
+     "noms": [
+      "XSARA 3P 1 4I",
+      "XSARA 3P 1 6I",
+      "XSARA 3P 1 6I BVA",
+      "XSARA 3P 1 9D",
+      "XSARA 3P 2 0HDI",
+      "XSARA 3P 2 0HDI BVA",
+      "XSARA 3P 2 0I 16V",
+      "XSARA 3P 2 0I 16V BVA",
+      "XSARA 5P 1 4I",
+      "XSARA 5P 1 6I",
+      "XSARA 5P 1 6I BVA",
+      "XSARA 5P 1 9D"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      163
+     ],
+     "energie": {
+      "Essence": 11,
+      "Diesel": 8
+     }
+    },
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "XSARA"
+     ],
+     "annees": [
+      1998,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      155
+     ],
+     "poids": [
+      995,
+      1225
+     ],
+     "cylindree": [
+      1360,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1151
+    },
+    "nz": {
+     "lignes": 48,
+     "noms": [
+      "XSARA",
+      "XSARA 1 6 SX",
+      "XSARA 1 6 SX 3DR 4SP A P",
+      "XSARA 1 6 SX 5DR 4SP A P",
+      "XSARA 1 6 SX 5DR 5SP M P",
+      "XSARA 1 6 SX EST 4SP A P",
+      "XSARA 1 8 SX 5DR 4SP A P",
+      "XSARA 1 8 SX 5DR 5SP M P",
+      "XSARA 1 8 SX EST 4SP A P",
+      "XSARA 1 9 SX 5DR 5SP M TD",
+      "XSARA 2 0 EX EST 4SP A P",
+      "XSARA 2 0 SX 5DR 4SP A D"
+     ],
+     "annees": [
+      1998,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      88,
+      163
+     ],
+     "cylindree": [
+      1587,
+      1998
+     ],
+     "energie": {
+      "Essence": 56,
+      "Diesel": 30
+     },
+     "boite": {
+      "Automatique 4": 57,
+      "Manuelle 5": 25
+     },
+     "vehicules": 86
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      167
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       163
+      ],
+      "rdw": [
+       64,
+       155
+      ],
+      "nz": [
+       88,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 8,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       995,
+       1225
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-picasso": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 21,
+     "noms": [
+      "XSARA PICASSO 1 6HDI",
+      "XSARA PICASSO 1 6HDI FAP",
+      "XSARA PICASSO 1 6I",
+      "XSARA PICASSO 1 6I 16V",
+      "XSARA PICASSO 1 6I 6V",
+      "XSARA PICASSO 1 8I",
+      "XSARA PICASSO 2 0HDI",
+      "XSARA PICASSO 2 0I BVA",
+      "XSARA PICASSO HDI 92",
+      "XSARA PICASSO HDI 92CH AIRDREAM"
+     ],
+     "annees": [
+      2001,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      136
+     ],
+     "energie": {
+      "Essence": 13,
+      "Diesel": 12
+     }
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "CITROEN XSARA PICASSO",
+      "CITROEN XSARAPICASSO",
+      "XSARA PICASSO",
+      "XSARA PICASSO 1 8I 16V",
+      "XSARAPICASSO"
+     ],
+     "annees": [
+      2000,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      89,
+      133
+     ],
+     "poids": [
+      1215,
+      1301
+     ],
+     "cylindree": [
+      1587,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 7178
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "XSARA PICASSO",
+      "XSARA PICASSO 1 8 SX 5DR 5SP M P",
+      "XSARA PICASSO 2 0 5DR 5SP M D",
+      "XSARA PICASSO 2 0 EX 5DR 4SP A P",
+      "XSARA PICASSO EXCLUSIVE"
+     ],
+     "annees": [
+      2001,
+      2007
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      90,
+      136
+     ],
+     "cylindree": [
+      1749,
+      1997
+     ],
+     "energie": {
+      "Essence": 40,
+      "Diesel": 15
+     },
+     "boite": {
+      "Automatique 4": 29,
+      "Manuelle 5": 21
+     },
+     "vehicules": 55
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      138
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       136
+      ],
+      "rdw": [
+       89,
+       133
+      ],
+      "nz": [
+       90,
+       136
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1300
+     ],
+     "valeurs": {
+      "rdw": [
+       1215,
+       1301
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-c51": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 24,
+     "noms": [
+      "C5 1 6HDI",
+      "C5 1 6HDI 110CH FAP",
+      "C5 1 8I",
+      "C5 1 8I 16V",
+      "C5 2 0HDI",
+      "C5 2 0HDI 138CH FAP",
+      "C5 2 0HDI 138CH FAP BVA6",
+      "C5 2 0HDI BVA",
+      "C5 2 0HDI FAP",
+      "C5 2 0HPI",
+      "C5 2 0I",
+      "C5 2 0I 16V"
+     ],
+     "annees": [
+      2003,
+      2007
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      207
+     ],
+     "energie": {
+      "Diesel": 15,
+      "Essence": 11
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "C5",
+      "C5 3 0I V6",
+      "C5 CARLSSON",
+      "CITROEN C5"
+     ],
+     "annees": [
+      2001,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      99,
+      217
+     ],
+     "poids": [
+      1265,
+      1594
+     ],
+     "cylindree": [
+      1749,
+      2946
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 3281
+    },
+    "nz": {
+     "lignes": 55,
+     "noms": [
+      "C5",
+      "C5 2 0 EX 5DR 6SP A D",
+      "C5 2 0 SX 5DR 4SP A D",
+      "C5 2 0 SX 5DR 4SP A P",
+      "C5 2 0 SX 5DR 5SP M D",
+      "C5 2 0 SX 5DR 5SP M P",
+      "C5 2 0 SX 5DR 6SP A D",
+      "C5 2 0 SX 5DR 6SP M D",
+      "C5 2 0 SX AUTO",
+      "C5 2 0 SX EST 4SP A D",
+      "C5 2 0 SX EST 6SP A D",
+      "C5 2 0 SX EST 6SP M D"
+     ],
+     "annees": [
+      2001,
+      2007
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      109,
+      207
+     ],
+     "cylindree": [
+      1997,
+      2946
+     ],
+     "energie": {
+      "Diesel": 113,
+      "Essence": 75
+     },
+     "boite": {
+      "Automatique 4": 102,
+      "Automatique 6": 50,
+      "Manuelle 5": 13
+     },
+     "vehicules": 188
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      210
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       207
+      ],
+      "rdw": [
+       99,
+       217
+      ],
+      "nz": [
+       109,
+       207
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 18,
+      "rdw": 3,
+      "nz": 1
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1265,
+       1594
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-c31": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 53,
+     "noms": [
+      "C3 1 1I",
+      "C3 1 4HDI",
+      "C3 1 4HDI SENSODRIVE",
+      "C3 1 4I",
+      "C3 1 4I 16V BVM5",
+      "C3 1 4I 16V SENSODRIVE",
+      "C3 1 4I 16V SENSODRIVE STT2",
+      "C3 1 4I GNV",
+      "C3 1 6HDI 16V",
+      "C3 1 6HDI 16V FAP",
+      "C3 1 6I 16V",
+      "C3 1 6I 16V BVA4"
+     ],
+     "annees": [
+      2003,
+      2008
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      109
+     ],
+     "energie": {
+      "Essence": 50,
+      "Diesel": 45,
+      "Gaz naturel": 4
+     }
+    },
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "C 3",
+      "C3",
+      "C3 1 1I",
+      "C3 1 4 I",
+      "C3 1 4I",
+      "C3 1 6 16V EXCLUSIVE",
+      "C3 EXCL 16 16V",
+      "C3 HDI 70 AUDACE",
+      "CITROEN C3"
+     ],
+     "annees": [
+      2002,
+      2008
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      57,
+      115
+     ],
+     "poids": [
+      953,
+      1108
+     ],
+     "cylindree": [
+      1124,
+      1587
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 15034
+    },
+    "nz": {
+     "lignes": 33,
+     "noms": [
+      "C3",
+      "C3 1 4 SX 5DR 4SP A P",
+      "C3 1 4 SX 5DR 5SP M D",
+      "C3 1 4 SX 5DR 5SP M P",
+      "C3 1 4 X 5DR 5SP M D",
+      "C3 1 6 5DR 5SPD",
+      "C3 1 6 HDI 5DR 5SPD",
+      "C3 1 6 SX 5DR 4SP A P",
+      "C3 1 6 SX 5DR 5SP A P",
+      "C3 PLURIEN"
+     ],
+     "annees": [
+      2002,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      68,
+      109
+     ],
+     "cylindree": [
+      1360,
+      1587
+     ],
+     "energie": {
+      "Essence": 93,
+      "Diesel": 31
+     },
+     "boite": {
+      "Automatique 4": 57,
+      "Manuelle 5": 48
+     },
+     "vehicules": 124
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      110
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       109
+      ],
+      "rdw": [
+       57,
+       115
+      ],
+      "nz": [
+       68,
+       109
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       953,
+       1108
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-pluriel": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 17,
+     "noms": [
+      "C3 PLURIEL 1 4HDI",
+      "C3 PLURIEL 1 4I",
+      "C3 PLURIEL 1 6I 16V SENSODRIVE",
+      "C3 PLURIEL AIRDREAM 1 4HDI 70CH"
+     ],
+     "annees": [
+      2003,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      109
+     ],
+     "energie": {
+      "Essence": 17,
+      "Diesel": 6
+     }
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "C3 PLURIEL",
+      "CITROEN C3 PLURIEL"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      66,
+      104
+     ],
+     "poids": [
+      1111,
+      1180
+     ],
+     "cylindree": [
+      1360,
+      1587
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 898
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "C3 PLURIEL 1 4 3DR 5SP M P",
+      "C3 PLURIEL 1 6 3DR 5SP A P"
+     ],
+     "annees": [
+      2003,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      73,
+      109
+     ],
+     "cylindree": [
+      1360,
+      1587
+     ],
+     "energie": {
+      "Essence": 31
+     },
+     "boite": {
+      "Automatique 5": 22,
+      "Manuelle 5": 9
+     },
+     "vehicules": 31
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      73,
+      110
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       109
+      ],
+      "rdw": [
+       66,
+       104
+      ],
+      "nz": [
+       73,
+       109
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1111,
+       1180
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-c8": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 43,
+     "noms": [
+      "C8 2 0HDI",
+      "C8 2 0HDI 120",
+      "C8 2 0HDI 120CH",
+      "C8 2 0HDI 120CH BVM6",
+      "C8 2 0HDI 138 FAP",
+      "C8 2 0HDI 138CH FAP",
+      "C8 2 0HDI 138CH FAP BVM6",
+      "C8 2 0HDI 16V",
+      "C8 2 0HDI 16V FAP BVA",
+      "C8 2 0I 16V",
+      "C8 2 0I 16V BVA",
+      "C8 2 0I 16V BVA4"
+     ],
+     "annees": [
+      2003,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      107,
+      204
+     ],
+     "poids": [
+      1770,
+      1900
+     ],
+     "energie": {
+      "Diesel": 44,
+      "Essence": 21
+     },
+     "boite": {
+      "Manuelle 6": 14,
+      "Automatique 6": 5
+     }
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "C8",
+      "C8 2 0 HDI",
+      "C8 2 0HDI",
+      "CITROEN C8 3 0 V6"
+     ],
+     "annees": [
+      2002,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      118,
+      202
+     ],
+     "poids": [
+      1545,
+      1875
+     ],
+     "cylindree": [
+      1997,
+      2946
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 460
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "C8 SX HDI 173"
+     ],
+     "annees": [
+      2008,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2200,
+      2200
+     ],
+     "energie": {
+      "Diesel": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      107,
+      204
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       107,
+       204
+      ],
+      "rdw": [
+       118,
+       202
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1770,
+       1900
+      ],
+      "rdw": [
+       1545,
+       1875
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1770,
+      1900
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-c2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 33,
+     "noms": [
+      "C2 1 1I",
+      "C2 1 4HDI",
+      "C2 1 4HDI SENSODRIVE",
+      "C2 1 4I",
+      "C2 1 4I 16V SENSODRIVE STT",
+      "C2 1 4I SENSODRIVE",
+      "C2 1 6HDI VTS 110CH FAP",
+      "C2 1 6I 16V",
+      "C2 1 6I 16V SENSODRIVE",
+      "C2 1 6I 16V VTR SENSODRIVE 110CH",
+      "C2 1 6I 16V VTS",
+      "C2 1 6I 16V VTS 125CH"
+     ],
+     "annees": [
+      2004,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      122
+     ],
+     "energie": {
+      "Essence": 30,
+      "Diesel": 23
+     }
+    },
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "C2",
+      "C2 1 1",
+      "C2 1 4",
+      "C2 1 4 I",
+      "C2 1 6",
+      "C2 HDI 70 SX",
+      "CITROEN C2"
+     ],
+     "annees": [
+      2003,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      126
+     ],
+     "poids": [
+      907,
+      1059
+     ],
+     "cylindree": [
+      1124,
+      1587
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6271
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "C2",
+      "C2 1 6 VTS 3DR 5SP M P",
+      "C2 VTR",
+      "C2 VTR SPORT",
+      "C2 VTS"
+     ],
+     "annees": [
+      2003,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      122,
+      122
+     ],
+     "cylindree": [
+      1360,
+      1587
+     ],
+     "energie": {
+      "Essence": 17
+     },
+     "boite": {
+      "Manuelle 5": 9
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      125
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       122
+      ],
+      "rdw": [
+       55,
+       126
+      ],
+      "nz": [
+       122,
+       122
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      932,
+      1050
+     ],
+     "valeurs": {
+      "rdw": [
+       907,
+       1059
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-c41": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 64,
+     "noms": [
+      "C4 5P 1 4I",
+      "C4 5P 1 4I 16V",
+      "C4 5P 1 6I",
+      "C4 5P 1 6I BIO FLEX",
+      "C4 5P 2 0I",
+      "C4 5P 2 0I BVA",
+      "C4 5P 2 0I BVA4",
+      "C4 5P HDI 110 FAP",
+      "C4 5P HDI 110 FAP BMP6",
+      "C4 5P HDI 110CH",
+      "C4 5P HDI 110CH BVA6",
+      "C4 5P HDI 138 FAP BVA6"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      88,
+      177
+     ],
+     "energie": {
+      "Diesel": 50,
+      "Essence": 31,
+      "Éthanol": 1
+     }
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "C4",
+      "C4 1 4",
+      "C4 1 6",
+      "C4 1 6I",
+      "C4 1 6I 16V",
+      "C4 16I VTR PLUS",
+      "C4 20I EXCLUSIVE",
+      "C4 HDI90 COOL",
+      "C4 PICCASSO",
+      "CITROEN C4",
+      "CITROEN C4 2 0I 16V"
+     ],
+     "annees": [
+      2004,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      85,
+      149
+     ],
+     "poids": [
+      1156,
+      1300
+     ],
+     "cylindree": [
+      1360,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3881
+    },
+    "nz": {
+     "lignes": 43,
+     "noms": [
+      "C4",
+      "C4 1 6 HDI 6A EGS 5DR",
+      "C4 1 6 SX 5DR 4SP A P",
+      "C4 1 6 SX 5DR 5SP",
+      "C4 1 6 SX 5DR 5SP M D",
+      "C4 1 6 SX 5DR 5SP M P",
+      "C4 1 6 TURBO AUTO",
+      "C4 2 0 EX 5DR 4SP A P",
+      "C4 2 0 SX 5DR 4SP A P",
+      "C4 2 0 SX 5DR 6SP A D",
+      "C4 2 0 SX 5DR 6SP M D",
+      "C4 2 0 VTS 3DR 5SP M P"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      109,
+      177
+     ],
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "energie": {
+      "Diesel": 140,
+      "Essence": 110
+     },
+     "boite": {
+      "Automatique 4": 80,
+      "Manuelle 6": 54,
+      "Automatique 6": 46,
+      "Manuelle 5": 42
+     },
+     "vehicules": 250
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      180
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       88,
+       177
+      ],
+      "rdw": [
+       85,
+       149
+      ],
+      "nz": [
+       109,
+       177
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1156,
+       1300
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-c1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 55,
+     "noms": [
+      "C1 1 0I",
+      "C1 1 0I SENSODRIVE",
+      "C1 1 4HDI",
+      "C1 3P 1 0I",
+      "C1 3P 1 0I SENSODRIVE",
+      "C1 3P 1 4HDI",
+      "C1 5P 1 0I",
+      "C1 5P 1 0I SENSODRIVE",
+      "C1 5P 1 4HDI",
+      "C1 C1 3P 1 0I BMP",
+      "C1 C1 3P 1 0I BVM",
+      "C1 C1 3P 1 0I ETG"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      54,
+      82
+     ],
+     "poids": [
+      800,
+      865
+     ],
+     "energie": {
+      "Essence": 72,
+      "Diesel": 9
+     },
+     "boite": {
+      "Manuelle 5": 42,
+      "Automatique 5": 22
+     }
+    },
+    "rdw": {
+     "lignes": 68,
+     "noms": [
+      "C 1",
+      "C1",
+      "C1 1 0",
+      "C1 1 0 I",
+      "C1 1 0I",
+      "C1 1 0I 65",
+      "C1 E VTI 68 STT",
+      "C1 FEEL",
+      "C1 VTI",
+      "C1 VTI 68",
+      "C1 VTI 68 ETG",
+      "C1 VTI 82"
+     ],
+     "annees": [
+      2005,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      77
+     ],
+     "poids": [
+      765,
+      840
+     ],
+     "cylindree": [
+      998,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 101369
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "C1 FEEL",
+      "C1 RHYTHM 1 4 HDI"
+     ],
+     "annees": [
+      2006,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      998,
+      1398
+     ],
+     "energie": {
+      "Essence": 1,
+      "Diesel": 1
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      72
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       54,
+       82
+      ],
+      "rdw": [
+       62,
+       77
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 21,
+      "rdw": 7
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       800,
+       865
+      ],
+      "rdw": [
+       765,
+       840
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      800,
+      865
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-c6": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 14,
+     "noms": [
+      "C6 2 2HDI 125 KW FAP BVM6",
+      "C6 2 2HDI 173CH BVA6 FAP",
+      "C6 2 2HDI 173CH BVM6 FAP",
+      "C6 3 0I V6 BVA6",
+      "C6 BLINDUE V6 HDL 208CH BVA6 FAP",
+      "C6 C6 V6 HDI 240CH BVA6",
+      "C6 V6 HDL 208CH BVA6 FAP",
+      "C6 V6 HDL 240CH BVA6 FAP"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      170,
+      241
+     ],
+     "poids": [
+      1873,
+      1873
+     ],
+     "energie": {
+      "Diesel": 12,
+      "Essence": 4
+     },
+     "boite": {
+      "Automatique 6": 2
+     }
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "C6",
+      "C6 3 0",
+      "C6 3 0 V6",
+      "C6 3 0I V6",
+      "CITROEN C6"
+     ],
+     "annees": [
+      2007,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      155,
+      244
+     ],
+     "poids": [
+      1791,
+      1895
+     ],
+     "cylindree": [
+      2179,
+      2992
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 500
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "C6",
+      "C6 2 7 HDI SALOON AUTO",
+      "C6 3 0L AT ABS HID",
+      "C6 EXCLUSIVE HDI",
+      "C6 EXCLUSIVE HDI AUTO",
+      "C6 EXCULSIVE HDI AUTO",
+      "C6 HDI",
+      "C6 LIGNAGE HD1",
+      "C6 LIGNAGE HDI"
+     ],
+     "annees": [
+      2007,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      204,
+      204
+     ],
+     "cylindree": [
+      2179,
+      2990
+     ],
+     "energie": {
+      "Diesel": 28,
+      "Essence": 12
+     },
+     "boite": {
+      "Automatique 6": 13
+     },
+     "vehicules": 40
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      204,
+      241
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       170,
+       241
+      ],
+      "rdw": [
+       155,
+       244
+      ],
+      "nz": [
+       204,
+       204
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 17,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1873,
+       1873
+      ],
+      "rdw": [
+       1791,
+       1895
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1873,
+      1873
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-c4picasso1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 84,
+     "noms": [
+      "C4 NOUVELLE C4 PICASSO VTI 120CH BVA4",
+      "C4 PICASSO 4PL 2 0HDI 138CH BMP6",
+      "C4 PICASSO 4PL 2 0HDI 138CH BVA6",
+      "C4 PICASSO 4PL 2 0I 145CH BVA4",
+      "C4 PICASSO 5PL 1 6HDI 110CH",
+      "C4 PICASSO 5PL 1 6HDI 110CH BMP6",
+      "C4 PICASSO 5PL 1 8I 127CH",
+      "C4 PICASSO 5PL 2 0HDI 138 FAP BMP6",
+      "C4 PICASSO 5PL 2 0HDI 138 FAP BVA6",
+      "C4 PICASSO 5PL 2 0HDI 138CH BMP6",
+      "C4 PICASSO 5PL 2 0HDI 138CH BVA6",
+      "C4 PICASSO 5PL 2 0HDI 138CH FAP BMP6"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      163
+     ],
+     "poids": [
+      1270,
+      1637
+     ],
+     "energie": {
+      "Diesel": 63,
+      "Essence": 23
+     },
+     "boite": {
+      "Automatique 6": 62,
+      "Manuelle 6": 25,
+      "Automatique 4": 6,
+      "Manuelle 5": 6
+     }
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "C4 PICASSO",
+      "C4 PICASSO 1 6I",
+      "C4 PICASSO 1 8 I",
+      "C4 PICASSO 18I 127CV",
+      "C4 PICASSO 2 0",
+      "CITROEN C4 PICASSO",
+      "CITROEN C4 PICASSO 1 6HDI"
+     ],
+     "annees": [
+      2006,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      102,
+      164
+     ],
+     "poids": [
+      1390,
+      1577
+     ],
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 7845
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "C4 PICASSO"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1598,
+      1997
+     ],
+     "energie": {
+      "Essence": 4,
+      "Diesel": 1
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      150
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       163
+      ],
+      "rdw": [
+       102,
+       164
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 9,
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1270,
+       1637
+      ],
+      "rdw": [
+       1390,
+       1577
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1270,
+      1637
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-ccrosser": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 24,
+     "noms": [
+      "C CROSSER 5PL 2 4I 173CH",
+      "C CROSSER 5PL 2 4I 173CH EXCLUSIVE",
+      "C CROSSER 5PL HDI 160 FAP",
+      "C CROSSER 5PL HDI 160 FAP EXCLUSIVE",
+      "C CROSSER 5PL HDI 160CH FAP",
+      "C CROSSER 5PL HDI 160CH FAP DCS",
+      "C CROSSER 5PL HDI 160CH FAP EXCLUSIVE",
+      "C CROSSER 7PL 2 4I 173CH",
+      "C CROSSER 7PL 2 4I 173CH EXCLUSIVE",
+      "C CROSSER 7PL HDI 160 FAP",
+      "C CROSSER 7PL HDI 160 FAP EXCLUSIVE",
+      "C CROSSER 7PL HDI 160CH FAP"
+     ],
+     "annees": [
+      2008,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      156,
+      170
+     ],
+     "poids": [
+      1715,
+      1770
+     ],
+     "energie": {
+      "Diesel": 16,
+      "Essence": 4
+     },
+     "boite": {
+      "Manuelle 6": 6,
+      "Automatique 6": 6
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "C CROSSER",
+      "C CROSSER 2 4I 16V"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      146,
+      179
+     ],
+     "poids": [
+      1540,
+      1745
+     ],
+     "cylindree": [
+      2179,
+      2360
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 379
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      156,
+      170
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       156,
+       170
+      ],
+      "rdw": [
+       146,
+       179
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1715,
+       1770
+      ],
+      "rdw": [
+       1540,
+       1745
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1715,
+      1770
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-c52": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 66,
+     "noms": [
+      "C5 1 6 HDI 110 CH FAP BVM5",
+      "C5 1 6 HDI 110 CH FAP BVM5 AIRDREAM",
+      "C5 1 6 HDI 110CH FAP",
+      "C5 1 6 HDI 110CH FAP AIRDREAM",
+      "C5 1 6 THP 156CH BVA6",
+      "C5 1 8I 16V 127 CH BVM5",
+      "C5 1 8I 16V 127CH",
+      "C5 2 0 HDI 138 CH FAP BVA6",
+      "C5 2 0 HDI 138 CH FAP BVM6",
+      "C5 2 0 HDI 140CH FAP BVM6",
+      "C5 2 0 HDI 163CH FAP BVM6",
+      "C5 2 0I 16V 143 CH BVA4"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      241
+     ],
+     "poids": [
+      1425,
+      1766
+     ],
+     "energie": {
+      "Diesel": 51,
+      "Essence": 26,
+      "Éthanol": 1
+     },
+     "boite": {
+      "Automatique 6": 50,
+      "Manuelle 6": 27,
+      "Manuelle 5": 9
+     }
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "C5"
+     ],
+     "annees": [
+      2010,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      109,
+      250
+     ],
+     "poids": [
+      1400,
+      1742
+     ],
+     "cylindree": [
+      1560,
+      2992
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 2887
+    },
+    "nz": {
+     "lignes": 32,
+     "noms": [
+      "C5",
+      "C5 1 6 TI AUTO",
+      "C5 2 0 HDI 6SPD AUTO",
+      "C5 2 0 HDI EXCL 6SPD AT",
+      "C5 2 0EXCLUSIVETOURER 2",
+      "C5 2 0HDIEXCLUSIVE 2 0D",
+      "C5 2 7 HDI 6SPD AUTO",
+      "C5 3 0 HDI 6SPD AUTO",
+      "C5 3 0EXCLUSIVETOURER 3",
+      "C5 EXCLUSIVE HDI 160 AU",
+      "C5 HDI COMFORT 120KW SL",
+      "C5 TURBO COMFORT 115KW"
+     ],
+     "annees": [
+      2010,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      241
+     ],
+     "cylindree": [
+      1590,
+      2993
+     ],
+     "energie": {
+      "Diesel": 111,
+      "Essence": 13
+     },
+     "boite": {
+      "Automatique 6": 113
+     },
+     "vehicules": 124
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120,
+      240
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       241
+      ],
+      "rdw": [
+       109,
+       250
+      ],
+      "nz": [
+       136,
+       241
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 9,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1425,
+       1766
+      ],
+      "rdw": [
+       1400,
+       1742
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1425,
+      1766
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-nemo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 32,
+     "noms": [
+      "NEMO 1 4I ATTRACTION",
+      "NEMO 1 4I CONFORT",
+      "NEMO HDI 70 AIRDREAM ATTRACTION",
+      "NEMO HDI 70 AIRDREAM CONFORT",
+      "NEMO HDI 70 AIRDREAM CONFORT SENSODRIVE",
+      "NEMO HDI 70CH ATTRACTION AIRDREAM",
+      "NEMO HDI 70CH CONFORT AIRDREAM",
+      "NEMO HDI 70CH CONFORT SENSODRIVE AIRDREAM",
+      "NEMO NEMO COMBI 1 4I ATTRACTION",
+      "NEMO NEMO COMBI 1 4I CONFORT",
+      "NEMO NEMO COMBI HDI 75CH BMP5 CONFORT",
+      "NEMO NEMO COMBI HDI 75CH BVM5 ATTACTION"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      75
+     ],
+     "poids": [
+      1165,
+      1311
+     ],
+     "energie": {
+      "Diesel": 31,
+      "Essence": 8
+     },
+     "boite": {
+      "Manuelle 5": 47
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "CITROEN NEMO",
+      "NEMO"
+     ],
+     "annees": [
+      2008,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      81
+     ],
+     "poids": [
+      1140,
+      1391
+     ],
+     "cylindree": [
+      1248,
+      1399
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 563
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "NEMO LX HDI"
+     ],
+     "annees": [
+      2010,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1399,
+      1399
+     ],
+     "energie": {
+      "Diesel": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      80
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       75
+      ],
+      "rdw": [
+       67,
+       81
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1165,
+       1311
+      ],
+      "rdw": [
+       1140,
+       1391
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1165,
+      1311
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-c32": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 106,
+     "noms": [
+      "C3 C3 1 1I BVM5",
+      "C3 C3 1 4I BVM5",
+      "C3 C3 BLUEHDI 100CH BVM",
+      "C3 C3 E HDI 70CH AIRDREAM BMP",
+      "C3 C3 E HDI 90CH AIRDREAM BMP6",
+      "C3 C3 E HDI 90CH AIRDREAM BVM5",
+      "C3 C3 E HDI 90CH BMP6",
+      "C3 C3 E HDI 90CH BVM",
+      "C3 C3 E HDI 90CH ETG6",
+      "C3 C3 E VTI 82CH ETG",
+      "C3 C3 HDI 70CH BVM",
+      "C3 C3 HDI 90CH BVM"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      57,
+      120
+     ],
+     "poids": [
+      973,
+      1318
+     ],
+     "energie": {
+      "Diesel": 132,
+      "Essence": 126,
+      "GPL": 2
+     },
+     "boite": {
+      "Manuelle 5": 199,
+      "Manuelle 6": 75,
+      "Automatique 4": 18,
+      "Automatique 6": 14,
+      "Automatique 5": 14
+     }
+    },
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "C3",
+      "C3 1 0 VTI",
+      "C3 1 1L",
+      "C3 1 2 E VTI 82",
+      "C3 1 4I",
+      "C3 14I LX",
+      "C3 PICASSO",
+      "C3 PICASSO 1 4 I",
+      "C3 PICASSO 1 4 VTI 95",
+      "C3 PICASSO 1 6 VTI 120",
+      "C3 PICASSO 1 6I",
+      "C3 VTU120AUT EXC"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      59,
+      129
+     ],
+     "poids": [
+      948,
+      1288
+     ],
+     "cylindree": [
+      999,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 22726
+    },
+    "nz": {
+     "lignes": 25,
+     "noms": [
+      "C3",
+      "C3 1 4P 5DR 5SP VT",
+      "C3 1 6 AUTO 5DR PLUS",
+      "C3 1 6 AUTO 5DR VTR",
+      "C3 1 6P4A HA5D5S",
+      "C3 ATTRACTION MANUAL 1",
+      "C3 ECLUSIVE",
+      "C3 EXCLUSIVEAUTO 1 6P4A",
+      "C3 PICASSO",
+      "C3 SEDUCTION MANUAL 1 6",
+      "C3 SEDUCTIONMANUAL 1 2P",
+      "C3 SEDUCTIONMANUAL 1 6P"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      73,
+      120
+     ],
+     "cylindree": [
+      1190,
+      1598
+     ],
+     "energie": {
+      "Essence": 299
+     },
+     "boite": {
+      "Automatique 4": 227,
+      "Manuelle 5": 24
+     },
+     "vehicules": 302
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      61,
+      120
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       57,
+       120
+      ],
+      "rdw": [
+       59,
+       129
+      ],
+      "nz": [
+       73,
+       120
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7,
+      "rdw": 8,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       973,
+       1318
+      ],
+      "rdw": [
+       948,
+       1288
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      973,
+      1318
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-ds3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 53,
+     "noms": [
+      "DS3 DS3 BLUE HDI 100CH BVM6",
+      "DS3 DS3 BLUE HDI 120CH BVM6",
+      "DS3 DS3 E HDI 115CH BVM6",
+      "DS3 DS3 E HDI 90CH AIRDREAM",
+      "DS3 DS3 E HDI 90CH AIRDREAM BVM5",
+      "DS3 DS3 E HDI 90CH BMP6",
+      "DS3 DS3 E HDI 90CH BVA6",
+      "DS3 DS3 E HDI 90CH ETG6",
+      "DS3 DS3 E HDI BVA6",
+      "DS3 DS3 HDI 110CH AIRDREAM FAP BVM6",
+      "DS3 DS3 HDI 110CH FAP BVM6",
+      "DS3 DS3 HDI 70CH BVM5"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      165
+     ],
+     "poids": [
+      974,
+      1165
+     ],
+     "energie": {
+      "Essence": 66,
+      "Diesel": 55
+     },
+     "boite": {
+      "Manuelle 5": 82,
+      "Manuelle 6": 30,
+      "Automatique 4": 16,
+      "Automatique 6": 14,
+      "Automatique 5": 14
+     }
+    },
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "DS 3",
+      "DS3",
+      "DS3 1 6",
+      "DS3 1 6 I",
+      "DS3 1 6 THP 150",
+      "DS3 1 6I",
+      "DS3 1 6I 16V",
+      "DS3 1 6I 16V T",
+      "DS3 THP 150",
+      "DS3 THP 155 SPORT"
+     ],
+     "annees": [
+      2010,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      165
+     ],
+     "poids": [
+      949,
+      1140
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 8529
+    },
+    "nz": {
+     "lignes": 45,
+     "noms": [
+      "DS3",
+      "DS3 1 4 SMT ABS D AB 2WD",
+      "DS3 1 4I EGS",
+      "DS3 CABIO DSPORT 115KW",
+      "DS3 CABIODSTYLE88KW 1 6P",
+      "DS3 D SPORT",
+      "DS3 DSPORT",
+      "DS3 DSPORT 1 6 TB 3DR",
+      "DS3 DSPORT 115KW",
+      "DS3 DSPORT EGS 70KW",
+      "DS3 DSPORT MV THP165 1 6",
+      "DS3 DSPORT115KW 1 6P 6MT"
+     ],
+     "annees": [
+      2010,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      95,
+      156
+     ],
+     "cylindree": [
+      1190,
+      1600
+     ],
+     "energie": {
+      "Essence": 224
+     },
+     "boite": {
+      "Automatique 4": 88,
+      "Manuelle 6": 48,
+      "Automatique 6": 14,
+      "Manuelle 5": 11
+     },
+     "vehicules": 227
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82,
+      208
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       165
+      ],
+      "rdw": [
+       63,
+       165
+      ],
+      "nz": [
+       95,
+       156
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 17,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       974,
+       1165
+      ],
+      "rdw": [
+       949,
+       1140
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      974,
+      1165
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-czero": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "C ZERO C ZERO",
+      "C ZERO C ZERO AIRDREAM"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      48,
+      48
+     ],
+     "poids": [
+      1065,
+      1090
+     ],
+     "energie": {
+      "Électrique": 6
+     },
+     "boite": {
+      "Variation continue": 9
+     }
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "C ZERO"
+     ],
+     "annees": [
+      2011,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      46,
+      49
+     ],
+     "poids": [
+      1040,
+      1095
+     ],
+     "vehicules": 291
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      67
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       48,
+       48
+      ],
+      "rdw": [
+       46,
+       49
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1080
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1065,
+       1090
+      ],
+      "rdw": [
+       1040,
+       1095
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-ds4": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 36,
+     "noms": [
+      "DS4 DS4 BLUEHDI 120CH BVM6",
+      "DS4 DS4 BLUEHDI 150CH BVM6",
+      "DS4 DS4 BLUEHDI 180CH EAT6",
+      "DS4 DS4 E HDI 115CH BMP6",
+      "DS4 DS4 E HDI 115CH BVM6",
+      "DS4 DS4 E HDI 115CH ETG6",
+      "DS4 DS4 HDI 110CH BMP6",
+      "DS4 DS4 HDI 110CH BVA6",
+      "DS4 DS4 HDI 110CH BVM6",
+      "DS4 DS4 HDI 160CH BVA6",
+      "DS4 DS4 HDI 160CH BVM6",
+      "DS4 DS4 HDI 90CH BVM"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      92,
+      200
+     ],
+     "poids": [
+      1205,
+      1430
+     ],
+     "energie": {
+      "Diesel": 50,
+      "Essence": 22,
+      "Hybride": 4
+     },
+     "boite": {
+      "Manuelle 6": 60,
+      "Automatique 6": 32,
+      "Manuelle 5": 9
+     }
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "DS 4",
+      "DS4",
+      "DS4 1 2I STT2",
+      "DS4 1 6I"
+     ],
+     "annees": [
+      2011,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      208
+     ],
+     "poids": [
+      1180,
+      1338
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 1430
+    },
+    "nz": {
+     "lignes": 30,
+     "noms": [
+      "DS4",
+      "DS4 1 6 I EGS",
+      "DS4 1 6 TURBO DIESEL EGS",
+      "DS4 1 6 TURBO EXCEL EGS",
+      "DS4 CROSSBACK 2 0D 6AT H",
+      "DS4 DSPORT HDI",
+      "DS4 DSPORT147KW 1 6P6M H",
+      "DS4 DSTYLEPETROL 1 6P6A",
+      "DS4 SO CHIC AUTOMATIC 12",
+      "DS4 SPORT BLUE HDI 180 2",
+      "DS4 SPORT CHIC 147KW"
+     ],
+     "annees": [
+      2011,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      111,
+      200
+     ],
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "energie": {
+      "Essence": 118,
+      "Diesel": 24
+     },
+     "boite": {
+      "Automatique 6": 95,
+      "Manuelle 6": 15
+     },
+     "vehicules": 142
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      200
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       92,
+       200
+      ],
+      "rdw": [
+       111,
+       208
+      ],
+      "nz": [
+       111,
+       200
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 16,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1205,
+       1430
+      ],
+      "rdw": [
+       1180,
+       1338
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1205,
+      1430
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-ds5": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 28,
+     "noms": [
+      "DS5 DS5 160CH BVA6",
+      "DS5 DS5 160CH BVM6",
+      "DS5 DS5 BLUEHDI 120CH BVM6",
+      "DS5 DS5 BLUEHDI 150CH BVM6",
+      "DS5 DS5 BLUEHDI 180CH BVA6",
+      "DS5 DS5 BLUEHDI 180CH EAT6",
+      "DS5 DS5 E HDI 110CH AIRDREAM BMP6",
+      "DS5 DS5 E HDI 115CH BMP6",
+      "DS5 DS5 E HDI 115CH ETG6",
+      "DS5 DS5 E HDI BMP6",
+      "DS5 DS5 HDI 160CH BVM6",
+      "DS5 DS5 HYBRID4 BMP6"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      111,
+      200
+     ],
+     "poids": [
+      1420,
+      1660
+     ],
+     "energie": {
+      "Diesel": 58,
+      "Essence": 24,
+      "Hybride": 12
+     },
+     "boite": {
+      "Automatique 6": 64,
+      "Manuelle 6": 50
+     }
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "DS 5",
+      "DS5"
+     ],
+     "annees": [
+      2011,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      24,
+      205
+     ],
+     "poids": [
+      1395,
+      1635
+     ],
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 932
+    },
+    "nz": {
+     "lignes": 25,
+     "noms": [
+      "DS5",
+      "DS5 1 6 BLUEHDI",
+      "DS5 1 6 THP",
+      "DS5 1 6I",
+      "DS5 1 6I E HDI",
+      "DS5 1 6I E HDI ETG6",
+      "DS5 DS5DSPORT20HDI",
+      "DS5 DSPORT 1 6 PETROL",
+      "DS5 DSPORT 2 0 HDI",
+      "DS5 HYBRID 4",
+      "DS5 SERIES D SPORT",
+      "DS5 SPORT BLUEHDI 180 2"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      181
+     ],
+     "cylindree": [
+      1560,
+      1998
+     ],
+     "energie": {
+      "Diesel": 62,
+      "Essence": 37
+     },
+     "boite": {
+      "Automatique 6": 86
+     },
+     "vehicules": 101
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      200
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       111,
+       200
+      ],
+      "rdw": [
+       24,
+       205
+      ],
+      "nz": [
+       156,
+       181
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1500
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1420,
+       1660
+      ],
+      "rdw": [
+       1395,
+       1635
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-c42": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 55,
+     "noms": [
+      "C4 AIRCROSS C4 AIRCROSS 1 6 BVM6 4X2",
+      "C4 AIRCROSS C4 AIRCROSS BVM6 4X2",
+      "C4 AIRCROSS C4 AIRCROSS HDI 115CH BVM6 4X2",
+      "C4 AIRCROSS C4 AIRCROSS HDI 115CH BVM6 4X4",
+      "C4 AIRCROSS C4 AIRCROSS HDI 150CH BVM6 4X2",
+      "C4 AIRCROSS C4 AIRCROSS HDI 150CH BVM6 4X4",
+      "C4 C4 BLUEHDI 100CH BVM",
+      "C4 C4 BLUEHDI 120CH BVM6",
+      "C4 C4 BLUEHDI 150CH BVM6",
+      "C4 C4 E HDI 115CH BVM6",
+      "C4 C4 E HDI 115CH BVP6",
+      "C4 C4 E HDI 115CH ETG6"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      92,
+      156
+     ],
+     "poids": [
+      1200,
+      1495
+     ],
+     "energie": {
+      "Diesel": 102,
+      "Essence": 64,
+      "Hybride": 4
+     },
+     "boite": {
+      "Manuelle 6": 82,
+      "Manuelle 5": 78,
+      "Automatique 6": 45,
+      "Automatique 4": 8
+     }
+    },
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "C4",
+      "C4 1 4I",
+      "C4 1 6I",
+      "C4 AIRCROSS",
+      "C4 AIRCROSS 1 6 HDI",
+      "C4 SPACETOURER",
+      "C4 VT120",
+      "CITROEN C4 1 2I SST",
+      "CITROEN C4 1 4I"
+     ],
+     "annees": [
+      2012,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      87,
+      182
+     ],
+     "poids": [
+      1175,
+      1405
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 5074
+    },
+    "nz": {
+     "lignes": 38,
+     "noms": [
+      "C4",
+      "C4 1 6 TURBO EXCL EGS",
+      "C4 AIRCROSS 2 0P CVT",
+      "C4 AIRCROSS 2 0PCVT SW5",
+      "C4 AIRCROSS 4X2",
+      "C4 AIRCROSS 4X4",
+      "C4 EHDI",
+      "C4 EXCLUSIVE 1 6 AUTO",
+      "C4 GRAND",
+      "C4 HDI TURBO EGS EXCL",
+      "C4 NEW RANGE 1 2P 6AT H",
+      "C4 SEDUCTION 1 6 AUTO"
+     ],
+     "annees": [
+      2012,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      111,
+      156
+     ],
+     "cylindree": [
+      1199,
+      1998
+     ],
+     "energie": {
+      "Essence": 472
+     },
+     "boite": {
+      "Variation continue": 211,
+      "Automatique 4": 182,
+      "Automatique 6": 76
+     },
+     "vehicules": 488
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      163
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       92,
+       156
+      ],
+      "rdw": [
+       87,
+       182
+      ],
+      "nz": [
+       111,
+       156
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 12,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1200,
+       1495
+      ],
+      "rdw": [
+       1175,
+       1405
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1200,
+      1495
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-c4picasso2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 53,
+     "noms": [
+      "C4 PICASSO NOUVEAU C4 PICASSO 150CH BVM6",
+      "C4 PICASSO NOUVEAU C4 PICASSO 150CH EAT6",
+      "C4 PICASSO NOUVEAU C4 PICASSO 5PL THP 155CH BVM6",
+      "C4 PICASSO NOUVEAU C4 PICASSO 5PL THP 165CH EAT6",
+      "C4 PICASSO NOUVEAU C4 PICASSO 5PL VTI 120CH BVM5",
+      "C4 PICASSO NOUVEAU C4 PICASSO 7PL THP 165CH EAT6",
+      "C4 PICASSO NOUVEAU C4 PICASSO BLUEHDI 100CH BVM",
+      "C4 PICASSO NOUVEAU C4 PICASSO BLUEHDI 120CH BVM 6",
+      "C4 PICASSO NOUVEAU C4 PICASSO BLUEHDI 150CH BVM 6",
+      "C4 PICASSO NOUVEAU C4 PICASSO BLUEHDI 7PL 120CH BVM 6",
+      "C4 PICASSO NOUVEAU C4 PICASSO BLUEHDI 7PL 120CH BVM6",
+      "C4 PICASSO NOUVEAU C4 PICASSO BLUEHDI 7PL 150CH BVM 6"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      92,
+      165
+     ],
+     "poids": [
+      1252,
+      1476
+     ],
+     "energie": {
+      "Diesel": 100,
+      "Essence": 60,
+      "Hybride": 12
+     },
+     "boite": {
+      "Manuelle 6": 72,
+      "Automatique 6": 72,
+      "Manuelle 5": 28
+     }
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "C4 PICASSO",
+      "C4 PICASSO 1 2 I",
+      "C4 PICASSO 1 2I",
+      "C4 PICASSO 1 6I",
+      "C4 PICASSO PURE TECH 130",
+      "CITROEN C4 PICASSO 1 6I",
+      "GRAND C4 PICASSO"
+     ],
+     "annees": [
+      2015,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      112,
+      171
+     ],
+     "poids": [
+      1253,
+      1410
+     ],
+     "cylindree": [
+      1199,
+      1997
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 8061
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "C4 PICASSO",
+      "C4 PICASSO 1 6I EHDI",
+      "C4 PICASSO 1 6I EHDI ETG6",
+      "C4 PICASSO SEDUCTION 1 6P 6AT H"
+     ],
+     "annees": [
+      2015,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      165,
+      165
+     ],
+     "cylindree": [
+      1560,
+      1598
+     ],
+     "energie": {
+      "Essence": 67,
+      "Diesel": 7
+     },
+     "boite": {
+      "Automatique 6": 63
+     },
+     "vehicules": 74
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      165
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       92,
+       165
+      ],
+      "rdw": [
+       112,
+       171
+      ],
+      "nz": [
+       165,
+       165
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 16,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1252,
+       1476
+      ],
+      "rdw": [
+       1253,
+       1410
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1252,
+      1476
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-cactus": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 6,
+     "noms": [
+      "C4 CACTUS C4 CACTUS BLUE HDI 100CH BVM5",
+      "C4 CACTUS C4 CACTUS E HDI 92CH ETG6",
+      "C4 CACTUS C4 CACTUS PURETECH 110CH BVM",
+      "C4 CACTUS C4 CACTUS PURETECH 75CH BVM5",
+      "C4 CACTUS C4 CACTUS PURETECH 82CH BVM5",
+      "C4 CACTUS C4 CACTUS PURETECH 82CH ETG"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      110
+     ],
+     "poids": [
+      965,
+      1070
+     ],
+     "energie": {
+      "Essence": 16,
+      "Diesel": 14
+     },
+     "boite": {
+      "Manuelle 5": 22,
+      "Automatique 6": 4,
+      "Automatique 5": 4
+     }
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "C4 CACTUS",
+      "C4 CACTUS E HDI"
+     ],
+     "annees": [
+      2014,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      85,
+      137
+     ],
+     "poids": [
+      940,
+      1065
+     ],
+     "cylindree": [
+      1199,
+      1560
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 17609
+    },
+    "nz": {
+     "lignes": 18,
+     "noms": [
+      "C4 CACTUS",
+      "C4 CACTUS 1 2",
+      "C4 CACTUS 1 2 PURETECH",
+      "C4 CACTUS 1 2 PURETECH 82",
+      "C4 CACTUS 1 2P 6AT",
+      "C4 CACTUS 110 MAN 1 2P 5MT HA",
+      "C4 CACTUS E HDI ETG 1 6D 6AM H",
+      "C4 CACTUS FEEL 1 2P 6AT",
+      "C4 CACTUS ORIGINS 1 2P 6AT",
+      "C4 CACTUS SHINE 1 2P 6AT"
+     ],
+     "annees": [
+      2014,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      92,
+      110
+     ],
+     "cylindree": [
+      1199,
+      1560
+     ],
+     "energie": {
+      "Essence": 91,
+      "Diesel": 69
+     },
+     "boite": {
+      "Automatique 6": 147
+     },
+     "vehicules": 160
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      130
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       110
+      ],
+      "rdw": [
+       85,
+       137
+      ],
+      "nz": [
+       92,
+       110
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1072
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       965,
+       1070
+      ],
+      "rdw": [
+       940,
+       1065
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 10,
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-celysee": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "C ELYSEE"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      72,
+      111
+     ],
+     "poids": [
+      880,
+      1105
+     ],
+     "cylindree": [
+      1199,
+      1587
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 37
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      72,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       72,
+       111
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       880,
+       1105
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-c33": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "C3",
+      "C3 1 2 PURETECH",
+      "C3 ESSENCE",
+      "CITROEN C3"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      79,
+      111
+     ],
+     "poids": [
+      951,
+      1065
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 21347
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "C3",
+      "C3 FEEL 1 2PT 6AT",
+      "C3 FEEL PLUS 1 2PT 6AT",
+      "C3 SHINE 1 2PT 6AT"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      110,
+      110
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "energie": {
+      "Essence": 468
+     },
+     "boite": {
+      "Automatique 6": 463
+     },
+     "vehicules": 468
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      110
+     ],
+     "valeurs": {
+      "rdw": [
+       79,
+       111
+      ],
+      "nz": [
+       110,
+       110
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       951,
+       1065
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-c3aircross": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "C3 AIRCROSS C3 AIRCROSS C3 AIRCROSS 120CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      120,
+      120
+     ],
+     "poids": [
+      1260,
+      1260
+     ],
+     "cylindree": [
+      1499,
+      1499
+     ],
+     "energie": {
+      "Diesel": 8
+     },
+     "boite": {
+      "Automatique 6": 8
+     }
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "C3 AIRCROSS",
+      "C3 AIRCROSS 1 2 I",
+      "E C3 AIRCROSS"
+     ],
+     "annees": [
+      2017,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      139
+     ],
+     "poids": [
+      1063,
+      1507
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 16771
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "C3 AIRCROSS",
+      "C3 AIRCROSS ORIGINS 1 2PT",
+      "C3 AIRCROSS SHINE 1 2PT",
+      "C3 AIRCROSS SHINE 1 2PT 6AT"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      110,
+      110
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "energie": {
+      "Essence": 366
+     },
+     "boite": {
+      "Automatique 6": 364
+     },
+     "vehicules": 366
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82,
+      130
+     ],
+     "valeurs": {
+      "ademe": [
+       120,
+       120
+      ],
+      "rdw": [
+       64,
+       139
+      ],
+      "nz": [
+       110,
+       110
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "rdw": 7,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1260,
+       1260
+      ],
+      "rdw": [
+       1063,
+       1507
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "cit-c5aircross": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "C5 AIRCROSS C5 AIRCROSS C5 AIRCROSS 181CH PLUS 30KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      1770,
+      1770
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Hybride": 3
+     },
+     "boite": {
+      "Automatique 8": 3
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "C5 AIRCROSS"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      50,
+      184
+     ],
+     "poids": [
+      1379,
+      2084
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 11556
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "C5 AIRCROSS",
+      "C5 AIRCROSS 1 6PT 6AT",
+      "C5 AIRCROSS 1 6PT 8AT",
+      "C5 AIRCROSS 2 0DT 8AT",
+      "C5 AIRCROSS FEEL 1 6PT 6AT",
+      "C5 AIRCROSS SHINE 1 6PT 6AT",
+      "C5 AIRCROSS SHINE 1 6PT 8AT",
+      "C5 AIRCROSS SHINE PHEV 8AT"
+     ],
+     "annees": [
+      2019,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      165,
+      181
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Essence": 362,
+      "Hybride": 48
+     },
+     "boite": {
+      "Automatique 8": 376,
+      "Automatique 6": 34
+     },
+     "vehicules": 411
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      225
+     ],
+     "valeurs": {
+      "rdw": [
+       50,
+       184
+      ],
+      "nz": [
+       165,
+       181
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1770,
+       1770
+      ],
+      "rdw": [
+       1379,
+       2084
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "cit-ami": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      8
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      485
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-c43": {
+   "bases": {
+    "ademe": {
+     "lignes": 2,
+     "noms": [
+      "C4 C4 C4 110CH",
+      "C4 E C4 E C4 57KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      110,
+      110
+     ],
+     "poids": [
+      1260,
+      1561
+     ],
+     "cylindree": [
+      1499,
+      1499
+     ],
+     "energie": {
+      "Diesel": 4,
+      "Électrique": 4
+     },
+     "boite": {
+      "Manuelle 6": 4,
+      "Variation continue": 4
+     }
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "C4",
+      "C4 SPACETOURER",
+      "E C4",
+      "E C4 100KW"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      149
+     ],
+     "poids": [
+      1184,
+      1546
+     ],
+     "cylindree": [
+      1199,
+      1499
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 7667
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "C4",
+      "C4 FEEL 1 2PT 8AT",
+      "C4 SHINE 1 2PT 8AT",
+      "C4 SHINE 50KWH EV",
+      "E C4"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      131,
+      155
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "energie": {
+      "Essence": 116,
+      "Électrique": 33
+     },
+     "boite": {
+      "Automatique 8": 116
+     },
+     "vehicules": 149
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      155
+     ],
+     "valeurs": {
+      "ademe": [
+       110,
+       110
+      ],
+      "rdw": [
+       67,
+       149
+      ],
+      "nz": [
+       131,
+       155
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1260,
+       1561
+      ],
+      "rdw": [
+       1184,
+       1546
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "cit-c5x": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "C5 X C5 X C5 X 181CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      181,
+      181
+     ],
+     "poids": [
+      1467,
+      1467
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "boite": {
+      "Automatique 8": 3
+     }
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "C5 X"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      189
+     ],
+     "poids": [
+      1393,
+      1697
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 1339
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      225
+     ],
+     "valeurs": {
+      "ademe": [
+       181,
+       181
+      ],
+      "rdw": [
+       49,
+       189
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1467,
+       1467
+      ],
+      "rdw": [
+       1393,
+       1697
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "cit-c34": {
+   "bases": {
+    "ademe": {
+     "lignes": 3,
+     "noms": [
+      "C3 C3 C3 102CH",
+      "C3 C3 C3 110CH",
+      "C3 C3 C3 83CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      83,
+      110
+     ],
+     "poids": [
+      980,
+      1090
+     ],
+     "cylindree": [
+      1199,
+      1499
+     ],
+     "energie": {
+      "Essence": 21,
+      "Diesel": 1
+     },
+     "boite": {
+      "Manuelle 5": 11,
+      "Manuelle 6": 7,
+      "Automatique 6": 4
+     }
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "C3",
+      "E C3"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      108
+     ],
+     "poids": [
+      1126,
+      1391
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 2576
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      113
+     ],
+     "valeurs": {
+      "ademe": [
+       83,
+       110
+      ],
+      "rdw": [
+       77,
+       108
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       980,
+       1090
+      ],
+      "rdw": [
+       1126,
+       1391
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      980,
+      1090
+     ],
+     "source": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "registres_au_dessus": [
+      "rdw"
+     ],
+     "rempli": true
+    }
+   }
+  },
+  "cit-visagti": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "VISA GTI"
+     ],
+     "annees": [
+      1985,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      103,
+      118
+     ],
+     "poids": [
+      850,
+      864
+     ],
+     "cylindree": [
+      1580,
+      1580
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 15
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "VISA GTI"
+     ],
+     "annees": [
+      1985,
+      1987
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1580,
+      1580
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       103,
+       118
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      870
+     ],
+     "valeurs": {
+      "rdw": [
+       850,
+       864
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-cxgti": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CX GTI TURBO"
+     ],
+     "annees": [
+      1985,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      160,
+      160
+     ],
+     "poids": [
+      1375,
+      1375
+     ],
+     "cylindree": [
+      2482,
+      2482
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      168
+     ],
+     "valeurs": {
+      "rdw": [
+       160,
+       160
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1375,
+       1375
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-bxgti": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "BX GTI 16S"
+     ],
+     "annees": [
+      1988,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      160,
+      160
+     ],
+     "poids": [
+      1080,
+      1080
+     ],
+     "cylindree": [
+      1905,
+      1905
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160
+     ],
+     "valeurs": {
+      "rdw": [
+       160,
+       160
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      870,
+      1220
+     ],
+     "valeurs": {
+      "rdw": [
+       1080,
+       1080
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cit-axgti": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "AX GTI",
+      "AX GTI S",
+      "AX GTI U9"
+     ],
+     "annees": [
+      1991,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      96,
+      122
+     ],
+     "poids": [
+      785,
+      800
+     ],
+     "cylindree": [
+      1360,
+      1587
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 33
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       96,
+       122
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      795
+     ],
+     "valeurs": {
+      "rdw": [
+       785,
+       800
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cit-saxovts": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      935
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-ds3racing": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "DS3 DS3 RACING",
+      "DS3 DS3 RACING BCVM6",
+      "DS3 DS3 RACING BVM6"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      203,
+      207
+     ],
+     "poids": [
+      1165,
+      1165
+     ],
+     "energie": {
+      "Essence": 10
+     },
+     "boite": {
+      "Manuelle 6": 13
+     }
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "DS3 RACING",
+      "DS3 RACING 207PS"
+     ],
+     "annees": [
+      2011,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      202,
+      205
+     ],
+     "poids": [
+      1140,
+      1156
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 69
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      202,
+      207
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       203,
+       207
+      ],
+      "rdw": [
+       202,
+       205
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1165,
+       1165
+      ],
+      "rdw": [
+       1140,
+       1156
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1165,
+      1165
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  }
+ }
+}

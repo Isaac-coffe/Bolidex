@@ -1,0 +1,346 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "76 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "1 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "fr-matradjet": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "BONNET DJET 5",
+      "DJET 5",
+      "DJET V"
+     ],
+     "annees": [
+      1966,
+      1967
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      69
+     ],
+     "poids": [
+      705,
+      750
+     ],
+     "cylindree": [
+      1108,
+      1397
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      95
+     ],
+     "valeurs": {
+      "rdw": [
+       67,
+       69
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       705,
+       750
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-matra530": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "M 530 A",
+      "M 530 LX"
+     ],
+     "annees": [
+      1971,
+      1972
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      77
+     ],
+     "poids": [
+      843,
+      933
+     ],
+     "cylindree": [
+      1688,
+      1688
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      73,
+      75
+     ],
+     "valeurs": {
+      "rdw": [
+       70,
+       77
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       843,
+       933
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-bagheera": {
+   "bases": {
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "BAGHEERA S",
+      "MATRA BAGHEERA",
+      "SIMC BAGHEERA S",
+      "SIMCA BAGHEERA",
+      "SIMCA BAGHEERA JUBILEE",
+      "SIMCA BAGHEERA S",
+      "SIMCA BAGHEERA X",
+      "TALBOT BAGHEERA X"
+     ],
+     "annees": [
+      1973,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      83,
+      89
+     ],
+     "poids": [
+      920,
+      1046
+     ],
+     "cylindree": [
+      1294,
+      1442
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 107
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      84,
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       83,
+       89
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      980,
+      1015
+     ],
+     "valeurs": {
+      "rdw": [
+       920,
+       1046
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fr-rancho": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "RANCHO",
+      "SIMCA RANCHO",
+      "TALBOT RANCHO",
+      "TALBOT RANCHO DECOUVRABLE",
+      "TALBOT RANCHO GRAND RAID",
+      "TALBOT RANCHO X"
+     ],
+     "annees": [
+      1978,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      78,
+      84
+     ],
+     "poids": [
+      1050,
+      1200
+     ],
+     "cylindree": [
+      1424,
+      1442
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 48
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80
+     ],
+     "valeurs": {
+      "rdw": [
+       78,
+       84
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1130
+     ],
+     "valeurs": {
+      "rdw": [
+       1050,
+       1200
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fr-murena": {
+   "bases": {
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "MATRA MURENA",
+      "MURENA",
+      "MURENA 2 2",
+      "TALBO MURENA 2 2",
+      "TALBOT MATRA MURENA S",
+      "TALBOT MURENA",
+      "TALBOT MURENA 1 6",
+      "TALBOT MURENA 2 2",
+      "TALBOT MURENA 2 2 S"
+     ],
+     "annees": [
+      1981,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      71,
+      209
+     ],
+     "poids": [
+      930,
+      1204
+     ],
+     "cylindree": [
+      1577,
+      2959
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 286
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      92,
+      142
+     ],
+     "valeurs": {
+      "rdw": [
+       71,
+       209
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 47
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       930,
+       1204
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  }
+ }
+}

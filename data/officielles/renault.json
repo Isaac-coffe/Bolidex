@@ -1,0 +1,8090 @@
+{
+ "bases": {
+  "ademe": "37 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "3061 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "4959 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "1458 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "ren-typea": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-typeag": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      8,
+      9
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1100
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-40cv": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "40 CV TYPE JP"
+     ],
+     "annees": [
+      1921,
+      1921
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      136,
+      136
+     ],
+     "poids": [
+      2400,
+      2400
+     ],
+     "cylindree": [
+      9123,
+      9123
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       136,
+       136
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2400,
+       2400
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-nn": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "N N",
+      "NN",
+      "NN 1",
+      "NN 6 CV",
+      "NN 7",
+      "NN COMMERCIAL",
+      "NN SERIE 2",
+      "NN TORPEDO 6 CV"
+     ],
+     "annees": [
+      1924,
+      1929
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      12,
+      16
+     ],
+     "poids": [
+      788,
+      1100
+     ],
+     "cylindree": [
+      921,
+      951
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 21
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "NN"
+     ],
+     "annees": [
+      1926,
+      1926
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      951,
+      951
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      15
+     ],
+     "valeurs": {
+      "rdw": [
+       12,
+       16
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1050
+     ],
+     "valeurs": {
+      "rdw": [
+       788,
+       1100
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ren-reinastella": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      130
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2700
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-nervasport": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-juvaquatre": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "JUVA QUATRE",
+      "JUVAQUATRE",
+      "JUVAQUATRE FOURGONNETTE"
+     ],
+     "annees": [
+      1939,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      23,
+      115
+     ],
+     "poids": [
+      740,
+      955
+     ],
+     "cylindree": [
+      845,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      21,
+      26
+     ],
+     "valeurs": {
+      "rdw": [
+       23,
+       115
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 342
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      750,
+      945
+     ],
+     "valeurs": {
+      "rdw": [
+       740,
+       955
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-4cv": {
+   "bases": {
+    "rdw": {
+     "lignes": 49,
+     "noms": [
+      "1062 4CV",
+      "4 C V",
+      "4 C V R 1062",
+      "4 CV",
+      "4 CV 1062",
+      "4 CV AUTOBLEU",
+      "4 CV DECOUVRABLE",
+      "4 CV LUXE",
+      "4 CV R 1062",
+      "4 CV R1062",
+      "4 CV TYPE R 1062",
+      "4CV"
+     ],
+     "annees": [
+      1948,
+      1961
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      17,
+      47
+     ],
+     "poids": [
+      500,
+      769
+     ],
+     "cylindree": [
+      700,
+      1289
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 132
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "4CV",
+      "4CV 750"
+     ],
+     "annees": [
+      1951,
+      1959
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      747,
+      1300
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      17,
+      21
+     ],
+     "valeurs": {
+      "rdw": [
+       17,
+       47
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 124
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      620
+     ],
+     "valeurs": {
+      "rdw": [
+       500,
+       769
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ren-colorale": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "COLORALE"
+     ],
+     "annees": [
+      1952,
+      1952
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      47,
+      47
+     ],
+     "poids": [
+      1620,
+      1620
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      46,
+      58
+     ],
+     "valeurs": {
+      "rdw": [
+       47,
+       47
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1640
+     ],
+     "valeurs": {
+      "rdw": [
+       1620,
+       1620
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-fregate": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "FREGATE",
+      "FREGATE AMIRAL",
+      "FREGATE DOMAINE",
+      "FREGATE DOMAINS",
+      "FREGATE GRAND PAVOIS",
+      "FREGATE R 1100",
+      "FREGATE R 1101",
+      "FREGATE R 1104 TRANSFLUIDE",
+      "FREGATE R1100",
+      "FREGATE TRANSFLUIDE",
+      "J 1104 FREGATE",
+      "R 1101 FREGATE"
+     ],
+     "annees": [
+      1952,
+      1961
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      83
+     ],
+     "poids": [
+      1246,
+      1430
+     ],
+     "cylindree": [
+      1996,
+      2141
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      58,
+      80
+     ],
+     "valeurs": {
+      "rdw": [
+       55,
+       83
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1253,
+      1318
+     ],
+     "valeurs": {
+      "rdw": [
+       1246,
+       1430
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-dauphine": {
+   "bases": {
+    "rdw": {
+     "lignes": 58,
+     "noms": [
+      "DAUPHINE",
+      "DAUPHINE A 1090",
+      "DAUPHINE EXPORT",
+      "DAUPHINE GORDINI",
+      "DAUPHINE R 1090",
+      "DAUPHINE R1090",
+      "DAUPHINE R1091B",
+      "GORDINE DAUPHINE",
+      "R 1090 DAUPHINE",
+      "R 1090 DAUPHINE A",
+      "R 1090 DAUPHINE AUTOMATIC",
+      "R 1094 DAUPHINE"
+     ],
+     "annees": [
+      1956,
+      1968
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      21,
+      44
+     ],
+     "poids": [
+      620,
+      710
+     ],
+     "cylindree": [
+      845,
+      850
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 150
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "DAUPHINE"
+     ],
+     "annees": [
+      1956,
+      1965
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      845,
+      1388
+     ],
+     "energie": {
+      "Essence": 18
+     },
+     "vehicules": 18
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      26,
+      49
+     ],
+     "valeurs": {
+      "rdw": [
+       21,
+       44
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      650
+     ],
+     "valeurs": {
+      "rdw": [
+       620,
+       710
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-floride": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      58
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      822
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-estafette": {
+   "bases": {
+    "rdw": {
+     "lignes": 69,
+     "noms": [
+      "ESTAFETTE",
+      "ESTAFETTE 1000",
+      "ESTAFETTE 1000 1 KAMPEERAUTO",
+      "ESTAFETTE 1000 KAMPEER AUTO",
+      "ESTAFETTE 1000 KAMPEERAUTO",
+      "ESTAFETTE 1000 KAMPEERWAGEN",
+      "ESTAFETTE 1100 KAMPEERAUTO",
+      "ESTAFETTE 1100 KAMPEERWAGEN",
+      "ESTAFETTE 8",
+      "ESTAFETTE 800",
+      "ESTAFETTE 800 KAMPEERAUTO",
+      "ESTAFETTE 800 KAMPEERWA GEN"
+     ],
+     "annees": [
+      1961,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      33,
+      70
+     ],
+     "poids": [
+      980,
+      1750
+     ],
+     "cylindree": [
+      1100,
+      1400
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 112
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      32,
+      45
+     ],
+     "valeurs": {
+      "rdw": [
+       33,
+       70
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 56
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       980,
+       1750
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r4": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "4 L",
+      "4L",
+      "R 4 L"
+     ],
+     "annees": [
+      1962,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      29,
+      52
+     ],
+     "poids": [
+      540,
+      670
+     ],
+     "cylindree": [
+      747,
+      956
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 42
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "4L"
+     ],
+     "annees": [
+      1963,
+      1963
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      845,
+      845
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      27,
+      34
+     ],
+     "valeurs": {
+      "rdw": [
+       29,
+       52
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 53
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      570,
+      720
+     ],
+     "valeurs": {
+      "rdw": [
+       540,
+       670
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-r8": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "8",
+      "8 R1132",
+      "R 1133 CARAVELLE 8",
+      "R 8",
+      "R 8 AUTOMATIQUE",
+      "R 8 MAJOR",
+      "R 8 R1132",
+      "R 8 S",
+      "R 8 TS",
+      "RENAULT 8"
+     ],
+     "annees": [
+      1965,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      36,
+      63
+     ],
+     "poids": [
+      727,
+      844
+     ],
+     "cylindree": [
+      956,
+      1108
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 17
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "R 8"
+     ],
+     "annees": [
+      1966,
+      1966
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1108,
+      1108
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      50
+     ],
+     "valeurs": {
+      "rdw": [
+       36,
+       63
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 26
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       727,
+       844
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r8gordini": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      78,
+      88
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-r10": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "10",
+      "R 10",
+      "R 10 AUTOMATIC",
+      "R 10 MAJOR"
+     ],
+     "annees": [
+      1965,
+      1971
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      48,
+      48
+     ],
+     "poids": [
+      765,
+      820
+     ],
+     "cylindree": [
+      1108,
+      1298
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 31
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "10 1300"
+     ],
+     "annees": [
+      1971,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1289,
+      1289
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      46,
+      52
+     ],
+     "valeurs": {
+      "rdw": [
+       48,
+       48
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      790
+     ],
+     "valeurs": {
+      "rdw": [
+       765,
+       820
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-r16": {
+   "bases": {
+    "rdw": {
+     "lignes": 59,
+     "noms": [
+      "16",
+      "16 AFFAIRES",
+      "16 GLS",
+      "16 L",
+      "16 TL",
+      "16 TL AUTOMATIC",
+      "16 TS",
+      "16 TX",
+      "16 TX AUTOMATIC",
+      "R 16",
+      "R 16 GLS",
+      "R 16 TA"
+     ],
+     "annees": [
+      1966,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      59,
+      108
+     ],
+     "poids": [
+      980,
+      1116
+     ],
+     "cylindree": [
+      1553,
+      1647
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 161
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "16",
+      "16 TS"
+     ],
+     "annees": [
+      1970,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1565,
+      1600
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      93
+     ],
+     "valeurs": {
+      "rdw": [
+       59,
+       108
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       980,
+       1116
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r6": {
+   "bases": {
+    "rdw": {
+     "lignes": 32,
+     "noms": [
+      "4 F 6 COMBI",
+      "6",
+      "6 1100",
+      "6 GTL",
+      "6 L",
+      "6 TL",
+      "R 6",
+      "REDEO 6",
+      "RENAULT 6",
+      "RENAULT 6 RODEO",
+      "RENAULT 6 TL",
+      "RODEO 6"
+     ],
+     "annees": [
+      1969,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      31,
+      53
+     ],
+     "poids": [
+      650,
+      842
+     ],
+     "cylindree": [
+      845,
+      1108
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 55
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "6"
+     ],
+     "annees": [
+      1971,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      850,
+      850
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      31,
+      45
+     ],
+     "valeurs": {
+      "rdw": [
+       31,
+       53
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       650,
+       842
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r12": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "12",
+      "12 AUTOMATIC",
+      "12 C",
+      "12 STATIONCAR",
+      "12 TL",
+      "12 TL BREAK",
+      "12 TS",
+      "12 TS AUTOMATIC",
+      "R 12",
+      "R 12 TL",
+      "R 12 TS",
+      "R 12 TS CONF"
+     ],
+     "annees": [
+      1973,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      52,
+      72
+     ],
+     "poids": [
+      820,
+      980
+     ],
+     "cylindree": [
+      1289,
+      1400
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 28
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "12 GL",
+      "12 TL"
+     ],
+     "annees": [
+      1971,
+      1976
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1200,
+      1298
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       52,
+       72
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       820,
+       980
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r12gordini": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "R 12 GORDINI"
+     ],
+     "annees": [
+      1972,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      110,
+      124
+     ],
+     "poids": [
+      910,
+      962
+     ],
+     "cylindree": [
+      1565,
+      1565
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      113
+     ],
+     "valeurs": {
+      "rdw": [
+       110,
+       124
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       910,
+       962
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r15r17": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      108
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-r5": {
+   "bases": {
+    "rdw": {
+     "lignes": 90,
+     "noms": [
+      "5",
+      "5 AUTOMATIC",
+      "5 AUTOMATIC 1300",
+      "5 BESTEL",
+      "5 C",
+      "5 GL",
+      "5 GTD",
+      "5 GTL",
+      "5 GTL AUTO",
+      "5 GTS",
+      "5 GTS S6",
+      "5 L"
+     ],
+     "annees": [
+      1972,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      34,
+      117
+     ],
+     "poids": [
+      630,
+      860
+     ],
+     "cylindree": [
+      845,
+      1585
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 462
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "5",
+      "5 AUTO",
+      "5 GT REPLICA",
+      "5 GTL",
+      "5 TS"
+     ],
+     "annees": [
+      1978,
+      1985
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1289,
+      1397
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      36,
+      63
+     ],
+     "valeurs": {
+      "rdw": [
+       34,
+       117
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 86
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       630,
+       860
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r20": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "20 GTD",
+      "20 LS",
+      "20 TL",
+      "20 TS",
+      "20 TS AUTOMATIC",
+      "RENAULT 20 TX"
+     ],
+     "annees": [
+      1977,
+      1983
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      72,
+      144
+     ],
+     "poids": [
+      1149,
+      1284
+     ],
+     "cylindree": [
+      1644,
+      2150
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 12
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "20 TS"
+     ],
+     "annees": [
+      1984,
+      1984
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1995,
+      1995
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       72,
+       144
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 60
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1175
+     ],
+     "valeurs": {
+      "rdw": [
+       1149,
+       1284
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-r30": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "30",
+      "30 TS",
+      "30 TS AUTOMATIC",
+      "30 TX",
+      "30 TX AIR",
+      "RENAULT 30",
+      "T 30 DE KAMPEERAUTO"
+     ],
+     "annees": [
+      1975,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      132,
+      149
+     ],
+     "poids": [
+      1240,
+      2040
+     ],
+     "cylindree": [
+      2645,
+      2664
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      125,
+      144
+     ],
+     "valeurs": {
+      "rdw": [
+       132,
+       149
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1320
+     ],
+     "valeurs": {
+      "rdw": [
+       1240,
+       2040
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-r14": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "14",
+      "14 GTL",
+      "14 GTS",
+      "14 SAFRANE",
+      "14 TL",
+      "14 TS"
+     ],
+     "annees": [
+      1976,
+      1983
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      65
+     ],
+     "poids": [
+      750,
+      880
+     ],
+     "cylindree": [
+      1218,
+      1360
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 22
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      57,
+      70
+     ],
+     "valeurs": {
+      "rdw": [
+       53,
+       65
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      855,
+      890
+     ],
+     "valeurs": {
+      "rdw": [
+       750,
+       880
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ren-r5alpine": {
+   "bases": {
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "5 ALPINE",
+      "5 ALPINE A5",
+      "5 ALPINE COUPE",
+      "5 ALPINE TURBO",
+      "5 ALPINE TURBO COUPE",
+      "5ALPINE TURBO COUPE",
+      "R 5 ALPINE",
+      "RENAULT 5 ALPINE"
+     ],
+     "annees": [
+      1976,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      126
+     ],
+     "poids": [
+      690,
+      900
+     ],
+     "cylindree": [
+      1387,
+      1397
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 147
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      93
+     ],
+     "valeurs": {
+      "rdw": [
+       88,
+       126
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 35
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       690,
+       900
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r18": {
+   "bases": {
+    "rdw": {
+     "lignes": 63,
+     "noms": [
+      "18 AUTOMATIC",
+      "18 BREAK TURBO",
+      "18 GTD",
+      "18 GTD STATIONCAR",
+      "18 GTL",
+      "18 GTL 4X4",
+      "18 GTL STATIONCAR",
+      "18 GTS",
+      "18 GTS STATIONCAR",
+      "18 GTX",
+      "18 GTX STATIONCAR",
+      "18 STATIONCAR"
+     ],
+     "annees": [
+      1978,
+      1990
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      47,
+      134
+     ],
+     "poids": [
+      882,
+      1108
+     ],
+     "cylindree": [
+      1387,
+      2068
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 131
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "18",
+      "18 TURBO"
+     ],
+     "annees": [
+      1982,
+      1983
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1565,
+      1565
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      110
+     ],
+     "valeurs": {
+      "rdw": [
+       47,
+       134
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      940
+     ],
+     "valeurs": {
+      "rdw": [
+       882,
+       1108
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-fuego": {
+   "bases": {
+    "rdw": {
+     "lignes": 49,
+     "noms": [
+      "FUEGO",
+      "FUEGO AE",
+      "FUEGO AUTOMATIC",
+      "FUEGO GTL",
+      "FUEGO GTS",
+      "FUEGO GTS AUTOMATIC",
+      "FUEGO GTS TURBO",
+      "FUEGO GTX",
+      "FUEGO GTX AUTOMATIC",
+      "FUEGO TL",
+      "FUEGO TURBO",
+      "FUEGO TURBO DIESEL"
+     ],
+     "annees": [
+      1980,
+      1987
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      136
+     ],
+     "poids": [
+      934,
+      1102
+     ],
+     "cylindree": [
+      1397,
+      2150
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 141
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "FUEGO",
+      "FUEGO GTX",
+      "FUEGO GTXA",
+      "FUEGO TURBO"
+     ],
+     "annees": [
+      1981,
+      1987
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1565,
+      2000
+     ],
+     "energie": {
+      "Essence": 62
+     },
+     "vehicules": 62
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      123
+     ],
+     "valeurs": {
+      "rdw": [
+       70,
+       136
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       934,
+       1102
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-master1": {
+   "bases": {
+    "rdw": {
+     "lignes": 26,
+     "noms": [
+      "MASTER",
+      "MASTER 2 8",
+      "MASTER 2 8 TD",
+      "MASTER 3 3",
+      "MASTER 3 3 TD",
+      "MASTER 3 5",
+      "MASTER 3 5 TD",
+      "MASTER 3 5TD",
+      "MASTER FB30A2",
+      "MASTER KAMPEERAUTO",
+      "MASTER T30",
+      "MASTER T35"
+     ],
+     "annees": [
+      1982,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      61,
+      138
+     ],
+     "poids": [
+      1736,
+      2855
+     ],
+     "cylindree": [
+      1995,
+      2800
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 48
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "MASTER T35 2 5D",
+      "MASTER T75"
+     ],
+     "annees": [
+      1996,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2160,
+      2499
+     ],
+     "energie": {
+      "Diesel": 1,
+      "Essence": 1
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       61,
+       138
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1736,
+       2855
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r5turbo": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "5 TURBO",
+      "5 TURBO 1",
+      "5 TURBO 2",
+      "5 TURBO II",
+      "5 TURBO Z",
+      "RENAULT 5 TURBO 2"
+     ],
+     "annees": [
+      1980,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      110,
+      166
+     ],
+     "poids": [
+      800,
+      990
+     ],
+     "cylindree": [
+      1387,
+      1397
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 26
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160
+     ],
+     "valeurs": {
+      "rdw": [
+       110,
+       166
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      970
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       990
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ren-trafic1": {
+   "bases": {
+    "rdw": {
+     "lignes": 210,
+     "noms": [
+      "RENAULT TRAFIC T 1000 D",
+      "RENAULT TRAFIC T 453",
+      "RENAULT TRAFIC T368",
+      "RENAULT TRAFIC T468",
+      "TRAFIC",
+      "TRAFIC 1000 L1 H1 1 9 DCI 100",
+      "TRAFIC 1000 L1 H1 1 9 DCI 82",
+      "TRAFIC 1200 L2 H1 1 9DCI 100",
+      "TRAFIC 321",
+      "TRAFIC 423 KAMPEERAUTO",
+      "TRAFIC AS CAMPER",
+      "TRAFIC CARTHAGO"
+     ],
+     "annees": [
+      1981,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      52,
+      113
+     ],
+     "poids": [
+      1380,
+      2124
+     ],
+     "cylindree": [
+      1647,
+      2500
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 334
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "TRAFIC",
+      "TRAFIC PRIMA T1100",
+      "TRAFIC T1000",
+      "TRAFIC T1400D"
+     ],
+     "annees": [
+      1984,
+      2002
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1700,
+      2499
+     ],
+     "energie": {
+      "Diesel": 4,
+      "Essence": 1
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       52,
+       113
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1380,
+       2124
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r11": {
+   "bases": {
+    "rdw": {
+     "lignes": 70,
+     "noms": [
+      "11",
+      "11 AUTOMATIC",
+      "11 BROADWAY 1 2",
+      "11 GTD",
+      "11 GTE K6",
+      "11 GTL",
+      "11 GTL S6",
+      "11 GTX",
+      "11 GTX K6",
+      "11 TC",
+      "11 TD",
+      "11 TL"
+     ],
+     "annees": [
+      1983,
+      1990
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      110
+     ],
+     "poids": [
+      800,
+      915
+     ],
+     "cylindree": [
+      1108,
+      1721
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 254
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "11 AUTO",
+      "R 11 AUTO"
+     ],
+     "annees": [
+      1986,
+      1988
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1397,
+      1398
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      48,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       49,
+       110
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       800,
+       915
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r9": {
+   "bases": {
+    "rdw": {
+     "lignes": 63,
+     "noms": [
+      "9 AUTOMATIC",
+      "9 BROADWAY 1 2",
+      "9 C",
+      "9 GTC",
+      "9 GTD",
+      "9 GTE K6",
+      "9 GTL",
+      "9 GTL S6",
+      "9 GTS",
+      "9 GTX",
+      "9 GTX K6",
+      "9 LOUISIANE"
+     ],
+     "annees": [
+      1981,
+      1990
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      109
+     ],
+     "poids": [
+      745,
+      899
+     ],
+     "cylindree": [
+      1237,
+      1721
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 198
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      48,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       49,
+       109
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       745,
+       899
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-espace1": {
+   "bases": {
+    "rdw": {
+     "lignes": 45,
+     "noms": [
+      "ESPACE",
+      "ESPACE 2000 1",
+      "ESPACE 2000 1 QUADRA",
+      "ESPACE 2000 1 QUADRA U9",
+      "ESPACE 2000 1 U9",
+      "ESPACE 2000 GTS",
+      "ESPACE 2000 GTS KAMPEERAUTO",
+      "ESPACE 2000 GTX U9",
+      "ESPACE 2000 GTX U9 KAMPEERAUTO",
+      "ESPACE 2000 TSE",
+      "ESPACE 2000 TSE KAMPEERAUTO",
+      "ESPACE 2000 TXE QUADRA U9"
+     ],
+     "annees": [
+      1984,
+      1990
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      82,
+      115
+     ],
+     "poids": [
+      1111,
+      1408
+     ],
+     "cylindree": [
+      1981,
+      2165
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 115
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "ESPACE 2000 1",
+      "ESPACE QUADRA"
+     ],
+     "annees": [
+      1989,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1995,
+      1995
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       82,
+       115
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1111,
+       1408
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r25": {
+   "bases": {
+    "rdw": {
+     "lignes": 129,
+     "noms": [
+      "25",
+      "25 GT",
+      "25 GTD",
+      "25 GTS",
+      "25 GTS AUTOMATIQUE",
+      "25 GTX",
+      "25 GTX AUTOMATIQUE",
+      "25 GTX AUTOMATIQUE K6",
+      "25 GTX AUTOMATIQUE U9",
+      "25 GTX K6",
+      "25 GTX U9",
+      "25 LIMOUSINE EXECUTIVE V6 I"
+     ],
+     "annees": [
+      1984,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      69,
+      205
+     ],
+     "poids": [
+      1122,
+      1435
+     ],
+     "cylindree": [
+      1995,
+      2849
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 454
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "25 GTS",
+      "25 TX1",
+      "25 TXI",
+      "25 V6 MONACO",
+      "25 V6 TURBO",
+      "MONACO 25 V6",
+      "R 25 Y6 1"
+     ],
+     "annees": [
+      1986,
+      1991
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1995,
+      2965
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      103,
+      205
+     ],
+     "valeurs": {
+      "rdw": [
+       69,
+       205
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1180,
+      1410
+     ],
+     "valeurs": {
+      "rdw": [
+       1122,
+       1435
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-super5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      43,
+      95
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      860
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-r5gtturbo": {
+   "bases": {
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "5 GT TURBO",
+      "5 GT TURBO COUPE",
+      "R 5 GT TURBO COUPE",
+      "RENAULT 5 GT TURBO",
+      "RENAULT 5 GT TURBO COUPE"
+     ],
+     "annees": [
+      1985,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      114,
+      126
+     ],
+     "poids": [
+      800,
+      904
+     ],
+     "cylindree": [
+      1397,
+      1721
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 376
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "5 GT TURBO",
+      "5GT TURBO"
+     ],
+     "annees": [
+      1986,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1397,
+      1397
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      120
+     ],
+     "valeurs": {
+      "rdw": [
+       114,
+       126
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      850
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       904
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-r21": {
+   "bases": {
+    "rdw": {
+     "lignes": 117,
+     "noms": [
+      "21",
+      "21 GTD",
+      "21 GTL",
+      "21 GTL K6",
+      "21 GTL U9",
+      "21 GTS",
+      "21 GTS K6",
+      "21 GTS U9",
+      "21 GTX",
+      "21 GTX AUTOMATIC K6",
+      "21 GTX K6",
+      "21 GTX U9"
+     ],
+     "annees": [
+      1986,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      173
+     ],
+     "poids": [
+      945,
+      1338
+     ],
+     "cylindree": [
+      1721,
+      2165
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 317
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "21 RX",
+      "21 SAVANNA GTX",
+      "21 TURBO",
+      "21 TURBO QUADRA",
+      "21 TXI"
+     ],
+     "annees": [
+      1987,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1995,
+      2000
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      175
+     ],
+     "valeurs": {
+      "rdw": [
+       64,
+       173
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1190
+     ],
+     "valeurs": {
+      "rdw": [
+       945,
+       1338
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "ren-r19": {
+   "bases": {
+    "rdw": {
+     "lignes": 101,
+     "noms": [
+      "19",
+      "19 1 4",
+      "19 16S",
+      "19 16V",
+      "19 16V U9",
+      "19 CHAMADE 16V",
+      "19 GTD",
+      "19 GTR U9",
+      "19 GTS AUTOMATIQUE U9",
+      "19 GTS U9",
+      "19 GTX",
+      "19 GTX U9"
+     ],
+     "annees": [
+      1988,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      132
+     ],
+     "poids": [
+      912,
+      1109
+     ],
+     "cylindree": [
+      1390,
+      1870
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 440
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "19",
+      "19 CAB 16V",
+      "19 GTS 3DR",
+      "19 GTX",
+      "19 GTX 5 DOOR",
+      "19 GTX HATCH"
+     ],
+     "annees": [
+      1989,
+      1994
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1400,
+      1764
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      140
+     ],
+     "valeurs": {
+      "rdw": [
+       55,
+       132
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      886,
+      1175
+     ],
+     "valeurs": {
+      "rdw": [
+       912,
+       1109
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-clio1": {
+   "bases": {
+    "rdw": {
+     "lignes": 108,
+     "noms": [
+      "B C57 CLIO RL",
+      "CLIO",
+      "CLIO 1 2",
+      "CLIO 1 8",
+      "CLIO 16 V",
+      "CLIO 16V",
+      "CLIO 16V COUPE",
+      "CLIO 16V COUPE U9",
+      "CLIO 16V U9",
+      "CLIO ALIZE 1 2",
+      "CLIO AUTOMATIC",
+      "CLIO BACCARA"
+     ],
+     "annees": [
+      1990,
+      1997
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      50,
+      134
+     ],
+     "poids": [
+      755,
+      997
+     ],
+     "cylindree": [
+      1149,
+      1870
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 549
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      137
+     ],
+     "valeurs": {
+      "rdw": [
+       50,
+       134
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       755,
+       997
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-espace2": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "ESPACE",
+      "ESPACE RN 2 2I",
+      "ESPACE RN 2 2I U9",
+      "ESPACE RN TURBO D",
+      "ESPACE RT 2 2I",
+      "ESPACE RT 2 2I U9",
+      "ESPACE RT TURBO D",
+      "ESPACE RT V6I",
+      "ESPACE RT V6I AUTOM E2",
+      "ESPACE RT V6I U9",
+      "ESPACE RXE V6I AUTOM E2",
+      "ESPACE RXE V6I U9"
+     ],
+     "annees": [
+      1993,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      83,
+      156
+     ],
+     "poids": [
+      1230,
+      1537
+     ],
+     "cylindree": [
+      2068,
+      2849
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 38
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "ESPACE"
+     ],
+     "annees": [
+      1994,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1995,
+      2165
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      88,
+      153
+     ],
+     "valeurs": {
+      "rdw": [
+       83,
+       156
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1230,
+       1537
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-safrane": {
+   "bases": {
+    "rdw": {
+     "lignes": 42,
+     "noms": [
+      "SAFRANE",
+      "SAFRANE 2 0 I AUTOMATIC",
+      "SAFRANE BACCARA BITURBO E2",
+      "SAFRANE BACCARA V6I A U9",
+      "SAFRANE BITURBO",
+      "SAFRANE MANOIR 2 0 I",
+      "SAFRANE QUAORA",
+      "SAFRANE RN 2 2 VI",
+      "SAFRANE RN 2 2I",
+      "SAFRANE RN 2 2I U9",
+      "SAFRANE RN 2 2VI AUTOM U9",
+      "SAFRANE RN 2 2VI U9"
+     ],
+     "annees": [
+      1992,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      99,
+      273
+     ],
+     "poids": [
+      1349,
+      1724
+     ],
+     "cylindree": [
+      1948,
+      2975
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 185
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "SAFRANE 2 2 5DR AUTO",
+      "SAFRANE 3 0 5DR AUTO",
+      "SAFRANE V6I"
+     ],
+     "annees": [
+      1993,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      137,
+      167
+     ],
+     "cylindree": [
+      2165,
+      3000
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "boite": {
+      "Automatique 4": 2
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      87,
+      262
+     ],
+     "valeurs": {
+      "rdw": [
+       99,
+       273
+      ],
+      "nz": [
+       137,
+       167
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1349,
+       1724
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-clioWilliams": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "CLIO WILLIAMS",
+      "CLIO WILLIAMS E2"
+     ],
+     "annees": [
+      1993,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      145,
+      148
+     ],
+     "poids": [
+      965,
+      990
+     ],
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 67
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       145,
+       148
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       965,
+       990
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-twingo1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 11,
+     "noms": [
+      "TWINGO 1 2L",
+      "TWINGO 1 2L 16V",
+      "TWINGO 1 2L 16V E QUICKSHIFT 5",
+      "TWINGO 1 2L 16V QUICKSHIFT 5",
+      "TWINGO 1 2L CLIM",
+      "TWINGO 1 2L GPL",
+      "TWINGO 1 2L QUICKSHIFT 5",
+      "TWINGO 1 2L QUICKSHIFT 5 CLIM"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      57,
+      75
+     ],
+     "energie": {
+      "Essence": 10,
+      "GPL": 2
+     }
+    },
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "MRE3001FT759 TWINGO",
+      "RENAULT TWINGO",
+      "TWINGO",
+      "TWINGO AIRCO E2",
+      "TWINGO E2",
+      "TWINGO EASY",
+      "TWINGO GALAXY",
+      "TWINGO MATIC"
+     ],
+     "annees": [
+      1993,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      75
+     ],
+     "poids": [
+      785,
+      825
+     ],
+     "cylindree": [
+      1149,
+      1239
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 10114
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      75
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       57,
+       75
+      ],
+      "rdw": [
+       55,
+       75
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       785,
+       825
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-laguna1": {
+   "bases": {
+    "rdw": {
+     "lignes": 40,
+     "noms": [
+      "LAGUNA",
+      "LAGUNA BACCARA E2",
+      "LAGUNA BREAK",
+      "LAGUNA BREAK FAM RT 1 8",
+      "LAGUNA BREAK RN 1 8",
+      "LAGUNA BREAK RN 2 2 D",
+      "LAGUNA BREAK RT 1 8",
+      "LAGUNA BREAK RT 2 0",
+      "LAGUNA NEVADA",
+      "LAGUNA RN 1 8",
+      "LAGUNA RN 1 8 E2",
+      "LAGUNA RN 2 0 AUTOM E2"
+     ],
+     "annees": [
+      1994,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      200
+     ],
+     "poids": [
+      1125,
+      1390
+     ],
+     "cylindree": [
+      1598,
+      2946
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 436
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "LAGUNA",
+      "LAGUNA 2 2 DT LAGUNA 5 5M D",
+      "LAGUNA RXE 2 0 5DR M",
+      "LAGUNA RXE 2 0 5DR MANUAL",
+      "LAGUNA RXT 2 2 DT 5M D",
+      "LAGUNA RXT V6 24V 5D P"
+     ],
+     "annees": [
+      1994,
+      2000
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      113,
+      190
+     ],
+     "cylindree": [
+      1998,
+      2963
+     ],
+     "energie": {
+      "Essence": 8,
+      "Diesel": 3
+     },
+     "boite": {
+      "Manuelle 5": 5,
+      "Automatique 4": 3
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      83,
+      190
+     ],
+     "valeurs": {
+      "rdw": [
+       88,
+       200
+      ],
+      "nz": [
+       113,
+       190
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1125,
+       1390
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-megane1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "MEGANE BERLINE 1 9DCI",
+      "MEGANE BERLINE 1 9DTI",
+      "MEGANE CLASSIC 1 9DCI",
+      "MEGANE CLASSIC 1 9DTI",
+      "MEGANE COUPE 1 9DCI"
+     ],
+     "annees": [
+      2001,
+      2001
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      80,
+      102
+     ]
+    },
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "MEGANE",
+      "MEGANE 1 6 16V",
+      "MEGANE BERLINE",
+      "MEGANE CLASSIC",
+      "MEGANE CLASSIC 1 4",
+      "MEGANE COUPE",
+      "RENAULT MEGANE"
+     ],
+     "annees": [
+      1996,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      148
+     ],
+     "poids": [
+      985,
+      1125
+     ],
+     "cylindree": [
+      1390,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 900
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "MEGANE",
+      "MEGANE 1 6 16V 2D 4AP CABRI",
+      "MEGANE 1 6 RXT 5D M 4A P",
+      "MEGANE 1 6 RXT 5DR 4SP A P",
+      "MEGANE 1 616V",
+      "MEGANE 1 6C 2DR 4SP A P",
+      "MEGANE 1 6E 2 CAB 5M P",
+      "MEGANE CLASSIC",
+      "MEGANE CLASSIC 1 6 AUTO",
+      "MEGANE CLASSIC 1 6E",
+      "MEGANE CLASSIC 1 6RXT 4DR",
+      "MEGANE COUPE 2 0 16V 2DR M"
+     ],
+     "annees": [
+      1996,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      90,
+      204
+     ],
+     "cylindree": [
+      1590,
+      1998
+     ],
+     "energie": {
+      "Essence": 41
+     },
+     "boite": {
+      "Automatique 4": 15,
+      "Manuelle 5": 10
+     },
+     "vehicules": 41
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      150
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       80,
+       102
+      ],
+      "rdw": [
+       64,
+       148
+      ],
+      "nz": [
+       90,
+       204
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 36
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       985,
+       1125
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-spider": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "RENAULT SPIDER",
+      "SPIDER",
+      "SPORT SPIDER"
+     ],
+     "annees": [
+      1997,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      126,
+      144
+     ],
+     "poids": [
+      865,
+      930
+     ],
+     "cylindree": [
+      1998,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "ALPINE SPORT SPIDER",
+      "SPIDER",
+      "SPIDER SPORT",
+      "SPORTS SPIDER"
+     ],
+     "annees": [
+      1997,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1986,
+      1998
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       126,
+       144
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      930,
+      965
+     ],
+     "valeurs": {
+      "rdw": [
+       865,
+       930
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-espace3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "ESPACE 1 9DTI",
+      "ESPACE 2 2DCI 115CH",
+      "ESPACE 2 2DCI 130CH",
+      "GRAND ESPACE 2 2DCI 115CH",
+      "GRAND ESPACE 2 2DCI 130CH"
+     ],
+     "annees": [
+      2001,
+      2001
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      98,
+      129
+     ]
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "ESPACE"
+     ],
+     "annees": [
+      1998,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      106,
+      195
+     ],
+     "poids": [
+      1465,
+      1695
+     ],
+     "cylindree": [
+      1870,
+      2963
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 244
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "ESPACE"
+     ],
+     "annees": [
+      1998,
+      2000
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       98,
+       129
+      ],
+      "rdw": [
+       106,
+       195
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1465,
+       1695
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-scenic1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 15,
+     "noms": [
+      "SCENIC 1 4L 16V",
+      "SCENIC 1 6L 16V",
+      "SCENIC 1 6L 16V BVA PROACTIVE",
+      "SCENIC 1 6L 16V GPL",
+      "SCENIC 1 8L 16V",
+      "SCENIC 1 9DCI",
+      "SCENIC 1 9DCI BVA PROACTIVE",
+      "SCENIC 1 9DTI",
+      "SCENIC 1 9DTI 80CH",
+      "SCENIC 2 0L 16V",
+      "SCENIC 2 0L 16V BVA PROACTIVE",
+      "SCENIC RX4 1 9DCI"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      80,
+      138
+     ],
+     "energie": {
+      "Essence": 7,
+      "Diesel": 4,
+      "GPL": 2
+     }
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "SCENIC",
+      "SCENIC 2 0I"
+     ],
+     "annees": [
+      2000,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      92,
+      135
+     ],
+     "poids": [
+      1225,
+      1320
+     ],
+     "cylindree": [
+      1595,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6
+    },
+    "nz": {
+     "lignes": 26,
+     "noms": [
+      "SCENIC",
+      "SCENIC 1 6 16V",
+      "SCENIC 1 6 5DR A P",
+      "SCENIC 1 6 A",
+      "SCENIC 1 6 RXE 5DR 5SP M P",
+      "SCENIC 16",
+      "SCENIC 1600CC",
+      "SCENIC 2 0 16V AUTO",
+      "SCENIC 2 0 5DR A P",
+      "SCENIC 2 0 MAN",
+      "SCENIC 2 0L",
+      "SCENIC 2 1 6 RXT 5DR 4A P"
+     ],
+     "annees": [
+      2000,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      107,
+      137
+     ],
+     "cylindree": [
+      1598,
+      1998
+     ],
+     "energie": {
+      "Essence": 87
+     },
+     "boite": {
+      "Automatique 5": 30,
+      "Automatique 4": 23,
+      "Manuelle 5": 22
+     },
+     "vehicules": 87
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      139
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       80,
+       138
+      ],
+      "rdw": [
+       92,
+       135
+      ],
+      "nz": [
+       107,
+       137
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1225,
+       1320
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-kangoo1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 78,
+     "noms": [
+      "KANGOO 1 2L",
+      "KANGOO 1 2L 16V",
+      "KANGOO 1 2L 16V TOUT CHEMIN",
+      "KANGOO 1 2L GPL",
+      "KANGOO 1 2L TOUT CHEMIN",
+      "KANGOO 1 5DCI 105CH",
+      "KANGOO 1 5DCI 105CH CU AUGMENTE",
+      "KANGOO 1 5DCI 105CH CU AUGMENTU",
+      "KANGOO 1 5DCI 55CH",
+      "KANGOO 1 5DCI 60CH",
+      "KANGOO 1 5DCI 65CH",
+      "KANGOO 1 5DCI 65CH TOUT CHEMIN"
+     ],
+     "annees": [
+      2001,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      57,
+      106
+     ],
+     "energie": {
+      "Diesel": 50,
+      "Essence": 42,
+      "GPL": 8,
+      "Éthanol": 2
+     }
+    },
+    "rdw": {
+     "lignes": 34,
+     "noms": [
+      "KANGOO",
+      "KANGOO 1 2 16V",
+      "KANGOO 1 4 AUT EURO 2000",
+      "KANGOO 1 4 AUTOMAAT",
+      "KANGOO 1 6 16V",
+      "KANGOO 1 6 16V AUT",
+      "KANGOO 1 6 16V AUT E4",
+      "KANGOO DCI 70",
+      "RENAULT KANGOO",
+      "RENAULT KC KANGOO"
+     ],
+     "annees": [
+      1998,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      59,
+      106
+     ],
+     "poids": [
+      985,
+      1467
+     ],
+     "cylindree": [
+      1149,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 9960
+    },
+    "nz": {
+     "lignes": 29,
+     "noms": [
+      "KANGOO",
+      "KANGOO 1 4",
+      "KANGOO 1 4 RN CAR 5SP M P",
+      "KANGOO 1 4 RN VAN 5SP M P",
+      "KANGOO 1 5 DCI VAN 5SP M D",
+      "KANGOO 16V",
+      "KANGOO 4X4",
+      "KANGOO AUTHENTIQUE",
+      "KANGOO AUTHENTIQUE A",
+      "KANGOO D65",
+      "KANGOO DCI 70",
+      "KANGOO EXPRESSION"
+     ],
+     "annees": [
+      1999,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      65,
+      92
+     ],
+     "cylindree": [
+      1149,
+      1870
+     ],
+     "energie": {
+      "Essence": 67,
+      "Diesel": 12
+     },
+     "boite": {
+      "Manuelle 5": 3
+     },
+     "vehicules": 79
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      95
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       57,
+       106
+      ],
+      "rdw": [
+       59,
+       106
+      ],
+      "nz": [
+       65,
+       92
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 12,
+      "rdw": 12,
+      "nz": 0
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       985,
+       1467
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-clio2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 29,
+     "noms": [
+      "CLIO 3P 1 2L",
+      "CLIO 3P 1 2L 16V",
+      "CLIO 3P 1 2L 16V QUICKSHIFT 5",
+      "CLIO 3P 1 2L GPL",
+      "CLIO 3P 1 4L 16V",
+      "CLIO 3P 1 4L 16V BVA PROACTIVE",
+      "CLIO 3P 1 5DCI",
+      "CLIO 3P 1 5DCI 100CH",
+      "CLIO 3P 1 5DCI 65CH",
+      "CLIO 3P 1 5DCI 80CH",
+      "CLIO 3P 1 6L 16V",
+      "CLIO 3P 1 6L 16V BVA PROACTIVE"
+     ],
+     "annees": [
+      2001,
+      2004
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      57,
+      169
+     ],
+     "energie": {
+      "Essence": 15,
+      "Diesel": 8,
+      "GPL": 4
+     }
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "CLIO",
+      "CLIO 1 2 16V",
+      "CLIO 1 4 TECH RUN",
+      "CLIO 2",
+      "CLIO 2 0 16V",
+      "CLIO AUTHENTIQUE",
+      "CLIO SPORT",
+      "RENAULT CLIO"
+     ],
+     "annees": [
+      2000,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      181
+     ],
+     "poids": [
+      855,
+      1035
+     ],
+     "cylindree": [
+      1149,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6315
+    },
+    "nz": {
+     "lignes": 26,
+     "noms": [
+      "CLIO",
+      "CLIO 1 4 16V",
+      "CLIO 1 4 5DR A P",
+      "CLIO 1 4 5DR M P",
+      "CLIO 1 4 RT 5M",
+      "CLIO 1 4 RTE 5DR 5SP M P",
+      "CLIO 1 4 RXT 5DR 4SP A P",
+      "CLIO 1 6 PR 5DR 4SP A P",
+      "CLIO 1 6 RXE 4A",
+      "CLIO 2 016VSPORT",
+      "CLIO DYNAMIQUE DCI 65",
+      "CLIO EX 1 4 5DR 4SP A P"
+     ],
+     "annees": [
+      2000,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      75,
+      98
+     ],
+     "cylindree": [
+      1380,
+      2946
+     ],
+     "energie": {
+      "Essence": 82
+     },
+     "boite": {
+      "Automatique 4": 40,
+      "Manuelle 5": 29
+     },
+     "vehicules": 83
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      110
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       57,
+       169
+      ],
+      "rdw": [
+       53,
+       181
+      ],
+      "nz": [
+       75,
+       98
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 54,
+      "rdw": 65,
+      "nz": 0
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       855,
+       1035
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-clio2rs": {
+   "bases": {
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "CLIO RS 2 0 3DR 5SP M P",
+      "CLIO RS 2 0 MAN SPORT"
+     ],
+     "annees": [
+      2000,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      169,
+      169
+     ],
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "energie": {
+      "Essence": 23
+     },
+     "boite": {
+      "Manuelle 5": 23
+     },
+     "vehicules": 23
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      172,
+      182
+     ],
+     "valeurs": {
+      "nz": [
+       169,
+       169
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1021
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-clioV6": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "CLIO V6"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      254,
+      254
+     ],
+     "energie": {
+      "Essence": 2
+     }
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "CLIO V6"
+     ],
+     "annees": [
+      2001,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      230,
+      261
+     ],
+     "poids": [
+      1310,
+      1430
+     ],
+     "cylindree": [
+      2946,
+      2946
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 64
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "CLIO V6"
+     ],
+     "annees": [
+      2002,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2496,
+      2946
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      230,
+      255
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       254,
+       254
+      ],
+      "rdw": [
+       230,
+       261
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1355,
+      1400
+     ],
+     "valeurs": {
+      "rdw": [
+       1310,
+       1430
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-avantime": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "AVANTIME 2 0T 16V",
+      "AVANTIME 2 2DCI 150CH",
+      "AVANTIME V6 24V",
+      "AVANTIME V6 24V BVA5 PROACTIVE"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      150,
+      207
+     ],
+     "energie": {
+      "Essence": 3,
+      "Diesel": 1
+     }
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "AVANTIME"
+     ],
+     "annees": [
+      2001,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      149,
+      205
+     ],
+     "poids": [
+      1616,
+      1789
+     ],
+     "cylindree": [
+      1998,
+      2946
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 202
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "AVANTIME",
+      "AVANTIME 3 0 PRIVELEGE"
+     ],
+     "annees": [
+      2002,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2940,
+      2946
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      147,
+      207
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       150,
+       207
+      ],
+      "rdw": [
+       149,
+       205
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1616,
+       1789
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-laguna2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 53,
+     "noms": [
+      "LAGUNA 1 6L 16V",
+      "LAGUNA 1 6L 16V GPL",
+      "LAGUNA 1 8L 16V",
+      "LAGUNA 1 8L 16V BVA PROACTIVE",
+      "LAGUNA 1 9DCI 100CH",
+      "LAGUNA 1 9DCI 110CH",
+      "LAGUNA 1 9DCI 120CH",
+      "LAGUNA 2 0L 16V",
+      "LAGUNA 2 0L 16V BVA PROACTIVE",
+      "LAGUNA 2 0L IDE 16V",
+      "LAGUNA 2 0T",
+      "LAGUNA 2 0T BVA PROACTIVE"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      101,
+      207
+     ],
+     "energie": {
+      "Essence": 31,
+      "Diesel": 20,
+      "GPL": 4
+     }
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "LAGUNA",
+      "LAGUNA GRAND TOUR",
+      "LAGUNA GRANDTOUR"
+     ],
+     "annees": [
+      2003,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      97,
+      209
+     ],
+     "poids": [
+      1245,
+      1500
+     ],
+     "cylindree": [
+      1598,
+      2946
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 950
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "LAGUNA 2 0 DY 5DR 4SP A P",
+      "LAGUNA 2 2 DCI 5DR A",
+      "LAGUNA 3 0 V6SE 5DR 5SP A P",
+      "LAGUNA HATCH 2 0",
+      "LAGUNA SPORT TOURER 2 0",
+      "LAGUNA V6",
+      "LAGUNA V6 HATCH",
+      "LAGUNA V6 WAGON",
+      "LAGUNA VARIOUS"
+     ],
+     "annees": [
+      2003,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      133,
+      286
+     ],
+     "cylindree": [
+      1998,
+      2946
+     ],
+     "energie": {
+      "Essence": 20,
+      "Diesel": 3
+     },
+     "boite": {
+      "Automatique 4": 11,
+      "Automatique 5": 8,
+      "Manuelle 5": 3
+     },
+     "vehicules": 23
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      101,
+      207
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       101,
+       207
+      ],
+      "rdw": [
+       97,
+       209
+      ],
+      "nz": [
+       133,
+       286
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1,
+      "nz": 38
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1245,
+       1500
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-espace4": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 229,
+     "noms": [
+      "ESPACE 2 0 120 16V 9 CV",
+      "ESPACE 2 0 T 170 11 CV",
+      "ESPACE 2 0 T 170 11 CV BVA5",
+      "ESPACE 3 5L V6 245CH BVA",
+      "ESPACE DCI 130CH",
+      "ESPACE DCI 150CH",
+      "ESPACE DCI 150CH FAP BVA6",
+      "ESPACE DCI 175CH FAP",
+      "ESPACE DCI 175CH FAP BVA6",
+      "ESPACE ESPACE DCI 130CH",
+      "ESPACE ESPACE DCI 150CH",
+      "ESPACE ESPACE DCI 150CH BVA6"
+     ],
+     "annees": [
+      2003,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      116,
+      241
+     ],
+     "poids": [
+      1901,
+      1963
+     ],
+     "energie": {
+      "Diesel": 185,
+      "Essence": 56
+     },
+     "boite": {
+      "Manuelle 6": 44,
+      "Automatique 6": 24
+     }
+    },
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "ESPACE",
+      "ESPACE 2 0",
+      "ESPACE 2 0T",
+      "ESPACE 3 5 V6",
+      "GRAND ESPACE",
+      "RENAULT ESPACE"
+     ],
+     "annees": [
+      2004,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      125,
+      251
+     ],
+     "poids": [
+      1640,
+      1938
+     ],
+     "cylindree": [
+      1955,
+      3498
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 2932
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "ESPACE",
+      "ESPACE 3 5 PR 5DR 5SP A P"
+     ],
+     "annees": [
+      2004,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      241,
+      333
+     ],
+     "cylindree": [
+      1995,
+      3500
+     ],
+     "energie": {
+      "Essence": 6,
+      "Diesel": 2
+     },
+     "boite": {
+      "Automatique 5": 6
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       116,
+       241
+      ],
+      "rdw": [
+       125,
+       251
+      ],
+      "nz": [
+       241,
+       333
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      116,
+      241
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "nz"
+     ]
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1901,
+       1963
+      ],
+      "rdw": [
+       1640,
+       1938
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1901,
+      1963
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "ren-megane2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 215,
+     "noms": [
+      "MEGANE GRAND SCENIC II 1 6L 16V EURO 4 5PL",
+      "MEGANE GRAND SCENIC II 1 6L 16V EURO 4 7PL",
+      "MEGANE GRAND SCENIC II 2 0L 16V EURO 4 5PL",
+      "MEGANE GRAND SCENIC II 2 0L 16V EURO 4 7PL",
+      "MEGANE GRAND SCENIC II 2 0T EURO 4 7PL",
+      "MEGANE II 4P",
+      "MEGANE II 4P 1 4L 16V",
+      "MEGANE II 4P 1 5DCI 105CH",
+      "MEGANE II 4P 1 5DCI 105CH AUTHENTIQUE ROUES T LE",
+      "MEGANE II 4P 1 5DCI 105CH FAP",
+      "MEGANE II 4P 1 5DCI 105CH FAP AUTHENTIQUE ROUES T LE",
+      "MEGANE II 4P 1 5DCI 105CH FAP SAUF AUTHENTIQUE ROUES T LE"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      82,
+      163
+     ],
+     "energie": {
+      "Diesel": 134,
+      "Essence": 85,
+      "GPL": 14,
+      "Éthanol": 3
+     }
+    },
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "MEGANE",
+      "MEGANE 1 5",
+      "MEGANE 1 6",
+      "MEGANE COUPE",
+      "MEGANE DYN 16V HB",
+      "MEGANE II 1 6 16 V",
+      "MEGANE II 2 0 16V",
+      "MEGANE LM1R0H",
+      "MEGANE SCENIC",
+      "MEGANE SCINIC",
+      "MEGANE SENIC II",
+      "RENAULT MEGANE"
+     ],
+     "annees": [
+      2004,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      94,
+      233
+     ],
+     "poids": [
+      1130,
+      1505
+     ],
+     "cylindree": [
+      1390,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 10750
+    },
+    "nz": {
+     "lignes": 47,
+     "noms": [
+      "MEGANE",
+      "MEGANE 2 0 16V",
+      "MEGANE 2 0 DY 5DR 6SP A P",
+      "MEGANE 2 0T",
+      "MEGANE DYNAMIQUE",
+      "MEGANE II",
+      "MEGANE II 1 6 5DR 4SP A",
+      "MEGANE II 1 6 5DR AUTO",
+      "MEGANE II 1 6 AU 5DR 5 SP M P",
+      "MEGANE II 1 6 AU 5DR 5SP M P",
+      "MEGANE II 1 9 TDI 4DR 4SP AUTO",
+      "MEGANE II 2 0 3DR 6SP M P"
+     ],
+     "annees": [
+      2003,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      113,
+      228
+     ],
+     "cylindree": [
+      1590,
+      1998
+     ],
+     "energie": {
+      "Essence": 124
+     },
+     "boite": {
+      "Automatique 4": 66,
+      "Manuelle 6": 20,
+      "Manuelle 5": 10
+     },
+     "vehicules": 130
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      165
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       82,
+       163
+      ],
+      "rdw": [
+       94,
+       233
+      ],
+      "nz": [
+       113,
+       228
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 41,
+      "nz": 38
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1130,
+       1505
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-velsatis": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 34,
+     "noms": [
+      "VEL SATIS 2 0DCI 150CH FAP EURO 4",
+      "VEL SATIS 2 0T",
+      "VEL SATIS 2 0T BVA PROACTIVE",
+      "VEL SATIS 2 0T BVA5 PROACTIVE",
+      "VEL SATIS 2 0T BVA5 PROACTIVE EURO 4",
+      "VEL SATIS 2 0T EURO 4",
+      "VEL SATIS 2 2DCI 109CH FAP EURO 4",
+      "VEL SATIS 2 2DCI 115CH",
+      "VEL SATIS 2 2DCI 140CH BVA5 FAP EURO 4",
+      "VEL SATIS 2 2DCI 140CH FAP EURO 4",
+      "VEL SATIS 2 2DCI 150CH",
+      "VEL SATIS 2 2DCI 150CH BVA PROACTIVE"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      106,
+      241
+     ],
+     "energie": {
+      "Diesel": 19,
+      "Essence": 15
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "VEL SATIS",
+      "VELSATIS"
+     ],
+     "annees": [
+      2002,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      142,
+      251
+     ],
+     "poids": [
+      1615,
+      1791
+     ],
+     "cylindree": [
+      1995,
+      3498
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 336
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "VEL SATIS 2 0T EX 5DR 5SP A P",
+      "VEL SATIS 3 5 AUTO 5DR"
+     ],
+     "annees": [
+      2003,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      241
+     ],
+     "cylindree": [
+      1998,
+      3498
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "boite": {
+      "Automatique 5": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       106,
+       241
+      ],
+      "rdw": [
+       142,
+       251
+      ],
+      "nz": [
+       163,
+       241
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      106,
+      241
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    },
+    "poids": {
+     "actuel": [
+      1735
+     ],
+     "valeurs": {
+      "rdw": [
+       1615,
+       1791
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-meganers2": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      225,
+      230
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-modus": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 127,
+     "noms": [
+      "GRAND MODUS 1 2L 16V 75CH ECO2",
+      "GRAND MODUS 1 2L 16V 75CH EURO 4 BVM5 TO",
+      "GRAND MODUS 1 2L 16V 75CH EURO 4 ECO2",
+      "GRAND MODUS 1 2L 16V 80CH EURO 4 BVR5",
+      "GRAND MODUS 1 2L 16V 80CH EURO 4 BVR5 TO",
+      "GRAND MODUS 1 2L 16V 80CH QUICKSHIFT5 ECO2",
+      "GRAND MODUS 1 2L 75 CH EURO 4 BVM5 ETHANOL",
+      "GRAND MODUS 1 2L 75 CH EURO 4 BVM5 ETHANOL GRAND FROID",
+      "GRAND MODUS 1 2L 75 CH EURO 4 BVM5 ETHANOL GRAND FROID TO",
+      "GRAND MODUS 1 2L 75 CH EURO 4 BVM5 ETHANOL TO",
+      "GRAND MODUS 1 4L 16V EURO 4 100CH BVM5",
+      "GRAND MODUS 1 5 DCI 85CH FAP EURO 4 BVM6 ECO2"
+     ],
+     "annees": [
+      2005,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      65,
+      111
+     ],
+     "poids": [
+      1080,
+      1235
+     ],
+     "energie": {
+      "Essence": 61,
+      "Diesel": 40,
+      "Éthanol": 6
+     },
+     "boite": {
+      "Manuelle 5": 36,
+      "Automatique 4": 10
+     }
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "GRAND MODUS",
+      "GRAND MODUS 1 6",
+      "MODUS",
+      "RENAULT MODUS",
+      "RENAULT MODUS 1 2"
+     ],
+     "annees": [
+      2004,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      118
+     ],
+     "poids": [
+      1055,
+      1210
+     ],
+     "cylindree": [
+      1149,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 12893
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "MODUS 1 4 5DR 5SP M P"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      98,
+      98
+     ],
+     "cylindree": [
+      1390,
+      1390
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "boite": {
+      "Manuelle 5": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      113
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       65,
+       111
+      ],
+      "rdw": [
+       63,
+       118
+      ],
+      "nz": [
+       98,
+       98
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1080,
+       1235
+      ],
+      "rdw": [
+       1055,
+       1210
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1080,
+      1235
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ren-clio3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 44,
+     "noms": [
+      "CLIO CLIO III 3P 1 2 16V 75CH",
+      "CLIO CLIO III 3P 1 2 16V 75CH GPL",
+      "CLIO CLIO III 3P 1 6 16V 128CH",
+      "CLIO CLIO III 3P 1 6 16V BVA4",
+      "CLIO CLIO III 3P DCI 105CH ECO2",
+      "CLIO CLIO III 3P DCI 70CH ECO2 EUR4",
+      "CLIO CLIO III 3P DCI 75CH ECO2",
+      "CLIO CLIO III 3P DCI 85CH 98G ECO2 EUR4",
+      "CLIO CLIO III 3P DCI 90CH ECO2",
+      "CLIO CLIO III 3P TCE 100CH",
+      "CLIO CLIO III 5P 1 2 16V 75CH",
+      "CLIO CLIO III 5P 1 2 16V 75CH GPL"
+     ],
+     "annees": [
+      2011,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      128
+     ],
+     "poids": [
+      980,
+      1210
+     ],
+     "energie": {
+      "Essence": 8,
+      "Diesel": 2
+     },
+     "boite": {
+      "Manuelle 5": 87,
+      "Manuelle 6": 30,
+      "Automatique 4": 10
+     }
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CLIO III"
+     ],
+     "annees": [
+      2011,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      80,
+      80
+     ],
+     "poids": [
+      1074,
+      1074
+     ],
+     "cylindree": [
+      1461,
+      1461
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      135
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       128
+      ],
+      "rdw": [
+       80,
+       80
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       980,
+       1210
+      ],
+      "rdw": [
+       1074,
+       1074
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "ren-clio3rs": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "NOUVELLE CLIO RENAULT SPORT 2 0L 16V 203CH"
+     ],
+     "annees": [
+      2010,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      201,
+      201
+     ],
+     "energie": {
+      "Essence": 1
+     }
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "CLIO RS SPORT"
+     ],
+     "annees": [
+      2011,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      197,
+      200
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       201,
+       201
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-laguna3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 367,
+     "noms": [
+      "LAGUNA III BERLINE 1 5 DCI 110CH ROUES 16",
+      "LAGUNA III BERLINE 1 5 DCI 110CH ROUES 17",
+      "LAGUNA III BERLINE 1 5DCI 110CH BVM6 ROUES 16",
+      "LAGUNA III BERLINE 1 5DCI 110CH BVM6 ROUES 17",
+      "LAGUNA III BERLINE 1 5DCI 110CH FAP BVM6 ROUES 16",
+      "LAGUNA III BERLINE 1 5DCI 110CH FAP BVM6 ROUES 17",
+      "LAGUNA III BERLINE 1 6L 110CH BVM6 ROUES 16",
+      "LAGUNA III BERLINE 1 6L 110CH BVM6 ROUES 17",
+      "LAGUNA III BERLINE 1 6L 16V 110CH",
+      "LAGUNA III BERLINE 2 0 DCI 110CH ROUES 16",
+      "LAGUNA III BERLINE 2 0 DCI 110CH ROUES 17",
+      "LAGUNA III BERLINE 2 0 DCI 110CH ROUES 18"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      110,
+      241
+     ],
+     "poids": [
+      1302,
+      1630
+     ],
+     "energie": {
+      "Diesel": 328,
+      "Essence": 77,
+      "Éthanol": 1
+     },
+     "boite": {
+      "Manuelle 6": 191,
+      "Automatique 6": 81
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "LAGUNA",
+      "LAGUNA 2 0 DCI",
+      "LAGUNA LATITUDE"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      101,
+      239
+     ],
+     "poids": [
+      1277,
+      1538
+     ],
+     "cylindree": [
+      1461,
+      3498
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1701
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "LAGUNA 2 0 DCI 5DR 6SP AUTO",
+      "LAGUNA 3 EXP 2 0 TURBO 5DR 6SP",
+      "LAGUNA DYQUE"
+     ],
+     "annees": [
+      2009,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      170
+     ],
+     "cylindree": [
+      1995,
+      1998
+     ],
+     "energie": {
+      "Essence": 5,
+      "Diesel": 3
+     },
+     "boite": {
+      "Automatique 6": 7
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      238
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       110,
+       241
+      ],
+      "rdw": [
+       101,
+       239
+      ],
+      "nz": [
+       150,
+       170
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1302,
+       1630
+      ],
+      "rdw": [
+       1277,
+       1538
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1302,
+      1630
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ren-twingo2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 52,
+     "noms": [
+      "TWINGO 1 2L 16V 60CH QUICKSHIFT5",
+      "TWINGO 1 2L 16V 75CH BVR ECO2",
+      "TWINGO 1 2L 16V 75CH CHAMPION CO2 ECO2",
+      "TWINGO 1 2L 16V 75CH ECO2",
+      "TWINGO 1 2L 16V 75CH QUICKSHIFT5 ECO2",
+      "TWINGO 1 2L 16V ECO2",
+      "TWINGO 1 2L 16V QUICKSHIFT5",
+      "TWINGO 1 2L 60CH",
+      "TWINGO 1 2L 60CH ECO2",
+      "TWINGO 1 2L 60CH GPL",
+      "TWINGO 1 2L GPL",
+      "TWINGO 1 2L LEV 16V 75CH ECO2"
+     ],
+     "annees": [
+      2008,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      58,
+      133
+     ],
+     "poids": [
+      864,
+      1058
+     ],
+     "energie": {
+      "Essence": 41,
+      "Diesel": 10,
+      "GPL": 4
+     },
+     "boite": {
+      "Manuelle 5": 30,
+      "Automatique 5": 5
+     }
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "RENAULT TWINGO",
+      "TWINGO",
+      "TWINGO 1 2",
+      "TWINGO 1 2 16V",
+      "TWINGO 1 2 16V 75",
+      "TWINGO 1 2 75",
+      "TWINGO II",
+      "TWINGO RS 1 6"
+     ],
+     "annees": [
+      2009,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      138
+     ],
+     "poids": [
+      839,
+      1024
+     ],
+     "cylindree": [
+      1149,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 50170
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "TWINGO"
+     ],
+     "annees": [
+      2009,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1140,
+      1140
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      133
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       58,
+       133
+      ],
+      "rdw": [
+       54,
+       138
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       864,
+       1058
+      ],
+      "rdw": [
+       839,
+       1024
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      864,
+      1058
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ren-megane3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 228,
+     "noms": [
+      "MEGANE III BERLINE 1 5 DCI 105CH",
+      "MEGANE III BERLINE 1 5 DCI 85CH",
+      "MEGANE III BERLINE 1 5 DCI 90CH FAP",
+      "MEGANE III BERLINE 1 6 100CH",
+      "MEGANE III BERLINE 1 6 110CH",
+      "MEGANE III BERLINE 1 6 16V BIOETHANOL ECO2",
+      "MEGANE III BERLINE 1 9 DCI 130CH",
+      "MEGANE III BERLINE 1 9 DCI 130CH FAP",
+      "MEGANE III BERLINE 2 0 DCI 160CH FAP EURO5",
+      "MEGANE III BERLINE 2 0 TCE 180CH",
+      "MEGANE III BERLINE DCI 110CH FAP ECO2 EURO5",
+      "MEGANE III BERLINE DCI 110CH FAP EDC ECO2"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      86,
+      190
+     ],
+     "poids": [
+      1205,
+      1647
+     ],
+     "energie": {
+      "Diesel": 216,
+      "Essence": 79,
+      "Éthanol": 1
+     },
+     "boite": {
+      "Manuelle 6": 309,
+      "Automatique 6": 90,
+      "Manuelle 5": 14
+     }
+    },
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "MEGANE",
+      "MEGANE 1 2 130",
+      "MEGANE 1 5",
+      "MEGANE III",
+      "MEGANE III SPORTOUR",
+      "MEGANE SCENIC",
+      "MEGANE SCENIC 1 5",
+      "MEGANE TCE 130",
+      "MEGANE TCE 130 BOSE",
+      "MEGANE TCE 180",
+      "MEGANE TCE130 EDC",
+      "RENAULT MEGANE"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      219
+     ],
+     "poids": [
+      1170,
+      1515
+     ],
+     "cylindree": [
+      1197,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 28377
+    },
+    "nz": {
+     "lignes": 41,
+     "noms": [
+      "MEGANE",
+      "MEGANE 2 0 CVT",
+      "MEGANE 265 SPORT",
+      "MEGANE 275 TROPHY SPORT",
+      "MEGANE AUTHENTIQUE",
+      "MEGANE DCI",
+      "MEGANE EXPRESSION",
+      "MEGANE GT",
+      "MEGANE GT LINE",
+      "MEGANE GT LINE HATCH 2 0P C",
+      "MEGANE GT220SPORTSWAGON 2 0",
+      "MEGANE HATCH 2 0 CVT"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      139,
+      265
+     ],
+     "cylindree": [
+      19,
+      2000
+     ],
+     "energie": {
+      "Essence": 250
+     },
+     "boite": {
+      "Manuelle 6": 117,
+      "Variation continue": 66
+     },
+     "vehicules": 252
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      85,
+      220
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       86,
+       190
+      ],
+      "rdw": [
+       90,
+       219
+      ],
+      "nz": [
+       139,
+       265
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 20
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1205,
+      1409
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1205,
+       1647
+      ],
+      "rdw": [
+       1170,
+       1515
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-meganer26r": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      230
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-meganers3": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "MEGANE RS"
+     ],
+     "annees": [
+      2011,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      258,
+      260
+     ],
+     "poids": [
+      1362,
+      1370
+     ],
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "MEGANE R S",
+      "MEGANE RS",
+      "MEGANE RS 2 0 TROPHY",
+      "MEGANE RS 265",
+      "MEGANE RS 265 CUP",
+      "MEGANE RS SPORT",
+      "MEGANE RS SPORTS",
+      "MEGANE RS TROPHY 275"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1980,
+      2000
+     ],
+     "energie": {
+      "Essence": 29
+     },
+     "vehicules": 29
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250,
+      275
+     ],
+     "valeurs": {
+      "rdw": [
+       258,
+       260
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1362,
+       1370
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-wind": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "WIND WIND 1 6 16V 133CH",
+      "WIND WIND TCE 100CH",
+      "WIND WIND WIND TCE 100CH"
+     ],
+     "annees": [
+      2011,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      102,
+      133
+     ],
+     "poids": [
+      1131,
+      1173
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "boite": {
+      "Manuelle 5": 10
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "RENAULT WIND",
+      "WIND",
+      "WIND WAVE 1 2"
+     ],
+     "annees": [
+      2010,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      98,
+      136
+     ],
+     "poids": [
+      1106,
+      1148
+     ],
+     "cylindree": [
+      1149,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 590
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      135
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       102,
+       133
+      ],
+      "rdw": [
+       98,
+       136
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1206,
+      1248
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1131,
+       1173
+      ],
+      "rdw": [
+       1106,
+       1148
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-fluenceze": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "FLUENCE Z E FLUENCE Z E",
+      "FLUENCE Z E FLUENCE Z E EXPRESSION"
+     ],
+     "annees": [
+      2012,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      68
+     ],
+     "poids": [
+      1530,
+      1530
+     ],
+     "energie": {
+      "Électrique": 2
+     },
+     "boite": {
+      "Variation continue": 6
+     }
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "FLUENCE Z E"
+     ],
+     "annees": [
+      2011,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      65,
+      65
+     ],
+     "poids": [
+      1505,
+      1505
+     ],
+     "vehicules": 25
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       68
+      ],
+      "rdw": [
+       65,
+       65
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1543
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1530,
+       1530
+      ],
+      "rdw": [
+       1505,
+       1505
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-clio4": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 12,
+     "noms": [
+      "CLIO CLIO 1 2 16V 75CH",
+      "CLIO CLIO 1 2 16V 75CH GPL",
+      "CLIO CLIO DCI 75CH ECO 90G",
+      "CLIO CLIO DCI 75CH ECO 95G",
+      "CLIO CLIO DCI 90CH ECO 90G",
+      "CLIO CLIO DCI 90CH ECO 95G",
+      "CLIO CLIO DCI 90CH EDC ECO",
+      "CLIO CLIO ENERGY DCI 90CH ECO 82G",
+      "CLIO CLIO ENERGY DCI 90CH ECO 90G",
+      "CLIO CLIO ENERGY TCE 90CH ECO",
+      "CLIO CLIO TCE 120CH EDC ECO",
+      "CLIO CLIO TCE 90CH ECO"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      72,
+      120
+     ],
+     "poids": [
+      980,
+      1152
+     ],
+     "energie": {
+      "Diesel": 14,
+      "Essence": 8,
+      "GPL": 4
+     },
+     "boite": {
+      "Manuelle 5": 22,
+      "Automatique 6": 4
+     }
+    },
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "CLIO",
+      "CLIO 1 2",
+      "CLIO 1 2 120EDC",
+      "CLIO 75",
+      "CLIO 90",
+      "CLIO DCI 90 EDC",
+      "CLIO IV",
+      "RENAULT CLIO",
+      "RENAULT CLIO 1 2",
+      "RENAULT CLIO 120EDC",
+      "RENAULT CLIO 75",
+      "RENAULT CLIO 90"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      72,
+      126
+     ],
+     "poids": [
+      952,
+      1170
+     ],
+     "cylindree": [
+      898,
+      1461
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 36187
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "CLIO",
+      "CLIO AUTHENTIQUE 0 9P 6MT",
+      "CLIO EXPRESSION 1 2P 6AT",
+      "CLIO GT"
+     ],
+     "annees": [
+      2016,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      90,
+      120
+     ],
+     "cylindree": [
+      898,
+      1197
+     ],
+     "energie": {
+      "Essence": 51
+     },
+     "boite": {
+      "Automatique 6": 33
+     },
+     "vehicules": 51
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      67,
+      120
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       72,
+       120
+      ],
+      "rdw": [
+       72,
+       126
+      ],
+      "nz": [
+       90,
+       120
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       980,
+       1152
+      ],
+      "rdw": [
+       952,
+       1170
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      980,
+      1152
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ren-twizy": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "TWIZY"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      49,
+      49
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      5,
+      17
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      474
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-zoe": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "ZOE ZOE",
+      "ZOE ZOE CHARGE RAPIDE",
+      "ZOE ZOE INTENS"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      58,
+      58
+     ],
+     "poids": [
+      1427,
+      1428
+     ],
+     "energie": {
+      "Électrique": 12
+     },
+     "boite": {
+      "Variation continue": 12
+     }
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "ZOE"
+     ],
+     "annees": [
+      2012,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      61,
+      64
+     ],
+     "poids": [
+      1402,
+      1477
+     ],
+     "vehicules": 15322
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "ZOE",
+      "ZOE DYNAMIC",
+      "ZOE DYNAMIQUE",
+      "ZOE DYNAMIQUE INTENS",
+      "ZOE I DYNAMIQUE AUTO",
+      "ZOE I DYNAMIQUE NAV ZE40",
+      "ZOE INTENS 50 52KWH EV",
+      "ZOE INTENS 68KW EV AT",
+      "ZOE LIFE EV 6AT HA 5DR 5",
+      "ZOE ZE I",
+      "ZOE ZE RAPID CHARGE",
+      "ZOE ZE40"
+     ],
+     "annees": [
+      2015,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1,
+      1
+     ],
+     "energie": {
+      "Électrique": 169
+     },
+     "boite": {
+      "Automatique 6": 5
+     },
+     "vehicules": 169
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      136
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       58,
+       58
+      ],
+      "rdw": [
+       61,
+       64
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1468
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1427,
+       1428
+      ],
+      "rdw": [
+       1402,
+       1477
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-captur1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 13,
+     "noms": [
+      "CAPTUR CAPTUR DCI 90CH EDC ECO",
+      "CAPTUR CAPTUR DCI 90CH EDC ECO2",
+      "CAPTUR CAPTUR ENERGY DCI 110CH ECO",
+      "CAPTUR CAPTUR ENERGY DCI 90CH ECO2",
+      "CAPTUR CAPTUR ENERGY TCE 90CH ECO",
+      "CAPTUR CAPTUR ENERGY TCE 90CH ECO2",
+      "CAPTUR CAPTUR ENERGYDCI 90CH ECO2",
+      "CAPTUR CAPTUR ENERGYTCE 90CH ECO2",
+      "CAPTUR CAPTUR TCE 120CH EDC"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      120
+     ],
+     "poids": [
+      1084,
+      1213
+     ],
+     "energie": {
+      "Essence": 18,
+      "Diesel": 14
+     },
+     "boite": {
+      "Manuelle 5": 16,
+      "Automatique 6": 12,
+      "Manuelle 6": 4
+     }
+    },
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "CAPTUR",
+      "CAPTUR 1 2",
+      "CAPTUR 1 2 120 EDC",
+      "CAPTUR 1 2 120EDC",
+      "CAPTUR 1 5 DCI",
+      "CAPTUR 90",
+      "RENAULT CAPTUR",
+      "RENAULT CAPTUR 1 2 120EDC",
+      "RENAULT CAPTUR 90"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      85,
+      146
+     ],
+     "poids": [
+      1076,
+      1243
+     ],
+     "cylindree": [
+      898,
+      1461
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 61449
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "CAPTUR",
+      "CAPTUR DYNAMIQUE 1 2P 6AM",
+      "CAPTUR DYNAMIQUE 1 2P 6AM H"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      118,
+      120
+     ],
+     "cylindree": [
+      1190,
+      1200
+     ],
+     "energie": {
+      "Essence": 412
+     },
+     "boite": {
+      "Automatique 6": 337
+     },
+     "vehicules": 413
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      150
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       120
+      ],
+      "rdw": [
+       85,
+       146
+      ],
+      "nz": [
+       118,
+       120
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1084,
+       1213
+      ],
+      "rdw": [
+       1076,
+       1243
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1084,
+      1213
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ren-clio4rs": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "CLIO CLIO R S 1 6 T 200CH EDC",
+      "CLIO NOUVELLE CLIO R S 1 6 T 200CH EDC"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      200,
+      200
+     ],
+     "poids": [
+      1204,
+      1204
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "boite": {
+      "Automatique 6": 4
+     }
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "CLIO R S 200 SPORTS",
+      "CLIO RS",
+      "CLIO RS 1 6P 6AM HA 5DR 5",
+      "CLIO RS 220 1 6P 6AM HA 5",
+      "CLIO RS CUP 1 6P 6AM HA 5",
+      "CLIO RS MONACO 1 6P 6AM H",
+      "CLIO RS SPORT",
+      "CLIO RS TROPHY 1 6P 6AM H"
+     ],
+     "annees": [
+      2015,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      200,
+      220
+     ],
+     "cylindree": [
+      1618,
+      1618
+     ],
+     "energie": {
+      "Essence": 63
+     },
+     "boite": {
+      "Automatique 6": 60
+     },
+     "vehicules": 63
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      220
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       200,
+       200
+      ],
+      "nz": [
+       200,
+       220
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1204
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1204,
+       1204
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-twingo3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "TWINGO TWINGO ENERGY TCE 90CH",
+      "TWINGO TWINGO SCE 70CH",
+      "TWINGO TWINGO SCE 70CH STOP START"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      71,
+      90
+     ],
+     "poids": [
+      864,
+      943
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "boite": {
+      "Manuelle 5": 6
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "TWINGO",
+      "TWINGO ELECTRIC"
+     ],
+     "annees": [
+      2016,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      105
+     ],
+     "poids": [
+      839,
+      1108
+     ],
+     "cylindree": [
+      898,
+      999
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 22568
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "TWINGO"
+     ],
+     "annees": [
+      2017,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      897,
+      897
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      110
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       71,
+       90
+      ],
+      "rdw": [
+       49,
+       105
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       864,
+       943
+      ],
+      "rdw": [
+       839,
+       1108
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      864,
+      943
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "rdw"
+     ]
+    }
+   }
+  },
+  "ren-espace5": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 11,
+     "noms": [
+      "ESPACE ESPACE DCI 130CH",
+      "ESPACE ESPACE DCI 150CH",
+      "ESPACE ESPACE DCI 175CH",
+      "ESPACE ESPACE DCI 175CH BVA6",
+      "ESPACE ESPACE ENERGY DCI 130CH",
+      "ESPACE ESPACE ENERGY DCI 160CH EDC",
+      "ESPACE ESPACE ENERGY TCE 200CH EDC",
+      "ESPACE GRAND ESPACE 7PL DCI 130CH",
+      "ESPACE GRAND ESPACE DCI 150CH",
+      "ESPACE GRAND ESPACE DCI 175CH",
+      "ESPACE GRAND ESPACE DCI 175CH BVA6"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      131,
+      200
+     ],
+     "poids": [
+      1540,
+      1955
+     ],
+     "energie": {
+      "Diesel": 28,
+      "Essence": 8
+     },
+     "boite": {
+      "Manuelle 6": 16,
+      "Automatique 6": 12,
+      "Automatique 7": 8
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "ESPACE"
+     ],
+     "annees": [
+      2016,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      142,
+      234
+     ],
+     "poids": [
+      1584,
+      1808
+     ],
+     "cylindree": [
+      1598,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2465
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      131,
+      225
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       131,
+       200
+      ],
+      "rdw": [
+       142,
+       234
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1540,
+       1955
+      ],
+      "rdw": [
+       1584,
+       1808
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1540,
+      1955
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ren-kadjar": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "KADJAR",
+      "KADJAR ENERGY BLUE DCI 115 ZEN",
+      "RENAULT KADJAR"
+     ],
+     "annees": [
+      2015,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      101,
+      159
+     ],
+     "poids": [
+      1281,
+      1403
+     ],
+     "cylindree": [
+      1197,
+      1618
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 17144
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "KADJAR",
+      "KADJAR 1 3 EDC 1 3PT"
+     ],
+     "annees": [
+      2015,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      156
+     ],
+     "cylindree": [
+      1190,
+      1598
+     ],
+     "energie": {
+      "Essence": 21
+     },
+     "boite": {
+      "Automatique 7": 15
+     },
+     "vehicules": 22
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      163
+     ],
+     "valeurs": {
+      "rdw": [
+       101,
+       159
+      ],
+      "nz": [
+       156,
+       156
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1281,
+       1403
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-talisman": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "RENAULT TALISMAN",
+      "TALISMAN"
+     ],
+     "annees": [
+      2015,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      102,
+      234
+     ],
+     "poids": [
+      1367,
+      1612
+     ],
+     "cylindree": [
+      1332,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3399
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      225
+     ],
+     "valeurs": {
+      "rdw": [
+       102,
+       234
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1367,
+       1612
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-megane4": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "MEGANE",
+      "MEGANE CONQUEST"
+     ],
+     "annees": [
+      2018,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      93,
+      205
+     ],
+     "poids": [
+      1180,
+      1405
+     ],
+     "cylindree": [
+      999,
+      1618
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 16256
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "MEGANE",
+      "MEGANE GT",
+      "MEGANE GT HATCH 1 6P 7AM",
+      "MEGANE RS280 SPORT EDC 1 8P",
+      "MEGANE RS280 SPORT MANUAL 1",
+      "MEGANE RS300 TROPHY",
+      "MEGANE RS300 TROPHY EDC 1 8",
+      "MEGANE RS300 TROPHY MANUAL",
+      "MEGANE RS300 TROPHY ULTIME",
+      "MEGANE RS80 SPORT EDC 1 8P",
+      "MEGANE RS80 SPORT MANUAL 1"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      205,
+      300
+     ],
+     "cylindree": [
+      1610,
+      1798
+     ],
+     "energie": {
+      "Essence": 103
+     },
+     "boite": {
+      "Automatique 6": 56,
+      "Manuelle 6": 21,
+      "Automatique 7": 16
+     },
+     "vehicules": 103
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      205
+     ],
+     "valeurs": {
+      "rdw": [
+       93,
+       205
+      ],
+      "nz": [
+       205,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 46
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1180,
+       1405
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-meganers4": {
+   "bases": {
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "MEGANE R S 280",
+      "MEGANE R S SPORT",
+      "MEGANE RS",
+      "MEGANE RS 280",
+      "MEGANE RS TROPHY"
+     ],
+     "annees": [
+      2018,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1500,
+      1798
+     ],
+     "energie": {
+      "Essence": 10
+     },
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      280,
+      300
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-arkana": {
+   "bases": {
+    "ademe": {
+     "lignes": 3,
+     "noms": [
+      "ARKANA ARKANA ARKANA 140CH PLUS 0KW",
+      "ARKANA ARKANA ARKANA 158CH PLUS 0KW",
+      "ARKANA ARKANA E TECH ARKANA 94CH PLUS 24KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      140,
+      158
+     ],
+     "poids": [
+      1336,
+      1435
+     ],
+     "cylindree": [
+      1332,
+      1598
+     ],
+     "energie": {
+      "Hybride": 18
+     },
+     "boite": {
+      "Automatique 7": 9,
+      "Automatique 6": 9
+     }
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "ARKANA",
+      "ARKANA E TECH",
+      "ARKANA E TECH 145",
+      "ARKANA E TECH MEGANE CONQUEST E TECH"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      41,
+      155
+     ],
+     "poids": [
+      1311,
+      1410
+     ],
+     "cylindree": [
+      1332,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 9079
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "ARKANA INTENS 1 3PT 7AM",
+      "ARKANA R S LINE 1 3PT",
+      "ARKANA R S LINE HYBRID 1 6",
+      "ARKANA ZEN 1 3PT 7AM"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      156
+     ],
+     "cylindree": [
+      1333,
+      1598
+     ],
+     "energie": {
+      "Essence": 139
+     },
+     "boite": {
+      "Automatique 7": 146
+     },
+     "vehicules": 146
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       140,
+       158
+      ],
+      "rdw": [
+       41,
+       155
+      ],
+      "nz": [
+       156,
+       156
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1336,
+       1435
+      ],
+      "rdw": [
+       1311,
+       1410
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "ren-captur2": {
+   "bases": {
+    "ademe": {
+     "lignes": 5,
+     "noms": [
+      "CAPTUR CAPTUR CAPTUR 140CH PLUS 0KW",
+      "CAPTUR CAPTUR CAPTUR 158CH PLUS 0KW",
+      "CAPTUR CAPTUR CAPTUR 91CH",
+      "CAPTUR CAPTUR CAPTUR 92CH PLUS 31KW",
+      "CAPTUR CAPTUR CAPTUR 94CH PLUS 24KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      91,
+      158
+     ],
+     "poids": [
+      1199,
+      1539
+     ],
+     "cylindree": [
+      999,
+      1598
+     ],
+     "energie": {
+      "Hybride": 39,
+      "Essence": 12
+     },
+     "boite": {
+      "Manuelle 6": 19,
+      "Automatique 7": 19,
+      "Automatique 6": 13
+     }
+    },
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "CAPTUR",
+      "CAPTUR 1 3 TCE BUSINES EDITION",
+      "CAPTUR E TECH HYBRID",
+      "CAPTUR E TECH PLUG IN HYBRID",
+      "RENAULT CAPTUR"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      22,
+      152
+     ],
+     "poids": [
+      1165,
+      1539
+     ],
+     "cylindree": [
+      999,
+      1789
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 35398
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "CAPTUR",
+      "CAPTUR 1 3 EDC 1 3PT",
+      "CAPTUR 1 3 INTENS 1 3PT",
+      "CAPTUR 1 3 ZEN 1 3PT"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      131,
+      154
+     ],
+     "cylindree": [
+      1332,
+      1333
+     ],
+     "energie": {
+      "Hybride": 58,
+      "Essence": 37
+     },
+     "boite": {
+      "Automatique 7": 35
+     },
+     "vehicules": 95
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      160
+     ],
+     "valeurs": {
+      "ademe": [
+       91,
+       158
+      ],
+      "rdw": [
+       22,
+       152
+      ],
+      "nz": [
+       131,
+       154
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 4,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1199,
+       1539
+      ],
+      "rdw": [
+       1165,
+       1539
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "ren-clio5": {
+   "bases": {
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "CLIO",
+      "CLIO E TECH HYBRID",
+      "RENAULT CLIO"
+     ],
+     "annees": [
+      2021,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      60,
+      102
+     ],
+     "poids": [
+      1003,
+      1248
+     ],
+     "cylindree": [
+      999,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 26595
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      145
+     ],
+     "valeurs": {
+      "rdw": [
+       60,
+       102
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1003,
+       1248
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-meganetrophyr": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "MEGANE RS TROPHY R MANUAL 1"
+     ],
+     "annees": [
+      2020,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      300,
+      300
+     ],
+     "cylindree": [
+      1798,
+      1798
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "boite": {
+      "Manuelle 6": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300
+     ],
+     "valeurs": {
+      "nz": [
+       300,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ren-austral": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "AUSTRAL AUSTRAL AUSTRAL 140CH PLUS 0KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      140,
+      140
+     ],
+     "poids": [
+      1422,
+      1422
+     ],
+     "cylindree": [
+      1332,
+      1332
+     ],
+     "energie": {
+      "Hybride": 3
+     },
+     "boite": {
+      "Variation continue": 3
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "AUSTRAL",
+      "AUSTRAL TECHNO"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      22,
+      164
+     ],
+     "poids": [
+      1396,
+      1602
+     ],
+     "cylindree": [
+      1199,
+      1332
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 10330
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      132,
+      203
+     ],
+     "valeurs": {
+      "ademe": [
+       140,
+       140
+      ],
+      "rdw": [
+       22,
+       164
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1421,
+      1517
+     ],
+     "valeurs": {
+      "ademe": [
+       1422,
+       1422
+      ],
+      "rdw": [
+       1396,
+       1602
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-meganeetech": {
+   "bases": {
+    "ademe": {
+     "lignes": 2,
+     "noms": [
+      "MEGANE MEGANE E TECH ELECTRIC MEGANE 55KW",
+      "MEGANE MEGANE E TECH PLUG IN HYBRID MEGANE BERLINE 94CH PLUS"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      1513,
+      1636
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Électrique": 12,
+      "Hybride": 2
+     },
+     "boite": {
+      "Variation continue": 12,
+      "Automatique 6": 2
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "MEGANE E TECH ELECTRIC",
+      "MEGANE E TECH PLUG IN HYBRID"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1505,
+      1747
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 10296
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "MEGANE E TECH EV60 60KWH EV FD"
+     ],
+     "annees": [
+      2023,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      131,
+      220
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1624,
+      1650
+     ],
+     "valeurs": {
+      "ademe": [
+       1513,
+       1636
+      ],
+      "rdw": [
+       1505,
+       1747
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 7,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-espace6": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "ESPACE ESPACE ESPACE 189CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      189,
+      189
+     ],
+     "poids": [
+      1802,
+      1848
+     ],
+     "cylindree": [
+      1997,
+      1997
+     ],
+     "energie": {
+      "Diesel": 10
+     },
+     "boite": {
+      "Automatique 6": 10
+     }
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "ESPACE",
+      "ESPACE 200 ICONIC 5P"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      23,
+      142
+     ],
+     "poids": [
+      1557,
+      1681
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 1620
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       189,
+       189
+      ],
+      "rdw": [
+       23,
+       142
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1802,
+       1848
+      ],
+      "rdw": [
+       1557,
+       1681
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1802,
+      1848
+     ],
+     "source": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "ren-r5etech": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "RENAULT 5 E TECH ELECTRIC"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1347,
+      1424
+     ],
+     "vehicules": 10517
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      150
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1350,
+      1450
+     ],
+     "valeurs": {
+      "rdw": [
+       1347,
+       1424
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-rafale": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "RAFALE"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      24,
+      162
+     ],
+     "poids": [
+      1626,
+      1909
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 1323
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       24,
+       162
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1653
+     ],
+     "valeurs": {
+      "rdw": [
+       1626,
+       1909
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-scenicetech": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "SCENIC E TECH ELECTRIC"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1722,
+      1823
+     ],
+     "vehicules": 7451
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      220
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1722,
+       1823
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ren-r4etech": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "RENAULT 4 E TECH ELECTRIC"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1385,
+      1437
+     ],
+     "vehicules": 2931
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1410,
+      1521
+     ],
+     "valeurs": {
+      "rdw": [
+       1385,
+       1437
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "ren-clio6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

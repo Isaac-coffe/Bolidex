@@ -1,0 +1,766 @@
+{
+ "bases": {
+  "ademe": "2 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "161 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "36 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "alp-a106": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "A 106",
+      "A106 MILLE MILES",
+      "A106 MILLE MILLES",
+      "ALPINE A106"
+     ],
+     "annees": [
+      1956,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      29,
+      47
+     ],
+     "poids": [
+      580,
+      608
+     ],
+     "cylindree": [
+      747,
+      845
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      21,
+      43
+     ],
+     "valeurs": {
+      "rdw": [
+       29,
+       47
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       580,
+       608
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "alp-a108": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "A 108 BERLINETTE",
+      "A108"
+     ],
+     "annees": [
+      1962,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      41,
+      41
+     ],
+     "poids": [
+      650,
+      660
+     ],
+     "cylindree": [
+      1108,
+      1108
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      31,
+      50
+     ],
+     "valeurs": {
+      "rdw": [
+       41,
+       41
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      550
+     ],
+     "valeurs": {
+      "rdw": [
+       650,
+       660
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "alp-interlagos": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      70
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "alp-a110": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "RENAULT A110 BERLINETTE"
+     ],
+     "annees": [
+      1971,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1905,
+      1905
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      49,
+      140
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      545,
+      790
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "alp-a110gt4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      92,
+      175
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "alp-a310": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "A 310",
+      "A310",
+      "A310 1600 VE",
+      "A310 1600 VG",
+      "A310 1600VE",
+      "A310 1600VF",
+      "ALPINE A310 4"
+     ],
+     "annees": [
+      1972,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      86,
+      147
+     ],
+     "poids": [
+      800,
+      1045
+     ],
+     "cylindree": [
+      1605,
+      2645
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 22
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      127
+     ],
+     "valeurs": {
+      "rdw": [
+       86,
+       147
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      825,
+      840
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       1045
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "alp-a310v6": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "A 310 V 6",
+      "A 310 V6",
+      "A310 V6"
+     ],
+     "annees": [
+      1978,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      147,
+      168
+     ],
+     "poids": [
+      880,
+      1076
+     ],
+     "cylindree": [
+      2645,
+      3000
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 126
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       147,
+       168
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      980
+     ],
+     "valeurs": {
+      "rdw": [
+       880,
+       1076
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "alp-gta": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160,
+      200
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1140,
+      1180
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "alp-gtalemans": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      185
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "alp-a610": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "A 610 TURBO",
+      "A610",
+      "A610 TURBO",
+      "ALPINE A610 TURBO",
+      "ALPINE A610 TURBO U9"
+     ],
+     "annees": [
+      1991,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      243,
+      251
+     ],
+     "poids": [
+      1320,
+      1390
+     ],
+     "cylindree": [
+      2975,
+      2975
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250
+     ],
+     "valeurs": {
+      "rdw": [
+       243,
+       251
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1420
+     ],
+     "valeurs": {
+      "rdw": [
+       1320,
+       1390
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "alp-a110n": {
+   "bases": {
+    "ademe": {
+     "lignes": 2,
+     "noms": [
+      "A110 A110 A110 251CH",
+      "A110 A110 A110 300CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      252,
+      300
+     ],
+     "poids": [
+      1102,
+      1109
+     ],
+     "cylindree": [
+      1798,
+      1798
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "boite": {
+      "Automatique 7": 11
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "A110"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      253,
+      306
+     ],
+     "poids": [
+      1061,
+      1084
+     ],
+     "cylindree": [
+      1798,
+      1798
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 300
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "A110",
+      "A110 1 8PT 7AM",
+      "A110 LEGENDE GT AUTO",
+      "A110 S",
+      "A110 S AUTO"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      252,
+      252
+     ],
+     "cylindree": [
+      1790,
+      1798
+     ],
+     "energie": {
+      "Essence": 9
+     },
+     "boite": {
+      "Automatique 7": 1
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      252,
+      300
+     ],
+     "valeurs": {
+      "ademe": [
+       252,
+       300
+      ],
+      "rdw": [
+       253,
+       306
+      ],
+      "nz": [
+       252,
+       252
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1082,
+      1140
+     ],
+     "valeurs": {
+      "ademe": [
+       1102,
+       1109
+      ],
+      "rdw": [
+       1061,
+       1084
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 2,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "alp-a110r": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "A110R"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      300,
+      300
+     ],
+     "poids": [
+      1062,
+      1062
+     ],
+     "cylindree": [
+      1798,
+      1798
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300,
+      345
+     ],
+     "valeurs": {
+      "rdw": [
+       300,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1082
+     ],
+     "valeurs": {
+      "rdw": [
+       1062,
+       1062
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "alp-a290": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "A290"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      106,
+      106
+     ],
+     "poids": [
+      1454,
+      1454
+     ],
+     "vehicules": 620
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      180,
+      220
+     ],
+     "valeurs": {
+      "rdw": [
+       106,
+       106
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1454,
+       1454
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "alp-a390": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "A390"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      239,
+      239
+     ],
+     "poids": [
+      2096,
+      2099
+     ],
+     "vehicules": 48
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      400,
+      470
+     ],
+     "valeurs": {
+      "rdw": [
+       239,
+       239
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      2121
+     ],
+     "valeurs": {
+      "rdw": [
+       2096,
+       2099
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  }
+ }
+}
