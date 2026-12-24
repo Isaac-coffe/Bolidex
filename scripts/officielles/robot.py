@@ -136,6 +136,22 @@ def analyser(c, lignes, bases, voisines=()):
             p = plage(ls, cle, genre.get(src) == "registre")
             if p:
                 d[champ] = p
+        # Champs en plus, ajoutés par Claude (IA) le 24/12/2026 : jamais écrits sur la carte par ce robot, ils
+        # servent au robot Confirmations (cartes pleines) et au recoupement à la main (cases vides).
+        for champ, cle in (("cylindree", "cm3"), ("cylindres", "cyl")):
+            p = plage(ls, cle, genre.get(src) == "registre")
+            if p:
+                d[champ] = p
+        for cle in ("energie", "boite", "trans"):
+            vus = {}
+            for l in ls:
+                for v, n in (l.get(cle) or {}).items():
+                    vus[v] = vus.get(v, 0) + n
+            total = sum(vus.values())
+            # Registre : une valeur portée par moins de 5 % des véhicules est écartée (erreurs, transformations).
+            garde = {v: n for v, n in vus.items() if genre.get(src) != "registre" or n >= 0.05 * total}
+            if garde:
+                d[cle] = dict(sorted(garde.items(), key=lambda x: -x[1]))
         if genre.get(src) == "registre" or src == "eee":
             d["vehicules"] = sum(l["n"] for l in ls)
         res["bases"][src] = d

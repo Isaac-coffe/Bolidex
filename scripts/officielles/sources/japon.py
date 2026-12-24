@@ -16,7 +16,7 @@ import io
 import re
 import unicodedata
 
-from ..commun import nombre, norm, telecharger
+from ..commun import boite_de, nombre, norm, telecharger, trans_de
 
 ID = "japon"
 SITE = "https://www.mlit.go.jp"
@@ -82,6 +82,10 @@ def _colonnes(lignes):
         "nom": next((j for j, t in entetes.items() if "通称名" in t), None),
         "type": next((j for j, t in entetes.items() if t == "型式"), None),
         "poids": next((j for j, t in entetes.items() if "車両重量" in t), None),
+        # Ajoutés par Claude (IA) le 24/12/2026 : cylindrée (L), boîte, roues motrices.
+        "cyl": next((j for j, t in entetes.items() if "総排" in t), None),
+        "boite": next((j for j, t in entetes.items() if "変速装置" in t), None),
+        "trans": next((j for j, t in entetes.items() if "駆動" in t), None),
     }
     if i_nom is None or col["nom"] is None or col["poids"] is None:
         return None, None
@@ -159,7 +163,10 @@ def extraire(marques):
                     # une ligne par nom, pour qu'aucun nom collé à l'autre ne soit inventé.
                     for un_nom in [n.strip() for n in re.split(r"[\n\r]+", nom) if n.strip()]:
                         for kg in {kg_min, kg_max}:
+                            litres = nombre(cell(col["cyl"]))
                             res.append({"source": ID, "marque": marque, "texte": f"{latin(un_nom)} {code}".strip(),
-                                        "origine": un_nom, "annee": annee, "ch": None, "kg": kg, "n": 1, "url": page})
+                                        "origine": un_nom, "annee": annee, "ch": None, "kg": kg, "n": 1, "url": page,
+                                        "cm3": round(litres * 1000) if litres and 0.3 < litres < 9 else None,
+                                        "boite": boite_de(cell(col["boite"])), "trans": trans_de(cell(col["trans"]))})
         print(f"  japon {annee} : {len(res) - avant} lignes")
     return res

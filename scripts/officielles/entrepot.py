@@ -7,7 +7,7 @@ recherche (robot.py) sans retourner sur internet. Pour chaque base active du cat
 1. le traducteur extrait toutes les lignes des marques suivies (data/officielles/marques.json + marques
    du catalogue de cartes) ;
 2. ÉPURATION : on ne garde que marque, nom commercial (avec version), année, puissance (ch), masse à vide
-   (kg), nombre de véhicules et, pour une base qui n'écrit pas en lettres latines, le nom d'origine ; tout le reste (consommation, CO2, plaques, adresses…) est jeté ;
+   (kg), cylindrée, cylindres, énergie, boîte, roues motrices (depuis le 24/12/2026), nombre de véhicules et, pour une base qui n'écrit pas en lettres latines, le nom d'origine ; tout le reste (consommation, CO2, plaques, adresses…) est jeté ;
 3. regroupement par marque × nom × année : plage de puissance et de masse [min, max] et nombre total.
    Pour un registre (beaucoup de véhicules), les 2 % extrêmes de chaque côté sont écartés (erreurs de
    saisie, voitures modifiées) ;
@@ -34,7 +34,11 @@ from officielles.commun import RACINE, BaseIndisponible, marques_possibles  # no
 CATALOGUE = RACINE / "data" / "officielles" / "catalogue.json"
 MARQUES = RACINE / "data" / "officielles" / "marques.json"
 CARTES = RACINE / "data" / "cartes.json"
-COLONNES = ["marque", "texte", "annee", "ch_min", "ch_max", "kg_min", "kg_max", "n", "origine"]
+COLONNES = ["marque", "texte", "annee", "ch_min", "ch_max", "kg_min", "kg_max", "n", "origine",
+            # Ajoutées par Claude (IA) le 24/12/2026 : cylindrée (cm3), nombre de cylindres, et pour l'énergie,
+            # la boîte et les roues motrices, chaque valeur vue avec son nombre de véhicules (« Essence:120|Diesel:4 »).
+            "cm3_min", "cm3_max", "cyl_min", "cyl_max", "energie", "boite", "trans"]
+TEXTES = ("energie", "boite", "trans")
 
 
 def marques_suivies():
@@ -62,6 +66,15 @@ def bornes(valeurs, registre):
     return round(bas), round(haut)
 
 
+def compter(lignes, cle):
+    """« Essence:120|Diesel:4 » : chaque valeur vue et son nombre de véhicules (vide si aucune)."""
+    vus = defaultdict(int)
+    for l in lignes:
+        if l.get(cle):
+            vus[l[cle]] += l["n"]
+    return "|".join(f"{v}:{n}" for v, n in sorted(vus.items(), key=lambda x: -x[1]))
+
+
 def epurer(lignes, registre):
     groupes = defaultdict(list)
     for l in lignes:
@@ -75,7 +88,10 @@ def epurer(lignes, registre):
         kg = bornes([(l["kg"], l["n"]) for l in ls], registre)
         res.append({"marque": marque, "texte": texte, "annee": annee or "", "ch_min": ch[0] or "", "ch_max": ch[1] or "",
                     "kg_min": kg[0] or "", "kg_max": kg[1] or "", "n": sum(l["n"] for l in ls),
-                    "origine": next((l["origine"] for l in ls if l.get("origine")), "")})
+                    "origine": next((l["origine"] for l in ls if l.get("origine")), ""),
+                    **dict(zip(("cm3_min", "cm3_max"), (x or "" for x in bornes([(l.get("cm3"), l["n"]) for l in ls], registre)))),
+                    **dict(zip(("cyl_min", "cyl_max"), (x or "" for x in bornes([(l.get("cyl"), l["n"]) for l in ls], registre)))),
+                    **{k: compter(ls, k) for k in TEXTES}})
     return sorted(res, key=lambda r: (r["marque"], r["texte"], str(r["annee"])))
 
 
@@ -129,7 +145,11 @@ def lire(dossier, base):
             res.append({"source": base, "marque": r["marque"], "texte": r["texte"],
                         "annee": int(r["annee"]) if r.get("annee") else None,
                         "ch_min": num("ch_min"), "ch_max": num("ch_max"), "kg_min": num("kg_min"),
-                        "kg_max": num("kg_max"), "n": int(r["n"] or 1), "origine": r.get("origine") or ""})
+                        "kg_max": num("kg_max"), "n": int(r["n"] or 1), "origine": r.get("origine") or "",
+                        "cm3_min": num("cm3_min"), "cm3_max": num("cm3_max"), "cyl_min": num("cyl_min"),
+                        "cyl_max": num("cyl_max"),
+                        **{k: {v: int(n) for v, _, n in (x.rpartition(":") for x in (r.get(k) or "").split("|") if x)}
+                           for k in TEXTES}})
     return res
 
 

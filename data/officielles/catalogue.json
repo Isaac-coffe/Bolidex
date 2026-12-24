@@ -10,7 +10,10 @@
    "couverture": "voitures neuves en vente en France aujourd'hui, mis à jour chaque trimestre",
    "donne": [
     "puissance",
-    "poids"
+    "poids",
+    "cylindrée",
+    "énergie",
+    "boîte"
    ],
    "licence": "Licence Ouverte 2.0 (Etalab)",
    "adresse": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
@@ -25,7 +28,9 @@
    "couverture": "voitures vendues en France, éditions 2001 à 2015",
    "donne": [
     "puissance",
-    "poids"
+    "poids",
+    "énergie",
+    "boîte"
    ],
    "licence": "Licence Ouverte (Etalab)",
    "adresse": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
@@ -41,7 +46,9 @@
    "donne": [
     "puissance",
     "poids",
-    "immatriculations"
+    "immatriculations",
+    "cylindrée",
+    "énergie"
    ],
    "licence": "réutilisation libre en citant l'AEE",
    "adresse": "https://www.eea.europa.eu/en/datahub/datahubitem-view/fa8b1229-3db6-495d-b18e-9c9b3267c02b",
@@ -73,7 +80,9 @@
    "donne": [
     "puissance",
     "poids",
-    "immatriculations"
+    "immatriculations",
+    "cylindrée",
+    "cylindres"
    ],
    "licence": "CC0 (domaine public)",
    "adresse": "https://opendata.rdw.nl/d/m9d7-ebf2",
@@ -89,7 +98,10 @@
    "couverture": "tous les véhicules en circulation en Nouvelle-Zélande, anciens compris",
    "donne": [
     "puissance",
-    "immatriculations"
+    "immatriculations",
+    "cylindrée",
+    "énergie",
+    "boîte"
    ],
    "licence": "CC BY 4.0 (citer NZ Transport Agency Waka Kotahi)",
    "adresse": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
@@ -120,7 +132,10 @@
    "organisme": "Ministère japonais des Transports (MLIT)",
    "couverture": "voitures en vente au Japon en décembre de chaque année (une liste par an), constructeurs japonais et importés",
    "donne": [
-    "poids"
+    "poids",
+    "cylindrée",
+    "boîte",
+    "roues motrices"
    ],
    "licence": "公共データ利用規約 PDL 1.0 du MLIT, compatible CC BY 4.0 : citer « 国土交通省 » et la page, et indiquer que les données ont été retravaillées",
    "adresse": "https://www.mlit.go.jp/jidosha/jidosha_mn10_000002.html",
