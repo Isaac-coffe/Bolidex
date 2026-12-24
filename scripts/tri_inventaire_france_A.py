@@ -43,10 +43,10 @@ REGROUPE = {  # nom → carte qui le couvre
  'Renault Trafic I': 'ren-trafic1', 'Renault 17': 'ren-r15r17', 'Renault 3': 'ren-r4', 'Citroën ID': 'cit-ds', 'Renault Arkana': 'ren-arkana', 'Renault Kaptur': 'ren-captur1',
  'Renault Koleos': None,  # remplacée par Koleos I et II (générations)
 }
-DOUTE = {  # poids lourds et engins : périmètre à décider avec Isaac
- 'SAVIEM H', 'Saviem J', 'Saviem TP3', 'Peugeot DMA', 'Renault Super Goélette', 'Laffly S15',
-}
-SEUIL_CONCEPT = 5
+DOUTE = set()  # poids lourds et engins : écartés (décision d'Isaac du 25/12/2026), voir ECART
+ECART.update({n: ('hors périmètre', "poids lourd ou véhicule militaire (hors permis voiture)") for n in
+              ('SAVIEM H', 'Saviem J', 'Saviem TP3', 'Peugeot DMA', 'Renault Super Goélette', 'Laffly S15')})
+SEUIL_CONCEPT = 3  # revu le 25/12/2026 avec Isaac : même exigence que la catégorie A
 CONCEPTS = re.compile(r"concept|Altica|Egeus|Nepta|Ondelios|Fluence Concept|Eolab|Frendzy|Fiftie|Zoom|"
                       r"Laguna roadster|Talisman|Alpine Célébration|Megane eVision|Peugeot (SR1|HR1|EX3|HX1|RC Hybrid4|Exalt|Fractal|"
                       r"e-Legend|Quark|Moonster|Prologue|BB1|20Cup|Flux|4002|Moovie|Buggy Hoggar|RC|H2O|Touareg|806 Runabout|908 RC)$|"

@@ -15,6 +15,7 @@ Le tri de la catégorie A de la France a été fait à la main (scripts/tri_inve
 décisions sont reprises telles quelles.
 
 Usage : python scripts/tri_inventaire.py france italie porsche
+(À lancer AVANT de créer les cartes : ensuite, les nouvelles cartes sont reconnues comme doublons.)
 Sortie : data/inventaire/tri-<pays>.csv
 """
 import csv
@@ -72,7 +73,7 @@ MARQUE_LISTE = {"porsche": "Porsche", "ferrari": "Ferrari", "lamborghini": "Lamb
                 "citroen": "Citroën", "ds": "DS", "simca": "Simca", "bugatti": "Bugatti", "alpine": "Alpine", "matra": "Matra"}
 PAS_VOITURE = re.compile(r"\bgamme\b|véhicules utilitaires|^Group |catégorie|famille de moteurs|\bmoteur\b|engine", re.I)
 CONCEPT = re.compile(r"concept|prototype|show ?car|\bstudy\b|studie|\bvision\b", re.I)
-POIDS_LOURD = re.compile(r"Saviem|Berliet [A-Z]{2,}|\bIveco\b|camion|truck|autobus|\bbus\b|Super Goélette|Laffly|"
+POIDS_LOURD = re.compile(r"Saviem|Berliet V[A-Z]*\b|Iveco Vision|Fiat 619|Fiat-OM|Magirus|mini-bus|autobus|Laffly|Automitrailleuse|\bIveco\b|camion|truck|autobus|\bbus\b|Super Goélette|Laffly|"
                          r"Peugeot DMA|Fiat V\.I\.|OM \d|Lancia (Esa|Eso|Ro\b|3Ro|Jota)", re.I)
 
 
@@ -155,7 +156,10 @@ def trier(pays, cartes):
             lignes.append({**base, "decision": "écarter", "categorie": "pas une voiture", "raison": "gamme, catégorie ou moteur, pas un modèle"})
             continue
         if POIDS_LOURD.search(f"{m} {n}"):
-            lignes.append({**base, "decision": "à décider", "liste": liste, "raison": "poids lourd ou engin : périmètre"})
+            # Décision d'Isaac (25/12/2026) : poids lourds et véhicules militaires écartés ; on garde ce qui se
+            # conduit avec le permis voiture (utilitaires légers, quadricycles).
+            lignes.append({**base, "decision": "écarter", "categorie": "hors périmètre",
+                           "raison": "poids lourd, autobus ou véhicule militaire (hors permis voiture)"})
             continue
         # Même nom qu'une carte : doublon Wikidata si les années concordent (ou si l'une est inconnue : à vérifier).
         dup = index.get(norm(n))
@@ -193,9 +197,12 @@ def trier(pays, cartes):
         if n in familles:
             lignes.append({**base, "decision": "regrouper", "raison": "fiche de famille : une carte par génération"})
             continue
-        if CONCEPT.search(n) and d["langues"] < 5:
+        # Concepts (règle revue le 25/12/2026 avec Isaac) : même exigence que la catégorie A, soit 3 langues et une
+        # photo. Une voiture de série peut entrer avec moins (sa production, ses chiffres la documentent) ; un
+        # concept n'a que sa présentation, il lui faut plusieurs sources indépendantes.
+        if CONCEPT.search(n) and not (d["langues"] >= 3 and d["image"]):
             lignes.append({**base, "decision": "écarter", "categorie": "concept anecdotique",
-                           "raison": f"concept peu documenté ({d['langues']} langues)"})
+                           "raison": f"concept peu documenté ({d['langues']} langue(s), {'avec' if d['image'] else 'sans'} photo)"})
             continue
         lignes.append({**base, "decision": "ajouter", "liste": liste,
                        "categorie": "Concept" if CONCEPT.search(n) else ""})
