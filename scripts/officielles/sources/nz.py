@@ -31,6 +31,36 @@ def _marques_nz(couche):
     return {norm(f["attributes"]["MAKE"]): f["attributes"]["MAKE"] for f in r.get("features", []) if f["attributes"].get("MAKE")}
 
 
+def _groupes(couche, make, an, plus, tranche, res):
+    """Ajoute à res les groupes d'une marque (et d'une tranche d'années) ; False si la base refuse la requête."""
+    where = f"MAKE = '{make.replace(chr(39), chr(39) * 2)}'"
+    if tranche:
+        where += f" AND {an} >= {tranche[0]} AND {an} <= {tranche[1]}"
+    debut, avant = 0, len(res)
+    while True:
+        r = json_de(couche + "/query", {"where": where,
+                                        "groupByFieldsForStatistics": ",".join(["MODEL", "SUBMODEL", an, "POWER_RATING", *plus]),
+                                        "outStatistics": STATS, "f": "json", "resultOffset": debut,
+                                        "resultRecordCount": 2000, "orderByFields": f"MODEL,SUBMODEL,{an},POWER_RATING"})
+        if "error" in r:
+            print(f"  nz {make} {tranche or ''} : {r['error']}")
+            del res[avant:]
+            return False
+        feats = r.get("features", [])
+        for f in feats:
+            a = f["attributes"]
+            kw = nombre(a.get("POWER_RATING"))
+            res.append({"source": ID, "marque": make, "texte": f"{a.get('MODEL') or ''} {a.get('SUBMODEL') or ''}",
+                        "annee": int(nombre(a.get(an))) if nombre(a.get(an)) else None,
+                        "ch": kw * KW_EN_CH if kw and kw > 5 else None, "kg": None,
+                        "n": int(nombre(a.get("n")) or 1), "url": PAGE,
+                        "cm3": nombre(a.get("CC_RATING")) or None, "energie": energie_de(a.get("MOTIVE_POWER")),
+                        "boite": boite_de(a.get("TRANSMISSION_TYPE"))})
+        if not feats or (not r.get("exceededTransferLimit") and len(feats) < 2000):
+            return True
+        debut += len(feats)
+
+
 def extraire(marques):
     couche = _couche()
     champs = [c["name"] for c in json_de(couche, {"f": "json"}).get("fields", [])]
@@ -45,27 +75,16 @@ def extraire(marques):
         make = noms.get(m)
         if not make:
             continue
-        debut, avant = 0, len(res)
-        while True:
-            r = json_de(couche + "/query", {"where": f"MAKE = '{make.replace(chr(39), chr(39) * 2)}'",
-                                            "groupByFieldsForStatistics": ",".join(["MODEL", "SUBMODEL", an, "POWER_RATING", *plus]),
-                                            "outStatistics": STATS, "f": "json", "resultOffset": debut,
-                                            "resultRecordCount": 2000, "orderByFields": f"MODEL,SUBMODEL,{an},POWER_RATING"})
-            if "error" in r:
-                print(f"  nz {make} : {r['error']}")
-                break
-            feats = r.get("features", [])
-            for f in feats:
-                a = f["attributes"]
-                kw = nombre(a.get("POWER_RATING"))
-                res.append({"source": ID, "marque": make, "texte": f"{a.get('MODEL') or ''} {a.get('SUBMODEL') or ''}",
-                            "annee": int(nombre(a.get(an))) if nombre(a.get(an)) else None,
-                            "ch": kw * KW_EN_CH if kw and kw > 5 else None, "kg": None,
-                            "n": int(nombre(a.get("n")) or 1), "url": PAGE,
-                            "cm3": nombre(a.get("CC_RATING")) or None, "energie": energie_de(a.get("MOTIVE_POWER")),
-                            "boite": boite_de(a.get("TRANSMISSION_TYPE"))})
-            if not feats or (not r.get("exceededTransferLimit") and len(feats) < 2000):
-                break
-            debut += len(feats)
+        avant = len(res)
+        # Une marque à très nombreux groupes (Toyota) fait échouer la requête depuis l'ajout de la cylindrée, de
+        # l'énergie et de la boîte : on la redemande par tranches d'années (Claude, IA, 24/12/2026).
+        tranches = [None]
+        if not _groupes(couche, make, an, plus, None, res):
+            tranches = [(1900, 1989), (1990, 1999), (2000, 2004), (2005, 2009), (2010, 2014), (2015, 2019), (2020, 2100)]
+            del res[avant:]
+            for t in tranches:
+                if not _groupes(couche, make, an, plus, t, res):
+                    print(f"  nz {make} {t} : échec, repli sans cylindrée, énergie ni boîte")
+                    _groupes(couche, make, an, [], t, res)
         print(f"  nz {make} : {len(res) - avant} groupes")
     return res
