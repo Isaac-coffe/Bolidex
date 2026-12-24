@@ -1,5 +1,20 @@
 [
  {
+  "qid": "Q1042023",
+  "nom": "Lohner-Porsche",
+  "marque": "",
+  "constructeur": "Ferdinand Porsche",
+  "debut": 1900,
+  "fin": 1906,
+  "langues": 11,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Lohner–Porsche",
+  "statut": "carte",
+  "carte": "lohner"
+ },
+ {
   "qid": "Q219357",
   "nom": "Porsche 911",
   "marque": "Porsche",
@@ -14,7 +29,7 @@
   "wiki_fr": "Porsche 911",
   "wiki_en": "Porsche 911",
   "statut": "variante",
-  "carte": "gt3rs992"
+  "carte": "911rsr"
  },
  {
   "qid": "Q337148",
@@ -32,7 +47,22 @@
   "wiki_fr": "Porsche Cayenne",
   "wiki_en": "Porsche Cayenne",
   "statut": "carte",
-  "carte": "cayenneev"
+  "carte": "cayenne1, cayenne2, cayenne3, cayenneev"
+ },
+ {
+  "qid": "Q501349",
+  "nom": "Porsche Panamera",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 39,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche Panamera",
+  "wiki_en": "Porsche Panamera",
+  "statut": "carte",
+  "carte": "panamera1, panameraconcept, panamera2, panamera3"
  },
  {
   "qid": "Q962317",
@@ -50,7 +80,7 @@
   "wiki_fr": "Porsche 918",
   "wiki_en": "Porsche 918 Spyder",
   "statut": "carte",
-  "carte": "918"
+  "carte": "918concept, 918"
  },
  {
   "qid": "Q463640",
@@ -68,7 +98,7 @@
   "wiki_fr": "Porsche Boxster",
   "wiki_en": "Porsche Boxster",
   "statut": "carte",
-  "carte": "981"
+  "carte": "boxsterconcept, 986, 987, 981"
  },
  {
   "qid": "Q748454",
@@ -86,7 +116,7 @@
   "wiki_fr": "Porsche Carrera GT",
   "wiki_en": "Porsche Carrera GT",
   "statut": "carte",
-  "carte": "cgt"
+  "carte": "cgtconcept, cgt"
  },
  {
   "qid": "Q247971",
@@ -104,7 +134,7 @@
   "wiki_fr": "Porsche Cayman",
   "wiki_en": "Porsche Cayman",
   "statut": "carte",
-  "carte": "caymangt4"
+  "carte": "987c, 981c, caymangt4"
  },
  {
   "qid": "Q596504",
@@ -121,7 +151,7 @@
   "wiki_fr": "Porsche 356",
   "wiki_en": "Porsche 356",
   "statut": "carte",
-  "carte": "356speedster"
+  "carte": "356, 356speedster"
  },
  {
   "qid": "Q615865",
@@ -136,7 +166,24 @@
   "wiki_fr": "Porsche 924",
   "wiki_en": "Porsche 924",
   "statut": "carte",
-  "carte": "924cgt"
+  "carte": "924, 924cgt"
+ },
+ {
+  "qid": "Q1125114",
+  "nom": "Porsche 944",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 31,
+  "image": true,
+  "parents": [
+   "Q274586"
+  ],
+  "wiki_fr": "Porsche 944",
+  "wiki_en": "Porsche 944",
+  "statut": "carte",
+  "carte": "944, 944turbo"
  },
  {
   "qid": "Q578057",
@@ -156,23 +203,6 @@
   "carte": "928"
  },
  {
-  "qid": "Q1125114",
-  "nom": "Porsche 944",
-  "marque": "Porsche",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 31,
-  "image": true,
-  "parents": [
-   "Q274586"
-  ],
-  "wiki_fr": "Porsche 944",
-  "wiki_en": "Porsche 944",
-  "statut": "carte",
-  "carte": "944turbo"
- },
- {
   "qid": "Q56307011",
   "nom": "Porsche Taycan",
   "marque": "Porsche",
@@ -187,7 +217,7 @@
   "wiki_fr": "Porsche Taycan",
   "wiki_en": "Porsche Taycan",
   "statut": "carte",
-  "carte": "taycanturbogt"
+  "carte": "missione, missionect, taycan, taycanturbogt"
  },
  {
   "qid": "Q2753440",
@@ -255,7 +285,7 @@
   "wiki_fr": "Porsche 914",
   "wiki_en": "Porsche 914",
   "statut": "carte",
-  "carte": "9146"
+  "carte": "914, 9148, 9146"
  },
  {
   "qid": "Q575937",
@@ -272,7 +302,7 @@
   "wiki_fr": "Porsche 959",
   "wiki_en": "Porsche 959",
   "statut": "carte",
-  "carte": "959"
+  "carte": "959dakar, 959"
  },
  {
   "qid": "Q936953",
@@ -289,24 +319,7 @@
   "wiki_fr": "Porsche 911 (996)",
   "wiki_en": "Porsche 911 (996)",
   "statut": "carte",
-  "carte": "996turbo"
- },
- {
-  "qid": "Q704234",
-  "nom": "Porsche 991",
-  "marque": "Porsche",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 23,
-  "image": true,
-  "parents": [
-   "Q274586"
-  ],
-  "wiki_fr": "Porsche 911 (991)",
-  "wiki_en": "Porsche 911 (991)",
-  "statut": "carte",
-  "carte": "991turbos"
+  "carte": "996, 996turbo"
  },
  {
   "qid": "Q1338466",
@@ -326,21 +339,21 @@
   "carte": "997"
  },
  {
-  "qid": "Q1756139",
-  "nom": "Porsche 911 GT3",
+  "qid": "Q704234",
+  "nom": "Porsche 991",
   "marque": "Porsche",
   "constructeur": "Porsche",
   "debut": null,
   "fin": null,
-  "langues": 21,
+  "langues": 23,
   "image": true,
   "parents": [
-   "Q219357"
+   "Q274586"
   ],
-  "wiki_fr": "Porsche 911 GT3",
-  "wiki_en": "Porsche 911 GT3",
+  "wiki_fr": "Porsche 911 (991)",
+  "wiki_en": "Porsche 911 (991)",
   "statut": "carte",
-  "carte": "gt3rs992"
+  "carte": "991, 991turbos"
  },
  {
   "qid": "Q1134282",
@@ -358,6 +371,23 @@
   "carte": "550"
  },
  {
+  "qid": "Q1756139",
+  "nom": "Porsche 911 GT3",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 21,
+  "image": true,
+  "parents": [
+   "Q219357"
+  ],
+  "wiki_fr": "Porsche 911 GT3",
+  "wiki_en": "Porsche 911 GT3",
+  "statut": "carte",
+  "carte": "996gt3, 911gt3r, 997rs40, 991gt3rs, 992gt3, gt3rs992"
+ },
+ {
   "qid": "Q1075802",
   "nom": "Porsche 993",
   "marque": "Porsche",
@@ -372,24 +402,22 @@
   "wiki_fr": "Porsche 911 (993)",
   "wiki_en": "Porsche 911 (993)",
   "statut": "carte",
-  "carte": "993rs"
+  "carte": "993, 993turbo, 993rs"
  },
  {
-  "qid": "Q821126",
-  "nom": "Porsche Type 64",
+  "qid": "Q1514835",
+  "nom": "Porsche 917",
   "marque": "Porsche",
   "constructeur": "Porsche",
-  "debut": 1939,
+  "debut": null,
   "fin": null,
-  "langues": 19,
+  "langues": 20,
   "image": true,
-  "parents": [
-   "Q850270"
-  ],
-  "wiki_fr": "Porsche Type 64",
-  "wiki_en": "Porsche 64",
+  "parents": [],
+  "wiki_fr": "Porsche 917",
+  "wiki_en": "Porsche 917",
   "statut": "carte",
-  "carte": "typ64"
+  "carte": "917"
  },
  {
   "qid": "Q1475188",
@@ -409,8 +437,25 @@
   "carte": "904"
  },
  {
-  "qid": "Q1752875",
-  "nom": "Porsche 911 GT2",
+  "qid": "Q821126",
+  "nom": "Porsche Type 64",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": 1939,
+  "fin": null,
+  "langues": 19,
+  "image": true,
+  "parents": [
+   "Q850270"
+  ],
+  "wiki_fr": "Porsche Type 64",
+  "wiki_en": "Porsche 64",
+  "statut": "carte",
+  "carte": "typ64"
+ },
+ {
+  "qid": "Q1328962",
+  "nom": "Porsche 911 GT1",
   "marque": "Porsche",
   "constructeur": "Porsche",
   "debut": null,
@@ -418,13 +463,27 @@
   "langues": 18,
   "image": true,
   "parents": [
-   "Q17144433",
-   "Q274586"
+   "Q972011"
   ],
-  "wiki_fr": "Porsche 911 GT2",
-  "wiki_en": "Porsche 911 GT2",
+  "wiki_fr": "Porsche 911 GT1",
+  "wiki_en": "Porsche 911 GT1",
   "statut": "carte",
-  "carte": "991gt2rs"
+  "carte": "911gt1, 911gt1route"
+ },
+ {
+  "qid": "Q1428966",
+  "nom": "Porsche 964",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 18,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche 911 (964)",
+  "wiki_en": "Porsche 911 (964)",
+  "statut": "carte",
+  "carte": "964, 964rs"
  },
  {
   "qid": "Q14669289",
@@ -444,8 +503,8 @@
   "carte": "919"
  },
  {
-  "qid": "Q1328962",
-  "nom": "Porsche 911 GT1",
+  "qid": "Q1752875",
+  "nom": "Porsche 911 GT2",
   "marque": "Porsche",
   "constructeur": "Porsche",
   "debut": null,
@@ -453,44 +512,13 @@
   "langues": 18,
   "image": true,
   "parents": [
-   "Q972011"
-  ],
-  "wiki_fr": "Porsche 911 GT1",
-  "wiki_en": "Porsche 911 GT1",
-  "statut": "carte",
-  "carte": "911gt1route"
- },
- {
-  "qid": "Q1428966",
-  "nom": "Porsche 964",
-  "marque": "Porsche",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 18,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "Porsche 911 (964)",
-  "wiki_en": "Porsche 911 (964)",
-  "statut": "carte",
-  "carte": "964rs"
- },
- {
-  "qid": "Q59261378",
-  "nom": "Porsche 911",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 16,
-  "image": true,
-  "parents": [
+   "Q17144433",
    "Q274586"
   ],
-  "wiki_fr": "Porsche 911 (992)",
-  "wiki_en": "Porsche 911 (992)",
+  "wiki_fr": "Porsche 911 GT2",
+  "wiki_en": "Porsche 911 GT2",
   "statut": "carte",
-  "carte": "992st"
+  "carte": "993gt2, 996gt2, 997gt2rs, 991gt2rs"
  },
  {
   "qid": "Q1542615",
@@ -510,21 +538,21 @@
   "carte": "718rsk"
  },
  {
-  "qid": "Q1700734",
-  "nom": "Porsche 930",
-  "marque": "Porsche",
+  "qid": "Q59261378",
+  "nom": "Porsche 911",
+  "marque": "",
   "constructeur": "Porsche",
   "debut": null,
   "fin": null,
-  "langues": 15,
+  "langues": 16,
   "image": true,
   "parents": [
    "Q274586"
   ],
-  "wiki_fr": "Porsche 911 Turbo",
-  "wiki_en": "Porsche 911 (930)",
+  "wiki_fr": "Porsche 911 (992)",
+  "wiki_en": "Porsche 911 (992)",
   "statut": "carte",
-  "carte": "930"
+  "carte": "992, 992turbos, 992dakar, 992sportclassic, 992st"
  },
  {
   "qid": "Q1254199",
@@ -544,6 +572,38 @@
   "carte": "906"
  },
  {
+  "qid": "Q1700734",
+  "nom": "Porsche 930",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 15,
+  "image": true,
+  "parents": [
+   "Q274586"
+  ],
+  "wiki_fr": "Porsche 911 Turbo",
+  "wiki_en": "Porsche 911 (930)",
+  "statut": "carte",
+  "carte": "930"
+ },
+ {
+  "qid": "Q666606",
+  "nom": "Porsche 956",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 15,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche 956",
+  "wiki_en": "Porsche 956",
+  "statut": "carte",
+  "carte": "956"
+ },
+ {
   "qid": "Q112690741",
   "nom": "Porsche 963",
   "marque": "",
@@ -561,6 +621,21 @@
   "carte": "963"
  },
  {
+  "qid": "Q173568",
+  "nom": "Porsche 804",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 14,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche 804",
+  "wiki_en": "Porsche 804",
+  "statut": "carte",
+  "carte": "804"
+ },
+ {
   "qid": "Q2104548",
   "nom": "1963-1989 Porsche 911",
   "marque": "Porsche",
@@ -573,7 +648,22 @@
   "wiki_fr": "Porsche 911 (901)",
   "wiki_en": "Porsche 911 (classic)",
   "statut": "carte",
-  "carte": "scrs"
+  "carte": "911-901, 911targa, rs27, 911g, 911safari, scrs"
+ },
+ {
+  "qid": "Q1627691",
+  "nom": "Porsche 936",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 14,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche 936",
+  "wiki_en": "Porsche 936",
+  "statut": "carte",
+  "carte": "936"
  },
  {
   "qid": "Q1630928",
@@ -591,21 +681,19 @@
   "carte": "908"
  },
  {
-  "qid": "Q265862",
-  "nom": "Porsche RS Spyder",
+  "qid": "Q945563",
+  "nom": "Porsche 935",
   "marque": "Porsche",
   "constructeur": "Porsche",
-  "debut": null,
+  "debut": 1976,
   "fin": null,
-  "langues": 13,
+  "langues": 14,
   "image": true,
-  "parents": [
-   "Q972011"
-  ],
-  "wiki_fr": "Porsche RS Spyder",
-  "wiki_en": "Porsche RS Spyder",
+  "parents": [],
+  "wiki_fr": "Porsche 935",
+  "wiki_en": "Porsche 935",
   "statut": "carte",
-  "carte": "rsspyder"
+  "carte": "935"
  },
  {
   "qid": "Q1531056",
@@ -623,6 +711,23 @@
   "wiki_en": "Porsche 989",
   "statut": "carte",
   "carte": "989"
+ },
+ {
+  "qid": "Q265862",
+  "nom": "Porsche RS Spyder",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 13,
+  "image": true,
+  "parents": [
+   "Q972011"
+  ],
+  "wiki_fr": "Porsche RS Spyder",
+  "wiki_en": "Porsche RS Spyder",
+  "statut": "carte",
+  "carte": "rsspyder"
  },
  {
   "qid": "Q1886096",
@@ -658,19 +763,33 @@
   "statut": "manquant"
  },
  {
-  "qid": "Q946645",
-  "nom": "Porsche 787",
+  "qid": "Q2001236",
+  "nom": "Porsche 910",
   "marque": "Porsche",
-  "constructeur": "Porsche Motorsport",
+  "constructeur": "Porsche",
   "debut": null,
   "fin": null,
   "langues": 12,
-  "image": false,
+  "image": true,
   "parents": [
-   "Q1002954"
+   "Q972011"
   ],
-  "wiki_fr": "Porsche 787",
-  "wiki_en": "Porsche 787",
+  "wiki_fr": "Porsche 910",
+  "wiki_en": "Porsche 910",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1758481",
+  "nom": "Porsche 597",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 12,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Porsche 597",
   "statut": "manquant"
  },
  {
@@ -689,33 +808,33 @@
   "carte": "cisitalia360"
  },
  {
-  "qid": "Q1758481",
-  "nom": "Porsche 597",
+  "qid": "Q946645",
+  "nom": "Porsche 787",
   "marque": "Porsche",
-  "constructeur": "Porsche",
+  "constructeur": "Porsche Motorsport",
   "debut": null,
   "fin": null,
   "langues": 12,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "Porsche 597",
+  "image": false,
+  "parents": [
+   "Q1002954"
+  ],
+  "wiki_fr": "Porsche 787",
+  "wiki_en": "Porsche 787",
   "statut": "manquant"
  },
  {
-  "qid": "Q2001236",
-  "nom": "Porsche 910",
+  "qid": "Q1451102",
+  "nom": "Porsche 934",
   "marque": "Porsche",
   "constructeur": "Porsche",
   "debut": null,
   "fin": null,
-  "langues": 12,
+  "langues": 11,
   "image": true,
-  "parents": [
-   "Q972011"
-  ],
-  "wiki_fr": "Porsche 910",
-  "wiki_en": "Porsche 910",
+  "parents": [],
+  "wiki_fr": "Porsche 934",
+  "wiki_en": "Porsche 934",
   "statut": "manquant"
  },
  {
@@ -735,17 +854,17 @@
   "statut": "manquant"
  },
  {
-  "qid": "Q1451102",
-  "nom": "Porsche 934",
+  "qid": "Q1796830",
+  "nom": "Porsche Type 754 T7",
   "marque": "Porsche",
   "constructeur": "Porsche",
-  "debut": null,
+  "debut": 1959,
   "fin": null,
-  "langues": 11,
+  "langues": 10,
   "image": true,
   "parents": [],
-  "wiki_fr": "Porsche 934",
-  "wiki_en": "Porsche 934",
+  "wiki_fr": "Porsche Type 754 T7",
+  "wiki_en": "Porsche Typ 754 T7",
   "statut": "manquant"
  },
  {
@@ -766,6 +885,21 @@
   "statut": "manquant"
  },
  {
+  "qid": "Q2104587",
+  "nom": "Porsche 961",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche 961",
+  "wiki_en": "Porsche 961",
+  "statut": "carte",
+  "carte": "961"
+ },
+ {
   "qid": "Q2714215",
   "nom": "Porsche WSC-95",
   "marque": "Porsche",
@@ -779,20 +913,6 @@
   ],
   "wiki_fr": "Porsche WSC-95",
   "wiki_en": "Porsche WSC-95",
-  "statut": "manquant"
- },
- {
-  "qid": "Q1796830",
-  "nom": "Porsche Type 754 T7",
-  "marque": "Porsche",
-  "constructeur": "Porsche",
-  "debut": 1959,
-  "fin": null,
-  "langues": 10,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "Porsche Type 754 T7",
-  "wiki_en": "Porsche Typ 754 T7",
   "statut": "manquant"
  },
  {
@@ -858,20 +978,6 @@
   "carte": "missionx"
  },
  {
-  "qid": "Q2104537",
-  "nom": "Porsche 901",
-  "marque": "Porsche",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 8,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "Porsche 901",
-  "wiki_en": "Porsche 901",
-  "statut": "manquant"
- },
- {
   "qid": "Q18343693",
   "nom": "Porsche Type 12",
   "marque": "Porsche",
@@ -901,7 +1007,21 @@
   "wiki_fr": "Porsche 718 Cayman",
   "wiki_en": "Porsche 718 Boxster and Cayman (982)",
   "statut": "carte",
-  "carte": "718spyderrs"
+  "carte": "718boxster, 718cayman, 718gt4rs, 718spyderrs"
+ },
+ {
+  "qid": "Q2104537",
+  "nom": "Porsche 901",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche 901",
+  "wiki_en": "Porsche 901",
+  "statut": "manquant"
  },
  {
   "qid": "Q108439589",
@@ -993,6 +1113,50 @@
   "statut": "manquant"
  },
  {
+  "qid": "Q10637932",
+  "nom": "Porsche 911 Carrera RSR",
+  "marque": "Porsche",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [
+   "Q219357"
+  ],
+  "wiki_fr": "Porsche 911 Carrera RSR",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q124370229",
+  "nom": "Porsche Macan I",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "Porsche Macan I (Type 95B)",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q11888738",
+  "nom": "Porsche 987",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Porsche Boxster and Cayman (987)",
+  "statut": "manquant"
+ },
+ {
   "qid": "Q123697045",
   "nom": "Porsche Vision Gran Turismo",
   "marque": "",
@@ -1036,31 +1200,17 @@
   "statut": "manquant"
  },
  {
-  "qid": "Q11888738",
-  "nom": "Porsche 987",
+  "qid": "Q138002323",
+  "nom": "Porsche Cayenne Electric",
   "marque": "",
   "constructeur": "Porsche",
   "debut": null,
   "fin": null,
-  "langues": 5,
+  "langues": 4,
   "image": true,
   "parents": [],
   "wiki_fr": "",
-  "wiki_en": "Porsche Boxster and Cayman (987)",
-  "statut": "manquant"
- },
- {
-  "qid": "Q124370229",
-  "nom": "Porsche Macan I",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 5,
-  "image": false,
-  "parents": [],
-  "wiki_fr": "Porsche Macan I (Type 95B)",
-  "wiki_en": "",
+  "wiki_en": "Porsche Cayenne Electric",
   "statut": "manquant"
  },
  {
@@ -1078,25 +1228,11 @@
   "wiki_fr": "",
   "wiki_en": "Porsche Boxster and Cayman",
   "statut": "variante",
-  "carte": "caymangt4"
+  "carte": "987c, 981c, caymangt4"
  },
  {
-  "qid": "Q520080",
-  "nom": "Porsche 2708",
-  "marque": "Porsche",
-  "constructeur": "",
-  "debut": null,
-  "fin": null,
-  "langues": 4,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "Porsche 2708",
-  "statut": "manquant"
- },
- {
-  "qid": "Q138002323",
-  "nom": "Porsche Cayenne Electric",
+  "qid": "Q23637390",
+  "nom": "Porsche Tapiro",
   "marque": "",
   "constructeur": "Porsche",
   "debut": null,
@@ -1104,8 +1240,8 @@
   "langues": 4,
   "image": true,
   "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "Porsche Cayenne Electric",
+  "wiki_fr": "Porsche Tapiro",
+  "wiki_en": "Porsche Tapiro",
   "statut": "manquant"
  },
  {
@@ -1134,20 +1270,6 @@
   "parents": [],
   "wiki_fr": "",
   "wiki_en": "Porsche 914-6 GT",
-  "statut": "manquant"
- },
- {
-  "qid": "Q23637390",
-  "nom": "Porsche Tapiro",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 4,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "Porsche Tapiro",
-  "wiki_en": "Porsche Tapiro",
   "statut": "manquant"
  },
  {
@@ -1227,19 +1349,31 @@
   "statut": "manquant"
  },
  {
-  "qid": "Q141806414",
-  "nom": "Porsche Mission S",
+  "qid": "Q520080",
+  "nom": "Porsche 2708",
+  "marque": "Porsche",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Porsche 2708",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q109377751",
+  "nom": "Porsche 911 S",
   "marque": "",
   "constructeur": "Porsche",
   "debut": null,
   "fin": null,
   "langues": 3,
-  "image": true,
-  "parents": [
-   "Q1420"
-  ],
-  "wiki_fr": "Porsche Mission S",
-  "wiki_en": "Porsche Mission S",
+  "image": false,
+  "parents": [],
+  "wiki_fr": "Porsche 911 S",
+  "wiki_en": "",
   "statut": "manquant"
  },
  {
@@ -1254,6 +1388,22 @@
   "parents": [],
   "wiki_fr": "Porsche Vision 357",
   "wiki_en": "Porsche Vision 357",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q141806414",
+  "nom": "Porsche Mission S",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "Porsche Mission S",
+  "wiki_en": "Porsche Mission S",
   "statut": "manquant"
  },
  {
@@ -1274,76 +1424,6 @@
   "carte": "missione"
  },
  {
-  "qid": "Q109377751",
-  "nom": "Porsche 911 S",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 3,
-  "image": false,
-  "parents": [],
-  "wiki_fr": "Porsche 911 S",
-  "wiki_en": "",
-  "statut": "manquant"
- },
- {
-  "qid": "Q65087911",
-  "nom": "Porsche 542",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 2,
-  "image": false,
-  "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "Porsche 542",
-  "statut": "manquant"
- },
- {
-  "qid": "Q48988967",
-  "nom": "Porsche 934/5",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 2,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "Porsche 934/5",
-  "wiki_en": "Porsche 934/5",
-  "statut": "manquant"
- },
- {
-  "qid": "Q1764350",
-  "nom": "Porsche Targa",
-  "marque": "Porsche",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 2,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "",
-  "statut": "manquant"
- },
- {
-  "qid": "Q2426082",
-  "nom": "Porsche 924 Le Mans",
-  "marque": "Porsche",
-  "constructeur": "",
-  "debut": null,
-  "fin": null,
-  "langues": 2,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "",
-  "statut": "manquant"
- },
- {
   "qid": "Q10637934",
   "nom": "",
   "marque": "",
@@ -1354,64 +1434,6 @@
   "image": true,
   "parents": [],
   "wiki_fr": "",
-  "wiki_en": "",
-  "statut": "manquant"
- },
- {
-  "qid": "Q16040896",
-  "nom": "Porsche 911 GT3 R",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 2,
-  "image": true,
-  "parents": [
-   "Q23916573"
-  ],
-  "wiki_fr": "Porsche 911 GT3 R (997)",
-  "wiki_en": "",
-  "statut": "manquant"
- },
- {
-  "qid": "Q25405765",
-  "nom": "Porsche 718 RSK",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 2,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "",
-  "statut": "manquant"
- },
- {
-  "qid": "Q50398676",
-  "nom": "Porsche Mission E Cross Turismo",
-  "marque": "Porsche",
-  "constructeur": "Porsche",
-  "debut": 2018,
-  "fin": null,
-  "langues": 2,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "",
-  "statut": "manquant"
- },
- {
-  "qid": "Q60847949",
-  "nom": "",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 2,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "Porsche 911 Turbo (996)",
   "wiki_en": "",
   "statut": "manquant"
  },
@@ -1444,6 +1466,257 @@
   "statut": "manquant"
  },
  {
+  "qid": "Q1764350",
+  "nom": "Porsche Targa",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2046949",
+  "nom": "Porsche Boxster RS 60 Spyder",
+  "marque": "Porsche",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2426082",
+  "nom": "Porsche 924 Le Mans",
+  "marque": "Porsche",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q16040896",
+  "nom": "Porsche 911 GT3 R",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [
+   "Q23916573"
+  ],
+  "wiki_fr": "Porsche 911 GT3 R (997)",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q23030132",
+  "nom": "Porsche 911 R",
+  "marque": "Porsche",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [
+   "Q219357"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q25405765",
+  "nom": "Porsche 718 RSK",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q65087911",
+  "nom": "Porsche 542",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Porsche 542",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q48988967",
+  "nom": "Porsche 934/5",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche 934/5",
+  "wiki_en": "Porsche 934/5",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398676",
+  "nom": "Porsche Mission E Cross Turismo",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": 2018,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q56076991",
+  "nom": "Porsche 970 Panamera",
+  "marque": "Porsche",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q60847949",
+  "nom": "",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche 911 Turbo (996)",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q16039828",
+  "nom": "1974-1989 Porsche 911",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche 911 (911)",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q108459743",
+  "nom": "Porsche 919 Street",
+  "marque": "Porsche",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q113513762",
+  "nom": "",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [
+   "Q936953"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "variante",
+  "carte": "996, 996turbo"
+ },
+ {
+  "qid": "Q116769706",
+  "nom": "Porsche 996 GT3 RS",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [
+   "Q1420",
+   "Q673687"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q129168239",
+  "nom": "",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q136759759",
+  "nom": "",
+  "marque": "",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [
+   "Q704234"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "variante",
+  "carte": "991, 991turbos"
+ },
+ {
   "qid": "Q1845612",
   "nom": "",
   "marque": "Porsche",
@@ -1474,21 +1747,7 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "variante",
-  "carte": "cayenneev"
- },
- {
-  "qid": "Q16039828",
-  "nom": "1974-1989 Porsche 911",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 1,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "Porsche 911 (911)",
-  "wiki_en": "",
-  "statut": "manquant"
+  "carte": "cayenne1, cayenne2, cayenne3, cayenneev"
  },
  {
   "qid": "Q20826836",
@@ -1505,7 +1764,7 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "variante",
-  "carte": "gt3rs992"
+  "carte": "996gt3, 911gt3r, 997rs40, 991gt3rs, 992gt3, gt3rs992"
  },
  {
   "qid": "Q23901144",
@@ -1794,6 +2053,24 @@
   "statut": "manquant"
  },
  {
+  "qid": "Q56527895",
+  "nom": "Porsche 911 GT3 RS",
+  "marque": "Porsche",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [
+   "Q1338466",
+   "Q1756139"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "variante",
+  "carte": "996gt3, 911gt3r, 997rs40, 991gt3rs, 992gt3, gt3rs992"
+ },
+ {
   "qid": "Q57284400",
   "nom": "Porsche 911 Speedster Concept",
   "marque": "Porsche",
@@ -1808,7 +2085,7 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "variante",
-  "carte": "991turbos"
+  "carte": "991, 991turbos"
  },
  {
   "qid": "Q57587150",
@@ -1856,7 +2133,7 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "variante",
-  "carte": "944turbo"
+  "carte": "944, 944turbo"
  },
  {
   "qid": "Q90697486",
@@ -1873,7 +2150,7 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "variante",
-  "carte": "944turbo"
+  "carte": "944, 944turbo"
  },
  {
   "qid": "Q90697590",
@@ -1890,7 +2167,7 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "variante",
-  "carte": "944turbo"
+  "carte": "944, 944turbo"
  },
  {
   "qid": "Q90921698",
@@ -1908,7 +2185,7 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "variante",
-  "carte": "991turbos"
+  "carte": "991, 991turbos"
  },
  {
   "qid": "Q90994341",
@@ -1925,7 +2202,7 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "variante",
-  "carte": "356speedster"
+  "carte": "356, 356speedster"
  },
  {
   "qid": "Q90996757",
@@ -1942,7 +2219,7 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "variante",
-  "carte": "scrs"
+  "carte": "911-901, 911targa, rs27, 911g, 911safari, scrs"
  },
  {
   "qid": "Q91027604",
@@ -1962,83 +2239,50 @@
   "statut": "manquant"
  },
  {
-  "qid": "Q108459743",
-  "nom": "Porsche 919 Street",
+  "qid": "Q124935918",
+  "nom": "Porsche 911 Targa",
+  "marque": "Porsche",
+  "constructeur": "Porsche",
+  "debut": null,
+  "fin": null,
+  "langues": 0,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q124984260",
+  "nom": "Porsche 911 SC",
   "marque": "Porsche",
   "constructeur": "",
   "debut": null,
   "fin": null,
-  "langues": 1,
-  "image": true,
-  "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "",
-  "statut": "manquant"
- },
- {
-  "qid": "Q113513762",
-  "nom": "",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 1,
-  "image": true,
-  "parents": [
-   "Q936953"
-  ],
-  "wiki_fr": "",
-  "wiki_en": "",
-  "statut": "variante",
-  "carte": "996turbo"
- },
- {
-  "qid": "Q116769706",
-  "nom": "Porsche 996 GT3 RS",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 1,
+  "langues": 0,
   "image": false,
   "parents": [
-   "Q1420",
-   "Q673687"
+   "Q219357"
   ],
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "manquant"
  },
  {
-  "qid": "Q129168239",
-  "nom": "",
-  "marque": "",
-  "constructeur": "Porsche",
+  "qid": "Q125057217",
+  "nom": "Porsche Taycan Cross Turismo",
+  "marque": "Porsche",
+  "constructeur": "",
   "debut": null,
   "fin": null,
-  "langues": 1,
-  "image": false,
-  "parents": [],
-  "wiki_fr": "",
-  "wiki_en": "",
-  "statut": "manquant"
- },
- {
-  "qid": "Q136759759",
-  "nom": "",
-  "marque": "",
-  "constructeur": "Porsche",
-  "debut": null,
-  "fin": null,
-  "langues": 1,
+  "langues": 0,
   "image": false,
   "parents": [
-   "Q704234"
+   "Q193692"
   ],
   "wiki_fr": "",
   "wiki_en": "",
-  "statut": "variante",
-  "carte": "991turbos"
+  "statut": "manquant"
  },
  {
   "qid": "Q23916573",
@@ -2058,11 +2302,4346 @@
   "carte": "997"
  },
  {
-  "qid": "Q124935918",
-  "nom": "Porsche 911 Targa",
-  "marque": "Porsche",
-  "constructeur": "Porsche",
+  "qid": "Q152946",
+  "nom": "Volkswagen Coccinelle",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1938,
+  "fin": null,
+  "langues": 64,
+  "image": true,
+  "parents": [
+   "Q946808"
+  ],
+  "wiki_fr": "Volkswagen Coccinelle",
+  "wiki_en": "Volkswagen Beetle",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q247",
+  "nom": "Volkswagen Golf",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
   "debut": null,
+  "fin": null,
+  "langues": 55,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "Volkswagen Golf",
+  "wiki_en": "Volkswagen Golf",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q216754",
+  "nom": "Volkswagen Passat",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 46,
+  "image": true,
+  "parents": [
+   "Q1940287"
+  ],
+  "wiki_fr": "Volkswagen Passat",
+  "wiki_en": "Volkswagen Passat",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q247819",
+  "nom": "Volkswagen Polo",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1975,
+  "fin": null,
+  "langues": 44,
+  "image": true,
+  "parents": [
+   "Q815423"
+  ],
+  "wiki_fr": "Volkswagen Polo",
+  "wiki_en": "Volkswagen Polo",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q208553",
+  "nom": "Volkswagen Touareg",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 40,
+  "image": true,
+  "parents": [
+   "Q1357619",
+   "Q192152"
+  ],
+  "wiki_fr": "Volkswagen Touareg",
+  "wiki_en": "Volkswagen Touareg",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q748949",
+  "nom": "Volkswagen up!",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 36,
+  "image": true,
+  "parents": [
+   "Q216762",
+   "Q504154"
+  ],
+  "wiki_fr": "Volkswagen up!",
+  "wiki_en": "Volkswagen Up",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q622618",
+  "nom": "Volkswagen New Beetle",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1997,
+  "fin": 2011,
+  "langues": 35,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "Volkswagen New Beetle",
+  "wiki_en": "Volkswagen New Beetle",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q697152",
+  "nom": "Volkswagen Jetta",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 35,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "Volkswagen Jetta",
+  "wiki_en": "Volkswagen Jetta",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q782671",
+  "nom": "Volkswagen Tiguan",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2007,
+  "fin": null,
+  "langues": 34,
+  "image": true,
+  "parents": [
+   "Q192152",
+   "Q6103848"
+  ],
+  "wiki_fr": "Volkswagen Tiguan",
+  "wiki_en": "Volkswagen Tiguan",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q464786",
+  "nom": "Volkswagen Touran",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 33,
+  "image": true,
+  "parents": [
+   "Q13266730",
+   "Q223189"
+  ],
+  "wiki_fr": "Volkswagen Touran",
+  "wiki_en": "Volkswagen Touran",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q500665",
+  "nom": "Volkswagen Eos",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 32,
+  "image": true,
+  "parents": [
+   "Q1779003"
+  ],
+  "wiki_fr": "Volkswagen Eos",
+  "wiki_en": "Volkswagen Eos",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1027973",
+  "nom": "Volkswagen Amarok",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 31,
+  "image": true,
+  "parents": [
+   "Q215601"
+  ],
+  "wiki_fr": "Volkswagen Amarok",
+  "wiki_en": "Volkswagen Amarok",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q835078",
+  "nom": "Volkswagen Scirocco",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 31,
+  "image": true,
+  "parents": [
+   "Q274586"
+  ],
+  "wiki_fr": "Volkswagen Scirocco",
+  "wiki_en": "Volkswagen Scirocco",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q158736",
+  "nom": "Volkswagen Phaeton",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 30,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Phaeton",
+  "wiki_en": "Volkswagen Phaeton",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1351132",
+  "nom": "Volkswagen Crafter",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen Nutzfahrzeuge",
+  "debut": null,
+  "fin": null,
+  "langues": 30,
+  "image": true,
+  "parents": [
+   "Q193468"
+  ],
+  "wiki_fr": "Volkswagen Crafter",
+  "wiki_en": "Volkswagen Crafter",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q817309",
+  "nom": "Volkswagen Lupo",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 30,
+  "image": true,
+  "parents": [
+   "Q504154"
+  ],
+  "wiki_fr": "Volkswagen Lupo",
+  "wiki_en": "Volkswagen Lupo",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q753040",
+  "nom": "Volkswagen Sharan",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 29,
+  "image": true,
+  "parents": [
+   "Q1940287",
+   "Q223189"
+  ],
+  "wiki_fr": "Volkswagen Sharan",
+  "wiki_en": "Volkswagen Sharan",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q678949",
+  "nom": "Volkswagen Kübelwagen",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 29,
+  "image": true,
+  "parents": [
+   "Q1144312",
+   "Q946596"
+  ],
+  "wiki_fr": "Volkswagen Kübelwagen",
+  "wiki_en": "Volkswagen Kübelwagen",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q910892",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 28,
+  "image": true,
+  "parents": [
+   "Q1357619",
+   "Q1779003"
+  ],
+  "wiki_fr": "Volkswagen CC",
+  "wiki_en": "Volkswagen CC",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q917166",
+  "nom": "Volkswagen Corrado",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 28,
+  "image": true,
+  "parents": [
+   "Q274586"
+  ],
+  "wiki_fr": "Volkswagen Corrado",
+  "wiki_en": "Volkswagen Corrado",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q15966358",
+  "nom": "Volkswagen T-Roc",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 27,
+  "image": true,
+  "parents": [
+   "Q192152"
+  ],
+  "wiki_fr": "Volkswagen T-Roc",
+  "wiki_en": "Volkswagen T-Roc",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q63636478",
+  "nom": "Volkswagen ID.3",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2019,
+  "fin": null,
+  "langues": 27,
+  "image": true,
+  "parents": [
+   "Q193692",
+   "Q55637210",
+   "Q946808"
+  ],
+  "wiki_fr": "Volkswagen ID.3",
+  "wiki_en": "Volkswagen ID.3",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q918047",
+  "nom": "Volkswagen Fox",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2003,
+  "fin": 2011,
+  "langues": 27,
+  "image": true,
+  "parents": [
+   "Q2704381",
+   "Q504154"
+  ],
+  "wiki_fr": "Volkswagen Fox",
+  "wiki_en": "Volkswagen Fox",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q317018",
+  "nom": "Volkswagen Schwimmwagen",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 26,
+  "image": true,
+  "parents": [
+   "Q1420",
+   "Q474698"
+  ],
+  "wiki_fr": "Volkswagen Schwimmwagen",
+  "wiki_en": "Volkswagen Schwimmwagen",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q28064385",
+  "nom": "Volkswagen Arteon",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2017,
+  "fin": null,
+  "langues": 25,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Arteon",
+  "wiki_en": "Volkswagen Arteon",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q86668068",
+  "nom": "Volkswagen ID.4",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 24,
+  "image": true,
+  "parents": [
+   "Q192152",
+   "Q193692",
+   "Q55637210"
+  ],
+  "wiki_fr": "Volkswagen ID. Tiguan",
+  "wiki_en": "Volkswagen ID.4",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1417237",
+  "nom": "Volkswagen Bora",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 23,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Bora",
+  "wiki_en": "Volkswagen Bora",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q933636",
+  "nom": "Volkswagen Type 4 : 411, 412",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 23,
+  "image": true,
+  "parents": [
+   "Q4010528"
+  ],
+  "wiki_fr": "Volkswagen Type 4 : 411, 412",
+  "wiki_en": "Volkswagen Type 4",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q30765198",
+  "nom": "Volkswagen ID. Buzz",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2022,
+  "fin": null,
+  "langues": 22,
+  "image": true,
+  "parents": [
+   "Q1420",
+   "Q946479"
+  ],
+  "wiki_fr": "Volkswagen ID. Buzz",
+  "wiki_en": "Volkswagen ID. Buzz",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q39075622",
+  "nom": "Volkswagen T-Cross",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 22,
+  "image": true,
+  "parents": [
+   "Q10863152"
+  ],
+  "wiki_fr": "Volkswagen T-Cross",
+  "wiki_en": "Volkswagen T-Cross",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q95984320",
+  "nom": "Volkswagen Taigo",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 22,
+  "image": true,
+  "parents": [
+   "Q67326289",
+   "Q875600"
+  ],
+  "wiki_fr": "Volkswagen Taigo",
+  "wiki_en": "Volkswagen Taigo",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1138262",
+  "nom": "Volkswagen Karmann Ghia",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 21,
+  "image": true,
+  "parents": [
+   "Q274586"
+  ],
+  "wiki_fr": "Volkswagen Karmann Ghia",
+  "wiki_en": "Volkswagen Karmann Ghia",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1968742",
+  "nom": "Volkswagen Coccinelle III",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 21,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Coccinelle III",
+  "wiki_en": "Volkswagen Beetle (A5)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q62362",
+  "nom": "Volkswagen Golf VII",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2012,
+  "fin": 2021,
+  "langues": 21,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "Volkswagen Golf VII",
+  "wiki_en": "Volkswagen Golf Mk7",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1419308",
+  "nom": "Volkswagen Golf IV",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1997,
+  "fin": 2003,
+  "langues": 20,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "Volkswagen Golf IV",
+  "wiki_en": "Volkswagen Golf Mk4",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1428988",
+  "nom": "Volkswagen Golf V",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2003,
+  "fin": 2009,
+  "langues": 20,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Golf V",
+  "wiki_en": "Volkswagen Golf Mk5",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1500251",
+  "nom": "Volkswagen Type 3",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 20,
+  "image": true,
+  "parents": [
+   "Q946808"
+  ],
+  "wiki_fr": "Volkswagen Type 3",
+  "wiki_en": "Volkswagen Type 3",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1545536",
+  "nom": "Volkswagen Golf I",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1974,
+  "fin": 1983,
+  "langues": 20,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "Volkswagen Golf I",
+  "wiki_en": "Volkswagen Golf Mk1",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1569892",
+  "nom": "VW K70",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 20,
+  "image": true,
+  "parents": [
+   "Q1940287"
+  ],
+  "wiki_fr": "Volkswagen K70",
+  "wiki_en": "Volkswagen K70",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q275442",
+  "nom": "Volkswagen Gol",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1980,
+  "fin": 2023,
+  "langues": 20,
+  "image": true,
+  "parents": [
+   "Q815423"
+  ],
+  "wiki_fr": "Volkswagen Gol",
+  "wiki_en": "Volkswagen Gol",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1886304",
+  "nom": "Volkswagen Golf Plus",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 20,
+  "image": true,
+  "parents": [
+   "Q13266730",
+   "Q223189"
+  ],
+  "wiki_fr": "Volkswagen Golf Plus",
+  "wiki_en": "Volkswagen Golf Plus",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1393500",
+  "nom": "Volkswagen Golf II",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1983,
+  "fin": 1992,
+  "langues": 19,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "Volkswagen Golf II",
+  "wiki_en": "Volkswagen Golf Mk2",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1418315",
+  "nom": "Volkswagen Vento",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 19,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Vento (A3)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q116044540",
+  "nom": "Volkswagen ID.7",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2023,
+  "fin": null,
+  "langues": 19,
+  "image": true,
+  "parents": [
+   "Q1357619",
+   "Q193692"
+  ],
+  "wiki_fr": "Volkswagen ID.7",
+  "wiki_en": "Volkswagen ID.7",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q27765737",
+  "nom": "Volkswagen Atlas",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2016,
+  "fin": null,
+  "langues": 19,
+  "image": true,
+  "parents": [
+   "Q1420",
+   "Q192152"
+  ],
+  "wiki_fr": "Volkswagen Atlas",
+  "wiki_en": "Volkswagen Atlas",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1361914",
+  "nom": "Volkswagen Golf III",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1991,
+  "fin": 1997,
+  "langues": 18,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "Volkswagen Golf III",
+  "wiki_en": "Volkswagen Golf Mk3",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1304264",
+  "nom": "Volkswagen XL1",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 18,
+  "image": true,
+  "parents": [
+   "Q850270"
+  ],
+  "wiki_fr": "Volkswagen XL1",
+  "wiki_en": "Volkswagen 1-litre car",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1417956",
+  "nom": "Volkswagen Golf VI",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2008,
+  "fin": 2012,
+  "langues": 18,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "Volkswagen Golf VI",
+  "wiki_en": "Volkswagen Golf Mk6",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1506352",
+  "nom": "Volkswagen Santana",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 18,
+  "image": true,
+  "parents": [
+   "Q1940287"
+  ],
+  "wiki_fr": "Volkswagen Santana",
+  "wiki_en": "Volkswagen Santana",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1819861",
+  "nom": "Volkswagen Combi",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 18,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Combi (type 2)",
+  "wiki_en": "Volkswagen Type 2 (T1)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1587594",
+  "nom": "Volkswagen Lavida",
+  "marque": "Volkswagen",
+  "constructeur": "Shanghai Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 17,
+  "image": true,
+  "parents": [
+   "Q946808"
+  ],
+  "wiki_fr": "Volkswagen Lavida",
+  "wiki_en": "Volkswagen Lavida",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q3399391",
+  "nom": "Volkswagen Polo R WRC",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 17,
+  "image": true,
+  "parents": [
+   "Q1573950"
+  ],
+  "wiki_fr": "Volkswagen Polo R WRC",
+  "wiki_en": "Volkswagen Polo R WRC",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q65129018",
+  "nom": "Cupra Formentor",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 17,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Cupra Formentor",
+  "wiki_en": "Cupra Formentor",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q833795",
+  "nom": "Volkswagen 181",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 17,
+  "image": true,
+  "parents": [
+   "Q815423"
+  ],
+  "wiki_fr": "Volkswagen 181",
+  "wiki_en": "Volkswagen Type 181",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1340673",
+  "nom": "Volkswagen Transporter T3",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 16,
+  "image": true,
+  "parents": [
+   "Q193468"
+  ],
+  "wiki_fr": "Volkswagen Transporter T3",
+  "wiki_en": "Volkswagen Type 2 (T3)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1450822",
+  "nom": "Volkswagen Routan",
+  "marque": "Volkswagen",
+  "constructeur": "Stellantis North America",
+  "debut": null,
+  "fin": null,
+  "langues": 16,
+  "image": true,
+  "parents": [
+   "Q1940287",
+   "Q223189"
+  ],
+  "wiki_fr": "Volkswagen Routan",
+  "wiki_en": "Volkswagen Routan",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q23542823",
+  "nom": "Volkswagen Phideon",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 16,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Phideon",
+  "wiki_en": "Volkswagen Phideon",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1888382",
+  "nom": "Volkswagen Taro",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 16,
+  "image": true,
+  "parents": [
+   "Q215601"
+  ],
+  "wiki_fr": "Volkswagen Taro",
+  "wiki_en": "Volkswagen Taro",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q3222834",
+  "nom": "Volkswagen Transporter T4",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 16,
+  "image": true,
+  "parents": [
+   "Q193468",
+   "Q580939"
+  ],
+  "wiki_fr": "Volkswagen Transporter T4",
+  "wiki_en": "Volkswagen Transporter (T4)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2166300",
+  "nom": "Volkswagen Brasilia",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 15,
+  "image": true,
+  "parents": [
+   "Q815423"
+  ],
+  "wiki_fr": "Volkswagen Brasilia",
+  "wiki_en": "Volkswagen Brasília",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q3565043",
+  "nom": "Volkswagen Transporter T5",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 15,
+  "image": true,
+  "parents": [
+   "Q193468"
+  ],
+  "wiki_fr": "Volkswagen Transporter T5",
+  "wiki_en": "Volkswagen Transporter (T5)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1752148",
+  "nom": "Volkswagen Derby",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1977,
+  "fin": 1981,
+  "langues": 14,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Derby",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q43706733",
+  "nom": "Volkswagen Virtus",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 14,
+  "image": true,
+  "parents": [
+   "Q190578",
+   "Q1940287",
+   "Q2704381"
+  ],
+  "wiki_fr": "Volkswagen Virtus",
+  "wiki_en": "Volkswagen Virtus",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q92625881",
+  "nom": "Volkswagen ID.6",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 14,
+  "image": true,
+  "parents": [
+   "Q192152",
+   "Q193692"
+  ],
+  "wiki_fr": "Volkswagen ID.6",
+  "wiki_en": "Volkswagen ID.6",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1543320",
+  "nom": "Volkswagen Passat B1",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1973,
+  "fin": 1980,
+  "langues": 13,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Passat B1",
+  "wiki_en": "Volkswagen Passat (B1)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q15305557",
+  "nom": "Volkswagen Golf Sportsvan",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 13,
+  "image": true,
+  "parents": [
+   "Q223189"
+  ],
+  "wiki_fr": "Volkswagen Golf Sportsvan",
+  "wiki_en": "Volkswagen Golf Sportsvan",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q136088543",
+  "nom": "Volkswagen ID. Polo",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2026,
+  "fin": null,
+  "langues": 13,
+  "image": true,
+  "parents": [
+   "Q193692",
+   "Q48767604",
+   "Q815423"
+  ],
+  "wiki_fr": "Volkswagen ID. Polo",
+  "wiki_en": "Volkswagen ID. Polo",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q30600",
+  "nom": "Volkswagen Passat II",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1980,
+  "fin": 1988,
+  "langues": 13,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Passat B2",
+  "wiki_en": "Volkswagen Passat (B2)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2007788",
+  "nom": "Volkswagen Passat B6",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2005,
+  "fin": 2010,
+  "langues": 13,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Passat B6",
+  "wiki_en": "Volkswagen Passat (B6)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2063072",
+  "nom": "Volkswagen Polo V",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2009,
+  "fin": null,
+  "langues": 13,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Polo V",
+  "wiki_en": "Volkswagen Polo Mk5",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q500900",
+  "nom": "Volkswagen Polo III",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1994,
+  "fin": 2009,
+  "langues": 13,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Polo III",
+  "wiki_en": "Volkswagen Polo Mk3",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q527372",
+  "nom": "Volkswagen Type 147 Kleinlieferwagen",
+  "marque": "Volkswagen",
+  "constructeur": "Westfalia",
+  "debut": null,
+  "fin": null,
+  "langues": 13,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Type 147 Kleinlieferwagen",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q56402354",
+  "nom": "Volkswagen Tayron",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2024,
+  "fin": null,
+  "langues": 13,
+  "image": true,
+  "parents": [
+   "Q875600"
+  ],
+  "wiki_fr": "Volkswagen Tayron",
+  "wiki_en": "Volkswagen Tayron",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q56403002",
+  "nom": "Volkswagen Golf VIII",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2019,
+  "fin": null,
+  "langues": 13,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Golf VIII",
+  "wiki_en": "Volkswagen Golf Mk8",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1411491",
+  "nom": "Volkswagen SP",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 12,
+  "image": true,
+  "parents": [
+   "Q274586"
+  ],
+  "wiki_fr": "Volkswagen SP",
+  "wiki_en": "Volkswagen SP2",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1468621",
+  "nom": "Volkswagen Polo IV",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2001,
+  "fin": 2009,
+  "langues": 12,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Polo IV",
+  "wiki_en": "Volkswagen Polo Mk4",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q15305561",
+  "nom": "Volkswagen Passat B8",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2014,
+  "fin": 2024,
+  "langues": 12,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Passat B8",
+  "wiki_en": "Volkswagen Passat (B8)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q106580835",
+  "nom": "Volkswagen Talagon",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 12,
+  "image": true,
+  "parents": [
+   "Q875600"
+  ],
+  "wiki_fr": "Volkswagen Talagon",
+  "wiki_en": "Volkswagen Talagon",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2007797",
+  "nom": "Volkswagen Passat B5",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1996,
+  "fin": 2005,
+  "langues": 12,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Passat B5",
+  "wiki_en": "Volkswagen Passat (B5)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506917",
+  "nom": "Volkswagen Type 2 (T2)",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 12,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Type 2",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1784892",
+  "nom": "Volkswagen Passat B3",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1988,
+  "fin": 1993,
+  "langues": 12,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Passat B3",
+  "wiki_en": "Volkswagen Passat (B3)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940334",
+  "nom": "Volkswagen Taigun",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 12,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Taigun",
+  "wiki_en": "Volkswagen Taigun",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1140232",
+  "nom": "Volkswagen Passat VII",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2010,
+  "fin": 2015,
+  "langues": 11,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Passat B7",
+  "wiki_en": "Volkswagen Passat (B7)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q20723422",
+  "nom": "Volkswagen Lamando",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 11,
+  "image": true,
+  "parents": [
+   "Q946808"
+  ],
+  "wiki_fr": "Volkswagen Lamando",
+  "wiki_en": "Volkswagen Lamando",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506848",
+  "nom": "Volkswagen Jetta V",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2005,
+  "fin": 2010,
+  "langues": 11,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Jetta (A5)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1785526",
+  "nom": "Volkswagen Passat B4",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1993,
+  "fin": 1997,
+  "langues": 11,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Passat B4",
+  "wiki_en": "Volkswagen Passat (B4)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2712614",
+  "nom": "Volkswagen Polo I",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1975,
+  "fin": 1981,
+  "langues": 11,
+  "image": true,
+  "parents": [
+   "Q815423"
+  ],
+  "wiki_fr": "Volkswagen Polo I",
+  "wiki_en": "Volkswagen Polo Mk1",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q460634",
+  "nom": "Volkswagen Polo II",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1981,
+  "fin": 1994,
+  "langues": 11,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Polo II",
+  "wiki_en": "Volkswagen Polo Mk2",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q119662",
+  "nom": "Volkswagen Pointer",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [
+   "Q13266730"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Pointer",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q107938216",
+  "nom": "Volkswagen ID.5",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2022,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [
+   "Q13266730",
+   "Q192152",
+   "Q193692",
+   "Q67326289"
+  ],
+  "wiki_fr": "Volkswagen ID.5",
+  "wiki_en": "Volkswagen ID.5",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q136352271",
+  "nom": "Volkswagen ID. Cross",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [
+   "Q10863152",
+   "Q193692"
+  ],
+  "wiki_fr": "Volkswagen ID. Cross",
+  "wiki_en": "Volkswagen ID. Cross",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q17632770",
+  "nom": "Volkswagen e-Golf",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [
+   "Q193692"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen e-Golf",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q282455",
+  "nom": "Volkswagen Jetta II",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Jetta (A2)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506904",
+  "nom": "Volkswagen Apollo",
+  "marque": "Volkswagen",
+  "constructeur": "Autolatina",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [
+   "Q946808"
+  ],
+  "wiki_fr": "Volkswagen Apollo",
+  "wiki_en": "Volkswagen Apollo",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1752617",
+  "nom": "Volkswagen Citi Golf",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Citi Golf",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2724049",
+  "nom": "Volkswagen W12",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [
+   "Q850270"
+  ],
+  "wiki_fr": "Volkswagen W12",
+  "wiki_en": "Volkswagen W12",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q30349121",
+  "nom": "Volkswagen Polo VI",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2017,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [
+   "Q1144312"
+  ],
+  "wiki_fr": "Volkswagen Polo VI",
+  "wiki_en": "Volkswagen Polo Mk6",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q56402691",
+  "nom": "Volkswagen Taos",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [
+   "Q875600"
+  ],
+  "wiki_fr": "Volkswagen Taos",
+  "wiki_en": "Volkswagen Taos",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q77251000",
+  "nom": "Volkswagen Viloran",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 10,
+  "image": true,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "Volkswagen Viloran",
+  "wiki_en": "Volkswagen Viloran",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2043482",
+  "nom": "Volkswagen Multivan",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 9,
+  "image": true,
+  "parents": [
+   "Q223189"
+  ],
+  "wiki_fr": "Volkswagen Multivan",
+  "wiki_en": "Volkswagen Multivan",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506880",
+  "nom": "Volkswagen Passat NMS",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 9,
+  "image": true,
+  "parents": [
+   "Q1402386",
+   "Q1940287",
+   "Q4010528"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Passat (North America and China)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2182856",
+  "nom": "Volkswagen Saveiro",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 9,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Saveiro",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q3434700",
+  "nom": "Volkswagen Polo Classic",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1999,
+  "fin": 2001,
+  "langues": 9,
+  "image": false,
+  "parents": [
+   "Q815423"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q6164698",
+  "nom": "Volkswagen Passat Lingyu",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 9,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Passat Lingyu",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1417445",
+  "nom": "Volkswagen e-up!",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [
+   "Q193692",
+   "Q216762",
+   "Q504154"
+  ],
+  "wiki_fr": "Volkswagen e-up!",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1537473",
+  "nom": "Volkswagen Jetta VI",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Jetta (A6)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q10392360",
+  "nom": "Volkswagen Bora (China)",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Bora (China)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q108455304",
+  "nom": "Volkswagen T7",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Multivan (T7)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q122145519",
+  "nom": "Volkswagen Passat B9",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Passat B9",
+  "wiki_en": "Volkswagen Passat (B9)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q24883601",
+  "nom": "Volkswagen Ameo",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen India",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Ameo",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q26791717",
+  "nom": "Volkswagen Kommandeurswagen",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Kommandeurswagen",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506811",
+  "nom": "Volkswagen Jetta I",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Jetta (A1)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1780823",
+  "nom": "Volkswagen Iroc",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [
+   "Q15729598"
+  ],
+  "wiki_fr": "Volkswagen Iroc",
+  "wiki_en": "Volkswagen Iroc",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1779716",
+  "nom": "Volkswagen Golf Variant",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q55188744",
+  "nom": "Volkswagen I.D. R Pikes Peak",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [
+   "Q193692"
+  ],
+  "wiki_fr": "Volkswagen ID.R",
+  "wiki_en": "Volkswagen I.D. R",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q56218637",
+  "nom": "Volkswagen Jetta VII",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": 2018,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Jetta (A7)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q60748228",
+  "nom": "Volkswagen Polo GTI R5",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Polo GTI R5",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940332",
+  "nom": "Volkswagen Polo Playa",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1996,
+  "fin": null,
+  "langues": 8,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Polo Playa",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1026786",
+  "nom": "Volkswagen California",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 7,
+  "image": true,
+  "parents": [
+   "Q746448"
+  ],
+  "wiki_fr": "Volkswagen California",
+  "wiki_en": "Volkswagen California",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1520000",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 7,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q10716602",
+  "nom": "Volkswagen Futura",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1950,
+  "fin": null,
+  "langues": 7,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Futura",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q113677858",
+  "nom": "Volkswagen Tavendor",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 7,
+  "image": true,
+  "parents": [
+   "Q192152"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Tavendor",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q136522736",
+  "nom": "Volkswagen ID. Unyx 07",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen (Anhui) Automotive Co., Ltd.",
+  "debut": null,
+  "fin": null,
+  "langues": 7,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Unyx 07",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1386561",
+  "nom": "Volkswagen Jetta König",
+  "marque": "Volkswagen",
+  "constructeur": "FAW-Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Jetta Roi",
+  "wiki_en": "Volkswagen Jetta (China)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1143430",
+  "nom": "Volkswagen Country Buggy",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [
+   "Q936066"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Country Buggy",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q131359922",
+  "nom": "Volkswagen Tera",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Tera",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q17639688",
+  "nom": "Volkswagen GTI Roadster Vision Gran Turismo",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2014,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen GTI Roadster Vision Gran Turismo",
+  "wiki_en": "Volkswagen GTI Roadster Vision Gran Turismo",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506854",
+  "nom": "Volkswagen Magotan",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "Volkswagen Magotan",
+  "wiki_en": "Volkswagen Magotan",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506947",
+  "nom": "Volkswagen Suran",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Suran",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506984",
+  "nom": "Volkswagen Worker",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen Caminhões e Ônibus",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [
+   "Q43193"
+  ],
+  "wiki_fr": "Volkswagen Worker",
+  "wiki_en": "Volkswagen Worker",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1835920",
+  "nom": "Volkswagen Ecoracer",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [
+   "Q207977"
+  ],
+  "wiki_fr": "Volkswagen Ecoracer",
+  "wiki_en": "Volkswagen EcoRacer",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506803",
+  "nom": "Volkswagen Chico",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Chico",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q3562805",
+  "nom": "Volkswagen BlueSport Concept",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "Volkswagen BlueSport Concept",
+  "wiki_en": "Volkswagen Concept BlueSport",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q27926746",
+  "nom": "Volkswagen C-Trek",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen C-Trek",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q32860581",
+  "nom": "Volkswagen Vento",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Polo V Sedan",
+  "wiki_en": "Volkswagen Polo Sedan (A05)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q9094747",
+  "nom": "Volkswagen Voyage",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Voyage",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q928248",
+  "nom": "Volkswagen Milano",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Milano",
+  "wiki_en": "Volkswagen Milano",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q4845447",
+  "nom": "Volkswagen ARVW",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 6,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ARVW",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q15229553",
+  "nom": "Volkswagen Touran II",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q12072925",
+  "nom": "Volkswagen New Bora",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Bora (2007)",
+  "wiki_en": "Volkswagen Bora (2007)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q13410061",
+  "nom": "Volkswagen Gran Lavida",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Gran Lavida",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q136758882",
+  "nom": "Volkswagen ID. Unyx 08",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen (Anhui) Automotive Co., Ltd.",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [
+   "Q192152"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Unyx 08",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q136804241",
+  "nom": "Volkswagen ID. UNYX 06",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen (Anhui) Automotive Co., Ltd.",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Unyx 06",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q137735862",
+  "nom": "Volkswagen ID. ERA 9X",
+  "marque": "Volkswagen",
+  "constructeur": "Shanghai Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Era 9X",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q139915797",
+  "nom": "Volkswagen ID. Aura T6",
+  "marque": "Volkswagen",
+  "constructeur": "FAW-Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Aura T6",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q18758462",
+  "nom": "Volkswagen Concept D",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 1995,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Concept D",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q4016142",
+  "nom": "Volksrod",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volksrod",
+  "wiki_en": "Volksrod",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q372041",
+  "nom": "Volkswagen Microbus Concept",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2005,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Microbus/Bulli concept vehicles",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q29034077",
+  "nom": "Volkswagen I.D. Concept",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2016,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [
+   "Q850270"
+  ],
+  "wiki_fr": "Volkswagen I.D. Concept",
+  "wiki_en": "Volkswagen I.D.",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506929",
+  "nom": "Volkswagen Sharan I",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506933",
+  "nom": "Volkswagen Sharan II",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q18029039",
+  "nom": "Volkswagen Scirocco III",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q65550518",
+  "nom": "Volkswagen ID. Buggy",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [
+   "Q13629441",
+   "Q936066"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Buggy",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940303",
+  "nom": "Volkswagen Concept A",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen concept A",
+  "wiki_en": "Volkswagen Concept A",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940336",
+  "nom": "Volkswagen Type 18A",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Type 18A",
+  "wiki_en": "Volkswagen Type 18A",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q5112030",
+  "nom": "Volkswagen Type 14A",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 5,
+  "image": true,
+  "parents": [
+   "Q274586"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Type 14A (Hebmüller Cabriolet)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q12072924",
+  "nom": "Volkswagen Passat Alltrack",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q15229546",
+  "nom": "Volkswagen Touran I",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q10716597",
+  "nom": "Volkswagen Auto 2000",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Auto 2000",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q13386136",
+  "nom": "Volkswagen Jetta Night",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen New Jetta",
+  "wiki_en": "Volkswagen Jetta Night",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q13389960",
+  "nom": "Volkswagen Jetta Pionier",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Jetta Pionier",
+  "wiki_en": "Volkswagen Jetta Pioneer",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q108430636",
+  "nom": "Volkswagen ID. Life",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [
+   "Q193692"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Life",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q139551198",
+  "nom": "Volkswagen ID. Unyx 09",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen (Anhui) Automotive Co., Ltd.",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Unyx 09",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q139915800",
+  "nom": "Volkswagen ID. ERA 5S",
+  "marque": "Volkswagen",
+  "constructeur": "Shanghai Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Era 5S",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q140850894",
+  "nom": "Volkswagen ID.3 Neo",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [
+   "Q1076882",
+   "Q946808"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID.3 Neo",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q141353838",
+  "nom": "Volkswagen ID. ERA 5X",
+  "marque": "Volkswagen",
+  "constructeur": "Shanghai Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Era 5X",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q141916331",
+  "nom": "Volkswagen ID. Aura L5",
+  "marque": "Volkswagen",
+  "constructeur": "FAW-Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Aura L5",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q24883701",
+  "nom": "Volkswagen Budd-e",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [
+   "Q850270"
+  ],
+  "wiki_fr": "Volkswagen Budd-e",
+  "wiki_en": "Volkswagen BUDD-e",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q40875938",
+  "nom": "Volkswagen I.D. Crozz",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2017,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Crozz",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q18029036",
+  "nom": "Volkswagen Scirocco I",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q18029037",
+  "nom": "Volkswagen Scirocco II",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q18510648",
+  "nom": "Volkswagen Caddy Typ 9K",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q18510655",
+  "nom": "Volkswagen Caddy Typ 2K",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q27903023",
+  "nom": "Volkswagen Tiguan II",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [
+   "Q192152"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q55642617",
+  "nom": "Volkswagen ID. Vizzion",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2018,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Vizzion",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q97773470",
+  "nom": "Volkswagen Polo Sedan",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Polo (CK)",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7221174",
+  "nom": "Volkswagen Polo G40",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Polo G40",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7408947",
+  "nom": "Volkswagen Samba",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "Volkswagen Samba",
+  "wiki_en": "Volkswagen Samba",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940311",
+  "nom": "Volkswagen GX3",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2005,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "Volkswagen GX3",
+  "wiki_en": "Volkswagen GX3",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q47089169",
+  "nom": "Volkswagen Race Touareg 3",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Race Touareg 3",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398171",
+  "nom": "Volkswagen XL Sport Concept",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2014,
+  "fin": null,
+  "langues": 4,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen XL Sport Concept",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1278173",
+  "nom": "Volkswagen Touareg II",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q10392379",
+  "nom": "Volkswagen Santana Quantum",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [
+   "Q188886"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q11332865",
+  "nom": "Volkswagen EA266",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 1950,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q12072923",
+  "nom": "Volkswagen Golf R32",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [
+   "Q1780758",
+   "Q247"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q106488554",
+  "nom": "Volkswagen Tiguan X",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [
+   "Q27903023"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q130526133",
+  "nom": "Volkswagen Tayron I",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2024,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q13415255",
+  "nom": "Volkswagen Passat Variant",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Passat Variant",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q141670961",
+  "nom": "Volkswagen ID. Era 8X",
+  "marque": "Volkswagen",
+  "constructeur": "Shanghai Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Era 8X",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506872",
+  "nom": "VW New Compact Coupé",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen New Compact Coupé",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506832",
+  "nom": "Volkswagen Karmann-Ghia",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506857",
+  "nom": "Volkswagen Nils",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Nils",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506891",
+  "nom": "Volkswagen New Santana",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506895",
+  "nom": "Volkswagen Santana 2000",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506940",
+  "nom": "Volkswagen Touareg I",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q25386732",
+  "nom": "Volkswagen Gran Santana",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q60848868",
+  "nom": "Volkswagen Tarok",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [
+   "Q215601"
+  ],
+  "wiki_fr": "Volkswagen Tarok",
+  "wiki_en": "Volkswagen Tarok",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q85813464",
+  "nom": "Volkswagen ID. Space Vizzion",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen ID. Space Vizzion",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940306",
+  "nom": "Volkswagen CrossBlue",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen CrossBlue",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940304",
+  "nom": "Volkswagen Concept R",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Concept R",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940330",
+  "nom": "Volkswagen Plattenwagen",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [
+   "Q43193"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Plattenwagen",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q47089190",
+  "nom": "Volkswagen Race Touareg 2",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Race Touareg 2",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q6164694",
+  "nom": "Volkswagen L1",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2005,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q66723843",
+  "nom": "Volkswagen Tiguan I",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": 2007,
+  "fin": 2018,
+  "langues": 3,
+  "image": false,
+  "parents": [
+   "Q192152",
+   "Q6103848"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q97813566",
+  "nom": "Volkswagen Tayron X",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 3,
+  "image": true,
+  "parents": [
+   "Q56402354"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q10392388",
+  "nom": "Volkswagen XL1",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q12072922",
+  "nom": "Volkswagen Golf R",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [
+   "Q1780758",
+   "Q247"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q14516278",
+  "nom": "VW Polo S 2000",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q106518090",
+  "nom": "Volkswagen Teramont",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [
+   "Q192152"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q112635444",
+  "nom": "",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q116430989",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q122382000",
+  "nom": "Volkswagen Tiguan III",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [
+   "Q782671"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q124884295",
+  "nom": "Volkswagen ID.7 Tourer",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [
+   "Q193692"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q127327914",
+  "nom": "Volkswagen Beetle of José Mujica",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": 1987,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q132753607",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q134480075",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [
+   "Q192152"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q135984188",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q136029676",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q20723182",
+  "nom": "Volkswagen C Coupé GTE",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [
+   "Q850270"
+  ],
+  "wiki_fr": "Volkswagen C Coupé GTE",
+  "wiki_en": "Volkswagen C Coupe GTE",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q31836007",
+  "nom": "Sedric",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [
+   "Q741490"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Sedric",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506785",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2000,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506839",
+  "nom": "Volkswagen Type 34",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506888",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2532319",
+  "nom": "Volkswagen eT!",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q19310700",
+  "nom": "Volkswagen T2 electric",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q25378432",
+  "nom": "Volkswagen Sport Coupé Concept GTE",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2015,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [
+   "Q15729598"
+  ],
+  "wiki_fr": "Volkswagen Sport Coupé Concept GTE",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q25388003",
+  "nom": "Volkswagen T-Prime Concept GTE",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2016,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [
+   "Q850270"
+  ],
+  "wiki_fr": "Volkswagen T-Prime Concept GTE",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940338",
+  "nom": "Volkswagen camper van",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "Volkswagen Westfalia",
+  "wiki_en": "Volkswagen Westfalia Camper",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q6461749",
+  "nom": "Volkswagen Lupo GTI",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q9367941",
+  "nom": "Volkswagen Type 82 E",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398009",
+  "nom": "Volkswagen T-Roc Concept",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2014,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q65246497",
+  "nom": "Volkswagen e-Co-Motion",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2013,
+  "fin": null,
+  "langues": 2,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q86727675",
+  "nom": "Volkswagen Caddy V",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 2,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q10392368",
+  "nom": "Volkswagen Go!",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q10392384",
+  "nom": "Volkswagen Taro II",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q10392385",
+  "nom": "Volkswagen Tex",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q14516277",
+  "nom": "Volkswagen Golf Rally G60",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q15989126",
+  "nom": "Volkswagen Polo sedan",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q107185864",
+  "nom": "Volkswagen Multivan T7",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": 2021,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [
+   "Q223189"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q122216739",
+  "nom": "Volkswagen ID.GTI Concept",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q124471809",
+  "nom": "Volkswagen ID.4 Crozz",
+  "marque": "Volkswagen",
+  "constructeur": "FAW-Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [
+   "Q192152",
+   "Q193692"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q131136320",
+  "nom": "Volkswagen ID.6 Crozz",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [
+   "Q192152"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q131136408",
+  "nom": "Volkswagen ID.6 X",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [
+   "Q192152"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q131421569",
+  "nom": "VW Tayron L",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q132753596",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q135984189",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q138844120",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q23637401",
+  "nom": "Volkswagen Cross Coupe GTE Concept",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Cross Coupe GTE Concept",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506900",
+  "nom": "Volkswagen Polo Variant",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q2506944",
+  "nom": "VW Touran HyMotion",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q3562806",
+  "nom": "Volkswagen Golf City",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Golf City",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q3562808",
+  "nom": "Volkswagen Jetta City",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Volkswagen Jetta City",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q25393205",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q26868421",
+  "nom": "Volkswagen EA 48",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [
+   "Q815423"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q7940309",
+  "nom": "Volkswagen Doublecab",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "Volkswagen Doublecab",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q911580",
+  "nom": "Brezelkäfer",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50396856",
+  "nom": "Volkswagen Chico",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50396874",
+  "nom": "Volkswagen Concept 1",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397219",
+  "nom": "Volkswagen Up Lite",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397221",
+  "nom": "Volkswagen Space Up",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397384",
+  "nom": "VW Up! series",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397389",
+  "nom": "Volkswagen Bulli",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397402",
+  "nom": "Volkswagen Pickup Concept",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397442",
+  "nom": "Volkswagen Cross up!",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397441",
+  "nom": "Volkswagen Buggy up!",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397444",
+  "nom": "Volkswagen GT up!",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397449",
+  "nom": "Volkswagen up!",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397452",
+  "nom": "Volkswagen up! Azzurra Sailing Team",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397483",
+  "nom": "Volkswagen Concept C",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397488",
+  "nom": "Volkswagen Tiguan Concept",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397559",
+  "nom": "Volkswagen Cross Coupe",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397586",
+  "nom": "Volkswagen Beetle R Concept",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397585",
+  "nom": "Volkswagen 1-litre car",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397662",
+  "nom": "Volkswagen Golf V GTI W12-650",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397691",
+  "nom": "Volkswagen E-Bugster",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397722",
+  "nom": "Volkswagen Nardo",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397741",
+  "nom": "Volkswagen Cargo up!",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397904",
+  "nom": "Volkswagen CrossBlue Coupe",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50397975",
+  "nom": "Volkswagen twin up!",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398151",
+  "nom": "Volkswagen e-up!",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2005,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398314",
+  "nom": "Volkswagen Golf GTE Sport",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2015,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398336",
+  "nom": "Volkswagen Golf R 400",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2014,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398346",
+  "nom": "Volkswagen T-Cross Breeze",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2016,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398344",
+  "nom": "Volkswagen Budd-e",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2016,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398421",
+  "nom": "Volkswagen EA 48",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 1950,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398491",
+  "nom": "Volkswagen Tristar concept",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": 2014,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q50398518",
+  "nom": "Volkswagen California XXL",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q83850365",
+  "nom": "Volkswagen ID. Roomzz",
+  "marque": "Volkswagen",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q106097127",
+  "nom": "",
+  "marque": "Volkswagen",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 0,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q108297293",
+  "nom": "Polo Flight",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 0,
+  "image": false,
+  "parents": [
+   "Q1420"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q109773142",
+  "nom": "Volkswagen Type 1 Sedan",
+  "marque": "",
+  "constructeur": "Volkswagen",
+  "debut": 1938,
   "fin": null,
   "langues": 0,
   "image": false,
@@ -2070,5 +6649,85 @@
   "wiki_fr": "",
   "wiki_en": "",
   "statut": "manquant"
+ },
+ {
+  "qid": "Q125739580",
+  "nom": "Volkswagen ID.3 Chuzhong",
+  "marque": "Volkswagen",
+  "constructeur": "Shanghai Volkswagen",
+  "debut": null,
+  "fin": null,
+  "langues": 0,
+  "image": false,
+  "parents": [
+   "Q63636478"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "",
+  "statut": "manquant"
+ },
+ {
+  "qid": "Q1634985",
+  "nom": "Porsche Carrera Cup",
+  "marque": "",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 9,
+  "image": true,
+  "parents": [],
+  "wiki_fr": "Porsche Carrera Cup",
+  "wiki_en": "Porsche Carrera Cup",
+  "statut": "carte",
+  "carte": "911cup"
+ },
+ {
+  "qid": "Q2086855",
+  "nom": "Porsche 953",
+  "marque": "",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 7,
+  "image": true,
+  "parents": [
+   "Q219357"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Porsche 953",
+  "statut": "carte",
+  "carte": "953"
+ },
+ {
+  "qid": "Q113564433",
+  "nom": "Porsche 911 RSR",
+  "marque": "",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 4,
+  "image": false,
+  "parents": [
+   "Q219357"
+  ],
+  "wiki_fr": "",
+  "wiki_en": "Porsche 911 RSR",
+  "statut": "carte",
+  "carte": "911rsr"
+ },
+ {
+  "qid": "Q128285777",
+  "nom": "Porsche Macan",
+  "marque": "",
+  "constructeur": "",
+  "debut": null,
+  "fin": null,
+  "langues": 1,
+  "image": false,
+  "parents": [],
+  "wiki_fr": "Porsche Macan",
+  "wiki_en": "",
+  "statut": "carte",
+  "carte": "macan, macanev"
  }
 ]
