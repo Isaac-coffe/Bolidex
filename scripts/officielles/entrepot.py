@@ -30,6 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import avancement as A  # noqa: E402  (suivi dans l'onglet Actions)
 
 from officielles.commun import RACINE, BaseIndisponible, marques_possibles  # noqa: E402
+from officielles import commun  # noqa: E402
 
 CATALOGUE = RACINE / "data" / "officielles" / "catalogue.json"
 MARQUES = RACINE / "data" / "officielles" / "marques.json"
@@ -130,6 +131,11 @@ def construire(dossier, seulement=None):
             etat[b["id"]] = {**ancien, "statut": f"ERREUR le {debut.date().isoformat()} : {type(e).__name__} : {e}",
                              "licence": b["licence"], "adresse": b["adresse"]}
         print(f"  {b['id']} : {etat[b['id']].get('statut')} ({etat[b['id']].get('lignes', 0)} lignes)")
+        # Valeurs d'énergie, de boîte ou de roues motrices non traduites (Claude, IA, 24/12/2026).
+        for champ, vus in commun.INCONNUES.items():
+            if vus:
+                print(f"  {b['id']} : {champ} non traduit : " + ", ".join(f"{v!r} ({n})" for v, n in sorted(vus.items(), key=lambda x: -x[1])[:15]))
+            vus.clear()
         etat_f.write_text(json.dumps(etat, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 

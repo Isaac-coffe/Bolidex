@@ -151,6 +151,17 @@ def colonne(entete, *motifs):
 # au maximum »). Chaque traducteur peut ajouter à sa ligne : cm3 (cylindrée), cyl (nombre de cylindres),
 # energie, boite, trans (roues motrices). Ces fonctions ramènent les codes de chaque base à nos mots.
 
+# Valeurs qu'aucune traduction ne connaît : l'entrepôt les écrit dans son journal pour qu'on les ajoute.
+INCONNUES = {"energie": {}, "boite": {}, "trans": {}}
+
+
+def _inconnue(champ, v):
+    t = str(v or "").strip()
+    if t and t not in ("-", "―", "－"):
+        INCONNUES[champ][t] = INCONNUES[champ].get(t, 0) + 1
+    return None
+
+
 def energie_de(v):
     """Code ou libellé d'énergie d'une base → « Essence », « Diesel », « Hybride », « Électrique », « GPL »,
     « Gaz naturel », « Hydrogène », « Éthanol » ; None si inconnu. Les hybrides rechargeables comptent comme
@@ -167,15 +178,15 @@ def energie_de(v):
         return "Diesel"
     if t in {"ES", "ESSENCE", "PETROL", "BENZINE", "GASOLINE", "SUPER"}:
         return "Essence"
-    if t in {"GP", "GPL", "LPG", "ES GP", "GP ES"}:
+    if t in {"GP", "GPL", "LPG", "ES GP", "GP ES", "ESS PLUS G P L", "ESS PLUS GPL"}:
         return "GPL"
     if t in {"GN", "GNV", "CNG", "NG", "ES GN", "GN ES", "NG BIOMETHANE"}:
         return "Gaz naturel"
     if "HYDRO" in t or t in {"H2", "FUEL CELL"}:
         return "Hydrogène"
-    if t in {"FE", "E85", "ETHANOL", "PETROL E85"}:
+    if t in {"FE", "E85", "ETHANOL", "PETROL E85", "SUPERETHANOL"}:
         return "Éthanol"
-    return None
+    return _inconnue("energie", v)
 
 
 def boite_de(v, rapports=None):
@@ -187,6 +198,16 @@ def boite_de(v, rapports=None):
     if not t:
         return None
     n = nombre(rapports)
+    # Nouvelle-Zélande : « 5-GEAR MANUAL », « 6-GEAR AUTO », « CONTINUOUSLY VARIABLE » ; Japon : « 自動７速 »
+    # (automatique 7 rapports). Ajouté par Claude (IA) le 24/12/2026 d'après le journal de l'entrepôt.
+    m = re.fullmatch(r"(\d+) GEAR (MANUAL|AUTO|AUTOMATIC)", t)
+    if m:
+        return f"{'Manuelle' if m.group(2) == 'MANUAL' else 'Automatique'} {int(m.group(1))}"
+    if t.startswith("CONTINUOUSLY"):
+        return "Variation continue"
+    m = re.fullmatch(r"自動\s*(\d+)\s*速", unicodedata.normalize("NFKC", str(v or "")).strip())
+    if m:
+        return f"Automatique {int(m.group(1))}"
     m = re.search(r"(\d+)\s*(MT|AT|DCT|AMT|EAT|DSG)\b", t) or re.search(r"\b(MT|AT|DCT|AMT|CVT)\s*(\d+)\b", t)
     if m:
         a, b = m.groups()
@@ -197,13 +218,15 @@ def boite_de(v, rapports=None):
         if n is None and m2:
             n = float(m2.group(1))
     nom = {"M": "Manuelle", "MT": "Manuelle", "MANUELLE": "Manuelle", "MANUAL": "Manuelle", "HANDGESCHAKELD": "Manuelle",
+           "MECANIQUE": "Manuelle", "MECA": "Manuelle", "BVM": "Manuelle", "BVA": "Automatique", "SEMI": "Robotisée",
+           "ROBOTISEE": "Robotisée", "SEQUENTIELLE": "Robotisée",
            "A": "Automatique", "AT": "Automatique", "EAT": "Automatique", "AUTOMATIQUE": "Automatique", "AUTOMATIC": "Automatique",
            "AUTO": "Automatique", "AUTOMAAT": "Automatique",
            "V": "Variation continue", "CVT": "Variation continue", "VARIATION": "Variation continue",
            "DCT": "Double embrayage", "DSG": "Double embrayage",
            "AMT": "Robotisée"}.get(code)
     if not nom:
-        return None
+        return _inconnue("boite", v)
     if nom == "Variation continue" or not n or n <= 1:
         return nom
     return f"{nom} {int(n)}"
@@ -215,4 +238,4 @@ def trans_de(v):
     t = norm(unicodedata.normalize("NFKC", str(v or "")))
     return {"F": "Traction", "FF": "Traction", "FWD": "Traction", "R": "Propulsion", "RR": "Propulsion",
             "FR": "Propulsion", "MR": "Propulsion", "RWD": "Propulsion", "A": "Intégrale", "4WD": "Intégrale",
-            "AWD": "Intégrale"}.get(t)
+            "AWD": "Intégrale"}.get(t) or _inconnue("trans", v)
