@@ -2,7 +2,7 @@ name: Inventaire
 # Robot Inventaire (Claude, IA, 24/12/2026) : liste tous les modèles automobiles d'un pays d'après Wikidata
 # et les compare aux cartes. N'écrit que data/inventaire/<pays>.json et data/rapport-inventaire-<pays>.md :
 # il peut tourner en même temps que les robots qui écrivent les cartes.
-run-name: "Inventaire : ${{ inputs.pays || 'france' }}"
+run-name: "Inventaire : ${{ inputs.pays || 'france, italie, porsche' }}"
 
 on:
   push:
@@ -22,6 +22,11 @@ permissions:
 jobs:
   inventaire:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # Lancement à la main : le pays demandé ; envoi sur la branche : toutes les séries déjà faites.
+        pays: ${{ fromJSON(inputs.pays && format('["{0}"]', inputs.pays) || '["france","italie","porsche"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,12 +34,16 @@ jobs:
           python-version: "3.x"
       - run: python -m pip install requests
       - name: Inventaire
-        run: python scripts/inventaire.py "${{ inputs.pays || 'france' }}"
+        run: python scripts/inventaire.py "${{ matrix.pays }}"
       - name: Déposer le résultat sur la branche
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add data/inventaire data/rapport-inventaire-*.md
           git diff --cached --quiet && echo "Rien de nouveau" && exit 0
-          git commit -m "Inventaire : ${{ inputs.pays || 'france' }}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          git commit -m "Inventaire : ${{ matrix.pays }}"
+          for essai in 1 2 3 4 5; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git pull --rebase origin "${GITHUB_REF_NAME}" || exit 1
+          done
+          exit 1
