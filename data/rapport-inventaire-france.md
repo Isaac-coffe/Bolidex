@@ -4,88 +4,40 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 
 | Statut | Modèles |
 | --- | --- |
-| carte | 574 |
-| manquant | 2335 |
-| variante | 57 |
+| carte | 407 |
+| manquant | 1797 |
+| variante | 37 |
 
 ## Manquants, par marque (langues = nombre de Wikipédia qui ont un article)
 
 | Marque | Modèle | QID | Années | Langues | Image | Article fr |
 | --- | --- | --- | --- | --- | --- | --- |
-| Abarth | Abarth 1500 Biposto | Q1790973 | 1950– | 11 | oui | Abarth 1500 Biposto |
-| Abarth | Abarth 124 Spider | Q26234047 | ?– | 10 | oui | — |
 | Abarth | Abarth Simca 2000 | Q3492814 | ?– | 10 | oui | Abarth Simca GT |
-| Abarth | Abarth 205A Berlinetta | Q2612629 | ?– | 8 | oui | Abarth 205A Berlinetta |
-| Abarth | Abarth 1000 GT Coupé | Q4573645 | ?– | 8 | oui | — |
-| Abarth | Abarth Grande Punto | Q2292916 | ?– | 7 | oui | Abarth Grande Punto |
-| Abarth | Abarth 695 Tributo Ferrari | Q2648967 | ?– | 7 | oui | — |
-| Abarth | Abarth Grande Punto S2000 | Q3603133 | ?– | 6 | oui | Abarth Grande Punto S2000 |
-| Abarth | Alfa Romeo SE 048SP | Q3611014 | ?– | 5 | oui | — |
-| Abarth | Abarth 500C | Q10843476 | ?– | 4 | oui | — |
-| Abarth | Abarth 695 Biposto | Q19258276 | ?– | 4 | oui | — |
-| Abarth | Abarth Punto Evo | Q2745044 | ?– | 4 | oui | — |
-| Abarth | Abarth 3000 SP | Q84557586 | ?– | 4 | oui | — |
-| Abarth | Abarth 209 A | Q17759631 | ?– | 3 | oui | — |
-| Abarth |  | Q10843475 | ?– | 2 | oui | — |
-| Abarth | Fiat Abarth OT 1300 | Q112182505 | ?– | 2 | oui | — |
-| Abarth | Abarth T140 | Q112220966 | ?– | 2 | oui | — |
-| Abarth | Abarth 2200 | Q115640050 | ?– | 2 | oui | — |
-| Abarth |  | Q25386750 | ?– | 2 | oui | — |
-| Abarth | Fiat Abarth 030 | Q3744429 | ?– | 2 | oui | — |
-| Abarth | Alfa Romeo Abarth 2000 Coupe | Q112241744 | ?– | 1 | non | — |
-| Abarth | Fiat Abarth 1000 TC | Q113484958 | ?– | 1 | oui | — |
-| Abarth |  | Q122080614 | ?– | 1 | non | — |
-| Abarth | Fiat Abarth 1000 Bialbero | Q123057586 | 1960– | 1 | oui | — |
-| Abarth |  | Q17761812 | ?– | 1 | non | — |
-| Abarth | Abarth Fiat 850 | Q2441520 | ?– | 1 | oui | — |
-| Abarth | Abarth Grande Punto S2000 prototype | Q50398280 | 2005– | 1 | non | — |
-| Abarth | Abarth 1100 Sport Ghia | Q50398417 | 1950– | 1 | non | — |
 | Aixam | Aixam 400 | Q140365869 | ?– | 2 | non | — |
 | Aixam | Aixam D-Truck | Q128654298 | ?– | 1 | oui | — |
 | Alcatel | CGE Tudor | Q1023567 | ?– | 2 | oui | — |
-| Alfa Romeo | Alfa Romeo 90 | Q1474175 | ?– | 24 | oui | Alfa Romeo 90 |
-| Alfa Romeo | Alfa Romeo Giulietta | Q719600 | ?– | 24 | oui | Alfa Romeo Giulietta (1977) |
-| Alfa Romeo | Alfa Romeo 8C | Q1472912 | ?– | 20 | oui | Alfa Romeo 8C |
-| Alfa Romeo | Alfa Romeo 1750 | Q796405 | ?– | 20 | oui | Alfa Romeo 1750 / 2000 |
-| Alfa Romeo | Alfa Romeo 2000 | Q1887809 | ?– | 18 | oui | Alfa Romeo 2000 |
-| Alfa Romeo | Alfa Romeo RM | Q2211251 | ?– | 17 | oui | Alfa Romeo RM |
-| Alfa Romeo | Alfa Romeo 40-60 HP | Q937090 | ?– | 15 | oui | Alfa Romeo 40-60 HP |
-| Alfa Romeo | Alfa Romeo 20-30 HP | Q745591 | ?– | 14 | oui | Alfa Romeo 20-30 HP |
-| Alfa Romeo | Alfa Romeo 12C | Q2306794 | ?– | 13 | oui | Alfa Romeo 12C-36 |
-| Alfa Romeo | Alfa Romeo Tipo A | Q2555011 | ?– | 13 | oui | Alfa Romeo Tipo A |
-| Alfa Romeo | Alfa Romeo P1 | Q1469037 | ?– | 12 | oui | Alfa Romeo P1 |
-| Alfa Romeo | Alfa Romeo Grand Prix | Q1421545 | ?– | 11 | oui | Alfa Romeo Grand Prix |
-| Alfa Romeo | Alfa Romeo Gran Sport Quattroruote | Q1093608 | ?– | 8 | oui | Alfa Romeo Gran Sport Quattroruote |
-| Alfa Romeo | Alfa Romeo 430 | Q3610970 | ?– | 8 | oui | Alfa Romeo 430 |
-| Alfa Romeo | Alfa Romeo Giulietta Sprint Speciale | Q3611005 | 1959– | 8 | oui | — |
-| Alfa Romeo | Alfa Romeo Tipo 512 | Q3611027 | ?– | 8 | oui | Alfa Romeo Tipo 512 |
-| Alfa Romeo | Alfa Romeo Giulietta | Q27148804 | ?– | 7 | oui | — |
-| Alfa Romeo | Alfa Romeo Tipo 316 | Q3611023 | ?– | 7 | non | Alfa Romeo Tipo 316 |
-| Alfa Romeo | Alfa Romeo Mille | Q1114476 | ?– | 6 | oui | Alfa Romeo Mille |
-| Alfa Romeo | Alfa Romeo Tipo 312 | Q3611022 | ?– | 6 | oui | Alfa Romeo Tipo 312 |
-| Alfa Romeo | Alfa Romeo 169 | Q648713 | ?– | 4 | non | — |
 | Alpine | Alpine A350 | Q9149090 | ?– | 6 | non | Alpine A350 |
 | Alpine | Alpine-Renault A110 1600 | Q109377747 | ?– | 3 | non | Alpine-Renault A110 1600 |
 | Alpine |  | Q130563591 | ?– | 2 | non | — |
 | Alpine | Alpine Vision Gran Turismo | Q50398236 | 2015– | 2 | non | — |
-| Alpine |  | Q134367048 | ?– | 1 | non | — |
 | Alpine | Alpine Alpenglow Hy6 | Q138511810 | ?– | 1 | oui | — |
 | Alpine |  | Q138546784 | ?– | 1 | oui | — |
 | Alpine |  | Q138546801 | ?– | 1 | oui | — |
 | Alpine |  | Q138546817 | ?– | 1 | oui | — |
 | Alpine |  | Q138546824 | ?– | 1 | oui | — |
+| Alpine |  | Q134367048 | ?– | 1 | non | — |
 | Alpine F1 Team | Alpine A526 | Q137867769 | ?– | 14 | oui | Alpine A526 |
 | Alpine F1 Team | Alpine A524 | Q124458702 | ?– | 13 | oui | Alpine A524 |
 | Amilcar | Amilcar CC | Q1141729 | ?– | 9 | oui | Amilcar CC |
 | Amilcar | Amilcar CGS | Q4746285 | ?– | 9 | oui | Amilcar CGS |
 | Amilcar | Amilcar C4 | Q1141704 | ?– | 8 | oui | Amilcar C4 |
 | Amilcar | Amilcar Compound | Q2843343 | ?– | 7 | oui | Amilcar Compound |
-| Amilcar | Amilcar Pégase | Q3614305 | ?– | 5 | oui | — |
 | Amilcar | Amilcar CS | Q3614302 | ?– | 5 | oui | Amilcar CS |
+| Amilcar | Amilcar Pégase | Q3614305 | ?– | 5 | oui | — |
 | Amilcar | Amilcar C6 | Q691939 | ?– | 5 | oui | Amilcar C6 |
+| Amilcar | Amilcar Type G | Q3614307 | ?– | 4 | non | — |
 | Amilcar | Amilcar C8 | Q3614301 | ?– | 4 | non | — |
 | Amilcar | Amilcar M | Q3614304 | ?– | 4 | oui | — |
-| Amilcar | Amilcar Type G | Q3614307 | ?– | 4 | non | — |
 | Amilcar | Amilcar CGS3 | Q28792720 | ?– | 3 | oui | Amilcar CGS3 |
 | Amilcar | Amilcar CO | Q89463650 | ?– | 2 | oui | — |
 | Amilcar | Amilcar C3 | Q89463665 | ?– | 2 | oui | — |
@@ -94,8 +46,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Amilcar | Amilcar M2 | Q89464041 | ?– | 2 | oui | — |
 | Amilcar | Amilcar M3 | Q89464190 | ?– | 2 | oui | — |
 | Amilcar | Amilcar CV | Q55028862 | ?– | 0 | non | — |
-| Amédée Bollée (marque) | La Rapide | Q111209935 | ?– | 2 | oui | La Rapide |
-| Amédée Bollée (marque) | La Mancelle | Q3210500 | ?– | 2 | oui | La Mancelle |
 | Aster | Renault type D (or C) tonneau | Q29112796 | 1900– | 1 | oui | — |
 | Automobiles Michel Hommell | Barquette Hommell | Q108297018 | ?– | 2 | oui | — |
 | Automobiles Michel Hommell | Vaillante Grand Défi | Q3553295 | ?– | 2 | oui | Vaillante Grand Défi |
@@ -103,10 +53,10 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Auverland |  | Q17385510 | ?– | 1 | non | — |
 | Auverland | Autoland Cournil II | Q18423270 | ?– | 1 | non | — |
 | Avions Voisin | Voisin Laboratoire | Q20072137 | 1923– | 5 | oui | Voisin Laboratoire |
-| Avions Voisin | Avions Voisin C27 | Q20072469 | ?– | 4 | oui | Avions Voisin C27 |
 | Avions Voisin | Avions Voisin C28 | Q20072135 | ?– | 4 | non | Avions Voisin C28 |
 | Avions Voisin | Avions Voisin C20 | Q20072132 | ?– | 4 | oui | Avions Voisin C20 |
 | Avions Voisin | Avions Voisin C30 | Q20072136 | ?– | 4 | oui | Avions Voisin C30 |
+| Avions Voisin | Avions Voisin C27 | Q20072469 | ?– | 4 | oui | Avions Voisin C27 |
 | Avions Voisin | Avions Voisin C25 | Q2874368 | ?– | 4 | oui | Avions Voisin C25 |
 | Avions Voisin | Avions Voisin C12 | Q101104144 | 1926– | 3 | oui | Avions Voisin C12 |
 | Avions Voisin | Avions Voisin C14 | Q101136331 | ?– | 3 | oui | Avions Voisin C14 |
@@ -120,9 +70,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Berliet | Berliet Dauphine 11CV | Q17073503 | ?– | 3 | oui | Berliet Dauphine |
 | Berliet | Berliet VI | Q115627345 | ?– | 2 | oui | — |
 | Berliet |  | Q115841184 | ?– | 2 | oui | — |
+| Berliet | Berliet 12 CV | Q116498790 | ?– | 2 | oui | — |
 | Berliet |  | Q118601539 | ?– | 2 | oui | — |
 | Berliet |  | Q118605723 | ?– | 2 | non | — |
-| Berliet | Berliet 12 CV | Q116498790 | ?– | 2 | oui | — |
 | Berliet |  | Q118611566 | ?– | 2 | non | — |
 | Berliet |  | Q118679688 | ?– | 2 | non | — |
 | Berliet |  | Q118737812 | ?– | 2 | non | — |
@@ -198,8 +148,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Bugatti | Bugatti EB118 | Q2927707 | 1950– | 11 | oui | Bugatti EB118 |
 | Bugatti | Bugatti Type 46 | Q16041232 | ?– | 8 | oui | Bugatti Type 46 |
 | Bugatti | Bugatti type 252 | Q2927697 | ?– | 8 | non | Bugatti Type 252 |
-| Bugatti | Bugatti Type 40 | Q1002373 | ?– | 7 | oui | Bugatti Type 40 |
 | Bugatti | Bugatti Type 54 | Q1002375 | ?– | 7 | oui | Bugatti Type 54 |
+| Bugatti | Bugatti Type 40 | Q1002373 | ?– | 7 | oui | Bugatti Type 40 |
 | Bugatti | Bugatti Type 44 | Q2927703 | ?– | 6 | oui | Bugatti Type 44 |
 | Bugatti | Bugatti Type 49 | Q2927705 | ?– | 6 | oui | Bugatti Type 49 |
 | Bugatti | Bugatti Type 30 | Q3646636 | 1922–1926 | 6 | oui | Bugatti Type 30 |
@@ -227,11 +177,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Bugatti | Bugatti Type 22 + Type 23 | Q3646635 | ?– | 2 | non | — |
 | Bugatti | Bugatti Type 8 | Q4986140 | ?– | 2 | oui | — |
 | Bugatti | Bugatti type 46 cabriolet | Q116912881 | 1929– | 1 | oui | — |
-| Bugatti | Bugatti prototype 68 (concrétisation moderne) | Q15055356 | 1940– | 1 | oui | — |
 | Bugatti | Bugatti Chiron Sport Les Légendes du Ciel | Q138547234 | ?– | 1 | oui | — |
 | Bugatti |  | Q138547275 | ?– | 1 | oui | — |
-| Bugatti | Bugatti Veyron Concept | Q50396966 | 2005– | 1 | non | — |
-| Bugatti | Bugatti EB 218 | Q50396992 | 1950– | 1 | non | — |
 | Bugatti |  | Q138547316 | ?– | 0 | non | — |
 | Bugatti |  | Q138547322 | ?– | 0 | oui | — |
 | Bugatti |  | Q138547330 | ?– | 0 | non | — |
@@ -259,72 +206,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Chappe et Gessalin | CG 1000 | Q2931417 | ?– | 3 | oui | CG 1000 |
 | Chappe et Gessalin | CG 1200 S | Q2931418 | ?– | 2 | oui | CG 1200 S |
 | Chappe et Gessalin | CG 1300 | Q2931419 | ?– | 2 | oui | CG 1300 |
-| Chrysler | Chrysler PT Cruiser | Q1046867 | ?– | 31 | oui | Chrysler PT Cruiser |
-| Chrysler | Chrysler 300 | Q390055 | 2004– | 29 | oui | Chrysler 300 |
-| Chrysler | Chrysler Voyager | Q1648917 | ?– | 28 | oui | Chrysler Voyager |
-| Chrysler | Chrysler Crossfire | Q1088689 | ?– | 23 | oui | Chrysler Crossfire |
-| Chrysler | Chrysler 200 | Q978705 | ?– | 22 | oui | Chrysler 200 |
-| Chrysler | Chrysler Sebring | Q1088787 | ?– | 20 | oui | Chrysler Sebring |
-| Chrysler | Chrysler 300M | Q617415 | 1999– | 19 | oui | Chrysler 300M |
-| Chrysler | Chrysler Concorde | Q1088654 | ?– | 17 | oui | Chrysler Concorde |
-| Chrysler | Chrysler Airflow | Q636970 | ?– | 17 | oui | Chrysler Airflow |
-| Chrysler | Chrysler Imperial | Q1088705 | ?– | 16 | oui | Chrysler Imperial (modèle) |
-| Chrysler | Chrysler LHS | Q1088711 | ?– | 15 | oui | Chrysler LHS |
-| Chrysler | Chrysler Pacifica | Q1088754 | 2003– | 15 | oui | Chrysler Pacifica (crossover) |
-| Chrysler | Chrysler ME Four-Twelve | Q1088730 | 2005– | 14 | oui | Chrysler ME Four-Twelve |
-| Chrysler | Chrysler Stratus | Q1088651 | ?– | 13 | oui | — |
-| Chrysler | Chrysler Cordoba | Q368884 | ?– | 13 | oui | Chrysler Cordoba |
-| Chrysler | Chrysler Turbine Car | Q839565 | 1950– | 13 | oui | Chrysler Turbine |
-| Chrysler | Chrysler Fifth Avenue | Q946230 | ?– | 13 | oui | Chrysler Fifth Avenue |
-| Chrysler | Chrysler Aspen | Q1088610 | ?– | 12 | oui | Chrysler Aspen |
-| Chrysler | Chrysler Pacifica (monospace) | Q23057901 | ?– | 12 | oui | Chrysler Pacifica (monospace) |
-| Chrysler | Chrysler TC | Q1088788 | ?– | 11 | oui | Chrysler TC by Maserati |
-| Chrysler | Chrysler Imperial Parade Phaeton | Q1088692 | ?– | 10 | oui | Chrysler Imperial Parade Phaeton |
-| Chrysler | Chrysler Sigma | Q1088756 | ?– | 10 | oui | Chrysler Sigma |
-| Chrysler | Chrysler Town & Country (minivan) | Q21152719 | ?– | 10 | oui | Chrysler Town & Country (1988-2016) |
-| Chrysler | Chrysler Royal (Australie) | Q1088745 | ?– | 9 | oui | Chrysler Royal (Australie) |
-| Chrysler | Chrysler Airstream | Q829981 | ?– | 9 | oui | Chrysler Airstream |
-| Chrysler | Chrysler Valiant | Q1088804 | ?– | 8 | oui | Chrysler Valiant |
-| Chrysler | Chrysler Royal | Q427829 | ?– | 8 | oui | Chrysler Royal |
-| Chrysler | Chrysler Executive | Q623209 | ?– | 8 | oui | Chrysler Executive |
-| Chrysler | Chrysler E-Class | Q623212 | ?– | 8 | oui | Chrysler E-Class |
-| Chrysler | Chrysler Valiant Charger | Q1088803 | ?– | 7 | oui | Chrysler Valiant Charger |
-| Chrysler | Chrysler Firepower | Q575762 | 2005– | 7 | oui | Chrysler Firepower |
-| Chrysler | Chrysler Norseman | Q634491 | ?– | 7 | non | Chrysler Norseman |
-| Chrysler | Chrysler VIP | Q1088797 | ?– | 6 | oui | Chrysler VIP |
-| Chrysler | Chrysler Viper GTS-R | Q1088808 | ?– | 6 | oui | Chrysler Viper GTS-R |
-| Chrysler | Chrysler by Chrysler | Q1088809 | ?– | 6 | oui | Chrysler by Chrysler |
-| Chrysler | Chrysler Airflow Vision | Q109018496 | 2022– | 6 | oui | Chrysler Airflow (EV) |
-| Chrysler | Chrysler Six | Q107426915 | ?– | 6 | oui | — |
-| Chrysler | Chrysler 200C EV | Q2967355 | 2005– | 6 | oui | Chrysler 200C EV |
-| Chrysler | Chrysler Centura | Q664660 | ?– | 6 | oui | Chrysler Centura |
-| Chrysler | Chrysler Phaeton | Q5114681 | ?– | 5 | oui | Chrysler Phaeton |
-| Chrysler | Chrysler LeBaron GTS | Q13378424 | ?– | 4 | oui | — |
-| Chrysler | Chrysler Laser | Q14906531 | ?– | 4 | oui | — |
-| Chrysler | Chrysler C-200 | Q5114637 | 1952– | 4 | oui | Chrysler C-200 |
-| Chrysler | Chrysler Touring | Q1088677 | ?– | 3 | oui | — |
-| Chrysler | Chrysler 70 | Q1088559 | ?– | 3 | oui | — |
-| Chrysler | Chrysler CA | Q1088615 | ?– | 3 | oui | — |
-| Chrysler | Chrysler CJ | Q1088621 | ?– | 3 | oui | — |
-| Chrysler | Ghia Gilda Streamline X | Q111836648 | ?– | 3 | oui | Ghia Gilda Streamline X |
-| Chrysler | Chrysler Valiant RV1 | Q19481252 | ?– | 3 | oui | — |
-| Chrysler | Chrysler Atlantic | Q5114633 | 1950– | 3 | oui | Chrysler Atlantic |
-| Chrysler | Chrysler California Cruiser | Q5114641 | 2002– | 3 | non | Chrysler California Cruiser |
-| Chrysler | Chrysler Falcon | Q5114654 | ?– | 3 | oui | Chrysler Falcon |
-| Chrysler | Chrysler Patriot | Q5114678 | 1993– | 3 | oui | Chrysler Patriot |
-| Chrysler | Chrysler Imperial | Q97373892 | ?– | 3 | oui | — |
-| Chrysler | Chrysler New Yorker | Q127274372 | ?– | 2 | oui | — |
-| Chrysler | Chrysler New Yorker Fifth Avenue | Q127390544 | ?– | 2 | oui | — |
-| Chrysler |  | Q127591825 | ?– | 2 | non | — |
-| Chrysler |  | Q127795234 | ?– | 2 | oui | — |
-| Chrysler | Chrysler Newport | Q127960340 | ?– | 2 | oui | — |
-| Chrysler | Chrysler Airflite | Q5114631 | 2003– | 2 | oui | — |
-| Chrysler | Chrysler CCV | Q5114638 | ?– | 2 | non | Chrysler CCV |
-| Chrysler | Chrysler Pacifica | Q5114677 | ?– | 2 | non | Chrysler Pacifica |
-| Chrysler | Chrysler B-70 | Q1088575 | ?– | 1 | oui | — |
-| Chrysler | Chrysler Touring | Q109018499 | ?– | 1 | non | Chrysler Touring |
-| Chrysler | Chrysler Cordoba | Q14906530 | ?– | 1 | oui | — |
-| Chrysler | Chrysler CA | Q89214437 | ?– | 1 | oui | — |
 | Citroën | Citroën C4 | Q643966 | ?– | 38 | oui | Citroën C4 |
 | Citroën | Citroën C3 | Q726411 | ?– | 35 | oui | Citroën C3 |
 | Citroën | Citroën C5 | Q822665 | ?– | 33 | oui | Citroën C5 |
@@ -342,11 +223,11 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Citroën | Citroën C-Métisse | Q867692 | 2005– | 12 | oui | Citroën C-Métisse |
 | Citroën | Citroën FAF | Q1240938 | ?– | 11 | oui | Citroën FAF |
 | Citroën | Citroën B2 | Q515127 | ?– | 11 | oui | Citroën B2 |
-| Citroën | Citroën C-XR | Q16540029 | ?– | 9 | oui | Citroën C3-XR |
 | Citroën | Citroën Zabrus | Q1791606 | ?– | 9 | oui | Citroën Zabrus |
+| Citroën | Citroën C-XR | Q16540029 | ?– | 9 | oui | Citroën C3-XR |
 | Citroën | Citroën B12 | Q1924133 | ?– | 9 | oui | Citroën B12 |
-| Citroën | Citroën Hypnos | Q2564737 | 2005– | 9 | oui | Citroën Hypnos |
 | Citroën | Citroën C6 (2016) | Q23021883 | ?– | 9 | oui | Citroën C6 (Chine) |
+| Citroën | Citroën Hypnos | Q2564737 | 2005– | 9 | oui | Citroën Hypnos |
 | Citroën | Citroën Bijou | Q3555482 | 1959– | 9 | oui | Citroën Bijou |
 | Citroën | Citroën DS3 R5 | Q16536873 | ?– | 8 | oui | — |
 | Citroën | Citroën B10 | Q2974491 | ?– | 8 | oui | Citroën B10 |
@@ -368,8 +249,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Citroën | Citroën AirCross | Q2881729 | ?– | 5 | oui | Citroën Aircross |
 | Citroën | Citroën Prototype C | Q2974512 | ?– | 5 | oui | Citroën Prototype C |
 | Citroën | Citroën C-Airdeam | Q5122857 | ?– | 5 | oui | Citroën C-Airdream |
-| Citroën | Citroën Eco 2000 | Q1093615 | 1950– | 4 | oui | Citroën Eco 2000 |
 | Citroën | Citroën GQ | Q1093626 | ?– | 4 | oui | Citroën GQ |
+| Citroën | Citroën Eco 2000 | Q1093615 | 1950– | 4 | oui | Citroën Eco 2000 |
 | Citroën | Citroën 2 CV Concept | Q140461778 | ?– | 4 | non | Citroën 2 CV Concept |
 | Citroën | Citroën C-Cactus | Q17387939 | ?– | 4 | oui | — |
 | Citroën | Citroën DS Inside | Q2974504 | 2005– | 4 | oui | Citroën DS Inside |
@@ -411,15 +292,14 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Citroën | Citroën Kar-a-sutra | Q125747928 | ?– | 1 | non | Citroën Kar-a-sutra |
 | Citroën | Citroën DS Numéro 9 | Q16040170 | ?– | 1 | oui | Citroën DS Numéro 9 |
 | Citroën | Citroën 2CV AZAM | Q18432675 | ?– | 1 | oui | — |
-| Citroën | Citroën C25 - Peugeot J5 - Talbot Express - Fiat Ducato I | Q21512262 | ?– | 1 | oui | — |
 | Citroën | Citroën 2cv Manx | Q2537154 | ?– | 1 | non | — |
+| Citroën | Citroën C25 - Peugeot J5 - Talbot Express - Fiat Ducato I | Q21512262 | ?– | 1 | oui | — |
 | Citroën |  | Q25387301 | ?– | 1 | oui | — |
-| Citroën | Citroën CXperience | Q28493919 | ?– | 1 | oui | Citroën CXperience |
 | Citroën | Citroën Saxo électrique | Q2974510 | ?– | 1 | oui | Citroën Saxo électrique |
+| Citroën | Citroën CXperience | Q28493919 | ?– | 1 | oui | Citroën CXperience |
 | Citroën | Citroën C-Cactus | Q50396806 | 2005– | 1 | non | — |
 | Citroën | Citroën Revolte | Q50397016 | 2005– | 1 | non | — |
 | Citroën | Citroën TPV | Q50397370 | 1950– | 1 | non | — |
-| Citroën | Citroën Synergie | Q5122871 | ?– | 1 | non | — |
 | Citroën | Citroën Numéro 9 | Q50397780 | ?– | 1 | non | — |
 | Citroën | Citroën Cactus | Q50397936 | 2013– | 1 | non | — |
 | Citroën | Citroen DS Wild Rubis | Q50397983 | 2013– | 1 | non | — |
@@ -435,6 +315,7 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Citroën | Citroën C3 WRC Concept | Q50398435 | 2016– | 1 | non | — |
 | Citroën | Citroën C-Aircross Concept | Q50398483 | 2017– | 1 | non | — |
 | Citroën | Citroën Spacetourer Hyphen | Q50398515 | 2016– | 1 | non | — |
+| Citroën | Citroën Synergie | Q5122871 | ?– | 1 | non | — |
 | Citroën | Berlingo Coupé de plage | Q108296577 | ?– | 0 | non | — |
 | Citroën | Berling Grand Large | Q108296593 | ?– | 0 | non | — |
 | Citroën | Citroën DS3 R3T Max | Q20139001 | ?– | 0 | non | — |
@@ -469,6 +350,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | De Dion-Bouton | De Dion-Bouton Type E | Q99660108 | ?– | 3 | oui | — |
 | De Dion-Bouton | De Dion-Bouton Type H | Q99888503 | ?– | 3 | oui | — |
 | De Dion-Bouton | De Dion-Bouton Type J | Q99888670 | ?– | 3 | oui | — |
+| De Dion-Bouton | De Dion-Bouton Type IE | Q101244340 | ?– | 2 | oui | — |
+| De Dion-Bouton | De Dion-Bouton Type IT | Q101244346 | ?– | 2 | oui | — |
+| De Dion-Bouton | De Dion-Bouton Type IW | Q101244348 | ?– | 2 | oui | — |
 | De Dion-Bouton | De Dion-Bouton Type S | Q100255613 | ?– | 2 | oui | — |
 | De Dion-Bouton | De Dion-Bouton Type W | Q100255618 | ?– | 2 | oui | — |
 | De Dion-Bouton | De Dion-Bouton Type AB | Q100255620 | ?– | 2 | non | — |
@@ -506,9 +390,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | De Dion-Bouton | De Dion-Bouton Type HD | Q101244330 | ?– | 2 | oui | — |
 | De Dion-Bouton | De Dion-Bouton Type HG | Q101244332 | ?– | 2 | non | — |
 | De Dion-Bouton | De Dion-Bouton Type ID | Q101244337 | ?– | 2 | oui | — |
-| De Dion-Bouton | De Dion-Bouton Type IE | Q101244340 | ?– | 2 | oui | — |
-| De Dion-Bouton | De Dion-Bouton Type IT | Q101244346 | ?– | 2 | oui | — |
-| De Dion-Bouton | De Dion-Bouton Type IW | Q101244348 | ?– | 2 | oui | — |
 | De Dion-Bouton | De Dion-Bouton Type IM | Q3703943 | ?– | 2 | non | — |
 | De Dion-Bouton | De Dion-Bouton Type CQ | Q3703941 | ?– | 2 | non | — |
 | De Dion-Bouton | De Dion-Bouton Vis-à-vis | Q99659681 | ?– | 2 | oui | — |
@@ -531,6 +412,22 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | De Dion-Bouton | De Dion-Bouton Type CD | Q99889228 | ?– | 2 | oui | — |
 | De Dion-Bouton | De Dion-Bouton Type CP | Q99889235 | ?– | 2 | oui | — |
 | De Dion-Bouton | De Dion-Bouton Type DE 1 | Q99889244 | ?– | 2 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type IV | Q101244347 | ?– | 1 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type IN | Q101244344 | ?– | 1 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type IR | Q101244345 | ?– | 1 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type JK | Q101244350 | ?– | 1 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type KS | Q101244354 | ?– | 1 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type JZ | Q101244352 | ?– | 1 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type LX | Q101244359 | ?– | 1 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type LB | Q101244356 | ?– | 1 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type LP | Q101244357 | ?– | 1 | non | — |
+| De Dion-Bouton | De Dion-Bouton Type MA | Q101244360 | ?– | 1 | non | — |
+| De Dion-Bouton |  | Q101245938 | ?– | 1 | non | — |
+| De Dion-Bouton |  | Q101245941 | ?– | 1 | non | — |
+| De Dion-Bouton |  | Q101245948 | ?– | 1 | non | — |
+| De Dion-Bouton |  | Q101245956 | ?– | 1 | non | — |
+| De Dion-Bouton |  | Q101246000 | ?– | 1 | non | — |
+| De Dion-Bouton |  | Q101583534 | ?– | 1 | non | — |
 | De Dion-Bouton | De Dion-Bouton Type AC | Q100255621 | ?– | 1 | non | — |
 | De Dion-Bouton | De Dion-Bouton Type AV | Q100255626 | ?– | 1 | non | — |
 | De Dion-Bouton | De Dion-Bouton Type AN | Q100255624 | ?– | 1 | non | — |
@@ -585,22 +482,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | De Dion-Bouton | De Dion-Bouton Type IC | Q101244336 | ?– | 1 | non | — |
 | De Dion-Bouton | De Dion-Bouton Type IF | Q101244342 | ?– | 1 | non | — |
 | De Dion-Bouton | De Dion-Bouton Type IL | Q101244343 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type IV | Q101244347 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type IN | Q101244344 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type IR | Q101244345 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type JK | Q101244350 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type KS | Q101244354 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type JZ | Q101244352 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type LX | Q101244359 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type LB | Q101244356 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type LP | Q101244357 | ?– | 1 | non | — |
-| De Dion-Bouton | De Dion-Bouton Type MA | Q101244360 | ?– | 1 | non | — |
-| De Dion-Bouton |  | Q101245938 | ?– | 1 | non | — |
-| De Dion-Bouton |  | Q101245941 | ?– | 1 | non | — |
-| De Dion-Bouton |  | Q101245948 | ?– | 1 | non | — |
-| De Dion-Bouton |  | Q101245956 | ?– | 1 | non | — |
-| De Dion-Bouton |  | Q101246000 | ?– | 1 | non | — |
-| De Dion-Bouton |  | Q101583534 | ?– | 1 | non | — |
 | De Dion-Bouton | De Dion-Bouton type AW double phaéton | Q107183099 | 1908– | 1 | oui | — |
 | De Dion-Bouton | Fouillaron type 10 HP tonneau | Q29113734 | 1906– | 1 | oui | — |
 | De Dion-Bouton | Renault type D phaéton | Q29112797 | 1901– | 1 | oui | — |
@@ -689,6 +570,21 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Delahaye | Delahaye 171 | Q5253076 | ?– | 3 | non | Delahaye Type 171 |
 | Delahaye | Delahaye 18 CV | Q115675501 | ?– | 2 | oui | — |
 | Delahaye | Delahaye 12CV | Q115682934 | ?– | 2 | oui | — |
+| Delahaye | Delahaye type 105 | Q116756803 | ?– | 2 | non | — |
+| Delahaye |  | Q116756809 | ?– | 2 | oui | — |
+| Delahaye |  | Q116756812 | ?– | 2 | oui | — |
+| Delahaye |  | Q116756816 | ?– | 2 | oui | — |
+| Delahaye |  | Q116757033 | ?– | 2 | non | — |
+| Delahaye |  | Q116757202 | ?– | 2 | non | — |
+| Delahaye |  | Q116757208 | ?– | 2 | non | — |
+| Delahaye |  | Q116757255 | ?– | 2 | oui | — |
+| Delahaye |  | Q116757265 | ?– | 2 | oui | — |
+| Delahaye |  | Q116757271 | ?– | 2 | non | — |
+| Delahaye | Delahaye Type 89 | Q116757296 | ?– | 2 | oui | — |
+| Delahaye |  | Q116757300 | ?– | 2 | oui | — |
+| Delahaye |  | Q116757306 | ?– | 2 | non | — |
+| Delahaye |  | Q116757308 | ?– | 2 | oui | — |
+| Delahaye |  | Q116757325 | ?– | 2 | oui | — |
 | Delahaye | Delahaye Type 0 | Q116470645 | ?– | 2 | oui | — |
 | Delahaye | Delahaye Type 0A | Q116470653 | ?– | 2 | oui | — |
 | Delahaye | Delahaye Type 2 | Q116470656 | ?– | 2 | oui | — |
@@ -707,33 +603,11 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Delahaye |  | Q116471143 | ?– | 2 | oui | — |
 | Delahaye | Delahaye 103 | Q116471158 | ?– | 2 | oui | — |
 | Delahaye |  | Q116674143 | ?– | 2 | oui | — |
-| Delahaye | Delahaye type 105 | Q116756803 | ?– | 2 | non | — |
-| Delahaye |  | Q116756809 | ?– | 2 | oui | — |
-| Delahaye |  | Q116756812 | ?– | 2 | oui | — |
-| Delahaye |  | Q116756816 | ?– | 2 | oui | — |
-| Delahaye |  | Q116757033 | ?– | 2 | non | — |
-| Delahaye |  | Q116757202 | ?– | 2 | non | — |
-| Delahaye |  | Q116757208 | ?– | 2 | non | — |
-| Delahaye |  | Q116757255 | ?– | 2 | oui | — |
-| Delahaye |  | Q116757265 | ?– | 2 | oui | — |
-| Delahaye |  | Q116757271 | ?– | 2 | non | — |
-| Delahaye | Delahaye Type 89 | Q116757296 | ?– | 2 | oui | — |
-| Delahaye |  | Q116757300 | ?– | 2 | oui | — |
-| Delahaye |  | Q116757306 | ?– | 2 | non | — |
-| Delahaye |  | Q116757308 | ?– | 2 | oui | — |
-| Delahaye |  | Q116757325 | ?– | 2 | oui | — |
 | Delahaye | Delahaye Type 11 | Q3704918 | ?– | 2 | non | — |
 | Delahaye | Delahaye Type 10 | Q3704916 | ?– | 2 | non | — |
 | Delahaye | Delahaye Type 15B | Q3704921 | ?– | 2 | non | — |
 | Delahaye | Delahaye type 135 S | Q110815020 | 1936–1947 | 1 | oui | — |
 | Delahaye | Delahaye 18CV | Q110822151 | ?– | 1 | oui | — |
-| Delahaye |  | Q116470679 | ?– | 1 | non | — |
-| Delahaye |  | Q116756448 | ?– | 1 | non | — |
-| Delahaye |  | Q116756544 | ?– | 1 | non | — |
-| Delahaye |  | Q116756549 | ?– | 1 | non | — |
-| Delahaye |  | Q116756552 | ?– | 1 | non | — |
-| Delahaye |  | Q116756593 | ?– | 1 | non | — |
-| Delahaye |  | Q116756618 | ?– | 1 | non | — |
 | Delahaye |  | Q116756631 | ?– | 1 | non | — |
 | Delahaye |  | Q116756635 | ?– | 1 | non | — |
 | Delahaye |  | Q116756687 | ?– | 1 | non | — |
@@ -787,6 +661,13 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Delahaye |  | Q116757545 | ?– | 1 | non | — |
 | Delahaye |  | Q116757586 | ?– | 1 | non | — |
 | Delahaye |  | Q116757585 | ?– | 1 | non | — |
+| Delahaye |  | Q116470679 | ?– | 1 | non | — |
+| Delahaye |  | Q116756448 | ?– | 1 | non | — |
+| Delahaye |  | Q116756544 | ?– | 1 | non | — |
+| Delahaye |  | Q116756549 | ?– | 1 | non | — |
+| Delahaye |  | Q116756552 | ?– | 1 | non | — |
+| Delahaye |  | Q116756593 | ?– | 1 | non | — |
+| Delahaye |  | Q116756618 | ?– | 1 | non | — |
 | Delahaye | Delahaye type 135 Dubos « Gascogne » | Q3021439 | ?– | 1 | oui | Delahaye type 135 Dubos « Gascogne » |
 | Delaunay-Belleville | Delaunay-Belleville type HB 6 coupé-chauffeur landaulet | Q116415145 | 1911– | 1 | oui | — |
 | Delaunay-Belleville | Delaunay-Belleville type O6 torpedo | Q116419572 | 1912– | 1 | oui | — |
@@ -805,10 +686,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Derby |  | Q117065973 | ?– | 1 | non | — |
 | Derby |  | Q117065978 | ?– | 1 | non | — |
 | Deutsch-Bonnet | DB et René-Bonnet Le Mans | Q3011125 | 1959– | 5 | oui | DB Le Mans |
-| Dodge | Dodge Neon | Q478810 | 1993– | 20 | oui | Dodge Neon |
-| Dodge | Dodge Dart 2012 | Q2627582 | ?– | 15 | oui | Dodge Dart (2012) |
-| Dodge | Dodge Attitude | Q14551965 | ?– | 11 | oui | Dodge Attitude |
-| Dongfeng Peugeot-Citroën Automobiles |  | Q2479063 | ?– | 2 | oui | — |
 | Duqueine Team | Duqueine D08 | Q85845843 | ?– | 4 | oui | Duqueine D08 |
 | Eagle | Renault Premier | Q1276830 | ?– | 14 | oui | Renault Premier |
 | Eagle | Renault Medallion | Q1276797 | ?– | 9 | oui | Renault Medallion |
@@ -821,213 +698,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Facel Vega | Facel Vega FV2 et FV2B | Q16040478 | ?– | 1 | oui | Facel Vega FV2 et FV2B |
 | Facel Vega | Facel Vega FV3 et FV3B | Q16040480 | ?– | 1 | oui | Facel Vega FV3 et FV3B |
 | Facel Vega | Facel Vega FV4 | Q3064112 | ?– | 1 | oui | Facel Vega FV4 |
-| Ferrari | Ferrari Superamerica 45 | Q3743134 | ?– | 3 | oui | Ferrari Superamerica 45 |
-| Ferrari | Ferrari Ascari | Q5445260 | ?– | 2 | non | Ferrari Ascari |
-| Ferrari | Ferrari Inter | Q5445268 | ?– | 1 | non | — |
-| Fiat | Fiat Ducato | Q1141520 | ?– | 29 | oui | Fiat Ducato |
-| Fiat | Fiat 1300/1500 | Q1328423 | ?– | 26 | oui | Fiat 1300/1500 |
-| Fiat | Fiat 132 | Q493069 | ?– | 25 | oui | Fiat 132 |
-| Fiat | Fiat Tempra | Q1132604 | ?– | 24 | oui | Fiat Tempra |
-| Fiat | Fiat Linea | Q864676 | ?– | 24 | oui | Fiat Linea |
-| Fiat | Fiat Palio | Q525756 | ?– | 23 | oui | Fiat Palio (1996) |
-| Fiat | Fiat Regata | Q1359659 | ?– | 22 | oui | Fiat Regata |
-| Fiat | Fiat Siena | Q1410639 | ?– | 22 | oui | Fiat Siena |
-| Fiat | Fiat Idea | Q673533 | ?– | 22 | oui | Fiat Idea |
-| Fiat | Fiat Marea | Q1361099 | ?– | 21 | oui | Fiat Marea |
-| Fiat | Fiat 1800/2100 | Q1410468 | 1959– | 20 | oui | Fiat 1800/2100 |
-| Fiat | Fiat Duna | Q1481464 | ?– | 20 | oui | Fiat Duna |
-| Fiat | Fiat Albea | Q976058 | ?– | 20 | oui | Fiat Albea |
-| Fiat |  | Q1575464 | 2011– | 19 | oui | Fiat Freemont |
-| Fiat | Fiat Argo | Q30013813 | ?– | 19 | oui | Fiat Argo |
-| Fiat | Fiat 242 | Q1408882 | ?– | 18 | oui | Fiat 242 |
-| Fiat | Fiat Argenta | Q1410528 | ?– | 18 | oui | Fiat Argenta |
-| Fiat | Fiat Sedici | Q369293 | 2005– | 18 | oui | Fiat Sedici |
-| Fiat | Fiat 12 HP | Q615915 | ?– | 18 | oui | Fiat 12 HP |
-| Fiat | Fiat 1500 | Q976763 | ?– | 18 | oui | Fiat 1500 |
-| Fiat | Fiat Mobi | Q23837806 | ?– | 17 | oui | Fiat Mobi |
-| Fiat | Fiat 2800 | Q1410492 | ?– | 16 | oui | Fiat 2800 |
-| Fiat | Fiat 8 HP | Q2736928 | ?– | 16 | oui | Fiat 8 HP |
-| Fiat | Fiat Toro | Q22968866 | ?– | 16 | oui | Fiat Toro |
-| Fiat | Fiat 502 | Q2446067 | ?– | 16 | oui | Fiat 502 |
-| Fiat | Autobianchi A111 | Q786116 | ?– | 16 | oui | Autobianchi A111 |
-| Fiat | Fiat 6 HP | Q953708 | ?– | 16 | oui | Fiat 6 HP |
-| Fiat | Fiat 525 | Q1120913 | ?– | 15 | oui | Fiat 525 |
-| Fiat | Fiat Type 1 | Q2576425 | ?– | 15 | oui | Fiat Type 1 |
-| Fiat | Fiat 16-20 HP | Q2736297 | ?– | 15 | oui | Fiat 16-20 HP |
-| Fiat | Fiat 24-32 HP | Q2736732 | ?– | 15 | oui | Fiat 24-32 HP |
-| Fiat | Fiat 505 | Q2529087 | ?– | 15 | oui | Fiat 505 |
-| Fiat | Fiat 10 HP | Q2660804 | 1901– | 15 | oui | Fiat 10 HP |
-| Fiat | Fiat Type Zéro | Q2366363 | ?– | 15 | oui | Fiat Type Zéro |
-| Fiat | Fiat 503 | Q2446078 | ?– | 15 | oui | Fiat 503 |
-| Fiat | Fiat 521 | Q2545168 | ?– | 15 | oui | Fiat 521 |
-| Fiat | Fiat 514 | Q2554993 | ?– | 15 | oui | Fiat 514 |
-| Fiat | Fiat 522 | Q2660823 | ?– | 15 | oui | Fiat 522 |
-| Fiat | Fiat Cronos | Q48017598 | ?– | 15 | oui | Fiat Cronos |
-| Fiat | Fiat 524 | Q520107 | ?– | 15 | oui | Fiat 524 |
-| Fiat | Fiat 2300 | Q1410475 | ?– | 14 | oui | Fiat 2300 |
-| Fiat | Fiat Fullback | Q26202613 | ?– | 14 | oui | Fiat Fullback |
-| Fiat | Fiat 60 HP | Q2736740 | ?– | 14 | oui | Fiat 60 HP |
-| Fiat | Fiat Type 2 | Q2736893 | ?– | 14 | oui | Fiat Type 2 |
-| Fiat | Fiat Brevetti | Q2736990 | ?– | 14 | oui | Fiat Brevetti |
-| Fiat | Fiat 510 | Q2660606 | ?– | 14 | oui | Fiat 510 |
-| Fiat | Fiat 512 | Q2660605 | ?– | 14 | oui | Fiat 512 |
-| Fiat | Fiat 515 | Q2554982 | ?– | 14 | oui | Fiat 515 |
-| Fiat | Fiat 507 | Q2555053 | ?– | 14 | oui | Fiat 507 |
-| Fiat | Fiat 70 | Q2661040 | ?– | 14 | oui | Fiat 70 |
-| Fiat | Autobianchi Stellina | Q786142 | ?– | 14 | oui | Autobianchi Stellina |
-| Fiat | Fiat Pulse | Q107108337 | 2021– | 13 | oui | Fiat Pulse |
-| Fiat | Iveco Massif | Q1675713 | ?– | 13 | oui | Iveco Massif |
-| Fiat | Fiat Aegea | Q20020674 | ?– | 13 | non | Fiat Aegea |
-| Fiat | Fiat 520 | Q2660817 | ?– | 13 | oui | Fiat 520 |
-| Fiat | Fiat 527 | Q747433 | ?– | 13 | oui | Fiat 527 |
-| Fiat | Fiat 241 | Q749666 | ?– | 13 | oui | Fiat 241 |
-| Fiat | Fiat 518 Ardita | Q962789 | ?– | 13 | oui | Fiat 518 Ardita |
-| Fiat | Fiat 1200 | Q1410433 | ?– | 12 | oui | Fiat 1200 |
-| Fiat | Fiat Marengo | Q1410605 | ?– | 12 | oui | Fiat Marengo |
-| Fiat | Fiat 147 | Q2631264 | ?– | 12 | oui | Fiat 147 |
-| Fiat | Fiat Croma II | Q2672675 | ?– | 12 | oui | Fiat Croma (2005) |
-| Fiat | Fiat Viaggio | Q2814501 | ?– | 12 | oui | Fiat Viaggio |
-| Fiat | Fiat 519 | Q597723 | ?– | 12 | oui | Fiat 519 |
-| Fiat | Fiat Panorama | Q2707429 | ?– | 10 | oui | Fiat Panorama |
-| Fiat | Fiat 28-40 HP | Q2746338 | ?– | 10 | oui | Fiat 28-40 HP |
-| Fiat | Alfa Romeo 2300 | Q2834751 | ?– | 10 | oui | Alfa Romeo 2300 |
-| Fiat | Fiat Elba | Q7489152 | ?– | 10 | oui | Fiat Elba |
-| Fiat | Fiat Fastback | Q113439170 | ?– | 9 | oui | — |
-| Fiat | Fiat Grizzly | Q140044619 | 2026– | 9 | oui | Fiat Grizzly |
-| Fiat | Fiat 1100 | Q22101820 | ?– | 9 | oui | — |
-| Fiat | Fiat 20-30 HP | Q2746184 | ?– | 9 | non | Fiat 20-30 HP |
-| Fiat | Fiat Oggi | Q3125864 | ?– | 9 | oui | Fiat Oggi |
-| Fiat | Phylla | Q3381838 | 2005– | 9 | oui | Phylla |
-| Fiat | Fiat 50 HP | Q3744403 | ?– | 9 | oui | Fiat 50 HP |
-| Fiat | Fiat Downtown | Q5861482 | 2005– | 9 | oui | Fiat Downtown |
-| Fiat | Fiat 133 | Q597741 | ?– | 9 | oui | Fiat 133 |
-| Fiat | Fiat 124 Coupé | Q1638843 | ?– | 8 | oui | Fiat 124 Coupé |
-| Fiat | Autobianchi Giardiniera | Q213312 | ?– | 8 | oui | — |
-| Fiat | Fiat Type 4 | Q2745369 | ?– | 8 | oui | Fiat Type 4 |
-| Fiat | Fiat Type 5 | Q3071294 | ?– | 8 | oui | Fiat Type 5 |
-| Fiat | Fiat Type 6 | Q542298 | ?– | 8 | oui | Fiat Type 6 |
-| Fiat | Maserati A6GCM | Q258388 | ?– | 7 | oui | Maserati A6GCM |
-| Fiat | Fiat 24-40 HP | Q2746218 | ?– | 7 | oui | Fiat 24-40 HP |
-| Fiat | Fiat 18-24 HP | Q606466 | ?– | 7 | oui | Fiat 18-24 HP |
-| Fiat | Fiat Titano | Q123697048 | ?– | 6 | non | Fiat Titano |
-| Fiat | Fiat Cabriolet Pininfarina | Q30747967 | 1959– | 6 | oui | Fiat Cabriolet Pininfarina |
-| Fiat | Fiat City Car X1/23 | Q3071238 | ?– | 6 | non | Fiat City Car X1/23 |
-| Fiat | Fiat Uno | Q3071296 | ?– | 6 | oui | Fiat Uno (2010) |
-| Fiat |  | Q3071276 | ?– | 6 | oui | Fiat Punto II |
-| Fiat | Fiat Weekend | Q4811015 | ?– | 6 | non | — |
-| Fiat | Fiat 500e | Q5861472 | ?– | 6 | oui | — |
-| Fiat |  | Q6461912 | ?– | 6 | oui | — |
-| Fiat | Fiat Topolino (2023) | Q118981470 | ?– | 5 | oui | Fiat Topolino (2023) |
-| Fiat | Fiat Fiorino | Q17628312 | ?– | 5 | oui | Fiat Fiorino (2014) - Peugeot Partner Rapid |
-| Fiat | Fiat S61 | Q25401757 | ?– | 5 | oui | — |
-| Fiat | Fiat 500 Moretti Coupé | Q3071164 | ?– | 5 | oui | Fiat 500 Moretti Coupé |
-| Fiat | Fiat 6640A | Q3071195 | ?– | 5 | oui | Fiat 6640A |
-| Fiat | Fiat 804 | Q3071220 | ?– | 5 | oui | Fiat 804 |
-| Fiat | Fiat 35-45 HP | Q3071153 | ?– | 5 | non | Fiat 35-45 HP |
-| Fiat |  | Q478821 | 2006– | 5 | oui | Fiat Panda II H2 |
-| Fiat | Fiat 1100 Trasformabile | Q493055 | ?– | 5 | oui | Fiat 1100 Trasformabile |
-| Fiat | Fiat Oltre | Q5861501 | 2005– | 5 | oui | Fiat Oltre |
-| Fiat | Fiat Tris | Q134604032 | ?– | 4 | oui | Fiat Tris |
-| Fiat | Fiat 520 Superfiat | Q15051723 | ?– | 4 | oui | — |
-| Fiat | Fiat 500C | Q20411472 | ?– | 4 | oui | — |
-| Fiat | Fiat Mille | Q3071254 | ?– | 4 | oui | Fiat Mille |
-| Fiat | Fiat 600 Savio Jungla | Q3744405 | ?– | 4 | oui | Fiat 600 Savio Jungla |
-| Fiat | Fiat 850T - 900T | Q4698880 | ?– | 4 | oui | Fiat 850T - 900T |
-| Fiat | Chrysler SV1 Valiant | Q5114684 | ?– | 4 | oui | — |
-| Fiat | Chrysler Valiant (VH) | Q5114694 | ?– | 4 | oui | Chrysler Valiant (VH) |
-| Fiat | Chrysler Valiant (VJ) | Q5114697 | ?– | 4 | oui | Chrysler Valiant (VJ) |
-| Fiat | Fiat Fastback | Q59492127 | 2018– | 4 | oui | Fiat Fastback Concept |
-| Fiat | Fiat Mio | Q5861499 | ?– | 4 | non | Fiat Mio |
-| Fiat | Fiat 2472 Viberti | Q930373 | ?– | 4 | oui | Fiat 2472 Viberti |
-| Fiat | Chrysler TEVan | Q1088772 | ?– | 3 | oui | Chrysler TEVan |
-| Fiat | Fiat 126 BIS | Q1410438 | ?– | 3 | oui | — |
-| Fiat | Fiat 1900 | Q2694713 | ?– | 3 | oui | Fiat 1900 |
-| Fiat | Fiat Zic | Q2882344 | ?– | 3 | oui | — |
-| Fiat | Fiat 500 Giannini | Q3071163 | ?– | 3 | oui | Fiat 500 Giannini |
-| Fiat | Fiat 500 Giardiniera | Q3071161 | ?– | 3 | oui | Fiat 500 Giardiniera |
-| Fiat | Fiat 850 Coupé | Q3071223 | ?– | 3 | oui | Fiat 850 Coupé |
-| Fiat | Fiat 850 Spider | Q3071225 | ?– | 3 | oui | Fiat 850 Spider |
-| Fiat | Fiat Perla | Q3071268 | ?– | 3 | oui | Fiat Perla |
-| Fiat | Fiat 1500 Coupé | Q30748236 | ?– | 3 | oui | Fiat 1500 Coupé |
-| Fiat | Fiat City Taxi | Q3744450 | ?– | 3 | oui | Fiat City Taxi |
-| Fiat | Fiat 128 Coupé | Q3744386 | ?– | 3 | oui | Fiat 128 Coupé |
-| Fiat | Fiat 128 Rally | Q3744387 | ?– | 3 | oui | Fiat 128 Rally |
-| Fiat | Fiat 508 CM | Q3744401 | ?– | 3 | non | Fiat 508 CM |
-| Fiat | Chrysler VC Valiant | Q5114693 | ?– | 3 | oui | — |
-| Fiat | Fiat 500L Trekking | Q5446319 | ?– | 3 | non | — |
-| Fiat | Fiat Abarth 850TC Berlina | Q5446327 | ?– | 3 | oui | — |
-| Fiat | Chrysler VE Valiant | Q5114695 | ?– | 3 | oui | — |
-| Fiat | Fiat FCC Adventure | Q5861488 | 2005– | 3 | oui | — |
-| Fiat | Fiat 1600 | Q5861470 | ?– | 3 | oui | Fiat 1600 |
-| Fiat |  | Q966570 | ?– | 3 | oui | — |
-| Fiat | Fiat Spazio | Q10282060 | ?– | 2 | oui | — |
-| Fiat | Fiat Palio | Q10282058 | 2011– | 2 | oui | Fiat Palio (2012) |
-| Fiat |  | Q118957236 | ?– | 2 | oui | — |
-| Fiat |  | Q12063159 | ?– | 2 | oui | — |
-| Fiat |  | Q122978124 | ?– | 2 | non | — |
-| Fiat | Fiat 130 Coupé | Q1410451 | ?– | 2 | oui | — |
-| Fiat |  | Q1410476 | ?– | 2 | oui | — |
-| Fiat | Fiat 1100-103 | Q16039779 | ?– | 2 | oui | Fiat 1100-103 |
-| Fiat | Fiat Punto Abarth | Q16555927 | ?– | 2 | oui | Fiat Punto Abarth |
-| Fiat | Fiat 1500L | Q3071124 | ?– | 2 | oui | Fiat 1500L |
-| Fiat | Fiat 750 Abarth | Q3071213 | ?– | 2 | oui | Fiat 750 Abarth |
-| Fiat | Fiat 801 | Q3071216 | 1920– | 2 | non | Fiat 801 |
-| Fiat | Fiat 802 | Q3071217 | ?– | 2 | non | Fiat 802 |
-| Fiat | Fiat 2100 | Q3271411 | ?– | 2 | oui | — |
-| Fiat |  | Q3744466 | ?– | 2 | oui | — |
-| Fiat | Fiat 1500 GT | Q39075557 | ?– | 2 | oui | Fiat 1500 GT |
-| Fiat | Fiat 127 Sport | Q48805477 | ?– | 2 | oui | — |
-| Fiat | Fiat Phyllis | Q5446336 | ?– | 2 | non | — |
-| Fiat | Fiat 700 | Q50397889 | ?– | 2 | non | — |
-| Fiat | Fiat Croma | Q85869604 | ?– | 2 | oui | — |
-| Fiat | Fiat Topolino Barchetta | Q96582923 | ?– | 2 | non | — |
-| Fiat | Fiat 1600 Sport | Q98080587 | ?– | 2 | oui | — |
-| Fiat | Fiat Scudo I | Q118235373 | ?– | 1 | non | — |
-| Fiat | Fiat Scudo II | Q118235396 | ?– | 1 | non | — |
-| Fiat | Fiat Scudo III | Q118235426 | ?– | 1 | non | — |
-| Fiat | Fiat Ulysse I | Q118236350 | ?– | 1 | non | — |
-| Fiat | Fiat Ulysse II | Q118236354 | ?– | 1 | non | — |
-| Fiat |  | Q125248138 | ?– | 1 | oui | — |
-| Fiat |  | Q120324597 | ?– | 1 | non | — |
-| Fiat |  | Q120766489 | ?– | 1 | non | — |
-| Fiat |  | Q123046965 | ?– | 1 | non | — |
-| Fiat |  | Q123183098 | ?– | 1 | non | — |
-| Fiat | Fiat 500 Hybrid | Q135419138 | ?– | 1 | non | Fiat 500 Hybrid |
-| Fiat | Fiat Multiplay | Q142393546 | 2026– | 1 | non | — |
-| Fiat |  | Q1410462 | ?– | 1 | oui | — |
-| Fiat | Fiat 1600 Spider | Q1410465 | ?– | 1 | oui | — |
-| Fiat | Fiat Uno II | Q20055694 | 1989– | 1 | non | — |
-| Fiat |  | Q20825975 | ?– | 1 | non | — |
-| Fiat | Fiat Ritmo Abarth | Q20969072 | ?– | 1 | oui | Fiat Ritmo Abarth |
-| Fiat |  | Q2659244 | 2008– | 1 | non | — |
-| Fiat | Fiat 508M | Q28790951 | ?– | 1 | non | — |
-| Fiat | Fiat 803 | Q3071218 | ?– | 1 | non | Fiat 803 |
-| Fiat | Fiat 124 Vignale | Q3744382 | ?– | 1 | non | — |
-| Fiat | Fiat Bravo HGT | Q3744437 | ?– | 1 | non | — |
-| Fiat |  | Q50397227 | 2007– | 1 | non | — |
-| Fiat | Fiat Sportiva Latina | Q50397322 | 2005– | 1 | non | — |
-| Fiat | Fiat 500 Coupé Zagato | Q50397381 | ?– | 1 | non | — |
-| Fiat | Fiat Ecobasic | Q50397555 | 2005– | 1 | non | — |
-| Fiat | Fiat Simba | Q50397660 | 2002– | 1 | non | — |
-| Fiat | Fiat Abarth OT 1600 | Q50398240 | ?– | 1 | non | — |
-| Fiat |  | Q50398412 | 2006– | 1 | oui | — |
-| Fiat | Fiat 128 Teenager | Q50398686 | ?– | 1 | non | — |
-| Fiat |  | Q56317551 | 1990– | 1 | oui | Fiat Panda Elettra |
-| Fiat | Fiat Vanzic | Q5861506 | ?– | 1 | oui | — |
-| Fiat | Fiat Zicster | Q5861514 | ?– | 1 | oui | — |
-| Fiat | Fiat 1T | Q6009496 | ?– | 1 | non | — |
-| Fiat | Citroën Nemo - Fiat Fiorino Qubo - Peugeot Bipper | Q8295528 | ?– | 1 | oui | — |
-| Fiat |  | Q112110572 | ?– | 0 | oui | — |
-| Fiat | Fiat Uno I | Q133256612 | 1983– | 0 | non | — |
-| Fiat | Fiat Cinquecento I | Q133256802 | 1991– | 0 | non | — |
-| Fiat | Fiat Cinquecento II | Q133256811 | 1993– | 0 | non | — |
-| Fiat | Fiat Seicento I | Q133257678 | 1998– | 0 | non | — |
-| Fiat | Fiat Seicento II | Q133257707 | 2000– | 0 | non | — |
-| Fiat | Fiat Seicento III | Q133257713 | 2005– | 0 | non | — |
-| Fiat | Fiat Palio I | Q133262035 | 1996– | 0 | non | — |
-| Fiat |  | Q136933123 | 2026– | 0 | non | — |
-| Fiat | Lancia Delta Group A | Q2295578 | ?– | 0 | non | — |
-| Ford | Ford Ka | Q842258 | 1996– | 32 | oui | Ford Ka |
 | Ford | Ford Vedette | Q1437035 | ?– | 17 | oui | Ford Vedette |
 | Ford | Ford Comète | Q1436754 | ?– | 11 | oui | Ford Comète |
 | Ford | Ford Versailles France | Q105359763 | 1954– | 1 | oui | — |
@@ -1061,7 +731,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Hispano-Suiza | Hispano-Suiza V10 Supercharged | Q25385206 | ?– | 3 | oui | — |
 | Hispano-Suiza | Hispano-Suiza Dubonnet Xenia | Q65552542 | 1938– | 3 | oui | — |
 | Hispano-Suiza | Hispano-Suiza type K 6 | Q105395352 | ?– | 1 | oui | — |
-| Honda | Honda HP-X | Q9293545 | 1984– | 1 | non | — |
 | Hotchkiss | Hotchkiss M201 | Q1630779 | ?– | 8 | oui | Hotchkiss M201 |
 | Hotchkiss | Hotchkiss Anjou | Q3786926 | ?– | 6 | oui | Hotchkiss Anjou |
 | Hotchkiss | Hotchkiss Artois | Q3786927 | ?– | 4 | oui | Hotchkiss Artois |
@@ -1076,26 +745,12 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Laffly | Laffly BSRC3 | Q16040562 | ?– | 1 | oui | Laffly BSRC3 |
 | Laffly | Laffly BSS 163 - FIN | Q16040566 | ?– | 1 | non | Laffly BSS 163 - FIN |
 | Laffly | Laffly BSS 163 - EPM | Q16040564 | ?– | 1 | non | Laffly BSS 163 - EPM |
-| Lancia | Lancia Prisma | Q287526 | ?– | 24 | oui | Lancia Prisma |
-| Lancia | Lancia Trevi | Q2738080 | ?– | 15 | oui | Lancia Trevi |
-| Lancia | Lancia Artena | Q1670185 | ?– | 14 | oui | Lancia Artena |
-| Lancia | Lancia Kappa 1 | Q1801861 | ?– | 14 | oui | Lancia Kappa 1 |
-| Lancia | Lancia 2000 | Q1740727 | ?– | 14 | oui | Lancia 2000 |
-| Lancia | Lancia Gamma 20HP | Q1801854 | ?– | 13 | oui | Lancia Gamma 20HP |
-| Lancia | Lancia Epsilon | Q179038 | ?– | 12 | oui | Lancia Epsilon |
-| Lancia | Lancia Beta 15/20 HP | Q1801840 | ?– | 11 | oui | Lancia Beta 15/20 HP |
-| Lancia | Lancia DiAlfa | Q2755083 | ?– | 10 | oui | Lancia DiAlfa |
-| Lancia | Lancia Trikappa | Q1723784 | ?– | 9 | oui | Lancia Trikappa |
-| Lancia | Lancia Delta 20/30 HP | Q1801846 | ?– | 9 | non | Lancia Delta 20/30 HP |
-| Lancia | Lancia Dikappa | Q1801847 | ?– | 8 | non | — |
-| Lancia | Lancia Eta | Q1442989 | ?– | 7 | non | Lancia Eta |
-| Lancia | Lancia Jolly | Q372661 | ?– | 5 | non | Lancia Jolly |
 | Ligier | Ligier JS4/6/8 | Q39059217 | ?– | 5 | oui | Ligier JS4/6/8 |
 | Ligier | Ligier Optima | Q114044126 | ?– | 3 | oui | — |
 | Ligier | Ligier X-TOO | Q11875760 | ?– | 3 | oui | — |
 | Ligier | Ligier JS2 R | Q60748748 | ?– | 3 | oui | Ligier JS2 R |
-| Ligier | Ligier JS60 | Q141874348 | ?– | 2 | oui | — |
 | Ligier | Ligier Myli | Q141776781 | ?– | 2 | oui | — |
+| Ligier | Ligier JS60 | Q141874348 | ?– | 2 | oui | — |
 | Ligier Automotive | Ligier JS P325 | Q131467269 | ?– | 4 | oui | Ligier JS P325 |
 | Lion-Peugeot | Peugeot Lion Phaéton | Q1118213 | ?– | 7 | oui | Peugeot Lion Phaéton |
 | Lion-Peugeot | Peugeot Lion V4C3 | Q13479633 | ?– | 6 | oui | Peugeot Lion V4C3 |
@@ -1104,13 +759,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Lion-Peugeot | Lion-Peugeot type VD 2 | Q15825949 | ?– | 3 | oui | — |
 | Lion-Peugeot | Lion-Peugeot VC | Q15825945 | ?– | 2 | non | — |
 | Lion-Peugeot | Peugeot Lion VD | Q15825948 | ?– | 2 | non | Peugeot Lion VD |
-| Lion-Peugeot | Lion-Peugeot Type V2C3 | Q17102283 | ?– | 1 | non | — |
-| Lion-Peugeot | Lion-Peugeot Type V2Y2 | Q17102289 | ?– | 1 | non | — |
-| Lion-Peugeot | Lion-Peugeot Type V2Y3 | Q17102294 | ?– | 1 | non | — |
-| Lion-Peugeot | Lion-Peugeot Types VC and VC1 | Q17102300 | ?– | 1 | non | — |
-| Lion-Peugeot | Lion-Peugeot Type VC3 | Q17102310 | ?– | 1 | non | — |
-| Lion-Peugeot | Lion-Peugeot Types VD and V4D | Q17102314 | ?– | 1 | non | — |
-| Lion-Peugeot | Lion-Peugeot Types VY and VY2 | Q17102324 | 1908– | 1 | non | — |
 | Lion-Peugeot |  | Q15825946 | ?– | 1 | oui | — |
 | Lion-Peugeot |  | Q15825947 | ?– | 1 | non | — |
 | Lion-Peugeot | Lion-Peugeot VD 4 D | Q15825950 | ?– | 1 | non | — |
@@ -1119,12 +767,14 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Lion-Peugeot | Lion-Peugeot V 2 Y 3 | Q15825955 | ?– | 1 | non | — |
 | Lion-Peugeot | Lion-Peugeot VY 2 | Q15825952 | ?– | 1 | non | — |
 | Lion-Peugeot | Lion-Peugeot V 2 C 3 | Q15825953 | ?– | 1 | non | — |
+| Lion-Peugeot | Lion-Peugeot Type V2C3 | Q17102283 | ?– | 1 | non | — |
+| Lion-Peugeot | Lion-Peugeot Type V2Y2 | Q17102289 | ?– | 1 | non | — |
+| Lion-Peugeot | Lion-Peugeot Type V2Y3 | Q17102294 | ?– | 1 | non | — |
+| Lion-Peugeot | Lion-Peugeot Types VC and VC1 | Q17102300 | ?– | 1 | non | — |
+| Lion-Peugeot | Lion-Peugeot Type VC3 | Q17102310 | ?– | 1 | non | — |
+| Lion-Peugeot | Lion-Peugeot Types VD and V4D | Q17102314 | ?– | 1 | non | — |
+| Lion-Peugeot | Lion-Peugeot Types VY and VY2 | Q17102324 | 1908– | 1 | non | — |
 | Lorraine-Dietrich |  | Q123600836 | ?– | 3 | oui | — |
-| Lorraine-Dietrich | Lorraine Sport | Q123601046 | ?– | 2 | oui | — |
-| Lorraine-Dietrich |  | Q123600815 | ?– | 2 | oui | — |
-| Lorraine-Dietrich |  | Q123600819 | ?– | 2 | oui | — |
-| Lorraine-Dietrich |  | Q123600817 | ?– | 2 | oui | — |
-| Lorraine-Dietrich |  | Q123600820 | ?– | 2 | oui | — |
 | Lorraine-Dietrich |  | Q123600838 | ?– | 2 | oui | — |
 | Lorraine-Dietrich |  | Q123600837 | ?– | 2 | oui | — |
 | Lorraine-Dietrich |  | Q123600848 | ?– | 2 | oui | — |
@@ -1134,7 +784,26 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Lorraine-Dietrich | Lorraine-Dietrich B.6 | Q123600911 | ?– | 2 | oui | — |
 | Lorraine-Dietrich | Lorraine-Dietrich Type SMHI | Q123600908 | ?– | 2 | oui | — |
 | Lorraine-Dietrich | Lorraine-Dietrich Type LF | Q123600912 | ?– | 2 | oui | — |
+| Lorraine-Dietrich | Lorraine Sport | Q123601046 | ?– | 2 | oui | — |
+| Lorraine-Dietrich |  | Q123600815 | ?– | 2 | oui | — |
+| Lorraine-Dietrich |  | Q123600819 | ?– | 2 | oui | — |
+| Lorraine-Dietrich |  | Q123600817 | ?– | 2 | oui | — |
+| Lorraine-Dietrich |  | Q123600820 | ?– | 2 | oui | — |
 | Lorraine-Dietrich |  | Q119876231 | ?– | 1 | non | — |
+| Lorraine-Dietrich |  | Q123600835 | ?– | 1 | non | — |
+| Lorraine-Dietrich |  | Q123600832 | ?– | 1 | non | — |
+| Lorraine-Dietrich |  | Q123600833 | ?– | 1 | non | — |
+| Lorraine-Dietrich |  | Q123600839 | ?– | 1 | non | — |
+| Lorraine-Dietrich | Lorraine-Dietrich Type SLF | Q123600906 | ?– | 1 | non | — |
+| Lorraine-Dietrich | Lorraine-Dietrich Type SLFM | Q123600907 | ?– | 1 | non | — |
+| Lorraine-Dietrich | Lorraine-Dietrich Type TcHJ | Q123600910 | ?– | 1 | non | — |
+| Lorraine-Dietrich | Lorraine-Dietrich Type FHF 4 | Q123600909 | ?– | 1 | non | — |
+| Lorraine-Dietrich | Lorraine-Dietrich Type MHI | Q123600913 | ?– | 1 | non | — |
+| Lorraine-Dietrich |  | Q123600970 | ?– | 1 | non | — |
+| Lorraine-Dietrich |  | Q123600971 | ?– | 1 | non | — |
+| Lorraine-Dietrich |  | Q123600974 | ?– | 1 | non | — |
+| Lorraine-Dietrich |  | Q123600975 | ?– | 1 | non | — |
+| Lorraine-Dietrich |  | Q123600973 | ?– | 1 | non | — |
 | Lorraine-Dietrich |  | Q123601020 | ?– | 1 | non | — |
 | Lorraine-Dietrich |  | Q123602654 | ?– | 1 | non | — |
 | Lorraine-Dietrich |  | Q123602655 | ?– | 1 | non | — |
@@ -1162,35 +831,10 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Lorraine-Dietrich |  | Q123600828 | ?– | 1 | non | — |
 | Lorraine-Dietrich |  | Q123600829 | ?– | 1 | non | — |
 | Lorraine-Dietrich |  | Q123600834 | ?– | 1 | non | — |
-| Lorraine-Dietrich |  | Q123600835 | ?– | 1 | non | — |
-| Lorraine-Dietrich |  | Q123600832 | ?– | 1 | non | — |
-| Lorraine-Dietrich |  | Q123600833 | ?– | 1 | non | — |
-| Lorraine-Dietrich |  | Q123600839 | ?– | 1 | non | — |
-| Lorraine-Dietrich | Lorraine-Dietrich Type SLF | Q123600906 | ?– | 1 | non | — |
-| Lorraine-Dietrich | Lorraine-Dietrich Type SLFM | Q123600907 | ?– | 1 | non | — |
-| Lorraine-Dietrich | Lorraine-Dietrich Type TcHJ | Q123600910 | ?– | 1 | non | — |
-| Lorraine-Dietrich | Lorraine-Dietrich Type FHF 4 | Q123600909 | ?– | 1 | non | — |
-| Lorraine-Dietrich | Lorraine-Dietrich Type MHI | Q123600913 | ?– | 1 | non | — |
-| Lorraine-Dietrich |  | Q123600970 | ?– | 1 | non | — |
-| Lorraine-Dietrich |  | Q123600971 | ?– | 1 | non | — |
-| Lorraine-Dietrich |  | Q123600974 | ?– | 1 | non | — |
-| Lorraine-Dietrich |  | Q123600975 | ?– | 1 | non | — |
-| Lorraine-Dietrich |  | Q123600973 | ?– | 1 | non | — |
 | Lorraine-Dietrich | Lorraine-Dietrich B3-6 Sport | Q54994965 | ?– | 0 | non | — |
 | Léon Bollée Automobiles | Léon Bollée G3 | Q16034237 | ?– | 3 | oui | Léon Bollée G3 |
 | Léon Bollée Automobiles |  | Q116811312 | ?– | 2 | oui | — |
 | MPM Motors | MPM Erelis | Q55598407 | ?– | 4 | oui | MPM Erelis |
-| Maserati | Maserati Quattroporte | Q1132565 | ?– | 28 | oui | Maserati Quattroporte |
-| Maserati | Maserati Karif | Q613488 | ?– | 12 | oui | Maserati Karif |
-| Maserati | Maserati 8C | Q1766625 | ?– | 8 | oui | Maserati 8C |
-| Maserati | Maserati 6CM | Q2395618 | ?– | 8 | oui | Maserati 6CM |
-| Maserati | Maserati 150S | Q1641894 | ?– | 7 | oui | — |
-| Maserati | Maserati V8RI | Q1750866 | ?– | 6 | oui | Maserati Tipo V8RI |
-| Maserati | Maserati Racing | Q2123025 | ?– | 6 | oui | Maserati Racing |
-| Maserati | Maserati 350S | Q1644853 | ?– | 5 | oui | Maserati 350S |
-| Maserati | Maserati 420 | Q3850745 | ?– | 5 | oui | — |
-| Maserati | Maserati 200S | Q9304137 | ?– | 4 | oui | — |
-| Maserati | Maserati Tipo 154 | Q3850767 | ?– | 2 | oui | — |
 | Mathis Hermès Simplex | Hermès Simplex 90 CV biplace course | Q29113172 | 1904– | 1 | oui | — |
 | Mega | Mega Track | Q3304241 | ?– | 7 | oui | Mega Track |
 | Mega | Mega Monte Carlo | Q3304240 | ?– | 3 | non | Mega Monte Carlo |
@@ -1200,157 +844,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Michelin | Michelin PLR | Q14943746 | ?– | 6 | oui | Michelin PLR |
 | Michelin | L'Éclair | Q17631870 | 1895– | 4 | oui | L'Éclair (automobile) |
 | Michelin |  | Q1639717 | 2004– | 1 | non | — |
-| Mitsubishi | Mitsubishi Pajero | Q374755 | ?– | 36 | oui | Mitsubishi Pajero |
-| Mitsubishi | Mitsubishi Lancer | Q272268 | ?– | 34 | oui | Mitsubishi Lancer |
-| Mitsubishi | Mitsubishi Lancer Evolution | Q44591 | ?– | 33 | oui | Mitsubishi Lancer Evolution |
-| Mitsubishi | Mitsubishi L200 | Q579798 | ?– | 31 | oui | Mitsubishi L200 |
-| Mitsubishi | Mitsubishi Galant | Q826737 | ?– | 29 | oui | Mitsubishi Galant |
-| Mitsubishi | Mitsubishi Outlander | Q1044544 | ?– | 28 | oui | Mitsubishi Outlander |
-| Mitsubishi | Mitsubishi Carisma | Q1327305 | ?– | 26 | oui | Mitsubishi Carisma |
-| Mitsubishi | Mitsubishi Eclipse | Q859314 | ?– | 26 | oui | Mitsubishi Eclipse |
-| Mitsubishi | Mitsubishi Pajero Sport | Q911859 | ?– | 26 | oui | Mitsubishi Pajero Sport |
-| Mitsubishi | Mitsubishi Grandis | Q1140239 | ?– | 25 | oui | Mitsubishi Grandis |
 | Mitsubishi | Mitsubishi ASX | Q16735809 | ?– | 24 | oui | Mitsubishi ASX |
-| Mitsubishi | Mitsubishi Colt | Q934776 | ?– | 24 | oui | Mitsubishi Colt |
-| Mitsubishi | Mitsubishi 3000 GT | Q767310 | ?– | 22 | oui | Mitsubishi 3000 GT |
-| Mitsubishi | Mitsubishi Space Star | Q174496 | 1998–2004 | 21 | oui | Mitsubishi Space Star |
-| Mitsubishi | Mitsubishi Delica | Q14552308 | ?– | 20 | oui | Mitsubishi Delica |
-| Mitsubishi | Mitsubishi Starion | Q1531303 | ?– | 19 | oui | Mitsubishi Starion |
-| Mitsubishi | Mitsubishi Mirage | Q1241335 | ?– | 18 | oui | Mitsubishi Space Star (citadine) |
-| Mitsubishi | Mitsubishi Eclipse Cross | Q28956871 | ?– | 18 | oui | Mitsubishi Eclipse Cross |
-| Mitsubishi | Mitsubishi Pajero Pinin | Q31143 | ?– | 18 | oui | Mitsubishi Pajero Pinin |
-| Mitsubishi | Mitsubishi Pajero Mini | Q628166 | ?– | 18 | oui | Mitsubishi Pajero Mini |
-| Mitsubishi | Mitsubishi Model A | Q1939885 | ?– | 17 | oui | — |
-| Mitsubishi | Mitsubishi Space Wagon | Q482832 | ?– | 17 | oui | Mitsubishi Space Wagon |
-| Mitsubishi | Mitsubishi i | Q608524 | ?– | 17 | oui | Mitsubishi i |
-| Mitsubishi | Mitsubishi FTO | Q1786235 | ?– | 15 | oui | Mitsubishi FTO |
-| Mitsubishi | Mitsubishi Tredia | Q1759767 | ?– | 15 | oui | Mitsubishi Tredia |
-| Mitsubishi | Mitsubishi eK | Q1939899 | 2001– | 15 | oui | Mitsubishi eK |
-| Mitsubishi | Mitsubishi Endeavor | Q603079 | ?– | 15 | oui | Mitsubishi Endeavour |
-| Mitsubishi | Mitsubishi Proudia | Q1208796 | ?– | 14 | oui | — |
-| Mitsubishi | Mitsubishi Zinger | Q1440191 | ?– | 14 | oui | — |
-| Mitsubishi | Mitsubishi Cordia | Q1939842 | ?– | 14 | oui | — |
-| Mitsubishi | Mitsubishi Toppo | Q1939896 | ?– | 14 | oui | Mitsubishi Toppo |
-| Mitsubishi | Mitsubishi Debonair | Q1186119 | ?– | 13 | oui | — |
-| Mitsubishi | Mitsubishi 500 | Q1418208 | 1959– | 13 | oui | — |
-| Mitsubishi | Mitsubishi Freeca | Q1939855 | ?– | 13 | oui | — |
-| Mitsubishi | Mitsubishi Pajero Junior | Q1939879 | ?– | 13 | oui | — |
-| Mitsubishi | Mitsubishi RVR | Q1284007 | ?– | 12 | oui | Mitsubishi RVR |
-| Mitsubishi | Jeep Type 73 | Q1637201 | ?– | 12 | oui | Mitsubishi Type 73 |
-| Mitsubishi | Mitsubishi Sigma | Q1780324 | ?– | 12 | oui | — |
-| Mitsubishi | Mitsubishi Dignity | Q204573 | ?– | 12 | oui | — |
-| Mitsubishi | Mitsubishi Lancer WRC | Q2100816 | ?– | 12 | oui | Mitsubishi Lancer WRC |
-| Mitsubishi | Mitsubishi Savrin | Q535667 | ?– | 12 | oui | Mitsubishi Savrin |
-| Mitsubishi | Mitsubishi Xforce | Q115802799 | ?– | 11 | oui | — |
-| Mitsubishi | Mitsubishi Dion | Q1442173 | ?– | 11 | oui | — |
-| Mitsubishi | Mitsubishi PX33 | Q1708885 | 1934– | 11 | oui | Mitsubishi PX 33 |
-| Mitsubishi | Mitsubishi Diamante | Q1637875 | ?– | 11 | oui | — |
-| Mitsubishi | Mitsubishi Minica | Q1756887 | ?– | 11 | oui | — |
-| Mitsubishi | Mitsubishi Raider | Q1760342 | ?– | 11 | oui | Mitsubishi Raider |
-| Mitsubishi | Mitsubishi Pistachio | Q1896880 | ?– | 11 | oui | — |
-| Mitsubishi | Mitsubishi Xpander | Q34001920 | ?– | 11 | oui | — |
-| Mitsubishi | Mitsubishi Galant VR-4 | Q508688 | ?– | 10 | oui | Mitsubishi Galant VR-4 |
-| Mitsubishi | Mitsubishi Airtrek (Chine) | Q109970791 | ?– | 9 | oui | Mitsubishi Airtrek (Chine) |
-| Mitsubishi | Mitsubishi Dingo | Q1477183 | ?– | 9 | oui | — |
-| Mitsubishi | Mitsubishi Minicab | Q1542087 | ?– | 9 | oui | — |
-| Mitsubishi | Mitsubishi Town Box | Q1745053 | ?– | 9 | oui | Mitsubishi Town Box |
-| Mitsubishi | Mitsubishi Space Gear | Q497884 | ?– | 9 | oui | — |
-| Mitsubishi | Mitsubishi Jeep | Q829521 | ?– | 9 | oui | Mitsubishi Jeep |
-| Mitsubishi | Mitsubishi 380 | Q1477176 | ?– | 8 | oui | — |
-| Mitsubishi | Mitsubishi Space Runner | Q14552535 | ?– | 8 | oui | — |
-| Mitsubishi | Mitsubishi Galant Lambda | Q505477 | ?– | 8 | oui | — |
-| Mitsubishi | Mitsubishi Magna | Q918267 | ?– | 8 | oui | — |
-| Mitsubishi | Mitsubishi Destinator | Q135400759 | ?– | 7 | oui | — |
-| Mitsubishi | Mitsubishi Attrage | Q15620089 | ?– | 7 | oui | — |
-| Mitsubishi | Mitsubishi Maven | Q4387008 | ?– | 7 | oui | — |
-| Mitsubishi | Mitsubishi Galant FTO | Q4387709 | ?– | 7 | oui | — |
-| Mitsubishi | Mitsubishi Galant GTO | Q4387720 | ?– | 7 | oui | — |
-| Mitsubishi | Mitsubishi Delica D:5 | Q10331189 | ?– | 6 | oui | — |
-| Mitsubishi | Mitsubishi L300 wagon | Q11357054 | 1979–2013 | 6 | oui | — |
-| Mitsubishi | Mitsubishi Lancer Evolution X | Q15660834 | ?– | 6 | oui | Mitsubishi Lancer Evolution X |
-| Mitsubishi | Mitsubishi Colt 600 | Q6883031 | ?– | 6 | oui | — |
-| Mitsubishi | Mitsubishi Airtrek | Q109968540 | ?– | 5 | oui | — |
-| Mitsubishi | Mitsubishi Delica Mini | Q115113825 | ?– | 5 | oui | — |
-| Mitsubishi | Mitsubishi Space Star | Q45201240 | ?– | 5 | oui | — |
-| Mitsubishi | MIEV | Q4387302 | ?– | 5 | oui | — |
-| Mitsubishi | Mitsubishi Colt 1000 | Q6883020 | ?– | 5 | oui | — |
-| Mitsubishi | Mitsubishi Concept-cX | Q752571 | 2007– | 5 | oui | — |
-| Mitsubishi | Mitsubishi Outlander Sport | Q129485079 | ?– | 4 | oui | — |
-| Mitsubishi | Mitsubishi V3000 | Q21233386 | ?– | 4 | oui | — |
-| Mitsubishi | Mitsubishi Mirage R5 | Q25401839 | ?– | 4 | oui | — |
-| Mitsubishi | Mitsubishi Colt 800 | Q6883027 | ?– | 4 | oui | — |
-| Mitsubishi | Mitsubishi Pajero Evolution | Q108864143 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Chariot | Q11335647 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Eterna | Q11357042 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Aspire | Q11357040 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Colt Plus | Q11357049 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Delica D:3 | Q11357053 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Bravo | Q11357056 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Legnum | Q11357063 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Sapporo | Q14912902 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Concept-ZT | Q17062606 | 2007– | 3 | oui | — |
-| Mitsubishi | Mitsubishi eK Space | Q17177491 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Galant (8th generation) | Q1589311 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi Colt CZC | Q37474 | ?– | 3 | oui | — |
-| Mitsubishi | Mitsubishi HSR | Q4044380 | ?– | 3 | non | — |
-| Mitsubishi | Mitsubishi Concept-RA | Q6883029 | 2008– | 3 | oui | — |
-| Mitsubishi | Mitsubishi eK X EV | Q112106885 | ?– | 2 | oui | — |
-| Mitsubishi | Mitsubishi Airtrek | Q11357041 | ?– | 2 | oui | — |
-| Mitsubishi |  | Q125854248 | ?– | 2 | non | — |
-| Mitsubishi | Mitsubishi Galant (7th generation) | Q12327370 | ?– | 2 | oui | — |
-| Mitsubishi | Mitsubishi L Series | Q122354909 | ?– | 2 | non | — |
 | Mitsubishi | Mitsubishi Grandis (2025) | Q135216665 | ?– | 2 | oui | — |
 | Mitsubishi | Mitsubishi Eclipse Cross (2025) | Q136656969 | ?– | 2 | oui | — |
-| Mitsubishi | mitsubishi Versa Van | Q138463903 | ?– | 2 | oui | — |
-| Mitsubishi | mitsubishi minica toppo | Q138497962 | ?– | 2 | oui | — |
-| Mitsubishi | Mitsubishi ASX VR-e | Q141341817 | ?– | 2 | non | — |
-| Mitsubishi | Mitsubishi Pajero (fifth generation) | Q141501713 | ?– | 2 | oui | — |
-| Mitsubishi | Mitsubishi Gaus | Q17049178 | ?– | 2 | oui | — |
-| Mitsubishi | Mitsubishi Toppo BJ | Q17222114 | ?– | 2 | oui | — |
-| Mitsubishi | Mitsubishi MiEV Evolution | Q18346091 | ?– | 2 | oui | — |
-| Mitsubishi | Mitsubishi RPM 7000 | Q6883127 | ?– | 2 | oui | — |
-| Mitsubishi | Mitsubishi TETRA | Q6883159 | ?– | 2 | non | — |
-| Mitsubishi | Mitsubishi Aspire | Q6883007 | ?– | 2 | non | — |
-| Mitsubishi | Mitsubishi Concept PX-MiEV | Q6883023 | 2009– | 2 | oui | — |
-| Mitsubishi | Mitsubishi eK X | Q65247915 | ?– | 2 | oui | — |
-| Mitsubishi | Mitsubishi Strakar | Q10331194 | ?– | 1 | non | — |
-| Mitsubishi | Mitsubishi XM Concept | Q106705988 | 2016– | 1 | oui | — |
-| Mitsubishi | Mitsubishi MI-TECH Concept | Q106706585 | 2019– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Minicab MiEV | Q107565180 | ?– | 1 | oui | — |
-| Mitsubishi | Mitsubishi K-EV Concept Style | Q110971386 | 2022– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Vision Ralliart Concept | Q110971417 | 2022– | 1 | oui | — |
-| Mitsubishi | Mitsubishi XRT Concept | Q117314364 | 2023– | 1 | oui | — |
-| Mitsubishi | Mitsubishi XFC Concept | Q123505321 | 2022– | 1 | oui | — |
-| Mitsubishi | Mitsubishi DST Concept | Q130682325 | 2024– | 1 | oui | — |
-| Mitsubishi |  | Q134399352 | ?– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Lancer Evolution IX | Q16040570 | ?– | 1 | oui | Mitsubishi Lancer Evolution IX |
-| Mitsubishi | Mitsubishi L300 wagon | Q18360248 | ?– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Lancer (2007) | Q25638535 | ?– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Concept Sportback | Q50396756 | 2005– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Eclipse Concept | Q50396812 | 2005– | 1 | non | — |
-| Mitsubishi | Mitsubishi i-MiEV Sport | Q50396826 | 2005– | 1 | non | — |
-| Mitsubishi | Mitsubishi Pajero Evolution 2+2 | Q50396872 | 2005– | 1 | non | — |
-| Mitsubishi | Mitsubishi i-MiEV Cargo | Q50397262 | 2005– | 1 | non | — |
-| Mitsubishi | Mitsubishi Concept Global Small | Q50397474 | 2011– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Concept-X | Q50397500 | 2005– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Concept-EZ MIEV | Q50397501 | 2006– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Concept-CT | Q50397719 | 2006– | 1 | oui | — |
-| Mitsubishi | Mitsubishi i-MiEV Sport Air | Q50397746 | 2005– | 1 | non | — |
-| Mitsubishi | Mitsubishi Concept GC-PHEV | Q50397954 | 2013– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Concept XR-PHEV | Q50397955 | 2013– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Concept AR | Q50397957 | 2013– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Outlander PHEV Concept-S | Q50398152 | 2014– | 1 | oui | — |
-| Mitsubishi | Mitsubishi eX Concept | Q50398323 | 2015– | 1 | oui | — |
-| Mitsubishi | Mitsubishi GT PHEV Concept | Q50398448 | 2016– | 1 | oui | — |
-| Mitsubishi | Mitsubishi Emirai 3 | Q50398482 | ?– | 1 | non | — |
-| Mitsubishi | Mitsubishi e-Evolution Concept | Q50398597 | 2017– | 1 | oui | — |
-| Mitsubishi |  | Q55526849 | ?– | 1 | non | — |
-| Mitsubishi | Mitsubishi ESR | Q6883033 | ?– | 1 | non | — |
-| Mitsubishi | Mitsubishi Fuso Canter Eco Hybrid | Q6883052 | ?– | 1 | non | — |
-| Mitsubishi | Mitsubishi Nessie | Q6883113 | ?– | 1 | non | — |
-| Mitsubishi | Mitsubishi SUP | Q6883137 | ?– | 1 | non | — |
-| Mitsubishi | Mitsubishi SUW | Q6883140 | ?– | 1 | non | — |
-| Mitsubishi | Mitsubishi Engelberg Tourer | Q63118761 | 2019– | 1 | oui | — |
 | Mobilize | Mobilize Duo | Q114515849 | ?– | 7 | oui | Mobilize Duo |
 | Monica | Monica 560 | Q1547590 | ?– | 6 | oui | Monica 560 |
 | Motobloc |  | Q123311090 | ?– | 2 | non | — |
@@ -1385,12 +881,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Navya | Navya Autonom Cab | Q59784932 | ?– | 1 | oui | — |
 | Nissan | Nissan March | Q738470 | ?– | 32 | oui | Nissan Micra |
 | Nissan | Suzuki Alto V | Q1993805 | ?– | 16 | oui | Suzuki Alto V (Europe) |
-| Nissan | Nissan Livina | Q1993748 | ?– | 13 | oui | Nissan Livina |
 | Nissan | Renault Kangoo III - Nissan Townstar | Q108733299 | ?– | 9 | oui | Renault Kangoo III - Nissan Townstar |
 | Nissan | Nissan NV300 | Q15992474 | ?– | 8 | oui | Nissan NV300 |
-| Nissan | Nissan Dayz | Q11509845 | ?– | 3 | oui | — |
 | Opel | Opel Combo | Q1136710 | ?– | 29 | oui | Opel Combo |
-| Opel | Opel Experimental Concept | Q122216806 | ?– | 1 | oui | — |
 | Oreca | Rebellion R-One | Q17199173 | ?– | 7 | oui | Rebellion R-One |
 | Oreca | Oreca 03 | Q3355805 | ?– | 7 | oui | Oreca 03 |
 | Oreca | Group Rally2 | Q109428138 | ?– | 4 | oui | — |
@@ -1411,21 +904,7 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Panhard & Levassor | Panhard & Levassor B1 et B2 | Q3893267 | ?– | 3 | non | — |
 | Panhard & Levassor | Panhard & Levassor type X20 | Q115867752 | ?– | 2 | oui | — |
 | Panhard & Levassor | Panhard & Levassor X19 | Q115899147 | ?– | 2 | oui | — |
-| Panhard & Levassor | Panhard & Levassor type X17 | Q117302493 | ?– | 2 | non | — |
 | Panhard & Levassor | Panhard & Levassor type X38 | Q116689296 | ?– | 2 | oui | — |
-| Panhard & Levassor |  | Q119892963 | ?– | 2 | oui | — |
-| Panhard & Levassor |  | Q119889755 | ?– | 2 | non | — |
-| Panhard & Levassor | Panhard & Levassor type P2C | Q119889869 | ?– | 2 | non | — |
-| Panhard & Levassor | Panhard & Levassor M2E | Q119890021 | ?– | 2 | non | — |
-| Panhard & Levassor | Panhard & Levassor M2A | Q119890137 | ?– | 2 | non | — |
-| Panhard & Levassor | Panhard & Levassor M2F | Q119890184 | ?– | 2 | non | — |
-| Panhard & Levassor | Panhard & Levassor type M4E | Q119890208 | ?– | 2 | oui | — |
-| Panhard & Levassor |  | Q119890269 | ?– | 2 | non | — |
-| Panhard & Levassor |  | Q119890377 | ?– | 2 | non | — |
-| Panhard & Levassor | Panhard & Levassor type E | Q119890392 | ?– | 2 | non | — |
-| Panhard & Levassor | Panhard & Levassor type G | Q119890411 | ?– | 2 | non | — |
-| Panhard & Levassor | Panhard & Levassor Type A | Q119890456 | ?– | 2 | non | — |
-| Panhard & Levassor | Panhard & Levassor type B | Q119890487 | 1902–1905 | 2 | oui | — |
 | Panhard & Levassor | Panhard & Levassor type C | Q119890514 | ?– | 2 | non | — |
 | Panhard & Levassor | Panhard & Levassor type H | Q119890541 | 1902–1905 | 2 | oui | — |
 | Panhard & Levassor |  | Q119890565 | ?– | 2 | non | — |
@@ -1457,11 +936,30 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Panhard & Levassor | Panhard & Levassor type X7 | Q119890938 | ?– | 2 | non | — |
 | Panhard & Levassor | Panhard & Levassor type X8 | Q119890939 | ?– | 2 | non | — |
 | Panhard & Levassor | Panhard & Levassor type X59 | Q119890936 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor type X17 | Q117302493 | ?– | 2 | non | — |
+| Panhard & Levassor |  | Q119889755 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor type P2C | Q119889869 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor M2E | Q119890021 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor M2A | Q119890137 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor M2F | Q119890184 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor type M4E | Q119890208 | ?– | 2 | oui | — |
+| Panhard & Levassor |  | Q119890269 | ?– | 2 | non | — |
+| Panhard & Levassor |  | Q119890377 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor type E | Q119890392 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor type G | Q119890411 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor Type A | Q119890456 | ?– | 2 | non | — |
+| Panhard & Levassor | Panhard & Levassor type B | Q119890487 | 1902–1905 | 2 | oui | — |
+| Panhard & Levassor |  | Q119892963 | ?– | 2 | oui | — |
 | Panhard & Levassor | Panhard K14 | Q132852757 | ?– | 2 | oui | Panhard K14 |
 | Panhard & Levassor | Panhard-Genty 24 HP | Q18414992 | ?– | 2 | oui | Panhard-Genty 24 HP |
 | Panhard & Levassor | Panhard & Levassor 15CV | Q3893260 | ?– | 2 | non | — |
 | Panhard & Levassor | Automobile Panhard & Levassor type M2E - CnAM 16715 | Q105396974 | 1896– | 1 | oui | — |
 | Panhard & Levassor | Panhard type CD "Le Mans" coach 1962 | Q116197948 | 1962– | 1 | oui | — |
+| Panhard & Levassor |  | Q119890587 | ?– | 1 | non | — |
+| Panhard & Levassor |  | Q119890781 | ?– | 1 | non | — |
+| Panhard & Levassor |  | Q119890813 | ?– | 1 | non | — |
+| Panhard & Levassor |  | Q119890829 | ?– | 1 | non | — |
+| Panhard & Levassor | Panhard & Levassor type X41 | Q119890927 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119890950 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119890966 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119891146 | ?– | 1 | non | — |
@@ -1471,6 +969,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Panhard & Levassor |  | Q119891300 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119891327 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119891374 | ?– | 1 | non | — |
+| Panhard & Levassor |  | Q119890162 | ?– | 1 | non | — |
+| Panhard & Levassor |  | Q119890295 | ?– | 1 | non | — |
+| Panhard & Levassor |  | Q119890473 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119891392 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119891463 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119891475 | ?– | 1 | non | — |
@@ -1507,14 +1008,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Panhard & Levassor |  | Q119893184 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119893208 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119893223 | ?– | 1 | non | — |
-| Panhard & Levassor |  | Q119890162 | ?– | 1 | non | — |
-| Panhard & Levassor |  | Q119890295 | ?– | 1 | non | — |
-| Panhard & Levassor |  | Q119890473 | ?– | 1 | non | — |
-| Panhard & Levassor |  | Q119890587 | ?– | 1 | non | — |
-| Panhard & Levassor |  | Q119890781 | ?– | 1 | non | — |
-| Panhard & Levassor |  | Q119890813 | ?– | 1 | non | — |
-| Panhard & Levassor |  | Q119890829 | ?– | 1 | non | — |
-| Panhard & Levassor | Panhard & Levassor type X41 | Q119890927 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119893240 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119893250 | ?– | 1 | non | — |
 | Panhard & Levassor |  | Q119893258 | ?– | 1 | non | — |
@@ -1542,77 +1035,82 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Peugeot | Peugeot Landtrek | Q85793017 | 2020– | 12 | oui | Peugeot Landtrek |
 | Peugeot | Peugeot Type 125 | Q1539847 | ?– | 11 | oui | Peugeot Type 125 |
 | Peugeot | Peugeot Type 163 | Q1539860 | ?– | 11 | oui | Peugeot Type 163 |
-| Peugeot | Peugeot 301 | Q594990 | ?– | 11 | oui | Peugeot 301 (1932) |
 | Peugeot | Peugeot Type 176 | Q636378 | ?– | 11 | oui | Peugeot Type 176 |
+| Peugeot | Peugeot 301 | Q594990 | ?– | 11 | oui | Peugeot 301 (1932) |
 | Peugeot | Peugeot Type 8 | Q914153 | ?– | 11 | oui | Peugeot Type 8 |
 | Peugeot | Peugeot Type 156 | Q1259011 | ?– | 10 | oui | Peugeot Type 156 |
 | Peugeot | Peugeot Type 6 | Q1396421 | ?– | 10 | oui | Peugeot Type 6 |
 | Peugeot | Peugeot Type 56 | Q1539214 | ?– | 10 | oui | Peugeot Type 56 |
 | Peugeot | Peugeot Type 183 | Q1540343 | ?– | 10 | oui | Peugeot Type 183 |
 | Peugeot | Peugeot Type 105 | Q224867 | ?– | 10 | oui | Peugeot Type 105 |
-| Peugeot | Peugeot 5CV | Q3901169 | ?– | 10 | oui | Peugeot 5 CV (type 172) |
 | Peugeot | Peugeot Type 16 | Q511515 | ?– | 10 | oui | Peugeot Type 16 |
-| Peugeot | Peugeot Type 15 | Q762609 | ?– | 10 | oui | Peugeot Type 15 |
+| Peugeot | Peugeot 5CV | Q3901169 | ?– | 10 | oui | Peugeot 5 CV (type 172) |
 | Peugeot | Peugeot Type 36 | Q776431 | ?– | 10 | oui | Peugeot Type 36 |
+| Peugeot | Peugeot Type 15 | Q762609 | ?– | 10 | oui | Peugeot Type 15 |
+| Peugeot | Peugeot Type 26 | Q914277 | ?– | 10 | oui | Peugeot Type 26 |
 | Peugeot | Peugeot Type 177 | Q916790 | ?– | 10 | oui | Peugeot Type 177 |
 | Peugeot | Peugeot Type 159 | Q916827 | ?– | 10 | oui | Peugeot Type 159 |
-| Peugeot | Peugeot Type 26 | Q914277 | ?– | 10 | oui | Peugeot Type 26 |
 | Peugeot | Peugeot Type 27 | Q15840250 | ?– | 9 | oui | Peugeot Type 27 |
 | Peugeot | Peugeot Type 37 | Q15840252 | ?– | 9 | oui | Peugeot Type 37 |
 | Peugeot | Peugeot Type 58 | Q15840253 | ?– | 9 | oui | Peugeot Type 58 |
 | Peugeot | Peugeot Type 31 | Q222542 | ?– | 9 | oui | Peugeot Type 31 |
+| Peugeot | Peugeot Type 7 | Q2081723 | ?– | 9 | oui | Peugeot Type 7 |
 | Peugeot | Peugeot Type 184 | Q2081610 | ?– | 9 | oui | Peugeot Type 184 |
 | Peugeot | Peugeot Type 48 | Q2081668 | ?– | 9 | oui | Peugeot Type 48 |
-| Peugeot | Peugeot Type 7 | Q2081723 | ?– | 9 | oui | Peugeot Type 7 |
 | Peugeot | Peugeot ROA | Q3333392 | ?– | 9 | oui | — |
 | Peugeot | Peugeot Pars | Q3377780 | ?– | 9 | oui | Peugeot Pars |
 | Peugeot | Peugeot 908 RC | Q503194 | 2005– | 9 | oui | Peugeot 908 RC |
 | Peugeot | Peugeot DMA | Q3901171 | ?– | 9 | oui | Peugeot DMA |
 | Peugeot | Peugeot Type 153 | Q916802 | ?– | 9 | oui | Peugeot Type 153 |
 | Peugeot | Peugeot Type 54 | Q938860 | ?– | 9 | oui | Peugeot Type 54 |
+| Peugeot | Peugeot 208 T16 | Q15993852 | ?– | 8 | oui | — |
 | Peugeot | Peugeot Type 126 | Q15840246 | ?– | 8 | oui | Peugeot Type 126 |
 | Peugeot | Peugeot Type 28 | Q15840251 | ?– | 8 | oui | Peugeot Type 28 |
-| Peugeot | Peugeot 208 T16 | Q15993852 | ?– | 8 | oui | — |
 | Peugeot | Peugeot Type 135 | Q2081559 | ?– | 8 | oui | Peugeot Type 135 |
 | Peugeot | Peugeot Type 57 | Q2081684 | ?– | 8 | non | Peugeot Type 57 |
 | Peugeot | Peugeot Type 24 | Q2623587 | ?– | 8 | oui | Peugeot Type 24 |
 | Peugeot | Peugeot Type 181 | Q2623647 | ?– | 8 | oui | Peugeot Type 181 |
-| Peugeot | Peugeot Type 175 | Q916777 | ?– | 8 | oui | Peugeot Type 175 |
 | Peugeot | Peugeot Type 33 | Q914172 | ?– | 8 | oui | Peugeot Type 33 |
+| Peugeot | Peugeot Type 175 | Q916777 | ?– | 8 | oui | Peugeot Type 175 |
 | Peugeot | Peugeot BB1 | Q1125703 | 2005– | 7 | oui | Peugeot BB1 |
-| Peugeot | Peugeot Type 139 | Q1536597 | ?– | 7 | oui | Peugeot Type 139 |
-| Peugeot | Peugeot Type 71 | Q1538903 | ?– | 7 | non | Peugeot Type 71 |
+| Peugeot | Peugeot Type 63 | Q15840254 | ?– | 7 | non | Peugeot Type 63 |
 | Peugeot | Peugeot Hoggar (Pick-up) | Q15726726 | ?– | 7 | oui | Peugeot Hoggar (Pick-up) |
 | Peugeot | Peugeot Type 21 | Q15840248 | ?– | 7 | oui | Peugeot Type 21 |
 | Peugeot | Peugeot Type 25 | Q15840249 | ?– | 7 | non | Peugeot Type 25 |
-| Peugeot | Peugeot Type 63 | Q15840254 | ?– | 7 | non | Peugeot Type 63 |
-| Peugeot | Peugeot Type 127 | Q168484 | ?– | 7 | oui | Peugeot Type 127 |
+| Peugeot | Peugeot Type 139 | Q1536597 | ?– | 7 | oui | Peugeot Type 139 |
+| Peugeot | Peugeot Type 71 | Q1538903 | ?– | 7 | non | Peugeot Type 71 |
 | Peugeot | Peugeot Type 173 | Q1744608 | ?– | 7 | oui | Peugeot Type 173 |
-| Peugeot | Peugeot Type 9 | Q20826128 | ?– | 7 | oui | Peugeot Type 9 |
+| Peugeot | Peugeot Type 127 | Q168484 | ?– | 7 | oui | Peugeot Type 127 |
+| Peugeot | Peugeot Traveller | Q23830984 | ?– | 7 | oui | Peugeot Traveller |
 | Peugeot | Peugeot Type 66 | Q2081707 | ?– | 7 | non | Peugeot Type 66 |
+| Peugeot | Peugeot Type 9 | Q20826128 | ?– | 7 | oui | Peugeot Type 9 |
 | Peugeot | Peugeot Type 107 | Q2081495 | ?– | 7 | non | Peugeot Type 107 |
 | Peugeot | Peugeot Type 116 | Q2081514 | ?– | 7 | oui | Peugeot Type 116 |
 | Peugeot | Peugeot Type 19 | Q20826134 | ?– | 7 | oui | Peugeot Type 19 |
 | Peugeot | Peugeot type 17 | Q20826132 | 1897–1902 | 7 | oui | Peugeot Type 17 |
-| Peugeot | Peugeot Traveller | Q23830984 | ?– | 7 | oui | Peugeot Traveller |
 | Peugeot | Peugeot 20Cup | Q3125322 | 2005– | 7 | oui | Peugeot 20Cup |
 | Peugeot | Peugeot e-Legend | Q56876158 | 2018– | 7 | oui | Peugeot e-Legend |
 | Peugeot | Peugeot Type 174 | Q916765 | ?– | 7 | oui | Peugeot Type 174 |
-| Peugeot | Peugeot Type 23 | Q1456770 | ?– | 6 | non | Peugeot Type 23 |
-| Peugeot | Peugeot Type 20 et 29 | Q1499080 | ?– | 6 | oui | Peugeot Type 29 |
 | Peugeot | Peugeot Quadrilette | Q1539200 | ?– | 6 | oui | Peugeot Quadrilette |
+| Peugeot | Peugeot Type 68 | Q15840255 | ?– | 6 | non | Peugeot Type 68 |
+| Peugeot | Peugeot Type 14 | Q15840247 | ?– | 6 | non | Peugeot Type 14 |
 | Peugeot | Peugeot Type 108 | Q15840244 | ?– | 6 | non | Peugeot Type 108 |
 | Peugeot | Peugeot Type 118 | Q15840245 | ?– | 6 | non | Peugeot Type 118 |
-| Peugeot | Peugeot Type 14 | Q15840247 | ?– | 6 | non | Peugeot Type 14 |
-| Peugeot | Peugeot Type 68 | Q15840255 | ?– | 6 | non | Peugeot Type 68 |
-| Peugeot | Peugeot Type 30 | Q17102255 | ?– | 6 | non | Peugeot Type 30 |
+| Peugeot | Peugeot Type 23 | Q1456770 | ?– | 6 | non | Peugeot Type 23 |
+| Peugeot | Peugeot Type 20 et 29 | Q1499080 | ?– | 6 | oui | Peugeot Type 29 |
 | Peugeot | Peugeot Type 80 | Q1563341 | ?– | 6 | non | Peugeot Type 80 |
 | Peugeot | Peugeot Type 95 | Q1566009 | ?– | 6 | non | Peugeot Type 95 |
+| Peugeot | Peugeot Type 30 | Q17102255 | ?– | 6 | non | Peugeot Type 30 |
 | Peugeot | Peugeot Type 76 | Q1754228 | ?– | 6 | non | Peugeot Type 76 |
-| Peugeot | Peugeot type 172 | Q20018599 | ?– | 6 | oui | Peugeot Type 172 |
-| Peugeot | Peugeot type 146 | Q20787939 | 1913–1914 | 6 | oui | Peugeot Type 146 |
 | Peugeot | Peugeot SR1 | Q2069925 | ?– | 6 | oui | Peugeot SR1 |
+| Peugeot | Peugeot type 172 | Q20018599 | ?– | 6 | oui | Peugeot Type 172 |
+| Peugeot | Peugeot Type 96 | Q20665397 | ?– | 6 | non | Peugeot Type 96 |
+| Peugeot | Peugeot Type 62 | Q20665884 | ?– | 6 | non | Peugeot Type 62 |
+| Peugeot | Peugeot Type 92 | Q20743662 | ?– | 6 | non | Peugeot Type 92 |
+| Peugeot | Peugeot Type 145 | Q20746965 | ?– | 6 | non | Peugeot Type 145 |
+| Peugeot | Peugeot Type 143 | Q20747663 | ?– | 6 | oui | Peugeot Type 143 |
 | Peugeot | Peugeot Type 99 | Q2081757 | ?– | 6 | non | Peugeot Type 99 |
+| Peugeot | Peugeot type 146 | Q20787939 | 1913–1914 | 6 | oui | Peugeot Type 146 |
 | Peugeot | Peugeot Type 88 | Q222305 | ?– | 6 | non | Peugeot Type 88 |
 | Peugeot | Peugeot Type 133 | Q2081552 | ?– | 6 | non | Peugeot Type 133 |
 | Peugeot | Peugeot Type 144 | Q2081576 | ?– | 6 | non | Peugeot Type 144 |
@@ -1620,11 +1118,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Peugeot | Peugeot Type 35 | Q2081644 | ?– | 6 | non | Peugeot Type 35 |
 | Peugeot | Peugeot Type 72 | Q2081719 | ?– | 6 | non | Peugeot Type 72 |
 | Peugeot | Peugeot Type 93 | Q2081749 | ?– | 6 | non | Peugeot Type 93 |
-| Peugeot | Peugeot Type 96 | Q20665397 | ?– | 6 | non | Peugeot Type 96 |
-| Peugeot | Peugeot Type 62 | Q20665884 | ?– | 6 | non | Peugeot Type 62 |
-| Peugeot | Peugeot Type 92 | Q20743662 | ?– | 6 | non | Peugeot Type 92 |
-| Peugeot | Peugeot Type 145 | Q20746965 | ?– | 6 | non | Peugeot Type 145 |
-| Peugeot | Peugeot Type 143 | Q20747663 | ?– | 6 | oui | Peugeot Type 143 |
 | Peugeot | Peugeot Type 147 | Q20771077 | ?– | 6 | oui | Peugeot Type 147 |
 | Peugeot | Peugeot Type 65 | Q20795376 | ?– | 6 | non | Peugeot Type 65 |
 | Peugeot | Peugeot Type 61 | Q20797508 | ?– | 6 | non | Peugeot Type 61 |
@@ -1635,20 +1128,20 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Peugeot | Peugeot 4002 | Q3377743 | 2005– | 6 | oui | Peugeot 4002 |
 | Peugeot | Peugeot Moovie | Q3377771 | 2005– | 6 | oui | Peugeot Moovie |
 | Peugeot | Peugeot Type 50 | Q541373 | ?– | 6 | non | Peugeot Type 50 |
-| Peugeot | Peugeot RC | Q7179481 | 2005– | 6 | oui | Peugeot RC |
 | Peugeot | Peugeot Buggy Hoggar | Q648206 | 2005– | 6 | oui | Peugeot Hoggar (concept car) |
+| Peugeot | Peugeot RC | Q7179481 | 2005– | 6 | oui | Peugeot RC |
 | Peugeot | Peugeot Type 91 | Q956235 | ?– | 6 | oui | Peugeot Type 91 |
 | Peugeot | Peugeot Exalt | Q16467691 | 2014– | 5 | oui | Peugeot Exalt |
-| Peugeot | Peugeot Type 11 | Q2081499 | ?– | 5 | non | Peugeot Type 11 |
-| Peugeot | Peugeot Type 134 | Q2081555 | ?– | 5 | non | Peugeot Type 134 |
-| Peugeot | Peugeot Type 148 | Q2081587 | ?– | 5 | non | Peugeot Type 148 |
-| Peugeot | Peugeot Type 150 | Q2081592 | ?– | 5 | non | Peugeot Type 150 |
 | Peugeot | Peugeot Type 22 | Q20664409 | ?– | 5 | non | Peugeot Type 22 |
 | Peugeot | Peugeot Type 67 | Q20685395 | ?– | 5 | non | Peugeot Type 67 |
 | Peugeot | Peugeot Type 13 | Q20745797 | ?– | 5 | non | Peugeot Type 13 |
 | Peugeot | Peugeot Type 34 | Q20745875 | ?– | 5 | non | Peugeot Type 34 |
 | Peugeot | Peugeot Type 32 | Q20746937 | ?– | 5 | non | Peugeot Type 32 |
 | Peugeot | Peugeot Type 85 | Q20748286 | ?– | 5 | non | Peugeot Type 85 |
+| Peugeot | Peugeot Type 11 | Q2081499 | ?– | 5 | non | Peugeot Type 11 |
+| Peugeot | Peugeot Type 134 | Q2081555 | ?– | 5 | non | Peugeot Type 134 |
+| Peugeot | Peugeot Type 148 | Q2081587 | ?– | 5 | non | Peugeot Type 148 |
+| Peugeot | Peugeot Type 150 | Q2081592 | ?– | 5 | non | Peugeot Type 150 |
 | Peugeot | Peugeot Type 101 | Q20787912 | ?– | 5 | non | Peugeot Type 101 |
 | Peugeot | Peugeot Type 83 | Q20796604 | ?– | 5 | non | Peugeot Type 83 |
 | Peugeot | Peugeot Type 113 | Q20797029 | ?– | 5 | non | Peugeot Type 113 |
@@ -1687,9 +1180,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Peugeot | Peugeot Prologue | Q3377774 | 2005– | 3 | oui | Peugeot Prologue |
 | Peugeot | Peugeot Touareg | Q3377787 | 1995– | 3 | oui | Peugeot Touareg |
 | Peugeot | Peugeot 806 Runabout | Q6073736 | 1995– | 3 | oui | Peugeot 806 Runabout |
-| Peugeot | Peugeot Partner III | Q118238129 | ?– | 2 | non | Peugeot Partner III |
-| Peugeot | Peugeot 206+ | Q11816055 | ?– | 2 | oui | — |
 | Peugeot | Peugeot 303 | Q116789081 | ?– | 2 | non | Peugeot 303 |
+| Peugeot | Peugeot 206+ | Q11816055 | ?– | 2 | oui | — |
+| Peugeot | Peugeot Partner III | Q118238129 | ?– | 2 | non | Peugeot Partner III |
 | Peugeot |  | Q125146157 | ?– | 2 | non | — |
 | Peugeot | Peugeot EX5/L45 | Q131706280 | ?– | 2 | oui | Peugeot EX5/L45 |
 | Peugeot |  | Q131763839 | ?– | 2 | non | — |
@@ -1709,11 +1202,11 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Peugeot | Peugeot SxC | Q3377786 | ?– | 2 | oui | Peugeot SxC |
 | Peugeot | Peugeot 207 Spider | Q50396707 | 2005– | 2 | non | — |
 | Peugeot | Peugeot 607 Féline | Q50396767 | 2005– | 2 | oui | Peugeot 607 Féline |
-| Peugeot | Citroën Berlingo électrique | Q5122855 | ?– | 2 | oui | — |
 | Peugeot | Peugeot Vera | Q50397712 | ?– | 2 | non | Peugeot Vera |
+| Peugeot | Citroën Berlingo électrique | Q5122855 | ?– | 2 | oui | — |
+| Peugeot | Peugeot 307 SW | Q6023973 | ?– | 2 | oui | — |
 | Peugeot | Peugeot 407 Coupé | Q55598972 | ?– | 2 | oui | Peugeot 407 Coupé |
 | Peugeot | Peugeot 504 Coupé / Cabriolet | Q55598973 | ?– | 2 | oui | Peugeot 504 Coupé et Cabriolet |
-| Peugeot | Peugeot 307 SW | Q6023973 | ?– | 2 | oui | — |
 | Peugeot | Peugeot e-2008 | Q106576693 | ?– | 1 | oui | — |
 | Peugeot |  | Q110816060 | ?– | 1 | oui | — |
 | Peugeot | Peugeot Type 3 - CnAM 16593 | Q113291013 | ?– | 1 | oui | — |
@@ -1732,13 +1225,13 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Peugeot | Peugeot RCZ Vision | Q142393248 | ?– | 1 | non | — |
 | Peugeot | Peugeot E-T16 | Q142393568 | ?– | 1 | non | — |
 | Peugeot | Peugeot Type 164 | Q1612804 | ?– | 1 | non | — |
-| Peugeot |  | Q18326526 | ?– | 1 | non | — |
 | Peugeot | Peugeot 308 RC Z | Q1867409 | ?– | 1 | oui | — |
+| Peugeot |  | Q18326526 | ?– | 1 | non | — |
 | Peugeot | Citroën Jumpy II - Fiat Scudo II - Peugeot Expert II | Q18589871 | ?– | 1 | oui | — |
 | Peugeot | Peugeot Type 79 | Q2081731 | ?– | 1 | non | — |
 | Peugeot |  | Q25405740 | ?– | 1 | non | — |
-| Peugeot | concept-cars Peugeot | Q30015844 | ?– | 1 | non | Liste des concept cars Peugeot |
 | Peugeot |  | Q3377782 | 2009– | 1 | non | Peugeot RD Concept |
+| Peugeot | concept-cars Peugeot | Q30015844 | ?– | 1 | non | Liste des concept cars Peugeot |
 | Peugeot | Peugeot 207 RCup | Q50396703 | 2005– | 1 | non | — |
 | Peugeot | Peugeot 207 Epure | Q50396719 | 2005– | 1 | non | — |
 | Peugeot | Peugeot 207 Outdoor | Q50396768 | 2005– | 1 | non | — |
@@ -1775,16 +1268,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Peugeot | Peugeot Type 21 | Q108297996 | ?– | 0 | non | — |
 | Peugeot | Peugeot Coupé 201 | Q108298003 | 1930– | 0 | non | — |
 | Peugeot | Peugeot Exalt Concept | Q50398063 | ?– | 0 | non | — |
-| Pininfarina | H2 Speed | Q29786948 | ?– | 5 | oui | GreenGT H2 Speed |
-| Pininfarina | Pininfarina Nido | Q3388736 | ?– | 5 | oui | Pininfarina Nido |
-| Pininfarina | Ferrari 365 P Berlinetta Speciale | Q3743092 | ?– | 5 | oui | Ferrari 365 P Berlinetta Speciale |
-| Pininfarina | Pininfarina PF 200 | Q116785566 | ?– | 2 | oui | — |
-| Pininfarina | Pininfarina Sintesi | Q3905217 | ?– | 2 | non | — |
-| Pininfarina | Pininfarina X | Q50398411 | 1950– | 2 | oui | Pininfarina X |
-| Pininfarina | Pininfarina Cambiano | Q50398273 | ?– | 1 | oui | — |
-| Plymouth | Mitsubishi Lancer | Q2099833 | ?– | 5 | oui | — |
-| Plymouth | Plymouth Colt Vista | Q106591429 | ?– | 3 | oui | — |
-| Q124966126 | Ferrari P | Q3069700 | ?– | 11 | oui | Ferrari P |
 | Q1691055 |  | Q12058468 | ?– | 4 | non | — |
 | Q2308012 | Bugatti Vision Gran Turismo | Q22249457 | ?– | 13 | oui | Bugatti Vision Gran Turismo |
 | Q2308012 | Bugatti Atlantic 2015 | Q108666999 | ?– | 7 | non | Bugatti Atlantic |
@@ -1801,6 +1284,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Q2308012 | Bugatti type 57 SC coupé "Atlantic" (chassis 57 591) | Q116052071 | 1938– | 2 | oui | — |
 | Q2308012 | Bugatti Type 16 | Q2927693 | ?– | 2 | oui | Bugatti Type 16 |
 | Q2308012 | Bugatti EB 18/4 Veyron | Q48749861 | ?– | 2 | oui | Bugatti EB 18/4 Veyron |
+| Q2308012 | Bugatti type 57 C coach aérodynamique | Q116952011 | 1938– | 1 | oui | — |
+| Q2308012 | Bugatti type 23 profilée | Q116958834 | 1926– | 1 | oui | — |
 | Q2308012 | Bugatti type 101 coach | Q115765750 | 1952– | 1 | oui | — |
 | Q2308012 | Bugatti type 15 limousine | Q116035914 | 1912– | 1 | oui | — |
 | Q2308012 | Bugatti type 15 biplace sport | Q116036022 | 1910– | 1 | oui | — |
@@ -1816,15 +1301,13 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Q2308012 | Bugatti type 57 C coupé | Q116175709 | 1938– | 1 | oui | — |
 | Q2308012 | Bugatti type 40 coupé Lidia | Q116180276 | 1928– | 1 | oui | — |
 | Q2308012 | Bugatti type 57 S roadster | Q116182919 | 1936– | 1 | oui | — |
-| Q2308012 | Bugatti type 57 C coach aérodynamique | Q116952011 | 1938– | 1 | oui | — |
-| Q2308012 | Bugatti type 23 profilée | Q116958834 | 1926– | 1 | oui | — |
-| Q2308012 | Bugatti type 73 A coach | Q29113109 | 1947– | 1 | oui | — |
-| Q2308012 | Bugatti type 51 A monoplace Grand Prix | Q29113125 | 1932– | 1 | oui | — |
-| Q2308012 | Bugatti type 35 T biplace course | Q29113133 | 1926– | 1 | oui | — |
 | Q2308012 | Bugatti type 55 coupé | Q29113792 | 1931– | 1 | oui | — |
 | Q2308012 | Bugatti prototype 28 torpédo 1921 | Q2927698 | 1921– | 1 | oui | — |
 | Q2308012 | Bugatti type 57 S Atalante | Q29113056 | 1936– | 1 | oui | — |
 | Q2308012 | Bugatti type 57 C Atalante | Q29113081 | 1936– | 1 | oui | — |
+| Q2308012 | Bugatti type 73 A coach | Q29113109 | 1947– | 1 | oui | — |
+| Q2308012 | Bugatti type 51 A monoplace Grand Prix | Q29113125 | 1932– | 1 | oui | — |
+| Q2308012 | Bugatti type 35 T biplace course | Q29113133 | 1926– | 1 | oui | — |
 | Renault | Renault Koleos | Q867211 | 2007– | 25 | oui | Renault Koleos |
 | Renault | Renault 7 | Q584354 | ?– | 24 | oui | Renault 7 |
 | Renault | Renault 3 | Q2143822 | ?– | 22 | oui | Renault 3 |
@@ -1867,8 +1350,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault Boreal | Q135276759 | ?– | 9 | oui | Renault Boreal |
 | Renault | Renault Monastella | Q1512563 | ?– | 9 | oui | Renault Monastella |
 | Renault | Renault Egeus | Q1515615 | 2005– | 9 | oui | Renault Egeus Concept |
-| Renault | Renault 1 000 kg | Q2143715 | ?– | 9 | oui | Renault 1 000 kg |
 | Renault | Renault Nervastella | Q2143744 | ?– | 9 | oui | Renault Nervastella |
+| Renault | Renault 1 000 kg | Q2143715 | ?– | 9 | oui | Renault 1 000 kg |
 | Renault | Renault type AX | Q1494499 | ?– | 8 | oui | Renault Type AX |
 | Renault | Renault Nepta | Q1592418 | 2005– | 8 | oui | Renault Nepta |
 | Renault | Renault R.S.01 | Q18415173 | ?– | 8 | oui | Renault R.S.01 |
@@ -1878,20 +1361,20 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault KZ | Q1100585 | ?– | 7 | oui | Renault KZ |
 | Renault | Renault Vivasix | Q1117960 | ?– | 7 | oui | Renault Vivasix |
 | Renault | P.K | Q1731558 | ?– | 7 | oui | — |
-| Renault | Renault Alliance | Q3058565 | ?– | 7 | oui | Renault Alliance et Encore |
 | Renault | Renault Novaquatre | Q3425050 | ?– | 7 | oui | Renault Novaquatre |
-| Renault | Renault Suprastella | Q1106501 | ?– | 6 | non | Renault Suprastella |
+| Renault | Renault Alliance | Q3058565 | ?– | 7 | oui | Renault Alliance et Encore |
 | Renault | Renault Twingo Electric | Q112163101 | ?– | 6 | oui | — |
 | Renault | Renault Primastella | Q1131890 | ?– | 6 | oui | Renault Primastella |
+| Renault | Renault Suprastella | Q1106501 | ?– | 6 | non | Renault Suprastella |
 | Renault | Renault Viva Grand Sport | Q1515766 | ?– | 6 | oui | Renault Viva Grand Sport |
 | Renault | Renault 17 | Q2143689 | ?– | 6 | oui | — |
 | Renault | Renault E-Tech Electric | Q4990112 | ?– | 6 | oui | Renault E-Tech Electric |
 | Renault | Renault Symbioz | Q39075734 | 2017– | 6 | oui | Renault Symbioz Concept |
 | Renault | Renault Zoom | Q631247 | 1950– | 6 | oui | Renault Zoom |
-| Renault | Renault City K-ZE | Q63196659 | ?– | 6 | oui | — |
 | Renault | Renault Type Y | Q773870 | ?– | 6 | oui | Renault Type Y |
-| Renault | Renault Pulse | Q11349041 | ?– | 5 | oui | — |
+| Renault | Renault City K-ZE | Q63196659 | ?– | 6 | oui | — |
 | Renault | Renault R5 Turbo 3E | Q114156294 | 2022– | 5 | oui | Renault 5 Turbo 3E |
+| Renault | Renault Pulse | Q11349041 | ?– | 5 | oui | — |
 | Renault | Renault Niagara | Q141434558 | ?– | 5 | non | — |
 | Renault | Renault Type C | Q17490421 | ?– | 5 | oui | Renault Type C |
 | Renault | Renault Initiale | Q2143718 | ?– | 5 | non | Renault Initiale (1995) |
@@ -1902,51 +1385,52 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault Type B | Q3425108 | ?– | 5 | oui | Renault Type B |
 | Renault | Renault Argos | Q833123 | ?– | 5 | non | Renault Argos |
 | Renault | Renault Type C | Q1100625 | ?– | 4 | oui | — |
-| Renault | Renault Master IV | Q125416416 | ?– | 4 | oui | Renault Master IV |
 | Renault | Renault Be Bop | Q1318830 | 2003– | 4 | non | Renault Be Bop |
+| Renault | Renault Master IV | Q125416416 | ?– | 4 | oui | Renault Master IV |
 | Renault | Renault Vivasport | Q17102445 | ?– | 4 | oui | — |
 | Renault | Renault 11 | Q16595562 | ?– | 4 | non | — |
-| Renault | Renault Eolab | Q18358732 | 2014– | 4 | oui | Renault Eolab |
 | Renault | Renault Type G | Q17561178 | ?– | 4 | oui | Renault Type G |
 | Renault | Renault Type E | Q17561179 | ?– | 4 | oui | Renault Type E |
 | Renault | Renault AK | Q17598348 | ?– | 4 | oui | Renault AK |
 | Renault | Renault Type T | Q18027307 | ?– | 4 | oui | Renault Type T |
+| Renault | Renault Eolab | Q18358732 | 2014– | 4 | oui | Renault Eolab |
 | Renault | Renault Master III | Q18589918 | ?– | 4 | oui | Renault Master III |
 | Renault | Renault Master II | Q18589921 | 1997– | 4 | oui | Renault Master II |
 | Renault | Renault Master I | Q18589924 | ?– | 4 | oui | Renault Master I |
 | Renault | Renault Rambler | Q2130042 | ?– | 4 | oui | Renault Rambler |
-| Renault | Renault EG | Q28126790 | ?– | 4 | oui | Renault EG |
 | Renault | Renault Scénic III | Q2366830 | ?– | 4 | oui | Renault Scénic III |
+| Renault | Renault EG | Q28126790 | ?– | 4 | oui | Renault EG |
+| Renault | Renault Scénic IV | Q29993764 | 2016– | 4 | oui | Renault Scénic IV |
 | Renault | Renault Kangoo II | Q26208439 | ?– | 4 | oui | Renault Kangoo II |
 | Renault | Renault Kaptur | Q27921483 | ?– | 4 | oui | — |
-| Renault | Renault Scénic IV | Q29993764 | 2016– | 4 | oui | Renault Scénic IV |
-| Renault | Renault Fiftie | Q3425034 | ?– | 4 | oui | Renault Fiftie |
 | Renault | Renault Frendzy | Q3425036 | ?– | 4 | oui | Renault Frendzy |
 | Renault | Renault Laguna roadster | Q3425040 | 1990– | 4 | oui | Renault Laguna (concept car) |
 | Renault | Renault Type D | Q3425110 | ?– | 4 | oui | Renault Type D |
+| Renault | Renault Fiftie | Q3425034 | ?– | 4 | oui | Renault Fiftie |
 | Renault | Renault Type EU | Q3932884 | ?– | 4 | oui | — |
 | Renault | Renault Type X | Q3932908 | ?– | 4 | oui | Renault Type X |
 | Renault | Renault GS | Q3932895 | ?– | 4 | oui | — |
 | Renault | Renault Scénic IV | Q7312743 | ?– | 4 | oui | — |
 | Renault | véhicules utilitaires Renault du début des années 1930 | Q104849650 | ?– | 3 | oui | Véhicules utilitaires Renault du début des années 1930 |
-| Renault | Renault Megane eVision | Q109043007 | ?– | 3 | oui | Renault Megane eVision |
-| Renault | Renault Trafic II | Q109905284 | 2000– | 3 | non | Renault Trafic II |
 | Renault | Renault ADK | Q113840587 | ?– | 3 | oui | Renault ADK |
 | Renault | Renault Sandero RS | Q114167875 | ?– | 3 | oui | — |
+| Renault | Renault Megane eVision | Q109043007 | ?– | 3 | oui | Renault Megane eVision |
+| Renault | Renault Trafic II | Q109905284 | 2000– | 3 | non | Renault Trafic II |
 | Renault | Renault OS | Q117756486 | ?– | 3 | oui | — |
 | Renault | Renault Trafic III | Q118221446 | ?– | 3 | oui | Renault Trafic III |
 | Renault | Renault PR | Q120799058 | ?– | 3 | oui | Renault PR (utilitaire) |
 | Renault | Renault ZI | Q122196677 | ?– | 3 | oui | Renault ZI |
-| Renault | Renault Filante | Q132859808 | ?– | 3 | non | — |
 | Renault | Renault Grand Koleos | Q128782920 | ?– | 3 | oui | Renault Grand Koleos |
+| Renault | Renault Filante | Q132859808 | ?– | 3 | non | — |
 | Renault | Renault SX | Q137915644 | ?– | 3 | non | Renault SX |
 | Renault | Renault SY | Q137918446 | ?– | 3 | non | Renault SY |
 | Renault | Renault TL | Q137918452 | ?– | 3 | oui | Renault TL |
 | Renault | Renault TS | Q137924639 | ?– | 3 | oui | Renault TS |
 | Renault | Renault Fluence Concept | Q14552451 | 2005– | 3 | oui | Renault Fluence Concept |
-| Renault | Renault Zo | Q1658712 | ?– | 3 | non | Renault Zo (automobile) |
 | Renault | Renault Type K | Q16041030 | ?– | 3 | oui | Renault Type K |
 | Renault | Renault Trafic I | Q16041198 | ?– | 3 | oui | Renault Trafic I |
+| Renault | Renault Zo | Q1658712 | ?– | 3 | non | Renault Zo (automobile) |
+| Renault | Renault Type FK | Q18169665 | ?– | 3 | oui | — |
 | Renault | Renault Type L | Q17561174 | ?– | 3 | non | Renault Type L |
 | Renault | Renault Type I | Q17561176 | ?– | 3 | oui | Renault Type I |
 | Renault | Renault AE | Q18027218 | ?– | 3 | oui | Renault AE |
@@ -1959,7 +1443,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault Type O | Q18027297 | ?– | 3 | oui | Renault Type O |
 | Renault | Renault Type V | Q18027311 | ?– | 3 | oui | Renault Type V |
 | Renault | Renault Type HG | Q18169658 | ?– | 3 | oui | — |
-| Renault | Renault Type FK | Q18169665 | ?– | 3 | oui | — |
 | Renault | Renault AK | Q2058369 | ?– | 3 | non | — |
 | Renault | Renault Laguna Concept | Q2060402 | ?– | 3 | oui | Renault Laguna Coupé Concept |
 | Renault | Renault 12CV | Q18412514 | ?– | 3 | oui | Renault 12CV |
@@ -1971,8 +1454,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault Type JP | Q18630144 | ?– | 3 | oui | — |
 | Renault | Renault Type KR | Q18630145 | ?– | 3 | oui | — |
 | Renault | Renault Nervahuit | Q2143734 | ?– | 3 | non | Renault Nervahuit |
-| Renault | Gamme 1936 d'utilitaires Renault | Q28126804 | ?– | 3 | oui | Gamme 1936 d'utilitaires Renault |
 | Renault | Renault Alpine Célébration | Q24936865 | 2015– | 3 | oui | Alpine Célébration |
+| Renault | Gamme 1936 d'utilitaires Renault | Q28126804 | ?– | 3 | oui | Gamme 1936 d'utilitaires Renault |
 | Renault | Renault Domaine | Q3425026 | ?– | 3 | oui | Renault Domaine |
 | Renault | Renault Nerva Grand Sport | Q3425045 | ?– | 3 | oui | Renault Nerva Grand Sport |
 | Renault | Renault VESTA 2 | Q3425114 | ?– | 3 | oui | Renault VESTA 2 |
@@ -1981,15 +1464,15 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault Wind | Q660850 | 2004– | 3 | oui | Renault Wind Concept |
 | Renault | Renault Morphoz | Q86734228 | ?– | 3 | non | Renault Morphoz |
 | Renault | Renault Arkana | Q86675351 | ?– | 3 | oui | Renault Arkana (Russie) |
-| Renault | Renault Clio S1600 | Q108699334 | ?– | 2 | non | — |
 | Renault | Renault Kangoo Hippie Caviar Motel Concept | Q115106694 | ?– | 2 | oui | Renault Kangoo Hippie Caviar Motel Concept |
+| Renault | Renault Clio S1600 | Q108699334 | ?– | 2 | non | — |
 | Renault | Renault 4Ever Trophy | Q114440653 | ?– | 2 | non | Renault 4Ever Trophy |
 | Renault | Samsung SM3 (first generation) | Q116370089 | ?– | 2 | oui | — |
 | Renault | Renault Evado | Q137757907 | ?– | 2 | oui | — |
 | Renault | Renault Twin'Z Concept | Q14942366 | ?– | 2 | non | — |
-| Renault | Renault ADV | Q141605871 | ?– | 2 | non | Renault ADV |
 | Renault | Renault Type H | Q16041027 | ?– | 2 | non | Renault Type H |
-| Renault | Renault 10CV | Q18412508 | ?– | 2 | oui | Renault 10CV |
+| Renault | Renault ADV | Q141605871 | ?– | 2 | non | Renault ADV |
+| Renault | Renault Type FD | Q18169669 | ?– | 2 | non | — |
 | Renault | Renault Type J | Q17561175 | ?– | 2 | non | Renault Type J |
 | Renault | Renault Type AJ | Q18027223 | ?– | 2 | non | Renault Type AJ |
 | Renault | Renault Type AI | Q18027221 | ?– | 2 | oui | — |
@@ -2017,8 +1500,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault Type U | Q18027308 | ?– | 2 | non | Renault Type U |
 | Renault | Renault Type Z | Q18027313 | ?– | 2 | non | Renault Type Z |
 | Renault | Renault FS | Q18169664 | ?– | 2 | non | Renault FS |
-| Renault | Renault Type FD | Q18169669 | ?– | 2 | non | — |
 | Renault | Renault 11CV | Q18412510 | ?– | 2 | oui | Renault 11CV |
+| Renault | Renault 10CV | Q18412508 | ?– | 2 | oui | Renault 10CV |
 | Renault | Renault 15CV | Q18412518 | ?– | 2 | oui | Renault 15CV |
 | Renault | Renault 14CV | Q18412517 | ?– | 2 | non | Renault 14CV |
 | Renault | Renault 20CV | Q18412525 | ?– | 2 | non | Renault 20CV |
@@ -2033,19 +1516,19 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault Type NM | Q18412573 | ?– | 2 | oui | — |
 | Renault | Renault Ellypse | Q2143691 | ?– | 2 | non | — |
 | Renault | Renault Mégane Coupé Concept | Q2143724 | 2005– | 2 | oui | — |
-| Renault | Renault série AGx | Q28126800 | ?– | 2 | non | Renault AGC, AGK, AGP et AGT |
 | Renault | Renault Talisman (2012) | Q25393136 | ?– | 2 | oui | Samsung SM7 II |
+| Renault | Renault série AGx | Q28126800 | ?– | 2 | non | Renault AGC, AGK, AGP et AGT |
 | Renault | Renault Reinasport | Q3425075 | ?– | 2 | non | Renault Reinasport |
 | Renault | Renault Floride | Q3932858 | ?– | 2 | non | — |
 | Renault | Renault Type AR | Q3932872 | ?– | 2 | non | — |
 | Renault | Renault Type BH | Q3932877 | ?– | 2 | non | — |
 | Renault | Renault Initiale Paris | Q39076412 | ?– | 2 | oui | Renault Initiale Paris (2013) |
 | Renault | Renault Vesta | Q50396780 | 1950– | 2 | non | — |
+| Renault | SmILE | Q738663 | ?– | 2 | non | — |
+| Renault | Renault Scala | Q7312746 | ?– | 2 | oui | — |
 | Renault | Renault Kangoo III | Q55599306 | ?– | 2 | oui | — |
 | Renault | Renault Koleos I | Q55599307 | ?– | 2 | oui | Renault Koleos I |
 | Renault | Renault Koleos II | Q55599308 | ?– | 2 | oui | Renault Koleos II |
-| Renault | SmILE | Q738663 | ?– | 2 | non | — |
-| Renault | Renault Scala | Q7312746 | ?– | 2 | oui | — |
 | Renault | Renault EZ-Ultimo | Q56878821 | 2018– | 2 | oui | Renault EZ-Ultimo |
 | Renault | Renault Megane III RS Trophy | Q9068006 | ?– | 2 | oui | — |
 | Renault | Renault Alpine A443 | Q104958871 | ?– | 1 | oui | — |
@@ -2055,14 +1538,14 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault Clio RS R3T | Q108699211 | ?– | 1 | non | — |
 | Renault | Renault Clio R3 | Q108699256 | ?– | 1 | non | — |
 | Renault | Renault Scénic Vision | Q112112071 | ?– | 1 | non | — |
+| Renault | Renault 5 Prototype | Q138546757 | ?– | 1 | oui | — |
 | Renault | Renault RE40/04 | Q133483471 | ?– | 1 | oui | — |
 | Renault | Renault RE40/02 | Q133485171 | ?– | 1 | oui | — |
 | Renault | Renault E-Space | Q142393328 | ?– | 1 | non | — |
-| Renault | Renault 5 Prototype | Q138546757 | ?– | 1 | oui | — |
 | Renault | Renault 4CV Rédélé Spéciale | Q15842155 | ?– | 1 | oui | — |
 | Renault | Renault Twizy Sport F1 | Q15842158 | ?– | 1 | oui | — |
 | Renault | Renault ZOE Concept | Q16041306 | ?– | 1 | oui | Renault Zoe Preview |
-| Renault | Renault 10/16 CV | Q18412507 | ?– | 1 | non | — |
+| Renault | Renault Type FE | Q18169668 | ?– | 1 | non | — |
 | Renault | Renault Type AB | Q18027217 | ?– | 1 | non | — |
 | Renault | Renault Type AH | Q18027220 | ?– | 1 | non | — |
 | Renault | Renault Type AL | Q18027225 | ?– | 1 | non | — |
@@ -2094,8 +1577,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault | Renault Type HD | Q18169660 | ?– | 1 | non | — |
 | Renault | Renault Type GX | Q18169661 | ?– | 1 | non | — |
 | Renault | Renault Type FI | Q18169667 | ?– | 1 | non | — |
-| Renault | Renault Type FE | Q18169668 | ?– | 1 | non | — |
 | Renault | Renault Mégane F1 Team R26 | Q1979335 | ?– | 1 | non | — |
+| Renault | Renault 10/16 CV | Q18412507 | ?– | 1 | non | — |
 | Renault | Renault 12/16 CV | Q18412512 | ?– | 1 | non | — |
 | Renault | Renault 20/30 CV | Q18412523 | ?– | 1 | non | — |
 | Renault | Renault 18/22 CV | Q18412521 | ?– | 1 | non | — |
@@ -2172,15 +1655,12 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Renault F1 Team | Renault R.S.18 | Q48760854 | ?– | 16 | oui | Renault R.S.18 |
 | Renault F1 Team | Renault R.S.19 | Q61704121 | ?– | 16 | oui | Renault R.S.19 |
 | Renault F1 Team | Renault R.S.17 | Q28812536 | ?– | 15 | oui | Renault R.S.17 |
-| Renault Sport | Renault 9 Turbo / Renault 11 Turbo | Q17638042 | ?– | 1 | oui | Renault 9 Turbo |
 | Renault Trucks |  | Q3425116 | ?– | 1 | non | Renault VE 20 |
 | Rolland-Pilain |  | Q138608625 | ?– | 1 | non | — |
 | Rolland-Pilain | Rolland-Pilain B22 Sport | Q55028572 | ?– | 1 | non | — |
 | Rolland-Pilain | Rolland-Pilain R Berline | Q55096605 | ?– | 1 | non | — |
 | Rolland-Pilain | Rolland-Pilain RP23 Berline | Q55097142 | ?– | 0 | non | — |
 | Rolland-Pilain | Rolland-Pilain RP23 Sport | Q55097151 | ?– | 0 | non | — |
-| SEAT | SEAT 133 | Q1499422 | ?– | 17 | oui | — |
-| SEAT | Seat 124 | Q492037 | ?– | 11 | oui | Seat 124 |
 | Salmson | Salmson Randonnée | Q748922 | ?– | 4 | oui | Salmson Randonnée |
 | Salmson | Salmson S4 | Q17157189 | ?– | 3 | oui | — |
 | Salmson | Salmson VAL-3 | Q55023766 | ?– | 0 | oui | — |
@@ -2218,18 +1698,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Spark Racing Technology | Spark Odyssey 21 | Q85847292 | ?– | 8 | oui | Spark Odyssey 21 |
 | Spark Racing Technology | Gen3 EVO | Q133821191 | 2023– | 0 | non | — |
 | Spark Racing Technology | Spark Gen3 | Q133821245 | 2023– | 0 | oui | — |
-| Stellantis | Jeep Grand Cherokee | Q21233165 | ?– | 4 | oui | — |
-| Stellantis North America | Chrysler Drifter | Q5114652 | ?– | 6 | oui | Chrysler Drifter |
-| Stellantis North America | Chrysler Nassau | Q285319 | ?– | 4 | oui | Chrysler Nassau |
-| Stellantis North America | Chrysler Chronos | Q5114644 | ?– | 4 | oui | Chrysler Chronos |
 | Sénéchal automobiles | Sénéchal type SS biplace sportive | Q29113002 | 1925– | 1 | oui | — |
-| Talbot | Simca-Chrysler 160 / 180 / 2 litres / 1610 | Q1754078 | ?– | 21 | oui | Simca-Chrysler 160 / 180 / 2 litres / 1610 |
 | Talbot | Talbot Express | Q1972571 | ?– | 9 | oui | Talbot Express |
-| Talbot | Talbot Solara | Q964709 | ?– | 8 | oui | Simca-Talbot Solara |
-| Talbot | Talbot-Lago T150 C 4 l | Q21428024 | 1936–1937 | 3 | oui | Talbot T150C |
-| Talbot | Talbot 1510 | Q3514445 | ?– | 2 | oui | Simca-Talbot 1510 |
-| Talbot | Talbot 10/23 HP | Q3980360 | ?– | 2 | oui | — |
-| Talbot | Talbot 8/18HP | Q3980367 | ?– | 2 | oui | — |
 | Talbot-Lago | Talbot Baby | Q3980356 | ?– | 5 | oui | Talbot Baby |
 | Talbot-Lago | Talbot-Lago T14 | Q3980357 | 1955–1959 | 5 | oui | Talbot-Lago T14 2500 Sport |
 | Talbot-Lago | Talbo Lago T120 | Q3980358 | ?– | 3 | oui | Talbot-Lago T120 |
@@ -2240,18 +1710,10 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Talbot-Lago | Talbot-Lago T14 LS | Q125243516 | 1955–1957 | 1 | oui | — |
 | Talbot-Lago | Talbot-Lago T14 America | Q125243724 | 1957–1959 | 1 | oui | — |
 | Talbot-Lago | Talbot-Lago T150 C 4,5 l | Q125408198 | 1938– | 1 | non | — |
-| Tofaş | Tofaş Şahin | Q851687 | ?– | 7 | oui | Tofaş 131 |
-| Tofaş | Tofaş 124 | Q55049425 | ?– | 3 | oui | Tofaş 124 |
-| Tofaş | Tofaş Kartal | Q656455 | ?– | 3 | oui | — |
-| Tofaş | Tofaş Doğan | Q6555784 | ?– | 3 | oui | — |
 | Toyota | Toyota Yaris Cross | Q91621558 | ?– | 17 | oui | Toyota Yaris Cross |
 | Tracta | Grégoire Sport cabriolet | Q1551544 | 1955– | 1 | oui | — |
 | Turcat-Méry | Henri Rougier torpédo sur châssis Turcat-Méry 1920 | Q116493540 | 1920– | 0 | oui | — |
-| Venturi | Venturi 600 LM | Q3555642 | ?– | 4 | oui | Venturi 600 LM |
 | Venturi | Venturi Astrolab | Q21233309 | ?– | 3 | non | Venturi Astrolab |
-| Venturi | Venturi America | Q3555647 | ?– | 3 | oui | Venturi America |
-| Venturi | Venturi Coupé | Q18384572 | ?– | 2 | oui | Venturi Coupé |
-| Venturi | Venturi 600 SLM | Q3555644 | ?– | 1 | non | Venturi 600 SLM |
 | Venturi Paris S.A. | Venturi Coupé 260 | Q3555649 | ?– | 2 | oui | Venturi Coupé 260 |
 | Venturi Paris S.A. | Venturi Transcup | Q3555653 | ?– | 1 | oui | Venturi Transcup |
 | Voisin Frères | Avions Voisin C18 | Q109017132 | ?– | 3 | non | Avions Voisin C18 |
@@ -2265,7 +1727,16 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Voisin Frères |  | Q138029195 | ?– | 2 | non | — |
 | Voisin Frères |  | Q138029200 | ?– | 2 | non | — |
 | Voisin Frères | Voisin V 12 L | Q20072138 | ?– | 2 | non | — |
+| Voisin Frères |  | Q138031044 | ?– | 1 | non | — |
+| Voisin Frères |  | Q138031045 | ?– | 1 | non | — |
+| Voisin Frères |  | Q138031054 | ?– | 1 | non | — |
 | Voisin Frères |  | Q138031053 | ?– | 1 | non | — |
+| Voisin Frères |  | Q138031059 | ?– | 1 | non | — |
+| Voisin Frères |  | Q138031062 | ?– | 1 | non | — |
+| Voisin Frères |  | Q138031060 | ?– | 1 | non | — |
+| Voisin Frères |  | Q138031061 | ?– | 1 | non | — |
+| Voisin Frères |  | Q138031064 | ?– | 1 | non | — |
+| Voisin Frères |  | Q138031136 | ?– | 1 | non | — |
 | Voisin Frères |  | Q138028931 | ?– | 1 | non | — |
 | Voisin Frères |  | Q138028928 | ?– | 1 | non | — |
 | Voisin Frères |  | Q138029044 | ?– | 1 | non | — |
@@ -2289,31 +1760,18 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Voisin Frères |  | Q138031029 | ?– | 1 | non | — |
 | Voisin Frères |  | Q138031046 | ?– | 1 | non | — |
 | Voisin Frères |  | Q138031047 | ?– | 1 | non | — |
-| Voisin Frères |  | Q138031044 | ?– | 1 | non | — |
-| Voisin Frères |  | Q138031045 | ?– | 1 | non | — |
-| Voisin Frères |  | Q138031054 | ?– | 1 | non | — |
-| Voisin Frères |  | Q138031059 | ?– | 1 | non | — |
-| Voisin Frères |  | Q138031062 | ?– | 1 | non | — |
-| Voisin Frères |  | Q138031060 | ?– | 1 | non | — |
-| Voisin Frères |  | Q138031061 | ?– | 1 | non | — |
-| Voisin Frères |  | Q138031064 | ?– | 1 | non | — |
-| Voisin Frères |  | Q138031136 | ?– | 1 | non | — |
 | Voisin Frères | Voisin type C11 berline | Q115683718 | 1924– | 0 | oui | — |
 | W-Autosport | 1000tipla | Q123697118 | ?– | 1 | oui | — |
 | Welter Racing | WM P80 | Q3564730 | ?– | 4 | oui | WM P80 |
 | ? | Hispano-Suiza type K6 cabriolet | Q115702339 | 1935– | 1 | oui | — |
-| ? | Delage type D 6-11 berline 1933 | Q115759248 | ?– | 1 | oui | — |
-| ? | Bugatti type 46 S Reinbolt & Christé | Q116981434 | 1931– | 1 | oui | — |
-| ? | Bugatti Type 35 B | Q117409114 | 1929– | 1 | oui | — |
-| ? | Bugatti type 57 Stelvio | Q117423139 | 1936– | 1 | oui | — |
-| ? | Bugatti type 57 Atalante prototype | Q117485208 | 1935– | 1 | oui | — |
 | ? | De Dion-Bouton type IS limousine | Q116855302 | 1922– | 1 | oui | — |
 | ? | Bugatti type 30 torpédo | Q116867875 | 1925– | 1 | oui | — |
 | ? | Bugatti type 30 A torpédo | Q116868204 | 1927– | 1 | oui | — |
-| ? | Talbot-Lago T 26 C monoplace | Q29113150 | 1949– | 1 | oui | — |
-| ? | Rolls-Royce Phantom II limousine | Q29113707 | 1930– | 1 | oui | — |
-| ? | Rolls-Royce Phantom III berline | Q29113709 | 1939– | 1 | oui | — |
-| ? | Le Zèbre type C torpédo s/n 4593 | Q29113728 | 1916– | 1 | oui | — |
+| ? | Bugatti type 46 S Reinbolt & Christé | Q116981434 | 1931– | 1 | oui | — |
+| ? | Delage type D 6-11 berline 1933 | Q115759248 | ?– | 1 | oui | — |
+| ? | Bugatti Type 35 B | Q117409114 | 1929– | 1 | oui | — |
+| ? | Bugatti type 57 Stelvio | Q117423139 | 1936– | 1 | oui | — |
+| ? | Bugatti type 57 Atalante prototype | Q117485208 | 1935– | 1 | oui | — |
 | ? | Barré type 1 vis-à-vis | Q29113733 | 1897– | 1 | oui | — |
 | ? | Mathis type P torpédo | Q29113746 | 1924– | 1 | oui | — |
 | ? | Bugatti type 57 C cabriolet | Q29113765 | 1939– | 1 | oui | — |
@@ -2343,16 +1801,19 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | ? | Salmson type VAL 3 biplace sport | Q29113003 | 1928– | 1 | oui | — |
 | ? | B.N.C. (Bollack, Netter & Cie) type 527 GS biplace sport | Q29113004 | 1926– | 1 | oui | — |
 | ? | Bugatti type 46 cabriolet 1934 | Q29113044 | 1934– | 1 | oui | — |
+| ? | Talbot-Lago T 26 C monoplace | Q29113150 | 1949– | 1 | oui | — |
+| ? | Rolls-Royce Phantom II limousine | Q29113707 | 1930– | 1 | oui | — |
+| ? | Rolls-Royce Phantom III berline | Q29113709 | 1939– | 1 | oui | — |
+| ? | Le Zèbre type C torpédo s/n 4593 | Q29113728 | 1916– | 1 | oui | — |
 | ? | Citroën DS Grand Palais | Q112302894 | ?– | 0 | non | — |
-| ? | Bugatti type 23 torpédo | Q29113164 | 1920– | 0 | non | — |
 | ? | Rochet-Schneider type 14 HP torpédo | Q29112867 | 1925– | 0 | oui | — |
 | ? | Peugeot type 3 vis-à-vis | Q29112965 | 1894– | 0 | non | — |
+| ? | Bugatti type 23 torpédo | Q29113164 | 1920– | 0 | non | — |
 
 ## Variantes d'une carte existante (à regrouper ou à ajouter)
 
 | Modèle | QID | Langues | Carte liée |
 | --- | --- | --- | --- |
-| Abarth 500 esseesse | Q10843477 | 3 | it-abarth500 |
 |  | Q138546837 | 1 | alp-a390 |
 | Bugatti Veyron Super Sport | Q6524841 | 4 | bug-veyron |
 | Bugatti 57 Galibier | Q125517467 | 0 | bug-type57, bug-atlantic, bug-57tank |
@@ -2366,25 +1827,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Citroën XM Serie II | Q91025333 | 1 | cit-xm |
 | Citroën type 5 HP C3 torpédo 2 places et demi | Q115849096 | 0 | cit-5hp |
 | Gv-pv-18 | Q20538511 | 0 | cit-zx |
-| Fiat 850T - 900T | Q1410517 | 13 | fi-scudo2 |
-| Fiat Ducato (third generation) Facelift 2014 | Q110197329 | 1 | pg-boxer2, cit-jumper2, fi-ducato3 |
-| Autobianchi Bianchina Berlina | Q115951243 | 1 | it-bianchina |
-| Autobianchi Bianchina Panoramica | Q115951246 | 1 | it-bianchina |
-| Autobianchi Bianchina Trasformabile | Q115951247 | 1 | it-bianchina |
-| Autobianchi Bianchina Cabriolet | Q115951244 | 1 | it-bianchina |
-| Autobianchi Bianchina Furgoncino | Q115951245 | 1 | it-bianchina |
-| Fiat Doblò I | Q118236623 | 1 | fi-doblo1, fi-doblo2 |
-| Fiat Doblò III | Q118236629 | 1 | fi-doblo1, fi-doblo2 |
-| Fiat Doblò II | Q90670742 | 1 | fi-doblo1, fi-doblo2 |
-| Fiat 850 Sedan | Q90882084 | 1 | fi-850 |
-| Fiat 128 Sedan | Q90884065 | 1 | fi-128 |
-| Fiat 128 Mk1 Sedan | Q90884075 | 1 | fi-128 |
-| Fiat 128 Mk2 Sedan | Q90884077 | 1 | fi-128 |
-| Fiat Multipla I | Q90921717 | 1 | fi-multipla98 |
-| Fiat Ritmo Cabrio | Q90925157 | 1 | fi-ritmo |
-| Fiat 131 Racing | Q90997339 | 1 | fi-131 |
-| Fiat Strada I | Q133269205 | 0 | fi-strada |
-|  | Q141447444 | 0 | fi-multipla98 |
 | Delahaye type 135 Compétition torpédo-cabriolet Figoni-Falaschi-Géo Ham N° 9 | Q125515790 | 1 | fr-delahaye135 |
 | Peugeot type BP 1 torpédo | Q107062340 | 0 | pg-bebe |
 | Peugeot type BP 1 torpédo | Q29113745 | 0 | pg-bebe |
@@ -2406,9 +1848,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Simca Aronde P60 | Q30738292 | 2 | fr-aronde |
 | Bugatti type 50 A cabriolet (châssis 50-139) | Q116707371 | 1 | bug-type50 |
 | Bugatti type 41 cabriolet | Q29113048 | 1 | bug-type41 |
+| Citroën type 5 HP C2 torpédo 2 places rouge | Q29113747 | 0 | cit-5hp |
 | Bugatti type 13 châssis motorisé n° 2368 | Q29113166 | 0 | bug-type13 |
 | Bugatti type 13 biplace sport | Q29113169 | 0 | bug-type13 |
-| Citroën type 5 HP C2 torpédo 2 places rouge | Q29113747 | 0 | cit-5hp |
 
 ## Cartes de la série non retrouvées (13) : ce que dit Wikidata
 
