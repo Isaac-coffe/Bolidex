@@ -90,14 +90,17 @@ def modeles(pays, natures, marque=None):
     return res
 
 
-def completer_par_marque(res, natures, cartes_qids):
+def completer_par_marque(res, natures, cartes_qids, pays, marque=None):
     """Deuxième passage, marque par marque (Claude, IA, 24/12/2026) : la grande requête par pays laissait de
     côté des modèles pourtant bien décrits (Renault 8, Alpine A110…). Les constructeurs et marques viennent du
     premier passage et des cartes de la série ; chaque petite requête est fiable."""
     orgs = {o for d in res.values() for o in d["orgs"]}
+    # Constructeurs des cartes : seulement ceux du pays (ou la marque elle-même), sinon la Peugeot 4007 faite par
+    # Mitsubishi faisait entrer tout Mitsubishi dans l'inventaire français, et la 914 tout Volkswagen chez Porsche.
+    filtre = f"VALUES ?org {{ wd:{marque} }}" if marque else f"?org wdt:P17 wd:{pays} ."
     for i in range(0, len(cartes_qids), 150):
         valeurs = " ".join(f"wd:{x}" for x in cartes_qids[i:i + 150])
-        for b in requete(f"SELECT ?org WHERE {{ VALUES ?m {{ {valeurs} }} ?m wdt:P176|wdt:P1716 ?org . }}"):
+        for b in requete(f"SELECT ?org WHERE {{ VALUES ?m {{ {valeurs} }} ?m wdt:P176|wdt:P1716 ?org . {filtre} }}"):
             orgs.add(q(b, "org"))
     avant = len(res)
     for n, org in enumerate(sorted(orgs), 1):
@@ -180,7 +183,8 @@ def main():
     natures = natures_voiture()
     trouves = modeles(pays, natures, marque)
     trouves = completer_par_marque(trouves, natures, sorted({c["wikidata"] for c in cartes
-                                                              if (c.get("liste") or "porsche") in series and c.get("wikidata")}))
+                                                              if (c.get("liste") or "porsche") in series and c.get("wikidata")}),
+                                   pays, marque)
     infos = details(trouves.keys())
     for m, d in infos.items():
         carte = par_qid.get(m) or par_titre.get(d["wiki_fr"]) or par_titre.get(d["wiki_en"])
