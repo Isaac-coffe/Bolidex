@@ -4,9 +4,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 
 | Statut | Modèles |
 | --- | --- |
-| carte | 483 |
-| manquant | 1111 |
-| variante | 60 |
+| carte | 406 |
+| manquant | 988 |
+| variante | 50 |
 
 ## Manquants, par marque (langues = nombre de Wikipédia qui ont un article)
 
@@ -17,8 +17,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Abarth | Abarth Simca 2000 | Q3492814 | ?– | 10 | oui | Abarth Simca GT |
 | Abarth | Abarth 205A Berlinetta | Q2612629 | ?– | 8 | oui | Abarth 205A Berlinetta |
 | Abarth | Abarth 1000 GT Coupé | Q4573645 | ?– | 8 | oui | — |
-| Abarth | Abarth 695 Tributo Ferrari | Q2648967 | ?– | 7 | oui | — |
 | Abarth | Abarth Grande Punto | Q2292916 | ?– | 7 | oui | Abarth Grande Punto |
+| Abarth | Abarth 695 Tributo Ferrari | Q2648967 | ?– | 7 | oui | — |
 | Abarth | Abarth Grande Punto S2000 | Q3603133 | ?– | 6 | oui | Abarth Grande Punto S2000 |
 | Abarth | Alfa Romeo SE 048SP | Q3611014 | ?– | 5 | oui | — |
 | Abarth | Abarth 500C | Q10843476 | ?– | 4 | oui | — |
@@ -34,8 +34,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Abarth | Fiat Abarth 030 | Q3744429 | ?– | 2 | oui | — |
 | Abarth | Alfa Romeo Abarth 2000 Coupe | Q112241744 | ?– | 1 | non | — |
 | Abarth | Fiat Abarth 1000 TC | Q113484958 | ?– | 1 | oui | — |
-| Abarth | Fiat Abarth 1000 Bialbero | Q123057586 | 1960– | 1 | oui | — |
 | Abarth |  | Q122080614 | ?– | 1 | non | — |
+| Abarth | Fiat Abarth 1000 Bialbero | Q123057586 | 1960– | 1 | oui | — |
 | Abarth |  | Q17761812 | ?– | 1 | non | — |
 | Abarth | Abarth Fiat 850 | Q2441520 | ?– | 1 | oui | — |
 | Abarth | Abarth Grande Punto S2000 prototype | Q50398280 | 2005– | 1 | non | — |
@@ -52,9 +52,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Alfa Romeo | Alfa Romeo 177 | Q2528698 | ?– | 14 | oui | Alfa Romeo 177 |
 | Alfa Romeo | Alfa Romeo 20-30 HP | Q745591 | ?– | 14 | oui | Alfa Romeo 20-30 HP |
 | Alfa Romeo | Alfa Romeo C41 | Q105659407 | ?– | 13 | oui | Alfa Romeo C41 |
-| Alfa Romeo | Alfa Romeo Scighera | Q2010791 | 1950– | 13 | oui | Alfa Romeo Scighera |
-| Alfa Romeo | Alfa Romeo 12C | Q2306794 | ?– | 13 | oui | Alfa Romeo 12C-36 |
 | Alfa Romeo | Alfa Romeo Tipo A | Q2555011 | ?– | 13 | oui | Alfa Romeo Tipo A |
+| Alfa Romeo | Alfa Romeo 12C | Q2306794 | ?– | 13 | oui | Alfa Romeo 12C-36 |
+| Alfa Romeo | Alfa Romeo Scighera | Q2010791 | 1950– | 13 | oui | Alfa Romeo Scighera |
 | Alfa Romeo | Alfa Romeo 182 | Q2528738 | ?– | 13 | oui | Alfa Romeo 182 |
 | Alfa Romeo | Alfa Romeo P1 | Q1469037 | ?– | 12 | oui | Alfa Romeo P1 |
 | Alfa Romeo | Alfa Romeo Grand Prix | Q1421545 | ?– | 11 | oui | Alfa Romeo Grand Prix |
@@ -63,21 +63,21 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Alfa Romeo | Alfa Romeo 12 HP | Q2311069 | ?– | 9 | oui | Alfa Romeo 12 HP |
 | Alfa Romeo | Alfa Romeo Pandion | Q543456 | ?– | 9 | oui | Alfa Romeo Pandion |
 | Alfa Romeo | Alfa Romeo Gran Sport Quattroruote | Q1093608 | ?– | 8 | oui | Alfa Romeo Gran Sport Quattroruote |
-| Alfa Romeo | Alfa Romeo 2000 Sportiva | Q2400425 | 1950– | 8 | oui | Alfa Romeo 2000 Sportiva |
-| Alfa Romeo | Alfa Romeo 33 Bertone Navajo | Q2400609 | 1950– | 8 | oui | Alfa Romeo 33 Bertone Navajo |
 | Alfa Romeo | Alfa Romeo Kamal | Q2312105 | 2005– | 8 | oui | Alfa Romeo Kamal |
 | Alfa Romeo | ALFA 15 HP | Q2345925 | ?– | 8 | oui | ALFA 15 HP |
+| Alfa Romeo | Alfa Romeo 2000 Sportiva | Q2400425 | 1950– | 8 | oui | Alfa Romeo 2000 Sportiva |
+| Alfa Romeo | Alfa Romeo 33 Bertone Navajo | Q2400609 | 1950– | 8 | oui | Alfa Romeo 33 Bertone Navajo |
 | Alfa Romeo | Alfa Romeo Giulietta Sprint Speciale | Q3611005 | 1959– | 8 | oui | — |
 | Alfa Romeo | Alfa Romeo Tipo 512 | Q3611027 | ?– | 8 | oui | Alfa Romeo Tipo 512 |
 | Alfa Romeo | Alfa Romeo Iguana | Q3610963 | 1950– | 8 | oui | — |
 | Alfa Romeo | Alfa Romeo 430 | Q3610970 | ?– | 8 | oui | Alfa Romeo 430 |
 | Alfa Romeo | Alfa Romeo Visconti | Q533495 | ?– | 8 | oui | Alfa Romeo Visconti |
 | Alfa Romeo | Alfa Romeo Caimano | Q2236154 | 1950– | 7 | oui | — |
+| Alfa Romeo | Alfa Romeo Diva | Q2393607 | ?– | 7 | non | Alfa Romeo Diva |
 | Alfa Romeo | Alfa Romeo 33.2 | Q2400349 | 1950– | 7 | oui | Alfa Romeo 33.2 |
-| Alfa Romeo | Alfa Romeo Giulietta | Q27148804 | ?– | 7 | oui | — |
 | Alfa Romeo | Alfa Romeo Canguro | Q2589800 | 1950– | 7 | oui | — |
 | Alfa Romeo | Alfa Romeo Scarabeo | Q2615841 | 1950– | 7 | oui | Alfa Romeo Scarabeo |
-| Alfa Romeo | Alfa Romeo Diva | Q2393607 | ?– | 7 | non | Alfa Romeo Diva |
+| Alfa Romeo | Alfa Romeo Giulietta | Q27148804 | ?– | 7 | oui | — |
 | Alfa Romeo | Alfa Romeo Tipo 316 | Q3611023 | ?– | 7 | non | Alfa Romeo Tipo 316 |
 | Alfa Romeo | Alfa Romeo Mille | Q1114476 | ?– | 6 | oui | Alfa Romeo Mille |
 | Alfa Romeo | Alfa Romeo 159 (F1) | Q10774807 | ?– | 6 | oui | Alfa Romeo 159 (F1) |
@@ -87,9 +87,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Alfa Romeo | Alfa Romeo Vola | Q4280744 | 2005– | 6 | oui | Alfa Romeo Vola |
 | Alfa Romeo | Alfa Romeo 2uettottanta | Q951091 | ?– | 6 | oui | Alfa Romeo 2uettottanta |
 | Alfa Romeo | Alfa Romeo New York Taxi | Q16827054 | ?– | 5 | oui | Alfa Romeo New York Taxi |
+| Alfa Romeo | Alfa Romeo Sportut | Q2456203 | ?– | 5 | oui | — |
 | Alfa Romeo | Alfa Romeo TZ3 | Q2199772 | ?– | 5 | oui | Alfa Romeo TZ3 |
 | Alfa Romeo | Alfa Romeo Bella | Q2668418 | ?– | 5 | oui | — |
-| Alfa Romeo | Alfa Romeo Sportut | Q2456203 | ?– | 5 | oui | — |
 | Alfa Romeo | Alfa Romeo 450 | Q3610968 | ?– | 5 | oui | Alfa Romeo 450 |
 | Alfa Romeo | A.L.F.A 15-20 HP | Q583315 | ?– | 5 | oui | — |
 | Alfa Romeo | Alfa Romeo Cuorerosso | Q141717984 | 2026– | 4 | oui | — |
@@ -110,7 +110,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Alfa Romeo | Alfa Romeo AR8 | Q25382252 | ?– | 3 | oui | Alfa Romeo AR8 |
 | Alfa Romeo | Alfa Romeo Eagle | Q3610993 | ?– | 3 | non | Alfa Romeo Eagle |
 | Alfa Romeo | Alfa Romeo Giulietta Spider | Q3611000 | ?– | 3 | oui | Alfa Romeo Giulietta Spider |
-| Alfa Romeo | Alfa Romeo Spider (Type 916) | Q3611017 | ?– | 3 | non | — |
 | Alfa Romeo | Alfa Romeo BAT-11 | Q3638946 | 2005– | 3 | oui | Alfa Romeo BAT 11 |
 | Alfa Romeo | Alfa Romeo Giulietta Sprint | Q109376667 | ?– | 2 | oui | — |
 | Alfa Romeo | Alfa Romeo 156 Crosswagon Q4 | Q11685300 | ?– | 2 | oui | — |
@@ -118,17 +117,17 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Alfa Romeo |  | Q2931608 | ?– | 2 | oui | — |
 | Alfa Romeo | Alfa Romeo 6C 2500 Coloniale | Q3610974 | ?– | 2 | non | Alfa Romeo 6C 2500 Coloniale |
 | Alfa Romeo | Alfa Romeo A12/F12 | Q3816977 | ?– | 2 | oui | Alfa Romeo A12/F12 |
-| Alfa Romeo | Alfa Romeo Disco Volante Touring | Q39075175 | ?– | 2 | oui | Alfa Romeo Disco Volante Touring |
 | Alfa Romeo | Alfa Romeo Issima | Q4721844 | ?– | 2 | non | — |
+| Alfa Romeo | Alfa Romeo Disco Volante Touring | Q39075175 | ?– | 2 | oui | Alfa Romeo Disco Volante Touring |
 | Alfa Romeo | Alfa Romeo BAT 7 | Q50397153 | 1954– | 2 | oui | — |
 | Alfa Romeo | Alfa Romeo Giulia GT Junior | Q600827 | ?– | 2 | oui | Alfa Romeo Giulia GT Junior |
 | Alfa Romeo | Alfa Romeo 8C 2600 | Q56356073 | ?– | 2 | non | — |
 | Alfa Romeo | Alfa Romeo Special | Q115740520 | ?– | 1 | oui | — |
-| Alfa Romeo | Alfa Romeo Spider Monoposto | Q13428997 | ?– | 1 | non | — |
 | Alfa Romeo |  | Q123225090 | ?– | 1 | non | — |
 | Alfa Romeo | Alfa Romeo Giulietta Goccia | Q124100806 | ?– | 1 | non | — |
-| Alfa Romeo | Alfa Romeo 4C Concept | Q16161728 | ?– | 1 | oui | — |
+| Alfa Romeo | Alfa Romeo Spider Monoposto | Q13428997 | ?– | 1 | non | — |
 | Alfa Romeo | SSZ Stradale | Q17147962 | ?– | 1 | oui | — |
+| Alfa Romeo | Alfa Romeo 4C Concept | Q16161728 | ?– | 1 | oui | — |
 | Alfa Romeo |  | Q17993223 | ?– | 1 | oui | — |
 | Alfa Romeo |  | Q2264766 | 1955– | 1 | non | — |
 | Alfa Romeo | Alfa Romeo Centauri | Q2294972 | ?– | 1 | non | — |
@@ -151,7 +150,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Autobianchi | Autobianchi Runabout | Q21207528 | ?– | 4 | oui | Autobianchi Runabout |
 | Autobianchi | Autobianchi A112 Giovani | Q50397343 | 1950– | 1 | oui | — |
 | Automobili Estrema | Estrema Fulminea | Q106859601 | 2021– | 2 | non | — |
-| Automobili Pininfarina | Pininfarina B95 | Q121742808 | ?– | 7 | non | Pininfarina B95 |
 | Automobili Turismo e Sport | ATS GT | Q56317018 | ?– | 6 | oui | ATS GT |
 | B Engineering | Edonis | Q1642114 | ?– | 9 | non | Edonis (automobile) |
 | Bandini Automobili | Bandini Saloncino | Q3634087 | ?– | 5 | oui | — |
@@ -166,9 +164,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Bandini Automobili | Bandini GT | Q3634080 | ?– | 3 | non | — |
 | Bandini Automobili | Bandini s.p. 1000 | Q652591 | ?– | 3 | oui | — |
 | Benetton | Benetton B199 | Q2407672 | ?– | 16 | oui | Benetton B199 |
-| Benetton | Benetton B186 | Q2669739 | ?– | 15 | oui | Benetton B186 |
-| Benetton | Benetton B201 | Q2440706 | ?– | 15 | oui | Benetton B201 |
 | Benetton | Benetton B198 | Q2583748 | ?– | 15 | oui | Benetton B198 |
+| Benetton | Benetton B201 | Q2440706 | ?– | 15 | oui | Benetton B201 |
+| Benetton | Benetton B186 | Q2669739 | ?– | 15 | oui | Benetton B186 |
 | Benetton | Alfa Romeo 184T | Q173609 | ?– | 14 | oui | Alfa Romeo 184T |
 | Benetton | Alfa Romeo 183T | Q173733 | ?– | 14 | oui | Alfa Romeo 183T |
 | Benetton | Alfa Romeo 185T | Q173576 | 1985– | 13 | oui | Alfa Romeo 185T |
@@ -258,120 +256,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Chrysler | Chrysler Falcon | Q5114654 | ?– | 3 | oui | Chrysler Falcon |
 | Cisitalia | Cisitalia 750 GT | Q134302106 | ?– | 1 | oui | Cisitalia 750 GT |
 | Cisitalia |  | Q18015109 | ?– | 1 | oui | — |
-| Citroën | Citroën C4 | Q643966 | ?– | 38 | oui | Citroën C4 |
-| Citroën | Citroën C3 | Q726411 | ?– | 35 | oui | Citroën C3 |
-| Citroën | Citroën C5 | Q822665 | ?– | 33 | oui | Citroën C5 |
-| Citroën | Citroën Berlingo | Q756741 | ?– | 32 | oui | Citroën Berlingo |
-| Citroën | Citroën Jumpy | Q736206 | ?– | 24 | oui | Citroën Jumpy |
-| Citroën | Citroën Axel | Q1093531 | ?– | 23 | oui | Citroën Axel |
-| Citroën | Citroën C3 Picasso | Q1630402 | ?– | 23 | oui | Citroën C3 Picasso |
-| Citroën | Citroën M35 | Q1093661 | ?– | 19 | oui | Citroën M35 |
-| Citroën | Citroën C4 Aircross | Q1637418 | ?– | 19 | oui | Citroën C4 Aircross |
 | Citroën | Citroën Jumper | Q1093649 | ?– | 18 | oui | Citroën Jumper |
-| Citroën | Citroën C35 | Q1093561 | ?– | 15 | oui | Citroën C35 |
-| Citroën | Citroën Acadiane | Q1836612 | ?– | 14 | oui | Citroën Acadiane |
-| Citroën | Citroën e-Méhari | Q22950015 | ?– | 14 | oui | Citroën e-Méhari |
-| Citroën | Citroën DS4 | Q1065813 | ?– | 13 | oui | — |
-| Citroën | Citroën C-Métisse | Q867692 | 2005– | 12 | oui | Citroën C-Métisse |
-| Citroën | Citroën FAF | Q1240938 | ?– | 11 | oui | Citroën FAF |
-| Citroën | Citroën B2 | Q515127 | ?– | 11 | oui | Citroën B2 |
-| Citroën | Citroën C-XR | Q16540029 | ?– | 9 | oui | Citroën C3-XR |
-| Citroën | Citroën Zabrus | Q1791606 | ?– | 9 | oui | Citroën Zabrus |
-| Citroën | Citroën B12 | Q1924133 | ?– | 9 | oui | Citroën B12 |
-| Citroën | Citroën Hypnos | Q2564737 | 2005– | 9 | oui | Citroën Hypnos |
-| Citroën | Citroën C6 (2016) | Q23021883 | ?– | 9 | oui | Citroën C6 (Chine) |
-| Citroën | Citroën Bijou | Q3555482 | 1959– | 9 | oui | Citroën Bijou |
-| Citroën | Citroën DS3 R5 | Q16536873 | ?– | 8 | oui | — |
-| Citroën | Citroën B10 | Q2974491 | ?– | 8 | oui | Citroën B10 |
-| Citroën | Citroën C-Airplay | Q2974499 | 2005– | 8 | oui | Citroën C-Airplay |
-| Citroën | Citroën Kégresse | Q2974505 | ?– | 8 | non | Citroën Kégresse |
-| Citroën | Citroën Fukang | Q5122864 | ?– | 8 | oui | — |
-| Citroën | Citroën C-Triomphe | Q854586 | ?– | 8 | oui | — |
-| Citroën | Hoffmann 2CV Cabrio | Q1515731 | ?– | 7 | oui | Hoffmann 2 CV Cabrio |
-| Citroën | Citroën Lacoste | Q1851788 | ?– | 7 | oui | Citroën Lacoste |
-| Citroën | Citroën Tubik | Q2974518 | ?– | 7 | oui | Citroën Tubik |
-| Citroën | Citroën Metropolis | Q4036239 | ?– | 7 | oui | Citroën Metropolis |
-| Citroën | Citroën C-Buggy | Q2974498 | 2005– | 6 | oui | Citroën C-Buggy |
-| Citroën | Citroën GS Camargue | Q4591934 | 1972– | 6 | oui | — |
-| Citroën | Citroën C6 Lignage | Q5122862 | 1999– | 6 | oui | C6 Lignage |
-| Citroën | Citroën Osée | Q5122865 | ?– | 6 | non | Citroën Osée |
-| Citroën | Citroën C3 (CC21) | Q108760254 | ?– | 5 | oui | Citroën C3 III (Inde et Brésil) |
-| Citroën | Citroën Technospace | Q16958604 | 2013– | 5 | oui | — |
-| Citroën | Citroën-Kégresse P17 | Q18214402 | ?– | 5 | oui | Citroën-Kégresse P17 |
-| Citroën | Citroën AirCross | Q2881729 | ?– | 5 | oui | Citroën Aircross |
-| Citroën | Citroën Prototype C | Q2974512 | ?– | 5 | oui | Citroën Prototype C |
-| Citroën | Citroën C-Airdeam | Q5122857 | ?– | 5 | oui | Citroën C-Airdream |
-| Citroën | Citroën GQ | Q1093626 | ?– | 4 | oui | Citroën GQ |
-| Citroën | Citroën Eco 2000 | Q1093615 | 1950– | 4 | oui | Citroën Eco 2000 |
-| Citroën | Citroën 2 CV Concept | Q140461778 | ?– | 4 | non | Citroën 2 CV Concept |
-| Citroën | Citroën C-Cactus | Q17387939 | ?– | 4 | oui | — |
-| Citroën | Citroën DS Inside | Q2974504 | 2005– | 4 | oui | Citroën DS Inside |
-| Citroën | Citroën Revolte | Q2974515 | ?– | 4 | oui | Citroën Revolte |
-| Citroën | Citroën Type G | Q2974522 | ?– | 4 | oui | Citroën Type G |
-| Citroën | Citroën B15 | Q2974488 | ?– | 4 | oui | Citroën B15 |
-| Citroën | Citroën C3 Aircross | Q39076504 | ?– | 4 | oui | Citroën C3 Aircross (2017) |
-| Citroën | C-Sportlounge | Q5122859 | 2005– | 4 | oui | C-Sportlounge |
-| Citroën | Citroën 7U | Q5122856 | ?– | 4 | non | — |
-| Citroën | Citroën C4 Picasso II | Q13403069 | ?– | 3 | oui | — |
-| Citroën | Citroën Xanae | Q16041291 | ?– | 3 | oui | Citroën Xanae |
-| Citroën | Citroën Xénia | Q16041293 | ?– | 3 | oui | Citroën Xénia |
-| Citroën | Citroën DS3 RRC | Q16536878 | ?– | 3 | oui | — |
-| Citroën | Citroën C2 | Q18468855 | ?– | 3 | oui | Citroën C2 (Chine) |
-| Citroën | Citroën Ami 8 | Q2669766 | ?– | 3 | oui | — |
-| Citroën | Citroën ID | Q2974508 | ?– | 3 | oui | Citroën ID |
-| Citroën | Citroën C5 | Q54556027 | ?– | 3 | oui | — |
-| Citroën | Citroën Ami One Concept | Q63176033 | 2019– | 3 | oui | Citroën Ami One concept |
-| Citroën |  | Q107392780 | ?– | 2 | non | — |
-| Citroën | Citroën Yagán | Q123917106 | ?– | 2 | oui | — |
-| Citroën | Citroën DS Chapron Majesty | Q124152142 | ?– | 2 | oui | — |
-| Citroën | Citroën C3 Aircross (Brésil, Inde) | Q125574525 | ?– | 2 | oui | Citroën C3 Aircross (Brésil, Inde) |
-| Citroën | Citroën C-AirLounge | Q16039940 | ?– | 2 | non | Citroën C-AirLounge |
-| Citroën | Citroën DS 21 Cabriolet | Q20182738 | ?– | 2 | oui | — |
-| Citroën | Citroën Tulip | Q23637399 | ?– | 2 | non | — |
-| Citroën | Citroën Cactus | Q25387284 | ?– | 2 | oui | Citroën Cactus |
-| Citroën | Citroën éole | Q2974523 | ?– | 2 | oui | Citroën Eole |
-| Citroën | Citroen DS3 R3 | Q3678340 | ?– | 2 | oui | — |
-| Citroën | DS High Rider | Q50397266 | ?– | 2 | oui | DS High Rider |
-| Citroën | Citroën Prototype Y | Q5122870 | ?– | 2 | oui | — |
-| Citroën | Citroën C5 Airscape | Q9767617 | 2005– | 2 | oui | — |
-| Citroën | Citroën Xanthia | Q97366466 | ?– | 2 | oui | Citroën Xanthia |
-| Citroën | Citroën Lumière Concept | Q113364630 | ?– | 1 | non | — |
-| Citroën | Citroën Osmose Concept | Q113364640 | ?– | 1 | non | — |
-| Citroën | Citroën C60 | Q113364644 | ?– | 1 | oui | — |
-| Citroën | Citroën C4 Volcane | Q113380045 | ?– | 1 | non | — |
-| Citroën | Citroën Jumpy III | Q118235751 | ?– | 1 | non | — |
-| Citroën | Citroën Holidays | Q124369066 | 2024– | 1 | non | — |
-| Citroën | Citroën Kar-a-sutra | Q125747928 | ?– | 1 | non | Citroën Kar-a-sutra |
-| Citroën | Citroën DS Numéro 9 | Q16040170 | ?– | 1 | oui | Citroën DS Numéro 9 |
-| Citroën | Citroën 2CV AZAM | Q18432675 | ?– | 1 | oui | — |
-| Citroën | Citroën C25 - Peugeot J5 - Talbot Express - Fiat Ducato I | Q21512262 | ?– | 1 | oui | — |
-| Citroën | Citroën 2cv Manx | Q2537154 | ?– | 1 | non | — |
-| Citroën |  | Q25387301 | ?– | 1 | oui | — |
-| Citroën | Citroën Saxo électrique | Q2974510 | ?– | 1 | oui | Citroën Saxo électrique |
-| Citroën | Citroën CXperience | Q28493919 | ?– | 1 | oui | Citroën CXperience |
-| Citroën | Citroën C-Cactus | Q50396806 | 2005– | 1 | non | — |
-| Citroën | Citroën Revolte | Q50397016 | 2005– | 1 | non | — |
-| Citroën | Citroën TPV | Q50397370 | 1950– | 1 | non | — |
-| Citroën | Citroën Numéro 9 | Q50397780 | ?– | 1 | non | — |
-| Citroën | Citroën Cactus | Q50397936 | 2013– | 1 | non | — |
-| Citroën | Citroen DS Wild Rubis | Q50397983 | 2013– | 1 | non | — |
-| Citroën | Citroën C4 Cactus Aventure | Q50398021 | 2014– | 1 | non | — |
-| Citroën | Citroën Cruise Crosser Concept | Q50398059 | 2007– | 1 | oui | — |
-| Citroën | Citroën C-XR Concept | Q50398062 | 2014– | 1 | non | — |
-| Citroën | Citroën Type G - Conservatoire Citroën | Q50398088 | ?– | 1 | non | — |
-| Citroën | Citroën C4 Cactus Airflow 2L | Q50398207 | 2015– | 1 | non | — |
-| Citroën | Citroën Berlingo Mountain Vibe Concept | Q50398205 | 2015– | 1 | non | — |
-| Citroën | Citroën Cactus M | Q50398288 | ?– | 1 | non | — |
-| Citroën | Citroën Aircross Concept | Q50398289 | 2015– | 1 | non | — |
-| Citroën | Citroën CXperience Concept | Q50398430 | 2016– | 1 | non | — |
-| Citroën | Citroën C3 WRC Concept | Q50398435 | 2016– | 1 | non | — |
-| Citroën | Citroën C-Aircross Concept | Q50398483 | 2017– | 1 | non | — |
-| Citroën | Citroën Spacetourer Hyphen | Q50398515 | 2016– | 1 | non | — |
-| Citroën | Citroën Synergie | Q5122871 | ?– | 1 | non | — |
 | Citroën | Berlingo Coupé de plage | Q108296577 | ?– | 0 | non | — |
-| Citroën | Berling Grand Large | Q108296593 | ?– | 0 | non | — |
-| Citroën | Citroën DS3 R3T Max | Q20139001 | ?– | 0 | non | — |
-| Citroën | Citroën Activa | Q50397991 | ?– | 0 | non | — |
 | DR Automobiles Groupe | DR 1 | Q2423521 | ?– | 7 | oui | Dr 1 |
 | DR Automobiles Groupe | DR PK8 | Q127425702 | ?– | 4 | oui | — |
 | DR Automobiles Groupe | DR Zero | Q21207407 | ?– | 4 | oui | Dr Zero |
@@ -385,8 +271,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | DR Automobiles Groupe | Gonow Troy | Q1735662 | ?– | 2 | oui | — |
 | DR Automobiles Groupe | DR City Cross | Q24940827 | ?– | 2 | oui | — |
 | DR Automobiles Groupe | DR 3 | Q3714866 | ?– | 2 | oui | — |
-| DS Automobiles | DS 5LS | Q15489954 | ?– | 12 | oui | DS 5LS |
-| DS Automobiles | DS Aero Sport Lounge Concept | Q110218883 | ?– | 3 | oui | DS Aero Sport Lounge concept |
 | Dallara | Dallara 191 | Q3012432 | ?– | 11 | oui | Dallara 191 |
 | Dallara | Dallara F2 2018 | Q30635234 | ?– | 8 | oui | — |
 | Dallara | Dallara F3 2019 | Q62582906 | ?– | 8 | oui | — |
@@ -429,8 +313,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Ermini vehicles |  | Q123081935 | ?– | 1 | non | — |
 | Eurobrun Racing | Eurobrun ER188B | Q173993 | ?– | 2 | non | Eurobrun ER188B |
 | Ferrari | Ferrari F14 T | Q15646536 | ?– | 21 | oui | Ferrari F14 T |
-| Ferrari | Ferrari F2012 | Q171791 | ?– | 20 | oui | Ferrari F2012 |
 | Ferrari | Ferrari F2005 | Q173365 | ?– | 20 | oui | Ferrari F2005 |
+| Ferrari | Ferrari F2012 | Q171791 | ?– | 20 | oui | Ferrari F2012 |
 | Ferrari | Ferrari SF70H | Q28834991 | ?– | 20 | oui | Ferrari SF70H |
 | Ferrari | Ferrari 248 F1 | Q172170 | ?– | 19 | oui | Ferrari 248 F1 |
 | Ferrari | Ferrari F300 | Q173573 | ?– | 18 | oui | Ferrari F300 |
@@ -444,19 +328,19 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Ferrari | Ferrari 365 GTC/4 | Q5659727 | ?– | 8 | oui | Ferrari 365 GTC/4 |
 | Ferrari | Ferrari 340 MM | Q1407681 | ?– | 7 | oui | Ferrari 340 MM |
 | Ferrari | Ferrari 315 S | Q249457 | ?– | 7 | oui | Ferrari 315 S |
-| Ferrari | Ferrari 340 America | Q2695867 | ?– | 7 | oui | — |
 | Ferrari | Ferrari 375 America | Q2516221 | ?– | 7 | oui | Ferrari 375 America |
 | Ferrari | Ferrari 365 GT 2+2 | Q3069674 | ?– | 7 | oui | Ferrari 365 GT 2+2 |
+| Ferrari | Ferrari 340 America | Q2695867 | ?– | 7 | oui | — |
 | Ferrari | Ferrari 860 Monza | Q10033645 | ?– | 6 | oui | Ferrari 860 Monza |
 | Ferrari | Ferrari Dino 166 F2 | Q1407744 | ?– | 6 | oui | Ferrari Dino 166 F2 |
 | Ferrari | Ferrari 250 S | Q3069667 | ?– | 6 | oui | Ferrari 250 S |
-| Ferrari | Ferrari 365 California | Q3743088 | ?– | 6 | oui | — |
 | Ferrari | Ferrari P540 Superfast Aperta | Q3743133 | ?– | 6 | oui | Ferrari P 540 Superfast Aperta |
 | Ferrari | Ferrari 365 GT4 BB | Q3267374 | ?– | 6 | oui | Ferrari 365 GT4 BB |
+| Ferrari | Ferrari 365 California | Q3743088 | ?– | 6 | oui | — |
 | Ferrari | Ferrari 250 Europa | Q656202 | ?– | 6 | oui | Ferrari 250 Europa |
 | Ferrari | Ferrari 500 Superfast | Q827147 | ?– | 6 | oui | Ferrari 500 Superfast |
-| Ferrari | Ferrari 290S | Q1407645 | ?– | 5 | oui | — |
 | Ferrari | Dino 206 SP | Q15241455 | ?– | 5 | oui | Dino 206 SP |
+| Ferrari | Ferrari 290S | Q1407645 | ?– | 5 | oui | — |
 | Ferrari | Ferrari 410 Superamerica | Q2644217 | ?– | 5 | oui | Ferrari 410 |
 | Ferrari | Ferrari 250 GT Berlinetta « Tour de France » | Q3069657 | ?– | 5 | oui | Ferrari 250 GT Berlinetta « Tour de France » |
 | Ferrari | Ferrari F310B | Q3069683 | ?– | 5 | oui | Ferrari F310B |
@@ -473,25 +357,25 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Ferrari | Ferrari F12 TRS | Q48781650 | 2014– | 4 | oui | — |
 | Ferrari | Ferrari Fioravanti F100 | Q48810059 | 1950– | 4 | oui | Ferrari Fioravanti F100 |
 | Ferrari | Ferrari 512 BBi | Q56300233 | ?– | 4 | oui | Ferrari 512 BBi |
-| Ferrari | Ferrari P80/C | Q65153301 | ?– | 4 | non | Ferrari P80/C |
 | Ferrari | Ferrari FZ93 | Q7883311 | 1993– | 4 | oui | Ferrari FZ93 |
+| Ferrari | Ferrari P80/C | Q65153301 | ?– | 4 | non | Ferrari P80/C |
+| Ferrari | Ferrari D50 | Q14917794 | ?– | 3 | non | — |
 | Ferrari | Ferrari 330 LM | Q1356018 | ?– | 3 | oui | Ferrari 330 LM |
 | Ferrari | Ferrari 250P | Q1407626 | ?– | 3 | oui | — |
 | Ferrari | Ferrari 375 | Q1407688 | ?– | 3 | oui | Ferrari 375 |
 | Ferrari | Ferrari 500 TRC | Q1407702 | ?– | 3 | oui | Ferrari 500 TRC |
-| Ferrari | Ferrari D50 | Q14917794 | ?– | 3 | non | — |
 | Ferrari | Ferrari 500TR | Q2621923 | 1956– | 3 | oui | — |
 | Ferrari | Ferrari 250 GT Boano/Ellena | Q3069656 | ?– | 3 | oui | Ferrari 250 GT Boano/Ellena |
-| Ferrari | Ferrari 376 S | Q3743094 | ?– | 3 | oui | — |
 | Ferrari | Ferrari Millechili | Q3743130 | ?– | 3 | non | Ferrari Millechili |
 | Ferrari | Ferrari Superamerica 45 | Q3743134 | ?– | 3 | oui | Ferrari Superamerica 45 |
+| Ferrari | Ferrari 376 S | Q3743094 | ?– | 3 | oui | — |
 | Ferrari | Ferrari 330 GTC | Q3743080 | ?– | 3 | oui | — |
 | Ferrari | Ferrari 488 Spider | Q47011981 | ?– | 3 | oui | — |
-| Ferrari | Ferrari SP38 | Q56306319 | ?– | 3 | oui | Ferrari SP38 |
 | Ferrari | Ferrari 208 GTB/GTS | Q7821918 | ?– | 3 | oui | Ferrari 208 GTB/GTS |
+| Ferrari | Ferrari SP38 | Q56306319 | ?– | 3 | oui | Ferrari SP38 |
+| Ferrari | Ferrari 639 | Q11332717 | ?– | 2 | oui | — |
 | Ferrari | Ferrari SP America | Q110780340 | ?– | 2 | non | Ferrari SP America |
 | Ferrari | Ferrari SP3JC | Q110816549 | ?– | 2 | non | Ferrari SP3JC |
-| Ferrari | Ferrari 639 | Q11332717 | ?– | 2 | oui | — |
 | Ferrari | Ferrari California T | Q16268227 | ?– | 2 | non | — |
 | Ferrari | Ferrari 330 America | Q25388381 | ?– | 2 | oui | — |
 | Ferrari | Ferrari 330 GTO | Q26836298 | ?– | 2 | oui | — |
@@ -529,8 +413,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat Tempra | Q1132604 | ?– | 24 | oui | Fiat Tempra |
 | Fiat | Fiat Linea | Q864676 | ?– | 24 | oui | Fiat Linea |
 | Fiat | Fiat Palio | Q525756 | ?– | 23 | oui | Fiat Palio (1996) |
-| Fiat | Fiat Regata | Q1359659 | ?– | 22 | oui | Fiat Regata |
 | Fiat | Fiat Siena | Q1410639 | ?– | 22 | oui | Fiat Siena |
+| Fiat | Fiat Regata | Q1359659 | ?– | 22 | oui | Fiat Regata |
 | Fiat | Fiat Idea | Q673533 | ?– | 22 | oui | Fiat Idea |
 | Fiat | Fiat Marea | Q1361099 | ?– | 21 | oui | Fiat Marea |
 | Fiat | Fiat 1800/2100 | Q1410468 | 1959– | 20 | oui | Fiat 1800/2100 |
@@ -538,41 +422,41 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat Albea | Q976058 | ?– | 20 | oui | Fiat Albea |
 | Fiat |  | Q1575464 | 2011– | 19 | oui | Fiat Freemont |
 | Fiat | Fiat Argo | Q30013813 | ?– | 19 | oui | Fiat Argo |
-| Fiat | Fiat 242 | Q1408882 | ?– | 18 | oui | Fiat 242 |
 | Fiat | Fiat Argenta | Q1410528 | ?– | 18 | oui | Fiat Argenta |
+| Fiat | Fiat 242 | Q1408882 | ?– | 18 | oui | Fiat 242 |
 | Fiat | Fiat Sedici | Q369293 | 2005– | 18 | oui | Fiat Sedici |
 | Fiat | Fiat 12 HP | Q615915 | ?– | 18 | oui | Fiat 12 HP |
 | Fiat | Fiat 1500 | Q976763 | ?– | 18 | oui | Fiat 1500 |
 | Fiat | Fiat Mobi | Q23837806 | ?– | 17 | oui | Fiat Mobi |
 | Fiat | Fiat 2800 | Q1410492 | ?– | 16 | oui | Fiat 2800 |
-| Fiat | Fiat 502 | Q2446067 | ?– | 16 | oui | Fiat 502 |
 | Fiat | Fiat Toro | Q22968866 | ?– | 16 | oui | Fiat Toro |
+| Fiat | Fiat 502 | Q2446067 | ?– | 16 | oui | Fiat 502 |
 | Fiat | Fiat 8 HP | Q2736928 | ?– | 16 | oui | Fiat 8 HP |
 | Fiat | Autobianchi A111 | Q786116 | ?– | 16 | oui | Autobianchi A111 |
 | Fiat | Fiat 6 HP | Q953708 | ?– | 16 | oui | Fiat 6 HP |
 | Fiat | Fiat 525 | Q1120913 | ?– | 15 | oui | Fiat 525 |
-| Fiat | Fiat 10 HP | Q2660804 | 1901– | 15 | oui | Fiat 10 HP |
-| Fiat | Fiat 522 | Q2660823 | ?– | 15 | oui | Fiat 522 |
-| Fiat | Fiat 514 | Q2554993 | ?– | 15 | oui | Fiat 514 |
 | Fiat | Fiat Type 1 | Q2576425 | ?– | 15 | oui | Fiat Type 1 |
-| Fiat | Fiat 503 | Q2446078 | ?– | 15 | oui | Fiat 503 |
+| Fiat | Fiat 514 | Q2554993 | ?– | 15 | oui | Fiat 514 |
+| Fiat | Fiat Type Zéro | Q2366363 | ?– | 15 | oui | Fiat Type Zéro |
 | Fiat | Fiat 505 | Q2529087 | ?– | 15 | oui | Fiat 505 |
 | Fiat | Fiat 521 | Q2545168 | ?– | 15 | oui | Fiat 521 |
-| Fiat | Fiat Type Zéro | Q2366363 | ?– | 15 | oui | Fiat Type Zéro |
+| Fiat | Fiat 503 | Q2446078 | ?– | 15 | oui | Fiat 503 |
+| Fiat | Fiat 10 HP | Q2660804 | 1901– | 15 | oui | Fiat 10 HP |
+| Fiat | Fiat 522 | Q2660823 | ?– | 15 | oui | Fiat 522 |
 | Fiat | Fiat 16-20 HP | Q2736297 | ?– | 15 | oui | Fiat 16-20 HP |
 | Fiat | Fiat 24-32 HP | Q2736732 | ?– | 15 | oui | Fiat 24-32 HP |
 | Fiat | Fiat Cronos | Q48017598 | ?– | 15 | oui | Fiat Cronos |
 | Fiat | Fiat 524 | Q520107 | ?– | 15 | oui | Fiat 524 |
 | Fiat | Fiat 2300 | Q1410475 | ?– | 14 | oui | Fiat 2300 |
+| Fiat | Fiat 507 | Q2555053 | ?– | 14 | oui | Fiat 507 |
+| Fiat | Fiat 515 | Q2554982 | ?– | 14 | oui | Fiat 515 |
 | Fiat | Fiat 510 | Q2660606 | ?– | 14 | oui | Fiat 510 |
 | Fiat | Fiat 512 | Q2660605 | ?– | 14 | oui | Fiat 512 |
 | Fiat | Fiat 70 | Q2661040 | ?– | 14 | oui | Fiat 70 |
-| Fiat | Fiat 515 | Q2554982 | ?– | 14 | oui | Fiat 515 |
-| Fiat | Fiat 507 | Q2555053 | ?– | 14 | oui | Fiat 507 |
-| Fiat | Fiat Fullback | Q26202613 | ?– | 14 | oui | Fiat Fullback |
 | Fiat | Fiat 60 HP | Q2736740 | ?– | 14 | oui | Fiat 60 HP |
 | Fiat | Fiat Type 2 | Q2736893 | ?– | 14 | oui | Fiat Type 2 |
 | Fiat | Fiat Brevetti | Q2736990 | ?– | 14 | oui | Fiat Brevetti |
+| Fiat | Fiat Fullback | Q26202613 | ?– | 14 | oui | Fiat Fullback |
 | Fiat | Autobianchi Stellina | Q786142 | ?– | 14 | oui | Autobianchi Stellina |
 | Fiat | Fiat Pulse | Q107108337 | 2021– | 13 | oui | Fiat Pulse |
 | Fiat | Iveco Massif | Q1675713 | ?– | 13 | oui | Iveco Massif |
@@ -581,22 +465,22 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat 527 | Q747433 | ?– | 13 | oui | Fiat 527 |
 | Fiat | Fiat 241 | Q749666 | ?– | 13 | oui | Fiat 241 |
 | Fiat | Fiat 518 Ardita | Q962789 | ?– | 13 | oui | Fiat 518 Ardita |
-| Fiat | Fiat 1200 | Q1410433 | ?– | 12 | oui | Fiat 1200 |
 | Fiat | Fiat Marengo | Q1410605 | ?– | 12 | oui | Fiat Marengo |
+| Fiat | Fiat 1200 | Q1410433 | ?– | 12 | oui | Fiat 1200 |
 | Fiat | Fiat 147 | Q2631264 | ?– | 12 | oui | Fiat 147 |
 | Fiat | Fiat Croma II | Q2672675 | ?– | 12 | oui | Fiat Croma (2005) |
 | Fiat | Fiat Viaggio | Q2814501 | ?– | 12 | oui | Fiat Viaggio |
 | Fiat | Fiat 519 | Q597723 | ?– | 12 | oui | Fiat 519 |
-| Fiat | Fiat Panorama | Q2707429 | ?– | 10 | oui | Fiat Panorama |
 | Fiat | Fiat 28-40 HP | Q2746338 | ?– | 10 | oui | Fiat 28-40 HP |
 | Fiat | Alfa Romeo 2300 | Q2834751 | ?– | 10 | oui | Alfa Romeo 2300 |
+| Fiat | Fiat Panorama | Q2707429 | ?– | 10 | oui | Fiat Panorama |
 | Fiat | Fiat Elba | Q7489152 | ?– | 10 | oui | Fiat Elba |
 | Fiat | Fiat Fastback | Q113439170 | ?– | 9 | oui | — |
 | Fiat | Fiat Grizzly | Q140044619 | 2026– | 9 | oui | Fiat Grizzly |
 | Fiat | Fiat 1100 | Q22101820 | ?– | 9 | oui | — |
 | Fiat | Fiat 20-30 HP | Q2746184 | ?– | 9 | non | Fiat 20-30 HP |
-| Fiat | Fiat Oggi | Q3125864 | ?– | 9 | oui | Fiat Oggi |
 | Fiat | Phylla | Q3381838 | 2005– | 9 | oui | Phylla |
+| Fiat | Fiat Oggi | Q3125864 | ?– | 9 | oui | Fiat Oggi |
 | Fiat | Fiat 50 HP | Q3744403 | ?– | 9 | oui | Fiat 50 HP |
 | Fiat | Fiat Downtown | Q5861482 | 2005– | 9 | oui | Fiat Downtown |
 | Fiat | Fiat 133 | Q597741 | ?– | 9 | oui | Fiat 133 |
@@ -609,8 +493,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat 24-40 HP | Q2746218 | ?– | 7 | oui | Fiat 24-40 HP |
 | Fiat | Fiat 18-24 HP | Q606466 | ?– | 7 | oui | Fiat 18-24 HP |
 | Fiat | Fiat Titano | Q123697048 | ?– | 6 | non | Fiat Titano |
-| Fiat | Fiat Uno | Q3071296 | ?– | 6 | oui | Fiat Uno (2010) |
 | Fiat | Fiat City Car X1/23 | Q3071238 | ?– | 6 | non | Fiat City Car X1/23 |
+| Fiat | Fiat Uno | Q3071296 | ?– | 6 | oui | Fiat Uno (2010) |
 | Fiat | Fiat Cabriolet Pininfarina | Q30747967 | 1959– | 6 | oui | Fiat Cabriolet Pininfarina |
 | Fiat |  | Q3071276 | ?– | 6 | oui | Fiat Punto II |
 | Fiat | Fiat Weekend | Q4811015 | ?– | 6 | non | — |
@@ -619,10 +503,10 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat Topolino (2023) | Q118981470 | ?– | 5 | oui | Fiat Topolino (2023) |
 | Fiat | Fiat Fiorino | Q17628312 | ?– | 5 | oui | Fiat Fiorino (2014) - Peugeot Partner Rapid |
 | Fiat | Fiat S61 | Q25401757 | ?– | 5 | oui | — |
-| Fiat | Fiat 6640A | Q3071195 | ?– | 5 | oui | Fiat 6640A |
-| Fiat | Fiat 804 | Q3071220 | ?– | 5 | oui | Fiat 804 |
 | Fiat | Fiat 500 Moretti Coupé | Q3071164 | ?– | 5 | oui | Fiat 500 Moretti Coupé |
 | Fiat | Fiat 35-45 HP | Q3071153 | ?– | 5 | non | Fiat 35-45 HP |
+| Fiat | Fiat 6640A | Q3071195 | ?– | 5 | oui | Fiat 6640A |
+| Fiat | Fiat 804 | Q3071220 | ?– | 5 | oui | Fiat 804 |
 | Fiat |  | Q478821 | 2006– | 5 | oui | Fiat Panda II H2 |
 | Fiat | Fiat 1100 Trasformabile | Q493055 | ?– | 5 | oui | Fiat 1100 Trasformabile |
 | Fiat | Fiat Oltre | Q5861501 | 2005– | 5 | oui | Fiat Oltre |
@@ -635,8 +519,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Chrysler Valiant (VH) | Q5114694 | ?– | 4 | oui | Chrysler Valiant (VH) |
 | Fiat | Chrysler Valiant (VJ) | Q5114697 | ?– | 4 | oui | Chrysler Valiant (VJ) |
 | Fiat | Fiat 850T - 900T | Q4698880 | ?– | 4 | oui | Fiat 850T - 900T |
-| Fiat | Fiat Mio | Q5861499 | ?– | 4 | non | Fiat Mio |
 | Fiat | Fiat Fastback | Q59492127 | 2018– | 4 | oui | Fiat Fastback Concept |
+| Fiat | Fiat Mio | Q5861499 | ?– | 4 | non | Fiat Mio |
 | Fiat | Fiat 2472 Viberti | Q930373 | ?– | 4 | oui | Fiat 2472 Viberti |
 | Fiat | Chrysler TEVan | Q1088772 | ?– | 3 | oui | Chrysler TEVan |
 | Fiat | Fiat 126 BIS | Q1410438 | ?– | 3 | oui | — |
@@ -644,26 +528,26 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat Zic | Q2882344 | ?– | 3 | oui | — |
 | Fiat | Fiat 500 Giannini | Q3071163 | ?– | 3 | oui | Fiat 500 Giannini |
 | Fiat | Fiat 500 Giardiniera | Q3071161 | ?– | 3 | oui | Fiat 500 Giardiniera |
+| Fiat | Fiat City Taxi | Q3744450 | ?– | 3 | oui | Fiat City Taxi |
 | Fiat | Fiat 850 Coupé | Q3071223 | ?– | 3 | oui | Fiat 850 Coupé |
 | Fiat | Fiat 850 Spider | Q3071225 | ?– | 3 | oui | Fiat 850 Spider |
 | Fiat | Fiat Perla | Q3071268 | ?– | 3 | oui | Fiat Perla |
-| Fiat | Fiat City Taxi | Q3744450 | ?– | 3 | oui | Fiat City Taxi |
 | Fiat | Fiat 128 Coupé | Q3744386 | ?– | 3 | oui | Fiat 128 Coupé |
 | Fiat | Fiat 128 Rally | Q3744387 | ?– | 3 | oui | Fiat 128 Rally |
 | Fiat | Fiat 508 CM | Q3744401 | ?– | 3 | non | Fiat 508 CM |
 | Fiat | Fiat 1500 Coupé | Q30748236 | ?– | 3 | oui | Fiat 1500 Coupé |
+| Fiat | Fiat 500L Trekking | Q5446319 | ?– | 3 | non | — |
+| Fiat | Fiat Abarth 850TC Berlina | Q5446327 | ?– | 3 | oui | — |
 | Fiat | Chrysler VE Valiant | Q5114695 | ?– | 3 | oui | — |
 | Fiat | Chrysler VC Valiant | Q5114693 | ?– | 3 | oui | — |
 | Fiat | Fiat FCC Adventure | Q5861488 | 2005– | 3 | oui | — |
-| Fiat | Fiat 500L Trekking | Q5446319 | ?– | 3 | non | — |
-| Fiat | Fiat Abarth 850TC Berlina | Q5446327 | ?– | 3 | oui | — |
 | Fiat | Fiat 1600 | Q5861470 | ?– | 3 | oui | Fiat 1600 |
 | Fiat |  | Q966570 | ?– | 3 | oui | — |
 | Fiat | Fiat Spazio | Q10282060 | ?– | 2 | oui | — |
 | Fiat | Fiat Palio | Q10282058 | 2011– | 2 | oui | Fiat Palio (2012) |
-| Fiat |  | Q122978124 | ?– | 2 | non | — |
 | Fiat |  | Q12063159 | ?– | 2 | oui | — |
 | Fiat |  | Q118957236 | ?– | 2 | oui | — |
+| Fiat |  | Q122978124 | ?– | 2 | non | — |
 | Fiat | Fiat 130 Coupé | Q1410451 | ?– | 2 | oui | — |
 | Fiat |  | Q1410476 | ?– | 2 | oui | — |
 | Fiat | Fiat 1100-103 | Q16039779 | ?– | 2 | oui | Fiat 1100-103 |
@@ -674,14 +558,13 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat 802 | Q3071217 | ?– | 2 | non | Fiat 802 |
 | Fiat | Fiat 2100 | Q3271411 | ?– | 2 | oui | — |
 | Fiat |  | Q3744466 | ?– | 2 | oui | — |
+| Fiat | Fiat Phyllis | Q5446336 | ?– | 2 | non | — |
 | Fiat | Fiat 1500 GT | Q39075557 | ?– | 2 | oui | Fiat 1500 GT |
 | Fiat | Fiat 127 Sport | Q48805477 | ?– | 2 | oui | — |
 | Fiat | Fiat 700 | Q50397889 | ?– | 2 | non | — |
-| Fiat | Fiat Phyllis | Q5446336 | ?– | 2 | non | — |
 | Fiat | Fiat Croma | Q85869604 | ?– | 2 | oui | — |
 | Fiat | Fiat Topolino Barchetta | Q96582923 | ?– | 2 | non | — |
 | Fiat | Fiat 1600 Sport | Q98080587 | ?– | 2 | oui | — |
-| Fiat |  | Q123046965 | ?– | 1 | non | — |
 | Fiat | Fiat Scudo I | Q118235373 | ?– | 1 | non | — |
 | Fiat | Fiat Scudo II | Q118235396 | ?– | 1 | non | — |
 | Fiat | Fiat Scudo III | Q118235426 | ?– | 1 | non | — |
@@ -689,18 +572,19 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat Ulysse II | Q118236354 | ?– | 1 | non | — |
 | Fiat |  | Q120324597 | ?– | 1 | non | — |
 | Fiat |  | Q120766489 | ?– | 1 | non | — |
-| Fiat |  | Q1410462 | ?– | 1 | oui | — |
-| Fiat | Fiat 1600 Spider | Q1410465 | ?– | 1 | oui | — |
+| Fiat |  | Q123046965 | ?– | 1 | non | — |
 | Fiat |  | Q123183098 | ?– | 1 | non | — |
 | Fiat |  | Q125248138 | ?– | 1 | oui | — |
-| Fiat | Fiat 500 Hybrid | Q135419138 | ?– | 1 | non | Fiat 500 Hybrid |
 | Fiat | Fiat Multiplay | Q142393546 | 2026– | 1 | non | — |
+| Fiat |  | Q1410462 | ?– | 1 | oui | — |
+| Fiat | Fiat 1600 Spider | Q1410465 | ?– | 1 | oui | — |
+| Fiat | Fiat 500 Hybrid | Q135419138 | ?– | 1 | non | Fiat 500 Hybrid |
 | Fiat | Fiat Uno II | Q20055694 | 1989– | 1 | non | — |
 | Fiat |  | Q20825975 | ?– | 1 | non | — |
 | Fiat | Fiat Ritmo Abarth | Q20969072 | ?– | 1 | oui | Fiat Ritmo Abarth |
 | Fiat |  | Q2659244 | 2008– | 1 | non | — |
-| Fiat | Fiat 803 | Q3071218 | ?– | 1 | non | Fiat 803 |
 | Fiat | Fiat 508M | Q28790951 | ?– | 1 | non | — |
+| Fiat | Fiat 803 | Q3071218 | ?– | 1 | non | Fiat 803 |
 | Fiat | Fiat 124 Vignale | Q3744382 | ?– | 1 | non | — |
 | Fiat | Fiat Bravo HGT | Q3744437 | ?– | 1 | non | — |
 | Fiat |  | Q50397227 | 2007– | 1 | non | — |
@@ -711,11 +595,11 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat Abarth OT 1600 | Q50398240 | ?– | 1 | non | — |
 | Fiat |  | Q50398412 | 2006– | 1 | oui | — |
 | Fiat | Fiat 128 Teenager | Q50398686 | ?– | 1 | non | — |
+| Fiat | Citroën Nemo - Fiat Fiorino Qubo - Peugeot Bipper | Q8295528 | ?– | 1 | oui | — |
 | Fiat | Fiat Vanzic | Q5861506 | ?– | 1 | oui | — |
 | Fiat | Fiat Zicster | Q5861514 | ?– | 1 | oui | — |
 | Fiat | Fiat 1T | Q6009496 | ?– | 1 | non | — |
 | Fiat |  | Q56317551 | 1990– | 1 | oui | Fiat Panda Elettra |
-| Fiat | Citroën Nemo - Fiat Fiorino Qubo - Peugeot Bipper | Q8295528 | ?– | 1 | oui | — |
 | Fiat |  | Q112110572 | ?– | 0 | oui | — |
 | Fiat | Fiat Uno I | Q133256612 | 1983– | 0 | non | — |
 | Fiat | Fiat Cinquecento I | Q133256802 | 1991– | 0 | non | — |
@@ -726,7 +610,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Fiat | Fiat Palio I | Q133262035 | 1996– | 0 | non | — |
 | Fiat |  | Q136933123 | 2026– | 0 | non | — |
 | Fiat | Lancia Delta Group A | Q2295578 | ?– | 0 | non | — |
-| Fiat Chrysler Automobiles | Jeep Wrangler (JL) | Q47036822 | ?– | 5 | oui | — |
 | Fiat Group | Fiat Type 3 | Q2746379 | ?– | 11 | oui | Fiat Type 3 |
 | Fiat Group | Fiat 15 | Q3071130 | ?– | 8 | oui | Fiat 15 |
 | Fiat Professional | Citroën Jumper II - Peugeot Boxer II - Fiat Ducato III | Q18589861 | 2006– | 2 | oui | Citroën Jumper II - Peugeot Boxer II - Fiat Ducato III - Ram ProMaster - Opel Movano C |
@@ -758,9 +641,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Isotta Fraschini |  | Q111620861 | 1998– | 1 | non | — |
 | Isotta Fraschini |  | Q119894667 | ?– | 1 | non | — |
 | Itala | Itala 35 | Q139899436 | ?– | 4 | non | — |
+| Itala | Itala 120 | Q123746413 | ?– | 2 | oui | — |
 | Itala | Itala 35/40 | Q119846628 | ?– | 2 | oui | — |
 | Itala | Itala Special | Q115802997 | ?– | 2 | oui | — |
-| Itala | Itala 120 | Q123746413 | ?– | 2 | oui | — |
 | Itala |  | Q120782029 | ?– | 1 | non | — |
 | Itala |  | Q121092974 | ?– | 1 | non | — |
 | Italdesign | Italdesign GTZERO | Q28456865 | ?– | 5 | non | Italdesign GTZERO |
@@ -770,8 +653,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Iveco | Fiat-OM série « X » | Q3071114 | ?– | 5 | oui | Fiat-OM série « X » |
 | Iveco | Magirus-Deutz Eckhauber | Q4043614 | ?– | 3 | oui | — |
 | Iveco | Iveco Vision | Q109285780 | ?– | 1 | oui | — |
-| Jeep | Jeep Wrangler (JK) | Q47036821 | ?– | 8 | oui | Jeep Wrangler (JK) |
-| Jeep | Jeep Gladiator | Q12012933 | 2005– | 1 | oui | — |
 | Junior F.J.T.A. |  | Q119857151 | ?– | 1 | non | — |
 | Junior F.J.T.A. |  | Q119889808 | ?– | 1 | non | — |
 | Lamborghini | Lamborghini 350 GTV | Q2307240 | 1963– | 17 | oui | Lamborghini 350 GTV |
@@ -783,9 +664,9 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Lamborghini | Lamborghini Pregunta | Q911661 | 1999– | 8 | oui | Lamborghini Pregunta |
 | Lamborghini | Lamborghini LM004 | Q3354953 | ?– | 7 | non | — |
 | Lamborghini | Lamborghini Gallardo Superleggera | Q1127712 | ?– | 6 | oui | Lamborghini Gallardo Superleggera |
+| Lamborghini | Lamborghini LMA002 | Q1781628 | ?– | 6 | oui | — |
 | Lamborghini | Lamborghini Concept S | Q1797639 | 2005– | 6 | oui | Lamborghini Concept S |
 | Lamborghini | Lamborghini P140 | Q1801474 | 1988– | 6 | oui | — |
-| Lamborghini | Lamborghini LMA002 | Q1781628 | ?– | 6 | oui | — |
 | Lamborghini | Lamborghini Faena | Q10316140 | 1950– | 5 | oui | — |
 | Lamborghini | Lamborghini V12 Vision Gran Turismo | Q124741789 | ?– | 5 | oui | Lamborghini V12 Vision Gran Turismo |
 | Lamborghini | Lamborghini LM003 | Q3509868 | ?– | 5 | non | — |
@@ -796,8 +677,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Lamborghini |  | Q25401080 | ?– | 4 | oui | — |
 | Lamborghini | Lamborghini 400GT Monza | Q6481513 | ?– | 4 | oui | — |
 | Lamborghini | Lamborghini Temerario GT3 | Q131236923 | ?– | 3 | non | Lamborghini Temerario GT3 |
-| Lamborghini | Lamborghini Gallardo LP570-4 Superleggera | Q2185775 | ?– | 3 | oui | Lamborghini Gallardo LP570-4 Superleggera |
 | Lamborghini | Lamborghini Gallardo Spyder | Q2422676 | ?– | 3 | oui | — |
+| Lamborghini | Lamborghini Gallardo LP570-4 Superleggera | Q2185775 | ?– | 3 | oui | Lamborghini Gallardo LP570-4 Superleggera |
 | Lamborghini | Lamborghini QVX | Q3216676 | ?– | 3 | non | Lamborghini QVX |
 | Lamborghini | Lamborghini Huracán LP 640-4 Performante | Q55984138 | ?– | 3 | oui | — |
 | Lamborghini | Lamborghini Gallardo LP550-2 | Q10316141 | ?– | 2 | oui | — |
@@ -818,12 +699,12 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Lamborghini | Lamborghini Miura P400 S | Q11752697 | ?– | 1 | oui | — |
 | Lamborghini |  | Q126911990 | 1991– | 1 | non | — |
 | Lamborghini |  | Q2298635 | ?– | 1 | oui | — |
+| Lamborghini | Lamborghini Murciélago 40th Anniversary | Q5221274 | ?– | 1 | oui | — |
 | Lamborghini | Lamborghini P132 | Q50398035 | 1950– | 1 | oui | — |
 | Lamborghini | Lamborghini P147 Gandini | Q50398039 | 1950– | 1 | oui | — |
 | Lamborghini | Lamborghini P147 Zagato | Q50398037 | ?– | 1 | oui | — |
 | Lamborghini | Lamborghini Diablo Roadster prototype | Q50398040 | 1950– | 1 | oui | — |
 | Lamborghini | Lamborghini Urus Concept | Q50398591 | ?– | 1 | oui | — |
-| Lamborghini | Lamborghini Murciélago 40th Anniversary | Q5221274 | ?– | 1 | oui | — |
 | Lamborghini | Lamborghini Aventador SVJ | Q86735071 | ?– | 1 | oui | — |
 | Lamborghini | Lamborghini Gallardo LP550-2 Spyder | Q90991868 | ?– | 1 | oui | — |
 | Lamborghini | Lamborghini Gallardo LP560-4 Spyder | Q90992035 | ?– | 1 | oui | — |
@@ -894,8 +775,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Maserati | Maserati V8RI | Q1750866 | ?– | 6 | oui | Maserati Tipo V8RI |
 | Maserati | Maserati Racing | Q2123025 | ?– | 6 | oui | Maserati Racing |
 | Maserati | Maserati 350S | Q1644853 | ?– | 5 | oui | Maserati 350S |
-| Maserati | Maserati A6G 2000 | Q16487484 | ?– | 5 | oui | Maserati A6G 2000 |
 | Maserati | Maserati 6C-34 | Q1766766 | ?– | 5 | oui | Maserati 6C-34 |
+| Maserati | Maserati A6G 2000 | Q16487484 | ?– | 5 | oui | Maserati A6G 2000 |
 | Maserati | Maserati 4CM | Q3850747 | ?– | 5 | oui | Maserati 4CM |
 | Maserati | Maserati 420 | Q3850745 | ?– | 5 | oui | — |
 | Maserati | Maserati Spyder | Q3850764 | ?– | 5 | oui | — |
@@ -915,8 +796,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Maserati | Maserati 430 | Q11340343 | ?– | 2 | oui | — |
 | Maserati | Maserati GranCabrio II | Q124737020 | ?– | 2 | oui | — |
 | Maserati | Maserati 200SI | Q17582676 | ?– | 2 | oui | — |
-| Maserati | Maserati Tipo 154 | Q3850767 | ?– | 2 | oui | — |
 | Maserati | Maserati A6 1500 | Q3850754 | ?– | 2 | oui | — |
+| Maserati | Maserati Tipo 154 | Q3850767 | ?– | 2 | oui | — |
 | Maserati | Maserati 222 | Q39080130 | ?– | 2 | oui | — |
 | Maserati |  | Q39080166 | ?– | 2 | oui | — |
 | Maserati |  | Q39080175 | ?– | 2 | oui | — |
@@ -936,37 +817,34 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Maserati | Maserati Biturbo Spyder | Q44954496 | ?– | 1 | oui | — |
 | Maserati | Maserati 320S | Q50398188 | 2005– | 1 | non | — |
 | Maserati | Maserati Biturbo | Q55523995 | ?– | 1 | oui | — |
-| Meccanica Taraschi |  | Q123023844 | ?– | 1 | non | — |
 | Meccanica Taraschi |  | Q122914540 | ?– | 1 | non | — |
+| Meccanica Taraschi |  | Q123023844 | ?– | 1 | non | — |
 | NSU | Bertone NSU Trapeze | Q19382474 | 1973– | 6 | oui | Bertone NSU Trapeze |
 | Nardi | Nardi 750LM | Q1965225 | ?– | 3 | oui | — |
 | Neri and Bonacini |  | Q134609224 | ?– | 1 | non | — |
 | Nissan | Autech Zagato Stelvio | Q11293292 | 1989– | 4 | non | — |
 | OSCA | 1964 OSCA 1600 GT Zagato s/n 011 | Q104759891 | ?– | 3 | oui | — |
 | OSCA | OSCA MT6 | Q140322232 | ?– | 3 | oui | — |
-| OSCA |  | Q123129139 | ?– | 1 | non | — |
 | OSCA |  | Q122233330 | ?– | 1 | non | — |
+| OSCA |  | Q123129139 | ?– | 1 | non | — |
 | OSCA |  | Q123174476 | ?– | 1 | non | — |
 | Officine Stampaggi Industriali | OSI 20M TS Coupé | Q1450832 | ?– | 7 | oui | OSI Ford 20M TS Coupé |
 | Officine Stampaggi Industriali | OSI 1200 | Q17635911 | ?– | 2 | oui | OSI 1200 |
-| Opel | Opel Combo | Q1136710 | ?– | 29 | oui | Opel Combo |
-| Opel | Opel Experimental Concept | Q122216806 | ?– | 1 | oui | — |
 | Opel | Opel Kadett 1.4S Fashion | Q108296547 | ?– | 0 | non | — |
 | Osella | Osella FA30 | Q56084717 | ?– | 2 | oui | — |
 | Pagani | Pagani Zonda Cinque | Q672427 | ?– | 5 | oui | — |
 | Pagani | Pagani Zonda F | Q1606053 | ?– | 3 | oui | — |
 | Pagani | Pagani Zonda C 12 S | Q10968884 | ?– | 2 | oui | — |
 | Pagani | Pagani Zonda C12-S Monza | Q3809948 | ?– | 2 | oui | — |
-| Pagani | Pagani Zonda C12-S 7.0 | Q1960721 | ?– | 1 | non | — |
 | Pagani | Pagani Zonda Revolution | Q17624259 | ?– | 1 | non | — |
+| Pagani | Pagani Zonda C12-S 7.0 | Q1960721 | ?– | 1 | non | — |
 | Pagani | Pagani Zonda C12 6.0 | Q2288442 | ?– | 1 | non | — |
-| Peugeot | Citroën Berlingo électrique | Q5122855 | ?– | 2 | oui | — |
 | Piaggio | Piaggio Porter | Q1361154 | ?– | 10 | oui | Piaggio Porter |
 | Piaggio | Piaggio Quargo | Q3901864 | ?– | 5 | oui | Piaggio Quargo |
 | Piaggio | Piaggio M500 | Q140355277 | ?– | 2 | non | — |
 | Pininfarina | H2 Speed | Q29786948 | ?– | 5 | oui | GreenGT H2 Speed |
-| Pininfarina | Ferrari 365 P Berlinetta Speciale | Q3743092 | ?– | 5 | oui | Ferrari 365 P Berlinetta Speciale |
 | Pininfarina | Pininfarina Nido | Q3388736 | ?– | 5 | oui | Pininfarina Nido |
+| Pininfarina | Ferrari 365 P Berlinetta Speciale | Q3743092 | ?– | 5 | oui | Ferrari 365 P Berlinetta Speciale |
 | Pininfarina | Pininfarina PF 200 | Q116785566 | ?– | 2 | oui | — |
 | Pininfarina | Pininfarina Sintesi | Q3905217 | ?– | 2 | non | — |
 | Pininfarina | Pininfarina X | Q50398411 | 1950– | 2 | oui | Pininfarina X |
@@ -980,8 +858,8 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Q124966126 | Ferrari F1-2000 | Q2009683 | ?– | 20 | oui | Ferrari F1-2000 |
 | Q124966126 | Ferrari F2001 | Q172223 | ?– | 19 | oui | Ferrari F2001 |
 | Q124966126 | Ferrari F60 | Q173355 | ?– | 19 | oui | Ferrari F60 |
-| Q124966126 | Ferrari F138 | Q3883598 | ?– | 19 | oui | Ferrari F138 |
 | Q124966126 | Ferrari F310 | Q521425 | ?– | 19 | oui | Ferrari F310 |
+| Q124966126 | Ferrari F138 | Q3883598 | ?– | 19 | oui | Ferrari F138 |
 | Q124966126 | Ferrari SF90 | Q61738298 | ?– | 19 | oui | Ferrari SF90 |
 | Q124966126 | Ferrari F399 | Q172222 | ?– | 18 | oui | Ferrari F399 |
 | Q124966126 | Ferrari SF-23 | Q116685266 | ?– | 17 | oui | Ferrari SF-23 |
@@ -1087,7 +965,6 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Stanguellini |  | Q121932340 | ?– | 1 | non | — |
 | Stanguellini |  | Q122947653 | ?– | 1 | non | — |
 | Stanguellini |  | Q122947659 | ?– | 1 | non | — |
-| Stellantis | Jeep Grand Cherokee | Q21233165 | ?– | 4 | oui | — |
 | Stellantis North America | Chrysler Drifter | Q5114652 | ?– | 6 | oui | Chrysler Drifter |
 | Stellantis North America | Chrysler Nassau | Q285319 | ?– | 4 | oui | Chrysler Nassau |
 | Stola | Stola Dedica | Q50398190 | 1950– | 1 | non | — |
@@ -1135,17 +1012,7 @@ Tous les modèles automobiles de ce pays connus de Wikidata, comparés aux carte
 | Alfa Romeo 4C Spider | Q91024624 | 1 | ar-4c |
 | Alfa Romeo Giulia Quadrifoglio | Q91024662 | 1 | ar-giulia15 |
 | Alfa Romeo Spider Mk3 | Q91025153 | 1 | ar-spider |
-|  | Q96755530 | 1 | ar-p2 |
-| Citroën C4 X | Q112806529 | 5 | cit-c43 |
-| Citroën C4 Picasso (1st generation) | Q113147169 | 3 | cit-c4picasso1 |
-| Citroën e-C4 | Q111971355 | 2 | cit-c42 |
-| Citroën DS3 Cabrio | Q90701162 | 1 | cit-ds3, cit-ds3racing |
-| Citroën DS3 Electrum | Q90701166 | 1 | cit-ds3, cit-ds3racing |
-| Citroën C2 R2 | Q90921710 | 1 | cit-c2 |
-| Citroën XM Serie I | Q91025324 | 1 | cit-xm |
-| Citroën XM Serie II | Q91025333 | 1 | cit-xm |
-| Citroën type 5 HP C3 torpédo 2 places et demi | Q115849096 | 0 | cit-5hp |
-| Gv-pv-18 | Q20538511 | 0 | cit-zx |
+|  | Q96755530 | 1 | ar-p3 |
 | Ferrari 365 GT4 2+2 | Q1407683 | 6 | fer-400 |
 |  | Q141591641 | 6 | fer-812 |
 | Ferrari 348 TB/GTB | Q91026200 | 1 | fer-348 |
