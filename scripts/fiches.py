@@ -508,6 +508,16 @@ def tableaux(texte):
                 v = valeurs(champ, cellule) if champ != "acc" else []
                 if not v:
                     v = nus(champ, re.sub(r"\b(?:a|à|at|bei|@)\s*[\d .]+\s*(?:giri/min|tr/min|rpm|U/min|min-1).*", "", cellule, flags=re.I))
+                    # Nombre nu : l'unité est dans l'en-tête. « mph », « lb-ft », « lb », « kW » sont convertis
+                    # (Claude, IA, 24/12/2026 : la 997 avait reçu 177 « km/h », en fait 177 mph).
+                    e = entetes[i].lower() if i < len(entetes) else ""
+                    facteur = (1.609 if champ == "vmax" and "mph" in e else
+                               1.356 if champ == "couple" and re.search(r"lb.?ft|ft.?lb|lbf", e) else
+                               0.4536 if champ == "poids" and re.search(r"\blbs?\b|pound", e) else
+                               1.36 if champ == "puissance" and re.search(r"\bkw\b", e) and not re.search(r"\b(?:ch|cv|ps|hp)\b", e) else 1)
+                    if champ == "acc" and re.search(r"0\s*[-–]\s*60\s*mph", e):
+                        v = []  # 0 à 60 mph n'est pas le 0 à 100 km/h
+                    v = [round(x * facteur) if champ != "acc" else x for x in v]
                 if v:
                     res.setdefault(champ, []).extend(v)
     return {k: sorted({min(v), max(v)}) for k, v in res.items() if v and max(v) <= 4 * min(v)}
@@ -577,6 +587,9 @@ def main(marque, cibles=None):
     textes = json.loads(textes_path.read_text(encoding="utf-8")) if textes_path.exists() else {}
     journal = []
     debut_suivi = time.time()
+    SUIVIS = ("puissance", "couple", "vmax", "acc", "poids", "prod", "prodTxt", "fin")
+    avant = {c["id"]: {k: json.loads(json.dumps(c.get(k))) for k in SUIVIS} for c in cards}
+    sources_avant = {c["id"]: dict(c.get("sources") or {}) for c in cards}
     for numero, row in enumerate(rows, 1):
         A.avancement(numero, len(rows), debut_suivi, (row.get("nom") or row.get("id") or "").strip())
         card = by_id.get((row.get("id") or "").strip())
@@ -618,6 +631,8 @@ def main(marque, cibles=None):
                     if vus:
                         rempli.append(f"prod à vérifier, texte {langue} : " + ", ".join(map(str, vus)))
                 for champ, valeur in (lire(ib, langue).items() if langue in LANGUES_INFOBOX else ()):
+                    if champ == "prod" and card.get("prodTxt") in ("concept", "en production"):
+                        continue  # un concept ou une voiture encore produite n'a pas de total (Claude, IA, 24/12/2026)
                     if R.is_missing(card.get(champ)) or (champ == "prod" and card.get(champ) in (None, 0)):
                         card[champ] = valeur
                         card.setdefault("sources", {})[champ] = url
@@ -675,6 +690,32 @@ def main(marque, cibles=None):
         except R.requests.RequestException as error:
             journal.append((card, f"erreur réseau ({error})"))
             print(f"{card['id']} : erreur réseau ({error})", file=sys.stderr)
+    # Article partagé (Claude, IA, 24/12/2026) : quand un même article a rempli la même case de plusieurs
+    # cartes (944 et 944 Turbo, 964 et 964 RS, Boxster 986/987/981…), la valeur décrit tout le modèle et pas
+    # la carte : on annule ces remplissages, ils deviennent des pistes pour le recoupement à la main.
+    par_source = {}
+    for c in cards:
+        for k in SUIVIS:
+            if k != "prodTxt" and c.get(k) != avant.get(c["id"], {}).get(k):
+                url = (c.get("sources") or {}).get(k, "")
+                if url:
+                    par_source.setdefault((k, url.split("#")[0]), []).append(c)
+    notes = {}
+    for (k, url), groupe in par_source.items():
+        if len(groupe) < 2:
+            continue
+        for c in groupe:
+            notes.setdefault(c["id"], []).append(f"{k} à vérifier, article partagé avec {len(groupe) - 1} autre(s) carte(s) : "
+                                                 f"{c.get(k)} ({url})")
+            c[k] = avant[c["id"]][k]
+            if k == "prod":
+                c["prodTxt"] = avant[c["id"]]["prodTxt"]
+            if k in sources_avant[c["id"]]:
+                c["sources"][k] = sources_avant[c["id"]][k]
+            else:
+                c.get("sources", {}).pop(k, None)
+    journal = [(c, a + (" — ANNULÉ (article partagé) : " + " ; ".join(notes[c["id"]]) if c["id"] in notes else ""))
+               for c, a in journal]
     R.CARDS_PATH.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     textes_path.write_text(json.dumps(textes, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     stats = ("puissance", "couple", "vmax", "acc", "poids")
