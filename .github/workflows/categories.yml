@@ -1,0 +1,136 @@
+name: Catégories
+# Robot Catégories (Claude, IA, 25/12/2026) : compare la catégorie et la carrosserie de chaque carte à Wikidata,
+# aux infobox Wikipédia et à la date. Ne modifie aucune carte : il écrit seulement data/categories/<liste>.json et
+# data/rapport-categories.md. Une copie par liste, en parallèle ; une seule étape finale dépose le tout.
+run-name: "Catégories : ${{ inputs.marque }}${{ inputs.branche && format(' → {0}', inputs.branche) || '' }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      marque:
+        description: "Liste(s) de data/sources/<liste>.csv, séparées par des virgules (lamborghini,maserati), traitées en parallèle"
+        required: true
+        type: string
+      cartes:
+        description: "Facultatif : identifiants des cartes, séparés par des virgules. Vide = toutes les cartes des listes."
+        required: false
+        type: string
+        default: ""
+      branche:
+        description: "Branche où déposer le résultat (ex. serie/italie). Vide = pull request."
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: categories-${{ inputs.branche || github.ref }}-${{ inputs.marque }}
+  cancel-in-progress: false
+
+jobs:
+  listes:
+    runs-on: ubuntu-latest
+    outputs:
+      listes: ${{ steps.l.outputs.listes }}
+    steps:
+      - id: l
+        env:
+          MARQUE: ${{ inputs.marque }}
+        run: |
+          echo "listes=$(python3 -c 'import json,sys; print(json.dumps([l.strip().lower() for l in sys.argv[1].split(",") if l.strip()]))' "$MARQUE")" >> "$GITHUB_OUTPUT"
+
+  travail:
+    needs: listes
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        liste: ${{ fromJSON(needs.listes.outputs.listes) }}
+    env:
+      AVANCEMENT_LISTE: ${{ matrix.liste }}
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branche || github.ref }}
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Installer requests
+        run: python -m pip install requests
+      - name: Comparer catégories et carrosseries aux sources
+        env:
+          MARQUE: ${{ matrix.liste }}
+          CARTES: ${{ inputs.cartes }}
+        run: |
+          if [ -n "$CARTES" ]; then CARTES=$(python scripts/paquet.py cartes "$MARQUE" "$CARTES"); [ -z "$CARTES" ] && echo "Aucune carte demandée dans $MARQUE" && exit 0; fi
+          python scripts/categories.py "$MARQUE" "$CARTES"
+      - name: Emballer le travail de cette liste
+        env:
+          LISTE: ${{ matrix.liste }}
+        run: python scripts/paquet.py emballer "$LISTE" "paquet-$LISTE"
+      - name: Transmettre le paquet à l'étape finale
+        uses: actions/upload-artifact@v4
+        with:
+          name: paquet-${{ matrix.liste }}
+          path: paquet-${{ matrix.liste }}
+          retention-days: 3
+
+  assembler:
+    needs: [listes, travail]
+    if: ${{ !cancelled() && needs.listes.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branche || github.ref }}
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Recevoir les paquets de chaque liste
+        uses: actions/download-artifact@v4
+        with:
+          pattern: paquet-*
+          path: paquets
+      - name: Déballer tous les paquets sur une seule copie
+        env:
+          MARQUE: ${{ inputs.marque }}
+        run: |
+          dossiers=()
+          for l in ${MARQUE//,/ }; do dossiers+=("paquets/paquet-$(echo "$l" | tr 'A-Z' 'a-z')"); done
+          python scripts/paquet.py deballer "${dossiers[@]}"
+          rm -rf paquets
+      - name: Ouvrir une pull request
+        if: ${{ !inputs.branche }}
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: categories/${{ inputs.marque }}
+          commit-message: "Catégories : ${{ inputs.marque }} (robot, Claude IA)"
+          title: "Catégories : ${{ inputs.marque }}"
+          body: "Robot Catégories : catégorie et carrosserie de chaque carte comparées aux sources. Aucune carte modifiée. Voir data/rapport-categories.md."
+          add-paths: |
+            data/categories
+            data/rapport-categories.md
+      - name: Déposer sur la branche de travail
+        if: ${{ inputs.branche }}
+        env:
+          BRANCHE: ${{ inputs.branche }}
+          MARQUE: ${{ inputs.marque }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -- data/categories data/rapport-categories.md
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -m "Catégories : $MARQUE (robot, Claude IA)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin "$BRANCHE" && git push origin "HEAD:$BRANCHE" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
