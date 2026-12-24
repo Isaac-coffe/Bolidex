@@ -91,7 +91,7 @@ for l in sorted(lignes, key=lambda l: -l['langues']):
         else:
             vus[l['nom']] = l['qid']
 cols = ['qid', 'nom', 'marque', 'annees', 'langues', 'image', 'decision', 'liste', 'carte', 'categorie', 'raison', 'lien']
-with open('/home/claude/bolidex/data/inventaire/tri-france.csv', 'w', newline='') as f:
+with open('/home/claude/bolidex/data/inventaire/tri-france-A.csv', 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); [w.writerow({k: l.get(k, '') for k in cols}) for l in lignes]
 from collections import Counter
 print(Counter(l['decision'] for l in lignes)); print(Counter(l.get('liste') for l in lignes if l['decision'] == 'ajouter'))
