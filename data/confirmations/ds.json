@@ -1,0 +1,1467 @@
+{
+ "ds-ds7": {
+  "nom": "DS DS 7",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     130,
+     360
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       130.0,
+       300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       130.0,
+       360.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       50.0,
+       225.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     250,
+     520
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_7",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       250.0,
+       520.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       250.0,
+       520.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       230.0,
+       520.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     195,
+     234
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_7",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       195.0,
+       234.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       135.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       135.0,
+       135.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       194.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.9,
+     9.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_7",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       5.9,
+       9.4
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       5.6,
+       11.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       5.6,
+       11.9
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1493,
+     1900
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DS_7_(crossover)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1760.0,
+       1760.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1393.0,
+       1860.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       200000.0,
+       200000.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       1500.0,
+       1500.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/DS_7_Crossback",
+      "valeur": [
+       14158.0,
+       14158.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2785,
+       2785
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.5,
+     2.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1.6,
+       1.6
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       2.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Hybride",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Hybride": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Automatique 8 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_7_Crossback",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ds-ds3": {
+  "nom": "DS DS 3 Crossback",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100,
+     155
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       82.0,
+       210.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       136.0,
+       136.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       77.0,
+       156.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       131.0,
+       131.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       87.0,
+       157.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     205,
+     260
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       205.0,
+       260.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       205.0,
+       300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       118.0,
+       300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       205.0,
+       300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     150,
+     208
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       150.0,
+       208.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       150.0,
+       208.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       150.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       150.0,
+       208.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.2,
+     11.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       8.2,
+       11.4
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       8.2,
+       11.4
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       6.5,
+       14.2
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       8.2,
+       11.4
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1170,
+     1525
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       1170.0,
+       1525.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       1245.0,
+       1625.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1205.0,
+       1523.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1145.0,
+       1498.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 53375,
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       53375.0,
+       53375.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       85000.0,
+       85000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/DS_3_Crossback",
+      "valeur": [
+       1500.0,
+       1500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1562,
+       1562
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1.5,
+       1.5
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.5
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Électrique": 57,
+       "Diesel": 43
+      },
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 6 rapports ou automatique 8 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_Crossback",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Variation continue": 57,
+       "Automatique 8": 43
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ds-ds9": {
+  "nom": "DS DS 9",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     225,
+     360
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_9",
+      "valeur": [
+       225.0,
+       225.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_9",
+      "valeur": [
+       225.0,
+       360.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       224.0,
+       224.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       52.0,
+       211.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     300,
+     520
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_9",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     236,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_9",
+      "valeur": [
+       236.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.6,
+     8.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_9",
+      "valeur": [
+       5.6,
+       8.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1540,
+     1909
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/DS_9",
+      "valeur": [
+       1615.0,
+       1984.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_9",
+      "valeur": [
+       1615.0,
+       1984.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1540.0,
+       1864.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1814.0,
+       1906.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 10000,
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/DS_9",
+      "valeur": [
+       10000.0,
+       10000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/DS_9",
+      "valeur": [
+       2324.0,
+       2324.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       130,
+       130
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.6,
+     1.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1.6,
+       1.6
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.6,
+       1.6
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Hybride",
+    "source_carte": "",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Essence": 62,
+       "Hybride": 38
+      },
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Automatique 8 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_9",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ds-ds4": {
+  "nom": "DS DS 4 (2021)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     130,
+     225
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_4_(2021)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/DS_4",
+      "valeur": [
+       111.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DS_4",
+      "valeur": [
+       163.0,
+       163.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS4",
+      "valeur": [
+       92.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       181.0,
+       181.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       47.0,
+       188.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     160,
+     340
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DS_4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS4",
+      "valeur": [
+       160.0,
+       400.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     190,
+     235
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DS_4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS4",
+      "valeur": [
+       160.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.9,
+     11.3
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DS_4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS4",
+      "valeur": [
+       7.1,
+       12.9
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1360,
+     1496
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DS_4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS4",
+      "valeur": [
+       1352.0,
+       1792.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1420.0,
+       1420.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1327.0,
+       1628.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/DS%E3%82%AA%E3%83%BC%E3%83%88%E3%83%A2%E3%83%93%E3%83%AB%E3%82%BA%E3%83%BBDS_N%C2%B04",
+      "valeur": [
+       26.0,
+       26.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/DS%E3%82%AA%E3%83%BC%E3%83%88%E3%83%A2%E3%83%93%E3%83%AB%E3%82%BA%E3%83%BBDS_N%C2%B04",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1114,
+       1114
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_4_(2021)",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1.6,
+       1.6
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.6
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Hybride",
+    "source_carte": "",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Automatique 8 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_4_(2021)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ds-n8": {
+  "nom": "DS N°8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     230,
+     350
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_N°8",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_N%C2%B08",
+      "valeur": [
+       230.0,
+       350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       150.0,
+       193.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     343,
+     509
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_N%C2%B08",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     190
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_N%C2%B08",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DS_N%C2%B08",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.4,
+     7.8
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_N%C2%B08",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     2132,
+     2289
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/DS_N%C2%B08",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_N%C2%B08",
+      "valeur": [
+       2132.0,
+       2289.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2107.0,
+       2264.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       150,
+       150
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "ds-etense": {
+  "nom": "DS E-Tense",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     402
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_E-Tense",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DS_E-Tense",
+      "valeur": [
+       408.0,
+       408.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     516
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_E-Tense",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_E-Tense",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_E-Tense",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_E-Tense",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_E-Tense",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/DS_E-Tense",
+      "valeur": [
+       1800.0,
+       1800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ds-fe": {
+  "nom": "DS E-Tense FE20",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     340
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_E-Tense_FE20",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

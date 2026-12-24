@@ -1,0 +1,1556 @@
+{
+ "fr-matradjet": {
+  "nom": "Matra Djet",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     70,
+     95
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Djet",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       70.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       67.0,
+       69.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     98
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Djet",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     170,
+     210
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Djet",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       165.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     11.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Djet",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     540,
+     740
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Djet",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       600.0,
+       650.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       660.0,
+       660.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       705.0,
+       750.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1693,
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Djet",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       1495.0,
+       1495.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       198.0,
+       198.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       1691.0,
+       1691.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       198.0,
+       198.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       16.0,
+       16.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Djet",
+      "valeur": [
+       1491.0,
+       1491.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.1,
+     1.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Djet",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.11,
+       1.4
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-matra530": {
+  "nom": "Matra 530",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     73,
+     75
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_530",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra_530",
+      "valeur": [
+       72.0,
+       72.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Matra_M530",
+      "valeur": [
+       73.0,
+       78.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Matra_530",
+      "valeur": [
+       74.0,
+       79.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_530",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       70.0,
+       77.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_530",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Matra_530",
+      "valeur": [
+       132.0,
+       132.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     175
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_530",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Matra_M530",
+      "valeur": [
+       170.0,
+       170.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_530",
+      "valeur": [
+       153.0,
+       175.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     14.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_530",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     860,
+     935
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_530",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Matra_M530",
+      "valeur": [
+       860.0,
+       860.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Matra_M530",
+      "valeur": [
+       860.0,
+       860.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Matra_530",
+      "valeur": [
+       860.0,
+       860.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       843.0,
+       933.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 9609,
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_530",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra_530",
+      "valeur": [
+       10000.0,
+       10000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Matra_M530",
+      "valeur": [
+       9609.0,
+       9609.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%88%E3%83%A9%E3%83%BBM530",
+      "valeur": [
+       4731.0,
+       4731.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%88%E3%83%A9%E3%83%BBM530",
+      "valeur": [
+       2062.0,
+       2062.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Matra_530",
+      "valeur": [
+       9609.0,
+       9609.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2,
+       2
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.7,
+     1.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_530",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.69,
+       1.69
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-bagheera": {
+  "nom": "Matra Bagheera",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     84,
+     90
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       84.0,
+       90.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       84.0,
+       90.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       168.0,
+       168.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       85.0,
+       91.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       85.0,
+       171.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       84.0,
+       90.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Simca_Matra_Bagheera",
+      "valeur": [
+       84.0,
+       90.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       83.0,
+       89.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     105,
+     123
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Simca_Matra_Bagheera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       108.0,
+       124.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       108.0,
+       124.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       105.0,
+       123.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     185
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Simca_Matra_Bagheera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       182.0,
+       182.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       180.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       185.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       185.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       176.0,
+       186.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       185.0,
+       185.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     12.0,
+     12.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Simca_Matra_Bagheera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       12.7,
+       12.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       12.5,
+       12.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       5.0,
+       11.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       12.0,
+       12.5
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     980,
+     1015
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Simca_Matra_Bagheera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       960.0,
+       1015.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       900.0,
+       1015.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       895.0,
+       1015.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       965.0,
+       965.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       895.0,
+       1015.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       980.0,
+       1015.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       920.0,
+       1046.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 47802,
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       11264.0,
+       11264.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       47802.0,
+       47802.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Bagheera",
+      "valeur": [
+       520.0,
+       520.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Matra_Bagheera",
+      "valeur": [
+       47802.0,
+       47802.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       107,
+       107
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.3,
+     1.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra-Simca_Bagheera",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.29,
+       1.44
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-rancho": {
+  "nom": "Matra Rancho",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     80
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Rancho",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       78.0,
+       84.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1130
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Matra_Rancho",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+      "valeur": [
+       1129.0,
+       1129.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Matra-Simca_Rancho",
+      "valeur": [
+       1130.0,
+       1130.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1050.0,
+       1200.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 56700,
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+      "valeur": [
+       56457.0,
+       56457.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+      "valeur": [
+       13268.0,
+       13268.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+      "valeur": [
+       11345.0,
+       11345.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+      "valeur": [
+       4073.0,
+       4073.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%88%E3%83%A9%E3%83%BB%E3%82%B7%E3%83%A0%E3%82%AB%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A7",
+      "valeur": [
+       6000.0,
+       6000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       48,
+       48
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.4,
+     1.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_Rancho",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.42,
+       1.44
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-murena": {
+  "nom": "Matra Murena",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     92,
+     142
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       142.0,
+       142.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       92.0,
+       142.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Murena",
+      "valeur": [
+       92.0,
+       142.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Murena",
+      "valeur": [
+       118.0,
+       142.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%AB%E3%83%9C%E3%83%BB%E3%83%9E%E3%83%88%E3%83%A9%E3%83%BB%E3%83%A0%E3%83%AC%E3%83%BC%E3%83%8A",
+      "valeur": [
+       89.0,
+       144.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       71.0,
+       209.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     132,
+     187
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Murena",
+      "valeur": [
+       132.0,
+       183.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%AB%E3%83%9C%E3%83%BB%E3%83%9E%E3%83%88%E3%83%A9%E3%83%BB%E3%83%A0%E3%83%AC%E3%83%BC%E3%83%8A",
+      "valeur": [
+       132.0,
+       187.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     182,
+     210
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       182.0,
+       210.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%AB%E3%83%9C%E3%83%BB%E3%83%9E%E3%83%88%E3%83%A9%E3%83%BB%E3%83%A0%E3%83%AC%E3%83%BC%E3%83%8A",
+      "valeur": [
+       182.0,
+       210.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.4,
+     11.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       3.0,
+       11.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1000
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       1050.0,
+       1100.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       1000.0,
+       1050.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Murena",
+      "valeur": [
+       930.0,
+       1030.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       930.0,
+       1204.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 10680,
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       5640.0,
+       5640.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       4560.0,
+       4560.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       480.0,
+       480.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       74.0,
+       74.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       55000.0,
+       55000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       25000.0,
+       25000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       10000.0,
+       10000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       480.0,
+       480.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Murena",
+      "valeur": [
+       10680.0,
+       10680.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Murena",
+      "valeur": [
+       5640.0,
+       5640.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Murena",
+      "valeur": [
+       4560.0,
+       4560.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Matra_Murena",
+      "valeur": [
+       480.0,
+       480.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       5640.0,
+       5640.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       4560.0,
+       4560.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Talbot-Matra_Murena",
+      "valeur": [
+       480.0,
+       480.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       286,
+       286
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.6,
+     2.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Matra_Murena",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.58,
+       2.96
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-ms80": {
+  "nom": "Matra MS80",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     430
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_MS80",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     540
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Matra_MS80",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Matra_MS80",
+      "valeur": [
+       540.0,
+       540.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-ms670": {
+  "nom": "Matra MS670",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     450
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Matra_MS670",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     675,
+     700
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Matra-Simca_MS670",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

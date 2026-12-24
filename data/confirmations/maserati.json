@@ -33,20 +33,127 @@
      }
     ]
    },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Tipo_26_M",
+      "valeur": [
+       230.0,
+       230.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Tipo_26M",
+      "valeur": [
+       205.0,
+       220.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "poids": {
     "valeur": [
-     800
+     720,
+     780
     ],
-    "source_carte": "https://en.wikipedia.org/wiki/Maserati_Tipo_26M",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_Tipo_26",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Tipo_26M",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Tipo_26M",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     }
+    ]
    }
   }
  },
  "ms-v4": {
   "nom": "Maserati V4",
   "verifie_par_isaac": false,
-  "chiffres": {}
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Tipo_V4_e_V5",
+      "valeur": [
+       305.0,
+       360.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Tipo_V4_e_V5",
+      "valeur": [
+       260.0,
+       260.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
  },
  "ms-8ctf": {
   "nom": "Maserati 8CTF",
@@ -81,6 +188,11 @@
      }
     ]
    },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
      290
@@ -110,6 +222,11 @@
      }
     ]
    },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "poids": {
     "valeur": [
      780
@@ -138,6 +255,11 @@
       "registre": false
      }
     ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    }
   }
  },
@@ -152,6 +274,21 @@
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_4CL",
     "statut": "source unique",
     "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "poids": {
     "valeur": [
@@ -175,10 +312,9 @@
   "chiffres": {
    "puissance": {
     "valeur": [
-     65,
-     200
+     65
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_A6",
+    "source_carte": "https://www.supercars.net/blog/1946→1950-maserati-a6-1500/",
     "statut": "partiel",
     "avis": [
      {
@@ -188,7 +324,7 @@
        162.0,
        193.0
       ],
-      "accord": "partiel",
+      "accord": "contredit",
       "registre": false
      },
      {
@@ -200,16 +336,57 @@
       ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       65.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       61.0,
+       76.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
-     210
+     150
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_A6",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://museonicolis.com/en/maserati-a6-1500",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       210.0,
+       210.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "poids": {
     "valeur": [
@@ -231,10 +408,173 @@
     ]
    },
    "prod": {
-    "valeur": 139,
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_A6",
-    "statut": "source unique",
-    "avis": []
+    "valeur": [
+     61
+    ],
+    "source_carte": "https://www.maserati.com/maserati/ua/uk/brand/our-story/maserati-classic-cars/gran-turismo/1500-gran-turismo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       60.0,
+       60.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       59.0,
+       59.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       2.0,
+       2.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       60.0,
+       60.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       139.0,
+       139.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       139.0,
+       139.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       63.0,
+       63.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       61.0,
+       61.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       63.0,
+       63.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       59.0,
+       59.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       23.0,
+       23.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       16.0,
+       16.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.5,
+     2.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_A6",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.49,
+       1.5
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -242,20 +582,218 @@
   "nom": "Maserati A6GCS",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       162.0,
+       193.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_A6GCS",
+      "valeur": [
+       66.0,
+       190.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "poids": {
     "valeur": [
-     1100
+     740
     ],
-    "source_carte": "https://es.wikipedia.org/wiki/Maserati_A6",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/post-war-racing-cars/a6gcs",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       1100.0,
+       1100.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       60.0,
+       60.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       59.0,
+       59.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       2.0,
+       2.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_A6GCS",
+      "valeur": [
+       60.0,
+       60.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       63.0,
+       63.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       59.0,
+       59.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       23.0,
+       23.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_A6",
+      "valeur": [
+       16.0,
+       16.0
+      ]
+     }
+    ]
    }
   }
  },
  "ms-250f": {
   "nom": "Maserati 250F",
   "verifie_par_isaac": false,
-  "chiffres": {}
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     240
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_250F",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_250F",
+      "valeur": [
+       240.0,
+       320.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     265
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_250F",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_250F",
+      "valeur": [
+       290.0,
+       305.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     550,
+     670
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_250F",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_250F",
+      "valeur": [
+       22.0,
+       22.0
+      ]
+     }
+    ]
+   }
+  }
  },
  "ms-300s": {
   "nom": "Maserati 300S",
@@ -279,6 +817,11 @@
       "registre": false
      }
     ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "vmax": {
     "valeur": [
@@ -339,8 +882,18 @@
    "prod": {
     "valeur": 26,
     "source_carte": "https://it.wikipedia.org/wiki/Maserati_300S",
-    "statut": "contredit",
+    "statut": "confirmé",
     "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_300S",
+      "valeur": [
+       26.0,
+       26.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
      {
       "source": "wikipedia fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_300S",
@@ -349,6 +902,16 @@
        28.0
       ],
       "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_300S",
+      "valeur": [
+       28.0,
+       28.0
+      ],
+      "accord": "piste",
       "registre": false
      }
     ]
@@ -361,9 +924,9 @@
   "chiffres": {
    "puissance": {
     "valeur": [
-     420
+     400
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_450S",
+    "source_carte": "https://www.supercars.net/blog/1957-maserati-450s",
     "statut": "partiel",
     "avis": [
      {
@@ -385,8 +948,23 @@
       ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_450S",
+      "valeur": [
+       420.0,
+       420.0
+      ],
+      "accord": "contredit",
+      "registre": false
      }
     ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "vmax": {
     "valeur": [
@@ -406,6 +984,11 @@
       "registre": false
      }
     ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "poids": {
     "valeur": [
@@ -439,6 +1022,26 @@
        11.0
       ],
       "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_450S",
+      "valeur": [
+       11.0,
+       11.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_450S",
+      "valeur": [
+       5.0,
+       5.0
+      ],
+      "accord": "piste",
       "registre": false
      }
     ]
@@ -476,24 +1079,45 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       207.0,
+       270.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
    "couple": {
     "valeur": [
-     314,
-     343
+     309,
+     323
     ],
-    "source_carte": "https://de.wikipedia.org/wiki/Maserati_3500_GT",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-3500-gt/",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_3500_GT",
+      "valeur": [
+       314.0,
+       343.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "vmax": {
     "valeur": [
-     215,
-     245
+     230,
+     240
     ],
-    "source_carte": "https://de.wikipedia.org/wiki/Maserati_3500_GT",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-3500-gt/",
     "statut": "partiel",
     "avis": [
      {
@@ -505,8 +1129,23 @@
       ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_3500_GT",
+      "valeur": [
+       215.0,
+       245.0
+      ],
+      "accord": "partiel",
+      "registre": false
      }
     ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "poids": {
     "valeur": [
@@ -536,6 +1175,16 @@
       "registre": false
      },
      {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_3500_GT",
+      "valeur": [
+       1360.0,
+       1466.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "base rdw",
       "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
       "valeur": [
@@ -550,8 +1199,112 @@
    "prod": {
     "valeur": 2226,
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_3500_GT",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_3500_GT",
+      "valeur": [
+       2250.0,
+       2250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_3500_GT",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_3500_GT",
+      "valeur": [
+       242.0,
+       242.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_3500_GT",
+      "valeur": [
+       119.0,
+       119.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%BB%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BB3500GT",
+      "valeur": [
+       242.0,
+       242.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       33,
+       33
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_3500_GT",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       3.48,
+       3.5
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.48,
+       3.5
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -559,6 +1312,26 @@
   "nom": "Maserati Eldorado",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "poids": {
     "valeur": [
      758
@@ -566,6 +1339,11 @@
     "source_carte": "https://en.wikipedia.org/wiki/Maserati_420M%2F58",
     "statut": "source unique",
     "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    }
   }
  },
@@ -593,12 +1371,16 @@
      }
     ]
    },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
-     285,
-     300
+     285
     ],
-    "source_carte": "https://de.wikipedia.org/wiki/Maserati_Tipo_61",
+    "source_carte": "https://www.carscoops.com/2021/05/maserati-tipo-61-birdcage-won-the-nurburgring-1000-km-exactly-60-years-ago/",
     "statut": "partiel",
     "avis": [
      {
@@ -630,22 +1412,79 @@
       ],
       "accord": "contredit",
       "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Tipo_61",
+      "valeur": [
+       285.0,
+       300.0
+      ],
+      "accord": "partiel",
+      "registre": false
      }
     ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "poids": {
     "valeur": [
      600
     ],
     "source_carte": "https://it.wikipedia.org/wiki/Maserati_Tipo_61",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Tipo_61",
+      "valeur": [
+       585.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
    },
    "prod": {
     "valeur": 16,
     "source_carte": "https://it.wikipedia.org/wiki/Maserati_Tipo_61",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Tipo_61",
+      "valeur": [
+       16.0,
+       16.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Tipo_61",
+      "valeur": [
+       6.0,
+       6.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Tipo_61",
+      "valeur": [
+       22.0,
+       22.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
    }
   }
  },
@@ -682,6 +1521,16 @@
       "registre": false
      },
      {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_5000_GT",
+      "valeur": [
+       325.0,
+       340.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "texte fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_5000_GT",
       "valeur": [
@@ -690,8 +1539,23 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       314.0,
+       314.0
+      ],
+      "accord": "contredit",
+      "registre": true
      }
     ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "vmax": {
     "valeur": [
@@ -701,6 +1565,16 @@
     "source_carte": "https://de.wikipedia.org/wiki/Maserati_5000_GT",
     "statut": "partiel",
     "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_5000_GT",
+      "valeur": [
+       260.0,
+       270.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
      {
       "source": "wikipedia fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_5000_GT",
@@ -722,6 +1596,11 @@
       "registre": false
      }
     ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "poids": {
     "valeur": [
@@ -751,6 +1630,16 @@
       "registre": false
      },
      {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_5000_GT",
+      "valeur": [
+       1450.0,
+       1450.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
       "source": "base rdw",
       "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
       "valeur": [
@@ -768,6 +1657,66 @@
     "statut": "confirmé",
     "avis": [
      {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_5000_GT",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_5000_GT",
+      "valeur": [
+       36.0,
+       36.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_5000_GT",
+      "valeur": [
+       32.0,
+       32.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_5000_GT",
+      "valeur": [
+       22.0,
+       22.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_5000_GT",
+      "valeur": [
+       4.0,
+       4.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_5000_GT",
+      "valeur": [
+       2.0,
+       2.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
       "source": "wikipedia fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_5000_GT",
       "valeur": [
@@ -776,6 +1725,33 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_5000_GT",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.69,
+       4.69
+      ],
+      "accord": "piste",
+      "registre": true
      }
     ]
    }
@@ -814,6 +1790,16 @@
       "registre": false
      },
      {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       235.0,
+       255.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "texte fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
       "valeur": [
@@ -832,6 +1818,16 @@
       ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       226.0,
+       264.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
@@ -876,12 +1872,33 @@
    },
    "acc": {
     "valeur": [
-     6.6,
-     6.9
+     7.5,
+     8.5
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-sebring/",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       6.6,
+       6.9
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       6.6,
+       6.9
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
    },
    "poids": {
     "valeur": [
@@ -911,6 +1928,16 @@
       "registre": false
      },
      {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       1200.0,
+       1230.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
       "source": "wikipedia es",
       "url": "https://es.wikipedia.org/wiki/Maserati_Sebring",
       "valeur": [
@@ -918,6 +1945,16 @@
        1520.0
       ],
       "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "contredit",
       "registre": false
      },
      {
@@ -936,7 +1973,141 @@
     "valeur": 591,
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
     "statut": "source unique",
-    "avis": []
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       348.0,
+       348.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       243.0,
+       243.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       348.0,
+       348.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       247.0,
+       247.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       348.0,
+       348.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       243.0,
+       243.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       348.0,
+       348.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Sebring",
+      "valeur": [
+       243.0,
+       243.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       20,
+       20
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Sebring",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       3.48,
+       5.7
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.69,
+       3.69
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -974,12 +2145,18 @@
      }
     ]
    },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
-     330
+     300,
+     310
     ],
-    "source_carte": "https://de.wikipedia.org/wiki/Maserati_Tipo_151",
-    "statut": "contredit",
+    "source_carte": "https://www.goodwood.com/grr/event-coverage/members-meeting/goodwood-greats-maserati-tipo-151/",
+    "statut": "partiel",
     "avis": [
      {
       "source": "texte en",
@@ -988,18 +2165,50 @@
        310.0,
        310.0
       ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Tipo_151",
+      "valeur": [
+       330.0,
+       330.0
+      ],
       "accord": "contredit",
       "registre": false
      }
     ]
    },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "poids": {
     "valeur": [
-     895
+     973,
+     981
     ],
-    "source_carte": "https://de.wikipedia.org/wiki/Maserati_Tipo_151",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_Tipo_151",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Tipo_151",
+      "valeur": [
+       895.0,
+       895.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    }
   }
  },
@@ -1009,10 +2218,11 @@
   "chiffres": {
    "puissance": {
     "valeur": [
+     235,
      255
     ],
-    "source_carte": "https://de.wikipedia.org/wiki/Maserati_Mistral",
-    "statut": "partiel",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-mistral/",
+    "statut": "confirmé",
     "avis": [
      {
       "source": "texte en",
@@ -1021,7 +2231,7 @@
        238.0,
        248.0
       ],
-      "accord": "partiel",
+      "accord": "confirme",
       "registre": false
      },
      {
@@ -1031,17 +2241,42 @@
        235.0,
        255.0
       ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Mistral",
+      "valeur": [
+       255.0,
+       255.0
+      ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       243.0,
+       286.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
-     230,
-     245
+     245,
+     255
     ],
-    "source_carte": "https://de.wikipedia.org/wiki/Maserati_Mistral",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-mistral/",
     "statut": "partiel",
     "avis": [
      {
@@ -1051,7 +2286,7 @@
        225.0,
        233.0
       ],
-      "accord": "partiel",
+      "accord": "contredit",
       "registre": false
      },
      {
@@ -1060,6 +2295,16 @@
       "valeur": [
        225.0,
        257.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Mistral",
+      "valeur": [
+       230.0,
+       245.0
       ],
       "accord": "partiel",
       "registre": false
@@ -1127,6 +2372,92 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Mistral",
+      "valeur": [
+       124.0,
+       124.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_Mistral",
+      "valeur": [
+       12.0,
+       12.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Mistral",
+      "valeur": [
+       968.0,
+       968.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       17,
+       17
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     3.5,
+     4.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_Mistral",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       3.69,
+       4.01
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.69,
+       3.69
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
      }
     ]
    }
@@ -1135,7 +2466,202 @@
  "ms-qp1": {
   "nom": "Maserati Quattroporte I",
   "verifie_par_isaac": false,
-  "chiffres": {}
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       255.0,
+       580.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       255.0,
+       568.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       239.0,
+       295.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       362.0,
+       729.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       223.0,
+       326.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       230.0,
+       270.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       4.5,
+       6.4
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1650
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(1963)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1650.0,
+       1770.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       5000.0,
+       5000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       2400.0,
+       2400.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       2155.0,
+       2155.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       120.0,
+       120.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       53.0,
+       53.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Quattroporte_I",
+      "valeur": [
+       260.0,
+       260.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       10,
+       10
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.13,
+       4.14
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
  },
  "ms-mexico": {
   "nom": "Maserati Mexico",
@@ -1158,22 +2684,47 @@
       ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       207.0,
+       297.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
-     230,
+     240,
      250
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
-    "statut": "partiel",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-mexico/",
+    "statut": "confirmé",
     "avis": [
      {
       "source": "texte en",
       "url": "https://en.wikipedia.org/wiki/Maserati_Mexico",
       "valeur": [
        240.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
+      "valeur": [
+       230.0,
        250.0
       ],
       "accord": "partiel",
@@ -1183,18 +2734,31 @@
    },
    "acc": {
     "valeur": [
-     6.5
+     6.8,
+     7.2
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-mexico/",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
+      "valeur": [
+       6.5,
+       6.5
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "poids": {
     "valeur": [
-     1830
+     1650,
+     1680
     ],
-    "source_carte": "https://en.wikipedia.org/wiki/Maserati_Mexico",
-    "statut": "contredit",
+    "source_carte": "https://www.italpassion.fr/it/auto/maserati-messico/",
+    "statut": "confirmé",
     "avis": [
      {
       "source": "wikipedia it",
@@ -1207,13 +2771,23 @@
       "registre": false
      },
      {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Mexico",
+      "valeur": [
+       1830.0,
+       1830.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
       "source": "wikipedia fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
       "valeur": [
        1650.0,
        1650.0
       ],
-      "accord": "contredit",
+      "accord": "confirme",
       "registre": false
      },
      {
@@ -1223,7 +2797,7 @@
        1450.0,
        1680.0
       ],
-      "accord": "contredit",
+      "accord": "partiel",
       "registre": true
      }
     ]
@@ -1231,8 +2805,72 @@
    "prod": {
     "valeur": 482,
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Mexico",
+      "valeur": [
+       482.0,
+       482.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       17,
+       17
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Mexico",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.14,
+       4.72
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       4.14,
+       4.72
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -1249,6 +2887,16 @@
     "statut": "confirmé",
     "avis": [
      {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM115)",
+      "valeur": [
+       310.0,
+       335.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "texte en",
       "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM115)",
       "valeur": [
@@ -1257,6 +2905,16 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       214.0,
+       331.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
@@ -1266,8 +2924,19 @@
      480
     ],
     "source_carte": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM115)",
-    "statut": "source unique",
-    "avis": []
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM115)",
+      "valeur": [
+       393.0,
+       481.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "vmax": {
     "valeur": [
@@ -1335,6 +3004,87 @@
       "registre": true
      }
     ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM115)",
+      "valeur": [
+       1250.0,
+       1250.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM115)",
+      "valeur": [
+       1200.0,
+       1200.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM115)",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       23,
+       23
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://es.wikipedia.org/wiki/Maserati_Ghibli_(1967)",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.14,
+       4.93
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       4.7,
+       4.7
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -1359,25 +3109,63 @@
       ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       208.0,
+       369.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
-     250,
-     285
+     240,
+     265
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Indy",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-indy/",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Indy",
+      "valeur": [
+       250.0,
+       285.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "acc": {
     "valeur": [
-     5.2
+     6.2,
+     7.0
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Indy",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-indy/",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Indy",
+      "valeur": [
+       5.2,
+       5.2
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
    },
    "poids": {
     "valeur": [
@@ -1421,8 +3209,66 @@
    "prod": {
     "valeur": 1104,
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Indy",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Indy",
+      "valeur": [
+       115.0,
+       115.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%BB%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3",
+      "valeur": [
+       1104.0,
+       1104.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Indy",
+      "valeur": [
+       1104.0,
+       1104.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       27,
+       27
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Indy",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.14,
+       4.93
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -1430,6 +3276,33 @@
   "nom": "Maserati Bora",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Bora",
+      "valeur": [
+       284.0,
+       330.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       265.0,
+       331.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
      270,
@@ -1459,6 +3332,11 @@
       "registre": false
      }
     ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "poids": {
     "valeur": [
@@ -1490,10 +3368,104 @@
     ]
    },
    "prod": {
-    "valeur": 1128,
-    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Bora",
-    "statut": "source unique",
-    "avis": []
+    "valeur": 564,
+    "source_carte": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/bora",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Bora",
+      "valeur": [
+       1128.0,
+       1128.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_Bora",
+      "valeur": [
+       564.0,
+       564.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%BB%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BB%E3%83%9C%E3%83%BC%E3%83%A9",
+      "valeur": [
+       530.0,
+       530.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Bora",
+      "valeur": [
+       571.0,
+       571.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       18,
+       18
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://es.wikipedia.org/wiki/Maserati_Bora",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.71,
+       4.93
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       4.7,
+       4.9
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -1520,12 +3492,17 @@
      }
     ]
    },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
-     280
+     300
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Boomerang",
-    "statut": "contredit",
+    "source_carte": "https://www.media.stellantis.com/it-it/maserati/press/maserati-boomerang-compie-50-anni",
+    "statut": "confirmé",
     "avis": [
      {
       "source": "texte it",
@@ -1533,6 +3510,16 @@
       "valeur": [
        300.0,
        300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Boomerang",
+      "valeur": [
+       280.0,
+       280.0
       ],
       "accord": "contredit",
       "registre": false
@@ -1590,6 +3577,16 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Boomerang",
+      "valeur": [
+       564.0,
+       564.0
+      ],
+      "accord": "piste",
+      "registre": false
      }
     ]
    }
@@ -1601,10 +3598,11 @@
   "chiffres": {
    "puissance": {
     "valeur": [
-     190
+     170,
+     220
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Merak",
-    "statut": "partiel",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-merak/",
+    "statut": "confirmé",
     "avis": [
      {
       "source": "texte it",
@@ -1613,7 +3611,7 @@
        170.0,
        220.0
       ],
-      "accord": "partiel",
+      "accord": "confirme",
       "registre": false
      },
      {
@@ -1627,14 +3625,34 @@
       "registre": false
      },
      {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
       "source": "texte fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_Merak",
       "valeur": [
        208.0,
        220.0
       ],
-      "accord": "contredit",
+      "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       157.0,
+       221.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
@@ -1677,19 +3695,42 @@
    },
    "acc": {
     "valeur": [
-     29.5
+     7.0,
+     7.9
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Merak",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-merak/",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       29.5,
+       29.5
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
    },
    "poids": {
     "valeur": [
-     1552
+     1380,
+     1420
     ],
-    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Merak",
-    "statut": "partiel",
+    "source_carte": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/merak",
+    "statut": "confirmé",
     "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       1552.0,
+       1552.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
      {
       "source": "wikipedia en",
       "url": "https://en.wikipedia.org/wiki/Maserati_Merak",
@@ -1697,7 +3738,7 @@
        1400.0,
        1430.0
       ],
-      "accord": "contredit",
+      "accord": "confirme",
       "registre": false
      },
      {
@@ -1707,7 +3748,7 @@
        1350.0,
        1350.0
       ],
-      "accord": "contredit",
+      "accord": "confirme",
       "registre": false
      },
      {
@@ -1723,10 +3764,174 @@
     ]
    },
    "prod": {
-    "valeur": 630,
+    "valeur": 1830,
+    "source_carte": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/merak",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       630.0,
+       630.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       630.0,
+       630.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       1830.0,
+       1830.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       630.0,
+       630.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%BB%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BB%E3%83%A1%E3%83%A9%E3%82%AF",
+      "valeur": [
+       1830.0,
+       1830.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       1830.0,
+       1830.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       1619.0,
+       1619.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       993.0,
+       993.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       195.0,
+       195.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Merak",
+      "valeur": [
+       65.0,
+       65.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       36,
+       36
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Merak",
-    "statut": "source unique",
-    "avis": []
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       2.97
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.96,
+       3.0
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -1750,6 +3955,16 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       267.0,
+       370.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
@@ -1840,8 +4055,95 @@
    "prod": {
     "valeur": 435,
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Khamsin",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Khamsin",
+      "valeur": [
+       435.0,
+       435.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Khamsin",
+      "valeur": [
+       435.0,
+       435.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Khamsin",
+      "valeur": [
+       435.0,
+       435.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       15,
+       15
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.9,
+     4.9
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_Khamsin",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.93,
+       4.93
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       4.9,
+       4.9
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -1886,6 +4188,16 @@
       ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       244.0,
+       275.0
+      ],
+      "accord": "partiel",
+      "registre": true
      }
     ]
    },
@@ -1966,20 +4278,576 @@
    "prod": {
     "valeur": 210,
     "source_carte": "https://it.wikipedia.org/wiki/Maserati_Kyalami",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Kyalami",
+      "valeur": [
+       210.0,
+       210.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Kyalami",
+      "valeur": [
+       43.0,
+       43.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Kyalami",
+      "valeur": [
+       74.0,
+       74.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Kyalami",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Kyalami",
+      "valeur": [
+       210.0,
+       210.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%BB%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%9F",
+      "valeur": [
+       188.0,
+       188.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%BB%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%9F",
+      "valeur": [
+       184.0,
+       184.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Kyalami",
+      "valeur": [
+       126.0,
+       126.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Kyalami",
+      "valeur": [
+       74.0,
+       74.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Kyalami",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Kyalami",
+      "valeur": [
+       14.0,
+       14.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       12,
+       12
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.2,
+     4.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Kyalami",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.14,
+       4.93
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       4.93,
+       4.93
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
  "ms-qp3": {
   "nom": "Maserati Quattroporte III",
   "verifie_par_isaac": false,
-  "chiffres": {}
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       255.0,
+       580.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       255.0,
+       568.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       255.0,
+       300.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       259.0,
+       346.0
+      ]
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       284.0,
+       284.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       362.0,
+       729.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       392.0,
+       392.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(1979)",
+      "valeur": [
+       230.0,
+       230.0
+      ]
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       223.0,
+       326.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       230.0,
+       270.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       214.0,
+       230.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       4.5,
+       6.4
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1969
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(1979)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       2081.0,
+       2081.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1513.0,
+       2047.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(1979)",
+      "valeur": [
+       2141.0,
+       2141.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(1979)",
+      "valeur": [
+       53.0,
+       53.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       5000.0,
+       5000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       2400.0,
+       2400.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       2155.0,
+       2155.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       120.0,
+       120.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       53.0,
+       53.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       2200.0,
+       2200.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       2088.0,
+       2088.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Quattroporte_III",
+      "valeur": [
+       53.0,
+       53.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       141,
+       141
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       4.93
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.79,
+       4.93
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 4": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
  },
  "ms-biturbo": {
   "nom": "Maserati Biturbo",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": [
+     180,
+     279
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       180.0,
+       192.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       188.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       175.0,
+       212.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     215,
+     255
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       235.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "poids": {
     "valeur": [
      1086,
@@ -1999,6 +4867,223 @@
       "registre": true
      }
     ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       5000.0,
+       5000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       2810.0,
+       2810.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       1038.0,
+       1038.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       230.0,
+       230.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       77.0,
+       77.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       35.0,
+       35.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       40000.0,
+       40000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       955.0,
+       955.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       469.0,
+       469.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       230.0,
+       230.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       105.0,
+       105.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       77.0,
+       77.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Biturbo-Baureihe",
+      "valeur": [
+       38000.0,
+       38000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Biturbo-Baureihe",
+      "valeur": [
+       3000.0,
+       3000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Biturbo-Baureihe",
+      "valeur": [
+       469.0,
+       469.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Biturbo-Baureihe",
+      "valeur": [
+       369.0,
+       369.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Biturbo-Baureihe",
+      "valeur": [
+       291.0,
+       291.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Biturbo-Baureihe",
+      "valeur": [
+       220.0,
+       220.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Biturbo-Baureihe",
+      "valeur": [
+       77.0,
+       77.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       132,
+       132
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       2.49
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.0,
+       3.0
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -2006,6 +5091,43 @@
   "nom": "Maserati Shamal",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": [
+     326
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Shamal",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Shamal",
+      "valeur": [
+       326.0,
+       326.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       326.0,
+       335.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     435
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Shamal",
+    "statut": "source unique",
+    "avis": []
+   },
    "vmax": {
     "valeur": [
      270
@@ -2096,8 +5218,112 @@
    "prod": {
     "valeur": 369,
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Shamal",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Shamal",
+      "valeur": [
+       369.0,
+       369.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_Shamal",
+      "valeur": [
+       369.0,
+       369.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Shamal",
+      "valeur": [
+       369.0,
+       369.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Shamal",
+      "valeur": [
+       369.0,
+       369.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Shamal",
+      "valeur": [
+       369.0,
+       369.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       13,
+       13
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://es.wikipedia.org/wiki/Maserati_Shamal",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       3.21,
+       3.22
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.2,
+       3.22
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -2105,6 +5331,31 @@
   "nom": "Maserati Chubasco",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "prod": {
     "valeur": 1,
     "source_carte": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
@@ -2136,6 +5387,11 @@
       "registre": false
      }
     ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    },
    "vmax": {
     "valeur": [
@@ -2209,8 +5465,48 @@
       "registre": false
      },
      {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Barchetta",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Barchetta",
+      "valeur": [
+       16.0,
+       16.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
       "source": "wikipedia fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_Barchetta",
+      "valeur": [
+       17.0,
+       17.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Barchetta",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Barchetta",
       "valeur": [
        17.0,
        17.0
@@ -2228,10 +5524,11 @@
   "chiffres": {
    "puissance": {
     "valeur": [
-     306
+     284,
+     330
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
-    "statut": "partiel",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-ghibli-ii/",
+    "statut": "confirmé",
     "avis": [
      {
       "source": "texte it",
@@ -2240,7 +5537,17 @@
        284.0,
        330.0
       ],
-      "accord": "partiel",
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM336)",
+      "valeur": [
+       284.0,
+       330.0
+      ],
+      "accord": "confirme",
       "registre": false
      },
      {
@@ -2250,7 +5557,17 @@
        330.0,
        330.0
       ],
-      "accord": "contredit",
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
+      "valeur": [
+       306.0,
+       306.0
+      ],
+      "accord": "partiel",
       "registre": false
      },
      {
@@ -2264,13 +5581,33 @@
       "registre": false
      },
      {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM336)",
+      "valeur": [
+       284.0,
+       330.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       279.0,
+       333.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
       "source": "base nz",
       "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
       "valeur": [
        284.0,
        284.0
       ],
-      "accord": "contredit",
+      "accord": "partiel",
       "registre": true
      }
     ]
@@ -2280,8 +5617,18 @@
      373
     ],
     "source_carte": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM336)",
-    "statut": "contredit",
+    "statut": "partiel",
     "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM336)",
+      "valeur": [
+       373.0,
+       413.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
      {
       "source": "wikipedia fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
@@ -2300,16 +5647,58 @@
      265
     ],
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM336)",
+      "valeur": [
+       250.0,
+       270.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM336)",
+      "valeur": [
+       260.0,
+       269.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
    },
    "acc": {
     "valeur": [
      5.7
     ],
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM336)",
+      "valeur": [
+       5.6,
+       6.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM336)",
+      "valeur": [
+       5.5,
+       5.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
    },
    "poids": {
     "valeur": [
@@ -2344,7 +5733,170 @@
     "valeur": 2679,
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
     "statut": "source unique",
-    "avis": []
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(1992)",
+      "valeur": [
+       2380.0,
+       2380.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(1992)",
+      "valeur": [
+       60.0,
+       60.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(1992)",
+      "valeur": [
+       35.0,
+       35.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(1992)",
+      "valeur": [
+       27.0,
+       27.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM336)",
+      "valeur": [
+       23.0,
+       23.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_Ghibli_(1992)",
+      "valeur": [
+       1063.0,
+       1063.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM336)",
+      "valeur": [
+       2183.0,
+       2183.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM336)",
+      "valeur": [
+       86.0,
+       86.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_AM336)",
+      "valeur": [
+       34.0,
+       34.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       51,
+       51
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.0,
+     2.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       2.79
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.78,
+       2.79
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 ou 6 rapports ou automatique 4 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Manuelle 6": 100
+      },
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -2371,6 +5923,16 @@
       "registre": false
      },
      {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       370.0,
+       370.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "texte en",
       "url": "https://en.wikipedia.org/wiki/Maserati_3200_GT",
       "valeur": [
@@ -2379,6 +5941,16 @@
       ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       373.0,
+       377.0
+      ],
+      "accord": "confirme",
+      "registre": true
      },
      {
       "source": "base nz",
@@ -2397,8 +5969,49 @@
      491
     ],
     "source_carte": "https://de.wikipedia.org/wiki/Maserati_3200_GT",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       491.0,
+       491.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     270,
+     280
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_3200_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       285.0,
+       285.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       270.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
    },
    "acc": {
     "valeur": [
@@ -2437,6 +6050,16 @@
       "registre": false
      },
      {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       1590.0,
+       1614.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "base rdw",
       "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
       "valeur": [
@@ -2444,6 +6067,139 @@
        1635.0
       ],
       "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       4795.0,
+       4795.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       4795.0,
+       4795.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       259.0,
+       259.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       250.0,
+       250.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       75.0,
+       75.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_3200_GT",
+      "valeur": [
+       150.0,
+       150.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       180,
+       180
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     3.2,
+     3.2
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_3200_GT",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       3.21,
+       3.22
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.2,
+       3.22
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Manuelle 6": 77,
+       "Automatique 5": 23
+      },
+      "accord": "piste",
       "registre": true
      }
     ]
@@ -2461,6 +6217,16 @@
     "source_carte": "https://de.wikipedia.org/wiki/Maserati_Coup%C3%A9",
     "statut": "confirmé",
     "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "valeur": [
+       390.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
      {
       "source": "texte en",
       "url": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9",
@@ -2488,8 +6254,19 @@
      451
     ],
     "source_carte": "https://de.wikipedia.org/wiki/Maserati_Coup%C3%A9",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "valeur": [
+       451.0,
+       452.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
    },
    "vmax": {
     "valeur": [
@@ -2503,6 +6280,16 @@
       "url": "https://it.wikipedia.org/wiki/Maserati_Coup%C3%A9",
       "valeur": [
        290.0,
+       290.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "valeur": [
+       283.0,
        290.0
       ],
       "accord": "confirme",
@@ -2527,6 +6314,16 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "valeur": [
+       280.0,
+       285.0
+      ],
+      "accord": "partiel",
+      "registre": false
      }
     ]
    },
@@ -2538,6 +6335,16 @@
     "source_carte": "https://de.wikipedia.org/wiki/Maserati_Coup%C3%A9",
     "statut": "confirmé",
     "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "valeur": [
+       4.8,
+       5.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
      {
       "source": "wikipedia fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_Coup%C3%A9",
@@ -2579,6 +6386,36 @@
       "registre": false
      }
     ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "valeur": [
+       13423.0,
+       13423.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "valeur": [
+       181.0,
+       181.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "valeur": [
+       35.0,
+       35.0
+      ]
+     }
+    ]
    }
   }
  },
@@ -2586,6 +6423,31 @@
   "nom": "Maserati Kubang",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "prod": {
     "valeur": 2,
     "source_carte": "https://it.wikipedia.org/wiki/Maserati_Kubang",
@@ -2645,6 +6507,16 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       628.0,
+       628.0
+      ],
+      "accord": "confirme",
+      "registre": true
      }
     ]
    },
@@ -2669,22 +6541,11 @@
    },
    "vmax": {
     "valeur": [
-     345
+     330
     ],
-    "source_carte": "https://de.wikipedia.org/wiki/Maserati_MC12",
-    "statut": "contredit",
-    "avis": [
-     {
-      "source": "wikipedia fr",
-      "url": "https://fr.wikipedia.org/wiki/Maserati_MC12",
-      "valeur": [
-       330.0,
-       330.0
-      ],
-      "accord": "contredit",
-      "registre": false
-     }
-    ]
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_MC12",
+    "statut": "source unique",
+    "avis": []
    },
    "acc": {
     "valeur": [
@@ -2707,17 +6568,17 @@
    },
    "poids": {
     "valeur": [
-     1497
+     1335
     ],
-    "source_carte": "https://en.wikipedia.org/wiki/Maserati_MC12",
-    "statut": "contredit",
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_MC12",
+    "statut": "confirmé",
     "avis": [
      {
-      "source": "wikipedia it",
-      "url": "https://it.wikipedia.org/wiki/Maserati_MC12",
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_MC12",
       "valeur": [
-       1335.0,
-       1335.0
+       1497.0,
+       1497.0
       ],
       "accord": "contredit",
       "registre": false
@@ -2729,7 +6590,7 @@
        1335.0,
        1335.0
       ],
-      "accord": "contredit",
+      "accord": "confirme",
       "registre": false
      },
      {
@@ -2739,8 +6600,98 @@
        1300.0,
        1300.0
       ],
-      "accord": "contredit",
+      "accord": "confirme",
       "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_MC12",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_MC12",
+      "valeur": [
+       60.0,
+       60.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_MC12",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_MC12",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MC12",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     5.998,
+     5.998
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_MC12",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       6.0,
+       6.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": false
      }
     ]
    }
@@ -2750,6 +6701,26 @@
   "nom": "Maserati MC12 GT1",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "poids": {
     "valeur": [
      1497
@@ -2757,6 +6728,11 @@
     "source_carte": "https://en.wikipedia.org/wiki/Maserati_MC12_GT1",
     "statut": "source unique",
     "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
    }
   }
  },
@@ -2778,6 +6754,16 @@
       "valeur": [
        400.0,
        400.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       255.0,
+       580.0
       ],
       "accord": "partiel",
       "registre": false
@@ -2813,6 +6799,16 @@
       "registre": false
      },
      {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       389.0,
+       505.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
       "source": "base nz",
       "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
       "valeur": [
@@ -2821,6 +6817,64 @@
       ],
       "accord": "confirme",
       "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       362.0,
+       729.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2003)",
+      "valeur": [
+       280.0,
+       285.0
+      ]
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       223.0,
+       326.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       230.0,
+       270.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       4.5,
+       6.4
+      ]
      }
     ]
    },
@@ -2862,6 +6916,186 @@
       "registre": true
      }
     ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2003)",
+      "valeur": [
+       24000.0,
+       24000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2003)",
+      "valeur": [
+       15000.0,
+       15000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2003)",
+      "valeur": [
+       1000.0,
+       1000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2003)",
+      "valeur": [
+       60.0,
+       60.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       5000.0,
+       5000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       2400.0,
+       2400.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       2155.0,
+       2155.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       120.0,
+       120.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       53.0,
+       53.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_V",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       568,
+       568
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.24,
+       4.69
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       4.2,
+       4.7
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Automatique 6": 100
+      },
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 6": 62,
+       "Manuelle 6": 38
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -2869,6 +7103,35 @@
   "nom": "Maserati Birdcage 75th",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Birdcage_75th",
+      "valeur": [
+       710.0,
+       710.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "poids": {
     "valeur": [
      1497
@@ -2909,6 +7172,16 @@
     "statut": "confirmé",
     "avis": [
      {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       405.0,
+       761.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
       "source": "texte en",
       "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
       "valeur": [
@@ -2916,6 +7189,16 @@
        460.0
       ],
       "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       405.0,
+       761.0
+      ],
+      "accord": "partiel",
       "registre": false
      },
      {
@@ -2939,6 +7222,16 @@
       "registre": false
      },
      {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       399.0,
+       464.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
       "source": "base nz",
       "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
       "valeur": [
@@ -2947,6 +7240,86 @@
       ],
       "accord": "confirme",
       "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     460,
+     1350
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       460.0,
+       1350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     283,
+     325
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       295.0,
+       302.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       289.0,
+       303.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       285.0,
+       325.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.5,
+     5.2
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       2.7,
+       5.2
+      ],
+      "accord": "partiel",
+      "registre": false
      }
     ]
    },
@@ -2964,6 +7337,16 @@
       "valeur": [
        1880.0,
        1880.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       1795.0,
+       2295.0
       ],
       "accord": "partiel",
       "registre": false
@@ -2989,6 +7372,191 @@
       "registre": true
      }
     ]
+   },
+   "prod": {
+    "valeur": 28805,
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_GranTurismo",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       28805.0,
+       28805.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       28805.0,
+       28805.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       11715.0,
+       11715.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       2100.0,
+       2100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       497.0,
+       497.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       225.0,
+       225.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       144.0,
+       144.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_GranTurismo",
+      "valeur": [
+       45.0,
+       45.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       525,
+       525
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.24,
+       4.69
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       4.2,
+       4.69
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Automatique 6": 96,
+       "Manuelle 6": 4
+      },
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 6": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -3005,11 +7573,31 @@
     "statut": "confirmé",
     "avis": [
      {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2013)",
+      "valeur": [
+       250.0,
+       530.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "texte it",
       "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2013)",
       "valeur": [
        330.0,
        530.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       255.0,
+       580.0
       ],
       "accord": "partiel",
       "registre": false
@@ -3045,6 +7633,16 @@
       "registre": false
      },
      {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       275.0,
+       592.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
       "source": "base nz",
       "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
       "valeur": [
@@ -3053,6 +7651,86 @@
       ],
       "accord": "partiel",
       "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     500,
+     710
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2013)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       362.0,
+       729.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     240,
+     307
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2013)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2013)",
+      "valeur": [
+       283.0,
+       326.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       223.0,
+       326.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       230.0,
+       270.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.7,
+     6.8
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2013)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       4.5,
+       6.4
+      ],
+      "accord": "confirme",
+      "registre": false
      }
     ]
    },
@@ -3095,6 +7773,155 @@
       "registre": true
      }
     ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       5000.0,
+       5000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       2400.0,
+       2400.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       2155.0,
+       2155.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       120.0,
+       120.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       53.0,
+       53.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Quattroporte_VI",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       156,
+       156
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.98,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.97,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 67,
+       "Diesel": 33
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 76,
+       "Diesel": 24
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -3111,6 +7938,16 @@
     "statut": "confirmé",
     "avis": [
      {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(2013)",
+      "valeur": [
+       184.0,
+       426.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
       "source": "texte it",
       "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(2013)",
       "valeur": [
@@ -3118,6 +7955,16 @@
        430.0
       ],
       "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
+      "valeur": [
+       250.0,
+       580.0
+      ],
+      "accord": "confirme",
       "registre": false
      },
      {
@@ -3141,6 +7988,16 @@
       "registre": false
      },
      {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+      "valeur": [
+       184.0,
+       316.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
       "source": "texte fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
       "valeur": [
@@ -3148,6 +8005,16 @@
        275.0
       ],
       "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_M157)",
+      "valeur": [
+       250.0,
+       580.0
+      ],
+      "accord": "confirme",
       "registre": false
      },
      {
@@ -3171,6 +8038,16 @@
       "registre": false
      },
      {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       265.0,
+       581.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
       "source": "base nz",
       "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
       "valeur": [
@@ -3184,21 +8061,62 @@
    },
    "couple": {
     "valeur": [
-     500,
-     600
+     450,
+     730
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-ghibli-iii/",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
+      "valeur": [
+       450.0,
+       729.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+      "valeur": [
+       500.0,
+       600.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_M157)",
+      "valeur": [
+       450.0,
+       730.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
    },
    "vmax": {
     "valeur": [
-     240,
-     285
+     255,
+     326
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
-    "statut": "partiel",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-ghibli-iii/",
+    "statut": "confirmé",
     "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(2013)",
+      "valeur": [
+       240.0,
+       326.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
      {
       "source": "texte it",
       "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(2013)",
@@ -3210,10 +8128,50 @@
       "registre": false
      },
      {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
+      "valeur": [
+       240.0,
+       334.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
       "source": "texte en",
       "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
       "valeur": [
        255.0,
+       334.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+      "valeur": [
+       240.0,
+       285.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+      "valeur": [
+       240.0,
+       286.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_M157)",
+      "valeur": [
+       240.0,
        334.0
       ],
       "accord": "partiel",
@@ -3223,12 +8181,63 @@
    },
    "acc": {
     "valeur": [
-     4.8,
+     4.3,
      6.3
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-ghibli-iii/",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(2013)",
+      "valeur": [
+       4.3,
+       6.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
+      "valeur": [
+       3.9,
+       6.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+      "valeur": [
+       4.8,
+       6.3
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+      "valeur": [
+       3.0,
+       9.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_M157)",
+      "valeur": [
+       3.9,
+       6.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "poids": {
     "valeur": [
@@ -3240,6 +8249,16 @@
     "avis": [
      {
       "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(2013)",
+      "valeur": [
+       1810.0,
+       1870.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
       "url": "https://it.wikipedia.org/wiki/Maserati_Ghibli_(2013)",
       "valeur": [
        1810.0,
@@ -3269,6 +8288,16 @@
       "registre": false
      },
      {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+      "valeur": [
+       1750.0,
+       1870.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
       "source": "base ademe_archives",
       "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "valeur": [
@@ -3289,6 +8318,148 @@
       "registre": true
      }
     ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
+      "valeur": [
+       6000.0,
+       6000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
+      "valeur": [
+       103.0,
+       103.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+      "valeur": [
+       25000.0,
+       25000.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%BB%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BB%E3%82%AE%E3%83%96%E3%83%AA_(M157)",
+      "valeur": [
+       3500.0,
+       3500.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Ghibli_(Tipo_M157)",
+      "valeur": [
+       103.0,
+       103.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       526,
+       526
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_III",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.0,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 60,
+       "Diesel": 40
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 62,
+       "Diesel": 30,
+       "Hybride": 7
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Automatique 8 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(M157)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -3296,6 +8467,25 @@
   "nom": "Maserati Alfieri",
   "verifie_par_isaac": false,
   "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Alfieri",
+      "valeur": [
+       416.0,
+       466.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "vmax": {
     "valeur": [
      300
@@ -3311,6 +8501,17 @@
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Alfieri",
     "statut": "source unique",
     "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_Alfieri_Concept",
+    "statut": "source unique",
+    "avis": []
    }
   }
  },
@@ -3320,12 +8521,52 @@
   "chiffres": {
    "puissance": {
     "valeur": [
-     250,
-     590
+     275,
+     580
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Levante",
-    "statut": "partiel",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-levante/",
+    "statut": "registre",
     "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       275.0,
+       598.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       250.0,
+       590.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       250.0,
+       590.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       184.0,
+       427.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
      {
       "source": "base epa",
       "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
@@ -3337,25 +8578,66 @@
       "registre": false
      },
      {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       279.0,
+       580.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
       "source": "base nz",
       "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
       "valeur": [
        275.0,
        590.0
       ],
-      "accord": "partiel",
+      "accord": "confirme",
       "registre": true
      }
     ]
    },
    "couple": {
     "valeur": [
-     500,
+     450,
      730
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Levante",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-levante/",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       450.0,
+       730.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       500.0,
+       730.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       500.0,
+       730.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "vmax": {
     "valeur": [
@@ -3363,7 +8645,7 @@
      300
     ],
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Levante",
-    "statut": "partiel",
+    "statut": "confirmé",
     "avis": [
      {
       "source": "texte it",
@@ -3374,6 +8656,26 @@
       ],
       "accord": "partiel",
       "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       230.0,
+       304.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       225.0,
+       302.0
+      ],
+      "accord": "confirme",
+      "registre": false
      }
     ]
    },
@@ -3383,8 +8685,29 @@
      6.9
     ],
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Levante",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       3.9,
+       6.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       4.1,
+       7.3
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
    },
    "poids": {
     "valeur": [
@@ -3405,6 +8728,16 @@
       "registre": false
      },
      {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       2090.0,
+       2205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "base rdw",
       "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
       "valeur": [
@@ -3412,6 +8745,105 @@
        2260.0
       ],
       "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       150.0,
+       150.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_Levante",
+      "valeur": [
+       50000.0,
+       50000.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       626,
+       626
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Levante",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.0,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Diesel": 52,
+       "Essence": 37,
+       "Hybride": 10
+      },
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Séquentielle 8 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Levante",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "contredit",
       "registre": true
      }
     ]
@@ -3460,6 +8892,16 @@
       "registre": false
      },
      {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MCPura",
+      "valeur": [
+       630.0,
+       640.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "base epa",
       "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
       "valeur": [
@@ -3468,6 +8910,16 @@
       ],
       "accord": "confirme",
       "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       622.0,
+       632.0
+      ],
+      "accord": "confirme",
+      "registre": true
      },
      {
       "source": "base nz",
@@ -3486,8 +8938,19 @@
      730
     ],
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_MC20",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MCPura",
+      "valeur": [
+       720.0,
+       730.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
    },
    "vmax": {
     "valeur": [
@@ -3501,6 +8964,16 @@
       "url": "https://it.wikipedia.org/wiki/Maserati_MC20",
       "valeur": [
        325.0,
+       325.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MCPura",
+      "valeur": [
+       320.0,
        325.0
       ],
       "accord": "confirme",
@@ -3521,6 +8994,16 @@
       "valeur": [
        2.9,
        2.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MCPura",
+      "valeur": [
+       2.8,
+       3.0
       ],
       "accord": "confirme",
       "registre": false
@@ -3556,6 +9039,26 @@
       "registre": false
      },
      {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_MC20",
+      "valeur": [
+       1475.0,
+       1475.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MCPura",
+      "valeur": [
+       1475.0,
+       1540.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
       "source": "base rdw",
       "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
       "valeur": [
@@ -3563,6 +9066,143 @@
        1535.0
       ],
       "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_MC20",
+      "valeur": [
+       62.0,
+       62.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_MC20",
+      "valeur": [
+       62.0,
+       62.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_MC20",
+      "valeur": [
+       60.0,
+       60.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_MC20",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MCPura",
+      "valeur": [
+       914.0,
+       914.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MCPura",
+      "valeur": [
+       62.0,
+       62.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MCPura",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_MCPura",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       36,
+       36
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://es.wikipedia.org/wiki/Maserati_MC20",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.99,
+       2.99
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.99,
+       2.99
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 8 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/Maserati_MC20",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "contredit",
       "registre": true
      }
     ]
@@ -3581,6 +9221,16 @@
     "source_carte": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
     "statut": "confirmé",
     "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       300.0,
+       530.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
      {
       "source": "texte it",
       "url": "https://it.wikipedia.org/wiki/Maserati_Grecale",
@@ -3602,11 +9252,41 @@
       "registre": false
      },
      {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       250.0,
+       558.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
       "source": "texte fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_Grecale",
       "valeur": [
        530.0,
        530.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       300.0,
+       558.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       250.0,
+       557.0
       ],
       "accord": "partiel",
       "registre": false
@@ -3632,6 +9312,16 @@
       "registre": false
      },
      {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       291.0,
+       544.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
       "source": "base nz",
       "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
       "valeur": [
@@ -3648,8 +9338,39 @@
      450
     ],
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Grecale",
-    "statut": "source unique",
-    "avis": []
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       450.0,
+       620.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       450.0,
+       820.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       450.0,
+       820.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "vmax": {
     "valeur": [
@@ -3657,8 +9378,39 @@
      285
     ],
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Grecale",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       240.0,
+       285.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       220.0,
+       285.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       220.0,
+       285.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "acc": {
     "valeur": [
@@ -3666,19 +9418,70 @@
      5.6
     ],
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Grecale",
-    "statut": "source unique",
-    "avis": []
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       4.1,
+       4.1
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       3.8,
+       6.3
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "poids": {
     "valeur": [
      1870
     ],
     "source_carte": "https://en.wikipedia.org/wiki/Maserati_Grecale",
-    "statut": "partiel",
+    "statut": "confirmé",
     "avis": [
      {
       "source": "wikipedia it",
       "url": "https://it.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       1870.0,
+       2480.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       1795.0,
+       1952.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       1870.0,
+       2480.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Grecale",
       "valeur": [
        1870.0,
        2480.0
@@ -3707,6 +9510,125 @@
       "registre": true
      }
     ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Maserati_Grecale",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       276,
+       276
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Grecale",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       2.0,
+       2.99
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       2.99
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.0,
+       2.99
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Hybride": 83,
+       "Essence": 17
+      },
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Hybride": 64,
+       "Essence": 36
+      },
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Automatique 8 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Grecale",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
    }
   }
  },
@@ -3716,12 +9638,31 @@
   "chiffres": {
    "puissance": {
     "valeur": [
-     490,
      761
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-granturismo-ii/",
     "statut": "partiel",
     "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "valeur": [
+       490.0,
+       761.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "valeur": [
+       490.0,
+       550.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
      {
       "source": "texte fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
@@ -3736,12 +9677,32 @@
    },
    "couple": {
     "valeur": [
-     600,
      1350
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
-    "statut": "source unique",
-    "avis": []
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-granturismo-ii/",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "valeur": [
+       600.0,
+       1350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "valeur": [
+       600.0,
+       1350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
    },
    "vmax": {
     "valeur": [
@@ -3765,27 +9726,66 @@
    },
    "acc": {
     "valeur": [
-     3.5,
-     3.9
+     2.7
     ],
-    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
-    "statut": "source unique",
-    "avis": []
-   },
-   "poids": {
-    "valeur": [
-     1795,
-     2260
-    ],
-    "source_carte": "https://it.wikipedia.org/wiki/Maserati_GranTurismo_(2022)",
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-granturismo-ii/",
     "statut": "partiel",
     "avis": [
      {
       "source": "wikipedia fr",
       "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
       "valeur": [
+       3.5,
+       3.9
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "valeur": [
+       2.7,
+       3.9
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2260
+    ],
+    "source_carte": "https://www.italpassion.fr/en/cars/maserati-granturismo-ii/",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_GranTurismo_(2022)",
+      "valeur": [
+       1795.0,
+       2260.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "valeur": [
        1795.0,
        1795.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "valeur": [
+       1795.0,
+       2260.0
       ],
       "accord": "partiel",
       "registre": false
@@ -3797,8 +9797,30 @@
        2235.0,
        2235.0
       ],
-      "accord": "partiel",
+      "accord": "confirme",
       "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_GranTurismo_Folgore",
+      "valeur": [
+       150.0,
+       150.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       9,
+       9
+      ]
      }
     ]
    }
@@ -3845,6 +9867,16 @@
     "statut": "source unique",
     "avis": []
    },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
    "poids": {
     "valeur": [
      1250
@@ -3877,8 +9909,39 @@
    "prod": {
     "valeur": 62,
     "source_carte": "https://fr.wikipedia.org/wiki/Maserati_MCXtrema",
-    "statut": "source unique",
-    "avis": []
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_MCXtrema",
+      "valeur": [
+       62.0,
+       62.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Maserati_MCXtrema",
+      "valeur": [
+       62.0,
+       62.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Maserati_MCXtrema",
+      "valeur": [
+       62.0,
+       62.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
    }
   }
  }

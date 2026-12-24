@@ -1,0 +1,6253 @@
+{
+ "fr-cugnot": {
+  "nom": "Cugnot Fardier de Cugnot",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fardier_de_Cugnot",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-obeissante": {
+  "nom": "Amédée Bollée L'Obéissante",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     40
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/L'Obéissante",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/L'Ob%C3%A9issante",
+      "valeur": [
+       40.0,
+       40.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/L'Ob%C3%A9issante",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "fr-plevassor": {
+  "nom": "Panhard & Levassor Type A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     22
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     420
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+      "valeur": [
+       420.0,
+       420.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 15,
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+      "valeur": [
+       195.0,
+       195.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+      "valeur": [
+       180.0,
+       180.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+      "valeur": [
+       64.0,
+       64.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+      "valeur": [
+       193.0,
+       193.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A",
+      "valeur": [
+       6.0,
+       6.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fr-dedion": {
+  "nom": "De Dion-Bouton Vis-à-vis",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/De_Dion-Bouton",
+      "valeur": [
+       35.0,
+       35.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/De_Dion-Bouton",
+      "valeur": [
+       6.0,
+       8.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/De_Dion-Bouton",
+      "valeur": [
+       20.0,
+       60.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       360.0,
+       550.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/De_Dion-Bouton",
+      "valeur": [
+       2970.0,
+       2970.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/De_Dion-Bouton",
+      "valeur": [
+       80.0,
+       80.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/De_Dion-Bouton",
+      "valeur": [
+       66.0,
+       66.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/De_Dion-Bouton",
+      "valeur": [
+       30000.0,
+       30000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/De_Dion-Bouton",
+      "valeur": [
+       199.0,
+       199.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Dion-Bouton",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.4,
+       0.4
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-jamaiscontente": {
+  "nom": "Jenatzy La Jamais Contente",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     68
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/La_Jamais_contente",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/La_Jamais_contente",
+      "valeur": [
+       68.0,
+       68.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     105
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/La_Jamais_contente",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1450
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/La_Jamais_Contente",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/La_Jamais_contente",
+      "valeur": [
+       1450.0,
+       1450.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-serpollet": {
+  "nom": "Gardner-Serpollet Œuf de Pâques",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Serpollet",
+      "valeur": [
+       4.0,
+       4.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     120
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Serpollet_Œuf_de_Pâques",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Serpollet",
+      "valeur": [
+       25.0,
+       60.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Gardner-Serpollet",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Gardner-Serpollet",
+      "valeur": [
+       2750.0,
+       2750.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Gardner-Serpollet",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Gardner-Serpollet",
+      "valeur": [
+       12.0,
+       12.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "fr-sizaire": {
+  "nom": "Sizaire-Naudin Sizaire-Naudin",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-hispanoh6": {
+  "nom": "Hispano-Suiza H6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     135
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "valeur": [
+       135.0,
+       135.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "valeur": [
+       135.0,
+       135.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Hispano-Suiza_H_6",
+      "valeur": [
+       135.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     441,
+     475
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Hispano-Suiza_H_6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     137
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "valeur": [
+       130.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Hispano-Suiza_H_6",
+      "valeur": [
+       120.0,
+       145.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1583
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Hispano-Suiza_H6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "valeur": [
+       1583.0,
+       1583.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "valeur": [
+       1700.0,
+       2000.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Hispano-Suiza_H_6",
+      "valeur": [
+       1250.0,
+       1300.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2260.0,
+       2260.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2350,
+    "source_carte": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "valeur": [
+       2350.0,
+       2350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "valeur": [
+       19.0,
+       19.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Hispano-Suiza_H6",
+      "valeur": [
+       2350.0,
+       2350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Hispano-Suiza_H_6",
+      "valeur": [
+       2261.0,
+       2261.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Hispano-Suiza_H_6",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   }
+  }
+ },
+ "fr-voisinc25": {
+  "nom": "Voisin C25 Aérodyne",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Avions_Voisin_C25_Aérodyne",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-lorraine": {
+  "nom": "Lorraine-Dietrich B3-6 Sport",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     75
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lorraine-Dietrich_B3-6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-amilcar": {
+  "nom": "Amilcar CGSs",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     33
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Amilcar_CGSs",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Amilcar_CGSS",
+      "valeur": [
+       35.0,
+       35.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       18.0,
+       62.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     120
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Amilcar_CGSs",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       470.0,
+       660.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Amilcar_Type_CGSS",
+      "valeur": [
+       985.0,
+       985.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       6,
+       6
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.1,
+     1.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Amilcar_CGSs",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.07,
+       1.09
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-salmson": {
+  "nom": "Salmson Salmson GP",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Salmson",
+      "valeur": [
+       103.0,
+       250.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Salmson",
+      "valeur": [
+       10.0,
+       13.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Salmson",
+      "valeur": [
+       2200.0,
+       2200.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Salmson",
+      "valeur": [
+       800.0,
+       800.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Salmson",
+      "valeur": [
+       350.0,
+       350.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Salmson",
+      "valeur": [
+       155.0,
+       155.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "fr-rosengart": {
+  "nom": "Rosengart LR2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     12
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rosengart",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rosengart",
+      "valeur": [
+       95.0,
+       95.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       8.0,
+       8.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       500.0,
+       560.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     0.75,
+     0.75
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rosengart",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.75,
+       0.75
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-tractafeu": {
+  "nom": "Mathis Mathis EMY",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Mathis_Emy4",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-delaged8": {
+  "nom": "Delage D8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     102,
+     145
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Delage_D8",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Delage_D8",
+      "valeur": [
+       86.0,
+       91.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Delage_D8",
+      "valeur": [
+       80.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       107.0,
+       107.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     160
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Delage_D8",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Delage_D8",
+      "valeur": [
+       120.0,
+       130.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Delage_D8",
+      "valeur": [
+       120.0,
+       130.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Delage_D8",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Delage_D8",
+      "valeur": [
+       1800.0,
+       2200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1875.0,
+       1980.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       4,
+       4
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.0,
+     4.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Delage_D8",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.06,
+       4.06
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       4.06,
+       4.2
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-delage15s8": {
+  "nom": "Delage 15 S8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     170
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Delage_15_S8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-delahaye135": {
+  "nom": "Delahaye 135",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     90,
+     160
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Delahaye_135",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       106.0,
+       142.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     935
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Delahaye_135",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Delahaye_135",
+      "valeur": [
+       935.0,
+       1050.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Delahaye_135",
+      "valeur": [
+       935.0,
+       1640.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1100.0,
+       1640.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2592,
+    "source_carte": "https://fr.wikipedia.org/wiki/Delahaye_type_135",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Delahaye_135",
+      "valeur": [
+       2592.0,
+       2592.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Delahaye_135",
+      "valeur": [
+       2592.0,
+       2592.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Delahaye_135",
+      "valeur": [
+       84.0,
+       84.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Delahaye_Type_135",
+      "valeur": [
+       2592.0,
+       2592.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Delahaye_Type_135",
+      "valeur": [
+       1155.0,
+       1155.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Delahaye_Type_135",
+      "valeur": [
+       650.0,
+       650.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Delahaye_Type_135",
+      "valeur": [
+       453.0,
+       453.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Delahaye_Type_135",
+      "valeur": [
+       288.0,
+       288.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Delahaye_Type_135",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Delahaye_Type_135",
+      "valeur": [
+       16.0,
+       16.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       6,
+       6
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     3.2,
+     3.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Delahaye_135",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       3.53,
+       3.56
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-delahaye145": {
+  "nom": "Delahaye 145",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Delahaye_145",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Delahaye_Type_145",
+      "valeur": [
+       238.0,
+       238.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Delahaye_Type_145",
+      "valeur": [
+       260.0,
+       260.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     989
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Delahaye_145",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Delahaye_Type_145",
+      "valeur": [
+       975.0,
+       975.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-delahaye175": {
+  "nom": "Delahaye 175",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Delahaye_175",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Delahaye_175",
+      "valeur": [
+       185.0,
+       185.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     2100
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Delahaye_175",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Delahaye_175",
+      "valeur": [
+       2050.0,
+       2050.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Delahaye_175",
+      "valeur": [
+       175.0,
+       175.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Delahaye_175",
+      "valeur": [
+       107.0,
+       107.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Delahaye_Type_175",
+      "valeur": [
+       51.0,
+       51.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "fr-talbott150": {
+  "nom": "Talbot-Lago T150 C SS « Goutte d'eau »",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Lago_T150-C_SS",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     185
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Lago_T150-C_SS",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-talbott26": {
+  "nom": "Talbot-Lago T26 Grand Sport",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     170,
+     190
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Lago_T26_Grand_Sport",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       190.0,
+       191.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1070.0,
+       1450.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.5,
+     4.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Lago_T26_Grand_Sport",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       4.48,
+       4.48
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-talbott26c": {
+  "nom": "Talbot-Lago T26 C",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     240,
+     280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot-Lago_T26_C",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Talbot-Lago_T26C",
+      "valeur": [
+       270.0,
+       270.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     950
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Talbot-Lago_T26C",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Talbot-Lago_T26C",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "fr-hotchkiss686": {
+  "nom": "Hotchkiss 686",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100,
+     125
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Hotchkiss_686",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1500.0,
+       1500.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "fr-gregoire": {
+  "nom": "Hotchkiss Grégoire Sport",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     70,
+     75
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Hotchkiss-Grégoire",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Hotchkiss_Gr%C3%A9goire",
+      "valeur": [
+       76.0,
+       76.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Hotchkiss_Gr%C3%A9goire",
+      "valeur": [
+       145.0,
+       145.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 247,
+    "source_carte": "https://fr.wikipedia.org/wiki/Hotchkiss-Grégoire",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Hotchkiss_Gr%C3%A9goire",
+      "valeur": [
+       247.0,
+       247.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Hotchkiss-Gr%C3%A9goire",
+      "valeur": [
+       247.0,
+       247.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fr-panharddynax": {
+  "nom": "Panhard Dyna X",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     22,
+     42
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_Dyna_X",
+      "valeur": [
+       24.0,
+       24.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       29.0,
+       54.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_Dyna_X",
+      "valeur": [
+       109.0,
+       110.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     550,
+     615
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Panhard_Dyna_X",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X",
+      "valeur": [
+       475.0,
+       615.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_Dyna_X",
+      "valeur": [
+       550.0,
+       615.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       539.0,
+       860.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 47049,
+    "source_carte": "https://en.wikipedia.org/wiki/Panhard_Dyna_X",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X",
+      "valeur": [
+       47049.0,
+       47049.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Panhard_Dyna_X",
+      "valeur": [
+       47049.0,
+       47049.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Panhard_Dyna_X",
+      "valeur": [
+       55000.0,
+       55000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       27,
+       27
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     0.85,
+     0.85
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_Dyna_X",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.74,
+       0.85
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-panharddynaz": {
+  "nom": "Panhard Dyna Z",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     42,
+     50
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "valeur": [
+       42.0,
+       42.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       39.0,
+       39.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "valeur": [
+       115.0,
+       130.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "valeur": [
+       129.0,
+       132.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     710,
+     850
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Panhard_Dyna_Z",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "valeur": [
+       710.0,
+       875.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "valeur": [
+       730.0,
+       830.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       848.0,
+       850.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 139632,
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "valeur": [
+       139065.0,
+       139065.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "valeur": [
+       1735.0,
+       1735.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "valeur": [
+       548.0,
+       548.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Panhard_Dyna_Z",
+      "valeur": [
+       1960303.0,
+       1960303.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       5,
+       5
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     0.85,
+     0.85
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_Dyna_Z",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.85,
+       0.85
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-panhardpl17": {
+  "nom": "Panhard PL 17",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     42,
+     60
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       42.0,
+       50.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       42.0,
+       42.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       38.0,
+       78.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     145
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       135.0,
+       145.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     805,
+     830
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Panhard_PL_17",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       805.0,
+       942.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       815.0,
+       815.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       805.0,
+       905.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 130000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       2998.0,
+       2998.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       1735.0,
+       1735.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       125.0,
+       125.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_PL_17",
+      "valeur": [
+       47.0,
+       47.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       32,
+       32
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     0.85,
+     0.85
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.85,
+       1.13
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-panhard24": {
+  "nom": "Panhard 24 CT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     50,
+     60
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_24",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_24",
+      "valeur": [
+       60.0,
+       60.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Panhard_24",
+      "valeur": [
+       50.0,
+       60.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       31.0,
+       63.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     135,
+     160
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Panhard_24",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     795
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_24",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_24",
+      "valeur": [
+       840.0,
+       840.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_24",
+      "valeur": [
+       840.0,
+       840.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Panhard_24",
+      "valeur": [
+       830.0,
+       840.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       810.0,
+       1035.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Panhard_24",
+      "valeur": [
+       161.0,
+       161.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       19,
+       19
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     0.85,
+     0.85
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Panhard_24",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.85,
+       0.85
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-dbhbr5": {
+  "nom": "Deutsch-Bonnet HBR5",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     50,
+     60
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DB_HBR5",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DB_HBR_5",
+      "valeur": [
+       58.0,
+       72.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       56.0,
+       68.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     165,
+     185
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/DB_HBR_5",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DB_HBR_5",
+      "valeur": [
+       165.0,
+       185.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DB_HBR_5",
+      "valeur": [
+       175.0,
+       175.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     640
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/DB_HBR_5",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/DB_HBR_5",
+      "valeur": [
+       584.0,
+       584.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       611.0,
+       728.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DB_HBR_5",
+      "valeur": [
+       130.0,
+       130.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     0.85,
+     0.85
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DB_HBR5",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.85,
+       0.85
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-cdpanhard": {
+  "nom": "CD CD Panhard",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_CD",
+      "valeur": [
+       60.0,
+       79.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_CD",
+      "valeur": [
+       165.0,
+       180.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     580
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Panhard_CD",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Panhard_CD",
+      "valeur": [
+       179.0,
+       179.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Panhard_CD",
+      "valeur": [
+       179.0,
+       179.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "fr-facelvega": {
+  "nom": "Facel Vega FVS",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     180,
+     325
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_FVS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       180.0,
+       325.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       369.0,
+       369.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       172.0,
+       237.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       194.0,
+       229.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       1660.0,
+       1800.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1840.0,
+       1840.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       91.0,
+       91.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       73.0,
+       73.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       68.0,
+       68.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       32.0,
+       32.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       91.0,
+       91.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       73.0,
+       73.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.5,
+     5.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_FVS",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       6.43,
+       6.43
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-hk500": {
+  "nom": "Facel Vega HK500",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     355,
+     360
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_HK500",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       180.0,
+       325.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       239.0,
+       399.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     235
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_HK500",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Facel_Vega_HK500",
+      "valeur": [
+       172.0,
+       237.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       194.0,
+       229.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       1660.0,
+       1800.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1660.0,
+       1880.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       91.0,
+       91.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       73.0,
+       73.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       68.0,
+       68.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       32.0,
+       32.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       91.0,
+       91.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       73.0,
+       73.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Facel_Vega_FV",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       8,
+       8
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     5.9,
+     6.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_HK500",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       5.91,
+       6.77
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-facel2": {
+  "nom": "Facel Vega Facel II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     355,
+     390
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "valeur": [
+       360.0,
+       395.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "valeur": [
+       335.0,
+       390.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       106.0,
+       359.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     240
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "valeur": [
+       225.0,
+       245.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "valeur": [
+       217.0,
+       217.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "valeur": [
+       240.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1880
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Facel_Vega_Facel_II",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "valeur": [
+       1660.0,
+       1660.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "valeur": [
+       1670.0,
+       1670.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1140.0,
+       1550.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 180,
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "valeur": [
+       184.0,
+       184.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_Facel_II",
+      "valeur": [
+       180.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     6.3,
+     6.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facel_II",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       6.29
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-facellia": {
+  "nom": "Facel Vega Facellia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     115
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
+      "valeur": [
+       126.0,
+       126.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_Facellia",
+      "valeur": [
+       115.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       113.0,
+       119.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     180
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Facel_Vega_Facellia",
+      "valeur": [
+       174.0,
+       195.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1050
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       990.0,
+       1090.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1045,
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2,
+       2
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.6,
+     1.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Facel_Vega_Facellia",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.65,
+       1.65
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-gordinit15": {
+  "nom": "Gordini Type 15",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     105,
+     165
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Gordini_Type_15",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Gordini_Type_15",
+      "valeur": [
+       94.0,
+       195.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Simca-Gordini_T15",
+      "valeur": [
+       95.0,
+       198.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     680
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Simca-Gordini_T15",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-gordinit24s": {
+  "nom": "Gordini Type 24S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-vespa400": {
+  "nom": "ACMA 400",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     14
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Vespa_400",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vespa_400",
+      "valeur": [
+       12.0,
+       32.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     27
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Vespa_400",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     85
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Vespa_400",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vespa_400",
+      "valeur": [
+       80.0,
+       90.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vespa_400",
+      "valeur": [
+       64.0,
+       90.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     360
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vespa_400",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Vespa_400",
+      "valeur": [
+       380.0,
+       380.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/ACMA_Vespa_400",
+      "valeur": [
+       380.0,
+       380.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 28000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Vespa_400",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vespa_400",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vespa_400",
+      "valeur": [
+       60.0,
+       60.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/ACMA_Vespa_400",
+      "valeur": [
+       30000.0,
+       30000.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/ACMA_Vespa_400",
+      "valeur": [
+       30000.0,
+       30000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fr-velam": {
+  "nom": "Velam Isetta Velam",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-talbotsamba": {
+  "nom": "Talbot Samba",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     45,
+     90
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Talbot_Samba",
+      "valeur": [
+       45.0,
+       90.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Talbot_Samba",
+      "valeur": [
+       80.0,
+       132.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       45.0,
+       84.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     69,
+     125
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Talbot_Samba",
+      "valeur": [
+       66.0,
+       108.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     129,
+     178
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     10.2,
+     18.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     850
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Talbot_Samba",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+      "valeur": [
+       720.0,
+       850.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Talbot_Samba",
+      "valeur": [
+       740.0,
+       850.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       715.0,
+       847.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 288010,
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Talbot_Samba",
+      "valeur": [
+       270555.0,
+       270555.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Talbot_Samba",
+      "valeur": [
+       103681.0,
+       103681.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Talbot_Samba",
+      "valeur": [
+       81166.0,
+       81166.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Talbot_Samba",
+      "valeur": [
+       13062.0,
+       13062.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%AB%E3%83%9C%E3%83%BB%E3%82%B5%E3%83%B3%E3%83%90",
+      "valeur": [
+       555.0,
+       555.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       37,
+       37
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.0,
+     1.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.95,
+       1.4
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-sunbeamlotus": {
+  "nom": "Talbot Sunbeam Lotus",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Sunbeam_Lotus",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Chrysler_Sunbeam",
+      "valeur": [
+       43.0,
+       152.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Chrysler_Sunbeam",
+      "valeur": [
+       101.0,
+       152.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Chrysler_Sunbeam",
+      "valeur": [
+       80.0,
+       100.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     203
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Chrysler_Sunbeam",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Sunbeam_Lotus",
+      "valeur": [
+       203.0,
+       203.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     128,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Chrysler_Sunbeam",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Sunbeam_Lotus",
+      "valeur": [
+       128.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.3
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Chrysler_Sunbeam",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     818,
+     960
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Chrysler_Sunbeam",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Chrysler_Sunbeam",
+      "valeur": [
+       818.0,
+       960.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 200000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Chrysler_Sunbeam",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Sunbeam_Lotus",
+      "valeur": [
+       200000.0,
+       200000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Chrysler_Sunbeam",
+      "valeur": [
+       200000.0,
+       200000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fr-horizon": {
+  "nom": "Talbot Horizon",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     59,
+     83
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Horizon",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Chrysler_Horizon",
+      "valeur": [
+       60.0,
+       91.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       57.0,
+       91.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     945,
+     1025
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Simca-Talbot_Horizon",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Horizon",
+      "valeur": [
+       945.0,
+       1025.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       890.0,
+       1016.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Horizon",
+      "valeur": [
+       221269.0,
+       221269.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Horizon",
+      "valeur": [
+       207544.0,
+       207544.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Chrysler_Horizon",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       56,
+       56
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.1,
+     1.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Horizon",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.1,
+       1.89
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-tagora": {
+  "nom": "Talbot Tagora",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     115,
+     165
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       78.0,
+       173.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     181,
+     230
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     154,
+     195
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Talbot_Tagora",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
+      "valeur": [
+       154.0,
+       205.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Talbot_Tagora",
+      "valeur": [
+       97.0,
+       97.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1255,
+     1345
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Talbot_Tagora",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
+      "valeur": [
+       1255.0,
+       1385.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Talbot_Tagora",
+      "valeur": [
+       1265.0,
+       1365.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1165.0,
+       1332.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 19389,
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
+      "valeur": [
+       20133.0,
+       20133.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Talbot_Tagora",
+      "valeur": [
+       3274.0,
+       3274.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Talbot_Tagora",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       17,
+       17
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.2,
+     2.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Talbot_Tagora",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.13,
+       2.66
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.6,
+       2.6
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "fr-ligierjs2": {
+  "nom": "Ligier JS2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     170,
+     195
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ligier_JS2",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ligier_JS2",
+      "valeur": [
+       170.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Ligier_JS2",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     240,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ligier_JS2",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     865
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ligier_JS2",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Ligier_JS2",
+      "valeur": [
+       980.0,
+       980.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Ligier_JS2",
+      "valeur": [
+       850.0,
+       850.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 86,
+    "source_carte": "https://fr.wikipedia.org/wiki/Ligier_JS2",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ligier_JS2",
+      "valeur": [
+       7.0,
+       7.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ligier_JS2",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Ligier_JS2",
+      "valeur": [
+       225.0,
+       225.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Ligier_JS2",
+      "valeur": [
+       225.0,
+       225.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fr-ligierjs5": {
+  "nom": "Ligier JS5",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     500
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ligier_JS5",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     525
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ligier_JS5",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-ligierjs11": {
+  "nom": "Ligier JS11",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     480
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ligier_JS11",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-rondeau": {
+  "nom": "Rondeau M379",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     470
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rondeau_M379",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Rondeau_M379",
+      "valeur": [
+       466.0,
+       466.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     350
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rondeau_M379",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     760
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rondeau_M379",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rondeau_M379",
+      "valeur": [
+       768.0,
+       768.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-wmp88": {
+  "nom": "WM P88",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     900
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/WM_P88",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/WM_P88",
+      "valeur": [
+       862.0,
+       913.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     405
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/WM_P88",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Welter-Meunier_P88",
+      "valeur": [
+       405.0,
+       405.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/WM_P88",
+      "valeur": [
+       388.0,
+       405.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-prostap01": {
+  "nom": "Prost AP01",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     750
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Prost_AP01",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Prost_AP01",
+      "valeur": [
+       775.0,
+       776.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-courage": {
+  "nom": "Courage C60",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     650
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Courage_C60",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Courage_C60",
+      "valeur": [
+       517.0,
+       639.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     330
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Courage_C60",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     900
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Courage_C60",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Courage_C60",
+      "valeur": [
+       900.0,
+       927.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-oreca07": {
+  "nom": "Oreca 07",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Oreca_07",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     930
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Oreca_07",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Oreca_07",
+      "valeur": [
+       130.0,
+       130.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "fr-venturi260": {
+  "nom": "Venturi 260 Atlantique",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     210,
+     310
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_Atlantique",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Venturi_300_Atlantique",
+      "valeur": [
+       310.0,
+       310.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Venturi_300_Atlantique",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     245,
+     275
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_Atlantique",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_Atlantique",
+      "valeur": [
+       269.0,
+       275.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Venturi_300_Atlantique",
+      "valeur": [
+       275.0,
+       275.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.9
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Venturi_300_Atlantique",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1350,
+     1400
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Venturi_300_Atlantique",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Venturi_300_Atlantique",
+      "valeur": [
+       1250.0,
+       1250.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_Atlantique",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_Atlantique",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_Atlantique",
+      "valeur": [
+       2.0,
+       2.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Venturi_300_Atlantique",
+      "valeur": [
+       57.0,
+       57.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Venturi_300_Atlantique",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "fr-venturi400": {
+  "nom": "Venturi 400 GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     408
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_400",
+      "valeur": [
+       414.0,
+       414.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Venturi_400",
+      "valeur": [
+       408.0,
+       408.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Venturi_400_GT",
+      "valeur": [
+       408.0,
+       408.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     520
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Venturi_400_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+      "valeur": [
+       520.0,
+       520.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     291
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_400",
+      "valeur": [
+       290.0,
+       290.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Venturi_400",
+      "valeur": [
+       290.0,
+       290.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Venturi_400_GT",
+      "valeur": [
+       290.0,
+       290.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.7
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Venturi_400_GT",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+      "valeur": [
+       4.1,
+       4.1
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1000
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Venturi_400_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+      "valeur": [
+       1020.0,
+       1020.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Venturi_400",
+      "valeur": [
+       1150.0,
+       1150.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 86,
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+      "valeur": [
+       73.0,
+       73.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_400_GT",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%81%E3%83%A5%E3%83%AA%E3%83%BB400",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%81%E3%83%A5%E3%83%AA%E3%83%BB400",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_400",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_400",
+      "valeur": [
+       73.0,
+       73.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Venturi_400",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Venturi_400_GT",
+      "valeur": [
+       73.0,
+       73.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fr-fetish": {
+  "nom": "Venturi Fétish",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_Fétish",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     380
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_Fétish",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+      "valeur": [
+       171.0,
+       171.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1100
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+      "valeur": [
+       1125.0,
+       1125.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Venturi_F%C3%A9tish",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fr-vbb3": {
+  "nom": "Venturi VBB-3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     3000
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_VBB-3",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     549
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Venturi_VBB-3",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-hommell": {
+  "nom": "Hommell Berlinette",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     167
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Hommell",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       163.0,
+       192.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fr-pgo": {
+  "nom": "PGO Cévennes",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     110,
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/PGO_Cévennes",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+      "valeur": [
+       140.0,
+       184.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+      "valeur": [
+       140.0,
+       184.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       136.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       131.0,
+       131.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     195
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+      "valeur": [
+       195.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     215,
+     225
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+      "valeur": [
+       200.0,
+       225.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.5,
+     7.2
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     980,
+     998
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+      "valeur": [
+       980.0,
+       998.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       972.0,
+       972.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.6,
+     2.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/PGO_Cévennes",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       2.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "fr-macross": {
+  "nom": "De Macross Épique GT1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     1600
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/De_Macross",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-ligierjs50": {
+  "nom": "Ligier JS50",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     45
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ligier_JS50",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-aixam": {
+  "nom": "Aixam City",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     45
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Aixam_City",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     350
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Aixam_City",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Aixam_City",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-microcar": {
+  "nom": "Microcar M.Go",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     45
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Microcar_M.Go",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fr-bellier": {
+  "nom": "Bellier Docker",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     45
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Bellier_Docker",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}
