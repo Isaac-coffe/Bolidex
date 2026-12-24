@@ -178,13 +178,13 @@ def energie_de(v):
         return "Diesel"
     if t in {"ES", "ESSENCE", "PETROL", "BENZINE", "GASOLINE", "SUPER"}:
         return "Essence"
-    if t in {"GP", "GPL", "LPG", "ES GP", "GP ES"}:
+    if t in {"GP", "GPL", "LPG", "ES GP", "GP ES", "ESS PLUS G P L", "ESS PLUS GPL"}:
         return "GPL"
     if t in {"GN", "GNV", "CNG", "NG", "ES GN", "GN ES", "NG BIOMETHANE"}:
         return "Gaz naturel"
     if "HYDRO" in t or t in {"H2", "FUEL CELL"}:
         return "Hydrogène"
-    if t in {"FE", "E85", "ETHANOL", "PETROL E85"}:
+    if t in {"FE", "E85", "ETHANOL", "PETROL E85", "SUPERETHANOL"}:
         return "Éthanol"
     return _inconnue("energie", v)
 
@@ -198,6 +198,16 @@ def boite_de(v, rapports=None):
     if not t:
         return None
     n = nombre(rapports)
+    # Nouvelle-Zélande : « 5-GEAR MANUAL », « 6-GEAR AUTO », « CONTINUOUSLY VARIABLE » ; Japon : « 自動７速 »
+    # (automatique 7 rapports). Ajouté par Claude (IA) le 24/12/2026 d'après le journal de l'entrepôt.
+    m = re.fullmatch(r"(\d+) GEAR (MANUAL|AUTO|AUTOMATIC)", t)
+    if m:
+        return f"{'Manuelle' if m.group(2) == 'MANUAL' else 'Automatique'} {int(m.group(1))}"
+    if t.startswith("CONTINUOUSLY"):
+        return "Variation continue"
+    m = re.fullmatch(r"自動\s*(\d+)\s*速", unicodedata.normalize("NFKC", str(v or "")).strip())
+    if m:
+        return f"Automatique {int(m.group(1))}"
     m = re.search(r"(\d+)\s*(MT|AT|DCT|AMT|EAT|DSG)\b", t) or re.search(r"\b(MT|AT|DCT|AMT|CVT)\s*(\d+)\b", t)
     if m:
         a, b = m.groups()
