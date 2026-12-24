@@ -87,7 +87,13 @@ def wikitexte(titre, langue):
     n'ont pas de puissance)."""
     data = R.get_json(f"https://{langue}.wikipedia.org/w/api.php", {
         "action": "parse", "page": titre, "prop": "wikitext", "redirects": 1, "format": "json"})
+    # Titre réel après redirection (Claude, IA, 24/12/2026 : « Peugeot 205 GTI » renvoie vers « Peugeot 205 » ;
+    # sans cela, deux cartes lisant le même article ne se voyaient pas comme un article partagé).
+    VRAI_TITRE[(langue, titre)] = data.get("parse", {}).get("title") or titre
     return data.get("parse", {}).get("wikitext", {}).get("*", "")
+
+
+VRAI_TITRE = {}
 
 
 def introduction(titre, langue):
@@ -609,8 +615,8 @@ def main(marque, cibles=None):
             partage = any(a is not card and any(a.get(k) and a.get(k) == card.get(k) for k in ("wikidata", "wiki_fr", "wiki_en"))
                           for a in cards)
             for langue, titre, taille in lus_tout:
-                url = R.wikipedia_url(titre, langue)
                 texte = wikitexte(titre, langue)
+                url = R.wikipedia_url(VRAI_TITRE.get((langue, titre), titre), langue)
                 if langue in LANGUES_INFOBOX:
                     intro = introduction(titre, langue)
                     if intro:
