@@ -3238,6 +3238,11 @@
    ],
    "url": "https://www.automobile-sportive.com/guide/lancia/aureliab20.php",
    "note": "160 km/h (2.0, motor1) à 185 km/h (2.5, automobile-sportive)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/lancia/aureliab20.php",
+   "note": "1 070 kg (constructeur) confirmé"
   }
  },
  "la-b24": {
@@ -4457,6 +4462,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche1422-renault-laguna-ii-2-0-t-gt.htm",
    "note": "235 km/h pour la Laguna II 2.0 T GT (zeperfs)"
+  },
+  "poids": {
+   "v": [
+    1305,
+    1570
+   ],
+   "url": "https://zeperfs.com/fiche7022-renault-laguna-ii-1-6-16v.htm",
+   "note": "zeperfs : 1 305 kg (1.6) à 1 480 kg (V6) DIN ; la carte ne gardait que 1 570"
   }
  },
  "cit-bxgti": {
@@ -5049,6 +5062,68 @@
    "v": "garde",
    "url": "https://zeperfs.com/fiche154-fiat-punto-gt.htm",
    "note": "trouvé seulement la GT (1 000–1 036 kg) : case laissée vide"
+  }
+ },
+ "fi-x19": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4238-fiat-x1-9-1300.htm",
+   "note": "75 ch (1300) et 85 ch (1500) confirmés par zeperfs et automobile-sportive"
+  }
+ },
+ "fi-dino": {
+  "vmax": {
+   "v": [
+    210,
+    220
+   ],
+   "url": "https://www.automobile-sportive.com/guide/fiat/dinocoupe.php",
+   "note": "Dino 2400 : 220 km/h (coupé et spider, automobile-sportive) ; 210 gardé pour la 2000"
+  }
+ },
+ "fi-130": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4914-fiat-130-coupe.htm",
+   "note": "165 ch (3.2) confirmé par zeperfs"
+  }
+ },
+ "fi-croma": {
+  "poids": {
+   "v": [
+    1095,
+    1340
+   ],
+   "url": "https://zeperfs.com/en/fiche3447-fiat-croma-turbo-d.htm",
+   "note": "zeperfs : 1 180 (Turbo ie) à 1 340 kg (Turbo D) DIN ; la carte s'arrêtait à 1 240"
+  }
+ },
+ "fi-131abarth": {
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche3180-fiat-131-abarth-rally.htm",
+   "note": "980 kg DIN confirmé par zeperfs"
+  }
+ },
+ "la-montecarlo": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4067-lancia-montecarlo.htm",
+   "note": "120 ch confirmé par zeperfs et automobile-sportive"
+  }
+ },
+ "la-delta1": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1015-lancia-delta-hf-turbo-i-e.htm",
+   "note": "130 et 140 ch (HF Turbo) dans la fourchette"
+  }
+ },
+ "la-aurelia": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/lancia/aureliab20.php",
+   "note": "1 070 kg (B20) dans la fourchette"
   }
  }
 }
