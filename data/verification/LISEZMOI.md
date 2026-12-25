@@ -21,3 +21,5 @@ est interrompu. Pas encore appliqué aux cartes : il le sera en une fois, une fo
 Deux valeurs qui diffèrent d'une seule unité (par exemple 135 et 136 Nm, ou 168 et 169 Nm) comptent comme la même valeur. Au-delà d'une unité, elles ne concordent pas. Les écarts de simple conversion (587,1 contre 588 Nm) passent aussi.
 
 Pour le 0 à 100 km/h, la tolérance est d'un dixième de seconde (par exemple 10,0 contre 10,1 s) ; au-delà, les valeurs ne concordent pas (Isaac, 25/12/2026 ; écrit par Claude, IA).
+
+Fourchettes des voitures vendues en plusieurs versions : une fourchette est gardée si un site sérieux donne une fourchette proche, à quelques unités près sur chaque bout (au plus 3 ch, 3 Nm, 3 km/h ou 3 kg ; 0,3 s pour le 0 à 100 ; 0,05 l pour la cylindrée). Sinon on garde seulement le bout confirmé, ou on vide la case (Isaac, 25/12/2026 ; écrit par Claude, IA).
