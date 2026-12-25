@@ -736,6 +736,21 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[2.0, 2.0] : compris dans la base officielle rdw ([1.9, 2.8]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.media.stellantis.com/em-en/fiat-professional/press/fiat-ducato-achieves-two-million-units",
+   "note": "1 985 659 exemplaires : non retrouvé (Fiat ne donne que des totaux toutes générations) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/ProMaster",
+   "note": "110 à 310 Nm : aucune fiche du Ducato II trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/ProMaster",
+   "note": "120 à 159 km/h : aucune fiche du Ducato II trouvée : case vidée"
   }
  },
  "fi-strada": {
@@ -4638,6 +4653,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[0.767, 0.767] : compris dans la base officielle rdw ([0.63, 0.9]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://wikipedia.com/wiki/Fiat_600",
+   "note": "240 000 exemplaires : pas de deuxième source trouvée : case vidée"
   }
  },
  "fi-1400": {
@@ -5519,6 +5539,11 @@
    "v": "vide",
    "url": "https://www.auto-data.net/fr/fiat-127-generation-1576",
    "note": "12,0 à 19,1 s non retrouvés (auto-data : 18,7 s et 21 s) : case vidée"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.carwhere.com/marques/fiat/127",
+   "note": "5 124 289 exemplaires : carwhere et la carte concordent (motor1 et L'argus : « près de 5 millions »)"
   }
  },
  "fi-panda3": {
@@ -9143,6 +9168,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[2.5, 2.5] : compris dans la base officielle rdw ([1.9, 2.8]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.media.stellantis.com/em-en/fiat-professional/press/fiat-ducato-achieves-two-million-units",
+   "note": "1 085 136 exemplaires : non retrouvé (Fiat ne donne que des totaux toutes générations) : case vidée"
   }
  },
  "fi-coupe": {
@@ -9935,6 +9965,11 @@
    "v": "vide",
    "url": "https://zeperfs.com/fiche6572-fiat-850-coupe.htm",
    "note": "56 à 68 Nm non retrouvés (850 Coupé : 60 Nm chez zeperfs) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://Www.Wikipedia.org/wiki/Fiat_850",
+   "note": "2 203 380 exemplaires : pas de deuxième source trouvée : case vidée"
   }
  },
  "fi-124spider": {
@@ -10122,6 +10157,50 @@
    "v": "vide",
    "url": "https://zeperfs.com/fiche157-fiat-stilo-abarth.htm",
    "note": "8,5 s non retrouvé : case vidée"
+  }
+ },
+ "fi-131": {
+  "couple": {
+   "v": [
+    102
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/26974/Fiat-131-Mirafiori-1300.html",
+   "note": "102 Nm (Mirafiori 1300) : ultimatespecs et la carte concordent ; 124 Nm non retrouvé (1.6 : 126 Nm), retiré"
+  }
+ },
+ "fi-bravo": {
+  "prod": {
+   "v": "vide",
+   "url": "https://Www.wikipedia.org/wiki/Fiat_Bravo",
+   "note": "1 300 780 exemplaires : pas de deuxième source trouvée : case vidée"
+  }
+ },
+ "fi-ecobasic": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/282156/concept-oublie-fiat-ecobasic-1999/",
+   "note": "61 ch : motor1 et km77 concordent",
+   "url2": "https://www.km77.com/coches/fiat/ecobasic-prototipo/informacion"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.km77.com/coches/fiat/ecobasic-prototipo/informacion",
+   "note": "13 s : km77 et carrozzieri-italiani concordent (motor1 dit 13,3 s)",
+   "url2": "https://carrozzieri-italiani.com/?p=66113"
+  }
+ },
+ "fi-trepiuno": {
+  "poids": {
+   "v": "vide",
+   "url": "https://grokipedia.com/page/Fiat_Trepiùno",
+   "note": "980 kg non retrouvé (une source donne 865 kg) : case vidée"
+  }
+ },
+ "fi-615": {
+  "poids": {
+   "v": "vide",
+   "url": "https://it.wikipedia.org/wiki/Fiat_615",
+   "note": "1 560 à 1 657 kg : aucune fiche du Fiat 615 trouvée : case vidée"
   }
  }
 }
