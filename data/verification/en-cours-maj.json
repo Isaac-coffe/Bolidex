@@ -1428,6 +1428,22 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (1.6 à 2.44 L, arrondi de conversion)"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.cars-data.com/en/fiat-132-2000-specs/73678",
+   "note": "98 à 105 ch non confirmés (cars-data : 112 et 122 ch pour les 2000) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.cars-data.com/en/fiat-132-2000-specs/73678",
+   "note": "129 à 141 Nm non confirmés (cars-data : 158 et 172 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://cars-data.com/en/fiat/132/1977/2000-i-e--40293",
+   "note": "10,7 s : la carte, cars-data et Quattroruote (132 2000 i.e.) concordent",
+   "url2": "https://www.quattroruote.it/auto/fiat/132/132-20-ie-024243197909"
   }
  },
  "fi-510": {
@@ -1482,6 +1498,44 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (1.2 à 1.6 L, arrondi de conversion)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/it/peugeot-301-generation-3931",
+   "note": "72 à 115 ch : la carte et auto-data (de 72 à 115 ch) concordent"
+  },
+  "couple": {
+   "v": [
+    110
+   ],
+   "url": "https://auto-data.net/en/peugeot-301-1.2-vti-72hp-17868",
+   "note": "seul 110 Nm est confirmé (auto-data, Caroom) ; 254 Nm sans deuxième source pour la 301",
+   "url2": "https://www.caroom.fr/fiche-technique/peugeot/301/moteur"
+  },
+  "vmax": {
+   "v": [
+    160
+   ],
+   "url": "https://auto-data.net/en/peugeot-301-1.2-vti-72hp-17868",
+   "note": "seul 160 km/h est confirmé (auto-data, Caroom) ; 190 km/h non confirmé (maximum trouvé : 188 km/h)",
+   "url2": "https://www.caroom.fr/fiche-technique/peugeot/301/vitesse"
+  },
+  "acc": {
+   "v": [
+    14.2
+   ],
+   "url": "https://www.caroom.fr/fiche-technique/peugeot/301/vitesse",
+   "note": "seul 14,2 s est confirmé (Caroom, 1.2 VTi boîte manuelle) ; 9,4 s sans deuxième source"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://auto-data.net/en/peugeot-301-1.2-vti-72hp-17868",
+   "note": "1 055 à 1 165 kg non confirmés (auto-data : 980 et 1 090 kg selon versions) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Peugeot_301_(2012)",
+   "note": "548 802 : aucune deuxième source trouvée : case vidée"
   }
  },
  "pg-quadrilette": {
@@ -1685,9 +1739,11 @@
    "note": "1 390 à 1 425 kg non confirmés (tableau allemand : 1 467 kg et plus) : case vidée"
   },
   "cylindree": {
-   "v": "vide",
+   "v": [
+    1.6
+   ],
    "url": "https://paultan.org/research/peugeot/408/mk1/turbo-2014/",
-   "note": "1,6 L confirmé mais 2,0 L sans deuxième source ; la carte mélange plusieurs moteurs",
+   "note": "seul 1,6 L est confirmé (Paultan, auto-data, registre néo-zélandais) ; 2,0 L sans deuxième source",
    "url2": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356"
   },
   "boite": {
@@ -1699,6 +1755,28 @@
    "v": "vide",
    "url": "https://fr.wikipedia.org/wiki/Peugeot_408_(berline)",
    "note": "688 018 : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fi-linea": {
+  "cylindree": {
+   "v": [
+    1.4
+   ],
+   "url": "https://www.caroom.fr/fiche-technique/fiat/linea/poids",
+   "note": "seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet)",
+   "url2": "https://opendata.rdw.nl/d/m9d7-ebf2"
+  }
+ },
+ "pg-p4": {
+  "couple": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Peugeot_P4",
+   "note": "147 à 149 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Peugeot_P4",
+   "note": "1 750 kg contredit (registre néerlandais : 1 805 kg et plus), aucune autre source trouvée : case vidée"
   }
  }
 }
