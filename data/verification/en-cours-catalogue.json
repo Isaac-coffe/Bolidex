@@ -107,13 +107,9 @@
    "note": "désaccord : 380 km/h dans le texte anglais ; non tranché"
   },
   "puissance": {
-   "v": [
-    520,
-    550
-   ],
+   "v": "vide",
    "url": "https://media.alpinecars.com/alpines-heritage-in-action-at-le-mans-classic/?lang=fra",
-   "note": "Alpine annonce 550 ch, L'argus 530 ch : les deux sources sont dans la fourchette mais ne donnent pas la même valeur (doute sur la valeur exacte)",
-   "url2": "https://www.largus.fr/actualite-automobile/encheres-la-replique-de-la-renault-a442b-victorieuse-au-mans-a-vendre-10699400.html"
+   "note": "Alpine annonce 550 ch, L'argus 530 ch : aucune valeur confirmée par deux sources, case laissée vide"
   }
  },
  "alp-gtalemans": {
@@ -1545,12 +1541,10 @@
   },
   "poids": {
    "v": [
-    1587,
-    1708
+    1587
    ],
-   "url": "https://www.caradisiac.com/renault-espace-6-un-suv-bien-de-son-temps-presentation-video-201558.htm",
-   "note": "1 587 kg (5 places) : zeperfs et caradisiac concordent ; jusqu'à 1 708 kg (Iconic, caradisiac seul : doute sur le haut)",
-   "url2": "https://zeperfs.com/fiche11139-renault-espace-vi-e-tech-full-hybrid.htm"
+   "url": "https://www.zeperfs.com",
+   "note": "1 587 kg (5 places) : zeperfs et caradisiac concordent ; le haut (1 708 kg, caradisiac seul) est retiré faute de deuxième source"
   }
  },
  "ren-clio6": {
@@ -1704,12 +1698,10 @@
   },
   "poids": {
    "v": [
-    1430,
-    1739
+    1430
    ],
-   "url": "https://www.largus.fr/fiche-technique/Citroen/Berlingo/III/2019/Ludospace+5+Portes/M+BlueHDi+130ch+S&S+Shine+EAT8+113g-1967581.html",
-   "note": "1 430-1 431 kg (BlueHDi 130 EAT8, taille M) : L'argus et ultimatespecs concordent ; 1 739 kg (ë-Berlingo) : zeperfs seul (doute sur le haut)",
-   "url2": "https://www.ultimatespecs.com/fr/car-specs/Citroen/116795/Citroen-Berlingo-III-Van-BlueHDi-130-Auto.html"
+   "url": "https://www.largus.fr",
+   "note": "1 430 kg (BlueHDi 130 EAT8, taille M) : L'argus et ultimatespecs concordent ; le haut (1 739 kg, zeperfs seul) est retiré faute de deuxième source"
   },
   "puissance": {
    "v": [
@@ -2209,11 +2201,10 @@
   "vmax": {
    "v": [
     185,
-    194
+    190
    ],
-   "url": "https://zeperfs.com/fiche6017-peugeot-208-1-2-puretech-eat6.htm",
-   "note": "185 km/h (1.6 e-HDi 92) et 190 km/h (e-HDi 115) : zeperfs et caradisiac concordent ; 194 km/h (PureTech EAT6) : zeperfs seul (doute sur le haut)",
-   "url2": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-208/2012/1.6+e_hdi+fap+92+active+5p/"
+   "url": "https://www.zeperfs.com",
+   "note": "185 et 190 km/h : zeperfs et caradisiac concordent ; 194 km/h (zeperfs seul) retiré faute de deuxième source"
   }
  },
  "pg-108": {
@@ -2664,12 +2655,9 @@
    "url2": "https://www.ultimatespecs.com/car-comparator/139052,127947/Renault-Arkana-2024-vs-Renault-Captur-2.html"
   },
   "poids": {
-   "v": [
-    1190,
-    1438
-   ],
-   "url": "https://zeperfs.com/fiche9443-renault-captur-ii-e-tech.htm",
-   "note": "zeperfs : 1 190 kg DIN (TCe 100) à 1 438 kg (E-Tech 145) (une seule source : doute)"
+   "v": "vide",
+   "url": "https://www.zeperfs.com",
+   "note": "zeperfs seul (1 190 à 1 438 kg), pas de deuxième source : case laissée vide"
   }
  },
  "ren-austral": {
@@ -5285,11 +5273,9 @@
    "note": "Porsche parle de 250 ch pour la SC RS ; la carte dit 255 — écart à trancher par Isaac"
   },
   "vmax": {
-   "v": [
-    250
-   ],
-   "url": "https://zeperfs.com/en/duel976-3400.htm",
-   "note": "250 km/h selon zeperfs (une seule source : doute)"
+   "v": "vide",
+   "url": "https://www.zeperfs.com",
+   "note": "250 km/h selon zeperfs seul, pas de deuxième source : case laissée vide"
   },
   "poids": {
    "v": [
@@ -5598,12 +5584,9 @@
    "url2": "https://www.ultimatespecs.com/fr/car-specs/Citroen/4214/Citroen-Xsara-Coupe-20i-16v-VTS-167.html"
   },
   "poids": {
-   "v": [
-    1030,
-    1216
-   ],
-   "url": "https://zeperfs.com/fiche10840-citroen-xsara-1-4.htm",
-   "note": "DIN 1 030 kg (1.4) à 1 216 kg (HDi 110) selon plusieurs fiches zeperfs (une seule source : doute)"
+   "v": "vide",
+   "url": "https://www.zeperfs.com",
+   "note": "zeperfs seul (1 030 à 1 216 kg), pas de deuxième source : case laissée vide"
   }
  },
  "cit-gs": {
@@ -6350,12 +6333,10 @@
   },
   "poids": {
    "v": [
-    830,
     870
    ],
-   "url": "https://zeperfs.com/fiche5501-renault-5-ts-tx-1-4.htm",
-   "note": "870 kg (Alpine Turbo) : zeperfs et automobile-sportive concordent ; 830 kg (TS-TX) : zeperfs seul (doute sur le bas)",
-   "url2": "https://www.automobile-sportive.com/guide/renault/r5alpineturbo.php"
+   "url": "https://www.zeperfs.com",
+   "note": "870 kg (Alpine Turbo) : zeperfs et automobile-sportive concordent ; le bas (830 kg, zeperfs seul) est retiré faute de deuxième source"
   }
  },
  "ren-r16": {
@@ -6378,12 +6359,10 @@
  "pg-508pse": {
   "poids": {
    "v": [
-    1850,
-    1875
+    1850
    ],
-   "url": "https://zeperfs.com/fiche8788-peugeot-508-ii-pse.htm",
-   "note": "1 850 kg : zeperfs et ultimatespecs concordent ; 1 875 kg (SW) : zeperfs seul (doute sur le haut)",
-   "url2": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/124030/Peugeot-508-II-SW-PSE-HYbrid-360.html"
+   "url": "https://www.zeperfs.com",
+   "note": "1 850 kg : zeperfs et ultimatespecs concordent ; 1 875 kg (SW, zeperfs seul) retiré faute de deuxième source"
   },
   "puissance": {
    "v": "ok",
@@ -6605,11 +6584,9 @@
  },
  "cit-15six": {
   "poids": {
-   "v": [
-    1325
-   ],
-   "url": "https://www.citroenorigins.fr/fr/vehicule/traction-15-six",
-   "note": "Citroën Origins : poids à vide 1 325 kg (une seule source officielle : doute)"
+   "v": "vide",
+   "url": "https://www.citroenorigins.fr",
+   "note": "1 325 kg selon Citroën Origins seul, pas de deuxième source : case laissée vide"
   }
  },
  "cit-typeh": {
@@ -6862,11 +6839,9 @@
  },
  "la-d24": {
   "puissance": {
-   "v": [
-    245
-   ],
-   "url": "https://www.stellantisheritage.com/it-it/heritage/storie/lancia-d24-spider-sport",
-   "note": "Stellantis Heritage : V6 3,3 litres de 245 ch (une seule source : doute)"
+   "v": "vide",
+   "url": "https://www.stellantisheritage.com",
+   "note": "245 ch selon Stellantis Heritage seul, pas de deuxième source : case laissée vide"
   }
  },
  "fr-talbotsamba": {
@@ -7080,11 +7055,10 @@
   "vmax": {
    "v": [
     180,
-    200
+    191
    ],
-   "url": "https://zeperfs.com/fiche6898-peugeot-2008-1-2-puretech.htm",
-   "note": "180 km/h (BlueHDi 100) et 191 km/h (PureTech 110) : zeperfs et caradisiac concordent ; 200 km/h (PureTech 130) : zeperfs seul (doute sur le haut)",
-   "url2": "https://www.caradisiac.com/quelle-motorisation-choisir-109450.htm"
+   "url": "https://www.zeperfs.com",
+   "note": "180 et 191 km/h : zeperfs et caradisiac concordent ; 200 km/h (zeperfs seul) retiré faute de deuxième source"
   }
  },
  "fi-1100": {
