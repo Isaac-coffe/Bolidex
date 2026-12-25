@@ -401,9 +401,12 @@
  },
  "fer-mondial": {
   "acc": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "9,2 s pour la Mondial 8 de 1980 (Wikipédia française) ; non tranché"
+   "v": [
+    6.3,
+    9.2
+   ],
+   "url": "https://www.auto-data.net/en/ferrari-mondial-3.2-quattrovalvole-270hp-6544",
+   "note": "6,3 s (Mondial t) à 7,4 s (3.2) selon auto-data et cararac ; 9,2 s pour la première Mondial 8 (Wikipédia française, 0-60 mph en 9,4 s selon supercars.net)"
   }
  },
  "fer-testarossa": {
@@ -672,9 +675,12 @@
  },
  "ms-250f": {
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/maserati.json",
-   "note": "désaccord : 290–305 km/h dans le texte anglais ; non tranché"
+   "v": [
+    265,
+    290
+   ],
+   "url": "https://www.kfz-tech.de/Engl/Hersteller/Maserati/Maserati250F.htm",
+   "note": "environ 290 km/h (kfz-tech, conceptcarz) ; 265 km/h (Wikipédia italienne)"
   }
  },
  "pg-bebe": {
@@ -913,14 +919,20 @@
  },
  "cayenneev": {
   "puissance": {
-   "v": "ok",
-   "url": "data/confirmations/porsche.json",
-   "note": "source officielle Porsche ; les autres valeurs sont celles des Cayenne thermiques"
+   "v": [
+    408,
+    1156
+   ],
+   "url": "https://newsroom.porsche.com/fr_CH/2025/products/porsche-cayenne-electric-technological-milestone-41126.html",
+   "note": "408 ch (Cayenne Electric, 442 en overboost) à 1 156 ch (Turbo, overboost) selon Porsche"
   },
   "poids": {
-   "v": "garde",
-   "url": "data/confirmations/porsche.json",
-   "note": "désaccord : registre néerlandais 2 600 kg ; non tranché"
+   "v": [
+    2525,
+    2600
+   ],
+   "url": "https://www.porsche.com/pap/_new-caledonia_/models/cayenne/cayenne-electric-models/cayenne-electric",
+   "note": "Cayenne Electric : 2 525 kg DIN, 2 600 kg CE selon Porsche, ce que confirme le registre néerlandais ; poids du Turbo non trouvé"
   }
  },
  "ren-typeag": {
@@ -1097,9 +1109,12 @@
  },
  "ren-clio6": {
   "poids": {
-   "v": "garde",
-   "url": "data/confirmations/renault.json",
-   "note": "désaccord : 1 230–1 450 kg selon Wikipédia italienne ; non tranché"
+   "v": [
+    1230,
+    1401
+   ],
+   "url": "https://www.largus.fr/fiche-technique/Renault/Clio/VI/2025/Berline+5+Portes/12+TCe+115ch+Techno-2980516.html",
+   "note": "1 230 kg (TCe 115, L'argus) à 1 391–1 401 kg (hybride, Caradisiac et Renault) ; 1 155 non recoupé"
   }
  },
  "fr-vedette": {
