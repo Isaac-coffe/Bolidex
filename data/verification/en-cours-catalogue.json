@@ -1246,6 +1246,11 @@
    "v": "ok",
    "url": "https://fr.wikipedia.org/wiki/Maserati_250F",
    "note": "240 : la carte et une autre source indépendante (tableau Wikipédia fr) concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.maserati.com/",
+   "note": "550 à 670 kg : aucune deuxième source trouvée : case vidée"
   }
  },
  "pg-bebe": {
@@ -2864,6 +2869,11 @@
    ],
    "url": "https://fr.wikipedia.org/wiki/Maserati_Ghibli_II",
    "note": "373 à 413 Nm selon les versions (tableau anglais, Wikipédia française)"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://maserati.com/ua/uk/brand/our-story/maserati-classic-cars/biturbo-and-derivates/ghibli",
+   "note": "2 679 non confirmé : Maserati (officiel) donne 1 157 (2.0) et 1 063 (2.8) : case vidée"
   }
  },
  "ms-mc20": {
@@ -6721,6 +6731,11 @@
    "v": "ok",
    "url": "https://www.maserati.com/us/en/brand/maserati-classic-cars/gran-turismo/mistral",
    "note": "1 430 kg à sec confirmé par maserati.com"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.maserati.com/",
+   "note": "7,0 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "ms-indy": {
@@ -7487,6 +7502,16 @@
    "v": "ok",
    "url": "https://dealers.maserati.com/dealers/us/en/charleston/index/maserati/history/ghibli.html",
    "note": "1 530 kg selon une page Maserati, dans la fourchette"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche3696-maserati-ghibli.htm",
+   "note": "441 Nm : ZePerfs donne 440 Nm (une unité d'écart, accepté) ; 480 Nm : un autre Wikipédia donne 481 Nm (une unité d'écart, accepté)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche3696-maserati-ghibli.htm",
+   "note": "6,8 s : aucune deuxième source lisible trouvée : case vidée"
   }
  },
  "ms-a6": {
@@ -7499,6 +7524,13 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[65] : compris dans la base officielle rdw ([61.0, 76.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "cylindree": {
+   "v": [
+    1.5
+   ],
+   "url": "https://de.wikipedia.org/wiki/Maserati_A6",
+   "note": "1,5 l : la carte et un autre Wikipédia concordent ; 2,0 l non confirmé, retiré"
   }
  },
  "la-flavia": {
@@ -8659,6 +8691,11 @@
    ],
    "url": "https://www.maserati.com/kw/en/models/quattroporte/quattroporte-trofeo",
    "note": "Maserati : 252 km/h (diesel) à 326 km/h (Trofeo 580 ch) ; la carte s'arrêtait à 307"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://de.wikipedia.org/wiki/Maserati_Quattroporte",
+   "note": "500 et 710 Nm non confirmés : case vidée"
   }
  },
  "ar-6c": {
@@ -10125,6 +10162,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[260, 290] : compris dans la base officielle rdw ([207.0, 297.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "6,8 et 7,2 s non confirmés (autre Wikipédia : 6,5 s) : case vidée"
   }
  },
  "ms-kyalami": {
@@ -10132,6 +10174,16 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[4.2, 4.2] : compris dans la base officielle rdw ([4.14, 4.93]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche10665-maserati-kyalami-4900.htm",
+   "note": "422 Nm non confirmé (ZePerfs : 392 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche10665-maserati-kyalami-4900.htm",
+   "note": "7,6 s non confirmé (ZePerfs : 6,5 s) : case vidée"
   }
  },
  "ms-grecale": {
@@ -12011,6 +12063,160 @@
    "v": "vide",
    "url": "https://www.ultimatespecs.com/fr/car-images/Ferrari",
    "note": "3,1 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ms-shamal": {
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1097-maserati-shamal.htm",
+   "note": "435 Nm : ZePerfs donne 436 Nm (une unité d'écart, accepté)"
+  }
+ },
+ "ms-merak": {
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche3793-maserati-merak-ss.htm",
+   "note": "255 Nm (Merak SS) : la carte et ZePerfs concordent"
+  }
+ },
+ "ms-khamsin": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "486 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "7,3 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ms-3200gt": {
+  "acc": {
+   "v": [
+    5.1
+   ],
+   "url": "https://zeperfs.com/fiche206-maserati-3200-gt.htm",
+   "note": "5,1 s : ZePerfs et Ultimate Specs concordent ; 4,9 s non retrouvé, retiré",
+   "url2": "https://www.ultimatespecs.com/car-specs/Maserati/3664/Maserati-3200-GT-32-V8.html"
+  }
+ },
+ "ms-sebring": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche7170-maserati-3500-gti-sebring.htm",
+   "note": "350 et 378 Nm non confirmés (ZePerfs : 315 Nm) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche7170-maserati-3500-gti-sebring.htm",
+   "note": "591 non confirmé (autres Wikipédia : 348 et 243) : case vidée"
+  }
+ },
+ "ms-mcxtrema": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.italpassion.fr/ja/自動車/マセラティ・マクストレマ/",
+   "note": "1 100 Nm : la carte et Italpassion concordent"
+  }
+ },
+ "ms-alfieri": {
+  "prod": {
+   "v": "ok",
+   "url": "https://www.maserati.com/my/en/brand/maserati-classic-cars/prototypes/alfieri-concept-car",
+   "note": "concept-car unique : site officiel Maserati"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.supercars.net/blog/2014-maserati-alfieri",
+   "note": "300 km/h : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.supercars.net/blog/2014-maserati-alfieri",
+   "note": "2,0 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ms-birdcage75": {
+  "prod": {
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/view/vehicle/z8929/news.aspx",
+   "note": "concept-car unique : la carte et conceptcarz concordent"
+  }
+ },
+ "ms-chubasco": {
+  "prod": {
+   "v": "vide",
+   "url": "https://www.maserati.com/",
+   "note": "1 exemplaire : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ms-mc12gt1": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Maserati/M4011/MC12",
+   "note": "1 497 kg est le poids de la MC12 de route (Ultimate Specs), pas de la GT1 de course : case vidée"
+  }
+ },
+ "ms-granturismo": {
+  "acc": {
+   "v": [
+    5.2
+   ],
+   "url": "https://de.wikipedia.org/wiki/Maserati_GranTurismo",
+   "note": "5,2 s : la carte et un autre Wikipédia concordent ; 4,5 s non retrouvé, retiré"
+  }
+ },
+ "ms-3500gt": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche7170-maserati-3500-gti-sebring.htm",
+   "note": "309 et 323 Nm non confirmés (autres Wikipédia : 314 à 343 Nm) : case vidée"
+  }
+ },
+ "ms-tipo26": {
+  "poids": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "720 et 780 kg non confirmés (autre Wikipédia : 800 kg) : case vidée"
+  }
+ },
+ "ms-4cl": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.maserati.com/",
+   "note": "220 ch : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.maserati.com/",
+   "note": "635 kg : aucune deuxième source trouvée : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.maserati.com/",
+   "note": "9 exemplaires : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ms-300s": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.maserati.com/",
+   "note": "5,0 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ms-boomerang": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.maserati.com/",
+   "note": "6,2 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ms-barchetta": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.maserati.com/",
+   "note": "4,5 s : aucune deuxième source trouvée : case vidée"
   }
  }
 }
