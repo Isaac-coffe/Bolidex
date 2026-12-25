@@ -186,6 +186,11 @@
    "v": "garde",
    "url": "data/confirmations/citroen.json",
    "note": "désaccord : 42 ch dans le texte italien ; non tranché"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Rosalie",
+   "note": "1 160 kg non confirmé (autres Wikipédia : 1 165 à 1 500 kg) : case vidée"
   }
  },
  "cit-2cvfourgonnette": {
@@ -211,6 +216,11 @@
    ],
    "url": "https://zeperfs.com/fiche14240-citroen-mehari.htm",
    "note": "28 ch (zeperfs) ; 26 à 29 ch selon les années (Wikipédia française)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche14240-citroen-mehari.htm",
+   "note": "37 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "cit-gsbirotor": {
@@ -2112,6 +2122,11 @@
    "v": "vide",
    "url": "https://zeperfs.com/fiche8675-citroen-c3-pluriel-1-6-16v-sensodrive.htm",
    "note": "118 et 160 Nm non confirmés (ZePerfs : 147 Nm pour la 1.6) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche8675-citroen-c3-pluriel-1-6-16v-sensodrive.htm",
+   "note": "13,0 et 16,1 s non confirmés : case vidée"
   }
  },
  "cit-c2": {
@@ -6459,6 +6474,11 @@
    "v": "vide",
    "url": "https://zeperfs.com/fiche9332-citroen-ds-23-injection-bv5.htm",
    "note": "125 et 201 Nm non confirmés (ZePerfs : 138 Nm DS 19, 195 Nm DS 23 injection ; auto-data aussi 195) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/citroen-ds-iii-23-injection-130hp-15105",
+   "note": "10,2 et 17,0 s non confirmés (auto-data : 11,9 s pour la DS 23 injection) : case vidée"
   }
  },
  "cit-ami6": {
@@ -7483,6 +7503,16 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche8032-citroen-c15-d.htm",
    "note": "60 ch (C15 D) selon zeperfs, dans la fourchette"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche8032-citroen-c15-d.htm",
+   "note": "72 et 118 Nm non confirmés (ZePerfs : 110 Nm ; Caradisiac : 105 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche8032-citroen-c15-d.htm",
+   "note": "10,7 et 18,7 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "cit-ami8": {
@@ -7508,6 +7538,17 @@
    ],
    "url": "https://zeperfs.com/fiche10753-citroen-ln-a.htm",
    "note": "la LNA (652 cm³) fait 36 ch selon zeperfs"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/fr/citroen-ln-0.6-32hp-15107",
+   "note": "41 Nm (LN 602) : auto-data ; 52 Nm (LNA 652) : ZePerfs",
+   "url2": "https://zeperfs.com/fiche10753-citroen-ln-a.htm"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche10753-citroen-ln-a.htm",
+   "note": "24,0 et 33,3 s non confirmés (ZePerfs : 23,8 s ; forum Caradisiac : 29,3 s) : case vidée"
   }
  },
  "993rs": {
@@ -8954,6 +8995,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[2.4, 2.4] : compris dans la base officielle rdw ([2.44, 2.65]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.motor-car.net/citroen/item/21346-citroen-type-c6-1928-1932",
+   "note": "100 km/h non confirmé (motor-car et autres Wikipédia : 105 km/h) : case vidée"
   }
  },
  "pg-20081": {
@@ -10903,6 +10949,29 @@
    "v": "vide",
    "url": "https://www.auto-data.net/fr/citroen-jumpy-iii-xl-generation-8489",
    "note": "10,0 et 17,3 s non confirmés (auto-data : 12,1 et 13,3 s) : case vidée"
+  }
+ },
+ "cit-2cvsahara": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://citroenet.org.uk/passenger-cars/michelin/2cv/history/1958-sahara.html",
+   "note": "24 ch (deux moteurs de 12 ch) : la carte et Citroënët concordent"
+  }
+ },
+ "cit-tub": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/citroen-tub-la-revolution-ratee-10377395.html",
+   "note": "35 ch : la carte et L'argus concordent"
+  }
+ },
+ "cit-bx": {
+  "cylindree": {
+   "v": [
+    1.9
+   ],
+   "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_BX",
+   "note": "1,9 l : la carte et deux autres Wikipédia concordent ; 1,1 l non confirmé, retiré"
   }
  }
 }
