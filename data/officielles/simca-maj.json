@@ -1,0 +1,268 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "354 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "25 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "fr-ariane": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "ARIANE",
+      "ARIANE 4",
+      "ARIANE 4 MIRAMAS",
+      "ARIANE 4 MIRAMAS SUPER LUXE",
+      "SIMCA ARIANE SL"
+     ],
+     "annees": [
+      1958,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      126
+     ],
+     "poids": [
+      1085,
+      1440
+     ],
+     "cylindree": [
+      1290,
+      4948
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 10
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "ARIANE"
+     ],
+     "annees": [
+      1961,
+      1961
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1298,
+      1298
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       49,
+       126
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1085,
+       1440
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-6": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "6",
+      "6 NANTERRE",
+      "SIMCA 6"
+     ],
+     "annees": [
+      1938,
+      1950
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      9,
+      20
+     ],
+     "poids": [
+      540,
+      635
+     ],
+     "cylindree": [
+      569,
+      600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       9,
+       20
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       540,
+       635
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-alvorada": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-simcafiat6cv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-abarth1150": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-9": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "9",
+      "9 SPORT",
+      "SIMCA 9",
+      "SIMCA 9 SPORT"
+     ],
+     "annees": [
+      1952,
+      1955
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      44,
+      57
+     ],
+     "poids": [
+      870,
+      980
+     ],
+     "cylindree": [
+      1220,
+      1221
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       44,
+       57
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       870,
+       980
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-simcafiat11cv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-fulgur": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

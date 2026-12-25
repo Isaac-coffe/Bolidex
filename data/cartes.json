@@ -88052,7 +88052,9 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, ko, cs, tr, ar, fa, uk, fi, da",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Citro%C3%ABn_C3_Picasso/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Citroen_C3_Picasso_HDi_90_2012_(26063007868).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Citroen_C3_Picasso_HDi_90_2012_(26063007868).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Citroen_C3_Picasso_HDi_90_2012_(26063007868).jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 22,
@@ -88069,7 +88071,15 @@
     "image_choix": "auto",
     "empreinte_photo": "645c194e67231b03",
     "photo_preparee": "Citroen C3 Picasso HDi 90 2012 (26063007868).jpg",
-    "note_photo": 82
+    "note_photo": 82,
+    "puissance": [
+      90,
+      120
+    ],
+    "poids": [
+      1201,
+      1318
+    ]
   },
   {
     "id": "cit-m35",
@@ -88158,7 +88168,9 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png",
       "image": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_-_C4_Aircross_-_Mondial_de_l%27Automobile_de_Paris_2012_-_201.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_-_C4_Aircross_-_Mondial_de_l%27Automobile_de_Paris_2012_-_201.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_-_C4_Aircross_-_Mondial_de_l%27Automobile_de_Paris_2012_-_201.jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 18,
@@ -88187,7 +88199,15 @@
     "image_choix": "auto",
     "empreinte_photo": "3445c6ec2467250d",
     "photo_preparee": "Citroën - C4 Aircross - Mondial de l'Automobile de Paris 2012 - 201.jpg",
-    "note_photo": 85
+    "note_photo": 85,
+    "puissance": [
+      114,
+      150
+    ],
+    "poids": [
+      1310,
+      1495
+    ]
   },
   {
     "id": "cit-c35",
@@ -98922,7 +98942,8 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/PGO_Speedster_II/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:PGO_Speedster_II_-_Flickr_-_Alexandre_Pr%C3%A9vot_(2).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:PGO_Speedster_II_-_Flickr_-_Alexandre_Pr%C3%A9vot_(2).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:PGO_Speedster_II_-_Flickr_-_Alexandre_Pr%C3%A9vot_(2).jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 1,
@@ -98939,7 +98960,11 @@
     "image_choix": "auto",
     "empreinte_photo": "9ab232d3b4ea339e",
     "photo_preparee": "PGO Speedster II - Flickr - Alexandre Prévot (2).jpg",
-    "note_photo": 73
+    "note_photo": 73,
+    "puissance": [
+      136,
+      140
+    ]
   },
   {
     "id": "fr-hemera",
@@ -98965,13 +98990,17 @@
       "wikidata": "https://www.wikidata.org/wiki/Q2044084",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2044084",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/PGO_Hemera/monthly/20251201/20261130"
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/PGO_Hemera/monthly/20251201/20261130",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 2545,
       "vues12m": 1738
-    }
+    },
+    "puissance": [
+      140
+    ]
   },
   {
     "id": "fr-panhardjunior",
@@ -109121,7 +109150,8 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, tr, ar, fa, uk, fi",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Renault_Symbol/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Renault_Symbol_1.6_Authentique_2016_(28856865717).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_Symbol_1.6_Authentique_2016_(28856865717).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_Symbol_1.6_Authentique_2016_(28856865717).jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 20,
@@ -109145,7 +109175,11 @@
     "image_choix": "auto",
     "empreinte_photo": "3061a8fc5e591a0f",
     "photo_preparee": "Renault Symbol 1.6 Authentique 2016 (28856865717).jpg",
-    "note_photo": 88
+    "note_photo": 88,
+    "puissance": [
+      64,
+      105
+    ]
   },
   {
     "id": "ren-latitude",
@@ -109173,7 +109207,9 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, ko, cs, tr, fa, uk",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Renault_Latitude/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:2013_Renault_Latitude_(X43_MY13)_Privilege_dCi_sedan_(16169536741).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2013_Renault_Latitude_(X43_MY13)_Privilege_dCi_sedan_(16169536741).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2013_Renault_Latitude_(X43_MY13)_Privilege_dCi_sedan_(16169536741).jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 20,
@@ -109197,7 +109233,15 @@
     "image_choix": "auto",
     "empreinte_photo": "59099385c9131f39",
     "photo_preparee": "2013 Renault Latitude (X43 MY13) Privilege dCi sedan (16169536741).jpg",
-    "note_photo": 73
+    "note_photo": 73,
+    "puissance": [
+      150,
+      241
+    ],
+    "poids": [
+      1535,
+      1655
+    ]
   },
   {
     "id": "ren-r29",
@@ -112171,7 +112215,8 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it, ru",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Renault_Sc%C3%A9nic_II/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Renault_Scenic_Expression_(16412522552).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_Scenic_Expression_(16412522552).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_Scenic_Expression_(16412522552).jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 4,
@@ -112195,7 +112240,11 @@
     "image_choix": "auto",
     "empreinte_photo": "dbdf8e1f9d032f98",
     "photo_preparee": "Renault Scenic Expression (16412522552).jpg",
-    "note_photo": 68
+    "note_photo": 68,
+    "puissance": [
+      82,
+      163
+    ]
   },
   {
     "id": "ren-typeb",
@@ -112782,7 +112831,8 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Renault_Sc%C3%A9nic_III/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Renault_Scenic_Croix_Rouge_Fran%C3%A7aise.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_Scenic_Croix_Rouge_Fran%C3%A7aise.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_Scenic_Croix_Rouge_Fran%C3%A7aise.jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 3,
@@ -112806,7 +112856,11 @@
     "image_choix": "auto",
     "empreinte_photo": "6e9facec5030190f",
     "photo_preparee": "Renault Scenic Croix Rouge Française.jpg",
-    "note_photo": 73
+    "note_photo": 73,
+    "puissance": [
+      86,
+      160
+    ]
   },
   {
     "id": "ren-eg",
@@ -113339,7 +113393,9 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Renault_Trafic_III/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:2018_Renault_Trafic_SL27_Business%2B_Energy_1.6_Front.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2018_Renault_Trafic_SL27_Business%2B_Energy_1.6_Front.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2018_Renault_Trafic_SL27_Business%2B_Energy_1.6_Front.jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "poids": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 2,
@@ -113356,7 +113412,15 @@
     "image_choix": "auto",
     "empreinte_photo": "e85ed6c66ce9631e",
     "photo_preparee": "2018 Renault Trafic SL27 Business+ Energy 1.6 Front.jpg",
-    "note_photo": 87
+    "note_photo": 87,
+    "puissance": [
+      82,
+      170
+    ],
+    "poids": [
+      1901,
+      2280
+    ]
   },
   {
     "id": "ren-pr",
@@ -117986,7 +118050,9 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, tr, fa, uk, fi, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alfa_Romeo_1750_%2F_2000/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:1972_Alfa_Romeo_2000_Berlina_sedan_(2015-07-15)_01.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1972_Alfa_Romeo_2000_Berlina_sedan_(2015-07-15)_01.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:1972_Alfa_Romeo_2000_Berlina_sedan_(2015-07-15)_01.jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 19,
@@ -118003,7 +118069,14 @@
     "image_choix": "auto",
     "empreinte_photo": "94c291f8d8783cce",
     "photo_preparee": "1972 Alfa Romeo 2000 Berlina sedan (2015-07-15) 01.jpg",
-    "note_photo": 70
+    "note_photo": 70,
+    "puissance": [
+      200
+    ],
+    "poids": [
+      1430,
+      1480
+    ]
   },
   {
     "id": "ar-2000",
@@ -125727,7 +125800,8 @@
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "image": "https://commons.wikimedia.org/wiki/File:2007_Fiat_Linea,_front_8.3.18.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2007_Fiat_Linea,_front_8.3.18.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2007_Fiat_Linea,_front_8.3.18.jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 23,
@@ -125756,7 +125830,11 @@
     "image_choix": "auto",
     "empreinte_photo": "6e670743cb337638",
     "photo_preparee": "2007 Fiat Linea, front 8.3.18.jpg",
-    "note_photo": 77
+    "note_photo": 77,
+    "puissance": [
+      77,
+      128
+    ]
   },
   {
     "id": "fi-siena",
@@ -125904,7 +125982,8 @@
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "image": "https://commons.wikimedia.org/wiki/File:FiatIdea-CABA-nov2015.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:FiatIdea-CABA-nov2015.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:FiatIdea-CABA-nov2015.jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 21,
@@ -125933,7 +126012,11 @@
     "image_choix": "auto",
     "empreinte_photo": "38c00f9f8b3307c1",
     "photo_preparee": "FiatIdea-CABA-nov2015.jpg",
-    "note_photo": 83
+    "note_photo": 83,
+    "puissance": [
+      69,
+      120
+    ]
   },
   {
     "id": "fi-marea",
@@ -126350,7 +126433,9 @@
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "image": "https://commons.wikimedia.org/wiki/File:2008_Fiat_Sedici_Eleganza_16V_1.6.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2008_Fiat_Sedici_Eleganza_16V_1.6.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2008_Fiat_Sedici_Eleganza_16V_1.6.jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 17,
@@ -126379,7 +126464,15 @@
     "image_choix": "auto",
     "empreinte_photo": "07060e3ba1835b1f",
     "photo_preparee": "2008 Fiat Sedici Eleganza 16V 1.6.jpg",
-    "note_photo": 74
+    "note_photo": 74,
+    "puissance": [
+      107,
+      135
+    ],
+    "poids": [
+      1140,
+      1350
+    ]
   },
   {
     "id": "fi-12hp",
@@ -128690,7 +128783,8 @@
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "image": "https://commons.wikimedia.org/wiki/File:2010_Fiat_Croma_facelift.JPG",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2010_Fiat_Croma_facelift.JPG"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2010_Fiat_Croma_facelift.JPG",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 10,
@@ -128719,7 +128813,11 @@
     "image_choix": "auto",
     "empreinte_photo": "ece2d3c3c51b3f1c",
     "photo_preparee": "2010 Fiat Croma facelift.JPG",
-    "note_photo": 84
+    "note_photo": 84,
+    "puissance": [
+      116,
+      200
+    ]
   },
   {
     "id": "fi-viaggio",
@@ -130145,7 +130243,8 @@
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "image": "https://commons.wikimedia.org/wiki/File:5%C2%B0_BPM_(6193392839).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:5%C2%B0_BPM_(6193392839).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:5%C2%B0_BPM_(6193392839).jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 5,
@@ -130174,7 +130273,10 @@
     "image_choix": "auto",
     "empreinte_photo": "e4b8606242363451",
     "photo_preparee": "5° BPM (6193392839).jpg",
-    "note_photo": 81
+    "note_photo": 81,
+    "puissance": [
+      63
+    ]
   },
   {
     "id": "fi-topolino2023",
@@ -132692,7 +132794,8 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2745044",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : it, es, pl",
       "image": "https://commons.wikimedia.org/wiki/File:Tuning_World_Bodensee_2018,_Friedrichshafen_(OW1A0753).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Tuning_World_Bodensee_2018,_Friedrichshafen_(OW1A0753).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Tuning_World_Bodensee_2018,_Friedrichshafen_(OW1A0753).jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 3,
@@ -132708,7 +132811,11 @@
     "image_choix": "auto",
     "empreinte_photo": "8a4e47360e0f360e",
     "photo_preparee": "Tuning World Bodensee 2018, Friedrichshafen (OW1A0753).jpg",
-    "note_photo": 85
+    "note_photo": 85,
+    "puissance": [
+      69,
+      120
+    ]
   },
   {
     "id": "it-3000sp",
@@ -141135,7 +141242,9 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, nl, pl, uk, hu",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Lamborghini_Gallardo_Superleggera/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:-i---i-_(3750657755).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:-i---i-_(3750657755).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:-i---i-_(3750657755).jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 5,
@@ -141158,7 +141267,15 @@
     "image_choix": "auto",
     "empreinte_photo": "7e6fe4e6ccb1fdfe",
     "photo_preparee": "-i---i- (3750657755).jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "puissance": [
+      500,
+      570
+    ],
+    "poids": [
+      1400,
+      1430
+    ]
   },
   {
     "id": "lb-lma002",
@@ -144091,7 +144208,8 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q124737020",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : it",
       "image": "https://commons.wikimedia.org/wiki/File:Maserati_GranCabrio_Trofeo,_Motortreff_Bella_Italia_2024,_Munich_(P1190427).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Maserati_GranCabrio_Trofeo,_Motortreff_Bella_Italia_2024,_Munich_(P1190427).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Maserati_GranCabrio_Trofeo,_Motortreff_Bella_Italia_2024,_Munich_(P1190427).jpg",
+      "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
     },
     "scoreRarete": {
       "langues": 1,
@@ -144113,7 +144231,10 @@
     "image_choix": "auto",
     "empreinte_photo": "87c1603331838707",
     "photo_preparee": "Maserati GranCabrio Trofeo, Motortreff Bella Italia 2024, Munich (P1190427).jpg",
-    "note_photo": 97
+    "note_photo": 97,
+    "poids": [
+      1980
+    ]
   },
   {
     "id": "ms-200si",
@@ -144825,7 +144946,9 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, ru, sv",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Macan_II/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(2025)_(54732319476).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(2025)_(54732319476).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(2025)_(54732319476).jpg",
+      "puissance": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "poids": "https://www.data.gouv.fr/datasets/ademe-car-labelling"
     },
     "scoreRarete": {
       "langues": 6,
@@ -144849,7 +144972,15 @@
     "image_choix": "auto",
     "empreinte_photo": "1830f21d39060600",
     "photo_preparee": "Porsche Macan (2025) (54732319476).jpg",
-    "note_photo": 94
+    "note_photo": 94,
+    "puissance": [
+      265,
+      441
+    ],
+    "poids": [
+      1845,
+      1960
+    ]
   },
   {
     "id": "po-p1",
@@ -144909,7 +145040,8 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, ru, pl",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Porsche_Cayenne_Coup%C3%A9/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Electric_IMG_9453.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Electric_IMG_9453.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Electric_IMG_9453.jpg",
+      "puissance": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
     },
     "scoreRarete": {
       "langues": 5,
@@ -144933,7 +145065,10 @@
     "image_choix": "auto",
     "empreinte_photo": "43a33258490d0380",
     "photo_preparee": "Porsche Cayenne Coupé Electric IMG 9453.jpg",
-    "note_photo": 91
+    "note_photo": 91,
+    "puissance": [
+      340
+    ]
   },
   {
     "id": "po-3512",

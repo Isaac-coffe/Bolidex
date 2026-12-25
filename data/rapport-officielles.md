@@ -1,4 +1,4 @@
-# Bases officielles : alfaromeo
+# Bases officielles : alfaromeo-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -12,49 +12,52 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 1370 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts vus par une seule base (moins sûrs) (8)
+## Puissance : cases vides remplies (1)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Alfa Romeo 6C | 44–84 | rdw 53–159 |
-| Alfa Romeo 1900 | 100 | rdw 58–150 |
-| Alfa Romeo Romeo | 30–37 | rdw 75–119 |
-| Alfa Romeo Giulietta (1954) | 53–100 | rdw 57–176 |
-| Alfa Romeo 2600 Sprint | 130–145 | rdw 136–161 |
-| Alfa Romeo Giulia (1962) | 80–98 | rdw 74–140 |
-| Alfa Romeo Montreal | 200 | rdw 187–263 |
-| Alfa Romeo 155 | 92–190 | rdw 90–190 ; nz 141–222 |
+| Alfa Romeo 1750 | → 200–200 | ademe_archives 200–200 ; rdw 108–163 |
 
-## Puissance : bases qui ne couvrent pas les premières années, case laissée vide (1)
+## Puissance : seulement dans un registre, case laissée vide (10)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Alfa Romeo 156 | vide | ademe_archives 110–250 ; rdw 110–259 ; nz 155–250 |
+| Alfa Romeo 90 | vide | rdw 115–162 |
+| Alfa Romeo 2000 | vide | rdw 111–289 |
+| Alfa Romeo Sprint | vide | rdw 82–116 |
+| Alfa Romeo 146 | vide | rdw 87–147 ; nz 103–150 |
+| Alfa Romeo 20-30 HP | vide | rdw 49–49 |
+| Alfa Romeo Giulietta Sprint Speciale | vide | rdw 75–93 |
+| Alfa Romeo RZ | vide | rdw 201–216 |
+| Alfa Romeo Dauphine | vide | rdw 21–29 |
+| Alfa Romeo 8C 2600 | vide | rdw 227–227 |
+| Alfa Romeo GTV6 | vide | rdw 126–180 |
 
-## Puissance : seulement dans un registre, case laissée vide (5)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Alfa Romeo Giulia Sprint GT | vide | rdw 97–136 |
-| Alfa Romeo Spider (Duetto) | vide | rdw 82–154 |
-| Alfa Romeo Alfetta | vide | rdw 108–165 |
-| Alfa Romeo Alfa 6 | vide | rdw 107–165 |
-| Alfa Romeo SZ | vide | rdw 201–210 |
-
-## Poids : écarts vus par une seule base (moins sûrs) (5)
+## Poids : cases vides remplies (1)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Alfa Romeo 6C | 1000 | rdw 730–1723 |
-| Alfa Romeo 1900 | 1100 | rdw 900–1330 |
-| Alfa Romeo Romeo | 1400 | rdw 895–1024 |
-| Alfa Romeo Giulietta (1954) | 750–915 | rdw 841–1186 |
-| Alfa Romeo Giulia Sprint GT | 950 | rdw 850–1020 |
+| Alfa Romeo 1750 | → 1430–1480 | ademe_archives 1430–1480 ; rdw 945–1190 |
 
-## Cartes trouvées dans aucune base (8)
+## Poids : seulement dans un registre, case laissée vide (10)
 
-Alfa Romeo 24 HP, Alfa Romeo 8C 2900, Alfa Romeo 1900 M « Matta », Alfa Romeo 33 Stradale, Alfa Romeo Alfetta GT et GTV, Alfa Romeo 145 et 146, Alfa Romeo GTV et Spider (1995), Alfa Romeo 33 Stradale (2023)
-# Bases officielles : alpine
+| Carte | Carte (kg) | Bases (kg) |
+| --- | --- | --- |
+| Alfa Romeo 90 | vide | rdw 1070–1288 |
+| Alfa Romeo 2000 | vide | rdw 930–1340 |
+| Alfa Romeo Sprint | vide | rdw 866–1079 |
+| Alfa Romeo 146 | vide | rdw 1124–1250 |
+| Alfa Romeo 20-30 HP | vide | rdw 1709–1709 |
+| Alfa Romeo Giulietta Sprint Speciale | vide | rdw 880–1007 |
+| Alfa Romeo RZ | vide | rdw 1341–1380 |
+| Alfa Romeo Dauphine | vide | rdw 620–681 |
+| Alfa Romeo 8C 2600 | vide | rdw 945–945 |
+| Alfa Romeo GTV6 | vide | rdw 1080–1270 |
+
+## Cartes trouvées dans aucune base (50)
+
+Alfa Romeo RM, Alfa Romeo 40-60 HP, Alfa Romeo G1-G2, Alfa Romeo Tipo A, Alfa Romeo 12C, Alfa Romeo Scighera, Alfa Romeo P1, Alfa Romeo Grand Prix, Alfa Romeo Gloria, Alfa Romeo Proteo, Alfa Romeo 12 HP, Alfa Romeo Pandion, Alfa Romeo Gran Sport Quattroruote, Alfa Romeo Kamal, Alfa Romeo ALFA 15 HP, Alfa Romeo 2000 Sportiva, Alfa Romeo 33 Bertone Navajo, Alfa Romeo Tipo 512, Alfa Romeo Iguana, Alfa Romeo Visconti, Alfa Romeo Caimano, Alfa Romeo Diva, Alfa Romeo 33.2, Alfa Romeo Canguro, Alfa Romeo Tipo 316, Alfa Romeo Mille, Alfa Romeo Tipo 103, Alfa Romeo Tipo 312, Alfa Romeo Vola, Alfa Romeo 2uettottanta, Alfa Romeo New York Taxi, Alfa Romeo Sportut, Alfa Romeo TZ3, Alfa Romeo Bella, Alfa Romeo A.L.F.A 15-20 HP, Alfa Romeo Cuorerosso, Alfa Romeo 8C-35, Alfa Romeo AR6, Alfa Romeo Delfino, Alfa Romeo 80, Alfa Romeo 169, Alfa Romeo Dardo, Alfa Romeo Cuneo, Alfa Romeo AR8, Alfa Romeo Eagle, Alfa Romeo Spix, Alfa Romeo A12/F12, Alfa Romeo Issima, Alfa Romeo Special, Alfa Romeo SSZ Stradale
+# Bases officielles : alpine-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -68,30 +71,10 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 36 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts vus par une seule base (moins sûrs) (2)
+## Cartes trouvées dans aucune base (1)
 
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Alpine A310 | 95–127 | rdw 86–147 |
-| Alpine A310 V6 | 150 | rdw 147–168 |
-
-## Poids : écarts vus par une seule base (moins sûrs) (1)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Alpine A108 | 550 | rdw 650–660 |
-
-## Poids : seulement dans un registre, case laissée vide (2)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Alpine A106 | vide | rdw 580–608 |
-| Alpine A290 | vide | rdw 1454–1454 |
-
-## Cartes trouvées dans aucune base (4)
-
-Alpine Willys Interlagos, Alpine A110 GT4, Alpine GTA V6 Turbo, Alpine GTA Le Mans
-# Bases officielles : bugatti
+Alpine A350
+# Bases officielles : bugatti-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -105,23 +88,26 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 15 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Poids : écarts vus par une seule base (moins sûrs) (1)
+## Puissance : seulement dans un registre, case laissée vide (3)
+
+| Carte | Carte (ch) | Bases (ch) |
+| --- | --- | --- |
+| Bugatti Type 40 | vide | rdw 44–44 |
+| Bugatti Type 37 | vide | rdw 55–55 |
+| Bugatti Type 23 | vide | rdw 52–52 |
+
+## Poids : seulement dans un registre, case laissée vide (3)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Bugatti EB110 | 1418–1620 | rdw 1730–1730 |
+| Bugatti Type 40 | vide | rdw 974–974 |
+| Bugatti Type 37 | vide | rdw 715–715 |
+| Bugatti Type 23 | vide | rdw 856–856 |
 
-## Poids : seulement dans un registre, case laissée vide (2)
+## Cartes trouvées dans aucune base (31)
 
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Bugatti Type 55 | vide | rdw 750–750 |
-| Bugatti Type 50 | vide | rdw 1740–1740 |
-
-## Cartes trouvées dans aucune base (10)
-
-Bugatti Type 13 « Brescia », Bugatti Type 18 « Garros », Bugatti Type 41 « Royale », Bugatti Type 57SC Atlantic, Bugatti Type 101, Bugatti Chiron Super Sport 300+, Bugatti La Voiture Noire, Bugatti Centodieci, Bugatti W16 Mistral, Bugatti Tourbillon
-# Bases officielles : citroen
+Bugatti Type 46, Bugatti type 252, Bugatti Type 54, Bugatti Type 30, Bugatti type 52, Bugatti Type 53, Bugatti Type 64, Bugatti Type 38, Bugatti Type 56, Bugatti Type 73, Bugatti Type 45, Bugatti Type 14, Bugatti Type 29, Bugatti Type 68, Bugatti Type 57 Aérolithe, Bugatti type 57 Atlantic, Bugatti Type 1, Bugatti type 22, Bugatti Type 27, Bugatti Type 39, Bugatti Type 47, Bugatti Brouillard, Bugatti Type 8, Bugatti Atlantic 2015, Bugatti Type 28, Bugatti Type 15, Bugatti Type 17, Bugatti Type 36, Bugatti Type 10, Bugatti Type 16, Bugatti EB 18/4 Veyron
+# Bases officielles : citroen-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -135,120 +121,58 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 1505 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts de plus de 10 % confirmés par au moins deux bases (1)
+## Puissance : cases vides remplies (2)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Citroën Jumpy I | 69–109 | ademe_archives 69–136 ; rdw 62–145 |
+| Citroën C3 Picasso | → 90–120 | ademe_archives 90–120 ; rdw 87–129 |
+| Citroën C4 Aircross | → 114–150 | ademe_archives 114–150 ; rdw 113–122 ; nz 154–154 |
 
-## Puissance : écarts vus par une seule base (moins sûrs) (22)
+## Puissance : seulement dans un registre, case laissée vide (11)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Citroën B14 | 22 | rdw 15–35 |
-| Citroën C6 (1928) | 45 | rdw 39–55 |
-| Citroën Rosalie | 30–56 | rdw 19–224 |
-| Citroën 2 CV | 9–29 | rdw 7–106 |
-| Citroën 2 CV Sahara | 24 | rdw 35–35 |
-| Citroën Dyane | 18–32 | rdw 18–48 |
-| Citroën Méhari | 29 | rdw 17–45 |
-| Citroën Ami 8 | 32 | rdw 22–43 |
-| Citroën SM | 170–178 | rdw 48–199 |
-| Citroën GS | 55–65 | rdw 51–94 |
-| Citroën LN | 33 | rdw 32–44 |
-| Citroën C25 | 75–95 | rdw 58–108 |
-| Citroën Xantia | 90–194 | rdw 71–207 ; nz 69–190 |
-| Citroën Jumper I | 68–128 | ademe_archives 84–127 ; rdw 58–154 |
-| Citroën C5 I | 110–210 | ademe_archives 90–207 ; rdw 99–217 ; nz 109–207 |
-| Citroën C1 | 68–72 | ademe_archives 54–82 ; rdw 62–77 |
-| Citroën C6 | 204–241 | ademe_archives 170–241 ; rdw 155–244 ; nz 204–204 |
-| Citroën DS3 | 82–208 | ademe_archives 68–165 ; rdw 63–165 ; nz 95–156 |
-| Citroën DS4 | 110–200 | ademe_archives 92–200 ; rdw 111–208 ; nz 111–200 |
-| Citroën C4 II | 95–163 | ademe_archives 92–156 ; rdw 87–182 ; nz 111–156 |
-| Citroën C4 Picasso II | 110–165 | ademe_archives 92–165 ; rdw 112–171 ; nz 165–165 |
-| Citroën AX GTI | 100 | rdw 96–122 |
+| Citroën Axel | vide | rdw 51–65 |
+| Citroën M35 | vide | rdw 42–52 |
+| Citroën C35 | vide | rdw 61–96 |
+| Citroën Acadiane | vide | rdw 24–45 |
+| Citroën e-Méhari | vide | rdw 40–41 |
+| Citroën B2 | vide | rdw 13–48 |
+| Citroën B12 | vide | rdw 13–24 |
+| Citroën Bijou | vide | rdw 10–31 |
+| Citroën C3 (CC21) | vide | rdw 8–20 |
+| Citroën 7U | vide | rdw 39–39 |
+| Citroën Cactus | vide | rdw 86–86 |
 
-## Poids : cases vides remplies (16)
+## Poids : cases vides remplies (2)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Citroën Jumpy II | → 1901–2066 | ademe_archives 1901–2066 ; rdw 1585–2600 |
-| Citroën Berlingo II | → 1320–1516 | ademe_archives 1320–1516 ; rdw 1295–1496 |
-| Citroën C8 | → 1770–1900 | ademe_archives 1770–1900 ; rdw 1545–1875 |
-| Citroën C1 | → 800–865 | ademe_archives 800–865 ; rdw 765–840 |
-| Citroën C6 | → 1873–1873 | ademe_archives 1873–1873 ; rdw 1791–1895 |
-| Citroën C4 Picasso I | → 1270–1637 | ademe_archives 1270–1637 ; rdw 1390–1577 |
-| Citroën C-Crosser | → 1715–1770 | ademe_archives 1715–1770 ; rdw 1540–1745 |
-| Citroën C5 II | → 1425–1766 | ademe_archives 1425–1766 ; rdw 1400–1742 |
-| Citroën Nemo | → 1165–1311 | ademe_archives 1165–1311 ; rdw 1140–1391 |
-| Citroën C3 II | → 973–1318 | ademe_archives 973–1318 ; rdw 948–1288 |
-| Citroën DS3 | → 974–1165 | ademe_archives 974–1165 ; rdw 949–1140 |
-| Citroën DS4 | → 1205–1430 | ademe_archives 1205–1430 ; rdw 1180–1338 |
-| Citroën C4 II | → 1200–1495 | ademe_archives 1200–1495 ; rdw 1175–1405 |
-| Citroën C4 Picasso II | → 1252–1476 | ademe_archives 1252–1476 ; rdw 1253–1410 |
-| Citroën C3 IV | → 980–1090 | ademe 980–1090 ; rdw 1126–1391 |
-| Citroën DS3 Racing | → 1165–1165 | ademe_archives 1165–1165 ; rdw 1140–1156 |
+| Citroën C3 Picasso | → 1201–1318 | ademe_archives 1201–1318 ; rdw 1176–1288 |
+| Citroën C4 Aircross | → 1310–1495 | ademe_archives 1310–1495 ; rdw 1280–1400 |
 
-## Poids : écarts vus par une seule base (moins sûrs) (14)
+## Poids : seulement dans un registre, case laissée vide (13)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Citroën Type A | 680–810 | rdw 790–880 |
-| Citroën C6 (1928) | 1400 | rdw 1080–1460 |
-| Citroën Rosalie | 1160 | rdw 970–1450 |
-| Citroën 2 CV | 600 | rdw 394–704 |
-| Citroën DS | 1270–1384 | rdw 1135–1456 |
-| Citroën Ami 6 | 689 | rdw 520–990 |
-| Citroën Dyane | 594 | rdw 480–685 |
-| Citroën Méhari | 570 | rdw 450–721 |
-| Citroën Ami 8 | 689 | rdw 600–746 |
-| Citroën SM | 1460–1520 | rdw 1140–1622 |
-| Citroën GS | 1140 | rdw 800–958 |
-| Citroën Visa | 870 | rdw 655–883 |
-| Citroën C4 Cactus | 1072 | ademe_archives 965–1070 ; rdw 940–1065 |
-| Citroën BX GTi 16S | 870–1220 | rdw 1080–1080 |
+| Citroën Axel | vide | rdw 700–852 |
+| Citroën M35 | vide | rdw 630–935 |
+| Citroën C35 | vide | rdw 1720–2480 |
+| Citroën Acadiane | vide | rdw 460–792 |
+| Citroën e-Méhari | vide | rdw 1360–1426 |
+| Citroën B2 | vide | rdw 765–1085 |
+| Citroën B12 | vide | rdw 710–1200 |
+| Citroën Bijou | vide | rdw 600–650 |
+| Citroën B10 | vide | rdw 930–940 |
+| Citroën C3 (CC21) | vide | rdw 487–1080 |
+| Citroën 7U | vide | rdw 1318–1350 |
+| Citroën Cactus | vide | rdw 950–950 |
+| Citroën C60 | vide | rdw 1720–1720 |
 
-## Poids : bases qui ne couvrent pas les premières années, case laissée vide (6)
+## Cartes trouvées dans aucune base (12)
 
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Citroën Jumper II | vide | ademe_archives 1935–2440 ; rdw 1910–3221 |
-| Citroën Berlingo III | vide | ademe 1430–1738 ; rdw 1341–1843 |
-| Citroën C3 Aircross | vide | ademe 1260–1260 ; rdw 1063–1507 |
-| Citroën C5 Aircross | vide | ademe 1770–1770 ; rdw 1379–2084 |
-| Citroën C4 III | vide | ademe 1260–1561 ; rdw 1184–1546 |
-| Citroën C5 X | vide | ademe 1467–1467 ; rdw 1393–1697 |
-
-## Poids : seulement dans un registre, case laissée vide (21)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Citroën B14 | vide | rdw 980–1290 |
-| Citroën 2 CV Sahara | vide | rdw 770–770 |
-| Citroën GS Birotor | vide | rdw 1138–1138 |
-| Citroën CX | vide | rdw 1175–1501 |
-| Citroën C25 | vide | rdw 1650–2840 |
-| Citroën AX | vide | rdw 637–768 |
-| Citroën ZX | vide | rdw 935–1133 |
-| Citroën Jumper I | vide | rdw 1775–2882 |
-| Citroën Jumpy I | vide | rdw 1360–1803 |
-| Citroën Jumpy III | vide | rdw 1623–2333 |
-| Citroën Evasion | vide | rdw 1472–1577 |
-| Citroën Saxo | vide | rdw 759–910 |
-| Citroën Berlingo I | vide | rdw 1100–1286 |
-| Citroën Xsara | vide | rdw 995–1225 |
-| Citroën C5 I | vide | rdw 1265–1594 |
-| Citroën C3 I | vide | rdw 953–1108 |
-| Citroën C3 Pluriel | vide | rdw 1111–1180 |
-| Citroën C4 I | vide | rdw 1156–1300 |
-| Citroën C-Elysée | vide | rdw 880–1105 |
-| Citroën C3 III | vide | rdw 951–1065 |
-| Citroën CX GTi Turbo | vide | rdw 1375–1375 |
-
-## Cartes trouvées dans aucune base (8)
-
-Citroën Autochenille Kégresse, Citroën Traction Avant, Citroën Traction 15-Six, Citroën TUB, Citroën Type H, Citroën 2 CV Fourgonnette, Citroën Ami (2020), Citroën Saxo VTS
-# Bases officielles : ds
+Citroën FAF, Citroën Fukang, Citroën Osée, Citroën Citroën-Kégresse P17, Citroën Type G, Citroën Yagán, Citroën C-AirLounge, Citroën Tulip, Citroën éole, Citroën DS High Rider, Citroën C5 Airscape, Citroën CXperience
+# Bases officielles : ds-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -262,25 +186,30 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 1506 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Poids : bases qui ne couvrent pas les premières années, case laissée vide (4)
+## Puissance : seulement dans un registre, case laissée vide (2)
+
+| Carte | Carte (ch) | Bases (ch) |
+| --- | --- | --- |
+| DS Nº7 | vide | rdw 133–150 |
+| DS N°4 | vide | rdw 146–168 |
+
+## Poids : bases qui ne couvrent pas les premières années, case laissée vide (1)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| DS DS 7 | vide | ademe 1760–1760 ; rdw 1393–1860 |
-| DS DS 3 Crossback | vide | ademe 1205–1523 ; rdw 1145–1498 |
-| DS DS 9 | vide | ademe 1540–1864 ; rdw 1814–1906 |
-| DS DS 4 (2021) | vide | ademe 1420–1420 ; rdw 1327–1628 |
+| DS X E-Tense | vide | ademe 1523–1523 |
 
-## Poids : seulement dans un registre, case laissée vide (1)
+## Poids : seulement dans un registre, case laissée vide (2)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| DS N°8 | vide | rdw 2107–2264 |
+| DS Nº7 | vide | rdw 1531–2113 |
+| DS N°4 | vide | rdw 1438–1767 |
 
-## Cartes trouvées dans aucune base (0)
+## Cartes trouvées dans aucune base (5)
 
-aucune
-# Bases officielles : ferrari
+DS Citroën DS6, DS 5LS, DS 4S, DS Wild Rubis, DS Divine
+# Bases officielles : ferrari-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -294,53 +223,49 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 599 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts vus par une seule base (moins sûrs) (3)
+## Puissance : bases en désaccord, case laissée vide (1)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Ferrari 365 GTB/4 Daytona | 352 | rdw 394–394 |
-| Ferrari Dino 246 GT | 195 | rdw 186–223 |
-| Ferrari 308 GTB | 214–255 | rdw 214–326 |
+| Ferrari SA Aperta | vide | epa 665–665 |
 
-## Poids : cases vides remplies (1)
+## Puissance : seulement dans un registre, case laissée vide (11)
+
+| Carte | Carte (ch) | Bases (ch) |
+| --- | --- | --- |
+| Ferrari 365 GTC/4 | vide | rdw 299–365 |
+| Ferrari 365 GT 2+2 | vide | rdw 283–365 |
+| Ferrari 365 GT4 BB | vide | rdw 342–384 |
+| Ferrari 250 Europa | vide | rdw 257–257 |
+| Ferrari 500 Superfast | vide | rdw 306–457 |
+| Ferrari 575 Superamerica | vide | rdw 541–541 |
+| Ferrari 330 GT 2+2 | vide | rdw 308–308 |
+| Ferrari 330 GTC | vide | rdw 265–343 |
+| Ferrari 400i | vide | rdw 284–318 |
+| Ferrari 195 | vide | rdw 132–133 |
+| Ferrari 512 BB | vide | rdw 321–362 |
+
+## Poids : seulement dans un registre, case laissée vide (12)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Ferrari 458 Speciale | → 1410–1520 | ademe_archives 1410–1520 ; rdw 1385–1510 |
+| Ferrari 365 GTC/4 | vide | rdw 1450–1820 |
+| Ferrari 365 GT 2+2 | vide | rdw 1480–1826 |
+| Ferrari 365 GT4 BB | vide | rdw 1469–1820 |
+| Ferrari 250 Europa | vide | rdw 1159–1320 |
+| Ferrari 500 Superfast | vide | rdw 1300–1400 |
+| Ferrari 575 Superamerica | vide | rdw 1795–1795 |
+| Ferrari 330 GT 2+2 | vide | rdw 1470–1572 |
+| Ferrari 500TR | vide | rdw 820–820 |
+| Ferrari 330 GTC | vide | rdw 1100–1460 |
+| Ferrari 400i | vide | rdw 1800–1903 |
+| Ferrari 195 | vide | rdw 790–1110 |
+| Ferrari 512 BB | vide | rdw 1415–1587 |
 
-## Poids : écarts vus par une seule base (moins sûrs) (6)
+## Cartes trouvées dans aucune base (43)
 
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Ferrari 166 Inter | 900 | rdw 1080–1080 |
-| Ferrari 250 GT Lusso | 1020 | rdw 1280–1280 |
-| Ferrari 365 GTB/4 Daytona | 1625 | rdw 1280–1580 |
-| Ferrari 360 Modena | 1493 | rdw 1300–1600 |
-| Ferrari F12berlinetta | 1525 | ademe_archives 1716–1716 ; rdw 1691–1827 |
-| Ferrari 849 Testarossa | 1570–1660 | rdw 1760–1760 |
-
-## Poids : bases qui ne couvrent pas les premières années, case laissée vide (1)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Ferrari California | vide | ademe_archives 1770–1800 ; rdw 1745–1892 |
-
-## Poids : seulement dans un registre, case laissée vide (7)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Ferrari 250 GT SWB | vide | rdw 1050–1299 |
-| Ferrari Dino 246 GT | vide | rdw 1060–1270 |
-| Ferrari 400 | vide | rdw 1700–1920 |
-| Ferrari Testarossa | vide | rdw 1406–1742 |
-| Ferrari 430 Scuderia | vide | rdw 1355–1355 |
-| Ferrari 812 Competizione | vide | rdw 1640–1640 |
-| Ferrari Amalfi | vide | rdw 1600–1600 |
-
-## Cartes trouvées dans aucune base (10)
-
-Ferrari 250 GT Tour de France, Ferrari 250 GT California Spyder, Ferrari 250 GT/E 2+2, Ferrari Berlinetta Boxer, Ferrari FXX, Ferrari P4/5 by Pininfarina, Ferrari 599XX, Ferrari Sergio, Ferrari FXX-K, Ferrari Monza SP1 / SP2
-# Bases officielles : fiat
+Ferrari 212 Export, Ferrari 375 America, Ferrari 340 America, Ferrari Dino 166 F2, Ferrari 365 California, Ferrari Dino 206 SP, Ferrari 290S, Ferrari Sigma, Ferrari 246P, Ferrari BR20, Ferrari SP48 Unica, Ferrari Rossa, Ferrari 250 GT Cabriolet Pinin Farina, Ferrari Fioravanti F100, Ferrari FZ93, Ferrari 250P, Ferrari 250 GT Boano/Ellena, Ferrari Millechili, Ferrari Superamerica 45, Ferrari 208 GTB/GTS, Ferrari SP38, Ferrari SP America, Ferrari SP3JC, Ferrari 330 America, Ferrari 330 GTO, Ferrari Testa D’Oro, Ferrari Ascari, Ferrari A1GP Powered by Ferrari car, Ferrari 212 F2, Ferrari 208 GTB/GTS Turbo, Ferrari Luce, Ferrari America, Ferrari P, Ferrari 340, Ferrari 250 GT Berlinetta SWB, Ferrari Dino 246 GT/GTS, Ferrari SP12 EC, Ferrari FX, Ferrari 342 America, Ferrari J50, Ferrari 408 4RM, Ferrari 250 GT Coupé Pinin Farina, Ferrari 340 Mexico
+# Bases officielles : fiat-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -354,201 +279,224 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 5608 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts de plus de 10 % confirmés par au moins deux bases (2)
+## Puissance : cases vides remplies (5)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Fiat Fiorino II | 45–50 | rdw 62–63 ; nz 67–67 |
-| Fiat Ulysse | 90–150 | ademe_archives 107–136 ; rdw 89–202 ; nz 1358–1358 |
+| Fiat Linea | → 77–128 | ademe_archives 77–128 ; rdw 70–121 |
+| Fiat Idea | → 69–120 | ademe_archives 69–120 ; rdw 84–101 |
+| Fiat Sedici | → 107–135 | ademe_archives 107–135 ; rdw 100–121 |
+| Fiat Croma II | → 116–200 | ademe_archives 116–200 ; rdw 130–211 |
+| Fiat Weekend | → 63–63 | ademe_archives 63–63 ; rdw 64–95 |
 
-## Puissance : écarts vus par une seule base (moins sûrs) (11)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Fiat 509 | 22–30 | rdw 23–36 |
-| Fiat 600 | 21–29 | rdw 19–135 |
-| Fiat 850 | 47–52 | rdw 31–68 |
-| Fiat 238 | 43–52 | rdw 38–65 |
-| Fiat 130 | 160–165 | rdw 152–189 |
-| Fiat Panda (1980) | 30–54 | rdw 32–60 |
-| Fiat Ducato I | 84 | rdw 58–118 |
-| Fiat Multipla (1998) | 92–120 | ademe_archives 92–120 ; rdw 96–148 ; nz 103–120 |
-| Fiat Stilo | 80–170 | ademe_archives 80–170 ; rdw 79–171 ; nz 103–1358 |
-| Fiat 500L | 85–120 | ademe_archives 84–120 ; epa 162–162 ; rdw 90–117 |
-| Fiat 124 Spider (2016) | 140–170 | epa 162–162 ; rdw 138–204 ; nz 170–170 |
-
-## Puissance : bases qui ne couvrent pas les premières années, case laissée vide (2)
+## Puissance : seulement dans un registre, case laissée vide (26)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Fiat Punto I | vide | ademe_archives 60–131 ; rdw 51–136 ; nz 54–133 |
-| Fiat Scudo I | vide | ademe_archives 69–136 ; rdw 63–146 |
+| Fiat 132 | vide | rdw 75–148 |
+| Fiat Tempra | vide | rdw 66–118 ; nz 94–94 |
+| Fiat Regata | vide | rdw 59–104 |
+| Fiat Marea | vide | rdw 99–130 ; nz 147–147 |
+| Fiat Albea | vide | rdw 73–73 |
+| Fiat Argenta | vide | rdw 97–139 |
+| Fiat 242 | vide | rdw 72–146 |
+| Fiat 1500 | vide | rdw 50–113 |
+| Fiat 2800 | vide | rdw 137–137 |
+| Fiat 514 | vide | rdw 61–162 |
+| Fiat 524 | vide | rdw 118–162 |
+| Fiat 2300 | vide | rdw 99–171 |
+| Fiat 515 | vide | rdw 108–108 |
+| Fiat 70 | vide | rdw 97–128 |
+| Fiat 520 | vide | rdw 55–145 |
+| Fiat 1200 | vide | rdw 44–66 |
+| Fiat Panorama | vide | rdw 39–41 |
+| Fiat 133 | vide | rdw 34–52 |
+| Fiat Topolino (2023) | vide | rdw 9–21 |
+| Fiat 1900 | vide | rdw 74–75 |
+| Fiat 1600 | vide | rdw 92–108 |
+| Fiat Punto Abarth | vide | rdw 75–188 |
+| Fiat 2100 | vide | rdw 86–86 |
+| Fiat 1500 GT | vide | rdw 72–72 |
+| Fiat 700 | vide | rdw 106–142 |
+| Fiat 15 | vide | rdw 69–139 |
 
-## Puissance : seulement dans un registre, case laissée vide (17)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Fiat 501 | vide | rdw 20–27 |
-| Fiat 508 Balilla | vide | rdw 21–23 |
-| Fiat 1100 | vide | rdw 14–51 |
-| Fiat 1400 | vide | rdw 44–51 |
-| Fiat 600 Multipla | vide | rdw 18–68 |
-| Fiat Nuova 500 | vide | rdw 14–39 |
-| Fiat 124 | vide | rdw 54–117 |
-| Fiat 124 Sport Spider | vide | rdw 76–121 |
-| Fiat 125 | vide | rdw 53–107 |
-| Fiat 128 | vide | rdw 48–98 |
-| Fiat 126 | vide | rdw 18–37 |
-| Fiat X1/9 | vide | rdw 68–99 |
-| Fiat Ritmo | vide | rdw 49–137 |
-| Fiat Uno | vide | rdw 44–106 ; nz 46–71 |
-| Fiat Panda 4x4 | vide | rdw 43–55 |
-| Fiat Strada | vide | rdw 88–88 |
-| Fiat Tipo (2015) | vide | rdw 20–138 |
-
-## Poids : écarts vus par une seule base (moins sûrs) (15)
+## Poids : cases vides remplies (1)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Fiat 501 | 1020 | rdw 900–1380 |
-| Fiat 509 | 650–800 | rdw 565–880 |
-| Fiat 1100 | 890 | rdw 550–1080 |
-| Fiat 1400 | 1120–1250 | rdw 990–1160 |
-| Fiat 8V | 997 | rdw 830–1080 |
-| Fiat 600 Multipla | 720 | rdw 565–840 |
-| Fiat 125 | 1055 | rdw 880–1065 |
-| Fiat 126 | 580–619 | rdw 500–695 |
-| Fiat Panda (1980) | 700–810 | rdw 600–799 |
-| Fiat Ducato I | 1380–1524 | rdw 1620–2933 |
-| Fiat Fiorino II | 880 | rdw 1040–1055 |
-| Fiat Cinquecento | 740 | rdw 610–790 |
-| Fiat Ducato II | 1500 | rdw 1780–3641 |
-| Fiat 500 (2007) | 980 | rdw 840–955 |
-| Fiat Scudo II | 1901–2000 | ademe_archives 1901–2000 ; rdw 1645–2134 |
+| Fiat Sedici | → 1140–1350 | ademe_archives 1140–1350 ; rdw 1110–1214 |
+
+## Poids : seulement dans un registre, case laissée vide (33)
+
+| Carte | Carte (kg) | Bases (kg) |
+| --- | --- | --- |
+| Fiat 132 | vide | rdw 1050–1270 |
+| Fiat Tempra | vide | rdw 1027–1149 |
+| Fiat Linea | vide | rdw 1060–1265 |
+| Fiat Regata | vide | rdw 867–1003 |
+| Fiat Idea | vide | rdw 1130–1172 |
+| Fiat Marea | vide | rdw 1115–1380 |
+| Fiat Albea | vide | rdw 979–979 |
+| Fiat Argenta | vide | rdw 1090–1193 |
+| Fiat 242 | vide | rdw 1860–3110 |
+| Fiat 1500 | vide | rdw 870–1041 |
+| Fiat 2800 | vide | rdw 3265–3265 |
+| Fiat 514 | vide | rdw 1030–2900 |
+| Fiat 521 | vide | rdw 1520–1520 |
+| Fiat 524 | vide | rdw 2800–3060 |
+| Fiat 2300 | vide | rdw 1188–1357 |
+| Fiat 515 | vide | rdw 2560–2560 |
+| Fiat 70 | vide | rdw 2280–3050 |
+| Fiat 520 | vide | rdw 1250–2570 |
+| Fiat 241 | vide | rdw 1530–1550 |
+| Fiat 1200 | vide | rdw 830–990 |
+| Fiat Croma II | vide | rdw 1405–1625 |
+| Fiat Panorama | vide | rdw 850–910 |
+| Fiat 133 | vide | rdw 670–720 |
+| Fiat Weekend | vide | rdw 1000–1085 |
+| Fiat Topolino (2023) | vide | rdw 500–670 |
+| Fiat 1900 | vide | rdw 1260–1270 |
+| Fiat 1500 Coupé | vide | rdw 970–970 |
+| Fiat 1600 | vide | rdw 1009–1030 |
+| Fiat Punto Abarth | vide | rdw 1000–1207 |
+| Fiat 2100 | vide | rdw 1186–1478 |
+| Fiat 1500 GT | vide | rdw 960–960 |
+| Fiat 700 | vide | rdw 2592–3780 |
+| Fiat 15 | vide | rdw 920–3300 |
+
+## Cartes trouvées dans aucune base (84)
+
+Fiat 1300/1500, Fiat Siena, Fiat 1800/2100, Fiat Duna, Fiat Argo, Fiat 12 HP, Fiat Mobi, Fiat Toro, Fiat 502, Fiat 8 HP, Fiat Autobianchi A111, Fiat 6 HP, Fiat 525, Fiat Type 1, Fiat Type Zéro, Fiat 505, Fiat 10 HP, Fiat 522, Fiat 16-20 HP, Fiat 24-32 HP, Fiat Cronos, Fiat 507, Fiat 60 HP, Fiat Type 2, Fiat Brevetti, Fiat Autobianchi Stellina, Fiat Aegea, Fiat 527, Fiat 518 Ardita, Fiat Marengo, Fiat 147, Fiat Viaggio, Fiat 519, Fiat 28-40 HP, Fiat Alfa Romeo 2300, Fiat Elba, Fiat Fastback, Fiat Grizzly, Fiat 20-30 HP, Fiat Phylla, Fiat Oggi, Fiat 50 HP, Fiat Downtown, Fiat Autobianchi Giardiniera, Fiat Type 4, Fiat Type 5, Fiat Type 6, Fiat Maserati A6GCM, Fiat 24-40 HP, Fiat 18-24 HP, Fiat Titano, Fiat City Car X1/23, Fiat Cabriolet Pininfarina, Fiat S61, Fiat 35-45 HP, Fiat 6640A, Fiat 804, Fiat Oltre, Fiat Tris, Fiat 520 Superfiat, Fiat 500C, Fiat Mille, Fiat 850T - 900T, Fiat Mio, Fiat 2472 Viberti, Fiat Zic, Fiat City Taxi, Fiat Perla, Fiat 508 CM, Fiat Abarth 850TC Berlina, Fiat FCC Adventure, Fiat Spazio, Fiat 1500L, Fiat 750 Abarth, Fiat 801, Fiat 802, Fiat Phyllis, Fiat Topolino Barchetta, Fiat 1600 Sport, Fiat 1600 Spider, Fiat Vanzic, Fiat Zicster, Fiat Type 3, Fiat 508F
+# Bases officielles : france-maj
+
+Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
+
+## Bases interrogées
+
+- **ademe** : 35 lignes ; entrepôt : à jour, données du 2026-12-24
+- **ademe_archives** : 3937 lignes ; entrepôt : à jour, données du 2026-12-24
+- **eee** : 0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée
+- **epa** : 861 lignes ; entrepôt : à jour, données du 2026-12-24
+- **rdw** : 17582 lignes ; entrepôt : à jour, données du 2026-12-24
+- **nz** : 26308 lignes ; entrepôt : à jour, données du 2026-12-24
+- **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
+
+## Puissance : cases vides remplies (2)
+
+| Carte | Carte (ch) | Bases (ch) |
+| --- | --- | --- |
+| PGO Speedster II | → 136–140 | ademe_archives 136–140 ; rdw 136–136 |
+| PGO Hemera | → 140–140 | ademe_archives 140–140 |
+
+## Puissance : seulement dans un registre, case laissée vide (22)
+
+| Carte | Carte (ch) | Bases (ch) |
+| --- | --- | --- |
+| Aixam 400 | vide | rdw 73–75 |
+| Amilcar CGS | vide | rdw 25–35 |
+| Amilcar C4 | vide | rdw 9–32 |
+| Amilcar CS | vide | rdw 7–7 |
+| De Dion-Bouton Type D | vide | rdw 7–7 |
+| Delage D6 | vide | rdw 89–155 |
+| Delahaye VLR | vide | rdw 64–64 |
+| Delahaye Type 97 | vide | rdw 32–32 |
+| Facel Vega Excellence | vide | rdw 368–368 |
+| Facel Vega Facel III | vide | rdw 110–260 |
+| Facel Vega FV4 | vide | rdw 263–263 |
+| Ford Vedette | vide | rdw 54–75 |
+| Ford Comète | vide | rdw 58–112 |
+| Hispano-Suiza Alfonso XIII | vide | rdw 64–64 |
+| Hispano-Suiza K6 | vide | rdw 115–115 |
+| Hotchkiss M201 | vide | rdw 46–82 |
+| Hotchkiss Anjou | vide | rdw 86–86 |
+| Hotchkiss AM 80 | vide | rdw 79–79 |
+| Panhard & Levassor Dynamic | vide | rdw 86–87 |
+| Panhard & Levassor type X | vide | rdw 12–12 |
+| Salmson S4 | vide | rdw 34–38 |
+| Talbot Express | vide | rdw 102–102 |
+
+## Poids : seulement dans un registre, case laissée vide (27)
+
+| Carte | Carte (kg) | Bases (kg) |
+| --- | --- | --- |
+| Aixam 400 | vide | rdw 690–800 |
+| Amilcar CGS | vide | rdw 525–590 |
+| Amilcar C4 | vide | rdw 540–676 |
+| Amilcar CS | vide | rdw 443–1160 |
+| Amilcar M2 | vide | rdw 960–960 |
+| De Dion-Bouton Type D | vide | rdw 433–433 |
+| Delage D6 | vide | rdw 850–1762 |
+| Delage D8-120 | vide | rdw 1980–1980 |
+| Delahaye VLR | vide | rdw 1471–1471 |
+| Delahaye Type 97 | vide | rdw 1064–1064 |
+| Facel Vega Excellence | vide | rdw 1980–2120 |
+| Facel Vega Facel III | vide | rdw 1060–1637 |
+| Facel Vega FV4 | vide | rdw 1660–1860 |
+| Ford Vedette | vide | rdw 1070–1285 |
+| Ford Comète | vide | rdw 1270–1370 |
+| Hispano-Suiza Alfonso XIII | vide | rdw 839–839 |
+| Hispano-Suiza K6 | vide | rdw 2011–2011 |
+| Hotchkiss M201 | vide | rdw 983–1190 |
+| Hotchkiss Anjou | vide | rdw 1490–1490 |
+| Hotchkiss AM 80 | vide | rdw 1350–1790 |
+| PGO Speedster II | vide | rdw 1010–1010 |
+| Panhard & Levassor Dynamic | vide | rdw 1500–2000 |
+| Panhard & Levassor X19 | vide | rdw 1140–1180 |
+| Panhard & Levassor type X | vide | rdw 750–750 |
+| Panhard & Levassor M2E | vide | rdw 680–680 |
+| Salmson S4 | vide | rdw 740–1212 |
+| Talbot Express | vide | rdw 2400–2400 |
+
+## Cartes trouvées dans aucune base (225)
+
+Abarth Simca 2000, Alcatel CGE Tudor, Amilcar CC, Amilcar Compound, Amilcar Pégase, Amilcar C6, Amilcar Type G, Amilcar C8, Amilcar M, Amilcar CGS3, Amilcar CO, Amilcar C3, Amilcar C5, Amilcar M3, Automobiles Michel Hommell Barquette Hommell, Automobiles Michel Hommell Vaillante Grand Défi, Avions Voisin Voisin Laboratoire, Avions Voisin C28, Avions Voisin C20, Avions Voisin C30, Avions Voisin C27, Avions Voisin C12, Avions Voisin C14, Avions Voisin C11, Bee Bee Automotive Bee Bee XS, Berliet Dauphine 11CV, Bolloré Bluecar, Carrosserie Vanvooren Bugatti type 49 berline, Chappe et Gessalin CG 1000, Chappe et Gessalin CG 1200 S, Chappe et Gessalin CG 1300, Darracq Talbot-Darracq 56, De Dion-Bouton Type AD, De Dion-Bouton Type G, De Dion-Bouton Type E, De Dion-Bouton Type H, De Dion-Bouton Type J, De La Chapelle Parcours, Delage D4, Delage D12, Delage type 15 S 8, Delage Type CO, Delage 2LCV, Delage Type A, Delage Type AB, Delage Type DS, Delage Type DM, Delage Type GL, Delage Type DR, Delage Type F, Delage Type B, Delage Type AM, Delage Type DO, Delage Type U, Delage Type D, Delage Type G, Delage Type H, Delage Type J, Delage type R, Delage Type T, Delage Type AC, Delage Type AE, Delage Type AI, Delage Type BI, Delage type BK, Delage Type DE, Delage Type D8, Delage Type D6, Delage type D 6-11, Delage Type D8.15, Delage Type D8.105, Delage Type D6.60, Delage Type D6.70, Delage Type D8.100, Delage type D6.75, Delage Type D6.3L, Delage Type FC, Delage Type ZC, Delage Type Y, Delage Type S, Delage Type DH, Delahaye type 235, Delahaye Type 165, Delahaye Type 134, Delahaye type 1, Delahaye Type 32, Delahaye Type 44, Delahaye Type 58, Delahaye 148, Delahaye 171, Delahaye 18 CV, Delahaye 12CV, Delahaye type 105, Delahaye Type 89, Delahaye Type 0, Delahaye Type 0A, Delahaye Type 2, Delahaye Type 28, Delahaye Type 38, Delahaye Type 47, Delahaye Type 80, Delahaye Type 84, Delahaye Type 87, Delahaye type 112, Delahaye Type 122, Delahaye type 178, Delahaye Type 180, Delahaye 103, Delahaye Type 11, Delahaye Type 10, Delahaye Type 15B, Delahaye type 135 S, Delahaye 18CV, Delahaye type 135 Dubos « Gascogne », Delaunay-Belleville type O6 torpedo, Facel Vega Facel 6, Facel Vega FV2 et FV2B, Facel Vega FV3 et FV3B, Ford Versailles France, Ford France Ford Vendôme, Ford France Ford Abeille, GCK Motorsport GCK e-Blast 1, Grégoire Charbonneaux, Hispano-Suiza J12, Hispano-Suiza Carmen, Hispano-Suiza K8, Hispano-Suiza HS21-GTS, Hispano-Suiza V10 Supercharged, Hispano-Suiza Dubonnet Xenia, Hispano-Suiza type K 6, Hotchkiss Artois, Jean-Albert Grégoire Grégoire / C.G.E. Tudor cabriolet, Kilow La Bagnole, Ligier JS4/6/8, Ligier Optima, Ligier X-TOO, Ligier JS2 R, Ligier Myli, Lorraine-Dietrich Type FX, Lorraine-Dietrich Type EX, Lorraine-Dietrich B.6, Lorraine-Dietrich Type SMHI, Lorraine-Dietrich Type LF, Lorraine-Dietrich Lorraine Sport, Léon Bollée Automobiles Léon Bollée G3, MPM Motors MPM Erelis, Mega Track, Mega Monte Carlo, Michelin PLR, Michelin L'Éclair, Mobilize Duo, Monica 560, Motobloc type P, Oreca Alpine A470, Oreca Aurus 01, Panhard & Levassor Panhard Junior, Panhard & Levassor Panhard CS, Panhard & Levassor DS, Panhard & Levassor Châtillon-Panhard, Panhard & Levassor type Y, Panhard & Levassor Panhard et Levassor type X46, Panhard & Levassor A1 et A2, Panhard & Levassor B1 et B2, Panhard & Levassor type X20, Panhard & Levassor type X38, Panhard & Levassor type C, Panhard & Levassor type H, Panhard & Levassor type P, Panhard & Levassor Type U1, Panhard & Levassor type U2, Panhard & Levassor type X1, Panhard & Levassor Type X12, Panhard & Levassor type U3, Panhard & Levassor type X18, Panhard & Levassor Type X21, Panhard & Levassor Type X14, Panhard & Levassor type X29, Panhard & Levassor type X31, Panhard & Levassor type X25, Panhard & Levassor type X26, Panhard & Levassor type X37, Panhard & Levassor type X36, Panhard & Levassor type X47, Panhard & Levassor type X45, Panhard & Levassor type X54, Panhard & Levassor type X56, Panhard & Levassor type X49, Panhard & Levassor type X5, Panhard & Levassor type X7, Panhard & Levassor type X8, Panhard & Levassor type X59, Panhard & Levassor type X17, Panhard & Levassor type P2C, Panhard & Levassor M2A, Panhard & Levassor M2F, Panhard & Levassor type M4E, Panhard & Levassor type E, Panhard & Levassor type G, Panhard & Levassor type B, Panhard & Levassor Panhard K14, Panhard & Levassor Panhard-Genty 24 HP, Panhard & Levassor 15CV, Salmson Randonnée, Secma F-16, Secma F16 Turbo, Société Française Hispano-Suiza Hispano-Suiza HS 26, Talbot-Lago Talbot Baby, Talbot-Lago T14, Talbot-Lago Talbo Lago T120, Talbot-Lago T 23, Talbot-Lago Talbot Type T4 "Minor", Talbot-Lago T14 LS, Talbot-Lago T14 America, Venturi Astrolab, Venturi Paris S.A. Venturi Coupé 260, Venturi Paris S.A. Venturi Transcup, Avions Voisin Avions Voisin C18, Avions Voisin Avions Voisin C3, Avions Voisin Avions Voisin C1, Avions Voisin Voisin C23, Avions Voisin Voisin V 12 L, W-Autosport 1000tipla, Aixam D-Truck, Berliet 12 CV, Mega MultiTruck
+# Bases officielles : italie-maj
+
+Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
+
+## Bases interrogées
+
+- **ademe** : 14 lignes ; entrepôt : à jour, données du 2026-12-24
+- **ademe_archives** : 1898 lignes ; entrepôt : à jour, données du 2026-12-24
+- **eee** : 0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée
+- **epa** : 212 lignes ; entrepôt : à jour, données du 2026-12-24
+- **rdw** : 9221 lignes ; entrepôt : à jour, données du 2026-12-24
+- **nz** : 8740 lignes ; entrepôt : à jour, données du 2026-12-24
+- **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
+
+## Puissance : cases vides remplies (1)
+
+| Carte | Carte (ch) | Bases (ch) |
+| --- | --- | --- |
+| Abarth Punto Evo | → 69–120 | ademe_archives 69–120 |
+
+## Puissance : seulement dans un registre, case laissée vide (7)
+
+| Carte | Carte (ch) | Bases (ch) |
+| --- | --- | --- |
+| Abarth 695 Tributo Ferrari | vide | nz 179–179 |
+| Abarth 2200 | vide | rdw 144–144 |
+| Abarth Fiat 850 | vide | rdw 46–55 |
+| De Tomaso Longchamp | vide | rdw 243–347 |
+| De Tomaso Deauville | vide | rdw 275–340 |
+| Siata Daina | vide | rdw 60–142 |
+| Siata Spring | vide | rdw 31–44 |
 
 ## Poids : seulement dans un registre, case laissée vide (6)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Fiat Fiorino I | vide | rdw 845–950 |
-| Fiat Panda 4x4 | vide | rdw 640–873 |
-| Fiat Punto I | vide | rdw 832–1050 |
-| Fiat Scudo I | vide | rdw 1350–1915 |
-| Fiat Strada | vide | rdw 1519–1519 |
-| Fiat Doblò I | vide | rdw 1195–1344 |
+| Abarth 2200 | vide | rdw 1220–1220 |
+| Abarth Fiat 850 | vide | rdw 695–756 |
+| De Tomaso Longchamp | vide | rdw 1600–1751 |
+| De Tomaso Deauville | vide | rdw 1920–1981 |
+| Siata Daina | vide | rdw 1000–1060 |
+| Siata Spring | vide | rdw 550–710 |
 
-## Cartes trouvées dans aucune base (7)
+## Cartes trouvées dans aucune base (147)
 
-Fiat 3½ HP, Fiat S76 « La Bête de Turin », Fiat 615, Fiat Turbina, Fiat Nuova Campagnola, Fiat Bravo et Brava, Fiat Grande Panda
-# Bases officielles : france
-
-Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
-
-## Bases interrogées
-
-- **ademe** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
-- **ademe_archives** : 17 lignes ; entrepôt : à jour, données du 2026-12-24
-- **eee** : 0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée
-- **epa** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
-- **rdw** : 571 lignes ; entrepôt : à jour, données du 2026-12-24
-- **nz** : 273 lignes ; entrepôt : à jour, données du 2026-12-24
-- **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
-
-## Puissance : écarts vus par une seule base (moins sûrs) (7)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Amilcar CGSs | 33 | rdw 18–62 |
-| Panhard Dyna X | 22–42 | rdw 29–54 |
-| Panhard PL 17 | 42–60 | rdw 38–78 |
-| Deutsch-Bonnet HBR5 | 50–60 | rdw 56–68 |
-| Facel Vega FVS | 180–325 | rdw 369–369 |
-| Facel Vega HK500 | 355–360 | rdw 239–399 |
-| Hommell Berlinette | 150–167 | ademe_archives 163–192 |
-
-## Poids : écarts vus par une seule base (moins sûrs) (5)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Hispano-Suiza H6 | 1583 | rdw 2260–2260 |
-| Delahaye 135 | 935 | rdw 1100–1640 |
-| Panhard Dyna Z | 710–850 | rdw 848–850 |
-| Facel Vega Facel II | 1880 | rdw 1140–1550 |
-| Talbot Samba | 850 | rdw 715–847 |
-
-## Poids : seulement dans un registre, case laissée vide (12)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| De Dion-Bouton Vis-à-vis | vide | rdw 360–550 |
-| Amilcar CGSs | vide | rdw 470–660 |
-| Rosengart LR2 | vide | rdw 500–560 |
-| Delage D8 | vide | rdw 1875–1980 |
-| Talbot-Lago T26 Grand Sport | vide | rdw 1070–1450 |
-| Hotchkiss 686 | vide | rdw 1500–1500 |
-| Deutsch-Bonnet HBR5 | vide | rdw 611–728 |
-| Facel Vega FVS | vide | rdw 1840–1840 |
-| Facel Vega HK500 | vide | rdw 1660–1880 |
-| Facel Vega Facellia | vide | rdw 990–1090 |
-| Talbot Horizon | vide | rdw 890–1016 |
-| PGO Cévennes | vide | rdw 972–972 |
-
-## Cartes trouvées dans aucune base (21)
-
-Cugnot Fardier de Cugnot, Amédée Bollée L'Obéissante, Panhard & Levassor Type A, Sizaire-Naudin Sizaire-Naudin, Voisin C25 Aérodyne, Salmson Salmson GP, Mathis Mathis EMY, Delahaye 175, Talbot-Lago T150 C SS « Goutte d'eau », Hotchkiss Grégoire Sport, ACMA 400, Velam Isetta Velam, Ligier JS2, Venturi 260 Atlantique, Venturi 400 GT, Venturi Fétish, De Macross Épique GT1, Ligier JS50, Aixam City, Microcar M.Go, Bellier Docker
-# Bases officielles : italie
-
-Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
-
-## Bases interrogées
-
-- **ademe** : 8 lignes ; entrepôt : à jour, données du 2026-12-24
-- **ademe_archives** : 1853 lignes ; entrepôt : à jour, données du 2026-12-24
-- **eee** : 0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée
-- **epa** : 58 lignes ; entrepôt : à jour, données du 2026-12-24
-- **rdw** : 8249 lignes ; entrepôt : à jour, données du 2026-12-24
-- **nz** : 8148 lignes ; entrepôt : à jour, données du 2026-12-24
-- **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
-
-## Puissance : écarts vus par une seule base (moins sûrs) (2)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Iveco Daily | 72 | rdw 66–94 |
-| Abarth 500 (2008) | 135–180 | rdw 51–141 ; nz 69–69 |
-
-## Puissance : seulement dans un registre, case laissée vide (6)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Cisitalia 202 | vide | rdw 49–76 |
-| Abarth 750 Zagato | vide | rdw 44–44 |
-| Iso Isetta | vide | rdw 6–10 |
-| Iso Grifo | vide | rdw 260–260 |
-| Innocenti Mini | vide | rdw 29–69 |
-| De Tomaso Pantera | vide | rdw 231–502 |
-
-## Poids : écarts vus par une seule base (moins sûrs) (4)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Innocenti Mini | 620–680 | rdw 530–730 |
-| De Tomaso Pantera | 1420–1474 | rdw 1230–1445 |
-| De Tomaso Guarà | 1050–1200 | rdw 1200–1200 |
-| Pagani Zonda | 1070–1350 | rdw 1200–1200 |
-
-## Poids : seulement dans un registre, case laissée vide (3)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Abarth 750 Zagato | vide | rdw 545–545 |
-| Iso Isetta | vide | rdw 250–330 |
-| Iveco Daily | vide | rdw 2324–3351 |
-
-## Cartes trouvées dans aucune base (20)
-
-Isotta Fraschini Tipo 8, Piaggio Ape, Siata 208 S, Autobianchi Bianchina, Innocenti 950 Spider, ATS 2500 GT, Abarth 595 et 695, De Tomaso Vallelunga, Autobianchi Primula, Bizzarrini 5300 GT Strada, De Tomaso Mangusta, Autobianchi A112, Covini C6W, Pagani Huayra, Mazzanti Evantra, Italdesign Zerouno, Dallara Stradale, Pininfarina Battista, De Tomaso P72, Kimera EVO37
-# Bases officielles : lamborghini
+Ferrari Ferrari Rainbow, Abarth 1500 Biposto, Abarth 124 Spider, Abarth Simca 2000, Abarth 205A Berlinetta, Abarth 1000 GT Coupé, Abarth Grande Punto, Abarth Alfa Romeo SE 048SP, Abarth 3000 SP, Abarth 209 A, Abarth Fiat Abarth OT 1300, Abarth T140, Abarth Fiat Abarth 030, Abarth Fiat Abarth 1000 TC, Abarth Fiat Abarth 1000 Bialbero, Autobianchi Runabout, Automobili Estrema Estrema Fulminea, Automobili Turismo e Sport ATS GT, B Engineering Edonis, Bandini Automobili Bandini Saloncino, Bandini Automobili Bandini 1300, Bandini Automobili Bandini 1100, Bandini Automobili Bandini 1000 GT, Bandini Automobili Bandini 1000 V, Bandini Automobili Bandini 1000 P, Bandini Automobili Bandini 1100 siluro, Bandini Automobili Bandini formula junior, Bandini Automobili Bandini GT, Bandini Automobili Bandini s.p. 1000, Bianchi Tipo 15, Bianchi S5, Bianchi S9, Bianchi Tipo 20, Bianchi 12/20 HP, Bianchi Tipo D, Bianchi Tipo C, Bianchi Tipo S, Bizzarrini P538, Bizzarrini Europa, Bizzarrini Manta, Bizzarrini Ghepardo, Bizzarrini 500 “Macchinetta”, CEMSA Caproni F.11, Carrozzeria Bertone Bertone Pirana, Carrozzeria Bertone Bertone Birusa, Carrozzeria Bertone Bertone Ramarro, Carrozzeria Bertone Bertone Mantide, Carrozzeria Bertone Bertone Nuccio, Carrozzeria Bertone Bertone Suagna, Carrozzeria Bertone Bertone GB110, Carrozzeria Bertone Bertone Blitz, Carrozzeria Bertone Bertone Freeclimber 2, Carrozzeria Bertone Bertone Freeclimber, Carrozzeria Bertone Bertone Novanta, Carrozzeria Bertone Bertone Barchetta, Carrozzeria Francis Lombardi Lombardi Grand Prix, Carrozzeria Ghia Ghia G230, Carrozzeria Touring Touring Berlinetta Lusso, Carrozzeria Touring Superleggera Touring Superleggera Veloce12, Carrozzeria Vignale Vignale Gamine, Casalini Sulky, Casalini M20, Casalini Kerry, Casalini Ydea, Casalini M10, Cisitalia 750 GT, DR Automobiles Groupe DR 1, DR Automobiles Groupe DR PK8, DR Automobiles Groupe DR Zero, DR Automobiles Groupe DR 2, DR Automobiles Groupe DR 5.0, DR Automobiles Groupe DR 7.0, DR Automobiles Groupe DR 6.0, DR Automobiles Groupe DR 3.0, DR Automobiles Groupe DR F35, DR Automobiles Groupe DR 1.0, DR Automobiles Groupe DR City Cross, DR Automobiles Groupe DR 3, Dallara P217, De Tomaso P900, Diatto Ottovù Zagato, Diatto 4DS, Dino 206 S, EVO 3, EVO 4, EVO 7, EVO 5 (2022), EVO 6 (2024), EVO 7 Kairos, EVO Spazio, EVO Cross 4, Fioravanti Skill, ICH-X K2, ICH-X K3, ICH-X K4, Innocenti 186 GT, Iso Rivolta IsoRivolta GTZ, Iso Rivolta Iso A3C, Isotta Fraschini Tipo 8A, Isotta Fraschini Tipo KM, Isotta Fraschini Tipo FE & FENC, Isotta Fraschini Tipo 8C Monterosa, Isotta Fraschini Tipo 8B, Isotta Fraschini D65, Isotta Fraschini Tipo D, Isotta Fraschini T8 and T12, Itala 120, Itala 35/40, Itala Special, Italdesign GTZERO, Italdesign Giugiaro Brivido, Italdesign DaVinci, Italdesign Giugiaro Gea, Lawil Willam City, Nardi 750LM, OSCA MT6, Officine Stampaggi Industriali OSI 20M TS Coupé, Officine Stampaggi Industriali OSI 1200, Piaggio Porter, Piaggio Quargo, Piaggio M500, Pininfarina H2 Speed, Pininfarina Nido, Pininfarina Ferrari 365 P Berlinetta Speciale, Pininfarina PF 200, Pininfarina Sintesi, Pininfarina X, Pininfarina Cambiano, Puritalia Berlinetta, ACM ACM Enduro X4, Rayton Fissore Magnum, San Vito S1, Sevel Eurovan, Siata 208 CS, Sportequipe 8, Sportequipe 7 GTW, Sportequipe 6 GT, Sportequipe 8 GT, Sportequipe 5, Sportequipe 6, Sportequipe 7, Sportequipe S1, Sportequipe SK, Temperino 8/10 HP, Zagato Zele, Zagato Mostro Maserati, Iveco Massif
+# Bases officielles : lamborghini-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -562,34 +510,22 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 202 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts vus par une seule base (moins sûrs) (2)
+## Puissance : cases vides remplies (1)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Lamborghini 400 GT | 320 | rdw 312–355 |
-| Lamborghini Espada | 325–350 | rdw 315–387 |
+| Lamborghini Gallardo Superleggera | → 500–570 | ademe_archives 500–570 ; rdw 573–573 |
 
-## Puissance : seulement dans un registre, case laissée vide (3)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Lamborghini Jarama | vide | rdw 346–346 |
-| Lamborghini Urraco | vide | rdw 210–272 |
-| Lamborghini Countach | vide | rdw 374–465 |
-
-## Poids : écarts vus par une seule base (moins sûrs) (4)
+## Poids : cases vides remplies (1)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Lamborghini 350 GT | 1450 | rdw 1110–1450 |
-| Lamborghini 400 GT | 1472 | rdw 1260–1640 |
-| Lamborghini Urraco | 1100–1300 | rdw 1306–1330 |
-| Lamborghini Jalpa | 1510 | rdw 1235–1501 |
+| Lamborghini Gallardo Superleggera | → 1400–1430 | ademe_archives 1400–1430 ; rdw 1405–1405 |
 
-## Cartes trouvées dans aucune base (8)
+## Cartes trouvées dans aucune base (22)
 
-Lamborghini Trattori, Lamborghini Jota, Lamborghini Silhouette, Lamborghini Reventón, Lamborghini Sesto Elemento, Lamborghini Veneno, Lamborghini Centenario, Lamborghini Countach LPI 800-4
-# Bases officielles : lancia
+Lamborghini 350 GTV, Lamborghini Fenomeno, Lamborghini Flying Star II, Lamborghini Zagato Raptor, Lamborghini Marco Polo, Lamborghini LM001, Lamborghini Pregunta, Lamborghini LM004, Lamborghini LMA002, Lamborghini P140, Lamborghini Faena, Lamborghini LM003, Lamborghini 3500 GTZ, Lamborghini Invencible, Lamborghini Alar, Lamborghini QVX, Lamborghini Minotauro, Lamborghini Ankonian, Lamborghini Militaria, Lamborghini P132, Lamborghini P147 Gandini, Lamborghini P147 Zagato
+# Bases officielles : lancia-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -603,67 +539,30 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 2243 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts de plus de 10 % confirmés par au moins deux bases (1)
+## Puissance : seulement dans un registre, case laissée vide (5)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Lancia Delta (1979) | 75–165 | rdw 71–219 ; nz 211–211 |
+| Lancia Prisma | vide | rdw 71–122 |
+| Lancia Trevi | vide | rdw 137–140 |
+| Lancia Artena | vide | rdw 58–64 |
+| Lancia 2000 | vide | rdw 88–131 |
+| Lancia Delta II | vide | rdw 82–189 |
 
-## Puissance : écarts vus par une seule base (moins sûrs) (5)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Lancia Astura | 72 | rdw 64–94 |
-| Lancia Aprilia | 48 | rdw 41–57 |
-| Lancia Aurelia | 56–75 | rdw 64–123 |
-| Lancia Thema | 115–201 | rdw 108–224 |
-| Lancia Y | 55–86 | ademe_archives 60–95 ; rdw 55–124 |
-
-## Puissance : bases qui ne couvrent pas les premières années, case laissée vide (1)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Lancia Ypsilon (2003) | vide | ademe_archives 60–105 ; rdw 55–102 |
-
-## Puissance : seulement dans un registre, case laissée vide (10)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Lancia Lambda | vide | rdw 18–82 |
-| Lancia Augusta | vide | rdw 37–41 |
-| Lancia Aurelia B20 GT | vide | rdw 75–132 |
-| Lancia Appia | vide | rdw 38–63 |
-| Lancia Aurelia B24 Spider | vide | rdw 120–120 |
-| Lancia Flavia | vide | rdw 66–131 |
-| Lancia Fulvia | vide | rdw 62–128 |
-| Lancia Fulvia Coupé HF | vide | rdw 108–108 |
-| Lancia Delta HF Integrale | vide | rdw 169–215 |
-| Lancia Kappa | vide | rdw 147–210 |
-
-## Poids : écarts vus par une seule base (moins sûrs) (7)
+## Poids : seulement dans un registre, case laissée vide (5)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Lancia Lambda | 1200–1350 | rdw 1071–1375 |
-| Lancia Dilambda | 2100 | rdw 1293–2090 |
-| Lancia Aprilia | 900 | rdw 789–990 |
-| Lancia Appia | 820 | rdw 568–1000 |
-| Lancia Flavia | 1210 | rdw 1015–1251 |
-| Lancia Fulvia | 960–1045 | rdw 830–1086 |
-| Lancia Y | 995 | rdw 825–1041 |
+| Lancia Prisma | vide | rdw 909–1240 |
+| Lancia Trevi | vide | rdw 1162–1183 |
+| Lancia Artena | vide | rdw 1314–1480 |
+| Lancia 2000 | vide | rdw 1080–1325 |
+| Lancia Delta II | vide | rdw 1105–1292 |
 
-## Poids : seulement dans un registre, case laissée vide (3)
+## Cartes trouvées dans aucune base (19)
 
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Lancia Delta HF Integrale | vide | rdw 1160–1331 |
-| Lancia Ypsilon (2003) | vide | rdw 920–1020 |
-| Lancia Ypsilon (2024) | vide | rdw 1182–1531 |
-
-## Cartes trouvées dans aucune base (4)
-
-Lancia Alpha, Lancia Theta, Lancia Hyena, Lancia New Stratos
-# Bases officielles : maserati
+Lancia Kappa 1, Lancia Zeta, Lancia Gamma 20HP, Lancia Epsilon, Lancia Beta 15/20 HP, Lancia Dialogos, Lancia DiAlfa, Lancia Medusa, Lancia Trikappa, Lancia Dikappa, Lancia Eta, Lancia Jolly, Lancia Bertone Kayak, Lancia D20, Lancia Loraymo, Lancia Zeta-12/15hp, Lancia Ionos, Lancia Stilnovo, Lancia Florida II
+# Bases officielles : maserati-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -677,85 +576,53 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 465 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts vus par une seule base (moins sûrs) (7)
+## Puissance : bases en désaccord, case laissée vide (1)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Maserati A6 | 65 | rdw 61–76 |
-| Maserati 3500 GT | 220–235 | rdw 207–270 |
-| Maserati Mistral | 235–255 | rdw 243–286 |
-| Maserati Indy | 260–320 | rdw 208–369 |
-| Maserati Khamsin | 320 | rdw 267–370 |
-| Maserati Quattroporte V | 401–450 | ademe_archives 401–450 ; epa 401–430 ; rdw 389–505 ; nz 400–450 |
-| Maserati Quattroporte VI | 250–530 | ademe_archives 250–530 ; epa 411–530 ; rdw 275–592 ; nz 275–579 |
+| Maserati GranCabrio II | vide | ademe_archives 439–460 ; epa 550–590 ; rdw 433–452 ; nz 439–549 |
 
-## Puissance : seulement dans un registre, case laissée vide (5)
+## Puissance : seulement dans un registre, case laissée vide (10)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Maserati Quattroporte I | vide | rdw 239–295 |
-| Maserati Bora | vide | rdw 265–331 |
-| Maserati Quattroporte III | vide | rdw 259–346 ; nz 284–284 |
-| Maserati Biturbo | vide | rdw 175–212 |
-| Maserati Shamal | vide | rdw 326–335 |
+| Maserati Karif | vide | rdw 219–242 |
+| Maserati 8C | vide | rdw 226–226 |
+| Maserati Medici | vide | rdw 310–310 |
+| Maserati A6G 2000 | vide | rdw 155–155 |
+| Maserati 228 | vide | rdw 220–224 |
+| Maserati 430 | vide | rdw 218–241 |
+| Maserati 222 | vide | rdw 176–286 |
+| Maserati 222 SE | vide | rdw 228–228 |
+| Maserati 430 4v | vide | rdw 282–282 |
+| Maserati 422 | vide | rdw 214–217 |
 
-## Poids : écarts vus par une seule base (moins sûrs) (10)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Maserati 3500 GT | 1420 | rdw 1100–1520 |
-| Maserati Sebring | 1520 | rdw 1200–1560 |
-| Maserati Mistral | 1430 | rdw 1200–1485 |
-| Maserati Mexico | 1650–1680 | rdw 1450–1680 |
-| Maserati Ghibli (1967) | 1430–1530 | rdw 1240–1680 |
-| Maserati Indy | 1680 | rdw 1100–1700 |
-| Maserati Merak | 1380–1420 | rdw 1220–1515 |
-| Maserati Khamsin | 1550 | rdw 1040–1700 |
-| Maserati 3200 GT | 1587 | rdw 1275–1635 |
-| Maserati Quattroporte V | 1990 | ademe_archives 1990–1990 ; rdw 1780–2096 |
-
-## Poids : seulement dans un registre, case laissée vide (2)
+## Poids : cases vides remplies (1)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Maserati Quattroporte I | vide | rdw 1650–1770 |
-| Maserati Quattroporte III | vide | rdw 1513–2047 |
+| Maserati GranCabrio II | → 1980–1980 | ademe_archives 1980–1980 ; rdw 1780–2315 |
 
-## Cartes trouvées dans aucune base (1)
-
-Maserati Coupé et Spyder
-# Bases officielles : matra
-
-Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
-
-## Bases interrogées
-
-- **ademe** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
-- **ademe_archives** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
-- **eee** : 0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée
-- **epa** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
-- **rdw** : 76 lignes ; entrepôt : à jour, données du 2026-12-24
-- **nz** : 1 lignes ; entrepôt : à jour, données du 2026-12-24
-- **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
-
-## Puissance : écarts vus par une seule base (moins sûrs) (1)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Matra Murena | 92–142 | rdw 71–209 |
-
-## Poids : seulement dans un registre, case laissée vide (3)
+## Poids : seulement dans un registre, case laissée vide (11)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Matra Djet | vide | rdw 705–750 |
-| Matra 530 | vide | rdw 843–933 |
-| Matra Murena | vide | rdw 930–1204 |
+| Maserati Karif | vide | rdw 1240–1360 |
+| Maserati 8C | vide | rdw 1010–1010 |
+| Maserati Medici | vide | rdw 1800–1800 |
+| Maserati Racing | vide | rdw 1300–1330 |
+| Maserati A6G 2000 | vide | rdw 850–850 |
+| Maserati 228 | vide | rdw 1370–1400 |
+| Maserati 430 | vide | rdw 1360–1380 |
+| Maserati 222 | vide | rdw 1197–1320 |
+| Maserati 222 SE | vide | rdw 1300–1300 |
+| Maserati 430 4v | vide | rdw 1380–1380 |
+| Maserati 422 | vide | rdw 1280–1353 |
 
-## Cartes trouvées dans aucune base (0)
+## Cartes trouvées dans aucune base (11)
 
-aucune
-# Bases officielles : peugeot
+Maserati 6C-34, Maserati 420, Maserati Spyder, Maserati Chicane, Maserati Chubasco, Maserati 150 GT, Maserati Quattroporte IV, Maserati Quattroporte II, Maserati Bandini-Maserati 1500, Maserati Touring Superleggera Sciàdipersia, Maserati A8GCS Berlinetta
+# Bases officielles : peugeot-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -769,126 +636,35 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 2148 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts de plus de 10 % confirmés par au moins deux bases (1)
+## Puissance : seulement dans un registre, case laissée vide (7)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Peugeot Expert I | 69–109 | ademe_archives 69–136 ; rdw 63–142 |
+| Peugeot 408 (berline) | vide | nz 163–163 |
+| Peugeot 301 | vide | rdw 72–121 |
+| Peugeot P4 | vide | rdw 57–139 |
+| Peugeot Type 31 | vide | rdw 9–9 |
+| Peugeot Traveller | vide | rdw 65–175 |
+| Peugeot Quadrilette | vide | rdw 7–12 |
+| Peugeot Type 14 | vide | rdw 8–8 |
 
-## Puissance : écarts vus par une seule base (moins sûrs) (24)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Peugeot 301 | 35 | rdw 17–51 |
-| Peugeot 401 | 44 | rdw 52–52 |
-| Peugeot 402 | 55–63 | rdw 16–71 |
-| Peugeot 302 | 43 | rdw 49–51 |
-| Peugeot 202 | 30 | rdw 24–34 |
-| Peugeot 203 | 42–45 | rdw 29–60 |
-| Peugeot 403 | 48–58 | rdw 45–71 |
-| Peugeot 404 | 55–96 | rdw 47–128 |
-| Peugeot 204 | 53 | rdw 40–80 |
-| Peugeot 504 | 70–106 | rdw 53–152 |
-| Peugeot 304 | 65–75 | rdw 55–85 |
-| Peugeot 604 | 136–144 | rdw 84–186 |
-| Peugeot 205 GTI | 105–130 | rdw 101–157 |
-| Peugeot 205 Rallye | 103 | rdw 97–157 |
-| Peugeot 206 | 60–177 | ademe_archives 60–136 ; rdw 54–138 ; nz 75–1088 |
-| Peugeot 607 | 136–211 | ademe_archives 107–211 ; rdw 107–216 ; nz 207–211 |
-| Peugeot 107 | 68 | ademe_archives 54–68 ; rdw 62–74 |
-| Peugeot 4007 | 156–170 | ademe_archives 156–156 ; rdw 149–179 ; nz 156–212 |
-| Peugeot 2008 I | 82–130 | ademe_archives 68–120 ; rdw 76–134 ; nz 110–120 |
-| Peugeot 308 II | 110–270 | ademe_archives 82–205 ; rdw 103–208 ; nz 131–224 |
-| Peugeot J7 | 45–55 | rdw 49–104 |
-| Peugeot J9 | 60–70 | rdw 55–110 |
-| Peugeot J5 | 75–95 | rdw 60–113 |
-| Peugeot Boxer I | 68–128 | ademe_archives 84–127 ; rdw 57–146 |
-
-## Poids : cases vides remplies (15)
+## Poids : seulement dans un registre, case laissée vide (8)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Peugeot 807 | → 1770–1900 | ademe_archives 1770–1900 ; rdw 1545–1945 |
-| Peugeot 107 | → 800–860 | ademe_archives 800–860 ; rdw 765–815 |
-| Peugeot 4007 | → 1715–1735 | ademe_archives 1715–1735 ; rdw 1550–1745 |
-| Peugeot 308 I | → 1200–1428 | ademe_archives 1200–1428 ; rdw 1232–1505 |
-| Peugeot 3008 I | → 1399–1660 | ademe_archives 1399–1660 ; rdw 1374–1635 |
-| Peugeot 5008 I | → 1405–1619 | ademe_archives 1405–1619 ; rdw 1380–1568 |
-| Peugeot 508 I | → 1390–1770 | ademe_archives 1390–1770 ; rdw 1375–1745 |
-| Peugeot 4008 | → 1425–1495 | ademe_archives 1425–1495 ; rdw 1400–1535 |
-| Peugeot 2008 I | → 1045–1200 | ademe_archives 1045–1200 ; rdw 1020–1165 |
-| Peugeot 308 II | → 1075–1320 | ademe_archives 1075–1320 ; rdw 1055–1295 |
-| Peugeot 108 | → 840–865 | ademe_archives 840–865 ; rdw 815–840 |
-| Peugeot 3008 III | → 1763–1833 | ademe 1763–1833 ; rdw 1522–2141 |
-| Peugeot Expert II | → 1901–2066 | ademe_archives 1901–2066 ; rdw 1561–2317 |
-| Peugeot Partner II | → 1320–1550 | ademe_archives 1320–1550 ; rdw 1295–1579 |
-| Peugeot Bipper | → 1165–1311 | ademe_archives 1165–1311 ; rdw 1140–1205 |
+| Peugeot 301 | vide | rdw 880–1167 |
+| Peugeot P4 | vide | rdw 1805–2007 |
+| Peugeot 5CV | vide | rdw 620–710 |
+| Peugeot Type 31 | vide | rdw 530–530 |
+| Peugeot Traveller | vide | rdw 1634–2359 |
+| Peugeot Type 9 | vide | rdw 500–500 |
+| Peugeot Quadrilette | vide | rdw 345–441 |
+| Peugeot Type 14 | vide | rdw 456–456 |
 
-## Poids : écarts vus par une seule base (moins sûrs) (7)
+## Cartes trouvées dans aucune base (147)
 
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Peugeot 201 | 890 | rdw 630–1044 |
-| Peugeot 601 | 1400 | rdw 1220–1320 |
-| Peugeot 202 | 890 | rdw 730–1080 |
-| Peugeot 204 | 851 | rdw 750–950 |
-| Peugeot 605 | 1500 | rdw 1292–2200 |
-| Peugeot 106 | 1000 | rdw 748–926 |
-| Peugeot 1007 | 1291 | rdw 1115–1191 |
-
-## Poids : bases qui ne couvrent pas les premières années, case laissée vide (6)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Peugeot 508 II | vide | ademe 1720–1850 ; rdw 1375–1867 |
-| Peugeot 208 II | vide | ademe 980–1455 ; rdw 955–1430 |
-| Peugeot 2008 II | vide | ademe 1205–1548 ; rdw 1163–1523 |
-| Peugeot 308 III | vide | ademe 1254–1343 ; rdw 1233–1691 |
-| Peugeot Boxer II | vide | ademe_archives 1935–2440 ; rdw 1910–3084 |
-| Peugeot Expert III | vide | ademe 2065–2092 ; rdw 1546–2474 |
-
-## Poids : seulement dans un registre, case laissée vide (33)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Peugeot 301 | vide | rdw 1000–1235 |
-| Peugeot 401 | vide | rdw 1170–1180 |
-| Peugeot 402 | vide | rdw 1050–1420 |
-| Peugeot 302 | vide | rdw 1096–1160 |
-| Peugeot 203 | vide | rdw 880–1140 |
-| Peugeot 403 | vide | rdw 960–1290 |
-| Peugeot 504 | vide | rdw 1089–1382 |
-| Peugeot 304 | vide | rdw 866–968 |
-| Peugeot 104 | vide | rdw 734–804 |
-| Peugeot 305 | vide | rdw 900–1140 |
-| Peugeot 505 | vide | rdw 1170–1412 |
-| Peugeot 205 | vide | rdw 740–947 |
-| Peugeot 309 | vide | rdw 830–1020 |
-| Peugeot 806 | vide | rdw 1478–1590 |
-| Peugeot 406 | vide | rdw 1215–1515 |
-| Peugeot 206 | vide | rdw 885–1152 |
-| Peugeot 607 | vide | rdw 1400–1698 |
-| Peugeot 307 | vide | rdw 1117–1473 |
-| Peugeot 3008 II | vide | rdw 1225–1815 |
-| Peugeot 5008 II | vide | rdw 1295–1527 |
-| Peugeot 408 | vide | rdw 1367–1781 |
-| Peugeot 5008 III | vide | rdw 1600–2216 |
-| Peugeot D4 | vide | rdw 1600–1720 |
-| Peugeot J7 | vide | rdw 1510–2373 |
-| Peugeot J9 | vide | rdw 1665–2700 |
-| Peugeot J5 | vide | rdw 1740–2860 |
-| Peugeot Boxer I | vide | rdw 1810–3239 |
-| Peugeot Expert I | vide | rdw 1360–1760 |
-| Peugeot Partner I | vide | rdw 1100–1273 |
-| Peugeot 104 ZS | vide | rdw 786–794 |
-| Peugeot 309 GTI 16 | vide | rdw 980–980 |
-| Peugeot 306 S16 | vide | rdw 1110–1110 |
-| Peugeot 206 RC | vide | rdw 1077–1077 |
-
-## Cartes trouvées dans aucune base (9)
-
-Peugeot Type 3, Peugeot Bébé, Peugeot 402 Darl'mat, Peugeot VLV, Peugeot 504 Coupé et Cabriolet, Peugeot 508 PSE, Peugeot 404 Pick-up, Peugeot 504 Pick-up, Peugeot Partner III et Rifter
-# Bases officielles : porsche
+Peugeot Lion Phaéton, Peugeot Lion V4C3, Peugeot Type V2C2, Peugeot Lion VC2, Peugeot type VD 2, Peugeot VC, Peugeot Lion VD, Peugeot Type 1, Peugeot Type 4, Peugeot Type 190, Peugeot Type 5, Peugeot Type 2, Peugeot Type 81, Peugeot Type 10, Peugeot Landtrek, Peugeot Type 125, Peugeot Type 163, Peugeot Type 176, Peugeot Type 8, Peugeot Type 156, Peugeot Type 6, Peugeot Type 56, Peugeot Type 183, Peugeot Type 105, Peugeot Type 16, Peugeot Type 36, Peugeot Type 15, Peugeot Type 26, Peugeot Type 177, Peugeot Type 159, Peugeot Type 27, Peugeot Type 37, Peugeot Type 58, Peugeot Type 7, Peugeot Type 184, Peugeot Type 48, Peugeot Type 153, Peugeot Type 54, Peugeot 208 T16, Peugeot Type 126, Peugeot Type 28, Peugeot Type 135, Peugeot Type 57, Peugeot Type 24, Peugeot Type 181, Peugeot Type 33, Peugeot Type 175, Peugeot Type 63, Peugeot Hoggar (Pick-up), Peugeot Type 21, Peugeot Type 25, Peugeot Type 139, Peugeot Type 71, Peugeot Type 173, Peugeot Type 127, Peugeot Type 66, Peugeot Type 107, Peugeot Type 116, Peugeot Type 19, Peugeot type 17, Peugeot Type 174, Peugeot Type 68, Peugeot Type 108, Peugeot Type 118, Peugeot Type 23, Peugeot Type 20 et 29, Peugeot Type 80, Peugeot Type 95, Peugeot Type 30, Peugeot Type 76, Peugeot type 172, Peugeot Type 96, Peugeot Type 62, Peugeot Type 92, Peugeot Type 145, Peugeot Type 143, Peugeot Type 99, Peugeot type 146, Peugeot Type 88, Peugeot Type 133, Peugeot Type 144, Peugeot Type 18, Peugeot Type 35, Peugeot Type 72, Peugeot Type 93, Peugeot Type 147, Peugeot Type 65, Peugeot Type 61, Peugeot Type 42/43/44, Peugeot Type 39, Peugeot Type 82, Peugeot Type 50, Peugeot Type 91, Peugeot Type 22, Peugeot Type 67, Peugeot Type 13, Peugeot Type 34, Peugeot Type 32, Peugeot Type 85, Peugeot Type 11, Peugeot Type 134, Peugeot Type 148, Peugeot Type 150, Peugeot Type 101, Peugeot Type 83, Peugeot Type 113, Peugeot Type 103, Peugeot Type 106, Peugeot Type 12, Peugeot Type 20, Peugeot Type 49, Peugeot Type 77, Peugeot Type 104, Peugeot Type 112, Peugeot Type 138, Peugeot Type 136, Peugeot Type 141, Peugeot type 1525, Peugeot type 161, Peugeot Type 129, Peugeot Type 111, Peugeot Type 117, Peugeot Type 122, Peugeot Type 120, Peugeot Type 131, Peugeot Type 130, Peugeot Type 160, Peugeot Type 1583, Peugeot 303, Peugeot EX5/L45, Peugeot type 503, Peugeot type 502, Peugeot type 504, Peugeot type 505, Peugeot type 507, Peugeot DK5, Peugeot Nautilus, Peugeot 501, Peugeot Type 43, Peugeot Type 44, Peugeot Q3A, Peugeot SxC, Peugeot Vera, Peugeot 308 RC Z, Peugeot RC HYmotion 4, Peugeot Tulip, Peugeot 308 B GTi
+# Bases officielles : porsche-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -898,82 +674,40 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **ademe_archives** : 1301 lignes ; entrepôt : à jour, données du 2026-12-24
 - **eee** : 0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée
 - **epa** : 790 lignes ; entrepôt : à jour, données du 2026-12-24
-- **rdw** : 3379 lignes ; entrepôt : à jour, données du 2026-12-24
+- **rdw** : 3368 lignes ; entrepôt : à jour, données du 2026-12-24
 - **nz** : 2765 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts de plus de 10 % confirmés par au moins deux bases (2)
+## Puissance : cases vides remplies (2)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Porsche 911 (996) | 300–345 | ademe_archives 320–345 ; epa 300–421 ; rdw 290–468 ; nz 300–320 |
-| Porsche Panamera (970) | 299–570 | ademe_archives 250–570 ; epa 304–527 ; rdw 213–563 ; nz 250–551 |
+| Porsche Macan II | → 265–441 | ademe 265–441 ; epa 265–440 ; rdw 135–202 ; nz 265–441 |
+| Porsche Cayenne Coupé | → 340–340 | epa 340–340 ; rdw 328–328 ; nz 340–354 |
 
-## Puissance : écarts vus par une seule base (moins sûrs) (17)
+## Puissance : seulement dans un registre, case laissée vide (1)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Porsche 356 | 40–110 | rdw 39–140 |
-| Porsche 356 Speedster | 55–60 | rdw 55–87 |
-| Porsche 911 (901) | 110–190 | rdw 107–292 |
-| Porsche 912 | 90 | rdw 69–277 |
-| Porsche 911 Targa (origine) | 130–160 | rdw 125–495 |
-| Porsche 914 | 80–100 | rdw 70–115 |
-| Porsche 911 Turbo (930) | 260–300 | rdw 225–441 |
-| Porsche 968 | 240 | rdw 230–308 ; nz 239–239 |
-| Porsche 911 (993) | 272–300 | rdw 249–428 ; nz 272–300 |
-| Porsche 911 Turbo (993) | 408 | rdw 352–489 ; nz 408–408 |
-| Porsche 911 Turbo (996) | 420–450 | ademe_archives 420–450 ; epa 421–421 ; rdw 410–553 ; nz 420–420 |
-| Porsche Boxster (987) | 240–320 | ademe_archives 211–320 ; epa 243–324 ; rdw 205–326 ; nz 239–320 |
-| Porsche 911 (997) | 325–408 | ademe_archives 345–408 ; epa 350–390 ; rdw 313–440 ; nz 325–500 |
-| Porsche Cayman (987) | 245–330 | ademe_archives 211–330 ; epa 248–324 ; rdw 206–335 ; nz 245–330 |
-| Porsche Cayenne (2e génération) | 240–570 | ademe_archives 211–551 ; epa 304–558 ; rdw 33–672 ; nz 239–551 |
-| Porsche 911 (991) | 350–450 | ademe_archives 349–430 ; epa 355–507 ; rdw 340–456 ; nz 400–400 |
-| Porsche 911 (992) | 385–480 | ademe 385–480 ; epa 384–485 ; rdw 45–491 ; nz 385–541 |
+| Porsche Targa | vide | rdw 117–255 |
 
-## Poids : cases vides remplies (2)
+## Poids : cases vides remplies (1)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Porsche 911 (991) | → 1380–1490 | ademe_archives 1380–1490 ; rdw 1370–1577 |
-| Porsche 911 Turbo S (991) | → 1585–1605 | ademe_archives 1585–1605 ; rdw 1560–1650 |
+| Porsche Macan II | → 1845–1960 | ademe 1845–1960 ; rdw 2195–2380 |
 
-## Poids : écarts de plus de 10 % confirmés par au moins deux bases (1)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Porsche Panamera (3e génération) | 1960–2535 | ademe 2210–2365 ; rdw 2205–2435 |
-
-## Poids : écarts vus par une seule base (moins sûrs) (6)
+## Poids : seulement dans un registre, case laissée vide (2)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Porsche 597 Jagdwagen | 870 | rdw 1090–1090 |
-| Porsche 912 | 965 | rdw 850–1162 |
-| Porsche 914 | 950 | rdw 800–1017 |
-| Porsche Boxster (987) | 1350–1455 | rdw 1175–1457 |
-| Porsche Cayman (987) | 1395–1450 | rdw 1200–1470 |
-| Porsche Cayman (981) | 1415–1450 | ademe_archives 1310–1375 ; rdw 1225–1450 |
-
-## Poids : seulement dans un registre, case laissée vide (10)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Porsche 911 Targa (origine) | vide | rdw 920–1720 |
-| Porsche 914/6 | vide | rdw 840–977 |
-| Porsche 924 Carrera GT | vide | rdw 1090–1230 |
-| Porsche 944 Turbo | vide | rdw 1180–1428 |
-| Porsche 968 | vide | rdw 1220–1540 |
-| Porsche 911 (993) | vide | rdw 1170–1483 |
-| Porsche 911 (997) | vide | rdw 1348–1627 |
-| Porsche Cayman GT4 (981) | vide | rdw 1315–1422 |
-| Porsche Taycan Turbo GT | vide | rdw 2195–2265 |
-| Porsche Cayenne Electric | vide | rdw 2600–2600 |
+| Porsche Cayenne Coupé | vide | rdw 2090–2090 |
+| Porsche Targa | vide | rdw 950–1410 |
 
 ## Cartes trouvées dans aucune base (9)
 
-Lohner-Porsche Lohner-Porsche, Porsche Typ 64, Cisitalia Typ 360 « Cisitalia », Porsche 356 « No. 1 » Roadster, Porsche-Diesel Porsche-Diesel Junior, Porsche 911 Carrera RS 2.7, Porsche 911 série G, Porsche 911 GT1 Strassenversion, Porsche Macan électrique
-# Bases officielles : renault
+Porsche Type 754 T7, Porsche Type 12, Porsche P1, Porsche 3512, Porsche 2708, Porsche Tapiro, Porsche 645, Porsche 542, Porsche 972 Panamera
+# Bases officielles : renault-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -987,134 +721,83 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 1458 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : cases vides remplies (2)
+## Puissance : cases vides remplies (5)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Renault Espace IV | → 116–241 | ademe_archives 116–241 ; rdw 125–251 ; nz 241–333 |
-| Renault Vel Satis | → 106–241 | ademe_archives 106–241 ; rdw 142–251 ; nz 163–241 |
+| Renault Symbol | → 64–105 | ademe_archives 64–105 ; rdw 70–111 |
+| Renault Latitude | → 150–241 | ademe_archives 150–241 ; rdw 131–235 |
+| Renault Scénic II | → 82–163 | ademe_archives 82–163 ; nz 131–135 |
+| Renault Scénic III | → 86–160 | ademe_archives 86–160 |
+| Renault Trafic III | → 82–170 | ademe 150–170 ; ademe_archives 82–145 ; rdw 73–169 ; nz 116–170 |
 
-## Puissance : écarts de plus de 10 % confirmés par au moins deux bases (3)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Renault Kangoo I | 55–95 | ademe_archives 57–106 ; rdw 59–106 ; nz 65–92 |
-| Renault Clio II | 54–110 | ademe_archives 57–169 ; rdw 53–181 ; nz 75–98 |
-| Renault Mégane II | 80–165 | ademe_archives 82–163 ; rdw 94–233 ; nz 113–228 |
-
-## Puissance : écarts vus par une seule base (moins sûrs) (17)
+## Puissance : seulement dans un registre, case laissée vide (22)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Renault Juvaquatre | 21–26 | rdw 23–115 |
-| Renault 4CV | 17–21 | rdw 17–47 |
-| Renault Estafette | 32–45 | rdw 33–70 |
-| Renault 4L | 27–34 | rdw 29–52 |
-| Renault 8 | 40–50 | rdw 36–63 |
-| Renault 16 | 55–93 | rdw 59–108 |
-| Renault 6 | 31–45 | rdw 31–53 |
-| Renault 12 | 50–60 | rdw 52–72 |
-| Renault 5 | 36–63 | rdw 34–117 |
-| Renault 20 | 64–90 | rdw 72–144 |
-| Renault 5 Alpine | 93 | rdw 88–126 |
-| Renault 18 | 64–110 | rdw 47–134 |
-| Renault Fuego | 64–123 | rdw 70–136 |
-| Renault Mégane I | 65–150 | ademe_archives 80–102 ; rdw 64–148 ; nz 90–204 |
-| Renault Laguna II | 101–207 | ademe_archives 101–207 ; rdw 97–209 ; nz 133–286 |
-| Renault Mégane III | 85–220 | ademe_archives 86–190 ; rdw 90–219 ; nz 139–265 |
-| Renault Mégane IV | 90–205 | rdw 93–205 ; nz 205–300 |
+| Renault 7 | vide | rdw 49–199 |
+| Renault Symbioz | vide | rdw 20–102 |
+| Renault Monasix | vide | rdw 17–34 |
+| Renault Monaquatre | vide | rdw 17–37 |
+| Renault MT | vide | rdw 11–11 |
+| Renault Celtaquatre | vide | rdw 28–30 |
+| Renault Primaquatre | vide | rdw 34–53 |
+| Renault Monastella | vide | rdw 33–34 |
+| Renault Vivastella | vide | rdw 89–89 |
+| Renault Vivaquatre | vide | rdw 22–45 |
+| Renault KZ | vide | rdw 33–37 |
+| Renault Novaquatre | vide | rdw 45–51 |
+| Renault Viva Grand Sport | vide | rdw 100–100 |
+| Renault Vivasport | vide | rdw 87–87 |
+| Renault Master III | vide | nz 150–150 |
+| Renault Rambler | vide | rdw 130–130 |
+| Renault EG | vide | rdw 113–125 |
+| Renault GS | vide | rdw 15–15 |
+| Renault TL | vide | rdw 28–88 |
+| Renault TS | vide | rdw 58–111 |
+| Renault Domaine | vide | rdw 79–79 |
+| Renault FS | vide | rdw 31–31 |
 
-## Puissance : bases qui ne couvrent pas les premières années, case laissée vide (2)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Renault Espace III | vide | ademe_archives 98–129 ; rdw 106–195 |
-| Renault Arkana | vide | ademe 140–158 ; rdw 41–155 ; nz 156–156 |
-
-## Puissance : seulement dans un registre, case laissée vide (3)
-
-| Carte | Carte (ch) | Bases (ch) |
-| --- | --- | --- |
-| Renault Master I | vide | rdw 61–138 |
-| Renault Trafic I | vide | rdw 52–113 |
-| Renault Espace I | vide | rdw 82–115 |
-
-## Poids : cases vides remplies (9)
+## Poids : cases vides remplies (2)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Renault Espace IV | → 1901–1963 | ademe_archives 1901–1963 ; rdw 1640–1938 |
-| Renault Modus | → 1080–1235 | ademe_archives 1080–1235 ; rdw 1055–1210 |
-| Renault Laguna III | → 1302–1630 | ademe_archives 1302–1630 ; rdw 1277–1538 |
-| Renault Twingo II | → 864–1058 | ademe_archives 864–1058 ; rdw 839–1024 |
-| Renault Clio IV | → 980–1152 | ademe_archives 980–1152 ; rdw 952–1170 |
-| Renault Captur I | → 1084–1213 | ademe_archives 1084–1213 ; rdw 1076–1243 |
-| Renault Twingo III | → 864–943 | ademe_archives 864–943 ; rdw 839–1108 |
-| Renault Espace V | → 1540–1955 | ademe_archives 1540–1955 ; rdw 1584–1808 |
-| Renault Espace VI | → 1802–1848 | ademe 1802–1848 ; rdw 1557–1681 |
+| Renault Latitude | → 1535–1655 | ademe_archives 1535–1655 ; rdw 1503–1630 |
+| Renault Trafic III | → 1901–2280 | ademe 1962–2262 ; ademe_archives 1901–2280 ; rdw 1675–2400 |
 
-## Poids : écarts vus par une seule base (moins sûrs) (5)
+## Poids : seulement dans un registre, case laissée vide (24)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Renault NN | 1050 | rdw 788–1100 |
-| Renault 4CV | 620 | rdw 500–769 |
-| Renault 14 | 855–890 | rdw 750–880 |
-| Renault 5 Turbo | 970 | rdw 800–990 |
-| Renault 21 | 1190 | rdw 945–1338 |
+| Renault 7 | vide | rdw 800–7215 |
+| Renault Symbol | vide | rdw 879–1071 |
+| Renault Symbioz | vide | rdw 1365–1398 |
+| Renault Monasix | vide | rdw 900–1200 |
+| Renault Monaquatre | vide | rdw 1080–1540 |
+| Renault MT | vide | rdw 736–790 |
+| Renault Celtaquatre | vide | rdw 940–1140 |
+| Renault Primaquatre | vide | rdw 1105–1260 |
+| Renault Monastella | vide | rdw 1123–1156 |
+| Renault Vivastella | vide | rdw 1539–1539 |
+| Renault Vivaquatre | vide | rdw 1490–1540 |
+| Renault KZ | vide | rdw 1107–1380 |
+| Renault Novaquatre | vide | rdw 1000–1200 |
+| Renault Viva Grand Sport | vide | rdw 1739–1739 |
+| Renault E-Tech Electric | vide | rdw 1175–1600 |
+| Renault Vivasport | vide | rdw 1495–1495 |
+| Renault Rambler | vide | rdw 1280–1490 |
+| Renault EG | vide | rdw 2660–2970 |
+| Renault GS | vide | rdw 443–443 |
+| Renault TL | vide | rdw 513–1023 |
+| Renault TS | vide | rdw 750–1068 |
+| Renault Domaine | vide | rdw 1358–1358 |
+| Renault Type R | vide | rdw 585–585 |
+| Renault FS | vide | rdw 650–650 |
 
-## Poids : bases qui ne couvrent pas les premières années, case laissée vide (3)
+## Cartes trouvées dans aucune base (133)
 
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Renault Clio III | vide | ademe_archives 980–1210 ; rdw 1074–1074 |
-| Renault Arkana | vide | ademe 1336–1435 ; rdw 1311–1410 |
-| Renault Captur II | vide | ademe 1199–1539 ; rdw 1165–1539 |
-
-## Poids : seulement dans un registre, case laissée vide (35)
-
-| Carte | Carte (kg) | Bases (kg) |
-| --- | --- | --- |
-| Renault 40 CV | vide | rdw 2400–2400 |
-| Renault Estafette | vide | rdw 980–1750 |
-| Renault 8 | vide | rdw 727–844 |
-| Renault 16 | vide | rdw 980–1116 |
-| Renault 6 | vide | rdw 650–842 |
-| Renault 12 | vide | rdw 820–980 |
-| Renault 12 Gordini | vide | rdw 910–962 |
-| Renault 5 | vide | rdw 630–860 |
-| Renault 5 Alpine | vide | rdw 690–900 |
-| Renault Fuego | vide | rdw 934–1102 |
-| Renault Master I | vide | rdw 1736–2855 |
-| Renault Trafic I | vide | rdw 1380–2124 |
-| Renault 11 | vide | rdw 800–915 |
-| Renault 9 | vide | rdw 745–899 |
-| Renault Espace I | vide | rdw 1111–1408 |
-| Renault Clio I | vide | rdw 755–997 |
-| Renault Espace II | vide | rdw 1230–1537 |
-| Renault Safrane | vide | rdw 1349–1724 |
-| Renault Clio Williams | vide | rdw 965–990 |
-| Renault Twingo I | vide | rdw 785–825 |
-| Renault Laguna I | vide | rdw 1125–1390 |
-| Renault Mégane I | vide | rdw 985–1125 |
-| Renault Espace III | vide | rdw 1465–1695 |
-| Renault Scénic I | vide | rdw 1225–1320 |
-| Renault Kangoo I | vide | rdw 985–1467 |
-| Renault Clio II | vide | rdw 855–1035 |
-| Renault Avantime | vide | rdw 1616–1789 |
-| Renault Laguna II | vide | rdw 1245–1500 |
-| Renault Mégane II | vide | rdw 1130–1505 |
-| Renault Mégane RS III | vide | rdw 1362–1370 |
-| Renault Kadjar | vide | rdw 1281–1403 |
-| Renault Talisman | vide | rdw 1367–1612 |
-| Renault Mégane IV | vide | rdw 1180–1405 |
-| Renault Clio V | vide | rdw 1003–1248 |
-| Renault Scénic E-Tech | vide | rdw 1722–1823 |
-
-## Cartes trouvées dans aucune base (11)
-
-Renault Type A, Renault Type AG « Taxi de la Marne », Renault Reinastella, Renault Nervasport, Renault Floride / Caravelle, Renault 8 Gordini, Renault 15 / 17, Renault Super 5, Renault Mégane RS II, Renault Mégane R26.R, Renault Clio VI
-# Bases officielles : simca
+Renault Kangoo III, Renault Kwid, Renault Express I, Renault Kardian, Renault Kiger, Renault Triber, Renault Alaskan, Renault KJ, Renault Express II, Renault Twingo E-Tech, Renault Filante, Renault Boreal, Renault Nervastella, Renault 1 000 kg, Renault type AX, Renault Vivasix, Renault P.K, Renault Primastella, Renault Suprastella, Renault Type Y, Renault City K-ZE, Renault Pulse, Renault Niagara, Renault Type C, Renault Initiale, Renault PN, Renault Type B, Renault Argos, Renault Be Bop, Renault Master IV, Renault Type G, Renault Type E, Renault AK, Renault Type T, Renault Master II, Renault Scénic IV, Renault Kangoo II, Renault Type D, Renault Type EU, Renault Type X, Renault ADK, Renault Sandero RS, Renault OS, Renault PR, Renault ZI, Renault Grand Koleos, Renault SX, Renault SY, Renault Type K, Renault Zo, Renault Type FK, Renault Type L, Renault Type I, Renault type AQ, Renault Type CQ, Renault Type DM, Renault Type EI, Renault Type EF, Renault Type EK, Renault Type O, Renault Type V, Renault Type HG, Renault 12CV, Renault 18CV, Renault Type IG, Renault Type II, Renault MG, Renault 35CV, Renault Type JP, Renault Type KR, Renault Nervahuit, Renault Nerva Grand Sport, Renault VESTA 2, Renault Morphoz, Renault 4Ever Trophy, Renault Evado, Renault Type H, Renault ADV, Renault Type FD, Renault Type J, Renault Type AJ, Renault Type AI, Renault Type AM, Renault AT, Renault Type AZ, Renault Type BM, Renault Type BZ, Renault Type BY, Renault Type CC, Renault Type CE, Renault Type DG, Renault Type DJ, Renault Type DP, Renault Type EE, Renault Type ED, Renault Type N, Renault Type M, Renault Type Q, Renault Type P, Renault Type S, Renault Type U (b), Renault Type Z, Renault 11CV, Renault 10CV, Renault 15CV, Renault 14CV, Renault 20CV, Renault 9CV, Renault Type JD, Renault Type JT, Renault JY, Renault Type JV, Renault Type MC, Renault Type ME, Renault Type NO, Renault Type NM, Renault Ellypse, Renault série AGx, Renault Reinasport, Renault Type AR, Renault Type BH, Renault Initiale Paris, Renault Vesta, Renault SmILE, Renault Scala, Renault Koleos I, Renault Koleos II, Renault EZ-Ultimo, Renault B90 4x4, Renault Manoir, Renault EZ-GO, Renault EZ-Pro, Renault DCross
+# Bases officielles : simca-maj
 
 Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplacé : les cases vides sont remplies seulement quand un catalogue officiel donne la valeur sans être contredit ; les écarts sont à trancher par Claude.
 
@@ -1128,23 +811,22 @@ Robot « Bases officielles » (scripts/officielles/robot.py). Rien n'est remplac
 - **nz** : 25 lignes ; entrepôt : à jour, données du 2026-12-24
 - **japon** : 0 lignes ; entrepôt : à jour, données du 2026-12-24
 
-## Puissance : écarts vus par une seule base (moins sûrs) (3)
+## Puissance : seulement dans un registre, case laissée vide (3)
 
 | Carte | Carte (ch) | Bases (ch) |
 | --- | --- | --- |
-| Simca 5 | 13 | rdw 8–17 |
-| Simca 8 | 32 | rdw 26–54 |
-| Simca Vedette | 80–84 | rdw 69–93 |
+| Simca Ariane | vide | rdw 49–126 |
+| Simca 6 | vide | rdw 9–20 |
+| Simca 9 | vide | rdw 44–57 |
 
-## Poids : seulement dans un registre, case laissée vide (4)
+## Poids : seulement dans un registre, case laissée vide (3)
 
 | Carte | Carte (kg) | Bases (kg) |
 | --- | --- | --- |
-| Simca 5 | vide | rdw 450–530 |
-| Simca 8 | vide | rdw 750–900 |
-| Simca Aronde | vide | rdw 876–1010 |
-| Simca 1000 Rallye | vide | rdw 794–860 |
+| Simca Ariane | vide | rdw 1085–1440 |
+| Simca 6 | vide | rdw 540–635 |
+| Simca 9 | vide | rdw 870–980 |
 
-## Cartes trouvées dans aucune base (2)
+## Cartes trouvées dans aucune base (5)
 
-Simca 1301 et 1501, Simca 1307 et 1308
+Simca Alvorada, Simca Simca-Fiat 6 CV, Simca Abarth 1150, Simca Simca-Fiat 11 CV, Simca Fulgur

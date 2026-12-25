@@ -1,0 +1,1294 @@
+{
+ "bases": {
+  "ademe": "15 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1454 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "6894 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "1505 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "cit-axel": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "AXEL",
+      "AXEL 11",
+      "AXEL 11 R",
+      "AXEL 12 TRS"
+     ],
+     "annees": [
+      1985,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      51,
+      65
+     ],
+     "poids": [
+      700,
+      852
+     ],
+     "cylindree": [
+      1100,
+      1299
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 41
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       51,
+       65
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       700,
+       852
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-c3picasso": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 37,
+     "noms": [
+      "C3 PICASSO 1 4I VTI 95CH",
+      "C3 PICASSO 1 6HDI 110CH FAP",
+      "C3 PICASSO 1 6HDI 90CH",
+      "C3 PICASSO 1 6I VTI 120CH",
+      "C3 PICASSO C3 PICASSO HDI 110CH FAP BVM6",
+      "C3 PICASSO C3 PICASSO HDI 115CH BVM6",
+      "C3 PICASSO C3 PICASSO HDI 90CH BMP6",
+      "C3 PICASSO C3 PICASSO HDI 90CH BVM",
+      "C3 PICASSO C3 PICASSO HDI 90CH BVM5",
+      "C3 PICASSO C3 PICASSO HDI 90CH BVM6",
+      "C3 PICASSO C3 PICASSO HDI 90CH FAP",
+      "C3 PICASSO C3 PICASSO PURETECH 110CH BVM"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      120
+     ],
+     "poids": [
+      1201,
+      1318
+     ],
+     "energie": {
+      "Diesel": 50,
+      "Essence": 47
+     },
+     "boite": {
+      "Manuelle 5": 53,
+      "Manuelle 6": 48
+     }
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "C3 PICASSO",
+      "C3 PICASSO 1 2I",
+      "C3 PICASSO 1 4 I",
+      "C3 PICASSO 1 4 VTI 95",
+      "C3 PICASSO 1 6 VTI 120",
+      "C3 PICASSO 1 6I"
+     ],
+     "annees": [
+      2009,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      87,
+      129
+     ],
+     "poids": [
+      1176,
+      1288
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 7410
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "C3 PICASSO"
+     ],
+     "annees": [
+      2011,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1560,
+      1560
+     ],
+     "energie": {
+      "Diesel": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       120
+      ],
+      "rdw": [
+       87,
+       129
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      90,
+      120
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1201,
+       1318
+      ],
+      "rdw": [
+       1176,
+       1288
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1201,
+      1318
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-m35": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "M 35",
+      "M35",
+      "M35 E"
+     ],
+     "annees": [
+      1970,
+      1972
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      42,
+      52
+     ],
+     "poids": [
+      630,
+      935
+     ],
+     "cylindree": [
+      995,
+      1220
+     ],
+     "cylindres": [
+      1,
+      4
+     ],
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       42,
+       52
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       630,
+       935
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-c4aircross": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 15,
+     "noms": [
+      "C4 AIRCROSS C4 AIRCROSS 1 6 BVM6 4X2",
+      "C4 AIRCROSS C4 AIRCROSS BVM6 4X2",
+      "C4 AIRCROSS C4 AIRCROSS HDI 115CH BVM6 4X2",
+      "C4 AIRCROSS C4 AIRCROSS HDI 115CH BVM6 4X4",
+      "C4 AIRCROSS C4 AIRCROSS HDI 150CH BVM6 4X2",
+      "C4 AIRCROSS C4 AIRCROSS HDI 150CH BVM6 4X4"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      114,
+      150
+     ],
+     "poids": [
+      1310,
+      1495
+     ],
+     "energie": {
+      "Diesel": 24,
+      "Essence": 12
+     },
+     "boite": {
+      "Manuelle 6": 24,
+      "Manuelle 5": 12
+     }
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "C4 AIRCROSS",
+      "C4 AIRCROSS 1 6 HDI"
+     ],
+     "annees": [
+      2012,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      113,
+      122
+     ],
+     "poids": [
+      1280,
+      1400
+     ],
+     "cylindree": [
+      1560,
+      1590
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 808
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "C4 AIRCROSS 2 0P CVT",
+      "C4 AIRCROSS 2 0PCVT SW5",
+      "C4 AIRCROSS 4X2",
+      "C4 AIRCROSS 4X4"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      154,
+      154
+     ],
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "energie": {
+      "Essence": 211
+     },
+     "boite": {
+      "Variation continue": 211
+     },
+     "vehicules": 211
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       114,
+       150
+      ],
+      "rdw": [
+       113,
+       122
+      ],
+      "nz": [
+       154,
+       154
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      114,
+      150
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1310,
+       1495
+      ],
+      "rdw": [
+       1280,
+       1400
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1310,
+      1495
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "cit-c35": {
+   "bases": {
+    "rdw": {
+     "lignes": 26,
+     "noms": [
+      "C 35 D KAMPEERAUTO",
+      "C 35 DIESEL KAMPEERAUTO",
+      "C 35 DIESEL KAMPEERWAGEN",
+      "C 35 DIESELKAMPEERWAGEN",
+      "C 35 KAMPEERAUTO",
+      "C 35 KAMPEERWAGEN",
+      "C 35 LD 5 KAMPEERAUTO",
+      "C 35 LE 5 KAMPEERAUTO",
+      "C 35 RD KAMPEERAUTO",
+      "C 35 RD KAMPEERWAGEN",
+      "C 35 RE KAMPEERAUTO",
+      "C35 DIESEL KAMPEERAUTO"
+     ],
+     "annees": [
+      1976,
+      1987
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      61,
+      96
+     ],
+     "poids": [
+      1720,
+      2480
+     ],
+     "cylindree": [
+      1985,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 32
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       61,
+       96
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1720,
+       2480
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-acadiane": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "ACA DIANE",
+      "ACADIANE",
+      "ACADIANE KAMPEERAUTO",
+      "ACADIANE MIXTA",
+      "AYCD ACADIANE",
+      "AYCD00 2 ACADIANE"
+     ],
+     "annees": [
+      1976,
+      1987
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      24,
+      45
+     ],
+     "poids": [
+      460,
+      792
+     ],
+     "cylindree": [
+      597,
+      602
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 70
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "ACADIANE"
+     ],
+     "annees": [
+      1979,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      600,
+      600
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       24,
+       45
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       460,
+       792
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-emehari": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "E MEHARI"
+     ],
+     "annees": [
+      2016,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      40,
+      41
+     ],
+     "poids": [
+      1360,
+      1426
+     ],
+     "vehicules": 31
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       40,
+       41
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1360,
+       1426
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-faf": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-b2": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "B 2",
+      "B2",
+      "B2 10HP TORPEDO SPORT",
+      "B2 COMMERCIAL",
+      "B2 NORMANDE",
+      "CITROEN B2 NORMANDE"
+     ],
+     "annees": [
+      1919,
+      1960
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      13,
+      48
+     ],
+     "poids": [
+      765,
+      1085
+     ],
+     "cylindree": [
+      1452,
+      1500
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 35
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       13,
+       48
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       765,
+       1085
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-b12": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "B 12",
+      "B 12 TORPEDO COMMERCIAL",
+      "B12",
+      "B12 MODIFIE TAXI",
+      "B12 TORPEDO",
+      "B12 TORPEDO COMMERCIAL"
+     ],
+     "annees": [
+      1924,
+      1932
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      13,
+      24
+     ],
+     "poids": [
+      710,
+      1200
+     ],
+     "cylindree": [
+      856,
+      1453
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 25
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "B12"
+     ],
+     "annees": [
+      1926,
+      1926
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1452,
+      1452
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       13,
+       24
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       710,
+       1200
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-c62016": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "C6"
+     ],
+     "annees": [
+      1954,
+      1954
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2700,
+      2700
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-bijou": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "BIJOU"
+     ],
+     "annees": [
+      1961,
+      1964
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      10,
+      31
+     ],
+     "poids": [
+      600,
+      650
+     ],
+     "cylindree": [
+      425,
+      602
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       10,
+       31
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       600,
+       650
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-b10": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "B 10"
+     ],
+     "annees": [
+      1924,
+      1925
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      930,
+      940
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       930,
+       940
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-fukang": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-osee": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-c3cc21": {
+   "bases": {
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "5 C 3",
+      "C 3",
+      "C 3 TORPEDO",
+      "C3",
+      "C3 T1",
+      "C3 TREFLE",
+      "N2 C3"
+     ],
+     "annees": [
+      1920,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      8,
+      20
+     ],
+     "poids": [
+      487,
+      1080
+     ],
+     "cylindree": [
+      847,
+      1200
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 30
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "C3 BOATTAIL"
+     ],
+     "annees": [
+      1924,
+      1924
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      850,
+      850
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       8,
+       20
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       487,
+       1080
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-citroenkegressep17": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-typeg": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-b15": {
+   "bases": {
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "B 15",
+      "B15",
+      "B15 SEDAN"
+     ],
+     "annees": [
+      1952,
+      1955
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1498,
+      2000
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-7u": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "7U",
+      "7U A"
+     ],
+     "annees": [
+      1932,
+      1936
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      39
+     ],
+     "poids": [
+      1318,
+      1350
+     ],
+     "cylindree": [
+      1628,
+      1628
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       39,
+       39
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1318,
+       1350
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-yagan": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-cairlounge": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-tulip": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-cactus2": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CACTUS"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      86,
+      86
+     ],
+     "poids": [
+      950,
+      950
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       86,
+       86
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       950,
+       950
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-eole": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-dshighrider": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-c5airscape": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cit-c60": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "GIOTTILINE C60"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1720,
+      1720
+     ],
+     "cylindree": [
+      2179,
+      2179
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1720,
+       1720
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cit-cxperience": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}
