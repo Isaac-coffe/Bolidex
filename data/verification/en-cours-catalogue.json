@@ -1409,6 +1409,18 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/challenge-stradale",
+   "note": "373 Nm selon Ferrari"
+  },
+  "vmax": {
+   "v": [
+    300
+   ],
+   "url": "https://www.ferrari.com/en-EN/auto/challenge-stradale",
+   "note": "300 km/h selon Ferrari, compris dans les 290–306 km/h du texte anglais"
   }
  },
  "fer-612": {
@@ -1481,10 +1493,11 @@
   },
   "vmax": {
    "v": [
-    320
+    320,
+    325
    ],
    "url": "https://www.ferrari.com/en-EN/auto/458-speciale-a",
-   "note": "320 km/h selon Ferrari (458 Speciale A) et texte anglais"
+   "note": "320 km/h pour la Speciale A selon Ferrari ; 320 à 325 km/h selon le texte anglais"
   }
  },
  "fer-laferrari": {
@@ -1559,6 +1572,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://cdn.ferrari.com/cms/network/media/pdf/cs_reveal_ferrari_f8_tributo_gbr.pdf",
+   "note": "770 Nm selon Ferrari"
   }
  },
  "fer-roma": {
@@ -1580,6 +1598,16 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/media-centre/articles/ferrari-purosangue-unlike-any-other",
+   "note": "716 Nm selon Ferrari"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/media-centre/articles/ferrari-purosangue-unlike-any-other",
+   "note": "3,3 s selon Ferrari"
   }
  },
  "fer-12cilindri": {
@@ -1587,6 +1615,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/corporate/articles/ferrari-12cilindri-for-the-few",
+   "note": "678 Nm selon Ferrari"
   }
  },
  "fer-amalfi": {
@@ -2361,6 +2394,51 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/auto/monza-sp1",
    "note": "719 Nm selon Ferrari"
+  }
+ },
+ "fer-348": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/348-tb",
+   "note": "324 Nm selon Ferrari"
+  },
+  "vmax": {
+   "v": [
+    275,
+    280
+   ],
+   "url": "https://www.ferrari.com/en-EN/auto/348-tb",
+   "note": "plus de 275 km/h (348 tb) et plus de 280 km/h (348 GTB) selon Ferrari ; 267 km/h non retrouvé"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/348-gtb",
+   "note": "300 ch (tb) et 320 ch (GTB) selon Ferrari"
+  }
+ },
+ "fer-328": {
+  "acc": {
+   "v": [
+    5.8,
+    6.4
+   ],
+   "url": "https://auto.ferrari.com/en_EN/sports-cars-models/past-models/328-gtb",
+   "note": "6,4 s selon Ferrari ; 5,8 s selon la source de la carte"
+  }
+ },
+ "fer-308": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/308-gtb",
+   "note": "255 ch (308 GTB), 214 ch (GTBi), 240 ch (Quattrovalvole) selon Ferrari"
+  },
+  "couple": {
+   "v": [
+    243,
+    260
+   ],
+   "url": "https://www.ferrari.com/en-EN/auto/308-gtb-quattrovalvole",
+   "note": "243 Nm (GTBi) et 260 Nm (Quattrovalvole) selon Ferrari ; 170 et 328 Nm non retrouvés"
   }
  }
 }
