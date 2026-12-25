@@ -632,9 +632,11 @@
  },
  "it-utopia": {
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/italie.json",
-   "note": "désaccord : 351 km/h (tableau allemand) ; non tranché"
+   "v": [
+    350
+   ],
+   "url": "https://pagani.com/app/uploads/2024/07/Pagani-Utopia-Roadster-Technical-Specifications-ENG.pdf",
+   "note": "350 km/h, bridée (Pagani, autotijd, auto-data)"
   }
  },
  "it-huayrar": {
@@ -646,16 +648,19 @@
  },
  "lb-jarama": {
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/lamborghini.json",
-   "note": "désaccord : 270 km/h dans le texte anglais ; non tranché"
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/lamborghini-jarama-400-gts-365hp-3082",
+   "note": "245 km/h (supercars.net, conceptcarz) à 261 km/h (auto-data, uniquecars) ; 270 km/h pour la version modifiée citée par Wikipédia"
   }
  },
  "lb-jalpa": {
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/lamborghini.json",
-   "note": "désaccord : 249 km/h dans le texte anglais ; non tranché"
+   "v": [
+    234,
+    249
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lamborghini_Jalpa",
+   "note": "249 km/h annoncés par Lamborghini (Wikipédia anglaise), 248 km/h (auto-data) ; 234–235 km/h mesurés"
   }
  },
  "lb-aventador": {
@@ -847,9 +852,12 @@
  },
  "962": {
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/porsche.json",
-   "note": "désaccord : 350 km/h selon Wikipédia française ; non tranché"
+   "v": [
+    345,
+    360
+   ],
+   "url": "https://media.porsche.com/mediakit/40-years-group-c/003-datenblaetter/Datenblatt-Porsche-962-C_2114.pdf",
+   "note": "fiches Porsche : 360 km/h (962 C de 1987), 345 km/h (1990) ; 400 km/h et plus pour la version routière Dauer"
   }
  },
  "989": {
