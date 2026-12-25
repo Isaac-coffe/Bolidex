@@ -166,9 +166,9 @@
  },
  "cit-xantia": {
   "prod": {
-   "v": "garde",
-   "url": "data/confirmations/citroen.json",
-   "note": "désaccord : 1 528 800 selon Wikipédia italienne ; non tranché"
+   "v": 1216734,
+   "url": "https://www.techno-science.net/fr/definitions/citroen-xantia",
+   "note": "1 216 734 produites à Rennes (Wikipédia anglaise, techno-science, citroenet) ; 1 326 259 non recoupé"
   }
  },
  "cit-xsarawrc": {
@@ -927,9 +927,12 @@
  },
  "ren-reinastella": {
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/renault.json",
-   "note": "désaccord : 130–140 km/h (textes) ; non tranché"
+   "v": [
+    135,
+    140
+   ],
+   "url": "https://theoriginals.renault.com/en/reinastella",
+   "note": "135 km/h selon Renault ; 140 km/h selon le texte anglais"
   },
   "poids": {
    "v": "garde",
@@ -1011,9 +1014,9 @@
  },
  "ren-laguna1": {
   "prod": {
-   "v": "garde",
-   "url": "data/confirmations/renault.json",
-   "note": "désaccord : 1 385 678 selon Wikipédia italienne ; non tranché"
+   "v": "ok",
+   "url": "https://autocade.net/index.php/Renault_Laguna_I",
+   "note": "environ 2 350 800 (autocade) ; le 1 385 678 de Wikipédia italienne ne compte pas tout"
   }
  },
  "ren-espacef1": {
@@ -1023,14 +1026,16 @@
    "note": "les autres valeurs sont celles de l'Espace de série"
   },
   "poids": {
-   "v": "garde",
-   "url": "data/confirmations/renault.json",
-   "note": "désaccord : 1 300 kg selon Wikipédia italienne ; non tranché"
+   "v": [
+    1300
+   ],
+   "url": "https://it.motor1.com/news/669133/renault-espace-f1-1994-storia/",
+   "note": "1 300 kg (motor1, planeterenault, Wikipédia italienne)"
   },
   "prod": {
-   "v": "garde",
-   "url": "data/confirmations/renault.json",
-   "note": "deux exemplaires selon Wikipédia française et italienne ; non tranché"
+   "v": 2,
+   "url": "https://www.largus.fr/actualite-automobile/renault-espace-2-la-2e-generation-du-monospace-star-fete-ses-30-ans-10802394.html",
+   "note": "deux exemplaires (L'argus, motor1, Wikipédia française et italienne)"
   }
  },
  "ren-clios1600": {
