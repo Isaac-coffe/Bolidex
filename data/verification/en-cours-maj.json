@@ -1781,6 +1781,18 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (1.2 à 1.2 L, arrondi de conversion)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche14594-ds-n-deg-7-hybrid.htm",
+   "note": "230 à 509 Nm : ZePerfs (Hybrid 145 : 230 Nm) et Automobile Propre (électrique : 509 Nm) concordent",
+   "url2": "https://www.automobile-propre.com/voitures/ds-n7/fiche-technique/"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://uk.driveduel.de/compare/ferrari/purosangue/vs/ds-automobiles/n-7",
+   "note": "5,4 à 10,4 s : DriveDuel (5,4 à 10,4 s) et Automobile Propre (5,4 s) concordent",
+   "url2": "https://www.automobile-propre.com/voitures/ds-n7/fiche-technique/"
   }
  },
  "ds-n4": {
@@ -4070,6 +4082,56 @@
    "v": "ok",
    "url": "https://fastestlaps.com/models/dallara-p217",
    "note": "930 kg : la carte et FastestLaps concordent"
+  }
+ },
+ "fer-sp12ec": {
+  "acc": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Ferrari_SP12_EC",
+   "note": "3,4 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fi-oggi": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://jkcarros.com.br/?p=10517",
+   "note": "57 ch non confirmé (JK Carros : 58 cv pour un 1 050 cm³, autre moteur que ceux de la carte) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://jkcarros.com.br/?p=10517",
+   "note": "141 km/h non confirmé (JK Carros : environ 140 km/h, valeur approximative) : case vidée"
+  }
+ },
+ "it-quargo": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Piaggio_Quargo",
+   "note": "18 ch : seule la source de la carte le donne : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Piaggio_Quargo",
+   "note": "80 km/h : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ren-monaquatre": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "7 à 30 ch non confirmés (registre RDW : 17 à 37 ch) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Monaquatre",
+   "note": "90 à 105 km/h : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-6": {
+  "poids": {
+   "v": "vide",
+   "url": "https://it.wikipedia.org/wiki/Simca_6",
+   "note": "560 kg non confirmé (Wikipédia italien : 610 kg ; registre RDW : 540 à 635 kg) : case vidée"
   }
  }
 }
