@@ -1992,6 +1992,37 @@
    "v": "vide",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "1 140 à 1 275 kg : seul le registre néerlandais en approche (1 124 à 1 250 kg), aucune autre source trouvée : case vidée"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.italpassion.fr/voitures/alfa-romeo-146/",
+   "note": "90 à 155 ch : la carte, Italpassion et le texte italien concordent",
+   "url2": "https://cars-data.com/en/alfa-romeo/146/1995"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.italpassion.fr/voitures/alfa-romeo-146/",
+   "note": "115 à 255 Nm : Italpassion (1.4 : 115 Nm) et Auto-Data (1.9 JTD : 255 Nm) concordent",
+   "url2": "https://www.auto-data.net/it/alfa-romeo-146-930-facelift-1999-1.9-jtd-105hp-16686"
+  },
+  "vmax": {
+   "v": [
+    179
+   ],
+   "url": "https://wikiwand.com/en/articles/Alfa_Romeo_145",
+   "note": "seul 179 km/h est confirmé (Wikipédia anglais ; Italpassion : 178 km/h) ; 216 km/h non confirmé (Italpassion : 210 km/h au plus)",
+   "url2": "https://www.italpassion.fr/voitures/alfa-romeo-146/"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://cars-data.com/en/alfa-romeo/146/1995",
+   "note": "8,4 à 12,8 s : Cars-Data (TI : 8,4 s) et Italpassion (1.9 TD : 12,5 s, à 0,3 près) donnent une fourchette proche",
+   "url2": "https://www.italpassion.fr/voitures/alfa-romeo-146/"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://de.wikipedia.org/wiki/Alfa_Romeo_146",
+   "note": "233 790 : aucune deuxième source trouvée : case vidée"
   }
  },
  "ren-vivastella": {
@@ -2844,6 +2875,39 @@
    "v": "vide",
    "url": "https://www.encycarpedia.com/fr/peugeot/94-806-2-0-monospace",
    "note": "1 450 à 1 615 kg non confirmés (Encycarpedia : 1 510 kg ; L'argus : 1 670 kg) : case vidée"
+  }
+ },
+ "ren-sceniciii": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-272-technique-renault-scenic-3.php",
+   "note": "151 à 380 Nm : Fiches-Auto (1.6 : 150 Nm) et AutoScout24 (dCi 160 : 380 Nm) concordent",
+   "url2": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/scenic/scenic-iii-dci-160-fap-monospace-diesel-4281/"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/scenic/scenic-iii-dci-85-eco2-monospace-diesel-4281/",
+   "note": "165 à 205 km/h : AutoScout24 (dCi 85 : 165 ; dCi 160 : 205 km/h) concorde",
+   "url2": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/scenic/scenic-iii-dci-160-fap-monospace-diesel-4281/"
+  },
+  "acc": {
+   "v": [
+    9.1
+   ],
+   "url": "https://de.wikipedia.org/wiki/Renault_Sc%C3%A9nic_III",
+   "note": "seul 9,1 s est confirmé (tableau allemand : 9,1 à 18,9 s) ; 11,7 s n'est pas un bout confirmé"
+  },
+  "poids": {
+   "v": [
+    1362
+   ],
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-272-technique-renault-scenic-3.php",
+   "note": "seul 1 362 kg est confirmé (Fiches-Auto, 1.6) ; 3 000 kg non confirmé"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://de.wikipedia.org/wiki/Renault_Sc%C3%A9nic_III",
+   "note": "986 724 : aucune deuxième source trouvée (texte allemand : 695 000) : case vidée"
   }
  }
 }
