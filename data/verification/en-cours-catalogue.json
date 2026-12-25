@@ -1355,6 +1355,11 @@
    ],
    "url": "https://en.wikipedia.org/wiki/Renault_Dauphine",
    "note": "95 Nm trop élevé pour le 845 cm3 ; 65–66 Nm (tableau anglais)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche10081-renault-dauphine.htm",
+   "note": "13,6 à 17,1 s : pas de deuxième source : case vidée"
   }
  },
  "ren-r8": {
@@ -1445,6 +1450,16 @@
    ],
    "url": "https://zeperfs.com/fiche3792-renault-20-tx.htm",
    "note": "R20 TS 110 ch et TX 115 ch selon zeperfs ; la carte s'arrêtait à 90"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche11922-renault-20-ts.htm",
+   "note": "126 à 180 Nm : non retrouvés (20 TS : 169 Nm chez zeperfs) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/car-specs/Renault/6344/Renault-20-20-LS-TS.html",
+   "note": "10,5 s non retrouvé (20 TS : 13,2 s chez ultimatespecs) : case vidée"
   }
  },
  "ren-r30": {
@@ -1460,6 +1475,11 @@
    ],
    "url": "https://zeperfs.com/fiche3923-renault-30-tx.htm",
    "note": "DIN : 1 255 kg (Turbo D) à 1 340 kg (TX) selon zeperfs ; la carte disait 1 320"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/6362/Renault-30-TX.html",
+   "note": "218 Nm non retrouvé (30 TX : 215 Nm chez ultimatespecs ; 30 TS : 204 Nm chez zeperfs) : case vidée"
   }
  },
  "ren-r5turbo": {
@@ -3706,6 +3726,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[0.75, 0.75] : compris dans la base officielle rdw ([0.7, 1.29]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche13359-renault-4.htm",
+   "note": "180 Nm impossible pour un moteur de 760 cm³ (les petites Renault de l'époque font 48 à 66 Nm), pas de source : case vidée"
   }
  },
  "ren-etoilefilante": {
@@ -7298,6 +7323,18 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche4878-renault-16-ts.htm",
    "note": "163 et 165 km/h selon zeperfs, dans la fourchette"
+  },
+  "couple": {
+   "v": [
+    129
+   ],
+   "url": "https://zeperfs.com/fiche4925-renault-16-tx.htm",
+   "note": "129 Nm (16 TX) : zeperfs et la carte concordent ; 106 Nm non retrouvé (16 TS : 118 Nm), retiré"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche4925-renault-16-tx.htm",
+   "note": "12 à 18 s : pas de deuxième source : case vidée"
   }
  },
  "ren-velsatis": {
@@ -8772,6 +8809,15 @@
    "url": "https://www.quotidianomotori.com/automobili/renault-clio-17-milioni/",
    "note": "2 462 918 : quotidianomotori et autofacil concordent",
    "url2": "https://www.autofacil.es/renault-clio-17-millones-unidades/"
+  }
+ },
+ "ren-floride": {
+  "couple": {
+   "v": [
+    58
+   ],
+   "url": "https://zeperfs.com/fiche11275-renault-floride.htm",
+   "note": "58 Nm (Floride 33 ch) : zeperfs et la carte (Wikipédia) concordent ; 77 Nm non retrouvé (ultimatespecs donne 65 et 73,6 Nm), retiré"
   }
  }
 }
