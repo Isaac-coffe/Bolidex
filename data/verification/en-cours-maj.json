@@ -2813,6 +2813,29 @@
    "v": "vide",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "980 à 997 kg : seul le registre néerlandais en approche (1 010 kg), aucune autre source trouvée : case vidée"
+  },
+  "couple": {
+   "v": [
+    190
+   ],
+   "url": "https://www.automobile-sportive.com/guide/pgo/speedster2.php?essai=267",
+   "note": "seul 190 Nm est confirmé (Automobile-Sportive et AutoScout24, moteur 2.0) ; 260 Nm non confirmé",
+   "url2": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/pgo/speedster-ii/speedster-ii-cabriolet-essence-sans-plomb-3087/"
+  },
+  "vmax": {
+   "v": [
+    200
+   ],
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/pgo/speedster-ii/speedster-ii-cabriolet-essence-sans-plomb-3087/",
+   "note": "seul 200 km/h est confirmé (AutoScout24, 2.0 automatique) ; 225 km/h non confirmé"
+  },
+  "acc": {
+   "v": [
+    6.9
+   ],
+   "url": "https://automobile-sportive.com/guide/pgo/speedster2.php",
+   "note": "seul 6,9 s est confirmé (Automobile-Sportive et Cars-Data : 7,0 s, à 0,1 près) ; 5,9 s non confirmé",
+   "url2": "https://cars-data.com/en/pgo/speedster-2/2005/speedster-2--36840"
   }
  },
  "fer-500superfast": {
@@ -6780,6 +6803,46 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Renault_Nepta",
    "note": "1 exemplaire : concept-car (Wikipédia anglais ; la carte vient de Wikipédia italien)"
+  }
+ },
+ "ar-dauphine": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.classicdriver.com/en/node/1111788",
+   "note": "115 km/h : aucune deuxième source trouvée pour l'Alfa Romeo Dauphine : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.classicdriver.com/en/node/1111788",
+   "note": "630 kg : aucune deuxième source trouvée pour l'Alfa Romeo Dauphine : case vidée"
+  }
+ },
+ "ren-pulse": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://auto-data.net/en/renault-pulse-1.5-dci-64hp-27437",
+   "note": "160 km/h : la carte (Wikipédia allemand), Auto-Data et CarDekho concordent",
+   "url2": "https://www.cardekho.com/car-faqs/renault-pulse/what-is-the-top-speed-of-renault-pulse.html?amp=1"
+  },
+  "acc": {
+   "v": [
+    16
+   ],
+   "url": "https://auto-data.net/en/renault-pulse-1.5-dci-64hp-27437",
+   "note": "seul 16 s est confirmé (Auto-Data et Cararac, 1.5 dCi) ; 18 s non confirmé",
+   "url2": "https://cararac.com/spec/renault/pulse/"
+  }
+ },
+ "ren-argos": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://theoriginals.renault.com/en/argos",
+   "note": "55 ch : source officielle Renault (The Originals)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.planeterenault.com/1-gamme/9-concept-cars/1597-actualite-automobile/11891--concept-car-argos-a-30-ans-cette-annee-/amp/",
+   "note": "90 Nm : la carte (Wikipédia français) et Planète Renault concordent"
   }
  }
 }
