@@ -704,24 +704,36 @@ render();
 // Ajoutée par Claude (IA) pour accélérer la vérification finale d'une série.
 const VERIF = ADMIN ? new URLSearchParams(location.search).get('verif') : null;
 if (VERIF !== null) {
-  const series = [...new Set(CARS.map(c => c.liste || 'porsche'))];
+  // Dans une liste multi-marques (France, Italie, et leurs listes « -maj »), une marque de 10 cartes ou plus,
+  // comptées sur la liste et sa liste « -maj » réunies, a sa propre série dans cette page (« france-maj|Delage »).
+  // Le reste de la liste garde le nom de la liste. Le Bolidex garde son propre seuil (5 cartes). Demande d'Isaac
+  // du 25/12/2026, ajouté par Claude (IA). Les vues et choix restent rangés par liste (même fichier pour le robot).
+  const SEUIL_VERIF = 10;
+  const basePays = l => l.replace(/-maj$/, '');
+  const NB_VERIF = {};
+  CARS.forEach(c => { const k = basePays(c.liste || 'porsche') + '|' + c.marque; NB_VERIF[k] = (NB_VERIF[k] || 0) + 1; });
+  const cleVerif = c => { const l = c.liste || 'porsche'; return NOMS_SERIE[basePays(l)] && NB_VERIF[basePays(l) + '|' + c.marque] >= SEUIL_VERIF ? l + '|' + c.marque : l; };
+  const series = [...new Set(CARS.map(cleVerif))];
+  // Ancien lien « verif=france » : il ouvre ce qui reste de la liste France.
   const serie = series.includes(VERIF) ? VERIF : series[series.length - 1];
+  const liste = serie.split('|')[0];
+  const dansSerie = c => cleVerif(c) === serie;
   let vus = new Set();
-  try { vus = new Set(JSON.parse(localStorage.getItem('bolidex-vus-' + serie) || '[]')); } catch (e) {}
+  try { vus = new Set(JSON.parse(localStorage.getItem('bolidex-vus-' + liste) || '[]')); } catch (e) {}
   // Une photo déjà validée dans le dépôt compte comme vue. « Envoyer les vues » enregistre les autres
   // dans le dépôt (demande GitHub lue par le robot « Appliquer les choix ») : Claude et les robots
   // savent alors que ces photos sont validées et n'y touchent plus. Ajouté par Claude (IA).
-  CARS.forEach(c => { if ((c.liste || 'porsche') === serie && c.validee) vus.add(c.id); });
-  const aEnvoyer = () => CARS.filter(c => (c.liste || 'porsche') === serie && vus.has(c.id) && !c.validee).map(c => c.id);
+  CARS.forEach(c => { if (dansSerie(c) && c.validee) vus.add(c.id); });
+  const aEnvoyer = () => CARS.filter(c => dansSerie(c) && vus.has(c.id) && !c.validee).map(c => c.id);
   // Décocher une carte déjà validée la retire du jeu au prochain envoi (demande d'Isaac). Claude (IA).
-  const aRetirer = () => CARS.filter(c => (c.liste || 'porsche') === serie && !vus.has(c.id) && c.validee).map(c => c.id);
+  const aRetirer = () => CARS.filter(c => dansSerie(c) && !vus.has(c.id) && c.validee).map(c => c.id);
   // Fusion avec l'ancienne page « Choix des photos » (demande d'Isaac, Claude IA) : sous chaque carte, une
   // remarque pour Claude et un sélecteur de photos dépliable ; un seul envoi pour les vues, les retraits,
   // les photos choisies et les remarques. Les choix sont gardés dans ce navigateur (mêmes clés qu'avant).
-  const CLE = 'bolidex-choix-photos-' + serie;
+  const CLE = 'bolidex-choix-photos-' + liste;
   let choix = {}, remarques = {}, candidats = {};
   try { choix = JSON.parse(localStorage.getItem(CLE) || '{}'); remarques = JSON.parse(localStorage.getItem(CLE + '-remarques') || '{}'); } catch (e) {}
-  try { const r = await fetch(`./data/candidats/${serie}.json`, {cache: 'no-store'}); if (r.ok) candidats = await r.json(); } catch (e) {}
+  try { const r = await fetch(`./data/candidats/${liste}.json`, {cache: 'no-store'}); if (r.ok) candidats = await r.json(); } catch (e) {}
   const sauverChoix = () => { try { localStorage.setItem(CLE, JSON.stringify(choix)); localStorage.setItem(CLE + '-remarques', JSON.stringify(remarques)); } catch (e) {} };
   const nEnvoi = () => aEnvoyer().length + aRetirer().length + Object.keys(choix).length + Object.keys(remarques).length;
   const pl = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
@@ -783,12 +795,12 @@ if (VERIF !== null) {
   let seulDoutes = false, masquerVus = false;
   try { masquerVus = localStorage.getItem('bolidex-masquer-vus') === '1'; } catch (e) {}
   const dessine = () => {
-    const cartes = CARS.filter(c => (c.liste || 'porsche') === serie).sort((a, b) => ordreSerie(a).localeCompare(ordreSerie(b)))
+    const cartes = CARS.filter(dansSerie).sort((a, b) => ordreSerie(a).localeCompare(ordreSerie(b)))
       .filter(c => (!seulDoutes || c.doute) && (!masquerVus || !vus.has(c.id)));
     const s = Math.min(1, (innerWidth - 32) / 360);
-    $('count').innerHTML = `Vérification · ${esc(serie)} <b>${vus.size}</b> / ${CARS.filter(c => (c.liste || 'porsche') === serie).length} vues`;
+    $('count').innerHTML = `Vérification · ${esc(serie.replace('|', ' · '))} <b>${CARS.filter(c => dansSerie(c) && vus.has(c.id)).length}</b> / ${CARS.filter(dansSerie).length} vues`;
     $('grid').className = 'vf';
-    $('grid').innerHTML = `<div class="vf-bar"><label class="vf-serie"><span>Série</span><select id="vf-serie" aria-label="Série">${series.map(x => `<option value="${esc(x)}"${x === serie ? ' selected' : ''}>${esc(x)}</option>`).join('')}</select></label><button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button><button id="vf-vus" aria-pressed="${masquerVus}">Masquer les vues</button><button id="vf-envoi"${nEnvoi() ? '' : ' disabled'}>${libelleEnvoi()}</button><input id="vf-q" type="search" placeholder="Rechercher une carte" aria-label="Rechercher une carte" value="${esc(recherche)}"></div>`
+    $('grid').innerHTML = `<div class="vf-bar"><label class="vf-serie"><span>Série</span><select id="vf-serie" aria-label="Série">${series.map(x => `<option value="${esc(x)}"${x === serie ? ' selected' : ''}>${esc(x.replace('|', ' · '))}</option>`).join('')}</select></label><button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button><button id="vf-vus" aria-pressed="${masquerVus}">Masquer les vues</button><button id="vf-envoi"${nEnvoi() ? '' : ' disabled'}>${libelleEnvoi()}</button><input id="vf-q" type="search" placeholder="Rechercher une carte" aria-label="Rechercher une carte" value="${esc(recherche)}"></div>`
       + (!cartes.length ? '<p class="empty">Plus aucune carte à vérifier ici. Bravo !</p>' : '') + cartes.map(c => `<section class="vf-c${vus.has(c.id) ? ' vu' : ''}" data-id="${c.id}"><div class="vf-h"><b>${esc(c.nom)}</b><span>${c.id}</span>
 <label><input type="checkbox"${vus.has(c.id) ? ' checked' : ''}> vue</label></div>
 ${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length ? `<p class="vf-vide">Vide : ${vides(c).join(', ')}</p>` : ''}
@@ -810,7 +822,7 @@ ${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length
     const sec = e.target.closest('.vf-c'); if (!sec || e.target.type !== 'checkbox') return;
     e.target.checked ? vus.add(sec.dataset.id) : vus.delete(sec.dataset.id);
     sec.classList.toggle('vu', e.target.checked);
-    try { localStorage.setItem('bolidex-vus-' + serie, JSON.stringify([...vus])); } catch (er) {}
+    try { localStorage.setItem('bolidex-vus-' + liste, JSON.stringify([...vus])); } catch (er) {}
     $('count').querySelector('b').textContent = vus.size;
     majEnvoi();
     // Filtre « Masquer les vues » : la carte cochée quitte la liste après un court instant.
@@ -853,7 +865,7 @@ ${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length
         if (!l.length) l.push(`- ${id} : (pas de changement)`);
         return l.join('\n') + (remarques[id] ? `\n  remarque : ${remarques[id]}` : '');
       });
-      const corps = `<!-- bolidex-choix marque=${serie} -->\nPage Vérification : cartes validées ou retirées, photos choisies et remarques pour Claude.\n\n${lignes.join('\n')}\n`;
+      const corps = `<!-- bolidex-choix marque=${liste} -->\nPage Vérification : cartes validées ou retirées, photos choisies et remarques pour Claude.\n\n${lignes.join('\n')}\n`;
       window.open(`https://github.com/Isaac-coffe/Bolidex/issues/new?title=${encodeURIComponent(`Choix de photos (${serie})`)}&body=${encodeURIComponent(corps)}`, '_blank', 'noopener');
       if (confirm('La demande GitHub est ouverte dans un nouvel onglet. Une fois créée (bouton « Create »), effacer ici les photos choisies et les remarques ? (les cases « vue » restent cochées)')) {
         choix = {}; remarques = {}; sauverChoix(); ouverts.clear(); dessine();
