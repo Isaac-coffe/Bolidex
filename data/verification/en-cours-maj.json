@@ -725,6 +725,19 @@
    "v": "vide",
    "url": "https://www.caradisiac.com/Tous-les-modeles-50065.htm",
    "note": "61 et 67 ch contredits (Caradisiac : 65 et 72 ch) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://wikipedia.com/wiki/Fiat_1300",
+   "note": "97 à 120 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "vmax": {
+   "v": [
+    155
+   ],
+   "url": "https://wikipedia.com/wiki/Fiat_1300",
+   "note": "seul 155 km/h est confirmé (Wikipédia anglais et italien) ; 140 km/h sans deuxième source",
+   "url2": "https://it.wikipedia.org/wiki/Fiat_1300/1500"
   }
  },
  "fi-2300": {
@@ -1100,6 +1113,20 @@
    "v": "Manuelle 5 rapports",
    "url": "https://en.wikipedia.org/wiki/Fiat_Marea",
    "note": "seule la boîte manuelle 5 rapports est confirmée (carte et registre néo-zélandais) ; l'automatique n'a pas de deuxième source"
+  },
+  "puissance": {
+   "v": [
+    113
+   ],
+   "url": "https://www.auto-data.net/en/compare&carId1=7195&carId2=&carId3=",
+   "note": "seul 113 ch (1.8) est confirmé (auto-data) ; 55 ch non confirmé (plus petite version trouvée : 80 ch)"
+  },
+  "couple": {
+   "v": [
+    304
+   ],
+   "url": "https://www.auto-data.net/en/compare&carId1=7205&carId2=&carId3=",
+   "note": "seul 304 Nm (2.4 JTD) est confirmé (auto-data, tableau allemand) ; 144 Nm non confirmé (minimum trouvé : 112 Nm)"
   }
  },
  "cit-c3picasso": {
@@ -1842,6 +1869,45 @@
    "v": "vide",
    "url": "https://www.caroom.fr/fiche-technique/renault/symbol/poids",
    "note": "1 065 kg non confirmé (Caroom : 910 à 980 kg ; auto-data : 980 kg) : case vidée"
+  }
+ },
+ "fi-siena": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://it.wikipedia.org/wiki/Fiat_Siena",
+   "note": "85 à 115 ch : le texte italien donne 88 à 118 ch, fourchette proche (règle du 25/12)"
+  }
+ },
+ "ren-latitude": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-417-technique-renault-latitude.php",
+   "note": "340 à 450 Nm : la carte, Fiches-Auto et auto-data (diesels 2.0 et 3.0 dCi) concordent",
+   "url2": "https://www.auto-data.net/en/renault-latitude-3.0-v6-dci-240hp-fap-automatic-16734"
+  },
+  "acc": {
+   "v": [
+    6.4
+   ],
+   "url": "https://www.wikipedia.com/wiki/Renault_Latitude",
+   "note": "seul 6,4 s (3.5 V6) est confirmé (Wikipédia anglais) ; 10,7 s non confirmé (Cararac, AutoScout24 : 9,3 à 11,9 s selon versions)"
+  }
+ },
+ "fi-147": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://autogidas.lt/en/auto-katalogas/fiat/147/1.3-1980-1984-k109213",
+   "note": "45 à 61 ch non confirmés (versions brésiliennes de 1 050 à 1 300 cm³, chiffres en désaccord) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.fichacompleta.com.br/en/carros/comparativo/147-gl-1-050-1981-vs-147-rallye-1-3-1980",
+   "note": "74 à 102 Nm non confirmés (Ficha Completa : 7,9 à 10,8 kgfm, soit 77 à 106 Nm) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.fichacompleta.com.br/en/carros/comparativo/147-top-1-3-1982-vs-147-c-1-3-1986-vs-147-furgao-1-3-1985",
+   "note": "796 à 850 kg non confirmés (Ficha Completa : 789 à 820 kg) : case vidée"
   }
  }
 }
