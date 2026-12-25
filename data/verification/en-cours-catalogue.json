@@ -1464,6 +1464,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/duel1348-2937.htm",
    "note": "6,9 s (zeperfs, auto-swiat)"
+  },
+  "poids": {
+   "v": [
+    1204,
+    1270
+   ],
+   "url": "https://www.automobile-sportive.com/guide/renault/clio3rs.php",
+   "note": "automobile-sportive : 1 270 kg (RS 2006), 1 240 kg (World Series) ; 1 204 gardé (doute)"
   }
  },
  "ren-clio4rs": {
@@ -3249,8 +3257,8 @@
     1375,
     1430
    ],
-   "url": "https://zeperfs.com/en/fiche1227-renault-megane-ii-rs.htm",
-   "note": "zeperfs : 1 375 kg DIN (RS 225) à 1 430 kg (RS dCi) (une seule source : doute)"
+   "url": "https://www.automobile-sportive.com/guide/renault/meganers.php",
+   "note": "1 375 kg (RS 225) confirmé par automobile-sportive et zeperfs ; 1 430 kg (RS dCi) selon zeperfs seul"
   }
  },
  "ren-clio2rs": {
@@ -4213,6 +4221,11 @@
    ],
    "url": "https://zeperfs.com/fiche7179-renault-megane-iv-rs.htm",
    "note": "255 km/h en boîte manuelle, 250 km/h limitée en EDC (zeperfs, deux fiches) ; Wikipédia anglaise 250–265 km/h avec les Trophy"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/renault/megane4rs280edc.php",
+   "note": "280 ch (RS) et 300 ch (Trophy) selon automobile-sportive"
   }
  },
  "ren-laguna3": {
@@ -4637,6 +4650,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche5852-peugeot-308-ii-gti.htm",
    "note": "zeperfs : 1 205 kg (270 ch) et 1 315 kg (263 ch) DIN, dans la fourchette"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/peugeot/308gti270.php",
+   "note": "250 km/h pour toutes les 308 GTi (automobile-sportive, plusieurs essais)"
   }
  },
  "ren-r4": {
@@ -4831,6 +4849,14 @@
    ],
    "url": "https://zeperfs.com/duel136-137.htm",
    "note": "Saxo VTS 8 soupapes 100 ch : 193 km/h, VTS 16v 120 ch : 205 km/h (zeperfs)"
+  },
+  "poids": {
+   "v": [
+    935,
+    980
+   ],
+   "url": "https://www.automobile-sportive.com/guide/citroen/saxovts.php",
+   "note": "automobile-sportive donne 980 kg ; 935 gardé (doute)"
   }
  },
  "cit-ds3racing": {
@@ -6080,6 +6106,16 @@
    ],
    "url": "https://zeperfs.com/fiche8788-peugeot-508-ii-pse.htm",
    "note": "DIN : 1 850 kg (berline) et 1 875 kg (SW) selon zeperfs (une seule source : doute)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/news.php?page=interview-508-pse-francois-wales-directeur-de-peugeot-sport-20200928",
+   "note": "360 ch confirmé par le directeur de Peugeot Sport (automobile-sportive)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/peugeot/508pse.php",
+   "note": "250 km/h confirmé (automobile-sportive)"
   }
  },
  "fer-f2002": {
@@ -6399,6 +6435,14 @@
    ],
    "url": "https://zeperfs.com/fiche10608-renault-clio-ii-1-2-16v.htm",
    "note": "zeperfs : 910 kg DIN (1.2 16V) à 1 090 kg (RS 182) (une seule source : doute)"
+  },
+  "vmax": {
+   "v": [
+    170,
+    220
+   ],
+   "url": "https://www.automobile-sportive.com/guide/renault/clioragnotti.php",
+   "note": "170 km/h (1.2 16V, zeperfs) à 216-220 km/h (RS, automobile-sportive), hors Clio V6"
   }
  },
  "ren-megane3": {
@@ -6438,6 +6482,29 @@
    ],
    "url": "https://zeperfs.com/fiche11143-peugeot-508-ii-hybrid.htm",
    "note": "zeperfs : 1 415 kg DIN (1.5 BlueHDi) à 1 736 kg (Hybrid) (une seule source : doute)"
+  }
+ },
+ "pg-rczr": {
+  "poids": {
+   "v": "garde",
+   "url": "https://www.automobile-sportive.com/guide/peugeot/rczr.php",
+   "note": "automobile-sportive : « sous la barre des 1 300 kg » ; la fourchette de la carte semble en poids UE (doute)"
+  }
+ },
+ "ren-meganetrophyr": {
+  "vmax": {
+   "v": [
+    262
+   ],
+   "url": "https://www.automobile-sportive.com/guide/renault/megane4-rs-trophy-r.php",
+   "note": "262 km/h selon automobile-sportive (deux essais du même site : doute)"
+  }
+ },
+ "ren-twingo2": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/renault/twingo-rs.php",
+   "note": "201 km/h pour la Twingo RS (automobile-sportive)"
   }
  }
 }
