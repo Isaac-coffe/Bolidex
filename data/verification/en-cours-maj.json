@@ -864,6 +864,21 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (2.96 à 2.96 L, arrondi de conversion)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.encycarpedia.com/it/ferrari/53-250-europa-coupe",
+   "note": "237 Nm : la carte et Encycarpedia concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/it/auto/ferrari-250/",
+   "note": "7,8 s non confirmé (Italpassion : 8,5 s) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/vehicle/s6321/sales/salesVolume.aspx",
+   "note": "57 non confirmé (Conceptcarz : 22 ; Supercars.net : 21 ; la carte compte peut-être aussi la 250 Europa GT) : case vidée"
   }
  },
  "fer-312p": {
@@ -5206,6 +5221,41 @@
    "v": "vide",
    "url": "https://wikimonde.com/article/Renault_Vivaquatre",
    "note": "100 km/h : seules des copies de Wikipédia français (source de la carte) le donnent : case vidée"
+  }
+ },
+ "ren-citykze": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/renault-city-k-ze-30-kwh-45hp-37992",
+   "note": "45 ch : la carte, Auto-Data et Cararac concordent",
+   "url2": "https://cararac.com/spec/renault/city-k-ze/"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/renault-city-k-ze-30-kwh-45hp-37992",
+   "note": "125 Nm : la carte, Auto-Data et Cararac concordent",
+   "url2": "https://cararac.com/spec/renault/city-k-ze/"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/renault-city-k-ze-30-kwh-45hp-37992",
+   "note": "105 km/h : la carte, Auto-Data et Cararac concordent",
+   "url2": "https://cararac.com/spec/renault/city-k-ze/"
+  }
+ },
+ "fer-575superamerica": {
+  "acc": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/ferrari/575superamerica.php",
+   "note": "4,2 s : la carte, L'Automobile Sportive et Automoto concordent",
+   "url2": "https://www.automoto.it/news/ferrari-superamerica.html"
+  }
+ },
+ "fer-millechili": {
+  "prod": {
+   "v": "ok",
+   "url": "https://imechanica.org/node/7381",
+   "note": "1 exemplaire : la carte et iMechanica (concept présenté en 2007 à Maranello) concordent, règle des concepts uniques"
   }
  }
 }
