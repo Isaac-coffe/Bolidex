@@ -1016,6 +1016,11 @@
    "v": "ok",
    "url": "data/confirmations/porsche.json",
    "note": "fiche technique Porsche"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/press-kits/Porsche-Museum/Porsche-356-%E2%80%9ENr.1%E2%80%9C-Roadster.html",
+   "note": "35 ch confirmé par Porsche Museum"
   }
  },
  "597": {
@@ -1057,6 +1062,11 @@
    "v": "ok",
    "url": "data/confirmations/porsche.json",
    "note": "le 2,8 s est celui de la 991 GT2 RS (article partagé)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.porsche.com/stories/mobility/the-legend-of-the-porsche-911-gt2/",
+   "note": "319 km/h confirmé par Porsche"
   }
  },
  "997gt2rs": {
@@ -3708,6 +3718,16 @@
    ],
    "url": "https://newsroom.porsche.com/dam/jcr:fd123585-aa04-48ea-8105-51b66f748c4a/Datenblatt%20Porsche%20944%20Turbo%20Coup%C3%A9.pdf.PDF",
    "note": "260 km/h pour la 944 Turbo 250 ch de 1989 (fiche Porsche) ; 261 km/h pour la Turbo S (Porsche Newsroom, porsche.com) ; la vitesse de la première 220 ch n'est pas trouvée"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.porsche.com/stories/innovation/everything-about-the-porsche-944/",
+   "note": "220 et 250 ch confirmés par Porsche"
+  },
+  "poids": {
+   "v": "garde",
+   "url": "https://newsroom.porsche.com/dam/jcr:fd123585-aa04-48ea-8105-51b66f748c4a/Datenblatt%20Porsche%20944%20Turbo%20Coup%C3%A9.pdf",
+   "note": "fiche Porsche 1989 : 1 400 kg (sans doute poids avec conducteur) ; Turbo Cup 1 200 kg ; fourchette de la carte gardée"
   }
  },
  "missione": {
@@ -4502,6 +4522,98 @@
    ],
    "url": "https://newsroom.porsche.com/dam/jcr:a76c5e2e-815a-4aba-940b-9bfac8ca7120/Datenblatt%20Porsche%20911%202.0%20Targa.pdf",
    "note": "fiche Porsche 911 2.0 Targa 1967"
+  }
+ },
+ "718rsk": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/innovation/engineering/porsche-four-cylinder-flat-engine-history-12270.html",
+   "note": "260 km/h confirmé par Porsche"
+  }
+ },
+ "936": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/dam/jcr:8380d807-47e3-4047-80ff-8b2bbfc0131a/Datenblatt%20Porsche%20936-81%20Spyder_%232041.pdf",
+   "note": "620 ch (936/81) confirmé par Porsche"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/dam/jcr:8380d807-47e3-4047-80ff-8b2bbfc0131a/Datenblatt%20Porsche%20936-81%20Spyder_%232041.pdf",
+   "note": "850 kg (936/81), dans la fourchette"
+  }
+ },
+ "935": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/press-kits/Porsche-Museum/Porsche-935-78-%E2%80%9EMoby-Dick%E2%80%9C.html",
+   "note": "845 ch (935/78) confirmé par Porsche"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/press-kits/Porsche-Museum/Porsche-935-78-%E2%80%9EMoby-Dick%E2%80%9C.html",
+   "note": "366 km/h confirmé par Porsche"
+  }
+ },
+ "908": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/2019/history/porsche-klassik-908-lemans-mcqueen-film-motorsports-15964.html",
+   "note": "350 ch confirmé par Porsche"
+  },
+  "poids": {
+   "v": [
+    545,
+    720
+   ],
+   "url": "https://newsroom.porsche.com/en/history/porsche-history-1970-908-03-racing-car-targa-florio-nuerburgring-essence-13864.html",
+   "note": "Porsche : 545 kg (908/03) à 720 kg (908 coupé long) ; la carte disait 650"
+  }
+ },
+ "964rs": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en_AU/2019/history/porsche-klassik-911-eight-generations-dna-18914.html",
+   "note": "260 ch confirmé par Porsche (et Porsche France)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en_AU/2019/history/porsche-klassik-911-eight-generations-dna-18914.html",
+   "note": "1 240 kg confirmé par Porsche"
+  }
+ },
+ "964": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/press-kits/60-Years-Porsche-911/3.-Generation---Motoren.html",
+   "note": "260 km/h (atmosphériques) confirmé par Porsche"
+  }
+ },
+ "944": {
+  "puissance": {
+   "v": "garde",
+   "url": "https://www.porsche.com/stories/innovation/porsche-transaxle-models/",
+   "note": "Porsche donne 163 ch pour la 2.5 de 1982 ; 150 ch = version catalysée, gardé"
+  },
+  "vmax": {
+   "v": [
+    209,
+    261
+   ],
+   "url": "https://www.porsche.com/stories/innovation/porsche-transaxle-models/",
+   "note": "209 km/h (2.5 de base) à 261 km/h (Turbo S), deux pages Porsche"
+  }
+ },
+ "996gt3": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.porsche.com/stories/innovation/history-of-the-porsche-911-gt3/",
+   "note": "302 km/h confirmé par Porsche"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/dam/jcr:9a36abc2-b236-42cf-8d0d-7676c7856876/61%20-%20Press%20release%2020%20years%20of%20911%20GT3.pdf",
+   "note": "1 350 kg confirmé par Porsche (deux documents)"
   }
  }
 }
