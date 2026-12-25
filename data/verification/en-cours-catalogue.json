@@ -1114,6 +1114,14 @@
    "v": "ok",
    "url": "data/confirmations/renault.json",
    "note": "les 156–170 km/h sont ceux de la R8 Gordini"
+  },
+  "poids": {
+   "v": [
+    725,
+    770
+   ],
+   "url": "https://zeperfs.com/fiche6555-renault-8.htm",
+   "note": "725 kg DIN pour la R8 43 ch, 770 kg DIN pour la R8 S (deux fiches zeperfs) ; hors Gordini"
   }
  },
  "ren-r12": {
@@ -3589,6 +3597,52 @@
    ],
    "url": "https://zeperfs.com/fiche1821-renault-5-alpine.htm",
    "note": "840–850 kg pour la 5 Alpine (zeperfs, automobile-sportive), 870 kg pour la 5 Alpine Turbo (zeperfs)"
+  }
+ },
+ "ren-r11": {
+  "poids": {
+   "v": [
+    805,
+    950
+   ],
+   "url": "https://fr.wikipedia.org/wiki/Renault_11",
+   "note": "805 à 950 kg (Wikipédia française) ; 905–915 kg pour la 11 Turbo (zeperfs, automobile-sportive) ; registre RDW 800 à 915 kg"
+  },
+  "vmax": {
+   "v": [
+    140,
+    193
+   ],
+   "url": "https://www.automobile-sportive.com/guide/renault/r11turbo.php",
+   "note": "190–193 km/h pour la 11 Turbo (automobile-sportive) ; versions de base à partir de 140 km/h (Wikipédia allemande)"
+  }
+ },
+ "ren-r9": {
+  "poids": {
+   "v": [
+    805,
+    950
+   ],
+   "url": "https://fr.wikipedia.org/wiki/Renault_9",
+   "note": "805 à 950 kg (Wikipédia française) ; 848 kg DIN pour la 9 GTS (zeperfs) ; registre RDW 745 à 899 kg"
+  },
+  "vmax": {
+   "v": [
+    140,
+    190
+   ],
+   "url": "https://zeperfs.com/fiche8191-renault-9-gts.htm",
+   "note": "161 km/h pour la 9 GTS (zeperfs) ; 140 à 190 km/h selon les versions (Wikipédia allemande)"
+  }
+ },
+ "ren-clio1": {
+  "poids": {
+   "v": [
+    790,
+    990
+   ],
+   "url": "https://fr.wikipedia.org/wiki/Renault_Clio_I",
+   "note": "790 à 990 kg (Wikipédia française) ; 850 kg (1.4) à 975–990 kg (16S, 16V) selon zeperfs"
   }
  }
 }
