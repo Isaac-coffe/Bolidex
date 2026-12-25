@@ -612,6 +612,11 @@
    "v": "vide",
    "url": "https://en.wikipedia.org/wiki/Panhard_et_Levassor_Dynamic",
    "note": "2 592 non confirmé (Wikipédia anglais : 2 742 ; conceptcarz : 2 581 ; autres Wikipédia : 358) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Panhard_et_Levassor_Dynamic",
+   "note": "1 600 à 1 800 kg : aucune deuxième source trouvée : case vidée"
   }
  },
  "fr-panhardcs": {
@@ -2206,6 +2211,12 @@
    ],
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "0,72 L sans deuxième source ; seule la partie 0,667 L est confirmée (registre néerlandais : 0,67 L)"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://wiki.riteme.site/wiki/Peugeot_Quadrilette",
+   "note": "12 305 : la carte (Wikipédia français) et Wikipédia anglais (3 500 Type 161 + 8 705 Type 172 + 100 Type 172 BS) concordent ; Classic Driver donne aussi 3 500 et 8 705",
+   "url2": "https://www.classicdriver.com/de/cars/peugeot/quadrilette"
   }
  },
  "ren-vivagrandsport": {
@@ -2398,6 +2409,23 @@
    "v": "vide",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "1 500 kg : seul le registre néerlandais en approche (1 539 kg), aucune autre source trouvée : case vidée"
+  },
+  "puissance": {
+   "v": [
+    52
+   ],
+   "url": "https://auto.ru/catalog/cars/renault/vivastella/specifications/harakteristiki-dvigatelya/",
+   "note": "seul 52 ch est confirmé (Auto.ru) ; 85 ch seulement trouvé sur des copies de Wikipédia français (source de la carte)"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Renault_Vivastella",
+   "note": "110 à 135 km/h : seules des copies de Wikipédia français (source de la carte) le donnent ; 135 km/h chez Planète Renault vaut pour la Viva Grand Sport : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Renault_Vivastella",
+   "note": "192 : aucune deuxième source trouvée : case vidée"
   }
  },
  "ren-domaine": {
@@ -4738,6 +4766,23 @@
    ],
    "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-593-technique-renault-koleos-ii.php",
    "note": "seul 1 540 kg est confirmé (Fiches-Auto, 1.6 dCi) ; 1 770 kg non confirmé"
+  }
+ },
+ "fi-6hp": {
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Fiat_6_HP",
+   "note": "24 non confirmé (Wikipédia anglais : 20 exemplaires ; 24 est le chiffre de la Fiat 4 HP) : case vidée"
+  }
+ },
+ "fi-autobianchistellina": {
+  "vmax": {
+   "v": [
+    115
+   ],
+   "url": "https://motor-car.net/italian-makes/autobianchi/item/16154-stellina",
+   "note": "seul 115 km/h est confirmé (Motor Car History, Carbaze, Eurooldtimers) ; 125 km/h non confirmé",
+   "url2": "https://carbaze.com/car-189/autobianchi-stellina"
   }
  }
 }
