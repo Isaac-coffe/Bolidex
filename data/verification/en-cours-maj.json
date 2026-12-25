@@ -2247,5 +2247,77 @@
    "url": "https://de.wikipedia.org/wiki/Peugeot_Landtrek",
    "note": "seul 15,8 s est confirmé (tableau allemand) ; 11,7 s sans deuxième source"
   }
+ },
+ "fi-albea": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/fiat-albea-1.6-i-16v-103hp-6895",
+   "note": "102 à 180 Nm non confirmés (auto-data : 98 à 145 Nm selon versions) : case vidée"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://auto-data.net/en/fiat-albea-1.2-i-60hp-6892",
+   "note": "1,2 à 1,6 L : la carte et auto-data (1 242 et 1 596 cm³) concordent",
+   "url2": "https://www.auto-data.net/en/fiat-albea-1.6-i-16v-103hp-6895"
+  }
+ },
+ "la-prisma": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.italpassion.fr/voitures/lancia-prisma/",
+   "note": "65 à 115 ch : la carte et Italpassion (diesel 65 ch, intégrale 115 ch) concordent"
+  },
+  "couple": {
+   "v": [
+    104
+   ],
+   "url": "https://cars-data.com/en/lancia/prisma/1983/engines",
+   "note": "seul 104 Nm est confirmé (cars-data : 105 Nm pour la 1.3) ; 172 Nm non confirmé (maximum trouvé : 163 à 165 Nm)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://cars-data.com/en/lancia/prisma/1983/engines",
+   "note": "158 à 185 km/h : cars-data (1.6 : 185 km/h) et Italpassion (diesel : 155 km/h) donnent une fourchette proche",
+   "url2": "https://www.italpassion.fr/voitures/lancia-prisma/"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.italpassion.fr/voitures/lancia-prisma/",
+   "note": "9,5 à 16,0 s : la carte et Italpassion (intégrale 9,5 s, diesel 16 s) concordent"
+  }
+ },
+ "ren-expressi": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://wikiwand.com/en/Renault_Express",
+   "note": "37 à 80 ch non confirmés (Wikipédia anglais : 42 à 75 ch selon versions) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://wikiwand.com/en/Renault_Express",
+   "note": "59 à 118 Nm non confirmés (Wikipédia anglais : 63 à 123 Nm) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://wikiwand.com/en/Renault_Express",
+   "note": "155 km/h : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://wikiwand.com/en/Renault_Express",
+   "note": "12,0 à 17,5 s non confirmés (Wikipédia anglais : 14,5 à 20,1 s) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://wikiwand.com/en/Renault_Express",
+   "note": "775 à 1 245 kg non confirmés (Wikipédias espagnol et italien : 890 et 905 kg) : case vidée"
+  }
+ },
+ "fi-duna": {
+  "poids": {
+   "v": "vide",
+   "url": "https://es.wikipedia.org/wiki/Fiat_Duna",
+   "note": "850 à 950 kg non confirmés (Wikipédias français et espagnol : 880 et 910 kg) : case vidée"
+  }
  }
 }
