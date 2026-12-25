@@ -2484,6 +2484,21 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[2.0, 2.9] : compris dans la base officielle rdw ([1.98, 3.6]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/dam/jcr:699435b8-f6b7-4ae6-a9eb-a2984f9e4650/PAG_MacanTurbo_TD_EN.pdf",
+   "note": "370 Nm (Macan 2.0) et 550 Nm (Macan Turbo) : source officielle Porsche"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/2019/products/porsche-macan-turbo-suv-top-model-biturbo-engine-18475.html",
+   "note": "4,3 s (Turbo, Sport Chrono) et 6,7 s (Macan 2.0) : source officielle Porsche"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en_US/2024/products/porsche_takes_the_all-electric_2024_Macan_to_a_new_level.html",
+   "note": "plus de 800 000 livrés depuis 2014 : source officielle Porsche"
   }
  },
  "991gt3rs": {
@@ -2521,6 +2536,14 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[2.0, 2.5] : compris dans la base officielle rdw ([1.99, 4.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": [
+    4.0,
+    5.1
+   ],
+   "url": "https://www.porsche.com/international/models/718/718-models/718-boxster-gts-4/",
+   "note": "5,1 s (718 Boxster, boîte manuelle) à 4,0 s (GTS 4.0 PDK) : source officielle Porsche ; le bas passe de 4,5 à 4,0 s"
   }
  },
  "718cayman": {
@@ -2564,6 +2587,19 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/dam/jcr:3e6d394d-ba34-4103-838c-de0d94344410/PAG_Valencia_PM_EN.pdf",
+   "note": "306 km/h (Carrera 4S) et 293 km/h (Carrera T Cabriolet) : source officielle Porsche"
+  },
+  "acc": {
+   "v": [
+    3.0,
+    4.7
+   ],
+   "url": "https://www.porsche.com/international/models/911/carrera-models/911-carrera-4-gts/",
+   "note": "3,0 s (Carrera 4 GTS, 992.2) à 4,7 s (Carrera T Cabriolet) : source officielle Porsche ; la fourchette 3,3-4,2 s ne couvrait pas toutes les versions"
   }
  },
  "taycan": {
@@ -5414,6 +5450,11 @@
    "v": "ok",
    "url": "https://www.porsche.com/stories/mobility/how-fast-porsche-911-gt3-rs/",
    "note": "310 km/h pour les GT3 RS de type 997.2 (porsche.com)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.porsche.com/stories/mobility/how-fast-porsche-911-gt3-rs/",
+   "note": "3,9 s : source officielle Porsche"
   }
  },
  "rs27": {
