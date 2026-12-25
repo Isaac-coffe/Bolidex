@@ -820,6 +820,11 @@
    "v": "garde",
    "url": "data/confirmations/france.json",
    "note": "désaccord : 120–130 km/h (textes anglais et italien) ; non tranché"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://de.wikipedia.org/wiki/Delage_D8",
+   "note": "1 800 kg : la carte et un autre Wikipédia (1 800 à 2 200 kg) concordent"
   }
  },
  "fr-delahaye145": {
@@ -869,6 +874,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[6.3, 6.3] : compris dans la base officielle rdw ([2.0, 6.29]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/Facel_Vega_Facel_II",
+   "note": "7,5 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "fr-vespa400": {
@@ -883,6 +893,22 @@
    "v": "garde",
    "url": "data/confirmations/france.json",
    "note": "désaccord : 30 000 selon Wikipédia italienne ; non tranché"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://readymag.com/webspecials/microcars/vespa-400-i/",
+   "note": "85 km/h : readymag donne 84 km/h (une unité d'écart, accepté) ; ma-vespa-400 donne 80 à 90 km/h",
+   "url2": "https://www.ma-vespa-400.com/technical-specifications-and-history.php"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.ma-vespa-400.com/technical-specifications-and-history.php",
+   "note": "14 ch : aucune deuxième source trouvée : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ma-vespa-400.com/technical-specifications-and-history.php",
+   "note": "27 Nm : aucune deuxième source trouvée : case vidée"
   }
  },
  "fr-prostap01": {
@@ -7556,6 +7582,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[0.85, 0.85] : compris dans la base officielle rdw ([0.85, 1.13]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+   "note": "130 000 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "fr-panhard24": {
@@ -8542,6 +8573,11 @@
    ],
    "url": "https://zeperfs.com/en/fiche4847-facel-vega-facellia-1600.htm",
    "note": "990 kg (automobile-sportive), 1 060 kg DIN (zeperfs)"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.wikipedia.org/wiki/Facel",
+   "note": "1 045 exemplaires non confirmé (Wikipédia anglais : environ 1 100) : case vidée"
   }
  },
  "fr-hommell": {
@@ -9271,6 +9307,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[33] : compris dans la base officielle rdw ([18.0, 62.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Amilcar_CGSs",
+   "note": "120 km/h : aucune deuxième source trouvée : case vidée"
   }
  },
  "it-daily": {
@@ -10382,6 +10423,145 @@
    "v": "vide",
    "url": "https://fr.wikipedia.org/wiki/De_Macross_%C3%89pique_GT1",
    "note": "1 600 ch : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-cugnot": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.guinnessworldrecords.com/world-records/first-full-scale-automobile",
+   "note": "4 km/h : Guinness World Records et Wikipédia anglais concordent",
+   "url2": "https://Www.Wikipedia.org/wiki/Steam_carriage"
+  }
+ },
+ "fr-obeissante": {
+  "prod": {
+   "v": "ok",
+   "url": "https://artsandculture.google.com/asset/the-obéissante-steam-powered-omnibus/nAEVuihzOMnlyA",
+   "note": "exemplaire unique conservé : Musée des arts et métiers (source officielle) et Wikipédia anglais concordent",
+   "url2": "https://wikipedia.com/wiki/Am%C3%A9d%C3%A9e_Boll%C3%A9e"
+  }
+ },
+ "fr-jamaiscontente": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/577523/jamais-contente-premiere-electrique-100kmh/",
+   "note": "105 km/h (record de 105,88 km/h en 1899) : motor1 et l'Automobile Club d'Italie concordent",
+   "url2": "https://www.lautomobile.aci.it/classiche/storia-della-jamais-contente/"
+  }
+ },
+ "fr-talbott150": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/s12470/talbot-lago-t150-c.aspx",
+   "note": "140 ch : conceptcarz et Classic Driver concordent",
+   "url2": "https://www.classicdriver.com/en/node/1115376"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/s12470/talbot-lago-t150-c.aspx",
+   "note": "185 km/h : conceptcarz donne 115 mph (185 km/h)"
+  }
+ },
+ "fr-talbott26": {
+  "puissance": {
+   "v": [
+    190
+   ],
+   "url": "https://flic.kr/photos/ericjohnston28/20695671525",
+   "note": "190 ch : la carte et un autre Wikipédia concordent ; 170 ch est la puissance de la Lago Record, retiré"
+  }
+ },
+ "fr-talbott26c": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/w15037/talbot-lago-t-26-ss.aspx",
+   "note": "240 à 280 ch : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/w15037/talbot-lago-t-26-ss.aspx",
+   "note": "950 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-hispanoh6": {
+  "couple": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/Hispano-Suiza_H6",
+   "note": "441 à 475 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/Hispano-Suiza_H6",
+   "note": "137 km/h non confirmé (autres Wikipédia : 120 à 150 km/h) : case vidée"
+  }
+ },
+ "fr-voisinc25": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Voisin_C25",
+   "note": "100 ch : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-delage15s8": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.supercars.net/blog/delage-15-s8-2",
+   "note": "170 ch : supercars.net et goldenera concordent",
+   "url2": "https://goldenera.fi/c6.htm"
+  }
+ },
+ "fr-delahaye135": {
+  "poids": {
+   "v": "ok",
+   "url": "https://de.wikipedia.org/wiki/Delahaye_135",
+   "note": "935 kg : la carte et deux autres Wikipédia concordent"
+  }
+ },
+ "fr-gregoire": {
+  "puissance": {
+   "v": [
+    75
+   ],
+   "url": "https://de.wikipedia.org/wiki/Hotchkiss-Gr%C3%A9goire",
+   "note": "75 ch : un autre Wikipédia donne 76 ch (une unité d'écart, accepté) ; 70 ch non confirmé, retiré"
+  }
+ },
+ "fr-hotchkiss686": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Hotchkiss_686",
+   "note": "100 à 125 ch : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-plevassor": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://doyennes-panhard-levassor.fr/?p=4913",
+   "note": "4 ch : non retrouvé (les sources parlent d'un bicylindre Daimler de 2 à 3 ch) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://doyennes-panhard-levassor.fr/?p=4913",
+   "note": "22 km/h : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-lorraine": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.hydroretro.net/etudegh/Lorraine_Dietrich_naissance.pdf",
+   "note": "75 ch : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-gordinit15": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Gordini_Type_15",
+   "note": "105 à 165 ch non confirmés (autres Wikipédia : 94 à 198 ch) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Gordini_Type_15",
+   "note": "680 kg : aucune deuxième source trouvée : case vidée"
   }
  }
 }
