@@ -1182,6 +1182,11 @@
    ],
    "url": "https://zeperfs.com/fiche6555-renault-8.htm",
    "note": "725 kg DIN pour la R8 43 ch, 770 kg DIN pour la R8 S (deux fiches zeperfs) ; hors Gordini"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche6555-renault-8.htm",
+   "note": "43 ch (956 cm³) dans la fourchette"
   }
  },
  "ren-r12": {
@@ -3868,6 +3873,11 @@
    ],
    "url": "https://www.automobile-sportive.com/guide/renault/r8gordini.php",
    "note": "795 kg (1100) et 855 kg (1300) selon le constructeur (automobile-sportive) ; 820 et 850 kg DIN (zeperfs)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/renault/r8gordini.php",
+   "note": "77,5 ch (1100) et 88 ch (1300), automobile-sportive et zeperfs"
   }
  },
  "ren-r5alpine": {
@@ -4345,6 +4355,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche10800-renault-4-gtl.htm",
    "note": "34 ch pour la 4 GTL (zeperfs), haut de la fourchette"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche13359-renault-4.htm",
+   "note": "570 kg DIN (1961) confirmé par zeperfs"
   }
  },
  "ren-espace1": {
@@ -4378,6 +4393,14 @@
    ],
    "url": "https://zeperfs.com/fiche317-renault-super-5-gt-turbo.htm",
    "note": "jusqu'à 120 ch pour la Super 5 GT Turbo (zeperfs) ; Wikipédia française 42 à 120 ch ; la carte s'arrêtait à 95"
+  },
+  "poids": {
+   "v": [
+    730,
+    860
+   ],
+   "url": "https://zeperfs.com/fiche11094-renault-super-5-gtl-gtr-1-4.htm",
+   "note": "DIN : 730 kg (GTL) à 840 kg (GTE) selon zeperfs ; la carte ne gardait que 860"
   }
  },
  "ren-talisman": {
@@ -5276,6 +5299,33 @@
    "v": "garde",
    "url": "https://zeperfs.com/fiche4340-simca-1100-ti.htm",
    "note": "pas de vitesse constructeur trouvée : case laissée vide"
+  }
+ },
+ "ren-fregate": {
+  "poids": {
+   "v": [
+    1253,
+    1391
+   ],
+   "url": "https://zeperfs.com/fiche13936-renault-fregate-transfluide.htm",
+   "note": "la Frégate Transfluide pèse 1 391 kg DIN selon zeperfs"
+  }
+ },
+ "ren-espace3": {
+  "puissance": {
+   "v": [
+    130,
+    194
+   ],
+   "url": "https://zeperfs.com/en/fiche6946-renault-espace-iii-v6-a-24v.htm",
+   "note": "130 ch (2.2 dCi) à 194 ch (V6 24V) selon zeperfs ; petites versions non trouvées (doute)"
+  }
+ },
+ "ren-maxi5turbo": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1536-renault-5-maxi-turbo.htm",
+   "note": "350 ch confirmé par zeperfs"
   }
  }
 }
