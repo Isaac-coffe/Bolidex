@@ -1125,6 +1125,14 @@
    "v": "ok",
    "url": "https://www.largus.fr/actualite-automobile/renault-retour-sur-les-annees-turbo-en-images-9888392.html",
    "note": "6,9 s (L'argus, auto-data, cars-data) ; 6,4 s ailleurs pour la Turbo 1"
+  },
+  "couple": {
+   "v": [
+    206,
+    221
+   ],
+   "url": "https://zeperfs.com/fiche1820-renault-5-turbo.htm",
+   "note": "210 Nm (zeperfs, auto-data) et 221 Nm (cars-data) ; 206 Nm selon la source de la carte"
   }
  },
  "ren-r5gtturbo": {
@@ -2640,6 +2648,30 @@
    ],
    "url": "https://theoriginals.renault.com/nervasport-des-records",
    "note": "108 ch pour la Nervasport des records selon Renault ; 110 ch selon la source de la carte"
+  }
+ },
+ "ren-fuego": {
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1749-renault-fuego-turbo.htm",
+   "note": "200 Nm pour la Fuego Turbo (zeperfs), haut de la fourchette"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/renault-retour-sur-les-annees-turbo-en-images-9888392.html",
+   "note": "9,5 s pour la Fuego Turbo (L'argus, Wikipédia française)"
+  }
+ },
+ "ren-r25": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/compare?carId1=10485",
+   "note": "290 Nm pour la V6 Turbo (auto-data, zeperfs 291 Nm), haut de la fourchette"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://cars-data.com/en/renault/25/1988/v6-turbo-6606--6606",
+   "note": "7,4 s pour la V6 Turbo (cars-data, auto-data)"
   }
  }
 }
