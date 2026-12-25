@@ -646,6 +646,11 @@
    "v": "vide",
    "url": "https://www.f1technical.net/f1db/cars/900",
    "note": "796 ch contredit (Wikipédia anglais : 740 ch), aucune autre source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://f1-fansite.com/fr/?p=280489",
+   "note": "600 kg (avec pilote) : la carte et F1-Fansite concordent"
   }
  },
  "fer-625f1": {
@@ -1355,6 +1360,18 @@
    "v": "vide",
    "url": "https://www.autoscout24.be/fr/voiture/caracteristiques-techniques/iveco/massif/",
    "note": "2 035 à 2 065 kg contredits (Wikipédia espagnol : 2 410 kg), aucune autre source trouvée : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.autoscout24.be/fr/voiture/caracteristiques-techniques/iveco/massif/",
+   "note": "350 à 400 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "vmax": {
+   "v": [
+    165
+   ],
+   "url": "https://it.wikipedia.org/wiki/Iveco_Massif",
+   "note": "seul 165 km/h est confirmé (texte italien) ; 158 km/h sans deuxième source"
   }
  },
  "it-dr1": {
@@ -2185,6 +2202,50 @@
    "url": "https://www.wikiwand.com/en/Ferrari_F14_T",
    "note": "691 kg : la carte, Wikipédia anglais et F1-Fansite concordent",
    "url2": "https://f1-fansite.com/fr/voitures-fxNUMX/ferrari-f14-t/"
+  }
+ },
+ "fer-f12000": {
+  "puissance": {
+   "v": [
+    816
+   ],
+   "url": "https://museudocaramulo.pt/en/magical-formula/ferrari-f2005-2/",
+   "note": "seul 816 ch est confirmé (805 hp selon le Museu do Caramulo et Wikipédia) ; 826 ch (815 hp) n'a qu'une source",
+   "url2": "https://www.Wikipedia.org/wiki/Ferrari_F1-2000"
+  }
+ },
+ "fer-412t2": {
+  "poids": {
+   "v": "ok",
+   "url": "https://f1technical.net/f1db/cars/766/ferrari-412t2",
+   "note": "595 kg : la carte, F1Technical et F1-Fansite concordent",
+   "url2": "https://f1-fansite.com/fr/voitures-fxNUMX/ferrari-412t2/"
+  }
+ },
+ "fer-america": {
+  "vmax": {
+   "v": [
+    257
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ferrari_America",
+   "note": "seul 257 km/h est confirmé (Wikipédia anglais, indépendant de la source de la carte) ; 275 km/h sans deuxième source (Ultimate Specs : 265 km/h pour la 400 Superamerica)"
+  }
+ },
+ "pg-landtrek": {
+  "couple": {
+   "v": [
+    320
+   ],
+   "url": "https://en.wikipedia.org/wiki/Peugeot_Landtrek",
+   "note": "seul 320 Nm est confirmé (tableaux anglais et allemand) ; 370 Nm sans deuxième source",
+   "url2": "https://de.wikipedia.org/wiki/Peugeot_Landtrek"
+  },
+  "acc": {
+   "v": [
+    15.8
+   ],
+   "url": "https://de.wikipedia.org/wiki/Peugeot_Landtrek",
+   "note": "seul 15,8 s est confirmé (tableau allemand) ; 11,7 s sans deuxième source"
   }
  }
 }
