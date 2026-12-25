@@ -1573,6 +1573,14 @@
    "v": 2,
    "url": "https://www.largus.fr/actualite-automobile/renault-espace-2-la-2e-generation-du-monospace-star-fete-ses-30-ans-10802394.html",
    "note": "deux exemplaires (L'argus, motor1, Wikipédia française et italienne)"
+  },
+  "puissance": {
+   "v": [
+    800
+   ],
+   "url": "https://www.topspeed.com//cars/renault/1994-renault-espace-f1-ar34982.html",
+   "note": "800 ch : topspeed et motoringresearch concordent (planeterenault dit 820) ; 700 ch non retrouvé, retiré",
+   "url2": "https://www.motoringresearch.com/slideshow/celebrating-the-most-radical-renaults/"
   }
  },
  "ren-clios1600": {
@@ -5110,6 +5118,11 @@
    "v": "ok",
    "url": "https://www.planeterenault.com/forum/post251073.html",
    "note": "605 kg (fiche technique Renault F1 reprise par Planète Renault)"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.wikipedia.org/wiki/Renault_RS_engine",
+   "note": "765 à 786 ch : pas de deuxième source : case vidée"
   }
  },
  "pg-207": {
@@ -9058,6 +9071,55 @@
    "v": "vide",
    "url": "https://f1single-seater.blogspot.com/2025/03/renault-rs01-turbo.html",
    "note": "605 kg non confirmé (f1single-seater donne 615 kg) : case vidée"
+  }
+ },
+ "ren-re30": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Renault_RE30",
+   "note": "605 kg : seulement Wikipédia (et ses copies) : case vidée"
+  }
+ },
+ "ren-r25f1": {
+  "poids": {
+   "v": "ok",
+   "url": "https://f1-fansite.com/da/f1-biler/Renault-r25-specifikationer-info/",
+   "note": "605 kg avec pilote, caméra et lest : f1-fansite et all-andorra concordent",
+   "url2": "https://all-andorra.com/formula-1-renault-r25-from-2005/"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.wikipedia.org/wiki/Renault_RS_engine",
+   "note": "811 à 912 ch non retrouvés (les sources disent 800-900 ch, « plus de 900 ch » ou 950 ch) : case vidée"
+  }
+ },
+ "ren-meganemaxi": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/",
+   "note": "275 ch : all-andorra et la carte concordent"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/",
+   "note": "240 km/h : all-andorra et la carte concordent"
+  }
+ },
+ "ren-racoon": {
+  "couple": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Renault_Racoon",
+   "note": "363 Nm : aucune source retrouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Renault_Racoon",
+   "note": "1 580 kg : aucune source retrouvée : case vidée"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/404826/concept-oublie-renault-racoon-1993/",
+   "note": "concept-car unique : motor1 et Wikipédia concordent"
   }
  }
 }
