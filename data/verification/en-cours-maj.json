@@ -1480,6 +1480,17 @@
    "url": "https://carnewschina.com/2016/08/09/citroen-c6-to-get-a-1-6-turbo-in-china/",
    "note": "1,6 et 1,8 L : la carte, CarNewsChina et Passionnément Citroën concordent ; le 2,7 du registre néo-zélandais est l'ancienne C6 V6",
    "url2": "https://en.passionnement-citroen.com/post/citroen-at-the-end-of-the-world-citroen-c6-a-second-life-in-china-between-tradition-and-modernit"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://en.passionnement-citroen.com/post/citroen-at-the-end-of-the-world-citroen-c6-a-second-life-in-china-between-tradition-and-modernit",
+   "note": "167 à 211 ch : la carte et Passionnément Citroën concordent ; Auto-Data donne aussi 167 ch",
+   "url2": "https://www.auto-data.net/en/citroen-c6-ii-350-thp-167hp-tiptronic-28088"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://en.passionnement-citroen.com/post/citroen-at-the-end-of-the-world-citroen-c6-a-second-life-in-china-between-tradition-and-modernit",
+   "note": "33 406 : la carte et Passionnément Citroën (33 406 exemplaires assemblés à Wuhan) concordent"
   }
  },
  "po-macanii": {
@@ -4925,6 +4936,85 @@
    "v": "vide",
    "url": "https://ferrari.com/en-EN/auto/410-superamerica",
    "note": "1 250 à 1 320 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "it-dr30": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.quattroruote.it/auto/dr/dr-30/dr-30-15-cvt-149489202307",
+   "note": "106 à 122 ch non confirmés (Quattroruote, Al Volante, Auto.it : 116 à 117 ch) : case vidée"
+  },
+  "couple": {
+   "v": [
+    135
+   ],
+   "url": "https://www.quattroruote.it/auto/dr/dr-30/dr-30-15-cvt-149489202307",
+   "note": "seul 135 Nm est confirmé (Quattroruote, Al Volante) ; 276 Nm non confirmé",
+   "url2": "https://www.alvolante.it/listino_auto/dr-3/1.5_cvt-automatica-caratteristiche"
+  },
+  "vmax": {
+   "v": [
+    175
+   ],
+   "url": "https://www.quattroruote.it/auto/dr/dr-30/dr-30-15-cvt-149489202307",
+   "note": "seul 175 km/h est confirmé (Quattroruote, Al Volante) ; 151 km/h non confirmé",
+   "url2": "https://www.alvolante.it/listino_auto/dr-3/1.5_cvt-automatica-caratteristiche"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.quattroruote.it/auto/dr/dr-30/dr-30-15-147815202301",
+   "note": "11,5 s : la carte et Quattroruote concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.alvolante.it/listino_auto/dr-3/1.5-caratteristiche",
+   "note": "1 590 kg non confirmé (Al Volante : 1 215 à 1 225 kg ; Auto.it : 1 300 kg) : case vidée"
+  }
+ },
+ "it-drf35": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.automoto.it/listino/dr/dr-f35/f35-15-turbo-dct/165659",
+   "note": "154 ch : la carte et Automoto concordent"
+  },
+  "couple": {
+   "v": [
+    210
+   ],
+   "url": "https://www.automoto.it/listino/dr/dr-f35/f35-15-turbo-dct/165659",
+   "note": "230 Nm contredit : Automoto et Auto-Data donnent tous deux 210 Nm : valeur corrigée",
+   "url2": "https://www.auto-data.net/it/dr-f35-1.5-acteco-turbo-155hp-46044"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.automoto.it/listino/dr/dr-f35/f35-15-turbo-dct/165659",
+   "note": "10,5 s : la carte et Automoto concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.automoto.it/listino/dr/dr-f35/f35-15-turbo-dct/165659",
+   "note": "1 390 à 1 438 kg non confirmés (Automoto : 1 485 kg) : case vidée"
+  }
+ },
+ "fr-faceliii": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche6557-facel-vega-facel-iii-coupe.htm",
+   "note": "108 ch : la carte, ZePerfs et CarJager concordent",
+   "url2": "https://www.carjager.com/en/buy/collection-car/facel-vega-facel-iii-CJVCL0109250827FJP.html"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.classicargarage.com/archives/facel-vega-facel-3-coupe-1963",
+   "note": "178 km/h non confirmé (Classic Car Garage : 180 km/h pour un moteur de 130 ch) : case vidée"
+  },
+  "poids": {
+   "v": [
+    1090
+   ],
+   "url": "https://zeperfs.com/fiche6557-facel-vega-facel-iii-coupe.htm",
+   "note": "1 060 kg contredit : ZePerfs et Auto Forever donnent tous deux 1 090 kg pour le coupé : valeur corrigée",
+   "url2": "https://auto-forever.com/voitures/facel-vega-facel-iii-coupe-histoire-et-fiche-technique"
   }
  }
 }
