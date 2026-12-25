@@ -2273,6 +2273,12 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (4.93 à 4.93 L, arrondi de conversion)"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Maserati_Medici",
+   "note": "2 exemplaires : la carte (Wikipédia italien), Wikipédia anglais (Medici I et Medici II) et Classic & Sports Car (deux concepts) concordent",
+   "url2": "https://www.classicandsportscar.com/node/58006"
   }
  },
  "fr-9": {
@@ -4811,6 +4817,58 @@
    "url": "https://motor-car.net/italian-makes/autobianchi/item/16154-stellina",
    "note": "seul 115 km/h est confirmé (Motor Car History, Carbaze, Eurooldtimers) ; 125 km/h non confirmé",
    "url2": "https://carbaze.com/car-189/autobianchi-stellina"
+  }
+ },
+ "la-dialogos": {
+  "prod": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Lancia_Dialogos",
+   "note": "1 exemplaire : la carte (Wikipédia italien), Wikipédia anglais (concept de 1998) et Motor1 (« Prototipos olvidados ») concordent, règle des concepts uniques",
+   "url2": "https://es.motor1.com/news/682003/prototipo-olvidado-lancia-dialogos-1998/"
+  }
+ },
+ "ren-re50": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Renault_RE50",
+   "note": "540 kg : seule la source de la carte (Wikipédia anglais) et ses copies le donnent : case vidée"
+  }
+ },
+ "fr-ligierjsp325": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Ligier_JS_P325",
+   "note": "477 ch : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "it-tipo8b": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8B",
+   "note": "2 722 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ren-masteriv": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://media.renault.com/?p=213727",
+   "note": "105 à 170 ch : la carte et Renault (officiel, Blue dCi 105 à 170 ch) concordent ; Motor1 aussi",
+   "url2": "https://fr.motor1.com/news/697470/renault-master-vehicule-multi-energie/"
+  },
+  "couple": {
+   "v": [
+    300
+   ],
+   "url": "https://media.renault.com/?p=213727",
+   "note": "seul 300 Nm est confirmé (Renault officiel : versions électriques) ; 360 Nm non confirmé (Renault Trucks : diesel de 330 à 380 Nm)"
+  },
+  "vmax": {
+   "v": [
+    120
+   ],
+   "url": "https://www.largus.fr/actualite-automobile/essai-renault-master-electrique-2024-des-performances-dignes-de-son-rang-30034465.html",
+   "note": "seul 120 km/h est confirmé (L'argus, Automobile Propre : Master électrique) ; 177 km/h non confirmé",
+   "url2": "https://www.automobile-propre.com/voitures/renault-master-electrique/fiche-technique/"
   }
  }
 }
