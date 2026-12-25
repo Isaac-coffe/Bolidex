@@ -94,6 +94,9 @@ def main():
                 verdict = "confirmé"
                 if d.get("url"):
                     c.setdefault("sources", {})[f"{champ}.recoupement"] = d["url"]
+                # Claude (IA), 25/12/2026 : deuxième source éventuelle d'une confirmation.
+                if d.get("url2"):
+                    c.setdefault("sources", {})[f"{champ}.recoupement2"] = d["url2"]
         elif v == "garde":
             verdict = "gardé" if not vide else "ignoré"
             if not vide:
@@ -104,11 +107,16 @@ def main():
             c[champ] = nouvelle
             if d.get("url"):
                 c.setdefault("sources", {})[champ] = d["url"]
+            # Claude (IA), 25/12/2026 : la deuxième source qui confirme la valeur est notée
+            # à côté de la première, sous « <champ>.recoupement » (demande d'Isaac).
+            if d.get("url2"):
+                c.setdefault("sources", {})[f"{champ}.recoupement"] = d["url2"]
             avant = "case vide" if vide else f"{ancienne}"
             notes.setdefault(cid, []).append(f"{champ} : {avant} → {nouvelle} ({d.get('note', '')})")
         compte[verdict] += 1
         journal.setdefault(cid, {})[champ] = {"verdict": verdict, "ancienne_valeur": ancienne,
                                               "nouvelle_valeur": c.get(champ), "url": d.get("url", ""),
+                                              "url2": d.get("url2", ""),
                                               "note": d.get("note", ""), "automatique": d["auto"],
                                               "decision": v}
     for cid, lignes in notes.items():
