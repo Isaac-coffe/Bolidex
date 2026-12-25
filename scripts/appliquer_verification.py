@@ -108,7 +108,8 @@ def main():
                 verdict = "ignoré"
             else:
                 verdict = "corrigé"
-                c[champ] = None
+                # Claude (IA), 25/12/2026 : case vide au format des cartes ([] pour les chiffres)
+                c[champ] = [] if champ != "prod" else None
                 c.get("sources", {}).pop(champ, None)
                 notes.setdefault(cid, []).append(f"{champ} {ancienne} retiré ({d.get('note', '')})")
         else:
