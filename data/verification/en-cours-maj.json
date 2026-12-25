@@ -1729,6 +1729,11 @@
    "v": "vide",
    "url": "https://www.wikipedia.com/wiki/Peugeot_Type_10",
    "note": "500 kg contredit (Wikipédia italien : 600 à 650 kg), aucune autre source trouvée : case vidée"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_Type_10",
+   "note": "3 ch : aucune deuxième source trouvée sur la puissance : case vidée"
   }
  },
  "cit-metropolis": {
@@ -2876,6 +2881,12 @@
    "v": "vide",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "1 300 kg : seul le registre néerlandais en approche (1 358 kg), aucune autre source trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/1-43eme-RENAULT-Fregate-Domaine-67547.htm",
+   "note": "135 km/h : Caradisiac et la Revue automobile suisse (Zwischengas) concordent",
+   "url2": "https://www.zwischengas.com/en/facsimile/null/8c8b6821-4615-4470-ac52-e546f498bcb6"
   }
  },
  "fr-d8120": {
@@ -7462,6 +7473,36 @@
    "v": "vide",
    "url": "https://www.auto-data.net/fr/dr-2-1.3-83hp-47323",
    "note": "1 040 à 1 100 kg : Auto-Data donne 970 kg ; non confirmé : case vidée"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://it.motor1.com/news/592751/gruppo-dr-auto-storia-modelli/",
+   "note": "662 exemplaires : la carte et Motor1 Italie (662 immatriculations) concordent"
+  }
+ },
+ "it-k2": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.alvolante.it/listino_auto/ich-x-k2/2.0_turbo_diesel_4x4-automatica-sommario",
+   "note": "162 ch : Al Volante et Auto-Data concordent",
+   "url2": "https://www.auto-data.net/en/ich-x-k2-2.0-td-162hp-4x4-automatic-53931"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.alvolante.it/listino_auto/ich-x-k2/2.0_turbo_diesel_4x4-automatica-sommario",
+   "note": "380 Nm : Al Volante et Auto-Data concordent",
+   "url2": "https://www.auto-data.net/en/ich-x-k2-2.0-td-162hp-4x4-automatic-53931"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.alvolante.it/listino_auto/ich-x-k2/2.0_turbo_diesel_4x4-automatica-sommario",
+   "note": "160 km/h : Al Volante et HDmotori concordent",
+   "url2": "https://www.hdmotori.it/car/icks-k2-k2/"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.hdmotori.it/car/icks-k2-k2/",
+   "note": "9,6 s : la carte et HDmotori concordent"
   }
  }
 }
