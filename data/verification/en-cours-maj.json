@@ -283,6 +283,20 @@
    "v": "ok",
    "url": "https://it.wikipedia.org/wiki/CG_1300",
    "note": "185 : la carte et une autre source indépendante (tableau Wikipédia it) concordent"
+  },
+  "puissance": {
+   "v": [
+    95
+   ],
+   "url": "https://www.automobile-sportive.com/guide/cg/1200s.php",
+   "note": "seul 95 ch est confirmé (Automobile-Sportive) ; 82 ch non confirmé"
+  },
+  "couple": {
+   "v": [
+    116
+   ],
+   "url": "https://www.automobile-sportive.com/guide/cg/1200s.php",
+   "note": "seul 116 Nm est confirmé (Automobile-Sportive : 118 Nm, à moins de 3 près) ; 108 Nm non confirmé"
   }
  },
  "fr-typeco": {
@@ -841,6 +855,12 @@
    ],
    "url": "https://newsroom.bugatti.com/press-releases/the-bugatti-type-10-ettore-s-first-car-how-everything-began",
    "note": "420 kg contredit : Bugatti (officiel) donne 365 kg"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Bugatti_Type_13",
+   "note": "1 exemplaire : Wikipédia anglais (1 produite) et Classic Trader (prototype unique) concordent",
+   "url2": "https://www.classic-trader.com/au/cars/search/bugatti/typ-10"
   }
  },
  "ar-grandprix": {
@@ -6657,6 +6677,36 @@
    "v": "vide",
    "url": "https://en.wikipedia.org/wiki/Ford_Vend%C3%B4me",
    "note": "19 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "bug-type44": {
+  "puissance": {
+   "v": [
+    80
+   ],
+   "url": "https://www.conceptcarz.com/s11355/bugatti-type-44.aspx",
+   "note": "seul 80 ch est confirmé (Conceptcarz, Supercars.net, kfz-tech) ; 105 ch non confirmé",
+   "url2": "https://kfz-tech.de/Engl/Hersteller/Bugatti/Bugatti441927.htm"
+  },
+  "vmax": {
+   "v": [
+    138
+   ],
+   "url": "https://carbaze.com/car-598/bugatti-type-44-tourer/specifications",
+   "note": "seul 138 km/h est confirmé (Carbaze : 137 km/h, à 1 près ; kfz-tech : environ 140) ; 150 km/h non confirmé",
+   "url2": "https://kfz-tech.de/Engl/Hersteller/Bugatti/Bugatti441927.htm"
+  }
+ },
+ "fr-pescarolo03": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.ultimatecarpage.com/spec/5208/Pescarolo-03-Judd.html",
+   "note": "527 ch : seul Wikipédia anglais (source de la carte) donne environ 520 bhp ; aucune deuxième source : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Pescarolo_03",
+   "note": "1 exemplaire : aucune source trouvée sur le nombre construit : case vidée"
   }
  }
 }
