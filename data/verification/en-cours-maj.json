@@ -481,6 +481,16 @@
    "v": "ok",
    "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
    "note": "82 ; 170 : la carte et une autre source indépendante (base ademe_archives) concordent"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://de.wikipedia.org/wiki/Renault_Trafic_III",
+   "note": "115 à 180 km/h non confirmés (tableau allemand : 110 à 186 km/h) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://de.wikipedia.org/wiki/Renault_Trafic_III",
+   "note": "1 200 000 : aucune deuxième source trouvée : case vidée"
   }
  },
  "fr-renaultkangooiiinissanto": {
@@ -731,6 +741,20 @@
    "url": "https://www.largus.fr/fiche-technique/Citroen/E+Mehari/I/2018/Cabriolet+3+Portes/Electrique+Soft+Top-1807422.html",
    "note": "68 ch (50 kW) : L'argus et AutoScout24 concordent ; le registre néerlandais donne la puissance nominale (35 kW), pas la puissance maximale",
    "url2": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/citroen/e-mehari/e-mehari-cabriolet-courant-electrique-6874/"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/citroen/e-mehari/e-mehari-cabriolet-courant-electrique-6874/",
+   "note": "140 Nm : la carte, AutoScout24 et Automobile Propre (essai) concordent",
+   "url2": "https://www.automobile-propre.com/citroen-e-mehari-essai"
+  },
+  "vmax": {
+   "v": [
+    110
+   ],
+   "url": "https://www.automobile-propre.com/articles/citroen-e-mehari-essai/",
+   "note": "105 km/h contredit : Automobile Propre, L'argus et AutoScout24 donnent 110 km/h",
+   "url2": "https://www.largus.fr/actualite-automobile/essai-e-mehari-une-voiture-de-vacances-desormais-electrique-7581385_p_2.html"
   }
  },
  "fer-250europa": {
@@ -3121,6 +3145,40 @@
    "v": "ok",
    "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-554-technique-renault-scenic-4.php",
    "note": "1 430 kg : la carte et Fiches-Auto (dCi 95) concordent"
+  }
+ },
+ "fr-bluecar": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--bollore-bluecar/2012/electrique+30+kwh/",
+   "note": "1 120 kg : la carte et Caradisiac concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--bollore-bluecar/2012/electrique+30+kwh/",
+   "note": "6,3 s douteux : c'est le temps de 0 à 60 km/h annoncé par Bolloré, repris à tort comme 0 à 100 par Caradisiac : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--bollore-bluecar/2012/electrique+30+kwh/",
+   "note": "170 Nm : aucune deuxième source pour la Bluecar (Caradisiac : non communiqué) : case vidée"
+  }
+ },
+ "ren-kangooii": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-243-technique-renault-kangoo-2.php",
+   "note": "180 km/h non confirmé (Fiches-Auto : 174 km/h au plus) : case vidée"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-243-technique-renault-kangoo-2.php",
+   "note": "11,8 s : la carte et Fiches-Auto (1.2 TCe 115) concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-243-technique-renault-kangoo-2.php",
+   "note": "1 205 à 1 430 kg non confirmés (Fiches-Auto : 1 320 kg ; tableau allemand : 1 475 à 1 871 kg) : case vidée"
   }
  }
 }
