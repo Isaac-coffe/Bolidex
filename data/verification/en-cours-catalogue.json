@@ -107,9 +107,11 @@
    "note": "désaccord : 380 km/h dans le texte anglais ; non tranché"
   },
   "puissance": {
-   "v": "vide",
+   "v": [
+    550
+   ],
    "url": "https://media.alpinecars.com/alpines-heritage-in-action-at-le-mans-classic/?lang=fra",
-   "note": "Alpine annonce 550 ch, L'argus 530 ch : aucune valeur confirmée par deux sources, case laissée vide"
+   "note": "550 ch selon Alpine (source officielle, retenue : règle d'Isaac du 25/12) ; L'argus donne 530 ch"
   }
  },
  "alp-gtalemans": {
@@ -6584,9 +6586,11 @@
  },
  "cit-15six": {
   "poids": {
-   "v": "vide",
-   "url": "https://www.citroenorigins.fr",
-   "note": "1 325 kg selon Citroën Origins seul, pas de deuxième source : case laissée vide"
+   "v": [
+    1325
+   ],
+   "url": "https://www.citroenorigins.fr/fr/vehicule/traction-15-six",
+   "note": "1 325 kg selon Citroën Origins (source officielle, retenue : règle d'Isaac du 25/12)"
   }
  },
  "cit-typeh": {
@@ -6831,18 +6835,19 @@
   },
   "poids": {
    "v": [
-    620
+    608
    ],
-   "url": "https://www.supercars.net/blog/?p=347012",
-   "note": "620 kg : supercars.net et conceptcarz concordent (Stellantis Heritage donne 608 kg, seul : non retenu)",
-   "url2": "https://www.conceptcarz.com/s13757/view/eras.aspx?eraID=6"
+   "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/turin-auto-show-lancia-d50",
+   "note": "608 kg selon Stellantis Heritage (source officielle, retenue : règle d'Isaac du 25/12) ; supercars.net et conceptcarz donnent 620 kg"
   }
  },
  "la-d24": {
   "puissance": {
-   "v": "vide",
-   "url": "https://www.stellantisheritage.com",
-   "note": "245 ch selon Stellantis Heritage seul, pas de deuxième source : case laissée vide"
+   "v": [
+    245
+   ],
+   "url": "https://www.stellantisheritage.com/it-it/heritage/storie/lancia-d24-spider-sport",
+   "note": "245 ch selon Stellantis Heritage (source officielle, retenue : règle d'Isaac du 25/12)"
   }
  },
  "fr-talbotsamba": {
