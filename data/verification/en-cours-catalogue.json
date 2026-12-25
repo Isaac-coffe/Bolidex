@@ -2523,6 +2523,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[2.0, 2.5] : compris dans la base officielle rdw ([1.99, 4.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.porsche.com/en-KH/models/718/configure/",
+   "note": "4,6 s (Cayman S) à 5,1 s (Cayman) : source officielle Porsche"
   }
  },
  "panamera2": {
@@ -2583,6 +2588,11 @@
    "v": "ok",
    "url": "https://newsroom.porsche.com/dam/jcr:fe2fb6d3-d0e3-44d8-8f2d-d82a66674718/PAG-911-GT3-RS-EN.pdf",
    "note": "318 km/h en PDK, 320 km/h en boîte manuelle (dossier de presse Porsche)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.porsche.com/pap/_vietnam_/models/911/911-gt3-rs/911-gt3-rs/",
+   "note": "3,4 s : source officielle Porsche"
   }
  },
  "718gt4rs": {
@@ -2590,6 +2600,16 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.porsche.com/international/models/718/718-cayman-gt4-rs/718-cayman-gt4-rs/",
+   "note": "315 km/h : source officielle Porsche"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.porsche.com/international/models/718/718-cayman-gt4-rs/718-cayman-gt4-rs/",
+   "note": "3,4 s : source officielle Porsche"
   }
  },
  "gt3rs992": {
@@ -2602,6 +2622,16 @@
    "v": "ok",
    "url": "https://www.porsche.com/international/models/911/911-gt3-rs/911-gt3-rs/",
    "note": "296 km/h (Porsche, fiche du modèle et communiqué de 2022)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://configurator.porsche.com/fr-FR/model/992850/technical-data",
+   "note": "465 Nm : source officielle Porsche"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.porsche.com/stories/mobility/how-fast-porsche-911-gt3-rs/",
+   "note": "3,2 s : source officielle Porsche"
   }
  },
  "992dakar": {
@@ -2614,6 +2644,11 @@
    "v": "ok",
    "url": "https://westpalmbeach.porsche.com/en/blog/porsche-911-top-speed",
    "note": "149 mph, soit 240 km/h, limitée par les pneus tout-terrain (concession Porsche, site porsche.com)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/dam/jcr:3df71b9a-6f5e-44be-a660-4d7cac033a14/PAG-Porsche-911-Dakar-FR.pdf",
+   "note": "3,4 s : source officielle Porsche (dossier de presse)"
   }
  },
  "718spyderrs": {
@@ -2626,6 +2661,11 @@
    "v": "ok",
    "url": "https://newsroom.porsche.com/dam/jcr:49391ed0-ac62-4528-b916-5b348dabf88b/pag-718-spyder-rs-en.pdf",
    "note": "308 km/h selon la fiche technique Porsche"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.porsche.com/international/models/718/718-spyder-rs/718-spyder-rs/",
+   "note": "3,4 s : source officielle Porsche"
   }
  },
  "panamera3": {
@@ -5845,6 +5885,11 @@
    ],
    "url": "https://www.porsche.com/international/models/taycan/taycan-models/taycan-turbo-gt/",
    "note": "DIN : 2 290 kg, 2 220 kg avec pack Weissach (fiches Porsche + dossier technique)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://compare.porsche.com/en-XW?model=992182",
+   "note": "2,3 s et 2,2 s (pack Weissach) : source officielle Porsche"
   }
  },
  "missionr": {
@@ -8276,6 +8321,23 @@
    "v": "ok",
    "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
    "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 78, 'Essence': 22}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "992st": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en_AU/2024/products/porsche-911-ST-product-highlights-36897.html",
+   "note": "300 km/h : source officielle Porsche"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en_AU/2024/products/porsche-911-ST-product-highlights-36897.html",
+   "note": "3,7 s : source officielle Porsche"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.porsche.com/stories/mobility/what-is-the-porsche-911-st/",
+   "note": "1 963 exemplaires : source officielle Porsche"
   }
  }
 }
