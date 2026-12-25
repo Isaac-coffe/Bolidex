@@ -743,6 +743,21 @@
    "v": "ok",
    "url": "data/confirmations/fiat.json",
    "note": "registre : autre version"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/800/Fiat-Strada-19-JTD.html",
+   "note": "102 et 200 Nm non retrouvés (1.9 JTD : 196 Nm) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/800/Fiat-Strada-19-JTD.html",
+   "note": "141 et 180 km/h non retrouvés (1.9 JTD : 163 km/h) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/800/Fiat-Strada-19-JTD.html",
+   "note": "9,8 et 18,0 s non retrouvés (1.9 JTD : 15,0 s) : case vidée"
   }
  },
  "fi-500l": {
@@ -2342,6 +2357,11 @@
    "v": "garde",
    "url": "https://zeperfs.com/fiche8665-fiat-ulysse-2-2-jtd.htm",
    "note": "zeperfs ne donne que la 2e génération (1 783 kg) : gardé"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/fr/fiat-ulysse-i-22-220-2.1-td-109hp-7161",
+   "note": "147 Nm (la carte et un autre Wikipédia) et 250 Nm (Ulysse I 2.1 TD : auto-data et la carte) concordent"
   }
  },
  "fi-fiorino3": {
@@ -2349,6 +2369,21 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/13652/Fiat-Fiorino-III-Combi-Base-13-Multijet-75HP.html",
+   "note": "104 et 200 Nm non retrouvés (1.3 Multijet 75 : 190 Nm) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/13652/Fiat-Fiorino-III-Combi-Base-13-Multijet-75HP.html",
+   "note": "149 et 170 km/h non retrouvés (1.3 Multijet 75 : 157 km/h) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/13652/Fiat-Fiorino-III-Combi-Base-13-Multijet-75HP.html",
+   "note": "12,2 et 18,2 s non retrouvés : case vidée"
   }
  },
  "fi-500x": {
@@ -2373,6 +2408,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche8912-fiat-500-e.htm",
    "note": "220 Nm : zeperfs et la carte concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche8912-fiat-500-e.htm",
+   "note": "9,0 et 9,5 s non retrouvés : case vidée"
   }
  },
  "lb-huracan": {
@@ -5486,6 +5526,16 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche4329-fiat-panda-iii-0-9-twinair.htm",
    "note": "177 km/h pour la 0.9 TwinAir 85 ch (zeperfs), dans la fourchette"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/fiat-panda-iii-319-1.2-fire-69hp-18361",
+   "note": "88 et 200 Nm non retrouvés (auto-data et zeperfs : 102 et 124 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/fiat-panda-iii-319-1.2-fire-69hp-18361",
+   "note": "11,0 et 15,3 s non retrouvés (1.2 69 ch : 14,2 s) : case vidée"
   }
  },
  "fi-tipo15": {
@@ -5498,6 +5548,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1.3, 1.6] : compris dans la base officielle rdw ([1.0, 1.6]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/fiat-tipo-model-767",
+   "note": "9,7 s non retrouvé : case vidée"
   }
  },
  "la-flaminia": {
@@ -6132,6 +6187,19 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche1912-fiat-panda-ii-100-hp.htm",
    "note": "185 km/h pour la Panda 100 HP (zeperfs), haut de la fourchette"
+  },
+  "couple": {
+   "v": [
+    88
+   ],
+   "url": "https://www.ultimatespecs.com/car-specs/Fiat/768/Fiat-Panda-2003-11.html",
+   "note": "88 Nm (1.1) : ultimatespecs et la carte concordent ; 145 Nm non retrouvé, retiré"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/car-specs/Fiat/768/Fiat-Panda-2003-11.html",
+   "note": "15,0 s (1.1, ultimatespecs) et 9,6 s (100 HP : 9,5 s chez zeperfs et ultimatespecs, un dixième d'écart accepté)",
+   "url2": "https://zeperfs.com/fiche1912-fiat-panda-ii-100-hp.htm"
   }
  },
  "it-595": {
@@ -8519,6 +8587,20 @@
    "v": "ok",
    "url": "https://zeperfs.com/en/fiche156-fiat-seicento-sporting.htm",
    "note": "150 km/h (Sporting) selon zeperfs"
+  },
+  "couple": {
+   "v": [
+    65
+   ],
+   "url": "https://www.ultimatespecs.com/car-specs/Fiat/41395/Fiat--Sporting.html",
+   "note": "65 Nm : la carte et un autre Wikipédia concordent ; 88 Nm non retrouvé (ultimatespecs : 86 et 92 Nm), retiré"
+  },
+  "acc": {
+   "v": [
+    14.5
+   ],
+   "url": "https://www.ultimatespecs.com/car-specs/Fiat/44414/Fiat-Seicento-Brush.html",
+   "note": "14,5 s : ultimatespecs (Seicento Brush) et la carte concordent ; 16,4 s non retrouvé, retiré"
   }
  },
  "alp-a480": {
@@ -10028,6 +10110,18 @@
    "v": "vide",
    "url": "https://africa.fiat.com/en/?p=896",
    "note": "2 exemplaires : Fiat et les autres sources consultées n'en donnent pas le nombre : case vidée"
+  }
+ },
+ "fi-stilo": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche157-fiat-stilo-abarth.htm",
+   "note": "114 et 305 Nm non retrouvés (ultimatespecs et zeperfs : 150 et 220 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche157-fiat-stilo-abarth.htm",
+   "note": "8,5 s non retrouvé : case vidée"
   }
  }
 }
