@@ -966,6 +966,12 @@
    ],
    "url": "https://www.automobile-sportive.com/guide/peugeot/205t16.php",
    "note": "6,0 s (encycarpedia) et 6,8 s (automobile-sportive, Wikipédia française)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/es/fiche524-peugeot-205-t16.htm",
+   "note": "255 Nm (série 200) : zeperfs, ultimatecarpage et encycarpedia concordent",
+   "url2": "https://www.ultimatecarpage.com/spec/1953/Peugeot-205-T16.html"
   }
  },
  "pg-405": {
@@ -1002,6 +1008,11 @@
    "v": "garde",
    "url": "data/confirmations/peugeot.json",
    "note": "désaccord : 325 ch dans le texte français ; non tranché"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.supercars.net/blog/2001-peugeot-206-wrc/",
+   "note": "535 Nm selon supercars.net seul : pas de deuxième source, case vidée"
   }
  },
  "pg-207s2000": {
@@ -1009,6 +1020,15 @@
    "v": "garde",
    "url": "data/confirmations/peugeot.json",
    "note": "désaccord : 300 ch dans le texte français ; non tranché"
+  },
+  "poids": {
+   "v": [
+    1100,
+    1150
+   ],
+   "url": "https://www.forum-peugeot.com/Forum/threads/peugeot-207-super-2000.106994/",
+   "note": "1 100 kg (asphalte) et 1 150 kg (terre) selon la fiche Peugeot Sport reprise par forum-peugeot ; supercars.net donne aussi 1 100 kg ; 1 200 kg non retrouvé",
+   "url2": "https://www.supercars.net/blog/wp-json/wp/v2/posts/201927"
   }
  },
  "pg-4007": {
@@ -4532,6 +4552,13 @@
    "v": "ok",
    "url": "https://www.largus.fr/actualite-automobile/peugeot-hypercar-2022-les-caracteristiques-techniques-devoilees-10491400.html",
    "note": "500 kW, soit 680 ch (L'argus)"
+  },
+  "poids": {
+   "v": [
+    1030
+   ],
+   "url": "https://peugeot.co.uk/models/categories/sport/HYPERCAR-9X8.html",
+   "note": "1 030 kg selon Peugeot (source officielle, poids minimum du règlement) ; la carte disait 1 040 kg"
   }
  },
  "pg-onyx": {
@@ -7520,6 +7547,14 @@
    "url": "https://www.stationhaxo.fr/?p=4878",
    "note": "3 783 529 selon stationhaxo, « près de 3,8 millions » selon auto-forever ; 3 700 000 était un arrondi",
    "url2": "https://www.auto-forever.com/constructeurs/peugeot"
+  }
+ },
+ "pg-307wrc": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.juwra.com/peugeot_307wrc.html",
+   "note": "580 Nm : juwra et le dossier de présentation repris par forum-peugeot concordent",
+   "url2": "https://www.forum-peugeot.com/Forum/threads/la-307-wrc-en-phase-de-developpement.106518/"
   }
  }
 }
