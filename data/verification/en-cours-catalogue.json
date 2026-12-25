@@ -18,6 +18,11 @@
    ],
    "url": "https://www.automobile-sportive.com/guide/alfaromeo/szrz.php",
    "note": "1 260 kg selon automobile-sportive et zeperfs (la carte : 1 256)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1930-alfa-romeo-sz.htm",
+   "note": "7,0 s : la carte et ZePerfs concordent"
   }
  },
  "ar-155": {
@@ -30,6 +35,13 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1.6, 2.0] : compris dans la base officielle rdw ([1.6, 2.5]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": [
+    7.0
+   ],
+   "url": "https://zeperfs.com/duel6-22.htm",
+   "note": "7,0 s (Q4) : la carte et ZePerfs concordent ; 13,5 s non retrouvé, retiré"
   }
  },
  "ar-tonale": {
@@ -57,6 +69,11 @@
    ],
    "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_4C",
    "note": "895 kg à sec pour le coupé (communiqué Stellantis, motor1, italpassion), 940 kg pour le Spider, 1 050–1 060 kg à sec pour les versions américaines (Wikipédia anglaise)"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://wikiwand.com/en/articles/List_of_Alfa_Romeo_concept_cars",
+   "note": "9 195 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "alp-a108": {
@@ -4816,6 +4833,11 @@
    ],
    "url": "https://www.ultimatespecs.com/car-specs/Alfa-Romeo/17879/Alfa-Romeo-Giulia-TZ-.html",
    "note": "215 km/h (ultimatespecs, Stellantis) ; 216 km/h (Wikipédia anglaise) ; 245 km/h pour la TZ2"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche2403-alfa-romeo-giulia-tz.htm",
+   "note": "6,9 s : aucune deuxième source lisible trouvée : case vidée"
   }
  },
  "ar-gtv": {
@@ -4826,6 +4848,16 @@
    ],
    "url": "https://it.motor1.com/news/530563/alfa-romeo-alfetta-gt-gtv/",
    "note": "1.6 : 109 ch, 1.8 : 122 ch, 2.0 : 122 puis 130 ch, GTV6 2.5 : 160 ch (motor1 Italie, italpassion, Wikipédia anglaise) ; Turbodelta 150 ch"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/Marque-Alfa%20Romeo.htm",
+   "note": "140 et 210 Nm non confirmés (autres Wikipédia : 142 à 332 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/Marque-Alfa%20Romeo.htm",
+   "note": "8,0 et 10,5 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "ar-spider": {
@@ -4836,6 +4868,13 @@
    ],
    "url": "https://www.italpassion.fr/it/auto/alfa-romeo-spider-105-115/",
    "note": "1.3 Junior : 170 km/h (italpassion) ; 1600 : 185 km/h (auto-data, ultimatespecs, motor1) ; 2.0 : plus de 190 km/h (motor1 Italie)"
+  },
+  "couple": {
+   "v": [
+    178
+   ],
+   "url": "https://zeperfs.com/fiche3977-alfa-romeo-spider-i-2000-veloce.htm",
+   "note": "178 Nm : ZePerfs donne 179 Nm (une unité d'écart, accepté) ; 137 Nm non retrouvé, retiré"
   }
  },
  "ar-164": {
@@ -4846,6 +4885,11 @@
    ],
    "url": "https://www.italpassion.fr/it/auto/alfa-romeo-164/",
    "note": "2.5 TD : 200 km/h (italpassion) ; 2.0 TS : 210–215 km/h ; 3.0 V6 Q4 : 240 km/h (ultimatespecs, automoto.it, automobile-sportive) ; italpassion donne 245 pour la Q4"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche12-alfa-romeo-164-q4.htm",
+   "note": "7,2 et 11,1 s non confirmés (ZePerfs : 7,5 et 7,9 s) : case vidée"
   }
  },
  "ar-matta": {
@@ -4917,6 +4961,16 @@
    ],
    "url": "https://www.stellantisheritage.com/fr-fr/heritage/histoires/alfa-romeo-carabo",
    "note": "230 ch à 8 800 tr/min (Stellantis Heritage pour la Carabo ; musée Alfa Romeo pour le V8 2.0 de la 33 Stradale) ; la carte disait 233"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://wikiwand.com/en/articles/List_of_Alfa_Romeo_concept_cars",
+   "note": "183 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://wikiwand.com/en/articles/List_of_Alfa_Romeo_concept_cars",
+   "note": "6,4 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "ar-159": {
@@ -7852,6 +7906,25 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche3607-alfa-romeo-75-3-0-v6.htm",
    "note": "107 à 192 ch selon zeperfs, dans la fourchette"
+  },
+  "couple": {
+   "v": [
+    250
+   ],
+   "url": "https://zeperfs.com/fiche3607-alfa-romeo-75-3-0-v6.htm",
+   "note": "250 Nm (3.0 V6) : la carte et ZePerfs concordent ; 137 Nm non retrouvé, retiré"
+  },
+  "acc": {
+   "v": [
+    7.5
+   ],
+   "url": "https://zeperfs.com/fiche3607-alfa-romeo-75-3-0-v6.htm",
+   "note": "7,5 s (3.0 V6) : la carte et ZePerfs concordent ; 12,4 s non retrouvé, retiré"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche3607-alfa-romeo-75-3-0-v6.htm",
+   "note": "548 370 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "fr-simca1100": {
@@ -8750,6 +8823,11 @@
    ],
    "url": "https://www.museoalfaromeo.com/en-us/collezione/Pages/Tipo-33-SC-12-Turbo-.aspx",
    "note": "Museo Alfa Romeo : 298 km/h (33/2 Daytona) à 352 km/h (33 SC 12 Turbo) ; 260 gardé"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/Marque-Alfa%20Romeo.htm",
+   "note": "5,5 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "ar-1900": {
@@ -8767,6 +8845,11 @@
    "v": "ok",
    "url": "https://www.museoalfaromeo.com/en-us/collezione/Pages/GiuliaSprintGTA.aspx",
    "note": "185 km/h confirmé par le Museo Alfa Romeo"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche5449-alfa-romeo-giulia-sprint-gta.htm",
+   "note": "137 et 162 Nm non confirmés (ZePerfs : 142 Nm) : case vidée"
   }
  },
  "la-aprilia": {
@@ -9538,6 +9621,13 @@
    ],
    "url": "https://zeperfs.com/fiche3664-alfa-romeo-arna-1-5-ti.htm",
    "note": "zeperfs : 170 km/h (1.3 Ti) et 175 km/h (1.5 Ti) ; haut de fourchette élargi"
+  },
+  "couple": {
+   "v": [
+    88
+   ],
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Arna",
+   "note": "88 Nm : la carte et un autre Wikipédia concordent ; 118 Nm non retrouvé, retiré"
   }
  },
  "ren-r4etech": {
@@ -12217,6 +12307,88 @@
    "v": "vide",
    "url": "https://www.maserati.com/",
    "note": "4,5 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ar-disco": {
+  "prod": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/photos/923710/alfa-romeo-1900-c52-disco-volante-spider-1952/",
+   "note": "5 exemplaires : la carte et motor1 concordent"
+  }
+ },
+ "ar-montreal": {
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche2221-alfa-romeo-montreal.htm",
+   "note": "7,1 s non confirmé (autres Wikipédia : 5,5 à 7,6 s) : case vidée"
+  }
+ },
+ "ar-2600": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche2362-alfa-romeo-2600-coupe-sprint.htm",
+   "note": "197 et 209 Nm : aucune deuxième source lisible trouvée : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche2362-alfa-romeo-2600-coupe-sprint.htm",
+   "note": "11 453 non confirmé (autres Wikipédia : 6 999 et 2 255) : case vidée"
+  }
+ },
+ "ar-brera": {
+  "couple": {
+   "v": [
+    230
+   ],
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Brera",
+   "note": "230 Nm : la carte et un autre Wikipédia concordent ; 400 Nm non retrouvé, retiré"
+  }
+ },
+ "ar-romeo": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://zeperfs.com/Marque-Alfa%20Romeo.htm",
+   "note": "94 km/h non confirmé (autres Wikipédia : 75 à 115 km/h) : case vidée"
+  }
+ },
+ "ar-giulia62": {
+  "prod": {
+   "v": "vide",
+   "url": "https://zeperfs.com/Marque-Alfa%20Romeo.htm",
+   "note": "572 646 exemplaires : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ar-nuvola": {
+  "acc": {
+   "v": "vide",
+   "url": "https://wikiwand.com/en/articles/List_of_Alfa_Romeo_concept_cars",
+   "note": "5,1 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ar-alfetta": {
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/Marque-Alfa%20Romeo.htm",
+   "note": "10,2 et 11,8 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ar-179": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/Marque-Alfa%20Romeo.htm",
+   "note": "333 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://zeperfs.com/Marque-Alfa%20Romeo.htm",
+   "note": "595 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ar-33": {
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/Marque-Alfa%20Romeo.htm",
+   "note": "8,2 et 12,5 s : aucune deuxième source trouvée : case vidée"
   }
  }
 }
