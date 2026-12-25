@@ -201,16 +201,16 @@
  },
  "cit-c5x": {
   "energie": {
-   "v": "garde",
+   "v": "ok",
    "url": "data/confirmations/citroen.json",
-   "note": "vendue en essence et hybride rechargeable ; non tranché"
+   "note": "vendue en essence et en hybride rechargeable : la carte donne une des deux"
   }
  },
  "cit-c34": {
   "energie": {
-   "v": "garde",
+   "v": "ok",
    "url": "data/confirmations/citroen.json",
-   "note": "vendue en électrique (ë-C3) et essence ; non tranché"
+   "note": "vendue en électrique (ë-C3) et en essence : la carte donne celle du lancement"
   }
  },
  "cit-survolt": {
@@ -229,16 +229,16 @@
  },
  "ds-ds3": {
   "energie": {
-   "v": "garde",
+   "v": "ok",
    "url": "data/confirmations/ds.json",
-   "note": "vendue en essence, diesel et électrique ; non tranché"
+   "note": "vendue en essence, diesel et électrique : la carte donne l'essence"
   }
  },
  "ds-ds4": {
   "energie": {
-   "v": "garde",
+   "v": "ok",
    "url": "data/confirmations/ds.json",
-   "note": "vendue en essence, diesel et hybride rechargeable ; non tranché"
+   "note": "vendue en essence, diesel et hybride rechargeable : la carte donne l'hybride"
   }
  },
  "fer-125s": {
@@ -309,21 +309,21 @@
    "note": "source officielle Ferrari"
   },
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "désaccord : 260 km/h dans le texte anglais ; non tranché"
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/s21491/ferrari-156.aspx",
+   "note": "240 km/h (conceptcarz, ultimatecarpage)"
   },
   "poids": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "désaccord : 460–465 kg (tableau allemand) ; non tranché"
+   "v": "ok",
+   "url": "https://www.f1technical.net/f1db/cars/148",
+   "note": "420 kg (f1technical, motor-car) ; Ferrari annonçait 460 kg"
   }
  },
  "fer-250gto": {
   "couple": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "désaccord : 343 Nm (tableau allemand) ; non tranché"
+   "v": "ok",
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ferrari/250-gto/1generation/350469/",
+   "note": "294 Nm (ADAC, fastestlaps, Wikipédia anglaise)"
   },
   "vmax": {
    "v": "ok",
@@ -347,14 +347,17 @@
  },
  "fer-275gtb": {
   "acc": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "désaccord : 7,0 s selon Wikipédia française ; non tranché"
+   "v": [
+    6.0,
+    7.5
+   ],
+   "url": "https://www.italpassion.fr/en/cars/ferrari-275/",
+   "note": "6,5 s (GTB) et 6 s (GTB/4) selon italpassion ; 6,5–7,5 s selon auto-data"
   },
   "prod": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "désaccord : 450 selon Wikipédia française (une seule version ?) ; non tranché"
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Ferrari_275",
+   "note": "442 GTB et 330 GTB/4 : 772 au total ; le 450 de Wikipédia française vise la seule GTB"
   }
  },
  "fer-330p4": {
@@ -510,9 +513,9 @@
  },
  "fi-fiorino2": {
   "energie": {
-   "v": "garde",
+   "v": "ok",
    "url": "data/confirmations/fiat.json",
-   "note": "vendue en essence et diesel ; non tranché"
+   "note": "vendue en essence et diesel : la carte donne le diesel"
   }
  },
  "fi-ducato2": {
@@ -779,16 +782,16 @@
  },
  "pg-30083": {
   "energie": {
-   "v": "garde",
+   "v": "ok",
    "url": "data/confirmations/peugeot.json",
-   "note": "vendue en électrique et hybride ; non tranché"
+   "note": "vendue en électrique et hybride : la carte donne l'électrique"
   }
  },
  "pg-50083": {
   "energie": {
-   "v": "garde",
+   "v": "ok",
    "url": "data/confirmations/peugeot.json",
-   "note": "vendue en électrique et hybride ; non tranché"
+   "note": "vendue en électrique et hybride : la carte donne l'électrique"
   }
  },
  "pg-proxima": {
