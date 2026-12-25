@@ -247,6 +247,14 @@
    "v": "ok",
    "url": "https://fr.wikipedia.org/wiki/Lancia_Artena",
    "note": "52 ; 56 : la carte et une autre source indépendante (article Wikipédia fr) concordent"
+  },
+  "cylindree": {
+   "v": [
+    1.924
+   ],
+   "url": "https://www.motor-car.net/lancia/item/22076-lancia-artena",
+   "note": "2,568 L était l'Astura ; l'Artena a 1 924 cm³ (motor-car, registre néerlandais, Prewarcar : 1,9 L)",
+   "url2": "https://www.prewarcar.com/cars/lancia/vulcan"
   }
  },
  "ms-6cm": {
@@ -448,6 +456,11 @@
    "url": "https://en.wikipedia.org/wiki/Renault_AX",
    "note": "800 kg contredit : Wikipédia anglais et italien donnent tous deux 750 kg",
    "url2": "https://it.wikipedia.org/wiki/Renault_Type_AX"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://cdn.group.renault.com/ren/master/renault-classic/tools-and-services/RenaultTypeAX.pdf.asset.pdf/36790d2e6b.pdf",
+   "note": "8 ch : la carte et Renault (officiel, puissance nominale 8 cv) concordent"
   }
  },
  "pg-type173": {
@@ -658,6 +671,14 @@
    "v": "6 cylindres en ligne 2,2 L (2 244 cm³)",
    "url": "https://en.wikipedia.org/wiki/Fiat_520",
    "note": "le moteur V12 de 6,8 L de la carte est celui de la Superfiat (1921), un autre modèle ; la 520 de 1927-1931 a un 6 cylindres de 2 244 cm³ (Wikipédia anglais et Classic Trader)",
+   "url2": "https://www.classic-trader.com/es/coches/buscar/fiat"
+  },
+  "cylindree": {
+   "v": [
+    2.244
+   ],
+   "url": "https://en.wikipedia.org/wiki/Fiat_520",
+   "note": "6,8 L était la Superfiat ; la 520 de 1927 a 2 244 cm³ (Wikipédia anglais et Classic Trader)",
    "url2": "https://www.classic-trader.com/es/coches/buscar/fiat"
   }
  },
@@ -935,6 +956,12 @@
    ],
    "url": "https://wikipedia.com/wiki/Renault_Primastella",
    "note": "1 600 kg contredit : Wikipédia anglais (1 150 à 1 200 kg) et italien (1 150 kg) donnent 1 150 kg"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Renault_Primastella.html",
+   "note": "65 ch : la carte, Wikipédia anglais et Caradisiac concordent",
+   "url2": "https://www.caradisiac.com/Tous-les-modeles-50100.htm"
   }
  },
  "ren-monasix": {
@@ -972,6 +999,102 @@
    "v": "vide",
    "url": "https://www.wikipedia.com/wiki/Peugeot_Type_10",
    "note": "500 kg contredit (Wikipédia italien : 600 à 650 kg), aucune autre source trouvée : case vidée"
+  }
+ },
+ "cit-metropolis": {
+  "puissance": {
+   "v": [
+    460
+   ],
+   "url": "https://www.moniteurautomobile.be/actu-auto/prototypes-et-concepts/citroen-metropolis_55b3b32a9e3b7.html",
+   "note": "367 ch (272 + 95) ne tenait pas compte de la suralimentation ; puissance totale 460 ch (Moniteur Automobile, La Tribune Auto, Wikipédia anglais)",
+   "url2": "https://www.latribuneauto.com/reportages/concept-cars/3977-citroen-presente-le-concept-car-metropolis-au-salon-de-geneve"
+  }
+ },
+ "cit-c62016": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://carnewschina.com/2016/08/09/citroen-c6-to-get-a-1-6-turbo-in-china/",
+   "note": "1,6 et 1,8 L : la carte, CarNewsChina et Passionnément Citroën concordent ; le 2,7 du registre néo-zélandais est l'ancienne C6 V6",
+   "url2": "https://en.passionnement-citroen.com/post/citroen-at-the-end-of-the-world-citroen-c6-a-second-life-in-china-between-tradition-and-modernit"
+  }
+ },
+ "po-macanii": {
+  "boite": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/fr/produits/Dossiers-de-presse/el-nouveau-porsche-macan/Antrieb.html",
+   "note": "boîte à un rapport (réducteur) : Porsche (officiel) ; les bases qui donnent une automatique 7 rapports visent l'ancien Macan thermique"
+  }
+ },
+ "cit-cactus2": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://fr.motor1.com/news/687155/concept-citroen-cactus-prototypes-innonvations/",
+   "note": "30 ch ne correspond qu'à une partie de la motorisation hybride du concept ; aucune source ne confirme : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.motor1.com/news/687155/concept-citroen-cactus-prototypes-innonvations/",
+   "note": "1 306 kg contredit (registre néerlandais : 950 kg), aucune autre source trouvée : case vidée"
+  }
+ },
+ "fi-marea": {
+  "boite": {
+   "v": "Manuelle 5 rapports",
+   "url": "https://en.wikipedia.org/wiki/Fiat_Marea",
+   "note": "seule la boîte manuelle 5 rapports est confirmée (carte et registre néo-zélandais) ; l'automatique n'a pas de deuxième source"
+  }
+ },
+ "cit-c3picasso": {
+  "boite": {
+   "v": "Manuelle 5 ou 6 rapports",
+   "url": "https://www.largus.fr/",
+   "note": "seules les boîtes manuelles 5 et 6 rapports sont confirmées (carte et base ADEME) ; la robotisée n'a pas de deuxième source"
+  }
+ },
+ "la-gamma20hp": {
+  "vmax": {
+   "v": [
+    110
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lancia_Gamma_(1910)",
+   "note": "95 km/h contredit : Wikipédia anglais et Autopedia donnent 110 km/h",
+   "url2": "https://automobile.fandom.com/wiki/Lancia_Gamma-20HP"
+  }
+ },
+ "la-eta": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.wikipedia.org/wiki/Lancia_Eta",
+   "note": "120 km/h contredit (texte anglais : 115 km/h), aucune autre source trouvée : case vidée"
+  }
+ },
+ "ren-vivasix": {
+  "puissance": {
+   "v": [
+    60
+   ],
+   "url": "https://www.caradisiac.com/Tous-les-modeles-50100.htm",
+   "note": "52 ch contredit : Caradisiac et texte italien donnent 60 ch"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://wikipedia.com/wiki/Renault_Vivasix",
+   "note": "110 km/h contredit (Wikipédia anglais : 130 km/h), aucune autre source trouvée : case vidée"
+  }
+ },
+ "ren-primaquatre": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://wikipedia.com/wiki/Renault_Primaquatre",
+   "note": "105 km/h contredit (Wikipédia anglais : 100 puis 120 km/h selon versions) : case vidée"
+  }
+ },
+ "ren-suprastella": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/Tous-les-modeles-50100.htm",
+   "note": "130 km/h contredit (texte anglais : 135 à 145 km/h), aucune autre source trouvée : case vidée"
   }
  }
 }
