@@ -1789,6 +1789,16 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (4.36 à 4.39 L, arrondi de conversion)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.joinsteer.com/fiches-techniques/ferrari-365-gt-2-2",
+   "note": "377 Nm : la carte et Joinsteer concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.joinsteer.com/fiches-techniques/ferrari-365-gt-2-2",
+   "note": "7,7 s non confirmé (Joinsteer : 7,3 s ; Encycarpedia : 6,6 s) : case vidée"
   }
  },
  "fer-195": {
@@ -2224,6 +2234,16 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "5,0 L : la carte et le registre néerlandais (4,96 L) concordent, arrondi de conversion"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/it/auto/ferrari-500-superveloce/",
+   "note": "475 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/it/auto/ferrari-500-superveloce/",
+   "note": "7,8 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "fi-70": {
@@ -3742,6 +3762,33 @@
    ],
    "url": "https://www.auto-data.net/en/citroen-c3-xr-i-1.6-thp-167hp-automatic-36875",
    "note": "seul 1 270 kg est confirmé (Auto-Data, 1.6 THP) ; 1 200 kg non confirmé"
+  }
+ },
+ "fi-viaggio": {
+  "couple": {
+   "v": [
+    230
+   ],
+   "url": "https://www.auto-data.net/en/fiat-viaggio-1.4-t-jet-150hp-42033",
+   "note": "250 Nm contredit : Auto-Data et Automoli donnent 230 Nm (1.4 T-Jet 150)",
+   "url2": "https://www.automoli.com/au/vehicles/fiat/viaggio/viaggio-7490/"
+  },
+  "vmax": {
+   "v": [
+    196,
+    207
+   ],
+   "url": "https://www.auto-data.net/en/fiat-viaggio-1.4-t-jet-150hp-42033",
+   "note": "160 km/h contredit : Auto-Data et Automoli donnent 196 km/h (boîte manuelle) et 207 km/h (DDCT)",
+   "url2": "https://www.automoli.com/au/vehicles/fiat/viaggio/viaggio-7490/"
+  },
+  "acc": {
+   "v": [
+    9.5
+   ],
+   "url": "https://www.auto-data.net/en/fiat-viaggio-1.4-t-jet-150hp-ddct-42034",
+   "note": "seul 9,5 s est confirmé (Auto-Data et Automoli, DDCT) ; 10,9 s non confirmé (autres versions : 10,5 s)",
+   "url2": "https://www.automoli.com/au/vehicles/fiat/viaggio/viaggio-7490/"
   }
  }
 }
