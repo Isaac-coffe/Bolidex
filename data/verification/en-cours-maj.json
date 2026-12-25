@@ -87,6 +87,16 @@
    "v": "ok",
    "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_A12_e_F12",
    "note": "115 : la carte et une autre source indépendante (article Wikipédia it) concordent"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.classicdriver.com/en/node/1115103",
+   "note": "17 300 : la carte et Classic Driver concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.classicdriver.com/en/node/1115103",
+   "note": "1 350 à 2 400 kg : aucune deuxième source trouvée : case vidée"
   }
  },
  "bug-type40": {
@@ -1022,6 +1032,11 @@
    "url": "https://en.wikipedia.com/wiki/Fiat_515",
    "note": "1 438 cm³ : Wikipédia anglais et Caradisiac concordent",
    "url2": "https://www.caradisiac.com/Tous-les-modeles-50065.htm"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Fiat_515",
+   "note": "3 405 : la carte (Wikipédia français) et Wikipédia anglais (3 400, chiffre arrondi) concordent"
   }
  },
  "fi-512": {
@@ -5935,6 +5950,23 @@
    "v": "vide",
    "url": "https://newsroom.bugatti.com/api/fr/communiques-de-presse/pdf/le-centenaire-de-la-bugatti-type-30-veritable-pierre-angulaire-dans-levolution-de-la-marque",
    "note": "822 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "pg-type8": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_Type_8",
+   "note": "600 à 650 kg : aucune deuxième source pour la Type 8 (les 650 kg trouvés concernent la Type 7) : case vidée"
+  }
+ },
+ "pg-type7": {
+  "poids": {
+   "v": [
+    650
+   ],
+   "url": "https://autoconcept-reviews.com/cars_reviews/peugeot/peugeot-type-7-1896/cars_reviews-peugeot-type-7-1896.html",
+   "note": "corrigé : Autoconcept Reviews et Wikipédia anglais donnent tous deux 650 kg (la carte disait 600)",
+   "url2": "https://wiki.riteme.site/wiki/Peugeot_Type_7"
   }
  }
 }
