@@ -1337,6 +1337,13 @@
    "v": "ok",
    "url": "data/confirmations/porsche.json",
    "note": "le 800 Nm est celui du moteur thermique seul"
+  },
+  "puissance": {
+   "v": [
+    608
+   ],
+   "url": "https://de.wikipedia.org/wiki/Porsche_918_Spyder",
+   "note": "608 ch : la carte et un autre Wikipédia concordent ; 129 ch (moteurs électriques seuls) retiré"
   }
  },
  "caymangt4": {
@@ -2747,6 +2754,19 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche9044-porsche-panamera-ii-turbo-s-sport-turismo.htm",
+   "note": "315 km/h (Turbo S, donnée constructeur) : zeperfs et ultimatespecs concordent",
+   "url2": "https://www.ultimatespecs.com/car-specs/Porsche/120856/Porsche-Panamera-2021-Executive-Turbo-S.html"
+  },
+  "poids": {
+   "v": [
+    1890
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Porsche/109463/Porsche-Panamera-Sport-Turismo-4S-.html",
+   "note": "1 890 kg (Sport Turismo 4S) : ultimatespecs et la carte concordent ; 2 520 kg non confirmé, retiré"
   }
  },
  "991gt2rs": {
@@ -5673,6 +5693,11 @@
    "v": "ok",
    "url": "https://newsroom.porsche.com/dam/jcr:beb3df6a-d441-459b-8f00-23ce4496b6a8/Datenblatt-Porsche-956-1982.pdf",
    "note": "28 exemplaires : source officielle Porsche (fiche du musée)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Porsche_956",
+   "note": "3,4 s : pas de deuxième source : case vidée"
   }
  },
  "pg-308gti": {
@@ -6196,6 +6221,11 @@
    ],
    "url": "https://newsroom.porsche.com/dam/jcr:d1624934-f418-495a-bb8d-200e266ca5ca/PI20190520e_50%20Jahre%20914_The%20Porsche%20Museum%20celebrates%20the%20mid-engined%20sports%20car.pdf",
    "note": "Porsche donne 177 km/h pour la 1.7 ; la carte disait 178"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Porsche_914",
+   "note": "12,5 s non confirmé (autres Wikipédia : 8,7 à 13,3 s) : case vidée"
   }
  },
  "924": {
@@ -6215,6 +6245,11 @@
    ],
    "url": "https://newsroom.porsche.com/en/press-kits/Forever-Young.-Celebrating-Transaxle/Porsche-924.html",
    "note": "150 684 exemplaires : source officielle Porsche ; la carte disait 151 412"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Porsche_924",
+   "note": "7,7 à 11,0 s non confirmés (autre Wikipédia : 6,9 à 9,6 s) : case vidée"
   }
  },
  "scrs": {
@@ -6315,6 +6350,11 @@
    "url": "https://www.ultimatecarpage.com/spec/3267/Porsche-935-77--Works-.html",
    "note": "588 Nm (ultimatecarpage ; 587,1 Nm chez supercars.net, simple arrondi de conversion) et 784 Nm (stuttcars, à 1 Nm près) : concordent",
    "url2": "https://www.supercars.net/blog/1977%e2%86%921979-porsche-935/"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Porsche_935",
+   "note": "970 kg non confirmé (autre Wikipédia : 710 à 1 025 kg) : case vidée"
   }
  },
  "908": {
@@ -7246,6 +7286,16 @@
    "v": "ok",
    "url": "https://newsroom.porsche.com/dam/jcr:d1624934-f418-495a-bb8d-200e266ca5ca/PI20190520e_50%20Jahre%20914_The%20Porsche%20Museum%20celebrates%20the%20mid-engined%20sports%20car.pdf",
    "note": "« environ 250 km/h » selon Porsche"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/2019/history/porsche-museum-jubilee-50-years-914-typically-porsche-day-special-show.html",
+   "note": "300 ch (première voiture, injection) et 260 ch (seconde, carburateurs) : Porsche (source officielle)"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/2019/history/porsche-museum-jubilee-50-years-914-typically-porsche-day-special-show.html",
+   "note": "2 exemplaires : Porsche (source officielle)"
   }
  },
  "986": {
@@ -7264,6 +7314,12 @@
    ],
    "url": "https://zeperfs.com/fiche723-porsche-boxster-2-5.htm",
    "note": "DIN : 1 250 kg (2.5) à 1 320 kg (S 260 ch) selon zeperfs"
+  },
+  "boite": {
+   "v": "ok",
+   "url": "https://christophorus.porsche.com/fr/2021/398/boxster-25-years.html",
+   "note": "manuelle 5 rapports, Tiptronic S 5 rapports (Porsche, officiel) et manuelle 6 rapports sur le Boxster S (stuttcars)",
+   "url2": "https://www.stuttcars.com/porsche-boxster-986-transmission-codes-1997-2004/"
   }
  },
  "987": {
@@ -7295,6 +7351,12 @@
    "v": "garde",
    "url": "https://zeperfs.com/fiche2815-porsche-cayman.htm",
    "note": "zeperfs : 1 330–1 350 kg DIN ; la carte semble en poids UE, gardée"
+  },
+  "boite": {
+   "v": "Manuelle 5 ou 6 rapports, automatique Tiptronic S 5 rapports ou PDK 7 rapports",
+   "url": "https://www.porsche.com/france/aboutporsche/pressreleases/pof/?id=2008-11-19-1&amp;pool=france",
+   "note": "la boîte PDK 7 rapports remplace la Tiptronic S en 2009 (Porsche, officiel) ; manuelles 5 et 6 rapports, Tiptronic 5 rapports (stuttcars)",
+   "url2": "https://www.stuttcars.com/porsche-model-research/porsche-cayman-research/porsche-cayman-2nd-generation-research-hub/"
   }
  },
  "996": {
@@ -9046,6 +9108,13 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[3.6, 4.8] : compris dans la base officielle rdw ([2.97, 4.81]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": [
+    4.1
+   ],
+   "url": "https://newsroom.porsche.com/dam/jcr:5af5f376-089f-4144-be2e-21e0e0fecfac/Press%20Information%20%E2%80%93%20Porsche%20Cayenne%20GTS%20and%20Cayenne%20Turbo%20S.pdf",
+   "note": "4,1 s (Turbo S) : Porsche (source officielle) ; 7,8 s non confirmé, retiré"
   }
  },
  "ren-nn": {
@@ -9191,6 +9260,11 @@
    "v": "ok",
    "url": "https://configurator.porsche.com/en-WW/model/992130/technical-data",
    "note": "4,1 s : source officielle Porsche"
+  },
+  "boite": {
+   "v": "Manuelle 7 rapports",
+   "url": "https://newsroom.porsche.com/en/2022/products/porsche-911-sport-classic-world-premiere-28164.html",
+   "note": "Porsche (source officielle) : boîte manuelle à sept rapports ; « 6 rapports » corrigé"
   }
  },
  "ren-clio3": {
@@ -9663,6 +9737,54 @@
    "v": "vide",
    "url": "https://fr.wikipedia.org/wiki/Porsche_Panamericana",
    "note": "1 474 kg : pas de deuxième source : case vidée"
+  }
+ },
+ "cayenne1": {
+  "couple": {
+   "v": [
+    310
+   ],
+   "url": "https://zeperfs.com/fiche1417-porsche-cayenne-v6.htm",
+   "note": "310 Nm (V6) : zeperfs, auto-data et Wikipédia concordent ; 750 Nm non confirmé pour la 955, retiré"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/porsche-cayenne-955-facelift-2007-turbo-s-4.8-v8-550hp-awd-tiptronic-s-6721",
+   "note": "4,8 s (Turbo S) et 9,7 s (V6 Tiptronic) : auto-data et la carte concordent",
+   "url2": "http://www.auto-data.net/en/?f=showCar&car_id=6723"
+  }
+ },
+ "993": {
+  "acc": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Porsche_911_(993)",
+   "note": "5,4 à 5,6 s non confirmés (autres Wikipédia : 3,9 à 5,0 s) : case vidée"
+  }
+ },
+ "boxsterconcept": {
+  "poids": {
+   "v": [
+    1250
+   ],
+   "url": "https://de.wikipedia.org/wiki/Porsche_Boxster",
+   "note": "1 250 kg : la carte et un autre Wikipédia concordent ; 1 320 kg non confirmé, retiré"
+  }
+ },
+ "panameraconcept": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Porsche_Panamera",
+   "note": "300 à 570 ch non confirmés (autres Wikipédia : 400 à 680 ch) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Porsche_Panamera",
+   "note": "259 km/h non confirmé : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Porsche_Panamera",
+   "note": "1 770 kg non confirmé : case vidée"
   }
  }
 }
