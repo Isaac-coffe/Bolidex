@@ -2402,6 +2402,22 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (4.08 à 4.08 L, arrondi de conversion)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.techno-science.net/fr/definitions/renault-viva-grand-sport",
+   "note": "130 km/h : la carte (Wikipédia anglais) et Techno-Science (copie de Wikipédia français) concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://flic.kr/photos/93207294@N04/37067348412",
+   "note": "1 500 à 1 900 kg non confirmé (fiche de la collection Renault : 1 520 kg pour le coupé BDV1 ; Planète Renault : deux tonnes) : case vidée"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://motor-car.net/renault/item/23240-renault-viva-grand-sport",
+   "note": "10 782 : la carte, Motor Car History et Renault (officiel : environ 11 000) concordent",
+   "url2": "https://theoriginals.renault.com/en/viva-grand-sport"
   }
  },
  "ren-vivasport": {
@@ -5888,6 +5904,37 @@
    "url": "https://www.conceptcarz.com/s23819/maserati-350s.aspx",
    "note": "seul 335 ch est confirmé (Conceptcarz et Motor Car History, version V12) ; 290 ch non confirmé",
    "url2": "https://www.motor-car.net/maserati/item/22279-maserati-350s"
+  }
+ },
+ "it-vignalegamine": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/s25052/fiat-vignale-gamine.aspx",
+   "note": "450 kg : la carte, Conceptcarz et Motor1 concordent",
+   "url2": "https://es.motor1.com/news/176553/fiat-500-gamine-vignale-1971-clasico/"
+  },
+  "prod": {
+   "v": 300,
+   "url": "https://www.conceptcarz.com/s25052/fiat-vignale-gamine.aspx",
+   "note": "corrigé : Conceptcarz et Classic Trader donnent tous deux environ 300 exemplaires (la carte disait 900, estimation de Wikipédia anglais) ; doute : Carrozzieri Italiani donne 700",
+   "url2": "https://www.classic-trader.com/it/automobili/search/fiat/gamine"
+  }
+ },
+ "bug-type30": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.bugatti.com/api/fr/communiques-de-presse/pdf/le-centenaire-de-la-bugatti-type-30-veritable-pierre-angulaire-dans-levolution-de-la-marque",
+   "note": "75 à 100 ch : la carte et Bugatti (communiqué officiel) concordent"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://newsroom.bugatti.com/api/fr/communiques-de-presse/pdf/le-centenaire-de-la-bugatti-type-30-veritable-pierre-angulaire-dans-levolution-de-la-marque",
+   "note": "145 km/h : la carte et Bugatti (communiqué officiel : 120 à 145 km/h) concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://newsroom.bugatti.com/api/fr/communiques-de-presse/pdf/le-centenaire-de-la-bugatti-type-30-veritable-pierre-angulaire-dans-levolution-de-la-marque",
+   "note": "822 kg : aucune deuxième source trouvée : case vidée"
   }
  }
 }
