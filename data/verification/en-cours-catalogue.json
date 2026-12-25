@@ -474,6 +474,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/formula1/375-f1",
    "note": "350 ch à 7 000 tr/min (Ferrari)"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.ferrari.com/",
+   "note": "278 km/h non confirmé (autre Wikipédia : 280 à 300 km/h) : case vidée"
   }
  },
  "fer-500f2": {
@@ -505,6 +510,11 @@
    "v": "garde",
    "url": "data/confirmations/ferrari.json",
    "note": "désaccord : 250–270 km/h dans le texte italien ; non tranché"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche4300-ferrari-250-california.htm",
+   "note": "6,5 s : aucune deuxième source lisible trouvée : case vidée"
   }
  },
  "fer-250tr": {
@@ -512,6 +522,11 @@
    "v": "garde",
    "url": "data/confirmations/ferrari.json",
    "note": "désaccord : 259 km/h dans le texte anglais ; non tranché"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "302 Nm : aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-250gte": {
@@ -519,6 +534,11 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Ferrari_250_GTE",
    "note": "240 ch ; le 200 du texte vise une autre valeur"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.ziniounlimited.com/ar/publications/enzo/33492/issues/390987/articles",
+   "note": "955 exemplaires : la carte et le magazine Enzo concordent"
   }
  },
  "fer-156f1": {
@@ -555,6 +575,11 @@
    "v": "ok",
    "url": "https://www.classic-trader.com/en/magazine/ferrari-250-gt-berlinetta-lusso-the-best-of-both-worlds",
    "note": "242 Nm (classic-trader, Wikipédia anglaise) ; 255 Nm ailleurs"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche5204-ferrari-250-gt-berlinetta-lusso.htm",
+   "note": "7,5 s : aucune deuxième source lisible trouvée : case vidée"
   }
  },
  "fer-250lm": {
@@ -562,6 +587,11 @@
    "v": "ok",
    "url": "https://www.conceptcarz.com/s11439/news.aspx",
    "note": "295 Nm (conceptcarz), 294 Nm (ultimatecarpage) ; 314 Nm pour certaines versions (mitorosso)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/412_P",
+   "note": "6,1 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-275gtb": {
@@ -577,6 +607,11 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Ferrari_275",
    "note": "442 GTB et 330 GTB/4 : 772 au total ; le 450 de Wikipédia française vise la seule GTB"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/en/fiche4291-ferrari-275-gtb.htm",
+   "note": "294 Nm : ZePerfs donne 295 Nm (une unité d'écart, accepté)"
   }
  },
  "fer-330p4": {
@@ -629,6 +664,11 @@
    "v": "ok",
    "url": "data/confirmations/ferrari.json",
    "note": "le 525 de Wikipédia française compte une seule version"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "7,3 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-mondial": {
@@ -689,6 +729,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/formula1/f2004",
    "note": "605 kg avec liquides et pilote selon ferrari.com"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ferrari.com/en-EN/formula1/f2004",
+   "note": "550 Nm : le site officiel ne le donne pas, aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-fxx": {
@@ -696,6 +741,17 @@
    "v": "ok",
    "url": "data/confirmations/ferrari.json",
    "note": "860 ch pour la FXX Evoluzione"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.encycarpedia.com/fr/ferrari/05-fxx-coupe",
+   "note": "686 Nm : Encycarpedia et AutoScout24 concordent (ZePerfs : 687 Nm)",
+   "url2": "https://www.autoscout24.be/fr/voiture/ferrari/ferrari-fxx/"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.encycarpedia.com/fr/ferrari/05-fxx-coupe",
+   "note": "2,8 s non confirmé (Encycarpedia : 2,9 s ; AutoScout24 : 2,6 s) : case vidée"
   }
  },
  "fer-p45": {
@@ -748,6 +804,24 @@
    "v": "ok",
    "url": "data/confirmations/ferrari.json",
    "note": "le 570 du texte vise la 458 Italia de base"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/176025/ferrari-sergio-vente-pininfarina/",
+   "note": "540 Nm : motor1 et Autofácil concordent",
+   "url2": "https://www.autofacil.es/ferrari/458-italia/2014/12/09/ferrari-sergio-6-unidades/21992.html"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/176025/ferrari-sergio-vente-pininfarina/",
+   "note": "3,0 s : motor1 et Autofácil concordent",
+   "url2": "https://www.autofacil.es/ferrari/458-italia/2014/12/09/ferrari-sergio-6-unidades/21992.html"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/176025/ferrari-sergio-vente-pininfarina/",
+   "note": "6 exemplaires : motor1 et Los Angeles Times concordent",
+   "url2": "https://www.inkl.com/news/ferrari-unleashes-limited-new-models-track-only-fxx-k-sergio-roadster"
   }
  },
  "fer-fxxk": {
@@ -2376,6 +2450,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/auto/challenge-stradale",
    "note": "Ferrari (officiel) : 0 à 100 km/h en 4,1 s"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.whichcar.com.au/?p=539437",
+   "note": "1 288 exemplaires : la carte et Whichcar concordent"
   }
  },
  "fer-612": {
@@ -2383,6 +2462,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/612-scaglietti",
+   "note": "588 Nm : site officiel Ferrari"
   }
  },
  "fer-f430": {
@@ -2390,6 +2474,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://Www.wikipedia.org/wiki/Ferrari_430",
+   "note": "16 750 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-california": {
@@ -2409,6 +2498,11 @@
    "v": "ok",
    "url": "https://fr.wikipedia.org/wiki/Ferrari_458_Italia",
    "note": "3,0 : la carte et une autre source indépendante (tableau Wikipédia fr) concordent"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.continentalautosports.com/ferrari-information/how-many-cars-does-ferrari-make-a-year/",
+   "note": "20 000 non confirmé (environ 15 000 Italia selon Continental Autosports) : case vidée"
   }
  },
  "fer-ff": {
@@ -2497,6 +2591,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.continentalautosports.com/ferrari-information/how-many-cars-does-ferrari-make-a-year/",
+   "note": "1 600 non confirmé (environ 2 000 à 2 500 selon Continental Autosports) : case vidée"
   }
  },
  "fer-812": {
@@ -2566,6 +2665,16 @@
    ],
    "url": "https://www.ferrari.com/en-EN/corporate/articles/812-competizione-and-812-competizione-a-two-interpretations-of-ferraris-racing-soul",
    "note": "plus de 340 km/h selon Ferrari (deux pages officielles) ; 339 km/h selon Wikipédia anglaise"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.ferrari.com/en-EN/articles/ferrari-tailor-made-812-competizione",
+   "note": "1 598 non confirmé : Ferrari (officiel) donne 999 Competizione (et 599 Competizione A, voir doute) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ferrari.com/fr-FR/auto/812-competizione",
+   "note": "692 Nm : le site officiel ne le donne pas, aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-purosangue": {
@@ -3981,6 +4090,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-US/auto/enzo-ferrari",
    "note": "657 Nm selon Ferrari"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ferrari.com/en-EN/auto/enzo-ferrari",
+   "note": "3,1 s contredit : Ferrari (officiel) donne 3,65 s : case vidée"
   }
  },
  "fer-599gto": {
@@ -3988,6 +4102,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/auto/599-gto?newUrl=1&locale=en_GB&market=_ITALY&swf=configurator",
    "note": "620 Nm selon Ferrari"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/fr-FR/magazine/articles/ferrari-gto-bloodline",
+   "note": "599 exemplaires : site officiel Ferrari"
   }
  },
  "fer-monza": {
@@ -4050,6 +4169,16 @@
    ],
    "url": "https://www.ferrari.com/en-EN/auto/308-gtb",
    "note": "1 090 kg à sec pour la 308 GTB de 1975, 1 275 à 1 286 kg pour les GTBi et Quattrovalvole (Ferrari) ; la carte disait 1 050"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "6,5 s non confirmé (autre Wikipédia : 6,1 à 7,0 s) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.ferrarichat.com/forum/posts/139759817",
+   "note": "12 143 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-375plus": {
@@ -4057,6 +4186,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/auto/375-plus",
    "note": "1 030 kg à sec selon Ferrari"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/auction-make/47/Ferrari.aspx",
+   "note": "8 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-750monza": {
@@ -7238,6 +7372,11 @@
    ],
    "url": "https://www.ferrari.com/en-EN/auto/512-s",
    "note": "340 km/h, deux pages ferrari.com concordantes"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://en.wikipedia.com/wiki/Ferrari_512",
+   "note": "815 kg : la carte et Wikipédia anglais (815 à 840 kg) concordent"
   }
  },
  "fer-250p": {
@@ -7245,6 +7384,16 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/auto/250-p",
    "note": "310 ch confirmé par ferrari.com"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://classiccars.fandom.com/wiki/Ferrari_P",
+   "note": "820 kg : aucune deuxième source trouvée : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://classiccars.fandom.com/wiki/Ferrari_P",
+   "note": "4 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "ms-qp5": {
@@ -8308,6 +8457,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/auto/f333-sp",
    "note": "368 km/h confirmé par deux pages Ferrari"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Ferrari",
+   "note": "441 Nm : aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-312pb": {
@@ -8325,6 +8479,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/auto/250-gt-berlinetta",
    "note": "Ferrari : 240 ch (fiche) et « environ 260 ch » (article Ferrari) ; fourchette confirmée"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.ferrarichat.com/forum/posts/139759817",
+   "note": "77 exemplaires : la carte et un relevé châssis par châssis (FerrariChat, source faible) concordent ; d'autres sources donnent 78 à 90"
   }
  },
  "fer-d50": {
@@ -8332,6 +8491,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-FR/history/garage/1955/d50",
    "note": "265 ch confirmé par Ferrari"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/auction-make/47/Ferrari.aspx",
+   "note": "6 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "la-fulvia": {
@@ -11373,6 +11537,55 @@
    "v": "vide",
    "url": "https://zeperfs.com/fiche1625-alpine-v6-gt.htm",
    "note": "1 030 et 1 060 kg non confirmés (autres Wikipédia : 840 à 1 018 kg) : case vidée"
+  }
+ },
+ "fer-288gto": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-US/magazine/articles/GTO-to-F80-via-the-racetrack",
+   "note": "496 Nm : site officiel Ferrari"
+  }
+ },
+ "fer-f2007": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.ferrari.com/en-EN/formula1/f2007",
+   "note": "811 ch : le site officiel ne le donne pas, aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fer-sf25": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.ferrari.com/en-EN/formula1/articles/the-sf-25-revealed",
+   "note": "800 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fer-pinin": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-images/Ferrari",
+   "note": "360 ch : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fer-modulo": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-images/Ferrari",
+   "note": "3,1 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fer-290mm": {
+  "prod": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/auction-make/47/Ferrari.aspx",
+   "note": "4 exemplaires : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fer-125f1": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.ferrari.com/en-SG/history/garage/2021/812-competizione",
+   "note": "710 kg : aucune deuxième source trouvée : case vidée"
   }
  }
 }
