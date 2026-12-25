@@ -3258,6 +3258,14 @@
    ],
    "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/lancia-fulvia-coupe-rally/lancia-restoration",
    "note": "HF 1.2 : 88 ch, HF 1.3 : 101 ch, HF 1.6 : 115 ch (130 ch en version 1016) selon Stellantis Heritage, source officielle ; le registre néerlandais donne 108 ch"
+  },
+  "vmax": {
+   "v": [
+    180,
+    185
+   ],
+   "url": "https://zeperfs.com/fiche3058-lancia-fulvia-coupe-1600-hf.htm",
+   "note": "1600 HF : 185 km/h (zeperfs), 180 km/h (automobile-sportive)"
   }
  },
  "ar-tz": {
@@ -3594,6 +3602,14 @@
    ],
    "url": "https://www.maserati.com/us/en/brand/maserati-classic-cars/quattroporte/quattroporte-i-first-series",
    "note": "Maserati donne 210 km/h (4.2) et 230 km/h (4.7) ; la presse de l'époque annonçait 230 puis 245–255 km/h (L'Automobile ACI, auto motor und sport)"
+  },
+  "poids": {
+   "v": [
+    1650,
+    1810
+   ],
+   "url": "https://www.maserati.com/in/en/brand/maserati-classic-cars/quattroporte/quattroporte-i-second-series",
+   "note": "maserati.com : 1 810 kg à sec (2e série) ; 1 650 gardé"
   }
  },
  "ms-qp3": {
@@ -4482,6 +4498,11 @@
    "v": "ok",
    "url": "https://www.maserati.com/us/en/brand/maserati-classic-cars/gran-turismo/mistral",
    "note": "255 km/h (Maserati, fiches 3.5 et 3.7)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.maserati.com/us/en/brand/maserati-classic-cars/gran-turismo/mistral",
+   "note": "1 430 kg à sec confirmé par maserati.com"
   }
  },
  "ms-indy": {
@@ -4984,6 +5005,50 @@
    ],
    "url": "https://zeperfs.com/fiche5287-maserati-quattroporte-v-v8-auto.htm",
    "note": "265 (Sport GT) et 270 km/h (V8 Auto) selon zeperfs ; deuxième source non trouvée (doute)"
+  }
+ },
+ "ms-ghibli67": {
+  "poids": {
+   "v": "ok",
+   "url": "https://dealers.maserati.com/dealers/us/en/charleston/index/maserati/history/ghibli.html",
+   "note": "1 530 kg selon une page Maserati, dans la fourchette"
+  }
+ },
+ "ms-a6": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/2000-gran-turismo",
+   "note": "maserati.com : A6G 2000, 1 100 kg à sec"
+  }
+ },
+ "la-flavia": {
+  "puissance": {
+   "v": [
+    78,
+    115
+   ],
+   "url": "https://zeperfs.com/fiche10634-lancia-flavia-berlina-1500.htm",
+   "note": "78 ch (Berlina 1500) à 115 ch (Flavia 2 Coupé 2000) selon zeperfs (une seule source : doute)"
+  },
+  "vmax": {
+   "v": [
+    148,
+    173
+   ],
+   "url": "https://zeperfs.com/fiche6567-lancia-flavia-coupe-1800.htm",
+   "note": "148 km/h (Berlina 1500) à 173 km/h (Coupé 1800) selon zeperfs ; les 2000 pourraient aller plus vite (doute)"
+  }
+ },
+ "fi-punto1": {
+  "vmax": {
+   "v": "garde",
+   "url": "https://zeperfs.com/fiche2117-fiat-punto-gt.htm",
+   "note": "trouvé seulement la GT (200–205 km/h, zeperfs + automobile-sportive), pas les petites versions : case laissée vide"
+  },
+  "poids": {
+   "v": "garde",
+   "url": "https://zeperfs.com/fiche154-fiat-punto-gt.htm",
+   "note": "trouvé seulement la GT (1 000–1 036 kg) : case laissée vide"
   }
  }
 }
