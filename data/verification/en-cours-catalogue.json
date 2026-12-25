@@ -1267,6 +1267,14 @@
    ],
    "url": "https://zeperfs.com/fiche12786-renault-20-ts-bv5.htm",
    "note": "R20 TS 1 280 kg DIN selon zeperfs ; la carte disait 1 175"
+  },
+  "puissance": {
+   "v": [
+    64,
+    115
+   ],
+   "url": "https://zeperfs.com/fiche3792-renault-20-tx.htm",
+   "note": "R20 TS 110 ch et TX 115 ch selon zeperfs ; la carte s'arrêtait à 90"
   }
  },
  "ren-r30": {
@@ -4152,6 +4160,14 @@
    ],
    "url": "https://zeperfs.com/fiche1090-citroen-c5-v6.htm",
    "note": "C5 V6 : 240 km/h en boîte manuelle, 232 km/h en automatique (zeperfs, données constructeur)"
+  },
+  "poids": {
+   "v": [
+    1290,
+    1480
+   ],
+   "url": "https://zeperfs.com/fiche7811-citroen-c5-1-8-16v.htm",
+   "note": "DIN : 1 290 kg (1.8 16V) à 1 480 kg (V6) selon zeperfs ; 2 171 kg de la carte = sans doute un PTAC (doute)"
   }
  },
  "cit-cactus": {
@@ -4303,6 +4319,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/en/fiche3047-citroen-c5-ii-3-0-hdi.htm",
    "note": "230 km/h (3.0 V6) et 243 km/h (3.0 HDi 240) selon zeperfs"
+  },
+  "puissance": {
+   "v": [
+    110,
+    240
+   ],
+   "url": "https://zeperfs.com/fiche2585-citroen-c5-ii-1-6-hdi.htm",
+   "note": "la C5 II 1.6 HDi fait 110 ch selon zeperfs ; 240 ch (3.0 HDi) confirmé"
   }
  },
  "991r": {
@@ -5775,6 +5799,66 @@
    ],
    "url": "https://zeperfs.com/fiche2721-citroen-c4-1-6i-16v.htm",
    "note": "DIN : 1 175 kg (1.6i) à 1 337 kg (VTS) selon zeperfs ; 1.4 non trouvée (doute)"
+  }
+ },
+ "cit-ds5": {
+  "poids": {
+   "v": [
+    1500,
+    1530
+   ],
+   "url": "https://zeperfs.com/fiche4250-citroen-ds5-hdi.htm",
+   "note": "DS5 HDi 163 : 1 530 kg DIN selon zeperfs"
+  }
+ },
+ "pg-20082": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche9476-peugeot-2008-ii-1-5-bluehdi.htm",
+   "note": "196 à 201 km/h selon zeperfs, dans la fourchette"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche12483-peugeot-2008-ii-1-2-hybrid-e-dcs6.htm",
+   "note": "1 192 à 1 297 kg DIN selon zeperfs, dans la fourchette"
+  }
+ },
+ "pg-2082": {
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche10308-peugeot-208-ii-1-2-puretech.htm",
+   "note": "980 à 1 133 kg DIN selon zeperfs, dans la fourchette"
+  }
+ },
+ "pg-3083": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche9538-peugeot-308-iii-1-2-puretech.htm",
+   "note": "198 et 235 km/h confirmés par zeperfs"
+  }
+ },
+ "ren-r5": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche3955-renault-5-ls-ts-1-3.htm",
+   "note": "151 et 154 km/h selon zeperfs, dans la fourchette"
+  }
+ },
+ "ren-r16": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4878-renault-16-ts.htm",
+   "note": "163 et 165 km/h selon zeperfs, dans la fourchette"
+  }
+ },
+ "ren-velsatis": {
+  "vmax": {
+   "v": [
+    200,
+    231
+   ],
+   "url": "https://zeperfs.com/fiche438-renault-vel-satis-2-2-dci.htm",
+   "note": "200 km/h (2.2 dCi) à 211 km/h (2.0 dCi) selon zeperfs ; 231 gardé (V6)"
   }
  }
 }
