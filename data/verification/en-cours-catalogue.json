@@ -1523,6 +1523,14 @@
    ],
    "url": "https://www.caradisiac.com/Tous-les-modeles-50149.htm",
    "note": "140 km/h (1re génération) et 145 km/h (2e) selon Caradisiac, autobild et auta5p ; 135 km/h pour le break Marly ; 139 et 160 non recoupés"
+  },
+  "poids": {
+   "v": [
+    1152,
+    1300
+   ],
+   "url": "https://zeperfs.com/fiche10701-simca-vedette-v8.htm",
+   "note": "1 152 kg à sec (zeperfs) ; 1 300 kg pour la Présidence (lautomobileancienne.com)"
   }
  },
  "fr-simca1000": {
@@ -2545,6 +2553,14 @@
    "v": "garde",
    "url": "https://www.techno-science.net/fr/definitions/simca-aronde",
    "note": "environ 1 400 000 (techno-science) contre 1 274 859 sur la carte"
+  },
+  "poids": {
+   "v": [
+    930,
+    1090
+   ],
+   "url": "https://zeperfs.com/en/fiche9939-simca-aronde-grand-large.htm",
+   "note": "zeperfs : 930 kg (Grand Large), 950 kg à sec (P60) ; bas de fourchette élargi"
   }
  },
  "fr-simca8": {
@@ -4064,6 +4080,19 @@
    ],
    "url": "https://zeperfs.com/fiche3909-peugeot-504-ti.htm",
    "note": "504 Ti : 1 220 kg DIN (zeperfs) ; 1 081 à 1 295 kg selon les versions (auto.ru) ; 1 200 à 1 300 kg (Wikipédia anglaise) ; hors break"
+  },
+  "puissance": {
+   "v": [
+    70,
+    110
+   ],
+   "url": "https://lautomobileancienne.com/peugeot-504-1968-1983/",
+   "note": "lautomobileancienne : 75 ch (Diesel), 98 ch et 110 ch (injection) ; zeperfs : 82 et 93 ch"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4011-peugeot-504-2-0.htm",
+   "note": "156 et 162 km/h selon zeperfs, dans la fourchette"
   }
  },
  "pg-402": {
@@ -4488,6 +4517,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche8575-peugeot-304-s.htm",
    "note": "160 km/h pour la 304 S (zeperfs)"
+  },
+  "puissance": {
+   "v": [
+    55,
+    75
+   ],
+   "url": "https://lautomobileancienne.com/peugeot-304-1969-1980/",
+   "note": "lautomobileancienne : 55 ch (Diesel), 65 ch, 74 ch (S)"
   }
  },
  "pg-104zs": {
@@ -5556,6 +5593,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche6569-peugeot-204.htm",
    "note": "850 kg DIN selon zeperfs (la carte : 851)"
+  },
+  "puissance": {
+   "v": [
+    52,
+    55
+   ],
+   "url": "https://zeperfs.com/fiche6569-peugeot-204.htm",
+   "note": "53 ch (zeperfs), 52 ch et 55 ch coupé (lautomobileancienne.com)"
   }
  },
  "pg-406": {
@@ -6079,6 +6124,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche3955-renault-5-ls-ts-1-3.htm",
    "note": "151 et 154 km/h selon zeperfs, dans la fourchette"
+  },
+  "poids": {
+   "v": [
+    830,
+    870
+   ],
+   "url": "https://zeperfs.com/fiche5501-renault-5-ts-tx-1-4.htm",
+   "note": "zeperfs : 830 kg DIN (TS-TX) à 870 kg (Alpine Turbo) ; versions trouvées seulement (une seule source : doute)"
   }
  },
  "ren-r16": {
@@ -6505,6 +6558,40 @@
    "v": "ok",
    "url": "https://www.automobile-sportive.com/guide/renault/twingo-rs.php",
    "note": "201 km/h pour la Twingo RS (automobile-sportive)"
+  }
+ },
+ "fr-solara": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4144-simca-1308-gt.htm",
+   "note": "85 ch pour la 1308 GT selon zeperfs, dans la fourchette"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4144-simca-1308-gt.htm",
+   "note": "1 050 kg DIN confirmé par zeperfs"
+  }
+ },
+ "fr-simca1301": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche11465-simca-1500.htm",
+   "note": "66 ch (1500) et 70 ch (1301 Spécial) selon zeperfs"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche11465-simca-1500.htm",
+   "note": "978 kg DIN (1500) selon zeperfs"
+  }
+ },
+ "pg-504pickup": {
+  "puissance": {
+   "v": [
+    55,
+    96
+   ],
+   "url": "https://lautomobileancienne.com/peugeot-504-pick-up-1980-2005/",
+   "note": "lautomobileancienne : 55 à 79 ch selon les moteurs ; 96 gardé (doute)"
   }
  }
 }
