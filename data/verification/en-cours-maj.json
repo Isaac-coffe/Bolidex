@@ -86,6 +86,12 @@
    "v": "ok",
    "url": "https://it.wikipedia.org/wiki/Ferrari_250_GT_Coup%C3%A9",
    "note": "250 : la carte et une autre source indépendante (article Wikipédia it) concordent"
+  },
+  "prod": {
+   "v": 350,
+   "url": "https://de.wikipedia.org/wiki/Ferrari_250_GT_Coupé",
+   "note": "400 contredit : Wikipédia allemand et article français donnent 350 (autres : 335 et 343)",
+   "url2": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Coupé_Pinin_Farina"
   }
  },
  "fi-type1": {
@@ -342,6 +348,113 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Renault_Eolab",
    "note": "54 : la carte et une autre source indépendante (article Wikipédia en) concordent"
+  }
+ },
+ "po-909bergspyder": {
+  "poids": {
+   "v": "ok",
+   "url": "https://media.porsche.com/mediakit/digital-sound-night/en/vehicles/porsche-909-bergspyder",
+   "note": "384 kg (huile et carburant compris) : site officiel Porsche ; les 430 kg des Wikipédia allemande et française ne sont pas retenus"
+  }
+ },
+ "lb-fenomeno": {
+  "prod": {
+   "v": "ok",
+   "url": "https://media.lamborghini.com/english/latest-news/fenomeno-roadster--the-most-powerful-open-top-ever-created-by-lamborghini/s/5b268b19-8364-4399-9dc2-226414184a86",
+   "note": "44 = 29 coupés + 15 Roadster (chiffres officiels Lamborghini) ; pas de carte séparée pour le Roadster, donc on les compte ensemble (règle d'Isaac du 25/12/2026)",
+   "url2": "https://www.lamborghini.com/en-en/models/few-off/fenomeno"
+  }
+ },
+ "fr-dynamic": {
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Panhard_et_Levassor_Dynamic",
+   "note": "2 592 non confirmé (Wikipédia anglais : 2 742 ; conceptcarz : 2 581 ; autres Wikipédia : 358) : case vidée"
+  }
+ },
+ "fr-panhardcs": {
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Panhard_CS",
+   "note": "6 046 non confirmé (les sources donnent des chiffres par version : 2 173 Type X72, 1 310 Type X69) : case vidée"
+  }
+ },
+ "bug-visiongranturismo": {
+  "poids": {
+   "v": [
+    1724
+   ],
+   "url": "https://en.wikipedia.org/wiki/Bugatti_Vision_Gran_Turismo",
+   "note": "1 400 kg contredit : Wikipédia anglais et italien donnent tous deux 1 724 kg",
+   "url2": "https://it.wikipedia.org/wiki/Bugatti_Vision_Gran_Turismo"
+  }
+ },
+ "fer-250gtcabrioletpininfarin": {
+  "poids": {
+   "v": [
+    1050
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Cabriolet_Pinin_Farina",
+   "note": "1 200 kg contredit : Wikipédia anglais et français donnent tous deux 1 050 kg",
+   "url2": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Cabriolet_Pinin_Farina"
+  }
+ },
+ "fi-8hp": {
+  "poids": {
+   "v": [
+    1000
+   ],
+   "url": "https://en.wikipedia.org/wiki/Fiat_8_HP",
+   "note": "800 kg contredit : Wikipédia anglais, espagnol et français donnent tous 1 000 kg",
+   "url2": "https://es.wikipedia.org/wiki/Fiat_8_HP"
+  }
+ },
+ "fr-simca2000": {
+  "vmax": {
+   "v": [
+    270
+   ],
+   "url": "https://en.wikipedia.org/wiki/Abarth_Simca_2000",
+   "note": "230 km/h contredit : Wikipédia anglais et italien donnent tous deux 270 km/h",
+   "url2": "https://it.wikipedia.org/wiki/Simca_Abarth_2000"
+  }
+ },
+ "it-simca2000": {
+  "vmax": {
+   "v": [
+    270
+   ],
+   "url": "https://en.wikipedia.org/wiki/Abarth_Simca_2000",
+   "note": "230 km/h contredit : Wikipédia anglais et italien donnent tous deux 270 km/h",
+   "url2": "https://it.wikipedia.org/wiki/Simca_Abarth_2000"
+  }
+ },
+ "ren-typeax": {
+  "poids": {
+   "v": [
+    750
+   ],
+   "url": "https://en.wikipedia.org/wiki/Renault_AX",
+   "note": "800 kg contredit : Wikipédia anglais et italien donnent tous deux 750 kg",
+   "url2": "https://it.wikipedia.org/wiki/Renault_Type_AX"
+  }
+ },
+ "pg-type173": {
+  "puissance": {
+   "v": [
+    29
+   ],
+   "url": "https://en.wikipedia.org/wiki/Peugeot_Type_173",
+   "note": "10 ch contredit (probablement la puissance fiscale) : Wikipédia anglais et italien donnent tous deux 29 ch",
+   "url2": "https://it.wikipedia.org/wiki/Peugeot_Type_173"
+  }
+ },
+ "ar-rm": {
+  "prod": {
+   "v": 500,
+   "url": "https://es.wikipedia.org/wiki/Alfa_Romeo_RM",
+   "note": "538 non confirmé : Wikipédia espagnol et italien donnent tous deux 500",
+   "url2": "https://it.wikipedia.org/wiki/Alfa_Romeo_RM"
   }
  }
 }
