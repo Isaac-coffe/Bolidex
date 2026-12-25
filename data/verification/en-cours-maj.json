@@ -138,6 +138,20 @@
    "v": "ok",
    "url": "https://it.wikipedia.org/wiki/Ferrari_250_P",
    "note": "310 : la carte et une autre source indépendante (article Wikipédia it) concordent"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/car-specs/Ferrari/137999/Ferrari-250-P.html",
+   "note": "760 kg : la carte, Ultimate Specs et S Brace Engineering concordent",
+   "url2": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-250-p"
+  },
+  "vmax": {
+   "v": [
+    290
+   ],
+   "url": "https://www.ultimatespecs.com/car-specs/Ferrari/137999/Ferrari-250-P.html",
+   "note": "corrigé : Ultimate Specs et S Brace Engineering donnent tous deux 290 km/h (la carte disait 270)",
+   "url2": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-250-p"
   }
  },
  "fer-250gtcoupepininfarina": {
@@ -387,6 +401,12 @@
    "v": "ok",
    "url": "https://de.wikipedia.org/wiki/Maserati_6CM",
    "note": "175 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.ultimatecarpage.com//spec/667/Maserati-6CM.html",
+   "note": "230 km/h : la carte, Ultimatecarpage et Conceptcarz concordent",
+   "url2": "https://www.conceptcarz.com/s13278/Maserati-6CM.aspx"
   }
  },
  "pg-type125": {
@@ -945,6 +965,12 @@
    "v": "vide",
    "url": "https://www.supercars.net/blog/all-brands/ferrari/ferrari-race-cars",
    "note": "300 ch contredit (article italien : 280 ch), aucune autre source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-340-mm",
+   "note": "850 kg : la carte, S Brace Engineering et Supercars.net concordent",
+   "url2": "https://www.supercars.net/blog/1953-ferrari-340-mm"
   }
  },
  "fer-860monza": {
@@ -5639,6 +5665,19 @@
    ],
    "url": "https://www.maserati.com/az/en/brand/maserati-classic-cars/biturbo-and-derivates/228",
    "note": "seul 1 240 kg est confirmé (Maserati officiel) ; 1 307 kg non confirmé"
+  }
+ },
+ "cit-aircross": {
+  "acc": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/Citroen-devoile-le-concept-Aircross-101961.htm",
+   "note": "4,5 s : la carte, Caradisiac et km77 concordent",
+   "url2": "https://www.km77.com/coches/citroen/aircross-prototipo/informacion/citroen-aircross-prototipo-2015-informacion-general"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/Citroen-devoile-le-concept-Aircross-101961.htm",
+   "note": "90 km/h : aucune deuxième source ne donne de vitesse maximale (les sources citent seulement 50 km d'autonomie électrique) : case vidée"
   }
  }
 }
