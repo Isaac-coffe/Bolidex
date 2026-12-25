@@ -2671,6 +2671,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (3.62 à 3.62 L, arrondi de conversion)"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://all-andorra.com/renault-vivasport-roadster-spider-from-1935/",
+   "note": "125 à 130 km/h : seul Wikipédia anglais (source de la carte) le donne ; All Andorra dit 120 km/h : case vidée"
   }
  },
  "ms-karif": {
@@ -7638,6 +7643,82 @@
    "v": "vide",
    "url": "https://conceptcarz.com/s10295/voisin-c30.aspx",
    "note": "1 100 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-pegase": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/s11845/amilcar-type-g36-pegase.aspx",
+   "note": "1 280 kg : Conceptcarz donne 1 520 kg (version G36) ; non confirmé : case vidée"
+  }
+ },
+ "ms-v8ri": {
+  "prod": {
+   "v": "ok",
+   "url": "https://www.ultimatecarpage.com/txt/4510/2/Maserati-V8RI.html",
+   "note": "4 exemplaires : Ultimatecarpage et Conceptcarz concordent",
+   "url2": "https://www.conceptcarz.com/s28642/maserati-v8ri.aspx"
+  }
+ },
+ "bug-type28": {
+  "poids": {
+   "v": "vide",
+   "url": "https://all-andorra.com/bugatti-t28-torpedo-from-1921/",
+   "note": "890 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-fv4": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.autobild.de/marken-modelle/facel-vega/vega/fv/",
+   "note": "230 km/h : la carte (Wikipédia français) et Auto Bild concordent"
+  },
+  "poids": {
+   "v": "garde",
+   "url": "https://www.classicdriver.com/en/node/508845",
+   "note": "1 750 kg : la base d'immatriculation néerlandaise (RDW) donne 1 660 à 1 860 kg pour les FV4 ; valeur dans la fourchette, gardée (doute : pas de deuxième source exacte)"
+  }
+ },
+ "it-3": {
+  "puissance": {
+   "v": [
+    113
+   ],
+   "url": "https://www.hdmotori.it/car/evo-evo-3-15-benzina/",
+   "note": "113 à 116 ch : seul 113 ch est confirmé (HDmotori, Auto.it) ; 116 ch est la DR 3, autre modèle",
+   "url2": "https://www.auto.it/marche/evo-evo/modelli/evo-3-2027/evo-3-15-113cv-2127903"
+  },
+  "couple": {
+   "v": [
+    140
+   ],
+   "url": "https://www.hdmotori.it/car/evo-evo-3-15-benzina/",
+   "note": "140 à 270 Nm : seul 140 Nm est confirmé (HDmotori, Al Volante)",
+   "url2": "https://www.alvolante.it/listino_auto/evo-3/1.5-sommario"
+  },
+  "vmax": {
+   "v": [
+    170
+   ],
+   "url": "https://www.hdmotori.it/car/evo-evo-3-15-benzina/",
+   "note": "130 à 170 km/h : seul 170 km/h est confirmé (HDmotori, Al Volante)",
+   "url2": "https://www.alvolante.it/listino_auto/evo-3/1.5-sommario"
+  },
+  "acc": {
+   "v": [
+    14.2
+   ],
+   "url": "https://www.hdmotori.it/car/evo-evo-3-15-benzina/",
+   "note": "12 à 14,2 s : seul 14,2 s est confirmé (HDmotori, Automoto)",
+   "url2": "https://www.automoto.it/catalogo/evo/evo-3/15-113cv/161764"
+  },
+  "poids": {
+   "v": [
+    1230
+   ],
+   "url": "https://www.hdmotori.it/car/evo-evo-3-15-benzina/",
+   "note": "1 230 à 1 535 kg : seul 1 230 kg est confirmé (HDmotori, Auto.it)",
+   "url2": "https://www.auto.it/marche/evo-evo/modelli/evo-3-2027/evo-3-15-113cv-2127903"
   }
  }
 }
