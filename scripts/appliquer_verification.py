@@ -23,6 +23,10 @@ Ce que fait le script :
     data/confirmations/manuel-catalogue.json.
 Il ne touche ni aux photos ni aux cartes de la mise à jour (« -maj »).
 
+Le script peut être relancé après de nouvelles vérifications : les décisions
+déjà reportées (même carte, même champ, même décision, d'après le journal)
+sont sautées, pour ne pas répéter les notes du doute.
+
 À lancer seulement quand aucun robot n'écrit dans data/cartes.json sur la
 branche (règle d'Isaac : un seul robot qui écrit cartes.json à la fois).
 """
@@ -65,7 +69,9 @@ def main():
         for champ, d in champs.items():
             decisions[(cid, champ)] = dict(d, auto=False)
 
-    journal, compte, absentes = {}, {"corrigé": 0, "confirmé": 0, "gardé": 0, "ignoré": 0}, []
+    chemin_journal = RACINE / "data/confirmations/manuel-catalogue.json"
+    journal = json.loads(chemin_journal.read_text(encoding="utf-8")) if chemin_journal.exists() else {}
+    compte, absentes = {"corrigé": 0, "confirmé": 0, "gardé": 0, "ignoré": 0, "déjà reporté": 0}, []
     notes = {}
     for (cid, champ), d in sorted(decisions.items()):
         c = par_id.get(cid)
@@ -74,9 +80,13 @@ def main():
             continue
         if str(c.get("liste", "")).endswith("-maj"):
             continue
+        v = d["v"]
+        deja = journal.get(cid, {}).get(champ)
+        if deja and deja.get("decision") == v:
+            compte["déjà reporté"] += 1
+            continue
         ancienne = c.get(champ)
         vide = ancienne in (None, "", [])
-        v = d["v"]
         if v == "ok":
             if vide:
                 verdict = "ignoré"   # rien à confirmer : la case est vide
@@ -99,13 +109,14 @@ def main():
         compte[verdict] += 1
         journal.setdefault(cid, {})[champ] = {"verdict": verdict, "ancienne_valeur": ancienne,
                                               "nouvelle_valeur": c.get(champ), "url": d.get("url", ""),
-                                              "note": d.get("note", ""), "automatique": d["auto"]}
+                                              "note": d.get("note", ""), "automatique": d["auto"],
+                                              "decision": v}
     for cid, lignes in notes.items():
         c = par_id[cid]
         c["doute"] = ((c.get("doute") or "") + f" Recoupement du {DATE} (Claude, IA) : " + " ; ".join(lignes) + ".").strip()
 
     (RACINE / "data/cartes.json").write_text(json.dumps(cartes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (RACINE / "data/confirmations/manuel-catalogue.json").write_text(
+    chemin_journal.write_text(
         json.dumps(journal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(compte, ensure_ascii=False), "cartes absentes :", sorted(set(absentes)))
 
