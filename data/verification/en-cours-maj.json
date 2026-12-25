@@ -5351,5 +5351,77 @@
    "url": "https://en.wikipedia.org/wiki/Bugatti_Type_1",
    "note": "231 à 270 kg : seule la source de la carte (Wikipédia anglais) et ses copies le donnent : case vidée"
   }
+ },
+ "ren-koleosi": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://cars-data.com/en/renault/koleos/2008/engines",
+   "note": "170 à 175 ch : la carte, Cars-Data (170 et 175 hp) et L'argus (170 ch) concordent",
+   "url2": "https://www.largus.fr/actualite-automobile/renault-koleos-melange-des-genres-158275_p_3.html"
+  },
+  "couple": {
+   "v": [
+    360
+   ],
+   "url": "https://cars-data.com/en/renault/koleos/2008/engines",
+   "note": "seul 360 Nm est confirmé (Cars-Data, Fiches-Auto) ; 233 Nm non confirmé (le 2.5 essence donne 226 Nm)",
+   "url2": "https://www.fiches-auto.fr/fiche-technique-renault/specs-288-technique-renault-koleos.php"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://cars-data.com/en/renault/koleos/2008/engines",
+   "note": "184 à 194 km/h : Cars-Data (194 km/h) et Fiches-Auto (185 km/h, à une unité près) concordent avec la carte",
+   "url2": "https://www.fiches-auto.fr/fiche-technique-renault/specs-288-technique-renault-koleos.php"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://cars-data.com/en/renault/koleos/2008/engines",
+   "note": "9,3 à 10,4 s : la carte, Cars-Data (9,3 s) et AutoScout24 (10,4 s) concordent",
+   "url2": "https://www.autoscout24.be/fr/voiture/caracteristiques-techniques/renault/koleos/koleos-2-0-dci-4x4-intens-suv-4x4-pick-up-diesel-8143/"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-288-technique-renault-koleos.php",
+   "note": "1 564 à 1 784 kg non confirmés (Fiches-Auto : 1 655 à 1 696 kg) : case vidée"
+  }
+ },
+ "ar-diva": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.autoblog.it/post/3581/alfa-diva-alfa-da-corsa",
+   "note": "290 ch : la carte, Autoblog.it et Al Volante concordent",
+   "url2": "https://www.alvolante.it/news/alfa_romeo_diva-172951044"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.alvolante.it/news/alfa_romeo_diva-172951044",
+   "note": "5,0 s : la carte, Al Volante et Automoto concordent",
+   "url2": "https://www.automoto.it/news/alfa-romeo-diva.html"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.museoalfaromeo.com/en-us/news/Pages/EventArchive2020/Alfa-Romeo-Diva.aspx",
+   "note": "1 exemplaire : la carte et le Musée Alfa Romeo (officiel, concept de 2006) concordent, règle des concepts uniques"
+  }
+ },
+ "lb-faena": {
+  "prod": {
+   "v": "ok",
+   "url": "https://carrozzieri-italiani.com/listing/lamborghini-faena",
+   "note": "1 exemplaire : la carte, Carrozzieri Italiani et My Car Quest concordent",
+   "url2": "https://mycarquest.com/2022/01/lamborghini-faena-coupe-frua.html"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://mycarquest.com/2022/01/lamborghini-faena-coupe-frua.html",
+   "note": "1 680 kg non confirmé (My Car Quest : 1 835 kg) : case vidée"
+  }
+ },
+ "po-542": {
+  "prod": {
+   "v": "vide",
+   "url": "https://it.wikipedia.org/wiki/Porsche_542",
+   "note": "2 : aucune deuxième source trouvée : case vidée"
+  }
  }
 }
