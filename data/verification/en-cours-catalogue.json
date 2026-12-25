@@ -351,6 +351,11 @@
    "v": "garde",
    "url": "data/confirmations/ferrari.json",
    "note": "désaccord : 289 km/h dans le texte italien ; non tranché"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/375-mm",
+   "note": "900 kg à sec confirmé par Ferrari"
   }
  },
  "fer-250california": {
@@ -576,6 +581,14 @@
    "v": "ok",
    "url": "https://www.ferrari.com/corse-clienti/599xx",
    "note": "1 345 kg selon Ferrari ; les autres chiffres sont ceux de la 599 GTB de route"
+  },
+  "puissance": {
+   "v": [
+    700,
+    730
+   ],
+   "url": "https://www.ferrari.com/en-US/corse-clienti/599xx",
+   "note": "Ferrari annonce 700 ch dans le texte et 730 ch dans la fiche ; la carte ne gardait que 730"
   }
  },
  "fer-sergio": {
@@ -999,6 +1012,14 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "poids": {
+   "v": [
+    1625,
+    2000
+   ],
+   "url": "https://zeperfs.com/fiche12927-peugeot-5008-iii-hybrid.htm",
+   "note": "le 5008 III Hybrid 136 pèse 1 625 kg DIN selon zeperfs ; 2 000 gardé (électrique)"
   }
  },
  "pg-proxima": {
@@ -1598,6 +1619,14 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "puissance": {
+   "v": [
+    54,
+    72
+   ],
+   "url": "https://zeperfs.com/en/fiche13603-citroen-c1-1-4-hdi.htm",
+   "note": "la C1 1.4 HDi fait 54 ch selon zeperfs ; 68 ch (1.0i) confirmé"
   }
  },
  "cit-c4picasso1": {
@@ -4009,6 +4038,11 @@
    ],
    "url": "https://fr.wikipedia.org/wiki/Renault_Clio_I",
    "note": "790 à 990 kg (Wikipédia française) ; 850 kg (1.4) à 975–990 kg (16S, 16V) selon zeperfs"
+  },
+  "puissance": {
+   "v": "garde",
+   "url": "https://zeperfs.com/fiche527-renault-clio-16s.htm",
+   "note": "zeperfs : Clio 16S 140 ch, Williams 150 ch ; la carte s'arrête à 137 (Williams sans doute à part) : gardé"
   }
  },
  "ren-meganers3": {
@@ -4068,6 +4102,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/history/garage/2022/499p",
    "note": "500 kW, soit 680 ch (Ferrari)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/hypercar/ferrari-499p",
+   "note": "poids minimum 1 030 kg confirmé par Ferrari"
   }
  },
  "pg-908hdi": {
@@ -4175,6 +4214,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche7286-citroen-c4-cactus-1-2-puretech-ph2.htm",
    "note": "171 km/h (1.2 VTi 82 ch) à 207 km/h (PureTech 131 ch) selon zeperfs, dans la fourchette de la carte"
+  },
+  "poids": {
+   "v": [
+    965,
+    1072
+   ],
+   "url": "https://zeperfs.com/en/fiche10567-citroen-c4-cactus-1-2-vti.htm",
+   "note": "DIN : 965 kg (1.2 VTi 82) à 1 070 kg (1.6 BlueHDi) selon zeperfs"
   }
  },
  "pg-607": {
@@ -5441,6 +5488,14 @@
    ],
    "url": "https://zeperfs.com/en/fiche6946-renault-espace-iii-v6-a-24v.htm",
    "note": "130 ch (2.2 dCi) à 194 ch (V6 24V) selon zeperfs ; petites versions non trouvées (doute)"
+  },
+  "poids": {
+   "v": [
+    1571,
+    1695
+   ],
+   "url": "https://zeperfs.com/fiche5502-renault-grand-espace-iii-v6-24-auto.htm",
+   "note": "zeperfs : 1 650 kg (V6) et 1 695 kg (Grand Espace V6 24) DIN"
   }
  },
  "ren-maxi5turbo": {
@@ -5859,6 +5914,54 @@
    ],
    "url": "https://zeperfs.com/fiche438-renault-vel-satis-2-2-dci.htm",
    "note": "200 km/h (2.2 dCi) à 211 km/h (2.0 dCi) selon zeperfs ; 231 gardé (V6)"
+  }
+ },
+ "pg-508pse": {
+  "poids": {
+   "v": [
+    1850,
+    1875
+   ],
+   "url": "https://zeperfs.com/fiche8788-peugeot-508-ii-pse.htm",
+   "note": "DIN : 1 850 kg (berline) et 1 875 kg (SW) selon zeperfs (une seule source : doute)"
+  }
+ },
+ "fer-f2002": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/formula1/f2002",
+   "note": "600 kg (avec liquides et pilote) confirmé par Ferrari"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/history/garage/2002/f2002",
+   "note": "835 ch confirmé par Ferrari"
+  }
+ },
+ "fer-212inter": {
+  "vmax": {
+   "v": [
+    200
+   ],
+   "url": "https://www.ferrari.com/en-EN/auto/212-inter",
+   "note": "ferrari.com donne 200 km/h ; la carte disait 187"
+  }
+ },
+ "fer-333sp": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/f333-sp",
+   "note": "368 km/h confirmé par deux pages Ferrari"
+  }
+ },
+ "fer-312pb": {
+  "vmax": {
+   "v": [
+    320,
+    350
+   ],
+   "url": "https://www.ferrari.com/en-EN/auto/312-p",
+   "note": "ferrari.com : 320 km/h (312 P de 1971) ; 350 gardé (doute)"
   }
  }
 }
