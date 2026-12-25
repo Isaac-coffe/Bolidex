@@ -764,6 +764,11 @@
    "v": "ok",
    "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
    "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 57, 'Essence': 43}) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/59998/Fiat-500L-09-Turbo-TwinAir-105HP-.html",
+   "note": "12,0 et 15,3 s non retrouvés (TwinAir 105 : 12,3 s chez ultimatespecs) : case vidée"
   }
  },
  "fr-serpollet": {
@@ -2343,6 +2348,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche8912-fiat-500-e.htm",
    "note": "150 km/h (500e 2020) selon zeperfs"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche8912-fiat-500-e.htm",
+   "note": "220 Nm : zeperfs et la carte concordent"
   }
  },
  "lb-huracan": {
@@ -6799,6 +6809,14 @@
    ],
    "url": "https://www.automobile-sportive.com/guide/fiat/dinocoupe.php",
    "note": "Dino 2400 : 220 km/h (coupé et spider, automobile-sportive) ; 210 gardé pour la 2000"
+  },
+  "couple": {
+   "v": [
+    216
+   ],
+   "url": "https://zeperfs.com/fiche2395-fiat-dino-spider-2-4.htm",
+   "note": "216 Nm (Dino 2.4) : zeperfs, ultimatespecs et Wikipédia concordent ; 172 Nm non retrouvé (Dino 2.0 : 163 Nm), retiré",
+   "url2": "https://www.ultimatespecs.com/fr/car-specs/Fiat/18137/Fiat-Dino-Spider-24.html"
   }
  },
  "fi-130": {
@@ -6806,6 +6824,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche4914-fiat-130-coupe.htm",
    "note": "165 ch (3.2) confirmé par zeperfs"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche4914-fiat-130-coupe.htm",
+   "note": "226 à 260 Nm non retrouvés (130 Coupé : 250 Nm chez zeperfs) : case vidée"
   }
  },
  "fi-croma": {
@@ -8018,6 +8041,25 @@
    ],
    "url": "https://zeperfs.com/fiche8384-fiat-500-1-2.htm",
    "note": "zeperfs : 865 kg DIN (1.2), 930 kg (1.4), 980 kg (Hybrid)"
+  },
+  "couple": {
+   "v": [
+    92
+   ],
+   "url": "https://it.wikipedia.org/wiki/Fiat_500_(2007)",
+   "note": "92 Nm : la carte et Wikipédia italien concordent ; 250 Nm non retrouvé, retiré"
+  },
+  "acc": {
+   "v": [
+    12.9
+   ],
+   "url": "https://www.media.stellantis.com/uk-en/fiat/press/new-fiat-500-goes-on-sale-in-the-uk",
+   "note": "12,9 s (1.2 69 ch) : Fiat (source officielle) ; 10,5 s non retrouvé (TwinAir 105 : 10,0 s), retiré"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/uploads/be/BE/2017/Fiat/files/140724_500_EN.pdf",
+   "note": "moteurs TwinAir 0,9 L et 1.2 : Fiat (source officielle)"
   }
  },
  "fi-600b": {
@@ -8025,6 +8067,13 @@
    "v": "ok",
    "url": "https://zeperfs.com/en/fiche12963-fiat-600-1-2-hybrid.htm",
    "note": "100 et 136 ch (hybride) selon zeperfs, dans la fourchette"
+  },
+  "acc": {
+   "v": [
+    9.0
+   ],
+   "url": "https://www.auto-data.net/fr/fiat-600-2023-generation-9761",
+   "note": "9,0 s (600e) : auto-data et la carte concordent ; 10,0 s non retrouvé (hybride : 10,5 à 10,6 s), retiré"
   }
  },
  "ren-clio2": {
@@ -8900,6 +8949,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1.608, 1.608] : compris dans la base officielle rdw ([1.29, 1.61]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche4892-fiat-125-s.htm",
+   "note": "133 à 153 Nm non retrouvés (125 S : 131 Nm chez zeperfs) : case vidée"
   }
  },
  "fi-ducato1": {
@@ -9651,6 +9705,50 @@
    ],
    "url": "https://de.wikipedia.org/wiki/Porsche_Boxster",
    "note": "1 250 kg : la carte et un autre Wikipédia concordent ; 1 320 kg non confirmé, retiré"
+  }
+ },
+ "fi-126": {
+  "couple": {
+   "v": [
+    41
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/478/Fiat-126-650cc.html",
+   "note": "41 Nm (126 650) : ultimatespecs et la carte concordent ; 50 Nm non retrouvé (126 700 : 49 Nm chez auto-data), retiré"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/fiat-126-700-26hp-6830",
+   "note": "30 à 39 s non retrouvés (auto-data : 33 s pour la 700, 48 s pour la 650) : case vidée"
+  }
+ },
+ "fi-128": {
+  "couple": {
+   "v": [
+    92
+   ],
+   "url": "https://www.ultimatespecs.com/car-specs/Fiat/21105/Fiat-128-1300SL-Coupe.html",
+   "note": "92 Nm (128 1300 SL) : ultimatespecs et la carte concordent ; 68 Nm non retrouvé (128 de base : 77 à 78 Nm), retiré"
+  }
+ },
+ "fi-barchetta": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/41428/Fiat-Barchetta-18-16v.html",
+   "note": "164 Nm : ultimatespecs et la carte concordent"
+  }
+ },
+ "fi-850": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche6572-fiat-850-coupe.htm",
+   "note": "56 à 68 Nm non retrouvés (850 Coupé : 60 Nm chez zeperfs) : case vidée"
+  }
+ },
+ "fi-124spider": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/18186/Fiat-124-Sport-Spider-2000.html",
+   "note": "138 à 206 Nm non retrouvés (124 Sport Spider 2000 : 141 Nm chez ultimatespecs) : case vidée"
   }
  }
 }
