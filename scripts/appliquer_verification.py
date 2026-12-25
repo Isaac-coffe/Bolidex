@@ -1,0 +1,114 @@
+# -*- coding: utf-8 -*-
+"""Reporte dans data/cartes.json la vérification des anciennes séries.
+
+Écrit par Claude (IA) le 25/12/2026, à la demande d'Isaac Coffe.
+
+Deux fichiers sont lus :
+  - data/verification/en-cours-catalogue.json : la vérification à la main
+    (une recherche par chiffre, faite par Claude). Pour chaque carte et chaque
+    champ : « v » vaut « ok » (chiffre confirmé par une 2e source), « garde »
+    (2e source introuvable ou en désaccord, on garde la valeur et on le dit),
+    ou la nouvelle valeur (fourchette, nombre ou texte), avec « url » et « note » ;
+  - data/verification/auto-catalogue.json : les trois règles automatiques
+    validées par Isaac (voir scripts/verif_auto.py).
+La décision à la main l'emporte sur la règle automatique pour le même chiffre.
+
+Ce que fait le script :
+  - une nouvelle valeur remplace l'ancienne, et sa source est notée ;
+  - un chiffre confirmé garde sa valeur ; l'adresse de la 2e source est notée
+    dans sources sous « <champ>.recoupement » ;
+  - « garde » ajoute une phrase au doute de la carte ;
+  - chaque changement est expliqué dans le doute de la carte (« Recoupement du
+    25/12/2026 (Claude, IA) : … ») et dans le journal
+    data/confirmations/manuel-catalogue.json.
+Il ne touche ni aux photos ni aux cartes de la mise à jour (« -maj »).
+
+À lancer seulement quand aucun robot n'écrit dans data/cartes.json sur la
+branche (règle d'Isaac : un seul robot qui écrit cartes.json à la fois).
+"""
+import json
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+DATE = "25/12/2026"
+ENTIERS = {"prod"}
+
+
+def valeur_propre(champ, v):
+    """Met la valeur au format des cartes : entier pour la production, fourchette sinon."""
+    if champ in ENTIERS:
+        if isinstance(v, list):
+            v = v[0] if len(v) == 1 else v
+        return int(v) if isinstance(v, (int, float)) else v
+    return v
+
+
+def main():
+    cartes = json.loads((RACINE / "data/cartes.json").read_text(encoding="utf-8"))
+    par_id = {c["id"]: c for c in cartes}
+    manuel = json.loads((RACINE / "data/verification/en-cours-catalogue.json").read_text(encoding="utf-8"))
+    auto = json.loads((RACINE / "data/verification/auto-catalogue.json").read_text(encoding="utf-8"))
+
+    decisions = {}
+    for cid, champs in auto.items():
+        for champ, d in champs.items():
+            if not isinstance(d, dict):
+                continue
+            if d.get("decision") == "remplir":
+                decisions[(cid, champ)] = {"v": d["valeur"], "url": d.get("url", ""),
+                                           "note": "règle automatique 3 : " + d.get("note", ""), "auto": True}
+            elif d.get("decision") == "ok":
+                decisions[(cid, champ)] = {"v": "ok", "url": d.get("url", ""),
+                                           "note": f"règle automatique {d.get('regle')} : " + d.get("note", ""),
+                                           "auto": True}
+    for cid, champs in manuel.items():
+        for champ, d in champs.items():
+            decisions[(cid, champ)] = dict(d, auto=False)
+
+    journal, compte, absentes = {}, {"corrigé": 0, "confirmé": 0, "gardé": 0, "ignoré": 0}, []
+    notes = {}
+    for (cid, champ), d in sorted(decisions.items()):
+        c = par_id.get(cid)
+        if c is None:
+            absentes.append(cid)
+            continue
+        if str(c.get("liste", "")).endswith("-maj"):
+            continue
+        ancienne = c.get(champ)
+        vide = ancienne in (None, "", [])
+        v = d["v"]
+        if v == "ok":
+            if vide:
+                verdict = "ignoré"   # rien à confirmer : la case est vide
+            else:
+                verdict = "confirmé"
+                if d.get("url"):
+                    c.setdefault("sources", {})[f"{champ}.recoupement"] = d["url"]
+        elif v == "garde":
+            verdict = "gardé" if not vide else "ignoré"
+            if not vide:
+                notes.setdefault(cid, []).append(f"{champ} {ancienne} gardé sans deuxième source sûre ({d.get('note', '')})")
+        else:
+            verdict = "corrigé"
+            nouvelle = valeur_propre(champ, v)
+            c[champ] = nouvelle
+            if d.get("url"):
+                c.setdefault("sources", {})[champ] = d["url"]
+            avant = "case vide" if vide else f"{ancienne}"
+            notes.setdefault(cid, []).append(f"{champ} : {avant} → {nouvelle} ({d.get('note', '')})")
+        compte[verdict] += 1
+        journal.setdefault(cid, {})[champ] = {"verdict": verdict, "ancienne_valeur": ancienne,
+                                              "nouvelle_valeur": c.get(champ), "url": d.get("url", ""),
+                                              "note": d.get("note", ""), "automatique": d["auto"]}
+    for cid, lignes in notes.items():
+        c = par_id[cid]
+        c["doute"] = ((c.get("doute") or "") + f" Recoupement du {DATE} (Claude, IA) : " + " ; ".join(lignes) + ".").strip()
+
+    (RACINE / "data/cartes.json").write_text(json.dumps(cartes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (RACINE / "data/confirmations/manuel-catalogue.json").write_text(
+        json.dumps(journal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(compte, ensure_ascii=False), "cartes absentes :", sorted(set(absentes)))
+
+
+if __name__ == "__main__":
+    main()
