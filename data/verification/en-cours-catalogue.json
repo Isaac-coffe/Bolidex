@@ -251,6 +251,14 @@
    "v": "Essence",
    "url": "https://carlabelling.ademe.fr",
    "note": "vendue en essence, diesel et hybride ; essence la plus fréquente (registre néo-zélandais 88 %)"
+  },
+  "poids": {
+   "v": [
+    1404,
+    1540
+   ],
+   "url": "https://zeperfs.com/fiche7801-citroen-c5-aircross-2-0-bluehdi.htm",
+   "note": "zeperfs : 1 404 à 1 540 kg DIN, hors hybride (une seule source : doute)"
   }
  },
  "cit-c5x": {
@@ -2463,6 +2471,22 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "puissance": {
+   "v": [
+    145,
+    160
+   ],
+   "url": "https://zeperfs.com/fiche9640-renault-arkana-tce-edc.htm",
+   "note": "zeperfs : 145 ch (E-Tech) et 160 ch (TCe) ; versions trouvées seulement (une seule source : doute)"
+  },
+  "poids": {
+   "v": [
+    1336,
+    1435
+   ],
+   "url": "https://zeperfs.com/fiche9267-renault-arkana-e-tech.htm",
+   "note": "zeperfs : 1 336 à 1 435 kg DIN (une seule source : doute)"
   }
  },
  "ren-captur2": {
@@ -3219,6 +3243,14 @@
    ],
    "url": "https://cars-data.com/en/renault/megane/2006-hatchback-facelift-6992/2-0-16v-t-225-rs--41083",
    "note": "6,5 s (cars-data, Wikipédia anglaise)"
+  },
+  "poids": {
+   "v": [
+    1375,
+    1430
+   ],
+   "url": "https://zeperfs.com/en/fiche1227-renault-megane-ii-rs.htm",
+   "note": "zeperfs : 1 375 kg DIN (RS 225) à 1 430 kg (RS dCi) (une seule source : doute)"
   }
  },
  "ren-clio2rs": {
@@ -4858,6 +4890,11 @@
    "v": "ok",
    "url": "https://www.maserati.com/us/en/brand/maserati-classic-cars/post-war-racing-cars/birdcage-tipo-60-tipo-61",
    "note": "200 ch pour la Tipo 61 de 1 990 cm³ (Maserati)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.maserati.com/global/en/news/maserati-tipo-61-the-60th-anniversary",
+   "note": "285 km/h confirmé par Maserati (plusieurs pages)"
   }
  },
  "lb-sterrato": {
@@ -6352,6 +6389,55 @@
    "v": "ok",
    "url": "https://zeperfs.com/en/fiche12963-fiat-600-1-2-hybrid.htm",
    "note": "100 et 136 ch (hybride) selon zeperfs, dans la fourchette"
+  }
+ },
+ "ren-clio2": {
+  "poids": {
+   "v": [
+    910,
+    1090
+   ],
+   "url": "https://zeperfs.com/fiche10608-renault-clio-ii-1-2-16v.htm",
+   "note": "zeperfs : 910 kg DIN (1.2 16V) à 1 090 kg (RS 182) (une seule source : doute)"
+  }
+ },
+ "ren-megane3": {
+  "vmax": {
+   "v": [
+    190,
+    230
+   ],
+   "url": "https://zeperfs.com/fiche2737-renault-megane-iii-coupe-2-0-tce.htm",
+   "note": "zeperfs : 190 km/h (1.5 dCi EDC) à 230 km/h (coupé 2.0 TCe), hors RS (une seule source : doute)"
+  }
+ },
+ "cit-c33": {
+  "poids": {
+   "v": [
+    1090
+   ],
+   "url": "https://zeperfs.com/fiche8131-citroen-c3-iii-1-2-puretech-bv6.htm",
+   "note": "zeperfs : 1 090 kg DIN (essence et diesel) (une seule source : doute)"
+  }
+ },
+ "cit-c3aircross": {
+  "poids": {
+   "v": [
+    1159,
+    1278
+   ],
+   "url": "https://zeperfs.com/fiche7463-citroen-c3-aircross-1-2-puretech.htm",
+   "note": "zeperfs : 1 159 à 1 278 kg DIN (une seule source : doute)"
+  }
+ },
+ "pg-5082": {
+  "poids": {
+   "v": [
+    1415,
+    1736
+   ],
+   "url": "https://zeperfs.com/fiche11143-peugeot-508-ii-hybrid.htm",
+   "note": "zeperfs : 1 415 kg DIN (1.5 BlueHDi) à 1 736 kg (Hybrid) (une seule source : doute)"
   }
  }
 }
