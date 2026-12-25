@@ -419,6 +419,12 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Renault_Triber",
    "note": "72 : la carte et une autre source indépendante (article Wikipédia en) concordent"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/compare&carId1=37517&carId2=&carId3=",
+   "note": "96 Nm : la carte, Auto-Data et Cararac concordent",
+   "url2": "https://cararac.com/spec/renault/triber/"
   }
  },
  "ren-kj": {
@@ -1092,6 +1098,16 @@
    "v": "vide",
    "url": "https://journalauto.com/constructeurs/vul-piaggio-loption-passe-partout/",
    "note": "120 km/h contredit (texte français : 55 km/h), aucune autre source trouvée : case vidée"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.auto-selection.com/fiche-technique/piaggio/porter/2021/benne-basculante-gnc-courte-distance-empattement-2650-roues-simples-2681926",
+   "note": "65 ch non confirmé (Auto-Selection : 69, 82 et 106 ch selon versions) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.auto-selection.com/fiche-technique/piaggio/porter/2018/ecopower-benne-sl-2030357",
+   "note": "900 kg non confirmé (Auto-Selection : 740 à 1 500 kg selon versions) : case vidée"
   }
  },
  "lb-400gtmonza": {
@@ -2779,6 +2795,55 @@
    "v": "vide",
    "url": "https://www.wikipedia.org/wiki/Renault_7",
    "note": "73 à 78 Nm : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fr-vedette2": {
+  "puissance": {
+   "v": [
+    60
+   ],
+   "url": "https://motor-car.net/ford-eu/item/20759-ford-vedette",
+   "note": "seul 60 ch est confirmé (Motor Car History, Auta5p, Station Haxo) ; 95 ch non confirmé (3,9 L : 84 ch selon Motor Car History)",
+   "url2": "https://auta5p.eu/lang/fr/katalog/f/ford_f.php"
+  },
+  "poids": {
+   "v": [
+    1180
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ford_Vedette",
+   "note": "seul 1 180 kg est confirmé (Wikipédia anglais et italien) ; 1 400 kg sans deuxième source",
+   "url2": "https://it.wikipedia.org/wiki/Ford_Vedette"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Ford_Vedette",
+   "note": "105 727 : aucune deuxième source trouvée pour ce total : case vidée"
+  }
+ },
+ "cit-axel": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.autotitre.com/fiche-technique/Citro%C3%ABn/Axel/11_-_11_R",
+   "note": "81 à 98 Nm : Autotitre donne une fourchette proche (8,1 et 9,8 mkg, soit environ 79 et 96 Nm) ; Auto-Data : 96 Nm",
+   "url2": "https://auto-data.net/en/citroen-axel-12-trs-1.3-61hp-27307"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://auto-data.net/en/citroen-axel-12-trs-1.3-61hp-27307",
+   "note": "13,1 à 15,4 s : Auto-Data (12 TRS : 13,1 s) et Automoli (11 : 15,4 s) concordent",
+   "url2": "https://www.automoli.com/au/vehicles/citroen/axel/axel-5268/"
+  }
+ },
+ "it-eurovan": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.fiches-auto.fr/essai-peugeot/essai-66-test-complet-peugeot-806.php",
+   "note": "147 à 370 Nm non confirmés (Fiches-Auto : 190 à 250 Nm ; Encycarpedia : 170 Nm) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.encycarpedia.com/fr/peugeot/94-806-2-0-monospace",
+   "note": "1 450 à 1 615 kg non confirmés (Encycarpedia : 1 510 kg ; L'argus : 1 670 kg) : case vidée"
   }
  }
 }
