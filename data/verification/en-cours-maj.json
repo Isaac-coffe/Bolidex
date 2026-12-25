@@ -1596,6 +1596,30 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (1.96 à 2.49 L, arrondi de conversion)"
+  },
+  "puissance": {
+   "v": [
+    130
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Alfa-Romeo/M198/90",
+   "note": "seul 130 ch est confirmé (Ultimate Specs : 128 et 132 ch pour les 2.0) ; 109 ch non confirmé (plus petite version : 120 ch, Italpassion)"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/voitures/alfa-romeo-90/",
+   "note": "14 à 18 étaient des mètres-kilogrammes, pas des Nm (Italpassion : 165 à 210 Nm selon versions) : case vidée"
+  },
+  "vmax": {
+   "v": [
+    185
+   ],
+   "url": "https://auto-forever.com/voitures/alfa-90-histoire-et-fiche-technique",
+   "note": "seul 185 km/h est confirmé (Auto Forever) ; 177 km/h non confirmé (diesel : 178 à 182 km/h)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/voitures/alfa-romeo-90/",
+   "note": "10,2 à 11,8 s non confirmés (Italpassion : 8,5 à 12 s ; cars-data : 8,9 à 9,2 s) : case vidée"
   }
  },
  "pg-3012": {
@@ -2119,6 +2143,48 @@
    "url": "https://www.italpassion.fr/en/cars/ferrari-512/",
    "note": "1 400 kg : la carte, Italpassion et SB Race Engineering (à sec) concordent",
    "url2": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1970-to-1979/ferrari-512-bb/"
+  }
+ },
+ "fi-argenta": {
+  "acc": {
+   "v": "vide",
+   "url": "https://cars-data.com/en/fiat/argenta/1981/2000-i-e--40299",
+   "note": "9,8 s non confirmé (cars-data et Quattroruote : 10,7 s pour la 2000 i.e.) : case vidée"
+  },
+  "poids": {
+   "v": [
+    1190
+   ],
+   "url": "https://www.zwischengas.com/en/facsimile/null/17255fc8-aa72-41f2-9854-9ecf07bc3a6f",
+   "note": "seul 1 190 kg est confirmé (catalogue suisse : 1 180 à 1 190 kg pour la 2000) ; 1 305 kg sans deuxième source"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://wikipedia.com/wiki/Fiat_Argenta",
+   "note": "120 000 : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fer-f310": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.f1technical.net/f1db/cars/782",
+   "note": "725 ch non confirmé (F1Technical, F1-Fansite : plus de 600 ch) : case vidée"
+  }
+ },
+ "fer-f14t": {
+  "puissance": {
+   "v": [
+    608
+   ],
+   "url": "https://www.wikiwand.com/en/Ferrari_F14_T",
+   "note": "163 ch était la puissance du seul système hybride (120 kW) ; moteur thermique 600 hp, soit 608 ch (Wikipédia anglais, F1-Fansite)",
+   "url2": "https://f1-fansite.com/fr/voitures-fxNUMX/ferrari-f14-t/"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.wikiwand.com/en/Ferrari_F14_T",
+   "note": "691 kg : la carte, Wikipédia anglais et F1-Fansite concordent",
+   "url2": "https://f1-fansite.com/fr/voitures-fxNUMX/ferrari-f14-t/"
   }
  }
 }
