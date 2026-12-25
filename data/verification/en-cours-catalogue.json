@@ -2841,5 +2841,49 @@
    "url": "https://zeperfs.com/duel2837-953.htm",
    "note": "8,0 s pour les 309 GTI et GTI 16 selon zeperfs ; 7,8 s selon la source de la carte"
   }
+ },
+ "cit-sm": {
+  "acc": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/citroen/sm.php",
+   "note": "9,5 / 8,9 / 10,7 s selon les versions (automobile-sportive, ultimatespecs)"
+  }
+ },
+ "cit-bx4tc": {
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1024-citroen-bx-4tc.htm",
+   "note": "294 Nm (zeperfs)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://citroenet.org.uk/passenger-cars/psa/bx/bx-1.html",
+   "note": "220 km/h (citroenet)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://citroenet.org.uk/passenger-cars/psa/bx/bx-1.html",
+   "note": "7,5 s (citroenet)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://citroenet.org.uk/passenger-cars/psa/bx/bx-1.html",
+   "note": "1 280 kg (citroenet)"
+  }
+ },
+ "cit-cx": {
+  "couple": {
+   "v": [
+    126,
+    294
+   ],
+   "url": "https://zeperfs.com/fiche1110-citroen-cx-gti-turbo.htm",
+   "note": "294 Nm pour la GTI Turbo (zeperfs, 30 mkg selon autotitre) ; bas de fourchette du tableau français"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.autotitre.com/fiche-technique/Citro%C3%ABn/CX/GTi_Turbo_2",
+   "note": "7,8 s (GTI Turbo 2, autotitre) à 21 s selon les versions (Wikipédia française)"
+  }
  }
 }
