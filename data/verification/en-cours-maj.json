@@ -2067,5 +2067,58 @@
    "url": "https://www.fichacompleta.com.br/carros/comparativo/mobi-drive-1-0-2019-vs-mobi-drive-1-0-gsr-2019",
    "note": "seul 164 km/h est confirmé (Ficha Completa) ; 151 km/h sans deuxième source"
   }
+ },
+ "fi-toro": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.webmotors.com.br/catalogo/comparativo-de-carros/fiat-toro-2020-1-8-16v-evo-flex-endurance-manual-381622",
+   "note": "138 à 200 ch : Webmotors donne 139 ch (1.8) et 200 ch (2.2 diesel), fourchette proche",
+   "url2": "https://www.webmotors.com.br/catalogo/comparativo-de-carros/fiat-toro-2026-2-2-turbo-diesel-volcano-4wd-at9-387572"
+  },
+  "vmax": {
+   "v": [
+    202
+   ],
+   "url": "https://autoentusiastas.com.br/?p=168006",
+   "note": "seul 202 km/h est confirmé (Fiat via Autoentusiastas, tableau allemand) ; 172 km/h non confirmé (1.8 : 175 km/h)"
+  },
+  "acc": {
+   "v": [
+    12.2
+   ],
+   "url": "https://www.webmotors.com.br/catalogo/comparativo-de-carros/fiat-toro-2020-1-8-16v-evo-flex-endurance-manual-381622",
+   "note": "seul 12,2 s est confirmé (Webmotors, 1.8 manuelle) ; 9,5 s sans deuxième source (Fiat : 9,8 à 10,7 s)"
+  }
+ },
+ "fi-argo": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/it/fiat-argo-generation-6406",
+   "note": "72 à 135 ch : la carte, auto-data et Ficha Completa (72 à 139 ch selon carburant) concordent",
+   "url2": "https://www.fichacompleta.com.br/en/carros/comparativo/argo-1-0-2021-vs-argo-hgt-1-8-at-2021"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/de/fiat-argo-generation-6406",
+   "note": "9,6 à 14,4 s : la carte et auto-data (1.8 135 ch : 9,6 s ; 1.0 72 ch : 14,4 s) concordent"
+  }
+ },
+ "fer-512bb": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche3126-ferrari-512-bb.htm",
+   "note": "281 km/h non confirmé (constructeur : 302 km/h ; Italpassion : 283 km/h ; mesures : 257 km/h) : case vidée"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://autozine.org/Archive/Ferrari/classic/BB.html",
+   "note": "5,9 s : Autozine donne 5,8 s (essai), à un dixième près"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.italpassion.fr/en/cars/ferrari-512/",
+   "note": "1 400 kg : la carte, Italpassion et SB Race Engineering (à sec) concordent",
+   "url2": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1970-to-1979/ferrari-512-bb/"
+  }
  }
 }
