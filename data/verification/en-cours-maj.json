@@ -3395,5 +3395,56 @@
    "url": "https://www.fichacompleta.com.br/es/carros/comparativo/hoggar-xr-1-4-2011-vs-partner-furgao-1-6-16v-2011",
    "note": "seul 1 135 kg est confirmé (Ficha Completa, 1.4) ; 1 250 kg non confirmé (Auto-Data 1.6 : 1 218 kg)"
   }
+ },
+ "fi-alfaromeo2300": {
+  "puissance": {
+   "v": [
+    140
+   ],
+   "url": "https://autoentusiastas.com.br/?p=213711",
+   "note": "seul 140 ch est confirmé (Autoentusiastas, Ficha Completa : 140 cv SAE) ; 163 ch non confirmé (Ficha Completa ti4 : 149 cv)",
+   "url2": "https://www.fichacompleta.com.br/en/carros/comparativo/2300-2-3-1975-vs-2300-ti4-2-3-1986-vs-2300-b-2-3-1978"
+  },
+  "couple": {
+   "v": [
+    235
+   ],
+   "url": "https://www.fichacompleta.com.br/en/carros/alfa-romeo/2300-ti4-2-3-1986",
+   "note": "seul 235 Nm est confirmé (Ficha Completa : 24 kgfm ; JK Carros : 24 kgfm) ; 214 Nm non confirmé (versions trouvées : 21 à 24 kgfm)",
+   "url2": "https://jkcarros.com.br/?p=4314"
+  },
+  "vmax": {
+   "v": [
+    170
+   ],
+   "url": "https://autoentusiastas.com.br/?p=213711",
+   "note": "seul 170 km/h est confirmé (Autoentusiastas, texte français) ; 195 km/h sans source indépendante",
+   "url2": "https://fr.wikipedia.org/wiki/Alfa_Romeo_2300"
+  }
+ },
+ "ren-rambler": {
+  "puissance": {
+   "v": [
+    129
+   ],
+   "url": "https://www.caradisiac.com/la-rambler-le-haut-de-gamme-que-renault-s-est-donne-pour-pas-un-rond-217400.htm",
+   "note": "seul 129 ch est confirmé (registre néerlandais RDW : 130 ch, à 1 près) ; 150 ch non confirmé (Caradisiac et Station Haxo : 138 ch au plus)",
+   "url2": "https://opendata.rdw.nl/d/m9d7-ebf2"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/la-rambler-le-haut-de-gamme-que-renault-s-est-donne-pour-pas-un-rond-217400.htm",
+   "note": "244 à 301 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/la-rambler-le-haut-de-gamme-que-renault-s-est-donne-pour-pas-un-rond-217400.htm",
+   "note": "150 à 160 km/h : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "1 385 kg non confirmé (registre RDW : 1 280 à 1 490 kg selon voitures) : case vidée"
+  }
  }
 }
