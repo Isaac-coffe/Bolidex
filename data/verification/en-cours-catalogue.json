@@ -4297,6 +4297,16 @@
    ],
    "url": "https://fr.wikipedia.org/wiki/Peugeot_104",
    "note": "760 kg (Wikipédia française) à 830 kg (Wikipédia italienne) ; registre RDW 734 à 804 kg"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche3052-peugeot-104-zs.htm",
+   "note": "135 et 160 km/h : aucune deuxième source (zeperfs donne 155 à 173 km/h pour les ZS, ultimatespecs 128 à 138 km/h pour les autres) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche3052-peugeot-104-zs.htm",
+   "note": "10,5 s : aucune deuxième source : case vidée"
   }
  },
  "944turbo": {
@@ -4609,6 +4619,12 @@
    ],
    "url": "https://zeperfs.com/fiche303-peugeot-607-3-0-v6.htm",
    "note": "235 km/h au mieux pour la 607 3.0 V6 manuelle, 230 km/h pour la 2.7 V6 HDi (zeperfs, données constructeur) ; les 245 km/h de la carte ne sont pas confirmés"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/fr/peugeot-607-3.0-v6-24v-207hp-5403",
+   "note": "8,1 s (3.0 V6) : auto-data et caradisiac concordent",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-607/2002/3.0+v6/"
   }
  },
  "pg-5081": {
@@ -4736,6 +4752,11 @@
    ],
    "url": "https://zeperfs.com/fiche3055-peugeot-104-zs2.htm",
    "note": "zeperfs : 66, 72 et 80 ch (ZS), 93 ch (ZS2)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche3052-peugeot-104-zs.htm",
+   "note": "10,5 s : aucune deuxième source : case vidée"
   }
  },
  "pg-305": {
@@ -5033,6 +5054,20 @@
    ],
    "url": "https://zeperfs.com/fiche297-peugeot-406-coupe-v6-a.htm",
    "note": "1 359 kg (2.2 16v) à 1 510 kg (V6 automatique) DIN selon zeperfs ; la carte disait 1 427–1 585 (poids UE)"
+  },
+  "couple": {
+   "v": [
+    285,
+    314
+   ],
+   "url": "https://zeperfs.com/fiche296-peugeot-406-coupe-v6.htm",
+   "note": "285 Nm (V6 210 : zeperfs et caradisiac) et 314 Nm (2.2 HDi : caradisiac et ultimatespecs) ; 180 Nm non confirmé, retiré",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-406-coupe/2002/coupe+2.2+hdi+pack/"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-406-coupe/2001/coupe+3.0+v6+pack+14cv/",
+   "note": "7,8 s (V6, caradisiac seul) ; 12,3 s non trouvé ailleurs : case vidée"
   }
  },
  "pg-306s16": {
@@ -5594,6 +5629,20 @@
    ],
    "url": "https://zeperfs.com/fiche5201-peugeot-604-gti.htm",
    "note": "la 604 GTI (1983–1986) faisait 155 ch selon zeperfs"
+  },
+  "couple": {
+   "v": [
+    237,
+    238
+   ],
+   "url": "https://zeperfs.com/fiche5201-peugeot-604-gti.htm",
+   "note": "604 GTI : 238 Nm (zeperfs) et 237 Nm (ultimatespecs) ; les autres versions ne concordent pas d'un site à l'autre (SL 207 ou 203 Nm), bas de fourchette retiré",
+   "url2": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/105/Peugeot-604-GTI.html"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche5201-peugeot-604-gti.htm",
+   "note": "604 GTI : 9,7 s (zeperfs) contre 11,8 s (auto-data) ; aucune valeur confirmée : case vidée"
   }
  },
  "alp-a310": {
@@ -5838,6 +5887,22 @@
    ],
    "url": "https://zeperfs.com/duel526-895.htm",
    "note": "605 SV 24 : 1 460 kg DIN selon zeperfs"
+  },
+  "couple": {
+   "v": [
+    267
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/2026/Peugeot-605-30-24v-V6.html",
+   "note": "267 Nm (V6 24V) : ultimatespecs et auto-data concordent ; 147 et 285 Nm non retrouvés, retirés",
+   "url2": "https://www.auto-data.net/en/peugeot-605-6b-3.0-v6-190hp-automatic-30202"
+  },
+  "acc": {
+   "v": [
+    8.4
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/2026/Peugeot-605-30-24v-V6.html",
+   "note": "8,4 s (V6 24V) : ultimatespecs et auto-data concordent ; 7,9 s non retrouvé",
+   "url2": "https://www.auto-data.net/fr/peugeot-605-6b-3.0-v6-190hp-5334"
   }
  },
  "pg-106": {
@@ -7265,6 +7330,18 @@
    ],
    "url": "https://media.lamborghini.com/english/latest-news/lamborghini-festeggia-i-50-anni-di-espada-e-di-islero-e-annuncia-un-tour-a-loro-dedicato/s/8cf7d9e2-0e56-4653-ad68-2fadb0f2f7ae",
    "note": "Lamborghini (officiel) : 1 226 Espada en 10 ans ; la carte disait 1 217"
+  }
+ },
+ "pg-202": {
+  "couple": {
+   "v": "vide",
+   "url": "https://lautomobileancienne.com/la-page-de-la-peugeot-202/",
+   "note": "61 Nm : une seule source, aucune deuxième trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://lautomobileancienne.com/la-page-de-la-peugeot-202/",
+   "note": "23,9 s : une seule source, aucune deuxième trouvée : case vidée"
   }
  }
 }
