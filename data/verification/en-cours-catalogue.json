@@ -3064,6 +3064,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche277-peugeot-205-gti-1-6.htm",
    "note": "105, 115 et 130 ch selon les versions (zeperfs)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1380-peugeot-205-gti-1-6.htm",
+   "note": "855 à 910 kg DIN selon zeperfs, dans la fourchette"
   }
  },
  "pg-205rallye": {
@@ -3084,6 +3089,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche949-peugeot-205-rallye.htm",
    "note": "103 ch (zeperfs, données constructeur)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/duel949-1380.htm",
+   "note": "790 kg DIN confirmé par zeperfs"
   }
  },
  "pg-309": {
@@ -4785,6 +4795,60 @@
    ],
    "url": "https://zeperfs.com/fiche8508-renault-18-turbo-d.htm",
    "note": "DIN : 970 à 1 100 kg (Turbo D) selon zeperfs ; bas de fourchette gardé"
+  }
+ },
+ "pg-504coupe": {
+  "poids": {
+   "v": [
+    1220,
+    1300
+   ],
+   "url": "https://zeperfs.com/fiche9303-peugeot-504-coupe-1-8.htm",
+   "note": "DIN : 1 220 kg (Coupé 1.8) à 1 300 kg (V6 136 ch) selon zeperfs ; automobile-sportive dit « près de 1 300 kg » pour le V6"
+  },
+  "vmax": {
+   "v": [
+    178,
+    189
+   ],
+   "url": "https://zeperfs.com/fiche7412-peugeot-504-coupe-v6.htm",
+   "note": "178 km/h (1.8) à 189 km/h (V6 144 ch) selon zeperfs ; automobile-sportive donne 186/189 pour les V6"
+  },
+  "puissance": {
+   "v": [
+    97,
+    144
+   ],
+   "url": "https://zeperfs.com/fiche9303-peugeot-504-coupe-1-8.htm",
+   "note": "le premier Coupé 1.8 (1969–1970) faisait 97 ch selon zeperfs ; la carte commençait à 104"
+  }
+ },
+ "pg-505": {
+  "vmax": {
+   "v": [
+    150,
+    220
+   ],
+   "url": "https://zeperfs.com/fiche2553-peugeot-505-turbo.htm",
+   "note": "la 505 Turbo 200 ch (1984–1985) annonçait 220 km/h selon zeperfs ; Turbo injection 210 km/h (zeperfs + automobile-sportive)"
+  }
+ },
+ "pg-604": {
+  "vmax": {
+   "v": [
+    180,
+    190
+   ],
+   "url": "https://zeperfs.com/fiche5201-peugeot-604-gti.htm",
+   "note": "604 Ti 185 km/h, 604 GTI 190 km/h selon zeperfs"
+  },
+  "puissance": {
+   "v": [
+    136,
+    155
+   ],
+   "url": "https://zeperfs.com/fiche5201-peugeot-604-gti.htm",
+   "note": "la 604 GTI (1983–1986) faisait 155 ch selon zeperfs"
   }
  }
 }
