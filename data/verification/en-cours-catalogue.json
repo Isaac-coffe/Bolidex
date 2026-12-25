@@ -134,6 +134,11 @@
    "v": "ok",
    "url": "data/confirmations/bugatti.json",
    "note": "420 km/h limités ; 400 km/h dans le texte français est une autre mesure"
+  },
+  "couple": {
+   "v": "garde",
+   "url": "",
+   "note": "même moteur que la Chiron (1 600 Nm), mais aucune source propre à la Voiture Noire trouvée"
   }
  },
  "cit-petiterosalie": {
@@ -1947,6 +1952,72 @@
    "v": "ok",
    "url": "https://www.automobile-propre.com/articles/ds-e-tense-gt-electrique-salon-auto-geneve/",
    "note": "4,5 s (automobile-propre, L'argus)"
+  }
+ },
+ "bug-ss300": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.bugatti.com/fr/models/chiron-super-sport-300",
+   "note": "1 600 PS selon Bugatti"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.bugatti.com/fr/models/chiron-super-sport-300",
+   "note": "440 km/h selon Bugatti (490 km/h pour le prototype du record)"
+  }
+ },
+ "bug-chiron": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/les-10-voitures-les-plus-rapides-du-monde-30000917.html",
+   "note": "420 km/h bridée (L'argus, motor1)"
+  }
+ },
+ "bug-tourbillon": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.bugatti.com/fr/models/tourbillon",
+   "note": "1 800 ch cumulés selon Bugatti"
+  },
+  "couple": {
+   "v": "garde",
+   "url": "https://www.bugatti.com/fr/models/tourbillon",
+   "note": "Bugatti ne publie pas de couple cumulé : 900 Nm pour le V16 et 3 000 Nm aux roues avant ; 2 360 Nm non retrouvé"
+  }
+ },
+ "bug-eb110": {
+  "couple": {
+   "v": "ok",
+   "url": "https://newsroom.bugatti.com/api/fr/communiques-de-presse/pdf/supersportive-bugatti-eb110-vs-hypersportive-bugatti-chiron-comparatif",
+   "note": "611 Nm (GT) et 650 Nm (SS) selon Bugatti"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.bugatti.com/api/fr/communiques-de-presse/pdf/supersportive-bugatti-eb110-vs-hypersportive-bugatti-chiron-comparatif",
+   "note": "560 ch (GT) à 611 ch (SS) selon Bugatti ; le 705 ch du texte français est une préparation"
+  }
+ },
+ "bug-type57": {
+  "poids": {
+   "v": [
+    950
+   ],
+   "url": "https://en.wikipedia.org/wiki/Bugatti_Type_57",
+   "note": "950 kg (Wikipédia anglaise et française)"
+  }
+ },
+ "bug-type101": {
+  "poids": {
+   "v": "garde",
+   "url": "https://allcarcentral.com/Bugatti_1950-1969.html",
+   "note": "environ 1 450 kg carrossée selon Bugatti (cité par allcarcentral), contre 1 750 kg sur la carte"
+  }
+ },
+ "bug-galibier": {
+  "acc": {
+   "v": "garde",
+   "url": "https://openers.jp/en/car/7489",
+   "note": "2,5 s annoncés (openers.jp) contre 2,7 s sur la carte"
   }
  }
 }
