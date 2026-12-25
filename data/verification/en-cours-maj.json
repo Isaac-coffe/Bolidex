@@ -745,6 +745,32 @@
    "v": "vide",
    "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat",
    "note": "160 et 195 km/h contredits (article anglais : 213 km/h), aucune autre source trouvée : case vidée"
+  },
+  "puissance": {
+   "v": [
+    165
+   ],
+   "url": "https://Www.wikipedia.org/wiki/Fiat_Tempra",
+   "note": "seul 165 ch (Tempra Turbo) est confirmé (Wikipédia anglais) ; 48 ch non confirmé (plus petite version trouvée : 78 ch, cars-data)"
+  },
+  "couple": {
+   "v": [
+    260
+   ],
+   "url": "https://Www.wikipedia.org/wiki/Fiat_Tempra",
+   "note": "seul 260 Nm (Tempra Turbo) est confirmé (Wikipédia anglais) ; 106 Nm non confirmé (minimum trouvé : 124 Nm, cars-data)"
+  },
+  "acc": {
+   "v": [
+    10.1
+   ],
+   "url": "https://cars-data.com/en/fiat/tempra/1991-sedan/2-0-i-e-s--7693",
+   "note": "seul 10,1 s est confirmé (cars-data, 2.0 i.e. S) ; 17,4 s sans deuxième source"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/fiat-tempra-159-1.6-i.e.-78hp-7007",
+   "note": "1 170 à 1 250 kg non confirmés (auto-data : 1 080 et 1 222 kg selon versions) : case vidée"
   }
  },
  "fi-505": {
@@ -1777,6 +1803,48 @@
    "v": "vide",
    "url": "https://fr.wikipedia.org/wiki/Peugeot_P4",
    "note": "1 750 kg contredit (registre néerlandais : 1 805 kg et plus), aucune autre source trouvée : case vidée"
+  }
+ },
+ "fi-regata": {
+  "puissance": {
+   "v": [
+    65
+   ],
+   "url": "https://cars-data.com/en/fiat/regata/1984/70-1101--1101",
+   "note": "seul 65 ch est confirmé (cars-data, Regata 70) ; 110 ch non confirmé (maximum trouvé : 101 ch)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://cars-data.com/en/fiat/regata/1984/engines",
+   "note": "100 à 172 Nm : la carte, auto-data (70 : 100 Nm) et cars-data (turbo diesel : 172 Nm) concordent",
+   "url2": "https://www.auto-data.net/en/compare?carId1=7048"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://cars-data.com/en/fiat/regata/1984/engines",
+   "note": "10,7 à 14,5 s non confirmés (cars-data : 10,0 à 18,9 s selon versions) : case vidée"
+  }
+ },
+ "ren-symbol": {
+  "couple": {
+   "v": "vide",
+   "url": "https://auto-data.net/en/renault-symbol-i-facelift-2002-1.4-75hp-10661",
+   "note": "105 à 200 Nm non confirmés (auto-data : 114 à 160 Nm selon versions) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.caroom.fr/fiche-technique/renault/symbol/vitesse",
+   "note": "160 à 185 km/h non confirmés (Caroom, auto-data : 162 à 181 km/h) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.caroom.fr/fiche-technique/renault/symbol/vitesse",
+   "note": "11,5 à 16,5 s non confirmés (Caroom, auto-data : 12 à 15 s) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.caroom.fr/fiche-technique/renault/symbol/poids",
+   "note": "1 065 kg non confirmé (Caroom : 910 à 980 kg ; auto-data : 980 kg) : case vidée"
   }
  }
 }
