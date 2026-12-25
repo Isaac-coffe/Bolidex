@@ -1583,6 +1583,34 @@
    "v": "ok",
    "url": "https://www.caroom.fr/fiche-technique/renault/talisman/vitesse",
    "note": "190 à 240 km/h : la carte et Caroom (191 à 240 km/h selon versions) concordent à une unité près"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-532-technique-renault-talisman.php",
+   "note": "110 à 224 ch : la carte, Fiches-Auto (110 ch) et Auto-Data (1.8 TCe 225 hp, à une unité près) concordent",
+   "url2": "https://www.auto-data.net/en/x-22546"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-532-technique-renault-talisman.php",
+   "note": "220 à 400 Nm : la carte, Fiches-Auto (1.6 TCe : 220 Nm) et AutoScout24 (Blue dCi 200 : 400 Nm) concordent",
+   "url2": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/talisman/talisman-blue-dci-200-edc-berline-diesel-6205/"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/talisman/talisman-tce-200-energy-edc-berline-essence-sans-plomb-6205/",
+   "note": "7,4 à 11,9 s : AutoScout24 donne 7,6 à 11,9 s (TCe 200 et dCi 110), fourchette proche (règle « assouplir un peu »)",
+   "url2": "https://www.fiches-auto.fr/fiche-technique-renault/specs-532-technique-renault-talisman.php"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.motor1.com/news/526769/renault-talisman-concept-oublie-2001/",
+   "note": "1 600 kg (concept de 2001) : aucune deuxième source trouvée : case vidée ; attention, la carte mélange le concept de 2001 et la berline de 2015"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/526769/renault-talisman-concept-oublie-2001/",
+   "note": "1 exemplaire (concept de 2001) : Motor1 le présente comme un concept unique (« Concept oublié »), règle des concepts uniques ; attention, la carte mélange le concept et la berline de série"
   }
  },
  "fr-typea": {
@@ -4672,6 +4700,44 @@
    "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_12C",
    "note": "290 à 311 km/h : la carte (Wikipédia allemand) et Wikipédia anglais (290 km/h pour la 12C-36, 310 km/h pour la 12C-37) concordent à une unité près ; Historic Auto Pro donne aussi 290 km/h",
    "url2": "https://www.historicautopro.com/1936-alfa-romeo-tipo-12c"
+  }
+ },
+ "ren-koleosii": {
+  "puissance": {
+   "v": [
+    130
+   ],
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-593-technique-renault-koleos-ii.php",
+   "note": "seul 130 ch est confirmé (Fiches-Auto, 1.6 dCi) ; 190 ch non confirmé (le plus puissant trouvé : 2.0 dCi 177 ch, 2.5 essence 171 ch)"
+  },
+  "couple": {
+   "v": [
+    380
+   ],
+   "url": "https://fr.motor1.com/news/236586/essai-renault-koleos-diesel-175/",
+   "note": "seul 380 Nm est confirmé (Motor1, Auto-Sélection : 2.0 dCi 175) ; 200 Nm non confirmé (2.5 essence : 226 Nm)",
+   "url2": "https://www.auto-selection.com/fiche-technique/renault/koleos/2017/20-dci-175ch-energy-initiale-paris-4x4-x-tronic-1714979"
+  },
+  "vmax": {
+   "v": [
+    202
+   ],
+   "url": "https://www.auto-selection.com/fiche-technique/renault/koleos/2017/20-dci-175ch-energy-zen-x-tronic-1714973",
+   "note": "seul 202 km/h est confirmé (Auto-Sélection, 2.0 dCi 175) ; 183 km/h non confirmé pour le Koleos II"
+  },
+  "acc": {
+   "v": [
+    9.3
+   ],
+   "url": "https://www.auto-selection.com/fiche-technique/renault/koleos/2017/20-dci-175ch-energy-zen-x-tronic-1714973",
+   "note": "seul 9,3 s est confirmé (Auto-Sélection, 2.0 dCi 175) ; 11,8 s non confirmé"
+  },
+  "poids": {
+   "v": [
+    1540
+   ],
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-593-technique-renault-koleos-ii.php",
+   "note": "seul 1 540 kg est confirmé (Fiches-Auto, 1.6 dCi) ; 1 770 kg non confirmé"
   }
  }
 }
