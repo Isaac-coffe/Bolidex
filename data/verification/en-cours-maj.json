@@ -51,6 +51,11 @@
    "v": "ok",
    "url": "https://it.wikipedia.org/wiki/Bugatti_Tipo_40",
    "note": "125 : la carte et une autre source indépendante (article Wikipédia it) concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://opendata.rdw.nl/",
+   "note": "750 à 900 kg contredit (registre néerlandais : 974 kg), aucune autre source trouvée : case vidée"
   }
  },
  "cit-b10": {
@@ -443,8 +448,88 @@
   "prod": {
    "v": 500,
    "url": "https://es.wikipedia.org/wiki/Alfa_Romeo_RM",
-   "note": "538 non confirmé : Wikipédia espagnol et italien donnent tous deux 500",
-   "url2": "https://it.wikipedia.org/wiki/Alfa_Romeo_RM"
+   "note": "538 non confirmé : Wikipédia espagnol et italien et coches.com donnent tous 500",
+   "url2": "https://noticias.coches.com/noticias-motor/alfa-romeo-rm-y-p1/504246"
+  },
+  "vmax": {
+   "v": [
+    90
+   ],
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_RM",
+   "note": "95 km/h contredit : Wikipédia anglais et Motor16 donnent 90 km/h",
+   "url2": "https://www.motor16.com/noticias/alfa-romeo-rm-p1-diseno-historia/"
+  }
+ },
+ "bug-type10": {
+  "puissance": {
+   "v": [
+    10
+   ],
+   "url": "https://newsroom.bugatti.com/press-releases/the-bugatti-type-10-ettore-s-first-car-how-everything-began",
+   "note": "12 ch contredit : Bugatti (officiel) donne 10 ch"
+  },
+  "vmax": {
+   "v": [
+    80
+   ],
+   "url": "https://newsroom.bugatti.com/press-releases/the-bugatti-type-10-ettore-s-first-car-how-everything-began",
+   "note": "88 km/h contredit : Bugatti (officiel) donne 80 km/h"
+  },
+  "poids": {
+   "v": [
+    365
+   ],
+   "url": "https://newsroom.bugatti.com/press-releases/the-bugatti-type-10-ettore-s-first-car-how-everything-began",
+   "note": "420 kg contredit : Bugatti (officiel) donne 365 kg"
+  }
+ },
+ "ar-grandprix": {
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/ALFA_Grand_Prix",
+   "note": "870 kg contredit (Wikipédia français : 1 050 kg), aucune autre source trouvée : case vidée"
+  }
+ },
+ "bug-type53": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.bugatti-trust.co.uk/?p=271",
+   "note": "1 300 kg contredit (Wikipédia italien : 940 et 950 kg), aucune autre source trouvée : case vidée"
+  }
+ },
+ "bug-type54": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.supercars.net/blog/1931-bugatti-type-54/",
+   "note": "200 km/h contredit (Wikipédia anglais : 217 à 241 km/h), aucune autre source trouvée : case vidée"
+  }
+ },
+ "bug-type46": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.autotitre.com/fiche-technique/Bugatti/Type_46",
+   "note": "1 500 kg contredit (Wikipédia italien : 1 080 à 1 250 kg), aucune autre source trouvée : case vidée"
+  }
+ },
+ "bug-type64": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://bugatti.com/en/classic-icons/historic-models",
+   "note": "170 ch contredit (article italien : 185 ch), aucune autre source trouvée : case vidée"
+  }
+ },
+ "bug-type38": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.supercars.net/blog/tag/bugatti-model-in-depth/",
+   "note": "1 132 à 1 200 kg contredit (Wikipédia italien : 840 kg), aucune autre source trouvée : case vidée"
+  }
+ },
+ "bug-type15": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.bugattirevue.com/revue76/types.htm",
+   "note": "95 km/h contredit (tableau allemand : 105 km/h), aucune autre source trouvée : case vidée"
   }
  }
 }
