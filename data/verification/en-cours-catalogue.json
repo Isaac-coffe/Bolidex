@@ -3038,6 +3038,11 @@
    ],
    "url": "https://theoriginals.renault.com/nervasport-des-records",
    "note": "108 ch pour la Nervasport des records selon Renault ; 110 ch selon la source de la carte"
+  },
+  "vmax": {
+   "v": "garde",
+   "url": "https://www.renaultgroup.com/en/news-on-air/news/montlhery-track-outing-for-renault-historic-vehicles/",
+   "note": "Renault parle de plus de 200 km/h pour la Nervasport des records, pas pour la routière : gardé"
   }
  },
  "ren-fuego": {
@@ -3603,6 +3608,11 @@
    ],
    "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Rosalie",
    "note": "8CV : 90 km/h, 10CV : 100 km/h, 15CV Légère : 120 km/h (Wikipédia anglaise, auto-medienportal, classic-trader)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.citroenorigins.fr/fr/vehicule/rosalie",
+   "note": "1 165 kg à vide selon Citroën Origins (la carte : 1 160)"
   }
  },
  "cit-traction": {
@@ -6137,6 +6147,32 @@
    "v": "garde",
    "url": "https://www.stellantisheritage.com/fr-fr/heritage/histoires/fiat-topolino",
    "note": "Stellantis parle de 740 puis 800 kg en charge ; poids à vide non trouvé : gardé"
+  }
+ },
+ "cit-15six": {
+  "poids": {
+   "v": [
+    1325
+   ],
+   "url": "https://www.citroenorigins.fr/fr/vehicule/traction-15-six",
+   "note": "Citroën Origins : poids à vide 1 325 kg (une seule source officielle : doute)"
+  }
+ },
+ "cit-typeh": {
+  "puissance": {
+   "v": [
+    35,
+    52
+   ],
+   "url": "https://www.citroenorigins.fr/fr/vehicule/type-h",
+   "note": "Citroën Origins donne 52 ch ; la carte s'arrêtait à 50"
+  }
+ },
+ "la-appia": {
+  "vmax": {
+   "v": "garde",
+   "url": "https://www.stellantisheritage.com/content/dam/heritage/images/heritage/auto-in-vendita/auto/lancia-appia-pininfarina/brochure/Brochure_Lancia_Appia.pdf",
+   "note": "seul le Coupé Pinin Farina (143 km/h) trouvé : case laissée vide"
   }
  }
 }
