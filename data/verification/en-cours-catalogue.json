@@ -3017,6 +3017,11 @@
    "v": "ok",
    "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
    "note": "Essence : compris dans la base officielle ademe ({'Hybride': 76, 'Essence': 24}) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--renault-captur-2/2024/ii+1.6+e_tech+full+hybrid+145+gsr2+techno/",
+   "note": "160 à 270 Nm : bornes non retrouvées (caradisiac donne 148 à 260 Nm selon versions) : case vidée"
   }
  },
  "ren-austral": {
@@ -8818,6 +8823,41 @@
    ],
    "url": "https://zeperfs.com/fiche11275-renault-floride.htm",
    "note": "58 Nm (Floride 33 ch) : zeperfs et la carte (Wikipédia) concordent ; 77 Nm non retrouvé (ultimatespecs donne 65 et 73,6 Nm), retiré"
+  }
+ },
+ "ren-meganeetech": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.renault.fr/vehicules-electriques/megane-e-tech-electrique/moteurs.html",
+   "note": "300 Nm : Renault (source officielle)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.renault.fr/vehicules-electriques/nouvelle-megane/comparateur-specifications.html",
+   "note": "160 km/h (220 ch) : Renault (officiel) ; 150 km/h (130 ch) : auto-data",
+   "url2": "https://www.auto-data.net/fr/renault-megane-v-e-tech-electric-generation-8565"
+  },
+  "acc": {
+   "v": [
+    7.4,
+    7.6
+   ],
+   "url": "https://be.media.renaultgroup.com/renault-megane-e-tech-electric-on-tour/?lang=bel",
+   "note": "7,4 s (lancement) et 7,6 s (phase 2) : Renault (source officielle) ; 7,5 s remplacé"
+  }
+ },
+ "ren-scenicetech": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/136999/Renault-Scenic-5-E-TECH-EV87-.html",
+   "note": "7,9 s (ultimatespecs) ; 8,6 s non retrouvé ; pas de deuxième source : case vidée"
+  }
+ },
+ "ren-rafale": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/renault-rafale-1.2-200hp-e-tech-full-hybrid-multi-mode-48935",
+   "note": "450 Nm non retrouvé (auto-data : 410 Nm système pour l'hybride 200, 635 Nm pour l'hybride rechargeable 300 ; caradisiac : 205 Nm) : sources discordantes, case vidée"
   }
  }
 }
