@@ -518,6 +518,22 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Renault_5_Turbo_3E",
    "note": "1450 : la carte et une autre source indépendante (wikipedia en) concordent"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.renault.fr/vehicules-electriques/renault-5-turbo-3e/performances.html",
+   "note": "555 ch : la carte et Renault (officiel) concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.renault.fr/vehicules-electriques/renault-5-turbo-3e/performances.html",
+   "note": "700 Nm non confirmé (Renault officiel ne donne que 4 800 Nm de couple à la roue) : case vidée"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.renault.fr/vehicules-electriques/renault-5-turbo-3e/performances.html",
+   "note": "3,5 s : la carte et Renault (officiel : moins de 3,5 s) concordent ; Futura Sciences aussi",
+   "url2": "https://www.futura-sciences.com/automobile/actualites/renault-bete-retour-r5-turbo-3e-electrise-virages-555-chevaux-rallye-corse-126473/"
   }
  },
  "ren-traficiii": {
@@ -4876,6 +4892,39 @@
    "v": "vide",
    "url": "https://en.wikipedia.org/wiki/Panhard_Dyna_Junior",
    "note": "650 à 700 kg : aucune source trouvée par la recherche ne donne le poids de la Junior : case vidée"
+  }
+ },
+ "fer-4084rm": {
+  "couple": {
+   "v": "ok",
+   "url": "https://sbraceengineering.co.uk/ferrari-service/ferrari-models-1980-to-1989/ferrari-408-4rm",
+   "note": "373 Nm : la carte, S Brace Engineering et Ultimate Specs concordent",
+   "url2": "https://www.ultimatespecs.com/car-specs/Ferrari/17871/Ferrari-408-V8.html"
+  }
+ },
+ "fr-js2r": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Ligier_JS2",
+   "note": "1 055 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fer-410superamerica": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.zwischengas.com/en/classiccars/directory/Ferrari/410/c_68b39dcef865",
+   "note": "340 à 400 ch : la carte, Zwischengas (340 ch séries 1 et 2, 400 ch série 3) et Ultimate Specs concordent",
+   "url2": "https://www.ultimatespecs.com/pl/samochody-dane-techniczne/Ferrari/M3467/410"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://ferrari.com/en-EN/auto/410-superamerica",
+   "note": "220 à 280 km/h : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://ferrari.com/en-EN/auto/410-superamerica",
+   "note": "1 250 à 1 320 kg : aucune deuxième source trouvée : case vidée"
   }
  }
 }
