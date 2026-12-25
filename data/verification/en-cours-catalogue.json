@@ -897,6 +897,16 @@
    "v": "garde",
    "url": "data/confirmations/france.json",
    "note": "désaccord : 1 250 kg selon Wikipédia italienne ; non tranché"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.planeterenault.com/forum/post758801.html",
+   "note": "300 Nm non retrouvé (un forum donne 44 mkg, soit environ 430 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.planeterenault.com/forum/autre-venturi-260-atlantique-t36510.html?amp=1",
+   "note": "4,9 s : un forum donne 5,0 s (un dixième d'écart accepté) ; source faible, à revoir si une fiche officielle apparaît"
   }
  },
  "fr-venturi400": {
@@ -8432,6 +8442,23 @@
    "v": "ok",
    "url": "https://lautomobileancienne.com/talbot-samba-rallye-1983-1985/",
    "note": "176 km/h pour la Rallye (lautomobileancienne), 160 km/h cabriolet (zeperfs)"
+  },
+  "couple": {
+   "v": [
+    69
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Talbot/5444/Talbot-Samba-10-LS.html",
+   "note": "69 Nm (Samba 1.0) : ultimatespecs et la carte concordent ; 125 Nm non retrouvé (Rallye : 103 Nm, cabriolet : 107 à 109 Nm), retiré"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Talbot/5440/Talbot-Samba-11.html",
+   "note": "10,2 et 18,5 s non retrouvés (ultimatespecs : 12,5 à 20,8 s) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Talbot_Samba",
+   "note": "288 010 exemplaires non confirmé (autres Wikipédia : 270 555 et 103 681) : case vidée"
   }
  },
  "fr-sunbeamlotus": {
@@ -8439,6 +8466,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche1823-talbot-sunbeam-lotus.htm",
    "note": "150 ch (zeperfs), 155 ch (lautomobileancienne.com)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Talbot/5435/Talbot--10.html",
+   "note": "8,3 s : aucune fiche de la Sunbeam Lotus trouvée : case vidée"
   }
  },
  "fr-horizon": {
@@ -8461,6 +8493,19 @@
    ],
    "url": "https://zeperfs.com/fiche14052-talbot-tagora-diesel-turbo.htm",
    "note": "zeperfs : 80 ch (Diesel Turbo) à 165 ch (SX)"
+  },
+  "couple": {
+   "v": [
+    230
+   ],
+   "url": "https://zeperfs.com/fiche4971-talbot-tagora-sx.htm",
+   "note": "230 Nm (Tagora SX) : zeperfs et la carte concordent ; 181 Nm non retrouvé (Diesel Turbo : 184 Nm), retiré"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4971-talbot-tagora-sx.htm",
+   "note": "154 km/h (Diesel Turbo) et 195 km/h (SX) : zeperfs et la carte concordent",
+   "url2": "https://zeperfs.com/fiche14052-talbot-tagora-diesel-turbo.htm"
   }
  },
  "fr-facellia": {
@@ -8507,6 +8552,16 @@
    ],
    "url": "https://www.automobile-sportive.com/guide/pgo/cevennes.php",
    "note": "automobile-sportive annonce 210 km/h pour la 140 ch ; bas de fourchette élargi"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+   "note": "195 Nm : aucune fiche trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/PGO_C%C3%A9vennes",
+   "note": "6,5 à 7,2 s : aucune fiche trouvée : case vidée"
   }
  },
  "it-innocentimini": {
@@ -10201,6 +10256,55 @@
    "v": "vide",
    "url": "https://it.wikipedia.org/wiki/Fiat_615",
    "note": "1 560 à 1 657 kg : aucune fiche du Fiat 615 trouvée : case vidée"
+  }
+ },
+ "fr-ligierjs50": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.justice.fr/fiche/certificat-dimmatriculation-faut-immatriculer-voiture-permis",
+   "note": "45 km/h : limite légale des voitures sans permis (quadricycles légers), selon justice.fr (site officiel) et caroom",
+   "url2": "https://www.caroom.fr/guide/voiture-neuve/comment-choisir/carrosserie/voiture-sans-permis"
+  }
+ },
+ "fr-aixam": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.justice.fr/fiche/certificat-dimmatriculation-faut-immatriculer-voiture-permis",
+   "note": "45 km/h : limite légale des voitures sans permis (quadricycles légers), selon justice.fr (site officiel) et caroom",
+   "url2": "https://www.caroom.fr/guide/voiture-neuve/comment-choisir/carrosserie/voiture-sans-permis"
+  }
+ },
+ "fr-microcar": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.justice.fr/fiche/certificat-dimmatriculation-faut-immatriculer-voiture-permis",
+   "note": "45 km/h : limite légale des voitures sans permis (quadricycles légers), selon justice.fr (site officiel) et caroom",
+   "url2": "https://www.caroom.fr/guide/voiture-neuve/comment-choisir/carrosserie/voiture-sans-permis"
+  }
+ },
+ "fr-bellier": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.justice.fr/fiche/certificat-dimmatriculation-faut-immatriculer-voiture-permis",
+   "note": "45 km/h : limite légale des voitures sans permis (quadricycles légers), selon justice.fr (site officiel) et automobile-propre (une version Bolt quadricycle lourd va à 60 km/h)",
+   "url2": "https://www.automobile-propre.com/articles/lelectrique-est-il-lavenir-de-la-voiture-sans-permis/"
+  }
+ },
+ "fr-fetish": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.automobile-sportive.com/guide/venturi/fetish.php",
+   "note": "380 Nm non retrouvé : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.automobile-sportive.com/guide/venturi/fetish.php",
+   "note": "4,0 s non retrouvé (automobile-sportive : 4,5 s) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.automobile-sportive.com/guide/venturi/fetish.php",
+   "note": "1 exemplaire contredit par d'autres Wikipédia (25 exemplaires) : case vidée"
   }
  }
 }
