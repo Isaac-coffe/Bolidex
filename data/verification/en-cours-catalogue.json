@@ -220,6 +220,16 @@
    ],
    "url": "https://opendata.rdw.nl",
    "note": "950 kg était le poids d'une GS ordinaire ; registre néerlandais 1 138 kg"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche2890-citroen-gs-birotor.htm",
+   "note": "14 s : la carte et ZePerfs concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche2890-citroen-gs-birotor.htm",
+   "note": "140 Nm non confirmé : ZePerfs donne 137 Nm (plus d'une unité d'écart) : case vidée"
   }
  },
  "cit-xantia": {
@@ -291,6 +301,16 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.citroen.fr/content/dam/citroen/france/showroom/b2c/CT-Nouvelle-C3-et-e-C3-01-04-2025.pdf",
+   "note": "124 Nm (124,5 ë-C3) et 205 Nm (Turbo 100) : fiche technique officielle Citroën"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.citroen.fr/content/dam/citroen/france/showroom/b2c/CT-Nouvelle-C3-et-e-C3-01-04-2025.pdf",
+   "note": "9,8 s (Hybride) à 10,6 s (Turbo 100) : fiche technique officielle Citroën"
   }
  },
  "cit-survolt": {
@@ -298,6 +318,12 @@
    "v": "garde",
    "url": "",
    "note": "aucun poids publié trouvé ; les seules batteries pèsent 280 kg, ce qui rend 600 kg douteux"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://en.passionnement-citroen.com/citroen-survolt",
+   "note": "4,9 s : passionnement-citroen et AutoScout24 concordent",
+   "url2": "https://www.autoscout24.be/nl/informeren/autotests/citroen/model/test-citroen-survolt/"
   }
  },
  "cit-saxokit": {
@@ -2097,6 +2123,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche3088-citroen-c4-picasso-2-0-hdi.htm",
    "note": "110 et 150 ch confirmés par zeperfs"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://citroenet.org.uk/passenger-cars/passenger-cars-index.html",
+   "note": "891 000 : aucune deuxième source trouvée : case vidée"
   }
  },
  "cit-ccrosser": {
@@ -5426,6 +5457,11 @@
    ],
    "url": "https://zeperfs.com/fiche7811-citroen-c5-1-8-16v.htm",
    "note": "DIN : 1 290 kg (1.8 16V) à 1 480 kg (V6) selon zeperfs ; 2 171 kg de la carte = sans doute un PTAC (doute)"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://citroenet.org.uk/passenger-cars/passenger-cars-index.html",
+   "note": "720 120 non confirmé (Citroënët : 676 193) : case vidée"
   }
  },
  "cit-cactus": {
@@ -6333,6 +6369,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche3985-citroen-ds-21-injection.htm",
    "note": "1 280 kg (DS 21) et 1 330 kg (DS 21 Injection) DIN selon zeperfs, dans la fourchette"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche9332-citroen-ds-23-injection-bv5.htm",
+   "note": "125 et 201 Nm non confirmés (ZePerfs : 138 Nm DS 19, 195 Nm DS 23 injection ; auto-data aussi 195) : case vidée"
   }
  },
  "cit-ami6": {
@@ -9278,6 +9319,12 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[2.7, 3.0] : compris dans la base officielle rdw ([2.18, 2.99]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.webmanagercenter.com/2012/12/19/128947/fin-de-la-production-de-la-citro%C3%ABn-c6-de-psa/",
+   "note": "23 384 exemplaires : AFP et Wikipédia anglais concordent",
+   "url2": "https://akarinohon.com/text/taketori.cgi/en.wikipedia.org/wiki/Citro%25C3%25ABn_C6"
   }
  },
  "fi-campagnola": {
@@ -10694,6 +10741,50 @@
    "v": "ok",
    "url": "https://it.wikipedia.org/wiki/Maserati_450S",
    "note": "400 : la carte et une autre source indépendante (article Wikipédia it) concordent"
+  }
+ },
+ "cit-1919": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/fr-fr/citroen/press/citroen-19-19-concept-le-voyage-en-mode-e-confort",
+   "note": "800 Nm : motor1 (chiffres du constructeur) en français et en allemand concordent",
+   "url2": "https://fr.motor1.com/news/348877/citroen-19-19-concept/"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/fr-fr/citroen/press/citroen-19-19-concept-le-voyage-en-mode-e-confort",
+   "note": "5 s : communiqué officiel Stellantis"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.citroen.fr/univers-citroen/concept-cars/19_19.html",
+   "note": "concept-car, exemplaire unique : site officiel Citroën"
+  }
+ },
+ "cit-oli": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/fr-fr/citroen/press/citroen-oli-all-e-une-approche-radicale-responsable-et-optimiste-qui-engage-une-demarche-audacieuse-pour-l-avenir-de-la-marque",
+   "note": "110 km/h (limitée) : communiqué officiel Stellantis"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/fr-fr/citroen/press/citroen-oli-all-e-une-approche-radicale-responsable-et-optimiste-qui-engage-une-demarche-audacieuse-pour-l-avenir-de-la-marque",
+   "note": "concept-car, exemplaire unique : communiqué officiel Stellantis"
+  }
+ },
+ "cit-ami": {
+  "couple": {
+   "v": "ok",
+   "url": "https://store.citroen.fr/files/static/33e0a520/CT%20ami%20-%2001.10.2026.pdf",
+   "note": "40 Nm : fiche technique officielle Citroën"
+  }
+ },
+ "cit-zx": {
+  "prod": {
+   "v": "ok",
+   "url": "https://autocade.net/index.php/Citro%C3%ABn_ZX",
+   "note": "2 130 600 exemplaires (production européenne) : la carte et Autocade concordent"
   }
  }
 }
