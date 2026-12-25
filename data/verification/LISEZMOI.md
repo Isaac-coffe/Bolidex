@@ -4,3 +4,14 @@
 uniques, cases vides), carte par carte : `ok` (confirmé), `garde` (laissé tel quel, raison en note), `vide`
 (retiré) ou nouvelle valeur, avec la source. Enregistré au fur et à mesure pour pouvoir reprendre si le travail
 est interrompu. Pas encore appliqué aux cartes : il le sera en une fois, une fois la vérification finie.
+
+## Règles de recoupement (Isaac, 25/12/2026 ; écrit par Claude, IA)
+
+- Un chiffre trouvé sur un seul site spécialisé ou généraliste doit être confirmé par un deuxième site qui donne
+  la même valeur. La deuxième source est notée dans les sources de la carte, sous « <champ>.recoupement ».
+- Sans deuxième source, on ne garde que la partie confirmée d'une fourchette ; si rien n'est confirmé, la case
+  reste vide.
+- Une source officielle (site ou musée du constructeur, Stellantis Heritage, Citroën Origins, Museo Alfa Romeo,
+  Porsche Newsroom, ferrari.com, etc.) a plus de crédit qu'un site spécialisé plus généraliste : en cas de
+  désaccord, c'est la valeur officielle qui est retenue, et elle suffit seule. Exemple : Lancia D50, 608 kg
+  (Stellantis Heritage) plutôt que 620 kg (supercars.net, conceptcarz).

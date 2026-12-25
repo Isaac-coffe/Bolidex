@@ -101,6 +101,16 @@ def main():
             verdict = "gardé" if not vide else "ignoré"
             if not vide:
                 notes.setdefault(cid, []).append(f"{champ} {ancienne} gardé sans deuxième source sûre ({d.get('note', '')})")
+        elif v == "vide":
+            # Claude (IA), 25/12/2026 : « vide » retire un chiffre qu'aucune deuxième source ne confirme
+            # (règle d'Isaac : pas d'info, case vide). Avant, le mot « vide » aurait été écrit dans la case.
+            if vide:
+                verdict = "ignoré"
+            else:
+                verdict = "corrigé"
+                c[champ] = None
+                c.get("sources", {}).pop(champ, None)
+                notes.setdefault(cid, []).append(f"{champ} {ancienne} retiré ({d.get('note', '')})")
         else:
             verdict = "corrigé"
             nouvelle = valeur_propre(champ, v)

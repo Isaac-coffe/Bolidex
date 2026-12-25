@@ -13,3 +13,7 @@ Rien ne doit être fait pendant qu'un robot écrit dans data/cartes.json.
    « C25 » (nouvelle carte, Q2874368). L'Aérodyne n'est qu'une carrosserie de la C25 (8 sur environ 28).
    Règle « une carte par modèle » : garder fr-voisinc25, lui ajouter le QID Q2874368, retirer fr-c25
    et le noter dans data/ecartees.csv (raison : doublon de fr-voisinc25).
+
+**Fait le 25/12/2026 (Claude, IA)** : vérification reportée (300 chiffres corrigés ou retirés, 223 confirmés,
+14 gardés avec un doute), 6 cartes renommées « Avions Voisin », fr-c25 retirée et notée dans data/ecartees.csv
+(fr-voisinc25 reçoit le QID Q2874368).
