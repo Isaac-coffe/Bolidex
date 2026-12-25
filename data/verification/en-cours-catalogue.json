@@ -2827,6 +2827,18 @@
    "v": "ok",
    "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
    "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 60, 'GPL': 27, 'Essence': 13}) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": [
+    11.3
+   ],
+   "url": "https://es.wikipedia.org/wiki/Lancia_Delta",
+   "note": "11,3 s : la carte et un autre Wikipédia concordent ; 7,4 s non retrouvé, retiré"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://es.wikipedia.org/wiki/Lancia_Delta",
+   "note": "115 986 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "ms-ghibli92": {
@@ -4727,6 +4739,12 @@
    "v": "ok",
    "url": "https://www.automobile-sportive.com/guide/lancia/aureliab20.php",
    "note": "1 070 kg (constructeur) confirmé"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://w.autozine.org/Archive/Lancia/classic/Aurelia.html",
+   "note": "3 871 exemplaires : Autozine et conceptcarz concordent",
+   "url2": "https://www.conceptcarz.com/w24201/lancia-aurelia.aspx"
   }
  },
  "la-b24": {
@@ -4737,6 +4755,12 @@
    ],
    "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/lancia-aurelia-b24-spider",
    "note": "118 ch (Stellantis Heritage, motor1) ; 108–110 ch pour les États-Unis"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/s9672/Lancia-Aurelia.aspx",
+   "note": "761 exemplaires (240 Spider + 521 Convertibile) : conceptcarz et motor-car concordent",
+   "url2": "https://motor-car.net/lancia/item/22079-lancia-aurelia"
   }
  },
  "la-fulviacoupe": {
@@ -6041,6 +6065,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/en/fiche4927-lancia-beta-coupe-1800.htm",
    "note": "188 à 190 km/h pour les Beta Coupé 1800 et 2000 (zeperfs), dans la fourchette"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.classic.com/m/lancia/theta",
+   "note": "108 à 226 Nm : aucune deuxième source trouvée : case vidée"
   }
  },
  "pg-304": {
@@ -6177,6 +6206,11 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Lancia_Rally_037",
    "note": "225 : la carte et une autre source indépendante (tableau Wikipédia en) concordent"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.italpassion.fr/voitures/lancia-037/",
+   "note": "262 exemplaires (route et compétition) : la carte et Italpassion concordent"
   }
  },
  "la-newstratos": {
@@ -6184,6 +6218,23 @@
    "v": "ok",
    "url": "https://it.motor1.com/news/509461/lancia-stratos-delta-037-restomod/",
    "note": "540 ch (motor1 Italie et Allemagne)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/230006/lancia-stratos-edition-limite-2018/",
+   "note": "3,3 s : motor1 et CarAdvice concordent",
+   "url2": "https://www.caradvice.com.au/news/more-lancia-stratos-performance-details-revealed/"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://es.motor1.com/news/388069/new-stratos-by-mat-reencarnacion-mito/",
+   "note": "519 Nm : la carte et motor1 concordent"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.topgear.com/car-news/classic/stratos-news-exclusive-tg-drives-new-stratos-2010",
+   "note": "exemplaire unique (version 2010) : Top Gear et Diariomotor concordent",
+   "url2": "https://www.diariomotor.com/2016/07/20/lancia-new-stratos-2010/"
   }
  },
  "fr-ligierjs2": {
@@ -7532,6 +7583,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche4067-lancia-montecarlo.htm",
    "note": "120 ch confirmé par zeperfs et automobile-sportive"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://kfz-tech.de/Engl/Hersteller/Lancia/LanciaDilambda.htm",
+   "note": "121 à 171 Nm : aucune deuxième source trouvée : case vidée"
   }
  },
  "la-delta1": {
@@ -7539,6 +7595,18 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche1015-lancia-delta-hf-turbo-i-e.htm",
    "note": "130 et 140 ch (HF Turbo) dans la fourchette"
+  },
+  "acc": {
+   "v": [
+    5.7
+   ],
+   "url": "https://zeperfs.com/fiche1324-lancia-delta-hf-integrale-evo-1.htm",
+   "note": "5,7 s (Integrale Evo) : la carte et ZePerfs concordent ; 14,3 s non retrouvé, retiré"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche1629-lancia-delta-hf-integrale.htm",
+   "note": "84 et 310 Nm non confirmés (ZePerfs : 304 et 314 Nm) : case vidée"
   }
  },
  "la-aurelia": {
@@ -8995,6 +9063,16 @@
    ],
    "url": "https://www.stellantisheritage.com/it-it/heritage/storie/lancia-d24-spider-sport",
    "note": "245 ch selon Stellantis Heritage (source officielle, retenue : règle d'Isaac du 25/12)"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://supercars.net/blog/all-brands/lancia/lancia-race-cars/",
+   "note": "750 kg : aucune deuxième source trouvée : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://supercars.net/blog/all-brands/lancia/lancia-race-cars/",
+   "note": "9 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "fr-talbotsamba": {
@@ -9424,6 +9502,16 @@
    ],
    "url": "https://zeperfs.com/fiche9423-lancia-y-1-2-16v-elefantino-rosso.htm",
    "note": "zeperfs : 910 kg DIN (1.2 16V) ; bas de fourchette élargi"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/",
+   "note": "88 à 116 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/",
+   "note": "10,9 à 15,0 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "la-phedra": {
@@ -9431,6 +9519,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/en/fiche8630-lancia-phedra-2-2-d-multijet.htm",
    "note": "200 km/h (2.2 Multijet 170) selon zeperfs"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "190 à 370 Nm : aucune deuxième source trouvée : case vidée"
   }
  },
  "fi-grandepanda": {
@@ -9924,6 +10017,13 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[2.4, 2.4] : compris dans la base officielle rdw ([2.0, 2.96]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": [
+    7.3
+   ],
+   "url": "https://zeperfs.com/fiche774-lancia-kappa-2-0-t.htm",
+   "note": "7,3 s (2.0 T) : la carte et ZePerfs concordent ; 10,7 s non retrouvé, retiré"
   }
  },
  "la-lybra": {
@@ -9938,6 +10038,23 @@
    "v": "ok",
    "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
    "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 60, 'Essence': 40}) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": [
+    200
+   ],
+   "url": "https://www.auto-data.net/en/lancia-ypsilon-843-facelift-2006-1.3-multijet-16v-90hp-dfn-47154",
+   "note": "200 Nm (1.3 Multijet 90) : la carte et auto-data concordent ; 102 Nm non retrouvé, retiré"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/lancia-ypsilon-843-1.3-16v-cdri-multijet-70hp-4972",
+   "note": "10,3 et 16,8 s non confirmés (auto-data : 10,5 et 15,1 s) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/lancia-ypsilon-843-1.3-16v-cdri-multijet-70hp-4972",
+   "note": "543 252 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "la-musa": {
@@ -11248,6 +11365,11 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Lancia_Stratos_Zero",
    "note": "115 : la carte et une autre source indépendante (article Wikipédia en) concordent"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/230170/legende-lancia-stratos-1974/",
+   "note": "concept-car unique : la carte et motor1 concordent"
   }
  },
  "ms-450s": {
@@ -11586,6 +11708,124 @@
    "v": "vide",
    "url": "https://www.ferrari.com/en-SG/history/garage/2021/812-competizione",
    "note": "710 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "la-ypsilon24": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.motor1.com/news/708579/2024-lancia-ypsilon-details-debut/",
+   "note": "260 Nm (électrique) : motor1 et InsideEVs concordent",
+   "url2": "https://fr.motor1.com/news/708900/analyse-nouvelle-lancia-ypsilon-electrique/"
+  }
+ },
+ "la-hyena": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://franco.wiki/fr/Lancia_Hyena.html",
+   "note": "250 ch : la carte et Classic Driver/Story Cars concordent",
+   "url2": "https://www.story-cars.com/1992-lancia-hyena-by-zagato"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.classicdriver.com/de/node/356953",
+   "note": "5,4 s : Classic Driver et coches.com concordent",
+   "url2": "https://noticias.coches.com/noticias-motor/1992-lancia-hyena-zagato-subasta/371192"
+  }
+ },
+ "la-purahpe": {
+  "prod": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/fr-fr/lancia/press/la-nouvelle-lancia-ypsilon-revelee-aujourd-hui",
+   "note": "concept-car, exemplaire unique : communiqué officiel Stellantis"
+  }
+ },
+ "la-theta": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/vehicle/series.aspx?modelID=2715",
+   "note": "70 ch : conceptcarz et motor-car concordent",
+   "url2": "https://motor-car.net/lancia/item/22113-lancia-theta"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/vehicle/series.aspx?modelID=2715",
+   "note": "120 km/h : conceptcarz et Auto (Italie) concordent",
+   "url2": "https://www.auto.it/foto/speciali/approfondimenti/2020/12/16-3743939/lancia_theta_la_prima_auto_con_impianto_elettrico_completo"
+  }
+ },
+ "la-dilambda": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://kfz-tech.de/Engl/Hersteller/Lancia/LanciaDilambda.htm",
+   "note": "130 km/h non confirmé (kfz-tech : environ 120 km/h) : case vidée"
+  }
+ },
+ "la-ypsilon11": {
+  "couple": {
+   "v": [
+    200
+   ],
+   "url": "https://www.auto-data.net/en/lancia-ypsilon-846-1.3-multijet2-95hp-start-stop-22143",
+   "note": "200 Nm (1.3 MultiJet) : la carte, auto-data et ZePerfs concordent ; 92 Nm non retrouvé, retiré"
+  },
+  "acc": {
+   "v": [
+    11.4
+   ],
+   "url": "https://www.auto-data.net/en/lancia-ypsilon-846-1.3-multijet2-95hp-start-stop-22143",
+   "note": "11,4 s (1.3 MultiJet) : la carte et auto-data concordent ; 14,8 s non retrouvé, retiré"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/lancia-ypsilon-846-1.3-multijet2-95hp-start-stop-22143",
+   "note": "696 413 exemplaires : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "la-ecv": {
+  "prod": {
+   "v": "vide",
+   "url": "https://Www.Wikipedia.org/wiki/Lancia_ECV",
+   "note": "2 exemplaires non confirmé (Wikipédia anglais : l'ECV II réutilise le châssis de l'ECV) : case vidée"
+  }
+ },
+ "la-s4": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.largus.fr/actualite-automobile/lancia-delta-s4-1985-la-plus-extreme-des-compactes-30029782.html",
+   "note": "6,0 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "la-megagamma": {
+  "prod": {
+   "v": "vide",
+   "url": "https://www.media.stellantis.com/fr-fr/lancia/press/la-nouvelle-lancia-ypsilon-revelee-aujourd-hui",
+   "note": "1 exemplaire : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "la-lc1": {
+  "poids": {
+   "v": "vide",
+   "url": "https://supercars.net/blog/all-brands/lancia/lancia-race-cars/",
+   "note": "640 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "la-lambda": {
+  "prod": {
+   "v": "vide",
+   "url": "https://www.classic.com/m/lancia/theta",
+   "note": "13 000 non confirmé (autres Wikipédia : 3 150 ; ce chiffre ne concerne peut-être qu'une série) : case vidée"
+  }
+ },
+ "la-y10": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "80 à 123 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "9,5 à 17,5 s : aucune deuxième source trouvée : case vidée"
   }
  }
 }
