@@ -4566,6 +4566,11 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Peugeot_Onyx",
    "note": "680 ch cumulés, 600 ch thermiques + 80 ch électriques (Wikipédia, zwischengas, t-online)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.autoexpress.co.uk/peugeot/60148/peugeot-onyx-supercar",
+   "note": "seulement « moins de 3 s » estimé par la presse ; 2,9 s non retrouvé : case vidée"
   }
  },
  "pg-inception": {
@@ -4573,6 +4578,11 @@
    "v": "ok",
    "url": "https://www.media.stellantis.com/fr-fr/peugeot/press/peugeot-inception-concept-peugeot-entre-dans-une-nouvelle-ere-et-presente-sa-vision-du-futur-de-l-automobile",
    "note": "près de 680 ch (500 kW) selon le communiqué Peugeot ; journalauto et peugeot.co.uk concordants"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ixbt.com/live/comments/2659070",
+   "note": "seulement « moins de 3 s » ; 3,0 s pile non retrouvé : case vidée"
   }
  },
  "pg-quasar": {
@@ -4587,6 +4597,12 @@
    "v": "ok",
    "url": "https://supercars.net/blog/all-brands/peugeot/peugeot-concept-cars/",
    "note": "680 ch (supercars.net)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://carthrottle.com/post/nrbzmk9?page=1",
+   "note": "349 km/h (à Nardo) : carthrottle et jalopnik (217 mph) concordent ; motor1 arrondit à 350",
+   "url2": "https://jalopnik.com/1460227330"
   }
  },
  "963": {
@@ -7555,6 +7571,58 @@
    "url": "https://www.juwra.com/peugeot_307wrc.html",
    "note": "580 Nm : juwra et le dossier de présentation repris par forum-peugeot concordent",
    "url2": "https://www.forum-peugeot.com/Forum/threads/la-307-wrc-en-phase-de-developpement.106518/"
+  }
+ },
+ "pg-ex1": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/de-de/peugeot/press/peugeot-ex1-mit-elektroantrieb-zu-neuen-rekorden",
+   "note": "240 Nm selon Stellantis (source officielle) ; latribuneauto et d'autres concordent"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/peugeot-ex1-une-autre-vision-de-la-voiture-electrique-192246.html",
+   "note": "750 kg : L'argus, latribuneauto et classicdriver concordent",
+   "url2": "https://www.latribuneauto.com/reportages/concept-cars/3419-peugeot-leve-le-voile-sur-son-concept-de-roadster-electrique-ex1"
+  }
+ },
+ "pg-907": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/369255/peugeot-907-concept-oublie-2004/",
+   "note": "500 ch : motor1, L'argus et supercars.net concordent",
+   "url2": "https://www.largus.fr/actualite-automobile/907-a-couper-le-souffle-93563.html"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/369255/peugeot-907-concept-oublie-2004/",
+   "note": "620 Nm : motor1 et lautomobile.aci.it concordent",
+   "url2": "https://www.lautomobile.aci.it/?p=23190"
+  }
+ },
+ "pg-asphalte": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.forum-peugeot.com/histoire/anciens-concept-cars/peugeot-asphalte-1996/",
+   "note": "90 ch : forum-peugeot et allcarindex concordent",
+   "url2": "https://allcarindex.com/blog/1996-peugeot-asphalte-the-comic-book-roadster-that-defied-logic"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.forum-peugeot.com/histoire/anciens-concept-cars/peugeot-asphalte-1996/",
+   "note": "136 Nm (forum-peugeot) contre 135 Nm (allcarindex) : valeurs différentes d'un Nm, pas de concordance stricte : case vidée"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.forum-peugeot.com/histoire/anciens-concept-cars/peugeot-asphalte-1996/",
+   "note": "9,5 s : forum-peugeot et allcarindex concordent",
+   "url2": "https://allcarindex.com/blog/1996-peugeot-asphalte-the-comic-book-roadster-that-defied-logic"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.forum-peugeot.com/histoire/anciens-concept-cars/peugeot-asphalte-1996/",
+   "note": "580 kg : forum-peugeot et allcarindex concordent",
+   "url2": "https://allcarindex.com/blog/1996-peugeot-asphalte-the-comic-book-roadster-that-defied-logic"
   }
  }
 }
