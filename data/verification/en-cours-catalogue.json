@@ -245,6 +245,11 @@
    ],
    "url": "https://zeperfs.com/fiche4380-citroen-xantia-v6-auto.htm",
    "note": "1 234 kg (1.8i 16V) à 1 460 kg (V6 automatique) DIN selon zeperfs ; Wikipédia française 1 176 à 1 458 kg"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Citroen/4170/Citroen-Xantia-V6-Activa.html",
+   "note": "8,0 s non confirmé (Ultimate Specs : 8,2 s) ; 16,7 s non retrouvé : case vidée"
   }
  },
  "cit-xsarawrc": {
@@ -289,6 +294,16 @@
    "v": "ok",
    "url": "data/confirmations/citroen.json",
    "note": "vendue en essence et en hybride rechargeable : la carte donne une des deux"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.citroen.fr/content/dam/citroen/france/showroom/b2c/CT_C5_X_2024.pdf",
+   "note": "230 et 250 Nm : fiche technique officielle Citroën"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.citroen.fr/content/dam/citroen/france/showroom/b2c/CT_C5_X_2024.pdf",
+   "note": "8,3 s (Hybride rechargeable 180) : fiche technique officielle Citroën"
   }
  },
  "cit-c34": {
@@ -1961,6 +1976,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche5489-citroen-c3-1-6-16v-sensodrive.htm",
    "note": "165 (1.4 HDi 70) à 192 km/h (1.6 16v) selon zeperfs, dans la fourchette"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/citroen-c3-i-phase-i-2002-1.4-hdi-68hp-15086",
+   "note": "9,5 et 15,9 s non confirmés (auto-data : 15,4 s pour la 1.4 HDi) : case vidée"
   }
  },
  "cit-c32": {
@@ -1973,6 +1993,17 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche3340-citroen-c3-ii-vti.htm",
    "note": "163 km/h (1.4 75 ch) à 190 km/h (VTi 120) selon zeperfs"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/fr/citroen-c3-ii-phase-i-2009-1.6-vti-120hp-11103",
+   "note": "8,9 s (1.6 VTi 120) et 16,5 s (1.1 60) : la carte et auto-data concordent",
+   "url2": "https://www.auto-data.net/fr/citroen-c3-ii-phase-i-2009-1.1-60hp-15081"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/citroen-c3-ii-phase-i-2009-1.6-hdi-90hp-12428",
+   "note": "95 et 270 Nm non confirmés (auto-data : 160 et 215 Nm) : case vidée"
   }
  },
  "alp-m64": {
@@ -2133,6 +2164,13 @@
    "v": "vide",
    "url": "https://citroenet.org.uk/passenger-cars/passenger-cars-index.html",
    "note": "891 000 : aucune deuxième source trouvée : case vidée"
+  },
+  "couple": {
+   "v": [
+    160
+   ],
+   "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso",
+   "note": "160 Nm : la carte et un autre Wikipédia concordent ; 370 Nm non retrouvé, retiré"
   }
  },
  "cit-ccrosser": {
@@ -5499,6 +5537,12 @@
    ],
    "url": "https://zeperfs.com/en/fiche10567-citroen-c4-cactus-1-2-vti.htm",
    "note": "DIN : 965 kg (1.2 VTi 82) à 1 070 kg (1.6 BlueHDi) selon zeperfs"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/citroen-c4-cactus-phase-ii-2018-1.2-puretech-130hp-39020",
+   "note": "8,1 s (PureTech 130) : auto-data ; 13,0 s : auto-data donne 12,9 s (un dixième d'écart, accepté)",
+   "url2": "https://www.auto-data.net/fr/citroen-c4-cactus-phase-i-2014-generation-4394"
   }
  },
  "pg-607": {
@@ -6290,6 +6334,13 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche762-citroen-xm-v6-24.htm",
    "note": "235 km/h pour la XM V6 24 (zeperfs), haut de la fourchette"
+  },
+  "acc": {
+   "v": [
+    8.4
+   ],
+   "url": "https://zeperfs.com/fiche762-citroen-xm-v6-24.htm",
+   "note": "8,4 s : la carte et un autre Wikipédia concordent ; 11,3 s non retrouvé, retiré"
   }
  },
  "ms-mistral": {
@@ -10833,6 +10884,25 @@
    "v": "ok",
    "url": "https://autocade.net/index.php/Citro%C3%ABn_ZX",
    "note": "2 130 600 exemplaires (production européenne) : la carte et Autocade concordent"
+  }
+ },
+ "cit-jumpy3": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Citroen/150118/Citroen-Jumpy-2016-Van-XS-BlueHDi-100-Start-Stop.html",
+   "note": "270 Nm : la carte et Ultimate Specs concordent ; 400 Nm : la carte et un autre Wikipédia concordent"
+  },
+  "vmax": {
+   "v": [
+    145
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Citroen/150118/Citroen-Jumpy-2016-Van-XS-BlueHDi-100-Start-Stop.html",
+   "note": "145 km/h (BlueHDi 100) : la carte et Ultimate Specs concordent ; 180 km/h non retrouvé, retiré"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/citroen-jumpy-iii-xl-generation-8489",
+   "note": "10,0 et 17,3 s non confirmés (auto-data : 12,1 et 13,3 s) : case vidée"
   }
  }
 }
