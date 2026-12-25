@@ -1599,6 +1599,18 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/duel4401-5673.htm",
+   "note": "240 Nm (RS 200) et 260 Nm (Trophy 220) : zeperfs, ultimatespecs, auto-data, L'argus et caradisiac concordent",
+   "url2": "https://www.auto-data.net/fr/renault-clio-iv-phase-ii-2016-rs-trophy-1.6-220hp-edc-s-s-25172"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://zeperfs.com/duel4401-5673.htm",
+   "note": "6,7 s (RS 200) et 6,6 s (Trophy) : zeperfs, ultimatespecs, L'argus et caradisiac concordent",
+   "url2": "https://www.largus.fr/actualite-automobile/renault-clio-rs-trophy-2015-la-fiche-technique-et-les-performances-6267384.html"
   }
  },
  "ren-twizy": {
@@ -5121,6 +5133,24 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche800-renault-safrane-biturbo.htm",
    "note": "250 km/h pour la Biturbo, 212 à 225 km/h pour les V6 (zeperfs, données constructeur)"
+  },
+  "couple": {
+   "v": [
+    186,
+    363
+   ],
+   "url": "https://zeperfs.com/fiche800-renault-safrane-biturbo.htm",
+   "note": "363 Nm (Biturbo : zeperfs, ultimatespecs, auto-data) ; 159 Nm non retrouvé, 186 Nm (2.0 16v, ultimatespecs) ; doute sur le bas",
+   "url2": "https://www.auto-data.net/fr/renault-safrane-i-b54-3.0-biturbo-b545-263hp-4x4-10746"
+  },
+  "acc": {
+   "v": [
+    7.2,
+    10.5
+   ],
+   "url": "https://zeperfs.com/duel800-1195.htm",
+   "note": "7,2 s (Biturbo : zeperfs, ultimatespecs, auto-data) ; 14,9 s non retrouvé, 10,5 s (2.0 16v, ultimatespecs seul) ; doute sur le haut",
+   "url2": "https://www.auto-data.net/fr/renault-safrane-i-b54-3.0-biturbo-b545-263hp-4x4-10746"
   }
  },
  "ren-avantime": {
@@ -5128,6 +5158,21 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche318-renault-avantime-3-0-v6.htm",
    "note": "220 km/h pour la 3.0 V6 (zeperfs, données constructeur)"
+  },
+  "couple": {
+   "v": [
+    285,
+    320
+   ],
+   "url": "https://zeperfs.com/fiche318-renault-avantime-3-0-v6.htm",
+   "note": "285 Nm (V6 : zeperfs, ultimatespecs, auto-data, caradisiac) et 320 Nm (2.2 dCi : ultimatespecs, auto-data) ; 250 Nm non retrouvé, retiré",
+   "url2": "https://www.auto-data.net/en/renault-avantime-2.2-dci-150hp-10277"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/car-specs/Renault/6400/Renault-Avantime-30-V6-24v.html",
+   "note": "8,6 s (V6 : ultimatespecs, auto-data, caradisiac) et 11,4 s (2.2 dCi : ultimatespecs) ; le haut ne repose que sur ultimatespecs (auto-data dit 11 s) : doute sur le haut",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--renault-avantime/2003/v6+24s+dynamique/"
   }
  },
  "fi-uno": {
