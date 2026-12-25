@@ -5750,6 +5750,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/en/fiche330-renault-spider.htm",
    "note": "215 km/h (zeperfs, donnée constructeur)"
+  },
+  "acc": {
+   "v": [
+    6.9
+   ],
+   "url": "https://www.auto-data.net/fr/renault-sport-spider-2.0-i-16v-150hp-10614",
+   "note": "6,9 s : auto-data, ultimatespecs et caradisiac concordent ; 6,0 et 9,0 s non retrouvés, remplacés",
+   "url2": "https://www.ultimatespecs.com/car-specs/Renault/6639/Renault-Spider-20-16v.html"
   }
  },
  "ren-laguna2": {
@@ -8858,6 +8866,44 @@
    "v": "vide",
    "url": "https://www.auto-data.net/fr/renault-rafale-1.2-200hp-e-tech-full-hybrid-multi-mode-48935",
    "note": "450 Nm non retrouvé (auto-data : 410 Nm système pour l'hybride 200, 635 Nm pour l'hybride rechargeable 300 ; caradisiac : 205 Nm) : sources discordantes, case vidée"
+  }
+ },
+ "ren-dezir": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/Concept-Renault-DeZir-le-Losange-devient-sexy-58448.htm",
+   "note": "226 Nm : caradisiac et L'argus concordent",
+   "url2": "https://www.largus.fr/actualite-automobile/coups-de-foudre-sur-les-francaises-240366.html"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/Mondial-2010-Renault-DeZir-sacree-vitrine-61784.htm",
+   "note": "5 s : caradisiac et L'argus concordent",
+   "url2": "https://www.largus.fr/mondial/2010/renault-dezir-dezir-davenir-188356.html"
+  }
+ },
+ "ren-trezor": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.renaultgroup.com/en/news-on-air/news/mondial2016-trezor-a-concept-car-infused-with-renault-style/",
+   "note": "380 Nm : Renault (source officielle)"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.renaultgroup.com/en/news-on-air/news/mondial2016-trezor-a-concept-car-infused-with-renault-style/",
+   "note": "concept unique : Renault (source officielle)"
+  }
+ },
+ "ren-wind": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/car-specs/Renault/M1470/Wind",
+   "note": "1 206 à 1 248 kg : ultimatespecs et la carte concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/car-specs/Renault/M1470/Wind",
+   "note": "9,2 à 10,5 s : pas de deuxième source : case vidée"
   }
  }
 }
