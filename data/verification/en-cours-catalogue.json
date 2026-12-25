@@ -1099,6 +1099,11 @@
    "v": "ok",
    "url": "data/confirmations/renault.json",
    "note": "16,5–19 s sont ceux de la R12 de série"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://theoriginals.renault.com/r12-gordini",
+   "note": "113 ch DIN selon Renault"
   }
  },
  "ren-r20": {
@@ -2611,6 +2616,30 @@
    "v": "ok",
    "url": "",
    "note": "2,7 s, compris dans le tableau français (2,7 à 3,9 s)"
+  }
+ },
+ "ren-4cv": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://theoriginals.renault.com/en/4cv",
+   "note": "17 à 21 ch selon les versions (Renault)"
+  }
+ },
+ "ren-etoilefilante": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://theoriginals.renault.com/etoile-filante",
+   "note": "308,85 km/h sur 5 km à Bonneville selon Renault"
+  }
+ },
+ "ren-nervasport": {
+  "puissance": {
+   "v": [
+    108,
+    110
+   ],
+   "url": "https://theoriginals.renault.com/nervasport-des-records",
+   "note": "108 ch pour la Nervasport des records selon Renault ; 110 ch selon la source de la carte"
   }
  }
 }
