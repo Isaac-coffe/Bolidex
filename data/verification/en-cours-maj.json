@@ -141,6 +141,17 @@
    "v": "ok",
    "url": "https://de.wikipedia.org/wiki/Ferrari_412_S",
    "note": "880 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Ferrari_412_S",
+   "note": "320 à 432 ch : la carte (Wikipédia allemand) et Wikipédia anglais (320 PS puis 432 PS) concordent ; SBrace confirme 432",
+   "url2": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-412-s/"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-412-s/",
+   "note": "280 km/h : aucune vitesse publiée trouvée : case vidée"
   }
  },
  "fer-250p2": {
@@ -2823,6 +2834,19 @@
    "v": "vide",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "1 900 kg : seul le registre néerlandais en approche (1 980 kg), aucune autre source trouvée : case vidée"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Delage_D8",
+   "note": "120 ch : la carte (Wikipédia français) et Wikipédia anglais (120 hp) concordent"
+  },
+  "vmax": {
+   "v": [
+    150
+   ],
+   "url": "https://www.conceptcarz.com/s9213/delage-d8-120.aspx",
+   "note": "corrigé : 155 km/h remplacé par 150 km/h ; Conceptcarz (150) et Supercars.net (environ 150) concordent",
+   "url2": "https://www.supercars.net/blog/1936-delage-d8-120"
   }
  },
  "fr-speedsterii": {
@@ -7125,6 +7149,42 @@
    "v": "ok",
    "url": "https://www.netcarshow.com/fiat/2005-oltre_concept",
    "note": "1 exemplaire : le communiqué Fiat repris par Netcarshow parle d'un modèle unique"
+  }
+ },
+ "fer-p80c": {
+  "prod": {
+   "v": "ok",
+   "url": "https://ferrari.com/en-DU/magazine/articles/ferrari-p80-c-one-off-extreme-design?amp=true",
+   "note": "1 exemplaire : source officielle Ferrari (one-off)"
+  }
+ },
+ "fer-208gtbgtsturbo": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche2806-ferrari-208-gtb-turbo.htm",
+   "note": "220 ch : la carte (Wikipédia français), Zeperfs et Classic Driver concordent",
+   "url2": "https://www.classicdriver.com/en/car/ferrari/208/1983/1105861"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche2806-ferrari-208-gtb-turbo.htm",
+   "note": "240 Nm : la carte et Zeperfs (241 Nm, à 1 près) concordent"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.autotitre.com/fiche-technique/Ferrari/208/GTB_Turbo",
+   "note": "247 km/h : Autotitre donne 253 km/h (version 254 ch) ; 247 non confirmé : case vidée"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.autotitre.com/fiche-technique/Ferrari/208/GTB_Turbo",
+   "note": "6,3 s : la carte, Autotitre et la fiche Automobile-Catalog reprise par Brasil Simulator Mods concordent",
+   "url2": "https://brasilsimulatormods.com/posts/ferrari-208-gtb-turbo-eu-1982"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche2806-ferrari-208-gtb-turbo.htm",
+   "note": "1 232 kg : la carte et Zeperfs (1 232 kg à sec) concordent"
   }
  }
 }
