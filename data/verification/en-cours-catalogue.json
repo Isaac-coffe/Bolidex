@@ -374,14 +374,14 @@
  },
  "fer-dino246": {
   "poids": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "900 kg à sec ; registre néerlandais 1 060–1 270 kg en ordre de marche ; non tranché"
+   "v": "ok",
+   "url": "https://it.wikipedia.org/wiki/Dino_206_GT",
+   "note": "900 kg à sec ; le registre néerlandais donne le poids en ordre de marche"
   },
   "prod": {
    "v": "ok",
-   "url": "data/confirmations/ferrari.json",
-   "note": "le 152 de Wikipédia italienne est celui de la 206 GT"
+   "url": "https://www.ferrari.com/en-EN/auto/dino-246-gt",
+   "note": "3 569 (Ferrari) ; 152 est une sous-série"
   }
  },
  "fer-400": {
@@ -456,14 +456,14 @@
  },
  "fer-599xx": {
   "couple": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "désaccord : 608–620 Nm (tableau anglais) ; non tranché"
+   "v": "ok",
+   "url": "https://www.ferrari.com/corse-clienti/599xx",
+   "note": "chiffre de Ferrari ; le tableau anglais mélange des versions"
   },
   "poids": {
    "v": "ok",
-   "url": "data/confirmations/ferrari.json",
-   "note": "les autres valeurs sont celles de la 599 GTB"
+   "url": "https://www.ferrari.com/corse-clienti/599xx",
+   "note": "1 345 kg selon Ferrari ; les autres chiffres sont ceux de la 599 GTB de route"
   }
  },
  "fer-sergio": {
@@ -475,9 +475,9 @@
  },
  "fer-fxxk": {
   "poids": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "désaccord : 1 585 kg (LaFerrari) selon Wikipédia anglaise ; non tranché"
+   "v": "ok",
+   "url": "https://ferrari.com/en-US/auto/fxx-k",
+   "note": "1 255 kg à sec selon Ferrari ; 1 585 non recoupé"
   }
  },
  "fer-sf90": {
@@ -688,16 +688,19 @@
  },
  "pg-601": {
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/peugeot.json",
-   "note": "désaccord : 105–110 km/h dans le texte anglais ; non tranché"
+   "v": [
+    105,
+    120
+   ],
+   "url": "https://en.wikipedia.org/wiki/Peugeot_601",
+   "note": "105 à 110 km/h selon la carrosserie (Wikipédia anglaise, motor-car.net) ; 120 km/h (Wikipédia française)"
   }
  },
  "pg-401": {
   "vmax": {
    "v": "garde",
-   "url": "data/confirmations/peugeot.json",
-   "note": "désaccord : 100 km/h dans le texte français ; non tranché"
+   "url": "",
+   "note": "100 km/h (texte français) contre 110 : pas de 2e source trouvée"
   }
  },
  "pg-402darlmat": {
@@ -984,16 +987,16 @@
  },
  "ren-r20": {
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/renault.json",
-   "note": "désaccord : 185 km/h dans le texte anglais ; non tranché"
+   "v": "ok",
+   "url": "https://theoriginals.renault.com/en/r30-tx",
+   "note": "le 185 km/h du texte anglais est celui de la Renault 30 TS"
   }
  },
  "ren-r30": {
   "prod": {
-   "v": "garde",
-   "url": "data/confirmations/renault.json",
-   "note": "désaccord : 136 403 selon Wikipédia française ; non tranché"
+   "v": 136403,
+   "url": "https://theoriginals.renault.com/en/r30-tx",
+   "note": "136 403 selon Renault (The Originals) et Wikipédia française ; 145 000 arrondi de Wikipédia anglaise"
   }
  },
  "ren-r5turbo": {
