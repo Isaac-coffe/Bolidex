@@ -1486,6 +1486,29 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (5.69 à 5.8 L, arrondi de conversion)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/detomaso/longchamp.php",
+   "note": "300 ch : la carte, Automobile Sportive et le catalogue suisse Zwischengas concordent",
+   "url2": "https://www.zwischengas.com/en/facsimile/null/a00aac5b-b3ea-4d08-a7b5-a6c9fdddbce6"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.zwischengas.com/en/facsimile/null/a00aac5b-b3ea-4d08-a7b5-a6c9fdddbce6",
+   "note": "451 Nm : la carte, Zwischengas (46 mkp) et Automobile Sportive concordent",
+   "url2": "https://www.automobile-sportive.com/guide/detomaso/longchamp.php"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/De_Tomaso_Longchamp",
+   "note": "240 km/h : la carte, Wikipédia anglais (vitesse officielle) et Automobile Sportive concordent",
+   "url2": "https://www.automobile-sportive.com/guide/detomaso/longchamp.php"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/detomaso/longchamp.php",
+   "note": "7,8 s : la carte et Automobile Sportive (version de 300 ch) concordent"
   }
  },
  "ds-n7": {
@@ -1626,6 +1649,30 @@
    "v": "vide",
    "url": "https://www.caroom.fr/fiche-technique/fiat/croma/poids",
    "note": "1 355 à 1 575 kg non confirmés (Caroom : 1 435 à 1 655 kg ; Wikipédia français : 1 430 à 1 650 kg) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/fiat/croma/croma-2-2-16v-berline-essence-sans-plomb-3341/",
+   "note": "175 à 400 Nm non confirmés (AutoScout24, Encycarpedia : 203 à 320 Nm selon versions) : case vidée"
+  },
+  "vmax": {
+   "v": [
+    190
+   ],
+   "url": "https://www.autoscout24.be/fr/voiture/caracteristiques-techniques/fiat/croma/croma-1-9-multijet-dynamic-corporate-fleet-break-diesel-5906/",
+   "note": "seul 190 km/h est proche d'une source (AutoScout24 : 192 km/h pour le 1.9 120 ch) ; 216 km/h non confirmé (maximum trouvé : 210 km/h)"
+  },
+  "acc": {
+   "v": [
+    10.2
+   ],
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/fiat/croma/croma-2-2-16v-berline-essence-sans-plomb-3341/",
+   "note": "seul 10,2 s est confirmé (AutoScout24 : 10,1 s pour la 2.2) ; 8,5 s sans deuxième source"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://es.wikipedia.org/wiki/Fiat_Croma_(2005)",
+   "note": "133 668 contredit (texte espagnol : 50 000), aucune autre source trouvée : case vidée"
   }
  },
  "fi-1500gt": {
@@ -2466,6 +2513,24 @@
    "v": "vide",
    "url": "https://carro.blog.br/carros/fiat/ficha-tecnica-do-fiat-fastback-1-0-2025-confira-preco-e-consumo-da-versao-mais-barata-do-suv-cupe-automatico.html?via=tag",
    "note": "189 à 220 km/h non confirmés (Carro Blog : 196 km/h pour le 1.0) : case vidée"
+  }
+ },
+ "ren-alaskan": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/compare&carId1=31299&carId2=&carId3=",
+   "note": "180 km/h : la carte, auto-data et AutoScout24 concordent",
+   "url2": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/alaskan/alaskan-double-cabine-dci-190-bva-suv-4x4-pick-up-diesel-6750/"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.cararac.com/spec/renault/alaskan/",
+   "note": "10,8 à 12,0 s : la carte et Cararac (190 ch : 10,8 s ; 160 ch : 12,0 s) concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.carsart.net/en/cars/renault/alaskan/alaskan/2300cc-dci-190hp-4x4-automatic",
+   "note": "1 932 à 2 435 kg non confirmés (Carsart : 2 086 kg ; tableau allemand : 2 009 kg) : case vidée"
   }
  }
 }
