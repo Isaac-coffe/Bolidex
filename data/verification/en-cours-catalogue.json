@@ -1219,6 +1219,14 @@
    "v": "ok",
    "url": "https://theoriginals.renault.com/en/r30-tx",
    "note": "le 185 km/h du texte anglais est celui de la Renault 30 TS"
+  },
+  "poids": {
+   "v": [
+    1175,
+    1280
+   ],
+   "url": "https://zeperfs.com/fiche12786-renault-20-ts-bv5.htm",
+   "note": "R20 TS 1 280 kg DIN selon zeperfs ; la carte disait 1 175"
   }
  },
  "ren-r30": {
@@ -4244,6 +4252,22 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche3621-renault-espace-2000-tse.htm",
    "note": "110 ch pour l'Espace 2000 TSE (zeperfs)"
+  },
+  "vmax": {
+   "v": [
+    175,
+    180
+   ],
+   "url": "https://zeperfs.com/fiche3621-renault-espace-2000-tse.htm",
+   "note": "constructeur : 180 km/h (2000 TSE), 175 km/h (TXE Quadra) selon zeperfs"
+  },
+  "poids": {
+   "v": [
+    1195,
+    1290
+   ],
+   "url": "https://zeperfs.com/fiche5025-renault-espace-txe-quadra.htm",
+   "note": "DIN : 1 195 kg (2000 TSE) à 1 290 kg (TXE Quadra) selon zeperfs"
   }
  },
  "ren-super5": {
@@ -4712,6 +4736,55 @@
    ],
    "url": "https://www.porsche.com/international/models/macan/macan-electric-models/macan-turbo-electric/",
    "note": "DIN : 2 220 kg (Macan Electric) à 2 405 kg (Turbo), fiches Porsche de plusieurs pays"
+  }
+ },
+ "ren-espace2": {
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1796-renault-espace-ii-v6.htm",
+   "note": "V6 1 390 kg DIN, dans la fourchette"
+  }
+ },
+ "ren-twingo1": {
+  "vmax": {
+   "v": [
+    150,
+    168
+   ],
+   "url": "https://zeperfs.com/fiche8230-renault-twingo-1-2-16v.htm",
+   "note": "constructeur : 150 km/h (Easy) à 168 km/h (1.2 16V) selon zeperfs ; aucune version à 175"
+  }
+ },
+ "ren-megane1": {
+  "vmax": {
+   "v": "garde",
+   "url": "https://zeperfs.com/fiche446-renault-megane-coupe-2-0-16v.htm",
+   "note": "zeperfs donne jusqu'à 215 km/h (Coupé 2.0 16V 150 ch) ; fourchette basse non trouvée, gardé"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche6644-renault-megane-1-6-16v.htm",
+   "note": "1 055 à 1 125 kg DIN selon zeperfs, dans la fourchette"
+  }
+ },
+ "ren-r21": {
+  "poids": {
+   "v": [
+    980,
+    1190
+   ],
+   "url": "https://zeperfs.com/fiche7728-renault-21-gts.htm",
+   "note": "DIN : 980 kg (GTS) à 1 145 kg (Turbo D) selon zeperfs ; haut de fourchette gardé"
+  }
+ },
+ "ren-r18": {
+  "poids": {
+   "v": [
+    940,
+    1100
+   ],
+   "url": "https://zeperfs.com/fiche8508-renault-18-turbo-d.htm",
+   "note": "DIN : 970 à 1 100 kg (Turbo D) selon zeperfs ; bas de fourchette gardé"
   }
  }
 }
