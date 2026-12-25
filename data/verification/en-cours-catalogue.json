@@ -5546,6 +5546,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche13359-renault-4.htm",
    "note": "570 kg DIN (1961) confirmé par zeperfs"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/107/Renault-4-GTL.html",
+   "note": "73 Nm non retrouvé (GTL : 72 Nm ; 845 cm³ : 58,8 Nm ; 1.0 : 64 Nm ; 747 cm³ : 48 Nm) : case vidée"
   }
  },
  "ren-espace1": {
@@ -6336,6 +6341,14 @@
    ],
    "url": "https://zeperfs.com/fiche7728-renault-21-gts.htm",
    "note": "DIN : 980 kg (GTS) à 1 145 kg (Turbo D) selon zeperfs ; haut de fourchette gardé"
+  },
+  "couple": {
+   "v": [
+    270
+   ],
+   "url": "https://zeperfs.com/fiche315-renault-21-turbo.htm",
+   "note": "270 Nm (21 Turbo) : zeperfs, ultimatespecs et auto-data concordent ; 120 Nm non confirmé, retiré",
+   "url2": "https://www.ultimatespecs.com/fr/car-specs/Renault/1235/Renault-21-Phase-1-2L-Turbo.html"
   }
  },
  "ren-r18": {
@@ -6346,6 +6359,11 @@
    ],
    "url": "https://zeperfs.com/fiche8508-renault-18-turbo-d.htm",
    "note": "DIN : 970 à 1 100 kg (Turbo D) selon zeperfs ; bas de fourchette gardé"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/car-specs/Renault/6308/Renault-18-Turbo.html",
+   "note": "10,1 s non retrouvé (18 Turbo : 10,0 s chez ultimatespecs) : case vidée"
   }
  },
  "pg-504coupe": {
@@ -8927,6 +8945,37 @@
    "v": "vide",
    "url": "https://www.ultimatespecs.com/car-specs/Renault/M1470/Wind",
    "note": "9,2 à 10,5 s : pas de deuxième source : case vidée"
+  }
+ },
+ "ren-r6": {
+  "couple": {
+   "v": [
+    76
+   ],
+   "url": "https://zeperfs.com/fiche12620-renault-6-l-tl.htm",
+   "note": "76 Nm (Renault 6 1100) : zeperfs et ultimatespecs concordent ; 58 et 79 Nm non retrouvés, retirés",
+   "url2": "https://www.ultimatespecs.com/fr/car-specs/Renault/21078/Renault-6-1100.html"
+  }
+ },
+ "ren-r14": {
+  "acc": {
+   "v": [
+    15.7
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/6301/Renault-14-12-TL.html",
+   "note": "15,7 s (14 TL) : ultimatespecs et la carte concordent ; 13,0 s non retrouvé, retiré"
+  }
+ },
+ "ren-r19": {
+  "acc": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche671-renault-19-16v.htm",
+   "note": "8,5 s (19 16V, donnée constructeur) : zeperfs et la carte concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche671-renault-19-16v.htm",
+   "note": "85 à 175 Nm non retrouvés (19 16V : 162 Nm) : case vidée"
   }
  }
 }
