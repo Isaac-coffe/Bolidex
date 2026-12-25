@@ -5459,6 +5459,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche3453-fiat-127-sport.htm",
    "note": "140 km/h (127 de 47 ch) et 160 km/h (127 Sport) selon zeperfs, dans la fourchette"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/fiat-127-generation-1576",
+   "note": "12,0 à 19,1 s non retrouvés (auto-data : 18,7 s et 21 s) : case vidée"
   }
  },
  "fi-panda3": {
@@ -6840,6 +6845,11 @@
    "url": "https://zeperfs.com/fiche2395-fiat-dino-spider-2-4.htm",
    "note": "216 Nm (Dino 2.4) : zeperfs, ultimatespecs et Wikipédia concordent ; 172 Nm non retrouvé (Dino 2.0 : 163 Nm), retiré",
    "url2": "https://www.ultimatespecs.com/fr/car-specs/Fiat/18137/Fiat-Dino-Spider-24.html"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/18107/Fiat-Dino-Coupe-24.html",
+   "note": "8,0 à 9,0 s : ultimatespecs ne donne que le 0 à 96 km/h (8,7 s) : case vidée"
   }
  },
  "fi-130": {
@@ -6852,6 +6862,11 @@
    "v": "vide",
    "url": "https://zeperfs.com/fiche4914-fiat-130-coupe.htm",
    "note": "226 à 260 Nm non retrouvés (130 Coupé : 250 Nm chez zeperfs) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/car-specs/Fiat/20669/Fiat-130-Coupe-Automatic.html",
+   "note": "9,9 à 10,9 s : ultimatespecs ne donne que le 0 à 96 km/h (10,6 s) : case vidée"
   }
  },
  "fi-croma": {
@@ -9007,6 +9022,11 @@
    "v": "vide",
    "url": "https://zeperfs.com/fiche4892-fiat-125-s.htm",
    "note": "133 à 153 Nm non retrouvés (125 S : 131 Nm chez zeperfs) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche4892-fiat-125-s.htm",
+   "note": "11,2 à 12,5 s : zeperfs ne donne pas de 0 à 100 pour la 125 : case vidée"
   }
  },
  "fi-ducato1": {
@@ -9792,6 +9812,11 @@
    ],
    "url": "https://www.ultimatespecs.com/car-specs/Fiat/21105/Fiat-128-1300SL-Coupe.html",
    "note": "92 Nm (128 1300 SL) : ultimatespecs et la carte concordent ; 68 Nm non retrouvé (128 de base : 77 à 78 Nm), retiré"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/21091/Fiat-128-Saloon.html",
+   "note": "17,5 à 19,2 s non retrouvés (ultimatespecs ne donne que le 0 à 96 km/h, 14,8 s) : case vidée"
   }
  },
  "fi-barchetta": {
@@ -9893,6 +9918,35 @@
    "v": "vide",
    "url": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-rifter/2018/1.5+bluehdi+130+s%5Es+gt+line/",
    "note": "132 km/h non retrouvé (184 à 186 km/h pour les versions 130 ch) : case vidée"
+  }
+ },
+ "fi-8v": {
+  "couple": {
+   "v": [
+    145
+   ],
+   "url": "https://www.automobile-sportive.com/guide/fiat/8v.php",
+   "note": "145 Nm : automobile-sportive et la carte concordent (zeperfs : 146 Nm, à une unité près) ; 150 Nm non retrouvé, retiré",
+   "url2": "https://zeperfs.com/fiche5277-fiat-8v.htm"
+  }
+ },
+ "fi-600": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/it/fiche12740-fiat-600-multipla.htm",
+   "note": "45 à 56 Nm non retrouvés (aucune fiche de la 600 de 1955 trouvée ; la 600 Multipla fait 39 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/it/auto-caratteristiche-tecniche/Fiat-models/M13367",
+   "note": "35,5 s : aucune fiche de la 600 de 1955 trouvée : case vidée"
+  }
+ },
+ "fi-500": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/fiat-500-nuova-generation-1630",
+   "note": "28 à 36 Nm : auto-data ne donne pas le couple de la Nuova 500 : case vidée"
   }
  }
 }
