@@ -1171,6 +1171,11 @@
    "v": "vide",
    "url": "https://www.autotitre.com/fiche-technique/Hotchkiss",
    "note": "105 km/h contredit (tableau allemand : 95 km/h), aucune autre source trouvée : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Hotchkiss_M201",
+   "note": "140 Nm : aucune deuxième source trouvée : case vidée"
   }
  },
  "it-edonis": {
@@ -3156,7 +3161,7 @@
   "acc": {
    "v": "vide",
    "url": "https://www.caradisiac.com/fiches-techniques/modele--bollore-bluecar/2012/electrique+30+kwh/",
-   "note": "6,3 s douteux : c'est le temps de 0 à 60 km/h annoncé par Bolloré, repris à tort comme 0 à 100 par Caradisiac : case vidée"
+   "note": "6,3 s : Caradisiac donne cette valeur, mais elle est peu vraisemblable pour 68 ch et 1 120 kg (sans doute un 0 à 60 km/h) : case vidée par prudence"
   },
   "couple": {
    "v": "vide",
@@ -3179,6 +3184,100 @@
    "v": "vide",
    "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-243-technique-renault-kangoo-2.php",
    "note": "1 205 à 1 430 kg non confirmés (Fiches-Auto : 1 320 kg ; tableau allemand : 1 475 à 1 871 kg) : case vidée"
+  }
+ },
+ "fer-15685": {
+  "poids": {
+   "v": [
+    548
+   ],
+   "url": "https://www.ferrari.com/formula1/156-85",
+   "note": "558 kg contredit : Ferrari (officiel) et F1Technical donnent 548 kg",
+   "url2": "https://f1technical.net/f1db/cars/555/ferrari-15685"
+  }
+ },
+ "fer-f186": {
+  "poids": {
+   "v": "ok",
+   "url": "https://ferrari.com/en-EN/formula1/f1-86",
+   "note": "548 kg : la carte, Ferrari (officiel) et F1Technical concordent",
+   "url2": "https://f1technical.net/f1db/cars/575/ferrari-f1-86"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Ferrari_F1%2F86",
+   "note": "862 à 1 267 ch : seul Wikipédia anglais (source de la carte) donne ces valeurs ; le texte italien donne 850 CV : case vidée"
+  }
+ },
+ "ren-rs20": {
+  "poids": {
+   "v": "ok",
+   "url": "https://f1-fansite.com/fr/voitures-fxNUMX/renault-rs-20/",
+   "note": "746 kg (minimum FIA) : la carte, F1-Fansite et Motorsport concordent",
+   "url2": "https://es.motorsport.com/all/news/peso-coches-f1-kg-807543/807543/"
+  }
+ },
+ "it-b186": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Benetton_B186",
+   "note": "913 à 1 704 ch : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Benetton_B186",
+   "note": "548 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "it-sf23": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Dallara_SF23",
+   "note": "52 à 558 ch : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Dallara_SF23",
+   "note": "650 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "cit-m35": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.autotitre.com/fiche-technique/Citro%C3%ABn/M35",
+   "note": "69 Nm : la carte et Autotitre (7,0 mkg, soit environ 69 Nm) concordent"
+  }
+ },
+ "fer-315s": {
+  "prod": {
+   "v": 3,
+   "url": "https://www.conceptcarz.com/s27690/ferrari-315-s.aspx",
+   "note": "5 contredit : Conceptcarz, Wikipédia anglais et le texte français donnent 3 exemplaires",
+   "url2": "https://kiwix.lema.org/wikipedia_en_all_mini_2024-02/A/Ferrari_315_S"
+  }
+ },
+ "ren-1000kg": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_1_000_kg",
+   "note": "50 à 64 ch non confirmés (texte français : 52 ch ; texte anglais : 61 ch) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_1_000_kg",
+   "note": "85 km/h : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_1_000_kg",
+   "note": "800 à 2 290 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "bug-atlantic2015": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/Bugatti_Atlantic_(concept_car)",
+   "note": "1 818 kg : aucune deuxième source trouvée : case vidée"
   }
  }
 }
