@@ -1623,6 +1623,19 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche12582-renault-twizy.htm",
    "note": "474 kg DIN confirmé par zeperfs"
+  },
+  "couple": {
+   "v": [
+    57
+   ],
+   "url": "https://zeperfs.com/fiche12582-renault-twizy.htm",
+   "note": "57 Nm (Twizy 80) : zeperfs et ultimatespecs concordent ; 33 Nm (Twizy 45) non confirmé, retiré",
+   "url2": "https://www.ultimatespecs.com/car-specs/Renault/108640/Renault-Twizy-80.html"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/car-specs/Renault/108640/Renault-Twizy-80.html",
+   "note": "6,1 à 9,9 s (probablement des 0 à 45 km/h) : aucune deuxième source, case vidée"
   }
  },
  "ren-espace6": {
@@ -2833,6 +2846,20 @@
    ],
    "url": "https://zeperfs.com/fiche6307-renault-zoe.htm",
    "note": "zeperfs : 88 ch (2013) à 135 ch (R135) ; bas de fourchette élargi"
+  },
+  "couple": {
+   "v": [
+    220
+   ],
+   "url": "https://www.auto-data.net/fr/renault-zoe-i-r240-25.9-kwh-88hp-22902",
+   "note": "220 Nm (R240 / R90) : auto-data et ultimatespecs concordent ; 250 Nm non retrouvé, remplacé (doute : d'autres moteurs Zoe ne sont pas couverts)",
+   "url2": "https://www.ultimatespecs.com/car-specs/Renault/72184/Renault-Zoe-Life-R240.html"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/fr/renault-zoe-i-r240-25.9-kwh-88hp-22902",
+   "note": "13,5 s : auto-data et ultimatespecs concordent",
+   "url2": "https://www.ultimatespecs.com/car-specs/Renault/72184/Renault-Zoe-Life-R240.html"
   }
  },
  "ren-captur1": {
@@ -5508,6 +5535,15 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche7935-renault-talisman-1-8-tce-edc.htm",
    "note": "110 ch (1.5 dCi) à 225 ch (1.8 TCe) selon zeperfs"
+  },
+  "couple": {
+   "v": [
+    260,
+    400
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-comparator/115572,74569,117163/Renault-Talisman-vs-Renault-Talisman-vs-Renault-Talisman.html",
+   "note": "260 Nm (TCe 200 : caradisiac et ultimatespecs) à 400 Nm (Blue dCi 200 : caradisiac et ultimatespecs) ; 193 et 380 Nm remplacés par les bornes confirmées",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--renault-talisman/2020/(2)+2.0+blue+dci+200+intens+edc/"
   }
  },
  "cit-axgti": {
@@ -7232,6 +7268,22 @@
    ],
    "url": "https://zeperfs.com/fiche438-renault-vel-satis-2-2-dci.htm",
    "note": "200 km/h (2.2 dCi) à 211 km/h (2.0 dCi) selon zeperfs ; 231 gardé (V6)"
+  },
+  "couple": {
+   "v": [
+    400
+   ],
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--renault-vel-satis/2010/3.0+v6+dci+initiale+bva6/",
+   "note": "400 Nm (3.0 dCi V6) : caradisiac et auto-data concordent ; 270 Nm non confirmé, retiré",
+   "url2": "https://www.auto-data.net/en/renault-vel-satis-3.0-dci-v6-180hp-automatic-37119"
+  },
+  "acc": {
+   "v": [
+    8.3
+   ],
+   "url": "https://www.auto-data.net/fr/renault-vel-satis-3.5-v6-241hp-10755",
+   "note": "8,3 s (3.5 V6) : auto-data et caradisiac concordent ; 7,9 s non retrouvé, remplacé",
+   "url2": "https://www.caradisiac.com/renault-vel-satis-essence-2002-2009-sous-la-laideur-le-confort-des-1-500-eur-189950.htm"
   }
  },
  "pg-508pse": {
