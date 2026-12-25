@@ -709,16 +709,22 @@
  },
  "pg-205t16": {
   "acc": {
-   "v": "garde",
-   "url": "data/confirmations/peugeot.json",
-   "note": "désaccord : 6,8 s selon Wikipédia française ; non tranché"
+   "v": [
+    6.0,
+    6.8
+   ],
+   "url": "https://www.automobile-sportive.com/guide/peugeot/205t16.php",
+   "note": "6,0 s (encycarpedia) et 6,8 s (automobile-sportive, Wikipédia française)"
   }
  },
  "pg-405": {
   "acc": {
-   "v": "garde",
-   "url": "data/confirmations/peugeot.json",
-   "note": "désaccord : 6,5 s selon Wikipédia française ; non tranché"
+   "v": [
+    7.1,
+    18.6
+   ],
+   "url": "https://auto.ru/catalog/cars/peugeot/405/specifications/razgon-do-100/",
+   "note": "de 7,1 s (T16, cars-data) à 18,6 s selon les versions (auto.ru)"
   }
  },
  "pg-905": {
@@ -810,9 +816,12 @@
  },
  "pg-405mi16": {
   "acc": {
-   "v": "garde",
-   "url": "data/confirmations/peugeot.json",
-   "note": "désaccord : 6,5 s selon Wikipédia française (autre version) ; non tranché"
+   "v": [
+    8.6,
+    9.8
+   ],
+   "url": "https://cars-data.com/en/peugeot/405/1987/mi-16-4055--4055",
+   "note": "8,6 s (phase 1) à 9,8 s (phase 2) selon cars-data, encycarpedia et automobile-sportive ; 7,1 s était le chiffre de la 405 T16"
   }
  },
  "typ64": {
@@ -978,16 +987,19 @@
  },
  "ren-r5turbo": {
   "acc": {
-   "v": "garde",
-   "url": "data/confirmations/renault.json",
-   "note": "désaccord : 6,4 s selon Wikipédia française ; non tranché"
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/renault-retour-sur-les-annees-turbo-en-images-9888392.html",
+   "note": "6,9 s (L'argus, auto-data, cars-data) ; 6,4 s ailleurs pour la Turbo 1"
   }
  },
  "ren-r5gtturbo": {
   "acc": {
-   "v": "garde",
-   "url": "data/confirmations/renault.json",
-   "note": "désaccord : 8,2 s selon Wikipédia française ; non tranché"
+   "v": [
+    8.0,
+    8.2
+   ],
+   "url": "https://cars-data.com/en/renault/5/1984-hatchback-6865/gt-turbo--2124",
+   "note": "8,0 s (cars-data, revue suisse) et 8,2 s (Wikipédia française) ; 7,5 s non recoupé"
   }
  },
  "ren-clioWilliams": {
