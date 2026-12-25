@@ -1,5442 +1,7843 @@
-# Confirmations : alfaromeo
+# Confirmations : alfaromeo-maj
 
 Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
 
 | Statut | Chiffres | Part |
 | --- | --- | --- |
-| confirmé | 165 | 55 % |
-| registre | 25 | 8 % |
-| partiel | 58 | 19 % |
-| contredit | 16 | 5 % |
-| source unique | 35 | 12 % |
-| cases vides | 120 | |
+| confirmé | 87 | 52 % |
+| registre | 4 | 2 % |
+| partiel | 18 | 11 % |
+| contredit | 2 | 1 % |
+| source unique | 55 | 33 % |
+| cases vides | 244 | |
 
 ## À vérifier à la main (contredit, registre, partiel, source unique)
 
 | Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
 | --- | --- | --- | --- | --- |
-| ar-155 | vmax | [180, 225] | contredit | texte en 300 |
-| ar-156 | boite | Manuelle 5 ou 6 rapports ou robotisée 5 ou 6 rapports ou automatique 4 rapports | contredit | base nz Manuelle 5 48 %, Manuelle 6 31 %, Automatique 4 22 % |
-| ar-158 | vmax | [290] | contredit | texte en 305 |
-| ar-1900 | acc | [12, 15] | contredit | wikipedia fr 36.6 |
-| ar-33 | prod | 989324 | contredit | texte it 1700 ; texte en 3 ; wikipedia fr 866958 ; texte fr 866958 ; texte es 18 ; registres (minimum) 691 |
-| ar-4c | boite | Manuelle 6 rapports | contredit | base ademe_archives Automatique 6 100 % ; base nz Automatique 6 100 % |
-| ar-8c2900 | vmax | [185] | contredit | texte fr 193 |
-| ar-bimotore | prod | 2 | contredit | wikipedia fr 3 |
-| ar-mito | boite | Manuelle 5 ou 6 rapports ou double embrayage 6 rapports | contredit | base ademe_archives Manuelle 5 49 %, Manuelle 6 44 %, Automatique 6 7 % ; base nz Manuelle 6 53 %, Automatique 6 41 %, Manuelle 5 6 % |
-| ar-p2 | puissance | [140, 155] | contredit | texte it 175 |
-| ar-romeo | poids | [1400] | contredit | base rdw 895–1024 |
-| ar-spider | prod | 110128 | contredit | wikipedia it 124105 ; texte it 18456 ; texte it 2692 ; texte it 350 ; texte it 190 ; texte it 120 ; texte en 350 ; texte en 120 ; wikipedia fr 124115 ; texte fr 18456 ; texte fr 6325 ; registres (minimum) 1041 |
-| ar-sz | puissance | [6, 7] | contredit | texte it 210 ; base rdw 201–210 |
-| ar-tipo33 | poids | [580] | contredit | wikipedia fr 700 |
-| ar-tonale | couple | [270] | contredit | tableau de 250 |
-| ar-tonale | boite | Robotisée 6 ou 7 rapports | contredit | base nz Automatique 7 100 % |
-| ar-155 | energie | Essence | registre | base nz Essence 100 % |
-| ar-159b | energie | Essence | registre | base ademe_archives Diesel 64 %, Essence 36 % ; base nz Essence 60 %, Diesel 40 % |
-| ar-164 | energie | Essence | registre | base nz Essence 100 % |
-| ar-1900 | cylindree | [1.9, 2.0] | registre | base rdw 1.88–1.98 |
-| ar-2600 | cylindree | [2.6, 2.6] | registre | base rdw 2.56–2.6 ; base nz 2.58 |
-| ar-2600 | energie | Essence | registre | base nz Essence 100 % |
-| ar-33 | puissance | [79, 137] | registre | texte it 77–107 ; tableau en 68–137 ; texte en 73–110 ; texte fr 84–137 ; base rdw 79–133 ; base nz 98–133 |
-| ar-33 | energie | Essence | registre | base nz Essence 100 % |
-| ar-33 | boite | Manuelle 5 rapports | registre | base nz Manuelle 5 100 % |
-| ar-4c | cylindree | [1.75, 1.75] | registre | base rdw 1.74–1.75 ; base nz 1.74–1.75 |
-| ar-6c | energie | Essence | registre | base nz Essence 100 % |
-| ar-75 | energie | Essence | registre | base nz Essence 100 % |
-| ar-8c | cylindree | [4.691, 4.691] | registre | base rdw 4.69 ; base nz 4.69 |
-| ar-alfasud | energie | Essence | registre | base nz Essence 100 % |
-| ar-alfetta | energie | Essence | registre | base nz Essence 100 % |
-| ar-giulia62 | energie | Essence | registre | base nz Essence 100 % |
-| ar-giulietta54 | energie | Essence | registre | base nz Essence 100 % |
-| ar-gt | poids | [1290, 1410] | registre | wikipedia en 1395–1485 ; base rdw 1265–1430 |
-| ar-junior | cylindree | [1.2, 1.2] | registre | base rdw 1.2 |
-| ar-montreal | energie | Essence | registre | base nz Essence 100 % |
-| ar-spider | energie | Essence | registre | base nz Essence 100 % |
-| ar-sprintgt | energie | Essence | registre | base nz Essence 100 % |
-| ar-stelvio | energie | Essence | registre | base ademe Diesel 79 %, Essence 21 % ; base nz Essence 85 %, Diesel 15 % |
-| ar-sz | energie | Essence | registre | base nz Essence 100 % |
-| ar-tonale | energie | Hybride | registre | base nz Hybride 100 % |
-| ar-147 | couple | [140, 305] | partiel | tableau en 140–330 ; tableau de 140–330 |
-| ar-147 | acc | [6.3, 12.0] | partiel | tableau es 8.8–9.9 |
-| ar-147 | cylindree | [1.9, 1.9] | partiel | base rdw 1.6–3.18 ; base nz 1.59–3.18 |
-| ar-155 | cylindree | [1.6, 2.0] | partiel | base rdw 1.6–2.5 ; base nz 1.96–2.5 |
-| ar-156 | vmax | [188, 250] | partiel | tableau en 100–250 ; texte en 100–282 |
-| ar-156 | cylindree | [1.6, 2.0] | partiel | base rdw 1.6–3.18 ; base nz 1.96–3.2 |
-| ar-158 | puissance | [190, 350] | partiel | texte it 180–350 ; texte en 203–426 ; texte fr 180–350 ; tableau de 350 |
-| ar-159 | puissance | [425] | partiel | texte it 180–350 ; texte en 203–426 ; tableau de 350 |
-| ar-159 | vmax | [290, 305] | partiel | texte en 305 ; tableau de 290 |
-| ar-159 | poids | [710] | partiel | tableau de 630–700 |
-| ar-159b | vmax | [190, 240] | partiel | texte it 228–235 ; tableau en 307–402 ; texte en 250 ; wikipedia fr 193–250 ; texte fr 235 ; tableau de 191–250 |
-| ar-159b | cylindree | [1.8, 2.2] | partiel | base rdw 1.74–3.19 ; base nz 1.74–3.19 |
-| ar-164 | puissance | [125, 232] | partiel | texte it 117–231 ; tableau en 117–232 ; tableau ja 114–232 ; texte fr 200 ; tableau de 117–232 ; base rdw 119–240 ; base nz 141–230 |
-| ar-1900 | vmax | [150, 180] | partiel | texte it 160–220 ; tableau en 160–180 ; wikipedia fr 170 |
-| ar-1900 | poids | [1100] | partiel | wikipedia en 900–1100 ; base rdw 900–1330 |
-| ar-2600 | puissance | [130, 145] | partiel | texte it 130–170 ; tableau en 130–165 ; texte en 147 ; wikipedia fr 145 ; base rdw 136–161 |
-| ar-33 | couple | [92, 178] | partiel | tableau fr 113–178 |
-| ar-33 | vmax | [167, 208] | partiel | texte en 185 |
-| ar-33s23 | vmax | [310, 333] | partiel | texte it 333 ; texte en 333 ; tableau de 333 |
-| ar-4c | poids | [940, 1136] | partiel | wikipedia it 895 ; wikipedia fr 895 ; base ademe_archives 920 ; base rdw 895–1043 |
-| ar-6c | puissance | [44, 84] | partiel | texte en 120 ; texte fr 52–102 ; base rdw 53–159 |
-| ar-6c | vmax | [110, 155] | partiel | texte it 165 ; tableau en 110–260 ; texte en 110–225 ; texte fr 120–170 |
-| ar-6c | poids | [1000] | partiel | base rdw 730–1723 |
-| ar-75 | puissance | [95, 192] | partiel | texte it 148–280 ; texte en 148–324 ; texte fr 82–188 ; tableau de 70–141 ; base rdw 101–201 |
-| ar-75 | poids | [1090] | partiel | wikipedia it 1060–1300 ; wikipedia en 1100–1300 ; wikipedia es 1060–1300 ; tableau de 1060–1320 ; base rdw 1070–1329 |
-| ar-8c2300 | puissance | [142, 165] | partiel | wikipedia fr 142 ; texte fr 165 ; base rdw 150–179 |
-| ar-8c2300 | vmax | [170, 200] | partiel | wikipedia fr 170–215 ; texte fr 210 |
-| ar-8c2300 | poids | [1000, 1260] | partiel | base rdw 900–1240 |
-| ar-8c2900 | puissance | [225] | partiel | texte fr 180–225 |
-| ar-alfasud | puissance | [63, 118] | partiel | tableau it 68–126 ; texte it 75–115 ; tableau es 68–126 ; texte en 96–105 ; base rdw 63–109 |
-| ar-alfetta | vmax | [165, 195] | partiel | tableau it 155–185 ; texte it 185 ; texte en 224 ; tableau es 155–185 ; wikipedia fr 177–185 ; texte fr 224 |
-| ar-arna | puissance | [62, 93] | partiel | tableau it 63–86 ; base rdw 65 |
-| ar-arna | couple | [88, 118] | partiel | tableau en 88–133 ; tableau fr 88–133 |
-| ar-arna | vmax | [162] | partiel | tableau it 150–173 ; tableau en 155–175 ; texte en 170–175 |
-| ar-brera | couple | [230, 400] | partiel | tableau en 230–440 |
-| ar-giulia62 | couple | [101, 162] | partiel | tableau fr 107–142 |
-| ar-giulia62 | acc | [10.5, 12] | partiel | wikipedia fr 11.8 ; tableau fr 10.5–13.4 |
-| ar-giulietta10 | cylindree | [1.4, 1.4] | partiel | base rdw 1.37–1.96 ; base nz 1.36–1.96 |
-| ar-giulietta54 | puissance | [53, 100] | partiel | texte it 50 ; tableau en 62–100 ; wikipedia fr 80 ; base rdw 57–176 |
-| ar-giulietta54 | vmax | [140, 215] | partiel | tableau en 135–200 ; wikipedia fr 190 |
-| ar-giulietta54 | poids | [750, 915] | partiel | wikipedia it 870 ; wikipedia fr 880 ; base rdw 841–1186 |
-| ar-giulietta54 | cylindree | [1.3, 1.3] | partiel | base rdw 1.28–2 ; base nz 1.28–1.99 |
-| ar-gt | acc | [6.7] | partiel | tableau it 6.7–10.6 ; tableau en 6.7–10.6 ; tableau ja 6.7–10.6 |
-| ar-gt | cylindree | [1.8, 2.0] | partiel | base rdw 1.75–3.18 ; base nz 1.96–3.18 |
-| ar-gta | vmax | [185, 220] | partiel | tableau it 210–230 ; texte it 185–240 ; wikipedia fr 216–245 ; tableau fr 175–230 ; tableau de 175–240 |
-| ar-gtv | couple | [140, 210] | partiel | tableau en 142–332 ; tableau fr 145–270 ; tableau de 169–289 |
-| ar-montreal | acc | [7.1] | partiel | tableau de 5.5–7.6 |
-| ar-p3 | puissance | [215, 330] | partiel | texte it 215–265 ; wikipedia es 140–155 |
-| ar-romeo | puissance | [30, 37] | partiel | texte it 35 ; base rdw 75–119 |
-| ar-romeo | vmax | [94] | partiel | texte en 75–115 |
-| ar-sprintgt | poids | [950] | partiel | base rdw 850–1020 |
-| ar-sprintgt | cylindree | [1.3, 2.0] | partiel | base rdw 1.55–1.96 ; base nz 1.57 |
-| ar-stelvio | poids | [1660, 1955] | partiel | wikipedia it 1660–1830 ; tableau it 1660–1830 ; wikipedia en 1831–1955 ; wikipedia fr 1660 ; base ademe 1660–1830 ; base rdw 1579–1825 |
-| ar-stelvio | cylindree | [2.2, 2.9] | partiel | base ademe 2–2.89 ; base rdw 2–2.89 ; base nz 2–2.89 |
-| ar-sz | poids | [1256] | partiel | base rdw 1180–1305 |
-| ar-tipo33 | puissance | [230, 270] | partiel | texte it 273–650 ; texte en 274–649 ; texte fr 230–250 |
-| ar-tipo33 | vmax | [260] | partiel | texte en 260–300 |
-| ar-tz | poids | [620, 660] | partiel | wikipedia it 660 |
-| ar-155 | acc | [7.0, 13.5] | source unique | — |
-| ar-155dtm | puissance | [420, 490] | source unique | — |
-| ar-155dtm | vmax | [265] | source unique | — |
-| ar-155dtm | acc | [2.5] | source unique | — |
-| ar-155dtm | poids | [1060] | source unique | — |
-| ar-158 | poids | [630, 700] | source unique | — |
-| ar-164 | acc | [7.2, 11.1] | source unique | — |
-| ar-179 | couple | [333] | source unique | — |
-| ar-179 | poids | [595] | source unique | — |
-| ar-2600 | couple | [197, 209] | source unique | — |
-| ar-2600 | prod | 11453 | source unique | texte it 6999 ; texte it 2255 ; texte it 2038 ; texte it 124 ; texte it 105 ; texte it 64 ; texte it 59 ; texte it 54 ; texte fr 6999 ; texte fr 2257 ; texte fr 2038 ; texte fr 54 ; registres (minimum) 22 |
-| ar-33 | acc | [8.2, 12.5] | source unique | — |
-| ar-4c | prod | 9195 | source unique | texte it 1700 ; texte it 1000 ; texte it 500 ; texte en 3500 ; texte en 2500 ; texte en 1000 ; texte en 500 ; texte en 108 ; texte en 25 ; texte en 16 ; texte en 10 ; texte es 3500 ; texte es 2500 ; texte es 1500 ; texte es 1000 ; texte es 108 ; texte es 70 ; texte fr 3500 ; texte fr 500 ; texte fr 108 ; texte fr 67 ; texte fr 50 ; texte fr 35 ; texte fr 33 ; registres (minimum) 116 |
-| ar-75 | couple | [137, 250] | source unique | — |
-| ar-75 | vmax | [180, 218] | source unique | — |
-| ar-75 | acc | [7.5, 12.4] | source unique | — |
-| ar-75 | prod | 548370 | source unique | texte it 5000 ; texte it 500 ; texte en 236907 ; texte en 2800 ; texte en 500 ; texte fr 3500 ; texte fr 1000 ; texte fr 500 ; texte fr 450 ; texte fr 100 ; texte es 236907 ; texte es 500 ; texte de 390000 ; texte de 5000 ; texte de 1000 ; texte de 500 ; registres (minimum) 716 |
-| ar-8c2900 | poids | [1150] | source unique | — |
-| ar-alfetta | acc | [10.2, 11.8] | source unique | — |
-| ar-bimotore | vmax | [320, 321] | source unique | — |
-| ar-bimotore | poids | [1030] | source unique | — |
-| ar-carabo | puissance | [233] | source unique | — |
-| ar-carabo | couple | [183] | source unique | — |
-| ar-carabo | acc | [6.4] | source unique | — |
-| ar-disco | prod | 5 | source unique | — |
-| ar-giulia62 | prod | 572646 | source unique | texte it 22000 ; texte it 1000 ; texte it 190 ; texte en 6537 ; texte ja 9 ; texte fr 85200 ; texte fr 6537 ; texte fr 501 ; registres (minimum) 1193 |
-| ar-gta | couple | [137, 162] | source unique | — |
-| ar-gtv | acc | [8.0, 10.5] | source unique | — |
-| ar-nuvola | acc | [5.1] | source unique | — |
-| ar-p2 | poids | [614] | source unique | — |
-| ar-spider | couple | [137, 178] | source unique | — |
-| ar-sz | vmax | [230, 245] | source unique | — |
-| ar-sz | acc | [7.0] | source unique | — |
-| ar-tipo33 | acc | [5.5] | source unique | — |
-| ar-tz | acc | [6.9] | source unique | — |
+| ar-grandprix | poids | [870] | contredit | wikipedia fr 1050 |
+| ar-rm | vmax | [95] | contredit | texte fr 90 ; texte en 90 |
+| ar-146 | poids | [1140, 1275] | registre | base rdw 1124–1250 |
+| ar-2030hp | cylindree | [4.25, 4.25] | registre | base rdw 4.08 |
+| ar-90 | cylindree | [2.0, 2.5] | registre | base rdw 1.96–2.49 ; base nz 2.49–2.5 |
+| ar-rz | poids | [1388] | registre | base rdw 1341–1380 |
+| ar-12c | puissance | [360, 370] | partiel | tableau de 370–430 |
+| ar-12c | vmax | [290, 311] | partiel | texte en 275–290 |
+| ar-12hp | vmax | [90, 100] | partiel | texte it 90 ; texte fr 95–100 ; texte en 90 |
+| ar-146 | puissance | [90, 155] | partiel | texte it 90 ; base rdw 87–147 ; base nz 103–150 |
+| ar-1750 | couple | [186, 207] | partiel | wikipedia fr 19–21 ; tableau fr 176–186 ; tableau de 176–215 |
+| ar-1750 | poids | [1110] | partiel | wikipedia fr 1110–1175 ; wikipedia en 1108–1175 ; tableau de 959–1119 ; base ademe_archives 1430–1480 ; base rdw 945–1190 |
+| ar-1750 | boite | Manuelle 5 rapports | partiel | base ademe_archives Manuelle 6 100 % |
+| ar-2000 | vmax | [161] | partiel | tableau en 161–177 |
+| ar-4060hp | puissance | [70] | partiel | texte en 70–82 |
+| ar-4060hp | vmax | [125] | partiel | texte en 125–150 ; texte fr 148 |
+| ar-90 | puissance | [109, 130] | partiel | texte fr 132 ; tableau en 110–156 ; base rdw 115–162 |
+| ar-90 | vmax | [177, 185] | partiel | texte fr 193 ; tableau en 178–205 |
+| ar-a12f12 | vmax | [115] | partiel | texte it 92–115 |
+| ar-dauphine | poids | [630] | partiel | base rdw 620–681 |
+| ar-sprint | couple | [119, 133] | partiel | tableau es 111–152 |
+| ar-sprint | vmax | [165, 196] | partiel | texte it 196 |
+| ar-sprint | poids | [838, 915] | partiel | wikipedia en 915 ; wikipedia es 915 ; base rdw 866–1079 |
+| ar-tz3 | poids | [850] | partiel | wikipedia fr 850–1500 |
+| ar-146 | couple | [115, 255] | source unique | — |
+| ar-146 | vmax | [179, 216] | source unique | — |
+| ar-146 | acc | [8.4, 12.8] | source unique | — |
+| ar-146 | prod | 233790 | source unique | texte de 15000 ; registres (minimum) 212 |
+| ar-1750 | acc | [8.7, 10.2] | source unique | — |
+| ar-182 | couple | [343] | source unique | — |
+| ar-182 | poids | [585] | source unique | — |
+| ar-2000 | couple | [150] | source unique | — |
+| ar-2000 | acc | [14.6] | source unique | — |
+| ar-2000 | prod | 6961 | source unique | texte it 3458 ; texte it 2799 ; texte fr 704 ; texte en 15 ; registres (minimum) 290 |
+| ar-2030hp | prod | 504 | source unique | texte fr 285 ; texte fr 124 ; texte de 682 ; texte de 380 ; registres (minimum) 1 |
+| ar-2uettottanta | puissance | [235] | source unique | — |
+| ar-2uettottanta | acc | [6.0] | source unique | — |
+| ar-2uettottanta | poids | [1220] | source unique | — |
+| ar-2uettottanta | prod | 1 | source unique | — |
+| ar-332 | prod | 1 | source unique | texte en 50 ; texte en 18 |
+| ar-80 | vmax | [33] | source unique | — |
+| ar-8c35 | vmax | [275] | source unique | — |
+| ar-8c35 | poids | [747] | source unique | — |
+| ar-90 | couple | [14, 18] | source unique | — |
+| ar-90 | acc | [10.2, 11.8] | source unique | — |
+| ar-a12f12 | poids | [1350, 2400] | source unique | — |
+| ar-a12f12 | prod | 17300 | source unique | — |
+| ar-alfa15hp | prod | 50 | source unique | texte de 330 ; texte de 100 |
+| ar-ar8 | couple | [147, 216] | source unique | — |
+| ar-bella | prod | 1 | source unique | — |
+| ar-caimano | prod | 1 | source unique | — |
+| ar-canguro | poids | [650] | source unique | — |
+| ar-canguro | prod | 1 | source unique | — |
+| ar-cuneo | prod | 1 | source unique | — |
+| ar-cuorerosso | poids | [1750] | source unique | — |
+| ar-cuorerosso | prod | 1 | source unique | — |
+| ar-dardo | prod | 1 | source unique | — |
+| ar-dauphine | vmax | [115] | source unique | — |
+| ar-diva | puissance | [290] | source unique | — |
+| ar-diva | acc | [5.0] | source unique | — |
+| ar-diva | prod | 1 | source unique | — |
+| ar-gloria | puissance | [410, 520] | source unique | — |
+| ar-iguana | prod | 1 | source unique | — |
+| ar-issima | prod | 1 | source unique | — |
+| ar-kamal | prod | 1 | source unique | — |
+| ar-newyorktaxi | vmax | [100] | source unique | — |
+| ar-p1 | prod | 3 | source unique | — |
+| ar-pandion | prod | 1 | source unique | — |
+| ar-rm | prod | 538 | source unique | texte it 500 ; texte fr 500 ; texte fr 278 ; texte fr 131 ; texte fr 129 ; texte es 500 |
+| ar-scighera | acc | [3.7] | source unique | — |
+| ar-scighera | prod | 1 | source unique | — |
+| ar-sportut | prod | 1 | source unique | — |
+| ar-tipo312 | prod | 4 | source unique | — |
+| ar-tipo512 | puissance | [335] | source unique | — |
+| ar-tipo512 | poids | [710] | source unique | — |
+| ar-tz3 | acc | [3.6] | source unique | — |
+| ar-visconti | prod | 1 | source unique | — |
+| ar-vola | puissance | [192] | source unique | — |
+| ar-vola | prod | 1 | source unique | — |
 
-## Cases vides (120), avec les pistes trouvées
+## Cases vides (244), avec les pistes trouvées
 
 | Carte | Case | Pistes |
 | --- | --- | --- |
-| ar-147 | boite | base ademe_archives Manuelle 5 64 %, Manuelle 6 36 % ; base nz Manuelle 5 59 %, Manuelle 6 24 %, Automatique 5 17 % |
-| ar-155 | boite | base nz Manuelle 5 100 % |
-| ar-164 | boite | base nz Manuelle 5 60 %, Automatique 4 40 % |
-| ar-164 | cylindree | base rdw 1.96–2.96 ; base nz 1.96–3 |
-| ar-164 | vmax | texte en 200–340 ; texte fr 350 |
-| ar-166 | boite | base nz Automatique 4 86 %, Manuelle 6 14 % |
-| ar-166 | cylindree | base rdw 1.97–3.18 ; base nz 2.95–3.18 |
-| ar-1900 | prod | texte it 17243 ; texte it 8351 ; texte it 8282 ; texte it 7611 ; texte it 1050 ; texte it 300 ; texte it 100 ; texte it 91 ; texte en 5000 ; texte es 21304 ; texte de 7998 ; registres (minimum) 26 |
-| ar-33 | cylindree | base rdw 1.35–1.71 ; base nz 1.49–1.71 |
-| ar-33stradale | prod | texte fr 33 ; texte fr 18 |
-| ar-6c | cylindree | base rdw 1.49–2.44 ; base nz 1.75–2.44 |
-| ar-75 | cylindree | base rdw 1.57–2.96 ; base nz 1.8–3 |
-| ar-8c2300 | cylindree | base rdw 2.3–3.01 |
-| ar-alfa6 | cylindree | base rdw 2.49–2.5 |
-| ar-alfasud | cylindree | base rdw 1.19–1.5 ; base nz 1.19–1.5 |
-| ar-alfasud | prod | texte it 1.01739e+06 ; texte it 3799 ; texte it 2100 ; texte en 120 ; texte fr 121434 ; texte de 5899 ; registres (minimum) 341 |
-| ar-alfetta | cylindree | base rdw 1.57–2.49 ; base nz 1.6–2.49 |
-| ar-alfetta | puissance | tableau it 82–130 ; texte it 82–131 ; tableau en 82–233 ; texte en 82–233 ; tableau es 82–130 ; base rdw 108–165 |
-| ar-arna | cylindree | base rdw 1.19 |
-| ar-bat | puissance | texte en 91 |
-| ar-bat | vmax | texte en 201 |
-| ar-brera | boite | base ademe_archives Manuelle 6 94 %, Automatique 6 6 % ; base nz Manuelle 6 68 %, Automatique 6 32 % |
-| ar-brera | cylindree | base rdw 1.74–3.19 ; base nz 2.2–3.19 |
-| ar-giulia15 | boite | base ademe Automatique 8 100 % ; base nz Automatique 8 100 % |
-| ar-giulia15 | cylindree | base ademe 2–2.89 ; base rdw 2–2.89 ; base nz 1.99–2.89 |
-| ar-giulia15 | prod | texte it 500 ; texte it 108 ; texte it 20 ; texte it 10 ; texte ja 275 ; texte ja 108 ; texte ja 55 ; texte ja 30 ; texte ja 17 ; texte ja 11 ; texte en 500 ; texte en 275 ; texte en 175 ; texte en 100 ; texte en 73 ; texte en 12 ; texte en 10 ; texte de 500 ; texte de 275 ; texte de 108 ; texte de 100 ; texte de 63 ; texte de 20 ; texte de 10 ; registres (minimum) 3304 |
-| ar-giulia62 | cylindree | base rdw 1.24–1.95 ; base nz 1.3–2 |
-| ar-gt | boite | base ademe_archives Manuelle 5 50 %, Manuelle 6 50 % ; base nz Manuelle 6 59 %, Manuelle 5 41 % |
-| ar-gtv | puissance | texte it 160–174 ; tableau en 82–233 ; texte en 82–233 ; tableau fr 109–200 ; texte fr 140–150 ; tableau de 144–240 |
-| ar-junior | prod | texte ja 200 ; texte ja 120 ; texte ja 80 ; texte ja 50 ; texte ja 45 ; registres (minimum) 1787 |
-| ar-matta | prod | texte it 1281 ; texte it 154 ; texte en 52 |
-| ar-matta | puissance | texte it 65 |
-| ar-mito | cylindree | base rdw 0.88–1.37 ; base nz 1.36–1.4 |
-| ar-montreal | cylindree | base rdw 2.5–2.6 ; base nz 2.5–2.6 |
-| ar-p2 | prod | texte it 3 |
-| ar-p2 | vmax | texte en 225 |
-| ar-p3 | prod | texte it 6 |
-| ar-p3 | vmax | texte it 275 ; texte en 230 |
-| ar-rl | cylindree | base rdw 2.99 |
-| ar-romeo | cylindree | base rdw 1.29–1.6 |
-| ar-romeo | prod | texte en 17300 ; texte es 40000 ; texte es 17300 ; texte fr 21722 ; texte fr 12778 ; texte de 23000 ; registres (minimum) 5 |
-| ar-spider | cylindree | base rdw 1.29–2 ; base nz 1.28–2 |
-| ar-spider | vmax | texte en 170–190 |
-| ar-stelvio | prod | texte it 108 ; texte it 15 ; texte en 175 ; texte en 108 ; texte en 100 ; texte en 65 ; texte en 63 ; texte ja 50 ; texte ja 41 ; texte ja 30 ; texte ja 28 ; texte ja 15 ; texte ja 13 ; texte ja 12 ; texte ja 5 ; texte fr 100 ; texte fr 55 ; texte fr 30 ; texte de 100 ; registres (minimum) 3071 |
-| ar-sz | cylindree | base rdw 2.96–3 ; base nz 2.96–3 |
-| ar-sz | prod | texte it 1036 ; texte es 1036 ; texte es 278 ; texte es 100 ; texte en 1000 ; texte en 350 ; texte en 284 ; texte en 252 ; texte en 32 ; texte en 13 ; texte de 1036 ; texte de 241 ; registres (minimum) 45 |
-| ar-tipo33 | prod | texte en 28 ; texte de 30 |
-| ar-tonale | cylindree | base rdw 1.33–1.47 ; base nz 1.47 |
-| ar-tonale | prod | texte ja 56 ; texte ja 34 ; texte ja 10 ; texte de 1035 ; registres (minimum) 1933 |
-| ar-tz | prod | texte it 500 ; texte it 112 ; texte it 9 ; texte ja 9 ; texte en 112 ; texte en 100 ; texte de 1.9651e+06 ; texte de 9 |
-| ar-tz | puissance | texte it 111–114 ; texte en 160–172 |
-| ar-tz | vmax | texte it 215–245 ; texte en 216–300 |
-| ar-155dtm | couple | aucune |
-| ar-155dtm | prod | aucune |
-| ar-158 | acc | aucune |
-| ar-158 | couple | aucune |
-| ar-158 | prod | aucune |
-| ar-159 | acc | aucune |
-| ar-159 | couple | aucune |
-| ar-159 | prod | aucune |
-| ar-179 | acc | aucune |
-| ar-179 | prod | aucune |
-| ar-179 | vmax | aucune |
-| ar-1900 | couple | aucune |
-| ar-24hp | acc | aucune |
-| ar-24hp | couple | aucune |
-| ar-2600 | acc | aucune |
-| ar-33stradale | acc | aucune |
-| ar-33stradale | couple | aucune |
-| ar-33stradale | poids | aucune |
-| ar-33stradale | puissance | aucune |
-| ar-33stradale | vmax | aucune |
-| ar-6c | acc | aucune |
-| ar-6c | couple | aucune |
-| ar-8c2300 | acc | aucune |
-| ar-8c2300 | couple | aucune |
-| ar-8c2900 | acc | aucune |
-| ar-8c2900 | couple | aucune |
-| ar-8c2900 | prod | aucune |
-| ar-alfa6 | acc | aucune |
-| ar-alfa6 | vmax | aucune |
-| ar-alfasud | acc | aucune |
-| ar-bat | acc | aucune |
-| ar-bat | couple | aucune |
-| ar-bat | poids | aucune |
-| ar-bat | prod | aucune |
-| ar-bimotore | acc | aucune |
-| ar-bimotore | couple | aucune |
-| ar-c42 | acc | aucune |
-| ar-c42 | couple | aucune |
-| ar-c42 | poids | aucune |
-| ar-c42 | prod | aucune |
-| ar-c42 | puissance | aucune |
-| ar-c42 | vmax | aucune |
-| ar-disco | acc | aucune |
-| ar-disco | couple | aucune |
-| ar-giulietta54 | acc | aucune |
-| ar-giulietta54 | couple | aucune |
-| ar-gta | acc | aucune |
-| ar-matta | acc | aucune |
-| ar-matta | couple | aucune |
-| ar-matta | vmax | aucune |
-| ar-nuvola | couple | aucune |
-| ar-nuvola | poids | aucune |
-| ar-nuvola | puissance | aucune |
-| ar-p2 | acc | aucune |
-| ar-p2 | couple | aucune |
-| ar-p3 | acc | aucune |
-| ar-p3 | couple | aucune |
-| ar-p3 | poids | aucune |
-| ar-rl | acc | aucune |
-| ar-rl | couple | aucune |
-| ar-romeo | acc | aucune |
-| ar-romeo | couple | aucune |
-| ar-spider | acc | aucune |
-| ar-sprintgt | acc | aucune |
-| ar-sprintgt | couple | aucune |
-| ar-sz | couple | aucune |
-| ar-tipo33 | couple | aucune |
-| ar-tz | couple | aucune |
+| ar-146 | boite | base nz Manuelle 5 100 % |
+| ar-146 | cylindree | base rdw 1.35–1.97 ; base nz 1.6–1.97 |
+| ar-146 | energie | base nz Essence 100 % |
+| ar-169 | acc | tableau en 7.4–9.9 |
+| ar-169 | couple | tableau en 181–385 |
+| ar-169 | poids | wikipedia en 1420–1550 |
+| ar-169 | prod | texte en 100000 |
+| ar-169 | puissance | tableau en 136–240 ; texte en 136–240 |
+| ar-169 | vmax | tableau en 202–245 |
+| ar-1750 | cylindree | base rdw 1.75–1.8 ; base nz 1.75–2 |
+| ar-1750 | energie | base ademe_archives Essence 100 % ; base nz Essence 100 % |
+| ar-177 | prod | texte de 20 |
+| ar-2000 | cylindree | base rdw 1.95–5.3 ; base nz 1.96–2 |
+| ar-2000 | energie | base nz Essence 100 % |
+| ar-33bertonenavajo | puissance | texte en 230 |
+| ar-80 | puissance | texte it 110 |
+| ar-8c2600 | cylindree | base rdw 2.6 |
+| ar-8c2600 | poids | base rdw 945 |
+| ar-8c2600 | prod | registres (minimum) 1 |
+| ar-8c2600 | puissance | base rdw 227 |
+| ar-90 | energie | base nz Essence 100 % |
+| ar-alfa1520hp | prod | texte de 330 ; texte de 180 |
+| ar-alfa1520hp | puissance | texte it 28 ; texte en 15–28 |
+| ar-alfa1520hp | vmax | texte it 100 |
+| ar-caimano | puissance | texte en 87 |
+| ar-canguro | puissance | texte en 114 |
+| ar-dauphine | cylindree | base rdw 0.84 |
+| ar-giuliettasprintspeciale | cylindree | base rdw 1.29 |
+| ar-giuliettasprintspeciale | poids | base rdw 880–1007 |
+| ar-giuliettasprintspeciale | prod | texte it 1400 ; texte it 1366 ; texte it 101 ; texte en 100 ; texte en 25 ; registres (minimum) 7 |
+| ar-giuliettasprintspeciale | vmax | texte it 203 ; texte en 160–200 |
+| ar-gransportquattroruote | puissance | texte en 92 |
+| ar-gransportquattroruote | vmax | texte en 155 |
+| ar-gtv6 | cylindree | base rdw 2.46–2.5 ; base nz 2.49–3 |
+| ar-gtv6 | energie | base nz Essence 100 % |
+| ar-gtv6 | poids | base rdw 1080–1270 |
+| ar-gtv6 | prod | registres (minimum) 366 |
+| ar-gtv6 | puissance | base rdw 126–180 |
+| ar-iguana | puissance | texte en 233 |
+| ar-kamal | puissance | texte it 250 |
+| ar-kamal | vmax | texte it 200 |
+| ar-mille | prod | texte it 2518 ; texte fr 2518 ; texte fr 1005 ; texte fr 100 ; texte fr 50 |
+| ar-mille | vmax | texte it 60 |
+| ar-pandion | puissance | texte en 450 |
+| ar-pandion | vmax | texte en 320 |
+| ar-proteo | vmax | texte en 250 |
+| ar-rz | cylindree | base rdw 2.96 ; base nz 2.95–2.96 |
+| ar-rz | energie | base nz Essence 100 % |
+| ar-rz | prod | texte it 278 ; registres (minimum) 15 |
+| ar-rz | puissance | texte it 210 ; base rdw 201–216 |
+| ar-rz | vmax | texte it 228 |
+| ar-sportut | puissance | texte it 152 |
+| ar-sprint | cylindree | base rdw 1.29–1.75 ; base nz 1.3–1.96 |
+| ar-sprint | energie | base nz Essence 100 % |
+| ar-sprint | prod | texte it 1000 ; texte it 250 ; texte it 200 ; texte it 100 ; texte en 116552 ; texte de 121434 ; registres (minimum) 197 |
+| ar-sszstradale | prod | texte en 3 |
+| ar-sszstradale | puissance | texte en 1014 |
+| ar-tz3 | prod | texte it 9 ; texte fr 9 |
+| ar-12c | acc | aucune |
+| ar-12c | couple | aucune |
+| ar-12c | prod | aucune |
+| ar-12hp | acc | aucune |
+| ar-12hp | couple | aucune |
+| ar-177 | acc | aucune |
+| ar-177 | couple | aucune |
+| ar-177 | poids | aucune |
+| ar-177 | puissance | aucune |
+| ar-177 | vmax | aucune |
+| ar-179d | acc | aucune |
+| ar-179d | couple | aucune |
+| ar-179d | poids | aucune |
+| ar-179d | prod | aucune |
+| ar-179d | puissance | aucune |
+| ar-179d | vmax | aucune |
+| ar-182 | acc | aucune |
+| ar-182 | prod | aucune |
+| ar-182 | vmax | aucune |
+| ar-2000sportiva | acc | aucune |
+| ar-2000sportiva | couple | aucune |
+| ar-2030hp | acc | aucune |
+| ar-2030hp | couple | aucune |
+| ar-2uettottanta | couple | aucune |
+| ar-2uettottanta | vmax | aucune |
+| ar-332 | acc | aucune |
+| ar-33bertonenavajo | acc | aucune |
+| ar-33bertonenavajo | couple | aucune |
+| ar-33bertonenavajo | vmax | aucune |
+| ar-4060hp | acc | aucune |
+| ar-4060hp | couple | aucune |
+| ar-80 | acc | aucune |
+| ar-80 | couple | aucune |
+| ar-80 | poids | aucune |
+| ar-8c2600 | acc | aucune |
+| ar-8c2600 | couple | aucune |
+| ar-8c2600 | vmax | aucune |
+| ar-8c35 | acc | aucune |
+| ar-8c35 | couple | aucune |
+| ar-8c35 | prod | aucune |
+| ar-a12f12 | acc | aucune |
+| ar-a12f12 | couple | aucune |
+| ar-alfa1520hp | acc | aucune |
+| ar-alfa1520hp | couple | aucune |
+| ar-alfa15hp | acc | aucune |
+| ar-alfa15hp | couple | aucune |
+| ar-ar6 | acc | aucune |
+| ar-ar8 | acc | aucune |
+| ar-ar8 | poids | aucune |
+| ar-ar8 | prod | aucune |
+| ar-ar8 | vmax | aucune |
+| ar-bella | acc | aucune |
+| ar-bella | couple | aucune |
+| ar-bella | poids | aucune |
+| ar-bella | vmax | aucune |
+| ar-c41 | acc | aucune |
+| ar-c41 | couple | aucune |
+| ar-c41 | poids | aucune |
+| ar-c41 | prod | aucune |
+| ar-c41 | puissance | aucune |
+| ar-c41 | vmax | aucune |
+| ar-caimano | acc | aucune |
+| ar-caimano | couple | aucune |
+| ar-caimano | poids | aucune |
+| ar-caimano | vmax | aucune |
+| ar-canguro | acc | aucune |
+| ar-canguro | couple | aucune |
+| ar-canguro | vmax | aucune |
+| ar-cuneo | acc | aucune |
+| ar-cuneo | couple | aucune |
+| ar-cuneo | poids | aucune |
+| ar-cuneo | puissance | aucune |
+| ar-cuneo | vmax | aucune |
+| ar-cuorerosso | acc | aucune |
+| ar-cuorerosso | couple | aucune |
+| ar-cuorerosso | puissance | aucune |
+| ar-cuorerosso | vmax | aucune |
+| ar-dardo | acc | aucune |
+| ar-dardo | couple | aucune |
+| ar-dardo | poids | aucune |
+| ar-dardo | puissance | aucune |
+| ar-dardo | vmax | aucune |
+| ar-dauphine | acc | aucune |
+| ar-dauphine | couple | aucune |
+| ar-delfino | acc | aucune |
+| ar-delfino | couple | aucune |
+| ar-delfino | poids | aucune |
+| ar-delfino | prod | aucune |
+| ar-delfino | vmax | aucune |
+| ar-diva | couple | aucune |
+| ar-eagle | acc | aucune |
+| ar-eagle | couple | aucune |
+| ar-eagle | poids | aucune |
+| ar-g1g2 | acc | aucune |
+| ar-g1g2 | couple | aucune |
+| ar-giuliettasprintspeciale | acc | aucune |
+| ar-giuliettasprintspeciale | couple | aucune |
+| ar-gloria | acc | aucune |
+| ar-gloria | couple | aucune |
+| ar-gloria | poids | aucune |
+| ar-gloria | vmax | aucune |
+| ar-grandprix | acc | aucune |
+| ar-grandprix | couple | aucune |
+| ar-grandprix | prod | aucune |
+| ar-gransportquattroruote | acc | aucune |
+| ar-gransportquattroruote | couple | aucune |
+| ar-gtv6 | acc | aucune |
+| ar-gtv6 | couple | aucune |
+| ar-gtv6 | vmax | aucune |
+| ar-iguana | acc | aucune |
+| ar-iguana | couple | aucune |
+| ar-iguana | vmax | aucune |
+| ar-issima | acc | aucune |
+| ar-issima | couple | aucune |
+| ar-issima | puissance | aucune |
+| ar-issima | vmax | aucune |
+| ar-kamal | acc | aucune |
+| ar-kamal | couple | aucune |
+| ar-kamal | poids | aucune |
+| ar-mille | acc | aucune |
+| ar-mille | couple | aucune |
+| ar-mille | poids | aucune |
+| ar-newyorktaxi | acc | aucune |
+| ar-newyorktaxi | couple | aucune |
+| ar-newyorktaxi | poids | aucune |
+| ar-newyorktaxi | puissance | aucune |
+| ar-p1 | acc | aucune |
+| ar-p1 | couple | aucune |
+| ar-pandion | acc | aucune |
+| ar-pandion | couple | aucune |
+| ar-proteo | acc | aucune |
+| ar-proteo | couple | aucune |
+| ar-rm | acc | aucune |
+| ar-rm | couple | aucune |
+| ar-rz | acc | aucune |
+| ar-rz | couple | aucune |
+| ar-scighera | couple | aucune |
+| ar-special | acc | aucune |
+| ar-special | couple | aucune |
+| ar-special | poids | aucune |
+| ar-special | prod | aucune |
+| ar-special | puissance | aucune |
+| ar-special | vmax | aucune |
+| ar-spix | acc | aucune |
+| ar-spix | couple | aucune |
+| ar-spix | poids | aucune |
+| ar-spix | prod | aucune |
+| ar-spix | puissance | aucune |
+| ar-spix | vmax | aucune |
+| ar-sportut | acc | aucune |
+| ar-sportut | couple | aucune |
+| ar-sportut | poids | aucune |
+| ar-sportut | vmax | aucune |
+| ar-sprint | acc | aucune |
+| ar-sszstradale | acc | aucune |
+| ar-sszstradale | couple | aucune |
+| ar-sszstradale | poids | aucune |
+| ar-sszstradale | vmax | aucune |
+| ar-tipo103 | acc | aucune |
+| ar-tipo103 | couple | aucune |
+| ar-tipo103 | prod | aucune |
+| ar-tipo103 | puissance | aucune |
+| ar-tipo103 | vmax | aucune |
+| ar-tipo312 | acc | aucune |
+| ar-tipo312 | couple | aucune |
+| ar-tipo312 | poids | aucune |
+| ar-tipo312 | vmax | aucune |
+| ar-tipo316 | acc | aucune |
+| ar-tipo316 | couple | aucune |
+| ar-tipo316 | poids | aucune |
+| ar-tipo316 | prod | aucune |
+| ar-tipo316 | vmax | aucune |
+| ar-tipo512 | acc | aucune |
+| ar-tipo512 | couple | aucune |
+| ar-tipo512 | prod | aucune |
+| ar-tipoa | acc | aucune |
+| ar-tipoa | couple | aucune |
+| ar-tz3 | couple | aucune |
+| ar-visconti | acc | aucune |
+| ar-visconti | couple | aucune |
+| ar-visconti | poids | aucune |
+| ar-visconti | vmax | aucune |
+| ar-vola | acc | aucune |
+| ar-vola | couple | aucune |
+| ar-vola | poids | aucune |
+| ar-vola | vmax | aucune |
 
 
-# Confirmations : alpine
+# Confirmations : alpine-maj
 
 Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
 
 | Statut | Chiffres | Part |
 | --- | --- | --- |
-| confirmé | 47 | 37 % |
-| registre | 5 | 4 % |
-| partiel | 35 | 28 % |
-| contredit | 9 | 7 % |
-| source unique | 30 | 24 % |
-| cases vides | 71 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| alp-a108 | prod | 2660 | contredit | wikipedia fr 2322 ; texte fr 822 ; texte it 1500 ; texte it 860 ; texte it 300 ; texte it 236 ; texte it 110 ; registres (minimum) 2 |
-| alp-a110 | cylindree | [1.605, 1.605] | contredit | base nz 1.91 |
-| alp-a11050 | puissance | [400] | contredit | texte it 456 |
-| alp-a110n | boite | Double embrayage 7 rapports | contredit | base ademe Automatique 7 100 % ; base nz Automatique 7 100 % |
-| alp-a210 | vmax | [270] | contredit | wikipedia fr 252 ; tableau de 290 |
-| alp-a442 | vmax | [360] | contredit | texte en 380 |
-| alp-a443 | vmax | [360] | contredit | texte en 380 |
-| alp-a460 | puissance | [550] | contredit | wikipedia fr 490 |
-| alp-gtalemans | prod | 325 | contredit | texte fr 6494 ; texte fr 300 ; texte fr 100 ; texte fr 69 ; texte en 7300 ; texte en 300 ; texte en 80 ; texte en 69 ; texte en 31 ; wikipedia it 6494 ; texte it 300 ; texte it 100 ; texte it 69 ; texte it 21 ; texte it 7 ; texte de 69 ; texte de 21 |
-| alp-a106 | cylindree | [0.747, 0.747] | registre | base rdw 0.75–0.84 |
-| alp-a108 | cylindree | [0.998, 0.998] | registre | base rdw 1.11 |
-| alp-a110 | energie | Essence | registre | base nz Essence 100 % |
-| alp-a110r | cylindree | [1.8, 1.8] | registre | base rdw 1.8 |
-| alp-a610 | cylindree | [2.975, 2.975] | registre | base rdw 2.98 |
-| alp-a106 | poids | [500, 550] | partiel | wikipedia it 530–555 ; wikipedia en 540 ; base rdw 580–608 |
-| alp-a108 | puissance | [31, 50] | partiel | texte it 610 ; base rdw 41 |
-| alp-a108 | vmax | [130, 153] | partiel | wikipedia fr 145–185 |
-| alp-a108 | poids | [550] | partiel | wikipedia it 530–600 ; wikipedia en 530–600 ; base rdw 650–660 |
-| alp-a110 | puissance | [49, 140] | partiel | texte en 95–125 ; tableau it 120–170 ; texte it 86–95 |
-| alp-a110 | vmax | [170, 215] | partiel | texte en 210 ; tableau it 210–252 |
-| alp-a110 | poids | [545, 790] | partiel | wikipedia en 706 ; wikipedia it 625–715 ; tableau it 595–710 |
-| alp-a110gr4 | puissance | [155, 175] | partiel | texte en 95–125 ; tableau it 120–170 ; texte it 86–95 |
-| alp-a110gr4 | vmax | [195, 215] | partiel | texte en 210 ; tableau it 210–252 |
-| alp-a110gt4 | puissance | [92, 175] | partiel | texte en 95–125 ; tableau it 120–170 ; texte it 86–95 |
-| alp-a110gt4 | vmax | [195, 215] | partiel | texte en 210 ; tableau it 210–252 |
-| alp-a110gt4 | poids | [600] | partiel | wikipedia en 706 ; wikipedia it 625–715 ; tableau it 595–710 |
-| alp-a110n | vmax | [250] | partiel | wikipedia fr 250–285 ; tableau fr 250–300 ; texte en 250–285 ; texte it 250–285 |
-| alp-a110n | acc | [4.5] | partiel | wikipedia fr 3.8–4.5 ; tableau fr 3.8–4.5 ; tableau en 3.8–4.5 |
-| alp-a110r | puissance | [300, 345] | partiel | wikipedia fr 252–345 ; tableau fr 252–345 ; texte fr 292–360 ; tableau en 252–350 ; texte en 252–507 ; texte it 252–292 ; base rdw 300 |
-| alp-a110r | acc | [3.8, 3.9] | partiel | wikipedia fr 3.8–4.5 ; tableau fr 3.8–4.5 ; tableau en 3.8–4.5 |
-| alp-a110rally | puissance | [320, 330] | partiel | wikipedia fr 252–345 ; tableau fr 252–345 ; texte fr 292–360 ; tableau en 252–350 ; texte en 252–507 ; texte it 252–292 |
-| alp-a210 | puissance | [135, 160] | partiel | wikipedia fr 115–165 ; texte fr 135 ; tableau de 115 |
-| alp-a220 | puissance | [310, 350] | partiel | wikipedia fr 310 ; texte it 310 |
-| alp-a310 | puissance | [95, 127] | partiel | wikipedia fr 6–150 ; tableau it 95–193 ; texte it 125–127 ; base rdw 86–147 |
-| alp-a310 | cylindree | [1.605, 1.605] | partiel | base rdw 1.6–2.65 |
-| alp-a310gr4 | puissance | [180, 200] | partiel | wikipedia fr 6–150 ; tableau it 95–193 ; texte it 125–127 |
-| alp-a310gr4 | poids | [1030, 1060] | partiel | wikipedia fr 840–1018 ; wikipedia it 840 ; tableau it 825–980 |
-| alp-a310v6 | puissance | [150] | partiel | wikipedia fr 6–150 ; tableau it 95–193 ; texte it 125–127 ; base rdw 147–168 |
-| alp-a310v6 | poids | [980] | partiel | wikipedia fr 840–1018 ; wikipedia it 840 ; tableau it 825–980 ; base rdw 880–1076 |
-| alp-a310v6 | cylindree | [2.664, 2.664] | partiel | base rdw 2.65–3 |
-| alp-a441 | puissance | [285] | partiel | texte fr 285–490 |
-| alp-a443 | puissance | [520] | partiel | texte en 497–527 ; texte it 496 |
-| alp-a610 | couple | [350] | partiel | tableau en 221–350 |
-| alp-gtalemans | puissance | [185] | partiel | wikipedia fr 160–210 ; tableau fr 118–154 ; texte fr 182–200 ; tableau en 160–250 ; texte en 160–200 ; tableau it 160–200 |
-| alp-gtalemans | acc | [6.7] | partiel | wikipedia fr 6.3–8 ; tableau fr 7–8.1 ; tableau it 7–28 |
-| alp-gtalemans | poids | [1140, 1325] | partiel | wikipedia it 1110–1210 ; tableau it 1000–1235 |
-| alp-interlagos | vmax | [135, 160] | partiel | wikipedia fr 140–160 |
-| alp-interlagos | poids | [600] | partiel | wikipedia fr 670–680 ; wikipedia en 530–600 |
-| alp-vision | puissance | [250, 300] | partiel | texte it 300 |
-| alp-a106 | vmax | [153] | source unique | — |
-| alp-a110 | couple | [122, 144] | source unique | — |
-| alp-a110 | acc | [6.3] | source unique | — |
-| alp-a110 | prod | 8000 | source unique | texte es 110 ; texte en 1566 ; texte de 150 ; texte de 118 ; texte de 70 ; registres (minimum) 1 |
-| alp-a110gr4 | couple | [122, 144] | source unique | — |
-| alp-a110gr4 | acc | [6.3] | source unique | — |
-| alp-a110gt4 | couple | [122, 144] | source unique | — |
-| alp-a110gt4 | acc | [6.3] | source unique | — |
-| alp-a110gt4 | prod | 278 | source unique | texte es 110 ; texte en 1566 ; texte de 150 ; texte de 118 ; texte de 70 |
-| alp-a220 | poids | [680] | source unique | — |
-| alp-a290 | couple | [285, 300] | source unique | — |
-| alp-a310v6 | acc | [7.8] | source unique | — |
-| alp-a390 | couple | [661, 824] | source unique | — |
-| alp-a424 | puissance | [680] | source unique | — |
-| alp-a441 | poids | [720] | source unique | — |
-| alp-a442 | poids | [685, 715] | source unique | — |
-| alp-a443 | prod | 1 | source unique | — |
-| alp-a480 | poids | [900] | source unique | — |
-| alp-a500 | prod | 1 | source unique | — |
-| alp-a521 | poids | [752] | source unique | — |
-| alp-alpenglow | couple | [600, 770] | source unique | — |
-| alp-alpenglow | prod | 1 | source unique | — |
-| alp-interlagos | puissance | [40, 70] | source unique | — |
-| alp-interlagos | acc | [14.1, 20.1] | source unique | — |
-| alp-m64 | puissance | [105] | source unique | — |
-| alp-m64 | vmax | [290] | source unique | — |
-| alp-m64 | poids | [680] | source unique | — |
-| alp-m64 | prod | 3 | source unique | — |
-| alp-vision | acc | [4.5] | source unique | — |
-| alp-vision | poids | [1000, 1200] | source unique | — |
-
-## Cases vides (71), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| alp-a110gr4 | prod | texte es 110 ; texte en 1566 ; texte de 150 ; texte de 118 ; texte de 70 |
-| alp-a110n | couple | wikipedia fr 320–420 ; tableau fr 320–420 ; tableau en 320–420 |
-| alp-a110n | prod | texte fr 28701 ; texte fr 10000 ; texte fr 7176 ; texte fr 6000 ; texte fr 4835 ; texte fr 4708 ; texte fr 4328 ; texte fr 4255 ; texte en 200 ; texte en 150 ; texte en 100 ; texte en 37 ; texte en 32 ; texte en 24 ; wikipedia it 28701 ; texte it 28701 ; texte it 400 ; texte it 26 ; texte de 400 ; texte de 300 ; texte de 210 ; texte de 200 ; texte de 150 ; texte de 110 ; texte de 100 ; texte de 19 ; registres (minimum) 309 |
-| alp-a110r | couple | wikipedia fr 320–420 ; tableau fr 320–420 ; tableau en 320–420 |
-| alp-a110r | prod | texte fr 28701 ; texte fr 10000 ; texte fr 7176 ; texte fr 6000 ; texte fr 4835 ; texte fr 4708 ; texte fr 4328 ; texte fr 4255 ; texte en 200 ; texte en 150 ; texte en 100 ; texte en 37 ; texte en 32 ; texte en 24 ; wikipedia it 28701 ; texte it 28701 ; texte it 400 ; texte it 26 ; texte de 400 ; texte de 300 ; texte de 210 ; texte de 200 ; texte de 150 ; texte de 110 ; texte de 100 ; texte de 19 ; registres (minimum) 7 |
-| alp-a110r | vmax | wikipedia fr 250–285 ; tableau fr 250–300 ; texte en 250–285 ; texte it 250–285 |
-| alp-a110rally | couple | wikipedia fr 320–420 ; tableau fr 320–420 ; tableau en 320–420 |
-| alp-a110rally | vmax | wikipedia fr 250–285 ; tableau fr 250–300 ; texte en 250–285 ; texte it 250–285 |
-| alp-a210 | prod | texte ja 7 ; texte ja 6 ; texte ja 3 |
-| alp-a290 | prod | texte en 60 ; registres (minimum) 620 |
-| alp-a310 | couple | wikipedia fr 204 ; tableau it 253 |
-| alp-a310 | vmax | wikipedia fr 225 ; tableau it 190–235 ; texte it 190–225 |
-| alp-a310gr4 | couple | wikipedia fr 204 ; tableau it 253 |
-| alp-a310gr4 | prod | texte fr 699 ; texte it 11616 ; texte it 15 ; texte en 1301 ; texte en 27 ; texte de 9276 ; texte de 2340 ; texte de 140 |
-| alp-a310gr4 | vmax | wikipedia fr 225 ; tableau it 190–235 ; texte it 190–225 |
-| alp-a310v6 | couple | wikipedia fr 204 ; tableau it 253 |
-| alp-a390 | prod | registres (minimum) 48 |
-| alp-a424 | prod | texte ja 2 |
-| alp-gta | couple | wikipedia fr 226–343 ; tableau en 221–350 ; tableau it 226–333 |
-| alp-gtalemans | couple | wikipedia fr 226–343 ; tableau en 221–350 ; tableau it 226–333 |
-| alp-a106 | acc | aucune |
-| alp-a106 | couple | aucune |
-| alp-a108 | acc | aucune |
-| alp-a108 | couple | aucune |
-| alp-a11050 | acc | aucune |
-| alp-a11050 | couple | aucune |
-| alp-a11050 | prod | aucune |
-| alp-a11050 | vmax | aucune |
-| alp-a210 | acc | aucune |
-| alp-a210 | couple | aucune |
-| alp-a220 | acc | aucune |
-| alp-a220 | couple | aucune |
-| alp-a220 | vmax | aucune |
-| alp-a310 | acc | aucune |
-| alp-a310gr4 | acc | aucune |
-| alp-a424 | acc | aucune |
-| alp-a424 | couple | aucune |
-| alp-a424 | vmax | aucune |
-| alp-a441 | acc | aucune |
-| alp-a441 | couple | aucune |
-| alp-a441 | prod | aucune |
-| alp-a441 | vmax | aucune |
-| alp-a442 | acc | aucune |
-| alp-a442 | couple | aucune |
-| alp-a442 | prod | aucune |
-| alp-a443 | acc | aucune |
-| alp-a443 | couple | aucune |
-| alp-a443 | poids | aucune |
-| alp-a460 | acc | aucune |
-| alp-a460 | couple | aucune |
-| alp-a460 | prod | aucune |
-| alp-a480 | acc | aucune |
-| alp-a480 | couple | aucune |
-| alp-a480 | prod | aucune |
-| alp-a480 | vmax | aucune |
-| alp-a500 | acc | aucune |
-| alp-a500 | couple | aucune |
-| alp-a500 | poids | aucune |
-| alp-a500 | vmax | aucune |
-| alp-a521 | acc | aucune |
-| alp-a521 | couple | aucune |
-| alp-a521 | prod | aucune |
-| alp-a521 | vmax | aucune |
-| alp-alpenglow | acc | aucune |
-| alp-alpenglow | poids | aucune |
-| alp-interlagos | couple | aucune |
-| alp-m64 | acc | aucune |
-| alp-m64 | couple | aucune |
-| alp-vision | couple | aucune |
-| alp-vision | prod | aucune |
-| alp-vision | vmax | aucune |
-
-
-# Confirmations : bugatti
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 88 | 64 % |
-| registre | 10 | 7 % |
-| partiel | 21 | 15 % |
-| contredit | 4 | 3 % |
-| source unique | 15 | 11 % |
-| cases vides | 34 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| bug-noire | vmax | [420] | contredit | texte fr 400 |
-| bug-type18 | puissance | [100] | contredit | texte it 90 |
-| bug-type50 | poids | [1650] | contredit | base rdw 1740 |
-| bug-type59 | vmax | [280] | contredit | texte en 217–241 |
-| bug-chiron | cylindree | [8.0, 8.0] | registre | base rdw 7.99 |
-| bug-type43 | cylindree | [2.3, 2.3] | registre | base nz 2.3 |
-| bug-type43 | energie | Essence | registre | base nz Essence 100 % |
-| bug-type50 | cylindree | [4.9, 4.9] | registre | base rdw 4.97 |
-| bug-type55 | cylindree | [2.3, 2.3] | registre | base rdw 2.26 ; base nz 2.3 |
-| bug-type55 | energie | Essence | registre | base nz Essence 100 % |
-| bug-type57 | cylindree | [3.3, 3.3] | registre | base nz 3.26–3.3 |
-| bug-type57 | energie | Essence | registre | base nz Essence 100 % |
-| bug-veyron | cylindree | [8.0, 8.0] | registre | base rdw 7.99 ; base nz 7.99 |
-| bug-veyron | energie | Essence | registre | base nz Essence 100 % |
-| bug-57tank | puissance | [170] | partiel | texte fr 135–200 ; texte it 135–200 ; texte en 136–162 ; tableau de 200 |
-| bug-atlantic | vmax | [200] | partiel | texte fr 175–240 ; texte it 160 ; texte en 153–217 ; tableau de 225 |
-| bug-bolide | poids | [1450, 1550] | partiel | wikipedia it 1450 |
-| bug-chiron | vmax | [420] | partiel | texte fr 350–454 ; texte it 380–483 ; tableau de 350–420 |
-| bug-eb110 | puissance | [560, 612] | partiel | texte fr 560–705 |
-| bug-ss300 | puissance | [1600] | partiel | texte fr 5 ; texte en 1500 ; tableau de 1500–1600 |
-| bug-ss300 | vmax | [440] | partiel | texte fr 350–454 ; texte it 380–483 ; tableau de 350–420 |
-| bug-tourbillon | puissance | [1800] | partiel | texte fr 1000–1800 ; texte en 800–1800 |
-| bug-type13 | vmax | [100] | partiel | texte it 90–125 ; texte en 125 ; tableau de 90–150 |
-| bug-type13 | poids | [335, 490] | partiel | wikipedia fr 490 ; wikipedia it 430 |
-| bug-type251 | puissance | [230] | partiel | tableau it 230–275 ; texte it 250–275 |
-| bug-type32 | puissance | [90] | partiel | tableau de 75–104 |
-| bug-type35 | puissance | [90, 140] | partiel | texte fr 60–120 ; wikipedia es 140 ; texte it 85–140 ; tableau en 65–125 ; texte en 61 ; tableau de 130–150 |
-| bug-type35 | vmax | [190, 215] | partiel | texte fr 150–190 ; texte it 150–210 ; tableau en 145–190 ; tableau de 193 |
-| bug-type43 | poids | [1100] | partiel | wikipedia it 1025–1050 |
-| bug-type50 | puissance | [200, 225] | partiel | texte it 200 ; base rdw 175 |
-| bug-type51 | puissance | [160, 180] | partiel | texte en 303–304 ; wikipedia es 160 |
-| bug-type51 | vmax | [230] | partiel | texte en 217–241 |
-| bug-type57 | vmax | [150, 200] | partiel | texte fr 175–240 ; texte it 160 ; texte en 153–217 ; tableau de 225 |
-| bug-type59 | puissance | [250] | partiel | texte en 303–304 ; texte it 250–400 |
-| bug-veyron | vmax | [407, 431] | partiel | texte fr 400–408 ; texte en 343–431 ; tableau de 407 |
-| bug-eb110 | couple | [611, 650] | source unique | — |
-| bug-galibier | couple | [1200] | source unique | — |
-| bug-galibier | acc | [2.7] | source unique | — |
-| bug-galibier | poids | [2100] | source unique | — |
-| bug-noire | couple | [1600] | source unique | — |
-| bug-noire | acc | [2.0, 4.0] | source unique | — |
-| bug-tourbillon | couple | [2360] | source unique | — |
-| bug-type101 | couple | [540] | source unique | — |
-| bug-type101 | poids | [1750] | source unique | — |
-| bug-type251 | prod | 2 | source unique | — |
-| bug-type32 | vmax | [162, 187] | source unique | — |
-| bug-type41 | prod | 6 | source unique | texte fr 400 |
-| bug-type43 | vmax | [160] | source unique | — |
-| bug-type51 | poids | [780] | source unique | — |
-| bug-type59 | prod | 7 | source unique | texte fr 2 ; texte en 40 |
-
-## Cases vides (34), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| bug-57tank | couple | wikipedia fr 135 |
-| bug-57tank | poids | wikipedia fr 950 |
-| bug-atlantic | couple | wikipedia fr 135 |
-| bug-atlantic | poids | wikipedia fr 950 |
-| bug-type57 | couple | wikipedia fr 135 |
-| bug-type57 | poids | wikipedia fr 950 |
-| bug-57tank | acc | aucune |
-| bug-atlantic | acc | aucune |
-| bug-noire | poids | aucune |
-| bug-type101 | acc | aucune |
-| bug-type13 | acc | aucune |
-| bug-type13 | couple | aucune |
-| bug-type18 | acc | aucune |
-| bug-type18 | couple | aucune |
-| bug-type251 | acc | aucune |
-| bug-type251 | couple | aucune |
-| bug-type32 | acc | aucune |
-| bug-type32 | couple | aucune |
-| bug-type32 | prod | aucune |
-| bug-type35 | acc | aucune |
-| bug-type35 | couple | aucune |
-| bug-type41 | acc | aucune |
-| bug-type41 | couple | aucune |
-| bug-type43 | acc | aucune |
-| bug-type43 | couple | aucune |
-| bug-type50 | acc | aucune |
-| bug-type50 | couple | aucune |
-| bug-type51 | acc | aucune |
-| bug-type51 | couple | aucune |
-| bug-type55 | acc | aucune |
-| bug-type55 | couple | aucune |
-| bug-type57 | acc | aucune |
-| bug-type59 | acc | aucune |
-| bug-type59 | couple | aucune |
-
-
-# Confirmations : citroen
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 243 | 49 % |
-| registre | 97 | 19 % |
-| partiel | 98 | 20 % |
-| contredit | 24 | 5 % |
-| source unique | 39 | 8 % |
-| cases vides | 219 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| cit-2cvfourgonnette | prod | 1246335 | contredit | wikipedia fr 640000 ; texte fr 38000 ; texte en 14000 ; texte en 6196 ; texte en 876 ; texte en 400 |
-| cit-berlingo3 | boite | Manuelle 6 rapports ou automatique 8 rapports | contredit | base ademe Manuelle 6 50 %, Variation continue 50 % |
-| cit-c1 | boite | Manuelle 5 rapports ou robotisée 5 rapports | contredit | base ademe_archives Manuelle 5 66 %, Automatique 5 34 % |
-| cit-c2 | boite | Manuelle 5 rapports ou robotisée 5 rapports | contredit | base nz Manuelle 5 100 % |
-| cit-c31 | boite | Manuelle 5 rapports ou robotisée 5 rapports | contredit | base nz Automatique 4 54 %, Manuelle 5 46 % |
-| cit-c32 | boite | Manuelle 5 rapports ou robotisée 5 rapports | contredit | base ademe_archives Manuelle 5 62 %, Manuelle 6 23 %, Automatique 4 6 %, Automatique 6 4 %, Automatique 5 4 % ; base nz Automatique 4 90 %, Manuelle 5 10 % |
-| cit-c34 | energie | Électrique | contredit | base ademe Essence 95 %, Diesel 5 % |
-| cit-c34 | boite | Manuelle 6 rapports ou double embrayage 6 rapports | contredit | base ademe Manuelle 5 50 %, Manuelle 6 32 %, Automatique 6 18 % |
-| cit-c4picasso1 | boite | Manuelle 5 ou 6 rapports ou robotisée 6 rapports | contredit | base ademe_archives Automatique 6 63 %, Manuelle 6 25 %, Automatique 4 6 %, Manuelle 5 6 % |
-| cit-c4wrc | puissance | [315] | contredit | wikipedia fr 90–177 ; texte fr 350 |
-| cit-c5aircross | energie | Diesel | contredit | base ademe Hybride 100 % ; base nz Essence 88 %, Hybride 12 % |
-| cit-c5x | energie | Hybride | contredit | base ademe Essence 100 % |
-| cit-ccrosser | boite | Manuelle 5 ou 6 rapports ou automatique 6 rapports ou robotisée | contredit | base ademe_archives Manuelle 6 50 %, Automatique 6 50 % |
-| cit-celyseewtcc | puissance | [380] | contredit | texte it 72–115 |
-| cit-czero | boite | Réducteur | contredit | base ademe_archives Variation continue 100 % |
-| cit-evasion | boite | Manuelle 5 rapports ou automatique 4 rapports | contredit | base nz Manuelle 5 100 % |
-| cit-gsbirotor | poids | [950] | contredit | base rdw 1138 |
-| cit-mehari | vmax | [100] | contredit | wikipedia fr 105 |
-| cit-petiterosalie | puissance | [35] | contredit | texte it 42 |
-| cit-pluriel | boite | Manuelle 5 rapports ou robotisée 5 rapports | contredit | base nz Automatique 5 71 %, Manuelle 5 29 % |
-| cit-saxokit | puissance | [200] | contredit | wikipedia fr 45–120 ; tableau fr 45–120 ; texte fr 120 ; texte en 15 ; texte it 50 ; tableau es 50–120 |
-| cit-survolt | poids | [600] | contredit | wikipedia fr 1150 |
-| cit-xantia | prod | 1326259 | contredit | texte en 18000 ; wikipedia it 1.5288e+06 ; texte de 18000 ; registres (minimum) 1187 |
-| cit-xsarawrc | puissance | [300] | contredit | wikipedia fr 58–167 ; tableau fr 68–167 ; tableau it 68–167 ; texte it 90–109 ; tableau de 68–167 |
-| cit-2cv | energie | Essence | registre | base nz Essence 100 % |
-| cit-5hp | cylindree | [0.86, 0.86] | registre | base rdw 0.85–0.86 |
-| cit-ami6 | cylindree | [0.6, 0.6] | registre | base rdw 0.6 |
-| cit-ami8 | cylindree | [0.6, 0.6] | registre | base rdw 0.6–0.62 ; base nz 0.6 |
-| cit-ami8 | energie | Essence | registre | base nz Essence 100 % |
-| cit-ax | cylindree | [1.0, 1.4] | registre | base rdw 0.95–1.36 ; base nz 0.95–1.53 |
-| cit-ax | energie | Essence | registre | base nz Essence 80 %, Diesel 20 % |
-| cit-ax | boite | Manuelle 4 ou 5 rapports | registre | base nz Manuelle 5 100 % |
-| cit-axgti | poids | [795] | registre | wikipedia fr 630–848 ; wikipedia en 640–850 ; wikipedia it 640–825 ; tableau es 640–805 ; base rdw 785–800 |
-| cit-berlingo1 | boite | Manuelle 5 rapports | registre | base nz Manuelle 5 100 % |
-| cit-berlingo2 | cylindree | [1.6, 1.6] | registre | base rdw 1.2–1.6 ; base nz 1.56–1.6 |
-| cit-berlingo3 | cylindree | [1.2, 1.5] | registre | base ademe 1.5 ; base rdw 1.2–1.5 |
-| cit-bx | energie | Essence | registre | base nz Essence 71 %, Diesel 29 % |
-| cit-bxgti | puissance | [160] | registre | wikipedia fr 55–203 ; tableau en 55–200 ; tableau de 55–200 ; base rdw 160 |
-| cit-bxgti | cylindree | [1.9, 1.9] | registre | base rdw 1.91 |
-| cit-c15 | cylindree | [1.1, 1.9] | registre | base rdw 1.12–1.77 |
-| cit-c2 | cylindree | [1.1, 1.6] | registre | base rdw 1.12–1.59 ; base nz 1.36–1.59 |
-| cit-c25 | cylindree | [2.0, 2.5] | registre | base rdw 1.91–2.5 |
-| cit-c31 | poids | [978, 1133] | registre | wikipedia it 928–1127 ; base rdw 953–1108 |
-| cit-c31 | cylindree | [1.1, 1.6] | registre | base rdw 1.12–1.59 ; base nz 1.36–1.59 |
-| cit-c32 | cylindree | [1.0, 1.6] | registre | base rdw 1–1.6 ; base nz 1.19–1.6 |
-| cit-c32 | energie | Essence | registre | base ademe_archives Diesel 51 %, Essence 48 %, GPL 1 % ; base nz Essence 100 % |
-| cit-c33 | energie | Essence | registre | base nz Essence 100 % |
-| cit-c33 | boite | Manuelle 5 ou 6 rapports ou automatique 6 rapports | registre | base nz Automatique 6 100 % |
-| cit-c34 | cylindree | [1.2, 1.2] | registre | base ademe 1.2–1.5 ; base rdw 1.2 |
-| cit-c3aircross | energie | Essence | registre | base ademe Diesel 100 % ; base nz Essence 100 % |
-| cit-c41 | cylindree | [1.4, 2.0] | registre | base rdw 1.36–2 ; base nz 1.56–2 |
-| cit-c41 | boite | Manuelle 5 ou 6 rapports ou automatique 4 rapports | registre | base nz Automatique 4 36 %, Manuelle 6 24 %, Automatique 6 21 %, Manuelle 5 19 % |
-| cit-c42 | cylindree | [1.2, 2.0] | registre | base rdw 1.2–1.6 ; base nz 1.2–2 |
-| cit-c43 | cylindree | [1.2, 1.5] | registre | base ademe 1.5 ; base rdw 1.2–1.5 ; base nz 1.2 |
-| cit-c43 | energie | Essence | registre | base ademe Diesel 50 %, Électrique 50 % ; base nz Essence 78 %, Électrique 22 % |
-| cit-c43 | boite | Manuelle 6 rapports ou automatique 8 rapports | registre | base ademe Manuelle 6 50 %, Variation continue 50 % ; base nz Automatique 8 100 % |
-| cit-c4picasso1 | cylindree | [1.6, 2.0] | registre | base rdw 1.56–2 ; base nz 1.6–2 |
-| cit-c4picasso2 | cylindree | [1.2, 2.0] | registre | base rdw 1.2–2 ; base nz 1.56–1.6 |
-| cit-c51 | puissance | [110, 210] | registre | base ademe_archives 90–207 ; base rdw 99–217 ; base nz 109–207 |
-| cit-c51 | cylindree | [1.8, 3.0] | registre | base rdw 1.75–2.95 ; base nz 2–2.95 |
-| cit-c51 | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Automatique 4 62 %, Automatique 6 30 %, Manuelle 5 8 % |
-| cit-c52 | cylindree | [1.6, 3.0] | registre | base rdw 1.56–2.99 ; base nz 1.59–2.99 |
-| cit-c5aircross | cylindree | [1.2, 1.6] | registre | base ademe 1.6 ; base rdw 1.2–1.6 ; base nz 1.6 |
-| cit-c5x | cylindree | [1.2, 1.6] | registre | base ademe 1.6 ; base rdw 1.2–1.6 |
-| cit-c61928 | energie | Essence | registre | base nz Essence 100 % |
-| cit-c8 | cylindree | [2.0, 3.0] | registre | base rdw 2–2.95 ; base nz 2.2 |
-| cit-cactus | cylindree | [1.2, 1.6] | registre | base rdw 1.2–1.56 ; base nz 1.2–1.56 |
-| cit-ccrosser | cylindree | [2.2, 2.4] | registre | base rdw 2.18–2.36 |
-| cit-celysee | cylindree | [1.2, 1.6] | registre | base rdw 1.2–1.59 |
-| cit-cx | cylindree | [2.0, 2.5] | registre | base rdw 1.99–2.5 ; base nz 2–2.5 |
-| cit-cx | energie | Essence | registre | base nz Essence 89 %, Diesel 11 % |
-| cit-cxgti | cylindree | [2.5, 2.5] | registre | base rdw 2.48 |
-| cit-ds | cylindree | [1.9, 2.3] | registre | base rdw 1.9–2.17 ; base nz 1.5–2.17 |
-| cit-ds | energie | Essence | registre | base nz Essence 100 % |
-| cit-ds3 | cylindree | [1.2, 1.6] | registre | base rdw 1.2–1.6 ; base nz 1.19–1.6 |
-| cit-ds3racing | cylindree | [1.6, 1.6] | registre | base rdw 1.6 |
-| cit-ds4 | puissance | [110, 200] | registre | wikipedia fr 92–210 ; texte it 165 ; base ademe_archives 92–200 ; base rdw 111–208 ; base nz 111–200 |
-| cit-ds4 | cylindree | [1.6, 2.0] | registre | base rdw 1.2–1.6 ; base nz 1.56–2 |
-| cit-ds4 | energie | Essence | registre | base ademe_archives Diesel 66 %, Essence 29 %, Hybride 5 % ; base nz Essence 83 %, Diesel 17 % |
-| cit-ds5 | cylindree | [1.6, 2.0] | registre | base rdw 1.56–2 ; base nz 1.56–2 |
-| cit-dyane | cylindree | [0.4, 0.6] | registre | base rdw 0.42–0.6 ; base nz 0.6–1.3 |
-| cit-dyane | energie | Essence | registre | base nz Essence 95 %, Électrique 5 % |
-| cit-evasion | cylindree | [1.8, 2.0] | registre | base rdw 1.76–2 ; base nz 2 |
-| cit-evasion | energie | Essence | registre | base ademe_archives Diesel 50 %, Essence 50 % ; base nz Essence 100 % |
-| cit-gs | cylindree | [1.0, 1.3] | registre | base rdw 1.01–1.3 ; base nz 1.01–1.99 |
-| cit-gs | energie | Essence | registre | base nz Essence 100 % |
-| cit-jumper1 | cylindree | [1.9, 2.8] | registre | base rdw 1.91–2.8 ; base nz 2.45 |
-| cit-jumper1 | energie | Diesel | registre | base nz Diesel 100 % |
-| cit-jumper2 | cylindree | [2.0, 3.0] | registre | base rdw 2–3 ; base nz 2–2.2 |
-| cit-jumpy1 | cylindree | [1.6, 2.0] | registre | base rdw 1.58–2 |
-| cit-jumpy2 | cylindree | [1.6, 2.0] | registre | base rdw 1.56–2 |
-| cit-jumpy3 | cylindree | [1.5, 2.0] | registre | base rdw 1.5–2 |
-| cit-ln | cylindree | [0.6, 0.6] | registre | base rdw 0.6–0.65 |
-| cit-mehari | cylindree | [0.6, 0.6] | registre | base rdw 0.42–0.9 ; base nz 0.6 |
-| cit-mehari | energie | Essence | registre | base nz Essence 100 % |
-| cit-nemo | puissance | [68, 80] | registre | wikipedia fr 70–95 ; base ademe_archives 68–75 ; base rdw 67–81 |
-| cit-nemo | cylindree | [1.3, 1.4] | registre | base rdw 1.25–1.4 ; base nz 1.4 |
-| cit-picasso | cylindree | [1.6, 2.0] | registre | base rdw 1.59–2 ; base nz 1.75–2 |
-| cit-picasso | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Automatique 4 58 %, Manuelle 5 42 % |
-| cit-pluriel | puissance | [73, 110] | registre | wikipedia fr 68–109 ; tableau en 61–120 ; texte en 110 ; base ademe_archives 68–109 ; base rdw 66–104 ; base nz 73–109 |
-| cit-pluriel | cylindree | [1.4, 1.6] | registre | base rdw 1.36–1.59 ; base nz 1.36–1.59 |
-| cit-saxo | cylindree | [1.0, 1.6] | registre | base rdw 0.95–1.59 ; base nz 1.53–1.59 |
-| cit-saxo | boite | Manuelle 5 rapports | registre | base nz Automatique 3 67 %, Manuelle 5 33 % |
-| cit-sm | cylindree | [2.7, 3.0] | registre | base rdw 2.33–3 ; base nz 2.54–3 |
-| cit-sm | energie | Essence | registre | base nz Essence 100 % |
-| cit-typea | cylindree | [1.3, 1.3] | registre | base rdw 1.33 |
-| cit-visa | cylindree | [0.65, 1.6] | registre | base rdw 0.65–1.77 ; base nz 0.65–1.58 |
-| cit-visa | energie | Essence | registre | base nz Essence 100 % |
-| cit-visagti | puissance | [105, 115] | registre | tableau fr 35–115 ; texte fr 35–50 ; texte en 80–112 ; tableau de 34–115 ; base rdw 103–118 |
-| cit-visagti | cylindree | [1.6, 1.6] | registre | base rdw 1.58 ; base nz 1.58 |
-| cit-visagti | energie | Essence | registre | base nz Essence 100 % |
-| cit-xantia | cylindree | [1.6, 3.0] | registre | base rdw 1.58–3 ; base nz 1.58–2.95 |
-| cit-xantia | energie | Essence | registre | base nz Essence 62 %, Diesel 38 % |
-| cit-xantia | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Manuelle 5 59 %, Automatique 4 41 % |
-| cit-xm | cylindree | [2.0, 3.0] | registre | base rdw 2–2.98 ; base nz 2–3 |
-| cit-xm | energie | Essence | registre | base nz Essence 72 %, Diesel 28 % |
-| cit-xm | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Automatique 4 56 %, Automatique 5 44 % |
-| cit-xsara | cylindree | [1.4, 2.0] | registre | base rdw 1.36–2 ; base nz 1.59–2 |
-| cit-xsara | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Automatique 4 70 %, Manuelle 5 30 % |
-| cit-zx | energie | Essence | registre | base nz Essence 88 %, Diesel 12 % |
-| cit-zx | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Manuelle 5 53 %, Automatique 4 47 % |
-| cit-15six | puissance | [77] | partiel | wikipedia fr 32–77 |
-| cit-15six | vmax | [130] | partiel | wikipedia fr 95–135 ; texte it 140 ; texte en 117–130 |
-| cit-2cv | cylindree | [0.6, 0.6] | partiel | base rdw 0.37–1.17 ; base nz 0.38–0.49 |
-| cit-2cvfourgonnette | puissance | [9, 29] | partiel | texte it 18 |
-| cit-2cvsahara | puissance | [24] | partiel | wikipedia fr 9–32 ; tableau fr 9–29 ; texte fr 3 ; base rdw 35 |
-| cit-activa | vmax | [220] | partiel | texte en 219–235 |
-| cit-ami6 | puissance | [22, 35] | partiel | wikipedia fr 26–54 ; texte fr 22–28 ; texte it 22–28 ; base rdw 19–33 |
-| cit-ami6 | vmax | [105, 120] | partiel | wikipedia fr 105–144 ; texte fr 120–123 ; texte it 105 ; texte en 80–105 |
-| cit-ami6 | poids | [689] | partiel | wikipedia it 640–700 ; base rdw 520–990 |
-| cit-ami8 | puissance | [32] | partiel | wikipedia fr 26–54 ; texte fr 22–28 ; texte it 22–28 ; base rdw 22–43 |
-| cit-ami8 | poids | [689] | partiel | wikipedia it 640–700 ; base rdw 600–746 |
-| cit-axgti | puissance | [100] | partiel | wikipedia fr 45–100 ; tableau fr 27–95 ; texte it 75–95 ; tableau es 45–98 ; base rdw 96–122 |
-| cit-axgti | vmax | [188] | partiel | wikipedia fr 145–191 ; tableau fr 91–180 ; texte fr 180–190 ; texte en 90–91 ; tableau es 145–190 |
-| cit-axgti | cylindree | [1.4, 1.4] | partiel | base rdw 1.36–1.59 |
-| cit-b14 | puissance | [22] | partiel | base rdw 15–35 |
-| cit-b14 | poids | [1100] | partiel | wikipedia it 900–1000 ; tableau it 1000–1100 ; base rdw 980–1290 |
-| cit-b14 | cylindree | [1.5, 1.5] | partiel | base rdw 1.3–1.8 |
-| cit-berlingo1 | puissance | [55, 110] | partiel | tableau fr 60–110 ; base ademe_archives 68–109 ; base rdw 69–112 ; base nz 69–76 |
-| cit-berlingo1 | cylindree | [1.1, 1.9] | partiel | base rdw 1.36–2 ; base nz 1.36 |
-| cit-berlingo1 | energie | Diesel | partiel | base ademe_archives Essence 52 %, Diesel 38 %, Gaz naturel 10 % ; base nz Essence 100 % |
-| cit-berlingo2 | puissance | [75, 120] | partiel | wikipedia fr 67–120 ; tableau fr 67–120 ; base ademe_archives 68–120 ; base rdw 78–128 ; base nz 90 |
-| cit-berlingo3 | puissance | [75, 130] | partiel | wikipedia fr 75–136 ; tableau fr 75–136 ; tableau en 38–120 ; tableau it 55–100 ; texte it 67–120 ; tableau de 75–136 ; base ademe 131 ; base rdw 46–138 |
-| cit-bx | puissance | [55, 160] | partiel | wikipedia fr 55–203 ; tableau en 55–200 ; tableau de 55–200 ; base rdw 55–155 |
-| cit-bx | cylindree | [1.1, 1.9] | partiel | base rdw 1.36–1.91 ; base nz 1.58–1.91 |
-| cit-bx4tc | puissance | [200, 380] | partiel | wikipedia fr 200 ; texte fr 200 ; texte it 380 ; texte en 203 |
-| cit-bxgti | vmax | [218] | partiel | tableau en 150–220 ; texte en 194–219 ; tableau de 150–220 |
-| cit-c1 | puissance | [68, 72] | partiel | tableau en 56–83 ; texte it 125 ; tableau de 54–82 ; base ademe_archives 54–82 ; base rdw 62–77 |
-| cit-c1 | cylindree | [1.0, 1.0] | partiel | base rdw 1–1.2 ; base nz 1–1.4 |
-| cit-c15 | puissance | [48, 64] | partiel | tableau fr 45–60 ; texte fr 14 ; tableau es 55–75 ; base rdw 52–70 |
-| cit-c15 | couple | [72, 118] | partiel | tableau es 80–125 |
-| cit-c15 | vmax | [150] | partiel | tableau es 135–167 |
-| cit-c25 | puissance | [75, 95] | partiel | wikipedia fr 84 ; tableau fr 58–95 ; texte fr 74–84 ; base rdw 58–108 |
-| cit-c33 | cylindree | [1.2, 1.6] | partiel | base rdw 1.2 ; base nz 1.2 |
-| cit-c34 | vmax | [135, 160] | partiel | texte it 135 |
-| cit-c3aircross | puissance | [82, 130] | partiel | base ademe 120 ; base rdw 64–139 ; base nz 110 |
-| cit-c3aircross | cylindree | [1.2, 1.6] | partiel | base ademe 1.5 ; base rdw 1.2 ; base nz 1.2 |
-| cit-c41 | energie | Essence | partiel | base ademe_archives Diesel 61 %, Essence 38 %, Éthanol 1 % ; base nz Diesel 56 %, Essence 44 % |
-| cit-c42 | puissance | [95, 163] | partiel | tableau fr 92–155 ; texte it 131 ; base ademe_archives 92–156 ; base rdw 87–182 ; base nz 111–156 |
-| cit-c4picasso1 | puissance | [110, 150] | partiel | tableau en 91–165 ; texte it 112–163 ; tableau de 92–165 ; base ademe_archives 109–163 ; base rdw 102–164 |
-| cit-c4picasso1 | couple | [160, 370] | partiel | tableau es 2000 ; tableau de 160–400 |
-| cit-c4picasso1 | vmax | [185, 210] | partiel | tableau en 174–209 ; tableau de 173–210 |
-| cit-c4picasso1 | acc | [8.4, 13.7] | partiel | tableau es 12.1–12.7 ; tableau de 8.9–16.3 |
-| cit-c4picasso2 | puissance | [110, 165] | partiel | wikipedia fr 165 ; base ademe_archives 92–165 ; base rdw 112–171 ; base nz 165 |
-| cit-c51 | poids | [1377, 2171] | partiel | base rdw 1265–1594 |
-| cit-c52 | puissance | [120, 240] | partiel | wikipedia fr 109–241 ; tableau fr 109–241 ; base ademe_archives 109–241 ; base rdw 109–250 ; base nz 136–241 |
-| cit-c5aircross | puissance | [130, 225] | partiel | base rdw 50–184 ; base nz 165–181 |
-| cit-c5x | couple | [230, 250] | partiel | tableau en 230–360 ; tableau de 230–360 |
-| cit-c5x | vmax | [200, 235] | partiel | tableau en 135 ; tableau it 210–233 ; tableau de 211–233 |
-| cit-c5x | acc | [8.3] | partiel | tableau it 7.8–10.4 ; tableau de 7.9–11.3 |
-| cit-c6 | puissance | [204, 241] | partiel | base ademe_archives 170–241 ; base rdw 155–244 ; base nz 204 |
-| cit-c6 | cylindree | [2.7, 3.0] | partiel | base rdw 2.18–2.99 ; base nz 2.18–2.99 |
-| cit-c61928 | puissance | [45] | partiel | texte it 45–53 ; base rdw 39–55 |
-| cit-c61928 | vmax | [100] | partiel | wikipedia fr 105 ; texte it 90–105 ; wikipedia es 105 |
-| cit-c61928 | cylindree | [2.4, 2.4] | partiel | base rdw 2.44–2.65 ; base nz 2.44–2.7 |
-| cit-cactus | acc | [8.1, 13.0] | partiel | tableau es 9.3–15 ; tableau de 9.1–14.9 |
-| cit-cactus | poids | [1072] | partiel | wikipedia fr 965–1180 ; wikipedia it 965–1070 ; wikipedia en 965–1070 ; base ademe_archives 965–1070 ; base rdw 940–1065 |
-| cit-cx | puissance | [102, 168] | partiel | wikipedia fr 66–168 ; texte en 168 ; texte it 66–168 ; base rdw 72–168 |
-| cit-cx | vmax | [175, 220] | partiel | wikipedia fr 147–223 ; tableau fr 147–223 ; texte fr 146 ; texte en 220 ; texte it 190–195 ; tableau de 144–220 |
-| cit-ds | vmax | [150, 188] | partiel | wikipedia fr 135–188 ; tableau fr 135–190 ; texte fr 180 ; texte it 140–178 |
-| cit-ds | poids | [1270, 1384] | partiel | wikipedia fr 1170 ; wikipedia it 1170–1450 ; base rdw 1135–1456 |
-| cit-ds3racing | vmax | [235] | partiel | wikipedia fr 163–235 ; tableau fr 163–235 ; tableau en 150–235 ; tableau de 165–235 |
-| cit-ds3racing | acc | [6.5] | partiel | wikipedia fr 6.5–16.2 ; tableau fr 6.5–16.2 ; tableau en 6.5–14.2 ; tableau de 6.5–16.2 |
-| cit-ds5 | poids | [1500] | partiel | wikipedia fr 1495–1625 ; wikipedia it 1420–1660 ; base ademe_archives 1420–1660 ; base rdw 1395–1635 |
-| cit-dyane | puissance | [18, 32] | partiel | texte it 21–35 ; tableau es 21–32 ; base rdw 18–48 |
-| cit-dyane | vmax | [105, 121] | partiel | texte it 100–110 ; texte en 100–115 |
-| cit-gs | poids | [1140] | partiel | wikipedia fr 900–950 ; wikipedia en 900–950 ; wikipedia it 880–965 ; tableau it 880–1140 ; base rdw 800–958 |
-| cit-gt | puissance | [790] | partiel | wikipedia fr 640 ; texte fr 640–789 ; texte en 655–789 |
-| cit-jumper1 | puissance | [68, 128] | partiel | wikipedia fr 68–146 ; tableau fr 69–146 ; base ademe_archives 84–127 ; base rdw 58–154 |
-| cit-jumpy1 | puissance | [69, 109] | partiel | base ademe_archives 69–136 ; base rdw 62–145 |
-| cit-jumpy3 | couple | [270, 400] | partiel | tableau en 120–400 ; tableau de 210–400 |
-| cit-jumpy3 | vmax | [145, 180] | partiel | tableau de 130–185 |
-| cit-jumpy3 | acc | [10.0, 17.3] | partiel | tableau de 8.8–15.9 |
-| cit-ln | puissance | [33] | partiel | texte it 36–45 ; tableau en 32–36 ; base rdw 32–44 |
-| cit-mehari | puissance | [29] | partiel | texte fr 26–29 ; base rdw 17–45 |
-| cit-petiterosalie | poids | [1160] | partiel | wikipedia fr 1165–1450 ; wikipedia it 1300–1500 |
-| cit-picasso | energie | Diesel | partiel | base ademe_archives Essence 52 %, Diesel 48 % ; base nz Essence 73 %, Diesel 27 % |
-| cit-pluriel | couple | [118, 160] | partiel | tableau en 95–270 |
-| cit-pluriel | vmax | [158, 188] | partiel | tableau en 183 |
-| cit-pluriel | acc | [13.0, 16.1] | partiel | tableau en 8.9–16.5 |
-| cit-rosalie | puissance | [30, 56] | partiel | texte it 42 ; base rdw 19–224 |
-| cit-rosalie | poids | [1160] | partiel | wikipedia fr 1165–1450 ; wikipedia it 1300–1500 ; base rdw 970–1450 |
-| cit-rosalie | cylindree | [1.5, 2.7] | partiel | base rdw 1.45–3 |
-| cit-saxovts | vmax | [205] | partiel | wikipedia fr 149–205 ; tableau fr 149–205 ; texte en 90–176 ; texte it 91 ; tableau es 149–205 |
-| cit-saxovts | poids | [935] | partiel | wikipedia fr 805–1060 ; wikipedia en 805–935 ; wikipedia it 805–910 |
-| cit-sm | acc | [8.9, 10.7] | partiel | wikipedia fr 8.7–9.4 |
-| cit-traction | puissance | [32, 56] | partiel | wikipedia fr 32–77 |
-| cit-traction | vmax | [95, 120] | partiel | wikipedia fr 95–135 ; texte it 140 ; texte en 117–130 |
-| cit-typea | puissance | [18] | partiel | wikipedia fr 18–22 ; texte it 18–22 ; base rdw 13 |
-| cit-typeh | puissance | [35, 50] | partiel | texte en 43–51 |
-| cit-visa1000pistes | puissance | [112, 145] | partiel | tableau fr 35–115 ; texte fr 35–50 ; texte en 80–112 ; tableau de 34–115 |
-| cit-xantia | acc | [8.0, 16.7] | partiel | tableau es 8.2–19.9 ; tableau de 8.2–19.9 |
-| cit-xantia | poids | [1250, 1430] | partiel | wikipedia fr 1176–1458 ; wikipedia it 1170–1468 ; tableau es 1170–1468 ; base rdw 1170–1492 |
-| cit-xm | puissance | [110, 200] | partiel | wikipedia fr 83–200 ; tableau fr 83–200 ; tableau en 83–200 ; tableau it 82–200 ; texte it 129–200 ; tableau es 83–200 ; tableau de 82–200 ; base rdw 101–204 ; base nz 109–147 |
-| cit-xm | vmax | [190, 235] | partiel | wikipedia fr 168–235 ; tableau fr 176–235 ; tableau en 173–235 ; tableau it 168–235 ; tableau es 170–235 ; tableau de 173–235 |
-| cit-xm | acc | [8.4, 11.3] | partiel | tableau en 8.4–17.6 ; tableau es 7.9–17.5 ; tableau de 7.8–17.6 |
-| cit-xsara | puissance | [75, 167] | partiel | wikipedia fr 58–167 ; tableau fr 68–167 ; tableau it 68–167 ; texte it 90–109 ; tableau de 68–167 ; base ademe_archives 69–163 ; base rdw 64–155 ; base nz 88–163 |
-| cit-zx | cylindree | [1.1, 2.0] | partiel | base rdw 1.36–2 ; base nz 1.36–2 |
-| cit-zxrr | puissance | [300] | partiel | wikipedia fr 300–330 |
-| cit-1919 | couple | [800] | source unique | — |
-| cit-1919 | acc | [5.0] | source unique | — |
-| cit-1919 | prod | 1 | source unique | — |
-| cit-ami | couple | [40] | source unique | — |
-| cit-bx4tc | couple | [294] | source unique | — |
-| cit-bx4tc | vmax | [220] | source unique | — |
-| cit-bx4tc | acc | [7.5] | source unique | — |
-| cit-bx4tc | poids | [1280] | source unique | — |
-| cit-c15 | acc | [10.7, 18.7] | source unique | — |
-| cit-c31 | vmax | [157, 192] | source unique | — |
-| cit-c31 | acc | [9.5, 15.9] | source unique | — |
-| cit-c32 | couple | [95, 270] | source unique | — |
-| cit-c32 | vmax | [155, 190] | source unique | — |
-| cit-c32 | acc | [8.9, 16.5] | source unique | — |
-| cit-c34 | couple | [124, 205] | source unique | — |
-| cit-c34 | acc | [9.8, 10.6] | source unique | — |
-| cit-c4picasso1 | prod | 891000 | source unique | registres (minimum) 7850 |
-| cit-c51 | couple | [160, 400] | source unique | — |
-| cit-c51 | vmax | [232] | source unique | — |
-| cit-c51 | prod | 720120 | source unique | registres (minimum) 3469 |
-| cit-c52 | couple | [160, 450] | source unique | — |
-| cit-c52 | vmax | [190, 243] | source unique | — |
-| cit-c52 | acc | [7.9, 12.8] | source unique | — |
-| cit-c6 | prod | 23384 | source unique | registres (minimum) 540 |
-| cit-c8 | couple | [190, 370] | source unique | — |
-| cit-c8 | vmax | [174, 205] | source unique | — |
-| cit-cactus | vmax | [166, 208] | source unique | — |
-| cit-ds | couple | [125, 201] | source unique | — |
-| cit-ds | acc | [10.2, 17.0] | source unique | — |
-| cit-gsbirotor | couple | [140] | source unique | — |
-| cit-gsbirotor | acc | [14.0] | source unique | — |
-| cit-ln | couple | [41, 52] | source unique | — |
-| cit-ln | acc | [24.0, 33.3] | source unique | — |
-| cit-mehari | acc | [37.0] | source unique | — |
-| cit-oli | vmax | [110] | source unique | — |
-| cit-oli | prod | 1 | source unique | — |
-| cit-survolt | acc | [4.9] | source unique | — |
-| cit-tub | puissance | [35] | source unique | — |
-| cit-zx | prod | 2130600 | source unique | texte fr 230000 ; texte es 230000 ; texte en 230000 ; registres (minimum) 255 |
-
-## Cases vides (219), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| cit-15six | poids | wikipedia fr 900–1380 ; wikipedia en 1025–1170 |
-| cit-2cv | couple | wikipedia fr 19–39 ; tableau fr 19–39 |
-| cit-2cvfourgonnette | vmax | texte en 64–115 |
-| cit-2cvsahara | couple | wikipedia fr 19–39 ; tableau fr 19–39 |
-| cit-2cvsahara | cylindree | base rdw 0.85 |
-| cit-ami | prod | texte fr 1000 ; texte fr 800 ; texte fr 50 ; texte fr 10 ; texte ja 13000 ; texte ja 6700 ; texte ja 780 ; texte ja 724 ; texte ja 641 ; texte en 65000 ; texte de 1000 ; texte de 50 |
-| cit-ami6 | couple | wikipedia fr 40–72 |
-| cit-ami8 | couple | wikipedia fr 40–72 |
-| cit-ami8 | prod | texte fr 1.84012e+06 ; texte fr 90000 ; texte fr 54000 ; texte fr 44820 ; texte fr 267 ; texte it 1.03938e+06 ; texte es 1.039e+06 ; texte es 50000 ; texte es 48855 ; texte es 44000 ; texte en 1.8404e+06 ; texte en 1.84012e+06 ; texte de 1.03938e+06 ; registres (minimum) 177 |
-| cit-ax | acc | wikipedia fr 8.7–17.9 ; tableau fr 9.3–17.9 ; tableau es 8.7–17.9 |
-| cit-ax | couple | wikipedia fr 71–122 ; tableau fr 74–125 ; tableau es 73–123 |
-| cit-axgti | acc | wikipedia fr 8.7–17.9 ; tableau fr 9.3–17.9 ; tableau es 8.7–17.9 |
-| cit-axgti | couple | wikipedia fr 71–122 ; tableau fr 74–125 ; tableau es 73–123 |
-| cit-berlingo1 | acc | tableau fr 11.2–25.6 |
-| cit-berlingo1 | couple | tableau fr 87–215 |
-| cit-berlingo1 | prod | registres (minimum) 4544 |
-| cit-berlingo1 | vmax | tableau fr 134–178 ; texte fr 95 |
-| cit-berlingo2 | acc | tableau fr 11.5–18.7 |
-| cit-berlingo2 | prod | registres (minimum) 4183 |
-| cit-berlingo2 | vmax | tableau fr 110–177 |
-| cit-berlingo3 | acc | tableau fr 10.4–17.9 ; tableau de 10.4–16.5 |
-| cit-berlingo3 | couple | tableau fr 150–300 ; tableau en 120–300 ; tableau de 205–300 |
-| cit-berlingo3 | poids | base ademe 1430–1738 ; base rdw 1341–1843 |
-| cit-berlingo3 | prod | wikipedia fr 2e+06 ; texte fr 500 ; texte en 200 ; registres (minimum) 1229 |
-| cit-bx | acc | tableau en 7.5–18.5 ; tableau de 7.5–18.5 |
-| cit-bx | couple | tableau en 79–294 ; tableau de 79–294 |
-| cit-bxgti | acc | tableau en 7.5–18.5 ; tableau de 7.5–18.5 |
-| cit-bxgti | couple | tableau en 79–294 ; tableau de 79–294 |
-| cit-c1 | prod | registres (minimum) 101371 |
-| cit-c32 | prod | registres (minimum) 23028 |
-| cit-c33 | acc | wikipedia fr 9.3–15.5 ; tableau fr 9.3–15.5 ; tableau it 9.3–14.2 |
-| cit-c33 | couple | wikipedia fr 106–254 ; tableau fr 106–254 |
-| cit-c33 | poids | wikipedia fr 976–1090 ; wikipedia it 976–1510 ; tableau it 1051–1165 ; base rdw 951–1065 |
-| cit-c33 | prod | wikipedia fr 1.1593e+06 ; texte fr 9000 ; texte fr 250 ; wikipedia it 1.60416e+06 ; registres (minimum) 21815 |
-| cit-c33 | vmax | wikipedia fr 164–188 ; tableau fr 164–193 ; tableau it 165–197 |
-| cit-c34 | prod | registres (minimum) 2576 |
-| cit-c3aircross | poids | base ademe 1260 ; base rdw 1063–1507 |
-| cit-c3aircross | prod | registres (minimum) 17137 |
-| cit-c3wrc | acc | wikipedia fr 9.3–15.5 ; tableau fr 9.3–15.5 ; tableau it 9.3–14.2 |
-| cit-c3wrc | couple | wikipedia fr 106–254 ; tableau fr 106–254 |
-| cit-c3wrc | poids | wikipedia fr 976–1090 ; wikipedia it 976–1510 ; tableau it 1051–1165 |
-| cit-c3wrc | prod | wikipedia fr 1.1593e+06 ; texte fr 9000 ; texte fr 250 ; wikipedia it 1.60416e+06 |
-| cit-c3wrc | vmax | wikipedia fr 164–188 ; tableau fr 164–193 ; tableau it 165–197 |
-| cit-c41 | acc | wikipedia fr 8.3–12.8 ; tableau fr 8.3–13.1 |
-| cit-c41 | couple | wikipedia fr 133–320 ; tableau fr 133–320 |
-| cit-c41 | poids | wikipedia fr 1181–1416 ; wikipedia it 1182–1381 ; base rdw 1156–1300 |
-| cit-c41 | prod | wikipedia fr 2.3001e+06 ; texte fr 2.3e+06 ; texte fr 900000 ; texte fr 102597 ; texte fr 75000 ; texte fr 50000 ; texte fr 31314 ; wikipedia it 2.25015e+06 ; registres (minimum) 4131 |
-| cit-c41 | vmax | wikipedia fr 180–224 ; tableau fr 180–227 |
-| cit-c42 | prod | registres (minimum) 5562 |
-| cit-c43 | prod | texte fr 6000 ; registres (minimum) 7816 |
-| cit-c4picasso2 | prod | registres (minimum) 8135 |
-| cit-c4wrc | acc | wikipedia fr 8.3–12.8 ; tableau fr 8.3–13.1 |
-| cit-c4wrc | couple | wikipedia fr 133–320 ; tableau fr 133–320 |
-| cit-c4wrc | poids | wikipedia fr 1181–1416 ; wikipedia it 1182–1381 |
-| cit-c4wrc | prod | wikipedia fr 2.3001e+06 ; texte fr 2.3e+06 ; texte fr 900000 ; texte fr 102597 ; texte fr 75000 ; texte fr 50000 ; texte fr 31314 ; wikipedia it 2.25015e+06 |
-| cit-c4wrc | vmax | wikipedia fr 180–224 ; tableau fr 180–227 |
-| cit-c52 | prod | texte fr 10085 ; texte fr 66 ; registres (minimum) 3011 |
-| cit-c5aircross | poids | base ademe 1770 ; base rdw 1379–2084 |
-| cit-c5aircross | prod | registres (minimum) 11967 |
-| cit-c5x | prod | wikipedia fr 45000 ; registres (minimum) 1339 |
-| cit-c8 | acc | tableau fr 9.8–14.6 |
-| cit-c8 | prod | texte fr 60648 ; texte fr 45419 ; registres (minimum) 461 |
-| cit-cactus | prod | texte de 7633 ; registres (minimum) 17769 |
-| cit-ccrosser | prod | texte en 30000 ; registres (minimum) 379 |
-| cit-celysee | acc | tableau fr 9.4–17 |
-| cit-celysee | poids | wikipedia fr 1125 ; wikipedia en 1125–1165 ; base rdw 880–1105 |
-| cit-celysee | prod | registres (minimum) 37 |
-| cit-celysee | vmax | tableau fr 160–190 |
-| cit-celyseewtcc | acc | tableau fr 9.4–17 |
-| cit-celyseewtcc | poids | wikipedia fr 1125 ; wikipedia en 1125–1165 |
-| cit-celyseewtcc | vmax | tableau fr 160–190 |
-| cit-cx | acc | wikipedia fr 7.8–21 ; tableau fr 7.8–21 |
-| cit-cx | couple | wikipedia fr 126–300 ; tableau fr 126–294 |
-| cit-cx | poids | wikipedia fr 1265–1520 ; wikipedia en 1265–1520 ; wikipedia it 1385 ; tableau de 1230–1520 ; base rdw 1175–1501 |
-| cit-cxgti | acc | wikipedia fr 7.8–21 ; tableau fr 7.8–21 |
-| cit-cxgti | couple | wikipedia fr 126–300 ; tableau fr 126–294 |
-| cit-cxgti | poids | wikipedia fr 1265–1520 ; wikipedia en 1265–1520 ; wikipedia it 1385 ; tableau de 1230–1520 ; base rdw 1375 |
-| cit-ds3 | couple | wikipedia fr 118–300 ; tableau fr 118–300 ; tableau en 118–300 ; tableau de 118–300 |
-| cit-ds3 | prod | wikipedia fr 500000 ; texte fr 1400 ; texte fr 1200 ; texte fr 1000 ; texte fr 750 ; texte fr 500 ; texte fr 350 ; texte fr 250 ; texte fr 200 ; texte en 1200 ; texte en 700 ; texte it 1200 ; texte it 1000 ; texte de 1200 ; texte de 200 ; registres (minimum) 8756 |
-| cit-ds3racing | couple | wikipedia fr 118–300 ; tableau fr 118–300 ; tableau en 118–300 ; tableau de 118–300 |
-| cit-ds3racing | prod | wikipedia fr 500000 ; texte fr 1400 ; texte fr 1200 ; texte fr 1000 ; texte fr 750 ; texte fr 500 ; texte fr 350 ; texte fr 250 ; texte fr 200 ; texte en 1200 ; texte en 700 ; texte it 1200 ; texte it 1000 ; texte de 1200 ; texte de 200 ; registres (minimum) 69 |
-| cit-ds4 | prod | texte fr 955 ; texte fr 500 ; texte fr 150 ; texte fr 100 ; registres (minimum) 1572 |
-| cit-evasion | prod | texte it 90000 ; registres (minimum) 41 |
-| cit-gsbirotor | cylindree | base rdw 1.99 |
-| cit-jumper2 | poids | base ademe_archives 1935–2440 ; base rdw 1910–3221 |
-| cit-jumper2 | prod | registres (minimum) 1511 |
-| cit-jumper2 | vmax | texte fr 100 |
-| cit-jumpy1 | poids | base rdw 1360–1803 |
-| cit-jumpy1 | prod | registres (minimum) 111 |
-| cit-jumpy2 | prod | registres (minimum) 192 |
-| cit-jumpy3 | poids | base rdw 1623–2333 |
-| cit-jumpy3 | prod | wikipedia fr 1e+06 ; texte en 13000 ; texte en 70 ; registres (minimum) 2333 |
-| cit-ln | prod | texte fr 300 ; texte it 20 ; registres (minimum) 12 |
-| cit-nemo | prod | registres (minimum) 564 |
-| cit-petiterosalie | prod | wikipedia fr 88000 ; wikipedia it 110041 ; texte it 95312 ; texte it 14729 ; texte es 88090 |
-| cit-petiterosalie | vmax | wikipedia fr 90–120 ; texte it 90 ; texte en 90–115 |
-| cit-picasso | prod | texte fr 1.74683e+06 ; texte fr 1.73673e+06 ; texte fr 425000 ; texte fr 100000 ; texte fr 65931 ; texte fr 25538 ; texte fr 5000 ; texte fr 4000 ; texte it 106000 ; registres (minimum) 7233 |
-| cit-rosalie | prod | wikipedia fr 88000 ; wikipedia it 110041 ; texte it 95312 ; texte it 14729 ; texte es 88090 ; registres (minimum) 29 |
-| cit-rosalie | vmax | wikipedia fr 90–120 ; texte it 90 ; texte en 90–115 |
-| cit-saxo | acc | wikipedia fr 8.2–18.3 ; tableau fr 8.7–19.1 ; tableau es 8.7–19.1 ; tableau de 8.7–19.1 |
-| cit-saxo | couple | wikipedia fr 73–147 ; tableau fr 73–147 ; tableau es 74–145 ; tableau de 74–145 |
-| cit-saxo | poids | wikipedia fr 805–1060 ; wikipedia en 805–935 ; wikipedia it 805–910 ; base rdw 759–910 |
-| cit-saxo | vmax | wikipedia fr 149–205 ; tableau fr 149–205 ; texte en 90–176 ; texte it 91 ; tableau es 149–205 |
-| cit-saxokit | acc | wikipedia fr 8.2–18.3 ; tableau fr 8.7–19.1 ; tableau es 8.7–19.1 ; tableau de 8.7–19.1 |
-| cit-saxokit | couple | wikipedia fr 73–147 ; tableau fr 73–147 ; tableau es 74–145 ; tableau de 74–145 |
-| cit-saxokit | poids | wikipedia fr 805–1060 ; wikipedia en 805–935 ; wikipedia it 805–910 |
-| cit-saxokit | prod | wikipedia fr 1.76456e+06 ; texte fr 1000 ; texte en 2174 |
-| cit-saxokit | vmax | wikipedia fr 149–205 ; tableau fr 149–205 ; texte en 90–176 ; texte it 91 ; tableau es 149–205 |
-| cit-saxovts | acc | wikipedia fr 8.2–18.3 ; tableau fr 8.7–19.1 ; tableau es 8.7–19.1 ; tableau de 8.7–19.1 |
-| cit-saxovts | couple | wikipedia fr 73–147 ; tableau fr 73–147 ; tableau es 74–145 ; tableau de 74–145 |
-| cit-saxovts | prod | wikipedia fr 1.76456e+06 ; texte fr 1000 ; texte en 2174 |
-| cit-traction | poids | wikipedia fr 900–1380 ; wikipedia en 1025–1170 |
-| cit-typeh | vmax | texte en 100 |
-| cit-visa | acc | tableau en 8.7–29.3 |
-| cit-visa | couple | tableau fr 48–131 ; tableau en 49–134 ; tableau de 48–132 |
-| cit-visa | prod | wikipedia fr 1.25439e+06 ; texte fr 95000 ; texte fr 2633 ; texte fr 200 ; wikipedia it 1.25439e+06 ; texte it 1000 ; texte en 1.25439e+06 ; texte en 1314 ; texte es 200 ; registres (minimum) 415 |
-| cit-visa | vmax | texte en 192 |
-| cit-visa1000pistes | acc | tableau en 8.7–29.3 |
-| cit-visa1000pistes | couple | tableau fr 48–131 ; tableau en 49–134 ; tableau de 48–132 |
-| cit-visa1000pistes | vmax | texte en 192 |
-| cit-visagti | acc | tableau en 8.7–29.3 |
-| cit-visagti | couple | tableau fr 48–131 ; tableau en 49–134 ; tableau de 48–132 |
-| cit-visagti | prod | wikipedia fr 1.25439e+06 ; texte fr 95000 ; texte fr 2633 ; texte fr 200 ; wikipedia it 1.25439e+06 ; texte it 1000 ; texte en 1.25439e+06 ; texte en 1314 ; texte es 200 ; registres (minimum) 19 |
-| cit-xsara | acc | tableau fr 7.8–16.7 |
-| cit-xsara | couple | tableau fr 120–250 ; tableau de 111–250 |
-| cit-xsara | poids | wikipedia fr 1016–1296 ; wikipedia it 1020–1197 ; tableau it 1030–1249 ; base rdw 995–1225 |
-| cit-xsara | prod | texte fr 35092 ; texte fr 14028 ; texte fr 500 ; texte fr 400 ; texte es 14028 ; wikipedia it 1.343e+06 ; texte en 500 ; registres (minimum) 1237 |
-| cit-xsara | vmax | wikipedia fr 162–221 ; tableau fr 162–224 ; texte fr 221 ; tableau it 162–220 |
-| cit-xsarawrc | acc | tableau fr 7.8–16.7 |
-| cit-xsarawrc | couple | tableau fr 120–250 ; tableau de 111–250 |
-| cit-xsarawrc | poids | wikipedia fr 1016–1296 ; wikipedia it 1020–1197 ; tableau it 1030–1249 |
-| cit-xsarawrc | prod | texte fr 35092 ; texte fr 14028 ; texte fr 500 ; texte fr 400 ; texte es 14028 ; wikipedia it 1.343e+06 ; texte en 500 |
-| cit-xsarawrc | vmax | wikipedia fr 162–221 ; tableau fr 162–224 ; texte fr 221 ; tableau it 162–220 |
-| cit-15six | acc | aucune |
-| cit-15six | couple | aucune |
-| cit-1919 | poids | aucune |
-| cit-2cv | acc | aucune |
-| cit-2cvfourgonnette | acc | aucune |
-| cit-2cvfourgonnette | couple | aucune |
-| cit-2cvsahara | acc | aucune |
-| cit-5hp | acc | aucune |
-| cit-5hp | couple | aucune |
-| cit-activa | acc | aucune |
-| cit-activa | couple | aucune |
-| cit-activa | poids | aucune |
-| cit-ami | acc | aucune |
-| cit-ami6 | acc | aucune |
-| cit-ami8 | acc | aucune |
-| cit-b14 | acc | aucune |
-| cit-b14 | couple | aucune |
-| cit-c25 | acc | aucune |
-| cit-c25 | couple | aucune |
-| cit-c25 | vmax | aucune |
-| cit-c31 | couple | aucune |
-| cit-c3aircross | acc | aucune |
-| cit-c3aircross | couple | aucune |
-| cit-c3aircross | vmax | aucune |
-| cit-c42 | couple | aucune |
-| cit-c51 | acc | aucune |
-| cit-c5aircross | acc | aucune |
-| cit-c5aircross | couple | aucune |
-| cit-c5aircross | vmax | aucune |
-| cit-c6 | acc | aucune |
-| cit-c6 | couple | aucune |
-| cit-c6 | vmax | aucune |
-| cit-c61928 | acc | aucune |
-| cit-c61928 | couple | aucune |
-| cit-celysee | couple | aucune |
-| cit-celyseewtcc | couple | aucune |
-| cit-celyseewtcc | prod | aucune |
-| cit-ds3wrc | acc | aucune |
-| cit-ds3wrc | couple | aucune |
-| cit-ds3wrc | prod | aucune |
-| cit-ds3wrc | vmax | aucune |
-| cit-dyane | acc | aucune |
-| cit-dyane | couple | aucune |
-| cit-jumper1 | acc | aucune |
-| cit-jumper2 | acc | aucune |
-| cit-jumper2 | couple | aucune |
-| cit-jumpy1 | acc | aucune |
-| cit-jumpy1 | couple | aucune |
-| cit-jumpy1 | vmax | aucune |
-| cit-jumpy2 | acc | aucune |
-| cit-jumpy2 | couple | aucune |
-| cit-jumpy2 | vmax | aucune |
-| cit-karin | acc | aucune |
-| cit-karin | couple | aucune |
-| cit-karin | poids | aucune |
-| cit-karin | prod | aucune |
-| cit-karin | puissance | aucune |
-| cit-karin | vmax | aucune |
-| cit-kegresse | acc | aucune |
-| cit-kegresse | couple | aucune |
-| cit-kegresse | poids | aucune |
-| cit-kegresse | prod | aucune |
-| cit-kegresse | puissance | aucune |
-| cit-kegresse | vmax | aucune |
-| cit-mehari | couple | aucune |
-| cit-oli | acc | aucune |
-| cit-oli | couple | aucune |
-| cit-oli | puissance | aucune |
-| cit-petiterosalie | acc | aucune |
-| cit-petiterosalie | couple | aucune |
-| cit-rosalie | acc | aucune |
-| cit-rosalie | couple | aucune |
-| cit-survolt | couple | aucune |
-| cit-survolt | prod | aucune |
-| cit-traction | acc | aucune |
-| cit-traction | couple | aucune |
-| cit-tub | acc | aucune |
-| cit-tub | couple | aucune |
-| cit-tub | vmax | aucune |
-| cit-typea | acc | aucune |
-| cit-typea | couple | aucune |
-| cit-typeh | acc | aucune |
-| cit-typeh | couple | aucune |
-| cit-zxrr | acc | aucune |
-| cit-zxrr | couple | aucune |
-| cit-zxrr | prod | aucune |
-
-
-# Confirmations : ds
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 26 | 58 % |
-| registre | 1 | 2 % |
-| partiel | 10 | 22 % |
-| contredit | 2 | 4 % |
-| source unique | 6 | 13 % |
-| cases vides | 9 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| ds-ds3 | energie | Essence | contredit | base ademe Électrique 57 %, Diesel 43 % ; base nz Électrique 100 % |
-| ds-ds4 | energie | Hybride | contredit | base ademe Essence 100 % |
-| ds-ds4 | cylindree | [1.2, 1.6] | registre | base ademe 1.6 ; base rdw 1.2–1.6 |
-| ds-ds3 | puissance | [100, 155] | partiel | tableau en 82–210 ; texte it 136 ; tableau de 77–156 ; base ademe 131 ; base rdw 87–157 |
-| ds-ds3 | cylindree | [1.2, 1.2] | partiel | base ademe 1.5 ; base rdw 1.2–1.5 |
-| ds-ds4 | puissance | [130, 225] | partiel | tableau en 111–200 ; texte en 163 ; tableau de 92–240 ; base ademe 181 ; base rdw 47–188 |
-| ds-ds4 | couple | [160, 340] | partiel | tableau de 160–400 |
-| ds-ds4 | vmax | [190, 235] | partiel | tableau de 160–235 |
-| ds-ds4 | acc | [7.9, 11.3] | partiel | tableau de 7.1–12.9 |
-| ds-ds4 | poids | [1360, 1496] | partiel | tableau de 1352–1792 ; base ademe 1420 ; base rdw 1327–1628 |
-| ds-ds7 | poids | [1493, 1900] | partiel | base ademe 1760 ; base rdw 1393–1860 |
-| ds-ds7 | cylindree | [1.5, 2.0] | partiel | base ademe 1.6 ; base rdw 1.2–2 |
-| ds-ds9 | energie | Hybride | partiel | base ademe Essence 62 %, Hybride 38 % |
-| ds-ds9 | couple | [300, 520] | source unique | — |
-| ds-etense | couple | [516] | source unique | — |
-| ds-etense | acc | [4.5] | source unique | — |
-| ds-fe | puissance | [340] | source unique | — |
-| ds-n8 | couple | [343, 509] | source unique | — |
-| ds-n8 | acc | [5.4, 7.8] | source unique | — |
-
-## Cases vides (9), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| ds-ds4 | prod | texte ja 26 ; texte ja 13 ; registres (minimum) 1114 |
-| ds-ds7 | prod | wikipedia fr 200000 ; texte fr 1500 ; texte de 14158 ; registres (minimum) 2785 |
-| ds-n8 | prod | registres (minimum) 150 |
-| ds-etense | prod | aucune |
-| ds-fe | acc | aucune |
-| ds-fe | couple | aucune |
-| ds-fe | poids | aucune |
-| ds-fe | prod | aucune |
-| ds-fe | vmax | aucune |
-
-
-# Confirmations : ferrari
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 269 | 48 % |
-| registre | 92 | 17 % |
-| partiel | 40 | 7 % |
-| contredit | 68 | 12 % |
-| source unique | 86 | 15 % |
-| cases vides | 150 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| fer-125s | poids | [650] | contredit | wikipedia it 750 ; wikipedia fr 750 |
-| fer-12cilindri | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| fer-156f1 | puissance | [190] | contredit | texte it 215 ; tableau de 200 |
-| fer-156f1 | vmax | [240] | contredit | texte en 260 |
-| fer-156f1 | poids | [420] | contredit | tableau de 460–465 |
-| fer-166mm | poids | [650] | contredit | wikipedia fr 800 |
-| fer-250california | vmax | [280] | contredit | texte it 250–270 |
-| fer-250gte | puissance | [240] | contredit | texte en 200 |
-| fer-250gto | couple | [294] | contredit | tableau de 343 |
-| fer-250gto | vmax | [283] | contredit | tableau de 250 |
-| fer-250lm | couple | [294] | contredit | tableau de 314 |
-| fer-250lusso | couple | [242] | contredit | wikipedia fr 255 |
-| fer-250tr | vmax | [270] | contredit | texte en 259 |
-| fer-275gtb | acc | [7.7] | contredit | wikipedia fr 7 |
-| fer-275gtb | prod | 772 | contredit | texte es 442 ; texte es 10 ; texte en 72 ; wikipedia fr 450 ; texte fr 970 ; texte fr 330 ; texte fr 10 ; texte de 330 ; texte de 200 ; texte de 19 ; texte de 14 ; registres (minimum) 21 |
-| fer-296 | puissance | [830] | contredit | texte it 221 ; wikipedia fr 167–180 ; tableau de 123–132 ; base epa 663 ; base rdw 94–661 |
-| fer-296 | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| fer-330p4 | puissance | [450] | contredit | wikipedia en 310 ; texte en 314–416 |
-| fer-330p4 | prod | 3 | contredit | wikipedia en 4 ; texte en 100 ; texte en 50 ; texte en 2 |
-| fer-360 | prod | 8800 | contredit | wikipedia it 16244 ; texte it 1274 ; texte it 300 ; texte it 30 ; texte it 20 ; wikipedia fr 17500 ; texte fr 17500 ; texte fr 1200 ; registres (minimum) 54 |
-| fer-360 | boite | Manuelle 6 rapports ou robotisée 6 rapports | contredit | base nz Manuelle 6 100 % |
-| fer-360cs | boite | Robotisée 6 rapports | contredit | base nz Manuelle 6 100 % |
-| fer-375f1 | poids | [560] | contredit | tableau de 720 |
-| fer-375mm | vmax | [240, 270] | contredit | texte it 289 |
-| fer-400 | poids | [1500] | contredit | base rdw 1700–1920 |
-| fer-400 | prod | 1807 | contredit | texte it 2637 ; texte it 1308 ; texte it 524 ; texte it 502 ; texte it 303 ; texte en 1305 ; texte en 576 ; texte en 524 ; texte en 502 ; wikipedia fr 525 ; texte fr 2909 ; texte fr 1306 ; texte fr 175 ; registres (minimum) 44 |
-| fer-430scuderia | poids | [1429, 1569] | contredit | wikipedia fr 1350 ; base rdw 1355 |
-| fer-456 | boite | Manuelle 6 rapports ou automatique 4 rapports | contredit | base nz Manuelle 6 100 % |
-| fer-458 | boite | Double embrayage 7 rapports | contredit | base nz Manuelle 7 100 % |
-| fer-458speciale | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-488 | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-488pista | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-500f2 | puissance | [185] | contredit | texte it 165 |
-| fer-500f2 | vmax | [240] | contredit | texte en 260–270 |
-| fer-575m | boite | Manuelle 6 rapports ou robotisée 6 rapports | contredit | base nz Manuelle 6 100 % |
-| fer-599xx | couple | [686] | contredit | tableau en 608–620 |
-| fer-599xx | poids | [1345] | contredit | wikipedia en 1746–1793 ; wikipedia fr 1580 |
-| fer-612 | boite | Manuelle 6 rapports ou robotisée 6 rapports | contredit | base nz Manuelle 6 100 % |
-| fer-812 | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-812comp | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-849 | puissance | [1050] | contredit | texte it 208–220 ; tableau de 830 ; base rdw 835 |
-| fer-849 | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| fer-amalfi | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| fer-california | boite | Double embrayage 7 rapports | contredit | base nz Manuelle 7 53 %, Automatique 7 47 % |
-| fer-dino246 | poids | [900] | contredit | base rdw 1060–1270 |
-| fer-dino246 | prod | 3569 | contredit | wikipedia it 152 ; texte en 507 ; registres (minimum) 37 |
-| fer-f12 | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-f2004 | puissance | [877] | contredit | texte en 659 |
-| fer-f355 | boite | Manuelle 6 rapports ou robotisée 6 rapports | contredit | base nz Manuelle 6 100 % |
-| fer-f430 | boite | Manuelle 6 rapports ou robotisée 6 rapports | contredit | base nz Manuelle 6 100 % |
-| fer-f8 | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-f80 | couple | [850] | contredit | tableau de 45 |
-| fer-f80 | energie | Hybride | contredit | base nz Essence 100 % |
-| fer-f80 | boite | Double embrayage 8 rapports | contredit | base nz Variation continue 100 % |
-| fer-ff | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-fxx | puissance | [800] | contredit | texte fr 860 |
-| fer-fxxk | poids | [1255] | contredit | wikipedia en 1585 |
-| fer-gtc4lusso | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-laferrari | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| fer-mondial | acc | [6.3, 7.4] | contredit | wikipedia fr 9.2 |
-| fer-p45 | acc | [3.0] | contredit | wikipedia fr 3.5 ; tableau de 3.5 |
-| fer-portofino | boite | Double embrayage 7 ou 8 rapports | contredit | base nz Automatique 7 89 %, Automatique 8 11 % |
-| fer-purosangue | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| fer-roma | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| fer-sergio | puissance | [605] | contredit | texte it 570 |
-| fer-sf90 | couple | [800] | contredit | wikipedia fr 1070 |
-| fer-sf90 | boite | Double embrayage 8 rapports | contredit | base nz Variation continue 100 % |
-| fer-testarossa | prod | 9957 | contredit | texte it 7177 ; texte it 2 ; texte en 501 ; wikipedia fr 7177 ; texte fr 7177 ; texte fr 500 ; texte de 501 ; registres (minimum) 152 |
-| fer-12cilindri | cylindree | [6.5, 6.5] | registre | base rdw 6.5 ; base nz 6.5 |
-| fer-12cilindri | energie | Essence | registre | base nz Essence 100 % |
-| fer-212inter | cylindree | [2.6, 2.6] | registre | base rdw 2.56 ; base nz 2.56 |
-| fer-212inter | energie | Essence | registre | base nz Essence 100 % |
-| fer-250swb | cylindree | [3.0, 3.0] | registre | base rdw 2.95–3 |
-| fer-275gtb | cylindree | [3.3, 3.3] | registre | base rdw 3.27–3.3 ; base nz 3.29 |
-| fer-275gtb | energie | Essence | registre | base nz Essence 100 % |
-| fer-288gto | puissance | [400] | registre | texte en 659 ; texte fr 600 ; base rdw 397–403 |
-| fer-288gto | cylindree | [2.9, 2.9] | registre | base rdw 2.85 |
-| fer-296 | cylindree | [3.0, 3.0] | registre | base rdw 2.99 ; base nz 2.99 |
-| fer-296 | energie | Hybride | registre | base nz Hybride 100 % |
-| fer-308 | cylindree | [2.9, 2.9] | registre | base rdw 2.9–3 ; base nz 2.9–3 |
-| fer-308 | energie | Essence | registre | base nz Essence 100 % |
-| fer-308gt4 | poids | [1330] | registre | wikipedia it 1150 ; wikipedia en 1150 ; base rdw 1270–1347 |
-| fer-308gt4 | cylindree | [2.9, 2.9] | registre | base rdw 1.99–2.93 ; base nz 2.93–3 |
-| fer-308gt4 | energie | Essence | registre | base nz Essence 100 % |
-| fer-328 | cylindree | [3.2, 3.2] | registre | base rdw 3.16–3.19 ; base nz 3.16–3.2 |
-| fer-328 | energie | Essence | registre | base nz Essence 100 % |
-| fer-348 | cylindree | [3.4, 3.4] | registre | base rdw 3.4 ; base nz 3.4–3.48 |
-| fer-348 | energie | Essence | registre | base nz Essence 100 % |
-| fer-360 | cylindree | [3.6, 3.6] | registre | base rdw 3.59–3.6 ; base nz 3.59 |
-| fer-360cs | puissance | [425] | registre | texte en 400–547 ; base rdw 408–418 ; base nz 415 |
-| fer-360cs | cylindree | [3.6, 3.6] | registre | base rdw 3.59 ; base nz 3.59 |
-| fer-360cs | energie | Essence | registre | base nz Essence 100 % |
-| fer-365daytona | cylindree | [4.4, 4.4] | registre | base rdw 4.39 ; base nz 4.39 |
-| fer-365daytona | energie | Essence | registre | base nz Essence 100 % |
-| fer-400 | cylindree | [4.8, 4.8] | registre | base rdw 4.79–4.9 ; base nz 4–4.82 |
-| fer-400 | energie | Essence | registre | base nz Essence 100 % |
-| fer-430scuderia | puissance | [510] | registre | texte en 445–510 ; base rdw 514 |
-| fer-430scuderia | cylindree | [4.3, 4.3] | registre | base rdw 4.31 ; base nz 4.31 |
-| fer-430scuderia | energie | Essence | registre | base nz Essence 100 % |
-| fer-456 | cylindree | [5.5, 5.5] | registre | base rdw 5.47 ; base nz 4.5–5.47 |
-| fer-458 | cylindree | [4.5, 4.5] | registre | base rdw 4.5 ; base nz 4.5–5 |
-| fer-458speciale | cylindree | [4.5, 4.5] | registre | base rdw 4.5 ; base nz 4.5 |
-| fer-488 | poids | [1475] | registre | wikipedia it 1280–1420 ; wikipedia fr 1370 ; tableau fr 1370–1420 ; tableau de 1385–1525 ; base rdw 1490 |
-| fer-488 | cylindree | [3.9, 3.9] | registre | base rdw 3.9 ; base nz 3.9 |
-| fer-488 | energie | Essence | registre | base nz Essence 100 % |
-| fer-488pista | puissance | [720] | registre | base rdw 728 ; base nz 721 |
-| fer-488pista | poids | [1500] | registre | base rdw 1430 |
-| fer-488pista | cylindree | [3.9, 3.9] | registre | base rdw 3.9 ; base nz 1.39–3.9 |
-| fer-488pista | energie | Essence | registre | base nz Essence 100 % |
-| fer-550 | cylindree | [5.5, 5.5] | registre | base rdw 5.47 ; base nz 5.47–5.5 |
-| fer-550 | energie | Essence | registre | base nz Essence 100 % |
-| fer-550 | boite | Manuelle 6 rapports | registre | base nz Manuelle 6 100 % |
-| fer-575m | cylindree | [5.7, 5.7] | registre | base rdw 5.75 ; base nz 5.74–5.75 |
-| fer-599 | cylindree | [6.0, 6.0] | registre | base rdw 6 ; base nz 6 |
-| fer-599 | energie | Essence | registre | base nz Essence 100 % |
-| fer-599gto | poids | [1605] | registre | wikipedia fr 1495 ; base rdw 1580 |
-| fer-599gto | cylindree | [6.0, 6.0] | registre | base rdw 6 ; base nz 6 |
-| fer-599gto | energie | Essence | registre | base nz Essence 100 % |
-| fer-612 | cylindree | [5.7, 5.7] | registre | base rdw 5.75 ; base nz 5.74–5.75 |
-| fer-812 | cylindree | [6.5, 6.5] | registre | base rdw 6.5 ; base nz 6.5 |
-| fer-812 | energie | Essence | registre | base nz Essence 100 % |
-| fer-812comp | cylindree | [6.5, 6.5] | registre | base rdw 6.5 ; base nz 6.5 |
-| fer-812comp | energie | Essence | registre | base nz Essence 100 % |
-| fer-849 | cylindree | [4.0, 4.0] | registre | base rdw 3.99 ; base nz 3.99 |
-| fer-849 | energie | Hybride | registre | base nz Hybride 100 % |
-| fer-amalfi | cylindree | [3.9, 3.9] | registre | base rdw 3.85 ; base nz 3.85 |
-| fer-amalfi | energie | Essence | registre | base nz Essence 100 % |
-| fer-california | cylindree | [3.9, 4.3] | registre | base rdw 3.85–4.3 ; base nz 3.85–4.3 |
-| fer-dino246 | cylindree | [2.4, 2.4] | registre | base rdw 1.98–2.48 ; base nz 2.42 |
-| fer-dino246 | energie | Essence | registre | base nz Essence 100 % |
-| fer-enzo | poids | [1365] | registre | wikipedia it 1255 ; wikipedia en 1255–1480 ; base rdw 1375 |
-| fer-enzo | cylindree | [6.0, 6.0] | registre | base rdw 6 |
-| fer-f12 | cylindree | [6.3, 6.3] | registre | base rdw 6.26 ; base nz 6.2–6.26 |
-| fer-f355 | cylindree | [3.5, 3.5] | registre | base rdw 3.5 ; base nz 3.49–3.5 |
-| fer-f355 | energie | Essence | registre | base nz Essence 100 % |
-| fer-f40 | cylindree | [2.9, 2.9] | registre | base rdw 2.92–2.94 ; base nz 2.93 |
-| fer-f40 | energie | Essence | registre | base nz Essence 100 % |
-| fer-f430 | cylindree | [4.3, 4.3] | registre | base rdw 4.3–4.31 ; base nz 4.3–4.38 |
-| fer-f50 | cylindree | [4.7, 4.7] | registre | base rdw 4.7 |
-| fer-f8 | cylindree | [3.9, 3.9] | registre | base rdw 3.9 ; base nz 3.9 |
-| fer-f8 | energie | Essence | registre | base nz Essence 100 % |
-| fer-f80 | cylindree | [3.0, 3.0] | registre | base rdw 2.99 ; base nz 2.99 |
-| fer-ff | cylindree | [6.3, 6.3] | registre | base rdw 6.26 ; base nz 6.26 |
-| fer-gtc4lusso | cylindree | [3.9, 6.3] | registre | base rdw 3.85–6.26 ; base nz 3.85–6.26 |
-| fer-gtc4lusso | energie | Essence | registre | base nz Essence 100 % |
-| fer-laferrari | cylindree | [6.3, 6.3] | registre | base rdw 6.26 ; base nz 6.26 |
-| fer-mondial | cylindree | [3.0, 3.4] | registre | base rdw 2.92–3.4 ; base nz 2.92–3.4 |
-| fer-mondial | energie | Essence | registre | base nz Essence 100 % |
-| fer-portofino | cylindree | [3.9, 3.9] | registre | base rdw 3.85 ; base nz 3.85–3.9 |
-| fer-portofino | energie | Essence | registre | base nz Essence 100 % |
-| fer-purosangue | poids | [2170] | registre | wikipedia it 2033–2180 ; tableau de 2033 ; base rdw 2145 |
-| fer-purosangue | cylindree | [6.5, 6.5] | registre | base rdw 6.5 ; base nz 6.5 |
-| fer-purosangue | energie | Essence | registre | base nz Essence 100 % |
-| fer-roma | cylindree | [3.9, 3.9] | registre | base rdw 3.85 ; base nz 3.85 |
-| fer-roma | energie | Essence | registre | base nz Essence 100 % |
-| fer-sf90 | cylindree | [4.0, 4.0] | registre | base rdw 3.99 ; base nz 3.99 |
-| fer-sf90 | energie | Hybride | registre | base nz Hybride 100 % |
-| fer-sp3 | cylindree | [6.5, 6.5] | registre | base rdw 6.5 |
-| fer-testarossa | cylindree | [4.9, 4.9] | registre | base rdw 4.9–4.95 ; base nz 4.91–5 |
-| fer-testarossa | energie | Essence | registre | base nz Essence 100 % |
-| fer-125f1 | puissance | [230, 280] | partiel | texte it 280 ; texte en 230 |
-| fer-126c2 | puissance | [568, 689] | partiel | texte en 558–608 |
-| fer-158f1 | puissance | [210] | partiel | texte it 190–210 ; texte en 210–220 |
-| fer-212inter | puissance | [150, 165] | partiel | texte it 60–170 ; base rdw 163 |
-| fer-212inter | vmax | [187] | partiel | texte it 185–200 ; texte en 97–187 |
-| fer-246f1 | puissance | [280] | partiel | texte it 180–285 ; texte en 280–295 |
-| fer-250california | puissance | [243, 284] | partiel | wikipedia fr 280 ; texte fr 280 ; texte en 243 |
-| fer-250p | puissance | [310] | partiel | texte en 314–416 |
-| fer-250swb | puissance | [240, 280] | partiel | texte en 200 ; wikipedia fr 270 ; texte fr 270–280 ; base rdw 224–247 |
-| fer-275gtb | vmax | [240, 260] | partiel | texte en 249–268 ; wikipedia fr 258 |
-| fer-308 | puissance | [214, 255] | partiel | texte en 157–375 ; tableau de 155–256 ; base rdw 214–326 |
-| fer-308 | vmax | [215, 258] | partiel | texte it 252 ; texte en 241 |
-| fer-308 | acc | [6.5] | partiel | tableau de 6.1–7 |
-| fer-308 | poids | [1050] | partiel | wikipedia it 1050–1200 ; tableau de 1132–1470 ; base rdw 990–1410 |
-| fer-308gt4 | puissance | [208, 255] | partiel | texte it 230–255 ; texte en 172–259 ; base rdw 168–261 |
-| fer-348 | puissance | [300, 320] | partiel | texte it 320–360 ; base rdw 276–312 |
-| fer-348 | vmax | [267] | partiel | texte it 280–286 ; tableau de 275–277 |
-| fer-348 | poids | [1370, 1393] | partiel | wikipedia en 1497 ; tableau de 1440–1494 ; base rdw 1340–1484 |
-| fer-360 | poids | [1493] | partiel | wikipedia it 1290 ; wikipedia fr 1290–1350 ; tableau de 1255–1425 ; base rdw 1300–1600 |
-| fer-360cs | poids | [1180] | partiel | base rdw 1180–1265 |
-| fer-375f1 | puissance | [350] | partiel | texte en 304–385 |
-| fer-375f1 | vmax | [278] | partiel | texte en 280–300 |
-| fer-375mm | poids | [900] | partiel | wikipedia fr 900–1090 |
-| fer-375plus | puissance | [330, 345] | partiel | texte it 330 |
-| fer-458 | acc | [3.0] | partiel | wikipedia fr 3.4 ; tableau fr 3–3.4 ; tableau de 3–3.4 |
-| fer-458speciale | poids | [1565] | partiel | base ademe_archives 1410–1520 ; base rdw 1385–1510 |
-| fer-488pista | vmax | [340] | partiel | texte en 325–339 |
-| fer-575m | puissance | [515, 540] | partiel | texte en 540–608 ; base ademe_archives 517 ; base epa 517 ; base rdw 506–521 ; base nz 515 |
-| fer-575m | poids | [1853, 1905] | partiel | wikipedia it 1730 ; wikipedia fr 1730 ; tableau de 1730–1790 ; base rdw 1725–1759 |
-| fer-599xx | puissance | [730] | partiel | tableau en 620–670 ; texte en 620–730 ; texte fr 700–750 |
-| fer-750monza | puissance | [260] | partiel | texte it 225 ; texte en 179–284 ; wikipedia fr 280 |
-| fer-bb | puissance | [340, 344] | partiel | texte it 340–380 ; texte en 345–385 ; tableau es 340–365 ; wikipedia fr 340–360 ; texte fr 440–476 |
-| fer-bb | vmax | [302] | partiel | texte it 283 ; texte en 282 ; tableau es 257–302 ; wikipedia fr 283 ; texte fr 283 |
-| fer-bb | poids | [1235] | partiel | wikipedia it 1500 ; tableau es 1235–1596 |
-| fer-d50 | puissance | [264, 289] | partiel | texte it 238–294 ; tableau fr 250–265 |
-| fer-f2002 | puissance | [835] | partiel | texte en 847–953 |
-| fer-f430 | acc | [3.6, 4.1] | partiel | wikipedia fr 4 |
-| fer-sf90 | poids | [1570] | partiel | wikipedia it 1741–1786 ; wikipedia fr 1540–1660 ; tableau fr 1540–1670 ; base rdw 1720–1750 |
-| fer-testarossa | puissance | [390] | partiel | texte it 380–440 ; texte en 390–760 ; texte fr 440 ; tableau de 390–440 ; base rdw 370–401 |
-| fer-testarossa | acc | [5.8] | partiel | wikipedia es 4.7 ; wikipedia fr 4.8 ; tableau de 4.6–5.7 |
-| fer-125f1 | poids | [710] | source unique | — |
-| fer-125s | vmax | [170] | source unique | — |
-| fer-12cilindri | couple | [678] | source unique | — |
-| fer-158f1 | poids | [468] | source unique | — |
-| fer-246f1 | poids | [560] | source unique | — |
-| fer-250california | acc | [6.5] | source unique | — |
-| fer-250gte | prod | 955 | source unique | texte en 176 ; texte en 100 ; texte en 36 |
-| fer-250lm | acc | [6.1] | source unique | — |
-| fer-250lusso | acc | [7.5] | source unique | — |
-| fer-250p | poids | [820] | source unique | — |
-| fer-250p | prod | 4 | source unique | texte en 100 ; texte en 50 ; texte en 2 |
-| fer-250tdf | puissance | [240, 260] | source unique | — |
-| fer-250tdf | prod | 77 | source unique | — |
-| fer-250tr | couple | [302] | source unique | — |
-| fer-275gtb | couple | [294] | source unique | — |
-| fer-288gto | couple | [496] | source unique | — |
-| fer-290mm | prod | 4 | source unique | — |
-| fer-296gt3 | puissance | [600] | source unique | — |
-| fer-296gt3 | couple | [710] | source unique | — |
-| fer-296gt3 | poids | [1250] | source unique | — |
-| fer-308 | couple | [170, 328] | source unique | — |
-| fer-308 | prod | 12143 | source unique | texte it 3790 ; texte de 3219 ; texte de 2897 ; texte de 17 ; registres (minimum) 71 |
-| fer-312pb | vmax | [350] | source unique | — |
-| fer-312t | poids | [595] | source unique | — |
-| fer-328 | acc | [5.8] | source unique | — |
-| fer-330p4 | vmax | [320] | source unique | — |
-| fer-333sp | couple | [441] | source unique | — |
-| fer-333sp | vmax | [368] | source unique | — |
-| fer-348 | couple | [324] | source unique | — |
-| fer-360cs | couple | [373] | source unique | — |
-| fer-360cs | acc | [4.1] | source unique | — |
-| fer-360cs | prod | 1288 | source unique | registres (minimum) 3 |
-| fer-375plus | poids | [1030] | source unique | — |
-| fer-375plus | prod | 8 | source unique | — |
-| fer-400 | acc | [7.3] | source unique | — |
-| fer-430scuderia | couple | [471] | source unique | — |
-| fer-456 | couple | [550] | source unique | — |
-| fer-458 | prod | 20000 | source unique | texte it 1309 ; texte it 499 ; texte it 20 ; texte en 499 ; texte en 20 ; texte es 1248 ; texte es 499 ; texte fr 1200 ; texte fr 499 ; texte de 1248 ; texte de 499 ; texte de 252 ; texte de 20 ; registres (minimum) 43 |
-| fer-458speciale | couple | [540] | source unique | — |
-| fer-458speciale | acc | [3.0] | source unique | — |
-| fer-488gte | puissance | [608] | source unique | — |
-| fer-488gte | poids | [1245] | source unique | — |
-| fer-488pista | couple | [770] | source unique | — |
-| fer-488pista | acc | [2.85] | source unique | — |
-| fer-499p | puissance | [680] | source unique | — |
-| fer-499p | poids | [1030] | source unique | — |
-| fer-512s | poids | [815] | source unique | — |
-| fer-550 | couple | [568] | source unique | — |
-| fer-575m | couple | [589] | source unique | — |
-| fer-599gto | couple | [620] | source unique | — |
-| fer-599gto | prod | 599 | source unique | texte en 80 ; texte en 30 ; registres (minimum) 26 |
-| fer-612 | couple | [588] | source unique | — |
-| fer-750monza | poids | [760] | source unique | — |
-| fer-812comp | couple | [692] | source unique | — |
-| fer-812comp | prod | 1598 | source unique | texte en 499 ; registres (minimum) 21 |
-| fer-849 | couple | [842] | source unique | — |
-| fer-849 | vmax | [330] | source unique | — |
-| fer-d50 | prod | 6 | source unique | — |
-| fer-enzo | couple | [657] | source unique | — |
-| fer-enzo | acc | [3.1] | source unique | — |
-| fer-f12 | couple | [690, 705] | source unique | — |
-| fer-f2002 | poids | [600] | source unique | — |
-| fer-f2004 | couple | [550] | source unique | — |
-| fer-f2004 | poids | [605] | source unique | — |
-| fer-f2007 | puissance | [811] | source unique | — |
-| fer-f355 | couple | [363] | source unique | — |
-| fer-f355 | vmax | [295] | source unique | — |
-| fer-f430 | prod | 16750 | source unique | texte it 1200 ; texte it 499 ; texte en 499 ; texte fr 499 ; texte de 2523 ; texte de 499 ; registres (minimum) 96 |
-| fer-f8 | couple | [770] | source unique | — |
-| fer-ff | couple | [683] | source unique | — |
-| fer-fxx | couple | [686] | source unique | — |
-| fer-fxx | acc | [2.8] | source unique | — |
-| fer-fxxk | puissance | [1050] | source unique | — |
-| fer-fxxk | couple | [900] | source unique | — |
-| fer-gtc4lusso | prod | 1600 | source unique | registres (minimum) 85 |
-| fer-laferrari | couple | [900] | source unique | — |
-| fer-laferrari | acc | [2.4] | source unique | — |
-| fer-modulo | acc | [3.1] | source unique | — |
-| fer-monza | couple | [719] | source unique | — |
-| fer-pinin | puissance | [360] | source unique | — |
-| fer-purosangue | couple | [716] | source unique | — |
-| fer-purosangue | acc | [3.3] | source unique | — |
-| fer-sergio | couple | [540] | source unique | — |
-| fer-sergio | acc | [3.0] | source unique | — |
-| fer-sergio | prod | 6 | source unique | — |
-| fer-sf25 | poids | [800] | source unique | — |
-
-## Cases vides (150), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| fer-126c2 | prod | texte it 6 ; texte en 4 ; texte de 6 |
-| fer-12cilindri | prod | texte de 1499 ; registres (minimum) 41 |
-| fer-246f1 | vmax | texte en 240–280 |
-| fer-296 | prod | registres (minimum) 79 |
-| fer-296gt3 | vmax | texte en 330 |
-| fer-308gt4 | vmax | texte en 220 |
-| fer-312pb | prod | texte it 11 ; texte ja 6 |
-| fer-312t | prod | texte ja 2 |
-| fer-360cs | vmax | texte en 290–306 |
-| fer-430scuderia | prod | texte en 499 ; texte fr 499 ; registres (minimum) 19 |
-| fer-458speciale | prod | texte en 499 ; texte en 20 ; registres (minimum) 21 |
-| fer-458speciale | vmax | texte en 320–325 |
-| fer-488 | prod | texte en 10 ; texte es 10 ; texte fr 500 ; registres (minimum) 56 |
-| fer-488pista | prod | texte en 10 ; registres (minimum) 64 |
-| fer-512s | vmax | texte it 340 |
-| fer-599 | prod | texte it 599 ; texte it 80 ; texte en 80 ; texte en 30 ; texte ja 30 ; texte fr 599 ; texte fr 30 ; texte de 912 ; texte de 599 ; texte de 80 ; texte de 30 ; registres (minimum) 9 |
-| fer-599xx | prod | texte en 80 ; texte en 30 ; texte fr 599 ; texte fr 30 |
-| fer-750monza | prod | texte it 3 ; texte es 500 ; texte es 29 |
-| fer-812 | prod | texte it 999 ; texte it 599 ; texte en 499 ; texte fr 999 ; texte fr 599 ; registres (minimum) 166 |
-| fer-812comp | poids | base rdw 1640 |
-| fer-812comp | vmax | texte en 339 |
-| fer-849 | prod | registres (minimum) 5 |
-| fer-amalfi | prod | registres (minimum) 12 |
-| fer-d50 | vmax | tableau fr 100–300 ; texte en 280–300 |
-| fer-dino246 | vmax | texte it 230 |
-| fer-f12 | prod | texte it 799 ; texte it 10 ; texte es 799 ; texte es 15 ; texte es 10 ; texte en 799 ; texte de 10 ; registres (minimum) 28 |
-| fer-f2004 | prod | texte en 23 |
-| fer-f2007 | prod | texte ja 6 |
-| fer-f8 | prod | registres (minimum) 57 |
-| fer-fxxk | vmax | texte en 350 |
-| fer-portofino | prod | registres (minimum) 161 |
-| fer-purosangue | prod | texte it 6 ; texte de 3000 ; registres (minimum) 113 |
-| fer-roma | prod | registres (minimum) 100 |
-| fer-125f1 | acc | aucune |
-| fer-125f1 | couple | aucune |
-| fer-125f1 | prod | aucune |
-| fer-125f1 | vmax | aucune |
-| fer-125s | acc | aucune |
-| fer-125s | couple | aucune |
-| fer-126c2 | acc | aucune |
-| fer-126c2 | couple | aucune |
-| fer-126c2 | poids | aucune |
-| fer-126c2 | vmax | aucune |
-| fer-156f1 | acc | aucune |
-| fer-156f1 | couple | aucune |
-| fer-156f1 | prod | aucune |
-| fer-158f1 | acc | aucune |
-| fer-158f1 | couple | aucune |
-| fer-158f1 | prod | aucune |
-| fer-158f1 | vmax | aucune |
-| fer-166inter | acc | aucune |
-| fer-166inter | couple | aucune |
-| fer-166mm | acc | aucune |
-| fer-166mm | couple | aucune |
-| fer-212inter | acc | aucune |
-| fer-212inter | couple | aucune |
-| fer-246f1 | acc | aucune |
-| fer-246f1 | couple | aucune |
-| fer-246f1 | prod | aucune |
-| fer-250california | couple | aucune |
-| fer-250gte | acc | aucune |
-| fer-250gte | couple | aucune |
-| fer-250gte | poids | aucune |
-| fer-250gte | vmax | aucune |
-| fer-250p | acc | aucune |
-| fer-250p | couple | aucune |
-| fer-250p | vmax | aucune |
-| fer-250swb | couple | aucune |
-| fer-250tdf | acc | aucune |
-| fer-250tdf | couple | aucune |
-| fer-250tdf | poids | aucune |
-| fer-250tdf | vmax | aucune |
-| fer-250tr | acc | aucune |
-| fer-290mm | acc | aucune |
-| fer-290mm | couple | aucune |
-| fer-296gt3 | acc | aucune |
-| fer-296gt3 | prod | aucune |
-| fer-308gt4 | acc | aucune |
-| fer-308gt4 | couple | aucune |
-| fer-312b | acc | aucune |
-| fer-312b | couple | aucune |
-| fer-312b | poids | aucune |
-| fer-312b | prod | aucune |
-| fer-312b | puissance | aucune |
-| fer-312b | vmax | aucune |
-| fer-312pb | acc | aucune |
-| fer-312pb | couple | aucune |
-| fer-312t | acc | aucune |
-| fer-312t | couple | aucune |
-| fer-312t | vmax | aucune |
-| fer-330p4 | acc | aucune |
-| fer-330p4 | couple | aucune |
-| fer-333sp | acc | aucune |
-| fer-335s | acc | aucune |
-| fer-335s | couple | aucune |
-| fer-360 | couple | aucune |
-| fer-375f1 | acc | aucune |
-| fer-375f1 | couple | aucune |
-| fer-375f1 | prod | aucune |
-| fer-375mm | acc | aucune |
-| fer-375mm | couple | aucune |
-| fer-375plus | acc | aucune |
-| fer-375plus | couple | aucune |
-| fer-400 | couple | aucune |
-| fer-488gte | acc | aucune |
-| fer-488gte | couple | aucune |
-| fer-488gte | prod | aucune |
-| fer-488gte | vmax | aucune |
-| fer-499p | acc | aucune |
-| fer-499p | couple | aucune |
-| fer-499p | prod | aucune |
-| fer-499p | vmax | aucune |
-| fer-500f2 | acc | aucune |
-| fer-500f2 | couple | aucune |
-| fer-500f2 | prod | aucune |
-| fer-512s | acc | aucune |
-| fer-512s | couple | aucune |
-| fer-641 | acc | aucune |
-| fer-641 | couple | aucune |
-| fer-641 | poids | aucune |
-| fer-641 | prod | aucune |
-| fer-641 | vmax | aucune |
-| fer-750monza | couple | aucune |
-| fer-812comp | acc | aucune |
-| fer-bb | acc | aucune |
-| fer-d50 | acc | aucune |
-| fer-d50 | couple | aucune |
-| fer-dino246 | acc | aucune |
-| fer-dino246 | couple | aucune |
-| fer-f2002 | acc | aucune |
-| fer-f2002 | couple | aucune |
-| fer-f2002 | prod | aucune |
-| fer-f2002 | vmax | aucune |
-| fer-f2004 | acc | aucune |
-| fer-f2004 | vmax | aucune |
-| fer-f2007 | acc | aucune |
-| fer-f2007 | couple | aucune |
-| fer-f2007 | poids | aucune |
-| fer-f2007 | vmax | aucune |
-| fer-fxxk | acc | aucune |
-| fer-modulo | couple | aucune |
-| fer-pinin | acc | aucune |
-| fer-pinin | couple | aucune |
-| fer-pinin | poids | aucune |
-| fer-pinin | vmax | aucune |
-| fer-sf25 | acc | aucune |
-| fer-sf25 | couple | aucune |
-| fer-sf25 | prod | aucune |
-| fer-sf25 | puissance | aucune |
-| fer-sf25 | vmax | aucune |
-
-
-# Confirmations : fiat
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 142 | 41 % |
-| registre | 46 | 13 % |
-| partiel | 84 | 24 % |
-| contredit | 16 | 5 % |
-| source unique | 56 | 16 % |
-| cases vides | 207 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| fi-238 | poids | [975] | contredit | wikipedia es 2300 ; base rdw 1056–1948 |
-| fi-500e | boite | Réducteur | contredit | base ademe Variation continue 100 % ; base nz Variation continue 100 % |
-| fi-500l | cylindree | [1.6, 1.6] | contredit | base rdw 0.88–1.37 |
-| fi-500x | boite | Manuelle 5 ou 6 rapports ou double embrayage 6 ou 7 rapports ou automatique 9 rapports | contredit | base nz Automatique 6 57 %, Manuelle 6 43 % |
-| fi-campagnola | vmax | [100, 110] | contredit | texte it 115 ; texte en 85 |
-| fi-campagnola74 | poids | [1570, 1750] | contredit | wikipedia en 1250–1350 |
-| fi-ducato1 | poids | [1380, 1524] | contredit | base rdw 1620–2933 |
-| fi-ducato2 | poids | [1500] | contredit | base rdw 1780–3641 |
-| fi-ducato2 | boite | Automatique | contredit | base nz Manuelle 5 100 % |
-| fi-ecobasic | couple | [160] | contredit | wikipedia fr 16 |
-| fi-fiorino2 | poids | [880] | contredit | base rdw 1040–1055 |
-| fi-fiorino2 | energie | Diesel | contredit | base nz Essence 100 % |
-| fi-fiorino3 | boite | Manuelle 5 rapports ou robotisée 6 rapports | contredit | base ademe_archives Manuelle 5 99 %, Manuelle 6 1 % |
-| fi-mefisto | poids | [1780] | contredit | wikipedia en 3175 |
-| fi-strada | cylindree | [1.9, 1.9] | contredit | base rdw 2.5 |
-| fi-ulysse | boite | Manuelle 5 rapports ou automatique 4 rapports | contredit | base nz Manuelle 5 100 % |
-| fi-124 | energie | Essence | registre | base nz Essence 100 % |
-| fi-124s16 | cylindree | [1.4, 1.4] | registre | base rdw 1.37 ; base nz 1.37 |
-| fi-124s16 | energie | Essence | registre | base nz Essence 100 % |
-| fi-124s16 | boite | Manuelle 6 rapports ou automatique 6 rapports | registre | base nz Manuelle 6 51 %, Automatique 6 49 % |
-| fi-124spider | energie | Essence | registre | base nz Essence 100 % |
-| fi-125 | energie | Essence | registre | base nz Essence 100 % |
-| fi-126 | cylindree | [0.594, 0.704] | registre | base rdw 0.59–0.7 ; base nz 0.6–0.65 |
-| fi-126 | energie | Essence | registre | base nz Essence 100 % |
-| fi-127 | energie | Essence | registre | base nz Essence 100 % |
-| fi-128 | energie | Essence | registre | base nz Essence 100 % |
-| fi-130 | energie | Essence | registre | base nz Essence 100 % |
-| fi-131 | energie | Essence | registre | base nz Essence 100 % |
-| fi-500 | energie | Essence | registre | base nz Essence 100 % |
-| fi-500x | energie | Essence | registre | base nz Essence 100 % |
-| fi-501 | energie | Essence | registre | base nz Essence 100 % |
-| fi-509 | energie | Essence | registre | base nz Essence 100 % |
-| fi-600 | energie | Essence | registre | base nz Essence 89 %, Diesel 11 % |
-| fi-600b | cylindree | [1.2, 1.2] | registre | base rdw 1.2 |
-| fi-600multipla | energie | Essence | registre | base nz Essence 100 % |
-| fi-850 | energie | Essence | registre | base nz Essence 100 % |
-| fi-8v | cylindree | [2.0, 2.0] | registre | base rdw 2 |
-| fi-balilla | cylindree | [0.995, 0.995] | registre | base rdw 0.99 |
-| fi-coupe | energie | Essence | registre | base nz Essence 100 % |
-| fi-coupe | boite | Manuelle 5 ou 6 rapports | registre | base nz Manuelle 5 72 %, Manuelle 6 28 % |
-| fi-croma | energie | Essence | registre | base nz Essence 100 % |
-| fi-dino | cylindree | [2.0, 2.4] | registre | base rdw 1.97–2.42 ; base nz 1.99–2.42 |
-| fi-dino | energie | Essence | registre | base nz Essence 100 % |
-| fi-ducato1 | energie | Diesel | registre | base nz Diesel 89 %, Essence 11 % |
-| fi-ducato2 | puissance | [68, 146] | registre | base ademe_archives 84–127 ; base rdw 68–148 ; base nz 84–128 |
-| fi-grandepunto | poids | [1015, 1040] | registre | wikipedia it 1015–1220 ; base rdw 990–1015 |
-| fi-panda | energie | Essence | registre | base nz Essence 100 % |
-| fi-panda2 | cylindree | [1.1, 1.4] | registre | base rdw 1.11–1.37 ; base nz 1.24 |
-| fi-panda3 | cylindree | [0.9, 1.2] | registre | base rdw 0.88–1.24 ; base nz 0.88 |
-| fi-panda3 | energie | Essence | registre | base ademe_archives Gaz naturel 64 %, Essence 13 %, GPL 13 %, Diesel 9 % ; base nz Essence 100 % |
-| fi-panda3 | boite | Manuelle 5 ou 6 rapports ou automatique 5 rapports | registre | base ademe_archives Manuelle 5 100 % ; base nz Automatique 5 92 %, Manuelle 5 8 % |
-| fi-panda4x4 | energie | Essence | registre | base nz Essence 100 % |
-| fi-seicento | cylindree | [0.899, 1.1] | registre | base rdw 0.9–1.11 |
-| fi-stilo | cylindree | [1.2, 2.4] | registre | base rdw 1.24–2.45 ; base nz 1.6–2.45 |
-| fi-stilo | energie | Essence | registre | base ademe_archives Diesel 52 %, Essence 48 % ; base nz Essence 100 % |
-| fi-stilo | boite | Manuelle 5 ou 6 rapports | registre | base nz Automatique 5 53 %, Manuelle 5 47 % |
-| fi-tipo15 | poids | [1150, 1350] | registre | base rdw 1125–1375 |
-| fi-tipo88 | energie | Essence | registre | base nz Essence 90 %, Diesel 10 % |
-| fi-topolino | cylindree | [0.569, 0.569] | registre | base rdw 0.56–0.57 ; base nz 0.5–0.7 |
-| fi-topolino | energie | Essence | registre | base nz Essence 100 % |
-| fi-uno | energie | Essence | registre | base nz Essence 100 % |
-| fi-x19 | energie | Essence | registre | base nz Essence 100 % |
-| fi-1100 | vmax | [110] | partiel | texte it 140 ; texte en 90–135 |
-| fi-124abarth | puissance | [130] | partiel | texte it 120–150 ; texte fr 120–150 |
-| fi-124s16 | puissance | [140, 170] | partiel | texte it 140 ; texte en 140–162 ; base epa 162 ; base rdw 138–204 ; base nz 170 |
-| fi-124spider | puissance | [90, 135] | partiel | texte it 136 ; texte fr 90–120 ; base rdw 76–121 |
-| fi-124spider | vmax | [175, 195] | partiel | texte it 170 ; texte fr 180 |
-| fi-125 | puissance | [76, 110] | partiel | texte it 90 ; tableau de 90–110 ; base rdw 53–107 |
-| fi-125 | vmax | [156, 182] | partiel | texte it 160–170 ; texte en 100–172 ; tableau de 160–175 |
-| fi-125 | cylindree | [1.608, 1.608] | partiel | base rdw 1.29–1.61 ; base nz 1.4–2 |
-| fi-126 | puissance | [23, 26] | partiel | texte it 26 ; texte en 23 ; base rdw 18–37 |
-| fi-126 | vmax | [106, 120] | partiel | texte it 116 |
-| fi-127 | poids | [705, 905] | partiel | wikipedia fr 800 ; base rdw 684–785 |
-| fi-128 | puissance | [50, 75] | partiel | texte en 60–75 ; base rdw 48–98 |
-| fi-128 | acc | [17.5, 19.2] | partiel | wikipedia es 10 ; tableau de 13.5–20.5 |
-| fi-128 | cylindree | [1.1, 1.5] | partiel | base rdw 1.1–1.3 ; base nz 1.1–2 |
-| fi-130 | puissance | [160, 165] | partiel | texte it 140–165 ; texte en 140 ; base rdw 152–189 |
-| fi-131 | puissance | [60, 140] | partiel | tableau it 65–75 ; texte it 75–140 ; texte en 95–240 ; base rdw 53–114 |
-| fi-131abarth | puissance | [140, 215] | partiel | texte it 140–270 ; wikipedia fr 215 ; texte fr 200–270 |
-| fi-1400 | cylindree | [1.4, 2.0] | partiel | base rdw 1.4 |
-| fi-238 | puissance | [43, 52] | partiel | texte it 44 ; texte en 43 ; base rdw 38–65 |
-| fi-500 | puissance | [14, 22] | partiel | texte it 15–22 ; texte en 13–38 ; texte fr 15–18 ; base rdw 14–39 |
-| fi-500 | vmax | [85, 95] | partiel | texte it 90–105 ; texte en 105–140 ; wikipedia fr 95 ; texte fr 85–105 ; tableau de 85–105 |
-| fi-500b | couple | [92, 250] | partiel | tableau en 88–300 ; tableau de 92–270 |
-| fi-500b | vmax | [160, 182] | partiel | tableau en 159–217 ; texte en 97–205 ; texte fr 100–137 |
-| fi-500b | acc | [10.5, 12.9] | partiel | tableau en 6.6–15 ; tableau es 10.2–20.2 ; tableau de 5.9–14.7 |
-| fi-500b | poids | [980] | partiel | wikipedia en 865–1149 ; wikipedia fr 865–980 ; tableau fr 860–1370 ; base rdw 840–955 |
-| fi-500b | cylindree | [0.9, 1.2] | partiel | base rdw 1.24–1.37 |
-| fi-500e | puissance | [95, 118] | partiel | tableau en 21–37 ; tableau de 65–155 ; base epa 88–119 ; base nz 118 |
-| fi-500e | couple | [220] | partiel | tableau en 70–114 ; tableau de 92–235 |
-| fi-500e | vmax | [135, 150] | partiel | texte it 80–150 ; tableau en 135–155 ; texte en 80–135 |
-| fi-500e | acc | [9.0, 9.5] | partiel | tableau en 3.1 ; tableau de 7–16.2 |
-| fi-500l | vmax | [160, 175] | partiel | texte it 175–180 ; tableau de 162–189 |
-| fi-500l | acc | [12.0, 15.3] | partiel | tableau es 10.2–15.1 ; tableau de 10.2–15.7 |
-| fi-500l | energie | Essence | partiel | base ademe_archives Diesel 57 %, Essence 43 % |
-| fi-500x | puissance | [95, 184] | partiel | texte it 20 ; tableau en 110–182 ; tableau es 95–170 ; texte fr 20 ; tableau de 95–170 ; base epa 162–182 ; base rdw 20–164 ; base nz 140 |
-| fi-500x | vmax | [172, 200] | partiel | tableau en 180–200 ; wikipedia fr 186–190 ; tableau de 172–207 |
-| fi-500x | acc | [8.6, 12.9] | partiel | tableau en 8.6–11.5 ; tableau de 8.6–14.5 |
-| fi-500x | cylindree | [1.0, 1.4] | partiel | base rdw 1–1.6 ; base nz 1.36–1.4 |
-| fi-509 | puissance | [22, 30] | partiel | texte it 22 ; base rdw 23–36 |
-| fi-509 | poids | [650, 800] | partiel | wikipedia it 1085 ; wikipedia fr 1085 ; base rdw 565–880 |
-| fi-600 | puissance | [21, 29] | partiel | wikipedia fr 19–25 ; texte fr 32–38 ; tableau es 22–38 ; texte en 22–25 ; tableau de 22–32 ; base rdw 19–135 |
-| fi-600b | puissance | [100, 156] | partiel | texte en 280 ; tableau de 100–280 ; base rdw 87–129 |
-| fi-600b | couple | [205, 260] | partiel | wikipedia fr 260 ; tableau fr 230–260 ; tableau de 205–345 |
-| fi-600b | acc | [9.0, 10.0] | partiel | tableau de 5.9–10.6 |
-| fi-600multipla | cylindree | [0.767, 0.767] | partiel | base rdw 0.63–0.9 ; base nz 0.6–0.66 |
-| fi-850 | vmax | [120, 150] | partiel | texte en 125 |
-| fi-campagnola | puissance | [40, 63] | partiel | texte it 40–80 ; wikipedia fr 47–61 ; texte fr 80 ; base rdw 44–58 |
-| fi-campagnola | poids | [1250, 1350] | partiel | wikipedia fr 880 ; base rdw 1260–1500 |
-| fi-cinquecento | vmax | [126, 150] | partiel | texte it 140–158 ; tableau es 120–150 ; wikipedia fr 130–140 ; tableau fr 130–150 |
-| fi-coupe | cylindree | [1.8, 1.8] | partiel | base rdw 1.75–2 ; base nz 1.99–2 |
-| fi-croma | poids | [1095, 1240] | partiel | wikipedia fr 1095–1370 ; base rdw 1094–1318 |
-| fi-dino | couple | [172, 216] | partiel | tableau en 163–216 ; tableau de 179–229 |
-| fi-dino | vmax | [210] | partiel | tableau en 200–210 |
-| fi-ducato1 | puissance | [84] | partiel | texte fr 74–84 ; base rdw 58–118 |
-| fi-ducato1 | cylindree | [2.5, 2.5] | partiel | base rdw 1.9–2.8 ; base nz 1.93–2.6 |
-| fi-ducato2 | cylindree | [2.0, 2.0] | partiel | base rdw 1.9–2.8 ; base nz 1.8–2.8 |
-| fi-grandepanda | vmax | [160] | partiel | tableau de 132–160 |
-| fi-grandepunto | energie | Essence | partiel | base ademe_archives Diesel 64 %, Essence 31 %, Gaz naturel 6 % ; base nz Diesel 65 %, Essence 35 % |
-| fi-multipla98 | cylindree | [1.6, 1.6] | partiel | base rdw 1.58–2 ; base nz 1.58–1.91 |
-| fi-multipla98 | energie | Essence | partiel | base ademe_archives Diesel 53 %, Essence 35 %, Gaz naturel 12 % ; base nz Diesel 76 %, Essence 24 % |
-| fi-panda | puissance | [30, 54] | partiel | wikipedia fr 30–45 ; texte fr 54 ; base rdw 32–60 |
-| fi-panda | vmax | [115, 147] | partiel | texte it 135 ; wikipedia fr 118–140 |
-| fi-panda2 | couple | [88, 145] | partiel | tableau it 50–124 |
-| fi-panda2 | vmax | [150, 185] | partiel | tableau it 110 ; texte it 50–148 ; texte fr 110–148 |
-| fi-panda2 | poids | [840, 1090] | partiel | wikipedia fr 840–975 ; tableau fr 999 ; base rdw 815–950 |
-| fi-panda4x4 | puissance | [60, 96] | partiel | tableau de 52–100 ; base rdw 43–55 |
-| fi-panda4x4 | vmax | [159, 177] | partiel | tableau de 140–183 |
-| fi-punto1 | puissance | [54, 180] | partiel | tableau es 60–130 ; texte es 138 ; base ademe_archives 60–131 ; base rdw 51–136 ; base nz 54–133 |
-| fi-ritmo | cylindree | [1.585, 1.585] | partiel | base rdw 1.12–2 |
-| fi-seicento | puissance | [39, 54] | partiel | texte en 54 ; base ademe_archives 54 ; base rdw 44–56 |
-| fi-seicento | couple | [65, 88] | partiel | tableau de 65–123 |
-| fi-seicento | vmax | [140, 150] | partiel | texte fr 50–130 ; texte en 100 ; tableau de 100–150 |
-| fi-seicento | acc | [14.5, 16.4] | partiel | tableau de 13.8–18 |
-| fi-stilo | poids | [1090, 1430] | partiel | wikipedia en 1090–1320 ; base rdw 1065–1295 |
-| fi-strada | puissance | [60, 132] | partiel | texte en 125–132 ; base rdw 88 |
-| fi-tipo15 | acc | [9.7] | partiel | tableau de 8.8–13.3 |
-| fi-tipo15 | cylindree | [1.3, 1.6] | partiel | base rdw 1–1.6 |
-| fi-topolino | poids | [535, 610] | partiel | wikipedia en 550–750 ; base rdw 490–600 |
-| fi-ulysse | puissance | [90, 150] | partiel | tableau it 90–170 ; tableau de 136–180 ; base ademe_archives 107–136 ; base rdw 89–202 ; base nz 1358 |
-| fi-ulysse | couple | [147, 250] | partiel | tableau it 147–370 ; tableau de 260–400 |
-| fi-ulysse | vmax | [160, 195] | partiel | tableau de 130–185 |
-| fi-ulysse | acc | [10.1, 15.8] | partiel | tableau de 12.1 |
-| fi-ulysse | poids | [1485, 1590] | partiel | base rdw 1478–1811 |
-| fi-uno | puissance | [39, 118] | partiel | texte it 75 ; texte en 154 ; tableau de 44–112 ; base rdw 44–106 ; base nz 46–71 |
-| fi-x19 | puissance | [75, 85] | partiel | texte en 62–76 ; texte fr 75–200 ; base rdw 68–99 |
-| fi-124abarth | poids | [939] | source unique | — |
-| fi-124spider | couple | [138, 206] | source unique | — |
-| fi-125 | couple | [133, 153] | source unique | — |
-| fi-125 | acc | [11.2, 12.5] | source unique | — |
-| fi-126 | couple | [41, 50] | source unique | — |
-| fi-126 | acc | [30.0, 39.0] | source unique | — |
-| fi-127 | vmax | [131, 164] | source unique | — |
-| fi-127 | acc | [12.0, 19.1] | source unique | — |
-| fi-127 | prod | 5124289 | source unique | texte en 1.23817e+06 ; texte en 1.16931e+06 ; texte en 232807 ; texte en 6000 ; texte de 300 ; registres (minimum) 287 |
-| fi-128 | couple | [68, 92] | source unique | — |
-| fi-130 | couple | [226, 260] | source unique | — |
-| fi-130 | acc | [9.9, 10.9] | source unique | — |
-| fi-131 | couple | [102, 124] | source unique | — |
-| fi-131abarth | poids | [980] | source unique | — |
-| fi-238 | couple | [98] | source unique | — |
-| fi-238 | vmax | [105, 110] | source unique | — |
-| fi-500 | couple | [28, 36] | source unique | — |
-| fi-600 | couple | [45, 56] | source unique | — |
-| fi-600 | acc | [35.5] | source unique | — |
-| fi-600multipla | prod | 240000 | source unique | texte it 18000 ; texte fr 5 ; registres (minimum) 12 |
-| fi-615 | poids | [1560, 1657] | source unique | — |
-| fi-805 | poids | [680] | source unique | — |
-| fi-850 | couple | [56, 68] | source unique | — |
-| fi-850 | prod | 2203380 | source unique | registres (minimum) 458 |
-| fi-8v | couple | [145, 150] | source unique | — |
-| fi-barchetta | couple | [164] | source unique | — |
-| fi-bravo | prod | 1300780 | source unique | texte it 220000 ; texte es 220000 ; texte es 54781 ; texte es 43000 ; texte es 1100 ; texte es 4 |
-| fi-cinquecento | couple | [47, 80] | source unique | — |
-| fi-croma | acc | [7.8, 16.5] | source unique | — |
-| fi-dino | acc | [8.0, 9.0] | source unique | — |
-| fi-ducato1 | prod | 1085136 | source unique | texte fr 350 ; registres (minimum) 569 |
-| fi-ducato2 | couple | [110, 310] | source unique | — |
-| fi-ducato2 | vmax | [120, 159] | source unique | — |
-| fi-ducato2 | prod | 1985659 | source unique | texte fr 2893 ; texte fr 900 ; registres (minimum) 2021 |
-| fi-ecobasic | puissance | [61] | source unique | — |
-| fi-ecobasic | acc | [13.0] | source unique | — |
-| fi-fiorino3 | couple | [104, 200] | source unique | — |
-| fi-fiorino3 | vmax | [149, 170] | source unique | — |
-| fi-fiorino3 | acc | [12.2, 18.2] | source unique | — |
-| fi-panda | acc | [17.1, 28.1] | source unique | — |
-| fi-panda2 | acc | [9.6, 15.0] | source unique | — |
-| fi-panda3 | couple | [88, 200] | source unique | — |
-| fi-panda3 | vmax | [160, 182] | source unique | — |
-| fi-panda3 | acc | [11.0, 15.3] | source unique | — |
-| fi-s76 | prod | 2 | source unique | — |
-| fi-stilo | couple | [114, 305] | source unique | — |
-| fi-stilo | acc | [8.5] | source unique | — |
-| fi-strada | couple | [102, 200] | source unique | — |
-| fi-strada | vmax | [141, 180] | source unique | — |
-| fi-strada | acc | [9.8, 18.0] | source unique | — |
-| fi-tipo15 | vmax | [180, 208] | source unique | — |
-| fi-tipo88 | couple | [89, 190] | source unique | — |
-| fi-trepiuno | poids | [980] | source unique | — |
-| fi-uno | couple | [65, 172] | source unique | — |
-| fi-uno | vmax | [140, 200] | source unique | — |
-| fi-uno | acc | [8.3, 20.6] | source unique | — |
-
-## Cases vides (207), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| fi-1100 | cylindree | base rdw 1.09 |
-| fi-1100 | prod | texte it 23152 ; texte it 401 ; texte it 50 ; texte en 23152 ; texte en 780 ; texte fr 160000 ; texte fr 113165 ; texte fr 74000 ; texte fr 57000 ; texte fr 56000 ; texte fr 54694 ; texte fr 52017 ; texte fr 51858 ; texte de 401 ; registres (minimum) 13 |
-| fi-1100 | puissance | texte en 36–55 ; base rdw 14–51 |
-| fi-124 | cylindree | base rdw 1.2–2 ; base nz 1.24–2 |
-| fi-124 | prod | texte en 6775 ; texte en 60 ; texte fr 888608 ; texte fr 6775 ; texte fr 60 ; texte de 134867 ; texte de 500 ; registres (minimum) 329 |
-| fi-124 | puissance | texte it 5 ; texte en 65–95 ; texte fr 80–235 ; base rdw 54–117 |
-| fi-124 | vmax | texte it 140 ; texte en 150–170 |
-| fi-124abarth | prod | texte it 500 ; texte fr 1013 ; texte fr 500 |
-| fi-124s16 | prod | texte it 124 ; texte en 124 ; texte es 124 ; texte de 124 ; registres (minimum) 736 |
-| fi-124spider | cylindree | base rdw 1.58–2 ; base nz 1.8 |
-| fi-124spider | prod | texte it 150000 ; texte it 1013 ; texte it 500 ; texte it 2 ; texte en 500 ; texte fr 198120 ; registres (minimum) 437 |
-| fi-125 | prod | texte it 1.4457e+06 ; texte it 603877 ; texte it 188971 ; texte es 603877 ; texte es 137481 ; texte es 6000 ; texte es 1872 ; texte es 1000 ; texte es 242 ; texte es 100 ; texte es 40 ; texte de 600000 ; texte de 188791 ; texte de 32000 ; texte de 100 ; registres (minimum) 102 |
-| fi-127 | cylindree | base rdw 0.9–1.05 ; base nz 0.9–1.1 |
-| fi-128 | prod | texte it 3.107e+06 ; texte it 1.03167e+06 ; texte it 255110 ; texte it 180000 ; texte it 31893 ; texte en 58541 ; registres (minimum) 221 |
-| fi-130 | cylindree | base rdw 2.87–3.24 ; base nz 3.2–3.23 |
-| fi-131 | cylindree | base rdw 1.29–2.46 ; base nz 1.3–2 |
-| fi-131 | prod | texte it 356670 ; texte it 400 ; texte it 200 ; texte en 400 ; texte en 200 ; texte en 100 ; texte fr 412948 ; texte fr 5000 ; texte fr 500 ; texte fr 2 ; texte es 1.5138e+06 ; texte es 1.25765e+06 ; texte es 356670 ; texte es 200 ; texte de 200 ; registres (minimum) 89 |
-| fi-131abarth | prod | texte it 500 ; texte it 400 ; texte fr 500 ; texte fr 400 |
-| fi-1400 | prod | texte it 50157 ; texte it 48886 ; texte it 13500 ; texte fr 179392 ; texte fr 99043 ; texte fr 19488 ; texte fr 1400 ; registres (minimum) 3 |
-| fi-1400 | puissance | texte it 58 ; base rdw 44–51 |
-| fi-1400 | vmax | texte it 120 ; texte en 103–120 |
-| fi-238 | cylindree | base rdw 1.43–1.6 |
-| fi-238 | prod | texte fr 500000 ; registres (minimum) 48 |
-| fi-3hp | prod | texte it 26 ; texte en 24 ; texte es 26 ; texte es 8 ; texte es 4 ; texte de 24 |
-| fi-500 | cylindree | base rdw 0.48–0.65 ; base nz 0.5–2 |
-| fi-500b | prod | texte it 500 ; texte it 300 ; texte it 250 ; texte it 200 ; texte it 150 ; texte it 50 ; texte en 32742 ; texte en 19769 ; texte en 16549 ; texte en 2310 ; texte en 500 ; texte en 499 ; texte en 299 ; texte en 250 ; texte fr 296397 ; texte fr 237681 ; texte fr 70000 ; texte fr 2601 ; texte fr 500 ; texte fr 499 ; texte fr 299 ; texte fr 250 ; texte es 200000 ; texte es 58000 ; texte es 1000 ; texte es 500 ; texte es 300 ; texte es 250 ; texte es 200 ; texte es 100 ; texte de 350000 ; texte de 190000 ; texte de 10000 ; texte de 1368 ; texte de 1000 ; texte de 49 ; texte de 30 ; registres (minimum) 699 |
-| fi-500e | prod | texte it 500 ; texte en 500 ; texte fr 500 ; texte fr 300 ; texte es 500 ; registres (minimum) 240 |
-| fi-500l | boite | base ademe_archives Manuelle 6 60 %, Manuelle 5 40 % |
-| fi-500l | prod | texte it 450000 ; texte it 79000 ; texte es 160000 ; texte es 140000 ; texte es 200 ; texte en 500000 ; texte fr 500000 ; registres (minimum) 2708 |
-| fi-500x | prod | texte it 5000 ; texte es 280000 ; registres (minimum) 7081 |
-| fi-501 | cylindree | base rdw 1.46 ; base nz 1–1.5 |
-| fi-501 | puissance | texte it 23 ; base rdw 20–27 |
-| fi-501 | vmax | texte it 70 |
-| fi-509 | cylindree | base rdw 0.99 ; base nz 0.99 |
-| fi-509 | prod | texte it 92514 ; texte fr 92514 ; texte es 90000 ; texte de 114000 ; texte de 90000 ; texte de 50000 ; texte de 2500 ; texte de 2400 ; texte de 414 ; texte de 260 ; registres (minimum) 7 |
-| fi-509 | vmax | texte it 78 |
-| fi-600 | cylindree | base rdw 0.63–2.8 ; base nz 0.6–1 |
-| fi-600 | prod | texte it 4.93964e+06 ; texte it 2.6952e+06 ; texte it 923487 ; texte it 814926 ; texte it 418000 ; texte it 304016 ; texte it 302000 ; texte it 172000 ; texte fr 4.94e+06 ; texte fr 2.6952e+06 ; texte fr 815449 ; texte fr 316254 ; texte fr 172000 ; texte fr 12000 ; texte fr 9576 ; texte fr 450 ; texte es 4.93964e+06 ; texte es 800000 ; texte es 243000 ; texte de 18000 ; texte de 3200 ; registres (minimum) 250 |
-| fi-600b | prod | registres (minimum) 1540 |
-| fi-600multipla | puissance | base rdw 18–68 |
-| fi-600multipla | vmax | texte fr 90–105 |
-| fi-615 | prod | texte es 36000 |
-| fi-615 | puissance | texte it 39–40 ; texte fr 50 ; texte en 52–71 |
-| fi-805 | puissance | texte en 132–152 |
-| fi-805 | vmax | texte en 220 |
-| fi-850 | cylindree | base rdw 0.84–0.9 ; base nz 0.84–4.94 |
-| fi-balilla | prod | texte it 57000 ; texte it 26472 ; texte fr 170176 ; texte fr 74000 ; texte fr 71700 ; texte fr 58000 ; texte fr 57000 ; texte fr 41395 ; texte fr 26472 ; texte fr 25000 ; texte es 113000 ; texte de 114000 ; texte de 90000 ; texte de 50000 ; texte de 2500 ; texte de 2400 ; texte de 414 ; texte de 260 ; registres (minimum) 5 |
-| fi-balilla | puissance | base rdw 21–23 |
-| fi-balilla | vmax | texte it 100 ; texte en 80–111 |
-| fi-barchetta | cylindree | base rdw 1.75 ; base nz 1.74–1.75 |
-| fi-campagnola | cylindree | base rdw 1.9 |
-| fi-campagnola | prod | texte it 150 ; texte fr 39076 ; texte fr 17 ; texte en 17 ; registres (minimum) 3 |
-| fi-campagnola74 | prod | texte en 17 |
-| fi-campagnola74 | vmax | texte en 85 |
-| fi-cinquecento | cylindree | base rdw 0.9–1.11 |
-| fi-croma | cylindree | base rdw 1.5–2.5 ; base nz 2 |
-| fi-doblo1 | acc | tableau es 11.3–15.4 ; tableau de 10.4–15.9 |
-| fi-doblo1 | couple | tableau en 127–320 ; tableau de 127–320 |
-| fi-doblo1 | cylindree | base rdw 1.24–1.91 ; base nz 1.2–1.91 |
-| fi-doblo1 | poids | base rdw 1195–1344 |
-| fi-doblo1 | prod | texte it 90000 ; texte it 19000 ; texte it 3500 ; texte it 51 ; texte en 160000 ; texte ja 160 ; texte ja 150 ; texte ja 100 ; texte ja 80 ; texte ja 74 ; texte ja 36 ; texte ja 34 ; texte ja 20 ; texte es 200000 ; registres (minimum) 1996 |
-| fi-doblo1 | vmax | tableau it 120 ; texte it 120–161 ; texte en 110 ; tableau de 130–188 |
-| fi-doblo2 | acc | tableau fr 11.3–20.9 ; tableau de 10.4–15.9 |
-| fi-doblo2 | boite | base ademe_archives Manuelle 6 82 %, Manuelle 5 18 % ; base nz Manuelle 6 33 %, Automatique 5 33 %, Manuelle 5 33 % |
-| fi-doblo2 | couple | tableau en 127–320 ; tableau fr 127–320 ; tableau de 127–320 |
-| fi-doblo2 | cylindree | base rdw 1.25–1.96 ; base nz 1.37–1.6 |
-| fi-doblo2 | prod | texte it 90000 ; texte it 19000 ; texte it 3500 ; texte it 51 ; texte en 160000 ; texte fr 5000 ; texte ja 160 ; texte ja 150 ; texte ja 100 ; texte ja 80 ; texte ja 74 ; texte ja 36 ; texte ja 34 ; texte ja 20 ; registres (minimum) 458 |
-| fi-doblo2 | vmax | tableau it 120 ; texte it 120–161 ; texte en 110 ; tableau fr 120–179 ; tableau de 130–188 |
-| fi-ducato3 | boite | base ademe_archives Manuelle 6 68 %, Automatique 6 22 %, Manuelle 5 10 % ; base nz Manuelle 6 69 %, Automatique 6 31 % |
-| fi-ducato3 | cylindree | base rdw 1.96–3 ; base nz 2.24–3 |
-| fi-ducato3 | prod | registres (minimum) 10832 |
-| fi-ducato3 | vmax | texte fr 100 |
-| fi-ecobasic | prod | texte it 10 ; texte en 10 |
-| fi-fiorino1 | couple | tableau ja 64–103 |
-| fi-fiorino1 | poids | base rdw 845–950 |
-| fi-fiorino1 | prod | texte en 250545 ; texte en 250000 ; texte en 25035 ; registres (minimum) 2 |
-| fi-fiorino1 | puissance | texte en 54–75 ; tableau ja 45–50 |
-| fi-fiorino1 | vmax | texte en 138 |
-| fi-fiorino2 | boite | base nz Manuelle 5 100 % |
-| fi-fiorino2 | couple | tableau fr 64–103 ; tableau ja 64–103 |
-| fi-fiorino2 | cylindree | base rdw 1.37 ; base nz 1.3 |
-| fi-fiorino2 | prod | texte en 250545 ; texte en 250000 ; texte en 25035 ; registres (minimum) 7 |
-| fi-fiorino2 | vmax | texte en 138 ; texte fr 100 |
-| fi-fiorino3 | cylindree | base rdw 1.25–1.37 ; base nz 1.25 |
-| fi-fiorino3 | prod | registres (minimum) 541 |
-| fi-grandepanda | prod | texte fr 500 |
-| fi-grandepunto | acc | tableau en 7.5–16.9 ; tableau fr 8.5–14.5 ; tableau es 8.5–14.5 |
-| fi-grandepunto | couple | tableau en 85–320 ; tableau fr 102–320 |
-| fi-grandepunto | cylindree | base rdw 1.24–1.37 ; base nz 1.25–1.91 |
-| fi-grandepunto | prod | texte en 55000 ; registres (minimum) 168 |
-| fi-grandepunto | vmax | texte it 156 ; tableau en 155–216 ; texte en 213 ; tableau fr 155–200 ; tableau es 155–200 |
-| fi-multipla98 | boite | base nz Manuelle 5 100 % |
-| fi-panda | cylindree | base rdw 0.77–1.24 ; base nz 0.75–1.1 |
-| fi-panda | prod | texte it 3.5e+06 ; texte it 5000 ; texte it 900 ; registres (minimum) 1277 |
-| fi-panda3 | prod | texte it 148000 ; texte it 1000 ; texte fr 500000 ; texte fr 350000 ; texte fr 1000 ; registres (minimum) 20961 |
-| fi-panda4x4 | cylindree | base rdw 0.96–1.11 ; base nz 0.96 |
-| fi-panda4x4 | poids | base rdw 640–873 |
-| fi-panda4x4 | prod | texte es 4.5e+06 ; texte es 190000 ; texte es 1050 ; texte es 200 ; texte ja 200 ; texte ja 160 ; texte ja 150 ; texte ja 120 ; texte ja 100 ; texte ja 60 ; texte ja 50 ; texte ja 33 ; texte de 2.16849e+06 ; texte de 1000 ; registres (minimum) 79 |
-| fi-punto1 | acc | tableau en 7.5–16.9 ; tableau es 8.6–15 |
-| fi-punto1 | boite | base nz Manuelle 5 74 %, Variation continue 13 %, Manuelle 6 13 % |
-| fi-punto1 | couple | tableau en 85–320 |
-| fi-punto1 | cylindree | base rdw 1.11–1.75 ; base nz 1.11–1.75 |
-| fi-punto1 | poids | base rdw 832–1050 |
-| fi-punto1 | prod | texte en 55000 ; registres (minimum) 8325 |
-| fi-punto1 | vmax | tableau en 155–216 ; texte en 213 ; tableau es 155–205 |
-| fi-ritmo | prod | texte en 12285 ; texte en 6888 ; texte fr 2e+06 ; texte fr 300000 ; texte fr 495 ; registres (minimum) 224 |
-| fi-ritmo | puissance | texte it 55–100 ; texte en 60–130 ; base rdw 49–137 |
-| fi-ritmo | vmax | texte it 105 ; texte en 80–195 |
-| fi-scudo1 | cylindree | base rdw 1.58–2 |
-| fi-scudo1 | poids | base rdw 1350–1915 |
-| fi-scudo1 | prod | registres (minimum) 149 |
-| fi-scudo1 | puissance | base ademe_archives 69–136 ; base rdw 63–146 |
-| fi-scudo2 | boite | base ademe_archives Manuelle 6 88 %, Manuelle 5 12 % ; base nz Manuelle 6 100 % |
-| fi-scudo2 | cylindree | base rdw 1.56–2 ; base nz 2 |
-| fi-scudo2 | prod | texte en 13000 ; texte en 70 ; registres (minimum) 268 |
-| fi-stilo | prod | texte it 790000 ; texte es 3500 ; texte es 200 ; registres (minimum) 781 |
-| fi-strada | poids | base rdw 1519 |
-| fi-strada | prod | texte fr 946995 ; registres (minimum) 1 |
-| fi-tipo88 | cylindree | base rdw 1.37–2 ; base nz 1.4–2 |
-| fi-tipo88 | prod | texte fr 437114 ; texte fr 292777 ; texte fr 270000 ; texte fr 49766 ; texte fr 12570 ; registres (minimum) 236 |
-| fi-topolino | prod | texte it 110000 ; texte it 50000 ; texte it 21000 ; texte fr 52507 ; texte fr 16064 ; texte fr 500 ; texte fr 30 ; texte es 376370 ; texte de 122000 ; texte de 4000 ; registres (minimum) 10 |
-| fi-trepiuno | prod | texte it 500 ; texte it 300 ; texte it 250 ; texte it 200 ; texte it 150 ; texte it 50 |
-| fi-ulysse | cylindree | base rdw 1.91–2.95 ; base nz 2 |
-| fi-ulysse | prod | texte it 60648 ; texte it 10000 ; registres (minimum) 61 |
-| fi-uno | boite | base nz Manuelle 5 100 % |
-| fi-uno | cylindree | base rdw 0.9–1.5 ; base nz 0.9–1.58 |
-| fi-uno | prod | texte it 9.5e+06 ; texte it 2.2e+06 ; texte it 173416 ; texte en 300000 ; texte en 270000 ; texte en 179767 ; texte en 173382 ; texte en 110000 ; texte en 2620 ; texte en 1801 ; texte en 250 ; texte fr 4.37936e+06 ; registres (minimum) 619 |
-| fi-x19 | cylindree | base rdw 1.29–1.5 ; base nz 1.1–2 |
-| fi-x19 | prod | texte ja 20 ; texte ja 10 ; texte fr 174000 ; texte de 700 ; registres (minimum) 497 |
-| fi-1100 | acc | aucune |
-| fi-1100 | couple | aucune |
-| fi-124 | acc | aucune |
-| fi-124 | couple | aucune |
-| fi-124abarth | acc | aucune |
-| fi-124abarth | couple | aucune |
-| fi-124spider | acc | aucune |
-| fi-131 | acc | aucune |
-| fi-131abarth | acc | aucune |
-| fi-131abarth | couple | aucune |
-| fi-131abarth | vmax | aucune |
-| fi-1400 | acc | aucune |
-| fi-1400 | couple | aucune |
-| fi-238 | acc | aucune |
-| fi-3hp | acc | aucune |
-| fi-3hp | couple | aucune |
-| fi-500 | acc | aucune |
-| fi-501 | acc | aucune |
-| fi-501 | couple | aucune |
-| fi-509 | acc | aucune |
-| fi-509 | couple | aucune |
-| fi-600multipla | acc | aucune |
-| fi-600multipla | couple | aucune |
-| fi-615 | acc | aucune |
-| fi-615 | couple | aucune |
-| fi-805 | acc | aucune |
-| fi-805 | couple | aucune |
-| fi-805 | prod | aucune |
-| fi-850 | acc | aucune |
-| fi-8v | acc | aucune |
-| fi-balilla | acc | aucune |
-| fi-balilla | couple | aucune |
-| fi-bravo | acc | aucune |
-| fi-campagnola | acc | aucune |
-| fi-campagnola | couple | aucune |
-| fi-campagnola74 | acc | aucune |
-| fi-campagnola74 | couple | aucune |
-| fi-campagnola74 | puissance | aucune |
-| fi-centoventi | acc | aucune |
-| fi-centoventi | couple | aucune |
-| fi-centoventi | poids | aucune |
-| fi-centoventi | puissance | aucune |
-| fi-centoventi | vmax | aucune |
-| fi-ducato1 | acc | aucune |
-| fi-ducato1 | couple | aucune |
-| fi-ducato1 | vmax | aucune |
-| fi-ducato2 | acc | aucune |
-| fi-ducato3 | acc | aucune |
-| fi-ducato3 | couple | aucune |
-| fi-fiorino1 | acc | aucune |
-| fi-fiorino2 | acc | aucune |
-| fi-mefisto | acc | aucune |
-| fi-mefisto | couple | aucune |
-| fi-mefisto | prod | aucune |
-| fi-mefisto | vmax | aucune |
-| fi-panda | couple | aucune |
-| fi-ritmo | acc | aucune |
-| fi-ritmo | couple | aucune |
-| fi-s76 | acc | aucune |
-| fi-s76 | couple | aucune |
-| fi-s76 | vmax | aucune |
-| fi-scudo1 | acc | aucune |
-| fi-scudo1 | couple | aucune |
-| fi-scudo1 | vmax | aucune |
-| fi-scudo2 | acc | aucune |
-| fi-scudo2 | vmax | aucune |
-| fi-stilo | vmax | aucune |
-| fi-tipo88 | acc | aucune |
-| fi-tipo88 | vmax | aucune |
-| fi-topolino | acc | aucune |
-| fi-topolino | couple | aucune |
-| fi-trepiuno | acc | aucune |
-| fi-trepiuno | couple | aucune |
-| fi-trepiuno | puissance | aucune |
-| fi-trepiuno | vmax | aucune |
-| fi-turbina | acc | aucune |
-| fi-turbina | couple | aucune |
-| fi-x19 | acc | aucune |
-
-
-# Confirmations : france
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 48 | 29 % |
-| registre | 12 | 7 % |
-| partiel | 45 | 27 % |
-| contredit | 13 | 8 % |
-| source unique | 49 | 29 % |
-| cases vides | 222 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| fr-delaged8 | vmax | [160] | contredit | texte en 120–130 ; texte it 120–130 |
-| fr-delahaye145 | puissance | [220] | contredit | texte it 238 |
-| fr-delahaye175 | puissance | [140] | contredit | texte it 185 |
-| fr-facel2 | poids | [1880] | contredit | wikipedia fr 1660 ; wikipedia it 1670 ; base rdw 1140–1550 |
-| fr-facelvega | cylindree | [4.5, 5.8] | contredit | base rdw 6.43 |
-| fr-prostap01 | puissance | [750] | contredit | wikipedia en 775–776 |
-| fr-rosengart | puissance | [12] | contredit | texte it 95 ; base rdw 8 |
-| fr-serpollet | vmax | [120] | contredit | texte it 25–60 |
-| fr-venturi260 | poids | [1350, 1400] | contredit | wikipedia it 1250 |
-| fr-venturi400 | acc | [4.7] | contredit | wikipedia fr 4.1 |
-| fr-venturi400 | prod | 86 | contredit | texte fr 73 ; texte fr 15 ; texte fr 3 ; texte ja 75 ; texte ja 3 ; texte en 100 ; texte en 73 ; wikipedia it 15 ; texte de 73 |
-| fr-vespa400 | poids | [360] | contredit | wikipedia fr 380 ; wikipedia it 380 |
-| fr-vespa400 | prod | 28000 | contredit | texte fr 200 ; texte fr 60 ; wikipedia it 30000 ; texte it 30000 |
-| fr-amilcar | cylindree | [1.1, 1.1] | registre | base rdw 1.07–1.09 |
-| fr-dbhbr5 | cylindree | [0.85, 0.85] | registre | base rdw 0.85 |
-| fr-delaged8 | cylindree | [4.0, 4.0] | registre | base rdw 4.06 ; base nz 4.06–4.2 |
-| fr-delaged8 | energie | Essence | registre | base nz Essence 100 % |
-| fr-facellia | cylindree | [1.6, 1.6] | registre | base rdw 1.65 |
-| fr-panhard24 | cylindree | [0.85, 0.85] | registre | base rdw 0.85 |
-| fr-panharddynaz | cylindree | [0.85, 0.85] | registre | base rdw 0.85 |
-| fr-rosengart | cylindree | [0.75, 0.75] | registre | base rdw 0.75 |
-| fr-tagora | cylindree | [2.2, 2.7] | registre | base rdw 2.13–2.66 ; base nz 2.6 |
-| fr-tagora | energie | Essence | registre | base nz Essence 100 % |
-| fr-talbotsamba | cylindree | [1.0, 1.4] | registre | base rdw 0.95–1.4 |
-| fr-talbott26 | cylindree | [4.5, 4.5] | registre | base rdw 4.48 |
-| fr-amilcar | puissance | [33] | partiel | texte en 35 ; base rdw 18–62 |
-| fr-courage | puissance | [650] | partiel | texte en 517–639 |
-| fr-dbhbr5 | puissance | [50, 60] | partiel | texte it 58–72 ; base rdw 56–68 |
-| fr-dbhbr5 | poids | [640] | partiel | wikipedia en 584 ; base rdw 611–728 |
-| fr-delaged8 | puissance | [102, 145] | partiel | texte en 86–91 ; texte it 80–120 ; base rdw 107 |
-| fr-delaged8 | poids | [1800] | partiel | wikipedia it 1800–2200 ; base rdw 1875–1980 |
-| fr-delahaye135 | puissance | [90, 160] | partiel | base rdw 106–142 |
-| fr-delahaye135 | poids | [935] | partiel | wikipedia fr 935–1050 ; wikipedia es 935–1640 ; base rdw 1100–1640 |
-| fr-delahaye135 | cylindree | [3.2, 3.6] | partiel | base rdw 3.53–3.56 |
-| fr-facel2 | cylindree | [6.3, 6.3] | partiel | base rdw 2–6.29 |
-| fr-facellia | puissance | [115] | partiel | texte fr 126 ; texte it 115–150 ; base rdw 113–119 |
-| fr-facellia | vmax | [180] | partiel | texte it 174–195 |
-| fr-facellia | poids | [1050] | partiel | base rdw 990–1090 |
-| fr-gordinit15 | puissance | [105, 165] | partiel | texte fr 94–195 ; wikipedia en 95–198 |
-| fr-gregoire | puissance | [70, 75] | partiel | texte en 76 |
-| fr-hispanoh6 | vmax | [137] | partiel | texte it 130–150 ; tableau de 120–145 |
-| fr-hk500 | puissance | [355, 360] | partiel | texte it 180–325 ; base rdw 239–399 |
-| fr-hk500 | vmax | [235] | partiel | texte en 172–237 ; texte it 194–229 |
-| fr-hk500 | cylindree | [5.9, 6.3] | partiel | base rdw 5.91–6.77 |
-| fr-hommell | puissance | [150, 167] | partiel | base ademe_archives 163–192 |
-| fr-horizon | puissance | [59, 83] | partiel | tableau en 60–91 ; base rdw 57–91 |
-| fr-horizon | cylindree | [1.1, 1.5] | partiel | base rdw 1.1–1.89 |
-| fr-ligierjs2 | puissance | [170, 195] | partiel | texte en 170 ; texte it 190 |
-| fr-panhard24 | poids | [795] | partiel | wikipedia en 840 ; wikipedia it 840 ; tableau de 830–840 ; base rdw 810–1035 |
-| fr-panharddynax | puissance | [22, 42] | partiel | texte en 24 ; base rdw 29–54 |
-| fr-panharddynax | cylindree | [0.85, 0.85] | partiel | base rdw 0.74–0.85 |
-| fr-panharddynaz | puissance | [42, 50] | partiel | texte it 42 ; base rdw 39 |
-| fr-panhardpl17 | puissance | [42, 60] | partiel | texte fr 42–50 ; texte it 42 ; base rdw 38–78 |
-| fr-panhardpl17 | vmax | [145] | partiel | texte it 135–145 |
-| fr-panhardpl17 | cylindree | [0.85, 0.85] | partiel | base rdw 0.85–1.13 |
-| fr-pgo | puissance | [110, 140] | partiel | wikipedia fr 140–184 ; tableau de 140–184 ; base ademe_archives 136–140 ; base rdw 131 |
-| fr-pgo | couple | [195] | partiel | tableau de 195–240 |
-| fr-pgo | vmax | [215, 225] | partiel | tableau de 200–225 |
-| fr-pgo | cylindree | [1.6, 2.0] | partiel | base rdw 2 |
-| fr-sunbeamlotus | puissance | [150, 250] | partiel | tableau en 43–152 ; texte en 101–152 ; texte it 80–100 |
-| fr-tagora | puissance | [115, 165] | partiel | base rdw 78–173 |
-| fr-tagora | vmax | [154, 195] | partiel | wikipedia fr 154–205 ; texte en 97 |
-| fr-talbotsamba | couple | [69, 125] | partiel | tableau es 66–108 |
-| fr-talbotsamba | poids | [850] | partiel | wikipedia fr 720–850 ; wikipedia en 740–850 ; base rdw 715–847 |
-| fr-talbott26 | puissance | [170, 190] | partiel | base rdw 190–191 |
-| fr-venturi260 | puissance | [210, 310] | partiel | tableau de 310 |
-| fr-venturi260 | vmax | [245, 275] | partiel | texte en 269–275 ; tableau de 275 |
-| fr-vespa400 | puissance | [14] | partiel | texte fr 12–32 |
-| fr-vespa400 | vmax | [85] | partiel | texte fr 80–90 ; texte en 64–90 |
-| fr-wmp88 | puissance | [900] | partiel | texte en 862–913 |
-| fr-aixam | vmax | [45] | source unique | — |
-| fr-amilcar | vmax | [120] | source unique | — |
-| fr-bellier | vmax | [45] | source unique | — |
-| fr-cdpanhard | poids | [580] | source unique | — |
-| fr-courage | vmax | [330] | source unique | — |
-| fr-cugnot | vmax | [4] | source unique | — |
-| fr-delage15s8 | puissance | [170] | source unique | — |
-| fr-facel2 | acc | [7.5] | source unique | — |
-| fr-facellia | prod | 1045 | source unique | registres (minimum) 2 |
-| fr-fetish | couple | [380] | source unique | — |
-| fr-fetish | acc | [4.0] | source unique | — |
-| fr-fetish | prod | 1 | source unique | texte en 25 ; texte fr 25 |
-| fr-gordinit15 | poids | [680] | source unique | — |
-| fr-hispanoh6 | couple | [441, 475] | source unique | — |
-| fr-hotchkiss686 | puissance | [100, 125] | source unique | — |
-| fr-jamaiscontente | vmax | [105] | source unique | — |
-| fr-ligierjs11 | puissance | [480] | source unique | — |
-| fr-ligierjs2 | vmax | [240, 250] | source unique | — |
-| fr-ligierjs2 | prod | 86 | source unique | texte fr 7 ; texte en 80 ; texte it 225 ; texte de 225 |
-| fr-ligierjs5 | puissance | [500] | source unique | — |
-| fr-ligierjs5 | poids | [525] | source unique | — |
-| fr-ligierjs50 | vmax | [45] | source unique | — |
-| fr-lorraine | puissance | [75] | source unique | — |
-| fr-macross | puissance | [1600] | source unique | — |
-| fr-microcar | vmax | [45] | source unique | — |
-| fr-obeissante | prod | 1 | source unique | — |
-| fr-oreca07 | puissance | [600] | source unique | — |
-| fr-oreca07 | poids | [930] | source unique | — |
-| fr-panhard24 | vmax | [135, 160] | source unique | — |
-| fr-panhardpl17 | prod | 130000 | source unique | texte fr 300 ; texte en 2998 ; texte en 1735 ; texte en 125 ; texte en 47 ; registres (minimum) 32 |
-| fr-pgo | acc | [6.5, 7.2] | source unique | — |
-| fr-plevassor | puissance | [4] | source unique | — |
-| fr-plevassor | vmax | [22] | source unique | — |
-| fr-rondeau | vmax | [350] | source unique | — |
-| fr-sunbeamlotus | acc | [8.3] | source unique | — |
-| fr-tagora | couple | [181, 230] | source unique | — |
-| fr-talbotsamba | vmax | [129, 178] | source unique | — |
-| fr-talbotsamba | acc | [10.2, 18.5] | source unique | — |
-| fr-talbotsamba | prod | 288010 | source unique | texte es 270555 ; texte es 103681 ; texte es 81166 ; texte es 13062 ; texte ja 555 ; registres (minimum) 37 |
-| fr-talbott150 | puissance | [140] | source unique | — |
-| fr-talbott150 | vmax | [185] | source unique | — |
-| fr-talbott26c | puissance | [240, 280] | source unique | — |
-| fr-talbott26c | poids | [950] | source unique | — |
-| fr-vbb3 | puissance | [3000] | source unique | — |
-| fr-vbb3 | vmax | [549] | source unique | — |
-| fr-venturi260 | couple | [300] | source unique | — |
-| fr-venturi260 | acc | [4.9] | source unique | — |
-| fr-vespa400 | couple | [27] | source unique | — |
-| fr-voisinc25 | puissance | [100] | source unique | — |
-
-## Cases vides (222), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| fr-amilcar | poids | base rdw 470–660 |
-| fr-amilcar | prod | texte de 985 ; registres (minimum) 6 |
-| fr-cdpanhard | prod | texte en 179 ; texte de 179 |
-| fr-cdpanhard | puissance | texte en 60–79 |
-| fr-cdpanhard | vmax | texte en 165–180 |
-| fr-dbhbr5 | prod | texte it 130 ; registres (minimum) 2 |
-| fr-dedion | cylindree | base rdw 0.4 |
-| fr-dedion | poids | base rdw 360–550 |
-| fr-dedion | prod | texte fr 2970 ; texte it 80 ; texte it 66 ; texte de 30000 ; texte de 199 ; registres (minimum) 3 |
-| fr-dedion | puissance | texte it 35 ; texte en 6–8 |
-| fr-dedion | vmax | texte it 20–60 |
-| fr-delaged8 | prod | registres (minimum) 4 |
-| fr-delahaye145 | vmax | texte it 260 |
-| fr-delahaye175 | prod | texte en 175 ; texte en 107 ; texte de 51 |
-| fr-facelvega | poids | wikipedia it 1660–1800 ; base rdw 1840 |
-| fr-facelvega | prod | texte it 91 ; texte it 73 ; texte it 68 ; texte it 32 ; texte it 30 ; texte it 13 ; texte de 91 ; texte de 73 ; texte de 13 ; registres (minimum) 1 |
-| fr-facelvega | vmax | texte en 172–237 ; texte it 194–229 |
-| fr-gregoire | vmax | texte it 145 |
-| fr-hk500 | poids | wikipedia it 1660–1800 ; base rdw 1660–1880 |
-| fr-hk500 | prod | texte it 91 ; texte it 73 ; texte it 68 ; texte it 32 ; texte it 30 ; texte it 13 ; texte de 91 ; texte de 73 ; texte de 13 ; registres (minimum) 8 |
-| fr-horizon | prod | texte fr 221269 ; texte fr 207544 ; texte en 20 ; registres (minimum) 56 |
-| fr-hotchkiss686 | poids | base rdw 1500 |
-| fr-hotchkiss686 | prod | registres (minimum) 1 |
-| fr-oreca07 | prod | texte de 130 |
-| fr-panhard24 | prod | texte it 161 ; registres (minimum) 19 |
-| fr-panharddynax | vmax | texte en 109–110 |
-| fr-pgo | prod | registres (minimum) 1 |
-| fr-rosengart | poids | base rdw 500–560 |
-| fr-rosengart | prod | registres (minimum) 3 |
-| fr-salmson | prod | texte fr 2200 ; texte fr 800 ; texte fr 350 ; texte fr 155 |
-| fr-salmson | puissance | texte fr 103–250 ; texte en 10–13 |
-| fr-serpollet | prod | texte es 100 ; texte de 2750 ; texte de 100 ; texte de 12 |
-| fr-serpollet | puissance | texte it 4 |
-| fr-talbott26 | poids | base rdw 1070–1450 |
-| fr-talbott26 | prod | registres (minimum) 3 |
-| fr-talbott26c | prod | texte it 10 |
-| fr-talbott26c | vmax | texte en 270 |
-| fr-tractafeu | puissance | texte it 30 |
-| fr-venturi260 | prod | texte en 13 ; texte en 10 ; texte en 2 ; texte it 57 ; texte it 13 |
-| fr-aixam | acc | aucune |
-| fr-aixam | couple | aucune |
-| fr-aixam | prod | aucune |
-| fr-aixam | puissance | aucune |
-| fr-amilcar | acc | aucune |
-| fr-amilcar | couple | aucune |
-| fr-bellier | acc | aucune |
-| fr-bellier | couple | aucune |
-| fr-bellier | poids | aucune |
-| fr-bellier | prod | aucune |
-| fr-bellier | puissance | aucune |
-| fr-cdpanhard | acc | aucune |
-| fr-cdpanhard | couple | aucune |
-| fr-courage | acc | aucune |
-| fr-courage | couple | aucune |
-| fr-courage | prod | aucune |
-| fr-cugnot | acc | aucune |
-| fr-cugnot | couple | aucune |
-| fr-cugnot | poids | aucune |
-| fr-cugnot | prod | aucune |
-| fr-cugnot | puissance | aucune |
-| fr-dbhbr5 | acc | aucune |
-| fr-dbhbr5 | couple | aucune |
-| fr-dedion | acc | aucune |
-| fr-dedion | couple | aucune |
-| fr-delage15s8 | acc | aucune |
-| fr-delage15s8 | couple | aucune |
-| fr-delage15s8 | poids | aucune |
-| fr-delage15s8 | prod | aucune |
-| fr-delage15s8 | vmax | aucune |
-| fr-delaged8 | acc | aucune |
-| fr-delaged8 | couple | aucune |
-| fr-delahaye135 | acc | aucune |
-| fr-delahaye135 | couple | aucune |
-| fr-delahaye135 | vmax | aucune |
-| fr-delahaye145 | acc | aucune |
-| fr-delahaye145 | couple | aucune |
-| fr-delahaye145 | prod | aucune |
-| fr-delahaye175 | acc | aucune |
-| fr-delahaye175 | couple | aucune |
-| fr-delahaye175 | vmax | aucune |
-| fr-facel2 | couple | aucune |
-| fr-facellia | acc | aucune |
-| fr-facellia | couple | aucune |
-| fr-facelvega | acc | aucune |
-| fr-facelvega | couple | aucune |
-| fr-gordinit15 | acc | aucune |
-| fr-gordinit15 | couple | aucune |
-| fr-gordinit15 | prod | aucune |
-| fr-gordinit15 | vmax | aucune |
-| fr-gordinit24s | acc | aucune |
-| fr-gordinit24s | couple | aucune |
-| fr-gordinit24s | poids | aucune |
-| fr-gordinit24s | prod | aucune |
-| fr-gordinit24s | puissance | aucune |
-| fr-gordinit24s | vmax | aucune |
-| fr-gregoire | acc | aucune |
-| fr-gregoire | couple | aucune |
-| fr-gregoire | poids | aucune |
-| fr-hispanoh6 | acc | aucune |
-| fr-hk500 | acc | aucune |
-| fr-hk500 | couple | aucune |
-| fr-hommell | acc | aucune |
-| fr-hommell | couple | aucune |
-| fr-hommell | poids | aucune |
-| fr-hommell | prod | aucune |
-| fr-hommell | vmax | aucune |
-| fr-horizon | acc | aucune |
-| fr-horizon | couple | aucune |
-| fr-horizon | vmax | aucune |
-| fr-hotchkiss686 | acc | aucune |
-| fr-hotchkiss686 | couple | aucune |
-| fr-hotchkiss686 | vmax | aucune |
-| fr-jamaiscontente | acc | aucune |
-| fr-jamaiscontente | couple | aucune |
-| fr-jamaiscontente | prod | aucune |
-| fr-ligierjs11 | acc | aucune |
-| fr-ligierjs11 | couple | aucune |
-| fr-ligierjs11 | poids | aucune |
-| fr-ligierjs11 | prod | aucune |
-| fr-ligierjs11 | vmax | aucune |
-| fr-ligierjs2 | acc | aucune |
-| fr-ligierjs2 | couple | aucune |
-| fr-ligierjs5 | acc | aucune |
-| fr-ligierjs5 | couple | aucune |
-| fr-ligierjs5 | prod | aucune |
-| fr-ligierjs5 | vmax | aucune |
-| fr-ligierjs50 | acc | aucune |
-| fr-ligierjs50 | couple | aucune |
-| fr-ligierjs50 | poids | aucune |
-| fr-ligierjs50 | prod | aucune |
-| fr-ligierjs50 | puissance | aucune |
-| fr-lorraine | acc | aucune |
-| fr-lorraine | couple | aucune |
-| fr-lorraine | poids | aucune |
-| fr-lorraine | prod | aucune |
-| fr-lorraine | vmax | aucune |
-| fr-macross | acc | aucune |
-| fr-macross | couple | aucune |
-| fr-macross | poids | aucune |
-| fr-macross | prod | aucune |
-| fr-macross | vmax | aucune |
-| fr-microcar | acc | aucune |
-| fr-microcar | couple | aucune |
-| fr-microcar | poids | aucune |
-| fr-microcar | prod | aucune |
-| fr-microcar | puissance | aucune |
-| fr-obeissante | acc | aucune |
-| fr-obeissante | couple | aucune |
-| fr-obeissante | poids | aucune |
-| fr-obeissante | puissance | aucune |
-| fr-oreca07 | acc | aucune |
-| fr-oreca07 | couple | aucune |
-| fr-oreca07 | vmax | aucune |
-| fr-panhard24 | acc | aucune |
-| fr-panhard24 | couple | aucune |
-| fr-panharddynax | acc | aucune |
-| fr-panharddynax | couple | aucune |
-| fr-panharddynaz | acc | aucune |
-| fr-panharddynaz | couple | aucune |
-| fr-panhardpl17 | acc | aucune |
-| fr-panhardpl17 | couple | aucune |
-| fr-plevassor | acc | aucune |
-| fr-plevassor | couple | aucune |
-| fr-prostap01 | acc | aucune |
-| fr-prostap01 | couple | aucune |
-| fr-prostap01 | poids | aucune |
-| fr-prostap01 | prod | aucune |
-| fr-prostap01 | vmax | aucune |
-| fr-rondeau | acc | aucune |
-| fr-rondeau | couple | aucune |
-| fr-rondeau | prod | aucune |
-| fr-rosengart | acc | aucune |
-| fr-rosengart | couple | aucune |
-| fr-rosengart | vmax | aucune |
-| fr-salmson | acc | aucune |
-| fr-salmson | couple | aucune |
-| fr-salmson | poids | aucune |
-| fr-salmson | vmax | aucune |
-| fr-serpollet | acc | aucune |
-| fr-serpollet | couple | aucune |
-| fr-serpollet | poids | aucune |
-| fr-sizaire | acc | aucune |
-| fr-sizaire | couple | aucune |
-| fr-sizaire | poids | aucune |
-| fr-sizaire | prod | aucune |
-| fr-sizaire | puissance | aucune |
-| fr-sizaire | vmax | aucune |
-| fr-tagora | acc | aucune |
-| fr-talbott150 | acc | aucune |
-| fr-talbott150 | couple | aucune |
-| fr-talbott150 | poids | aucune |
-| fr-talbott150 | prod | aucune |
-| fr-talbott26 | acc | aucune |
-| fr-talbott26 | couple | aucune |
-| fr-talbott26 | vmax | aucune |
-| fr-talbott26c | acc | aucune |
-| fr-talbott26c | couple | aucune |
-| fr-tractafeu | acc | aucune |
-| fr-tractafeu | couple | aucune |
-| fr-tractafeu | poids | aucune |
-| fr-tractafeu | prod | aucune |
-| fr-tractafeu | vmax | aucune |
-| fr-vbb3 | acc | aucune |
-| fr-vbb3 | couple | aucune |
-| fr-vbb3 | poids | aucune |
-| fr-vbb3 | prod | aucune |
-| fr-velam | acc | aucune |
-| fr-velam | couple | aucune |
-| fr-velam | poids | aucune |
-| fr-velam | prod | aucune |
-| fr-velam | puissance | aucune |
-| fr-velam | vmax | aucune |
-| fr-vespa400 | acc | aucune |
-| fr-voisinc25 | acc | aucune |
-| fr-voisinc25 | couple | aucune |
-| fr-voisinc25 | poids | aucune |
-| fr-voisinc25 | prod | aucune |
-| fr-voisinc25 | vmax | aucune |
-| fr-wmp88 | acc | aucune |
-| fr-wmp88 | couple | aucune |
-| fr-wmp88 | poids | aucune |
-| fr-wmp88 | prod | aucune |
-
-
-# Confirmations : italie
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 85 | 52 % |
-| registre | 10 | 6 % |
-| partiel | 34 | 21 % |
-| contredit | 8 | 5 % |
-| source unique | 27 | 16 % |
-| cases vides | 138 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| it-950spider | puissance | [48] | contredit | tableau fr 50 ; texte fr 50 |
-| it-fidia | poids | [1580] | contredit | wikipedia it 1500 |
-| it-huayrar | vmax | [385] | contredit | texte fr 350 ; tableau de 350–370 |
-| it-huayrar | acc | [2.8] | contredit | tableau de 3–3.3 |
-| it-pantera | acc | [5.0, 5.5] | contredit | wikipedia es 6 |
-| it-ps01 | puissance | [745] | contredit | texte it 840 |
-| it-utopia | vmax | [370] | contredit | tableau de 351 |
-| it-utopia | acc | [2.8] | contredit | tableau de 3.1 |
-| it-750zagato | cylindree | [0.847, 0.847] | registre | base rdw 0.75 |
-| it-abarth500 | energie | Essence | registre | base nz Essence 100 % |
-| it-abarth500 | boite | Manuelle 5 rapports ou automatique | registre | base nz Automatique 5 100 % |
-| it-fidia | energie | Essence | registre | base nz Essence 100 % |
-| it-grifo | cylindree | [5.3, 5.7] | registre | base rdw 5.3 ; base nz 5.36 |
-| it-grifo | energie | Essence | registre | base nz Essence 100 % |
-| it-ir300 | cylindree | [5.35, 5.35] | registre | base rdw 5.36 |
-| it-lele | energie | Essence | registre | base nz Essence 100 % |
-| it-pantera | energie | Essence | registre | base nz Essence 100 % |
-| it-utopia | cylindree | [6.0, 6.0] | registre | base rdw 5.98 |
-| it-595 | vmax | [120, 140] | partiel | texte it 130–140 ; wikipedia fr 95–150 ; texte fr 130 |
-| it-a112 | puissance | [42, 70] | partiel | texte it 42–47 ; texte en 59 ; texte fr 45–47 |
-| it-a112 | vmax | [138, 161] | partiel | texte fr 160 |
-| it-abarth500 | couple | [180, 250] | partiel | wikipedia fr 206–250 ; wikipedia es 250 |
-| it-abarth500 | poids | [1035] | partiel | wikipedia fr 1035–1090 ; base rdw 933–1305 |
-| it-abarth600e | puissance | [240, 280] | partiel | texte en 280 ; wikipedia fr 240 ; base rdw 87–139 |
-| it-bianchina | puissance | [15, 22] | partiel | texte it 17 ; wikipedia fr 20–25 ; texte en 15–16 ; tableau de 16–24 |
-| it-cisitalia202 | vmax | [160, 175] | partiel | wikipedia fr 168–175 |
-| it-d46 | vmax | [170, 182] | partiel | wikipedia fr 175 |
-| it-daily | puissance | [72] | partiel | tableau it 72–122 ; texte it 82–136 ; texte fr 205–210 ; tableau de 85–207 ; base rdw 66–94 |
-| it-daily | couple | [147] | partiel | tableau it 147–270 ; tableau de 320–470 |
-| it-dallara | couple | [500] | partiel | tableau de 500–700 |
-| it-dw12 | puissance | [558, 710] | partiel | wikipedia en 51–659 |
-| it-dw12 | poids | [748, 767] | partiel | wikipedia es 701–714 |
-| it-evantra | vmax | [360, 400] | partiel | texte it 350 ; texte fr 336–402 |
-| it-grifo | puissance | [305, 400] | partiel | texte it 440 ; texte en 304–441 ; base rdw 260 |
-| it-grifo | vmax | [230, 300] | partiel | texte en 275–300 |
-| it-grifo | acc | [7.8] | partiel | wikipedia fr 4 ; tableau de 6–8 |
-| it-guara | poids | [1050, 1200] | partiel | wikipedia fr 1200 ; base rdw 1200 |
-| it-huayra | couple | [1000, 1100] | partiel | tableau de 750–1100 |
-| it-huayra | vmax | [370, 383] | partiel | wikipedia fr 385 ; texte fr 350 ; tableau de 350–370 |
-| it-huayra | poids | [1050, 1350] | partiel | wikipedia it 1350 |
-| it-huayrar | puissance | [850] | partiel | texte it 700–827 ; texte en 740–802 ; wikipedia fr 730–765 ; tableau de 730–900 |
-| it-huayrar | couple | [750] | partiel | tableau de 750–1100 |
-| it-huayrar | poids | [1050] | partiel | wikipedia it 1350 ; tableau de 1050–1350 |
-| it-innocentimini | poids | [620, 680] | partiel | base rdw 530–730 |
-| it-pantera | puissance | [330, 350] | partiel | texte it 330–490 ; texte en 268–507 ; base rdw 231–502 |
-| it-pantera | poids | [1420, 1474] | partiel | base rdw 1230–1445 |
-| it-zerouno | vmax | [330] | partiel | texte it 320–330 ; texte fr 97 ; tableau de 320–330 |
-| it-zonda | puissance | [394, 800] | partiel | texte it 550–800 ; wikipedia fr 394 ; texte fr 550–800 ; tableau en 450–800 ; texte en 408–800 ; base rdw 548 |
-| it-zonda | couple | [570, 780] | partiel | wikipedia fr 571 ; tableau en 590–850 |
-| it-zonda | poids | [1070, 1350] | partiel | wikipedia fr 1250 ; base rdw 1200 |
-| it-zondar | puissance | [750] | partiel | texte it 800 ; tableau en 450–800 ; texte en 408–800 |
-| it-zondar | couple | [710] | partiel | tableau en 590–850 |
-| it-208s | poids | [889] | source unique | — |
-| it-815 | poids | [625] | source unique | — |
-| it-ats2500 | poids | [750] | source unique | — |
-| it-bianchina | couple | [28, 35] | source unique | — |
-| it-bianchina | vmax | [95, 105] | source unique | — |
-| it-bizzarrini | poids | [1200] | source unique | — |
-| it-covini | couple | [470] | source unique | — |
-| it-covini | vmax | [300] | source unique | — |
-| it-d46 | poids | [350] | source unique | — |
-| it-evantra | couple | [860, 1210] | source unique | — |
-| it-evantra | acc | [2.7, 3.0] | source unique | — |
-| it-evo37 | puissance | [505] | source unique | — |
-| it-evo37 | couple | [550] | source unique | — |
-| it-evo37 | acc | [3.0] | source unique | — |
-| it-grifo | couple | [473, 677] | source unique | — |
-| it-grifo | prod | 412 | source unique | texte it 12 ; texte en 22 ; texte es 322 ; texte es 23 ; texte es 22 ; texte es 4 ; texte de 25 ; registres (minimum) 3 |
-| it-itala | poids | [1370] | source unique | — |
-| it-mangusta | acc | [6.0] | source unique | — |
-| it-modulo | acc | [3.1] | source unique | — |
-| it-oscamt4 | poids | [600] | source unique | — |
-| it-p72 | poids | [1500] | source unique | — |
-| it-pantera | couple | [451, 466] | source unique | — |
-| it-pantera | vmax | [159, 174] | source unique | — |
-| it-primula | puissance | [58, 75] | source unique | — |
-| it-primula | vmax | [135, 155] | source unique | — |
-| it-utopia | couple | [1100] | source unique | — |
-| it-zerouno | acc | [3.2] | source unique | — |
-
-## Cases vides (138), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| it-208s | prod | texte es 35 ; texte en 35 |
-| it-208s | puissance | texte en 127 |
-| it-208s | vmax | texte en 200 |
-| it-505 | puissance | texte fr 430 |
-| it-595 | puissance | texte fr 30 |
-| it-750zagato | poids | base rdw 545 |
-| it-750zagato | prod | registres (minimum) 1 |
-| it-750zagato | puissance | texte en 52–114 ; base rdw 44 |
-| it-750zagato | vmax | texte en 129–205 |
-| it-815 | vmax | texte en 170 |
-| it-abarth500 | cylindree | base rdw 1–1.37 ; base nz 1.24–1.37 |
-| it-abarth500 | prod | texte it 1696 ; texte it 480 ; texte it 398 ; texte it 300 ; texte it 250 ; texte it 200 ; texte it 165 ; texte it 150 ; texte fr 304426 ; texte fr 1696 ; texte fr 1390 ; texte fr 1368 ; texte fr 695 ; texte fr 200 ; texte fr 149 ; texte fr 101 ; texte ja 135 ; texte ja 120 ; texte ja 80 ; texte ja 45 ; texte ja 40 ; texte ja 20 ; texte ja 10 ; registres (minimum) 5874 |
-| it-abarth600e | prod | registres (minimum) 137 |
-| it-ape | prod | texte es 999 ; texte de 200 ; texte de 100 |
-| it-ats2500 | puissance | texte it 215 ; texte en 245 |
-| it-aztec | prod | texte en 50 ; texte en 18 ; texte de 18 ; texte de 7 |
-| it-aztec | puissance | texte en 200–253 |
-| it-battista | prod | texte it 150 ; texte fr 150 ; texte fr 5 ; texte en 150 ; texte en 5 ; texte de 150 |
-| it-bizzarrini | puissance | texte it 365 ; texte en 370–406 |
-| it-bizzarrini | vmax | texte it 250 ; texte en 280 |
-| it-cisitalia202 | cylindree | base rdw 1.09–1.1 |
-| it-cisitalia202 | puissance | texte it 60 ; base rdw 49–76 |
-| it-d46 | prod | texte en 170 ; texte en 20 ; texte en 10 |
-| it-d46 | puissance | texte it 32–62 ; texte fr 60–70 |
-| it-daily | cylindree | base rdw 2.44–2.5 |
-| it-daily | poids | base rdw 2324–3351 |
-| it-daily | prod | texte fr 885 ; texte fr 140 ; registres (minimum) 3 |
-| it-evantra | prod | texte it 25 ; texte ja 5 ; texte de 25 |
-| it-evo37 | prod | texte de 37 |
-| it-fidia | cylindree | base nz 5.74 |
-| it-fidia | prod | texte it 192 ; texte ja 192 ; texte de 15 ; registres (minimum) 1 |
-| it-fidia | puissance | texte it 350 ; texte en 304–355 |
-| it-fidia | vmax | texte en 232 |
-| it-guara | cylindree | base rdw 4.6 |
-| it-innocentimini | cylindree | base rdw 0.85–1.3 |
-| it-innocentimini | prod | texte fr 400000 ; texte fr 386317 ; texte fr 232201 ; texte fr 90461 ; texte fr 36770 ; texte fr 21653 ; texte fr 5232 ; registres (minimum) 56 |
-| it-innocentimini | puissance | texte fr 34 ; base rdw 29–69 |
-| it-isetta | cylindree | base rdw 0.24 |
-| it-isetta | poids | base rdw 250–330 |
-| it-isetta | prod | texte it 161728 ; texte it 40000 ; texte it 12787 ; texte en 161728 ; texte en 8000 ; texte en 1413 ; texte en 1000 ; texte en 798 ; texte en 500 ; texte es 161728 ; texte es 34000 ; texte es 30000 ; registres (minimum) 2 |
-| it-isetta | puissance | texte it 10–13 ; texte en 13 ; base rdw 6–10 |
-| it-isetta | vmax | texte it 85 ; texte en 64–103 |
-| it-itala | puissance | texte it 45 |
-| it-lele | cylindree | base rdw 5.73 ; base nz 5.8 |
-| it-lele | prod | texte en 285 ; texte de 295 ; texte de 20 ; registres (minimum) 2 |
-| it-oscamt4 | prod | texte en 9 |
-| it-oscamt4 | puissance | texte en 56–137 |
-| it-pantera | cylindree | base rdw 5.69–6.85 ; base nz 5.5–7 |
-| it-utopia | prod | texte it 130 ; texte it 99 ; texte fr 130 ; texte fr 99 ; texte en 130 ; texte en 99 ; texte de 300 ; registres (minimum) 1 |
-| it-zerouno | prod | texte it 5 ; texte en 5 ; texte fr 5 |
-| it-zonda | cylindree | base rdw 7.05 |
-| it-zondar | vmax | tableau en 298–355 ; texte en 335–345 |
-| it-208s | acc | aucune |
-| it-208s | couple | aucune |
-| it-505 | acc | aucune |
-| it-505 | couple | aucune |
-| it-505 | prod | aucune |
-| it-505 | vmax | aucune |
-| it-595 | acc | aucune |
-| it-595 | couple | aucune |
-| it-595 | prod | aucune |
-| it-750zagato | acc | aucune |
-| it-750zagato | couple | aucune |
-| it-815 | acc | aucune |
-| it-815 | couple | aucune |
-| it-815 | prod | aucune |
-| it-815 | puissance | aucune |
-| it-950spider | acc | aucune |
-| it-950spider | prod | aucune |
-| it-a112 | acc | aucune |
-| it-a112 | couple | aucune |
-| it-abarth1000 | acc | aucune |
-| it-abarth1000 | couple | aucune |
-| it-abarth1000 | poids | aucune |
-| it-abarth1000 | prod | aucune |
-| it-abarth1000 | puissance | aucune |
-| it-abarth1000 | vmax | aucune |
-| it-abarth600e | acc | aucune |
-| it-abarth600e | couple | aucune |
-| it-ape | acc | aucune |
-| it-ape | couple | aucune |
-| it-ape | poids | aucune |
-| it-ape | puissance | aucune |
-| it-ape | vmax | aucune |
-| it-ats2500 | acc | aucune |
-| it-ats2500 | couple | aucune |
-| it-ats2500 | vmax | aucune |
-| it-aztec | acc | aucune |
-| it-aztec | couple | aucune |
-| it-aztec | poids | aucune |
-| it-aztec | vmax | aucune |
-| it-bianchina | acc | aucune |
-| it-bizzarrini | acc | aucune |
-| it-bizzarrini | couple | aucune |
-| it-cisitalia202 | acc | aucune |
-| it-cisitalia202 | couple | aucune |
-| it-covini | acc | aucune |
-| it-covini | prod | aucune |
-| it-d46 | acc | aucune |
-| it-d46 | couple | aucune |
-| it-daily | acc | aucune |
-| it-daily | vmax | aucune |
-| it-dw12 | acc | aucune |
-| it-dw12 | couple | aucune |
-| it-dw12 | prod | aucune |
-| it-dw12 | vmax | aucune |
-| it-fidia | acc | aucune |
-| it-fidia | couple | aucune |
-| it-guara | couple | aucune |
-| it-innocentimini | acc | aucune |
-| it-innocentimini | couple | aucune |
-| it-innocentimini | vmax | aucune |
-| it-isetta | acc | aucune |
-| it-isetta | couple | aucune |
-| it-isotta8 | acc | aucune |
-| it-isotta8 | couple | aucune |
-| it-isotta8 | poids | aucune |
-| it-itala | acc | aucune |
-| it-itala | couple | aucune |
-| it-itala | prod | aucune |
-| it-lele | acc | aucune |
-| it-lele | couple | aucune |
-| it-lele | vmax | aucune |
-| it-mangusta | couple | aucune |
-| it-mangusta | puissance | aucune |
-| it-modulo | couple | aucune |
-| it-oscamt4 | acc | aucune |
-| it-oscamt4 | couple | aucune |
-| it-oscamt4 | vmax | aucune |
-| it-primula | couple | aucune |
-| it-ps01 | acc | aucune |
-| it-ps01 | couple | aucune |
-| it-ps01 | prod | aucune |
-| it-ps01 | vmax | aucune |
-| it-vallelunga | acc | aucune |
-| it-vallelunga | couple | aucune |
-| it-vallelunga | vmax | aucune |
-| it-zerouno | poids | aucune |
-
-
-# Confirmations : lamborghini
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 121 | 57 % |
-| registre | 27 | 13 % |
-| partiel | 17 | 8 % |
-| contredit | 12 | 6 % |
-| source unique | 35 | 17 % |
-| cases vides | 103 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| lb-aventador | boite | Manuelle 7 rapports | contredit | base ademe_archives Automatique 7 100 % ; base nz Automatique 7 100 % |
-| lb-cheetah | puissance | [180] | contredit | wikipedia fr 360 |
-| lb-countach21 | couple | [720] | contredit | tableau de 35 |
-| lb-huracan | boite | Robotisée 7 rapports | contredit | base ademe_archives Automatique 7 100 % ; base nz Automatique 7 100 % |
-| lb-islero | puissance | [340, 350] | contredit | base rdw 316 |
-| lb-jalpa | vmax | [234, 235] | contredit | texte en 249 |
-| lb-jarama | vmax | [245, 261] | contredit | texte en 270 |
-| lb-reventon | acc | [3.4] | contredit | wikipedia fr 3.1 |
-| lb-revuelto | couple | [725] | contredit | wikipedia fr 807 ; tableau de 350 |
-| lb-revuelto | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| lb-temerario | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| lb-urus | couple | [850] | contredit | tableau de 483 |
-| lb-350gt | cylindree | [3.464, 3.464] | registre | base rdw 3.46–3.5 ; base nz 3.46 |
-| lb-350gt | energie | Essence | registre | base nz Essence 100 % |
-| lb-400gt | cylindree | [3.929, 3.929] | registre | base rdw 3.9–3.93 ; base nz 3.98 |
-| lb-400gt | energie | Essence | registre | base nz Essence 100 % |
-| lb-aventador | cylindree | [6.5, 6.5] | registre | base rdw 6.5 ; base nz 6.5 |
-| lb-countach | energie | Essence | registre | base nz Essence 100 % |
-| lb-diablo | cylindree | [6.0, 6.0] | registre | base rdw 5.6–5.99 ; base nz 5.7–6 |
-| lb-diablo | energie | Essence | registre | base nz Essence 100 % |
-| lb-diablo | boite | Manuelle 5 rapports | registre | base nz Manuelle 5 100 % |
-| lb-espada | poids | [1630] | registre | wikipedia it 1480 ; wikipedia fr 1482 ; tableau de 1480 ; base rdw 1630–1680 |
-| lb-espada | cylindree | [3.929, 3.929] | registre | base rdw 3.93 ; base nz 3.92–4 |
-| lb-espada | energie | Essence | registre | base nz Essence 100 % |
-| lb-islero | cylindree | [3.929, 3.929] | registre | base rdw 3.93 ; base nz 4 |
-| lb-islero | energie | Essence | registre | base nz Essence 100 % |
-| lb-jalpa | energie | Essence | registre | base nz Essence 100 % |
-| lb-jarama | cylindree | [3.929, 3.929] | registre | base rdw 3.93 |
-| lb-lm002 | puissance | [450] | registre | base rdw 459 |
-| lb-miura | energie | Essence | registre | base nz Essence 100 % |
-| lb-murcielago | poids | [1565, 1665] | registre | base rdw 1630–1730 |
-| lb-murcielago | cylindree | [6.2, 6.5] | registre | base rdw 6.19–6.5 ; base nz 6.19–6.5 |
-| lb-revuelto | energie | Hybride | registre | base nz Hybride 100 % |
-| lb-sterrato | puissance | [610] | registre | texte it 580–640 ; tableau en 580–640 ; texte en 580–640 ; base nz 610 |
-| lb-sterrato | energie | Essence | registre | base nz Essence 100 % |
-| lb-temerario | energie | Hybride | registre | base nz Hybride 100 % |
-| lb-urraco | energie | Essence | registre | base nz Essence 100 % |
-| lb-urus | energie | Essence | registre | base nz Essence 78 %, Hybride 22 % |
-| lb-urus | boite | Automatique 8 rapports | registre | base nz Automatique 8 100 % |
-| lb-350gt | couple | [309, 325] | partiel | tableau de 309–355 |
-| lb-350gt | poids | [1450] | partiel | wikipedia it 1200 ; wikipedia fr 1050 ; wikipedia es 1050 ; tableau de 980–1300 ; base rdw 1110–1450 |
-| lb-400gt | couple | [369, 374] | partiel | tableau de 309–355 |
-| lb-400gt | vmax | [240, 270] | partiel | tableau de 258–280 |
-| lb-400gt | poids | [1472] | partiel | wikipedia it 1200 ; wikipedia es 1249 ; tableau de 980–1300 ; base rdw 1260–1640 |
-| lb-asterion | vmax | [320] | partiel | texte it 125–320 ; texte en 125–320 |
-| lb-countach | acc | [4.9, 5.9] | partiel | wikipedia es 4.9 ; tableau de 2.8–5.9 |
-| lb-countach | poids | [1065, 1500] | partiel | wikipedia it 1500 ; tableau de 1065–1590 ; base rdw 1150–1546 |
-| lb-islero | couple | [355, 375] | partiel | tableau de 378–392 |
-| lb-jarama | puissance | [350, 365] | partiel | texte it 325 ; base rdw 346 |
-| lb-jarama | poids | [1450] | partiel | wikipedia it 1650 ; wikipedia es 1460–1540 ; base rdw 1596 |
-| lb-miura | poids | [1292] | partiel | wikipedia it 985–1245 ; wikipedia fr 1125 ; tableau fr 985–1245 ; base rdw 1190–1291 |
-| lb-sterrato | vmax | [260] | partiel | texte it 320–325 ; tableau en 260–325 ; texte en 320–325 ; tableau de 260–325 |
-| lb-sterrato | acc | [3.4] | partiel | wikipedia es 2.9 ; tableau de 2.9–3.6 |
-| lb-temerario | puissance | [920] | partiel | texte it 800–920 ; tableau de 800 ; base epa 799 ; base rdw 804–811 |
-| lb-urraco | acc | [5.6, 10.1] | partiel | tableau en 5.6–7.2 ; tableau de 5.6–7.2 |
-| lb-urus | acc | [3.6] | partiel | tableau de 3.3–3.6 |
-| lb-400gt | acc | [6.4] | source unique | — |
-| lb-asterion | acc | [3.0] | source unique | — |
-| lb-asterion | prod | 1 | source unique | — |
-| lb-athon | prod | 1 | source unique | — |
-| lb-bravo | prod | 1 | source unique | — |
-| lb-cala | acc | [5.0] | source unique | — |
-| lb-cala | prod | 1 | source unique | — |
-| lb-cheetah | prod | 1 | source unique | — |
-| lb-countach | couple | [356, 500] | source unique | — |
-| lb-countach | prod | 2049 | source unique | texte it 631 ; texte it 321 ; texte it 151 ; texte it 150 ; texte it 112 ; texte it 50 ; texte ja 610 ; texte ja 105 ; texte ja 82 ; texte ja 50 ; texte en 66900 ; texte en 610 ; texte en 321 ; texte es 657 ; texte de 610 ; texte de 321 ; texte de 237 ; texte de 112 ; texte de 70 ; texte de 60 ; texte de 25 ; texte de 23 ; registres (minimum) 13 |
-| lb-espada | couple | [374, 392] | source unique | — |
-| lb-espada | acc | [6.5] | source unique | — |
-| lb-essenza | couple | [720] | source unique | — |
-| lb-essenza | vmax | [305] | source unique | — |
-| lb-estoque | puissance | [560] | source unique | — |
-| lb-estoque | vmax | [320] | source unique | — |
-| lb-estoque | prod | 1 | source unique | — |
-| lb-genesis | prod | 1 | source unique | — |
-| lb-islero | acc | [6.5] | source unique | — |
-| lb-jalpa | couple | [313] | source unique | — |
-| lb-jarama | couple | [394, 407] | source unique | — |
-| lb-jota | prod | 1 | source unique | — |
-| lb-lanzador | prod | 1 | source unique | — |
-| lb-lm002 | couple | [500] | source unique | — |
-| lb-lm002 | vmax | [210] | source unique | — |
-| lb-lm002 | acc | [7.8] | source unique | — |
-| lb-miura | acc | [5.6, 6.7] | source unique | — |
-| lb-murcielago | couple | [650, 660] | source unique | — |
-| lb-sc63 | poids | [1030] | source unique | — |
-| lb-sian | couple | [38] | source unique | — |
-| lb-sian | poids | [1595, 1645] | source unique | — |
-| lb-silhouette | couple | [273] | source unique | — |
-| lb-temerario | couple | [730] | source unique | — |
-| lb-terzo | prod | 1 | source unique | — |
-| lb-veneno | couple | [690] | source unique | — |
-
-## Cases vides (103), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| lb-291 | puissance | texte it 650 |
-| lb-400gt | prod | texte it 416 ; texte it 250 ; texte it 135 ; texte it 2 ; texte en 224 ; texte en 23 ; texte es 224 ; texte es 23 ; registres (minimum) 13 |
-| lb-centenario | prod | texte it 40 ; texte es 40 ; texte fr 40 ; texte de 40 |
-| lb-countach | cylindree | base rdw 3.93–5.16 ; base nz 4.75–5.17 |
-| lb-gallardo | cylindree | base rdw 4.96–5.2 ; base nz 3.2–5.2 |
-| lb-huracan | cylindree | base rdw 5.2 ; base nz 5.2 |
-| lb-huracan | prod | texte it 36 ; texte en 1499 ; texte en 250 ; texte en 50 ; texte en 36 ; texte en 12 ; texte fr 10000 ; texte fr 1499 ; texte fr 250 ; texte fr 36 ; texte fr 10 ; texte de 250 ; registres (minimum) 255 |
-| lb-huracangt3 | prod | texte en 1499 ; texte en 250 ; texte en 50 ; texte en 36 ; texte en 12 ; texte de 200 |
-| lb-jalpa | cylindree | base rdw 3.48–3.5 ; base nz 3.5 |
-| lb-jalpa | prod | texte it 416 ; texte es 420 ; texte es 419 ; texte en 410 ; texte ja 410 ; texte de 1000 ; texte de 674 ; texte de 52 ; registres (minimum) 8 |
-| lb-jarama | prod | texte it 177 ; texte it 150 ; texte it 21 ; texte en 150 ; texte ja 176 ; texte ja 152 ; texte es 327 ; texte es 177 ; texte es 150 ; texte de 188 ; texte de 48 ; registres (minimum) 1 |
-| lb-lm002 | cylindree | base rdw 7 |
-| lb-marzal | puissance | texte en 177 |
-| lb-marzal | vmax | texte it 225 ; texte en 190 |
-| lb-miura | cylindree | base rdw 3.93 ; base nz 3.93 |
-| lb-murcielago | boite | base nz Manuelle 6 80 %, Automatique 6 20 % |
-| lb-reventon | prod | texte it 20 ; texte it 9 ; texte en 20 ; texte en 15 |
-| lb-revuelto | cylindree | base rdw 6.5 ; base nz 6.5 |
-| lb-revuelto | prod | texte en 99 ; texte de 99 ; texte de 63 ; texte de 25 ; registres (minimum) 38 |
-| lb-sc63 | prod | texte ja 2 |
-| lb-sesto | puissance | texte en 570 |
-| lb-sesto | vmax | texte en 387 |
-| lb-sian | prod | texte it 63 ; texte es 82 ; texte en 63 ; texte en 19 ; texte de 63 ; texte de 19 |
-| lb-sterrato | boite | base nz Automatique 7 100 % |
-| lb-sterrato | couple | tableau en 540–600 |
-| lb-sterrato | cylindree | base nz 5.2 |
-| lb-temerario | cylindree | base rdw 4 ; base nz 4 |
-| lb-temerario | prod | registres (minimum) 20 |
-| lb-urraco | cylindree | base rdw 2.46–3 ; base nz 2.46–2.5 |
-| lb-urus | cylindree | base rdw 4 ; base nz 3.98–4 |
-| lb-urus | prod | texte en 2133 ; texte fr 10000 ; texte fr 1761 ; texte fr 40 ; texte es 1000 ; texte de 630 ; texte de 40 ; registres (minimum) 464 |
-| lb-291 | acc | aucune |
-| lb-291 | couple | aucune |
-| lb-291 | prod | aucune |
-| lb-291 | vmax | aucune |
-| lb-asterion | couple | aucune |
-| lb-athon | acc | aucune |
-| lb-athon | couple | aucune |
-| lb-athon | puissance | aucune |
-| lb-athon | vmax | aucune |
-| lb-bravo | acc | aucune |
-| lb-bravo | couple | aucune |
-| lb-bravo | puissance | aucune |
-| lb-bravo | vmax | aucune |
-| lb-cala | couple | aucune |
-| lb-cheetah | acc | aucune |
-| lb-cheetah | couple | aucune |
-| lb-cheetah | vmax | aucune |
-| lb-egoista | acc | aucune |
-| lb-egoista | couple | aucune |
-| lb-egoista | poids | aucune |
-| lb-essenza | acc | aucune |
-| lb-estoque | acc | aucune |
-| lb-estoque | couple | aucune |
-| lb-genesis | acc | aucune |
-| lb-genesis | couple | aucune |
-| lb-genesis | poids | aucune |
-| lb-genesis | puissance | aucune |
-| lb-genesis | vmax | aucune |
-| lb-huracangt3 | acc | aucune |
-| lb-huracangt3 | poids | aucune |
-| lb-jalpa | acc | aucune |
-| lb-jarama | acc | aucune |
-| lb-jota | acc | aucune |
-| lb-jota | couple | aucune |
-| lb-jota | poids | aucune |
-| lb-jota | puissance | aucune |
-| lb-jota | vmax | aucune |
-| lb-lanzador | acc | aucune |
-| lb-lanzador | couple | aucune |
-| lb-lanzador | poids | aucune |
-| lb-lanzador | vmax | aucune |
-| lb-marzal | acc | aucune |
-| lb-marzal | couple | aucune |
-| lb-miuraconcept | acc | aucune |
-| lb-miuraconcept | couple | aucune |
-| lb-miuraconcept | poids | aucune |
-| lb-miuraconcept | puissance | aucune |
-| lb-miuraconcept | vmax | aucune |
-| lb-portofino | acc | aucune |
-| lb-portofino | couple | aucune |
-| lb-portofino | poids | aucune |
-| lb-portofino | puissance | aucune |
-| lb-portofino | vmax | aucune |
-| lb-reventon | couple | aucune |
-| lb-reventon | puissance | aucune |
-| lb-sc63 | acc | aucune |
-| lb-sc63 | couple | aucune |
-| lb-sc63 | vmax | aucune |
-| lb-sesto | acc | aucune |
-| lb-sesto | couple | aucune |
-| lb-silhouette | acc | aucune |
-| lb-terzo | acc | aucune |
-| lb-terzo | couple | aucune |
-| lb-terzo | poids | aucune |
-| lb-terzo | puissance | aucune |
-| lb-terzo | vmax | aucune |
-| lb-trattori | acc | aucune |
-| lb-trattori | couple | aucune |
-| lb-trattori | poids | aucune |
-| lb-trattori | prod | aucune |
-| lb-trattori | puissance | aucune |
-| lb-trattori | vmax | aucune |
-
-
-# Confirmations : lancia
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 98 | 47 % |
-| registre | 24 | 12 % |
-| partiel | 36 | 17 % |
-| contredit | 7 | 3 % |
-| source unique | 43 | 21 % |
-| cases vides | 138 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| la-037 | acc | [7.0] | contredit | wikipedia fr 8 |
-| la-ardea | puissance | [28] | contredit | texte it 29–30 ; texte fr 29–30 ; base rdw 24 |
-| la-delta08 | boite | Manuelle 6 rapports ou robotisée 6 rapports | contredit | base ademe_archives Manuelle 6 99 %, Automatique 6 1 % |
-| la-flavia | prod | 63543 | contredit | texte it 31600 ; texte it 13418 ; texte it 9557 ; texte it 5796 ; texte it 4457 ; texte it 4334 ; texte it 3725 ; texte it 2350 ; wikipedia fr 102732 ; texte de 41114 ; registres (minimum) 122 |
-| la-musa | prod | 237505 | contredit | wikipedia fr 207458 ; texte fr 207458 ; registres (minimum) 822 |
-| la-stratos | acc | [6.8] | contredit | wikipedia es 6 |
-| la-thema | couple | [162, 298] | contredit | tableau en 340–550 |
-| la-appia | cylindree | [1.1, 1.1] | registre | base rdw 1.06–1.1 ; base nz 1.09–1.5 |
-| la-appia | energie | Essence | registre | base nz Essence 100 % |
-| la-aprilia | energie | Essence | registre | base nz Essence 100 % |
-| la-astura | poids | [1250, 1750] | registre | wikipedia it 960 ; wikipedia fr 1050–1750 ; base rdw 1280–1746 |
-| la-augusta | cylindree | [1.196, 1.196] | registre | base rdw 1.2 |
-| la-aurelia | energie | Essence | registre | base nz Essence 100 % |
-| la-b20 | energie | Essence | registre | base nz Essence 100 % |
-| la-beta | energie | Essence | registre | base nz Essence 100 % |
-| la-dedra | energie | Essence | registre | base nz Essence 100 % |
-| la-delta1 | energie | Essence | registre | base nz Essence 100 % |
-| la-dilambda | cylindree | [3.956, 3.956] | registre | base rdw 4 |
-| la-flaminia | poids | [1200, 1560] | registre | wikipedia it 1480 ; base rdw 1180–1579 |
-| la-flaminia | energie | Essence | registre | base nz Essence 100 % |
-| la-flavia | energie | Essence | registre | base nz Essence 100 % |
-| la-fulvia | energie | Essence | registre | base nz Essence 100 % |
-| la-gamma | energie | Essence | registre | base nz Essence 100 % |
-| la-integrale | energie | Essence | registre | base nz Essence 100 % |
-| la-lybra | cylindree | [1.6, 2.4] | registre | base rdw 1.58–2.39 |
-| la-phedra | cylindree | [2.0, 3.0] | registre | base rdw 2–2.95 |
-| la-thema | energie | Essence | registre | base nz Essence 100 % |
-| la-y10 | cylindree | [0.999, 0.999] | registre | base rdw 1–1.3 ; base nz 1.1 |
-| la-y10 | energie | Essence | registre | base nz Essence 100 % |
-| la-ypsilon03 | poids | [945, 1045] | registre | base rdw 920–1020 |
-| la-ypsilon24 | cylindree | [1.2, 1.2] | registre | base rdw 1.2 |
-| la-037 | couple | [225] | partiel | tableau en 226–333 |
-| la-appia | puissance | [33, 60] | partiel | texte it 49 ; texte fr 38–48 ; base rdw 38–63 |
-| la-aprilia | poids | [900] | partiel | wikipedia it 880–950 ; wikipedia fr 650–950 ; base rdw 789–990 |
-| la-astura | puissance | [72] | partiel | base rdw 64–94 |
-| la-aurelia | vmax | [135, 185] | partiel | texte it 135 ; wikipedia fr 185 |
-| la-aurelia | poids | [1070, 1215] | partiel | wikipedia it 1080–1300 ; wikipedia fr 1050–1080 ; base rdw 1075–1360 |
-| la-b20 | poids | [1070, 1215] | partiel | base rdw 998–1285 |
-| la-b24 | poids | [1070, 1215] | partiel | base rdw 1160 |
-| la-beta | puissance | [90, 135] | partiel | texte it 100–190 ; texte en 110 ; texte fr 122 ; tableau de 82–135 ; base rdw 78–133 |
-| la-delta08 | vmax | [187, 230] | partiel | texte it 195 |
-| la-delta08 | acc | [7.4, 11.3] | partiel | tableau es 4.4–11.3 |
-| la-delta08 | energie | Essence | partiel | base ademe_archives Diesel 60 %, GPL 27 %, Essence 13 % |
-| la-delta1 | puissance | [75, 165] | partiel | tableau it 64–215 ; texte it 165–240 ; tableau fr 75–200 ; base rdw 71–219 ; base nz 211 |
-| la-delta1 | vmax | [155, 215] | partiel | texte it 220 ; tableau fr 163–220 ; texte fr 190 |
-| la-delta1 | poids | [955, 1340] | partiel | wikipedia fr 955 ; base rdw 940–1650 |
-| la-dilambda | vmax | [130] | partiel | tableau it 43–140 |
-| la-flaminia | puissance | [100, 150] | partiel | texte it 121–150 ; texte en 142 ; base rdw 110–156 |
-| la-fulvia | poids | [960, 1045] | partiel | wikipedia fr 1055 ; base rdw 830–1086 |
-| la-fulviacoupe | poids | [825, 1050] | partiel | base rdw 895 |
-| la-kappa | cylindree | [2.4, 2.4] | partiel | base rdw 2–2.96 |
-| la-lambda | poids | [1200, 1350] | partiel | wikipedia it 1220–1850 ; wikipedia fr 1225 ; base rdw 1071–1375 |
-| la-lybra | vmax | [185, 212] | partiel | texte it 195–210 |
-| la-lybra | energie | Essence | partiel | base ademe_archives Diesel 55 %, Essence 45 % |
-| la-montecarlo | puissance | [120] | partiel | texte it 81–120 ; tableau en 82–122 ; texte en 82–120 ; base rdw 102–120 |
-| la-musa | energie | Essence | partiel | base ademe_archives Diesel 69 %, Essence 31 % |
-| la-stratos | poids | [980] | partiel | wikipedia en 880–980 |
-| la-stratoszero | puissance | [115] | partiel | texte en 115–190 |
-| la-thema | poids | [1230, 1400] | partiel | wikipedia it 1150–1300 ; tableau de 1750–2030 ; base rdw 1112–1406 |
-| la-y | vmax | [150, 177] | partiel | texte en 177 |
-| la-y | poids | [995] | partiel | wikipedia it 860–990 ; wikipedia fr 850–920 ; tableau de 1330–1390 ; base rdw 825–1041 |
-| la-y10 | vmax | [145, 180] | partiel | texte it 145–170 ; texte en 100–180 |
-| la-y10 | poids | [760, 850] | partiel | wikipedia it 720 ; wikipedia en 780 ; wikipedia fr 720–890 ; base rdw 690–850 |
-| la-ypsilon03 | vmax | [153, 177] | partiel | texte en 177 |
-| la-ypsilon03 | energie | Essence | partiel | base ademe_archives Diesel 60 %, Essence 40 % |
-| la-ypsilon11 | vmax | [160, 183] | partiel | texte en 177 |
-| la-ypsilon24 | couple | [260] | partiel | tableau de 205–345 |
-| la-037 | vmax | [220] | source unique | — |
-| la-037 | prod | 262 | source unique | texte it 200 ; texte en 20 ; texte fr 222 ; texte fr 200 ; texte fr 40 ; texte es 207 ; texte es 200 ; texte de 37 |
-| la-ardea | vmax | [110] | source unique | — |
-| la-b20 | prod | 3871 | source unique | texte it 12385 ; texte it 2733 ; texte it 2415 ; texte it 1280 ; texte it 731 ; texte it 720 ; texte it 500 ; texte it 114 ; texte en 521 ; texte en 240 ; texte en 59 ; registres (minimum) 7 |
-| la-b24 | prod | 761 | source unique | texte it 12385 ; texte it 2733 ; texte it 2415 ; texte it 1280 ; texte it 371 ; texte it 200 ; texte it 150 ; texte it 100 ; texte en 521 ; texte en 240 ; texte en 59 ; registres (minimum) 1 |
-| la-beta | couple | [108, 226] | source unique | — |
-| la-beta | vmax | [160, 200] | source unique | — |
-| la-d24 | poids | [750] | source unique | — |
-| la-d24 | prod | 9 | source unique | — |
-| la-delta08 | prod | 115986 | source unique | texte es 139000 ; texte es 250 ; registres (minimum) 669 |
-| la-delta1 | couple | [84, 310] | source unique | — |
-| la-delta1 | acc | [5.7, 14.3] | source unique | — |
-| la-ecv | prod | 2 | source unique | texte fr 10 |
-| la-flaminia | vmax | [160, 210] | source unique | — |
-| la-hyena | puissance | [250] | source unique | — |
-| la-hyena | acc | [5.4] | source unique | — |
-| la-kappa | acc | [7.3, 10.7] | source unique | — |
-| la-lambda | prod | 13000 | source unique | texte it 3150 ; registres (minimum) 14 |
-| la-lc1 | poids | [640] | source unique | — |
-| la-lc2 | poids | [850] | source unique | — |
-| la-megagamma | prod | 1 | source unique | — |
-| la-montecarlo | couple | [121, 171] | source unique | — |
-| la-newstratos | puissance | [540] | source unique | — |
-| la-newstratos | couple | [519] | source unique | — |
-| la-newstratos | acc | [3.3] | source unique | — |
-| la-newstratos | prod | 1 | source unique | texte it 25 ; texte de 25 |
-| la-phedra | couple | [190, 370] | source unique | — |
-| la-phedra | vmax | [174, 205] | source unique | — |
-| la-purahpe | prod | 1 | source unique | — |
-| la-s4 | acc | [6.0] | source unique | — |
-| la-stratoszero | prod | 1 | source unique | texte fr 492 ; texte en 492 |
-| la-theta | puissance | [70] | source unique | — |
-| la-theta | vmax | [120] | source unique | — |
-| la-y | couple | [88, 116] | source unique | — |
-| la-y | acc | [10.9, 15.0] | source unique | — |
-| la-y10 | couple | [80, 123] | source unique | — |
-| la-y10 | acc | [9.5, 17.5] | source unique | — |
-| la-ypsilon03 | couple | [102, 200] | source unique | — |
-| la-ypsilon03 | acc | [10.3, 16.8] | source unique | — |
-| la-ypsilon03 | prod | 543252 | source unique | texte it 60000 ; texte it 1000 ; texte en 804600 ; texte en 100000 ; texte en 60000 ; texte en 42000 ; registres (minimum) 1641 |
-| la-ypsilon11 | couple | [92, 200] | source unique | — |
-| la-ypsilon11 | acc | [11.4, 14.8] | source unique | — |
-| la-ypsilon11 | prod | 696413 | source unique | texte en 804600 ; texte en 100000 ; texte en 60000 ; texte en 42000 ; registres (minimum) 974 |
-
-## Cases vides (138), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| la-alpha | puissance | texte en 28 |
-| la-appia | vmax | texte en 120–132 |
-| la-aprilia | cylindree | base rdw 1.35–1.49 ; base nz 1.5 |
-| la-aprilia | prod | texte it 9699 ; texte it 3000 ; texte it 251 ; texte it 250 ; texte it 29 ; texte fr 47000 ; texte fr 29257 ; texte fr 27637 ; texte fr 10354 ; texte fr 9728 ; texte fr 7000 ; texte fr 4350 ; texte fr 2252 ; texte en 10354 ; texte en 9728 ; registres (minimum) 10 |
-| la-ardea | cylindree | base rdw 0.9 |
-| la-astura | cylindree | base rdw 2.6–2.97 |
-| la-aurelia | cylindree | base rdw 1.99–2.54 ; base nz 2.45 |
-| la-b20 | cylindree | base rdw 1.99–2.45 ; base nz 2.45 |
-| la-b20 | puissance | texte it 81–183 ; texte en 57–76 ; base rdw 75–132 |
-| la-b20 | vmax | texte it 160–200 |
-| la-b24 | cylindree | base rdw 2.45 |
-| la-b24 | puissance | texte it 112–120 ; texte en 57–76 ; base rdw 120 |
-| la-beta | cylindree | base rdw 1.3–2 ; base nz 1.3–2 |
-| la-d24 | puissance | texte en 269 |
-| la-d24 | vmax | texte en 260 |
-| la-d50 | poids | tableau fr 600–645 |
-| la-d50 | puissance | texte it 238–294 ; tableau fr 250–265 |
-| la-d50 | vmax | tableau fr 100–300 ; texte en 280–300 |
-| la-dedra | cylindree | base rdw 1.58–2 ; base nz 2 |
-| la-delta08 | cylindree | base rdw 1.37–1.96 |
-| la-delta1 | cylindree | base rdw 1.3–2 ; base nz 1.5–2 |
-| la-delta1 | prod | texte it 525231 ; texte it 400 ; texte it 310 ; texte it 173 ; texte fr 483162 ; texte de 44296 ; texte de 24 ; texte de 15 ; registres (minimum) 337 |
-| la-ecv | vmax | texte it 220–230 |
-| la-flaminia | cylindree | base rdw 2.45–2.77 ; base nz 2.46–2.77 |
-| la-flaminia | prod | texte it 5000 ; texte it 1133 ; texte it 108 ; texte it 27 ; texte it 5 ; texte en 12633 ; texte en 3344 ; texte ja 4151 ; texte ja 3344 ; texte ja 1718 ; texte ja 847 ; texte ja 593 ; texte ja 300 ; texte ja 168 ; texte ja 150 ; texte fr 12641 ; texte de 5 ; registres (minimum) 84 |
-| la-flavia | cylindree | base rdw 1.49–2 ; base nz 1.49–2.2 |
-| la-flavia | puissance | texte it 92–102 ; texte en 130 ; texte fr 102–126 ; base rdw 66–131 |
-| la-flavia | vmax | texte it 166 ; texte en 149–169 |
-| la-fulvia | cylindree | base rdw 1.09–1.58 ; base nz 1.09–1.6 |
-| la-fulvia | puissance | texte it 58–101 ; texte en 58–92 ; base rdw 62–128 |
-| la-fulvia | vmax | texte it 138–145 ; texte en 213 |
-| la-fulviacoupe | cylindree | base rdw 1.6 |
-| la-fulviacoupe | prod | texte en 2 ; registres (minimum) 1 |
-| la-fulviacoupe | puissance | texte en 58–92 ; base rdw 108 |
-| la-fulviacoupe | vmax | texte en 213 |
-| la-gamma | cylindree | base rdw 1.98–2.48 ; base nz 2–2.89 |
-| la-integrale | cylindree | base rdw 2 ; base nz 1.99–2 |
-| la-integrale | poids | base rdw 1160–1331 |
-| la-integrale | prod | registres (minimum) 265 |
-| la-integrale | puissance | texte it 165–185 ; base rdw 169–215 |
-| la-lambda | cylindree | base rdw 2.12–2.8 |
-| la-lambda | puissance | texte it 50–70 ; texte fr 50–60 ; base rdw 18–82 |
-| la-lambda | vmax | texte it 115 |
-| la-lc2 | prod | texte fr 9 ; texte fr 4 ; texte fr 2 |
-| la-lc2 | puissance | texte it 680 ; texte en 852 |
-| la-montecarlo | cylindree | base rdw 2 |
-| la-musa | cylindree | base rdw 1.37 |
-| la-phedra | acc | tableau fr 9.8–14.6 |
-| la-phedra | prod | texte fr 60648 ; texte fr 45419 ; registres (minimum) 63 |
-| la-s4 | vmax | texte en 100–225 |
-| la-stratos | puissance | texte it 190–280 ; texte en 190–324 |
-| la-stratos | vmax | texte en 232 |
-| la-thema | cylindree | base rdw 1.99–2.96 ; base nz 0.99–2.92 |
-| la-thema | prod | texte it 370000 ; texte it 3520 ; texte it 32 ; texte es 3537 ; texte de 3284 ; texte de 32 ; registres (minimum) 273 |
-| la-thesis | cylindree | base rdw 2–3.18 ; base nz 2.96 |
-| la-y | cylindree | base rdw 1.24–1.75 |
-| la-ypsilon03 | cylindree | base rdw 1.24–1.37 |
-| la-ypsilon11 | boite | base ademe_archives Manuelle 5 100 % |
-| la-ypsilon11 | cylindree | base rdw 0.88–1.24 ; base nz 0.87 |
-| la-ypsilon24 | acc | tableau it 8.2–10.2 ; tableau de 5.6–10.2 |
-| la-ypsilon24 | prod | texte en 804600 ; texte en 100000 ; texte en 60000 ; texte en 42000 ; registres (minimum) 126 |
-| la-ypsilon24 | vmax | tableau it 150–194 ; texte en 177 ; tableau de 150–194 |
-| la-alpha | acc | aucune |
-| la-alpha | couple | aucune |
-| la-appia | acc | aucune |
-| la-appia | couple | aucune |
-| la-aprilia | acc | aucune |
-| la-aprilia | couple | aucune |
-| la-ardea | acc | aucune |
-| la-ardea | couple | aucune |
-| la-astura | acc | aucune |
-| la-astura | couple | aucune |
-| la-augusta | acc | aucune |
-| la-augusta | couple | aucune |
-| la-aurelia | acc | aucune |
-| la-aurelia | couple | aucune |
-| la-b20 | acc | aucune |
-| la-b20 | couple | aucune |
-| la-b24 | acc | aucune |
-| la-b24 | couple | aucune |
-| la-b24 | vmax | aucune |
-| la-beta | acc | aucune |
-| la-d24 | acc | aucune |
-| la-d24 | couple | aucune |
-| la-d50 | acc | aucune |
-| la-d50 | couple | aucune |
-| la-d50 | prod | aucune |
-| la-dilambda | acc | aucune |
-| la-dilambda | couple | aucune |
-| la-ecv | acc | aucune |
-| la-ecv | couple | aucune |
-| la-flaminia | acc | aucune |
-| la-flaminia | couple | aucune |
-| la-flavia | acc | aucune |
-| la-flavia | couple | aucune |
-| la-fulvia | acc | aucune |
-| la-fulvia | couple | aucune |
-| la-fulviacoupe | acc | aucune |
-| la-fulviacoupe | couple | aucune |
-| la-gamma | acc | aucune |
-| la-gamma | couple | aucune |
-| la-hyena | couple | aucune |
-| la-integrale | acc | aucune |
-| la-integrale | couple | aucune |
-| la-integrale | vmax | aucune |
-| la-lambda | acc | aucune |
-| la-lambda | couple | aucune |
-| la-lc1 | acc | aucune |
-| la-lc1 | couple | aucune |
-| la-lc1 | prod | aucune |
-| la-lc1 | vmax | aucune |
-| la-lc2 | acc | aucune |
-| la-lc2 | couple | aucune |
-| la-lc2 | vmax | aucune |
-| la-lybra | acc | aucune |
-| la-megagamma | acc | aucune |
-| la-megagamma | couple | aucune |
-| la-megagamma | puissance | aucune |
-| la-megagamma | vmax | aucune |
-| la-montecarlo | acc | aucune |
-| la-purahpe | acc | aucune |
-| la-purahpe | couple | aucune |
-| la-purahpe | poids | aucune |
-| la-purahpe | puissance | aucune |
-| la-purahpe | vmax | aucune |
-| la-s4 | couple | aucune |
-| la-sibilo | acc | aucune |
-| la-sibilo | couple | aucune |
-| la-sibilo | poids | aucune |
-| la-sibilo | puissance | aucune |
-| la-sibilo | vmax | aucune |
-| la-stratos | couple | aucune |
-| la-stratoszero | acc | aucune |
-| la-stratoszero | couple | aucune |
-| la-stratoszero | poids | aucune |
-| la-stratoszero | vmax | aucune |
-| la-theta | acc | aucune |
-| la-theta | couple | aucune |
-
-
-# Confirmations : maserati
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 110 | 51 % |
-| registre | 22 | 10 % |
-| partiel | 42 | 20 % |
-| contredit | 13 | 6 % |
-| source unique | 28 | 13 % |
-| cases vides | 125 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| ms-250f | vmax | [265] | contredit | texte en 290–305 |
-| ms-450s | prod | 10 | contredit | wikipedia fr 11 ; texte fr 11 ; texte fr 5 |
-| ms-a6 | vmax | [150] | contredit | wikipedia fr 210 |
-| ms-a6gcs | poids | [740] | contredit | wikipedia es 1100 |
-| ms-ghibli92 | boite | Manuelle 5 ou 6 rapports ou automatique 4 rapports | contredit | base nz Manuelle 6 100 % |
-| ms-indy | acc | [6.2, 7.0] | contredit | wikipedia fr 5.2 |
-| ms-kubang | prod | 2 | contredit | wikipedia fr 1 |
-| ms-levante | boite | Séquentielle 8 rapports | contredit | base nz Automatique 8 100 % |
-| ms-mc20 | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| ms-merak | acc | [7.0, 7.9] | contredit | wikipedia fr 29.5 |
-| ms-sebring | vmax | [235, 245] | contredit | texte it 220 ; wikipedia fr 220 |
-| ms-sebring | acc | [7.5, 8.5] | contredit | wikipedia fr 6.6–6.9 ; tableau fr 6.6–6.9 |
-| ms-tipo151 | poids | [973, 981] | contredit | tableau de 895 |
-| ms-3200gt | cylindree | [3.2, 3.2] | registre | base rdw 3.21–3.22 ; base nz 3.2–3.22 |
-| ms-3200gt | energie | Essence | registre | base nz Essence 100 % |
-| ms-3500gt | energie | Essence | registre | base nz Essence 100 % |
-| ms-biturbo | energie | Essence | registre | base nz Essence 100 % |
-| ms-bora | energie | Essence | registre | base nz Essence 100 % |
-| ms-folgore | poids | [2260] | registre | wikipedia it 1795–2260 ; wikipedia fr 1795 ; tableau fr 1795–2260 ; base rdw 2235 |
-| ms-ghibli67 | energie | Essence | registre | base nz Essence 100 % |
-| ms-ghibli92 | cylindree | [2.0, 2.8] | registre | base rdw 2–2.79 ; base nz 2.78–2.79 |
-| ms-ghibli92 | energie | Essence | registre | base nz Essence 100 % |
-| ms-khamsin | cylindree | [4.9, 4.9] | registre | base rdw 4.93 ; base nz 4.9 |
-| ms-khamsin | energie | Essence | registre | base nz Essence 100 % |
-| ms-kyalami | energie | Essence | registre | base nz Essence 100 % |
-| ms-levante | puissance | [275, 580] | registre | tableau en 275–598 ; wikipedia fr 250–590 ; tableau fr 250–590 ; tableau de 184–427 ; base epa 350–598 ; base rdw 279–580 ; base nz 275–590 |
-| ms-mc12 | cylindree | [5.998, 5.998] | registre | base rdw 6 |
-| ms-mc20 | energie | Essence | registre | base nz Essence 100 % |
-| ms-merak | energie | Essence | registre | base nz Essence 100 % |
-| ms-mexico | energie | Essence | registre | base nz Essence 100 % |
-| ms-mistral | cylindree | [3.5, 4.0] | registre | base rdw 3.69–4.01 ; base nz 3.69 |
-| ms-mistral | energie | Essence | registre | base nz Essence 100 % |
-| ms-qp3 | energie | Essence | registre | base nz Essence 100 % |
-| ms-sebring | energie | Essence | registre | base nz Essence 100 % |
-| ms-shamal | energie | Essence | registre | base nz Essence 100 % |
-| ms-250f | puissance | [240] | partiel | tableau fr 240–320 |
-| ms-3500gt | couple | [309, 323] | partiel | tableau de 314–343 |
-| ms-3500gt | vmax | [230, 240] | partiel | wikipedia fr 230 ; tableau de 215–245 |
-| ms-450s | puissance | [400] | partiel | texte it 400–526 ; texte en 400–526 ; wikipedia fr 420 |
-| ms-5000gt | vmax | [260, 280] | partiel | tableau es 260–270 ; wikipedia fr 270 ; texte fr 270 |
-| ms-a6 | puissance | [65] | partiel | texte it 162–193 ; texte en 66–190 ; wikipedia fr 65–200 ; base rdw 61–76 |
-| ms-a6 | poids | [1100] | partiel | base rdw 1020–1050 |
-| ms-a6 | cylindree | [1.5, 2.0] | partiel | base rdw 1.49–1.5 |
-| ms-barchetta | puissance | [305, 315] | partiel | texte en 315 |
-| ms-birdcage | puissance | [200, 250] | partiel | texte it 253 |
-| ms-birdcage | vmax | [285] | partiel | texte it 270–285 ; texte en 270 ; texte fr 350 ; tableau de 285–300 |
-| ms-biturbo | puissance | [180, 279] | partiel | texte it 180–192 ; texte en 188–250 ; base rdw 175–212 |
-| ms-biturbo | vmax | [215, 255] | partiel | texte en 235 |
-| ms-biturbo | poids | [1086, 1410] | partiel | base rdw 1090–1300 |
-| ms-bora | poids | [1535] | partiel | wikipedia it 1400 ; base rdw 1400–1580 |
-| ms-coupe | poids | [1580, 1720] | partiel | wikipedia it 1590 ; wikipedia fr 1690 |
-| ms-folgore | puissance | [761] | partiel | wikipedia fr 490–761 ; tableau fr 490–550 ; texte fr 761–1200 |
-| ms-folgore | couple | [1350] | partiel | wikipedia fr 600–1350 ; tableau fr 600–1350 |
-| ms-folgore | acc | [2.7] | partiel | wikipedia fr 3.5–3.9 ; tableau fr 2.7–3.9 |
-| ms-ghibli67 | couple | [441, 480] | partiel | tableau en 393–481 |
-| ms-ghibli67 | poids | [1430, 1530] | partiel | wikipedia it 1350 ; base rdw 1240–1680 |
-| ms-ghibli92 | couple | [373] | partiel | tableau en 373–413 ; wikipedia fr 413 |
-| ms-granturismo | acc | [4.5, 5.2] | partiel | tableau de 2.7–5.2 |
-| ms-grecale | couple | [450] | partiel | tableau it 450–620 ; tableau en 450–820 ; tableau de 450–820 |
-| ms-grecale | acc | [3.8, 5.6] | partiel | tableau en 4.1 ; tableau de 3.8–6.3 |
-| ms-grecale | energie | Essence | partiel | base ademe Hybride 83 %, Essence 17 % ; base nz Hybride 64 %, Essence 36 % |
-| ms-indy | puissance | [260, 320] | partiel | texte fr 320–335 ; base rdw 208–369 |
-| ms-indy | vmax | [240, 265] | partiel | wikipedia fr 250–285 |
-| ms-indy | poids | [1680] | partiel | wikipedia it 1585 ; wikipedia fr 1585 ; base rdw 1100–1700 |
-| ms-kyalami | puissance | [265, 280] | partiel | texte it 253–257 ; texte fr 253 ; texte en 280 ; base rdw 244–275 |
-| ms-kyalami | cylindree | [4.2, 4.2] | partiel | base rdw 4.14–4.93 ; base nz 4.93 |
-| ms-levante | energie | Essence | partiel | base nz Diesel 52 %, Essence 37 %, Hybride 10 % |
-| ms-mexico | puissance | [260, 290] | partiel | texte en 294 ; base rdw 207–297 |
-| ms-mexico | acc | [6.8, 7.2] | partiel | wikipedia fr 6.5 |
-| ms-mistral | vmax | [245, 255] | partiel | texte en 225–233 ; wikipedia fr 225–257 ; tableau de 230–245 |
-| ms-mistral | poids | [1430] | partiel | wikipedia it 1300 ; wikipedia fr 1200 ; base rdw 1200–1485 |
-| ms-qp1 | poids | [1650] | partiel | base rdw 1650–1770 |
-| ms-qp3 | poids | [1969] | partiel | tableau de 2081 ; base rdw 1513–2047 |
-| ms-qp6 | couple | [500, 710] | partiel | tableau en 362–729 |
-| ms-qp6 | vmax | [240, 307] | partiel | texte it 283–326 ; tableau en 223–326 ; texte en 230–270 |
-| ms-tipo151 | vmax | [300, 310] | partiel | texte en 310 ; tableau de 330 |
-| ms-tipo26 | poids | [720, 780] | partiel | wikipedia en 800 |
-| ms-250f | poids | [550, 670] | source unique | — |
-| ms-300s | acc | [5.0] | source unique | — |
-| ms-3200gt | acc | [4.9, 5.1] | source unique | — |
-| ms-4cl | puissance | [220] | source unique | — |
-| ms-4cl | poids | [635] | source unique | — |
-| ms-4cl | prod | 9 | source unique | — |
-| ms-alfieri | vmax | [300] | source unique | — |
-| ms-alfieri | acc | [2.0] | source unique | — |
-| ms-alfieri | prod | 1 | source unique | — |
-| ms-barchetta | acc | [4.5] | source unique | — |
-| ms-birdcage75 | prod | 1 | source unique | — |
-| ms-boomerang | acc | [6.2] | source unique | — |
-| ms-chubasco | prod | 1 | source unique | — |
-| ms-eldorado | poids | [758] | source unique | — |
-| ms-ghibli67 | acc | [6.8] | source unique | — |
-| ms-ghibli92 | prod | 2679 | source unique | texte it 2380 ; texte it 60 ; texte it 35 ; texte it 27 ; texte en 23 ; texte es 1063 ; texte de 2183 ; texte de 86 ; texte de 34 ; registres (minimum) 51 |
-| ms-khamsin | couple | [486] | source unique | — |
-| ms-khamsin | acc | [7.3] | source unique | — |
-| ms-kyalami | couple | [422] | source unique | — |
-| ms-kyalami | acc | [7.6] | source unique | — |
-| ms-mc12 | vmax | [330] | source unique | — |
-| ms-mc12gt1 | poids | [1497] | source unique | — |
-| ms-mcxtrema | couple | [1100] | source unique | — |
-| ms-merak | couple | [255] | source unique | — |
-| ms-mistral | acc | [7.0] | source unique | — |
-| ms-sebring | couple | [350, 378] | source unique | — |
-| ms-sebring | prod | 591 | source unique | texte it 348 ; texte it 243 ; texte en 348 ; texte en 247 ; texte es 348 ; texte es 243 ; texte de 348 ; texte de 243 ; registres (minimum) 20 |
-| ms-shamal | couple | [435] | source unique | — |
-
-## Cases vides (125), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| ms-250f | prod | texte de 22 |
-| ms-3200gt | boite | base nz Manuelle 6 77 %, Automatique 5 23 % |
-| ms-3200gt | prod | texte it 4795 ; texte en 4795 ; texte en 259 ; texte es 250 ; texte es 75 ; texte es 10 ; texte de 150 ; registres (minimum) 180 |
-| ms-3500gt | cylindree | base rdw 3.48–3.5 ; base nz 3.48–3.5 |
-| ms-5000gt | cylindree | base rdw 4.69 |
-| ms-a6gcs | prod | texte it 60 ; texte it 59 ; texte it 15 ; texte it 2 ; texte en 60 ; texte es 63 ; texte de 59 ; texte de 23 ; texte de 16 |
-| ms-a6gcs | puissance | texte it 162–193 ; texte en 66–190 |
-| ms-alfieri | puissance | texte en 416–466 |
-| ms-birdcage75 | puissance | texte en 710 |
-| ms-biturbo | cylindree | base rdw 2–2.49 ; base nz 2–3 |
-| ms-biturbo | prod | texte it 5000 ; texte it 2810 ; texte it 1038 ; texte it 230 ; texte it 77 ; texte it 35 ; texte en 40000 ; texte en 955 ; texte en 469 ; texte en 230 ; texte en 105 ; texte en 77 ; texte en 25 ; texte de 38000 ; texte de 3000 ; texte de 469 ; texte de 369 ; texte de 291 ; texte de 220 ; texte de 77 ; registres (minimum) 132 |
-| ms-bora | cylindree | base rdw 4.71–4.93 ; base nz 4.7–4.9 |
-| ms-bora | puissance | texte en 284–330 ; base rdw 265–331 |
-| ms-coupe | prod | texte en 13423 ; texte en 181 ; texte en 35 |
-| ms-folgore | prod | texte fr 150 ; registres (minimum) 9 |
-| ms-ghibli13 | cylindree | base rdw 2–3.8 ; base nz 2–3.8 |
-| ms-ghibli13 | prod | texte en 6000 ; texte en 103 ; texte en 100 ; texte fr 25000 ; texte ja 3500 ; texte de 103 ; registres (minimum) 526 |
-| ms-ghibli67 | cylindree | base rdw 4.14–4.93 ; base nz 4.7 |
-| ms-ghibli67 | prod | texte de 1250 ; texte de 1200 ; texte de 25 ; registres (minimum) 23 |
-| ms-granturismo | boite | base ademe_archives Automatique 6 96 %, Manuelle 6 4 % ; base nz Automatique 6 100 % |
-| ms-granturismo | cylindree | base rdw 4.24–4.69 ; base nz 4.2–4.69 |
-| ms-grecale | cylindree | base ademe 2–2.99 ; base rdw 2–2.99 ; base nz 2–2.99 |
-| ms-grecale | prod | texte de 200 ; texte de 100 ; registres (minimum) 276 |
-| ms-indy | cylindree | base rdw 4.14–4.93 |
-| ms-levante | cylindree | base rdw 2–3.8 ; base nz 2–3.8 |
-| ms-levante | prod | texte fr 150 ; texte fr 100 ; texte es 50000 ; registres (minimum) 626 |
-| ms-mc12 | prod | texte it 25 ; texte es 60 ; texte es 30 ; texte fr 25 ; texte de 25 ; registres (minimum) 1 |
-| ms-mc20 | cylindree | base rdw 2.99 ; base nz 2.99 |
-| ms-mc20 | prod | texte en 62 ; texte fr 62 ; texte fr 60 ; texte fr 50 ; texte de 914 ; texte de 62 ; texte de 50 ; texte de 20 ; registres (minimum) 36 |
-| ms-merak | cylindree | base rdw 2–2.97 ; base nz 2.96–3 |
-| ms-mexico | cylindree | base rdw 4.14–4.72 ; base nz 4.14–4.72 |
-| ms-qp1 | acc | tableau en 4.5–6.4 |
-| ms-qp1 | couple | tableau en 362–729 |
-| ms-qp1 | cylindree | base rdw 4.13–4.14 |
-| ms-qp1 | prod | texte en 5000 ; texte en 2400 ; texte en 2155 ; texte en 120 ; texte en 100 ; texte en 53 ; texte en 50 ; texte de 260 ; registres (minimum) 10 |
-| ms-qp1 | puissance | tableau en 255–580 ; texte en 255–568 ; base rdw 239–295 |
-| ms-qp1 | vmax | tableau en 223–326 ; texte en 230–270 |
-| ms-qp3 | acc | tableau en 4.5–6.4 |
-| ms-qp3 | boite | base nz Automatique 4 100 % |
-| ms-qp3 | couple | tableau en 362–729 ; tableau de 392 |
-| ms-qp3 | cylindree | base rdw 2–4.93 ; base nz 2.79–4.93 |
-| ms-qp3 | prod | texte it 2141 ; texte it 53 ; texte en 5000 ; texte en 2400 ; texte en 2155 ; texte en 120 ; texte en 100 ; texte en 53 ; texte en 50 ; texte de 2200 ; texte de 2088 ; texte de 53 ; registres (minimum) 141 |
-| ms-qp3 | puissance | tableau en 255–580 ; texte en 255–568 ; tableau de 255–300 ; base rdw 259–346 ; base nz 284 |
-| ms-qp3 | vmax | texte it 230 ; tableau en 223–326 ; texte en 230–270 ; tableau de 214–230 |
-| ms-qp5 | acc | tableau en 4.5–6.4 |
-| ms-qp5 | boite | base ademe_archives Automatique 6 100 % ; base nz Automatique 6 62 %, Manuelle 6 38 % |
-| ms-qp5 | couple | tableau en 362–729 |
-| ms-qp5 | cylindree | base rdw 4.24–4.69 ; base nz 4.2–4.7 |
-| ms-qp5 | prod | texte it 24000 ; texte it 15000 ; texte it 1000 ; texte it 60 ; texte en 5000 ; texte en 2400 ; texte en 2155 ; texte en 120 ; texte en 100 ; texte en 53 ; texte en 50 ; registres (minimum) 568 |
-| ms-qp5 | vmax | texte it 280–285 ; tableau en 223–326 ; texte en 230–270 |
-| ms-qp6 | boite | base ademe_archives Automatique 8 100 % ; base nz Automatique 8 100 % |
-| ms-qp6 | cylindree | base rdw 2.98–3.8 ; base nz 2.97–3.8 |
-| ms-qp6 | prod | texte en 5000 ; texte en 2400 ; texte en 2155 ; texte en 120 ; texte en 100 ; texte en 53 ; texte en 50 ; registres (minimum) 156 |
-| ms-sebring | cylindree | base rdw 3.48–5.7 ; base nz 3.69 |
-| ms-shamal | cylindree | base rdw 3.21–3.22 ; base nz 3.2–3.22 |
-| ms-tipo26 | prod | texte en 13 |
-| ms-tipo26 | vmax | texte it 230 ; texte en 205–220 |
-| ms-v4 | puissance | texte it 305–360 |
-| ms-v4 | vmax | texte it 260 |
-| ms-250f | acc | aucune |
-| ms-250f | couple | aucune |
-| ms-300s | couple | aucune |
-| ms-3500gt | acc | aucune |
-| ms-450s | acc | aucune |
-| ms-450s | couple | aucune |
-| ms-4cl | acc | aucune |
-| ms-4cl | couple | aucune |
-| ms-4cl | vmax | aucune |
-| ms-5000gt | acc | aucune |
-| ms-5000gt | couple | aucune |
-| ms-8ctf | acc | aucune |
-| ms-8ctf | couple | aucune |
-| ms-8ctf | prod | aucune |
-| ms-a6 | acc | aucune |
-| ms-a6 | couple | aucune |
-| ms-a6gcs | acc | aucune |
-| ms-a6gcs | couple | aucune |
-| ms-a6gcs | vmax | aucune |
-| ms-alfieri | couple | aucune |
-| ms-alfieri | poids | aucune |
-| ms-barchetta | couple | aucune |
-| ms-birdcage | acc | aucune |
-| ms-birdcage | couple | aucune |
-| ms-birdcage75 | acc | aucune |
-| ms-birdcage75 | couple | aucune |
-| ms-birdcage75 | vmax | aucune |
-| ms-biturbo | acc | aucune |
-| ms-biturbo | couple | aucune |
-| ms-boomerang | couple | aucune |
-| ms-bora | acc | aucune |
-| ms-bora | couple | aucune |
-| ms-chubasco | acc | aucune |
-| ms-chubasco | couple | aucune |
-| ms-chubasco | poids | aucune |
-| ms-chubasco | puissance | aucune |
-| ms-chubasco | vmax | aucune |
-| ms-eldorado | acc | aucune |
-| ms-eldorado | couple | aucune |
-| ms-eldorado | prod | aucune |
-| ms-eldorado | puissance | aucune |
-| ms-eldorado | vmax | aucune |
-| ms-indy | couple | aucune |
-| ms-kubang | acc | aucune |
-| ms-kubang | couple | aucune |
-| ms-kubang | poids | aucune |
-| ms-kubang | puissance | aucune |
-| ms-kubang | vmax | aucune |
-| ms-mc12gt1 | acc | aucune |
-| ms-mc12gt1 | couple | aucune |
-| ms-mc12gt1 | prod | aucune |
-| ms-mc12gt1 | puissance | aucune |
-| ms-mc12gt1 | vmax | aucune |
-| ms-mcxtrema | acc | aucune |
-| ms-mcxtrema | vmax | aucune |
-| ms-mexico | couple | aucune |
-| ms-mistral | couple | aucune |
-| ms-tipo151 | acc | aucune |
-| ms-tipo151 | couple | aucune |
-| ms-tipo151 | prod | aucune |
-| ms-tipo26 | acc | aucune |
-| ms-tipo26 | couple | aucune |
-| ms-v4 | acc | aucune |
-| ms-v4 | couple | aucune |
-| ms-v4 | poids | aucune |
-| ms-v4 | prod | aucune |
-
-
-# Confirmations : matra
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 20 | 56 % |
-| registre | 4 | 11 % |
-| partiel | 6 | 17 % |
+| confirmé | 1 | 33 % |
+| registre | 0 | 0 % |
+| partiel | 0 | 0 % |
 | contredit | 0 | 0 % |
-| source unique | 6 | 17 % |
-| cases vides | 11 | |
+| source unique | 2 | 67 % |
+| cases vides | 15 | |
 
 ## À vérifier à la main (contredit, registre, partiel, source unique)
 
 | Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
 | --- | --- | --- | --- | --- |
-| fr-bagheera | cylindree | [1.3, 1.4] | registre | base rdw 1.29–1.44 |
-| fr-matra530 | poids | [860, 935] | registre | wikipedia it 860 ; tableau it 860 ; tableau en 860 ; base rdw 843–933 |
-| fr-matra530 | cylindree | [1.7, 1.7] | registre | base rdw 1.69 |
-| fr-rancho | cylindree | [1.4, 1.4] | registre | base rdw 1.42–1.44 |
-| fr-matradjet | puissance | [70, 95] | partiel | texte it 70–105 ; base rdw 67–69 |
-| fr-matradjet | vmax | [170, 210] | partiel | texte en 165–190 |
-| fr-matradjet | poids | [540, 740] | partiel | wikipedia it 600–650 ; wikipedia en 660 ; base rdw 705–750 |
-| fr-matradjet | cylindree | [1.1, 1.1] | partiel | base rdw 1.11–1.4 |
-| fr-murena | acc | [8.4, 11.8] | partiel | tableau it 3–11 |
-| fr-murena | cylindree | [1.6, 2.2] | partiel | base rdw 1.58–2.96 |
-| fr-matra530 | acc | [14.6] | source unique | — |
-| fr-matradjet | couple | [98] | source unique | — |
-| fr-matradjet | acc | [11.7] | source unique | — |
-| fr-ms670 | puissance | [450] | source unique | — |
-| fr-ms670 | poids | [675, 700] | source unique | — |
-| fr-ms80 | puissance | [430] | source unique | — |
+| alp-a350 | poids | [540] | source unique | — |
+| alp-a526 | poids | [770] | source unique | — |
 
-## Cases vides (11), avec les pistes trouvées
+## Cases vides (15), avec les pistes trouvées
 
 | Carte | Case | Pistes |
 | --- | --- | --- |
-| fr-ms670 | acc | aucune |
-| fr-ms670 | couple | aucune |
-| fr-ms670 | prod | aucune |
-| fr-ms670 | vmax | aucune |
-| fr-ms80 | acc | aucune |
-| fr-ms80 | couple | aucune |
-| fr-ms80 | prod | aucune |
-| fr-ms80 | vmax | aucune |
-| fr-rancho | acc | aucune |
-| fr-rancho | couple | aucune |
-| fr-rancho | vmax | aucune |
+| alp-a350 | acc | aucune |
+| alp-a350 | couple | aucune |
+| alp-a350 | prod | aucune |
+| alp-a350 | vmax | aucune |
+| alp-a524 | acc | aucune |
+| alp-a524 | couple | aucune |
+| alp-a524 | poids | aucune |
+| alp-a524 | prod | aucune |
+| alp-a524 | puissance | aucune |
+| alp-a524 | vmax | aucune |
+| alp-a526 | acc | aucune |
+| alp-a526 | couple | aucune |
+| alp-a526 | prod | aucune |
+| alp-a526 | puissance | aucune |
+| alp-a526 | vmax | aucune |
 
 
-# Confirmations : peugeot
+# Confirmations : bugatti-maj
 
 Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
 
 | Statut | Chiffres | Part |
 | --- | --- | --- |
-| confirmé | 228 | 37 % |
-| registre | 123 | 20 % |
-| partiel | 139 | 23 % |
-| contredit | 28 | 5 % |
-| source unique | 95 | 15 % |
-| cases vides | 246 | |
+| confirmé | 32 | 32 % |
+| registre | 0 | 0 % |
+| partiel | 5 | 5 % |
+| contredit | 11 | 11 % |
+| source unique | 53 | 52 % |
+| cases vides | 146 | |
 
 ## À vérifier à la main (contredit, registre, partiel, source unique)
 
 | Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
 | --- | --- | --- | --- | --- |
-| pg-107 | boite | Manuelle 5 rapports ou robotisée 5 rapports | contredit | base ademe_archives Manuelle 5 70 %, Automatique 5 30 % |
-| pg-108 | boite | Manuelle 5 rapports ou robotisée 5 rapports | contredit | base ademe_archives Manuelle 5 83 %, Automatique 5 17 % |
-| pg-2008dkr | puissance | [340] | contredit | texte it 100–131 ; tableau de 68–131 |
-| pg-205t16 | acc | [6.0] | contredit | wikipedia fr 6.8 |
-| pg-206wrc | puissance | [300] | contredit | texte fr 325 |
-| pg-207s2000 | puissance | [280] | contredit | texte fr 300 |
-| pg-2081 | boite | Manuelle 5 ou 6 rapports ou robotisée 5 rapports | contredit | base ademe_archives Manuelle 5 68 %, Manuelle 6 13 %, Automatique 5 10 %, Automatique 4 6 %, Automatique 6 4 % ; base nz Automatique 4 61 %, Automatique 6 32 %, Manuelle 5 7 % |
-| pg-208t16 | puissance | [875] | contredit | tableau de 68–208 |
-| pg-208t16 | poids | [875] | contredit | tableau en 960–1165 |
-| pg-30083 | energie | Électrique | contredit | base ademe Hybride 100 % ; base nz Hybride 100 % |
-| pg-3008dkr | puissance | [340] | contredit | texte it 136–225 |
-| pg-306maxi | puissance | [280] | contredit | tableau es 55–163 ; tableau it 68–132 ; tableau de 55–163 |
-| pg-4007 | energie | Essence | contredit | base ademe_archives Diesel 100 % ; base nz Diesel 100 % |
-| pg-4007 | boite | Manuelle 5 ou 6 rapports ou automatique 6 rapports ou robotisée | contredit | base ademe_archives Manuelle 6 57 %, Automatique 6 43 % ; base nz Automatique 6 100 % |
-| pg-401 | vmax | [110] | contredit | texte fr 100 |
-| pg-402darlmat | puissance | [70] | contredit | texte en 44–56 ; texte it 55–60 |
-| pg-402darlmat | vmax | [150] | contredit | texte fr 125 ; texte en 105–125 ; texte it 180 |
-| pg-405 | acc | [7.1] | contredit | wikipedia fr 6.5 |
-| pg-405 | boite | Manuelle 5 rapports ou automatique 4 rapports | contredit | base nz Manuelle 5 100 % |
-| pg-405mi16 | acc | [7.1] | contredit | wikipedia fr 6.5 |
-| pg-50083 | energie | Électrique | contredit | base nz Hybride 100 % |
-| pg-50083 | boite | Automatique 6 ou 7 rapports | contredit | base nz Variation continue 100 % |
-| pg-601 | vmax | [120] | contredit | texte en 105–110 |
-| pg-905 | puissance | [650, 700] | contredit | texte en 725 ; texte it 620 |
-| pg-bebe | poids | [350] | contredit | wikipedia fr 330 ; wikipedia it 330 |
-| pg-ion | boite | Réducteur | contredit | base ademe_archives Variation continue 100 % |
-| pg-proxima | puissance | [600] | contredit | texte en 689 |
-| pg-proxima | poids | [1374] | contredit | wikipedia en 1080 |
-| pg-1007 | cylindree | [1.4, 1.6] | registre | base rdw 1.36–1.59 ; base nz 1.36 |
-| pg-106 | cylindree | [1.0, 1.6] | registre | base rdw 0.95–1.59 ; base nz 1.12–1.6 |
-| pg-106 | boite | Manuelle 5 rapports | registre | base nz Manuelle 5 100 % |
-| pg-106gti | puissance | [120] | registre | texte fr 95 ; tableau es 45–120 ; texte it 100–103 ; texte en 15 ; tableau de 33–87 ; base nz 118 |
-| pg-106gti | cylindree | [1.6, 1.6] | registre | base nz 1.59 |
-| pg-106gti | energie | Essence | registre | base nz Essence 100 % |
-| pg-106gti | boite | Manuelle 5 rapports | registre | base nz Manuelle 5 100 % |
-| pg-106rallye | poids | [825] | registre | wikipedia es 1000 ; wikipedia it 850–930 ; wikipedia en 790–950 ; base rdw 800–816 |
-| pg-106rallye | cylindree | [1.3, 1.6] | registre | base rdw 1.29–1.59 ; base nz 1.29 |
-| pg-106rallye | energie | Essence | registre | base nz Essence 100 % |
-| pg-107 | cylindree | [1.0, 1.0] | registre | base rdw 1 ; base nz 1 |
-| pg-108 | cylindree | [1.0, 1.2] | registre | base rdw 1–1.2 ; base nz 1.2 |
-| pg-20081 | cylindree | [1.2, 1.6] | registre | base rdw 1.2–1.6 ; base nz 1.2–1.6 |
-| pg-20082 | cylindree | [1.2, 1.2] | registre | base ademe 1.2–1.5 ; base rdw 1.2–1.5 ; base nz 1.2 |
-| pg-20082 | energie | Essence | registre | base ademe Diesel 82 %, Électrique 14 %, Essence 4 % ; base nz Essence 61 %, Électrique 27 %, Hybride 12 % |
-| pg-201 | cylindree | [1.1, 1.3] | registre | base rdw 0.99–1.31 |
-| pg-202 | cylindree | [1.1, 1.1] | registre | base rdw 1.1–1.29 ; base nz 1.13 |
-| pg-202 | energie | Essence | registre | base nz Essence 100 % |
-| pg-203 | cylindree | [1.3, 1.3] | registre | base rdw 1.2–1.39 ; base nz 1–1.46 |
-| pg-203 | energie | Essence | registre | base nz Essence 100 % |
-| pg-204 | energie | Essence | registre | base nz Essence 100 % |
-| pg-205 | cylindree | [1.0, 1.9] | registre | base rdw 0.95–1.91 ; base nz 0.95–1.91 |
-| pg-205 | energie | Essence | registre | base nz Essence 100 % |
-| pg-205gti | cylindree | [1.6, 1.9] | registre | base rdw 1.58–2 ; base nz 1.58–1.99 |
-| pg-205gti | energie | Essence | registre | base nz Essence 100 % |
-| pg-206 | cylindree | [1.1, 2.0] | registre | base rdw 1.12–2 ; base nz 1.36–2 |
-| pg-206 | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Manuelle 5 55 %, Automatique 4 39 %, Automatique 6 6 % |
-| pg-206rc | cylindree | [2.0, 2.0] | registre | base rdw 2 |
-| pg-207 | puissance | [73, 175] | registre | texte it 92–150 ; base ademe_archives 68–174 ; base rdw 66–142 ; base nz 73–174 |
-| pg-207 | cylindree | [1.4, 1.6] | registre | base rdw 1.36–1.6 ; base nz 1.36–1.6 |
-| pg-2081 | cylindree | [1.0, 1.6] | registre | base rdw 1–1.6 ; base nz 1.19–1.6 |
-| pg-2082 | cylindree | [1.2, 1.2] | registre | base ademe 1.2–1.5 ; base rdw 1.2 ; base nz 1.2 |
-| pg-208gti | puissance | [200, 208] | registre | tableau de 68–208 ; base nz 200–208 |
-| pg-208gti | cylindree | [1.6, 1.6] | registre | base nz 1.6 |
-| pg-208gti | energie | Essence | registre | base nz Essence 100 % |
-| pg-208gti | boite | Manuelle 6 rapports | registre | base nz Manuelle 6 100 % |
-| pg-30081 | cylindree | [1.6, 2.0] | registre | base rdw 1.2–2 ; base nz 1.56–2 |
-| pg-30081 | energie | Essence | registre | base ademe_archives Diesel 53 %, Essence 31 %, Hybride 16 % ; base nz Essence 55 %, Diesel 45 % |
-| pg-30082 | energie | Essence | registre | base nz Essence 76 %, Diesel 18 %, Hybride 6 % |
-| pg-30082 | boite | Manuelle 6 rapports ou automatique 6 ou 8 rapports | registre | base nz Automatique 6 67 %, Automatique 8 33 % |
-| pg-30083 | boite | Automatique 6 ou 7 rapports | registre | base ademe Automatique 8 100 % ; base nz Automatique 6 100 % |
-| pg-301 | cylindree | [1.5, 1.5] | registre | base rdw 1.47–1.6 |
-| pg-302 | poids | [1110] | registre | base rdw 1096–1160 |
-| pg-302 | cylindree | [1.8, 1.8] | registre | base rdw 1.76 ; base nz 1.76 |
-| pg-302 | energie | Essence | registre | base nz Essence 100 % |
-| pg-304 | cylindree | [1.3, 1.3] | registre | base rdw 1.13–1.4 ; base nz 1.29–1.3 |
-| pg-304 | energie | Essence | registre | base nz Essence 100 % |
-| pg-305 | cylindree | [1.3, 1.9] | registre | base rdw 1.29–2 ; base nz 1.6 |
-| pg-305 | energie | Essence | registre | base nz Essence 100 % |
-| pg-306 | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Manuelle 5 62 %, Automatique 4 26 %, Manuelle 6 11 % |
-| pg-306s16 | cylindree | [2.0, 2.0] | registre | base rdw 2 ; base nz 1.99–2 |
-| pg-306s16 | energie | Essence | registre | base nz Essence 100 % |
-| pg-306s16 | boite | Manuelle 5 ou 6 rapports | registre | base nz Manuelle 5 100 % |
-| pg-307 | poids | [1158, 1510] | registre | tableau es 1142–1354 ; tableau de 1515–1685 ; base rdw 1117–1473 |
-| pg-307 | cylindree | [1.4, 2.0] | registre | base rdw 1.36–2 ; base nz 1.36–2 |
-| pg-307 | boite | Manuelle 5 ou 6 rapports ou automatique 4 rapports | registre | base nz Automatique 4 62 %, Manuelle 5 25 %, Automatique 6 12 % |
-| pg-3081 | cylindree | [1.4, 1.6] | registre | base rdw 1.4–1.6 ; base nz 1.56–2 |
-| pg-3081 | energie | Essence | registre | base ademe_archives Diesel 56 %, Essence 41 %, Éthanol 3 % ; base nz Essence 57 %, Diesel 43 % |
-| pg-3082 | cylindree | [1.2, 2.0] | registre | base rdw 1.2–2 ; base nz 1.2–2 |
-| pg-3082 | energie | Essence | registre | base ademe_archives Diesel 50 %, Essence 43 %, Hybride 7 % ; base nz Essence 80 %, Diesel 20 % |
-| pg-3083 | poids | [1203, 1633] | registre | wikipedia it 1329–1708 ; tableau it 1329–1762 ; tableau de 1329–1775 ; base ademe 1254–1343 ; base rdw 1233–1691 |
-| pg-3083 | boite | Automatique 8 rapports | registre | base ademe Manuelle 6 100 % ; base nz Automatique 8 100 % |
-| pg-308gti | cylindree | [1.6, 1.6] | registre | base nz 1.6 |
-| pg-308gti | energie | Essence | registre | base nz Essence 100 % |
-| pg-308gti | boite | Manuelle 6 rapports | registre | base nz Manuelle 6 100 % |
-| pg-309 | cylindree | [1.1, 1.9] | registre | base rdw 1.12–1.91 ; base nz 1.3–2 |
-| pg-309 | energie | Essence | registre | base nz Essence 100 % |
-| pg-4007 | cylindree | [2.2, 2.4] | registre | base rdw 2.18–2.36 ; base nz 2.18 |
-| pg-4008 | energie | Essence | registre | base ademe_archives Diesel 100 % ; base nz Essence 100 % |
-| pg-401 | cylindree | [1.7, 1.7] | registre | base rdw 1.7–1.72 |
-| pg-402 | cylindree | [2.0, 2.1] | registre | base rdw 1.99–2.15 |
-| pg-403 | energie | Essence | registre | base nz Essence 100 % |
-| pg-404 | cylindree | [1.6, 1.9] | registre | base rdw 1.5–1.95 ; base nz 1.47–5.74 |
-| pg-404 | energie | Essence | registre | base nz Essence 100 % |
-| pg-405 | poids | [1020, 1430] | registre | wikipedia fr 970–1340 ; wikipedia it 970–1340 ; base rdw 987–1380 |
-| pg-405 | cylindree | [1.6, 2.0] | registre | base rdw 1.57–2 ; base nz 1.77–2 |
-| pg-405mi16 | puissance | [160] | registre | texte fr 65–90 ; base nz 158 |
-| pg-405mi16 | cylindree | [1.9, 1.9] | registre | base nz 1.9–2 |
-| pg-405mi16 | energie | Essence | registre | base nz Essence 100 % |
-| pg-405mi16 | boite | Manuelle 5 rapports | registre | base nz Manuelle 5 100 % |
-| pg-406 | cylindree | [1.6, 3.0] | registre | base rdw 1.75–2.95 ; base nz 1.91–2.95 |
-| pg-406 | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Manuelle 5 58 %, Automatique 4 42 % |
-| pg-407 | cylindree | [1.6, 3.0] | registre | base rdw 1.56–2.99 ; base nz 2–2.95 |
-| pg-408 | poids | [1393, 1806] | registre | wikipedia en 1393–1706 ; wikipedia it 1467–1931 ; base rdw 1367–1781 |
-| pg-408 | cylindree | [1.2, 1.6] | registre | base rdw 1.2–1.6 ; base nz 1.2–1.6 |
-| pg-408 | energie | Hybride | registre | base nz Hybride 100 % |
-| pg-408 | boite | Automatique 8 rapports | registre | base nz Automatique 6 80 %, Automatique 8 20 % |
-| pg-50081 | cylindree | [1.6, 2.0] | registre | base rdw 1.2–2 ; base nz 1.56–2 |
-| pg-50081 | energie | Essence | registre | base ademe_archives Diesel 58 %, Essence 34 %, Hybride 8 % ; base nz Essence 62 %, Diesel 38 % |
-| pg-50082 | energie | Essence | registre | base nz Essence 64 %, Diesel 36 % |
-| pg-50082 | boite | Manuelle 6 rapports ou automatique 6 ou 8 rapports | registre | base nz Automatique 8 67 %, Automatique 6 33 % |
-| pg-504 | energie | Essence | registre | base nz Essence 100 % |
-| pg-505 | puissance | [73, 180] | registre | texte it 80–160 ; tableau en 70–180 ; texte en 96–162 ; base rdw 71–175 |
-| pg-505 | cylindree | [1.8, 2.8] | registre | base rdw 1.8–2.85 ; base nz 1.97–2.85 |
-| pg-505 | energie | Essence | registre | base nz Essence 100 % |
-| pg-5081 | cylindree | [1.6, 2.2] | registre | base rdw 1.56–2.18 ; base nz 1.59–2.18 |
-| pg-5082 | energie | Essence | registre | base ademe Hybride 100 % ; base nz Essence 100 % |
-| pg-601 | cylindree | [2.1, 2.1] | registre | base rdw 2.15 |
-| pg-604 | cylindree | [2.7, 2.7] | registre | base rdw 2–3 ; base nz 2.6–2.66 |
-| pg-604 | energie | Essence | registre | base nz Essence 100 % |
-| pg-605 | cylindree | [2.0, 3.0] | registre | base rdw 2–2.98 ; base nz 2.96–3 |
-| pg-605 | energie | Essence | registre | base nz Essence 100 % |
-| pg-605 | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Automatique 4 100 % |
-| pg-607 | cylindree | [2.0, 3.0] | registre | base rdw 2–2.95 ; base nz 2.23–2.95 |
-| pg-607 | energie | Essence | registre | base ademe_archives Diesel 51 %, Essence 49 % ; base nz Essence 100 % |
-| pg-607 | boite | Manuelle 5 ou 6 rapports ou automatique 4 ou 6 rapports | registre | base nz Automatique 6 52 %, Automatique 4 48 % |
-| pg-806 | cylindree | [1.8, 2.0] | registre | base rdw 1.91–2.09 ; base nz 1.91 |
-| pg-807 | cylindree | [2.0, 3.0] | registre | base rdw 2–2.95 ; base nz 2 |
-| pg-807 | energie | Essence | registre | base ademe_archives Diesel 71 %, Essence 29 % ; base nz Essence 50 %, Diesel 50 % |
-| pg-bipper | cylindree | [1.3, 1.4] | registre | base rdw 1.25–1.4 |
-| pg-boxer1 | cylindree | [1.9, 2.8] | registre | base rdw 1.91–2.8 ; base nz 1.91–2.8 |
-| pg-boxer1 | energie | Diesel | registre | base nz Diesel 88 %, Essence 12 % |
-| pg-boxer2 | cylindree | [2.0, 3.0] | registre | base rdw 2–3 ; base nz 2–3 |
-| pg-expert1 | cylindree | [1.6, 2.0] | registre | base rdw 1.58–2 |
-| pg-expert2 | cylindree | [1.6, 2.0] | registre | base rdw 1.56–2 ; base nz 2 |
-| pg-expert3 | cylindree | [1.5, 2.0] | registre | base rdw 1.5–2 ; base nz 2 |
-| pg-expert3 | energie | Diesel | registre | base ademe Électrique 100 % ; base nz Diesel 79 %, Électrique 21 % |
-| pg-expert3 | boite | Manuelle 6 rapports ou automatique 6 ou 8 rapports | registre | base ademe Variation continue 100 % ; base nz Automatique 8 100 % |
-| pg-j5 | cylindree | [2.0, 2.5] | registre | base rdw 1.97–2.5 ; base nz 2.49–2.5 |
-| pg-j5 | energie | Diesel | registre | base nz Diesel 100 % |
-| pg-partner1 | energie | Diesel | registre | base ademe_archives Essence 50 %, Diesel 44 %, Gaz naturel 6 % ; base nz Diesel 100 % |
-| pg-partner2 | cylindree | [1.6, 1.6] | registre | base rdw 1.2–1.6 ; base nz 1.56–1.6 |
-| pg-rcz | cylindree | [1.6, 2.0] | registre | base rdw 1.6–2 ; base nz 1.59–2 |
-| pg-1007 | couple | [118, 260] | partiel | tableau de 118–245 |
-| pg-1007 | acc | [4.0, 16.0] | partiel | tableau de 11.1–16.6 |
-| pg-1007 | poids | [1291] | partiel | wikipedia it 1140–1273 ; base rdw 1115–1191 |
-| pg-104 | puissance | [45, 80] | partiel | texte it 57–80 ; base rdw 45–72 |
-| pg-104 | cylindree | [0.95, 1.4] | partiel | base rdw 0.95–1.22 |
-| pg-104zs | puissance | [66, 80] | partiel | texte it 57–80 ; base rdw 85 |
-| pg-104zs | cylindree | [1.1, 1.4] | partiel | base rdw 1.36 |
-| pg-106 | vmax | [140, 205] | partiel | texte fr 90 ; tableau es 145–205 ; texte en 90 |
-| pg-106 | poids | [1000] | partiel | wikipedia fr 760–1060 ; wikipedia it 850–930 ; wikipedia en 790–950 ; base rdw 748–926 |
-| pg-106gti | vmax | [205] | partiel | texte fr 90 ; tableau es 145–205 ; texte en 90 |
-| pg-106gti | acc | [8.7] | partiel | tableau es 8.7–21 ; tableau de 8.7–21 |
-| pg-106rallye | vmax | [190] | partiel | texte fr 90 ; tableau es 145–205 ; texte en 90 |
-| pg-107 | puissance | [68] | partiel | base ademe_archives 54–68 ; base rdw 62–74 |
-| pg-20081 | puissance | [82, 130] | partiel | texte it 100–131 ; tableau de 68–131 ; base ademe_archives 68–120 ; base rdw 76–134 ; base nz 110–120 |
-| pg-20082 | vmax | [183, 206] | partiel | tableau de 150–208 |
-| pg-20082 | poids | [1189, 1372] | partiel | wikipedia it 1192–1548 ; tableau de 1263–1623 ; base ademe 1205–1548 ; base rdw 1163–1523 |
-| pg-201 | vmax | [80, 95] | partiel | texte fr 85 ; tableau it 60–100 ; texte it 60 ; texte en 80–100 |
-| pg-203 | poids | [950] | partiel | wikipedia it 940–1100 ; tableau it 915–1200 ; base rdw 880–1140 |
-| pg-204 | puissance | [53] | partiel | texte it 53–59 ; base rdw 40–80 |
-| pg-204 | poids | [851] | partiel | wikipedia fr 850–955 ; wikipedia it 880–955 ; base rdw 750–950 |
-| pg-204 | cylindree | [1.1, 1.1] | partiel | base rdw 1.1–1.36 ; base nz 1.13–1.36 |
-| pg-205 | puissance | [45, 130] | partiel | texte en 76–128 ; base rdw 46–109 |
-| pg-205 | vmax | [135, 205] | partiel | texte fr 193–204 ; texte en 50–100 |
-| pg-205gti | puissance | [105, 130] | partiel | texte en 76–128 ; base rdw 101–157 |
-| pg-205gti | acc | [7.8, 8.5] | partiel | wikipedia es 6.8 ; tableau es 6.8–18.8 ; tableau de 6–15.1 |
-| pg-205gti | poids | [850, 910] | partiel | wikipedia en 740–935 ; wikipedia it 740–935 ; tableau de 790–1145 ; base rdw 770–950 |
-| pg-205rallye | puissance | [103] | partiel | texte en 76–128 ; base rdw 97–157 |
-| pg-205rallye | vmax | [190] | partiel | texte fr 193–204 ; texte en 50–100 |
-| pg-205rallye | poids | [790] | partiel | wikipedia en 740–935 ; wikipedia it 740–935 ; tableau de 790–1145 ; base rdw 794–880 |
-| pg-205rallye | cylindree | [1.3, 1.3] | partiel | base rdw 1.29–1.91 |
-| pg-205t16 | puissance | [200, 500] | partiel | texte it 200–380 |
-| pg-205t16 | poids | [910, 1145] | partiel | wikipedia it 1145 |
-| pg-206rc | acc | [7.4] | partiel | tableau en 7.4–18.6 |
-| pg-207 | acc | [7.1] | partiel | tableau fr 7.1–15.1 |
-| pg-207 | poids | [1138, 1338] | partiel | wikipedia en 1243–1283 ; base ademe_archives 1126–1184 ; base rdw 1062–1393 |
-| pg-2082 | couple | [111, 250] | partiel | tableau de 118–345 |
-| pg-2082 | acc | [8.4] | partiel | tableau it 8.1–13.2 ; tableau de 5.5–14.9 |
-| pg-2082 | poids | [980, 1158] | partiel | wikipedia it 1165–1530 ; tableau it 980–1455 ; tableau de 1055–1610 ; base ademe 980–1455 ; base rdw 955–1430 |
-| pg-208gti | vmax | [230] | partiel | tableau en 150–230 ; tableau de 163–230 |
-| pg-208gti | acc | [6.5] | partiel | tableau en 6.5–14 ; tableau de 6.5–16.2 |
-| pg-30081 | puissance | [110, 200] | partiel | texte fr 110–163 ; texte it 112–163 ; base ademe_archives 109–165 ; base rdw 24–166 ; base nz 156–163 |
-| pg-30082 | puissance | [130, 300] | partiel | texte it 136–225 ; base rdw 50–208 ; base nz 165–181 |
-| pg-30082 | cylindree | [1.2, 2.0] | partiel | base rdw 1.2–1.6 ; base nz 1.6–2 |
-| pg-30083 | puissance | [136, 325] | partiel | base rdw 132–162 ; base nz 136–181 |
-| pg-30083 | poids | [1648, 2241] | partiel | base ademe 1763–1833 ; base rdw 1522–2141 |
-| pg-301 | puissance | [35] | partiel | base rdw 17–51 |
-| pg-304 | puissance | [65, 75] | partiel | texte it 45–80 ; base rdw 55–85 |
-| pg-305 | puissance | [60, 105] | partiel | texte fr 250 ; texte it 65–94 ; base rdw 55–102 |
-| pg-306 | cylindree | [1.1, 2.0] | partiel | base rdw 1.36–2 ; base nz 1.36–2 |
-| pg-306maxi | poids | [960] | partiel | wikipedia es 982–1345 ; wikipedia it 1000–1270 ; tableau it 1065–1270 |
-| pg-306s16 | puissance | [150, 167] | partiel | tableau es 55–163 ; tableau it 68–132 ; tableau de 55–163 ; base rdw 148 ; base nz 158 |
-| pg-306s16 | vmax | [215, 220] | partiel | tableau es 155–220 ; tableau it 160–210 ; tableau de 155–220 |
-| pg-307 | puissance | [75, 180] | partiel | tableau es 68–177 ; texte it 140 ; tableau de 50–140 ; base ademe_archives 68–140 ; base rdw 67–170 ; base nz 90–177 |
-| pg-307 | couple | [120, 320] | partiel | tableau es 111–320 |
-| pg-3081 | puissance | [95, 200] | partiel | texte it 109–112 ; tableau de 66–120 ; base ademe_archives 90–174 ; base rdw 92–160 ; base nz 109–200 |
-| pg-3081 | poids | [1322, 1420] | partiel | wikipedia it 1262–1575 ; base ademe_archives 1200–1428 ; base rdw 1232–1505 |
-| pg-3082 | puissance | [110, 270] | partiel | texte fr 300 ; texte it 115–270 ; tableau de 82–272 ; base ademe_archives 82–205 ; base rdw 103–208 ; base nz 131–224 |
-| pg-3082 | acc | [6.0, 13.3] | partiel | tableau de 6–15.2 |
-| pg-3083 | vmax | [198, 235] | partiel | tableau it 170–235 ; tableau de 170–235 |
-| pg-3083 | energie | Hybride | partiel | base ademe Diesel 70 %, Essence 30 % ; base nz Essence 64 %, Hybride 36 % |
-| pg-308gti | puissance | [250, 270] | partiel | texte fr 300 ; texte it 115–270 ; tableau de 82–272 ; base nz 272 |
-| pg-308gti | vmax | [250] | partiel | tableau de 171–250 |
-| pg-308gti | acc | [6.0] | partiel | tableau de 6–15.2 |
-| pg-309 | puissance | [55, 160] | partiel | texte it 78–160 ; base rdw 57–157 |
-| pg-309 | vmax | [150, 220] | partiel | texte fr 206–220 |
-| pg-309gti | puissance | [130, 160] | partiel | texte it 78–160 |
-| pg-4008 | cylindree | [1.6, 2.0] | partiel | base rdw 1.56–1.8 ; base nz 2 |
-| pg-401 | poids | [1120] | partiel | wikipedia it 1296 ; base rdw 1170–1180 |
-| pg-402 | puissance | [55, 63] | partiel | texte en 44–56 ; texte it 55–60 ; base rdw 16–71 |
-| pg-402 | vmax | [115, 130] | partiel | texte fr 125 ; texte en 105–125 ; texte it 180 |
-| pg-403 | puissance | [48, 58] | partiel | texte it 48–65 ; base rdw 45–71 |
-| pg-403 | vmax | [120, 135] | partiel | texte it 135 |
-| pg-403 | poids | [1030, 1230] | partiel | wikipedia it 1000–1300 ; base rdw 960–1290 |
-| pg-403 | cylindree | [1.3, 1.5] | partiel | base rdw 1.29–1.82 ; base nz 1.47–1.6 |
-| pg-404 | puissance | [55, 96] | partiel | tableau it 45–115 ; texte it 45–115 ; base rdw 47–128 |
-| pg-404 | vmax | [140, 170] | partiel | texte fr 167 ; tableau it 110–185 ; texte it 185 ; texte en 97–169 |
-| pg-405 | puissance | [65, 200] | partiel | texte fr 65–90 ; base rdw 62–201 ; base nz 91–125 |
-| pg-405 | vmax | [160, 235] | partiel | texte en 214–220 |
-| pg-405 | energie | Essence | partiel | base nz Diesel 51 %, Essence 49 % |
-| pg-405mi16 | poids | [1020, 1430] | partiel | wikipedia fr 970–1340 ; wikipedia it 970–1340 |
-| pg-405t16 | puissance | [380, 600] | partiel | texte fr 660 ; texte it 400–600 |
-| pg-406 | vmax | [180, 235] | partiel | tableau it 170–240 |
-| pg-406 | acc | [7.9] | partiel | wikipedia fr 7.7–17.9 ; tableau fr 7.8–17.9 |
-| pg-406coupe | vmax | [210, 240] | partiel | wikipedia fr 203–240 ; tableau fr 201–240 |
-| pg-407 | couple | [153, 450] | partiel | tableau en 163–450 |
-| pg-407 | poids | [1415, 1585] | partiel | wikipedia it 1400–1902 ; base rdw 1375–1681 |
-| pg-407 | energie | Essence | partiel | base ademe_archives Diesel 52 %, Essence 48 % ; base nz Diesel 60 %, Essence 40 % |
-| pg-408 | puissance | [130, 225] | partiel | tableau en 110–225 ; texte it 12 ; base rdw 48–170 ; base nz 136 |
-| pg-408 | couple | [230, 310] | partiel | tableau en 230–360 |
-| pg-50082 | vmax | [174, 220] | partiel | tableau it 188–220 |
-| pg-50082 | cylindree | [1.2, 2.0] | partiel | base rdw 1.2–1.6 ; base nz 1.6–2 |
-| pg-50083 | puissance | [136, 325] | partiel | texte it 218 ; base rdw 139–157 ; base nz 150 |
-| pg-50083 | poids | [2000] | partiel | base rdw 1600–2216 |
-| pg-504 | puissance | [70, 106] | partiel | texte en 50–136 ; texte it 53–106 ; base rdw 53–152 |
-| pg-504 | vmax | [150, 180] | partiel | texte en 118–186 |
-| pg-504 | cylindree | [1.8, 2.3] | partiel | base rdw 1.78–2.66 ; base nz 1.97–2.3 |
-| pg-504coupe | puissance | [104, 144] | partiel | texte en 50–136 ; texte it 53–106 |
-| pg-504coupe | vmax | [180, 190] | partiel | texte en 118–186 |
-| pg-504pickup | puissance | [70, 96] | partiel | texte en 50–136 ; texte it 53–106 |
-| pg-504pickup | vmax | [143, 192] | partiel | texte en 118–186 |
-| pg-505 | vmax | [150, 210] | partiel | tableau en 141–210 |
-| pg-5082 | acc | [5.2, 9.9] | partiel | tableau it 5.2–11.4 ; tableau de 5.2–11.1 |
-| pg-5082 | cylindree | [1.5, 2.0] | partiel | base ademe 1.6 ; base rdw 1.2–2 ; base nz 1.6 |
-| pg-508pse | puissance | [360] | partiel | texte fr 200–360 ; tableau it 110–360 ; texte it 110–225 ; tableau de 131–360 |
-| pg-508pse | couple | [520] | partiel | tableau de 230–520 |
-| pg-508pse | vmax | [250] | partiel | texte fr 135–250 ; tableau it 206–250 ; texte it 135–250 ; tableau de 204–250 |
-| pg-508pse | acc | [5.2] | partiel | tableau it 5.2–11.4 ; tableau de 5.2–11.1 |
-| pg-604 | puissance | [136, 144] | partiel | texte fr 144–155 ; texte en 90–95 ; tableau it 80–155 ; texte it 80–144 ; base rdw 84–186 |
-| pg-604 | vmax | [180] | partiel | texte en 158–191 ; tableau it 150–193 |
-| pg-605 | puissance | [110, 200] | partiel | tableau it 83–200 ; texte it 82–147 ; base rdw 77–201 ; base nz 167 |
-| pg-605 | vmax | [185, 235] | partiel | tableau it 170–235 ; texte en 235 |
-| pg-605 | acc | [7.9] | partiel | tableau fr 7.9–17.5 ; tableau it 5–17 |
-| pg-605 | poids | [1500] | partiel | wikipedia fr 1295–1650 ; wikipedia it 1295–1540 ; tableau it 1295–1586 ; base rdw 1292–2200 |
-| pg-607 | puissance | [136, 211] | partiel | texte fr 400 ; texte it 170–400 ; texte en 204 ; base ademe_archives 107–211 ; base rdw 107–216 ; base nz 207–211 |
-| pg-607 | acc | [8.1] | partiel | wikipedia fr 8.1–10.8 |
-| pg-806 | puissance | [90, 147] | partiel | tableau de 90–204 ; base ademe_archives 109–136 ; base rdw 89–157 |
-| pg-806 | energie | Essence | partiel | base ademe_archives Diesel 50 %, Essence 50 % ; base nz Diesel 100 % |
-| pg-bipper | puissance | [68, 80] | partiel | base ademe_archives 68–75 ; base rdw 67–71 |
-| pg-boxer1 | puissance | [68, 128] | partiel | base ademe_archives 84–127 ; base rdw 57–146 |
-| pg-boxer2 | puissance | [100, 180] | partiel | base ademe_archives 110–150 ; base rdw 93–191 |
-| pg-d4 | puissance | [45, 55] | partiel | texte fr 40 ; texte en 26–32 ; base rdw 23–49 |
-| pg-d4 | cylindree | [1.5, 1.8] | partiel | base rdw 1.47 |
-| pg-expert1 | puissance | [69, 109] | partiel | tableau en 69–180 ; texte en 168 ; texte it 71–92 ; base ademe_archives 69–136 ; base rdw 63–142 |
-| pg-j5 | puissance | [75, 95] | partiel | texte fr 74–84 ; base rdw 60–113 |
-| pg-j7 | puissance | [45, 55] | partiel | texte fr 52–65 ; base rdw 49–104 |
-| pg-j7 | poids | [1800] | partiel | base rdw 1510–2373 |
-| pg-j7 | cylindree | [1.5, 1.8] | partiel | base rdw 1.47–2.3 |
-| pg-j9 | puissance | [60, 70] | partiel | base rdw 55–110 |
-| pg-j9 | poids | [1400, 1800] | partiel | wikipedia en 1500–1690 ; base rdw 1665–2700 |
-| pg-j9 | cylindree | [2.0, 2.3] | partiel | base rdw 1.61–2.5 |
-| pg-oxia | vmax | [349] | partiel | texte fr 300 ; texte it 300–350 |
-| pg-partner1 | puissance | [55, 110] | partiel | base ademe_archives 60–109 ; base rdw 67–112 |
-| pg-partner1 | cylindree | [1.1, 1.9] | partiel | base rdw 1.36–1.87 ; base nz 1.87 |
-| pg-partner2 | poids | [1397, 1429] | partiel | base ademe_archives 1320–1550 ; base rdw 1295–1579 |
-| pg-rcz | poids | [1394, 1474] | partiel | wikipedia fr 1275–1370 ; wikipedia it 1200–1295 ; base ademe_archives 1275–1370 ; base rdw 1250–1345 |
-| pg-rczr | acc | [5.9] | partiel | tableau en 5.9–8.4 ; wikipedia es 6.8 |
-| pg-rczr | poids | [1394, 1474] | partiel | wikipedia fr 1275–1370 ; wikipedia it 1200–1295 ; base ademe_archives 1280 |
-| pg-rifter | puissance | [75, 130] | partiel | tableau en 38–120 ; tableau it 55–100 ; texte it 67–120 ; tableau de 75–136 |
-| pg-rifter | vmax | [132] | partiel | tableau it 135–185 ; texte it 110 ; tableau de 132–200 |
-| pg-104 | vmax | [135, 160] | source unique | — |
-| pg-104 | acc | [10.5] | source unique | — |
-| pg-104zs | vmax | [160] | source unique | — |
-| pg-104zs | acc | [10.5] | source unique | — |
-| pg-107 | vmax | [157] | source unique | — |
-| pg-2008dkr | poids | [1045, 1180] | source unique | — |
-| pg-202 | couple | [61] | source unique | — |
-| pg-202 | acc | [23.9] | source unique | — |
-| pg-203 | acc | [36.5] | source unique | — |
-| pg-204 | prod | 1604296 | source unique | texte it 38000 ; texte it 5000 ; registres (minimum) 187 |
-| pg-205t16 | couple | [255] | source unique | — |
-| pg-206wrc | couple | [535] | source unique | — |
-| pg-207 | couple | [118, 285] | source unique | — |
-| pg-207 | vmax | [166, 220] | source unique | — |
-| pg-207 | prod | 3000000 | source unique | texte en 67000 ; registres (minimum) 39132 |
-| pg-207s2000 | poids | [1200] | source unique | — |
-| pg-30081 | vmax | [180, 202] | source unique | — |
-| pg-30083 | couple | [230, 509] | source unique | — |
-| pg-30083 | vmax | [170, 220] | source unique | — |
-| pg-30083 | acc | [7.8, 10.2] | source unique | — |
-| pg-301 | vmax | [100] | source unique | — |
-| pg-301 | prod | 70500 | source unique | registres (minimum) 27 |
-| pg-304 | vmax | [150, 160] | source unique | — |
-| pg-304 | prod | 1178425 | source unique | texte de 60000 ; registres (minimum) 241 |
-| pg-305 | vmax | [145, 175] | source unique | — |
-| pg-306 | prod | 2800000 | source unique | texte fr 500 ; texte fr 400 ; texte fr 270 ; texte es 501 ; registres (minimum) 3257 |
-| pg-307 | prod | 3700000 | source unique | texte fr 22000 ; texte fr 2050 ; texte es 22000 ; texte es 2050 ; registres (minimum) 23776 |
-| pg-307wrc | couple | [580] | source unique | — |
-| pg-3081 | couple | [136, 340] | source unique | — |
-| pg-3081 | vmax | [182, 240] | source unique | — |
-| pg-3081 | acc | [7.7, 13.0] | source unique | — |
-| pg-3081 | prod | 1307251 | source unique | texte fr 15829 ; registres (minimum) 14702 |
-| pg-308gti | poids | [1075, 1315] | source unique | — |
-| pg-309 | acc | [7.8] | source unique | — |
-| pg-309gti | acc | [7.8] | source unique | — |
-| pg-402darlmat | prod | 104 | source unique | texte fr 230000 ; texte fr 1000 ; texte it 250 ; texte es 580 ; texte de 75000 |
-| pg-404 | acc | [17.0] | source unique | — |
-| pg-404pickup | puissance | [55, 68] | source unique | — |
-| pg-404pickup | vmax | [108, 135] | source unique | — |
-| pg-405 | prod | 2500000 | source unique | texte fr 5.11573e+06 ; texte fr 50701 ; texte fr 8304 ; texte fr 4500 ; texte fr 3802 ; texte fr 1344 ; texte fr 1046 ; texte es 1000 ; texte es 400 ; texte es 150 ; texte es 10 ; texte en 500000 ; texte en 1061 ; texte de 1046 ; texte de 99 ; registres (minimum) 639 |
-| pg-405t16 | vmax | [230] | source unique | — |
-| pg-406 | prod | 1700000 | source unique | texte it 1200 ; registres (minimum) 2254 |
-| pg-406coupe | couple | [180, 314] | source unique | — |
-| pg-406coupe | acc | [7.8, 12.3] | source unique | — |
-| pg-406coupe | poids | [1427, 1585] | source unique | — |
-| pg-407 | prod | 860000 | source unique | texte en 259000 ; registres (minimum) 3640 |
-| pg-408 | vmax | [160, 233] | source unique | — |
-| pg-50081 | acc | [9.6, 12.9] | source unique | — |
-| pg-50081 | prod | 354798 | source unique | registres (minimum) 4156 |
-| pg-50082 | couple | [230, 400] | source unique | — |
-| pg-50082 | acc | [8.3, 15.6] | source unique | — |
-| pg-50082 | prod | 700000 | source unique | texte fr 600 ; registres (minimum) 10312 |
-| pg-50083 | couple | [230, 509] | source unique | — |
-| pg-50083 | vmax | [170, 200] | source unique | — |
-| pg-505 | acc | [8.4] | source unique | — |
-| pg-5081 | couple | [160, 450] | source unique | — |
-| pg-5081 | vmax | [190, 234] | source unique | — |
-| pg-5081 | acc | [8.2, 11.9] | source unique | — |
-| pg-5081 | prod | 560000 | source unique | texte de 150000 ; texte de 60000 ; registres (minimum) 5579 |
-| pg-604 | couple | [145, 234] | source unique | — |
-| pg-604 | acc | [9.7, 17.5] | source unique | — |
-| pg-605 | couple | [147, 285] | source unique | — |
-| pg-607 | vmax | [190, 245] | source unique | — |
-| pg-807 | prod | 193637 | source unique | texte fr 60648 ; texte fr 45419 ; registres (minimum) 592 |
-| pg-907 | puissance | [500] | source unique | — |
-| pg-907 | couple | [620] | source unique | — |
-| pg-907 | prod | 1 | source unique | texte es 50 |
-| pg-908 | puissance | [550] | source unique | — |
-| pg-908 | poids | [900] | source unique | — |
-| pg-908hdi | puissance | [700] | source unique | — |
-| pg-9x8 | puissance | [680] | source unique | — |
-| pg-9x8 | poids | [1040] | source unique | — |
-| pg-asphalte | puissance | [90] | source unique | — |
-| pg-asphalte | couple | [136] | source unique | — |
-| pg-asphalte | acc | [9.5] | source unique | — |
-| pg-asphalte | poids | [580] | source unique | — |
-| pg-ex1 | couple | [240] | source unique | — |
-| pg-ex1 | poids | [750] | source unique | — |
-| pg-inception | puissance | [680] | source unique | — |
-| pg-inception | acc | [3.0] | source unique | — |
-| pg-inception | prod | 1 | source unique | — |
-| pg-j7 | vmax | [100] | source unique | — |
-| pg-j9 | prod | 240000 | source unique | registres (minimum) 28 |
-| pg-l76 | vmax | [190] | source unique | — |
-| pg-onyx | puissance | [680] | source unique | — |
-| pg-onyx | acc | [2.9] | source unique | — |
-| pg-onyx | prod | 1 | source unique | — |
-| pg-oxia | puissance | [680] | source unique | — |
-| pg-oxia | prod | 2 | source unique | — |
-| pg-partner2 | couple | [132, 300] | source unique | — |
-| pg-quartz | prod | 1 | source unique | — |
-| pg-quasar | puissance | [600] | source unique | — |
-| pg-type3 | puissance | [2] | source unique | — |
-| pg-type3 | vmax | [18] | source unique | — |
-| pg-vlv | puissance | [3.3] | source unique | — |
+| bug-type10 | puissance | [12] | contredit | tableau de 10 |
+| bug-type10 | vmax | [88] | contredit | tableau de 80 |
+| bug-type10 | poids | [420] | contredit | tableau de 365 |
+| bug-type15 | vmax | [95] | contredit | tableau de 105 |
+| bug-type38 | poids | [1132, 1200] | contredit | wikipedia it 840 |
+| bug-type40 | poids | [750, 900] | contredit | base rdw 974 |
+| bug-type46 | poids | [1500] | contredit | wikipedia it 1080–1250 |
+| bug-type53 | poids | [1300] | contredit | wikipedia it 940 ; tableau it 950 |
+| bug-type54 | vmax | [200] | contredit | texte en 217–241 |
+| bug-type64 | puissance | [170] | contredit | texte it 185 |
+| bug-visiongranturismo | poids | [1400] | contredit | wikipedia en 1724 ; wikipedia it 1724 |
+| bug-type15 | puissance | [15, 20] | partiel | tableau de 18 |
+| bug-type40 | vmax | [125] | partiel | texte it 121–125 |
+| bug-type44 | puissance | [80, 105] | partiel | texte it 80 |
+| bug-type44 | vmax | [138, 150] | partiel | texte it 140–145 |
+| bug-type49 | puissance | [85, 110] | partiel | texte it 90 |
+| bug-atlantic2015 | poids | [1818] | source unique | — |
+| bug-brouillard | puissance | [1600] | source unique | — |
+| bug-brouillard | couple | [1600] | source unique | — |
+| bug-brouillard | vmax | [420] | source unique | — |
+| bug-brouillard | acc | [2.4] | source unique | — |
+| bug-brouillard | poids | [1960] | source unique | — |
+| bug-brouillard | prod | 1 | source unique | — |
+| bug-eb118 | poids | [2177] | source unique | — |
+| bug-eb183chiron | prod | 1 | source unique | — |
+| bug-eb184veyron | puissance | [555] | source unique | — |
+| bug-eb184veyron | couple | [650] | source unique | — |
+| bug-eb184veyron | vmax | [300] | source unique | — |
+| bug-eb184veyron | poids | [1838] | source unique | — |
+| bug-eb218 | puissance | [555] | source unique | — |
+| bug-eb218 | vmax | [300] | source unique | — |
+| bug-eb218 | prod | 1 | source unique | — |
+| bug-type1 | puissance | [3, 12] | source unique | — |
+| bug-type1 | poids | [231, 270] | source unique | — |
+| bug-type10 | prod | 1 | source unique | — |
+| bug-type15 | poids | [370] | source unique | — |
+| bug-type16 | puissance | [100] | source unique | — |
+| bug-type16 | vmax | [160] | source unique | — |
+| bug-type17 | puissance | [18] | source unique | — |
+| bug-type17 | vmax | [95] | source unique | — |
+| bug-type17 | poids | [500] | source unique | — |
+| bug-type252 | puissance | [120] | source unique | — |
+| bug-type252 | vmax | [200] | source unique | — |
+| bug-type252 | poids | [1179] | source unique | — |
+| bug-type28 | poids | [890] | source unique | — |
+| bug-type30 | puissance | [75, 100] | source unique | — |
+| bug-type30 | vmax | [145] | source unique | — |
+| bug-type30 | poids | [822] | source unique | — |
+| bug-type36 | puissance | [55] | source unique | — |
+| bug-type36 | poids | [630] | source unique | — |
+| bug-type36 | prod | 3 | source unique | — |
+| bug-type38 | vmax | [130, 140] | source unique | — |
+| bug-type45 | vmax | [200] | source unique | — |
+| bug-type45 | poids | [900] | source unique | — |
+| bug-type49 | vmax | [132, 145] | source unique | — |
+| bug-type49 | poids | [1200] | source unique | — |
+| bug-type52 | puissance | [4] | source unique | — |
+| bug-type52 | prod | 456 | source unique | texte fr 500 ; texte en 500 ; texte de 250 ; texte de 70 |
+| bug-type54 | poids | [1100] | source unique | — |
+| bug-type57aerolithe | vmax | [195] | source unique | — |
+| bug-type57aerolithe | prod | 1 | source unique | — |
+| bug-type64 | poids | [1300] | source unique | — |
+| bug-type68 | poids | [762] | source unique | — |
+| bug-type68 | prod | 1 | source unique | — |
+| bug-type8 | puissance | [35, 79] | source unique | — |
+| bug-type8 | couple | [275, 430] | source unique | — |
+| bug-type8 | poids | [1500, 1800] | source unique | — |
+| bug-visiongranturismo | couple | [1580] | source unique | — |
+| bug-visiongranturismo | acc | [2.5] | source unique | — |
 
-## Cases vides (246), avec les pistes trouvées
+## Cases vides (146), avec les pistes trouvées
 
 | Carte | Case | Pistes |
 | --- | --- | --- |
-| pg-104 | poids | wikipedia fr 760 ; wikipedia it 760–830 ; base rdw 734–804 |
-| pg-104zs | poids | wikipedia fr 760 ; wikipedia it 760–830 ; base rdw 786–794 |
-| pg-106 | acc | tableau fr 8.7–18.8 ; tableau es 8.7–21 ; tableau de 8.7–21 |
-| pg-106 | couple | tableau fr 70–145 ; tableau es 70–145 |
-| pg-106gti | couple | tableau fr 70–145 ; tableau es 70–145 |
-| pg-106gti | prod | wikipedia fr 2.79825e+06 ; texte fr 2.7982e+06 ; texte fr 11000 ; texte fr 4300 ; texte es 100000 ; wikipedia it 2.79825e+06 ; texte it 3572 ; wikipedia en 2.7982e+06 ; texte en 100000 ; texte de 2.7982e+06 ; texte de 3542 ; texte de 905 ; registres (minimum) 16 |
-| pg-106rallye | acc | tableau fr 8.7–18.8 ; tableau es 8.7–21 ; tableau de 8.7–21 |
-| pg-106rallye | couple | tableau fr 70–145 ; tableau es 70–145 |
-| pg-106rallye | prod | wikipedia fr 2.79825e+06 ; texte fr 2.7982e+06 ; texte fr 11000 ; texte fr 4300 ; texte es 100000 ; wikipedia it 2.79825e+06 ; texte it 3572 ; wikipedia en 2.7982e+06 ; texte en 100000 ; texte de 2.7982e+06 ; texte de 3542 ; texte de 905 ; registres (minimum) 123 |
-| pg-107 | prod | registres (minimum) 101230 |
-| pg-108 | prod | registres (minimum) 57149 |
-| pg-20081 | acc | wikipedia fr 9.3–15.4 ; tableau fr 9.3–15.4 ; tableau de 8.6–16.6 |
-| pg-20081 | couple | wikipedia fr 118–320 ; tableau fr 118–300 ; tableau de 118–300 |
-| pg-20081 | prod | texte fr 700 ; texte it 10000 ; texte it 615 ; registres (minimum) 31399 |
-| pg-20081 | vmax | wikipedia fr 159–200 ; tableau fr 159–200 ; tableau de 159–203 |
-| pg-20082 | prod | registres (minimum) 38453 |
-| pg-2008dkr | acc | wikipedia fr 9.3–15.4 ; tableau fr 9.3–15.4 ; tableau de 8.6–16.6 |
-| pg-2008dkr | couple | wikipedia fr 118–320 ; tableau fr 118–300 ; tableau de 118–300 |
-| pg-2008dkr | prod | texte fr 700 ; texte it 10000 ; texte it 615 |
-| pg-2008dkr | vmax | wikipedia fr 159–200 ; tableau fr 159–200 ; tableau de 159–203 |
-| pg-205 | acc | wikipedia fr 7.8–15.1 ; wikipedia es 6.8 ; tableau es 6.8–18.8 ; tableau de 6–15.1 |
-| pg-205 | couple | wikipedia fr 69–255 |
-| pg-205gti | couple | wikipedia fr 69–255 |
-| pg-205gti | prod | texte fr 5.2783e+06 ; texte fr 30000 ; texte fr 24000 ; texte fr 5000 ; texte fr 2400 ; texte fr 1652 ; texte fr 800 ; texte fr 500 ; wikipedia en 5.27805e+06 ; texte en 1000 ; texte en 33 ; texte it 200 ; texte es 5.27805e+06 ; texte es 200 ; texte de 3000 ; texte de 1000 ; texte de 600 ; texte de 25 ; texte de 20 ; registres (minimum) 728 |
-| pg-205rallye | acc | wikipedia fr 7.8–15.1 ; wikipedia es 6.8 ; tableau es 6.8–18.8 ; tableau de 6–15.1 |
-| pg-205rallye | couple | wikipedia fr 69–255 |
-| pg-205rallye | prod | texte fr 5.2783e+06 ; texte fr 30000 ; texte fr 24000 ; texte fr 5000 ; texte fr 2400 ; texte fr 1652 ; texte fr 800 ; texte fr 500 ; wikipedia en 5.27805e+06 ; texte en 1000 ; texte en 33 ; texte it 200 ; texte es 5.27805e+06 ; texte es 200 ; texte de 3000 ; texte de 1000 ; texte de 600 ; texte de 25 ; texte de 20 ; registres (minimum) 52 |
-| pg-206 | acc | tableau fr 7.4–16.1 ; tableau en 7.4–18.6 |
-| pg-206 | couple | tableau es 1750 ; tableau de 94–245 |
-| pg-206 | poids | wikipedia fr 910–1063 ; wikipedia en 950–1145 ; wikipedia it 915–1210 ; base rdw 885–1152 |
-| pg-206rc | couple | tableau es 1750 ; tableau de 94–245 |
-| pg-206rc | poids | wikipedia fr 910–1063 ; wikipedia en 950–1145 ; wikipedia it 915–1210 ; base rdw 1077 |
-| pg-206rc | prod | texte fr 1.2e+07 ; texte fr 8.35822e+06 ; texte fr 8.13542e+06 ; texte fr 7.94129e+06 ; texte fr 5.2783e+06 ; texte fr 843000 ; texte fr 416927 ; texte fr 80000 ; texte en 366000 ; texte it 2.67789e+06 ; texte es 300000 ; texte es 4000 ; texte de 4000 ; registres (minimum) 1 |
-| pg-206wrc | prod | texte fr 4000 ; texte es 2500 |
-| pg-206wrc | vmax | texte it 220 |
-| pg-2081 | acc | wikipedia fr 6.5 ; tableau fr 6.5–14 ; tableau en 6.5–14 ; tableau de 6.5–16.2 |
-| pg-2081 | couple | wikipedia fr 300 ; tableau de 95–300 |
-| pg-2081 | prod | wikipedia fr 2.75e+06 ; texte fr 1.27506e+06 ; texte fr 80079 ; texte fr 1000 ; texte fr 650 ; texte fr 516 ; texte fr 420 ; texte fr 280 ; texte fr 54 ; texte en 60000 ; texte ja 1818 ; registres (minimum) 52180 |
-| pg-2081 | vmax | wikipedia fr 230 ; tableau fr 163–230 ; tableau en 150–230 ; tableau de 163–230 |
-| pg-2082 | prod | wikipedia fr 1.07613e+06 ; registres (minimum) 48915 |
-| pg-208gti | couple | wikipedia fr 300 ; tableau de 95–300 |
-| pg-208gti | prod | wikipedia fr 2.75e+06 ; texte fr 1.27506e+06 ; texte fr 80079 ; texte fr 1000 ; texte fr 650 ; texte fr 516 ; texte fr 420 ; texte fr 280 ; texte fr 54 ; texte en 60000 ; texte ja 1818 ; registres (minimum) 47 |
-| pg-208t16 | acc | wikipedia fr 6.5 ; tableau fr 6.5–14 ; tableau en 6.5–14 ; tableau de 6.5–16.2 |
-| pg-208t16 | couple | wikipedia fr 300 ; tableau de 95–300 |
-| pg-208t16 | prod | wikipedia fr 2.75e+06 ; texte fr 1.27506e+06 ; texte fr 80079 ; texte fr 1000 ; texte fr 650 ; texte fr 516 ; texte fr 420 ; texte fr 280 ; texte fr 54 ; texte en 60000 ; texte ja 1818 |
-| pg-208t16 | vmax | wikipedia fr 230 ; tableau fr 163–230 ; tableau en 150–230 ; tableau de 163–230 |
-| pg-30081 | prod | texte fr 37970 ; texte fr 33000 ; texte fr 24483 ; texte fr 12884 ; registres (minimum) 9109 |
-| pg-30082 | acc | wikipedia fr 5.9 ; tableau fr 5.9–13.1 |
-| pg-30082 | couple | wikipedia fr 230–400 ; tableau fr 230–450 |
-| pg-30082 | poids | wikipedia fr 1320–1853 ; base rdw 1225–1815 |
-| pg-30082 | prod | wikipedia fr 1.38816e+06 ; texte fr 1.38816e+06 ; texte fr 300000 ; registres (minimum) 25112 |
-| pg-30082 | vmax | wikipedia fr 188–235 ; tableau fr 174–222 |
-| pg-30083 | cylindree | base ademe 1.6 ; base rdw 1.2–1.6 ; base nz 1.2–1.6 |
-| pg-30083 | prod | registres (minimum) 5489 |
-| pg-3008dkr | acc | wikipedia fr 5.9 ; tableau fr 5.9–13.1 |
-| pg-3008dkr | couple | wikipedia fr 230–400 ; tableau fr 230–450 |
-| pg-3008dkr | poids | wikipedia fr 1320–1853 |
-| pg-3008dkr | prod | wikipedia fr 1.38816e+06 ; texte fr 1.38816e+06 ; texte fr 300000 |
-| pg-3008dkr | vmax | wikipedia fr 188–235 ; tableau fr 174–222 |
-| pg-301 | poids | base rdw 1000–1235 |
-| pg-306 | acc | wikipedia fr 7.1–18.4 ; tableau fr 7.1–18.4 ; tableau es 8.8–18.4 ; tableau de 8.8–18.4 |
-| pg-306 | couple | tableau fr 91–205 ; tableau es 88–205 ; tableau de 88–205 |
-| pg-306maxi | acc | wikipedia fr 7.1–18.4 ; tableau fr 7.1–18.4 ; tableau es 8.8–18.4 ; tableau de 8.8–18.4 |
-| pg-306maxi | couple | tableau fr 91–205 ; tableau es 88–205 ; tableau de 88–205 |
-| pg-306maxi | prod | wikipedia fr 2.84813e+06 ; texte fr 500 ; texte fr 400 ; texte fr 270 ; texte es 501 |
-| pg-306s16 | acc | wikipedia fr 7.1–18.4 ; tableau fr 7.1–18.4 ; tableau es 8.8–18.4 ; tableau de 8.8–18.4 |
-| pg-306s16 | couple | tableau fr 91–205 ; tableau es 88–205 ; tableau de 88–205 |
-| pg-306s16 | prod | wikipedia fr 2.84813e+06 ; texte fr 500 ; texte fr 400 ; texte fr 270 ; texte es 501 ; registres (minimum) 22 |
-| pg-3082 | couple | wikipedia fr 400 ; tableau de 118–400 |
-| pg-3082 | prod | texte fr 38000 ; registres (minimum) 27100 |
-| pg-3083 | prod | registres (minimum) 8997 |
-| pg-308gti | couple | wikipedia fr 400 ; tableau de 118–400 |
-| pg-308gti | prod | texte fr 38000 ; registres (minimum) 18 |
-| pg-309 | couple | tableau fr 87–236 |
-| pg-309 | poids | wikipedia fr 840–1005 ; tableau fr 950 ; wikipedia it 840–1000 ; base rdw 830–1020 |
-| pg-309gti | couple | tableau fr 87–236 |
-| pg-309gti | poids | wikipedia fr 840–1005 ; tableau fr 950 ; wikipedia it 840–1000 ; base rdw 980 |
-| pg-4007 | prod | texte en 30000 ; registres (minimum) 555 |
-| pg-4008 | prod | registres (minimum) 802 |
-| pg-402 | poids | wikipedia fr 1110 ; wikipedia en 1110–1315 ; wikipedia it 1110–1420 ; base rdw 1050–1420 |
-| pg-402darlmat | poids | wikipedia fr 1110 ; wikipedia en 1110–1315 ; wikipedia it 1110–1420 |
-| pg-405 | couple | wikipedia fr 111–300 |
-| pg-405mi16 | couple | wikipedia fr 111–300 |
-| pg-405t16 | prod | texte it 2 |
-| pg-408 | prod | texte en 50 ; registres (minimum) 2572 |
-| pg-50083 | cylindree | base rdw 1.2–1.6 ; base nz 1.2 |
-| pg-50083 | prod | registres (minimum) 1951 |
-| pg-504 | acc | wikipedia fr 9.5–20.7 |
-| pg-504 | couple | tableau fr 137–216 |
-| pg-504 | poids | wikipedia fr 1140–1410 ; wikipedia en 1200–1300 ; wikipedia it 1160–1330 ; base rdw 1089–1382 |
-| pg-504coupe | acc | wikipedia fr 9.5–20.7 |
-| pg-504coupe | couple | tableau fr 137–216 |
-| pg-504coupe | poids | wikipedia fr 1140–1410 ; wikipedia en 1200–1300 ; wikipedia it 1160–1330 |
-| pg-504pickup | acc | wikipedia fr 9.5–20.7 |
-| pg-504pickup | couple | tableau fr 137–216 |
-| pg-504pickup | poids | wikipedia fr 1140–1410 ; wikipedia en 1200–1300 ; wikipedia it 1160–1330 |
-| pg-504pickup | prod | texte en 31163 ; texte en 27000 ; texte en 970 ; texte en 292 ; texte en 197 ; texte it 495000 ; texte de 3.7143e+06 ; texte de 3.71156e+06 ; texte de 300 |
-| pg-5082 | poids | wikipedia fr 1415–1850 ; tableau fr 1415–1535 ; wikipedia it 1495–1761 ; tableau it 1426–2071 ; base ademe 1720–1850 ; base rdw 1375–1867 |
-| pg-5082 | prod | wikipedia fr 200000 ; texte fr 508 ; registres (minimum) 3031 |
-| pg-508pse | poids | wikipedia fr 1415–1850 ; tableau fr 1415–1535 ; wikipedia it 1495–1761 ; tableau it 1426–2071 |
-| pg-508pse | prod | wikipedia fr 200000 ; texte fr 508 |
-| pg-806 | prod | texte it 90000 ; registres (minimum) 65 |
-| pg-807 | acc | tableau fr 9.8–14.6 |
-| pg-908 | prod | texte it 2 |
-| pg-908hdi | prod | texte ja 3 |
-| pg-bipper | prod | registres (minimum) 635 |
-| pg-boxer2 | poids | base ademe_archives 1935–2440 ; base rdw 1910–3084 |
-| pg-boxer2 | prod | registres (minimum) 2504 |
-| pg-boxer2 | vmax | texte fr 100 |
-| pg-expert1 | couple | tableau en 120–400 |
-| pg-expert1 | poids | wikipedia it 1661–1775 ; base rdw 1360–1760 |
-| pg-expert1 | prod | texte en 13000 ; texte en 70 ; registres (minimum) 153 |
-| pg-expert2 | couple | tableau en 120–400 |
-| pg-expert2 | poids | wikipedia it 1661–1775 ; base ademe_archives 1901–2066 ; base rdw 1561–2317 |
-| pg-expert2 | prod | texte en 13000 ; texte en 70 ; registres (minimum) 217 |
-| pg-expert3 | poids | base ademe 2065–2092 ; base rdw 1546–2474 |
-| pg-expert3 | prod | wikipedia fr 1e+06 ; texte en 13000 ; texte en 70 ; registres (minimum) 1237 |
-| pg-ion | cylindree | base nz 0 |
-| pg-partner1 | acc | tableau fr 11.2–25.6 |
-| pg-partner1 | couple | tableau fr 87–215 |
-| pg-partner1 | prod | registres (minimum) 3439 |
-| pg-partner1 | vmax | tableau fr 134–178 ; texte fr 95 |
-| pg-partner2 | acc | tableau fr 11.5–18.7 |
-| pg-partner2 | prod | registres (minimum) 3620 |
-| pg-partner2 | vmax | tableau fr 110–177 |
-| pg-quasar | prod | texte it 200 |
-| pg-rcz | couple | wikipedia fr 240–340 ; tableau fr 240–340 ; tableau en 240–340 |
-| pg-rczr | couple | wikipedia fr 240–340 ; tableau fr 240–340 ; tableau en 240–340 |
-| pg-rifter | acc | tableau fr 10.4–17.9 ; tableau de 10.4–16.5 |
-| pg-rifter | couple | tableau fr 150–300 ; tableau en 120–300 ; tableau de 205–300 |
-| pg-rifter | prod | wikipedia fr 2e+06 ; texte fr 500 ; texte en 200 |
-| pg-104 | couple | aucune |
-| pg-104zs | couple | aucune |
-| pg-201 | acc | aucune |
-| pg-201 | couple | aucune |
-| pg-204 | acc | aucune |
-| pg-204 | couple | aucune |
-| pg-206wrc | acc | aucune |
-| pg-207s2000 | acc | aucune |
-| pg-207s2000 | couple | aucune |
-| pg-207s2000 | prod | aucune |
-| pg-207s2000 | vmax | aucune |
-| pg-30081 | acc | aucune |
-| pg-30081 | couple | aucune |
-| pg-301 | acc | aucune |
-| pg-301 | couple | aucune |
-| pg-302 | acc | aucune |
-| pg-302 | couple | aucune |
-| pg-304 | acc | aucune |
-| pg-304 | couple | aucune |
-| pg-305 | acc | aucune |
-| pg-305 | couple | aucune |
-| pg-307wrc | acc | aucune |
-| pg-307wrc | prod | aucune |
-| pg-307wrc | vmax | aucune |
-| pg-401 | acc | aucune |
-| pg-401 | couple | aucune |
-| pg-402 | acc | aucune |
-| pg-402 | couple | aucune |
-| pg-402darlmat | acc | aucune |
-| pg-402darlmat | couple | aucune |
-| pg-403 | acc | aucune |
-| pg-403 | couple | aucune |
-| pg-404 | couple | aucune |
-| pg-404pickup | acc | aucune |
-| pg-404pickup | couple | aucune |
-| pg-404pickup | poids | aucune |
-| pg-405t16 | acc | aucune |
-| pg-405t16 | couple | aucune |
-| pg-405t16 | poids | aucune |
-| pg-408 | acc | aucune |
-| pg-50081 | couple | aucune |
-| pg-50083 | acc | aucune |
-| pg-601 | acc | aucune |
-| pg-601 | couple | aucune |
-| pg-607 | couple | aucune |
-| pg-905 | acc | aucune |
-| pg-905 | couple | aucune |
-| pg-905 | poids | aucune |
-| pg-905 | prod | aucune |
-| pg-905 | vmax | aucune |
-| pg-907 | vmax | aucune |
-| pg-908 | acc | aucune |
-| pg-908 | couple | aucune |
-| pg-908hdi | acc | aucune |
-| pg-908hdi | couple | aucune |
-| pg-908hdi | poids | aucune |
-| pg-908hdi | vmax | aucune |
-| pg-9x8 | acc | aucune |
-| pg-9x8 | couple | aucune |
-| pg-9x8 | prod | aucune |
-| pg-9x8 | vmax | aucune |
-| pg-asphalte | prod | aucune |
-| pg-bebe | acc | aucune |
-| pg-bebe | couple | aucune |
-| pg-boxer1 | acc | aucune |
-| pg-boxer2 | acc | aucune |
-| pg-boxer2 | couple | aucune |
-| pg-d4 | acc | aucune |
-| pg-d4 | couple | aucune |
-| pg-ex1 | acc | aucune |
-| pg-ex1 | prod | aucune |
-| pg-expert1 | acc | aucune |
-| pg-expert1 | vmax | aucune |
-| pg-expert2 | acc | aucune |
-| pg-expert2 | vmax | aucune |
-| pg-inception | couple | aucune |
-| pg-inception | poids | aucune |
-| pg-inception | vmax | aucune |
-| pg-instinct | acc | aucune |
-| pg-instinct | couple | aucune |
-| pg-instinct | poids | aucune |
-| pg-instinct | prod | aucune |
-| pg-instinct | vmax | aucune |
-| pg-j5 | acc | aucune |
-| pg-j5 | couple | aucune |
-| pg-j5 | vmax | aucune |
-| pg-j7 | acc | aucune |
-| pg-j7 | couple | aucune |
-| pg-j9 | acc | aucune |
-| pg-j9 | couple | aucune |
-| pg-j9 | vmax | aucune |
-| pg-l76 | acc | aucune |
-| pg-l76 | couple | aucune |
-| pg-l76 | poids | aucune |
-| pg-l76 | prod | aucune |
-| pg-onyx | couple | aucune |
-| pg-oxia | acc | aucune |
-| pg-oxia | couple | aucune |
-| pg-oxia | poids | aucune |
-| pg-proxima | acc | aucune |
-| pg-proxima | couple | aucune |
-| pg-proxima | prod | aucune |
-| pg-quartz | acc | aucune |
-| pg-quartz | couple | aucune |
-| pg-quartz | poids | aucune |
-| pg-quartz | vmax | aucune |
-| pg-quasar | acc | aucune |
-| pg-quasar | couple | aucune |
-| pg-quasar | poids | aucune |
-| pg-quasar | vmax | aucune |
-| pg-rifter | poids | aucune |
-| pg-type3 | acc | aucune |
-| pg-type3 | couple | aucune |
-| pg-vlv | acc | aucune |
-| pg-vlv | couple | aucune |
+| bug-eb118 | puissance | texte en 563 |
+| bug-eb183chiron | puissance | texte en 563 |
+| bug-type15 | prod | texte de 476 ; texte de 435 |
+| bug-type17 | prod | texte de 435 |
+| bug-type23 | cylindree | base rdw 1.5 |
+| bug-type23 | poids | base rdw 856 |
+| bug-type23 | prod | registres (minimum) 1 |
+| bug-type23 | puissance | base rdw 52 |
+| bug-type29 | prod | texte de 16 ; texte de 14 |
+| bug-type37 | cylindree | base rdw 1.5 |
+| bug-type37 | prod | texte en 139 ; texte en 45 ; texte en 35 ; texte en 10 ; texte de 300 ; texte de 290 ; texte de 288 ; texte de 281 ; texte de 220 ; texte de 131 ; texte de 80 ; texte de 3 ; registres (minimum) 1 |
+| bug-type40 | cylindree | base rdw 1.5 |
+| bug-type44 | cylindree | base nz 2–3 |
+| bug-type44 | energie | base nz Essence 100 % |
+| bug-type49 | cylindree | base nz 3.3 |
+| bug-type49 | energie | base nz Essence 100 % |
+| bug-type56 | vmax | texte it 28 |
+| bug-atlantic2015 | acc | aucune |
+| bug-atlantic2015 | couple | aucune |
+| bug-atlantic2015 | prod | aucune |
+| bug-atlantic2015 | puissance | aucune |
+| bug-atlantic2015 | vmax | aucune |
+| bug-eb118 | acc | aucune |
+| bug-eb118 | couple | aucune |
+| bug-eb118 | prod | aucune |
+| bug-eb118 | vmax | aucune |
+| bug-eb183chiron | acc | aucune |
+| bug-eb183chiron | couple | aucune |
+| bug-eb183chiron | vmax | aucune |
+| bug-eb184veyron | acc | aucune |
+| bug-eb184veyron | prod | aucune |
+| bug-eb218 | acc | aucune |
+| bug-eb218 | couple | aucune |
+| bug-type1 | acc | aucune |
+| bug-type1 | couple | aucune |
+| bug-type1 | prod | aucune |
+| bug-type1 | vmax | aucune |
+| bug-type10 | acc | aucune |
+| bug-type10 | couple | aucune |
+| bug-type14 | acc | aucune |
+| bug-type14 | couple | aucune |
+| bug-type14 | poids | aucune |
+| bug-type14 | prod | aucune |
+| bug-type14 | puissance | aucune |
+| bug-type14 | vmax | aucune |
+| bug-type15 | acc | aucune |
+| bug-type15 | couple | aucune |
+| bug-type16 | acc | aucune |
+| bug-type16 | couple | aucune |
+| bug-type16 | poids | aucune |
+| bug-type17 | acc | aucune |
+| bug-type17 | couple | aucune |
+| bug-type22 | acc | aucune |
+| bug-type22 | couple | aucune |
+| bug-type22 | poids | aucune |
+| bug-type22 | prod | aucune |
+| bug-type22 | puissance | aucune |
+| bug-type22 | vmax | aucune |
+| bug-type23 | acc | aucune |
+| bug-type23 | couple | aucune |
+| bug-type23 | vmax | aucune |
+| bug-type252 | acc | aucune |
+| bug-type252 | couple | aucune |
+| bug-type27 | acc | aucune |
+| bug-type27 | couple | aucune |
+| bug-type27 | poids | aucune |
+| bug-type27 | prod | aucune |
+| bug-type27 | puissance | aucune |
+| bug-type27 | vmax | aucune |
+| bug-type28 | acc | aucune |
+| bug-type28 | couple | aucune |
+| bug-type29 | acc | aucune |
+| bug-type29 | couple | aucune |
+| bug-type29 | poids | aucune |
+| bug-type29 | puissance | aucune |
+| bug-type29 | vmax | aucune |
+| bug-type30 | acc | aucune |
+| bug-type30 | couple | aucune |
+| bug-type36 | acc | aucune |
+| bug-type36 | couple | aucune |
+| bug-type36 | vmax | aucune |
+| bug-type37 | acc | aucune |
+| bug-type37 | couple | aucune |
+| bug-type38 | acc | aucune |
+| bug-type38 | couple | aucune |
+| bug-type39 | acc | aucune |
+| bug-type39 | couple | aucune |
+| bug-type39 | poids | aucune |
+| bug-type39 | prod | aucune |
+| bug-type39 | puissance | aucune |
+| bug-type39 | vmax | aucune |
+| bug-type40 | acc | aucune |
+| bug-type40 | couple | aucune |
+| bug-type44 | acc | aucune |
+| bug-type44 | couple | aucune |
+| bug-type45 | acc | aucune |
+| bug-type45 | couple | aucune |
+| bug-type45 | prod | aucune |
+| bug-type46 | acc | aucune |
+| bug-type46 | couple | aucune |
+| bug-type47 | acc | aucune |
+| bug-type47 | couple | aucune |
+| bug-type47 | poids | aucune |
+| bug-type47 | prod | aucune |
+| bug-type47 | puissance | aucune |
+| bug-type47 | vmax | aucune |
+| bug-type49 | acc | aucune |
+| bug-type49 | couple | aucune |
+| bug-type52 | acc | aucune |
+| bug-type52 | couple | aucune |
+| bug-type52 | poids | aucune |
+| bug-type53 | acc | aucune |
+| bug-type53 | couple | aucune |
+| bug-type54 | acc | aucune |
+| bug-type54 | couple | aucune |
+| bug-type56 | acc | aucune |
+| bug-type56 | couple | aucune |
+| bug-type56 | poids | aucune |
+| bug-type56 | prod | aucune |
+| bug-type56 | puissance | aucune |
+| bug-type57aerolithe | acc | aucune |
+| bug-type57aerolithe | couple | aucune |
+| bug-type57aerolithe | poids | aucune |
+| bug-type57aerolithe | puissance | aucune |
+| bug-type57atlantic | acc | aucune |
+| bug-type57atlantic | couple | aucune |
+| bug-type57atlantic | poids | aucune |
+| bug-type57atlantic | puissance | aucune |
+| bug-type57atlantic | vmax | aucune |
+| bug-type64 | acc | aucune |
+| bug-type64 | couple | aucune |
+| bug-type64 | prod | aucune |
+| bug-type64 | vmax | aucune |
+| bug-type68 | acc | aucune |
+| bug-type68 | couple | aucune |
+| bug-type68 | puissance | aucune |
+| bug-type68 | vmax | aucune |
+| bug-type73 | acc | aucune |
+| bug-type73 | couple | aucune |
+| bug-type73 | poids | aucune |
+| bug-type73 | prod | aucune |
+| bug-type73 | puissance | aucune |
+| bug-type73 | vmax | aucune |
+| bug-type8 | acc | aucune |
+| bug-type8 | prod | aucune |
+| bug-type8 | vmax | aucune |
 
 
-# Confirmations : porsche
+# Confirmations : citroen-maj
 
 Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
 
 | Statut | Chiffres | Part |
 | --- | --- | --- |
-| confirmé | 183 | 33 % |
-| registre | 108 | 19 % |
-| partiel | 160 | 29 % |
-| contredit | 36 | 6 % |
-| source unique | 70 | 13 % |
-| cases vides | 283 | |
+| confirmé | 57 | 47 % |
+| registre | 3 | 2 % |
+| partiel | 11 | 9 % |
+| contredit | 8 | 7 % |
+| source unique | 43 | 35 % |
+| cases vides | 232 | |
 
 ## À vérifier à la main (contredit, registre, partiel, source unique)
 
 | Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
 | --- | --- | --- | --- | --- |
-| 356no1 | vmax | [135] | contredit | wikipedia fr 110 |
-| 597 | poids | [870] | contredit | base rdw 1090 |
-| 718boxster | boite | Manuelle 6 rapports ou double embrayage 7 rapports | contredit | base nz Automatique 7 88 %, Manuelle 6 12 % |
-| 718cayman | boite | Manuelle 6 rapports ou double embrayage 7 rapports | contredit | base nz Automatique 7 75 %, Manuelle 6 25 % |
-| 718gt4rs | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| 718spyderrs | boite | Double embrayage 7 rapports | contredit | base nz Automatique 6 100 % |
-| 918 | boite | Double embrayage 7 rapports | contredit | base ademe_archives Automatique 7 100 % |
-| 918concept | couple | [1280] | contredit | wikipedia fr 800 |
-| 928 | boite | Manuelle 5 rapports ou automatique 3 ou 4 rapports | contredit | base nz Manuelle 5 100 % |
-| 962 | vmax | [400] | contredit | wikipedia fr 350 |
-| 981 | boite | Manuelle 6 rapports ou double embrayage 7 rapports | contredit | base ademe_archives Automatique 7 53 %, Manuelle 6 47 % ; base nz Automatique 7 87 %, Manuelle 6 13 % |
-| 981c | boite | Manuelle 6 rapports ou double embrayage 7 rapports | contredit | base ademe_archives Manuelle 6 50 %, Automatique 7 50 % ; base nz Automatique 7 94 %, Manuelle 6 6 % |
-| 989 | poids | [1572] | contredit | wikipedia it 1740 |
-| 991 | boite | Manuelle 7 rapports ou double embrayage 7 rapports | contredit | base ademe_archives Automatique 7 51 %, Manuelle 7 49 % ; base nz Manuelle 7 67 %, Automatique 7 33 % |
-| 991gt2rs | boite | Double embrayage 7 rapports | contredit | base nz Automatique 6 100 % |
-| 991gt3rs | boite | Double embrayage 7 rapports | contredit | base ademe_archives Automatique 7 100 % ; base nz Automatique 7 100 % |
-| 991turbos | boite | Double embrayage 7 rapports | contredit | base ademe_archives Automatique 7 100 % ; base nz Automatique 7 100 % |
-| 992 | boite | Manuelle 7 rapports ou double embrayage 8 rapports | contredit | base ademe Automatique 8 94 %, Manuelle 7 6 % ; base nz Automatique 8 94 %, Manuelle 7 6 % |
-| 992dakar | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| 992gt3 | boite | Manuelle 6 rapports ou double embrayage 7 rapports | contredit | base ademe Automatique 8 100 % ; base nz Automatique 7 63 %, Manuelle 6 37 % |
-| 992turbos | boite | Double embrayage 8 rapports | contredit | base ademe Automatique 8 100 % ; base nz Automatique 8 100 % |
-| 993gt2 | acc | [4.4] | contredit | wikipedia es 2.8 |
-| 996gt2 | acc | [4.0, 4.1] | contredit | wikipedia es 2.8 |
-| 996turbo | boite | Manuelle 6 rapports ou automatique 5 rapports | contredit | base nz Manuelle 6 100 % |
-| 997 | boite | Manuelle 6 rapports ou automatique 5 rapports ou double embrayage 7 rapports | contredit | base nz Manuelle 6 73 %, Automatique 7 27 % |
-| 997gt2rs | acc | [3.5] | contredit | wikipedia es 2.8 |
-| cayenneev | puissance | [1156] | contredit | tableau en 340–739 ; wikipedia fr 250–550 ; tableau fr 240–739 ; texte fr 462–680 ; tableau it 408–857 |
-| cayenneev | poids | [2160, 2430] | contredit | base rdw 2600 |
-| caymangt4 | acc | [4.4] | contredit | wikipedia fr 5.8–6.1 |
-| gt3rs992 | boite | Double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| macan | boite | Double embrayage 7 rapports | contredit | base ademe_archives Automatique 7 100 % ; base nz Automatique 7 100 % |
-| panamera1 | boite | Double embrayage 7 rapports | contredit | base ademe_archives Automatique 7 81 %, Automatique 8 11 %, Manuelle 6 8 % ; base nz Automatique 7 83 %, Automatique 8 17 % |
-| panamera2 | boite | Double embrayage 8 rapports | contredit | base nz Automatique 8 100 % |
-| panamera3 | boite | Double embrayage 8 rapports | contredit | base ademe Automatique 8 100 % ; base nz Automatique 8 100 % |
-| taycan | boite | Automatique 2 rapports | contredit | base ademe Variation continue 100 % |
-| typ64 | puissance | [35] | contredit | wikipedia fr 50 ; texte en 41 |
-| 356 | energie | Essence | registre | base nz Essence 100 % |
-| 356speedster | cylindree | [1.5, 1.6] | registre | base rdw 1.49–1.6 ; base nz 1.6 |
-| 356speedster | energie | Essence | registre | base nz Essence 100 % |
-| 597 | puissance | [50] | registre | base rdw 49 |
-| 597 | cylindree | [1.6, 1.6] | registre | base rdw 1.49 |
-| 718boxster | puissance | [300, 400] | registre | tableau en 250–500 ; texte en 365–500 ; wikipedia fr 300–420 ; tableau fr 300–500 ; tableau de 300–500 ; base rdw 294–427 ; base nz 299–400 |
-| 718boxster | energie | Essence | registre | base nz Essence 100 % |
-| 718cayman | energie | Essence | registre | base nz Essence 100 % |
-| 718gt4rs | puissance | [500] | registre | tableau en 250–500 ; texte en 365–500 ; wikipedia fr 300–420 ; tableau fr 300–500 ; tableau de 300–500 ; base rdw 506 ; base nz 500 |
-| 718gt4rs | poids | [1415] | registre | tableau fr 1335–1420 ; tableau de 1335–1495 ; base rdw 1390 |
-| 718gt4rs | cylindree | [4.0, 4.0] | registre | base rdw 4 ; base nz 4 |
-| 718gt4rs | energie | Essence | registre | base nz Essence 100 % |
-| 718spyderrs | poids | [1410] | registre | tableau fr 1335–1420 ; tableau de 1335–1495 ; base rdw 1385 |
-| 718spyderrs | cylindree | [4.0, 4.0] | registre | base rdw 4 ; base nz 4 |
-| 718spyderrs | energie | Essence | registre | base nz Essence 100 % |
-| 911-901 | energie | Essence | registre | base nz Essence 100 % |
-| 912 | energie | Essence | registre | base nz Essence 100 % |
-| 914 | cylindree | [1.7, 2.0] | registre | base rdw 1.65–2 ; base nz 1.6–2 |
-| 914 | energie | Essence | registre | base nz Essence 100 % |
-| 9146 | cylindree | [2.0, 2.0] | registre | base rdw 1.98–2 ; base nz 1.99–2 |
-| 9146 | energie | Essence | registre | base nz Essence 100 % |
-| 918 | cylindree | [4.6, 4.6] | registre | base rdw 4.59 |
-| 924 | energie | Essence | registre | base nz Essence 100 % |
-| 924cgt | cylindree | [2.0, 2.0] | registre | base rdw 1.96–2 ; base nz 1.98–2 |
-| 924cgt | energie | Essence | registre | base nz Essence 100 % |
-| 928 | cylindree | [4.5, 5.4] | registre | base rdw 4.42–5.4 ; base nz 4.4–5.4 |
-| 928 | energie | Essence | registre | base nz Essence 100 % |
-| 930 | energie | Essence | registre | base nz Essence 100 % |
-| 944 | cylindree | [2.5, 3.0] | registre | base rdw 2.45–2.99 ; base nz 1.99–5.7 |
-| 944 | energie | Essence | registre | base nz Essence 100 % |
-| 944turbo | cylindree | [2.5, 2.5] | registre | base rdw 2.45–2.5 ; base nz 2.4–2.5 |
-| 944turbo | energie | Essence | registre | base nz Essence 100 % |
-| 959 | cylindree | [2.85, 2.85] | registre | base rdw 2.85 |
-| 964 | energie | Essence | registre | base nz Essence 100 % |
-| 964rs | cylindree | [3.6, 3.6] | registre | base rdw 3.6 ; base nz 3.6 |
-| 964rs | energie | Essence | registre | base nz Essence 100 % |
-| 968 | puissance | [240] | registre | texte en 240–355 ; base rdw 230–308 ; base nz 239 |
-| 968 | cylindree | [3.0, 3.0] | registre | base rdw 2.9–3 ; base nz 0–3 |
-| 968 | energie | Essence | registre | base nz Essence 100 % |
-| 981c | cylindree | [2.7, 3.4] | registre | base rdw 1.99–3.44 ; base nz 2.7–3.44 |
-| 986 | puissance | [204, 266] | registre | tableau fr 204–375 ; texte fr 122–350 ; texte en 400–500 ; tableau de 204–500 ; base ademe_archives 228–260 ; base epa 220–262 ; base rdw 194–285 ; base nz 204–260 |
-| 986 | cylindree | [2.5, 3.2] | registre | base rdw 2.48–3.2 ; base nz 2.48–3.2 |
-| 987 | cylindree | [2.7, 3.4] | registre | base rdw 2.69–3.44 ; base nz 2.68–3.44 |
-| 987 | boite | Manuelle 5 ou 6 rapports ou automatique 5 rapports | registre | base ademe_archives Manuelle 6 50 %, Automatique 7 50 % ; base nz Manuelle 6 64 %, Automatique 7 21 %, Automatique 5 15 % |
-| 987c | cylindree | [2.7, 3.4] | registre | base rdw 2.69–3.44 ; base nz 2.68–3.44 |
-| 991 | puissance | [350, 450] | registre | tableau en 350–700 ; texte en 350–560 ; texte it 370–500 ; tableau de 350–700 ; base ademe_archives 349–430 ; base epa 355–507 ; base rdw 340–456 ; base nz 400 |
-| 991gt2rs | puissance | [700] | registre | texte en 430–700 ; wikipedia fr 430–450 ; texte fr 530 ; tableau de 430–700 ; base rdw 693 ; base nz 700 |
-| 991gt2rs | poids | [1470] | registre | wikipedia fr 1175 ; tableau de 1295–1470 ; base rdw 1445 |
-| 991gt2rs | cylindree | [3.8, 3.8] | registre | base rdw 3.8 ; base nz 3.8 |
-| 991gt2rs | energie | Essence | registre | base nz Essence 100 % |
-| 991gt3rs | puissance | [500, 520] | registre | tableau de 360–525 ; base ademe_archives 500 ; base rdw 508–530 ; base nz 500 |
-| 991gt3rs | cylindree | [4.0, 4.0] | registre | base rdw 4 ; base nz 4 |
-| 991r | poids | [1370] | registre | base rdw 1345 |
-| 991r | cylindree | [4.0, 4.0] | registre | base rdw 4 ; base nz 4 |
-| 991r | energie | Essence | registre | base nz Essence 100 % |
-| 991r | boite | Manuelle 6 rapports | registre | base nz Manuelle 6 100 % |
-| 991turbos | puissance | [560, 580] | registre | tableau en 350–700 ; texte en 350–560 ; texte it 370–500 ; tableau de 350–700 ; base ademe_archives 530–560 ; base epa 537–615 ; base rdw 519–615 ; base nz 560–581 |
-| 991turbos | cylindree | [3.8, 3.8] | registre | base rdw 3.8 ; base nz 3.79–3.8 |
-| 992dakar | cylindree | [3.0, 3.0] | registre | base rdw 2.98 ; base nz 2.98 |
-| 992dakar | energie | Essence | registre | base nz Essence 100 % |
-| 992sportclassic | cylindree | [3.7, 3.7] | registre | base rdw 3.75 ; base nz 3.75 |
-| 992sportclassic | energie | Essence | registre | base nz Essence 100 % |
-| 992st | poids | [1380] | registre | tableau en 1380–1745 ; tableau fr 1525 ; wikipedia it 1480–1710 ; tableau de 1455–1885 ; base rdw 1355 |
-| 992st | cylindree | [4.0, 4.0] | registre | base rdw 4 ; base nz 4 |
-| 992st | energie | Essence | registre | base nz Essence 100 % |
-| 992st | boite | Manuelle 6 rapports | registre | base nz Manuelle 6 100 % |
-| 992turbos | puissance | [650, 711] | registre | tableau de 385–711 ; base ademe 650 ; base epa 640–649 ; base rdw 51–655 ; base nz 650–711 |
-| 993 | puissance | [272, 300] | registre | tableau fr 272–544 ; texte en 300–600 ; texte it 272–450 ; base rdw 249–428 ; base nz 272–300 |
-| 993 | cylindree | [3.6, 3.8] | registre | base rdw 3.6–3.75 ; base nz 3.6–3.77 |
-| 993 | energie | Essence | registre | base nz Essence 100 % |
-| 993 | boite | Manuelle 6 rapports ou automatique 4 rapports | registre | base nz Manuelle 6 75 %, Automatique 4 25 % |
-| 993gt2 | cylindree | [3.6, 3.6] | registre | base rdw 3.6 |
-| 993rs | cylindree | [3.8, 3.8] | registre | base rdw 3.6–3.8 ; base nz 3.75 |
-| 993rs | energie | Essence | registre | base nz Essence 100 % |
-| 993turbo | puissance | [408] | registre | texte en 300–600 ; texte it 272–450 ; tableau de 272–450 ; base rdw 352–489 ; base nz 408 |
-| 993turbo | cylindree | [3.6, 3.6] | registre | base rdw 3.6 ; base nz 3.6 |
-| 993turbo | energie | Essence | registre | base nz Essence 100 % |
-| 993turbo | boite | Manuelle 6 rapports | registre | base nz Manuelle 6 100 % |
-| 996 | cylindree | [3.4, 3.6] | registre | base rdw 3.39–3.6 ; base nz 3.38–3.6 |
-| 996 | boite | Manuelle 6 rapports ou automatique 5 rapports | registre | base nz Manuelle 6 95 %, Automatique 5 5 % |
-| 996gt2 | poids | [1440] | registre | wikipedia fr 1175 ; tableau de 1295–1470 ; base rdw 1395 |
-| 996gt2 | cylindree | [3.6, 3.6] | registre | base rdw 3.6 ; base nz 3.6 |
-| 996gt2 | boite | Manuelle 6 rapports | registre | base nz Manuelle 6 100 % |
-| 996gt3 | puissance | [360, 381] | registre | tableau de 360–525 ; base ademe_archives 381 ; base epa 385 ; base rdw 365–420 ; base nz 360–381 |
-| 996gt3 | cylindree | [3.6, 3.6] | registre | base rdw 3.39–3.6 ; base nz 3.2–3.6 |
-| 996gt3 | boite | Manuelle 6 rapports | registre | base nz Automatique 5 81 %, Manuelle 6 19 % |
-| 996turbo | cylindree | [3.6, 3.6] | registre | base rdw 3.6 ; base nz 3.5–3.6 |
-| 997 | cylindree | [3.6, 3.8] | registre | base rdw 3.6–3.82 ; base nz 3.59–3.82 |
-| 997gt2rs | cylindree | [3.6, 3.6] | registre | base rdw 3.6 |
-| 997rs40 | puissance | [500] | registre | tableau de 360–525 ; base rdw 507 |
-| 997rs40 | poids | [1360] | registre | tableau en 1350–1479 ; tableau de 1350–1479 ; base rdw 1335 |
-| 997rs40 | cylindree | [4.0, 4.0] | registre | base rdw 4 |
-| cayenne1 | cylindree | [3.2, 4.8] | registre | base rdw 3.19–4.81 ; base nz 0.48–4.81 |
-| cayenne1 | boite | Manuelle 6 rapports ou automatique 6 rapports | registre | base nz Automatique 6 82 %, Manuelle 6 18 % |
-| cayenne3 | poids | [2095, 2670] | registre | wikipedia fr 2160–2430 ; base rdw 2025–2578 |
-| cayenne3 | cylindree | [3.0, 4.0] | registre | base rdw 3–4 ; base nz 2.89–4 |
-| cayenne3 | energie | Essence | registre | base nz Essence 72 %, Hybride 28 % |
-| cayenne3 | boite | Automatique 8 rapports | registre | base nz Automatique 8 100 % |
-| cayenneev | energie | Électrique | registre | base nz Électrique 100 % |
-| caymangt4 | cylindree | [3.8, 3.8] | registre | base rdw 3.8 ; base nz 3.79–3.8 |
-| caymangt4 | energie | Essence | registre | base nz Essence 100 % |
-| caymangt4 | boite | Manuelle 6 rapports | registre | base nz Manuelle 6 100 % |
-| cgt | cylindree | [5.7, 5.7] | registre | base rdw 5.73 ; base nz 5.73 |
-| gt3rs992 | poids | [1450] | registre | tableau en 1350–1479 ; tableau de 1350–1479 ; base rdw 1425 |
-| gt3rs992 | cylindree | [4.0, 4.0] | registre | base rdw 4 ; base nz 4 |
-| gt3rs992 | energie | Essence | registre | base nz Essence 100 % |
-| panamera2 | cylindree | [2.9, 4.0] | registre | base rdw 2.89–4 ; base nz 2.89–4 |
-| panamera2 | energie | Essence | registre | base nz Essence 57 %, Hybride 43 % |
-| 356 | puissance | [40, 110] | partiel | texte en 60–96 ; wikipedia fr 40–198 ; tableau de 40–130 ; base rdw 39–140 |
-| 356 | vmax | [140, 185] | partiel | tableau de 140–200 |
-| 356 | poids | [680, 880] | partiel | wikipedia en 771–1041 ; wikipedia fr 810–1010 ; tableau de 810–1010 ; base rdw 710–970 |
-| 356 | cylindree | [1.1, 2.0] | partiel | base rdw 1.29–1.6 ; base nz 0–2.58 |
-| 356no1 | puissance | [35] | partiel | wikipedia fr 25 ; texte fr 25–40 ; texte en 41 |
-| 356speedster | puissance | [55, 60] | partiel | texte en 60–96 ; wikipedia fr 40–198 ; tableau de 40–130 ; base rdw 55–87 |
-| 356speedster | vmax | [160] | partiel | wikipedia fr 140–185 ; tableau de 140–200 |
-| 356speedster | poids | [770] | partiel | wikipedia en 771–1041 ; wikipedia fr 810–1010 ; tableau de 810–1010 ; base rdw 715–875 |
-| 550 | puissance | [110, 135] | partiel | texte en 110 ; wikipedia fr 110 ; texte it 70–180 |
-| 550 | vmax | [225, 240] | partiel | wikipedia fr 240 |
-| 718boxster | acc | [4.5, 5.1] | partiel | wikipedia fr 4.1–4.2 ; tableau fr 3.4–5.1 ; tableau de 3.4–4.5 |
-| 718boxster | poids | [1410, 1525] | partiel | tableau fr 1335–1420 ; tableau de 1335–1495 ; base rdw 1310–1425 |
-| 718boxster | cylindree | [2.0, 2.5] | partiel | base rdw 1.99–4 ; base nz 1.99–4 |
-| 718cayman | vmax | [275, 304] | partiel | tableau en 260–315 ; wikipedia fr 275–285 ; tableau fr 275–315 ; tableau de 275–315 |
-| 718cayman | acc | [4.6, 5.1] | partiel | wikipedia fr 4.1–4.2 ; tableau fr 3.4–5.1 ; tableau de 3.4–4.5 |
-| 718cayman | cylindree | [2.0, 2.5] | partiel | base rdw 1.99–4 ; base nz 1.99–4 |
-| 718gt4rs | vmax | [315] | partiel | tableau en 260–315 ; wikipedia fr 275–285 ; tableau fr 275–315 ; tableau de 275–315 |
-| 718gt4rs | acc | [3.4] | partiel | wikipedia fr 4.1–4.2 ; tableau fr 3.4–5.1 ; tableau de 3.4–4.5 |
-| 718rsk | puissance | [142, 240] | partiel | texte en 162–243 |
-| 718rsk | poids | [456, 684] | partiel | wikipedia en 570 |
-| 718spyderrs | vmax | [308] | partiel | tableau en 260–315 ; wikipedia fr 275–285 ; tableau fr 275–315 ; tableau de 275–315 |
-| 718spyderrs | acc | [3.4] | partiel | wikipedia fr 4.1–4.2 ; tableau fr 3.4–5.1 ; tableau de 3.4–4.5 |
-| 804 | puissance | [180, 190] | partiel | tableau en 179 ; texte en 106–179 ; texte fr 190 |
-| 904 | puissance | [180] | partiel | tableau de 155–270 |
-| 906 | poids | [580, 581] | partiel | wikipedia fr 508 ; tableau de 488–710 |
-| 908 | puissance | [350, 540] | partiel | texte en 270–406 ; texte fr 320–350 ; texte it 320–350 |
-| 908 | poids | [650] | partiel | tableau de 545–650 |
-| 911-901 | puissance | [110, 190] | partiel | texte en 150–300 ; texte it 130–300 ; tableau de 110–250 ; base rdw 107–292 |
-| 911-901 | poids | [1020, 1150] | partiel | tableau de 900–1210 ; base rdw 920–1220 |
-| 911-901 | cylindree | [2.0, 2.0] | partiel | base rdw 1.98–3.6 ; base nz 1.99–3.2 |
-| 911g | puissance | [150, 231] | partiel | texte en 150–300 ; texte it 130–300 ; tableau de 110–250 |
-| 911g | vmax | [210, 245] | partiel | texte it 237–258 ; tableau de 200–250 |
-| 911g | poids | [1060, 1365] | partiel | tableau de 900–1210 |
-| 911gt1route | puissance | [544] | partiel | texte en 600 ; texte it 550–600 ; tableau de 544–600 |
-| 911rsr | puissance | [415, 515] | partiel | texte en 510–517 |
-| 911targa | puissance | [130, 160] | partiel | texte en 150–300 ; texte it 130–300 ; tableau de 110–250 ; base rdw 125–495 |
-| 911targa | cylindree | [2.0, 2.0] | partiel | base rdw 1.98–3.59 |
-| 912 | cylindree | [1.6, 1.6] | partiel | base rdw 1.57–3.2 ; base nz 1.58–2.2 |
-| 914 | puissance | [80, 100] | partiel | tableau en 80–110 ; texte en 81–210 ; texte it 310 ; wikipedia fr 80–300 ; texte fr 150 ; tableau de 80–300 ; base rdw 70–115 |
-| 914 | vmax | [178, 186] | partiel | tableau de 178–250 |
-| 914 | acc | [12.5] | partiel | tableau en 8.7–13.3 ; tableau de 8.7–13.3 |
-| 9146 | puissance | [110] | partiel | tableau en 80–110 ; texte en 81–210 ; texte it 310 ; texte fr 150 ; tableau de 80–300 ; base rdw 110–117 |
-| 9146 | vmax | [207] | partiel | tableau de 178–250 |
-| 9148 | puissance | [260, 300] | partiel | tableau en 80–110 ; texte en 81–210 ; texte it 310 ; wikipedia fr 80–300 ; texte fr 150 ; tableau de 80–300 |
-| 9148 | vmax | [250] | partiel | tableau de 178–250 |
-| 917 | vmax | [320, 409] | partiel | texte it 400 |
-| 918concept | puissance | [129, 608] | partiel | wikipedia fr 887 ; texte it 608–893 |
-| 919 | puissance | [720] | partiel | texte en 406–507 ; texte fr 400–720 ; texte it 250–440 |
-| 919 | vmax | [340] | partiel | texte fr 359–369 ; texte it 246–359 |
-| 924 | puissance | [125, 177] | partiel | wikipedia fr 125–210 ; tableau fr 125–210 ; texte fr 320 ; texte it 95–177 ; tableau de 125–210 ; base rdw 95–175 |
-| 924 | vmax | [200, 230] | partiel | texte en 228–290 ; tableau fr 204–240 ; texte it 200 ; tableau de 204–240 |
-| 924 | acc | [7.7, 11.0] | partiel | tableau de 6.9–9.6 |
-| 924 | cylindree | [2.0, 2.0] | partiel | base rdw 1.35–3.16 ; base nz 0.98–3.5 |
-| 924cgt | puissance | [210] | partiel | wikipedia fr 125–210 ; tableau fr 125–210 ; texte fr 320 ; texte it 95–177 ; tableau de 125–210 ; base rdw 169–211 |
-| 924cgt | poids | [1242] | partiel | wikipedia fr 1130 ; wikipedia it 1080 ; tableau de 1080–1190 ; base rdw 1090–1230 |
-| 928 | vmax | [276] | partiel | texte en 349 ; tableau de 230–275 |
-| 928 | acc | [6.2, 7.2] | partiel | tableau de 5.7–6.8 |
-| 930 | vmax | [250, 260] | partiel | texte en 278 ; texte it 278 ; wikipedia fr 242–260 ; tableau de 250–270 |
-| 930 | acc | [5.4, 5.5] | partiel | tableau de 2.6–5.5 |
-| 930 | cylindree | [3.3, 3.3] | partiel | base rdw 2.99–3.4 ; base nz 2.99–3.4 |
-| 935 | puissance | [590, 845] | partiel | texte it 380–800 ; tableau de 380–845 |
-| 935 | vmax | [295, 366] | partiel | tableau de 270–366 |
-| 935 | poids | [970] | partiel | tableau de 710–1025 |
-| 936 | puissance | [520, 620] | partiel | texte it 520–640 |
-| 944 | puissance | [150, 250] | partiel | texte en 145–420 ; wikipedia fr 163–290 ; texte fr 125–240 ; base rdw 146–212 |
-| 944turbo | puissance | [220, 250] | partiel | texte en 145–420 ; texte fr 125–240 ; tableau de 150–250 ; base rdw 171–258 |
-| 944turbo | poids | [1180, 1280] | partiel | tableau de 1180–1400 ; base rdw 1180–1428 |
-| 956 | puissance | [620] | partiel | texte it 620–640 ; texte en 644 ; tableau de 620–640 |
-| 964 | vmax | [260, 280] | partiel | texte en 256–260 ; texte it 256–260 ; tableau de 256–294 |
-| 964 | poids | [1210, 1470] | partiel | tableau en 1120 ; wikipedia it 1450 ; tableau de 1120–1475 ; base rdw 1100–1464 |
-| 964 | cylindree | [3.6, 3.6] | partiel | base rdw 3.12–3.6 ; base nz 3.16–4 |
-| 964rs | puissance | [260] | partiel | tableau en 265–385 ; texte en 260–482 ; texte it 250–380 ; tableau de 250–381 ; base rdw 249–265 |
-| 964rs | acc | [5.3] | partiel | tableau de 4.7–5.7 |
-| 964rs | poids | [1240] | partiel | tableau en 1120 ; wikipedia it 1450 ; tableau de 1120–1475 ; base rdw 1120–1250 |
-| 968 | vmax | [252] | partiel | texte en 252–280 |
-| 981 | poids | [1390, 1425] | partiel | wikipedia it 1250–1320 ; tableau de 1250–1495 ; base ademe_archives 1310–1375 ; base rdw 1275–1465 |
-| 981 | cylindree | [2.7, 3.4] | partiel | base rdw 2.71–3.8 ; base nz 2.7–3.8 |
-| 981c | puissance | [275, 385] | partiel | texte en 400–500 ; texte fr 245–500 ; base ademe_archives 275–340 ; base epa 345 ; base rdw 267–348 ; base nz 275–340 |
-| 981c | poids | [1415, 1450] | partiel | wikipedia it 1320–1350 ; wikipedia fr 1300 ; base ademe_archives 1310–1375 ; base rdw 1225–1450 |
-| 986 | vmax | [250] | partiel | tableau fr 240–290 ; texte fr 256–290 ; texte it 245–268 ; tableau de 240–308 |
-| 986 | poids | [1250] | partiel | wikipedia it 1250–1320 ; tableau de 1250–1495 ; base rdw 1160–1430 |
-| 986 | boite | Manuelle 5 ou 6 rapports ou automatique 5 rapports | partiel | base nz Manuelle 5 52 %, Manuelle 6 36 %, Automatique 4 12 % |
-| 987 | poids | [1350, 1455] | partiel | wikipedia it 1250–1320 ; tableau de 1250–1495 ; base rdw 1175–1457 |
-| 987c | poids | [1395, 1450] | partiel | wikipedia it 1320–1350 ; wikipedia fr 1300 ; base rdw 1200–1470 |
-| 987c | boite | Manuelle 5 ou 6 rapports ou automatique 5 rapports | partiel | base ademe_archives Manuelle 6 50 %, Automatique 7 50 % ; base nz Manuelle 6 92 %, Automatique 7 8 % |
-| 991 | cylindree | [3.4, 3.8] | partiel | base rdw 2.98–3.8 ; base nz 0.38–3.8 |
-| 991gt2rs | vmax | [340] | partiel | texte en 328–340 ; wikipedia fr 300 ; tableau de 295–340 |
-| 991gt3rs | vmax | [310] | partiel | tableau en 296–320 ; texte en 296–325 ; texte it 286–325 ; tableau de 296–320 |
-| 991turbos | acc | [2.9, 3.1] | partiel | tableau de 2.8–3.8 |
-| 992 | vmax | [293, 306] | partiel | tableau en 240–330 ; wikipedia fr 289–330 ; tableau fr 290–330 ; texte fr 320 ; texte it 292–330 ; tableau de 240–330 |
-| 992 | acc | [3.3, 4.2] | partiel | wikipedia fr 2.6–4.4 ; tableau fr 2.8–4.3 ; tableau de 2.5–4.5 |
-| 992dakar | vmax | [240] | partiel | tableau en 240–330 ; wikipedia fr 289–330 ; tableau fr 290–330 ; texte fr 320 ; texte it 292–330 ; tableau de 240–330 |
-| 992dakar | acc | [3.4] | partiel | wikipedia fr 2.6–4.4 ; tableau fr 2.8–4.3 ; tableau de 2.5–4.5 |
-| 992gt3 | vmax | [318, 320] | partiel | tableau en 296–320 ; texte en 296–325 ; texte it 286–325 ; tableau de 296–320 |
-| 992sportclassic | acc | [4.1] | partiel | wikipedia fr 2.6–4.4 ; tableau fr 2.8–4.3 ; tableau de 2.5–4.5 |
-| 992sportclassic | boite | Manuelle 6 rapports | partiel | base nz Manuelle 7 100 % |
-| 992st | vmax | [300] | partiel | tableau en 240–330 ; wikipedia fr 289–330 ; tableau fr 290–330 ; texte fr 320 ; texte it 292–330 ; tableau de 240–330 |
-| 992st | acc | [3.7] | partiel | wikipedia fr 2.6–4.4 ; tableau fr 2.8–4.3 ; tableau de 2.5–4.5 |
-| 992turbos | vmax | [330] | partiel | tableau en 240–330 ; wikipedia fr 289–330 ; tableau fr 290–330 ; texte fr 320 ; texte it 292–330 ; tableau de 240–330 |
-| 992turbos | acc | [2.7] | partiel | wikipedia fr 2.6–4.4 ; tableau fr 2.8–4.3 ; tableau de 2.5–4.5 |
-| 993 | acc | [5.4, 5.6] | partiel | tableau fr 3.9–5 ; tableau de 2–6.6 |
-| 993gt2 | poids | [1295] | partiel | wikipedia fr 1175 ; tableau de 1295–1470 ; base rdw 1195–1263 |
-| 993rs | puissance | [300] | partiel | texte en 300–600 ; texte it 272–450 ; tableau de 272–450 ; base rdw 263–309 |
-| 993rs | acc | [5.0] | partiel | tableau fr 3.9–5 ; tableau de 2–6.6 |
-| 993rs | poids | [1270] | partiel | tableau fr 1150–1583 ; wikipedia en 1390 ; wikipedia it 1400–1500 ; tableau de 1100–1500 ; base rdw 1170–1279 |
-| 993turbo | acc | [4.5] | partiel | tableau fr 3.9–5 ; tableau de 2–6.6 |
-| 993turbo | poids | [1500] | partiel | tableau fr 1150–1583 ; wikipedia en 1390 ; wikipedia it 1400–1500 ; tableau de 1100–1500 ; base rdw 1380–1504 |
-| 996 | puissance | [300, 345] | partiel | tableau en 300–484 ; texte en 300–450 ; texte it 305–450 ; texte fr 420–450 ; tableau de 300–483 ; base ademe_archives 320–345 ; base epa 300–421 ; base rdw 290–468 ; base nz 300–320 |
-| 996 | vmax | [280, 285] | partiel | tableau en 172–280 ; texte it 307–315 ; tableau de 275–319 |
-| 996 | acc | [5.0, 5.4] | partiel | tableau en 3.9–5.4 ; tableau de 4–5.2 |
-| 996gt2 | vmax | [315, 319] | partiel | texte en 328–340 ; wikipedia fr 300 ; tableau de 295–340 |
-| 996gt3 | vmax | [302] | partiel | tableau en 296–320 ; texte en 296–325 ; texte it 286–325 ; tableau de 296–320 |
-| 996gt3 | poids | [1350] | partiel | tableau en 1350–1479 ; tableau de 1350–1479 ; base rdw 1325–1446 |
-| 996turbo | vmax | [305] | partiel | tableau en 172–280 ; texte it 307–315 ; tableau de 275–319 |
-| 996turbo | acc | [4.2] | partiel | tableau en 3.9–5.4 ; tableau de 4–5.2 |
-| 996turbo | poids | [1540] | partiel | wikipedia en 1317 ; wikipedia it 1320 ; tableau de 1320–1540 ; base rdw 1440–1675 |
-| 997 | puissance | [325, 408] | partiel | tableau en 345–620 ; wikipedia fr 325–620 ; tableau fr 345–620 ; tableau de 325–620 ; base ademe_archives 345–408 ; base epa 350–390 ; base rdw 313–440 ; base nz 325–500 |
-| 997 | acc | [3.3] | partiel | wikipedia fr 3.3–5.2 ; tableau fr 3.3–5.2 ; tableau de 3.3–4.3 |
-| 997gt2rs | poids | [1370] | partiel | wikipedia fr 1175 ; tableau de 1295–1470 ; base rdw 1270–1345 |
-| 997rs40 | vmax | [310] | partiel | tableau en 296–320 ; texte en 296–325 ; texte it 286–325 ; tableau de 296–320 |
-| boxsterconcept | puissance | [204, 500] | partiel | tableau fr 204–375 ; texte fr 122–350 ; texte en 400–500 |
-| boxsterconcept | poids | [1250, 1320] | partiel | tableau de 1250–1495 |
-| cayenne1 | couple | [310, 750] | partiel | tableau fr 310–950 ; tableau it 835–1500 |
-| cayenne1 | acc | [4.8, 9.7] | partiel | tableau en 3.1–6.2 ; tableau fr 3.1–9.7 ; tableau it 2.5–4.8 |
-| cayenne2 | puissance | [240, 570] | partiel | tableau en 340–739 ; wikipedia fr 250–550 ; tableau fr 240–739 ; texte fr 462–680 ; tableau it 408–857 ; base ademe_archives 211–551 ; base epa 304–558 ; base rdw 33–672 ; base nz 239–551 |
-| cayenne2 | acc | [4.1, 7.8] | partiel | tableau en 3.1–6.2 ; tableau fr 3.1–9.7 ; tableau it 2.5–4.8 |
-| cayenne2 | cylindree | [3.6, 4.8] | partiel | base rdw 2.97–4.81 ; base nz 2.59–4.81 |
-| cayenneev | acc | [2.5] | partiel | tableau en 3.1–6.2 ; tableau fr 3.1–9.7 ; tableau it 2.5–4.8 |
-| caymangt4 | vmax | [295] | partiel | wikipedia fr 258–265 ; texte fr 258–295 |
-| gt3rs992 | couple | [465] | partiel | tableau en 370–470 ; tableau de 370–470 |
-| gt3rs992 | vmax | [296] | partiel | tableau en 296–320 ; texte en 296–325 ; texte it 286–325 ; tableau de 296–320 |
-| macan | couple | [370, 550] | partiel | tableau en 370–1130 |
-| macan | acc | [4.3, 6.7] | partiel | tableau en 3.3–6.7 |
-| macan | cylindree | [2.0, 2.9] | partiel | base rdw 1.98–3.6 ; base nz 1.98–3.6 |
-| macanev | puissance | [360, 639] | partiel | tableau en 211–440 |
-| macanev | vmax | [220, 260] | partiel | tableau en 219–270 |
-| macanev | acc | [3.3, 5.2] | partiel | tableau en 3.3–6.7 |
-| missionr | puissance | [1088] | partiel | texte fr 429–1088 |
-| panamera1 | vmax | [306] | partiel | texte en 100–270 ; wikipedia fr 259 ; tableau fr 270–325 ; tableau ja 257–306 ; tableau de 262–325 |
-| panamera1 | poids | [1835, 2170] | partiel | wikipedia fr 1770 ; tableau fr 1730–2360 ; tableau de 1730–2440 ; base ademe_archives 1730–2095 ; base rdw 1735–2070 |
-| panamera1 | cylindree | [3.6, 4.8] | partiel | base rdw 2.97–4.81 ; base nz 2.97–4.81 |
-| panamera2 | vmax | [315] | partiel | texte en 100–270 ; wikipedia fr 259 ; tableau fr 270–325 ; tableau ja 257–306 ; tableau de 262–325 |
-| panamera2 | poids | [1890, 2520] | partiel | wikipedia fr 1770 ; tableau fr 1730–2360 ; tableau de 1730–2440 ; base rdw 1845–2385 |
-| panamera3 | vmax | [272] | partiel | texte en 100–270 ; wikipedia fr 259 ; tableau fr 270–325 ; tableau ja 257–306 ; tableau de 262–325 |
-| panamera3 | acc | [5.3] | partiel | wikipedia fr 3.8–6.3 ; tableau fr 3.2–6.3 ; tableau de 2.9–6.8 |
-| panamera3 | poids | [1960, 2535] | partiel | wikipedia fr 1770 ; tableau fr 1730–2360 ; tableau de 1730–2440 ; base ademe 2210–2365 ; base rdw 2205–2435 |
-| panameraconcept | puissance | [300, 570] | partiel | texte fr 400–680 ; texte it 680 ; tableau de 250–782 |
-| panameraconcept | vmax | [259] | partiel | texte en 100–270 ; tableau ja 257–306 ; tableau de 262–325 |
-| panameraconcept | poids | [1770] | partiel | tableau de 1730–2440 |
-| rs27 | puissance | [210] | partiel | texte en 150–300 ; texte it 130–300 ; tableau de 110–250 |
-| rs27 | couple | [255] | partiel | tableau de 157–284 |
-| rs27 | vmax | [245] | partiel | texte it 237–258 ; tableau de 200–250 |
-| rs27 | acc | [5.8] | partiel | wikipedia es 5.2 ; tableau de 5–10 |
-| rs27 | poids | [975] | partiel | tableau de 900–1210 |
-| rsspyder | puissance | [480] | partiel | texte en 446–510 ; texte it 476–550 |
-| scrs | puissance | [255] | partiel | texte en 150–300 ; texte it 130–300 ; tableau de 110–250 |
-| scrs | poids | [960] | partiel | tableau de 900–1210 |
-| taycanturbogt | puissance | [1034] | partiel | tableau en 2020–2024 ; texte en 598 ; wikipedia fr 408–1034 ; tableau fr 240–815 ; texte fr 600–761 ; texte it 367–1030 ; tableau de 408–1034 ; base epa 788–1033 ; base rdw 218–225 |
-| taycanturbogt | vmax | [290, 305] | partiel | tableau en 97 ; wikipedia fr 230–305 ; tableau fr 230–305 |
-| taycanturbogt | acc | [2.2, 2.3] | partiel | wikipedia es 2.8 ; wikipedia fr 2.2–5.4 ; tableau fr 2.2–5.4 ; tableau de 2.2–5.4 |
-| 356no1 | couple | [70] | source unique | — |
-| 356no1 | acc | [23.0] | source unique | — |
-| 356no1 | prod | 1 | source unique | — |
-| 356speedster | acc | [17.0] | source unique | — |
-| 550 | couple | [117, 145] | source unique | — |
-| 550 | acc | [10.0] | source unique | — |
-| 597 | vmax | [100] | source unique | — |
-| 597 | prod | 71 | source unique | registres (minimum) 1 |
-| 718rsk | couple | [146, 205] | source unique | — |
-| 718rsk | vmax | [250, 260] | source unique | — |
-| 904 | couple | [169, 230] | source unique | — |
-| 904 | acc | [5.5] | source unique | — |
-| 904 | poids | [570, 650] | source unique | — |
-| 906 | couple | [196, 230] | source unique | — |
-| 906 | acc | [4.8] | source unique | — |
-| 908 | couple | [325, 460] | source unique | — |
-| 908 | vmax | [290, 330] | source unique | — |
-| 911gt1route | acc | [3.9] | source unique | — |
-| 911r | puissance | [210] | source unique | — |
-| 911r | acc | [5.9] | source unique | — |
-| 911r | prod | 19 | source unique | — |
-| 911rsr | couple | [380, 450] | source unique | — |
-| 911rsr | poids | [1100, 1245] | source unique | — |
-| 912 | couple | [122, 132] | source unique | — |
-| 912 | vmax | [177, 185] | source unique | — |
-| 912 | acc | [13.5] | source unique | — |
-| 9148 | prod | 2 | source unique | texte en 118000 ; texte en 400 ; texte en 11 ; texte it 118978 ; texte it 86000 ; texte it 30000 ; texte fr 892561 ; texte fr 118500 ; texte fr 115000 ; texte fr 3500 ; texte es 118000 ; texte de 115631 ; texte de 4075 ; texte de 3353 |
-| 917 | acc | [2.1, 4.0] | source unique | — |
-| 919 | acc | [2.2] | source unique | — |
-| 924 | prod | 151412 | source unique | texte en 406 ; texte fr 3000 ; texte fr 1800 ; texte fr 1292 ; texte fr 1030 ; texte fr 1014 ; texte fr 980 ; texte fr 400 ; texte fr 300 ; texte it 124237 ; texte ja 2 ; texte de 50000 ; texte de 14550 ; texte de 11720 ; texte de 8937 ; texte de 7780 ; texte de 5980 ; texte de 3154 ; texte de 1800 ; registres (minimum) 1192 |
-| 928 | couple | [350, 500] | source unique | — |
-| 930 | prod | 21000 | source unique | texte ja 20 ; texte ja 14 ; texte en 948 ; texte it 948 ; texte it 857 ; texte it 400 ; texte fr 500 ; texte fr 10 ; texte de 2876 ; texte de 1000 ; texte de 686 ; texte de 520 ; texte de 400 ; texte de 204 ; texte de 58 ; registres (minimum) 212 |
-| 935 | couple | [588, 785] | source unique | — |
-| 936 | couple | [480, 588] | source unique | — |
-| 936 | poids | [700, 870] | source unique | — |
-| 956 | acc | [3.4] | source unique | — |
-| 956 | prod | 28 | source unique | texte ja 12 ; texte ja 10 |
-| 959dakar | couple | [500] | source unique | — |
-| 961 | couple | [656] | source unique | — |
-| 961 | vmax | [330] | source unique | — |
-| 961 | prod | 1 | source unique | texte it 200 |
-| 962 | acc | [3.6] | source unique | — |
-| 963 | puissance | [680] | source unique | — |
-| 968 | couple | [305] | source unique | — |
-| 968 | acc | [6.5] | source unique | — |
-| 968 | prod | 12780 | source unique | texte en 306 ; texte fr 14 ; texte de 11242 ; texte de 11241 ; texte de 100 ; registres (minimum) 185 |
-| 991gt3rs | acc | [3.2, 3.3] | source unique | — |
-| 991r | vmax | [323] | source unique | — |
-| 991r | acc | [3.8] | source unique | — |
-| 991r | prod | 991 | source unique | registres (minimum) 15 |
-| 992gt3 | acc | [3.4] | source unique | — |
-| 992st | prod | 1963 | source unique | texte en 2500 ; texte en 1500 ; texte en 1250 ; texte en 992 ; texte en 911 ; texte en 750 ; texte en 500 ; texte en 250 ; texte fr 1250 ; texte fr 992 ; texte fr 750 ; texte fr 77 ; texte fr 75 ; texte fr 72 ; texte fr 10 ; texte it 2500 ; texte it 1250 ; texte de 2500 ; texte de 1500 ; texte de 1250 ; texte de 992 ; texte de 750 ; texte de 100 ; texte de 90 ; texte de 77 ; registres (minimum) 28 |
-| 996gt3 | acc | [4.8] | source unique | — |
-| 996turbo | prod | 179163 | source unique | texte en 911 ; texte it 1500 ; texte de 911 ; registres (minimum) 300 |
-| 997rs40 | acc | [3.9] | source unique | — |
-| c88 | puissance | [67] | source unique | — |
-| cisitalia360 | puissance | [304, 390] | source unique | — |
-| cisitalia360 | vmax | [300] | source unique | — |
-| cisitalia360 | poids | [720] | source unique | — |
-| cisitalia360 | prod | 1 | source unique | — |
-| gt3rs992 | acc | [3.2] | source unique | — |
-| lohner | puissance | [5] | source unique | — |
-| macan | prod | 800000 | source unique | texte en 350000 ; registres (minimum) 8351 |
-| missionr | acc | [2.5] | source unique | — |
-| missionr | poids | [1500] | source unique | — |
-| panamericana | poids | [1474] | source unique | — |
-| rsspyder | couple | [370] | source unique | — |
-| rsspyder | vmax | [290] | source unique | — |
-| visiongt | puissance | [1114] | source unique | — |
-| visiongt | couple | [1090] | source unique | — |
+| cit-bijou | poids | [490] | contredit | base rdw 600–650 |
+| cit-c35 | poids | [1615] | contredit | base rdw 1720–2480 |
+| cit-c3picasso | boite | Manuelle 5 ou 6 rapports ou robotisée 6 rapports | contredit | base ademe_archives Manuelle 5 52 %, Manuelle 6 48 % |
+| cit-c62016 | cylindree | [1.6, 1.8] | contredit | base nz 2.7 |
+| cit-cactus2 | puissance | [30] | contredit | base rdw 86 |
+| cit-cactus2 | poids | [1306] | contredit | base rdw 950 |
+| cit-emehari | puissance | [68] | contredit | base rdw 40–41 |
+| cit-metropolis | puissance | [367] | contredit | texte en 466 |
+| cit-7u | cylindree | [1.6, 1.6] | registre | base rdw 1.63 |
+| cit-c3picasso | cylindree | [1.2, 1.6] | registre | base rdw 1.2–1.6 ; base nz 1.56 |
+| cit-c4aircross | cylindree | [1.6, 1.6] | registre | base rdw 1.56–1.59 ; base nz 2 |
+| cit-acadiane | puissance | [31] | partiel | base rdw 24–45 |
+| cit-axel | couple | [81, 98] | partiel | tableau en 49–96 |
+| cit-b10 | poids | [810] | partiel | wikipedia it 810–1080 ; base rdw 930–940 |
+| cit-b2 | puissance | [20, 22] | partiel | base rdw 13–48 |
+| cit-b2 | poids | [850] | partiel | wikipedia it 800–900 ; tableau it 800–900 ; base rdw 765–1085 |
+| cit-c3picasso | acc | [10.7, 13.4] | partiel | tableau en 10.9–15.7 ; tableau de 10.7–15.7 |
+| cit-c62016 | puissance | [167, 211] | partiel | tableau es 165–200 ; texte it 204 |
+| cit-cxr | puissance | [115, 165] | partiel | texte en 116–136 ; texte it 136 |
+| cit-cxr | vmax | [186, 209] | partiel | tableau de 179–209 |
+| cit-emehari | vmax | [105] | partiel | texte it 50–110 |
+| cit-faf | poids | [680, 750] | partiel | wikipedia it 650 |
+| cit-acadiane | vmax | [100] | source unique | — |
+| cit-aircross | vmax | [90] | source unique | — |
+| cit-aircross | acc | [4.5] | source unique | — |
+| cit-axel | acc | [13.1, 15.4] | source unique | — |
+| cit-b10 | vmax | [70] | source unique | — |
+| cit-b15 | poids | [1150] | source unique | — |
+| cit-bijou | vmax | [72] | source unique | — |
+| cit-c35 | prod | 145000 | source unique | registres (minimum) 32 |
+| cit-c62016 | prod | 33406 | source unique | registres (minimum) 1 |
+| cit-cactus2 | vmax | [150] | source unique | — |
+| cit-cairlounge | puissance | [194] | source unique | — |
+| cit-cairlounge | prod | 1 | source unique | — |
+| cit-cbuggy | puissance | [155] | source unique | — |
+| cit-cmetisse | poids | [1400] | source unique | — |
+| cit-cxperience | puissance | [100, 200] | source unique | — |
+| cit-cxr | couple | [150, 245] | source unique | — |
+| cit-cxr | acc | [10.3] | source unique | — |
+| cit-cxr | poids | [1200, 1270] | source unique | — |
+| cit-ds3r5 | poids | [1200] | source unique | — |
+| cit-eco2000 | puissance | [35] | source unique | — |
+| cit-eco2000 | poids | [480] | source unique | — |
+| cit-eco2000 | prod | 4 | source unique | — |
+| cit-emehari | couple | [140] | source unique | — |
+| cit-eole | puissance | [138] | source unique | — |
+| cit-eole | prod | 1 | source unique | — |
+| cit-faf | puissance | [29] | source unique | — |
+| cit-faf | vmax | [100] | source unique | — |
+| cit-gscamargue | prod | 1 | source unique | — |
+| cit-hypnos | puissance | [200] | source unique | — |
+| cit-hypnos | acc | [9.4] | source unique | — |
+| cit-m35 | couple | [69] | source unique | — |
+| cit-metropolis | prod | 1 | source unique | — |
+| cit-osee | puissance | [210] | source unique | — |
+| cit-osee | vmax | [220] | source unique | — |
+| cit-prototypec | puissance | [12] | source unique | — |
+| cit-prototypec | vmax | [110] | source unique | — |
+| cit-prototypec | poids | [382] | source unique | — |
+| cit-prototypec | prod | 10 | source unique | — |
+| cit-revolte | acc | [5.0] | source unique | — |
+| cit-tubik | puissance | [200] | source unique | — |
+| cit-tubik | prod | 1 | source unique | — |
+| cit-xanae | puissance | [135] | source unique | — |
+| cit-xanae | prod | 1 | source unique | — |
 
-## Cases vides (283), avec les pistes trouvées
+## Cases vides (232), avec les pistes trouvées
 
 | Carte | Case | Pistes |
 | --- | --- | --- |
-| 356 | couple | wikipedia fr 70–162 ; tableau de 70–162 |
-| 356speedster | couple | wikipedia fr 70–162 ; tableau de 70–162 |
-| 718boxster | couple | tableau en 310–450 ; wikipedia fr 380–430 ; tableau fr 380–450 ; tableau de 380–450 |
-| 718boxster | prod | registres (minimum) 903 |
-| 718cayman | couple | tableau en 310–450 ; wikipedia fr 380–430 ; tableau fr 380–450 ; tableau de 380–450 |
-| 718cayman | prod | registres (minimum) 482 |
-| 718gt4rs | couple | tableau en 310–450 ; wikipedia fr 380–430 ; tableau fr 380–450 ; tableau de 380–450 |
-| 718gt4rs | prod | registres (minimum) 102 |
-| 718rsk | prod | texte ja 15 |
-| 718spyderrs | couple | tableau en 310–450 ; wikipedia fr 380–430 ; tableau fr 380–450 ; tableau de 380–450 |
-| 718spyderrs | prod | registres (minimum) 62 |
-| 908 | prod | texte en 50 ; texte en 25 ; texte en 3 ; texte ja 3 ; texte fr 25 ; texte it 50 |
-| 911-901 | acc | wikipedia es 5.2 ; tableau de 5–10 |
-| 911-901 | couple | tableau de 157–284 |
-| 911-901 | prod | texte en 3687 ; texte en 2099 ; texte en 823 ; texte en 500 ; texte en 408 ; texte en 340 ; texte en 200 ; texte ja 20 ; texte ja 14 ; texte es 1580 ; texte es 500 ; texte es 20 ; texte it 85000 ; texte it 57972 ; texte it 19000 ; texte it 3691 ; texte it 2173 ; texte it 109 ; texte it 58 ; texte it 50 ; texte de 1877 ; texte de 1000 ; texte de 875 ; texte de 400 ; texte de 16 ; registres (minimum) 923 |
-| 911-901 | vmax | texte it 237–258 ; tableau de 200–250 |
-| 911g | acc | wikipedia es 5.2 ; tableau de 5–10 |
-| 911g | couple | tableau de 157–284 |
-| 911g | prod | texte en 3687 ; texte en 2099 ; texte en 823 ; texte en 500 ; texte en 408 ; texte en 340 ; texte en 200 ; texte ja 20 ; texte ja 14 ; texte es 1580 ; texte es 500 ; texte es 20 ; texte it 85000 ; texte it 57972 ; texte it 19000 ; texte it 3691 ; texte it 2173 ; texte it 109 ; texte it 58 ; texte it 50 ; texte de 1877 ; texte de 1000 ; texte de 875 ; texte de 400 ; texte de 16 |
-| 911gt1 | couple | tableau de 600–630 |
-| 911gt1 | poids | wikipedia en 1150 ; wikipedia it 1150 ; tableau de 950–1250 |
-| 911gt1 | prod | texte en 20 ; wikipedia it 23 ; texte it 21 ; texte it 4 ; texte it 2 ; texte de 25 ; texte de 22 ; texte de 21 |
-| 911gt1route | couple | tableau de 600–630 |
-| 911gt1route | poids | wikipedia en 1150 ; wikipedia it 1150 ; tableau de 950–1250 |
-| 911gt1route | prod | texte en 20 ; wikipedia it 23 ; texte it 21 ; texte it 4 ; texte it 2 ; texte de 25 ; texte de 22 ; texte de 21 |
-| 911gt3r | couple | tableau en 370–470 ; tableau de 370–470 |
-| 911gt3r | poids | tableau en 1350–1479 ; tableau de 1350–1479 |
-| 911gt3r | prod | texte en 1168 ; texte en 917 ; texte en 654 ; texte en 600 ; texte en 541 ; texte en 410 ; texte en 141 ; texte en 77 ; texte it 917 ; texte it 654 ; texte it 600 ; texte it 541 ; texte it 410 ; texte it 141 ; texte it 140 ; texte it 77 ; texte ja 917 ; texte ja 654 ; texte ja 541 ; texte ja 410 ; texte ja 141 ; texte es 991 ; texte es 600 ; texte de 1868 ; texte de 600 |
-| 911gt3r | puissance | tableau en 360–525 ; tableau de 360–525 |
-| 911gt3r | vmax | tableau en 296–320 ; texte en 296–325 ; texte it 286–325 ; tableau de 296–320 |
-| 911rsr | prod | texte en 35 ; texte en 3 ; texte ja 4 ; texte ja 2 ; texte de 20 |
-| 911safari | acc | wikipedia es 5.2 ; tableau de 5–10 |
-| 911safari | couple | tableau de 157–284 |
-| 911safari | poids | tableau de 900–1210 |
-| 911safari | prod | texte en 3687 ; texte en 2099 ; texte en 823 ; texte en 500 ; texte en 408 ; texte en 340 ; texte en 200 ; texte ja 20 ; texte ja 14 ; texte es 1580 ; texte es 500 ; texte es 20 ; texte it 85000 ; texte it 57972 ; texte it 19000 ; texte it 3691 ; texte it 2173 ; texte it 109 ; texte it 58 ; texte it 50 ; texte de 1877 ; texte de 1000 ; texte de 875 ; texte de 400 ; texte de 16 |
-| 911safari | puissance | texte en 150–300 ; texte it 130–300 ; tableau de 110–250 |
-| 911safari | vmax | texte it 237–258 ; tableau de 200–250 |
-| 911targa | acc | wikipedia es 5.2 ; tableau de 5–10 |
-| 911targa | couple | tableau de 157–284 |
-| 911targa | poids | tableau de 900–1210 ; base rdw 920–1720 |
-| 911targa | prod | texte en 3687 ; texte en 2099 ; texte en 823 ; texte en 500 ; texte en 408 ; texte en 340 ; texte en 200 ; texte ja 20 ; texte ja 14 ; texte es 1580 ; texte es 500 ; texte es 20 ; texte it 85000 ; texte it 57972 ; texte it 19000 ; texte it 3691 ; texte it 2173 ; texte it 109 ; texte it 58 ; texte it 50 ; texte de 1877 ; texte de 1000 ; texte de 875 ; texte de 400 ; texte de 16 ; registres (minimum) 10 |
-| 911targa | vmax | texte it 237–258 ; tableau de 200–250 |
-| 912 | prod | texte es 30000 ; texte es 2092 ; texte de 2099 ; texte de 240 ; registres (minimum) 322 |
-| 914 | couple | tableau en 136–160 ; tableau de 136–319 |
-| 9146 | acc | tableau en 8.7–13.3 ; tableau de 8.7–13.3 |
-| 9146 | couple | tableau en 136–160 ; tableau de 136–319 |
-| 9146 | poids | wikipedia en 940–995 ; tableau en 940–985 ; wikipedia it 940–985 ; wikipedia fr 900–1000 ; tableau de 940–985 ; base rdw 840–977 |
-| 9148 | acc | tableau en 8.7–13.3 ; tableau de 8.7–13.3 |
-| 9148 | couple | tableau en 136–160 ; tableau de 136–319 |
-| 9148 | poids | wikipedia en 940–995 ; tableau en 940–985 ; wikipedia it 940–985 ; wikipedia fr 900–1000 ; tableau de 940–985 |
-| 918concept | prod | wikipedia fr 918 ; texte fr 918 ; texte en 918 ; texte en 297 ; texte en 202 ; texte en 105 ; texte en 35 ; texte en 9 ; texte en 5 ; texte es 918 ; texte es 297 ; wikipedia it 918 ; texte de 918 |
-| 924 | couple | tableau de 165–280 |
-| 924cgt | acc | tableau de 6.9–9.6 |
-| 924cgt | couple | tableau de 165–280 |
-| 924cgt | vmax | texte en 228–290 ; tableau fr 204–240 ; texte it 200 ; tableau de 204–240 |
-| 928 | prod | registres (minimum) 856 |
-| 935 | prod | texte en 77 ; texte en 3 ; texte it 15 ; texte it 13 ; texte fr 77 ; texte de 73 ; texte de 17 ; texte de 15 ; texte de 13 |
-| 944 | acc | wikipedia es 5.9 ; wikipedia fr 5.7–9.6 ; tableau de 5.9–8.5 |
-| 944 | couple | wikipedia fr 201–349 ; tableau de 195–350 |
-| 944 | prod | texte en 2402 ; texte en 20 ; texte en 15 ; wikipedia fr 162452 ; texte fr 1000 ; texte fr 37 ; texte de 910 ; texte de 528 ; texte de 507 ; texte de 4 ; registres (minimum) 1415 |
-| 944 | vmax | texte en 240–274 ; wikipedia fr 220–260 ; tableau de 218–260 |
-| 944turbo | acc | wikipedia es 5.9 ; wikipedia fr 5.7–9.6 ; tableau de 5.9–8.5 |
-| 944turbo | couple | wikipedia fr 201–349 ; tableau de 195–350 |
-| 944turbo | prod | texte en 2402 ; texte en 20 ; texte en 15 ; wikipedia fr 162452 ; texte fr 1000 ; texte fr 37 ; texte de 910 ; texte de 528 ; texte de 507 ; texte de 4 ; registres (minimum) 225 |
-| 944turbo | vmax | texte en 240–274 ; wikipedia fr 220–260 ; tableau de 218–260 |
-| 962 | prod | texte ja 14 ; texte ja 10 ; texte ja 6 ; texte ja 4 |
-| 964 | couple | tableau en 310–520 ; tableau de 310–520 |
-| 964 | prod | wikipedia en 63762 ; texte en 3000 ; texte en 936 ; texte en 911 ; texte en 139 ; texte en 50 ; texte en 45 ; texte ja 970 ; texte ja 120 ; wikipedia it 74008 ; texte de 930 ; texte de 911 ; texte de 701 ; registres (minimum) 1132 |
-| 964rs | couple | tableau en 310–520 ; tableau de 310–520 |
-| 964rs | prod | wikipedia en 63762 ; texte en 3000 ; texte en 936 ; texte en 911 ; texte en 139 ; texte en 50 ; texte en 45 ; texte ja 970 ; texte ja 120 ; wikipedia it 74008 ; texte de 930 ; texte de 911 ; texte de 701 ; registres (minimum) 34 |
-| 981 | acc | tableau fr 4.5–6.9 ; tableau de 3.4–4.5 |
-| 981 | couple | tableau fr 245–370 ; tableau de 245–450 |
-| 981 | prod | texte fr 55705 ; texte fr 46945 ; texte fr 987 ; texte fr 500 ; texte it 100000 ; texte it 30000 ; texte it 500 ; texte en 1250 ; texte en 987 ; texte en 777 ; texte en 500 ; texte de 372 ; registres (minimum) 369 |
-| 981 | vmax | tableau fr 240–290 ; texte fr 256–290 ; texte it 245–268 ; tableau de 240–308 |
-| 981c | acc | wikipedia fr 5.8–6.1 |
-| 981c | couple | wikipedia fr 273–300 |
-| 981c | prod | texte en 1250 ; texte en 987 ; texte en 777 ; texte en 500 ; texte es 777 ; texte es 500 ; texte it 59413 ; texte it 777 ; texte it 700 ; texte fr 777 ; texte fr 700 ; texte fr 500 ; registres (minimum) 198 |
-| 981c | vmax | wikipedia fr 258–265 ; texte fr 258–295 |
-| 986 | acc | tableau fr 4.5–6.9 ; tableau de 3.4–4.5 |
-| 986 | couple | tableau fr 245–370 ; tableau de 245–450 |
-| 986 | prod | texte fr 55705 ; texte fr 46945 ; texte fr 987 ; texte fr 500 ; texte it 100000 ; texte it 30000 ; texte it 500 ; texte en 1250 ; texte en 987 ; texte en 777 ; texte en 500 ; texte de 372 ; registres (minimum) 1891 |
-| 987 | acc | tableau fr 4.5–6.9 ; tableau de 3.4–4.5 |
-| 987 | couple | tableau fr 245–370 ; tableau de 245–450 |
-| 987 | prod | texte fr 55705 ; texte fr 46945 ; texte fr 987 ; texte fr 500 ; texte it 100000 ; texte it 30000 ; texte it 500 ; texte en 1250 ; texte en 987 ; texte en 777 ; texte en 500 ; texte de 372 ; registres (minimum) 777 |
-| 987 | vmax | tableau fr 240–290 ; texte fr 256–290 ; texte it 245–268 ; tableau de 240–308 |
-| 987c | acc | wikipedia fr 5.8–6.1 |
-| 987c | couple | wikipedia fr 273–300 |
-| 987c | prod | texte en 1250 ; texte en 987 ; texte en 777 ; texte en 500 ; texte es 777 ; texte es 500 ; texte it 59413 ; texte it 777 ; texte it 700 ; texte fr 777 ; texte fr 700 ; texte fr 500 ; registres (minimum) 809 |
-| 987c | vmax | wikipedia fr 258–265 ; texte fr 258–295 |
-| 989 | prod | wikipedia it 1 ; wikipedia fr 1 |
-| 989 | puissance | texte en 300 |
-| 991 | acc | tableau de 2.8–3.8 |
-| 991 | couple | tableau en 390–750 ; tableau de 390–750 |
-| 991 | poids | tableau en 1370–1670 ; wikipedia it 1450 ; base ademe_archives 1380–1490 ; base rdw 1370–1577 |
-| 991 | prod | texte en 233540 ; texte en 991 ; texte en 500 ; texte en 235 ; texte en 100 ; texte en 80 ; texte en 77 ; texte en 40 ; wikipedia it 233540 ; texte it 233540 ; texte it 991 ; texte it 80 ; texte it 13 ; texte de 991 ; texte de 500 ; texte de 235 ; texte de 200 ; texte de 80 ; registres (minimum) 1711 |
-| 991 | vmax | tableau en 280–340 ; texte en 323 ; texte it 303–323 ; tableau de 283–340 |
-| 991gt2rs | couple | wikipedia fr 579 ; tableau de 540–750 |
-| 991gt2rs | prod | texte es 194 ; texte es 78 ; texte es 57 ; texte es 21 ; texte es 11 ; texte en 1000 ; texte en 500 ; texte en 200 ; texte en 194 ; texte en 20 ; texte en 19 ; wikipedia fr 57 ; texte fr 3169 ; texte fr 1287 ; texte fr 500 ; texte fr 200 ; texte fr 195 ; texte fr 30 ; texte de 963 ; texte de 500 ; texte de 200 ; texte de 172 ; texte de 21 ; registres (minimum) 61 |
-| 991gt3rs | couple | tableau en 370–470 ; tableau de 370–470 |
-| 991gt3rs | prod | texte en 1168 ; texte en 917 ; texte en 654 ; texte en 600 ; texte en 541 ; texte en 410 ; texte en 141 ; texte en 77 ; texte it 917 ; texte it 654 ; texte it 600 ; texte it 541 ; texte it 410 ; texte it 141 ; texte it 140 ; texte it 77 ; texte ja 917 ; texte ja 654 ; texte ja 541 ; texte ja 410 ; texte ja 141 ; texte es 991 ; texte es 600 ; texte de 1868 ; texte de 600 ; registres (minimum) 232 |
-| 991turbos | couple | tableau en 390–750 ; tableau de 390–750 |
-| 991turbos | poids | tableau en 1370–1670 ; wikipedia it 1450 ; base ademe_archives 1585–1605 ; base rdw 1560–1650 |
-| 991turbos | prod | texte en 233540 ; texte en 991 ; texte en 500 ; texte en 235 ; texte en 100 ; texte en 80 ; texte en 77 ; texte en 40 ; wikipedia it 233540 ; texte it 233540 ; texte it 991 ; texte it 80 ; texte it 13 ; texte de 991 ; texte de 500 ; texte de 235 ; texte de 200 ; texte de 80 ; registres (minimum) 416 |
-| 992 | couple | wikipedia fr 450–800 ; tableau fr 450–800 ; tableau de 450–800 |
-| 992 | prod | texte en 2500 ; texte en 1500 ; texte en 1250 ; texte en 992 ; texte en 911 ; texte en 750 ; texte en 500 ; texte en 250 ; texte fr 1250 ; texte fr 992 ; texte fr 750 ; texte fr 77 ; texte fr 75 ; texte fr 72 ; texte fr 10 ; texte it 2500 ; texte it 1250 ; texte de 2500 ; texte de 1500 ; texte de 1250 ; texte de 992 ; texte de 750 ; texte de 100 ; texte de 90 ; texte de 77 ; registres (minimum) 2126 |
-| 992dakar | couple | wikipedia fr 450–800 ; tableau fr 450–800 ; tableau de 450–800 |
-| 992gt3 | couple | tableau en 370–470 ; tableau de 370–470 |
-| 992gt3 | prod | texte en 1168 ; texte en 917 ; texte en 654 ; texte en 600 ; texte en 541 ; texte en 410 ; texte en 141 ; texte en 77 ; texte it 917 ; texte it 654 ; texte it 600 ; texte it 541 ; texte it 410 ; texte it 141 ; texte it 140 ; texte it 77 ; texte ja 917 ; texte ja 654 ; texte ja 541 ; texte ja 410 ; texte ja 141 ; texte es 991 ; texte es 600 ; texte de 1868 ; texte de 600 ; registres (minimum) 552 |
-| 992sportclassic | couple | wikipedia fr 450–800 ; tableau fr 450–800 ; tableau de 450–800 |
-| 992st | couple | wikipedia fr 450–800 ; tableau fr 450–800 ; tableau de 450–800 |
-| 992turbos | couple | wikipedia fr 450–800 ; tableau fr 450–800 ; tableau de 450–800 |
-| 992turbos | prod | texte en 2500 ; texte en 1500 ; texte en 1250 ; texte en 992 ; texte en 911 ; texte en 750 ; texte en 500 ; texte en 250 ; texte fr 1250 ; texte fr 992 ; texte fr 750 ; texte fr 77 ; texte fr 75 ; texte fr 72 ; texte fr 10 ; texte it 2500 ; texte it 1250 ; texte de 2500 ; texte de 1500 ; texte de 1250 ; texte de 992 ; texte de 750 ; texte de 100 ; texte de 90 ; texte de 77 ; registres (minimum) 775 |
-| 993 | couple | tableau fr 330–600 ; tableau de 330–540 |
-| 993 | prod | wikipedia fr 68881 ; texte fr 48520 ; texte fr 15737 ; texte fr 5978 ; texte fr 147 ; texte fr 69 ; texte fr 23 ; texte fr 21 ; texte fr 15 ; texte en 1752 ; texte en 11 ; wikipedia it 67535 ; texte de 6500 ; texte de 2484 ; texte de 1775 ; texte de 556 ; texte de 182 ; texte de 160 ; texte de 14 ; registres (minimum) 201 |
-| 993gt2 | couple | wikipedia fr 579 ; tableau de 540–750 |
-| 993gt2 | prod | texte es 194 ; texte es 78 ; texte es 57 ; texte es 21 ; texte es 11 ; texte en 1000 ; texte en 500 ; texte en 200 ; texte en 194 ; texte en 20 ; texte en 19 ; wikipedia fr 57 ; texte fr 3169 ; texte fr 1287 ; texte fr 500 ; texte fr 200 ; texte fr 195 ; texte fr 30 ; texte de 963 ; texte de 500 ; texte de 200 ; texte de 172 ; texte de 21 ; registres (minimum) 2 |
-| 993rs | couple | tableau fr 330–600 ; tableau de 330–540 |
-| 993rs | prod | wikipedia fr 68881 ; texte fr 48520 ; texte fr 15737 ; texte fr 5978 ; texte fr 147 ; texte fr 69 ; texte fr 23 ; texte fr 21 ; texte fr 15 ; texte en 1752 ; texte en 11 ; wikipedia it 67535 ; texte de 6500 ; texte de 2484 ; texte de 1775 ; texte de 556 ; texte de 182 ; texte de 160 ; texte de 14 ; registres (minimum) 14 |
-| 993turbo | couple | tableau fr 330–600 ; tableau de 330–540 |
-| 993turbo | prod | wikipedia fr 68881 ; texte fr 48520 ; texte fr 15737 ; texte fr 5978 ; texte fr 147 ; texte fr 69 ; texte fr 23 ; texte fr 21 ; texte fr 15 ; texte en 1752 ; texte en 11 ; wikipedia it 67535 ; texte de 6500 ; texte de 2484 ; texte de 1775 ; texte de 556 ; texte de 182 ; texte de 160 ; texte de 14 ; registres (minimum) 101 |
-| 996 | couple | tableau de 350–640 |
-| 996gt2 | couple | wikipedia fr 579 ; tableau de 540–750 |
-| 996gt2 | prod | texte es 194 ; texte es 78 ; texte es 57 ; texte es 21 ; texte es 11 ; texte en 1000 ; texte en 500 ; texte en 200 ; texte en 194 ; texte en 20 ; texte en 19 ; wikipedia fr 57 ; texte fr 3169 ; texte fr 1287 ; texte fr 500 ; texte fr 200 ; texte fr 195 ; texte fr 30 ; texte de 963 ; texte de 500 ; texte de 200 ; texte de 172 ; texte de 21 ; registres (minimum) 21 |
-| 996gt3 | couple | tableau en 370–470 ; tableau de 370–470 |
-| 996gt3 | prod | texte en 1168 ; texte en 917 ; texte en 654 ; texte en 600 ; texte en 541 ; texte en 410 ; texte en 141 ; texte en 77 ; texte it 917 ; texte it 654 ; texte it 600 ; texte it 541 ; texte it 410 ; texte it 141 ; texte it 140 ; texte it 77 ; texte ja 917 ; texte ja 654 ; texte ja 541 ; texte ja 410 ; texte ja 141 ; texte es 991 ; texte es 600 ; texte de 1868 ; texte de 600 ; registres (minimum) 139 |
-| 996turbo | couple | tableau de 350–640 |
-| 997 | prod | texte en 918 ; texte en 356 ; texte en 250 ; texte en 50 ; texte en 48 ; texte en 10 ; texte en 5 ; texte es 250 ; texte fr 100000 ; texte fr 356 ; texte fr 265 ; texte fr 250 ; texte de 918 ; texte de 600 ; texte de 500 ; texte de 356 ; texte de 250 ; registres (minimum) 1522 |
-| 997gt2rs | couple | wikipedia fr 579 ; tableau de 540–750 |
-| 997rs40 | couple | tableau en 370–470 ; tableau de 370–470 |
-| boxsterconcept | acc | tableau fr 4.5–6.9 ; tableau de 3.4–4.5 |
-| boxsterconcept | couple | tableau fr 245–370 ; tableau de 245–450 |
-| boxsterconcept | prod | texte fr 55705 ; texte fr 46945 ; texte fr 987 ; texte fr 500 ; texte it 100000 ; texte it 30000 ; texte it 500 ; texte en 1250 ; texte en 987 ; texte en 777 ; texte en 500 ; texte de 372 |
-| boxsterconcept | vmax | tableau fr 240–290 ; texte fr 256–290 ; texte it 245–268 ; tableau de 240–308 |
-| c88 | prod | wikipedia it 1 ; texte it 315000 ; texte it 70025 |
-| cayenne2 | couple | tableau fr 310–950 ; tableau it 835–1500 |
-| cayenne2 | prod | texte en 276652 ; texte en 102889 ; texte en 1000 ; texte en 600 ; texte en 285 ; texte fr 276000 ; texte fr 6262 ; texte de 20000 ; registres (minimum) 3243 |
-| cayenne3 | acc | tableau en 3.1–6.2 ; tableau fr 3.1–9.7 ; tableau it 2.5–4.8 |
-| cayenne3 | couple | tableau fr 310–950 ; tableau it 835–1500 |
-| cayenne3 | prod | texte en 276652 ; texte en 102889 ; texte en 1000 ; texte en 600 ; texte en 285 ; texte fr 276000 ; texte fr 6262 ; texte de 20000 ; registres (minimum) 10653 |
-| cayenne3 | vmax | texte en 252–295 ; wikipedia fr 214–280 ; tableau fr 214–304 ; tableau it 230–260 |
-| cayenneev | couple | tableau fr 310–950 ; tableau it 835–1500 |
-| cayenneev | prod | texte en 276652 ; texte en 102889 ; texte en 1000 ; texte en 600 ; texte en 285 ; texte fr 276000 ; texte fr 6262 ; texte de 20000 ; registres (minimum) 6 |
-| cayenneev | vmax | texte en 252–295 ; wikipedia fr 214–280 ; tableau fr 214–304 ; tableau it 230–260 |
-| caymangt4 | couple | wikipedia fr 273–300 |
-| caymangt4 | prod | texte en 1250 ; texte en 987 ; texte en 777 ; texte en 500 ; texte es 777 ; texte es 500 ; texte it 59413 ; texte it 777 ; texte it 700 ; texte fr 777 ; texte fr 700 ; texte fr 500 ; registres (minimum) 105 |
-| gt3rs992 | prod | texte en 1168 ; texte en 917 ; texte en 654 ; texte en 600 ; texte en 541 ; texte en 410 ; texte en 141 ; texte en 77 ; texte it 917 ; texte it 654 ; texte it 600 ; texte it 541 ; texte it 410 ; texte it 141 ; texte it 140 ; texte it 77 ; texte ja 917 ; texte ja 654 ; texte ja 541 ; texte ja 410 ; texte ja 141 ; texte es 991 ; texte es 600 ; texte de 1868 ; texte de 600 ; registres (minimum) 203 |
-| lohner | prod | texte fr 300 ; texte de 300 ; texte de 40 |
-| macanev | couple | tableau en 370–1130 |
-| macanev | poids | tableau en 1795–2405 |
-| macanev | prod | texte en 350000 |
-| missione | acc | wikipedia es 2.8 ; wikipedia fr 2.2–5.4 ; tableau fr 2.2–5.4 ; tableau de 2.2–5.4 |
-| missione | couple | tableau en 300–760 ; wikipedia fr 345–1050 ; tableau fr 345–1340 ; tableau de 345–1240 |
-| missione | poids | wikipedia en 2140–2305 ; tableau en 2050–2330 ; wikipedia fr 2295–2305 ; tableau fr 2050–2305 ; wikipedia it 2140–2305 ; tableau de 2125–2405 |
-| missione | prod | wikipedia fr 100000 ; texte fr 41296 ; texte de 37720 ; texte de 20015 |
-| missione | puissance | tableau en 2020–2024 ; texte en 598 ; wikipedia fr 408–1034 ; tableau fr 240–815 ; texte fr 600–761 ; texte it 367–1030 ; tableau de 408–1034 |
-| missione | vmax | tableau en 97 ; wikipedia fr 230–305 ; tableau fr 230–305 |
-| missionect | acc | wikipedia es 2.8 ; wikipedia fr 2.2–5.4 ; tableau fr 2.2–5.4 ; tableau de 2.2–5.4 |
-| missionect | couple | tableau en 300–760 ; wikipedia fr 345–1050 ; tableau fr 345–1340 ; tableau de 345–1240 |
-| missionect | poids | wikipedia en 2140–2305 ; tableau en 2050–2330 ; wikipedia fr 2295–2305 ; tableau fr 2050–2305 ; wikipedia it 2140–2305 ; tableau de 2125–2405 |
-| missionect | prod | wikipedia fr 100000 ; texte fr 41296 ; texte de 37720 ; texte de 20015 |
-| missionect | puissance | tableau en 2020–2024 ; texte en 598 ; wikipedia fr 408–1034 ; tableau fr 240–815 ; texte fr 600–761 ; texte it 367–1030 ; tableau de 408–1034 |
-| missionect | vmax | tableau en 97 ; wikipedia fr 230–305 ; tableau fr 230–305 |
-| missionr | prod | wikipedia fr 1 |
-| missionx | prod | wikipedia fr 1 |
-| panamera1 | acc | wikipedia fr 3.8–6.3 ; tableau fr 3.2–6.3 ; tableau de 2.9–6.8 |
-| panamera1 | couple | tableau en 300–1000 ; tableau fr 400–850 ; tableau de 450–1000 |
-| panamera1 | prod | texte en 1500 ; texte en 684 ; texte en 90 ; texte en 86 ; texte en 59 ; texte fr 100000 ; texte fr 100 ; registres (minimum) 1425 |
-| panamera2 | acc | wikipedia fr 3.8–6.3 ; tableau fr 3.2–6.3 ; tableau de 2.9–6.8 |
-| panamera2 | couple | tableau en 300–1000 ; tableau fr 400–850 ; tableau de 450–1000 |
-| panamera2 | prod | texte en 1500 ; texte en 684 ; texte en 90 ; texte en 86 ; texte en 59 ; texte fr 100000 ; texte fr 100 ; registres (minimum) 1881 |
-| panamera3 | couple | tableau en 300–1000 ; tableau fr 400–850 ; tableau de 450–1000 |
-| panamera3 | prod | texte en 1500 ; texte en 684 ; texte en 90 ; texte en 86 ; texte en 59 ; texte fr 100000 ; texte fr 100 ; registres (minimum) 448 |
-| panameraconcept | acc | wikipedia fr 3.8–6.3 ; tableau fr 3.2–6.3 ; tableau de 2.9–6.8 |
-| panameraconcept | couple | tableau en 300–1000 ; tableau fr 400–850 ; tableau de 450–1000 |
-| panameraconcept | prod | texte en 1500 ; texte en 684 ; texte en 90 ; texte en 86 ; texte en 59 ; texte fr 100000 ; texte fr 100 |
-| panamericana | prod | wikipedia fr 2 ; wikipedia it 1 |
-| scrs | acc | wikipedia es 5.2 ; tableau de 5–10 |
-| scrs | couple | tableau de 157–284 |
-| scrs | vmax | texte it 237–258 ; tableau de 200–250 |
-| taycan | prod | wikipedia fr 100000 ; texte fr 41296 ; texte de 37720 ; texte de 20015 ; registres (minimum) 4255 |
-| taycanturbogt | couple | tableau en 300–760 ; wikipedia fr 345–1050 ; tableau fr 345–1340 ; tableau de 345–1240 |
-| taycanturbogt | poids | wikipedia en 2140–2305 ; tableau en 2050–2330 ; wikipedia fr 2295–2305 ; tableau fr 2050–2305 ; wikipedia it 2140–2305 ; tableau de 2125–2405 ; base rdw 2195–2265 |
-| taycanturbogt | prod | wikipedia fr 100000 ; texte fr 41296 ; texte de 37720 ; texte de 20015 ; registres (minimum) 12 |
-| visiongt | prod | wikipedia fr 1 |
-| 356 | acc | aucune |
-| 597 | acc | aucune |
-| 597 | couple | aucune |
-| 718rsk | acc | aucune |
-| 804 | acc | aucune |
-| 804 | prod | aucune |
-| 908 | acc | aucune |
-| 911cup | acc | aucune |
-| 911cup | couple | aucune |
-| 911cup | poids | aucune |
-| 911cup | prod | aucune |
-| 911cup | puissance | aucune |
-| 911cup | vmax | aucune |
-| 911gt1 | acc | aucune |
-| 911gt3r | acc | aucune |
-| 911r | couple | aucune |
-| 911r | poids | aucune |
-| 911r | vmax | aucune |
-| 911rsr | acc | aucune |
-| 911rsr | vmax | aucune |
-| 919 | couple | aucune |
-| 919 | prod | aucune |
-| 935 | acc | aucune |
-| 936 | acc | aucune |
-| 936 | prod | aucune |
-| 953 | acc | aucune |
-| 953 | couple | aucune |
-| 953 | poids | aucune |
-| 953 | prod | aucune |
-| 953 | vmax | aucune |
-| 956 | couple | aucune |
-| 961 | acc | aucune |
-| 962 | couple | aucune |
-| 963 | acc | aucune |
-| 963 | couple | aucune |
-| 963 | prod | aucune |
-| 963 | vmax | aucune |
-| 984 | acc | aucune |
-| 984 | couple | aucune |
-| 984 | poids | aucune |
-| 984 | prod | aucune |
-| 984 | puissance | aucune |
-| 984 | vmax | aucune |
-| 989 | acc | aucune |
-| 989 | couple | aucune |
-| 989 | vmax | aucune |
-| 991r | couple | aucune |
-| 99x | acc | aucune |
-| 99x | couple | aucune |
-| 99x | poids | aucune |
-| 99x | prod | aucune |
-| 99x | puissance | aucune |
-| 99x | vmax | aucune |
-| c88 | acc | aucune |
-| c88 | couple | aucune |
-| c88 | vmax | aucune |
-| cisitalia360 | acc | aucune |
-| cisitalia360 | couple | aucune |
-| dieseljunior | acc | aucune |
-| dieseljunior | couple | aucune |
-| dieseljunior | poids | aucune |
-| dieseljunior | prod | aucune |
-| dieseljunior | puissance | aucune |
-| dieseljunior | vmax | aucune |
-| lohner | acc | aucune |
-| lohner | couple | aucune |
-| lohner | vmax | aucune |
-| missionr | couple | aucune |
-| missions | acc | aucune |
-| missions | couple | aucune |
-| missions | poids | aucune |
-| missions | prod | aucune |
-| missions | puissance | aucune |
-| missions | vmax | aucune |
-| missionx | acc | aucune |
-| missionx | couple | aucune |
-| missionx | poids | aucune |
-| missionx | puissance | aucune |
-| missionx | vmax | aucune |
-| panamericana | acc | aucune |
-| panamericana | couple | aucune |
-| rsspyder | acc | aucune |
-| rsspyder | prod | aucune |
-| typ64 | acc | aucune |
-| typ64 | couple | aucune |
-| unseen | acc | aucune |
-| unseen | couple | aucune |
-| unseen | poids | aucune |
-| unseen | prod | aucune |
-| unseen | puissance | aucune |
-| unseen | vmax | aucune |
-| vision357 | acc | aucune |
-| vision357 | couple | aucune |
-| vision357 | poids | aucune |
-| vision357 | prod | aucune |
-| vision357 | puissance | aucune |
-| vision357 | vmax | aucune |
-| visiongt | acc | aucune |
-| visiongt | poids | aucune |
+| cit-7u | poids | base rdw 1318–1350 |
+| cit-7u | prod | texte en 7400 ; registres (minimum) 2 |
+| cit-7u | puissance | base rdw 39 |
+| cit-acadiane | cylindree | base rdw 0.6 ; base nz 0.6 |
+| cit-acadiane | energie | base nz Essence 100 % |
+| cit-aircross | puissance | texte fr 313 |
+| cit-axel | cylindree | base rdw 1.1–1.3 |
+| cit-b10 | puissance | texte it 20 |
+| cit-b12 | cylindree | base rdw 0.86–1.45 ; base nz 1.45 |
+| cit-b12 | energie | base nz Essence 100 % |
+| cit-b15 | cylindree | base nz 1.5–2 |
+| cit-b15 | energie | base nz Essence 100 % |
+| cit-b2 | cylindree | base rdw 1.45–1.5 |
+| cit-bijou | cylindree | base rdw 0.42–0.6 |
+| cit-bijou | puissance | base rdw 10–31 |
+| cit-c35 | cylindree | base rdw 1.99–2 |
+| cit-c35 | puissance | base rdw 61–96 |
+| cit-c3cc21 | cylindree | base rdw 0.85–1.2 ; base nz 0.85 |
+| cit-c3cc21 | energie | base nz Essence 100 % |
+| cit-c3cc21 | poids | base rdw 487–1080 |
+| cit-c3cc21 | prod | texte en 4.5e+06 ; texte en 1200 ; texte en 500 ; registres (minimum) 31 |
+| cit-c3picasso | energie | base ademe_archives Diesel 52 %, Essence 48 % ; base nz Diesel 100 % |
+| cit-c3picasso | prod | texte fr 501956 ; texte de 110000 ; registres (minimum) 7412 |
+| cit-c4aircross | energie | base ademe_archives Diesel 67 %, Essence 33 % ; base nz Essence 100 % |
+| cit-c4aircross | prod | registres (minimum) 1019 |
+| cit-c60 | cylindree | base rdw 2.18 |
+| cit-c60 | poids | base rdw 1720 |
+| cit-c60 | prod | registres (minimum) 1 |
+| cit-c62016 | energie | base nz Essence 100 % |
+| cit-cactus2 | cylindree | base rdw 1.2 |
+| cit-cactus2 | prod | registres (minimum) 1 |
+| cit-cairdeam | puissance | texte en 213 |
+| cit-citroenkegressep17 | prod | texte fr 1442 ; texte it 1100 ; texte de 1700 ; texte de 638 ; texte de 600 ; texte de 70 ; texte de 40 ; texte de 24 |
+| cit-citroenkegressep17 | puissance | texte fr 10–22 |
+| cit-cmetisse | puissance | texte fr 20 |
+| cit-csportlounge | poids | wikipedia en 1500 |
+| cit-emehari | prod | texte fr 61 ; texte es 1445 ; texte es 1000 ; texte es 385 ; texte es 62 ; texte es 61 ; texte es 21 ; texte es 11 ; registres (minimum) 31 |
+| cit-faf | prod | texte fr 5000 ; texte en 30000 ; texte it 800 |
+| cit-gq | vmax | texte fr 250 |
+| cit-m35 | cylindree | base rdw 0.99–1.22 |
+| cit-revolte | vmax | texte en 225 |
+| cit-tulip | vmax | texte en 75 |
+| cit-yagan | prod | texte es 1200 ; texte es 200 |
+| cit-7u | acc | aucune |
+| cit-7u | couple | aucune |
+| cit-7u | vmax | aucune |
+| cit-acadiane | acc | aucune |
+| cit-acadiane | couple | aucune |
+| cit-aircross | couple | aucune |
+| cit-aircross | poids | aucune |
+| cit-aircross | prod | aucune |
+| cit-amioneconcept | acc | aucune |
+| cit-amioneconcept | couple | aucune |
+| cit-amioneconcept | puissance | aucune |
+| cit-b10 | acc | aucune |
+| cit-b10 | couple | aucune |
+| cit-b12 | acc | aucune |
+| cit-b12 | couple | aucune |
+| cit-b15 | acc | aucune |
+| cit-b15 | couple | aucune |
+| cit-b2 | acc | aucune |
+| cit-b2 | couple | aucune |
+| cit-bijou | acc | aucune |
+| cit-bijou | couple | aucune |
+| cit-c35 | acc | aucune |
+| cit-c35 | couple | aucune |
+| cit-c35 | vmax | aucune |
+| cit-c5airscape | acc | aucune |
+| cit-c5airscape | couple | aucune |
+| cit-c5airscape | poids | aucune |
+| cit-c5airscape | prod | aucune |
+| cit-c5airscape | puissance | aucune |
+| cit-c5airscape | vmax | aucune |
+| cit-c60 | acc | aucune |
+| cit-c60 | couple | aucune |
+| cit-c60 | puissance | aucune |
+| cit-c60 | vmax | aucune |
+| cit-c6lignage | acc | aucune |
+| cit-c6lignage | couple | aucune |
+| cit-c6lignage | poids | aucune |
+| cit-c6lignage | prod | aucune |
+| cit-c6lignage | puissance | aucune |
+| cit-c6lignage | vmax | aucune |
+| cit-cactus2 | acc | aucune |
+| cit-cactus2 | couple | aucune |
+| cit-cairdeam | acc | aucune |
+| cit-cairdeam | couple | aucune |
+| cit-cairdeam | poids | aucune |
+| cit-cairdeam | prod | aucune |
+| cit-cairdeam | vmax | aucune |
+| cit-cairlounge | acc | aucune |
+| cit-cairlounge | couple | aucune |
+| cit-cairlounge | poids | aucune |
+| cit-cairlounge | vmax | aucune |
+| cit-cairplay | acc | aucune |
+| cit-cairplay | couple | aucune |
+| cit-cairplay | poids | aucune |
+| cit-cairplay | prod | aucune |
+| cit-cairplay | puissance | aucune |
+| cit-cairplay | vmax | aucune |
+| cit-cbuggy | acc | aucune |
+| cit-cbuggy | couple | aucune |
+| cit-cbuggy | prod | aucune |
+| cit-cbuggy | vmax | aucune |
+| cit-ccactus | acc | aucune |
+| cit-ccactus | couple | aucune |
+| cit-ccactus | poids | aucune |
+| cit-ccactus | prod | aucune |
+| cit-ccactus | puissance | aucune |
+| cit-ccactus | vmax | aucune |
+| cit-citroenkegressep17 | acc | aucune |
+| cit-citroenkegressep17 | couple | aucune |
+| cit-citroenkegressep17 | poids | aucune |
+| cit-citroenkegressep17 | vmax | aucune |
+| cit-cmetisse | acc | aucune |
+| cit-cmetisse | couple | aucune |
+| cit-cmetisse | prod | aucune |
+| cit-cmetisse | vmax | aucune |
+| cit-csportlounge | acc | aucune |
+| cit-csportlounge | couple | aucune |
+| cit-csportlounge | prod | aucune |
+| cit-csportlounge | puissance | aucune |
+| cit-csportlounge | vmax | aucune |
+| cit-ctriomphe | acc | aucune |
+| cit-ctriomphe | couple | aucune |
+| cit-ctriomphe | poids | aucune |
+| cit-ctriomphe | prod | aucune |
+| cit-ctriomphe | puissance | aucune |
+| cit-ctriomphe | vmax | aucune |
+| cit-cxperience | acc | aucune |
+| cit-cxperience | couple | aucune |
+| cit-cxperience | poids | aucune |
+| cit-cxperience | prod | aucune |
+| cit-cxperience | vmax | aucune |
+| cit-cxr | prod | aucune |
+| cit-ds3r5 | acc | aucune |
+| cit-ds3r5 | couple | aucune |
+| cit-ds3r5 | prod | aucune |
+| cit-ds3r5 | vmax | aucune |
+| cit-dshighrider | acc | aucune |
+| cit-dshighrider | couple | aucune |
+| cit-dshighrider | poids | aucune |
+| cit-dshighrider | prod | aucune |
+| cit-dshighrider | puissance | aucune |
+| cit-dshighrider | vmax | aucune |
+| cit-eco2000 | acc | aucune |
+| cit-eco2000 | couple | aucune |
+| cit-emehari | acc | aucune |
+| cit-eole | acc | aucune |
+| cit-eole | couple | aucune |
+| cit-eole | poids | aucune |
+| cit-eole | vmax | aucune |
+| cit-faf | acc | aucune |
+| cit-faf | couple | aucune |
+| cit-fukang | acc | aucune |
+| cit-fukang | couple | aucune |
+| cit-fukang | poids | aucune |
+| cit-fukang | prod | aucune |
+| cit-fukang | puissance | aucune |
+| cit-fukang | vmax | aucune |
+| cit-gq | acc | aucune |
+| cit-gq | couple | aucune |
+| cit-gq | poids | aucune |
+| cit-gq | prod | aucune |
+| cit-gq | puissance | aucune |
+| cit-gscamargue | acc | aucune |
+| cit-gscamargue | couple | aucune |
+| cit-gscamargue | poids | aucune |
+| cit-gscamargue | puissance | aucune |
+| cit-gscamargue | vmax | aucune |
+| cit-hypnos | couple | aucune |
+| cit-hypnos | poids | aucune |
+| cit-hypnos | prod | aucune |
+| cit-hypnos | vmax | aucune |
+| cit-lacoste | acc | aucune |
+| cit-lacoste | couple | aucune |
+| cit-lacoste | poids | aucune |
+| cit-lacoste | prod | aucune |
+| cit-lacoste | puissance | aucune |
+| cit-lacoste | vmax | aucune |
+| cit-metropolis | acc | aucune |
+| cit-metropolis | couple | aucune |
+| cit-metropolis | poids | aucune |
+| cit-metropolis | vmax | aucune |
+| cit-osee | acc | aucune |
+| cit-osee | couple | aucune |
+| cit-osee | poids | aucune |
+| cit-osee | prod | aucune |
+| cit-prototypec | acc | aucune |
+| cit-prototypec | couple | aucune |
+| cit-revolte | couple | aucune |
+| cit-revolte | poids | aucune |
+| cit-revolte | prod | aucune |
+| cit-technospace | acc | aucune |
+| cit-technospace | couple | aucune |
+| cit-technospace | poids | aucune |
+| cit-technospace | prod | aucune |
+| cit-technospace | puissance | aucune |
+| cit-technospace | vmax | aucune |
+| cit-tubik | acc | aucune |
+| cit-tubik | couple | aucune |
+| cit-tubik | poids | aucune |
+| cit-tubik | vmax | aucune |
+| cit-tulip | acc | aucune |
+| cit-tulip | couple | aucune |
+| cit-tulip | poids | aucune |
+| cit-tulip | prod | aucune |
+| cit-tulip | puissance | aucune |
+| cit-typeg | acc | aucune |
+| cit-typeg | couple | aucune |
+| cit-typeg | poids | aucune |
+| cit-typeg | prod | aucune |
+| cit-typeg | puissance | aucune |
+| cit-typeg | vmax | aucune |
+| cit-xanae | acc | aucune |
+| cit-xanae | couple | aucune |
+| cit-xanae | poids | aucune |
+| cit-xanae | vmax | aucune |
+| cit-xenia | acc | aucune |
+| cit-xenia | couple | aucune |
+| cit-xenia | poids | aucune |
+| cit-xenia | prod | aucune |
+| cit-xenia | puissance | aucune |
+| cit-xenia | vmax | aucune |
+| cit-yagan | acc | aucune |
+| cit-yagan | couple | aucune |
+| cit-yagan | poids | aucune |
+| cit-yagan | puissance | aucune |
+| cit-yagan | vmax | aucune |
+| cit-zabrus | acc | aucune |
+| cit-zabrus | couple | aucune |
+| cit-zabrus | poids | aucune |
 
 
-# Confirmations : renault
+# Confirmations : ds-maj
 
 Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
 
 | Statut | Chiffres | Part |
 | --- | --- | --- |
-| confirmé | 214 | 37 % |
-| registre | 110 | 19 % |
-| partiel | 144 | 25 % |
-| contredit | 38 | 7 % |
-| source unique | 75 | 13 % |
-| cases vides | 227 | |
-
-## À vérifier à la main (contredit, registre, partiel, source unique)
-
-| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
-| --- | --- | --- | --- | --- |
-| ren-40cv | poids | [1450, 1943] | contredit | base rdw 2400 |
-| ren-40cv | cylindree | [7.5, 7.5] | contredit | base rdw 9.12 |
-| ren-arkana | boite | Double embrayage 7 rapports | contredit | base ademe Automatique 7 50 %, Automatique 6 50 % ; base nz Automatique 7 100 % |
-| ren-austral | boite | Manuelle 6 rapports ou automatique | contredit | base ademe Variation continue 100 % |
-| ren-captur1 | boite | Manuelle 5 ou 6 rapports ou double embrayage 6 rapports | contredit | base ademe_archives Manuelle 5 50 %, Automatique 6 38 %, Manuelle 6 12 % ; base nz Automatique 6 100 % |
-| ren-captur2 | boite | Manuelle 5 ou 6 rapports ou double embrayage 7 rapports ou robotisée | contredit | base ademe Manuelle 6 37 %, Automatique 7 37 %, Automatique 6 25 % ; base nz Automatique 7 100 % |
-| ren-clio3rs | vmax | [230] | contredit | tableau en 134–141 |
-| ren-clio4 | boite | Manuelle 5 ou 6 rapports ou double embrayage 6 rapports | contredit | base ademe_archives Manuelle 5 85 %, Automatique 6 15 % ; base nz Automatique 6 100 % |
-| ren-clio4rs | vmax | [230, 235] | contredit | tableau en 134–141 |
-| ren-clio4rs | boite | Double embrayage 6 rapports | contredit | base ademe_archives Automatique 6 100 % ; base nz Automatique 6 100 % |
-| ren-clio6 | poids | [1155] | contredit | wikipedia it 1230–1450 |
-| ren-clioWilliams | prod | 12000 | contredit | wikipedia fr 4.00281e+06 ; texte fr 500 ; texte fr 300 ; texte fr 253 ; texte en 50000 ; texte en 8000 ; texte en 1513 ; texte en 1309 ; texte it 2500 ; texte de 5000 ; texte de 500 ; registres (minimum) 67 |
-| ren-clios1600 | prod | 103 | contredit | wikipedia fr 5.63288e+06 ; texte fr 33000 ; texte fr 14000 ; texte fr 8000 ; texte fr 7000 ; texte fr 5000 ; texte fr 3000 ; texte fr 200 ; texte fr 61 ; texte en 50000 ; texte en 8000 ; texte en 1513 ; texte en 1309 ; texte de 2935 |
-| ren-dauphine | couple | [95] | contredit | tableau en 65–66 |
-| ren-espace6 | energie | Hybride | contredit | base ademe Diesel 100 % |
-| ren-espace6 | boite | Manuelle 7 rapports | contredit | base ademe Automatique 6 100 % |
-| ren-espacef1 | acc | [2.8] | contredit | tableau en 7.6–11 |
-| ren-espacef1 | poids | [1100] | contredit | wikipedia it 1300 |
-| ren-espacef1 | prod | 1 | contredit | wikipedia fr 2 ; texte en 450000 ; texte en 316419 ; wikipedia it 2 |
-| ren-fluenceze | boite | Réducteur | contredit | base ademe_archives Variation continue 100 % |
-| ren-kadjar | boite | Manuelle 6 rapports ou double embrayage 7 rapports | contredit | base nz Automatique 7 100 % |
-| ren-kangoo1 | boite | Manuelle 5 rapports ou automatique 4 rapports | contredit | base nz Manuelle 5 100 % |
-| ren-laguna1 | prod | 2350800 | contredit | texte fr 7 ; wikipedia it 1.38568e+06 ; registres (minimum) 447 |
-| ren-megane4 | boite | Manuelle 6 rapports ou double embrayage 6 rapports | contredit | base nz Automatique 6 60 %, Manuelle 6 23 %, Automatique 7 17 % |
-| ren-modus | boite | Manuelle 5 ou 6 rapports ou automatique 4 rapports ou robotisée 5 rapports | contredit | base ademe_archives Manuelle 5 78 %, Automatique 4 22 % ; base nz Manuelle 5 100 % |
-| ren-r12 | acc | [9.5] | contredit | tableau fr 16.5–19 |
-| ren-r12gordini | acc | [9.5] | contredit | tableau fr 16.5–19 |
-| ren-r20 | vmax | [146, 178] | contredit | texte en 185 |
-| ren-r30 | prod | 145000 | contredit | wikipedia fr 136403 ; texte fr 426 ; texte en 748 ; texte de 426 ; registres (minimum) 16 |
-| ren-r5gtturbo | acc | [7.5] | contredit | wikipedia fr 8.2 |
-| ren-r5turbo | acc | [6.9] | contredit | wikipedia fr 6.4 |
-| ren-r8 | vmax | [130] | contredit | texte fr 170 ; texte it 170 ; texte en 156 |
-| ren-reinastella | vmax | [145] | contredit | texte it 130–140 ; texte en 140 |
-| ren-reinastella | poids | [2700] | contredit | wikipedia it 2500 |
-| ren-twingo3 | boite | Manuelle 5 rapports ou double embrayage 6 rapports | contredit | base ademe_archives Manuelle 5 100 % |
-| ren-twizy | energie | Électrique | contredit | base nz Essence 100 % |
-| ren-typeag | puissance | [8, 9] | contredit | texte it 12 |
-| ren-zoe | boite | Réducteur | contredit | base ademe_archives Variation continue 100 % ; base nz Automatique 6 100 % |
-| ren-4cv | energie | Essence | registre | base nz Essence 100 % |
-| ren-arkana | energie | Essence | registre | base ademe Hybride 100 % ; base nz Essence 100 % |
-| ren-austral | cylindree | [1.2, 1.3] | registre | base ademe 1.33 ; base rdw 1.2–1.33 |
-| ren-avantime | poids | [1650, 1778] | registre | base rdw 1616–1789 |
-| ren-avantime | cylindree | [2.0, 3.0] | registre | base rdw 2–2.95 ; base nz 2.94–2.95 |
-| ren-captur1 | cylindree | [0.9, 1.5] | registre | base rdw 0.9–1.46 ; base nz 1.19–1.2 |
-| ren-clio1 | cylindree | [1.2, 1.9] | registre | base rdw 1.15–1.87 |
-| ren-clio2 | cylindree | [1.2, 1.9] | registre | base rdw 1.15–2 ; base nz 1.38–2.95 |
-| ren-clio2 | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Automatique 4 58 %, Manuelle 5 42 % |
-| ren-clio2rs | cylindree | [2.0, 2.0] | registre | base nz 2 |
-| ren-clio2rs | energie | Essence | registre | base nz Essence 100 % |
-| ren-clio2rs | boite | Manuelle 5 rapports | registre | base nz Manuelle 5 100 % |
-| ren-clio3rs | cylindree | [2.0, 2.0] | registre | base nz 2 |
-| ren-clio4 | cylindree | [0.9, 1.5] | registre | base rdw 0.9–1.46 ; base nz 0.9–1.2 |
-| ren-clio4 | energie | Essence | registre | base ademe_archives Diesel 54 %, Essence 31 %, GPL 15 % ; base nz Essence 100 % |
-| ren-clio4rs | puissance | [200, 220] | registre | tableau en 172–200 ; texte en 172–200 ; base ademe_archives 200 ; base nz 200–220 |
-| ren-clio4rs | cylindree | [1.6, 1.6] | registre | base nz 1.62 |
-| ren-clio5 | cylindree | [1.0, 1.6] | registre | base rdw 1–1.6 |
-| ren-clioV6 | cylindree | [3.0, 3.0] | registre | base rdw 2.95 ; base nz 2.5–2.95 |
-| ren-clioWilliams | cylindree | [2.0, 2.0] | registre | base rdw 2 |
-| ren-dauphine | cylindree | [0.85, 0.85] | registre | base rdw 0.84–0.85 ; base nz 0.84–1.39 |
-| ren-dauphine | energie | Essence | registre | base nz Essence 100 % |
-| ren-espace1 | energie | Essence | registre | base nz Essence 100 % |
-| ren-espace2 | cylindree | [2.2, 2.8] | registre | base rdw 2.07–2.85 ; base nz 2–2.17 |
-| ren-espace2 | energie | Essence | registre | base nz Essence 100 % |
-| ren-espace3 | energie | Essence | registre | base nz Essence 100 % |
-| ren-espace4 | energie | Essence | registre | base ademe_archives Diesel 77 %, Essence 23 % ; base nz Essence 75 %, Diesel 25 % |
-| ren-espace5 | cylindree | [1.6, 2.0] | registre | base rdw 1.6–2 |
-| ren-espace6 | cylindree | [1.2, 1.2] | registre | base ademe 2 ; base rdw 1.2 |
-| ren-fregate | cylindree | [2.0, 2.1] | registre | base rdw 2–2.14 |
-| ren-fuego | cylindree | [1.4, 2.2] | registre | base rdw 1.4–2.15 ; base nz 1.56–2 |
-| ren-fuego | energie | Essence | registre | base nz Essence 100 % |
-| ren-kadjar | cylindree | [1.2, 1.7] | registre | base rdw 1.2–1.62 ; base nz 1.19–1.6 |
-| ren-kadjar | energie | Essence | registre | base nz Essence 100 % |
-| ren-kangoo1 | energie | Essence | registre | base ademe_archives Diesel 49 %, Essence 41 %, GPL 8 %, Éthanol 2 % ; base nz Essence 85 %, Diesel 15 % |
-| ren-laguna1 | cylindree | [1.6, 3.0] | registre | base rdw 1.6–2.95 ; base nz 2–2.96 |
-| ren-laguna1 | energie | Essence | registre | base nz Essence 73 %, Diesel 27 % |
-| ren-laguna1 | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Manuelle 5 62 %, Automatique 4 38 % |
-| ren-laguna2 | cylindree | [1.6, 3.0] | registre | base rdw 1.6–2.95 ; base nz 2–2.95 |
-| ren-laguna2 | boite | Manuelle 5 ou 6 rapports ou automatique 4 ou 5 rapports | registre | base nz Automatique 4 50 %, Automatique 5 36 %, Manuelle 5 14 % |
-| ren-laguna3 | cylindree | [1.5, 3.5] | registre | base rdw 1.46–3.5 ; base nz 2 |
-| ren-laguna3 | energie | Essence | registre | base ademe_archives Diesel 81 %, Essence 19 %, Éthanol 0 % ; base nz Essence 62 %, Diesel 38 % |
-| ren-master1 | cylindree | [2.1, 2.5] | registre | base rdw 2–2.8 ; base nz 2.16–2.5 |
-| ren-master1 | energie | Diesel | registre | base nz Diesel 50 %, Essence 50 % |
-| ren-megane1 | cylindree | [1.4, 2.0] | registre | base rdw 1.39–2 ; base nz 1.59–2 |
-| ren-megane1 | energie | Essence | registre | base nz Essence 100 % |
-| ren-megane1 | boite | Manuelle 5 rapports | registre | base nz Automatique 4 60 %, Manuelle 5 40 % |
-| ren-megane2 | cylindree | [1.4, 2.0] | registre | base rdw 1.39–2 ; base nz 1.59–2 |
-| ren-megane2 | energie | Essence | registre | base ademe_archives Diesel 57 %, Essence 36 %, GPL 6 %, Éthanol 1 % ; base nz Essence 100 % |
-| ren-megane2 | boite | Manuelle 4 ou 5 ou 6 rapports | registre | base nz Automatique 4 69 %, Manuelle 6 21 %, Manuelle 5 10 % |
-| ren-megane3 | cylindree | [1.2, 2.0] | registre | base rdw 1.2–2 ; base nz 0.02–2 |
-| ren-megane3 | energie | Essence | registre | base ademe_archives Diesel 73 %, Essence 27 %, Éthanol 0 % ; base nz Essence 100 % |
-| ren-megane4 | poids | [1205, 1467] | registre | tableau de 1605–1678 ; base rdw 1180–1405 |
-| ren-megane4 | energie | Essence | registre | base nz Essence 100 % |
-| ren-meganers3 | cylindree | [2.0, 2.0] | registre | base rdw 2 ; base nz 1.98–2 |
-| ren-meganers3 | energie | Essence | registre | base nz Essence 100 % |
-| ren-meganers4 | energie | Essence | registre | base nz Essence 100 % |
-| ren-meganetrophyr | puissance | [300] | registre | tableau en 250–300 ; texte en 175–331 ; base nz 300 |
-| ren-meganetrophyr | cylindree | [1.8, 1.8] | registre | base nz 1.8 |
-| ren-meganetrophyr | energie | Essence | registre | base nz Essence 100 % |
-| ren-meganetrophyr | boite | Manuelle 6 rapports | registre | base nz Manuelle 6 100 % |
-| ren-modus | cylindree | [1.2, 1.6] | registre | base rdw 1.15–1.6 ; base nz 1.39 |
-| ren-nn | cylindree | [0.95, 0.95] | registre | base rdw 0.92–0.95 ; base nz 0.95 |
-| ren-nn | energie | Essence | registre | base nz Essence 100 % |
-| ren-r10 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r11 | cylindree | [1.1, 1.7] | registre | base rdw 1.11–1.72 ; base nz 1.4 |
-| ren-r11 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r12 | cylindree | [1.3, 1.3] | registre | base rdw 1.29–1.4 ; base nz 1.2–1.3 |
-| ren-r12 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r12gordini | cylindree | [1.6, 1.6] | registre | base rdw 1.56 |
-| ren-r14 | cylindree | [1.2, 1.4] | registre | base rdw 1.22–1.36 |
-| ren-r16 | cylindree | [1.5, 1.6] | registre | base rdw 1.55–1.65 ; base nz 1.56–1.6 |
-| ren-r16 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r18 | cylindree | [1.4, 2.2] | registre | base rdw 1.39–2.07 ; base nz 1.56 |
-| ren-r18 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r19 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r20 | cylindree | [1.6, 2.2] | registre | base rdw 1.64–2.15 ; base nz 2 |
-| ren-r20 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r21 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r25 | cylindree | [2.0, 2.8] | registre | base rdw 2–2.85 ; base nz 2–2.96 |
-| ren-r25 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r30 | cylindree | [2.7, 2.7] | registre | base rdw 2.65–2.66 |
-| ren-r4 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r5 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r5alpine | cylindree | [1.4, 1.4] | registre | base rdw 1.39–1.4 |
-| ren-r5gtturbo | cylindree | [1.4, 1.4] | registre | base rdw 1.4–1.72 ; base nz 1.4 |
-| ren-r5gtturbo | energie | Essence | registre | base nz Essence 100 % |
-| ren-r5turbo | cylindree | [1.4, 1.4] | registre | base rdw 1.39–1.4 |
-| ren-r6 | cylindree | [0.85, 1.1] | registre | base rdw 0.84–1.11 ; base nz 0.85 |
-| ren-r6 | energie | Essence | registre | base nz Essence 100 % |
-| ren-r8 | cylindree | [0.95, 1.1] | registre | base rdw 0.96–1.11 ; base nz 1.11 |
-| ren-r8 | energie | Essence | registre | base nz Essence 100 % |
-| ren-rafale | cylindree | [1.2, 1.2] | registre | base rdw 1.2 |
-| ren-safrane | poids | [1370, 1685] | registre | base rdw 1349–1724 |
-| ren-safrane | cylindree | [2.0, 3.0] | registre | base rdw 1.95–2.98 ; base nz 2.17–3 |
-| ren-safrane | energie | Essence | registre | base nz Essence 100 % |
-| ren-safrane | boite | Manuelle 5 rapports ou automatique 4 rapports | registre | base nz Automatique 4 100 % |
-| ren-scenic1 | boite | Manuelle ou automatique | registre | base nz Automatique 5 40 %, Automatique 4 31 %, Manuelle 5 29 % |
-| ren-spider | cylindree | [2.0, 2.0] | registre | base rdw 2 ; base nz 1.99–2 |
-| ren-spider | energie | Essence | registre | base nz Essence 100 % |
-| ren-talisman | poids | [1413, 1595] | registre | base rdw 1367–1612 |
-| ren-talisman | cylindree | [1.3, 2.0] | registre | base rdw 1.33–2 |
-| ren-trafic1 | energie | Diesel | registre | base nz Diesel 80 %, Essence 20 % |
-| ren-twingo1 | cylindree | [1.1, 1.2] | registre | base rdw 1.15–1.24 |
-| ren-twingo2 | cylindree | [1.1, 1.6] | registre | base rdw 1.15–1.6 ; base nz 1.14 |
-| ren-twingo3 | cylindree | [0.9, 1.0] | registre | base rdw 0.9–1 ; base nz 0.9 |
-| ren-velsatis | cylindree | [2.0, 3.5] | registre | base rdw 2–3.5 ; base nz 2–3.5 |
-| ren-velsatis | energie | Essence | registre | base ademe_archives Diesel 56 %, Essence 44 % ; base nz Essence 100 % |
-| ren-velsatis | boite | Manuelle 6 rapports ou automatique 5 ou 6 rapports | registre | base nz Automatique 5 100 % |
-| ren-wind | cylindree | [1.2, 1.6] | registre | base rdw 1.15–1.6 |
-| ren-40cv | puissance | [40, 150] | partiel | base rdw 136 |
-| ren-4cv | puissance | [17, 21] | partiel | tableau it 17–35 ; base rdw 17–47 |
-| ren-4cv | vmax | [95, 103] | partiel | texte fr 120–140 ; tableau it 90–140 ; texte en 100 |
-| ren-4cv | poids | [620] | partiel | wikipedia it 585–610 ; tableau it 585–610 ; base rdw 500–769 |
-| ren-4cv | cylindree | [0.75, 0.75] | partiel | base rdw 0.7–1.29 ; base nz 0.75–1.3 |
-| ren-arkana | cylindree | [1.3, 1.3] | partiel | base ademe 1.33–1.6 ; base rdw 1.33–1.6 ; base nz 1.33–1.6 |
-| ren-captur1 | puissance | [90, 150] | partiel | texte en 160 ; tableau es 90–158 ; base ademe_archives 90–120 ; base rdw 85–146 ; base nz 118–120 |
-| ren-captur2 | puissance | [95, 160] | partiel | wikipedia fr 90–160 ; texte fr 140–160 ; texte en 160 ; texte it 145–160 ; tableau de 49–158 ; base ademe 91–158 ; base rdw 22–152 ; base nz 131–154 |
-| ren-captur2 | couple | [160, 270] | partiel | tableau en 135–270 ; tableau de 148–270 |
-| ren-captur2 | energie | Essence | partiel | base ademe Hybride 76 %, Essence 24 % ; base nz Hybride 61 %, Essence 39 % |
-| ren-clio1 | puissance | [54, 137] | partiel | tableau it 48–147 ; texte it 55–150 ; tableau de 48–147 ; base rdw 50–134 |
-| ren-clio2 | puissance | [54, 110] | partiel | wikipedia fr 54–255 ; tableau fr 54–182 ; texte fr 220 ; base ademe_archives 57–169 ; base rdw 53–181 ; base nz 75–98 |
-| ren-clio2rs | puissance | [172, 182] | partiel | texte en 172–200 ; base nz 169 |
-| ren-clio3 | puissance | [68, 135] | partiel | wikipedia fr 60–200 ; tableau fr 64–200 ; texte fr 200–203 ; texte it 101–203 ; base ademe_archives 68–128 ; base rdw 80 |
-| ren-clio3 | couple | [93, 240] | partiel | tableau en 81–300 |
-| ren-clio3 | vmax | [158, 225] | partiel | tableau en 75–234 ; texte en 97–246 ; texte it 215 |
-| ren-clio3 | acc | [6.9, 15.0] | partiel | tableau en 9–17.1 |
-| ren-clio3 | cylindree | [1.2, 1.6] | partiel | base rdw 1.46 |
-| ren-clio3rs | poids | [1204] | partiel | wikipedia en 1021–1204 |
-| ren-clio4 | puissance | [67, 120] | partiel | wikipedia fr 75–220 ; tableau fr 75–220 ; texte fr 200–220 ; texte it 200–220 ; tableau de 65–220 ; base ademe_archives 72–120 ; base rdw 72–126 ; base nz 90–120 |
-| ren-clio4 | vmax | [165, 235] | partiel | texte fr 181 ; tableau en 75–234 ; texte en 97–246 ; texte it 230 ; tableau de 157–235 |
-| ren-clio4 | acc | [6.6, 15.2] | partiel | tableau en 9–17.1 ; tableau de 9–15.7 |
-| ren-clio5 | couple | [95, 260] | partiel | tableau en 81–300 |
-| ren-clio5 | vmax | [160, 205] | partiel | tableau en 75–234 ; texte en 97–246 ; tableau de 75–205 |
-| ren-clio5 | poids | [1200, 1450] | partiel | tableau fr 1273 ; base rdw 1003–1248 |
-| ren-clio6 | puissance | [115, 160] | partiel | tableau de 109–115 |
-| ren-clioWilliams | puissance | [150] | partiel | tableau it 48–147 ; texte it 55–150 ; tableau de 48–147 ; base rdw 145–148 |
-| ren-clioWilliams | couple | [175] | partiel | tableau de 78–175 |
-| ren-clios1600 | puissance | [250] | partiel | wikipedia fr 54–255 ; tableau fr 54–182 ; texte fr 220 |
-| ren-colorale | puissance | [46, 58] | partiel | texte fr 46–48 ; tableau it 48–58 ; texte it 48 ; texte en 49 ; base rdw 47 |
-| ren-colorale | vmax | [100] | partiel | tableau it 90–100 ; texte en 100–105 |
-| ren-dauphine | puissance | [26, 49] | partiel | texte fr 32–80 ; texte it 25–55 ; tableau en 27–37 ; base rdw 21–44 |
-| ren-espace1 | puissance | [110] | partiel | tableau en 131–225 ; texte en 270 ; texte it 110–120 ; tableau de 88–120 ; base rdw 82–115 |
-| ren-espace1 | couple | [163] | partiel | tableau en 260–400 ; tableau de 158–181 |
-| ren-espace1 | vmax | [179] | partiel | texte en 230–312 ; tableau de 165–178 |
-| ren-espace1 | poids | [1195] | partiel | wikipedia it 1221–1600 ; base rdw 1111–1408 |
-| ren-espace2 | poids | [1330, 1450] | partiel | base rdw 1230–1537 |
-| ren-espace3 | poids | [1571, 1690] | partiel | base rdw 1465–1695 |
-| ren-espace5 | energie | Essence | partiel | base ademe_archives Diesel 78 %, Essence 22 % |
-| ren-espace6 | couple | [410] | partiel | tableau en 260–400 ; tableau de 255 |
-| ren-espacef1 | puissance | [700, 800] | partiel | wikipedia fr 780–820 ; texte en 270 ; wikipedia es 820 |
-| ren-estafette | puissance | [32, 45] | partiel | base rdw 33–70 |
-| ren-estafette | vmax | [85, 90] | partiel | texte it 85–100 |
-| ren-estafette | poids | [1100] | partiel | wikipedia en 975–1070 ; wikipedia it 950–1100 ; base rdw 980–1750 |
-| ren-estafette | cylindree | [0.85, 1.3] | partiel | base rdw 1.1–1.4 |
-| ren-floride | puissance | [40, 58] | partiel | texte en 38–56 ; tableau it 44–51 ; texte it 44 ; tableau de 36–52 |
-| ren-fluenceze | puissance | [95] | partiel | wikipedia fr 85–140 ; tableau fr 86–140 ; tableau es 85–190 ; texte es 180 ; tableau de 90–190 ; base ademe_archives 68 ; base rdw 65 |
-| ren-fluenceze | couple | [226] | partiel | wikipedia fr 200–240 ; tableau fr 151–320 ; tableau es 151–300 ; tableau de 145–300 |
-| ren-fregate | poids | [1253, 1318] | partiel | wikipedia en 1230 ; base rdw 1246–1430 |
-| ren-fuego | puissance | [64, 123] | partiel | wikipedia fr 64–132 ; tableau fr 64–132 ; texte it 123 ; base rdw 70–136 |
-| ren-fuego | acc | [9.5] | partiel | wikipedia fr 9.5–16.7 ; tableau fr 9.9–15 |
-| ren-fuego | poids | [1010, 1165] | partiel | base rdw 934–1102 |
-| ren-juvaquatre | puissance | [21, 26] | partiel | texte it 21–30 ; base rdw 23–115 |
-| ren-juvaquatre | cylindree | [1.0, 1.0] | partiel | base rdw 0.84–1.6 |
-| ren-kadjar | vmax | [210] | partiel | tableau de 181–210 |
-| ren-kadjar | poids | [1306] | partiel | wikipedia it 1381–1911 ; base rdw 1281–1403 |
-| ren-kangoo1 | cylindree | [1.0, 1.9] | partiel | base rdw 1.15–1.6 ; base nz 1.15–1.87 |
-| ren-laguna2 | couple | [142, 267] | partiel | tableau en 142–360 ; tableau de 148–360 |
-| ren-laguna2 | vmax | [235] | partiel | tableau en 175–235 ; tableau de 180–235 |
-| ren-laguna2 | poids | [1570] | partiel | wikipedia it 1270–1530 ; base rdw 1245–1500 |
-| ren-master1 | puissance | [66, 80] | partiel | tableau de 77–180 ; base rdw 61–138 |
-| ren-master1 | poids | [1670] | partiel | base rdw 1736–2855 |
-| ren-megane1 | vmax | [210] | partiel | tableau en 160–255 ; texte en 135 ; tableau de 158–215 |
-| ren-megane1 | poids | [1015, 1300] | partiel | base rdw 985–1125 |
-| ren-megane3 | puissance | [85, 220] | partiel | wikipedia fr 85–275 ; tableau fr 86–273 ; texte en 175–280 ; tableau de 90–273 ; base ademe_archives 86–190 ; base rdw 90–219 ; base nz 139–265 |
-| ren-megane3 | poids | [1205, 1409] | partiel | base ademe_archives 1205–1647 ; base rdw 1170–1515 |
-| ren-megane4 | puissance | [90, 205] | partiel | wikipedia fr 90–300 ; tableau fr 90–300 ; texte fr 100–165 ; texte en 175–280 ; tableau es 90–300 ; tableau de 90–300 ; base rdw 93–205 ; base nz 205–300 |
-| ren-megane4 | couple | [156, 420] | partiel | tableau en 148–380 ; tableau es 175–420 ; tableau de 144–420 |
-| ren-megane4 | cylindree | [1.0, 1.3] | partiel | base rdw 1–1.62 ; base nz 1.61–1.8 |
-| ren-meganeetech | couple | [300] | partiel | tableau de 250–300 |
-| ren-meganeetech | acc | [7.5] | partiel | tableau de 7.4–10.5 |
-| ren-meganemaxi | puissance | [275] | partiel | texte en 175–280 |
-| ren-meganemaxi | vmax | [240] | partiel | tableau en 160–255 ; texte en 135 ; tableau es 158–260 |
-| ren-meganer26r | puissance | [230] | partiel | tableau en 250–300 ; texte en 175–331 |
-| ren-meganers2 | puissance | [225, 230] | partiel | wikipedia fr 80–230 ; texte fr 80–230 ; tableau en 250–300 ; texte en 175–331 ; tableau de 82–230 |
-| ren-meganers3 | puissance | [250, 275] | partiel | wikipedia fr 85–275 ; tableau fr 86–273 ; tableau en 250–300 ; texte en 175–331 ; tableau de 90–273 ; base rdw 258–260 |
-| ren-meganers4 | puissance | [280, 300] | partiel | tableau en 250–300 ; texte en 175–331 |
-| ren-meganers4 | cylindree | [1.8, 1.8] | partiel | base nz 1.5–1.8 |
-| ren-modus | couple | [107, 200] | partiel | tableau en 104–240 ; tableau ja 104–240 |
-| ren-modus | acc | [11.2, 15.3] | partiel | tableau de 10.3–16 |
-| ren-nn | puissance | [15] | partiel | texte fr 6 ; texte it 17 ; wikipedia es 6–17 ; base rdw 12–16 |
-| ren-nn | poids | [1050] | partiel | wikipedia en 1150–1550 ; wikipedia it 900–1000 ; wikipedia es 1150–1550 ; base rdw 788–1100 |
-| ren-r10 | vmax | [130, 135] | partiel | texte en 135–156 |
-| ren-r10 | cylindree | [1.1, 1.1] | partiel | base rdw 1.11–1.3 ; base nz 1.29 |
-| ren-r12 | puissance | [50, 60] | partiel | texte it 50–113 ; texte en 54–67 ; tableau de 50–113 ; base rdw 52–72 |
-| ren-r12gordini | puissance | [113] | partiel | tableau fr 50–125 ; texte it 50–113 ; texte en 54–67 ; tableau de 50–113 ; base rdw 110–124 |
-| ren-r12gordini | vmax | [185] | partiel | tableau fr 140–185 ; texte fr 150 ; texte en 145–175 ; tableau de 140–185 |
-| ren-r16 | vmax | [145, 175] | partiel | tableau de 140–170 |
-| ren-r18 | poids | [940] | partiel | wikipedia fr 940–1190 ; wikipedia it 920–1040 ; tableau it 900–1165 ; base rdw 882–1108 |
-| ren-r19 | vmax | [155, 215] | partiel | texte en 215 ; tableau de 155–208 |
-| ren-r19 | acc | [8.5] | partiel | tableau de 8.5–15.7 |
-| ren-r19 | poids | [886, 1175] | partiel | wikipedia fr 975–1175 ; wikipedia it 900–1050 ; base rdw 912–1109 |
-| ren-r19 | cylindree | [1.2, 1.9] | partiel | base rdw 1.39–1.87 ; base nz 1.4–1.76 |
-| ren-r20 | puissance | [64, 90] | partiel | tableau fr 64–116 ; texte fr 104–109 ; texte en 85–130 ; texte it 64–104 ; base rdw 72–144 |
-| ren-r20 | poids | [1175] | partiel | wikipedia fr 1220–1290 ; wikipedia it 1250 ; base rdw 1149–1284 |
-| ren-r21 | couple | [120, 270] | partiel | tableau de 106–270 |
-| ren-r21 | poids | [1190] | partiel | wikipedia fr 1003–1345 ; wikipedia it 955–1345 ; tableau it 980–1345 ; base rdw 945–1338 |
-| ren-r21 | cylindree | [1.4, 2.2] | partiel | base rdw 1.72–2.17 ; base nz 2 |
-| ren-r25 | puissance | [103, 205] | partiel | wikipedia fr 70–205 ; texte fr 182–205 ; texte it 110–205 ; texte en 126–140 ; tableau de 63–205 ; base rdw 69–205 |
-| ren-r25 | vmax | [182, 233] | partiel | wikipedia fr 155–233 ; texte it 233 ; tableau de 155–233 |
-| ren-r25 | acc | [7.4] | partiel | tableau de 7.4–18.3 |
-| ren-r30 | poids | [1320] | partiel | wikipedia fr 1250–1380 ; wikipedia it 1250–1320 ; base rdw 1240–2040 |
-| ren-r4 | puissance | [27, 34] | partiel | tableau es 23–34 ; texte it 24–34 ; base rdw 29–52 |
-| ren-r4 | couple | [73] | partiel | tableau es 42–74 |
-| ren-r4 | vmax | [100, 120] | partiel | wikipedia fr 120 ; tableau fr 90–122 ; texte fr 110–120 ; tableau es 90–125 ; texte en 70–104 |
-| ren-r4 | poids | [570, 720] | partiel | wikipedia fr 540–570 ; wikipedia es 540–720 ; tableau es 540–720 ; wikipedia it 540–720 ; base rdw 540–670 |
-| ren-r4 | cylindree | [0.75, 1.1] | partiel | base rdw 0.75–0.96 ; base nz 0.84 |
-| ren-r4etech | puissance | [150] | partiel | wikipedia fr 120–150 ; tableau fr 120–150 ; texte en 57 ; tableau de 122–150 |
-| ren-r5 | puissance | [36, 63] | partiel | texte en 56–160 ; tableau es 36–110 ; tableau de 25–85 ; base rdw 34–117 |
-| ren-r5 | vmax | [126, 154] | partiel | texte en 168–193 ; tableau es 120–186 |
-| ren-r5 | cylindree | [0.8, 1.4] | partiel | base rdw 0.84–1.58 ; base nz 1.29–1.4 |
-| ren-r5alpine | puissance | [93] | partiel | wikipedia fr 34–160 ; texte en 56–160 ; base rdw 88–126 |
-| ren-r5alpine | vmax | [177] | partiel | texte en 168–193 |
-| ren-r5gtturbo | puissance | [115, 120] | partiel | wikipedia fr 115 ; texte fr 115 ; texte en 56–160 ; base rdw 114–126 |
-| ren-r5gtturbo | vmax | [190] | partiel | wikipedia fr 197 ; texte en 168–193 |
-| ren-r6 | puissance | [31, 45] | partiel | texte it 34–38 ; base rdw 31–53 |
-| ren-r6 | poids | [700, 820] | partiel | wikipedia it 700 ; wikipedia en 750 ; base rdw 650–842 |
-| ren-r8 | puissance | [40, 50] | partiel | texte fr 78–95 ; texte it 40–103 ; texte en 44–100 ; base rdw 36–63 |
-| ren-r8gordini | puissance | [78, 88] | partiel | tableau fr 103 ; texte fr 78–95 ; texte it 40–103 ; texte en 44–100 |
-| ren-r9 | cylindree | [1.1, 1.7] | partiel | base rdw 1.24–1.72 |
-| ren-safrane | puissance | [87, 262] | partiel | wikipedia fr 90–268 ; base rdw 99–273 ; base nz 137–167 |
-| ren-scenic1 | acc | [18.2, 18.6] | partiel | tableau en 11.9–14.3 ; tableau de 9.1–18.9 |
-| ren-scenic1 | poids | [1250, 1440] | partiel | wikipedia it 1210–1315 ; base rdw 1225–1320 |
-| ren-scenic1 | cylindree | [1.4, 2.0] | partiel | base rdw 1.59–2 ; base nz 1.6–2 |
-| ren-spider | vmax | [215] | partiel | texte it 215–260 |
-| ren-super5 | puissance | [43, 95] | partiel | wikipedia fr 42–120 ; tableau fr 42–120 ; texte fr 115–120 ; tableau es 42–120 ; texte en 56–160 ; texte it 115–120 |
-| ren-super5 | poids | [860] | partiel | wikipedia fr 730 ; wikipedia it 695–850 |
-| ren-talisman | puissance | [110, 225] | partiel | base rdw 102–234 |
-| ren-trafic1 | puissance | [80, 170] | partiel | tableau ja 110–170 ; tableau de 95–170 ; base rdw 52–113 |
-| ren-trafic1 | couple | [190, 380] | partiel | tableau ja 245–380 ; tableau de 245–380 |
-| ren-trafic1 | poids | [1805, 2356] | partiel | base rdw 1380–2124 |
-| ren-twingo1 | vmax | [150, 175] | partiel | tableau en 151–182 ; texte en 135 ; tableau de 130–201 |
-| ren-twingo1 | acc | [11.7, 14.0] | partiel | tableau en 9.6–14.5 ; tableau de 8.7–15.1 |
-| ren-twingo2 | vmax | [154, 201] | partiel | tableau en 151–182 ; texte en 135 ; tableau de 130–201 |
-| ren-twingo3 | couple | [91, 170] | partiel | tableau en 91–200 ; tableau de 90–200 |
-| ren-twingo3 | poids | [864] | partiel | wikipedia it 864–943 ; tableau de 939–1294 ; base ademe_archives 864–943 ; base rdw 839–1108 |
-| ren-twizy | poids | [474] | partiel | wikipedia fr 445–473 ; tableau fr 445–473 ; wikipedia it 445–473 |
-| ren-typea | poids | [280] | partiel | wikipedia en 200–350 |
-| ren-velsatis | puissance | [115, 245] | partiel | tableau es 140–241 ; tableau de 139–241 ; base ademe_archives 106–241 ; base rdw 142–251 ; base nz 163–241 |
-| ren-velsatis | couple | [270, 400] | partiel | tableau es 250–400 ; tableau de 250–400 |
-| ren-velsatis | vmax | [231] | partiel | tableau es 193–235 ; tableau de 189–235 |
-| ren-velsatis | acc | [7.9] | partiel | tableau es 8.2–12.7 ; tableau de 8.3–12.9 |
-| ren-wind | poids | [1206, 1248] | partiel | wikipedia fr 1131–1173 ; wikipedia it 1131–1173 ; tableau it 1131–1173 ; base ademe_archives 1131–1173 ; base rdw 1106–1148 |
-| ren-zoe | puissance | [90, 136] | partiel | wikipedia fr 77–135 ; tableau fr 30–68 ; texte fr 58 ; texte en 75–109 ; texte it 59 ; base ademe_archives 58 ; base rdw 61–64 |
-| ren-4cv | couple | [180] | source unique | — |
-| ren-avantime | couple | [250, 320] | source unique | — |
-| ren-avantime | vmax | [195, 220] | source unique | — |
-| ren-avantime | acc | [8.6, 11.4] | source unique | — |
-| ren-clio1 | prod | 4002813 | source unique | texte fr 500 ; texte fr 300 ; texte fr 253 ; texte en 50000 ; texte en 8000 ; texte en 1513 ; texte en 1309 ; texte it 2500 ; texte de 5000 ; texte de 500 ; registres (minimum) 549 |
-| ren-clio2 | prod | 5632882 | source unique | texte fr 33000 ; texte fr 14000 ; texte fr 8000 ; texte fr 7000 ; texte fr 5000 ; texte fr 3000 ; texte fr 200 ; texte fr 61 ; texte en 50000 ; texte en 8000 ; texte en 1513 ; texte en 1309 ; texte de 2935 ; registres (minimum) 6398 |
-| ren-clio2rs | poids | [1021] | source unique | — |
-| ren-clio3 | prod | 2462918 | source unique | texte fr 8000 ; texte en 50000 ; texte en 8000 ; texte en 1513 ; texte en 1309 ; texte de 3367 ; texte de 99 ; texte de 50 ; registres (minimum) 1 |
-| ren-clio3rs | acc | [6.9] | source unique | — |
-| ren-clio4 | prod | 2917799 | source unique | texte fr 2.7198e+06 ; texte fr 25390 ; texte fr 591 ; texte en 50000 ; texte en 8000 ; texte en 1513 ; texte en 1309 ; registres (minimum) 36238 |
-| ren-clio4rs | couple | [240, 260] | source unique | — |
-| ren-clio4rs | acc | [6.6, 6.7] | source unique | — |
-| ren-clioV6 | acc | [5.8, 6.4] | source unique | — |
-| ren-colorale | couple | [131] | source unique | — |
-| ren-dauphine | acc | [13.6, 17.1] | source unique | — |
-| ren-dezir | couple | [226] | source unique | — |
-| ren-dezir | acc | [5.0] | source unique | — |
-| ren-espace5 | prod | 100000 | source unique | texte fr 1.245e+06 ; texte fr 50043 ; texte en 450000 ; texte en 316419 ; registres (minimum) 2465 |
-| ren-etoilefilante | vmax | [309] | source unique | — |
-| ren-floride | couple | [58, 77] | source unique | — |
-| ren-fregate | couple | [131, 169] | source unique | — |
-| ren-fregate | acc | [28.8] | source unique | — |
-| ren-fuego | couple | [103, 200] | source unique | — |
-| ren-juvaquatre | vmax | [95] | source unique | — |
-| ren-laguna2 | prod | 1108278 | source unique | registres (minimum) 973 |
-| ren-master1 | couple | [225, 400] | source unique | — |
-| ren-master1 | vmax | [120] | source unique | — |
-| ren-maxi5turbo | puissance | [350, 385] | source unique | — |
-| ren-megane4 | prod | 1501248 | source unique | texte en 55000 ; texte it 500 ; texte de 500 ; registres (minimum) 16359 |
-| ren-meganeetech | vmax | [150, 160] | source unique | — |
-| ren-modus | prod | 665339 | source unique | texte en 1000 ; registres (minimum) 12894 |
-| ren-nervasport | puissance | [110] | source unique | — |
-| ren-nervasport | vmax | [130] | source unique | — |
-| ren-r14 | acc | [13.0, 15.7] | source unique | — |
-| ren-r16 | couple | [106, 129] | source unique | — |
-| ren-r16 | acc | [12.0, 18.0] | source unique | — |
-| ren-r18 | acc | [10.1] | source unique | — |
-| ren-r19 | couple | [85, 175] | source unique | — |
-| ren-r20 | couple | [126, 180] | source unique | — |
-| ren-r20 | acc | [10.5] | source unique | — |
-| ren-r25 | couple | [124, 290] | source unique | — |
-| ren-r25f1 | puissance | [811, 912] | source unique | — |
-| ren-r25f1 | poids | [605] | source unique | — |
-| ren-r26f1 | puissance | [765, 786] | source unique | — |
-| ren-r26f1 | poids | [605] | source unique | — |
-| ren-r30 | couple | [218] | source unique | — |
-| ren-r5 | prod | 5276630 | source unique | texte en 9.01728e+06 ; texte es 400000 ; texte es 59202 ; texte es 16036 ; texte es 2400 ; texte es 20 ; texte it 5000 ; texte it 3300 ; texte it 2560 ; texte it 200 ; texte de 14 ; registres (minimum) 470 |
-| ren-r5turbo | couple | [206] | source unique | — |
-| ren-r6 | couple | [58, 79] | source unique | — |
-| ren-racoon | couple | [363] | source unique | — |
-| ren-racoon | poids | [1580] | source unique | — |
-| ren-racoon | prod | 1 | source unique | — |
-| ren-rafale | couple | [450] | source unique | — |
-| ren-re30 | poids | [605] | source unique | — |
-| ren-rs01 | puissance | [510] | source unique | — |
-| ren-rs01 | couple | [372] | source unique | — |
-| ren-rs01 | poids | [605] | source unique | — |
-| ren-safrane | couple | [159, 363] | source unique | — |
-| ren-safrane | vmax | [181, 250] | source unique | — |
-| ren-safrane | acc | [7.2, 14.9] | source unique | — |
-| ren-scenicetech | acc | [7.9, 8.6] | source unique | — |
-| ren-spider | acc | [6.0, 9.0] | source unique | — |
-| ren-talisman | couple | [193, 380] | source unique | — |
-| ren-trafic1 | vmax | [110, 186] | source unique | — |
-| ren-trafic1 | acc | [10.6, 16.5] | source unique | — |
-| ren-trezor | couple | [380] | source unique | — |
-| ren-trezor | prod | 1 | source unique | — |
-| ren-twingo1 | prod | 2600000 | source unique | texte fr 100000 ; texte en 50 ; texte it 800000 ; texte it 600000 ; texte it 260000 ; registres (minimum) 10114 |
-| ren-twizy | couple | [33, 57] | source unique | — |
-| ren-twizy | acc | [6.1, 9.9] | source unique | — |
-| ren-typea | prod | 290 | source unique | texte de 71 |
-| ren-typeag | poids | [1100] | source unique | — |
-| ren-wind | acc | [9.2, 10.5] | source unique | — |
-| ren-zoe | couple | [250] | source unique | — |
-| ren-zoe | acc | [13.5] | source unique | — |
-
-## Cases vides (227), avec les pistes trouvées
-
-| Carte | Case | Pistes |
-| --- | --- | --- |
-| ren-40cv | prod | texte it 405 ; texte it 236 ; texte it 169 ; texte it 148 ; texte it 147 ; texte it 72 ; texte it 52 ; texte it 45 ; registres (minimum) 1 |
-| ren-arkana | poids | base ademe 1336–1435 ; base rdw 1311–1410 |
-| ren-arkana | prod | registres (minimum) 9225 |
-| ren-arkana | puissance | base ademe 140–158 ; base rdw 41–155 ; base nz 156 |
-| ren-austral | prod | registres (minimum) 10330 |
-| ren-captur1 | acc | tableau en 10.9–13.9 ; tableau es 8.8–14.3 |
-| ren-captur1 | couple | tableau en 135–270 ; tableau es 135–260 |
-| ren-captur1 | prod | texte en 195323 ; texte en 24560 ; texte en 7000 ; texte ja 150 ; texte ja 140 ; texte ja 100 ; texte ja 50 ; texte ja 30 ; texte ja 20 ; texte es 300 ; registres (minimum) 61862 |
-| ren-captur1 | vmax | tableau es 171–190 |
-| ren-captur2 | acc | tableau fr 8.6–13.3 ; tableau en 10.9–13.9 ; tableau de 8.5–14 |
-| ren-captur2 | poids | tableau fr 1318 ; base ademe 1199–1539 ; base rdw 1165–1539 |
-| ren-captur2 | prod | texte fr 1444 ; texte fr 450 ; texte en 195323 ; texte en 24560 ; texte en 7000 ; registres (minimum) 35493 |
-| ren-captur2 | vmax | tableau fr 173–202 ; tableau de 135–204 |
-| ren-clio1 | acc | tableau en 9–17.1 ; tableau de 8–17 |
-| ren-clio1 | couple | tableau en 81–300 ; tableau de 78–175 |
-| ren-clio1 | poids | wikipedia fr 790–990 ; wikipedia it 810–1025 ; tableau it 810–1025 ; base rdw 755–997 |
-| ren-clio1 | vmax | tableau fr 207–216 ; texte fr 95–172 ; tableau en 75–234 ; texte en 97–246 ; tableau it 146–215 ; texte it 209–215 ; tableau de 145–215 |
-| ren-clio2 | acc | wikipedia fr 6.9–18.2 ; tableau fr 6.9–18.2 ; tableau en 9–17.1 ; tableau de 5.8–15.4 |
-| ren-clio2 | couple | wikipedia fr 81–300 ; tableau fr 81–204 ; tableau en 81–300 ; tableau de 88–300 |
-| ren-clio2 | poids | wikipedia fr 915–1015 ; wikipedia it 880–1325 ; base rdw 855–1035 |
-| ren-clio2 | vmax | wikipedia fr 144–222 ; tableau fr 144–222 ; tableau en 75–234 ; texte en 97–246 ; texte it 245 ; tableau de 160–250 |
-| ren-clio2rs | prod | texte en 500 ; texte en 172 ; texte en 139 ; texte en 31 ; texte en 20 ; registres (minimum) 23 |
-| ren-clio2rs | vmax | tableau en 134–141 |
-| ren-clio3rs | couple | tableau fr 215 |
-| ren-clio3rs | prod | texte fr 666 ; texte fr 385 ; texte en 500 ; texte en 172 ; texte en 139 ; texte en 31 ; texte en 20 ; registres (minimum) 1 |
-| ren-clio4rs | prod | texte en 500 ; texte en 172 ; texte en 139 ; texte en 31 ; texte en 20 ; registres (minimum) 63 |
-| ren-clio6 | couple | tableau en 81–300 ; tableau de 172–190 |
-| ren-clio6 | prod | texte en 50000 ; texte en 8000 ; texte en 1513 ; texte en 1309 |
-| ren-clio6 | vmax | tableau en 75–234 ; texte en 97–246 ; tableau de 180 |
-| ren-clioWilliams | acc | tableau en 9–17.1 ; tableau de 8–17 |
-| ren-clioWilliams | poids | wikipedia fr 790–990 ; wikipedia it 810–1025 ; tableau it 810–1025 ; base rdw 965–990 |
-| ren-clios1600 | acc | wikipedia fr 6.9–18.2 ; tableau fr 6.9–18.2 ; tableau en 9–17.1 ; tableau de 5.8–15.4 |
-| ren-clios1600 | couple | wikipedia fr 81–300 ; tableau fr 81–204 ; tableau en 81–300 ; tableau de 88–300 |
-| ren-clios1600 | poids | wikipedia fr 915–1015 ; wikipedia it 880–1325 |
-| ren-clios1600 | vmax | wikipedia fr 144–222 ; tableau fr 144–222 ; tableau en 75–234 ; texte en 97–246 ; texte it 245 ; tableau de 160–250 |
-| ren-espace1 | acc | tableau fr 10.7–12.6 ; tableau en 7.6–11 ; tableau de 10–13.3 |
-| ren-espace1 | cylindree | base rdw 1.98–2.17 ; base nz 2 |
-| ren-espace2 | acc | tableau fr 10–16.1 ; tableau en 7.6–11 ; tableau de 10.3–15 |
-| ren-espace2 | couple | tableau fr 180–229 ; tableau en 260–400 ; tableau de 159–225 |
-| ren-espace2 | vmax | tableau fr 163–198 ; texte en 230–312 ; texte it 167–312 ; tableau de 162–195 |
-| ren-espace3 | acc | tableau en 7.6–11 ; tableau de 10.6–15 |
-| ren-espace3 | couple | tableau fr 188–290 ; tableau en 260–400 ; tableau de 168–290 |
-| ren-espace3 | cylindree | base rdw 1.87–2.96 ; base nz 2 |
-| ren-espace3 | puissance | tableau fr 6–13 ; tableau en 131–225 ; texte en 270 ; texte it 98–190 ; tableau de 98–190 ; base ademe_archives 98–129 ; base rdw 106–195 |
-| ren-espace3 | vmax | tableau fr 167–206 ; texte en 230–312 ; tableau de 167–203 |
-| ren-espace4 | acc | tableau en 7.6–11 ; tableau de 8.1–13.5 |
-| ren-espace4 | couple | tableau en 260–400 ; tableau de 191–400 |
-| ren-espace4 | cylindree | base rdw 1.96–3.5 ; base nz 2–3.5 |
-| ren-espace4 | puissance | tableau en 131–225 ; texte en 270 ; texte it 130–170 ; tableau de 120–241 ; base ademe_archives 116–241 ; base rdw 125–251 ; base nz 241–333 |
-| ren-espace4 | vmax | texte en 230–312 ; tableau de 180–225 |
-| ren-espace5 | acc | tableau fr 7.6–10.7 ; tableau en 7.6–11 ; tableau de 7.6–11 |
-| ren-espace5 | vmax | tableau fr 191–224 ; texte en 230–312 ; tableau de 191–224 |
-| ren-espace6 | acc | tableau en 7.6–11 ; tableau de 8.8 |
-| ren-espace6 | poids | tableau de 1584–1783 ; base ademe 1802–1848 ; base rdw 1557–1681 |
-| ren-espace6 | prod | texte en 450000 ; texte en 316419 ; registres (minimum) 1620 |
-| ren-espace6 | vmax | tableau fr 180 ; texte en 230–312 ; tableau de 174–180 |
-| ren-juvaquatre | prod | texte fr 130000 ; texte it 500 ; texte it 299 ; texte it 60 ; texte it 34 ; registres (minimum) 11 |
-| ren-laguna1 | acc | tableau fr 8–15.3 ; tableau en 7.2–15.5 ; tableau de 7.7–15.3 |
-| ren-laguna1 | vmax | tableau fr 175–235 ; tableau en 175–235 ; tableau de 175–235 |
-| ren-laguna2 | acc | tableau fr 7.2–14.9 ; tableau en 7.2–15.5 ; tableau de 7.2–14.2 |
-| ren-laguna3 | acc | tableau fr 7.3–11.7 ; tableau en 7.2–15.5 |
-| ren-laguna3 | couple | tableau fr 151–450 ; tableau en 142–360 ; tableau de 151–450 |
-| ren-laguna3 | vmax | tableau fr 192–244 ; tableau en 175–235 |
-| ren-master1 | prod | texte es 103 ; registres (minimum) 50 |
-| ren-megane1 | acc | tableau fr 8.3–17.8 ; tableau en 5.8–17.8 ; tableau de 8.6–17.9 |
-| ren-megane1 | couple | tableau en 148–380 ; tableau de 105–200 |
-| ren-megane1 | prod | texte fr 450 ; texte en 55000 ; texte it 223900 ; registres (minimum) 941 |
-| ren-megane2 | acc | tableau fr 8.3–14.3 ; tableau en 5.8–17.8 ; tableau de 6.3–14.3 |
-| ren-megane2 | couple | tableau fr 124–360 ; tableau en 148–380 ; tableau de 124–360 |
-| ren-megane2 | poids | wikipedia fr 1220–1495 ; base rdw 1130–1505 |
-| ren-megane2 | prod | wikipedia fr 3.1e+06 ; texte fr 500 ; texte fr 450 ; texte en 55000 ; texte it 450 ; registres (minimum) 10880 |
-| ren-megane2 | vmax | wikipedia fr 238 ; tableau fr 170–245 ; texte fr 220–236 ; tableau en 160–255 ; texte en 135 ; texte it 220–300 ; tableau de 170–236 |
-| ren-megane3 | acc | tableau fr 5.8–12.9 ; tableau en 5.8–17.8 ; tableau de 6–12.5 |
-| ren-megane3 | couple | wikipedia fr 148–380 ; tableau fr 148–380 ; tableau en 148–380 ; tableau de 148–380 |
-| ren-megane3 | prod | wikipedia fr 1.6e+06 ; texte fr 70 ; texte fr 20 ; texte en 55000 ; registres (minimum) 28629 |
-| ren-megane3 | vmax | tableau fr 175–255 ; texte fr 254–255 ; tableau en 160–255 ; texte en 135 ; tableau de 180–255 |
-| ren-megane4 | acc | tableau fr 5.7–13.4 ; tableau en 5.8–17.8 ; tableau es 5.8–13.4 ; tableau de 5.4–13.4 |
-| ren-meganeetech | boite | base ademe Variation continue 86 %, Automatique 6 14 % |
-| ren-meganeetech | cylindree | base ademe 1.6 ; base rdw 1.6 |
-| ren-meganeetech | prod | registres (minimum) 10297 |
-| ren-meganemaxi | prod | texte ja 500 ; texte ja 51 ; texte ja 10 ; texte ja 4 ; texte en 55000 ; texte es 500 |
-| ren-meganer26r | acc | tableau en 5.4–6.1 |
-| ren-meganer26r | couple | tableau en 340–420 |
-| ren-meganer26r | prod | texte en 522 ; texte en 500 ; texte en 450 ; texte en 120 ; texte en 100 ; texte en 50 |
-| ren-meganer26r | vmax | tableau en 250–265 ; texte en 240–254 |
-| ren-meganers2 | acc | tableau fr 8.3–14.3 ; tableau en 5.4–6.1 ; tableau de 6.3–14.3 |
-| ren-meganers2 | couple | tableau fr 124–360 ; tableau en 340–420 ; tableau de 124–360 |
-| ren-meganers2 | poids | wikipedia fr 1220–1495 |
-| ren-meganers2 | prod | wikipedia fr 3.1e+06 ; texte fr 500 ; texte fr 450 ; texte en 522 ; texte en 500 ; texte en 450 ; texte en 120 ; texte en 100 ; texte en 50 ; texte it 450 |
-| ren-meganers2 | vmax | wikipedia fr 238 ; tableau fr 170–245 ; texte fr 220–236 ; tableau en 250–265 ; texte en 240–254 ; texte it 220–300 ; tableau de 170–236 |
-| ren-meganers3 | acc | tableau fr 5.8–12.9 ; tableau en 5.4–6.1 ; tableau de 6–12.5 |
-| ren-meganers3 | couple | wikipedia fr 148–380 ; tableau fr 148–380 ; tableau en 340–420 ; tableau de 148–380 |
-| ren-meganers3 | prod | wikipedia fr 1.6e+06 ; texte fr 70 ; texte fr 20 ; texte en 522 ; texte en 500 ; texte en 450 ; texte en 120 ; texte en 100 ; texte en 50 ; registres (minimum) 32 |
-| ren-meganers3 | vmax | tableau fr 175–255 ; texte fr 254–255 ; tableau en 250–265 ; texte en 240–254 ; tableau de 180–255 |
-| ren-meganers4 | acc | tableau en 5.4–6.1 |
-| ren-meganers4 | couple | tableau en 340–420 |
-| ren-meganers4 | prod | texte en 522 ; texte en 500 ; texte en 450 ; texte en 120 ; texte en 100 ; texte en 50 ; registres (minimum) 10 |
-| ren-meganers4 | vmax | tableau en 250–265 ; texte en 240–254 |
-| ren-meganetrophyr | acc | tableau en 5.4–6.1 |
-| ren-meganetrophyr | couple | tableau en 340–420 |
-| ren-meganetrophyr | prod | texte en 522 ; texte en 500 ; texte en 450 ; texte en 120 ; texte en 100 ; texte en 50 ; registres (minimum) 2 |
-| ren-meganetrophyr | vmax | tableau en 250–265 ; texte en 240–254 |
-| ren-nn | vmax | texte it 60–70 |
-| ren-r10 | prod | texte en 500 ; texte de 3500 ; registres (minimum) 32 |
-| ren-r11 | acc | wikipedia es 8.5 ; tableau de 8.5–21.6 |
-| ren-r11 | couple | tableau de 80–165 |
-| ren-r11 | poids | wikipedia fr 805–950 ; base rdw 800–915 |
-| ren-r11 | prod | texte fr 4500 ; texte fr 3000 ; texte fr 373 ; texte fr 117 ; texte es 1525 ; texte es 153 ; texte en 623573 ; texte en 144262 ; texte en 115000 ; registres (minimum) 256 |
-| ren-r11 | vmax | tableau de 140–190 |
-| ren-r12 | couple | tableau fr 86–147 |
-| ren-r12 | poids | wikipedia fr 880–980 ; wikipedia it 900–930 ; base rdw 820–980 |
-| ren-r12 | prod | wikipedia fr 4.09063e+06 ; texte fr 1.95973e+06 ; texte fr 700000 ; texte es 455392 ; texte es 1550 ; texte es 493 ; texte es 37 ; texte it 1.71666e+06 ; texte it 700000 ; texte it 455392 ; texte it 56250 ; texte it 13784 ; texte it 1300 ; texte it 126 ; texte en 1.95973e+06 ; texte en 450000 ; texte en 318969 ; texte en 493 ; texte de 1.95973e+06 ; texte de 7278 ; registres (minimum) 31 |
-| ren-r12gordini | couple | tableau fr 86–147 |
-| ren-r12gordini | poids | wikipedia fr 880–980 ; wikipedia it 900–930 ; base rdw 910–962 |
-| ren-r12gordini | prod | wikipedia fr 4.09063e+06 ; texte fr 1.95973e+06 ; texte fr 700000 ; texte es 455392 ; texte es 1550 ; texte es 493 ; texte es 37 ; texte it 1.71666e+06 ; texte it 700000 ; texte it 455392 ; texte it 56250 ; texte it 13784 ; texte it 1300 ; texte it 126 ; texte en 1.95973e+06 ; texte en 450000 ; texte en 318969 ; texte en 493 ; texte de 1.95973e+06 ; texte de 7278 ; registres (minimum) 6 |
-| ren-r15r17 | prod | texte fr 3028 ; texte it 70205 ; texte it 2775 |
-| ren-r18 | prod | texte en 268484 ; texte en 132956 ; texte en 131241 ; texte en 14000 ; texte en 5200 ; texte en 100 ; texte it 155000 ; texte de 18714 ; registres (minimum) 133 |
-| ren-r19 | prod | texte it 400000 ; texte it 125785 ; texte it 121089 ; texte it 3690 ; texte de 460000 ; registres (minimum) 447 |
-| ren-r4etech | prod | registres (minimum) 2931 |
-| ren-r5 | couple | tableau es 52–149 |
-| ren-r5 | poids | tableau es 730–870 ; base rdw 630–860 |
-| ren-r5alpine | poids | base rdw 690–900 |
-| ren-r5alpine | prod | texte fr 5.70937e+06 ; texte fr 80000 ; texte fr 706 ; texte fr 400 ; texte fr 60 ; texte fr 7 ; texte en 9.01728e+06 ; registres (minimum) 147 |
-| ren-r5etech | prod | wikipedia fr 100000 ; texte fr 100000 ; texte en 60 ; texte es 100000 ; texte de 25 ; registres (minimum) 10517 |
-| ren-r5gtturbo | prod | texte fr 999 ; texte en 9.01728e+06 ; registres (minimum) 381 |
-| ren-r8 | acc | tableau fr 13.7 |
-| ren-r8 | couple | tableau fr 87–117 |
-| ren-r8 | poids | wikipedia fr 770 ; wikipedia it 750–790 ; base rdw 727–844 |
-| ren-r8gordini | acc | tableau fr 13.7 |
-| ren-r8gordini | couple | tableau fr 87–117 |
-| ren-r8gordini | poids | wikipedia fr 770 ; wikipedia it 750–790 |
-| ren-r9 | acc | wikipedia es 8.5 ; tableau de 8.5–21.6 |
-| ren-r9 | couple | tableau de 80–165 |
-| ren-r9 | poids | wikipedia fr 805–950 ; base rdw 745–899 |
-| ren-r9 | prod | texte fr 4500 ; texte fr 3000 ; texte fr 373 ; texte fr 117 ; texte es 1525 ; texte es 153 ; texte en 623573 ; texte en 144262 ; texte en 115000 ; registres (minimum) 198 |
-| ren-r9 | vmax | tableau de 140–190 |
-| ren-racoon | vmax | texte it 155 |
-| ren-rafale | prod | registres (minimum) 1323 |
-| ren-reinastella | prod | texte it 405 ; texte it 404 ; texte it 219 ; texte it 60 ; texte it 50 ; texte it 40 ; texte it 20 ; texte it 15 |
-| ren-scenic1 | prod | texte fr 600 ; texte fr 300 ; texte fr 200 ; texte en 190636 ; texte en 40000 ; texte en 500 ; texte en 418 ; texte en 4 ; texte de 695000 ; registres (minimum) 93 |
-| ren-scenicetech | prod | registres (minimum) 7451 |
-| ren-super5 | acc | tableau fr 8–19.3 |
-| ren-super5 | couple | tableau fr 10–17 |
-| ren-super5 | vmax | tableau fr 137–204 ; tableau es 137–204 ; texte en 168–193 ; texte it 205 |
-| ren-talisman | prod | texte fr 397 ; registres (minimum) 3399 |
-| ren-trafic1 | cylindree | base rdw 1.65–2.5 ; base nz 1.7–2.5 |
-| ren-trafic1 | prod | registres (minimum) 339 |
-| ren-twingo1 | couple | tableau fr 90–200 ; tableau en 91–200 ; tableau de 90–200 |
-| ren-twingo2 | prod | texte en 50 ; registres (minimum) 50174 |
-| ren-twingo3 | prod | texte fr 45000 ; texte fr 1000 ; texte fr 500 ; texte en 50 ; registres (minimum) 22569 |
-| ren-twizy | cylindree | base nz 0.05 |
-| ren-typeag | prod | texte it 600 ; texte de 1.90525e+06 ; texte de 1500 ; texte de 1000 |
-| ren-wind | prod | texte fr 13093 ; texte fr 300 ; registres (minimum) 590 |
-| ren-zoe | cylindree | base nz 0 |
-| ren-40cv | acc | aucune |
-| ren-40cv | couple | aucune |
-| ren-4cv | acc | aucune |
-| ren-arkana | acc | aucune |
-| ren-arkana | couple | aucune |
-| ren-arkana | vmax | aucune |
-| ren-clio2rs | acc | aucune |
-| ren-clio2rs | couple | aucune |
-| ren-colorale | acc | aucune |
-| ren-estafette | acc | aucune |
-| ren-estafette | couple | aucune |
-| ren-etoilefilante | acc | aucune |
-| ren-etoilefilante | couple | aucune |
-| ren-floride | acc | aucune |
-| ren-juvaquatre | acc | aucune |
-| ren-juvaquatre | couple | aucune |
-| ren-master1 | acc | aucune |
-| ren-maxi5turbo | acc | aucune |
-| ren-maxi5turbo | couple | aucune |
-| ren-maxi5turbo | poids | aucune |
-| ren-maxi5turbo | prod | aucune |
-| ren-maxi5turbo | vmax | aucune |
-| ren-meganemaxi | poids | aucune |
-| ren-meganer26r | poids | aucune |
-| ren-meganers4 | poids | aucune |
-| ren-meganetrophyr | poids | aucune |
-| ren-nervasport | acc | aucune |
-| ren-nervasport | couple | aucune |
-| ren-nervasport | poids | aucune |
-| ren-nn | acc | aucune |
-| ren-nn | couple | aucune |
-| ren-r10 | acc | aucune |
-| ren-r10 | couple | aucune |
-| ren-r18 | couple | aucune |
-| ren-r20dakar | acc | aucune |
-| ren-r20dakar | couple | aucune |
-| ren-r20dakar | poids | aucune |
-| ren-r20dakar | prod | aucune |
-| ren-r20dakar | puissance | aucune |
-| ren-r20dakar | vmax | aucune |
-| ren-r25f1 | acc | aucune |
-| ren-r25f1 | couple | aucune |
-| ren-r25f1 | prod | aucune |
-| ren-r25f1 | vmax | aucune |
-| ren-r26f1 | acc | aucune |
-| ren-r26f1 | couple | aucune |
-| ren-r26f1 | prod | aucune |
-| ren-r26f1 | vmax | aucune |
-| ren-r30 | acc | aucune |
-| ren-r4 | acc | aucune |
-| ren-r5 | acc | aucune |
-| ren-r5alpine | acc | aucune |
-| ren-r5alpine | couple | aucune |
-| ren-r5gtturbo | couple | aucune |
-| ren-r6 | acc | aucune |
-| ren-racoon | acc | aucune |
-| ren-re30 | acc | aucune |
-| ren-re30 | couple | aucune |
-| ren-re30 | prod | aucune |
-| ren-re30 | vmax | aucune |
-| ren-reinastella | acc | aucune |
-| ren-reinastella | couple | aucune |
-| ren-rs01 | acc | aucune |
-| ren-rs01 | prod | aucune |
-| ren-rs01 | vmax | aucune |
-| ren-talisman | acc | aucune |
-| ren-talisman | vmax | aucune |
-| ren-trezor | vmax | aucune |
-| ren-typea | acc | aucune |
-| ren-typea | couple | aucune |
-| ren-typea | puissance | aucune |
-| ren-typeag | acc | aucune |
-| ren-typeag | couple | aucune |
-
-
-# Confirmations : simca
-
-Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
-
-| Statut | Chiffres | Part |
-| --- | --- | --- |
-| confirmé | 11 | 24 % |
-| registre | 10 | 22 % |
-| partiel | 14 | 31 % |
-| contredit | 2 | 4 % |
-| source unique | 8 | 18 % |
+| confirmé | 18 | 46 % |
+| registre | 2 | 5 % |
+| partiel | 4 | 10 % |
+| contredit | 0 | 0 % |
+| source unique | 15 | 38 % |
 | cases vides | 25 | |
 
 ## À vérifier à la main (contredit, registre, partiel, source unique)
 
 | Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
 | --- | --- | --- | --- | --- |
-| fr-simca1000 | vmax | [120] | contredit | tableau es 151–170 ; texte it 125–250 |
-| fr-vedette | vmax | [139] | contredit | texte en 160 |
-| fr-aronde | cylindree | [1.2, 1.3] | registre | base rdw 1.09–1.3 |
-| fr-simca1000 | cylindree | [0.9, 1.3] | registre | base rdw 0.9–1.3 ; base nz 0.99–1.3 |
-| fr-simca1000 | energie | Essence | registre | base nz Essence 100 % |
-| fr-simca1100 | cylindree | [1.1, 1.3] | registre | base rdw 1.1–1.29 ; base nz 1.1–1.12 |
-| fr-simca1100 | energie | Essence | registre | base nz Essence 100 % |
-| fr-simca5 | cylindree | [0.57, 0.57] | registre | base rdw 0.57 |
-| fr-simca8 | cylindree | [1.1, 1.1] | registre | base rdw 1.09–1.22 |
-| fr-simcarallye | poids | [785, 880] | registre | base rdw 794–860 |
-| fr-vedette | cylindree | [2.4, 2.4] | registre | base rdw 2.35 ; base nz 1.29–2.5 |
-| fr-vedette | energie | Essence | registre | base nz Essence 100 % |
-| fr-aronde | puissance | [45, 70] | partiel | texte fr 45–48 ; tableau it 37–70 ; texte it 42–70 ; texte en 58 ; base rdw 40–68 |
-| fr-aronde | vmax | [110, 142] | partiel | texte it 130–135 ; texte en 119–135 |
-| fr-aronde | poids | [940, 1090] | partiel | wikipedia it 880–980 ; tableau it 870–990 ; base rdw 876–1010 |
-| fr-simca1000 | puissance | [35, 60] | partiel | tableau es 55–85 ; base rdw 36–62 |
-| fr-simca1100 | puissance | [45, 82] | partiel | texte en 63–82 ; base rdw 54–87 |
-| fr-simca8 | vmax | [110, 120] | partiel | texte it 110 |
-| fr-simca8 | poids | [850, 890] | partiel | wikipedia it 880–950 ; base rdw 750–900 |
-| fr-simcaabarth | puissance | [125, 138] | partiel | texte it 125 ; tableau de 138 |
-| fr-simcarallye | puissance | [60, 86] | partiel | texte fr 53–110 ; base rdw 49–91 |
-| fr-simcarallye | vmax | [150, 170] | partiel | texte fr 150–183 |
-| fr-simcarallye | cylindree | [1.3, 1.3] | partiel | base rdw 1.1–1.3 |
-| fr-solara | puissance | [59, 88] | partiel | texte it 70–90 |
-| fr-solara | poids | [1050] | partiel | wikipedia it 1040–1110 |
-| fr-vedette | poids | [1175] | partiel | wikipedia it 1180–1250 ; base rdw 1170–1700 |
-| fr-aronde | prod | 1274859 | source unique | texte fr 138064 ; texte fr 133105 ; texte fr 80000 ; texte fr 69028 ; texte fr 61567 ; texte fr 21932 ; texte fr 700 ; texte it 194553 ; texte it 153073 ; registres (minimum) 66 |
-| fr-simca1000 | couple | [63, 74] | source unique | — |
-| fr-simca1301 | puissance | [52, 81] | source unique | — |
-| fr-simca1301 | poids | [960, 1080] | source unique | — |
-| fr-simcaabarth | couple | [131] | source unique | — |
-| fr-simcaabarth | poids | [635] | source unique | — |
-| fr-vedette | couple | [150] | source unique | — |
-| fr-vedette | prod | 166896 | source unique | texte fr 105060 ; texte fr 61836 ; texte fr 15966 ; texte fr 1082 ; texte en 42910 ; texte en 378 ; registres (minimum) 9 |
+| ds-n4 | cylindree | [1.2, 1.6] | registre | base rdw 1.2–1.6 |
+| ds-n7 | cylindree | [1.2, 1.2] | registre | base rdw 1.2 |
+| ds-5ls | puissance | [134, 200] | partiel | texte it 134 |
+| ds-5ls | acc | [8.0, 12.1] | partiel | tableau de 8–10.6 |
+| ds-citroends6 | puissance | [160, 200] | partiel | texte en 200 ; tableau de 167–203 |
+| ds-n4 | couple | [230, 300] | partiel | tableau it 230–360 |
+| ds-4s | vmax | [195, 230] | source unique | — |
+| ds-4s | acc | [8.5, 10.7] | source unique | — |
+| ds-4s | prod | 3389 | source unique | — |
+| ds-5ls | prod | 21420 | source unique | — |
+| ds-aerosportloungeconcept | acc | [2.8] | source unique | — |
+| ds-citroends6 | prod | 35605 | source unique | — |
+| ds-divine | puissance | [270] | source unique | — |
+| ds-divine | couple | [330] | source unique | — |
+| ds-etenseperformanceconcept | acc | [2.0] | source unique | — |
+| ds-etenseperformanceconcept | poids | [1800] | source unique | — |
+| ds-n4 | acc | [7.7, 11.6] | source unique | — |
+| ds-n7 | couple | [230, 509] | source unique | — |
+| ds-n7 | acc | [5.4, 10.4] | source unique | — |
+| ds-wildrubis | puissance | [70, 225] | source unique | — |
+| ds-wildrubis | couple | [200, 275] | source unique | — |
 
 ## Cases vides (25), avec les pistes trouvées
 
 | Carte | Case | Pistes |
 | --- | --- | --- |
-| fr-simca1100 | prod | texte fr 296984 ; texte fr 260835 ; texte fr 259807 ; texte fr 197201 ; texte fr 193189 ; texte fr 190120 ; texte fr 152971 ; texte fr 146095 ; texte it 142000 ; texte en 138242 ; texte de 39608 ; registres (minimum) 105 |
-| fr-simca1100 | vmax | texte en 160–169 |
-| fr-simca1301 | prod | texte it 115 |
-| fr-simcarallye | prod | texte fr 1000 ; registres (minimum) 50 |
-| fr-solara | prod | texte it 250000 ; texte it 20000 ; texte it 1080 ; texte it 1000 ; texte it 355 ; texte en 19 ; texte de 258195 |
-| fr-aronde | acc | aucune |
-| fr-aronde | couple | aucune |
-| fr-simca1000 | acc | aucune |
-| fr-simca1100 | acc | aucune |
-| fr-simca1100 | couple | aucune |
-| fr-simca1301 | acc | aucune |
-| fr-simca1301 | couple | aucune |
-| fr-simca1301 | vmax | aucune |
-| fr-simca5 | acc | aucune |
-| fr-simca5 | couple | aucune |
-| fr-simca8 | acc | aucune |
-| fr-simca8 | couple | aucune |
-| fr-simcaabarth | acc | aucune |
-| fr-simcaabarth | prod | aucune |
-| fr-simcarallye | acc | aucune |
-| fr-simcarallye | couple | aucune |
-| fr-solara | acc | aucune |
-| fr-solara | couple | aucune |
-| fr-solara | vmax | aucune |
-| fr-vedette | acc | aucune |
+| ds-n4 | prod | registres (minimum) 169 |
+| ds-n7 | prod | texte fr 198000 ; registres (minimum) 71 |
+| ds-xetense | boite | base ademe Variation continue 100 % |
+| ds-xetense | energie | base ademe Électrique 100 % |
+| ds-xetense | poids | base ademe 1523 |
+| ds-aerosportloungeconcept | couple | aucune |
+| ds-aerosportloungeconcept | poids | aucune |
+| ds-aerosportloungeconcept | prod | aucune |
+| ds-aerosportloungeconcept | vmax | aucune |
+| ds-divine | acc | aucune |
+| ds-divine | poids | aucune |
+| ds-divine | prod | aucune |
+| ds-divine | vmax | aucune |
+| ds-etenseperformanceconcept | couple | aucune |
+| ds-etenseperformanceconcept | prod | aucune |
+| ds-etenseperformanceconcept | vmax | aucune |
+| ds-wildrubis | acc | aucune |
+| ds-wildrubis | poids | aucune |
+| ds-wildrubis | prod | aucune |
+| ds-wildrubis | vmax | aucune |
+| ds-xetense | acc | aucune |
+| ds-xetense | couple | aucune |
+| ds-xetense | prod | aucune |
+| ds-xetense | puissance | aucune |
+| ds-xetense | vmax | aucune |
+
+
+# Confirmations : ferrari-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 92 | 40 % |
+| registre | 5 | 2 % |
+| partiel | 18 | 8 % |
+| contredit | 13 | 6 % |
+| source unique | 103 | 45 % |
+| cases vides | 415 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| fer-212export | poids | [975] | contredit | wikipedia en 850 |
+| fer-248f1 | puissance | [796] | contredit | texte en 740 |
+| fer-250europa | puissance | [200] | contredit | base rdw 257 |
+| fer-250gtberlinettaswb | vmax | [250] | contredit | texte it 270 |
+| fer-250gtboanoellena | vmax | [204] | contredit | tableau de 240–250 |
+| fer-250gtcabrioletpininfarin | poids | [1200] | contredit | wikipedia fr 1050 ; wikipedia en 1050 |
+| fer-250gtcoupepininfarina | prod | 400 | contredit | texte it 335 ; wikipedia fr 343 ; texte fr 350 ; texte fr 343 ; texte de 350 |
+| fer-312p | puissance | [450] | contredit | wikipedia fr 420 ; tableau de 420–430 |
+| fer-340mm | puissance | [300] | contredit | texte it 280 |
+| fer-500tr | poids | [680] | contredit | base rdw 820 |
+| fer-625f1 | puissance | [250] | contredit | texte it 210 |
+| fer-860monza | vmax | [240] | contredit | texte it 260 |
+| fer-fioravantif100 | prod | 1 | contredit | wikipedia fr 2 |
+| fer-195 | puissance | [135] | registre | texte fr 230 ; base rdw 132–133 |
+| fer-195 | cylindree | [2.3, 2.3] | registre | base rdw 2.34 |
+| fer-250europa | cylindree | [3.0, 3.0] | registre | base rdw 2.96 |
+| fer-365gt22 | cylindree | [4.4, 4.4] | registre | base rdw 4.36–4.39 |
+| fer-365gtc4 | cylindree | [4.4, 4.4] | registre | base rdw 4.36–4.39 ; base nz 4.39 |
+| fer-212export | puissance | [165] | partiel | texte it 150 ; texte en 150–165 |
+| fer-250gtberlinettaswb | puissance | [270] | partiel | texte it 280 ; texte fr 270–280 |
+| fer-250gtcoupepininfarina | vmax | [250] | partiel | texte it 230–250 ; texte fr 240–250 ; tableau de 210–260 |
+| fer-250gtcoupepininfarina | poids | [1100, 1240] | partiel | tableau de 1300 |
+| fer-250p2 | puissance | [310] | partiel | texte it 310–370 |
+| fer-312p | vmax | [310, 320] | partiel | texte en 320 |
+| fer-330gtc | poids | [1200, 1300] | partiel | base rdw 1100–1460 |
+| fer-410superamerica | puissance | [340, 400] | partiel | texte it 340 |
+| fer-410superamerica | vmax | [220, 280] | partiel | texte it 262 ; texte fr 280 |
+| fer-412s | puissance | [320, 432] | partiel | texte it 432 |
+| fer-412s | poids | [880] | partiel | tableau de 750–880 |
+| fer-500superfast | cylindree | [5.0, 5.0] | partiel | base rdw 3.97–4.96 |
+| fer-512bb | poids | [1400] | partiel | base rdw 1415–1587 |
+| fer-america | vmax | [257, 275] | partiel | texte it 275 ; texte en 257–262 |
+| fer-dino246gtgts | puissance | [180, 195] | partiel | texte it 195 ; texte en 195 |
+| fer-f186 | puissance | [862, 1267] | partiel | texte it 850 |
+| fer-f187 | puissance | [659, 963] | partiel | texte en 892–963 |
+| fer-p | puissance | [310] | partiel | texte en 314–416 ; wikipedia fr 410 ; texte fr 450 |
+| fer-15685 | poids | [558] | source unique | — |
+| fer-195 | vmax | [185] | source unique | — |
+| fer-208gtbgts | poids | [1232] | source unique | — |
+| fer-208gtbgtsturbo | puissance | [220] | source unique | — |
+| fer-208gtbgtsturbo | couple | [240] | source unique | — |
+| fer-208gtbgtsturbo | vmax | [247] | source unique | — |
+| fer-208gtbgtsturbo | acc | [6.3] | source unique | — |
+| fer-208gtbgtsturbo | poids | [1232] | source unique | — |
+| fer-225s | poids | [850] | source unique | — |
+| fer-248f1 | poids | [600] | source unique | — |
+| fer-250europa | couple | [237] | source unique | — |
+| fer-250europa | acc | [7.8] | source unique | — |
+| fer-250europa | prod | 57 | source unique | texte it 35 ; texte fr 44 ; texte fr 20 ; registres (minimum) 2 |
+| fer-250gtberlinettaswb | acc | [5.2] | source unique | — |
+| fer-250gtboanoellena | puissance | [240] | source unique | — |
+| fer-250gtboanoellena | couple | [262] | source unique | — |
+| fer-250gtboanoellena | acc | [5.9] | source unique | — |
+| fer-250gtcabrioletpininfarin | couple | [245] | source unique | — |
+| fer-250gtcabrioletpininfarin | acc | [7.1] | source unique | — |
+| fer-250gtcoupepininfarina | couple | [260] | source unique | — |
+| fer-250gtcoupepininfarina | acc | [7.1] | source unique | — |
+| fer-250mm | poids | [850, 900] | source unique | — |
+| fer-250p2 | vmax | [270] | source unique | — |
+| fer-250p2 | poids | [760] | source unique | — |
+| fer-290s | vmax | [260] | source unique | — |
+| fer-290s | poids | [800] | source unique | — |
+| fer-315s | prod | 5 | source unique | texte fr 3 |
+| fer-330gt22 | acc | [7.5] | source unique | — |
+| fer-330gtc | prod | 698 | source unique | texte it 598 ; texte it 100 ; registres (minimum) 12 |
+| fer-340america | poids | [900] | source unique | — |
+| fer-340mm | poids | [850] | source unique | — |
+| fer-342america | poids | [1200] | source unique | — |
+| fer-342america | prod | 6 | source unique | texte de 25 |
+| fer-365california | couple | [377] | source unique | — |
+| fer-365gt22 | couple | [377] | source unique | — |
+| fer-365gt22 | acc | [7.7] | source unique | — |
+| fer-365gt4bb | acc | [6.8] | source unique | — |
+| fer-376s | poids | [850] | source unique | — |
+| fer-4084rm | couple | [373] | source unique | — |
+| fer-410superamerica | poids | [1250, 1320] | source unique | — |
+| fer-412s | vmax | [280] | source unique | — |
+| fer-412t2 | poids | [595] | source unique | — |
+| fer-500superfast | couple | [475] | source unique | — |
+| fer-500superfast | acc | [7.8] | source unique | — |
+| fer-512bb | vmax | [281] | source unique | — |
+| fer-512bb | acc | [5.9] | source unique | — |
+| fer-575superamerica | acc | [4.2] | source unique | — |
+| fer-640 | poids | [510] | source unique | — |
+| fer-860monza | acc | [7.0] | source unique | — |
+| fer-br20 | puissance | [689] | source unique | — |
+| fer-br20 | couple | [697] | source unique | — |
+| fer-br20 | prod | 1 | source unique | — |
+| fer-dino166f2 | poids | [425] | source unique | — |
+| fer-dino206sp | prod | 1 | source unique | — |
+| fer-dino246gtgts | couple | [186, 225] | source unique | — |
+| fer-f12000 | puissance | [816, 826] | source unique | — |
+| fer-f14t | puissance | [163, 608] | source unique | — |
+| fer-f14t | poids | [691] | source unique | — |
+| fer-f186 | poids | [548] | source unique | — |
+| fer-f187 | poids | [540, 542] | source unique | — |
+| fer-f2001 | puissance | [836] | source unique | — |
+| fer-f2001 | poids | [600] | source unique | — |
+| fer-f2005 | puissance | [877, 953] | source unique | — |
+| fer-f2005 | poids | [605] | source unique | — |
+| fer-f300 | puissance | [816] | source unique | — |
+| fer-f310 | puissance | [725] | source unique | — |
+| fer-f92a | puissance | [745] | source unique | — |
+| fer-f92a | acc | [2.5] | source unique | — |
+| fer-f93a | poids | [505] | source unique | — |
+| fer-fz93 | puissance | [390] | source unique | — |
+| fer-j50 | couple | [760] | source unique | — |
+| fer-luce | couple | [990] | source unique | — |
+| fer-millechili | prod | 1 | source unique | — |
+| fer-p | poids | [820] | source unique | — |
+| fer-p80c | prod | 1 | source unique | — |
+| fer-rossa | puissance | [485] | source unique | — |
+| fer-rossa | prod | 1 | source unique | — |
+| fer-saaperta | vmax | [337] | source unique | — |
+| fer-saaperta | acc | [3.8] | source unique | — |
+| fer-saaperta | poids | [1495] | source unique | — |
+| fer-sf26 | poids | [770] | source unique | — |
+| fer-sigma | puissance | [436] | source unique | — |
+| fer-sigma | vmax | [300] | source unique | — |
+| fer-sigma | poids | [590] | source unique | — |
+| fer-sigma | prod | 1 | source unique | — |
+| fer-sp12ec | acc | [3.4] | source unique | — |
+| fer-sp38 | puissance | [670] | source unique | — |
+| fer-sp38 | couple | [760] | source unique | — |
+| fer-sp38 | vmax | [330] | source unique | — |
+| fer-sp38 | acc | [3.0] | source unique | — |
+| fer-sp38 | poids | [1370] | source unique | — |
+| fer-sp38 | prod | 1 | source unique | — |
+| fer-sp3jc | puissance | [780] | source unique | — |
+| fer-sp3jc | couple | [705] | source unique | — |
+| fer-sp48unica | puissance | [710] | source unique | — |
+| fer-sp48unica | acc | [2.9] | source unique | — |
+| fer-sp48unica | prod | 1 | source unique | — |
+| fer-spamerica | puissance | [741] | source unique | — |
+| fer-spamerica | prod | 1 | source unique | — |
+| fer-testadoro | puissance | [750] | source unique | — |
+| fer-testadoro | acc | [3.5] | source unique | — |
+| fer-testadoro | poids | [1650] | source unique | — |
+| fer-testadoro | prod | 1 | source unique | — |
+
+## Cases vides (415), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| fer-208gtbgts | prod | texte it 437 ; texte it 250 ; texte it 160 ; texte it 140 |
+| fer-208gtbgts | puissance | texte it 155–220 |
+| fer-208gtbgts | vmax | texte it 215–242 |
+| fer-225s | prod | texte it 21 ; texte en 21 ; texte ja 14 ; texte ja 8 ; texte ja 6 ; texte ja 2 |
+| fer-225s | puissance | texte it 210 ; texte en 165–210 |
+| fer-225s | vmax | texte it 230 |
+| fer-330america | prod | texte de 50 |
+| fer-330gt22 | cylindree | base rdw 3.97 |
+| fer-330gt22 | puissance | texte it 300 ; base rdw 308 |
+| fer-330gtc | cylindree | base rdw 3.96–3.97 ; base nz 3.3–3.99 |
+| fer-330gtc | energie | base nz Essence 100 % |
+| fer-330gtc | puissance | texte it 300 ; base rdw 265–343 |
+| fer-330gtc | vmax | texte it 242 |
+| fer-330gto | prod | texte de 39 |
+| fer-340 | prod | texte de 25 ; texte de 10 ; texte de 6 |
+| fer-340america | prod | texte en 47 ; texte en 36 ; texte en 35 ; texte en 23 ; texte en 14 ; texte en 12 ; texte en 3 ; texte de 25 |
+| fer-340america | puissance | texte en 220–400 |
+| fer-340america | vmax | texte en 257–262 |
+| fer-340mexico | prod | texte es 80 ; texte en 4 |
+| fer-340mexico | puissance | texte it 220–280 ; texte en 280 |
+| fer-340mexico | vmax | texte it 282 |
+| fer-365gt4bb | cylindree | base rdw 4.36–4.39 ; base nz 4.2–4.4 |
+| fer-365gt4bb | energie | base nz Essence 100 % |
+| fer-365gtc4 | energie | base nz Essence 100 % |
+| fer-376s | puissance | texte it 280 |
+| fer-376s | vmax | texte it 290 |
+| fer-400i | cylindree | base rdw 4.79–4.82 ; base nz 4.82 |
+| fer-400i | energie | base nz Essence 100 % |
+| fer-400i | poids | base rdw 1800–1903 |
+| fer-400i | prod | registres (minimum) 5 |
+| fer-400i | puissance | base rdw 284–318 |
+| fer-4084rm | vmax | texte en 309 |
+| fer-412t1 | puissance | texte it 800 |
+| fer-412t2 | puissance | texte it 700 |
+| fer-500superfast | prod | texte it 36 ; texte it 25 ; texte en 25 ; texte en 12 ; texte de 36 ; registres (minimum) 2 |
+| fer-500tr | prod | texte de 19 ; registres (minimum) 1 |
+| fer-512bb | cylindree | base rdw 4.91–5 ; base nz 4.94 |
+| fer-512bb | energie | base nz Essence 100 % |
+| fer-512bb | puissance | texte fr 340–360 ; base rdw 321–362 |
+| fer-553 | puissance | texte it 180–250 ; texte en 260 |
+| fer-553 | vmax | texte en 280 |
+| fer-575superamerica | cylindree | base rdw 5.75 |
+| fer-575superamerica | poids | base rdw 1795 |
+| fer-575superamerica | puissance | base rdw 541 |
+| fer-625f1 | vmax | texte en 260–270 |
+| fer-america | prod | texte it 50 ; texte it 46 ; texte it 37 ; texte it 35 ; texte it 23 ; texte it 14 ; texte it 10 ; texte en 47 ; texte en 36 ; texte en 35 ; texte en 23 ; texte en 14 ; texte en 12 ; texte en 3 ; texte es 36 ; texte es 35 ; texte es 23 ; texte es 14 ; texte fr 36 ; texte fr 23 ; texte de 365 ; texte de 50 ; texte de 23 ; texte de 12 |
+| fer-america | puissance | texte it 197–345 ; texte en 220–400 |
+| fer-dino166f2 | prod | texte it 500 |
+| fer-dino246gtgts | prod | texte it 2487 ; texte it 1274 ; texte it 500 ; texte en 507 ; texte fr 3569 ; texte fr 1274 |
+| fer-f187 | vmax | texte en 320 |
+| fer-f2005 | prod | texte de 20 |
+| fer-f60 | prod | texte it 10 |
+| fer-fx | acc | tableau en 5.7–6.1 |
+| fer-fx | couple | tableau en 451–480 |
+| fer-fx | puissance | texte it 440 ; tableau en 370–390 ; texte en 390–760 ; wikipedia fr 390 |
+| fer-fx | vmax | texte en 290–315 |
+| fer-luce | prod | texte en 88 |
+| fer-p540superfastaperta | couple | tableau en 608–620 |
+| fer-p540superfastaperta | puissance | texte it 620 ; tableau en 620–670 ; texte en 620–730 |
+| fer-p540superfastaperta | vmax | tableau en 325 ; texte en 315–335 |
+| fer-rossa | vmax | texte it 300 |
+| fer-saaperta | puissance | base epa 665 |
+| fer-sp12ec | poids | wikipedia en 1565 ; wikipedia fr 1498 |
+| fer-sp12ec | puissance | texte en 470–605 |
+| fer-superamerica45 | couple | tableau en 608–620 ; wikipedia fr 620 |
+| fer-superamerica45 | poids | wikipedia en 1746–1793 ; wikipedia fr 1705 |
+| fer-superamerica45 | puissance | tableau en 620–670 ; texte en 620–730 ; wikipedia fr 670 |
+| fer-superamerica45 | vmax | tableau en 325 ; texte en 315–335 ; wikipedia fr 335 |
+| fer-15685 | acc | aucune |
+| fer-15685 | couple | aucune |
+| fer-15685 | prod | aucune |
+| fer-15685 | vmax | aucune |
+| fer-195 | acc | aucune |
+| fer-195 | couple | aucune |
+| fer-208gtbgts | acc | aucune |
+| fer-208gtbgts | couple | aucune |
+| fer-212export | acc | aucune |
+| fer-212export | couple | aucune |
+| fer-212export | vmax | aucune |
+| fer-212f2 | acc | aucune |
+| fer-212f2 | couple | aucune |
+| fer-212f2 | poids | aucune |
+| fer-212f2 | prod | aucune |
+| fer-212f2 | puissance | aucune |
+| fer-212f2 | vmax | aucune |
+| fer-225s | acc | aucune |
+| fer-225s | couple | aucune |
+| fer-246p | acc | aucune |
+| fer-246p | couple | aucune |
+| fer-246p | poids | aucune |
+| fer-246p | prod | aucune |
+| fer-246p | puissance | aucune |
+| fer-246p | vmax | aucune |
+| fer-248f1 | acc | aucune |
+| fer-248f1 | couple | aucune |
+| fer-248f1 | prod | aucune |
+| fer-248f1 | vmax | aucune |
+| fer-250gtberlinettaswb | couple | aucune |
+| fer-250mm | acc | aucune |
+| fer-250mm | couple | aucune |
+| fer-250mm | prod | aucune |
+| fer-250p2 | acc | aucune |
+| fer-250p2 | couple | aucune |
+| fer-250p2 | prod | aucune |
+| fer-250s | acc | aucune |
+| fer-250s | couple | aucune |
+| fer-250s | prod | aucune |
+| fer-290s | acc | aucune |
+| fer-290s | couple | aucune |
+| fer-290s | prod | aucune |
+| fer-312p | acc | aucune |
+| fer-312p | couple | aucune |
+| fer-315s | acc | aucune |
+| fer-315s | couple | aucune |
+| fer-330america | acc | aucune |
+| fer-330america | couple | aucune |
+| fer-330america | poids | aucune |
+| fer-330america | puissance | aucune |
+| fer-330america | vmax | aucune |
+| fer-330gt22 | couple | aucune |
+| fer-330gtc | acc | aucune |
+| fer-330gtc | couple | aucune |
+| fer-330gto | acc | aucune |
+| fer-330gto | couple | aucune |
+| fer-330gto | poids | aucune |
+| fer-330gto | puissance | aucune |
+| fer-330gto | vmax | aucune |
+| fer-330lm | acc | aucune |
+| fer-330lm | couple | aucune |
+| fer-330lm | poids | aucune |
+| fer-340 | acc | aucune |
+| fer-340 | couple | aucune |
+| fer-340 | poids | aucune |
+| fer-340 | puissance | aucune |
+| fer-340 | vmax | aucune |
+| fer-340america | acc | aucune |
+| fer-340america | couple | aucune |
+| fer-340mexico | acc | aucune |
+| fer-340mexico | couple | aucune |
+| fer-340mexico | poids | aucune |
+| fer-340mm | acc | aucune |
+| fer-340mm | couple | aucune |
+| fer-342america | acc | aucune |
+| fer-342america | couple | aucune |
+| fer-342america | puissance | aucune |
+| fer-342america | vmax | aucune |
+| fer-365california | acc | aucune |
+| fer-365gtc4 | acc | aucune |
+| fer-365gtc4 | couple | aucune |
+| fer-375america | acc | aucune |
+| fer-375america | couple | aucune |
+| fer-376s | acc | aucune |
+| fer-376s | couple | aucune |
+| fer-376s | prod | aucune |
+| fer-400i | acc | aucune |
+| fer-400i | couple | aucune |
+| fer-400i | vmax | aucune |
+| fer-4084rm | acc | aucune |
+| fer-410superamerica | acc | aucune |
+| fer-410superamerica | couple | aucune |
+| fer-412s | acc | aucune |
+| fer-412s | couple | aucune |
+| fer-412s | prod | aucune |
+| fer-412t | acc | aucune |
+| fer-412t | couple | aucune |
+| fer-412t | poids | aucune |
+| fer-412t | prod | aucune |
+| fer-412t | puissance | aucune |
+| fer-412t | vmax | aucune |
+| fer-412t1 | acc | aucune |
+| fer-412t1 | couple | aucune |
+| fer-412t1 | poids | aucune |
+| fer-412t1 | prod | aucune |
+| fer-412t1 | vmax | aucune |
+| fer-412t2 | acc | aucune |
+| fer-412t2 | couple | aucune |
+| fer-412t2 | prod | aucune |
+| fer-412t2 | vmax | aucune |
+| fer-500tr | acc | aucune |
+| fer-500tr | couple | aucune |
+| fer-500tr | puissance | aucune |
+| fer-500tr | vmax | aucune |
+| fer-512bb | couple | aucune |
+| fer-553 | acc | aucune |
+| fer-553 | couple | aucune |
+| fer-553 | poids | aucune |
+| fer-553 | prod | aucune |
+| fer-575superamerica | couple | aucune |
+| fer-625f1 | acc | aucune |
+| fer-625f1 | couple | aucune |
+| fer-625f1 | poids | aucune |
+| fer-625f1 | prod | aucune |
+| fer-639 | acc | aucune |
+| fer-639 | couple | aucune |
+| fer-639 | poids | aucune |
+| fer-639 | prod | aucune |
+| fer-639 | puissance | aucune |
+| fer-639 | vmax | aucune |
+| fer-640 | acc | aucune |
+| fer-640 | couple | aucune |
+| fer-640 | prod | aucune |
+| fer-640 | vmax | aucune |
+| fer-643 | acc | aucune |
+| fer-643 | couple | aucune |
+| fer-643 | poids | aucune |
+| fer-643 | prod | aucune |
+| fer-643 | puissance | aucune |
+| fer-643 | vmax | aucune |
+| fer-860monza | couple | aucune |
+| fer-860monza | poids | aucune |
+| fer-860monza | prod | aucune |
+| fer-a1gppoweredbyferraricar | acc | aucune |
+| fer-a1gppoweredbyferraricar | couple | aucune |
+| fer-a1gppoweredbyferraricar | poids | aucune |
+| fer-a1gppoweredbyferraricar | prod | aucune |
+| fer-a1gppoweredbyferraricar | puissance | aucune |
+| fer-a1gppoweredbyferraricar | vmax | aucune |
+| fer-america | acc | aucune |
+| fer-america | couple | aucune |
+| fer-america | poids | aucune |
+| fer-ascari | acc | aucune |
+| fer-ascari | couple | aucune |
+| fer-ascari | poids | aucune |
+| fer-ascari | prod | aucune |
+| fer-ascari | puissance | aucune |
+| fer-ascari | vmax | aucune |
+| fer-br20 | acc | aucune |
+| fer-br20 | poids | aucune |
+| fer-br20 | vmax | aucune |
+| fer-dino166f2 | acc | aucune |
+| fer-dino166f2 | couple | aucune |
+| fer-dino206sp | acc | aucune |
+| fer-dino206sp | couple | aucune |
+| fer-dino206sp | vmax | aucune |
+| fer-f10 | acc | aucune |
+| fer-f10 | couple | aucune |
+| fer-f10 | poids | aucune |
+| fer-f10 | prod | aucune |
+| fer-f10 | puissance | aucune |
+| fer-f10 | vmax | aucune |
+| fer-f12000 | acc | aucune |
+| fer-f12000 | couple | aucune |
+| fer-f12000 | poids | aucune |
+| fer-f12000 | prod | aucune |
+| fer-f12000 | vmax | aucune |
+| fer-f12trs | acc | aucune |
+| fer-f12trs | couple | aucune |
+| fer-f12trs | poids | aucune |
+| fer-f12trs | prod | aucune |
+| fer-f12trs | puissance | aucune |
+| fer-f12trs | vmax | aucune |
+| fer-f138 | acc | aucune |
+| fer-f138 | couple | aucune |
+| fer-f138 | poids | aucune |
+| fer-f138 | prod | aucune |
+| fer-f138 | puissance | aucune |
+| fer-f138 | vmax | aucune |
+| fer-f14t | acc | aucune |
+| fer-f14t | couple | aucune |
+| fer-f14t | prod | aucune |
+| fer-f14t | vmax | aucune |
+| fer-f186 | acc | aucune |
+| fer-f186 | couple | aucune |
+| fer-f186 | prod | aucune |
+| fer-f186 | vmax | aucune |
+| fer-f187 | acc | aucune |
+| fer-f187 | couple | aucune |
+| fer-f187 | prod | aucune |
+| fer-f2001 | acc | aucune |
+| fer-f2001 | couple | aucune |
+| fer-f2001 | prod | aucune |
+| fer-f2001 | vmax | aucune |
+| fer-f2003ga | acc | aucune |
+| fer-f2003ga | couple | aucune |
+| fer-f2003ga | poids | aucune |
+| fer-f2003ga | prod | aucune |
+| fer-f2003ga | puissance | aucune |
+| fer-f2003ga | vmax | aucune |
+| fer-f2005 | acc | aucune |
+| fer-f2005 | couple | aucune |
+| fer-f2005 | vmax | aucune |
+| fer-f2008 | acc | aucune |
+| fer-f2008 | couple | aucune |
+| fer-f2008 | poids | aucune |
+| fer-f2008 | prod | aucune |
+| fer-f2008 | puissance | aucune |
+| fer-f2008 | vmax | aucune |
+| fer-f2012 | acc | aucune |
+| fer-f2012 | couple | aucune |
+| fer-f2012 | poids | aucune |
+| fer-f2012 | prod | aucune |
+| fer-f2012 | puissance | aucune |
+| fer-f2012 | vmax | aucune |
+| fer-f300 | acc | aucune |
+| fer-f300 | couple | aucune |
+| fer-f300 | poids | aucune |
+| fer-f300 | prod | aucune |
+| fer-f300 | vmax | aucune |
+| fer-f310 | acc | aucune |
+| fer-f310 | couple | aucune |
+| fer-f310 | poids | aucune |
+| fer-f310 | prod | aucune |
+| fer-f310 | vmax | aucune |
+| fer-f310b | acc | aucune |
+| fer-f310b | couple | aucune |
+| fer-f310b | poids | aucune |
+| fer-f310b | prod | aucune |
+| fer-f310b | puissance | aucune |
+| fer-f310b | vmax | aucune |
+| fer-f399 | acc | aucune |
+| fer-f399 | couple | aucune |
+| fer-f399 | poids | aucune |
+| fer-f399 | prod | aucune |
+| fer-f399 | puissance | aucune |
+| fer-f399 | vmax | aucune |
+| fer-f60 | acc | aucune |
+| fer-f60 | couple | aucune |
+| fer-f60 | poids | aucune |
+| fer-f60 | puissance | aucune |
+| fer-f60 | vmax | aucune |
+| fer-f92a | couple | aucune |
+| fer-f92a | poids | aucune |
+| fer-f92a | prod | aucune |
+| fer-f93a | acc | aucune |
+| fer-f93a | couple | aucune |
+| fer-f93a | prod | aucune |
+| fer-f93a | puissance | aucune |
+| fer-f93a | vmax | aucune |
+| fer-fioravantif100 | acc | aucune |
+| fer-fioravantif100 | couple | aucune |
+| fer-fioravantif100 | poids | aucune |
+| fer-fioravantif100 | puissance | aucune |
+| fer-fioravantif100 | vmax | aucune |
+| fer-fx | poids | aucune |
+| fer-fz93 | acc | aucune |
+| fer-fz93 | couple | aucune |
+| fer-fz93 | poids | aucune |
+| fer-fz93 | vmax | aucune |
+| fer-j50 | acc | aucune |
+| fer-j50 | poids | aucune |
+| fer-j50 | vmax | aucune |
+| fer-millechili | acc | aucune |
+| fer-millechili | couple | aucune |
+| fer-millechili | poids | aucune |
+| fer-millechili | puissance | aucune |
+| fer-millechili | vmax | aucune |
+| fer-p | acc | aucune |
+| fer-p | couple | aucune |
+| fer-p | vmax | aucune |
+| fer-p540superfastaperta | acc | aucune |
+| fer-p80c | acc | aucune |
+| fer-p80c | couple | aucune |
+| fer-p80c | poids | aucune |
+| fer-p80c | puissance | aucune |
+| fer-p80c | vmax | aucune |
+| fer-rossa | acc | aucune |
+| fer-rossa | couple | aucune |
+| fer-rossa | poids | aucune |
+| fer-saaperta | couple | aucune |
+| fer-sf16h | acc | aucune |
+| fer-sf16h | couple | aucune |
+| fer-sf16h | poids | aucune |
+| fer-sf16h | prod | aucune |
+| fer-sf16h | puissance | aucune |
+| fer-sf16h | vmax | aucune |
+| fer-sf23 | acc | aucune |
+| fer-sf23 | couple | aucune |
+| fer-sf23 | poids | aucune |
+| fer-sf23 | prod | aucune |
+| fer-sf23 | puissance | aucune |
+| fer-sf23 | vmax | aucune |
+| fer-sf24 | acc | aucune |
+| fer-sf24 | couple | aucune |
+| fer-sf24 | poids | aucune |
+| fer-sf24 | prod | aucune |
+| fer-sf24 | puissance | aucune |
+| fer-sf24 | vmax | aucune |
+| fer-sf26 | acc | aucune |
+| fer-sf26 | couple | aucune |
+| fer-sf26 | prod | aucune |
+| fer-sf26 | puissance | aucune |
+| fer-sf26 | vmax | aucune |
+| fer-sf70h | acc | aucune |
+| fer-sf70h | couple | aucune |
+| fer-sf70h | poids | aucune |
+| fer-sf70h | prod | aucune |
+| fer-sf70h | puissance | aucune |
+| fer-sf70h | vmax | aucune |
+| fer-sf71h | acc | aucune |
+| fer-sf71h | couple | aucune |
+| fer-sf71h | poids | aucune |
+| fer-sf71h | prod | aucune |
+| fer-sf71h | puissance | aucune |
+| fer-sf71h | vmax | aucune |
+| fer-sf90spider | acc | aucune |
+| fer-sf90spider | couple | aucune |
+| fer-sf90spider | poids | aucune |
+| fer-sf90spider | prod | aucune |
+| fer-sf90spider | puissance | aucune |
+| fer-sf90spider | vmax | aucune |
+| fer-sigma | acc | aucune |
+| fer-sigma | couple | aucune |
+| fer-sp12ec | couple | aucune |
+| fer-sp3jc | acc | aucune |
+| fer-sp3jc | poids | aucune |
+| fer-sp3jc | vmax | aucune |
+| fer-sp48unica | couple | aucune |
+| fer-sp48unica | poids | aucune |
+| fer-sp48unica | vmax | aucune |
+| fer-spamerica | acc | aucune |
+| fer-spamerica | couple | aucune |
+| fer-spamerica | poids | aucune |
+| fer-spamerica | vmax | aucune |
+| fer-superamerica45 | acc | aucune |
+| fer-testadoro | couple | aucune |
+
+
+# Confirmations : fiat-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 161 | 48 % |
+| registre | 12 | 4 % |
+| partiel | 51 | 15 % |
+| contredit | 23 | 7 % |
+| source unique | 91 | 27 % |
+| cases vides | 472 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| fi-13001500 | puissance | [61, 67] | contredit | texte en 97–110 |
+| fi-1900 | vmax | [130] | contredit | texte fr 145 |
+| fi-1900 | poids | [1530] | contredit | base rdw 1260–1270 |
+| fi-2030hp | poids | [990] | contredit | wikipedia fr 1340 |
+| fi-2300 | couple | [184] | contredit | tableau de 120 |
+| fi-242 | poids | [1660] | contredit | base rdw 1860–3110 |
+| fi-2432hp | poids | [1600] | contredit | wikipedia en 1700 |
+| fi-2840hp | prod | 953 | contredit | wikipedia en 557 ; texte en 557 |
+| fi-505 | puissance | [33] | contredit | texte it 30 |
+| fi-508cm | vmax | [100, 110] | contredit | texte fr 95 |
+| fi-512 | poids | [2375] | contredit | wikipedia es 1145 ; wikipedia fr 1760 ; wikipedia en 1750 |
+| fi-512 | cylindree | [3.446, 3.446] | contredit | base nz 2.18–2.3 |
+| fi-515 | cylindree | [1.438, 1.438] | contredit | base rdw 2.29 |
+| fi-519 | poids | [2350] | contredit | wikipedia fr 2600 ; wikipedia en 2000 |
+| fi-520 | prod | 21603 | contredit | texte it 20000 ; texte it 600 ; wikipedia fr 5 ; texte fr 20000 ; texte fr 600 ; texte fr 5 ; texte de 114000 ; texte de 90000 ; texte de 50000 ; texte de 2500 ; texte de 2400 ; texte de 414 ; texte de 260 ; registres (minimum) 9 |
+| fi-520 | cylindree | [6.8, 6.805] | contredit | base rdw 2.23–2.8 |
+| fi-524 | poids | [1400, 1600] | contredit | base rdw 2800–3060 |
+| fi-8hp | poids | [800] | contredit | wikipedia fr 1000 ; wikipedia es 1000 ; wikipedia en 1000 |
+| fi-marea | boite | Manuelle 5 rapports ou automatique 4 rapports | contredit | base nz Manuelle 5 100 % |
+| fi-panorama | puissance | [57, 75] | contredit | base rdw 39–41 |
+| fi-tempra | vmax | [160, 195] | contredit | texte en 213 |
+| fi-topolino2023 | puissance | [8] | contredit | base rdw 9–21 |
+| fi-type1 | poids | [1870] | contredit | wikipedia fr 1250 ; wikipedia es 760 |
+| fi-132 | cylindree | [1.6, 2.5] | registre | base rdw 1.6–2.44 ; base nz 1.39–2.18 |
+| fi-1500coupe | poids | [1010] | registre | base rdw 970 |
+| fi-1500gt | poids | [995] | registre | base rdw 960 |
+| fi-1500gt | cylindree | [1.481, 1.481] | registre | base rdw 1.48 |
+| fi-1600 | poids | [1020] | registre | base rdw 1009–1030 |
+| fi-1600 | cylindree | [1.625, 1.625] | registre | base rdw 1.57 ; base nz 1.24–1.61 |
+| fi-2300 | cylindree | [2.3, 2.3] | registre | base rdw 2.26–2.3 ; base nz 2.28–2.3 |
+| fi-510 | cylindree | [3.446, 3.446] | registre | base nz 3.45–3.5 |
+| fi-cromaii | poids | [1355, 1575] | registre | wikipedia fr 1430–1650 ; base rdw 1405–1625 |
+| fi-cromaii | cylindree | [1.8, 2.2] | registre | base rdw 1.8–2.39 |
+| fi-fullback | cylindree | [2.4, 2.5] | registre | base nz 2.4 |
+| fi-idea | poids | [1155, 1200] | registre | wikipedia en 1275 ; wikipedia fr 1155–1350 ; tableau de 1197–1325 ; base rdw 1130–1172 |
+| fi-124coupe | cylindree | [1.438, 1.756] | partiel | base nz 1.4–2 |
+| fi-12hp | puissance | [16, 28] | partiel | texte it 28 ; texte en 28 |
+| fi-12hp | vmax | [70, 90] | partiel | texte it 78 ; texte fr 78–90 ; texte en 78–90 |
+| fi-13001500 | vmax | [140, 155] | partiel | texte it 155 ; texte en 155 |
+| fi-132 | puissance | [98, 105] | partiel | texte it 107–115 ; wikipedia fr 60–122 ; base rdw 75–148 |
+| fi-133 | puissance | [34, 44] | partiel | texte fr 37–50 ; base rdw 34–52 |
+| fi-147 | puissance | [45, 61] | partiel | texte en 48–72 ; wikipedia fr 60 |
+| fi-18002100 | puissance | [75, 86] | partiel | texte en 60–132 ; texte fr 90 ; tableau de 82 |
+| fi-18002100 | couple | [150, 170] | partiel | tableau de 113–144 |
+| fi-2300 | puissance | [105] | partiel | texte en 172 ; tableau de 75–117 ; base rdw 99–171 |
+| fi-2300 | poids | [1285, 1345] | partiel | wikipedia fr 1235 ; tableau de 1180–1330 ; base rdw 1188–1357 |
+| fi-2840hp | poids | [1035, 1070] | partiel | wikipedia fr 1035–2500 ; wikipedia en 1200 |
+| fi-514 | poids | [1005] | partiel | wikipedia fr 1320 ; wikipedia es 900–1005 ; base rdw 1030–2900 |
+| fi-520 | poids | [1280] | partiel | wikipedia en 1850 ; wikipedia fr 1850 ; wikipedia es 760 ; base rdw 1250–2570 |
+| fi-524 | cylindree | [2.516, 2.516] | partiel | base rdw 2.29–2.8 |
+| fi-70 | cylindree | [2.001, 2.001] | partiel | base rdw 2–2.8 ; base nz 0.07–7.09 |
+| fi-albea | couple | [102, 180] | partiel | tableau de 102–145 |
+| fi-albea | cylindree | [1.2, 1.6] | partiel | base rdw 1.24 |
+| fi-alfaromeo2300 | puissance | [140, 163] | partiel | texte it 123–130 ; texte fr 149 |
+| fi-alfaromeo2300 | vmax | [170, 195] | partiel | texte it 175 ; wikipedia fr 170–185 ; texte fr 170 |
+| fi-argenta | poids | [1190, 1305] | partiel | wikipedia en 1170 ; wikipedia fr 1170 ; base rdw 1090–1193 |
+| fi-argo | acc | [9.6, 14.4] | partiel | wikipedia es 8.7 ; tableau fr 4–14 ; tableau de 9.7–11.5 |
+| fi-cabrioletpininfarina | poids | [900] | partiel | wikipedia en 905–1050 ; wikipedia fr 900–960 |
+| fi-citycarx123 | vmax | [70, 75] | partiel | texte it 70 ; texte fr 75 |
+| fi-cronos | couple | [130, 190] | partiel | tableau de 98–182 |
+| fi-cronos | acc | [9.9, 11.5] | partiel | tableau de 9.9–15.1 |
+| fi-downtown | puissance | [10] | partiel | texte fr 10–18 |
+| fi-duna | poids | [850, 950] | partiel | wikipedia fr 880 ; wikipedia es 910 |
+| fi-fastback | puissance | [125, 185] | partiel | texte it 130–185 ; tableau en 130–185 ; tableau de 116–185 |
+| fi-fullback | puissance | [110, 181] | partiel | texte it 178–180 |
+| fi-idea | vmax | [163, 192] | partiel | tableau de 160–180 |
+| fi-idea | cylindree | [1.2, 1.8] | partiel | base rdw 1.37 ; base nz 1.37–1.39 |
+| fi-linea | cylindree | [1.4, 1.9] | partiel | base rdw 1.37–1.6 |
+| fi-marea | puissance | [55, 113] | partiel | texte en 106–182 ; tableau fr 75–155 ; tableau de 75–154 ; base rdw 99–130 ; base nz 147 |
+| fi-marea | couple | [144, 304] | partiel | tableau de 112–304 |
+| fi-panorama | poids | [846] | partiel | base rdw 850–910 |
+| fi-pulse | puissance | [100, 130] | partiel | texte it 107–130 ; texte en 185 ; tableau de 98–185 |
+| fi-pulse | couple | [140, 196] | partiel | tableau de 129–270 |
+| fi-pulse | vmax | [173, 215] | partiel | texte it 210 ; texte en 210 |
+| fi-regata | puissance | [65, 110] | partiel | texte it 58–100 ; tableau en 59–112 ; texte en 59–101 ; wikipedia fr 58–100 ; texte fr 15 ; tableau de 58–100 ; base rdw 59–104 |
+| fi-sedici | cylindree | [1.6, 2.0] | partiel | base rdw 1.59 ; base nz 1.59 |
+| fi-siena | puissance | [85, 115] | partiel | texte it 88–118 ; texte en 71–115 ; texte es 71 |
+| fi-siena | couple | [122, 160] | partiel | tableau de 97–165 |
+| fi-siena | acc | [10.0, 13.1] | partiel | tableau de 9.9–15.8 |
+| fi-tempra | puissance | [48, 165] | partiel | tableau en 65–165 ; texte en 165 ; tableau de 65–113 ; base rdw 66–118 ; base nz 94 |
+| fi-tempra | couple | [106, 260] | partiel | tableau de 106–186 |
+| fi-tempra | poids | [1170, 1250] | partiel | wikipedia es 1030–1220 ; wikipedia en 1030–1220 ; wikipedia fr 1070–1380 ; base rdw 1027–1149 |
+| fi-toro | vmax | [172, 202] | partiel | tableau de 178–202 |
+| fi-toro | acc | [9.5, 12.2] | partiel | tableau de 9.5–9.6 |
+| fi-type1 | puissance | [15, 16] | partiel | texte it 16 ; texte fr 15 ; texte en 16 |
+| fi-typezero | poids | [900] | partiel | wikipedia en 900–1200 |
+| fi-13001500 | couple | [97, 120] | source unique | — |
+| fi-132 | couple | [129, 141] | source unique | — |
+| fi-132 | acc | [10.7] | source unique | — |
+| fi-133 | couple | [54, 68] | source unique | — |
+| fi-133 | vmax | [113, 135] | source unique | — |
+| fi-133 | acc | [12.0] | source unique | — |
+| fi-147 | couple | [74, 102] | source unique | — |
+| fi-147 | poids | [796, 850] | source unique | — |
+| fi-1500coupe | prod | 5228 | source unique | texte es 200 ; texte fr 125 ; texte fr 30 ; registres (minimum) 1 |
+| fi-1600 | prod | 47991 | source unique | texte fr 188971 ; registres (minimum) 9 |
+| fi-1600sport | puissance | [92, 110] | source unique | — |
+| fi-1600sport | couple | [131, 147] | source unique | — |
+| fi-1620hp | puissance | [20, 24] | source unique | — |
+| fi-1620hp | vmax | [65, 70] | source unique | — |
+| fi-1824hp | prod | 430 | source unique | — |
+| fi-2030hp | prod | 863 | source unique | — |
+| fi-2300 | prod | 39000 | source unique | texte en 20 ; texte en 10 ; registres (minimum) 55 |
+| fi-2440hp | poids | [1700] | source unique | — |
+| fi-2800 | vmax | [115, 120] | source unique | — |
+| fi-502 | puissance | [23] | source unique | — |
+| fi-508cm | poids | [890, 930] | source unique | — |
+| fi-508f | puissance | [20, 30] | source unique | — |
+| fi-508f | vmax | [67] | source unique | — |
+| fi-515 | prod | 3405 | source unique | texte de 114000 ; texte de 90000 ; texte de 50000 ; texte de 2500 ; texte de 2400 ; texte de 414 ; texte de 260 ; registres (minimum) 1 |
+| fi-520superfiat | poids | [2300] | source unique | — |
+| fi-525 | prod | 4416 | source unique | texte it 2100 ; texte it 1784 ; texte it 511 ; texte fr 2100 ; texte fr 1784 ; texte fr 511 ; texte es 1784 ; texte es 511 ; texte de 114000 ; texte de 90000 ; texte de 50000 ; texte de 2500 ; texte de 2400 ; texte de 414 ; texte de 260 |
+| fi-527 | puissance | [53, 70] | source unique | — |
+| fi-527 | couple | [114, 168] | source unique | — |
+| fi-6hp | prod | 24 | source unique | texte fr 21 ; texte fr 3 ; texte de 20 |
+| fi-850t900t | vmax | [90, 100] | source unique | — |
+| fi-850t900t | poids | [900] | source unique | — |
+| fi-alfaromeo2300 | couple | [214, 235] | source unique | — |
+| fi-argenta | acc | [9.8] | source unique | — |
+| fi-argenta | prod | 120000 | source unique | texte en 270 ; registres (minimum) 19 |
+| fi-argo | puissance | [72, 135] | source unique | — |
+| fi-autobianchia111 | couple | [114] | source unique | — |
+| fi-autobianchistellina | vmax | [115, 125] | source unique | — |
+| fi-citycarx123 | prod | 1 | source unique | — |
+| fi-citytaxi | prod | 1 | source unique | — |
+| fi-cromaii | couple | [175, 400] | source unique | — |
+| fi-cromaii | vmax | [190, 216] | source unique | — |
+| fi-cromaii | acc | [8.5, 10.2] | source unique | — |
+| fi-cromaii | prod | 133668 | source unique | texte es 50000 ; registres (minimum) 603 |
+| fi-cronos | puissance | [101, 140] | source unique | — |
+| fi-cronos | poids | [1136, 1258] | source unique | — |
+| fi-downtown | poids | [700] | source unique | — |
+| fi-fastback | vmax | [189, 220] | source unique | — |
+| fi-fullback | couple | [380, 430] | source unique | — |
+| fi-fullback | vmax | [169, 179] | source unique | — |
+| fi-fullback | acc | [10.2] | source unique | — |
+| fi-fullback | prod | 22000 | source unique | registres (minimum) 1 |
+| fi-idea | acc | [10.7, 14.6] | source unique | — |
+| fi-marengo | puissance | [96] | source unique | — |
+| fi-marengo | couple | [128] | source unique | — |
+| fi-marengo | poids | [1050, 1220] | source unique | — |
+| fi-maseratia6gcm | vmax | [250, 280] | source unique | — |
+| fi-maseratia6gcm | poids | [760] | source unique | — |
+| fi-mio | prod | 1 | source unique | — |
+| fi-mobi | puissance | [71, 77] | source unique | — |
+| fi-mobi | couple | [91, 107] | source unique | — |
+| fi-mobi | vmax | [151, 164] | source unique | — |
+| fi-oggi | puissance | [57] | source unique | — |
+| fi-oggi | vmax | [141] | source unique | — |
+| fi-oltre | puissance | [185] | source unique | — |
+| fi-oltre | couple | [456] | source unique | — |
+| fi-oltre | prod | 1 | source unique | — |
+| fi-perla | poids | [1206] | source unique | — |
+| fi-perla | prod | 10000 | source unique | texte it 40000 ; texte fr 40000 |
+| fi-phylla | puissance | [37, 73] | source unique | — |
+| fi-phylla | acc | [12.0] | source unique | — |
+| fi-phylla | prod | 1 | source unique | — |
+| fi-puntoabarth | vmax | [205] | source unique | — |
+| fi-puntoabarth | acc | [8.6] | source unique | — |
+| fi-regata | couple | [100, 172] | source unique | — |
+| fi-regata | acc | [10.7, 14.5] | source unique | — |
+| fi-sedici | acc | [10.5, 11.5] | source unique | — |
+| fi-siena | vmax | [161, 194] | source unique | — |
+| fi-tempra | acc | [10.1, 17.4] | source unique | — |
+| fi-topolino2023 | couple | [44] | source unique | — |
+| fi-topolino2023 | acc | [10.0] | source unique | — |
+| fi-topolinobarchetta | poids | [610] | source unique | — |
+| fi-topolinobarchetta | prod | 1 | source unique | — |
+| fi-toro | puissance | [138, 200] | source unique | — |
+| fi-tris | couple | [45] | source unique | — |
+| fi-tris | poids | [485] | source unique | — |
+| fi-type2 | prod | 22518 | source unique | texte it 908 ; texte fr 12487 ; texte fr 8862 ; texte fr 1169 ; texte es 2332 |
+| fi-type6 | prod | 134 | source unique | texte fr 50 |
+| fi-viaggio | couple | [250] | source unique | — |
+| fi-viaggio | vmax | [160] | source unique | — |
+| fi-viaggio | acc | [9.5, 10.9] | source unique | — |
+| fi-zic | prod | 1 | source unique | — |
+
+## Cases vides (472), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| fi-1200 | cylindree | base rdw 1.2–1.22 ; base nz 1.22 |
+| fi-1200 | energie | base nz Essence 100 % |
+| fi-1200 | prod | texte it 20000 ; texte fr 400000 ; texte fr 159731 ; registres (minimum) 13 |
+| fi-124coupe | energie | base nz Essence 100 % |
+| fi-124coupe | prod | texte it 23611 ; texte fr 299686 ; texte fr 113000 ; texte fr 98000 ; texte fr 75075 ; texte fr 23611 ; texte fr 60 ; texte en 23611 ; registres (minimum) 39 |
+| fi-124coupe | puissance | texte it 108 ; texte en 88–118 |
+| fi-124coupe | vmax | texte en 185 |
+| fi-13001500 | prod | texte it 200000 ; texte it 846 ; texte en 1.9e+06 ; texte en 123059 ; texte en 5228 ; texte fr 201163 ; texte fr 200000 ; texte fr 40000 ; texte fr 22000 ; texte fr 846 ; texte de 201160 ; texte de 86945 |
+| fi-132 | energie | base nz Essence 100 % |
+| fi-132 | prod | texte it 110000 ; texte es 4759 ; texte es 3648 ; texte en 4759 ; texte en 3000 ; texte fr 650000 ; texte fr 108725 ; texte fr 4759 ; texte fr 4461 ; texte fr 3648 ; texte fr 270 ; registres (minimum) 51 |
+| fi-133 | cylindree | base rdw 0.84 |
+| fi-147 | prod | texte it 232807 ; texte es 120500 ; texte es 400 ; texte en 1.26931e+06 ; texte en 232807 ; texte en 256 ; texte fr 232807 ; texte fr 115986 ; texte fr 20832 |
+| fi-147 | vmax | texte en 163 |
+| fi-15 | cylindree | base rdw 1.48–2.8 ; base nz 2.29–2.3 |
+| fi-15 | energie | base nz Diesel 100 % |
+| fi-15 | poids | base rdw 920–3300 |
+| fi-15 | prod | texte it 6285 ; texte en 26714 ; texte en 4000 ; texte en 2585 ; texte en 600 ; texte en 500 ; texte fr 26714 ; texte fr 6285 ; texte fr 2585 ; texte fr 600 ; texte fr 500 ; texte de 18400 ; texte de 8206 ; texte de 6000 ; texte de 4000 ; texte de 1319 ; texte de 1100 ; texte de 1000 ; texte de 839 ; registres (minimum) 6 |
+| fi-15 | puissance | base rdw 69–139 |
+| fi-1500 | cylindree | base rdw 1.47–1.5 ; base nz 1.48–1.5 |
+| fi-1500 | energie | base nz Essence 100 % |
+| fi-1500coupe | vmax | texte fr 160 |
+| fi-1500gt | puissance | base rdw 72 |
+| fi-1600 | energie | base nz Essence 100 % |
+| fi-1600 | puissance | base rdw 92–108 |
+| fi-1600 | vmax | texte fr 155–160 |
+| fi-1600sport | prod | texte es 5228 |
+| fi-18002100 | prod | texte it 150000 ; texte en 28 ; texte es 150000 ; texte fr 200000 ; texte fr 150000 ; texte fr 1174 ; texte fr 613 ; texte de 185000 ; texte de 1174 ; texte de 123 ; texte de 12 |
+| fi-18002100 | vmax | texte en 143–146 ; tableau de 145–150 |
+| fi-1900 | cylindree | base rdw 1.9 |
+| fi-1900 | puissance | base rdw 74–75 |
+| fi-2100 | cylindree | base rdw 2.05 |
+| fi-2100 | prod | texte de 185000 ; texte de 1174 ; texte de 123 ; texte de 12 ; registres (minimum) 2 |
+| fi-2100 | vmax | tableau de 145–150 |
+| fi-2300 | energie | base nz Essence 100 % |
+| fi-241 | poids | base rdw 1530–1550 |
+| fi-241 | prod | registres (minimum) 2 |
+| fi-241 | puissance | texte en 47–51 |
+| fi-242 | cylindree | base rdw 1.5–2.35 |
+| fi-242 | prod | registres (minimum) 42 |
+| fi-242 | puissance | base rdw 72–146 |
+| fi-2472viberti | prod | texte fr 95 ; texte fr 55 ; texte fr 40 |
+| fi-2800 | cylindree | base rdw 2.8 |
+| fi-2800 | puissance | texte it 85 ; base rdw 137 |
+| fi-2840hp | puissance | texte en 24–32 |
+| fi-2840hp | vmax | texte it 85 |
+| fi-3545hp | vmax | texte it 90 |
+| fi-502 | vmax | texte it 73 |
+| fi-503 | cylindree | base nz 1.5 |
+| fi-503 | energie | base nz Essence 100 % |
+| fi-503 | vmax | texte it 72 |
+| fi-505 | vmax | texte en 80 |
+| fi-508cm | prod | texte it 6000 ; texte it 50 ; texte fr 25000 ; texte fr 6000 |
+| fi-510 | energie | base nz Essence 100 % |
+| fi-510 | puissance | texte it 47–54 |
+| fi-512 | energie | base nz Diesel 100 % |
+| fi-514 | cylindree | base rdw 1.29–2.8 ; base nz 1.44 |
+| fi-514 | energie | base nz Essence 100 % |
+| fi-514 | prod | texte it 36970 ; texte fr 36970 ; texte fr 1370 ; texte fr 300 ; texte en 36970 ; texte es 36970 ; texte de 114000 ; texte de 90000 ; texte de 50000 ; texte de 2500 ; texte de 2400 ; texte de 414 ; texte de 260 ; registres (minimum) 9 |
+| fi-514 | puissance | base rdw 61–162 |
+| fi-515 | puissance | base rdw 108 |
+| fi-515 | vmax | texte it 75 |
+| fi-518ardita | prod | texte it 8794 ; texte it 7452 ; texte it 2200 ; texte it 1000 ; texte fr 8794 ; texte fr 7452 ; texte fr 2200 ; texte fr 1000 ; texte de 114000 ; texte de 90000 ; texte de 50000 ; texte de 2500 ; texte de 2400 ; texte de 414 ; texte de 260 |
+| fi-518ardita | vmax | texte en 85–115 |
+| fi-519 | puissance | texte it 77 |
+| fi-519 | vmax | texte it 127 |
+| fi-520 | puissance | texte it 35–46 ; texte en 91 ; base rdw 55–145 |
+| fi-521 | prod | texte fr 33000 ; texte es 33000 ; texte de 114000 ; texte de 90000 ; texte de 50000 ; texte de 2500 ; texte de 2400 ; texte de 414 ; texte de 260 ; registres (minimum) 1 |
+| fi-521 | puissance | texte it 51 |
+| fi-522 | puissance | texte it 65 |
+| fi-522 | vmax | texte it 95–105 |
+| fi-524 | puissance | texte it 52 ; base rdw 118–162 |
+| fi-524 | vmax | texte it 95–100 |
+| fi-527 | vmax | texte it 110–115 |
+| fi-60hp | prod | texte it 86 ; texte fr 267 ; texte fr 113 ; texte fr 5 |
+| fi-6640a | vmax | texte en 90 |
+| fi-6hp | puissance | texte it 10 ; texte en 6 |
+| fi-6hp | vmax | texte it 45 |
+| fi-70 | energie | base nz Diesel 100 % |
+| fi-70 | vmax | texte en 70 |
+| fi-700 | cylindree | base rdw 2.2–2.8 ; base nz 2.18–2.29 |
+| fi-700 | energie | base nz Diesel 100 % |
+| fi-700 | poids | base rdw 2592–3780 |
+| fi-700 | prod | texte de 7000 ; registres (minimum) 36 |
+| fi-700 | puissance | base rdw 106–142 |
+| fi-750abarth | vmax | texte fr 135–165 |
+| fi-850t900t | prod | texte fr 100000 |
+| fi-850t900t | puissance | texte it 34–45 ; texte fr 19–39 |
+| fi-abarth850tcberlina | prod | texte ja 150 ; texte ja 80 |
+| fi-abarth850tcberlina | puissance | texte en 52–114 |
+| fi-abarth850tcberlina | vmax | texte en 129–205 |
+| fi-albea | prod | registres (minimum) 1 |
+| fi-argenta | cylindree | base rdw 1.58–2 ; base nz 2 |
+| fi-argenta | energie | base nz Essence 100 % |
+| fi-argenta | puissance | texte it 135 ; texte en 90 ; base rdw 97–139 |
+| fi-brevetti | prod | texte it 681 ; texte de 233 ; texte de 203 |
+| fi-brevetti | vmax | texte it 65 |
+| fi-cabrioletpininfarina | prod | texte en 25 |
+| fi-cabrioletpininfarina | puissance | texte it 59 ; texte en 72–91 ; texte fr 100 |
+| fi-cromaii | boite | base ademe_archives Manuelle 6 59 %, Automatique 6 20 %, Manuelle 5 16 %, Automatique 5 6 % |
+| fi-cromaii | energie | base ademe_archives Diesel 75 %, Essence 25 % |
+| fi-cronos | prod | texte it 100000 ; texte es 34302 ; texte es 30000 ; texte en 400000 ; texte en 250000 ; texte en 100000 |
+| fi-downtown | prod | texte en 2 |
+| fi-duna | acc | tableau fr 12.2–20 |
+| fi-duna | couple | wikipedia fr 85–130 ; tableau fr 69–132 |
+| fi-duna | prod | texte it 91560 ; texte it 55600 ; texte it 9280 ; texte it 4810 ; texte en 257559 |
+| fi-duna | puissance | wikipedia fr 60–90 ; tableau fr 42–89 |
+| fi-duna | vmax | wikipedia fr 150–165 ; tableau fr 140–170 |
+| fi-elba | acc | tableau fr 12.2–20 |
+| fi-elba | couple | wikipedia fr 85–130 ; tableau fr 69–132 |
+| fi-elba | prod | texte en 257559 |
+| fi-elba | puissance | wikipedia fr 60–90 ; tableau fr 42–89 |
+| fi-elba | vmax | wikipedia fr 150–165 ; tableau fr 140–170 |
+| fi-fccadventure | puissance | texte en 169 |
+| fi-fullback | energie | base nz Diesel 100 % |
+| fi-idea | energie | base ademe_archives Diesel 77 %, Essence 23 % ; base nz Essence 100 % |
+| fi-idea | prod | texte fr 265000 ; texte fr 1300 ; registres (minimum) 976 |
+| fi-linea | prod | texte fr 65000 ; texte fr 250 ; registres (minimum) 8 |
+| fi-marea | cylindree | base rdw 1.58–2.39 ; base nz 2 |
+| fi-marea | energie | base nz Essence 100 % |
+| fi-marea | prod | texte en 54781 ; texte fr 69499 ; texte fr 17282 ; registres (minimum) 15 |
+| fi-maseratia6gcm | prod | texte it 12 ; texte en 12 |
+| fi-mille | prod | texte it 110000 ; texte fr 3.95734e+06 ; texte fr 3.75639e+06 ; texte fr 300000 ; texte fr 179767 ; texte fr 150000 |
+| fi-mille | puissance | texte fr 86 |
+| fi-mille | vmax | texte it 151–153 |
+| fi-oggi | prod | texte en 300 ; texte fr 300 |
+| fi-panorama | cylindree | base rdw 0.9 ; base nz 3 |
+| fi-panorama | energie | base nz Diesel 100 % |
+| fi-panorama | prod | registres (minimum) 7 |
+| fi-phyllis | vmax | texte en 130 |
+| fi-pulse | cylindree | base nz 2.18–2.29 |
+| fi-pulse | energie | base nz Diesel 100 % |
+| fi-pulse | prod | registres (minimum) 10 |
+| fi-puntoabarth | cylindree | base rdw 1.37 ; base nz 1.37–1.74 |
+| fi-puntoabarth | energie | base nz Essence 100 % |
+| fi-puntoabarth | prod | registres (minimum) 275 |
+| fi-regata | cylindree | base rdw 1.3–1.93 |
+| fi-regata | prod | texte es 56789 ; texte fr 822000 ; texte fr 56789 ; registres (minimum) 68 |
+| fi-sedici | energie | base ademe_archives Essence 63 %, Diesel 37 % ; base nz Essence 100 % |
+| fi-sedici | prod | texte it 20000 ; texte it 6000 ; texte it 999 ; texte es 60000 ; texte en 60000 ; texte fr 75000 ; texte fr 30000 ; texte de 60000 ; texte de 40000 ; registres (minimum) 1761 |
+| fi-siena | prod | texte it 813000 ; texte en 800000 ; texte es 800000 |
+| fi-spazio | prod | texte en 1.26931e+06 ; texte en 232807 ; texte en 256 |
+| fi-spazio | puissance | texte en 48–72 |
+| fi-spazio | vmax | texte en 163 |
+| fi-tempra | cylindree | base rdw 1.58–2 ; base nz 1.58–1.93 |
+| fi-tempra | energie | base nz Essence 50 %, Diesel 50 % |
+| fi-tempra | prod | texte it 400000 ; texte it 7561 ; texte fr 669221 ; registres (minimum) 70 |
+| fi-titano | prod | texte fr 48 |
+| fi-topolino2023 | cylindree | base rdw 0.57 ; base nz 0.5–0.67 |
+| fi-topolino2023 | energie | base nz Essence 100 % |
+| fi-topolino2023 | prod | registres (minimum) 37 |
+| fi-topolinobarchetta | puissance | texte it 16–23 |
+| fi-toro | prod | texte fr 500 ; texte en 100000 |
+| fi-type1 | prod | texte it 1600 ; texte fr 961 ; texte es 1600 |
+| fi-type1 | vmax | texte en 70 |
+| fi-type2 | puissance | texte it 20–28 ; texte en 28 |
+| fi-type3 | puissance | texte en 32–46 |
+| fi-type3 | vmax | texte en 80 |
+| fi-type5 | puissance | texte it 75 |
+| fi-type5 | vmax | texte it 100 |
+| fi-type6 | puissance | texte it 75 |
+| fi-type6 | vmax | texte it 110 |
+| fi-typezero | puissance | texte it 15 |
+| fi-viaggio | prod | texte es 250000 ; texte es 140000 ; texte fr 140000 ; texte de 250000 ; texte de 12699 |
+| fi-weekend | cylindree | base rdw 1.24–1.7 |
+| fi-weekend | poids | base rdw 1000–1085 |
+| fi-weekend | prod | texte en 200 ; registres (minimum) 27 |
+| fi-10hp | acc | aucune |
+| fi-10hp | couple | aucune |
+| fi-1200 | acc | aucune |
+| fi-1200 | couple | aucune |
+| fi-1200 | vmax | aucune |
+| fi-124coupe | acc | aucune |
+| fi-124coupe | couple | aucune |
+| fi-12hp | acc | aucune |
+| fi-12hp | couple | aucune |
+| fi-13001500 | acc | aucune |
+| fi-147 | acc | aucune |
+| fi-15 | acc | aucune |
+| fi-15 | couple | aucune |
+| fi-15 | vmax | aucune |
+| fi-1500 | acc | aucune |
+| fi-1500 | couple | aucune |
+| fi-1500coupe | acc | aucune |
+| fi-1500coupe | couple | aucune |
+| fi-1500coupe | puissance | aucune |
+| fi-1500gt | acc | aucune |
+| fi-1500gt | couple | aucune |
+| fi-1500gt | vmax | aucune |
+| fi-1500l | acc | aucune |
+| fi-1500l | couple | aucune |
+| fi-1500l | poids | aucune |
+| fi-1500l | prod | aucune |
+| fi-1500l | puissance | aucune |
+| fi-1500l | vmax | aucune |
+| fi-1600 | acc | aucune |
+| fi-1600 | couple | aucune |
+| fi-1600spider | acc | aucune |
+| fi-1600spider | couple | aucune |
+| fi-1600spider | poids | aucune |
+| fi-1600spider | prod | aucune |
+| fi-1600spider | puissance | aucune |
+| fi-1600spider | vmax | aucune |
+| fi-1600sport | acc | aucune |
+| fi-1600sport | poids | aucune |
+| fi-1600sport | vmax | aucune |
+| fi-1620hp | acc | aucune |
+| fi-1620hp | couple | aucune |
+| fi-18002100 | acc | aucune |
+| fi-1824hp | acc | aucune |
+| fi-1824hp | couple | aucune |
+| fi-1824hp | puissance | aucune |
+| fi-1900 | acc | aucune |
+| fi-1900 | couple | aucune |
+| fi-2030hp | acc | aucune |
+| fi-2030hp | couple | aucune |
+| fi-2030hp | puissance | aucune |
+| fi-2100 | acc | aucune |
+| fi-2300 | acc | aucune |
+| fi-241 | acc | aucune |
+| fi-241 | couple | aucune |
+| fi-241 | vmax | aucune |
+| fi-242 | acc | aucune |
+| fi-242 | couple | aucune |
+| fi-242 | vmax | aucune |
+| fi-2432hp | acc | aucune |
+| fi-2432hp | couple | aucune |
+| fi-2440hp | acc | aucune |
+| fi-2440hp | couple | aucune |
+| fi-2440hp | puissance | aucune |
+| fi-2472viberti | acc | aucune |
+| fi-2472viberti | couple | aucune |
+| fi-2472viberti | poids | aucune |
+| fi-2472viberti | puissance | aucune |
+| fi-2472viberti | vmax | aucune |
+| fi-2800 | acc | aucune |
+| fi-2800 | couple | aucune |
+| fi-2840hp | acc | aucune |
+| fi-2840hp | couple | aucune |
+| fi-3545hp | acc | aucune |
+| fi-3545hp | couple | aucune |
+| fi-3545hp | puissance | aucune |
+| fi-500c | acc | aucune |
+| fi-500c | couple | aucune |
+| fi-500c | poids | aucune |
+| fi-500c | prod | aucune |
+| fi-500c | puissance | aucune |
+| fi-500c | vmax | aucune |
+| fi-502 | acc | aucune |
+| fi-502 | couple | aucune |
+| fi-503 | acc | aucune |
+| fi-503 | couple | aucune |
+| fi-505 | acc | aucune |
+| fi-505 | couple | aucune |
+| fi-507 | acc | aucune |
+| fi-507 | couple | aucune |
+| fi-507 | vmax | aucune |
+| fi-508cm | acc | aucune |
+| fi-508cm | couple | aucune |
+| fi-508cm | puissance | aucune |
+| fi-508f | acc | aucune |
+| fi-508f | couple | aucune |
+| fi-508f | poids | aucune |
+| fi-508f | prod | aucune |
+| fi-50hp | acc | aucune |
+| fi-50hp | couple | aucune |
+| fi-50hp | prod | aucune |
+| fi-510 | acc | aucune |
+| fi-510 | couple | aucune |
+| fi-510 | vmax | aucune |
+| fi-512 | acc | aucune |
+| fi-512 | couple | aucune |
+| fi-512 | vmax | aucune |
+| fi-514 | acc | aucune |
+| fi-514 | couple | aucune |
+| fi-514 | vmax | aucune |
+| fi-515 | acc | aucune |
+| fi-515 | couple | aucune |
+| fi-518ardita | acc | aucune |
+| fi-518ardita | couple | aucune |
+| fi-518ardita | puissance | aucune |
+| fi-519 | acc | aucune |
+| fi-519 | couple | aucune |
+| fi-520 | acc | aucune |
+| fi-520 | couple | aucune |
+| fi-520 | vmax | aucune |
+| fi-520superfiat | acc | aucune |
+| fi-520superfiat | couple | aucune |
+| fi-520superfiat | puissance | aucune |
+| fi-520superfiat | vmax | aucune |
+| fi-521 | acc | aucune |
+| fi-521 | couple | aucune |
+| fi-521 | vmax | aucune |
+| fi-522 | acc | aucune |
+| fi-522 | couple | aucune |
+| fi-524 | acc | aucune |
+| fi-524 | couple | aucune |
+| fi-525 | acc | aucune |
+| fi-525 | couple | aucune |
+| fi-525 | puissance | aucune |
+| fi-525 | vmax | aucune |
+| fi-527 | acc | aucune |
+| fi-60hp | acc | aucune |
+| fi-60hp | couple | aucune |
+| fi-60hp | puissance | aucune |
+| fi-60hp | vmax | aucune |
+| fi-6640a | acc | aucune |
+| fi-6640a | couple | aucune |
+| fi-6640a | poids | aucune |
+| fi-6640a | prod | aucune |
+| fi-6640a | puissance | aucune |
+| fi-6hp | acc | aucune |
+| fi-6hp | couple | aucune |
+| fi-70 | acc | aucune |
+| fi-70 | couple | aucune |
+| fi-700 | acc | aucune |
+| fi-700 | couple | aucune |
+| fi-700 | vmax | aucune |
+| fi-750abarth | acc | aucune |
+| fi-750abarth | couple | aucune |
+| fi-750abarth | poids | aucune |
+| fi-750abarth | prod | aucune |
+| fi-750abarth | puissance | aucune |
+| fi-801 | acc | aucune |
+| fi-801 | couple | aucune |
+| fi-801 | poids | aucune |
+| fi-801 | prod | aucune |
+| fi-801 | puissance | aucune |
+| fi-801 | vmax | aucune |
+| fi-802 | acc | aucune |
+| fi-802 | couple | aucune |
+| fi-802 | poids | aucune |
+| fi-802 | prod | aucune |
+| fi-802 | puissance | aucune |
+| fi-802 | vmax | aucune |
+| fi-804 | acc | aucune |
+| fi-804 | couple | aucune |
+| fi-804 | prod | aucune |
+| fi-850t900t | acc | aucune |
+| fi-850t900t | couple | aucune |
+| fi-8hp | acc | aucune |
+| fi-8hp | couple | aucune |
+| fi-abarth850tcberlina | acc | aucune |
+| fi-abarth850tcberlina | couple | aucune |
+| fi-abarth850tcberlina | poids | aucune |
+| fi-aegea | poids | aucune |
+| fi-albea | acc | aucune |
+| fi-albea | vmax | aucune |
+| fi-argenta | couple | aucune |
+| fi-argenta | vmax | aucune |
+| fi-argo | prod | aucune |
+| fi-autobianchia111 | acc | aucune |
+| fi-autobianchigiardiniera | acc | aucune |
+| fi-autobianchigiardiniera | couple | aucune |
+| fi-autobianchigiardiniera | prod | aucune |
+| fi-autobianchigiardiniera | puissance | aucune |
+| fi-autobianchigiardiniera | vmax | aucune |
+| fi-autobianchistellina | acc | aucune |
+| fi-autobianchistellina | couple | aucune |
+| fi-brevetti | acc | aucune |
+| fi-brevetti | couple | aucune |
+| fi-cabrioletpininfarina | acc | aucune |
+| fi-cabrioletpininfarina | couple | aucune |
+| fi-cabrioletpininfarina | vmax | aucune |
+| fi-citycarx123 | acc | aucune |
+| fi-citycarx123 | couple | aucune |
+| fi-citycarx123 | poids | aucune |
+| fi-citycarx123 | puissance | aucune |
+| fi-citytaxi | acc | aucune |
+| fi-citytaxi | couple | aucune |
+| fi-citytaxi | poids | aucune |
+| fi-citytaxi | puissance | aucune |
+| fi-citytaxi | vmax | aucune |
+| fi-downtown | acc | aucune |
+| fi-downtown | couple | aucune |
+| fi-fastback | acc | aucune |
+| fi-fastback | prod | aucune |
+| fi-fccadventure | acc | aucune |
+| fi-fccadventure | couple | aucune |
+| fi-fccadventure | poids | aucune |
+| fi-fccadventure | prod | aucune |
+| fi-fccadventure | vmax | aucune |
+| fi-grizzly | acc | aucune |
+| fi-grizzly | couple | aucune |
+| fi-grizzly | poids | aucune |
+| fi-grizzly | prod | aucune |
+| fi-grizzly | puissance | aucune |
+| fi-grizzly | vmax | aucune |
+| fi-marengo | acc | aucune |
+| fi-marengo | prod | aucune |
+| fi-marengo | vmax | aucune |
+| fi-maseratia6gcm | acc | aucune |
+| fi-maseratia6gcm | couple | aucune |
+| fi-mille | acc | aucune |
+| fi-mille | couple | aucune |
+| fi-mio | acc | aucune |
+| fi-mio | couple | aucune |
+| fi-mio | poids | aucune |
+| fi-mio | puissance | aucune |
+| fi-mio | vmax | aucune |
+| fi-mobi | acc | aucune |
+| fi-mobi | prod | aucune |
+| fi-oggi | acc | aucune |
+| fi-oggi | couple | aucune |
+| fi-oltre | acc | aucune |
+| fi-panorama | acc | aucune |
+| fi-panorama | couple | aucune |
+| fi-panorama | vmax | aucune |
+| fi-perla | acc | aucune |
+| fi-perla | couple | aucune |
+| fi-perla | puissance | aucune |
+| fi-perla | vmax | aucune |
+| fi-phylla | couple | aucune |
+| fi-phyllis | acc | aucune |
+| fi-phyllis | couple | aucune |
+| fi-phyllis | poids | aucune |
+| fi-phyllis | prod | aucune |
+| fi-phyllis | puissance | aucune |
+| fi-pulse | acc | aucune |
+| fi-puntoabarth | couple | aucune |
+| fi-s61 | acc | aucune |
+| fi-s61 | couple | aucune |
+| fi-s61 | poids | aucune |
+| fi-s61 | prod | aucune |
+| fi-s61 | puissance | aucune |
+| fi-s61 | vmax | aucune |
+| fi-siena | poids | aucune |
+| fi-spazio | acc | aucune |
+| fi-spazio | couple | aucune |
+| fi-spazio | poids | aucune |
+| fi-titano | poids | aucune |
+| fi-topolinobarchetta | acc | aucune |
+| fi-topolinobarchetta | couple | aucune |
+| fi-topolinobarchetta | vmax | aucune |
+| fi-tris | acc | aucune |
+| fi-tris | prod | aucune |
+| fi-type1 | acc | aucune |
+| fi-type1 | couple | aucune |
+| fi-type2 | acc | aucune |
+| fi-type2 | couple | aucune |
+| fi-type3 | acc | aucune |
+| fi-type3 | couple | aucune |
+| fi-type4 | acc | aucune |
+| fi-type4 | couple | aucune |
+| fi-type4 | puissance | aucune |
+| fi-type4 | vmax | aucune |
+| fi-type5 | acc | aucune |
+| fi-type5 | couple | aucune |
+| fi-type6 | acc | aucune |
+| fi-type6 | couple | aucune |
+| fi-typezero | acc | aucune |
+| fi-typezero | couple | aucune |
+| fi-typezero | vmax | aucune |
+| fi-vanzic | acc | aucune |
+| fi-vanzic | couple | aucune |
+| fi-vanzic | poids | aucune |
+| fi-vanzic | prod | aucune |
+| fi-vanzic | puissance | aucune |
+| fi-vanzic | vmax | aucune |
+| fi-weekend | acc | aucune |
+| fi-weekend | couple | aucune |
+| fi-weekend | vmax | aucune |
+| fi-zic | acc | aucune |
+| fi-zic | couple | aucune |
+| fi-zic | poids | aucune |
+| fi-zic | puissance | aucune |
+| fi-zic | vmax | aucune |
+| fi-zicster | acc | aucune |
+| fi-zicster | couple | aucune |
+| fi-zicster | poids | aucune |
+| fi-zicster | prod | aucune |
+| fi-zicster | puissance | aucune |
+| fi-zicster | vmax | aucune |
+
+
+# Confirmations : france-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 136 | 37 % |
+| registre | 4 | 1 % |
+| partiel | 37 | 10 % |
+| contredit | 28 | 8 % |
+| source unique | 166 | 45 % |
+| cases vides | 1311 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| fr-03 | puissance | [500] | contredit | texte it 460 |
+| fr-anjou | vmax | [124] | contredit | texte en 130–145 |
+| fr-carmen | acc | [3.0] | contredit | wikipedia es 2.6 |
+| fr-cg1200s | puissance | [59, 88] | contredit | texte it 120 |
+| fr-d12 | puissance | [1000] | contredit | tableau de 850 |
+| fr-d12 | couple | [997] | contredit | tableau de 252 |
+| fr-d4 | puissance | [8] | contredit | texte it 40 |
+| fr-d6 | vmax | [150] | contredit | texte en 135–140 |
+| fr-dbetrenebonnetlemans | prod | 260 | contredit | texte fr 297 ; texte fr 200 ; texte fr 60 ; wikipedia en 232 |
+| fr-di | poids | [1370] | contredit | wikipedia it 1300 |
+| fr-k6 | poids | [1250] | contredit | wikipedia it 1700–1900 ; base rdw 2011 |
+| fr-labagnole | poids | [350, 441] | contredit | wikipedia en 283 |
+| fr-m201 | vmax | [105] | contredit | tableau de 95 |
+| fr-m201 | poids | [1530, 1631] | contredit | wikipedia en 1050 ; tableau de 1160 ; base rdw 983–1190 |
+| fr-montecarlo | puissance | [395] | contredit | texte it 478 ; tableau en 502 |
+| fr-montecarlo | prod | 2 | contredit | texte fr 100 ; wikipedia it 16 |
+| fr-mpmerelis | poids | [1240] | contredit | wikipedia en 1410 |
+| fr-randonnee | puissance | [70] | contredit | texte en 10 |
+| fr-simca2000 | vmax | [230] | contredit | texte en 270 ; texte it 270 |
+| fr-simca2000 | poids | [630] | contredit | wikipedia it 689 |
+| fr-sparkodyssey21 | puissance | [630] | contredit | wikipedia en 543–544 |
+| fr-talbotbaby | puissance | [75] | contredit | texte fr 110–200 ; texte en 112–122 |
+| fr-talbotbaby | vmax | [145] | contredit | texte fr 160 ; texte en 160–163 ; texte it 130 |
+| fr-type165 | prod | 1 | contredit | texte fr 2 ; wikipedia it 5 ; texte it 12 |
+| fr-type235 | vmax | [180] | contredit | texte en 170 |
+| fr-type235 | poids | [1820] | contredit | wikipedia en 1100–1500 |
+| fr-typea | puissance | [9] | contredit | texte it 6 |
+| fr-typed | poids | [295] | contredit | base rdw 433 |
+| fr-anjou | poids | [1550] | registre | wikipedia en 1350–1450 ; wikipedia it 1400–1460 ; base rdw 1490 |
+| fr-d8120 | poids | [1900] | registre | base rdw 1980 |
+| fr-express | cylindree | [2.5, 2.5] | registre | base rdw 2.5 ; base nz 1.97–2.5 |
+| fr-speedsterii | poids | [980, 997] | registre | base rdw 1010 |
+| fr-alfonsoxiii | poids | [660, 762] | partiel | wikipedia es 660 ; base rdw 839 |
+| fr-anjou | puissance | [75] | partiel | texte fr 72–125 ; base rdw 86 |
+| fr-artois | puissance | [110] | partiel | texte fr 75–125 ; texte en 112–127 |
+| fr-c27 | vmax | [145, 200] | partiel | texte fr 145 |
+| fr-c4 | puissance | [22] | partiel | texte en 30 ; base rdw 9–32 |
+| fr-c6 | puissance | [62] | partiel | texte it 62–83 |
+| fr-cg1000 | vmax | [160] | partiel | tableau it 160–165 |
+| fr-cg1200s | poids | [660] | partiel | wikipedia it 548–660 ; tableau it 548–660 |
+| fr-cg1300 | puissance | [82, 95] | partiel | texte fr 82 ; tableau it 60–70 ; texte it 95 |
+| fr-cg1300 | vmax | [185] | partiel | texte fr 175–190 ; tableau it 185–195 |
+| fr-cgs | puissance | [33] | partiel | texte it 33–37 ; base rdw 25–35 |
+| fr-cgs | poids | [550] | partiel | wikipedia it 500–600 ; base rdw 525–590 |
+| fr-comete | puissance | [66, 105] | partiel | texte en 106 ; texte it 66 ; base rdw 58–112 |
+| fr-comete | poids | [1360, 1400] | partiel | wikipedia en 1290 ; base rdw 1270–1370 |
+| fr-compound | vmax | [110, 120] | partiel | texte en 110–115 ; texte it 120 |
+| fr-cs | puissance | [25] | partiel | texte it 22–25 ; base rdw 7 |
+| fr-cs | poids | [350, 500] | partiel | wikipedia it 380 ; base rdw 443–1160 |
+| fr-d4 | vmax | [90, 105] | partiel | texte it 100 |
+| fr-d6 | puissance | [82, 100] | partiel | texte en 56–96 ; texte it 58–100 ; base rdw 89–155 |
+| fr-d6 | poids | [1210, 1500] | partiel | base rdw 850–1762 |
+| fr-dynamic | poids | [1600, 1800] | partiel | base rdw 1500–2000 |
+| fr-excellence | vmax | [203] | partiel | texte it 178–203 |
+| fr-faceliii | puissance | [108] | partiel | base rdw 110–260 |
+| fr-faceliii | poids | [1060] | partiel | base rdw 1060–1637 |
+| fr-fv4 | poids | [1750] | partiel | base rdw 1660–1860 |
+| fr-hemera | couple | [240, 260] | partiel | tableau de 195–240 |
+| fr-hemera | vmax | [225] | partiel | tableau de 200–225 |
+| fr-hemera | boite | Manuelle 6 rapports | partiel | base ademe_archives Automatique 4 50 %, Manuelle 5 50 % |
+| fr-k6 | vmax | [140] | partiel | texte it 130–140 |
+| fr-panhardjunior | poids | [650, 700] | partiel | wikipedia es 630 ; wikipedia en 630 ; wikipedia it 700 |
+| fr-speedsterii | vmax | [200, 225] | partiel | texte fr 225 |
+| fr-t23 | puissance | [90] | partiel | texte fr 90–115 ; texte it 105–115 |
+| fr-t23 | vmax | [130] | partiel | texte fr 130–150 ; texte it 140–150 |
+| fr-type134 | puissance | [50, 67] | partiel | texte fr 50–58 |
+| fr-typeco | vmax | [114] | partiel | texte it 114–120 |
+| fr-vedette2 | puissance | [60, 95] | partiel | texte it 66 ; base rdw 54–75 |
+| fr-vedette2 | poids | [1180, 1400] | partiel | wikipedia it 1180 ; wikipedia en 1180 ; base rdw 1070–1285 |
+| fr-03 | vmax | [300] | source unique | — |
+| fr-03 | poids | [900] | source unique | — |
+| fr-15cv | prod | 3522 | source unique | texte it 595 ; texte it 549 ; texte it 203 ; texte it 178 ; texte it 136 |
+| fr-2lcv | puissance | [105, 205] | source unique | — |
+| fr-2lcv | vmax | [215] | source unique | — |
+| fr-2lcv | poids | [650] | source unique | — |
+| fr-2lcv | prod | 5 | source unique | texte fr 30 |
+| fr-560 | vmax | [240] | source unique | — |
+| fr-560 | acc | [27.5] | source unique | — |
+| fr-a1eta2 | poids | [625] | source unique | — |
+| fr-anjou | couple | [126] | source unique | — |
+| fr-anjou | prod | 5406 | source unique | texte fr 1787 ; texte fr 815 ; registres (minimum) 1 |
+| fr-artois | poids | [1350, 1450] | source unique | — |
+| fr-avionsvoisinc1 | puissance | [78] | source unique | — |
+| fr-avionsvoisinc1 | vmax | [120] | source unique | — |
+| fr-avionsvoisinc3 | puissance | [80, 120] | source unique | — |
+| fr-avionsvoisinc3 | vmax | [130] | source unique | — |
+| fr-avionsvoisinc3 | poids | [1250] | source unique | — |
+| fr-b1etb2 | poids | [625] | source unique | — |
+| fr-barquettehommell | poids | [950] | source unique | — |
+| fr-bluecar | couple | [170] | source unique | — |
+| fr-bluecar | acc | [6.3] | source unique | — |
+| fr-bluecar | poids | [1120] | source unique | — |
+| fr-c11 | puissance | [66] | source unique | — |
+| fr-c11 | vmax | [115] | source unique | — |
+| fr-c12 | puissance | [105] | source unique | — |
+| fr-c14 | puissance | [66] | source unique | — |
+| fr-c14 | poids | [1250] | source unique | — |
+| fr-c20 | puissance | [113] | source unique | — |
+| fr-c20 | vmax | [150] | source unique | — |
+| fr-c20 | poids | [2200] | source unique | — |
+| fr-c27 | puissance | [105] | source unique | — |
+| fr-c27 | poids | [1300] | source unique | — |
+| fr-c28 | puissance | [102] | source unique | — |
+| fr-c28 | vmax | [150] | source unique | — |
+| fr-c28 | poids | [1600] | source unique | — |
+| fr-c30 | puissance | [80, 118] | source unique | — |
+| fr-c30 | vmax | [145] | source unique | — |
+| fr-c30 | poids | [1100] | source unique | — |
+| fr-c4 | vmax | [75, 90] | source unique | — |
+| fr-c8 | poids | [1380] | source unique | — |
+| fr-carmen | puissance | [1019] | source unique | — |
+| fr-cg1000 | couple | [74, 83] | source unique | — |
+| fr-cg1200s | couple | [103] | source unique | — |
+| fr-cg1300 | couple | [108, 116] | source unique | — |
+| fr-cgs3 | puissance | [33] | source unique | — |
+| fr-cgs3 | vmax | [100] | source unique | — |
+| fr-cgs3 | poids | [630] | source unique | — |
+| fr-cgs3 | prod | 697 | source unique | — |
+| fr-comete | prod | 3064 | source unique | registres (minimum) 3 |
+| fr-couragec65 | puissance | [600] | source unique | — |
+| fr-couragec65 | vmax | [300] | source unique | — |
+| fr-couragelc70 | puissance | [650] | source unique | — |
+| fr-couragelc70 | vmax | [335] | source unique | — |
+| fr-cs | prod | 1400 | source unique | texte de 4950 ; registres (minimum) 2 |
+| fr-d12 | poids | [1320] | source unique | — |
+| fr-d4 | poids | [920] | source unique | — |
+| fr-d8120 | puissance | [120] | source unique | — |
+| fr-d8120 | vmax | [155] | source unique | — |
+| fr-di | vmax | [93] | source unique | — |
+| fr-dubonnetxenia | prod | 1 | source unique | — |
+| fr-duqueined08 | puissance | [461] | source unique | — |
+| fr-duqueined08 | poids | [960] | source unique | — |
+| fr-dynamic | prod | 2592 | source unique | texte fr 2230 ; texte fr 182 ; texte es 358 ; texte es 153 ; texte it 2230 ; texte it 153 ; texte de 2230 ; texte de 358 ; texte de 153 ; registres (minimum) 2 |
+| fr-exagonfurtiveegt | couple | [516] | source unique | — |
+| fr-exagonfurtiveegt | acc | [3.5] | source unique | — |
+| fr-faceliii | vmax | [178] | source unique | — |
+| fr-fordvendome | acc | [19.0] | source unique | — |
+| fr-fordvendome | prod | 3000 | source unique | — |
+| fr-fv2etfv2b | vmax | [172, 194] | source unique | — |
+| fr-fv2etfv2b | poids | [1660] | source unique | — |
+| fr-fv3etfv3b | vmax | [172, 203] | source unique | — |
+| fr-fv3etfv3b | poids | [1660] | source unique | — |
+| fr-fv4 | vmax | [230] | source unique | — |
+| fr-hemera | acc | [7.0] | source unique | — |
+| fr-hispanosuizahs26 | poids | [1400] | source unique | — |
+| fr-hs21gts | puissance | [600] | source unique | — |
+| fr-hs21gts | couple | [650] | source unique | — |
+| fr-js2r | poids | [1055] | source unique | — |
+| fr-js468 | poids | [215] | source unique | — |
+| fr-labagnole | vmax | [45, 80] | source unique | — |
+| fr-leclair | prod | 1 | source unique | texte fr 46 |
+| fr-leonbolleeg3 | puissance | [60] | source unique | — |
+| fr-leonbolleeg3 | vmax | [120] | source unique | — |
+| fr-leonbolleeg3 | poids | [1300] | source unique | — |
+| fr-ligierjsp325 | puissance | [477] | source unique | — |
+| fr-m | poids | [1000] | source unique | — |
+| fr-m201 | couple | [140] | source unique | — |
+| fr-montecarlo | vmax | [300] | source unique | — |
+| fr-montecarlo | acc | [4.4] | source unique | — |
+| fr-mpmerelis | puissance | [100, 130] | source unique | — |
+| fr-mpmerelis | couple | [138, 230] | source unique | — |
+| fr-myli | poids | [371, 425] | source unique | — |
+| fr-panhardcs | prod | 6046 | source unique | texte fr 2173 ; texte fr 1535 ; texte fr 1310 ; texte fr 1028 ; texte it 2173 ; texte it 1535 ; texte it 1310 ; texte it 1028 ; texte de 2173 ; texte de 1028 |
+| fr-panhardgenty24hp | puissance | [24] | source unique | — |
+| fr-panhardgenty24hp | prod | 4 | source unique | — |
+| fr-parcours | puissance | [273, 326] | source unique | — |
+| fr-parcours | couple | [412, 441] | source unique | — |
+| fr-parcours | vmax | [240] | source unique | — |
+| fr-parcours | acc | [7.9] | source unique | — |
+| fr-parcours | poids | [2200] | source unique | — |
+| fr-parcours | prod | 3 | source unique | — |
+| fr-pegase | poids | [1280] | source unique | — |
+| fr-pescarolo01 | poids | [900] | source unique | — |
+| fr-pescarolo03 | puissance | [527] | source unique | — |
+| fr-pescarolo03 | prod | 1 | source unique | — |
+| fr-randonnee | vmax | [130] | source unique | — |
+| fr-sparkodyssey21 | couple | [920] | source unique | — |
+| fr-sparkodyssey21 | vmax | [200] | source unique | — |
+| fr-speedsterii | couple | [190, 260] | source unique | — |
+| fr-speedsterii | acc | [5.9, 6.9] | source unique | — |
+| fr-t14 | poids | [1000] | source unique | — |
+| fr-talbotbaby | poids | [1500, 1600] | source unique | — |
+| fr-talbotdarracq56 | poids | [660] | source unique | — |
+| fr-track | couple | [570] | source unique | — |
+| fr-type1 | poids | [925] | source unique | — |
+| fr-type134 | vmax | [120] | source unique | — |
+| fr-type135dubosgascogne | puissance | [110] | source unique | — |
+| fr-type135dubosgascogne | vmax | [150] | source unique | — |
+| fr-type135dubosgascogne | poids | [1800] | source unique | — |
+| fr-type15s8 | puissance | [170] | source unique | — |
+| fr-type15s8 | vmax | [210] | source unique | — |
+| fr-type15s8 | poids | [750] | source unique | — |
+| fr-type165 | puissance | [240] | source unique | — |
+| fr-type165 | vmax | [230] | source unique | — |
+| fr-type235 | puissance | [152] | source unique | — |
+| fr-type32 | puissance | [12, 16] | source unique | — |
+| fr-type32 | vmax | [60] | source unique | — |
+| fr-typea | poids | [745] | source unique | — |
+| fr-typea | prod | 10 | source unique | — |
+| fr-typeab | puissance | [16] | source unique | — |
+| fr-typeab | poids | [1130] | source unique | — |
+| fr-typeb | poids | [745] | source unique | — |
+| fr-typedm | poids | [1500] | source unique | — |
+| fr-typeds | poids | [1200] | source unique | — |
+| fr-typee | poids | [295] | source unique | — |
+| fr-typef | puissance | [8, 9] | source unique | — |
+| fr-typef | poids | [450] | source unique | — |
+| fr-typeg | poids | [1000] | source unique | — |
+| fr-typeg2 | poids | [420] | source unique | — |
+| fr-v10supercharged | puissance | [850] | source unique | — |
+| fr-v10supercharged | couple | [820] | source unique | — |
+| fr-v10supercharged | vmax | [360] | source unique | — |
+| fr-v10supercharged | acc | [2.9] | source unique | — |
+| fr-v10supercharged | poids | [1590] | source unique | — |
+| fr-vaillantegranddefi | puissance | [150] | source unique | — |
+| fr-vaillantegranddefi | couple | [190] | source unique | — |
+| fr-vaillantegranddefi | poids | [800] | source unique | — |
+| fr-vaillantegranddefi | prod | 16 | source unique | — |
+| fr-vedette2 | prod | 105727 | source unique | texte ja 44836 ; texte ja 42439 ; texte ja 28142 ; texte ja 17875 ; texte ja 15966 ; texte ja 13914 ; texte ja 3813 ; texte de 4000 ; registres (minimum) 8 |
+| fr-venturicoupe260 | puissance | [260] | source unique | — |
+| fr-venturicoupe260 | couple | [410] | source unique | — |
+| fr-venturicoupe260 | vmax | [270] | source unique | — |
+| fr-venturicoupe260 | acc | [5.2] | source unique | — |
+| fr-venturicoupe260 | poids | [1275] | source unique | — |
+| fr-venturitranscup | puissance | [160, 260] | source unique | — |
+| fr-venturitranscup | couple | [30, 41] | source unique | — |
+| fr-venturitranscup | vmax | [245, 270] | source unique | — |
+| fr-venturitranscup | acc | [5.3, 6.9] | source unique | — |
+| fr-venturitranscup | poids | [1255] | source unique | — |
+| fr-venturitranscup | prod | 65 | source unique | texte fr 19 ; texte fr 17 ; texte fr 15 ; texte fr 11 |
+| fr-voisinlaboratoire | puissance | [80] | source unique | — |
+| fr-voisinlaboratoire | vmax | [180] | source unique | — |
+| fr-voisinlaboratoire | poids | [660] | source unique | — |
+| fr-xtoo | puissance | [5] | source unique | — |
+| fr-xtoo | poids | [350] | source unique | — |
+
+## Cases vides (1311), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| fr-03 | prod | texte en 3 |
+| fr-148 | prod | texte de 504 |
+| fr-148 | puissance | texte it 100 |
+| fr-171 | puissance | texte fr 100 ; texte en 81–101 |
+| fr-400 | cylindree | base rdw 1.36 |
+| fr-400 | poids | base rdw 690–800 |
+| fr-400 | prod | registres (minimum) 2 |
+| fr-400 | puissance | base rdw 73–75 |
+| fr-560 | puissance | texte en 243–319 |
+| fr-a1eta2 | vmax | texte it 30–40 |
+| fr-alfonsoxiii | cylindree | base rdw 3.62 |
+| fr-alfonsoxiii | puissance | base rdw 64 |
+| fr-alfonsoxiii | vmax | texte it 100 |
+| fr-am80 | cylindree | base rdw 3.01 |
+| fr-am80 | poids | base rdw 1350–1790 |
+| fr-am80 | prod | registres (minimum) 4 |
+| fr-am80 | puissance | texte it 125 ; base rdw 79 |
+| fr-anjou | cylindree | base rdw 2.31 |
+| fr-artois | vmax | texte it 120 ; texte en 120–140 |
+| fr-astrolab | vmax | texte en 120 |
+| fr-avionsvoisinc1 | prod | texte fr 1200 ; texte de 1800 ; texte de 1282 |
+| fr-b1etb2 | puissance | texte it 10–12 |
+| fr-bluecar | prod | texte fr 20000 ; texte fr 1000 ; texte fr 400 ; texte fr 130 ; texte fr 37 ; texte fr 6 ; texte en 5689 ; texte en 130 ; texte en 90 ; texte de 3400 |
+| fr-c20 | prod | texte de 15 ; texte de 8 |
+| fr-c3 | prod | texte de 2456 |
+| fr-c4 | cylindree | base rdw 1 |
+| fr-c5 | prod | texte de 2456 ; texte de 200 |
+| fr-c6 | prod | texte de 60 |
+| fr-c8 | prod | texte de 800 |
+| fr-c8 | puissance | texte it 58 |
+| fr-c8 | vmax | texte it 120 |
+| fr-cgetudor | prod | texte de 200 |
+| fr-cgs | cylindree | base rdw 1.07–1.18 |
+| fr-charbonneaux | prod | texte de 20 |
+| fr-chatillonpanhard | prod | texte en 50 ; texte de 55 ; texte de 50 ; texte de 45 ; texte de 41 ; texte de 10 ; texte de 9 ; texte de 6 |
+| fr-chatillonpanhard | puissance | texte en 40–45 ; texte de 35 |
+| fr-comete | cylindree | base rdw 2.15–3.92 |
+| fr-cs | cylindree | base rdw 0.98 |
+| fr-d6 | cylindree | base rdw 2.73–3.23 ; base nz 3 |
+| fr-d6 | energie | base nz Essence 100 % |
+| fr-d6 | prod | texte en 8 ; texte it 1160 ; registres (minimum) 7 |
+| fr-d8120 | prod | registres (minimum) 1 |
+| fr-dauphine11cv | prod | texte fr 200 |
+| fr-dauphine11cv | puissance | texte en 51 |
+| fr-dauphine11cv | vmax | texte en 115 |
+| fr-di | cylindree | base nz 2.1–2.12 |
+| fr-di | energie | base nz Essence 100 % |
+| fr-ds | prod | texte fr 509 ; texte fr 142 ; texte fr 43 ; texte fr 4 ; texte it 651 ; texte it 509 ; texte it 43 ; texte de 509 ; texte de 43 ; texte de 4 |
+| fr-dubonnetxenia | puissance | texte en 162 |
+| fr-dubonnetxenia | vmax | texte en 175 |
+| fr-duo | vmax | texte fr 80 ; texte it 45–80 |
+| fr-dynamic | cylindree | base rdw 2.82 |
+| fr-dynamic | puissance | texte fr 75 ; texte it 105 ; base rdw 86–87 |
+| fr-excellence | cylindree | base rdw 5.91 |
+| fr-express | energie | base nz Diesel 57 %, Essence 43 % |
+| fr-faceliii | cylindree | base rdw 1.78–5.2 |
+| fr-fv4 | cylindree | base rdw 4.94 |
+| fr-fv4 | prod | registres (minimum) 2 |
+| fr-fv4 | puissance | base rdw 263 |
+| fr-hemera | energie | base ademe_archives Essence 100 % |
+| fr-hispanosuizahs26 | prod | texte de 120 |
+| fr-hispanosuizahs26 | puissance | texte it 95 |
+| fr-hispanosuizahs26 | vmax | texte it 130 |
+| fr-js2r | puissance | texte en 335–355 |
+| fr-js468 | vmax | texte en 45–75 |
+| fr-js60 | vmax | texte it 45 |
+| fr-k6 | cylindree | base rdw 5.18 |
+| fr-k8 | puissance | texte en 365 |
+| fr-ligierjsp325 | prod | texte en 25 |
+| fr-m | puissance | texte en 38 ; texte it 27 |
+| fr-m | vmax | texte it 110 |
+| fr-m2 | poids | base rdw 960 |
+| fr-m2 | prod | registres (minimum) 1 |
+| fr-m201 | cylindree | base rdw 1.6–2.5 |
+| fr-m2e | cylindree | base rdw 1.06 |
+| fr-m2e | poids | base rdw 680 |
+| fr-m2e | prod | texte de 264 ; texte de 15 ; registres (minimum) 1 |
+| fr-m2f | prod | texte de 193 ; texte de 34 |
+| fr-m3 | prod | texte de 2725 ; texte de 2256 |
+| fr-myli | vmax | texte it 45 |
+| fr-optima | puissance | texte en 5–13 |
+| fr-optima | vmax | texte en 45 |
+| fr-panhardetlevassortypex46 | prod | texte fr 1800 ; texte de 1809 |
+| fr-panhardk14 | prod | texte fr 978 ; texte fr 133 |
+| fr-panhardk14 | puissance | texte fr 12 |
+| fr-pegase | puissance | texte it 55–65 |
+| fr-pegase | vmax | texte it 135–140 |
+| fr-pescarolo01 | prod | texte it 11 |
+| fr-s4 | cylindree | base rdw 1.3 |
+| fr-s4 | poids | base rdw 740–1212 |
+| fr-s4 | prod | registres (minimum) 6 |
+| fr-s4 | puissance | texte en 12 ; base rdw 34–38 |
+| fr-s4 | vmax | texte en 110 |
+| fr-simca2000 | puissance | texte fr 100 ; texte en 192 ; texte it 202 |
+| fr-speedsterii | cylindree | base rdw 2 |
+| fr-speedsterii | energie | base ademe_archives Essence 100 % |
+| fr-speedsterii | prod | registres (minimum) 1 |
+| fr-track | prod | texte fr 6 |
+| fr-type0 | prod | texte de 250 |
+| fr-type0a | prod | texte de 200 |
+| fr-type1 | puissance | texte it 7 |
+| fr-type1 | vmax | texte it 40 |
+| fr-type10 | prod | texte de 250 |
+| fr-type10 | puissance | texte it 12 |
+| fr-type11 | prod | texte de 100 |
+| fr-type11 | puissance | texte it 28 |
+| fr-type112 | prod | texte de 200 |
+| fr-type122 | prod | texte de 800 |
+| fr-type178 | prod | texte de 37 |
+| fr-type180 | prod | texte de 17 |
+| fr-type2 | prod | texte de 225 |
+| fr-type28 | prod | texte de 1650 |
+| fr-type44 | puissance | texte en 18–28 ; texte it 24 |
+| fr-type84 | prod | texte de 1231 ; texte de 309 |
+| fr-type97 | cylindree | base rdw 1.85 |
+| fr-type97 | poids | base rdw 1064 |
+| fr-type97 | prod | texte de 700 ; texte de 500 ; registres (minimum) 1 |
+| fr-type97 | puissance | base rdw 32 |
+| fr-typeai | prod | texte de 18 |
+| fr-typeam | prod | texte de 400 |
+| fr-typeam | puissance | texte it 15 |
+| fr-typeb2 | prod | texte de 598 ; texte de 23 |
+| fr-typec | prod | texte de 595 ; texte de 131 |
+| fr-typed | cylindree | base rdw 0.35 |
+| fr-typed | prod | registres (minimum) 1 |
+| fr-typed | puissance | texte it 4 ; base rdw 7 |
+| fr-typed63l | prod | texte de 80 |
+| fr-typed670 | prod | texte de 84 |
+| fr-typed675 | prod | texte de 32 |
+| fr-typed8 | prod | texte de 99 |
+| fr-typed8100 | prod | texte de 15 |
+| fr-typedm | puissance | texte it 62–80 |
+| fr-typedm | vmax | texte it 115–125 |
+| fr-typedo | puissance | texte it 43 |
+| fr-typedo | vmax | texte it 100 |
+| fr-typedr | prod | texte de 5367 |
+| fr-typedr | puissance | texte it 38 |
+| fr-typeds | prod | texte it 1070 |
+| fr-typeds | puissance | texte it 60 |
+| fr-typeds | vmax | texte it 110 |
+| fr-typee2 | prod | texte de 367 ; texte de 39 ; texte de 3 |
+| fr-typeg | prod | texte de 2500 |
+| fr-typeg | vmax | texte it 110 |
+| fr-typeg2 | puissance | texte it 4 |
+| fr-typeg4 | prod | texte de 16 |
+| fr-typegl | prod | texte it 20 |
+| fr-typegl | puissance | texte it 100 |
+| fr-typeh | puissance | texte it 8 |
+| fr-typeh3 | prod | texte de 136 ; texte de 2 |
+| fr-typem4e | prod | texte de 50 |
+| fr-typep2 | prod | texte de 653 ; texte de 4 |
+| fr-typer | prod | texte de 39 |
+| fr-typeu | puissance | texte it 8 |
+| fr-typeu1 | prod | texte de 1134 ; texte de 4 |
+| fr-typeu2 | prod | texte de 981 ; texte de 3 |
+| fr-typeu3 | prod | texte de 460 ; texte de 3 |
+| fr-typex | cylindree | base rdw 2.19 |
+| fr-typex | poids | base rdw 750 |
+| fr-typex | prod | texte de 912 ; texte de 43 ; registres (minimum) 1 |
+| fr-typex | puissance | base rdw 12 |
+| fr-typex1 | prod | texte de 597 ; texte de 116 |
+| fr-typex12 | prod | texte de 152 |
+| fr-typex14 | prod | texte de 738 ; texte de 5 |
+| fr-typex17 | prod | texte de 204 |
+| fr-typex18 | prod | texte de 30 ; texte de 2 |
+| fr-typex20 | prod | texte de 701 |
+| fr-typex21 | prod | texte de 549 ; texte de 40 ; texte de 8 |
+| fr-typex25 | prod | texte de 881 ; texte de 292 ; texte de 2 |
+| fr-typex26 | prod | texte de 3613 ; texte de 525 |
+| fr-typex29 | prod | texte de 705 ; texte de 10 |
+| fr-typex31 | prod | texte de 1376 ; texte de 489 |
+| fr-typex36 | prod | texte de 1717 ; texte de 875 ; texte de 646 |
+| fr-typex37 | prod | texte de 1391 ; texte de 124 |
+| fr-typex38 | prod | texte de 242 |
+| fr-typex45 | prod | texte de 2725 ; texte de 20 |
+| fr-typex47 | prod | texte de 3015 ; texte de 19 |
+| fr-typex49 | prod | texte de 242 ; texte de 4 |
+| fr-typex5 | prod | texte de 1422 ; texte de 4 |
+| fr-typex54 | prod | texte de 139 ; texte de 2 |
+| fr-typex56 | prod | texte de 76 ; texte de 5 |
+| fr-typex59 | prod | texte de 436 ; texte de 3 |
+| fr-typex7 | prod | texte de 451 |
+| fr-typex8 | prod | texte de 63 ; texte de 62 |
+| fr-typey2 | prod | texte de 59 |
+| fr-vedette2 | cylindree | base rdw 2.16–2.2 |
+| fr-vedette2 | vmax | texte it 130–145 |
+| fr-vlr | cylindree | base rdw 1.96 |
+| fr-voisinc23 | prod | texte de 335 ; texte de 250 ; texte de 70 ; texte de 5 |
+| fr-voisinlaboratoire | prod | texte fr 4 |
+| fr-x19 | poids | base rdw 1140–1180 |
+| fr-x19 | prod | texte de 3020 ; registres (minimum) 2 |
+| fr-03 | acc | aucune |
+| fr-03 | couple | aucune |
+| fr-1000tipla | acc | aucune |
+| fr-1000tipla | couple | aucune |
+| fr-1000tipla | poids | aucune |
+| fr-1000tipla | prod | aucune |
+| fr-1000tipla | puissance | aucune |
+| fr-1000tipla | vmax | aucune |
+| fr-103 | acc | aucune |
+| fr-103 | couple | aucune |
+| fr-103 | poids | aucune |
+| fr-103 | prod | aucune |
+| fr-103 | puissance | aucune |
+| fr-103 | vmax | aucune |
+| fr-12cv | acc | aucune |
+| fr-12cv | couple | aucune |
+| fr-12cv | poids | aucune |
+| fr-12cv | prod | aucune |
+| fr-12cv | puissance | aucune |
+| fr-12cv | vmax | aucune |
+| fr-12cv2 | acc | aucune |
+| fr-12cv2 | couple | aucune |
+| fr-12cv2 | poids | aucune |
+| fr-12cv2 | prod | aucune |
+| fr-12cv2 | puissance | aucune |
+| fr-12cv2 | vmax | aucune |
+| fr-148 | acc | aucune |
+| fr-148 | couple | aucune |
+| fr-148 | poids | aucune |
+| fr-148 | vmax | aucune |
+| fr-15cv | acc | aucune |
+| fr-15cv | couple | aucune |
+| fr-15cv | poids | aucune |
+| fr-15cv | puissance | aucune |
+| fr-15cv | vmax | aucune |
+| fr-171 | acc | aucune |
+| fr-171 | couple | aucune |
+| fr-171 | vmax | aucune |
+| fr-18cv | acc | aucune |
+| fr-18cv | couple | aucune |
+| fr-18cv | poids | aucune |
+| fr-18cv | prod | aucune |
+| fr-18cv | puissance | aucune |
+| fr-18cv | vmax | aucune |
+| fr-18cv2 | acc | aucune |
+| fr-18cv2 | couple | aucune |
+| fr-18cv2 | poids | aucune |
+| fr-18cv2 | prod | aucune |
+| fr-18cv2 | puissance | aucune |
+| fr-18cv2 | vmax | aucune |
+| fr-2lcv | acc | aucune |
+| fr-2lcv | couple | aucune |
+| fr-400 | acc | aucune |
+| fr-400 | couple | aucune |
+| fr-400 | vmax | aucune |
+| fr-560 | couple | aucune |
+| fr-a1eta2 | acc | aucune |
+| fr-a1eta2 | couple | aucune |
+| fr-a1eta2 | puissance | aucune |
+| fr-alfonsoxiii | acc | aucune |
+| fr-alfonsoxiii | couple | aucune |
+| fr-alpinea470 | acc | aucune |
+| fr-alpinea470 | couple | aucune |
+| fr-alpinea470 | poids | aucune |
+| fr-alpinea470 | prod | aucune |
+| fr-alpinea470 | puissance | aucune |
+| fr-alpinea470 | vmax | aucune |
+| fr-am80 | acc | aucune |
+| fr-am80 | couple | aucune |
+| fr-am80 | vmax | aucune |
+| fr-anjou | acc | aucune |
+| fr-artois | acc | aucune |
+| fr-artois | couple | aucune |
+| fr-artois | prod | aucune |
+| fr-astrolab | acc | aucune |
+| fr-astrolab | couple | aucune |
+| fr-astrolab | poids | aucune |
+| fr-astrolab | prod | aucune |
+| fr-astrolab | puissance | aucune |
+| fr-aurus01 | acc | aucune |
+| fr-aurus01 | couple | aucune |
+| fr-aurus01 | poids | aucune |
+| fr-aurus01 | prod | aucune |
+| fr-aurus01 | puissance | aucune |
+| fr-aurus01 | vmax | aucune |
+| fr-avionsvoisinc1 | acc | aucune |
+| fr-avionsvoisinc1 | couple | aucune |
+| fr-avionsvoisinc1 | poids | aucune |
+| fr-avionsvoisinc18 | acc | aucune |
+| fr-avionsvoisinc18 | couple | aucune |
+| fr-avionsvoisinc18 | poids | aucune |
+| fr-avionsvoisinc3 | acc | aucune |
+| fr-avionsvoisinc3 | couple | aucune |
+| fr-b1etb2 | acc | aucune |
+| fr-b1etb2 | couple | aucune |
+| fr-b1etb2 | vmax | aucune |
+| fr-b6 | acc | aucune |
+| fr-b6 | couple | aucune |
+| fr-b6 | poids | aucune |
+| fr-b6 | prod | aucune |
+| fr-b6 | puissance | aucune |
+| fr-b6 | vmax | aucune |
+| fr-barquettehommell | acc | aucune |
+| fr-barquettehommell | couple | aucune |
+| fr-barquettehommell | puissance | aucune |
+| fr-barquettehommell | vmax | aucune |
+| fr-beebeexs | acc | aucune |
+| fr-beebeexs | couple | aucune |
+| fr-beebeexs | poids | aucune |
+| fr-beebeexs | prod | aucune |
+| fr-beebeexs | puissance | aucune |
+| fr-beebeexs | vmax | aucune |
+| fr-brunc91 | acc | aucune |
+| fr-brunc91 | couple | aucune |
+| fr-brunc91 | poids | aucune |
+| fr-brunc91 | prod | aucune |
+| fr-brunc91 | puissance | aucune |
+| fr-brunc91 | vmax | aucune |
+| fr-bugattitype49berline | acc | aucune |
+| fr-bugattitype49berline | couple | aucune |
+| fr-bugattitype49berline | poids | aucune |
+| fr-bugattitype49berline | prod | aucune |
+| fr-bugattitype49berline | puissance | aucune |
+| fr-bugattitype49berline | vmax | aucune |
+| fr-c11 | acc | aucune |
+| fr-c11 | couple | aucune |
+| fr-c11 | poids | aucune |
+| fr-c12 | acc | aucune |
+| fr-c12 | couple | aucune |
+| fr-c12 | poids | aucune |
+| fr-c14 | acc | aucune |
+| fr-c14 | couple | aucune |
+| fr-c20 | acc | aucune |
+| fr-c20 | couple | aucune |
+| fr-c27 | acc | aucune |
+| fr-c27 | couple | aucune |
+| fr-c28 | acc | aucune |
+| fr-c28 | couple | aucune |
+| fr-c3 | acc | aucune |
+| fr-c3 | couple | aucune |
+| fr-c3 | poids | aucune |
+| fr-c3 | puissance | aucune |
+| fr-c3 | vmax | aucune |
+| fr-c30 | acc | aucune |
+| fr-c30 | couple | aucune |
+| fr-c4 | acc | aucune |
+| fr-c4 | couple | aucune |
+| fr-c5 | acc | aucune |
+| fr-c5 | couple | aucune |
+| fr-c5 | poids | aucune |
+| fr-c5 | puissance | aucune |
+| fr-c5 | vmax | aucune |
+| fr-c6 | acc | aucune |
+| fr-c6 | couple | aucune |
+| fr-c8 | acc | aucune |
+| fr-c8 | couple | aucune |
+| fr-carmen | couple | aucune |
+| fr-cc | acc | aucune |
+| fr-cc | couple | aucune |
+| fr-cg1000 | acc | aucune |
+| fr-cg1000 | prod | aucune |
+| fr-cg1200s | acc | aucune |
+| fr-cg1300 | acc | aucune |
+| fr-cgetudor | acc | aucune |
+| fr-cgetudor | couple | aucune |
+| fr-cgetudor | poids | aucune |
+| fr-cgetudor | puissance | aucune |
+| fr-cgetudor | vmax | aucune |
+| fr-cgs | acc | aucune |
+| fr-cgs | couple | aucune |
+| fr-cgs3 | acc | aucune |
+| fr-cgs3 | couple | aucune |
+| fr-charbonneaux | acc | aucune |
+| fr-charbonneaux | couple | aucune |
+| fr-charbonneaux | poids | aucune |
+| fr-charbonneaux | puissance | aucune |
+| fr-charbonneaux | vmax | aucune |
+| fr-chatillonpanhard | acc | aucune |
+| fr-chatillonpanhard | couple | aucune |
+| fr-chatillonpanhard | poids | aucune |
+| fr-chatillonpanhard | vmax | aucune |
+| fr-co | acc | aucune |
+| fr-co | couple | aucune |
+| fr-co | poids | aucune |
+| fr-co | prod | aucune |
+| fr-co | puissance | aucune |
+| fr-co | vmax | aucune |
+| fr-comete | acc | aucune |
+| fr-comete | couple | aucune |
+| fr-compound | acc | aucune |
+| fr-compound | couple | aucune |
+| fr-couragec30lm | acc | aucune |
+| fr-couragec30lm | couple | aucune |
+| fr-couragec30lm | poids | aucune |
+| fr-couragec30lm | prod | aucune |
+| fr-couragec30lm | puissance | aucune |
+| fr-couragec30lm | vmax | aucune |
+| fr-couragec32lm | acc | aucune |
+| fr-couragec32lm | couple | aucune |
+| fr-couragec32lm | poids | aucune |
+| fr-couragec32lm | prod | aucune |
+| fr-couragec32lm | puissance | aucune |
+| fr-couragec32lm | vmax | aucune |
+| fr-couragec34 | acc | aucune |
+| fr-couragec34 | couple | aucune |
+| fr-couragec34 | poids | aucune |
+| fr-couragec34 | prod | aucune |
+| fr-couragec34 | puissance | aucune |
+| fr-couragec34 | vmax | aucune |
+| fr-couragec36 | acc | aucune |
+| fr-couragec36 | couple | aucune |
+| fr-couragec36 | poids | aucune |
+| fr-couragec36 | prod | aucune |
+| fr-couragec36 | puissance | aucune |
+| fr-couragec36 | vmax | aucune |
+| fr-couragec65 | acc | aucune |
+| fr-couragec65 | couple | aucune |
+| fr-couragec65 | prod | aucune |
+| fr-couragelc70 | acc | aucune |
+| fr-couragelc70 | couple | aucune |
+| fr-couragelc70 | poids | aucune |
+| fr-couragelc70 | prod | aucune |
+| fr-couragelc75 | acc | aucune |
+| fr-couragelc75 | couple | aucune |
+| fr-couragelc75 | poids | aucune |
+| fr-couragelc75 | prod | aucune |
+| fr-couragelc75 | puissance | aucune |
+| fr-couragelc75 | vmax | aucune |
+| fr-cs | acc | aucune |
+| fr-cs | couple | aucune |
+| fr-d4 | acc | aucune |
+| fr-d4 | couple | aucune |
+| fr-d4 | prod | aucune |
+| fr-d6 | acc | aucune |
+| fr-d6 | couple | aucune |
+| fr-d8120 | acc | aucune |
+| fr-d8120 | couple | aucune |
+| fr-dauphine11cv | acc | aucune |
+| fr-dauphine11cv | couple | aucune |
+| fr-dauphine11cv | poids | aucune |
+| fr-dbetrenebonnetlemans | acc | aucune |
+| fr-dbetrenebonnetlemans | couple | aucune |
+| fr-dbetrenebonnetlemans | puissance | aucune |
+| fr-di | acc | aucune |
+| fr-di | couple | aucune |
+| fr-ds | acc | aucune |
+| fr-ds | couple | aucune |
+| fr-ds | poids | aucune |
+| fr-ds | puissance | aucune |
+| fr-ds | vmax | aucune |
+| fr-dtruck | acc | aucune |
+| fr-dtruck | couple | aucune |
+| fr-dtruck | poids | aucune |
+| fr-dtruck | prod | aucune |
+| fr-dtruck | puissance | aucune |
+| fr-dtruck | vmax | aucune |
+| fr-dubonnetxenia | acc | aucune |
+| fr-dubonnetxenia | couple | aucune |
+| fr-dubonnetxenia | poids | aucune |
+| fr-duo | acc | aucune |
+| fr-duo | couple | aucune |
+| fr-duo | poids | aucune |
+| fr-duo | puissance | aucune |
+| fr-duqueined08 | acc | aucune |
+| fr-duqueined08 | couple | aucune |
+| fr-duqueined08 | prod | aucune |
+| fr-duqueined08 | vmax | aucune |
+| fr-dynamic | acc | aucune |
+| fr-dynamic | couple | aucune |
+| fr-exagonfurtiveegt | prod | aucune |
+| fr-excellence | acc | aucune |
+| fr-excellence | couple | aucune |
+| fr-express | acc | aucune |
+| fr-f16 | prod | aucune |
+| fr-f16turbo | prod | aucune |
+| fr-facel6 | acc | aucune |
+| fr-facel6 | couple | aucune |
+| fr-facel6 | poids | aucune |
+| fr-faceliii | acc | aucune |
+| fr-faceliii | couple | aucune |
+| fr-fordabeille | acc | aucune |
+| fr-fordabeille | couple | aucune |
+| fr-fordabeille | poids | aucune |
+| fr-fordabeille | prod | aucune |
+| fr-fordabeille | puissance | aucune |
+| fr-fordabeille | vmax | aucune |
+| fr-fordvendome | couple | aucune |
+| fr-fv2etfv2b | acc | aucune |
+| fr-fv2etfv2b | couple | aucune |
+| fr-fv2etfv2b | prod | aucune |
+| fr-fv2etfv2b | puissance | aucune |
+| fr-fv3etfv3b | acc | aucune |
+| fr-fv3etfv3b | couple | aucune |
+| fr-fv3etfv3b | prod | aucune |
+| fr-fv3etfv3b | puissance | aucune |
+| fr-fv4 | acc | aucune |
+| fr-fv4 | couple | aucune |
+| fr-gckeblast1 | acc | aucune |
+| fr-gckeblast1 | couple | aucune |
+| fr-gckeblast1 | poids | aucune |
+| fr-gckeblast1 | prod | aucune |
+| fr-gckeblast1 | puissance | aucune |
+| fr-gckeblast1 | vmax | aucune |
+| fr-gregoirecgetudorcabriole | acc | aucune |
+| fr-gregoirecgetudorcabriole | couple | aucune |
+| fr-gregoirecgetudorcabriole | poids | aucune |
+| fr-gregoirecgetudorcabriole | prod | aucune |
+| fr-gregoirecgetudorcabriole | puissance | aucune |
+| fr-gregoirecgetudorcabriole | vmax | aucune |
+| fr-hemera | prod | aucune |
+| fr-hermessimplex90cvbiplace | acc | aucune |
+| fr-hermessimplex90cvbiplace | couple | aucune |
+| fr-hermessimplex90cvbiplace | poids | aucune |
+| fr-hermessimplex90cvbiplace | prod | aucune |
+| fr-hermessimplex90cvbiplace | puissance | aucune |
+| fr-hermessimplex90cvbiplace | vmax | aucune |
+| fr-hispanosuizahs26 | acc | aucune |
+| fr-hispanosuizahs26 | couple | aucune |
+| fr-hs21gts | acc | aucune |
+| fr-hs21gts | poids | aucune |
+| fr-hs21gts | prod | aucune |
+| fr-hs21gts | vmax | aucune |
+| fr-j12 | acc | aucune |
+| fr-j12 | couple | aucune |
+| fr-js2r | acc | aucune |
+| fr-js2r | couple | aucune |
+| fr-js2r | prod | aucune |
+| fr-js2r | vmax | aucune |
+| fr-js468 | acc | aucune |
+| fr-js468 | couple | aucune |
+| fr-js468 | prod | aucune |
+| fr-js468 | puissance | aucune |
+| fr-js60 | acc | aucune |
+| fr-js60 | couple | aucune |
+| fr-js60 | poids | aucune |
+| fr-js60 | prod | aucune |
+| fr-js60 | puissance | aucune |
+| fr-k6 | acc | aucune |
+| fr-k6 | couple | aucune |
+| fr-k8 | acc | aucune |
+| fr-k8 | couple | aucune |
+| fr-k8 | poids | aucune |
+| fr-k8 | prod | aucune |
+| fr-k8 | vmax | aucune |
+| fr-labagnole | acc | aucune |
+| fr-labagnole | couple | aucune |
+| fr-labagnole | prod | aucune |
+| fr-leclair | acc | aucune |
+| fr-leclair | couple | aucune |
+| fr-leclair | vmax | aucune |
+| fr-leonbolleeg3 | acc | aucune |
+| fr-leonbolleeg3 | couple | aucune |
+| fr-leonbolleeg3 | prod | aucune |
+| fr-ligierjsp325 | acc | aucune |
+| fr-ligierjsp325 | couple | aucune |
+| fr-ligierjsp325 | poids | aucune |
+| fr-ligierjsp325 | vmax | aucune |
+| fr-lorrainesport | acc | aucune |
+| fr-lorrainesport | couple | aucune |
+| fr-lorrainesport | poids | aucune |
+| fr-lorrainesport | prod | aucune |
+| fr-lorrainesport | puissance | aucune |
+| fr-lorrainesport | vmax | aucune |
+| fr-m | acc | aucune |
+| fr-m | couple | aucune |
+| fr-m | prod | aucune |
+| fr-m2 | acc | aucune |
+| fr-m2 | couple | aucune |
+| fr-m2 | puissance | aucune |
+| fr-m2 | vmax | aucune |
+| fr-m201 | acc | aucune |
+| fr-m2a | acc | aucune |
+| fr-m2a | couple | aucune |
+| fr-m2a | poids | aucune |
+| fr-m2a | prod | aucune |
+| fr-m2a | puissance | aucune |
+| fr-m2a | vmax | aucune |
+| fr-m2e | acc | aucune |
+| fr-m2e | couple | aucune |
+| fr-m2e | puissance | aucune |
+| fr-m2e | vmax | aucune |
+| fr-m2f | acc | aucune |
+| fr-m2f | couple | aucune |
+| fr-m2f | poids | aucune |
+| fr-m2f | puissance | aucune |
+| fr-m2f | vmax | aucune |
+| fr-m3 | acc | aucune |
+| fr-m3 | couple | aucune |
+| fr-m3 | poids | aucune |
+| fr-m3 | puissance | aucune |
+| fr-m3 | vmax | aucune |
+| fr-mpmerelis | acc | aucune |
+| fr-mpmerelis | prod | aucune |
+| fr-mpmerelis | vmax | aucune |
+| fr-multitruck | acc | aucune |
+| fr-multitruck | couple | aucune |
+| fr-multitruck | poids | aucune |
+| fr-multitruck | prod | aucune |
+| fr-multitruck | puissance | aucune |
+| fr-multitruck | vmax | aucune |
+| fr-myli | acc | aucune |
+| fr-myli | couple | aucune |
+| fr-myli | prod | aucune |
+| fr-myli | puissance | aucune |
+| fr-optima | acc | aucune |
+| fr-optima | couple | aucune |
+| fr-optima | poids | aucune |
+| fr-optima | prod | aucune |
+| fr-panhardcs | acc | aucune |
+| fr-panhardcs | couple | aucune |
+| fr-panhardcs | poids | aucune |
+| fr-panhardcs | puissance | aucune |
+| fr-panhardcs | vmax | aucune |
+| fr-panhardetlevassortypex46 | acc | aucune |
+| fr-panhardetlevassortypex46 | couple | aucune |
+| fr-panhardetlevassortypex46 | poids | aucune |
+| fr-panhardetlevassortypex46 | puissance | aucune |
+| fr-panhardetlevassortypex46 | vmax | aucune |
+| fr-panhardgenty24hp | acc | aucune |
+| fr-panhardgenty24hp | couple | aucune |
+| fr-panhardgenty24hp | poids | aucune |
+| fr-panhardgenty24hp | vmax | aucune |
+| fr-panhardjunior | acc | aucune |
+| fr-panhardjunior | couple | aucune |
+| fr-panhardk14 | acc | aucune |
+| fr-panhardk14 | couple | aucune |
+| fr-panhardk14 | poids | aucune |
+| fr-panhardk14 | vmax | aucune |
+| fr-pegase | acc | aucune |
+| fr-pegase | couple | aucune |
+| fr-pegase | prod | aucune |
+| fr-pescarolo01 | acc | aucune |
+| fr-pescarolo01 | couple | aucune |
+| fr-pescarolo01 | vmax | aucune |
+| fr-pescarolo03 | acc | aucune |
+| fr-pescarolo03 | couple | aucune |
+| fr-pescarolo03 | vmax | aucune |
+| fr-plr | acc | aucune |
+| fr-plr | couple | aucune |
+| fr-plr | poids | aucune |
+| fr-plr | prod | aucune |
+| fr-plr | puissance | aucune |
+| fr-plr | vmax | aucune |
+| fr-randonnee | acc | aucune |
+| fr-randonnee | couple | aucune |
+| fr-rebellionrone | acc | aucune |
+| fr-rebellionrone | couple | aucune |
+| fr-rebellionrone | poids | aucune |
+| fr-rebellionrone | prod | aucune |
+| fr-rebellionrone | puissance | aucune |
+| fr-rebellionrone | vmax | aucune |
+| fr-s4 | acc | aucune |
+| fr-s4 | couple | aucune |
+| fr-simca2000 | acc | aucune |
+| fr-simca2000 | couple | aucune |
+| fr-simca2000 | prod | aucune |
+| fr-sparkodyssey21 | acc | aucune |
+| fr-sparkodyssey21 | prod | aucune |
+| fr-t14 | acc | aucune |
+| fr-t14 | couple | aucune |
+| fr-t14america | acc | aucune |
+| fr-t14america | couple | aucune |
+| fr-t14america | poids | aucune |
+| fr-t14america | prod | aucune |
+| fr-t14america | puissance | aucune |
+| fr-t14america | vmax | aucune |
+| fr-t14ls | acc | aucune |
+| fr-t14ls | couple | aucune |
+| fr-t14ls | poids | aucune |
+| fr-t14ls | prod | aucune |
+| fr-t14ls | puissance | aucune |
+| fr-t14ls | vmax | aucune |
+| fr-t23 | acc | aucune |
+| fr-t23 | couple | aucune |
+| fr-t23 | poids | aucune |
+| fr-t23 | prod | aucune |
+| fr-talbolagot120 | acc | aucune |
+| fr-talbolagot120 | couple | aucune |
+| fr-talbolagot120 | poids | aucune |
+| fr-talbolagot120 | prod | aucune |
+| fr-talbotbaby | acc | aucune |
+| fr-talbotbaby | couple | aucune |
+| fr-talbotbaby | prod | aucune |
+| fr-talbotdarracq56 | acc | aucune |
+| fr-talbotdarracq56 | couple | aucune |
+| fr-talbotdarracq56 | prod | aucune |
+| fr-talbotdarracq56 | puissance | aucune |
+| fr-talbotdarracq56 | vmax | aucune |
+| fr-talbottypet4minor | acc | aucune |
+| fr-talbottypet4minor | couple | aucune |
+| fr-talbottypet4minor | poids | aucune |
+| fr-talbottypet4minor | prod | aucune |
+| fr-talbottypet4minor | vmax | aucune |
+| fr-track | acc | aucune |
+| fr-type0 | acc | aucune |
+| fr-type0 | couple | aucune |
+| fr-type0 | poids | aucune |
+| fr-type0 | puissance | aucune |
+| fr-type0 | vmax | aucune |
+| fr-type0a | acc | aucune |
+| fr-type0a | couple | aucune |
+| fr-type0a | poids | aucune |
+| fr-type0a | puissance | aucune |
+| fr-type0a | vmax | aucune |
+| fr-type1 | acc | aucune |
+| fr-type1 | couple | aucune |
+| fr-type10 | acc | aucune |
+| fr-type10 | couple | aucune |
+| fr-type10 | poids | aucune |
+| fr-type10 | vmax | aucune |
+| fr-type105 | acc | aucune |
+| fr-type105 | couple | aucune |
+| fr-type105 | poids | aucune |
+| fr-type105 | prod | aucune |
+| fr-type105 | puissance | aucune |
+| fr-type105 | vmax | aucune |
+| fr-type11 | acc | aucune |
+| fr-type11 | couple | aucune |
+| fr-type11 | poids | aucune |
+| fr-type11 | vmax | aucune |
+| fr-type112 | acc | aucune |
+| fr-type112 | couple | aucune |
+| fr-type112 | poids | aucune |
+| fr-type112 | puissance | aucune |
+| fr-type112 | vmax | aucune |
+| fr-type122 | acc | aucune |
+| fr-type122 | couple | aucune |
+| fr-type122 | poids | aucune |
+| fr-type122 | puissance | aucune |
+| fr-type122 | vmax | aucune |
+| fr-type134 | acc | aucune |
+| fr-type134 | couple | aucune |
+| fr-type134 | poids | aucune |
+| fr-type135dubosgascogne | acc | aucune |
+| fr-type135dubosgascogne | couple | aucune |
+| fr-type135dubosgascogne | prod | aucune |
+| fr-type135s | acc | aucune |
+| fr-type135s | couple | aucune |
+| fr-type135s | poids | aucune |
+| fr-type135s | prod | aucune |
+| fr-type135s | puissance | aucune |
+| fr-type135s | vmax | aucune |
+| fr-type15b | acc | aucune |
+| fr-type15b | couple | aucune |
+| fr-type15b | poids | aucune |
+| fr-type15b | prod | aucune |
+| fr-type15b | puissance | aucune |
+| fr-type15b | vmax | aucune |
+| fr-type15s8 | acc | aucune |
+| fr-type15s8 | couple | aucune |
+| fr-type165 | acc | aucune |
+| fr-type165 | couple | aucune |
+| fr-type178 | acc | aucune |
+| fr-type178 | couple | aucune |
+| fr-type178 | poids | aucune |
+| fr-type178 | puissance | aucune |
+| fr-type178 | vmax | aucune |
+| fr-type180 | acc | aucune |
+| fr-type180 | couple | aucune |
+| fr-type180 | poids | aucune |
+| fr-type180 | puissance | aucune |
+| fr-type180 | vmax | aucune |
+| fr-type2 | acc | aucune |
+| fr-type2 | couple | aucune |
+| fr-type2 | poids | aucune |
+| fr-type2 | puissance | aucune |
+| fr-type2 | vmax | aucune |
+| fr-type235 | acc | aucune |
+| fr-type235 | couple | aucune |
+| fr-type28 | acc | aucune |
+| fr-type28 | couple | aucune |
+| fr-type28 | poids | aucune |
+| fr-type28 | puissance | aucune |
+| fr-type28 | vmax | aucune |
+| fr-type32 | acc | aucune |
+| fr-type32 | couple | aucune |
+| fr-type32 | poids | aucune |
+| fr-type32 | prod | aucune |
+| fr-type38 | acc | aucune |
+| fr-type38 | couple | aucune |
+| fr-type38 | poids | aucune |
+| fr-type38 | prod | aucune |
+| fr-type38 | puissance | aucune |
+| fr-type38 | vmax | aucune |
+| fr-type44 | acc | aucune |
+| fr-type44 | couple | aucune |
+| fr-type44 | poids | aucune |
+| fr-type44 | prod | aucune |
+| fr-type44 | vmax | aucune |
+| fr-type47 | acc | aucune |
+| fr-type47 | couple | aucune |
+| fr-type47 | poids | aucune |
+| fr-type47 | prod | aucune |
+| fr-type47 | puissance | aucune |
+| fr-type47 | vmax | aucune |
+| fr-type58 | acc | aucune |
+| fr-type58 | couple | aucune |
+| fr-type58 | poids | aucune |
+| fr-type58 | prod | aucune |
+| fr-type58 | puissance | aucune |
+| fr-type58 | vmax | aucune |
+| fr-type80 | acc | aucune |
+| fr-type80 | couple | aucune |
+| fr-type80 | poids | aucune |
+| fr-type80 | prod | aucune |
+| fr-type80 | puissance | aucune |
+| fr-type80 | vmax | aucune |
+| fr-type84 | acc | aucune |
+| fr-type84 | couple | aucune |
+| fr-type84 | poids | aucune |
+| fr-type84 | puissance | aucune |
+| fr-type84 | vmax | aucune |
+| fr-type87 | acc | aucune |
+| fr-type87 | couple | aucune |
+| fr-type87 | poids | aucune |
+| fr-type87 | prod | aucune |
+| fr-type87 | puissance | aucune |
+| fr-type87 | vmax | aucune |
+| fr-type89 | acc | aucune |
+| fr-type89 | couple | aucune |
+| fr-type89 | poids | aucune |
+| fr-type89 | prod | aucune |
+| fr-type89 | puissance | aucune |
+| fr-type89 | vmax | aucune |
+| fr-type97 | acc | aucune |
+| fr-type97 | couple | aucune |
+| fr-type97 | vmax | aucune |
+| fr-typea | acc | aucune |
+| fr-typea | couple | aucune |
+| fr-typea | vmax | aucune |
+| fr-typeab | acc | aucune |
+| fr-typeab | couple | aucune |
+| fr-typeab | vmax | aucune |
+| fr-typeac | acc | aucune |
+| fr-typeac | couple | aucune |
+| fr-typeac | poids | aucune |
+| fr-typeac | prod | aucune |
+| fr-typeac | puissance | aucune |
+| fr-typeac | vmax | aucune |
+| fr-typead | acc | aucune |
+| fr-typead | couple | aucune |
+| fr-typead | poids | aucune |
+| fr-typead | prod | aucune |
+| fr-typead | puissance | aucune |
+| fr-typead | vmax | aucune |
+| fr-typeae | acc | aucune |
+| fr-typeae | couple | aucune |
+| fr-typeae | poids | aucune |
+| fr-typeae | prod | aucune |
+| fr-typeae | puissance | aucune |
+| fr-typeae | vmax | aucune |
+| fr-typeai | acc | aucune |
+| fr-typeai | couple | aucune |
+| fr-typeai | poids | aucune |
+| fr-typeai | puissance | aucune |
+| fr-typeai | vmax | aucune |
+| fr-typeam | acc | aucune |
+| fr-typeam | couple | aucune |
+| fr-typeam | poids | aucune |
+| fr-typeam | vmax | aucune |
+| fr-typeb | acc | aucune |
+| fr-typeb | couple | aucune |
+| fr-typeb | prod | aucune |
+| fr-typeb | puissance | aucune |
+| fr-typeb | vmax | aucune |
+| fr-typeb2 | acc | aucune |
+| fr-typeb2 | couple | aucune |
+| fr-typeb2 | poids | aucune |
+| fr-typeb2 | puissance | aucune |
+| fr-typeb2 | vmax | aucune |
+| fr-typebi | acc | aucune |
+| fr-typebi | couple | aucune |
+| fr-typebi | poids | aucune |
+| fr-typebi | prod | aucune |
+| fr-typebi | puissance | aucune |
+| fr-typebi | vmax | aucune |
+| fr-typebk | acc | aucune |
+| fr-typebk | couple | aucune |
+| fr-typebk | poids | aucune |
+| fr-typebk | prod | aucune |
+| fr-typebk | puissance | aucune |
+| fr-typebk | vmax | aucune |
+| fr-typec | acc | aucune |
+| fr-typec | couple | aucune |
+| fr-typec | poids | aucune |
+| fr-typec | puissance | aucune |
+| fr-typec | vmax | aucune |
+| fr-typeco | acc | aucune |
+| fr-typeco | couple | aucune |
+| fr-typed | acc | aucune |
+| fr-typed | couple | aucune |
+| fr-typed | vmax | aucune |
+| fr-typed2 | acc | aucune |
+| fr-typed2 | couple | aucune |
+| fr-typed2 | poids | aucune |
+| fr-typed2 | prod | aucune |
+| fr-typed2 | puissance | aucune |
+| fr-typed2 | vmax | aucune |
+| fr-typed6 | acc | aucune |
+| fr-typed6 | couple | aucune |
+| fr-typed6 | poids | aucune |
+| fr-typed6 | prod | aucune |
+| fr-typed6 | puissance | aucune |
+| fr-typed6 | vmax | aucune |
+| fr-typed611 | acc | aucune |
+| fr-typed611 | couple | aucune |
+| fr-typed611 | poids | aucune |
+| fr-typed611 | prod | aucune |
+| fr-typed611 | puissance | aucune |
+| fr-typed611 | vmax | aucune |
+| fr-typed63l | acc | aucune |
+| fr-typed63l | couple | aucune |
+| fr-typed63l | poids | aucune |
+| fr-typed63l | puissance | aucune |
+| fr-typed63l | vmax | aucune |
+| fr-typed660 | acc | aucune |
+| fr-typed660 | couple | aucune |
+| fr-typed660 | poids | aucune |
+| fr-typed660 | prod | aucune |
+| fr-typed660 | puissance | aucune |
+| fr-typed660 | vmax | aucune |
+| fr-typed670 | acc | aucune |
+| fr-typed670 | couple | aucune |
+| fr-typed670 | poids | aucune |
+| fr-typed670 | puissance | aucune |
+| fr-typed670 | vmax | aucune |
+| fr-typed675 | acc | aucune |
+| fr-typed675 | couple | aucune |
+| fr-typed675 | poids | aucune |
+| fr-typed675 | puissance | aucune |
+| fr-typed675 | vmax | aucune |
+| fr-typed8 | acc | aucune |
+| fr-typed8 | couple | aucune |
+| fr-typed8 | poids | aucune |
+| fr-typed8 | puissance | aucune |
+| fr-typed8 | vmax | aucune |
+| fr-typed8100 | acc | aucune |
+| fr-typed8100 | couple | aucune |
+| fr-typed8100 | poids | aucune |
+| fr-typed8100 | puissance | aucune |
+| fr-typed8100 | vmax | aucune |
+| fr-typed8105 | acc | aucune |
+| fr-typed8105 | couple | aucune |
+| fr-typed8105 | poids | aucune |
+| fr-typed8105 | prod | aucune |
+| fr-typed8105 | puissance | aucune |
+| fr-typed8105 | vmax | aucune |
+| fr-typed815 | acc | aucune |
+| fr-typed815 | couple | aucune |
+| fr-typed815 | poids | aucune |
+| fr-typed815 | prod | aucune |
+| fr-typed815 | puissance | aucune |
+| fr-typed815 | vmax | aucune |
+| fr-typede | acc | aucune |
+| fr-typede | couple | aucune |
+| fr-typede | poids | aucune |
+| fr-typede | prod | aucune |
+| fr-typede | puissance | aucune |
+| fr-typede | vmax | aucune |
+| fr-typedh | acc | aucune |
+| fr-typedh | couple | aucune |
+| fr-typedh | poids | aucune |
+| fr-typedh | prod | aucune |
+| fr-typedh | puissance | aucune |
+| fr-typedh | vmax | aucune |
+| fr-typedm | acc | aucune |
+| fr-typedm | couple | aucune |
+| fr-typedm | prod | aucune |
+| fr-typedo | acc | aucune |
+| fr-typedo | couple | aucune |
+| fr-typedo | poids | aucune |
+| fr-typedo | prod | aucune |
+| fr-typedr | acc | aucune |
+| fr-typedr | couple | aucune |
+| fr-typedr | poids | aucune |
+| fr-typedr | vmax | aucune |
+| fr-typeds | acc | aucune |
+| fr-typeds | couple | aucune |
+| fr-typee | acc | aucune |
+| fr-typee | couple | aucune |
+| fr-typee | prod | aucune |
+| fr-typee | puissance | aucune |
+| fr-typee | vmax | aucune |
+| fr-typee2 | acc | aucune |
+| fr-typee2 | couple | aucune |
+| fr-typee2 | poids | aucune |
+| fr-typee2 | puissance | aucune |
+| fr-typee2 | vmax | aucune |
+| fr-typeex | acc | aucune |
+| fr-typeex | couple | aucune |
+| fr-typeex | poids | aucune |
+| fr-typeex | prod | aucune |
+| fr-typeex | puissance | aucune |
+| fr-typeex | vmax | aucune |
+| fr-typef | acc | aucune |
+| fr-typef | couple | aucune |
+| fr-typef | prod | aucune |
+| fr-typef | vmax | aucune |
+| fr-typefc | acc | aucune |
+| fr-typefc | couple | aucune |
+| fr-typefc | poids | aucune |
+| fr-typefc | prod | aucune |
+| fr-typefc | puissance | aucune |
+| fr-typefc | vmax | aucune |
+| fr-typefx | acc | aucune |
+| fr-typefx | couple | aucune |
+| fr-typefx | poids | aucune |
+| fr-typefx | prod | aucune |
+| fr-typefx | puissance | aucune |
+| fr-typefx | vmax | aucune |
+| fr-typeg | acc | aucune |
+| fr-typeg | couple | aucune |
+| fr-typeg | puissance | aucune |
+| fr-typeg2 | acc | aucune |
+| fr-typeg2 | couple | aucune |
+| fr-typeg2 | vmax | aucune |
+| fr-typeg3 | acc | aucune |
+| fr-typeg3 | couple | aucune |
+| fr-typeg3 | poids | aucune |
+| fr-typeg3 | prod | aucune |
+| fr-typeg3 | puissance | aucune |
+| fr-typeg3 | vmax | aucune |
+| fr-typeg4 | acc | aucune |
+| fr-typeg4 | couple | aucune |
+| fr-typeg4 | poids | aucune |
+| fr-typeg4 | puissance | aucune |
+| fr-typeg4 | vmax | aucune |
+| fr-typegl | acc | aucune |
+| fr-typegl | couple | aucune |
+| fr-typegl | poids | aucune |
+| fr-typegl | vmax | aucune |
+| fr-typeh | acc | aucune |
+| fr-typeh | couple | aucune |
+| fr-typeh | poids | aucune |
+| fr-typeh | vmax | aucune |
+| fr-typeh2 | acc | aucune |
+| fr-typeh2 | couple | aucune |
+| fr-typeh2 | poids | aucune |
+| fr-typeh2 | prod | aucune |
+| fr-typeh2 | puissance | aucune |
+| fr-typeh2 | vmax | aucune |
+| fr-typeh3 | acc | aucune |
+| fr-typeh3 | couple | aucune |
+| fr-typeh3 | poids | aucune |
+| fr-typeh3 | puissance | aucune |
+| fr-typeh3 | vmax | aucune |
+| fr-typej | acc | aucune |
+| fr-typej | couple | aucune |
+| fr-typej | poids | aucune |
+| fr-typej | prod | aucune |
+| fr-typej | puissance | aucune |
+| fr-typej | vmax | aucune |
+| fr-typej2 | acc | aucune |
+| fr-typej2 | couple | aucune |
+| fr-typej2 | poids | aucune |
+| fr-typej2 | prod | aucune |
+| fr-typej2 | puissance | aucune |
+| fr-typej2 | vmax | aucune |
+| fr-typek6 | acc | aucune |
+| fr-typek6 | couple | aucune |
+| fr-typek6 | poids | aucune |
+| fr-typek6 | prod | aucune |
+| fr-typek6 | puissance | aucune |
+| fr-typek6 | vmax | aucune |
+| fr-typelf | acc | aucune |
+| fr-typelf | couple | aucune |
+| fr-typelf | poids | aucune |
+| fr-typelf | prod | aucune |
+| fr-typelf | puissance | aucune |
+| fr-typelf | vmax | aucune |
+| fr-typem4e | acc | aucune |
+| fr-typem4e | couple | aucune |
+| fr-typem4e | poids | aucune |
+| fr-typem4e | puissance | aucune |
+| fr-typem4e | vmax | aucune |
+| fr-typeo6torpedo | acc | aucune |
+| fr-typeo6torpedo | couple | aucune |
+| fr-typeo6torpedo | poids | aucune |
+| fr-typeo6torpedo | prod | aucune |
+| fr-typeo6torpedo | puissance | aucune |
+| fr-typeo6torpedo | vmax | aucune |
+| fr-typep | acc | aucune |
+| fr-typep | couple | aucune |
+| fr-typep | poids | aucune |
+| fr-typep | prod | aucune |
+| fr-typep | puissance | aucune |
+| fr-typep | vmax | aucune |
+| fr-typep2 | acc | aucune |
+| fr-typep2 | couple | aucune |
+| fr-typep2 | poids | aucune |
+| fr-typep2 | puissance | aucune |
+| fr-typep2 | vmax | aucune |
+| fr-typep2c | acc | aucune |
+| fr-typep2c | couple | aucune |
+| fr-typep2c | poids | aucune |
+| fr-typep2c | prod | aucune |
+| fr-typep2c | puissance | aucune |
+| fr-typep2c | vmax | aucune |
+| fr-typer | acc | aucune |
+| fr-typer | couple | aucune |
+| fr-typer | poids | aucune |
+| fr-typer | puissance | aucune |
+| fr-typer | vmax | aucune |
+| fr-types | acc | aucune |
+| fr-types | couple | aucune |
+| fr-types | poids | aucune |
+| fr-types | prod | aucune |
+| fr-types | puissance | aucune |
+| fr-types | vmax | aucune |
+| fr-typesmhi | acc | aucune |
+| fr-typesmhi | couple | aucune |
+| fr-typesmhi | poids | aucune |
+| fr-typesmhi | prod | aucune |
+| fr-typesmhi | puissance | aucune |
+| fr-typesmhi | vmax | aucune |
+| fr-typet | acc | aucune |
+| fr-typet | couple | aucune |
+| fr-typet | poids | aucune |
+| fr-typet | prod | aucune |
+| fr-typet | puissance | aucune |
+| fr-typet | vmax | aucune |
+| fr-typetr | acc | aucune |
+| fr-typetr | couple | aucune |
+| fr-typetr | poids | aucune |
+| fr-typetr | prod | aucune |
+| fr-typetr | puissance | aucune |
+| fr-typetr | vmax | aucune |
+| fr-typeu | acc | aucune |
+| fr-typeu | couple | aucune |
+| fr-typeu | poids | aucune |
+| fr-typeu | prod | aucune |
+| fr-typeu | vmax | aucune |
+| fr-typeu1 | acc | aucune |
+| fr-typeu1 | couple | aucune |
+| fr-typeu1 | poids | aucune |
+| fr-typeu1 | puissance | aucune |
+| fr-typeu1 | vmax | aucune |
+| fr-typeu2 | acc | aucune |
+| fr-typeu2 | couple | aucune |
+| fr-typeu2 | poids | aucune |
+| fr-typeu2 | puissance | aucune |
+| fr-typeu2 | vmax | aucune |
+| fr-typeu3 | acc | aucune |
+| fr-typeu3 | couple | aucune |
+| fr-typeu3 | poids | aucune |
+| fr-typeu3 | puissance | aucune |
+| fr-typeu3 | vmax | aucune |
+| fr-typex | acc | aucune |
+| fr-typex | couple | aucune |
+| fr-typex | vmax | aucune |
+| fr-typex1 | acc | aucune |
+| fr-typex1 | couple | aucune |
+| fr-typex1 | poids | aucune |
+| fr-typex1 | puissance | aucune |
+| fr-typex1 | vmax | aucune |
+| fr-typex12 | acc | aucune |
+| fr-typex12 | couple | aucune |
+| fr-typex12 | poids | aucune |
+| fr-typex12 | puissance | aucune |
+| fr-typex12 | vmax | aucune |
+| fr-typex14 | acc | aucune |
+| fr-typex14 | couple | aucune |
+| fr-typex14 | poids | aucune |
+| fr-typex14 | puissance | aucune |
+| fr-typex14 | vmax | aucune |
+| fr-typex17 | acc | aucune |
+| fr-typex17 | couple | aucune |
+| fr-typex17 | poids | aucune |
+| fr-typex17 | puissance | aucune |
+| fr-typex17 | vmax | aucune |
+| fr-typex18 | acc | aucune |
+| fr-typex18 | couple | aucune |
+| fr-typex18 | poids | aucune |
+| fr-typex18 | puissance | aucune |
+| fr-typex18 | vmax | aucune |
+| fr-typex20 | acc | aucune |
+| fr-typex20 | couple | aucune |
+| fr-typex20 | poids | aucune |
+| fr-typex20 | puissance | aucune |
+| fr-typex20 | vmax | aucune |
+| fr-typex21 | acc | aucune |
+| fr-typex21 | couple | aucune |
+| fr-typex21 | poids | aucune |
+| fr-typex21 | puissance | aucune |
+| fr-typex21 | vmax | aucune |
+| fr-typex25 | acc | aucune |
+| fr-typex25 | couple | aucune |
+| fr-typex25 | poids | aucune |
+| fr-typex25 | puissance | aucune |
+| fr-typex25 | vmax | aucune |
+| fr-typex26 | acc | aucune |
+| fr-typex26 | couple | aucune |
+| fr-typex26 | poids | aucune |
+| fr-typex26 | puissance | aucune |
+| fr-typex26 | vmax | aucune |
+| fr-typex29 | acc | aucune |
+| fr-typex29 | couple | aucune |
+| fr-typex29 | poids | aucune |
+| fr-typex29 | puissance | aucune |
+| fr-typex29 | vmax | aucune |
+| fr-typex31 | acc | aucune |
+| fr-typex31 | couple | aucune |
+| fr-typex31 | poids | aucune |
+| fr-typex31 | puissance | aucune |
+| fr-typex31 | vmax | aucune |
+| fr-typex36 | acc | aucune |
+| fr-typex36 | couple | aucune |
+| fr-typex36 | poids | aucune |
+| fr-typex36 | puissance | aucune |
+| fr-typex36 | vmax | aucune |
+| fr-typex37 | acc | aucune |
+| fr-typex37 | couple | aucune |
+| fr-typex37 | poids | aucune |
+| fr-typex37 | puissance | aucune |
+| fr-typex37 | vmax | aucune |
+| fr-typex38 | acc | aucune |
+| fr-typex38 | couple | aucune |
+| fr-typex38 | poids | aucune |
+| fr-typex38 | puissance | aucune |
+| fr-typex38 | vmax | aucune |
+| fr-typex45 | acc | aucune |
+| fr-typex45 | couple | aucune |
+| fr-typex45 | poids | aucune |
+| fr-typex45 | puissance | aucune |
+| fr-typex45 | vmax | aucune |
+| fr-typex47 | acc | aucune |
+| fr-typex47 | couple | aucune |
+| fr-typex47 | poids | aucune |
+| fr-typex47 | puissance | aucune |
+| fr-typex47 | vmax | aucune |
+| fr-typex49 | acc | aucune |
+| fr-typex49 | couple | aucune |
+| fr-typex49 | poids | aucune |
+| fr-typex49 | puissance | aucune |
+| fr-typex49 | vmax | aucune |
+| fr-typex5 | acc | aucune |
+| fr-typex5 | couple | aucune |
+| fr-typex5 | poids | aucune |
+| fr-typex5 | puissance | aucune |
+| fr-typex5 | vmax | aucune |
+| fr-typex54 | acc | aucune |
+| fr-typex54 | couple | aucune |
+| fr-typex54 | poids | aucune |
+| fr-typex54 | puissance | aucune |
+| fr-typex54 | vmax | aucune |
+| fr-typex56 | acc | aucune |
+| fr-typex56 | couple | aucune |
+| fr-typex56 | poids | aucune |
+| fr-typex56 | puissance | aucune |
+| fr-typex56 | vmax | aucune |
+| fr-typex59 | acc | aucune |
+| fr-typex59 | couple | aucune |
+| fr-typex59 | poids | aucune |
+| fr-typex59 | puissance | aucune |
+| fr-typex59 | vmax | aucune |
+| fr-typex7 | acc | aucune |
+| fr-typex7 | couple | aucune |
+| fr-typex7 | poids | aucune |
+| fr-typex7 | puissance | aucune |
+| fr-typex7 | vmax | aucune |
+| fr-typex8 | acc | aucune |
+| fr-typex8 | couple | aucune |
+| fr-typex8 | poids | aucune |
+| fr-typex8 | puissance | aucune |
+| fr-typex8 | vmax | aucune |
+| fr-typey | acc | aucune |
+| fr-typey | couple | aucune |
+| fr-typey | poids | aucune |
+| fr-typey | prod | aucune |
+| fr-typey | puissance | aucune |
+| fr-typey | vmax | aucune |
+| fr-typey2 | acc | aucune |
+| fr-typey2 | couple | aucune |
+| fr-typey2 | poids | aucune |
+| fr-typey2 | puissance | aucune |
+| fr-typey2 | vmax | aucune |
+| fr-typezc | acc | aucune |
+| fr-typezc | couple | aucune |
+| fr-typezc | poids | aucune |
+| fr-typezc | prod | aucune |
+| fr-typezc | puissance | aucune |
+| fr-typezc | vmax | aucune |
+| fr-v10supercharged | prod | aucune |
+| fr-vaillantegranddefi | acc | aucune |
+| fr-vaillantegranddefi | vmax | aucune |
+| fr-vedette2 | acc | aucune |
+| fr-vedette2 | couple | aucune |
+| fr-versaillesfrance | acc | aucune |
+| fr-versaillesfrance | couple | aucune |
+| fr-versaillesfrance | poids | aucune |
+| fr-versaillesfrance | prod | aucune |
+| fr-versaillesfrance | puissance | aucune |
+| fr-versaillesfrance | vmax | aucune |
+| fr-vlr | acc | aucune |
+| fr-vlr | couple | aucune |
+| fr-voisinc23 | acc | aucune |
+| fr-voisinc23 | couple | aucune |
+| fr-voisinc23 | poids | aucune |
+| fr-voisinc23 | puissance | aucune |
+| fr-voisinc23 | vmax | aucune |
+| fr-voisinlaboratoire | acc | aucune |
+| fr-voisinlaboratoire | couple | aucune |
+| fr-voisinv12l | acc | aucune |
+| fr-voisinv12l | couple | aucune |
+| fr-voisinv12l | poids | aucune |
+| fr-voisinv12l | prod | aucune |
+| fr-voisinv12l | puissance | aucune |
+| fr-voisinv12l | vmax | aucune |
+| fr-wmp80 | acc | aucune |
+| fr-wmp80 | couple | aucune |
+| fr-wmp80 | poids | aucune |
+| fr-wmp80 | prod | aucune |
+| fr-wmp80 | vmax | aucune |
+| fr-x19 | acc | aucune |
+| fr-x19 | couple | aucune |
+| fr-x19 | puissance | aucune |
+| fr-x19 | vmax | aucune |
+| fr-xtoo | acc | aucune |
+| fr-xtoo | couple | aucune |
+| fr-xtoo | prod | aucune |
+
+
+# Confirmations : italie-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 104 | 32 % |
+| registre | 2 | 1 % |
+| partiel | 19 | 6 % |
+| contredit | 8 | 2 % |
+| source unique | 188 | 59 % |
+| cases vides | 919 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| it-dr1 | puissance | [75, 83] | contredit | texte en 54 |
+| it-edonis | prod | 3 | contredit | texte en 15 ; wikipedia fr 21 ; texte fr 21 |
+| it-massif | poids | [2035, 2065] | contredit | wikipedia es 2410 |
+| it-osi20mtscoupe | acc | [11.2] | contredit | tableau de 13 |
+| it-porter | vmax | [120] | contredit | texte fr 55 |
+| it-simca2000 | vmax | [230] | contredit | texte it 270 ; texte en 270 |
+| it-simca2000 | poids | [689] | contredit | wikipedia fr 630 |
+| it-sintesi | puissance | [20] | contredit | texte it 700 |
+| it-longchamp | cylindree | [5.8, 5.8] | registre | base rdw 5.69–5.8 |
+| it-spring | cylindree | [0.903, 0.903] | registre | base rdw 0.84 |
+| it-3 | puissance | [113, 116] | partiel | texte it 107–116 |
+| it-3000sp | puissance | [365] | partiel | texte it 350–365 ; texte en 349–355 |
+| it-4 | puissance | [115] | partiel | texte it 106–115 |
+| it-atsgt | couple | [780, 949] | partiel | tableau de 678–750 |
+| it-berlinetta | puissance | [212, 952] | partiel | texte fr 740–952 ; tableau de 750 |
+| it-daina | puissance | [65, 75] | partiel | texte it 65 ; base rdw 60–142 |
+| it-daina | cylindree | [1.395, 1.817] | partiel | base rdw 1.4–2.3 |
+| it-deauville | puissance | [300] | partiel | texte en 300–500 ; base rdw 275–340 |
+| it-dr30 | puissance | [106, 122] | partiel | texte it 98–116 |
+| it-dr30 | vmax | [151, 175] | partiel | texte it 175 |
+| it-drf35 | puissance | [154] | partiel | texte it 149–156 |
+| it-grandepunto | puissance | [130, 180] | partiel | texte fr 180 |
+| it-longchamp | puissance | [300] | partiel | texte en 335 ; base rdw 243–347 |
+| it-magnum | puissance | [140, 455] | partiel | texte en 90–160 |
+| it-massif | vmax | [158, 165] | partiel | texte it 165 ; texte fr 165 |
+| it-p217 | puissance | [611] | partiel | texte en 588–608 |
+| it-puntoevo | puissance | [121, 133] | partiel | texte it 180 ; base ademe_archives 69–120 |
+| it-quargo | puissance | [18] | partiel | texte fr 18–20 |
+| it-willamcity | puissance | [6, 12] | partiel | texte fr 6–8 |
+| it-1000gtcoupe | prod | 1 | source unique | — |
+| it-1500biposto | vmax | [180] | source unique | — |
+| it-186gt | vmax | [200] | source unique | — |
+| it-191 | puissance | [669, 760] | source unique | — |
+| it-191 | poids | [505] | source unique | — |
+| it-205aberlinetta | poids | [818] | source unique | — |
+| it-206s | poids | [580] | source unique | — |
+| it-209a | poids | [650] | source unique | — |
+| it-209a | prod | 1 | source unique | — |
+| it-3 | couple | [140, 270] | source unique | — |
+| it-3 | vmax | [130, 170] | source unique | — |
+| it-3 | acc | [12.0, 14.2] | source unique | — |
+| it-3 | poids | [1230, 1535] | source unique | — |
+| it-3000sp | poids | [615] | source unique | — |
+| it-4 | couple | [155] | source unique | — |
+| it-4 | acc | [10.5] | source unique | — |
+| it-4 | poids | [1350] | source unique | — |
+| it-500macchinetta | puissance | [25, 30] | source unique | — |
+| it-500macchinetta | vmax | [145, 155] | source unique | — |
+| it-500macchinetta | poids | [500] | source unique | — |
+| it-52022 | poids | [1315, 1371] | source unique | — |
+| it-62024 | poids | [1496] | source unique | — |
+| it-695tributoferrari | acc | [6.9, 7.1] | source unique | — |
+| it-6gt | puissance | [155, 186] | source unique | — |
+| it-6gt | couple | [230, 290] | source unique | — |
+| it-6gt | vmax | [185, 200] | source unique | — |
+| it-6gt | acc | [11.0] | source unique | — |
+| it-7 | puissance | [174] | source unique | — |
+| it-7 | couple | [288] | source unique | — |
+| it-7 | vmax | [160] | source unique | — |
+| it-7 | acc | [10.0] | source unique | — |
+| it-750gt | vmax | [160] | source unique | — |
+| it-750gt | acc | [14.0] | source unique | — |
+| it-750gt | poids | [670] | source unique | — |
+| it-7gtw | puissance | [156, 186] | source unique | — |
+| it-7gtw | couple | [230, 290] | source unique | — |
+| it-7gtw | vmax | [180, 185] | source unique | — |
+| it-7gtw | acc | [11.0] | source unique | — |
+| it-7kairos | puissance | [174] | source unique | — |
+| it-7kairos | couple | [288] | source unique | — |
+| it-7kairos | vmax | [180] | source unique | — |
+| it-7kairos | acc | [10.0] | source unique | — |
+| it-8 | puissance | [146] | source unique | — |
+| it-8 | couple | [210] | source unique | — |
+| it-8 | vmax | [201] | source unique | — |
+| it-8 | acc | [6.9] | source unique | — |
+| it-810hp | poids | [300] | source unique | — |
+| it-8gt | puissance | [185, 245] | source unique | — |
+| it-8gt | couple | [275, 375] | source unique | — |
+| it-8gt | vmax | [180] | source unique | — |
+| it-8gt | acc | [10.0, 11.0] | source unique | — |
+| it-alfaromeo183t | poids | [558] | source unique | — |
+| it-alfaromeo184t | poids | [550] | source unique | — |
+| it-alfaromeo185t | poids | [550] | source unique | — |
+| it-andreamodas921 | poids | [505] | source unique | — |
+| it-atsgt | puissance | [730, 827] | source unique | — |
+| it-b186 | puissance | [913, 1704] | source unique | — |
+| it-b186 | poids | [548] | source unique | — |
+| it-b199 | puissance | [760] | source unique | — |
+| it-berlinetta | couple | [370] | source unique | — |
+| it-berlinetta | vmax | [335] | source unique | — |
+| it-berlinetta | acc | [2.7] | source unique | — |
+| it-bertonebirusa | prod | 1 | source unique | — |
+| it-bertonefreeclimber2 | poids | [1355] | source unique | — |
+| it-bertonegb110 | acc | [2.8] | source unique | — |
+| it-bertonegb110 | poids | [1423] | source unique | — |
+| it-bertonemantide | prod | 1 | source unique | — |
+| it-bertoneramarro | puissance | [230] | source unique | — |
+| it-bertonesuagna | prod | 1 | source unique | — |
+| it-capronif11 | couple | [73] | source unique | — |
+| it-capronif11 | vmax | [125] | source unique | — |
+| it-davinci | prod | 1 | source unique | — |
+| it-deauville | couple | [451] | source unique | — |
+| it-deauville | acc | [7.2] | source unique | — |
+| it-dr1 | poids | [945, 960] | source unique | — |
+| it-dr1 | prod | 5481 | source unique | — |
+| it-dr10 | poids | [1050] | source unique | — |
+| it-dr2 | puissance | [83] | source unique | — |
+| it-dr2 | vmax | [156] | source unique | — |
+| it-dr2 | poids | [1040, 1100] | source unique | — |
+| it-dr2 | prod | 662 | source unique | — |
+| it-dr30 | couple | [135, 276] | source unique | — |
+| it-dr30 | acc | [11.5] | source unique | — |
+| it-dr30 | poids | [1590] | source unique | — |
+| it-dr50 | poids | [1360, 1479] | source unique | — |
+| it-dr60 | poids | [1540, 1560] | source unique | — |
+| it-drcitycross | poids | [1065] | source unique | — |
+| it-drcitycross | prod | 367 | source unique | — |
+| it-drf35 | couple | [230] | source unique | — |
+| it-drf35 | acc | [10.5] | source unique | — |
+| it-drf35 | poids | [1390, 1438] | source unique | — |
+| it-drpk8 | puissance | [136] | source unique | — |
+| it-drpk8 | couple | [320] | source unique | — |
+| it-drpk8 | vmax | [150] | source unique | — |
+| it-drpk8 | acc | [11.5] | source unique | — |
+| it-drpk8 | poids | [2040] | source unique | — |
+| it-drzero | puissance | [71] | source unique | — |
+| it-drzero | couple | [93] | source unique | — |
+| it-drzero | acc | [13.5] | source unique | — |
+| it-edonis | vmax | [360] | source unique | — |
+| it-edonis | poids | [1300] | source unique | — |
+| it-eurovan | couple | [147, 370] | source unique | — |
+| it-eurovan | poids | [1450, 1615] | source unique | — |
+| it-f22024 | poids | [795] | source unique | — |
+| it-f32019 | poids | [673] | source unique | — |
+| it-fiatabarth030 | prod | 2 | source unique | — |
+| it-fiatabarthot1300 | poids | [655] | source unique | — |
+| it-ghepardo | prod | 1 | source unique | — |
+| it-ghiag230 | poids | [1150] | source unique | — |
+| it-giugiarobrivido | prod | 1 | source unique | — |
+| it-giugiarogea | poids | [2000] | source unique | — |
+| it-grandepunto | acc | [7.5] | source unique | — |
+| it-gtzero | prod | 1 | source unique | — |
+| it-h2speed | puissance | [503] | source unique | — |
+| it-h2speed | vmax | [300] | source unique | — |
+| it-h2speed | acc | [3.4] | source unique | — |
+| it-h2speed | poids | [1420] | source unique | — |
+| it-k2 | puissance | [162] | source unique | — |
+| it-k2 | couple | [380] | source unique | — |
+| it-k2 | vmax | [160] | source unique | — |
+| it-k2 | acc | [9.6] | source unique | — |
+| it-k3 | puissance | [245] | source unique | — |
+| it-k3 | couple | [375] | source unique | — |
+| it-k3 | vmax | [185] | source unique | — |
+| it-k3 | acc | [10.5] | source unique | — |
+| it-lombardigrandprix | poids | [630, 750] | source unique | — |
+| it-longchamp | couple | [451] | source unique | — |
+| it-longchamp | vmax | [240] | source unique | — |
+| it-longchamp | acc | [7.8] | source unique | — |
+| it-magnum | couple | [205, 260] | source unique | — |
+| it-massif | couple | [350, 400] | source unique | — |
+| it-minardim01 | puissance | [745] | source unique | — |
+| it-minardim02 | puissance | [781] | source unique | — |
+| it-minardim185 | poids | [550] | source unique | — |
+| it-minardim187 | poids | [540] | source unique | — |
+| it-minardim198 | puissance | [710] | source unique | — |
+| it-minardim198 | poids | [500] | source unique | — |
+| it-mostromaserati | puissance | [420] | source unique | — |
+| it-nido | prod | 2 | source unique | — |
+| it-ottovuzagato | poids | [1300] | source unique | — |
+| it-p217 | poids | [930] | source unique | — |
+| it-p538 | poids | [950] | source unique | — |
+| it-p900 | poids | [900] | source unique | — |
+| it-porter | puissance | [65] | source unique | — |
+| it-porter | poids | [900] | source unique | — |
+| it-puntoevo | couple | [250, 270] | source unique | — |
+| it-puntoevo | poids | [1185] | source unique | — |
+| it-quargo | vmax | [80] | source unique | — |
+| it-runabout | prod | 1 | source unique | texte en 25 ; texte fr 25 |
+| it-sf14 | puissance | [558] | source unique | — |
+| it-sf14 | poids | [660] | source unique | — |
+| it-sf19 | puissance | [558] | source unique | — |
+| it-sf19 | poids | [670] | source unique | — |
+| it-sf23 | puissance | [52, 558] | source unique | — |
+| it-sf23 | poids | [650] | source unique | — |
+| it-sintesi | couple | [750] | source unique | — |
+| it-sintesi | vmax | [191] | source unique | — |
+| it-sintesi | acc | [7.5] | source unique | — |
+| it-sintesi | prod | 1 | source unique | — |
+| it-spazio | puissance | [177] | source unique | — |
+| it-spazio | couple | [260] | source unique | — |
+| it-spazio | vmax | [180] | source unique | — |
+| it-spazio | acc | [10.0] | source unique | — |
+| it-t05 | puissance | [431] | source unique | — |
+| it-t08 | puissance | [492] | source unique | — |
+| it-t08 | poids | [628, 703] | source unique | — |
+| it-t140 | poids | [1110] | source unique | — |
+| it-tatuusf3t318 | puissance | [273] | source unique | — |
+| it-tatuusf4t421 | puissance | [252] | source unique | — |
+| it-tipo8b | poids | [2722] | source unique | — |
+| it-tororossostr12 | poids | [728] | source unique | — |
+| it-tororossostr13 | poids | [734] | source unique | — |
+| it-touringberlinettalusso | puissance | [740] | source unique | — |
+| it-touringberlinettalusso | vmax | [340] | source unique | — |
+| it-touringberlinettalusso | acc | [3.1] | source unique | — |
+| it-touringberlinettalusso | poids | [1525] | source unique | — |
+| it-touringsuperleggeraveloc | puissance | [510] | source unique | — |
+| it-touringsuperleggeraveloc | couple | [760] | source unique | — |
+| it-touringsuperleggeraveloc | vmax | [290, 320] | source unique | — |
+| it-touringsuperleggeraveloc | acc | [4.4] | source unique | — |
+| it-vcarb03 | poids | [770] | source unique | — |
+| it-vignalegamine | poids | [450] | source unique | — |
+| it-vignalegamine | prod | 900 | source unique | — |
+| it-willamcity | vmax | [50, 80] | source unique | — |
+| it-willamcity | poids | [300] | source unique | — |
+| it-x | puissance | [43] | source unique | — |
+| it-x | prod | 1 | source unique | — |
+| it-zele | poids | [495] | source unique | — |
+
+## Cases vides (919), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| it-120 | vmax | texte en 150 |
+| it-124spider | prod | texte en 124 |
+| it-1500biposto | puissance | texte it 75 |
+| it-205aberlinetta | prod | texte fr 3 |
+| it-209a | puissance | texte it 36–66 |
+| it-209a | vmax | texte it 186 |
+| it-2200 | cylindree | base rdw 2.16 |
+| it-2200 | poids | base rdw 1220 |
+| it-2200 | prod | registres (minimum) 1 |
+| it-2200 | puissance | base rdw 144 |
+| it-3540 | vmax | texte en 150 |
+| it-5 | acc | tableau de 10–11 |
+| it-5 | couple | tableau de 130–255 |
+| it-5 | puissance | tableau de 95–158 |
+| it-5 | vmax | tableau de 143–188 |
+| it-500c | cylindree | base nz 1.36 |
+| it-500c | energie | base nz Essence 100 % |
+| it-500c | prod | registres (minimum) 1 |
+| it-52022 | vmax | texte it 185 |
+| it-6 | acc | tableau de 6.9–10.5 |
+| it-6 | couple | tableau de 210–280 |
+| it-6 | puissance | tableau de 142–185 |
+| it-6 | vmax | tableau de 175–201 |
+| it-62024 | puissance | texte it 167–245 |
+| it-695biposto | cylindree | base nz 1.37 |
+| it-695biposto | energie | base nz Essence 100 % |
+| it-695biposto | prod | texte ja 135 ; texte ja 120 ; texte ja 80 ; texte ja 45 ; texte ja 40 ; texte ja 20 ; texte ja 10 ; texte de 99 ; registres (minimum) 1 |
+| it-695tributoferrari | boite | base nz Automatique 5 100 % |
+| it-695tributoferrari | cylindree | base nz 1.37 |
+| it-695tributoferrari | energie | base nz Essence 100 % |
+| it-695tributoferrari | poids | wikipedia en 499 |
+| it-695tributoferrari | prod | texte ja 135 ; texte ja 120 ; texte ja 80 ; texte ja 45 ; texte ja 40 ; texte ja 20 ; texte ja 10 ; wikipedia en 3.89329e+06 ; texte en 181036 ; texte es 1695 ; texte es 1198 ; texte es 200 ; texte de 1696 ; texte de 1649 ; registres (minimum) 7 |
+| it-695tributoferrari | puissance | texte en 13–38 ; base nz 179 |
+| it-695tributoferrari | vmax | texte en 105–140 |
+| it-72 | acc | tableau de 6.9–10.5 |
+| it-72 | couple | tableau de 210–275 |
+| it-72 | puissance | tableau de 146–160 |
+| it-72 | vmax | tableau de 180–201 |
+| it-750gt | prod | texte fr 500 |
+| it-810hp | puissance | texte it 20 |
+| it-810hp | vmax | texte it 65 |
+| it-alfaromeo183t | puissance | texte en 548–649 |
+| it-alfaromeo184t | prod | texte de 20 |
+| it-alfaromeo185t | puissance | texte en 791 |
+| it-alfaromeose048sp | prod | texte it 15 |
+| it-alfaromeose048sp | puissance | texte en 629–689 |
+| it-b186 | vmax | texte en 352 |
+| it-bandini1000gt | puissance | texte en 543 |
+| it-bandini1000p | puissance | texte en 543 |
+| it-bandini1000v | puissance | texte en 543 |
+| it-bandini1100 | puissance | texte en 543 |
+| it-bandini1100siluro | puissance | texte en 543 |
+| it-bandini1300 | puissance | texte en 543 |
+| it-bandiniformulajunior | puissance | texte it 91 ; texte en 543 |
+| it-bandinigt | puissance | texte en 543 |
+| it-bandinisaloncino | puissance | texte en 543 |
+| it-bandinisp1000 | puissance | texte en 543 |
+| it-bertonefreeclimber2 | puissance | texte it 101 |
+| it-bertonemantide | vmax | texte en 351 |
+| it-capronif11 | puissance | texte it 40 |
+| it-d65 | prod | texte it 397 ; texte fr 397 |
+| it-daina | prod | registres (minimum) 3 |
+| it-deauville | cylindree | base rdw 5.75–5.82 |
+| it-dr50 | acc | tableau de 10–11 |
+| it-dr50 | couple | tableau de 130–255 |
+| it-dr50 | puissance | texte it 114–116 ; tableau de 95–158 |
+| it-dr50 | vmax | texte it 175–185 ; tableau de 143–188 |
+| it-dr60 | acc | tableau de 6.9–10.5 |
+| it-dr60 | couple | tableau de 210–280 |
+| it-dr60 | puissance | texte it 149–154 ; tableau de 142–185 |
+| it-dr60 | vmax | texte it 186 ; tableau de 175–201 |
+| it-dr70 | acc | tableau de 6.9–10.5 |
+| it-dr70 | couple | tableau de 210–275 |
+| it-dr70 | puissance | texte it 149–154 ; tableau de 146–160 |
+| it-dr70 | vmax | tableau de 180–201 |
+| it-europa | prod | texte en 17 |
+| it-fiat850 | cylindree | base rdw 0.9 |
+| it-fiat850 | poids | base rdw 695–756 |
+| it-fiat850 | prod | registres (minimum) 5 |
+| it-fiat850 | puissance | base rdw 46–55 |
+| it-fiatabarth030 | puissance | texte it 250 |
+| it-fiatabarth1000tc | puissance | texte en 52–114 |
+| it-fiatabarth1000tc | vmax | texte en 129–205 |
+| it-fiatabarthot1300 | prod | texte en 20 |
+| it-fiatabarthot1300 | vmax | texte en 270 |
+| it-ghepardo | puissance | texte it 557–644 |
+| it-ghiag230 | puissance | texte it 150 |
+| it-giugiarobrivido | puissance | texte it 300 ; texte en 365 |
+| it-giugiarobrivido | vmax | texte it 275 ; texte en 100–275 |
+| it-giugiarogea | puissance | texte en 775 |
+| it-giugiarogea | vmax | texte en 250 |
+| it-gp211 | prod | texte en 2 |
+| it-gp211 | vmax | texte en 320 |
+| it-gp316 | prod | texte en 16 ; texte en 3 |
+| it-gtzero | puissance | texte fr 150–190 ; texte en 191–490 |
+| it-gtzero | vmax | texte en 249 |
+| it-lombardigrandprix | puissance | texte en 101 |
+| it-longchamp | prod | texte en 409 ; texte en 17 ; texte fr 395 ; texte fr 14 ; registres (minimum) 13 |
+| it-magnum | prod | texte it 120 ; texte fr 120 ; texte de 6000 ; texte de 100 |
+| it-massif | prod | texte it 4500 ; texte it 499 |
+| it-massif | puissance | texte it 145–176 ; texte fr 146 |
+| it-minardim197 | puissance | texte it 640 |
+| it-minardips05 | prod | texte ja 3 ; texte ja 2 |
+| it-nido | vmax | texte en 120 |
+| it-ottovuzagato | puissance | texte en 537 |
+| it-ottovuzagato | vmax | texte en 300 |
+| it-p538 | prod | texte es 8 |
+| it-p538 | puissance | texte it 355 |
+| it-p900 | prod | texte en 18 |
+| it-p900 | puissance | texte en 900 |
+| it-porter | prod | texte en 35000 |
+| it-puntoevo | boite | base ademe_archives Manuelle 5 86 %, Manuelle 6 14 % |
+| it-puntoevo | cylindree | base nz 1.37–1.4 |
+| it-puntoevo | energie | base nz Essence 100 % |
+| it-puntoevo | prod | texte it 199 ; registres (minimum) 3 |
+| it-s1 | puissance | texte en 152 |
+| it-s1 | vmax | texte en 220 |
+| it-simca2000 | puissance | texte it 202 ; texte fr 100 ; texte en 192 |
+| it-spring | puissance | texte it 47 ; base rdw 31–44 |
+| it-tipo8a | puissance | texte it 160 ; texte fr 115 |
+| it-tipo8a | vmax | texte it 150 |
+| it-tipo8b | prod | texte de 30 |
+| it-tipo8b | puissance | texte it 150 |
+| it-tipo8cmonterosa | prod | texte de 20 |
+| it-tipod2 | puissance | texte it 120 |
+| it-tipofefenc | prod | texte de 3 |
+| it-tipofefenc | puissance | texte en 14 |
+| it-tipofefenc | vmax | texte en 75–95 |
+| it-tipokm | prod | texte it 50 ; texte es 50 ; texte en 50 ; texte de 50 |
+| it-tipokm | vmax | texte en 130–160 |
+| it-tororossostr13 | prod | texte en 2 |
+| it-tororossostr13 | puissance | texte en 760 |
+| it-touringsuperleggeraveloc | prod | texte de 30 ; texte de 15 |
+| it-vignalegamine | puissance | texte en 22 |
+| it-vignalegamine | vmax | texte en 97 |
+| it-zele | prod | texte de 500 |
+| it-zele | puissance | texte it 5 |
+| it-zele | vmax | texte it 40 ; texte en 48 |
+| it-1000gtcoupe | acc | aucune |
+| it-1000gtcoupe | couple | aucune |
+| it-1000gtcoupe | vmax | aucune |
+| it-120 | acc | aucune |
+| it-120 | couple | aucune |
+| it-120 | poids | aucune |
+| it-120 | prod | aucune |
+| it-120 | puissance | aucune |
+| it-1220hp | acc | aucune |
+| it-1220hp | couple | aucune |
+| it-1220hp | poids | aucune |
+| it-1220hp | prod | aucune |
+| it-1220hp | puissance | aucune |
+| it-1220hp | vmax | aucune |
+| it-1500biposto | acc | aucune |
+| it-1500biposto | couple | aucune |
+| it-186gt | acc | aucune |
+| it-186gt | couple | aucune |
+| it-186gt | poids | aucune |
+| it-191 | acc | aucune |
+| it-191 | couple | aucune |
+| it-191 | prod | aucune |
+| it-191 | vmax | aucune |
+| it-205aberlinetta | acc | aucune |
+| it-205aberlinetta | couple | aucune |
+| it-205aberlinetta | vmax | aucune |
+| it-206s | acc | aucune |
+| it-206s | couple | aucune |
+| it-208cs | acc | aucune |
+| it-208cs | couple | aucune |
+| it-208cs | poids | aucune |
+| it-208cs | puissance | aucune |
+| it-208cs | vmax | aucune |
+| it-209a | acc | aucune |
+| it-209a | couple | aucune |
+| it-2200 | acc | aucune |
+| it-2200 | couple | aucune |
+| it-2200 | vmax | aucune |
+| it-3 | prod | aucune |
+| it-3000sp | acc | aucune |
+| it-3000sp | couple | aucune |
+| it-3000sp | prod | aucune |
+| it-3000sp | vmax | aucune |
+| it-3540 | acc | aucune |
+| it-3540 | couple | aucune |
+| it-3540 | poids | aucune |
+| it-3540 | prod | aucune |
+| it-3540 | puissance | aucune |
+| it-4 | prod | aucune |
+| it-4ds | acc | aucune |
+| it-4ds | couple | aucune |
+| it-4ds | poids | aucune |
+| it-4ds | prod | aucune |
+| it-4ds | puissance | aucune |
+| it-4ds | vmax | aucune |
+| it-5 | poids | aucune |
+| it-5 | prod | aucune |
+| it-500c | acc | aucune |
+| it-500c | couple | aucune |
+| it-500c | poids | aucune |
+| it-500c | puissance | aucune |
+| it-500c | vmax | aucune |
+| it-500macchinetta | acc | aucune |
+| it-500macchinetta | couple | aucune |
+| it-500macchinetta | prod | aucune |
+| it-52022 | acc | aucune |
+| it-52022 | couple | aucune |
+| it-52022 | prod | aucune |
+| it-52022 | puissance | aucune |
+| it-6 | poids | aucune |
+| it-6 | prod | aucune |
+| it-62024 | acc | aucune |
+| it-62024 | couple | aucune |
+| it-62024 | prod | aucune |
+| it-62024 | vmax | aucune |
+| it-695biposto | acc | aucune |
+| it-695biposto | couple | aucune |
+| it-695biposto | poids | aucune |
+| it-695biposto | puissance | aucune |
+| it-695biposto | vmax | aucune |
+| it-695tributoferrari | couple | aucune |
+| it-6gt | poids | aucune |
+| it-6gt | prod | aucune |
+| it-7 | poids | aucune |
+| it-7 | prod | aucune |
+| it-72 | poids | aucune |
+| it-72 | prod | aucune |
+| it-750gt | couple | aucune |
+| it-750gt | puissance | aucune |
+| it-750lm | acc | aucune |
+| it-750lm | couple | aucune |
+| it-750lm | poids | aucune |
+| it-750lm | prod | aucune |
+| it-750lm | puissance | aucune |
+| it-750lm | vmax | aucune |
+| it-7gtw | poids | aucune |
+| it-7gtw | prod | aucune |
+| it-7kairos | prod | aucune |
+| it-8 | poids | aucune |
+| it-8 | prod | aucune |
+| it-810hp | acc | aucune |
+| it-810hp | couple | aucune |
+| it-810hp | prod | aucune |
+| it-8gt | poids | aucune |
+| it-8gt | prod | aucune |
+| it-acmendurox4 | acc | aucune |
+| it-acmendurox4 | couple | aucune |
+| it-acmendurox4 | poids | aucune |
+| it-acmendurox4 | prod | aucune |
+| it-acmendurox4 | puissance | aucune |
+| it-acmendurox4 | vmax | aucune |
+| it-alfaromeo183t | acc | aucune |
+| it-alfaromeo183t | couple | aucune |
+| it-alfaromeo183t | prod | aucune |
+| it-alfaromeo183t | vmax | aucune |
+| it-alfaromeo184t | acc | aucune |
+| it-alfaromeo184t | couple | aucune |
+| it-alfaromeo184t | vmax | aucune |
+| it-alfaromeo185t | acc | aucune |
+| it-alfaromeo185t | couple | aucune |
+| it-alfaromeo185t | prod | aucune |
+| it-alfaromeo185t | vmax | aucune |
+| it-alfaromeose048sp | acc | aucune |
+| it-alfaromeose048sp | couple | aucune |
+| it-alfaromeose048sp | poids | aucune |
+| it-alfaromeose048sp | vmax | aucune |
+| it-alphatauriat03 | acc | aucune |
+| it-alphatauriat03 | couple | aucune |
+| it-alphatauriat03 | poids | aucune |
+| it-alphatauriat03 | prod | aucune |
+| it-alphatauriat03 | puissance | aucune |
+| it-alphatauriat03 | vmax | aucune |
+| it-alphatauriat04 | acc | aucune |
+| it-alphatauriat04 | couple | aucune |
+| it-alphatauriat04 | poids | aucune |
+| it-alphatauriat04 | prod | aucune |
+| it-alphatauriat04 | puissance | aucune |
+| it-alphatauriat04 | vmax | aucune |
+| it-andreamodas921 | acc | aucune |
+| it-andreamodas921 | couple | aucune |
+| it-andreamodas921 | prod | aucune |
+| it-andreamodas921 | puissance | aucune |
+| it-andreamodas921 | vmax | aucune |
+| it-b186 | acc | aucune |
+| it-b186 | couple | aucune |
+| it-b186 | prod | aucune |
+| it-b198 | acc | aucune |
+| it-b198 | couple | aucune |
+| it-b198 | poids | aucune |
+| it-b198 | prod | aucune |
+| it-b198 | puissance | aucune |
+| it-b198 | vmax | aucune |
+| it-b199 | acc | aucune |
+| it-b199 | couple | aucune |
+| it-b199 | poids | aucune |
+| it-b199 | prod | aucune |
+| it-b199 | vmax | aucune |
+| it-b201 | acc | aucune |
+| it-b201 | couple | aucune |
+| it-b201 | poids | aucune |
+| it-b201 | prod | aucune |
+| it-b201 | puissance | aucune |
+| it-b201 | vmax | aucune |
+| it-bandini1000gt | acc | aucune |
+| it-bandini1000gt | couple | aucune |
+| it-bandini1000gt | poids | aucune |
+| it-bandini1000gt | prod | aucune |
+| it-bandini1000gt | vmax | aucune |
+| it-bandini1000p | acc | aucune |
+| it-bandini1000p | couple | aucune |
+| it-bandini1000p | poids | aucune |
+| it-bandini1000p | prod | aucune |
+| it-bandini1000p | vmax | aucune |
+| it-bandini1000v | acc | aucune |
+| it-bandini1000v | couple | aucune |
+| it-bandini1000v | poids | aucune |
+| it-bandini1000v | prod | aucune |
+| it-bandini1000v | vmax | aucune |
+| it-bandini1100 | acc | aucune |
+| it-bandini1100 | couple | aucune |
+| it-bandini1100 | poids | aucune |
+| it-bandini1100 | prod | aucune |
+| it-bandini1100 | vmax | aucune |
+| it-bandini1100siluro | acc | aucune |
+| it-bandini1100siluro | couple | aucune |
+| it-bandini1100siluro | poids | aucune |
+| it-bandini1100siluro | prod | aucune |
+| it-bandini1100siluro | vmax | aucune |
+| it-bandini1300 | acc | aucune |
+| it-bandini1300 | couple | aucune |
+| it-bandini1300 | poids | aucune |
+| it-bandini1300 | prod | aucune |
+| it-bandini1300 | vmax | aucune |
+| it-bandiniformulajunior | acc | aucune |
+| it-bandiniformulajunior | couple | aucune |
+| it-bandiniformulajunior | poids | aucune |
+| it-bandiniformulajunior | prod | aucune |
+| it-bandiniformulajunior | vmax | aucune |
+| it-bandinigt | acc | aucune |
+| it-bandinigt | couple | aucune |
+| it-bandinigt | poids | aucune |
+| it-bandinigt | prod | aucune |
+| it-bandinigt | vmax | aucune |
+| it-bandinisaloncino | acc | aucune |
+| it-bandinisaloncino | couple | aucune |
+| it-bandinisaloncino | poids | aucune |
+| it-bandinisaloncino | prod | aucune |
+| it-bandinisaloncino | vmax | aucune |
+| it-bandinisp1000 | acc | aucune |
+| it-bandinisp1000 | couple | aucune |
+| it-bandinisp1000 | poids | aucune |
+| it-bandinisp1000 | prod | aucune |
+| it-bandinisp1000 | vmax | aucune |
+| it-bertonebarchetta | acc | aucune |
+| it-bertonebarchetta | couple | aucune |
+| it-bertonebarchetta | poids | aucune |
+| it-bertonebarchetta | prod | aucune |
+| it-bertonebarchetta | puissance | aucune |
+| it-bertonebarchetta | vmax | aucune |
+| it-bertonebirusa | acc | aucune |
+| it-bertonebirusa | couple | aucune |
+| it-bertonebirusa | poids | aucune |
+| it-bertonebirusa | vmax | aucune |
+| it-bertoneblitz | acc | aucune |
+| it-bertoneblitz | couple | aucune |
+| it-bertoneblitz | poids | aucune |
+| it-bertoneblitz | prod | aucune |
+| it-bertoneblitz | puissance | aucune |
+| it-bertoneblitz | vmax | aucune |
+| it-bertonefreeclimber | acc | aucune |
+| it-bertonefreeclimber | couple | aucune |
+| it-bertonefreeclimber | poids | aucune |
+| it-bertonefreeclimber | prod | aucune |
+| it-bertonefreeclimber | puissance | aucune |
+| it-bertonefreeclimber | vmax | aucune |
+| it-bertonefreeclimber2 | acc | aucune |
+| it-bertonefreeclimber2 | couple | aucune |
+| it-bertonefreeclimber2 | prod | aucune |
+| it-bertonefreeclimber2 | vmax | aucune |
+| it-bertonemantide | acc | aucune |
+| it-bertonemantide | couple | aucune |
+| it-bertonemantide | puissance | aucune |
+| it-bertonenovanta | acc | aucune |
+| it-bertonenovanta | couple | aucune |
+| it-bertonenovanta | poids | aucune |
+| it-bertonenovanta | prod | aucune |
+| it-bertonenovanta | puissance | aucune |
+| it-bertonenovanta | vmax | aucune |
+| it-bertonenuccio | acc | aucune |
+| it-bertonenuccio | couple | aucune |
+| it-bertonenuccio | poids | aucune |
+| it-bertonenuccio | vmax | aucune |
+| it-bertonepirana | acc | aucune |
+| it-bertonepirana | couple | aucune |
+| it-bertonepirana | poids | aucune |
+| it-bertonepirana | puissance | aucune |
+| it-bertonepirana | vmax | aucune |
+| it-bertoneramarro | acc | aucune |
+| it-bertoneramarro | couple | aucune |
+| it-bertoneramarro | vmax | aucune |
+| it-bertonesuagna | acc | aucune |
+| it-bertonesuagna | couple | aucune |
+| it-bertonesuagna | poids | aucune |
+| it-bertonesuagna | puissance | aucune |
+| it-bertonesuagna | vmax | aucune |
+| it-cambiano | acc | aucune |
+| it-cambiano | couple | aucune |
+| it-cambiano | poids | aucune |
+| it-cambiano | prod | aucune |
+| it-cambiano | puissance | aucune |
+| it-cambiano | vmax | aucune |
+| it-capronif11 | acc | aucune |
+| it-cross4 | acc | aucune |
+| it-cross4 | couple | aucune |
+| it-cross4 | poids | aucune |
+| it-cross4 | prod | aucune |
+| it-cross4 | puissance | aucune |
+| it-cross4 | vmax | aucune |
+| it-d65 | acc | aucune |
+| it-d65 | couple | aucune |
+| it-d65 | poids | aucune |
+| it-d65 | puissance | aucune |
+| it-d65 | vmax | aucune |
+| it-daina | acc | aucune |
+| it-daina | couple | aucune |
+| it-daina | vmax | aucune |
+| it-davinci | acc | aucune |
+| it-davinci | couple | aucune |
+| it-davinci | poids | aucune |
+| it-davinci | puissance | aucune |
+| it-davinci | vmax | aucune |
+| it-dr1 | acc | aucune |
+| it-dr1 | couple | aucune |
+| it-dr10 | acc | aucune |
+| it-dr10 | couple | aucune |
+| it-dr10 | prod | aucune |
+| it-dr10 | puissance | aucune |
+| it-dr10 | vmax | aucune |
+| it-dr2 | acc | aucune |
+| it-dr2 | couple | aucune |
+| it-dr3 | acc | aucune |
+| it-dr3 | couple | aucune |
+| it-dr3 | poids | aucune |
+| it-dr3 | prod | aucune |
+| it-dr3 | puissance | aucune |
+| it-dr3 | vmax | aucune |
+| it-dr30 | prod | aucune |
+| it-dr50 | prod | aucune |
+| it-dr60 | prod | aucune |
+| it-dr70 | poids | aucune |
+| it-dr70 | prod | aucune |
+| it-drcitycross | acc | aucune |
+| it-drcitycross | couple | aucune |
+| it-drcitycross | puissance | aucune |
+| it-drcitycross | vmax | aucune |
+| it-drf35 | prod | aucune |
+| it-drpk8 | prod | aucune |
+| it-drzero | prod | aucune |
+| it-edonis | acc | aucune |
+| it-edonis | couple | aucune |
+| it-edonis | puissance | aucune |
+| it-estremafulminea | acc | aucune |
+| it-estremafulminea | couple | aucune |
+| it-estremafulminea | poids | aucune |
+| it-estremafulminea | prod | aucune |
+| it-estremafulminea | puissance | aucune |
+| it-estremafulminea | vmax | aucune |
+| it-eurobruner188b | acc | aucune |
+| it-eurobruner188b | couple | aucune |
+| it-eurobruner188b | poids | aucune |
+| it-eurobruner188b | prod | aucune |
+| it-eurobruner188b | puissance | aucune |
+| it-eurobruner188b | vmax | aucune |
+| it-europa | acc | aucune |
+| it-europa | couple | aucune |
+| it-europa | poids | aucune |
+| it-eurovan | prod | aucune |
+| it-f1 | acc | aucune |
+| it-f1 | couple | aucune |
+| it-f1 | poids | aucune |
+| it-f1 | prod | aucune |
+| it-f1 | puissance | aucune |
+| it-f1 | vmax | aucune |
+| it-f22018 | acc | aucune |
+| it-f22018 | couple | aucune |
+| it-f22018 | prod | aucune |
+| it-f22024 | acc | aucune |
+| it-f22024 | couple | aucune |
+| it-f22024 | prod | aucune |
+| it-f22024 | puissance | aucune |
+| it-f22024 | vmax | aucune |
+| it-f308 | acc | aucune |
+| it-f308 | couple | aucune |
+| it-f308 | prod | aucune |
+| it-f308 | vmax | aucune |
+| it-f32019 | acc | aucune |
+| it-f32019 | couple | aucune |
+| it-f32019 | prod | aucune |
+| it-f32019 | vmax | aucune |
+| it-fa30 | acc | aucune |
+| it-fa30 | couple | aucune |
+| it-fa30 | poids | aucune |
+| it-fa30 | prod | aucune |
+| it-fa30 | puissance | aucune |
+| it-fa30 | vmax | aucune |
+| it-ferrari365pberlinettaspe | acc | aucune |
+| it-ferrari365pberlinettaspe | couple | aucune |
+| it-ferrarirainbow | acc | aucune |
+| it-ferrarirainbow | couple | aucune |
+| it-ferrarirainbow | poids | aucune |
+| it-ferrarirainbow | vmax | aucune |
+| it-fiat850 | acc | aucune |
+| it-fiat850 | couple | aucune |
+| it-fiat850 | vmax | aucune |
+| it-fiatabarth030 | acc | aucune |
+| it-fiatabarth030 | couple | aucune |
+| it-fiatabarth030 | vmax | aucune |
+| it-fiatabarth1000bialbero | acc | aucune |
+| it-fiatabarth1000bialbero | couple | aucune |
+| it-fiatabarth1000bialbero | poids | aucune |
+| it-fiatabarth1000bialbero | prod | aucune |
+| it-fiatabarth1000bialbero | puissance | aucune |
+| it-fiatabarth1000bialbero | vmax | aucune |
+| it-fiatabarth1000tc | acc | aucune |
+| it-fiatabarth1000tc | couple | aucune |
+| it-fiatabarth1000tc | poids | aucune |
+| it-fiatabarth1000tc | prod | aucune |
+| it-fiatabarthot1300 | acc | aucune |
+| it-fiatabarthot1300 | couple | aucune |
+| it-ghepardo | acc | aucune |
+| it-ghepardo | couple | aucune |
+| it-ghepardo | poids | aucune |
+| it-ghepardo | vmax | aucune |
+| it-ghiag230 | acc | aucune |
+| it-ghiag230 | couple | aucune |
+| it-ghiag230 | prod | aucune |
+| it-ghiag230 | vmax | aucune |
+| it-giugiarobrivido | acc | aucune |
+| it-giugiarobrivido | couple | aucune |
+| it-giugiarobrivido | poids | aucune |
+| it-giugiarogea | acc | aucune |
+| it-giugiarogea | couple | aucune |
+| it-giugiarogea | prod | aucune |
+| it-gp211 | acc | aucune |
+| it-gp316 | acc | aucune |
+| it-gp316 | vmax | aucune |
+| it-grandepunto | couple | aucune |
+| it-grandepunto | prod | aucune |
+| it-grandepuntos2000 | acc | aucune |
+| it-grandepuntos2000 | couple | aucune |
+| it-grandepuntos2000 | poids | aucune |
+| it-grandepuntos2000 | prod | aucune |
+| it-grandepuntos2000 | puissance | aucune |
+| it-grandepuntos2000 | vmax | aucune |
+| it-gtzero | acc | aucune |
+| it-gtzero | couple | aucune |
+| it-h2speed | couple | aucune |
+| it-h2speed | prod | aucune |
+| it-isoa3c | acc | aucune |
+| it-isoa3c | couple | aucune |
+| it-isoa3c | poids | aucune |
+| it-isoa3c | prod | aucune |
+| it-isoa3c | puissance | aucune |
+| it-isoa3c | vmax | aucune |
+| it-isorivoltagtz | acc | aucune |
+| it-isorivoltagtz | couple | aucune |
+| it-isorivoltagtz | poids | aucune |
+| it-isorivoltagtz | vmax | aucune |
+| it-k2 | poids | aucune |
+| it-k2 | prod | aucune |
+| it-k3 | poids | aucune |
+| it-k3 | prod | aucune |
+| it-k4 | acc | aucune |
+| it-k4 | couple | aucune |
+| it-k4 | poids | aucune |
+| it-k4 | prod | aucune |
+| it-k4 | puissance | aucune |
+| it-k4 | vmax | aucune |
+| it-kerry | acc | aucune |
+| it-kerry | couple | aucune |
+| it-kerry | poids | aucune |
+| it-kerry | prod | aucune |
+| it-kerry | puissance | aucune |
+| it-kerry | vmax | aucune |
+| it-lombardigrandprix | acc | aucune |
+| it-lombardigrandprix | couple | aucune |
+| it-lombardigrandprix | prod | aucune |
+| it-m10 | acc | aucune |
+| it-m10 | couple | aucune |
+| it-m10 | poids | aucune |
+| it-m10 | prod | aucune |
+| it-m10 | puissance | aucune |
+| it-m10 | vmax | aucune |
+| it-m20 | acc | aucune |
+| it-m20 | couple | aucune |
+| it-m20 | poids | aucune |
+| it-m20 | prod | aucune |
+| it-m20 | puissance | aucune |
+| it-m20 | vmax | aucune |
+| it-m500 | acc | aucune |
+| it-m500 | couple | aucune |
+| it-m500 | poids | aucune |
+| it-m500 | prod | aucune |
+| it-m500 | puissance | aucune |
+| it-m500 | vmax | aucune |
+| it-magnum | acc | aucune |
+| it-magnum | vmax | aucune |
+| it-manta | acc | aucune |
+| it-manta | couple | aucune |
+| it-manta | poids | aucune |
+| it-manta | prod | aucune |
+| it-manta | puissance | aucune |
+| it-manta | vmax | aucune |
+| it-massif | acc | aucune |
+| it-minardim01 | acc | aucune |
+| it-minardim01 | couple | aucune |
+| it-minardim01 | poids | aucune |
+| it-minardim01 | prod | aucune |
+| it-minardim01 | vmax | aucune |
+| it-minardim02 | acc | aucune |
+| it-minardim02 | couple | aucune |
+| it-minardim02 | prod | aucune |
+| it-minardim02 | vmax | aucune |
+| it-minardim185 | acc | aucune |
+| it-minardim185 | couple | aucune |
+| it-minardim185 | prod | aucune |
+| it-minardim185 | puissance | aucune |
+| it-minardim185 | vmax | aucune |
+| it-minardim186 | acc | aucune |
+| it-minardim186 | couple | aucune |
+| it-minardim186 | poids | aucune |
+| it-minardim186 | prod | aucune |
+| it-minardim186 | puissance | aucune |
+| it-minardim186 | vmax | aucune |
+| it-minardim187 | acc | aucune |
+| it-minardim187 | couple | aucune |
+| it-minardim187 | prod | aucune |
+| it-minardim187 | puissance | aucune |
+| it-minardim187 | vmax | aucune |
+| it-minardim197 | acc | aucune |
+| it-minardim197 | couple | aucune |
+| it-minardim197 | poids | aucune |
+| it-minardim197 | prod | aucune |
+| it-minardim197 | vmax | aucune |
+| it-minardim198 | acc | aucune |
+| it-minardim198 | couple | aucune |
+| it-minardim198 | prod | aucune |
+| it-minardim198 | vmax | aucune |
+| it-minardips02 | acc | aucune |
+| it-minardips02 | couple | aucune |
+| it-minardips02 | poids | aucune |
+| it-minardips02 | prod | aucune |
+| it-minardips02 | puissance | aucune |
+| it-minardips02 | vmax | aucune |
+| it-minardips03 | acc | aucune |
+| it-minardips03 | couple | aucune |
+| it-minardips03 | poids | aucune |
+| it-minardips03 | prod | aucune |
+| it-minardips03 | puissance | aucune |
+| it-minardips03 | vmax | aucune |
+| it-minardips04b | acc | aucune |
+| it-minardips04b | couple | aucune |
+| it-minardips04b | poids | aucune |
+| it-minardips04b | prod | aucune |
+| it-minardips04b | puissance | aucune |
+| it-minardips04b | vmax | aucune |
+| it-minardips05 | acc | aucune |
+| it-minardips05 | couple | aucune |
+| it-minardips05 | poids | aucune |
+| it-minardips05 | puissance | aucune |
+| it-minardips05 | vmax | aucune |
+| it-mostromaserati | acc | aucune |
+| it-mostromaserati | couple | aucune |
+| it-mostromaserati | vmax | aucune |
+| it-mt6 | acc | aucune |
+| it-mt6 | couple | aucune |
+| it-mt6 | prod | aucune |
+| it-mt6 | puissance | aucune |
+| it-mt6 | vmax | aucune |
+| it-nido | acc | aucune |
+| it-nido | couple | aucune |
+| it-nido | poids | aucune |
+| it-nido | puissance | aucune |
+| it-osi1200 | acc | aucune |
+| it-osi1200 | couple | aucune |
+| it-osi1200 | poids | aucune |
+| it-osi1200 | prod | aucune |
+| it-osi1200 | puissance | aucune |
+| it-osi1200 | vmax | aucune |
+| it-ottovuzagato | acc | aucune |
+| it-ottovuzagato | couple | aucune |
+| it-ottovuzagato | prod | aucune |
+| it-p217 | acc | aucune |
+| it-p217 | couple | aucune |
+| it-p217 | prod | aucune |
+| it-p217 | vmax | aucune |
+| it-p538 | acc | aucune |
+| it-p538 | couple | aucune |
+| it-p538 | vmax | aucune |
+| it-p900 | acc | aucune |
+| it-p900 | couple | aucune |
+| it-p900 | vmax | aucune |
+| it-pf200 | acc | aucune |
+| it-pf200 | couple | aucune |
+| it-pf200 | poids | aucune |
+| it-pf200 | prod | aucune |
+| it-pf200 | puissance | aucune |
+| it-pf200 | vmax | aucune |
+| it-porter | acc | aucune |
+| it-porter | couple | aucune |
+| it-quargo | acc | aucune |
+| it-quargo | couple | aucune |
+| it-quargo | poids | aucune |
+| it-quargo | prod | aucune |
+| it-runabout | acc | aucune |
+| it-runabout | couple | aucune |
+| it-runabout | poids | aucune |
+| it-s1 | acc | aucune |
+| it-s1 | couple | aucune |
+| it-s1 | prod | aucune |
+| it-s12 | acc | aucune |
+| it-s12 | couple | aucune |
+| it-s12 | poids | aucune |
+| it-s12 | prod | aucune |
+| it-s12 | puissance | aucune |
+| it-s12 | vmax | aucune |
+| it-s5 | acc | aucune |
+| it-s5 | couple | aucune |
+| it-s5 | poids | aucune |
+| it-s5 | prod | aucune |
+| it-s5 | puissance | aucune |
+| it-s5 | vmax | aucune |
+| it-s9 | acc | aucune |
+| it-s9 | couple | aucune |
+| it-s9 | poids | aucune |
+| it-s9 | prod | aucune |
+| it-s9 | puissance | aucune |
+| it-s9 | vmax | aucune |
+| it-sf14 | acc | aucune |
+| it-sf14 | couple | aucune |
+| it-sf14 | prod | aucune |
+| it-sf14 | vmax | aucune |
+| it-sf19 | acc | aucune |
+| it-sf19 | couple | aucune |
+| it-sf19 | prod | aucune |
+| it-sf19 | vmax | aucune |
+| it-sf23 | acc | aucune |
+| it-sf23 | couple | aucune |
+| it-sf23 | prod | aucune |
+| it-sf23 | vmax | aucune |
+| it-simca2000 | acc | aucune |
+| it-simca2000 | couple | aucune |
+| it-simca2000 | prod | aucune |
+| it-sintesi | poids | aucune |
+| it-sk | acc | aucune |
+| it-sk | couple | aucune |
+| it-sk | poids | aucune |
+| it-sk | prod | aucune |
+| it-sk | puissance | aucune |
+| it-sk | vmax | aucune |
+| it-skill | acc | aucune |
+| it-skill | couple | aucune |
+| it-skill | poids | aucune |
+| it-skill | prod | aucune |
+| it-skill | puissance | aucune |
+| it-skill | vmax | aucune |
+| it-spazio | poids | aucune |
+| it-spazio | prod | aucune |
+| it-special | acc | aucune |
+| it-special | couple | aucune |
+| it-special | poids | aucune |
+| it-special | prod | aucune |
+| it-special | puissance | aucune |
+| it-special | vmax | aucune |
+| it-spring | acc | aucune |
+| it-spring | couple | aucune |
+| it-spring | vmax | aucune |
+| it-sulky | acc | aucune |
+| it-sulky | couple | aucune |
+| it-sulky | poids | aucune |
+| it-sulky | prod | aucune |
+| it-sulky | puissance | aucune |
+| it-sulky | vmax | aucune |
+| it-t05 | acc | aucune |
+| it-t05 | couple | aucune |
+| it-t05 | poids | aucune |
+| it-t05 | prod | aucune |
+| it-t05 | vmax | aucune |
+| it-t08 | acc | aucune |
+| it-t08 | couple | aucune |
+| it-t08 | prod | aucune |
+| it-t08 | vmax | aucune |
+| it-t140 | acc | aucune |
+| it-t140 | couple | aucune |
+| it-t140 | prod | aucune |
+| it-t140 | puissance | aucune |
+| it-t140 | vmax | aucune |
+| it-t8andt12 | acc | aucune |
+| it-t8andt12 | couple | aucune |
+| it-t8andt12 | poids | aucune |
+| it-t8andt12 | prod | aucune |
+| it-t8andt12 | puissance | aucune |
+| it-t8andt12 | vmax | aucune |
+| it-tatuusf3t318 | acc | aucune |
+| it-tatuusf3t318 | couple | aucune |
+| it-tatuusf3t318 | poids | aucune |
+| it-tatuusf3t318 | prod | aucune |
+| it-tatuusf3t318 | vmax | aucune |
+| it-tatuusf4t421 | acc | aucune |
+| it-tatuusf4t421 | couple | aucune |
+| it-tatuusf4t421 | prod | aucune |
+| it-tatuusf4t421 | vmax | aucune |
+| it-tatuusnt07 | acc | aucune |
+| it-tatuusnt07 | couple | aucune |
+| it-tatuusnt07 | poids | aucune |
+| it-tatuusnt07 | prod | aucune |
+| it-tatuusnt07 | puissance | aucune |
+| it-tatuusnt07 | vmax | aucune |
+| it-tipo15 | acc | aucune |
+| it-tipo15 | couple | aucune |
+| it-tipo15 | poids | aucune |
+| it-tipo15 | prod | aucune |
+| it-tipo15 | puissance | aucune |
+| it-tipo15 | vmax | aucune |
+| it-tipo20 | acc | aucune |
+| it-tipo20 | couple | aucune |
+| it-tipo20 | poids | aucune |
+| it-tipo20 | prod | aucune |
+| it-tipo20 | puissance | aucune |
+| it-tipo20 | vmax | aucune |
+| it-tipo6lmhc | acc | aucune |
+| it-tipo6lmhc | couple | aucune |
+| it-tipo6lmhc | prod | aucune |
+| it-tipo6lmhc | vmax | aucune |
+| it-tipo8a | acc | aucune |
+| it-tipo8a | couple | aucune |
+| it-tipo8a | poids | aucune |
+| it-tipo8b | acc | aucune |
+| it-tipo8b | couple | aucune |
+| it-tipo8b | vmax | aucune |
+| it-tipo8cmonterosa | acc | aucune |
+| it-tipo8cmonterosa | couple | aucune |
+| it-tipoc | acc | aucune |
+| it-tipoc | couple | aucune |
+| it-tipoc | poids | aucune |
+| it-tipoc | prod | aucune |
+| it-tipoc | puissance | aucune |
+| it-tipoc | vmax | aucune |
+| it-tipod | acc | aucune |
+| it-tipod | couple | aucune |
+| it-tipod | poids | aucune |
+| it-tipod | prod | aucune |
+| it-tipod | puissance | aucune |
+| it-tipod | vmax | aucune |
+| it-tipod2 | acc | aucune |
+| it-tipod2 | couple | aucune |
+| it-tipod2 | poids | aucune |
+| it-tipod2 | prod | aucune |
+| it-tipod2 | vmax | aucune |
+| it-tipofefenc | acc | aucune |
+| it-tipofefenc | couple | aucune |
+| it-tipofefenc | poids | aucune |
+| it-tipokm | acc | aucune |
+| it-tipokm | couple | aucune |
+| it-tipokm | poids | aucune |
+| it-tipos | acc | aucune |
+| it-tipos | couple | aucune |
+| it-tipos | poids | aucune |
+| it-tipos | prod | aucune |
+| it-tipos | puissance | aucune |
+| it-tipos | vmax | aucune |
+| it-tororossostr1 | acc | aucune |
+| it-tororossostr1 | couple | aucune |
+| it-tororossostr1 | poids | aucune |
+| it-tororossostr1 | prod | aucune |
+| it-tororossostr1 | puissance | aucune |
+| it-tororossostr1 | vmax | aucune |
+| it-tororossostr11 | acc | aucune |
+| it-tororossostr11 | couple | aucune |
+| it-tororossostr11 | poids | aucune |
+| it-tororossostr11 | prod | aucune |
+| it-tororossostr11 | puissance | aucune |
+| it-tororossostr11 | vmax | aucune |
+| it-tororossostr12 | acc | aucune |
+| it-tororossostr12 | couple | aucune |
+| it-tororossostr12 | prod | aucune |
+| it-tororossostr12 | puissance | aucune |
+| it-tororossostr12 | vmax | aucune |
+| it-tororossostr13 | acc | aucune |
+| it-tororossostr13 | couple | aucune |
+| it-tororossostr13 | vmax | aucune |
+| it-touringberlinettalusso | couple | aucune |
+| it-touringsuperleggeraveloc | poids | aucune |
+| it-vcarb01 | acc | aucune |
+| it-vcarb01 | couple | aucune |
+| it-vcarb01 | poids | aucune |
+| it-vcarb01 | prod | aucune |
+| it-vcarb01 | puissance | aucune |
+| it-vcarb01 | vmax | aucune |
+| it-vcarb03 | acc | aucune |
+| it-vcarb03 | couple | aucune |
+| it-vcarb03 | prod | aucune |
+| it-vcarb03 | puissance | aucune |
+| it-vcarb03 | vmax | aucune |
+| it-vignalegamine | acc | aucune |
+| it-vignalegamine | couple | aucune |
+| it-willamcity | acc | aucune |
+| it-willamcity | couple | aucune |
+| it-willamcity | prod | aucune |
+| it-x | acc | aucune |
+| it-x | couple | aucune |
+| it-x | poids | aucune |
+| it-x | vmax | aucune |
+| it-ydea | acc | aucune |
+| it-ydea | couple | aucune |
+| it-ydea | poids | aucune |
+| it-ydea | prod | aucune |
+| it-ydea | puissance | aucune |
+| it-ydea | vmax | aucune |
+| it-zele | acc | aucune |
+| it-zele | couple | aucune |
+
+
+# Confirmations : lamborghini-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 16 | 33 % |
+| registre | 0 | 0 % |
+| partiel | 2 | 4 % |
+| contredit | 2 | 4 % |
+| source unique | 29 | 59 % |
+| cases vides | 110 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| lb-400gtmonza | poids | [1290] | contredit | wikipedia en 1472 |
+| lb-fenomeno | couple | [725] | contredit | tableau de 350 |
+| lb-350gtv | puissance | [360] | partiel | texte en 347 ; tableau de 280–360 |
+| lb-gallardosuperleggera | vmax | [315] | partiel | texte fr 315–325 |
+| lb-3500gtz | poids | [1050] | source unique | — |
+| lb-3500gtz | prod | 2 | source unique | — |
+| lb-400gtmonza | prod | 1 | source unique | texte en 224 ; texte en 23 |
+| lb-alar | poids | [1200] | source unique | — |
+| lb-concepts | prod | 2 | source unique | texte en 14022 ; texte en 618 ; texte en 250 ; texte en 185 ; texte en 150 ; texte en 100 ; texte en 50 ; texte en 20 |
+| lb-faena | poids | [1680] | source unique | — |
+| lb-faena | prod | 1 | source unique | — |
+| lb-fenomeno | vmax | [340, 350] | source unique | — |
+| lb-fenomeno | prod | 44 | source unique | texte it 30 ; texte it 15 ; texte es 29 ; texte ja 29 ; texte en 29 ; texte en 15 ; texte de 30 ; texte de 15 |
+| lb-flyingstarii | vmax | [240] | source unique | — |
+| lb-flyingstarii | prod | 1 | source unique | — |
+| lb-gallardosuperleggera | acc | [3.8] | source unique | — |
+| lb-invencible | puissance | [780] | source unique | — |
+| lb-invencible | couple | [720] | source unique | — |
+| lb-invencible | acc | [2.8] | source unique | — |
+| lb-lm004 | poids | [2700] | source unique | — |
+| lb-lma002 | prod | 1 | source unique | — |
+| lb-marcopolo | prod | 1 | source unique | — |
+| lb-minotauro | puissance | [425] | source unique | — |
+| lb-p140 | poids | [1286] | source unique | — |
+| lb-qvx | puissance | [650, 700] | source unique | — |
+| lb-qvx | prod | 1 | source unique | — |
+| lb-v12visiongranturismo | couple | [720] | source unique | — |
+| lb-v12visiongranturismo | vmax | [350] | source unique | — |
+| lb-v12visiongranturismo | acc | [2.8] | source unique | — |
+| lb-v12visiongranturismo | poids | [819] | source unique | — |
+| lb-v12visiongranturismo | prod | 1 | source unique | — |
+| lb-zagatoraptor | poids | [1350] | source unique | — |
+| lb-zagatoraptor | prod | 1 | source unique | texte it 50 |
+
+## Cases vides (110), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| lb-400gtmonza | puissance | texte en 324 |
+| lb-alar | vmax | texte en 411 |
+| lb-concepts | couple | tableau en 510–540 ; wikipedia fr 510 |
+| lb-concepts | puissance | tableau en 500–570 ; texte en 300–570 ; wikipedia fr 490 |
+| lb-concepts | vmax | tableau en 309–325 ; wikipedia fr 325 |
+| lb-faena | vmax | texte it 243 |
+| lb-gallardosuperleggera | cylindree | base rdw 5.2 ; base nz 4.96–5.2 |
+| lb-gallardosuperleggera | energie | base ademe_archives Essence 100 % ; base nz Essence 100 % |
+| lb-gallardosuperleggera | prod | registres (minimum) 3 |
+| lb-lma002 | puissance | texte en 337 |
+| lb-militaria | prod | texte en 300 |
+| lb-p140 | vmax | texte it 295 |
+| lb-3500gtz | acc | aucune |
+| lb-3500gtz | couple | aucune |
+| lb-3500gtz | puissance | aucune |
+| lb-3500gtz | vmax | aucune |
+| lb-350gtv | acc | aucune |
+| lb-350gtv | couple | aucune |
+| lb-400gtmonza | acc | aucune |
+| lb-400gtmonza | couple | aucune |
+| lb-400gtmonza | vmax | aucune |
+| lb-alar | acc | aucune |
+| lb-alar | couple | aucune |
+| lb-alar | prod | aucune |
+| lb-alar | puissance | aucune |
+| lb-ankonian | acc | aucune |
+| lb-ankonian | couple | aucune |
+| lb-ankonian | poids | aucune |
+| lb-ankonian | prod | aucune |
+| lb-ankonian | puissance | aucune |
+| lb-ankonian | vmax | aucune |
+| lb-concepts | acc | aucune |
+| lb-concepts | poids | aucune |
+| lb-faena | acc | aucune |
+| lb-faena | couple | aucune |
+| lb-faena | puissance | aucune |
+| lb-flyingstarii | acc | aucune |
+| lb-flyingstarii | couple | aucune |
+| lb-gallardosuperleggera | couple | aucune |
+| lb-invencible | poids | aucune |
+| lb-invencible | prod | aucune |
+| lb-invencible | vmax | aucune |
+| lb-lm001 | acc | aucune |
+| lb-lm001 | couple | aucune |
+| lb-lm001 | puissance | aucune |
+| lb-lm001 | vmax | aucune |
+| lb-lm003 | acc | aucune |
+| lb-lm003 | couple | aucune |
+| lb-lm003 | poids | aucune |
+| lb-lm003 | prod | aucune |
+| lb-lm003 | puissance | aucune |
+| lb-lm003 | vmax | aucune |
+| lb-lm004 | acc | aucune |
+| lb-lm004 | couple | aucune |
+| lb-lm004 | prod | aucune |
+| lb-lm004 | puissance | aucune |
+| lb-lm004 | vmax | aucune |
+| lb-lma002 | acc | aucune |
+| lb-lma002 | couple | aucune |
+| lb-lma002 | vmax | aucune |
+| lb-marcopolo | acc | aucune |
+| lb-marcopolo | couple | aucune |
+| lb-marcopolo | poids | aucune |
+| lb-marcopolo | puissance | aucune |
+| lb-marcopolo | vmax | aucune |
+| lb-militaria | acc | aucune |
+| lb-militaria | couple | aucune |
+| lb-militaria | poids | aucune |
+| lb-militaria | puissance | aucune |
+| lb-militaria | vmax | aucune |
+| lb-minotauro | acc | aucune |
+| lb-minotauro | couple | aucune |
+| lb-minotauro | poids | aucune |
+| lb-minotauro | prod | aucune |
+| lb-minotauro | vmax | aucune |
+| lb-p132 | acc | aucune |
+| lb-p132 | couple | aucune |
+| lb-p132 | poids | aucune |
+| lb-p132 | prod | aucune |
+| lb-p132 | puissance | aucune |
+| lb-p132 | vmax | aucune |
+| lb-p140 | acc | aucune |
+| lb-p140 | couple | aucune |
+| lb-p140 | prod | aucune |
+| lb-p147gandini | acc | aucune |
+| lb-p147gandini | couple | aucune |
+| lb-p147gandini | poids | aucune |
+| lb-p147gandini | prod | aucune |
+| lb-p147gandini | puissance | aucune |
+| lb-p147gandini | vmax | aucune |
+| lb-p147zagato | acc | aucune |
+| lb-p147zagato | couple | aucune |
+| lb-p147zagato | poids | aucune |
+| lb-p147zagato | prod | aucune |
+| lb-p147zagato | puissance | aucune |
+| lb-p147zagato | vmax | aucune |
+| lb-pregunta | acc | aucune |
+| lb-pregunta | couple | aucune |
+| lb-pregunta | poids | aucune |
+| lb-pregunta | prod | aucune |
+| lb-pregunta | puissance | aucune |
+| lb-pregunta | vmax | aucune |
+| lb-qvx | acc | aucune |
+| lb-qvx | couple | aucune |
+| lb-qvx | poids | aucune |
+| lb-qvx | vmax | aucune |
+| lb-zagatoraptor | acc | aucune |
+| lb-zagatoraptor | couple | aucune |
+| lb-zagatoraptor | puissance | aucune |
+| lb-zagatoraptor | vmax | aucune |
+
+
+# Confirmations : lancia-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 48 | 66 % |
+| registre | 1 | 1 % |
+| partiel | 7 | 10 % |
+| contredit | 3 | 4 % |
+| source unique | 14 | 19 % |
+| cases vides | 85 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| la-artena | cylindree | [2.568, 2.568] | contredit | base rdw 1.92 |
+| la-eta | vmax | [120] | contredit | texte en 115 |
+| la-gamma20hp | vmax | [95] | contredit | texte en 110 |
+| la-2000 | cylindree | [1.991, 1.991] | registre | base rdw 1.98–2 ; base nz 1.99–2 |
+| la-2000 | vmax | [185, 193] | partiel | tableau fr 195 |
+| la-artena | puissance | [52, 56] | partiel | tableau fr 55 ; texte fr 52 ; base rdw 58–64 |
+| la-artena | vmax | [95, 115] | partiel | texte it 115 ; wikipedia fr 115 ; tableau fr 115 ; texte fr 114 ; texte en 105–115 |
+| la-artena | poids | [860, 2080] | partiel | wikipedia fr 860–1150 ; tableau fr 860–890 ; wikipedia en 1350 ; base rdw 1314–1480 |
+| la-d20 | puissance | [190, 243] | partiel | texte it 243 |
+| la-prisma | puissance | [65, 115] | partiel | texte en 108–115 ; base rdw 71–122 |
+| la-prisma | vmax | [158, 185] | partiel | texte it 178–191 ; texte fr 190 |
+| la-2000 | prod | 16947 | source unique | texte en 14319 ; texte fr 14319 ; texte fr 1399 ; texte de 14500 ; registres (minimum) 87 |
+| la-bertonekayak | prod | 2 | source unique | — |
+| la-beta1520hp | vmax | [95] | source unique | — |
+| la-d20 | vmax | [75, 230] | source unique | — |
+| la-dialfa | puissance | [40] | source unique | — |
+| la-dialogos | prod | 1 | source unique | — |
+| la-ionos | poids | [1100] | source unique | — |
+| la-ionos | prod | 1 | source unique | — |
+| la-jolly | poids | [1500] | source unique | — |
+| la-medusa | prod | 1 | source unique | — |
+| la-prisma | couple | [104, 172] | source unique | — |
+| la-prisma | acc | [9.5, 16.0] | source unique | — |
+| la-ypsilonrally2hfintegrale | puissance | [291] | source unique | — |
+| la-zeta1215hp | poids | [740] | source unique | — |
+
+## Cases vides (85), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| la-2000 | energie | base nz Essence 100 % |
+| la-deltaii | cylindree | base rdw 1.58–2 ; base nz 1.99–2 |
+| la-deltaii | energie | base nz Essence 100 % |
+| la-deltaii | puissance | texte it 90–131 ; base rdw 82–189 |
+| la-dikappa | vmax | texte en 125–130 |
+| la-epsilon | vmax | texte en 115 |
+| la-ionos | puissance | texte it 400 |
+| la-jolly | puissance | texte fr 36–58 ; texte en 37 |
+| la-jolly | vmax | texte fr 114 ; texte en 97 |
+| la-medusa | puissance | texte en 120 |
+| la-prisma | cylindree | base rdw 1.3–2 ; base nz 1.58–1.6 |
+| la-prisma | energie | base nz Essence 100 % |
+| la-trevi | cylindree | base rdw 1.98–2 |
+| la-2000 | acc | aucune |
+| la-artena | acc | aucune |
+| la-artena | couple | aucune |
+| la-bertonekayak | acc | aucune |
+| la-bertonekayak | couple | aucune |
+| la-bertonekayak | poids | aucune |
+| la-bertonekayak | puissance | aucune |
+| la-bertonekayak | vmax | aucune |
+| la-beta1520hp | acc | aucune |
+| la-beta1520hp | couple | aucune |
+| la-d20 | acc | aucune |
+| la-d20 | couple | aucune |
+| la-d20 | poids | aucune |
+| la-d20 | prod | aucune |
+| la-deltaii | acc | aucune |
+| la-deltaii | couple | aucune |
+| la-deltaii | vmax | aucune |
+| la-dialfa | acc | aucune |
+| la-dialfa | couple | aucune |
+| la-dialogos | acc | aucune |
+| la-dialogos | couple | aucune |
+| la-dialogos | poids | aucune |
+| la-dialogos | puissance | aucune |
+| la-dialogos | vmax | aucune |
+| la-dikappa | acc | aucune |
+| la-dikappa | couple | aucune |
+| la-epsilon | acc | aucune |
+| la-epsilon | couple | aucune |
+| la-eta | acc | aucune |
+| la-eta | couple | aucune |
+| la-floridaii | acc | aucune |
+| la-floridaii | couple | aucune |
+| la-floridaii | poids | aucune |
+| la-floridaii | prod | aucune |
+| la-floridaii | puissance | aucune |
+| la-floridaii | vmax | aucune |
+| la-gamma20hp | acc | aucune |
+| la-gamma20hp | couple | aucune |
+| la-ionos | acc | aucune |
+| la-ionos | couple | aucune |
+| la-ionos | vmax | aucune |
+| la-jolly | acc | aucune |
+| la-jolly | couple | aucune |
+| la-kappa1 | acc | aucune |
+| la-kappa1 | couple | aucune |
+| la-loraymo | acc | aucune |
+| la-loraymo | couple | aucune |
+| la-loraymo | poids | aucune |
+| la-loraymo | prod | aucune |
+| la-loraymo | puissance | aucune |
+| la-loraymo | vmax | aucune |
+| la-medusa | acc | aucune |
+| la-medusa | couple | aucune |
+| la-medusa | poids | aucune |
+| la-medusa | vmax | aucune |
+| la-stilnovo | acc | aucune |
+| la-stilnovo | couple | aucune |
+| la-stilnovo | poids | aucune |
+| la-stilnovo | prod | aucune |
+| la-stilnovo | puissance | aucune |
+| la-stilnovo | vmax | aucune |
+| la-trikappa | acc | aucune |
+| la-trikappa | couple | aucune |
+| la-ypsilonrally2hfintegrale | acc | aucune |
+| la-ypsilonrally2hfintegrale | couple | aucune |
+| la-ypsilonrally2hfintegrale | prod | aucune |
+| la-ypsilonrally2hfintegrale | vmax | aucune |
+| la-zeta | prod | aucune |
+| la-zeta1215hp | acc | aucune |
+| la-zeta1215hp | couple | aucune |
+| la-zeta1215hp | puissance | aucune |
+| la-zeta1215hp | vmax | aucune |
+
+
+# Confirmations : maserati-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 39 | 49 % |
+| registre | 2 | 2 % |
+| partiel | 8 | 10 % |
+| contredit | 3 | 4 % |
+| source unique | 28 | 35 % |
+| cases vides | 150 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| ms-4cm | poids | [580] | contredit | wikipedia fr 550 |
+| ms-racing | puissance | [285] | contredit | texte en 188–250 ; texte fr 143 |
+| ms-racing | vmax | [256] | contredit | texte en 235 |
+| ms-karif | cylindree | [2.8, 2.8] | registre | base rdw 2.77–2.79 |
+| ms-medici | cylindree | [4.9, 4.9] | registre | base rdw 4.93 |
+| ms-228 | poids | [1240, 1307] | partiel | base rdw 1370–1400 |
+| ms-350s | puissance | [290, 335] | partiel | texte it 223–330 |
+| ms-6cm | puissance | [175] | partiel | texte it 157 ; tableau de 155–175 |
+| ms-8c | puissance | [210, 225] | partiel | texte it 205 ; base rdw 226 |
+| ms-8c | vmax | [220, 240] | partiel | texte it 230–240 ; texte en 220–230 |
+| ms-8cm | vmax | [220, 250] | partiel | texte it 250 ; texte en 250 |
+| ms-quattroporteiv | vmax | [261, 270] | partiel | texte it 260 |
+| ms-racing | poids | [1240] | partiel | wikipedia fr 1323 ; base rdw 1300–1330 |
+| ms-150gt | vmax | [220] | source unique | — |
+| ms-200s | poids | [660, 670] | source unique | — |
+| ms-250s | poids | [660, 760] | source unique | — |
+| ms-4cm | prod | 13 | source unique | — |
+| ms-6cm | vmax | [230] | source unique | — |
+| ms-8cl | poids | [780] | source unique | — |
+| ms-8cl | prod | 2 | source unique | — |
+| ms-8cm | acc | [7.6, 8.4] | source unique | — |
+| ms-8cm | prod | 17 | source unique | — |
+| ms-chicane | puissance | [405] | source unique | — |
+| ms-chicane | vmax | [285] | source unique | — |
+| ms-chubasco2 | prod | 1 | source unique | — |
+| ms-medici | prod | 2 | source unique | registres (minimum) 1 |
+| ms-quattroporteii | puissance | [190, 200] | source unique | — |
+| ms-quattroporteii | vmax | [200] | source unique | — |
+| ms-quattroporteiv | puissance | [284, 335] | source unique | — |
+| ms-quattroporteiv | couple | [359, 450] | source unique | — |
+| ms-quattroporteiv | acc | [5.8, 5.9] | source unique | — |
+| ms-quattroporteiv | poids | [1515, 1556] | source unique | — |
+| ms-racing | couple | [38] | source unique | — |
+| ms-racing | acc | [5.9] | source unique | — |
+| ms-spyder | poids | [1630] | source unique | — |
+| ms-tipo26b | poids | [720, 780] | source unique | — |
+| ms-touringsuperleggerasciad | puissance | [460] | source unique | — |
+| ms-touringsuperleggerasciad | couple | [520] | source unique | — |
+| ms-touringsuperleggerasciad | vmax | [288, 299] | source unique | — |
+| ms-touringsuperleggerasciad | acc | [4.8, 5.0] | source unique | — |
+| ms-v8ri | prod | 4 | source unique | — |
+
+## Cases vides (150), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| ms-150s | puissance | texte it 130 ; texte en 142–167 |
+| ms-150s | vmax | texte it 200 ; texte en 230 |
+| ms-200s | vmax | texte en 250 |
+| ms-222 | cylindree | base rdw 2–2.79 |
+| ms-222 | poids | base rdw 1197–1320 |
+| ms-222 | prod | texte de 1156 ; registres (minimum) 20 |
+| ms-222 | puissance | base rdw 176–286 |
+| ms-222se | cylindree | base rdw 2.79 |
+| ms-222se | poids | base rdw 1300 |
+| ms-222se | prod | registres (minimum) 8 |
+| ms-222se | puissance | base rdw 228 |
+| ms-228 | cylindree | base rdw 2.79 |
+| ms-228 | puissance | texte it 250 ; base rdw 220–224 |
+| ms-228 | vmax | texte it 100–235 |
+| ms-250s | puissance | texte en 6 |
+| ms-420 | prod | texte it 5000 ; texte it 2810 ; texte it 1038 ; texte it 230 ; texte it 77 ; texte it 35 ; texte en 40000 ; texte en 955 ; texte en 469 ; texte en 230 ; texte en 105 ; texte en 77 ; texte en 25 ; texte de 4766 ; texte de 2810 ; texte de 1142 ; texte de 524 ; texte de 254 |
+| ms-422 | cylindree | base rdw 2 |
+| ms-422 | poids | base rdw 1280–1353 |
+| ms-422 | prod | texte de 978 ; texte de 77 ; registres (minimum) 6 |
+| ms-422 | puissance | base rdw 214–217 |
+| ms-430 | cylindree | base rdw 2.79 ; base nz 2.79–2.8 |
+| ms-430 | energie | base nz Essence 100 % |
+| ms-430 | poids | base rdw 1360–1380 |
+| ms-430 | prod | texte de 995 ; registres (minimum) 29 |
+| ms-430 | puissance | base rdw 218–241 |
+| ms-4304v | cylindree | base rdw 2.79 |
+| ms-4304v | poids | base rdw 1380 |
+| ms-4304v | prod | registres (minimum) 3 |
+| ms-4304v | puissance | base rdw 282 |
+| ms-4clt | prod | texte ja 2 |
+| ms-4clt | vmax | texte en 250–270 |
+| ms-4cm | vmax | texte it 146–190 ; texte en 210 |
+| ms-8c | cylindree | base rdw 2.81 |
+| ms-a6g2000 | cylindree | base rdw 1.97 |
+| ms-a6g2000 | puissance | texte it 100 ; texte fr 150–197 ; base rdw 155 |
+| ms-bandinimaserati1500 | puissance | texte en 543 |
+| ms-chubasco2 | puissance | texte it 430 |
+| ms-grancabrioii | boite | base ademe_archives Automatique 6 100 % ; base nz Automatique 6 100 % |
+| ms-grancabrioii | cylindree | base rdw 4.69 ; base nz 2.99–4.69 |
+| ms-grancabrioii | energie | base ademe_archives Essence 100 % ; base nz Essence 100 % |
+| ms-grancabrioii | prod | registres (minimum) 208 |
+| ms-grancabrioii | puissance | texte it 490 ; base ademe_archives 439–460 ; base epa 550–590 ; base rdw 433–452 ; base nz 439–549 |
+| ms-grancabrioii | vmax | texte it 302 |
+| ms-karif | puissance | texte en 285 ; base rdw 219–242 |
+| ms-medici | poids | base rdw 1800 |
+| ms-medici | puissance | base rdw 310 |
+| ms-quattroporteiv | prod | texte it 2841 ; texte it 782 ; texte de 1670 ; texte de 50 |
+| ms-spyder | puissance | texte it 390 |
+| ms-spyder | vmax | texte it 282 |
+| ms-tipo154 | puissance | texte en 365–456 |
+| ms-tipo154 | vmax | texte en 310 |
+| ms-tipo26b | vmax | texte en 205 |
+| ms-touringsuperleggerasciad | prod | texte de 30 |
+| ms-v8ri | puissance | texte it 320 |
+| ms-150gt | acc | aucune |
+| ms-150gt | couple | aucune |
+| ms-150s | acc | aucune |
+| ms-150s | couple | aucune |
+| ms-200s | acc | aucune |
+| ms-200s | couple | aucune |
+| ms-200si | acc | aucune |
+| ms-200si | couple | aucune |
+| ms-200si | poids | aucune |
+| ms-200si | prod | aucune |
+| ms-200si | puissance | aucune |
+| ms-200si | vmax | aucune |
+| ms-222 | acc | aucune |
+| ms-222 | couple | aucune |
+| ms-222 | vmax | aucune |
+| ms-222se | acc | aucune |
+| ms-222se | couple | aucune |
+| ms-222se | vmax | aucune |
+| ms-228 | acc | aucune |
+| ms-228 | couple | aucune |
+| ms-250s | acc | aucune |
+| ms-250s | couple | aucune |
+| ms-250s | prod | aucune |
+| ms-250s | vmax | aucune |
+| ms-350s | acc | aucune |
+| ms-350s | couple | aucune |
+| ms-420 | acc | aucune |
+| ms-420 | couple | aucune |
+| ms-422 | acc | aucune |
+| ms-422 | couple | aucune |
+| ms-422 | vmax | aucune |
+| ms-430 | acc | aucune |
+| ms-430 | couple | aucune |
+| ms-430 | vmax | aucune |
+| ms-4304v | acc | aucune |
+| ms-4304v | couple | aucune |
+| ms-4304v | vmax | aucune |
+| ms-4clt | acc | aucune |
+| ms-4clt | couple | aucune |
+| ms-4clt | poids | aucune |
+| ms-4clt | puissance | aucune |
+| ms-4cm | acc | aucune |
+| ms-4cm | couple | aucune |
+| ms-6c34 | acc | aucune |
+| ms-6c34 | couple | aucune |
+| ms-6c34 | prod | aucune |
+| ms-6cm | acc | aucune |
+| ms-6cm | couple | aucune |
+| ms-8c | acc | aucune |
+| ms-8c | couple | aucune |
+| ms-8cl | acc | aucune |
+| ms-8cl | couple | aucune |
+| ms-8cm | couple | aucune |
+| ms-a6g2000 | acc | aucune |
+| ms-a6g2000 | couple | aucune |
+| ms-a8gcsberlinetta | acc | aucune |
+| ms-a8gcsberlinetta | couple | aucune |
+| ms-a8gcsberlinetta | poids | aucune |
+| ms-a8gcsberlinetta | prod | aucune |
+| ms-a8gcsberlinetta | puissance | aucune |
+| ms-a8gcsberlinetta | vmax | aucune |
+| ms-bandinimaserati1500 | acc | aucune |
+| ms-bandinimaserati1500 | couple | aucune |
+| ms-bandinimaserati1500 | poids | aucune |
+| ms-bandinimaserati1500 | prod | aucune |
+| ms-bandinimaserati1500 | vmax | aucune |
+| ms-chicane | acc | aucune |
+| ms-chicane | couple | aucune |
+| ms-chicane | poids | aucune |
+| ms-chubasco2 | acc | aucune |
+| ms-chubasco2 | couple | aucune |
+| ms-chubasco2 | poids | aucune |
+| ms-chubasco2 | vmax | aucune |
+| ms-grancabrioii | acc | aucune |
+| ms-grancabrioii | couple | aucune |
+| ms-karif | acc | aucune |
+| ms-karif | couple | aucune |
+| ms-medici | acc | aucune |
+| ms-medici | couple | aucune |
+| ms-medici | vmax | aucune |
+| ms-quattroporteii | acc | aucune |
+| ms-quattroporteii | couple | aucune |
+| ms-spyder | acc | aucune |
+| ms-spyder | couple | aucune |
+| ms-spyder | prod | aucune |
+| ms-tipo154 | acc | aucune |
+| ms-tipo154 | couple | aucune |
+| ms-tipo154 | poids | aucune |
+| ms-tipo154 | prod | aucune |
+| ms-tipo26b | acc | aucune |
+| ms-tipo26b | couple | aucune |
+| ms-tipo26b | prod | aucune |
+| ms-tipo26b | puissance | aucune |
+| ms-touringsuperleggerasciad | poids | aucune |
+| ms-v8ri | acc | aucune |
+| ms-v8ri | couple | aucune |
+
+
+# Confirmations : peugeot-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 140 | 44 % |
+| registre | 2 | 1 % |
+| partiel | 14 | 4 % |
+| contredit | 14 | 4 % |
+| source unique | 148 | 47 % |
+| cases vides | 760 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| pg-exalt | puissance | [270] | contredit | texte it 340 |
+| pg-hr1 | puissance | [37, 110] | contredit | texte fr 147 |
+| pg-rchybrid4 | puissance | [218] | contredit | texte fr 313 |
+| pg-sxc | puissance | [95, 218] | contredit | texte fr 313 |
+| pg-type1 | vmax | [30] | contredit | texte en 25 |
+| pg-type10 | poids | [500] | contredit | wikipedia it 600–650 |
+| pg-type127 | vmax | [60] | contredit | texte it 65 |
+| pg-type15 | vmax | [30] | contredit | texte it 35 |
+| pg-type153 | vmax | [85] | contredit | texte it 70–75 |
+| pg-type173 | puissance | [10] | contredit | texte it 29 ; texte en 29 |
+| pg-type181 | puissance | [11] | contredit | texte it 40 ; texte en 41 |
+| pg-type31 | puissance | [8] | contredit | base rdw 9 |
+| pg-type48 | puissance | [6] | contredit | texte it 7 |
+| pg-type9 | poids | [600] | contredit | base rdw 500 |
+| pg-3012 | cylindree | [1.2, 1.6] | registre | base rdw 1.2–1.6 |
+| pg-quadrilette | cylindree | [0.667, 0.72] | registre | base rdw 0.67 |
+| pg-3012 | puissance | [72, 115] | partiel | texte en 72–100 ; base rdw 72–121 |
+| pg-3012 | poids | [1055, 1165] | partiel | base rdw 880–1167 |
+| pg-408berline | puissance | [131, 240] | partiel | texte en 110–173 ; base nz 163 |
+| pg-408berline | vmax | [160, 233] | partiel | texte en 100–188 |
+| pg-408berline | poids | [1390, 1425] | partiel | tableau de 1467–1931 |
+| pg-408berline | cylindree | [1.6, 2.0] | partiel | base nz 1.6 |
+| pg-408berline | boite | Manuelle 5 rapports ou automatique 4 rapports | partiel | base nz Automatique 6 100 % |
+| pg-fractal | puissance | [102] | partiel | texte fr 102–204 |
+| pg-landtrek | couple | [320, 370] | partiel | tableau en 320–450 ; tableau de 320–450 |
+| pg-landtrek | acc | [11.7, 15.8] | partiel | tableau de 10.1–15.8 |
+| pg-p4 | poids | [1750] | partiel | base rdw 1805–2007 |
+| pg-type125 | vmax | [45] | partiel | texte it 45–50 ; texte en 50 |
+| pg-type174 | puissance | [75, 85] | partiel | texte it 75 |
+| pg-type36 | vmax | [25, 30] | partiel | texte it 30 |
+| pg-208t162 | poids | [1200] | source unique | — |
+| pg-20cup | puissance | [170] | source unique | — |
+| pg-20cup | couple | [240] | source unique | — |
+| pg-20cup | prod | 2 | source unique | — |
+| pg-3012 | couple | [110, 254] | source unique | — |
+| pg-3012 | vmax | [160, 190] | source unique | — |
+| pg-3012 | acc | [9.4, 14.2] | source unique | — |
+| pg-3012 | prod | 548802 | source unique | texte de 400000 ; texte de 360000 ; texte de 752 ; registres (minimum) 19 |
+| pg-408berline | couple | [172, 360] | source unique | — |
+| pg-408berline | acc | [7.2, 11.5] | source unique | — |
+| pg-408berline | prod | 688018 | source unique | registres (minimum) 25 |
+| pg-806runabout | puissance | [191] | source unique | — |
+| pg-908rc | couple | [1200] | source unique | — |
+| pg-908rc | poids | [1800] | source unique | — |
+| pg-908rc | prod | 1 | source unique | — |
+| pg-bb1 | vmax | [90] | source unique | — |
+| pg-bb1 | poids | [600] | source unique | — |
+| pg-buggyhoggar | couple | [800] | source unique | — |
+| pg-buggyhoggar | prod | 1 | source unique | — |
+| pg-elegend | couple | [800] | source unique | — |
+| pg-elegend | acc | [4.0] | source unique | — |
+| pg-ex5l45 | puissance | [112] | source unique | — |
+| pg-ex5l45 | vmax | [180] | source unique | — |
+| pg-exalt | prod | 2 | source unique | — |
+| pg-fractal | acc | [6.8] | source unique | — |
+| pg-fractal | poids | [1000] | source unique | — |
+| pg-fractal | prod | 1 | source unique | — |
+| pg-h2o | prod | 1 | source unique | — |
+| pg-hoggarpickup | puissance | [82, 113] | source unique | — |
+| pg-hoggarpickup | couple | [142, 155] | source unique | — |
+| pg-hoggarpickup | vmax | [179] | source unique | — |
+| pg-hoggarpickup | acc | [11.9, 14.5] | source unique | — |
+| pg-hoggarpickup | poids | [1135, 1250] | source unique | — |
+| pg-hr1 | poids | [1130] | source unique | — |
+| pg-lionvc2 | prod | 1115 | source unique | texte de 1175 |
+| pg-nautilus | poids | [1800] | source unique | — |
+| pg-nautilus | prod | 1 | source unique | — |
+| pg-p4 | couple | [147, 149] | source unique | — |
+| pg-quadrilette | prod | 12305 | source unique | registres (minimum) 3 |
+| pg-rc | puissance | [178] | source unique | — |
+| pg-rc | couple | [202] | source unique | — |
+| pg-rc | vmax | [230] | source unique | — |
+| pg-rc | acc | [5.9] | source unique | — |
+| pg-sr1 | vmax | [250] | source unique | — |
+| pg-sr1 | poids | [1525] | source unique | — |
+| pg-type1 | prod | 1 | source unique | — |
+| pg-type10 | puissance | [3] | source unique | — |
+| pg-type101 | puissance | [16] | source unique | — |
+| pg-type103 | puissance | [40] | source unique | — |
+| pg-type104 | puissance | [18] | source unique | — |
+| pg-type106 | puissance | [12] | source unique | — |
+| pg-type107 | puissance | [18] | source unique | — |
+| pg-type111 | puissance | [16] | source unique | — |
+| pg-type112 | puissance | [20, 22] | source unique | — |
+| pg-type113 | puissance | [35] | source unique | — |
+| pg-type116 | puissance | [12] | source unique | — |
+| pg-type117 | puissance | [20, 22] | source unique | — |
+| pg-type12 | prod | 2 | source unique | — |
+| pg-type122 | puissance | [22] | source unique | — |
+| pg-type126 | puissance | [12] | source unique | — |
+| pg-type129 | puissance | [16] | source unique | — |
+| pg-type13 | puissance | [3] | source unique | — |
+| pg-type130 | puissance | [22] | source unique | — |
+| pg-type131 | puissance | [16] | source unique | — |
+| pg-type133 | puissance | [20] | source unique | — |
+| pg-type134 | puissance | [22] | source unique | — |
+| pg-type135 | puissance | [22] | source unique | — |
+| pg-type136 | puissance | [16] | source unique | — |
+| pg-type139 | prod | 511 | source unique | texte it 551 ; texte de 551 |
+| pg-type141 | puissance | [35] | source unique | — |
+| pg-type141 | prod | 95 | source unique | texte de 51 |
+| pg-type144 | puissance | [14, 16] | source unique | — |
+| pg-type145 | puissance | [18] | source unique | — |
+| pg-type145 | prod | 135 | source unique | texte de 325 |
+| pg-type146 | puissance | [18] | source unique | — |
+| pg-type147 | puissance | [40] | source unique | — |
+| pg-type148 | puissance | [18] | source unique | — |
+| pg-type150 | puissance | [40] | source unique | — |
+| pg-type1525 | prod | 4084 | source unique | — |
+| pg-type153 | poids | [1300, 1400] | source unique | — |
+| pg-type16 | vmax | [35] | source unique | — |
+| pg-type161 | poids | [300] | source unique | — |
+| pg-type163 | prod | 9319 | source unique | texte it 4 ; texte es 11925 ; texte de 13332 |
+| pg-type17 | puissance | [5, 8] | source unique | — |
+| pg-type172 | poids | [370] | source unique | — |
+| pg-type172 | prod | 17215 | source unique | texte it 781 ; texte it 61 ; texte de 57932 |
+| pg-type174 | poids | [1400] | source unique | — |
+| pg-type175 | puissance | [65] | source unique | — |
+| pg-type177 | prod | 12530 | source unique | texte de 34241 |
+| pg-type18 | puissance | [6, 8] | source unique | — |
+| pg-type183 | poids | [1200] | source unique | — |
+| pg-type183 | prod | 9638 | source unique | texte it 12626 ; texte de 12636 |
+| pg-type184 | poids | [2500] | source unique | — |
+| pg-type19 | puissance | [5, 8] | source unique | — |
+| pg-type20 | puissance | [6, 8] | source unique | — |
+| pg-type20 | poids | [1970] | source unique | — |
+| pg-type20et29 | puissance | [12] | source unique | — |
+| pg-type21 | puissance | [5, 8] | source unique | — |
+| pg-type22 | puissance | [6, 8] | source unique | — |
+| pg-type23 | puissance | [6, 8] | source unique | — |
+| pg-type24 | puissance | [10, 12] | source unique | — |
+| pg-type25 | puissance | [6, 7] | source unique | — |
+| pg-type27 | puissance | [7, 8] | source unique | — |
+| pg-type28 | puissance | [12] | source unique | — |
+| pg-type30 | puissance | [3, 5] | source unique | — |
+| pg-type32 | puissance | [8, 12] | source unique | — |
+| pg-type33 | prod | 419 | source unique | texte it 84 ; texte de 84 |
+| pg-type34 | puissance | [6, 8] | source unique | — |
+| pg-type35 | puissance | [6, 8] | source unique | — |
+| pg-type36 | puissance | [5, 8] | source unique | — |
+| pg-type36 | poids | [600] | source unique | — |
+| pg-type39 | puissance | [12] | source unique | — |
+| pg-type4 | puissance | [4] | source unique | — |
+| pg-type4 | poids | [520] | source unique | — |
+| pg-type424344 | puissance | [18] | source unique | — |
+| pg-type49 | puissance | [8] | source unique | — |
+| pg-type50 | puissance | [10] | source unique | — |
+| pg-type54 | puissance | [5] | source unique | — |
+| pg-type6 | poids | [650] | source unique | — |
+| pg-type61 | puissance | [12] | source unique | — |
+| pg-type62 | puissance | [18] | source unique | — |
+| pg-type65 | puissance | [10] | source unique | — |
+| pg-type67 | puissance | [10] | source unique | — |
+| pg-type68 | puissance | [8] | source unique | — |
+| pg-type68 | poids | [560] | source unique | — |
+| pg-type7 | poids | [600] | source unique | — |
+| pg-type71 | puissance | [12] | source unique | — |
+| pg-type72 | puissance | [18] | source unique | — |
+| pg-type76 | puissance | [30] | source unique | — |
+| pg-type77 | puissance | [10] | source unique | — |
+| pg-type77 | vmax | [57] | source unique | — |
+| pg-type77 | poids | [1010] | source unique | — |
+| pg-type8 | poids | [600, 650] | source unique | — |
+| pg-type80 | puissance | [40] | source unique | — |
+| pg-type81 | poids | [1400] | source unique | — |
+| pg-type82 | puissance | [18] | source unique | — |
+| pg-type83 | puissance | [30] | source unique | — |
+| pg-type85 | puissance | [50] | source unique | — |
+| pg-type88 | puissance | [10] | source unique | — |
+| pg-type88 | prod | 625 | source unique | texte it 306 ; texte it 261 ; texte it 235 ; texte it 175 ; texte it 12 ; texte de 525 |
+| pg-type91 | puissance | [12] | source unique | — |
+| pg-type91 | vmax | [70] | source unique | — |
+| pg-type91 | poids | [750] | source unique | — |
+| pg-type92 | puissance | [18] | source unique | — |
+| pg-type92 | prod | 96 | source unique | texte de 527 |
+| pg-type93 | puissance | [28] | source unique | — |
+| pg-type95 | puissance | [50] | source unique | — |
+| pg-type96 | puissance | [12] | source unique | — |
+
+## Cases vides (760), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| pg-408berline | energie | base nz Essence 100 % |
+| pg-501 | prod | texte fr 202 ; texte de 201 |
+| pg-5cv | poids | base rdw 620–710 |
+| pg-5cv | prod | texte en 48285 ; registres (minimum) 2 |
+| pg-5cv | puissance | texte en 14 |
+| pg-908rc | vmax | texte fr 300 |
+| pg-dk5 | prod | texte fr 700 |
+| pg-landtrek | prod | texte fr 48 |
+| pg-lionphaeton | puissance | texte fr 8–9 |
+| pg-lionphaeton | vmax | texte en 35 |
+| pg-lionv4c3 | puissance | texte fr 9 |
+| pg-lionvd | prod | texte de 1500 |
+| pg-p4 | cylindree | base rdw 2.28–2.5 |
+| pg-p4 | prod | texte fr 50000 ; texte fr 15000 ; texte fr 13500 ; texte fr 10000 ; texte fr 6000 ; texte fr 2500 ; texte fr 1000 ; texte fr 550 ; texte en 13500 ; texte en 6000 ; texte en 80 ; texte it 10000 ; texte it 1300 ; texte de 15000 ; texte de 2500 ; registres (minimum) 8 |
+| pg-p4 | puissance | texte it 79–111 ; base rdw 57–139 |
+| pg-quadrilette | poids | base rdw 345–441 |
+| pg-quadrilette | puissance | texte en 10 ; base rdw 7–12 |
+| pg-quadrilette | vmax | texte en 60 |
+| pg-quark | vmax | texte en 110 |
+| pg-traveller | cylindree | base rdw 1.5–2.5 |
+| pg-traveller | poids | base rdw 1634–2359 |
+| pg-type1 | puissance | texte en 5 |
+| pg-type10 | vmax | texte it 30 |
+| pg-type105 | puissance | texte en 61 |
+| pg-type105 | vmax | texte it 100 |
+| pg-type107 | vmax | texte it 60 |
+| pg-type116 | vmax | texte it 55 |
+| pg-type126 | vmax | texte en 55 |
+| pg-type134 | vmax | texte it 72–80 |
+| pg-type14 | cylindree | base rdw 1.65 |
+| pg-type14 | poids | base rdw 456 |
+| pg-type14 | prod | texte de 18 ; registres (minimum) 1 |
+| pg-type14 | puissance | base rdw 8 |
+| pg-type143 | prod | texte es 300 ; texte de 300 |
+| pg-type144 | vmax | texte it 92 |
+| pg-type1525 | puissance | texte en 22 |
+| pg-type1525 | vmax | texte en 30–31 |
+| pg-type153 | puissance | texte fr 12 ; texte it 32 ; texte en 15–20 |
+| pg-type1583 | prod | texte de 2550 |
+| pg-type159 | vmax | texte it 55 |
+| pg-type161 | prod | texte de 3500 |
+| pg-type161 | puissance | texte it 10 |
+| pg-type161 | vmax | texte it 60 |
+| pg-type175 | vmax | texte it 100 |
+| pg-type177 | puissance | texte it 29 ; texte en 25–30 |
+| pg-type18 | prod | texte it 120 ; texte it 26 ; texte de 26 |
+| pg-type181 | vmax | texte it 75 |
+| pg-type183 | puissance | texte it 38 ; texte en 38–43 |
+| pg-type183 | vmax | texte it 90 |
+| pg-type184 | prod | texte it 31 ; texte de 31 |
+| pg-type20 | prod | texte de 14 |
+| pg-type22 | prod | texte de 5 |
+| pg-type23 | prod | texte it 10 ; texte de 10 |
+| pg-type26 | vmax | texte it 35 |
+| pg-type27 | prod | texte de 29 |
+| pg-type27 | vmax | texte en 35 |
+| pg-type28 | vmax | texte en 35 |
+| pg-type31 | cylindree | base rdw 0.8 |
+| pg-type31 | poids | base rdw 530 |
+| pg-type33 | vmax | texte it 30 |
+| pg-type34 | prod | texte de 43 |
+| pg-type35 | prod | texte it 5 ; texte de 49 |
+| pg-type35 | vmax | texte it 20 |
+| pg-type37 | vmax | texte en 40 |
+| pg-type43 | prod | texte de 76 |
+| pg-type44 | prod | texte de 58 |
+| pg-type5 | prod | texte it 14 ; texte de 14 |
+| pg-type502 | prod | texte fr 66 |
+| pg-type503 | prod | texte fr 82 |
+| pg-type504 | puissance | texte fr 22 |
+| pg-type504 | vmax | texte fr 30 |
+| pg-type505 | puissance | texte fr 22 |
+| pg-type505 | vmax | texte fr 25 |
+| pg-type507 | puissance | texte fr 22–35 |
+| pg-type507 | vmax | texte fr 25 |
+| pg-type54 | vmax | texte en 40 |
+| pg-type56 | vmax | texte it 40 |
+| pg-type66 | vmax | texte en 87 |
+| pg-type7 | puissance | texte en 4 |
+| pg-type7 | vmax | texte en 20 |
+| pg-type71 | vmax | texte it 50–65 |
+| pg-type72 | vmax | texte it 60 |
+| pg-type81 | puissance | texte en 15 |
+| pg-type82 | vmax | texte it 78 |
+| pg-type9 | cylindree | base rdw 1.28 |
+| pg-type95 | vmax | texte it 100 |
+| pg-typev2c2 | prod | texte it 1000 ; texte it 200 ; texte de 680 |
+| pg-typevd2 | prod | texte de 480 |
+| pg-vc | prod | texte de 1000 |
+| pg-208t162 | acc | aucune |
+| pg-208t162 | couple | aucune |
+| pg-208t162 | prod | aucune |
+| pg-208t162 | puissance | aucune |
+| pg-208t162 | vmax | aucune |
+| pg-20cup | acc | aucune |
+| pg-20cup | vmax | aucune |
+| pg-303 | acc | aucune |
+| pg-303 | couple | aucune |
+| pg-303 | poids | aucune |
+| pg-303 | prod | aucune |
+| pg-303 | puissance | aucune |
+| pg-303 | vmax | aucune |
+| pg-308bgti | acc | aucune |
+| pg-308bgti | couple | aucune |
+| pg-308bgti | poids | aucune |
+| pg-308bgti | prod | aucune |
+| pg-308bgti | puissance | aucune |
+| pg-308bgti | vmax | aucune |
+| pg-308rcz | acc | aucune |
+| pg-308rcz | couple | aucune |
+| pg-308rcz | poids | aucune |
+| pg-308rcz | prod | aucune |
+| pg-308rcz | puissance | aucune |
+| pg-308rcz | vmax | aucune |
+| pg-4002 | acc | aucune |
+| pg-4002 | couple | aucune |
+| pg-4002 | poids | aucune |
+| pg-4002 | prod | aucune |
+| pg-4002 | puissance | aucune |
+| pg-4002 | vmax | aucune |
+| pg-501 | acc | aucune |
+| pg-501 | couple | aucune |
+| pg-501 | poids | aucune |
+| pg-501 | puissance | aucune |
+| pg-501 | vmax | aucune |
+| pg-5cv | acc | aucune |
+| pg-5cv | couple | aucune |
+| pg-5cv | vmax | aucune |
+| pg-806runabout | acc | aucune |
+| pg-806runabout | couple | aucune |
+| pg-806runabout | poids | aucune |
+| pg-806runabout | prod | aucune |
+| pg-806runabout | vmax | aucune |
+| pg-908rc | acc | aucune |
+| pg-bb1 | acc | aucune |
+| pg-bb1 | couple | aucune |
+| pg-bb1 | prod | aucune |
+| pg-buggyhoggar | acc | aucune |
+| pg-buggyhoggar | vmax | aucune |
+| pg-dk5 | acc | aucune |
+| pg-dk5 | couple | aucune |
+| pg-dk5 | poids | aucune |
+| pg-dk5 | puissance | aucune |
+| pg-dk5 | vmax | aucune |
+| pg-elegend | poids | aucune |
+| pg-elegend | prod | aucune |
+| pg-elegend | puissance | aucune |
+| pg-ex3 | acc | aucune |
+| pg-ex3 | couple | aucune |
+| pg-ex3 | poids | aucune |
+| pg-ex3 | prod | aucune |
+| pg-ex3 | puissance | aucune |
+| pg-ex3 | vmax | aucune |
+| pg-ex5l45 | acc | aucune |
+| pg-ex5l45 | couple | aucune |
+| pg-ex5l45 | poids | aucune |
+| pg-ex5l45 | prod | aucune |
+| pg-exalt | acc | aucune |
+| pg-exalt | couple | aucune |
+| pg-exalt | vmax | aucune |
+| pg-flux | acc | aucune |
+| pg-flux | couple | aucune |
+| pg-flux | poids | aucune |
+| pg-flux | prod | aucune |
+| pg-flux | puissance | aucune |
+| pg-flux | vmax | aucune |
+| pg-fractal | couple | aucune |
+| pg-fractal | vmax | aucune |
+| pg-h2o | acc | aucune |
+| pg-h2o | couple | aucune |
+| pg-h2o | poids | aucune |
+| pg-h2o | puissance | aucune |
+| pg-h2o | vmax | aucune |
+| pg-hoggarpickup | prod | aucune |
+| pg-hr1 | acc | aucune |
+| pg-hr1 | couple | aucune |
+| pg-hr1 | prod | aucune |
+| pg-hr1 | vmax | aucune |
+| pg-hx1 | acc | aucune |
+| pg-hx1 | couple | aucune |
+| pg-hx1 | poids | aucune |
+| pg-hx1 | prod | aucune |
+| pg-hx1 | vmax | aucune |
+| pg-landtrek | poids | aucune |
+| pg-lionphaeton | acc | aucune |
+| pg-lionphaeton | couple | aucune |
+| pg-lionphaeton | poids | aucune |
+| pg-lionv4c3 | acc | aucune |
+| pg-lionv4c3 | couple | aucune |
+| pg-lionv4c3 | poids | aucune |
+| pg-lionvc2 | acc | aucune |
+| pg-lionvc2 | couple | aucune |
+| pg-lionvc2 | poids | aucune |
+| pg-lionvc2 | puissance | aucune |
+| pg-lionvc2 | vmax | aucune |
+| pg-lionvd | acc | aucune |
+| pg-lionvd | couple | aucune |
+| pg-lionvd | poids | aucune |
+| pg-lionvd | puissance | aucune |
+| pg-lionvd | vmax | aucune |
+| pg-moonster | acc | aucune |
+| pg-moonster | couple | aucune |
+| pg-moonster | poids | aucune |
+| pg-moonster | prod | aucune |
+| pg-moonster | puissance | aucune |
+| pg-moonster | vmax | aucune |
+| pg-moovie | acc | aucune |
+| pg-moovie | couple | aucune |
+| pg-moovie | prod | aucune |
+| pg-moovie | puissance | aucune |
+| pg-moovie | vmax | aucune |
+| pg-nautilus | acc | aucune |
+| pg-nautilus | couple | aucune |
+| pg-nautilus | puissance | aucune |
+| pg-nautilus | vmax | aucune |
+| pg-p4 | acc | aucune |
+| pg-prologue | acc | aucune |
+| pg-prologue | couple | aucune |
+| pg-prologue | poids | aucune |
+| pg-prologue | prod | aucune |
+| pg-prologue | vmax | aucune |
+| pg-q3a | acc | aucune |
+| pg-q3a | couple | aucune |
+| pg-q3a | poids | aucune |
+| pg-q3a | prod | aucune |
+| pg-q3a | puissance | aucune |
+| pg-q3a | vmax | aucune |
+| pg-quadrilette | acc | aucune |
+| pg-quadrilette | couple | aucune |
+| pg-quark | acc | aucune |
+| pg-quark | couple | aucune |
+| pg-quark | poids | aucune |
+| pg-quark | prod | aucune |
+| pg-quark | puissance | aucune |
+| pg-rc | prod | aucune |
+| pg-rchybrid4 | acc | aucune |
+| pg-rchybrid4 | couple | aucune |
+| pg-rchybrid4 | poids | aucune |
+| pg-rchybrid4 | prod | aucune |
+| pg-rchybrid4 | vmax | aucune |
+| pg-rchymotion4 | acc | aucune |
+| pg-rchymotion4 | couple | aucune |
+| pg-rchymotion4 | poids | aucune |
+| pg-rchymotion4 | prod | aucune |
+| pg-rchymotion4 | puissance | aucune |
+| pg-rchymotion4 | vmax | aucune |
+| pg-sr1 | acc | aucune |
+| pg-sr1 | couple | aucune |
+| pg-sr1 | prod | aucune |
+| pg-sxc | acc | aucune |
+| pg-sxc | couple | aucune |
+| pg-sxc | poids | aucune |
+| pg-sxc | prod | aucune |
+| pg-sxc | vmax | aucune |
+| pg-touareg | acc | aucune |
+| pg-touareg | couple | aucune |
+| pg-touareg | poids | aucune |
+| pg-touareg | prod | aucune |
+| pg-touareg | puissance | aucune |
+| pg-touareg | vmax | aucune |
+| pg-tulip | acc | aucune |
+| pg-tulip | couple | aucune |
+| pg-tulip | poids | aucune |
+| pg-tulip | prod | aucune |
+| pg-tulip | puissance | aucune |
+| pg-tulip | vmax | aucune |
+| pg-type1 | acc | aucune |
+| pg-type1 | couple | aucune |
+| pg-type1 | poids | aucune |
+| pg-type10 | acc | aucune |
+| pg-type10 | couple | aucune |
+| pg-type101 | acc | aucune |
+| pg-type101 | couple | aucune |
+| pg-type101 | poids | aucune |
+| pg-type101 | vmax | aucune |
+| pg-type103 | acc | aucune |
+| pg-type103 | couple | aucune |
+| pg-type103 | poids | aucune |
+| pg-type103 | vmax | aucune |
+| pg-type104 | acc | aucune |
+| pg-type104 | couple | aucune |
+| pg-type104 | poids | aucune |
+| pg-type104 | vmax | aucune |
+| pg-type105 | acc | aucune |
+| pg-type105 | couple | aucune |
+| pg-type105 | poids | aucune |
+| pg-type106 | acc | aucune |
+| pg-type106 | couple | aucune |
+| pg-type106 | poids | aucune |
+| pg-type106 | vmax | aucune |
+| pg-type107 | acc | aucune |
+| pg-type107 | couple | aucune |
+| pg-type107 | poids | aucune |
+| pg-type108 | acc | aucune |
+| pg-type108 | couple | aucune |
+| pg-type108 | poids | aucune |
+| pg-type108 | vmax | aucune |
+| pg-type11 | acc | aucune |
+| pg-type11 | couple | aucune |
+| pg-type11 | poids | aucune |
+| pg-type11 | puissance | aucune |
+| pg-type11 | vmax | aucune |
+| pg-type111 | acc | aucune |
+| pg-type111 | couple | aucune |
+| pg-type111 | poids | aucune |
+| pg-type111 | vmax | aucune |
+| pg-type112 | acc | aucune |
+| pg-type112 | couple | aucune |
+| pg-type112 | poids | aucune |
+| pg-type112 | vmax | aucune |
+| pg-type113 | acc | aucune |
+| pg-type113 | couple | aucune |
+| pg-type113 | poids | aucune |
+| pg-type113 | vmax | aucune |
+| pg-type116 | acc | aucune |
+| pg-type116 | couple | aucune |
+| pg-type116 | poids | aucune |
+| pg-type117 | acc | aucune |
+| pg-type117 | couple | aucune |
+| pg-type117 | poids | aucune |
+| pg-type117 | vmax | aucune |
+| pg-type118 | acc | aucune |
+| pg-type118 | couple | aucune |
+| pg-type118 | poids | aucune |
+| pg-type118 | vmax | aucune |
+| pg-type12 | acc | aucune |
+| pg-type12 | couple | aucune |
+| pg-type12 | poids | aucune |
+| pg-type12 | puissance | aucune |
+| pg-type12 | vmax | aucune |
+| pg-type120 | acc | aucune |
+| pg-type120 | couple | aucune |
+| pg-type120 | poids | aucune |
+| pg-type120 | vmax | aucune |
+| pg-type122 | acc | aucune |
+| pg-type122 | couple | aucune |
+| pg-type122 | poids | aucune |
+| pg-type122 | vmax | aucune |
+| pg-type125 | acc | aucune |
+| pg-type125 | couple | aucune |
+| pg-type125 | poids | aucune |
+| pg-type125 | puissance | aucune |
+| pg-type126 | acc | aucune |
+| pg-type126 | couple | aucune |
+| pg-type126 | poids | aucune |
+| pg-type127 | acc | aucune |
+| pg-type127 | couple | aucune |
+| pg-type127 | poids | aucune |
+| pg-type127 | puissance | aucune |
+| pg-type129 | acc | aucune |
+| pg-type129 | couple | aucune |
+| pg-type129 | poids | aucune |
+| pg-type129 | vmax | aucune |
+| pg-type13 | acc | aucune |
+| pg-type13 | couple | aucune |
+| pg-type13 | poids | aucune |
+| pg-type13 | prod | aucune |
+| pg-type13 | vmax | aucune |
+| pg-type130 | acc | aucune |
+| pg-type130 | couple | aucune |
+| pg-type130 | poids | aucune |
+| pg-type130 | vmax | aucune |
+| pg-type131 | acc | aucune |
+| pg-type131 | couple | aucune |
+| pg-type131 | poids | aucune |
+| pg-type131 | vmax | aucune |
+| pg-type133 | acc | aucune |
+| pg-type133 | couple | aucune |
+| pg-type133 | poids | aucune |
+| pg-type133 | vmax | aucune |
+| pg-type134 | acc | aucune |
+| pg-type134 | couple | aucune |
+| pg-type134 | poids | aucune |
+| pg-type135 | acc | aucune |
+| pg-type135 | couple | aucune |
+| pg-type135 | poids | aucune |
+| pg-type135 | vmax | aucune |
+| pg-type136 | acc | aucune |
+| pg-type136 | couple | aucune |
+| pg-type136 | poids | aucune |
+| pg-type136 | vmax | aucune |
+| pg-type138 | acc | aucune |
+| pg-type138 | couple | aucune |
+| pg-type138 | poids | aucune |
+| pg-type138 | puissance | aucune |
+| pg-type138 | vmax | aucune |
+| pg-type139 | acc | aucune |
+| pg-type139 | couple | aucune |
+| pg-type139 | poids | aucune |
+| pg-type14 | acc | aucune |
+| pg-type14 | couple | aucune |
+| pg-type14 | vmax | aucune |
+| pg-type141 | acc | aucune |
+| pg-type141 | couple | aucune |
+| pg-type141 | poids | aucune |
+| pg-type141 | vmax | aucune |
+| pg-type143 | acc | aucune |
+| pg-type143 | couple | aucune |
+| pg-type143 | poids | aucune |
+| pg-type143 | puissance | aucune |
+| pg-type143 | vmax | aucune |
+| pg-type144 | acc | aucune |
+| pg-type144 | couple | aucune |
+| pg-type144 | poids | aucune |
+| pg-type145 | acc | aucune |
+| pg-type145 | couple | aucune |
+| pg-type145 | poids | aucune |
+| pg-type145 | vmax | aucune |
+| pg-type146 | acc | aucune |
+| pg-type146 | couple | aucune |
+| pg-type146 | poids | aucune |
+| pg-type146 | vmax | aucune |
+| pg-type147 | acc | aucune |
+| pg-type147 | couple | aucune |
+| pg-type147 | poids | aucune |
+| pg-type147 | vmax | aucune |
+| pg-type148 | acc | aucune |
+| pg-type148 | couple | aucune |
+| pg-type148 | poids | aucune |
+| pg-type148 | vmax | aucune |
+| pg-type15 | acc | aucune |
+| pg-type15 | couple | aucune |
+| pg-type15 | poids | aucune |
+| pg-type150 | acc | aucune |
+| pg-type150 | couple | aucune |
+| pg-type150 | poids | aucune |
+| pg-type150 | vmax | aucune |
+| pg-type1525 | acc | aucune |
+| pg-type1525 | couple | aucune |
+| pg-type1525 | poids | aucune |
+| pg-type153 | acc | aucune |
+| pg-type153 | couple | aucune |
+| pg-type156 | acc | aucune |
+| pg-type156 | couple | aucune |
+| pg-type156 | poids | aucune |
+| pg-type156 | puissance | aucune |
+| pg-type1583 | acc | aucune |
+| pg-type1583 | couple | aucune |
+| pg-type1583 | poids | aucune |
+| pg-type1583 | puissance | aucune |
+| pg-type1583 | vmax | aucune |
+| pg-type159 | acc | aucune |
+| pg-type159 | couple | aucune |
+| pg-type159 | poids | aucune |
+| pg-type159 | puissance | aucune |
+| pg-type16 | acc | aucune |
+| pg-type16 | couple | aucune |
+| pg-type16 | poids | aucune |
+| pg-type16 | puissance | aucune |
+| pg-type160 | acc | aucune |
+| pg-type160 | couple | aucune |
+| pg-type160 | poids | aucune |
+| pg-type160 | prod | aucune |
+| pg-type160 | puissance | aucune |
+| pg-type160 | vmax | aucune |
+| pg-type161 | acc | aucune |
+| pg-type161 | couple | aucune |
+| pg-type163 | acc | aucune |
+| pg-type163 | couple | aucune |
+| pg-type163 | poids | aucune |
+| pg-type163 | puissance | aucune |
+| pg-type17 | acc | aucune |
+| pg-type17 | couple | aucune |
+| pg-type17 | poids | aucune |
+| pg-type17 | vmax | aucune |
+| pg-type172 | acc | aucune |
+| pg-type172 | couple | aucune |
+| pg-type172 | puissance | aucune |
+| pg-type173 | acc | aucune |
+| pg-type173 | couple | aucune |
+| pg-type173 | poids | aucune |
+| pg-type174 | acc | aucune |
+| pg-type174 | couple | aucune |
+| pg-type175 | acc | aucune |
+| pg-type175 | couple | aucune |
+| pg-type175 | poids | aucune |
+| pg-type176 | acc | aucune |
+| pg-type176 | couple | aucune |
+| pg-type176 | poids | aucune |
+| pg-type176 | puissance | aucune |
+| pg-type177 | acc | aucune |
+| pg-type177 | couple | aucune |
+| pg-type177 | poids | aucune |
+| pg-type18 | acc | aucune |
+| pg-type18 | couple | aucune |
+| pg-type18 | poids | aucune |
+| pg-type18 | vmax | aucune |
+| pg-type181 | acc | aucune |
+| pg-type181 | couple | aucune |
+| pg-type181 | poids | aucune |
+| pg-type183 | acc | aucune |
+| pg-type183 | couple | aucune |
+| pg-type184 | acc | aucune |
+| pg-type184 | couple | aucune |
+| pg-type19 | acc | aucune |
+| pg-type19 | couple | aucune |
+| pg-type19 | poids | aucune |
+| pg-type19 | vmax | aucune |
+| pg-type190 | acc | aucune |
+| pg-type190 | couple | aucune |
+| pg-type190 | poids | aucune |
+| pg-type2 | acc | aucune |
+| pg-type2 | couple | aucune |
+| pg-type2 | poids | aucune |
+| pg-type2 | puissance | aucune |
+| pg-type2 | vmax | aucune |
+| pg-type20 | acc | aucune |
+| pg-type20 | couple | aucune |
+| pg-type20 | vmax | aucune |
+| pg-type20et29 | acc | aucune |
+| pg-type20et29 | couple | aucune |
+| pg-type20et29 | poids | aucune |
+| pg-type20et29 | vmax | aucune |
+| pg-type21 | acc | aucune |
+| pg-type21 | couple | aucune |
+| pg-type21 | poids | aucune |
+| pg-type21 | vmax | aucune |
+| pg-type22 | acc | aucune |
+| pg-type22 | couple | aucune |
+| pg-type22 | poids | aucune |
+| pg-type22 | vmax | aucune |
+| pg-type23 | acc | aucune |
+| pg-type23 | couple | aucune |
+| pg-type23 | poids | aucune |
+| pg-type23 | vmax | aucune |
+| pg-type24 | acc | aucune |
+| pg-type24 | couple | aucune |
+| pg-type24 | poids | aucune |
+| pg-type24 | vmax | aucune |
+| pg-type25 | acc | aucune |
+| pg-type25 | couple | aucune |
+| pg-type25 | poids | aucune |
+| pg-type25 | vmax | aucune |
+| pg-type26 | acc | aucune |
+| pg-type26 | couple | aucune |
+| pg-type26 | poids | aucune |
+| pg-type26 | puissance | aucune |
+| pg-type27 | acc | aucune |
+| pg-type27 | couple | aucune |
+| pg-type27 | poids | aucune |
+| pg-type28 | acc | aucune |
+| pg-type28 | couple | aucune |
+| pg-type28 | poids | aucune |
+| pg-type30 | acc | aucune |
+| pg-type30 | couple | aucune |
+| pg-type30 | poids | aucune |
+| pg-type30 | vmax | aucune |
+| pg-type31 | acc | aucune |
+| pg-type31 | couple | aucune |
+| pg-type31 | vmax | aucune |
+| pg-type32 | acc | aucune |
+| pg-type32 | couple | aucune |
+| pg-type32 | poids | aucune |
+| pg-type32 | vmax | aucune |
+| pg-type33 | acc | aucune |
+| pg-type33 | couple | aucune |
+| pg-type33 | poids | aucune |
+| pg-type33 | puissance | aucune |
+| pg-type34 | acc | aucune |
+| pg-type34 | couple | aucune |
+| pg-type34 | poids | aucune |
+| pg-type34 | vmax | aucune |
+| pg-type35 | acc | aucune |
+| pg-type35 | couple | aucune |
+| pg-type35 | poids | aucune |
+| pg-type36 | acc | aucune |
+| pg-type36 | couple | aucune |
+| pg-type37 | acc | aucune |
+| pg-type37 | couple | aucune |
+| pg-type37 | poids | aucune |
+| pg-type39 | acc | aucune |
+| pg-type39 | couple | aucune |
+| pg-type39 | poids | aucune |
+| pg-type39 | vmax | aucune |
+| pg-type4 | acc | aucune |
+| pg-type4 | couple | aucune |
+| pg-type424344 | acc | aucune |
+| pg-type424344 | couple | aucune |
+| pg-type424344 | poids | aucune |
+| pg-type424344 | vmax | aucune |
+| pg-type43 | acc | aucune |
+| pg-type43 | couple | aucune |
+| pg-type43 | poids | aucune |
+| pg-type43 | puissance | aucune |
+| pg-type43 | vmax | aucune |
+| pg-type44 | acc | aucune |
+| pg-type44 | couple | aucune |
+| pg-type44 | poids | aucune |
+| pg-type44 | puissance | aucune |
+| pg-type44 | vmax | aucune |
+| pg-type48 | acc | aucune |
+| pg-type48 | couple | aucune |
+| pg-type48 | poids | aucune |
+| pg-type48 | vmax | aucune |
+| pg-type49 | acc | aucune |
+| pg-type49 | couple | aucune |
+| pg-type49 | poids | aucune |
+| pg-type49 | vmax | aucune |
+| pg-type5 | acc | aucune |
+| pg-type5 | couple | aucune |
+| pg-type5 | puissance | aucune |
+| pg-type5 | vmax | aucune |
+| pg-type50 | acc | aucune |
+| pg-type50 | couple | aucune |
+| pg-type50 | poids | aucune |
+| pg-type50 | vmax | aucune |
+| pg-type502 | acc | aucune |
+| pg-type502 | couple | aucune |
+| pg-type502 | poids | aucune |
+| pg-type502 | puissance | aucune |
+| pg-type502 | vmax | aucune |
+| pg-type503 | acc | aucune |
+| pg-type503 | couple | aucune |
+| pg-type503 | poids | aucune |
+| pg-type503 | puissance | aucune |
+| pg-type503 | vmax | aucune |
+| pg-type504 | acc | aucune |
+| pg-type504 | couple | aucune |
+| pg-type504 | poids | aucune |
+| pg-type504 | prod | aucune |
+| pg-type505 | acc | aucune |
+| pg-type505 | couple | aucune |
+| pg-type505 | poids | aucune |
+| pg-type505 | prod | aucune |
+| pg-type507 | acc | aucune |
+| pg-type507 | couple | aucune |
+| pg-type507 | poids | aucune |
+| pg-type507 | prod | aucune |
+| pg-type54 | acc | aucune |
+| pg-type54 | couple | aucune |
+| pg-type54 | poids | aucune |
+| pg-type56 | acc | aucune |
+| pg-type56 | couple | aucune |
+| pg-type56 | poids | aucune |
+| pg-type56 | puissance | aucune |
+| pg-type57 | acc | aucune |
+| pg-type57 | couple | aucune |
+| pg-type57 | poids | aucune |
+| pg-type57 | vmax | aucune |
+| pg-type58 | acc | aucune |
+| pg-type58 | couple | aucune |
+| pg-type58 | poids | aucune |
+| pg-type58 | puissance | aucune |
+| pg-type58 | vmax | aucune |
+| pg-type6 | acc | aucune |
+| pg-type6 | couple | aucune |
+| pg-type6 | puissance | aucune |
+| pg-type6 | vmax | aucune |
+| pg-type61 | acc | aucune |
+| pg-type61 | couple | aucune |
+| pg-type61 | poids | aucune |
+| pg-type61 | vmax | aucune |
+| pg-type62 | acc | aucune |
+| pg-type62 | couple | aucune |
+| pg-type62 | poids | aucune |
+| pg-type62 | vmax | aucune |
+| pg-type63 | acc | aucune |
+| pg-type63 | couple | aucune |
+| pg-type63 | poids | aucune |
+| pg-type63 | vmax | aucune |
+| pg-type65 | acc | aucune |
+| pg-type65 | couple | aucune |
+| pg-type65 | poids | aucune |
+| pg-type65 | vmax | aucune |
+| pg-type66 | acc | aucune |
+| pg-type66 | couple | aucune |
+| pg-type66 | poids | aucune |
+| pg-type67 | acc | aucune |
+| pg-type67 | couple | aucune |
+| pg-type67 | poids | aucune |
+| pg-type67 | vmax | aucune |
+| pg-type68 | acc | aucune |
+| pg-type68 | couple | aucune |
+| pg-type68 | vmax | aucune |
+| pg-type7 | acc | aucune |
+| pg-type7 | couple | aucune |
+| pg-type71 | acc | aucune |
+| pg-type71 | couple | aucune |
+| pg-type71 | poids | aucune |
+| pg-type72 | acc | aucune |
+| pg-type72 | couple | aucune |
+| pg-type72 | poids | aucune |
+| pg-type76 | acc | aucune |
+| pg-type76 | couple | aucune |
+| pg-type76 | poids | aucune |
+| pg-type76 | vmax | aucune |
+| pg-type77 | acc | aucune |
+| pg-type77 | couple | aucune |
+| pg-type8 | acc | aucune |
+| pg-type8 | couple | aucune |
+| pg-type8 | puissance | aucune |
+| pg-type8 | vmax | aucune |
+| pg-type80 | acc | aucune |
+| pg-type80 | couple | aucune |
+| pg-type80 | poids | aucune |
+| pg-type80 | vmax | aucune |
+| pg-type81 | acc | aucune |
+| pg-type81 | couple | aucune |
+| pg-type81 | vmax | aucune |
+| pg-type82 | acc | aucune |
+| pg-type82 | couple | aucune |
+| pg-type82 | poids | aucune |
+| pg-type83 | acc | aucune |
+| pg-type83 | couple | aucune |
+| pg-type83 | poids | aucune |
+| pg-type83 | vmax | aucune |
+| pg-type85 | acc | aucune |
+| pg-type85 | couple | aucune |
+| pg-type85 | poids | aucune |
+| pg-type85 | vmax | aucune |
+| pg-type88 | acc | aucune |
+| pg-type88 | couple | aucune |
+| pg-type88 | poids | aucune |
+| pg-type88 | vmax | aucune |
+| pg-type9 | acc | aucune |
+| pg-type9 | couple | aucune |
+| pg-type9 | puissance | aucune |
+| pg-type9 | vmax | aucune |
+| pg-type91 | acc | aucune |
+| pg-type91 | couple | aucune |
+| pg-type92 | acc | aucune |
+| pg-type92 | couple | aucune |
+| pg-type92 | poids | aucune |
+| pg-type92 | vmax | aucune |
+| pg-type93 | acc | aucune |
+| pg-type93 | couple | aucune |
+| pg-type93 | poids | aucune |
+| pg-type93 | vmax | aucune |
+| pg-type95 | acc | aucune |
+| pg-type95 | couple | aucune |
+| pg-type95 | poids | aucune |
+| pg-type96 | acc | aucune |
+| pg-type96 | couple | aucune |
+| pg-type96 | poids | aucune |
+| pg-type96 | vmax | aucune |
+| pg-type99 | acc | aucune |
+| pg-type99 | couple | aucune |
+| pg-type99 | poids | aucune |
+| pg-type99 | vmax | aucune |
+| pg-typev2c2 | acc | aucune |
+| pg-typev2c2 | couple | aucune |
+| pg-typev2c2 | poids | aucune |
+| pg-typev2c2 | puissance | aucune |
+| pg-typev2c2 | vmax | aucune |
+| pg-typevd2 | acc | aucune |
+| pg-typevd2 | couple | aucune |
+| pg-typevd2 | poids | aucune |
+| pg-typevd2 | puissance | aucune |
+| pg-typevd2 | vmax | aucune |
+| pg-vc | acc | aucune |
+| pg-vc | couple | aucune |
+| pg-vc | poids | aucune |
+| pg-vc | puissance | aucune |
+| pg-vc | vmax | aucune |
+| pg-vera | acc | aucune |
+| pg-vera | couple | aucune |
+| pg-vera | poids | aucune |
+| pg-vera | prod | aucune |
+| pg-vera | puissance | aucune |
+| pg-vera | vmax | aucune |
+
+
+# Confirmations : porsche-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 30 | 53 % |
+| registre | 0 | 0 % |
+| partiel | 7 | 12 % |
+| contredit | 3 | 5 % |
+| source unique | 17 | 30 % |
+| cases vides | 77 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| po-909bergspyder | poids | [384] | contredit | wikipedia fr 430 ; tableau de 430 |
+| po-macanii | boite | Réducteur | contredit | base ademe Automatique 7 100 % ; base nz Automatique 7 100 % |
+| po-type12 | poids | [600] | contredit | wikipedia en 900 |
+| po-907 | puissance | [220, 260] | partiel | texte it 220 ; tableau de 220–270 |
+| po-907 | couple | [210] | partiel | tableau de 206–230 |
+| po-910 | vmax | [266] | partiel | tableau de 255–280 |
+| po-910 | poids | [600] | partiel | tableau de 450–600 |
+| po-934 | puissance | [485, 600] | partiel | texte it 600 |
+| po-cayennecoupe | poids | [2105, 2670] | partiel | base rdw 2090 |
+| po-macanii | poids | [2345] | partiel | tableau en 1795–2405 ; tableau fr 2295–2480 ; tableau de 2295–2480 ; base ademe 1845–1960 ; base rdw 2195–2380 |
+| po-542 | prod | 2 | source unique | — |
+| po-645 | vmax | [260] | source unique | — |
+| po-787 | vmax | [250] | source unique | — |
+| po-909bergspyder | couple | [202] | source unique | — |
+| po-909bergspyder | vmax | [250] | source unique | — |
+| po-909bergspyder | prod | 2 | source unique | — |
+| po-910 | couple | [206, 230] | source unique | — |
+| po-934 | couple | [588, 607] | source unique | — |
+| po-934 | poids | [1120, 1130] | source unique | — |
+| po-9345 | poids | [900] | source unique | — |
+| po-cayennecoupe | couple | [450, 950] | source unique | — |
+| po-cayennecoupe | vmax | [243, 305] | source unique | — |
+| po-cayennecoupe | acc | [3.3, 6.0] | source unique | — |
+| po-type12 | prod | 3 | source unique | texte fr 1000 |
+| po-type754t7 | puissance | [130] | source unique | — |
+| po-wsc95 | couple | [600] | source unique | — |
+| po-wsc95 | poids | [886] | source unique | — |
+
+## Cases vides (77), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| po-19741989porsche911 | prod | texte fr 80000 ; texte fr 57972 ; texte fr 2566 ; texte fr 1868 ; texte fr 1373 ; texte fr 500 ; texte fr 200 ; texte fr 20 |
+| po-19741989porsche911 | puissance | texte fr 200–217 |
+| po-19741989porsche911 | vmax | texte fr 255 |
+| po-2708 | prod | texte de 15 |
+| po-907 | prod | texte es 50 ; texte es 25 |
+| po-910 | prod | texte en 28 ; texte de 50 ; texte de 35 |
+| po-934 | prod | texte it 400 ; texte it 4 |
+| po-cayennecoupe | boite | base nz Automatique 8 100 % |
+| po-cayennecoupe | cylindree | base rdw 3 ; base nz 3 |
+| po-cayennecoupe | energie | base nz Essence 100 % |
+| po-cayennecoupe | prod | registres (minimum) 177 |
+| po-macanii | cylindree | base ademe 1.98–2.89 ; base nz 1.98–2.89 |
+| po-macanii | energie | base ademe Essence 100 % ; base nz Essence 78 %, Électrique 22 % |
+| po-macanii | prod | texte en 350000 ; texte de 7728 ; registres (minimum) 829 |
+| po-p1 | vmax | texte en 35 |
+| po-targa | cylindree | base rdw 1.99–3.6 ; base nz 2.4–3.6 |
+| po-targa | energie | base nz Essence 100 % |
+| po-targa | poids | base rdw 950–1410 |
+| po-targa | prod | texte de 4863 ; texte de 193 ; registres (minimum) 148 |
+| po-targa | puissance | base rdw 117–255 |
+| po-19741989porsche911 | acc | aucune |
+| po-19741989porsche911 | couple | aucune |
+| po-19741989porsche911 | poids | aucune |
+| po-2708 | acc | aucune |
+| po-3512 | acc | aucune |
+| po-3512 | couple | aucune |
+| po-3512 | poids | aucune |
+| po-3512 | prod | aucune |
+| po-3512 | vmax | aucune |
+| po-542 | acc | aucune |
+| po-542 | couple | aucune |
+| po-542 | poids | aucune |
+| po-542 | puissance | aucune |
+| po-542 | vmax | aucune |
+| po-645 | acc | aucune |
+| po-645 | prod | aucune |
+| po-787 | acc | aucune |
+| po-787 | prod | aucune |
+| po-907 | acc | aucune |
+| po-909bergspyder | acc | aucune |
+| po-910 | acc | aucune |
+| po-919street | acc | aucune |
+| po-919street | couple | aucune |
+| po-919street | poids | aucune |
+| po-919street | prod | aucune |
+| po-919street | puissance | aucune |
+| po-919street | vmax | aucune |
+| po-934 | acc | aucune |
+| po-9345 | acc | aucune |
+| po-9345 | couple | aucune |
+| po-9345 | puissance | aucune |
+| po-9345 | vmax | aucune |
+| po-972panamera | acc | aucune |
+| po-972panamera | couple | aucune |
+| po-972panamera | poids | aucune |
+| po-972panamera | prod | aucune |
+| po-972panamera | puissance | aucune |
+| po-972panamera | vmax | aucune |
+| po-p1 | acc | aucune |
+| po-p1 | couple | aucune |
+| po-p1 | poids | aucune |
+| po-p1 | prod | aucune |
+| po-p1 | puissance | aucune |
+| po-tapiro | acc | aucune |
+| po-tapiro | couple | aucune |
+| po-tapiro | poids | aucune |
+| po-targa | acc | aucune |
+| po-targa | couple | aucune |
+| po-targa | vmax | aucune |
+| po-type12 | acc | aucune |
+| po-type12 | couple | aucune |
+| po-type754t7 | acc | aucune |
+| po-type754t7 | couple | aucune |
+| po-type754t7 | poids | aucune |
+| po-wsc95 | acc | aucune |
+| po-wsc95 | prod | aucune |
+| po-wsc95 | vmax | aucune |
+
+
+# Confirmations : renault-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 90 | 25 % |
+| registre | 6 | 2 % |
+| partiel | 72 | 20 % |
+| contredit | 16 | 4 % |
+| source unique | 177 | 49 % |
+| cases vides | 876 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| ren-gs | poids | [600] | contredit | base rdw 443 |
+| ren-monasix | puissance | [8, 13] | contredit | texte it 26 ; base rdw 17–34 |
+| ren-mt | puissance | [15] | contredit | base rdw 11 |
+| ren-mt | vmax | [70] | contredit | texte en 45–60 |
+| ren-primaquatre | vmax | [105] | contredit | texte en 100 |
+| ren-primastella | puissance | [65] | contredit | texte it 60 |
+| ren-primastella | poids | [1600] | contredit | wikipedia it 1150 ; wikipedia en 1150–1200 |
+| ren-suprastella | vmax | [130] | contredit | texte en 135–145 |
+| ren-talisman2 | vmax | [190, 240] | contredit | texte it 250 |
+| ren-typeax | puissance | [8] | contredit | texte it 11 |
+| ren-typeax | poids | [800] | contredit | wikipedia it 750 ; wikipedia en 750 |
+| ren-typeb | vmax | [45] | contredit | texte it 35 |
+| ren-typec | vmax | [33] | contredit | texte it 35 |
+| ren-typer | poids | [860] | contredit | base rdw 585 |
+| ren-vivasix | puissance | [52] | contredit | texte it 60 |
+| ren-vivasix | vmax | [110] | contredit | texte en 130 |
+| ren-domaine | poids | [1300] | registre | base rdw 1358 |
+| ren-gs | cylindree | [2.12, 2.12] | registre | base rdw 2.12 |
+| ren-scenicii | boite | Manuelle 5 ou 6 rapports ou automatique 4 rapports | registre | base nz Automatique 4 100 % |
+| ren-vivagrandsport | cylindree | [4.085, 4.085] | registre | base rdw 4.08 |
+| ren-vivasport | cylindree | [3.62, 3.62] | registre | base rdw 3.62 |
+| ren-vivastella | poids | [1500] | registre | base rdw 1539 |
+| fr-renaultkangooiiinissanto | puissance | [75, 130] | partiel | texte en 60–122 ; tableau de 122–130 |
+| fr-renaultkangooiiinissanto | couple | [200, 260] | partiel | tableau de 240–245 |
+| fr-renaultkangooiiinissanto | vmax | [110, 183] | partiel | tableau en 110–160 ; texte en 110–135 ; tableau de 132–183 |
+| fr-renaultkangooiiinissanto | acc | [11.8, 18.9] | partiel | tableau de 11.3 |
+| ren-1000kg | puissance | [50, 64] | partiel | texte fr 52 ; texte en 61 |
+| ren-7 | puissance | [45, 50] | partiel | texte en 50 ; texte it 50 ; base rdw 49–199 |
+| ren-alaskan | vmax | [180] | partiel | tableau de 172–184 |
+| ren-alaskan | poids | [1932, 2435] | partiel | tableau de 2009 |
+| ren-boreal | puissance | [138, 164] | partiel | tableau de 145–163 |
+| ren-boreal | couple | [170] | partiel | tableau de 172–270 |
+| ren-eolab | puissance | [54] | partiel | texte en 54–76 |
+| ren-expressi | puissance | [37, 80] | partiel | tableau en 42–75 |
+| ren-expressi | couple | [59, 118] | partiel | tableau en 63–123 |
+| ren-expressi | acc | [12.0, 17.5] | partiel | tableau en 14.5–20.1 |
+| ren-expressi | poids | [775, 1245] | partiel | wikipedia es 890 ; wikipedia it 905 |
+| ren-grandkoleos | puissance | [211, 300] | partiel | tableau en 140–175 ; texte en 150–245 |
+| ren-kangooii | vmax | [180] | partiel | tableau de 135–184 |
+| ren-kangooii | acc | [11.8] | partiel | tableau de 12.6–19.2 |
+| ren-kangooii | poids | [1205, 1430] | partiel | tableau de 1475–1871 |
+| ren-kardian | couple | [220] | partiel | tableau de 156–220 |
+| ren-kardian | vmax | [180] | partiel | tableau de 169–180 |
+| ren-kj | vmax | [60] | partiel | texte en 45–60 |
+| ren-kwid | puissance | [54] | partiel | tableau en 54–68 ; texte en 45 ; tableau es 54–70 |
+| ren-kwid | couple | [72] | partiel | tableau en 72–91 ; tableau es 72–96 |
+| ren-kwid | vmax | [143] | partiel | tableau en 143–157 ; tableau de 143–160 |
+| ren-kwid | acc | [16.4] | partiel | tableau en 13.9–16.4 ; tableau de 4.1–16.4 |
+| ren-kwid | poids | [669, 678] | partiel | wikipedia en 775 ; wikipedia es 670–758 |
+| ren-kz | poids | [1450] | partiel | wikipedia en 1320 ; base rdw 1107–1380 |
+| ren-latitude | couple | [340, 450] | partiel | tableau en 194–450 ; tableau es 195–450 |
+| ren-masterii | puissance | [156] | partiel | tableau de 77–180 |
+| ren-masteriv | puissance | [105, 170] | partiel | texte fr 170 ; tableau de 77–180 |
+| ren-masteriv | couple | [300, 360] | partiel | tableau de 225–400 |
+| ren-monaquatre | puissance | [7, 30] | partiel | base rdw 17–37 |
+| ren-novaquatre | puissance | [48] | partiel | texte fr 10–14 ; base rdw 45–51 |
+| ren-novaquatre | poids | [1080] | partiel | wikipedia en 1080–1140 ; base rdw 1000–1200 |
+| ren-primaquatre | puissance | [48] | partiel | texte it 56 ; base rdw 34–53 |
+| ren-primaquatre | poids | [1350, 1500] | partiel | wikipedia en 1550 ; base rdw 1105–1260 |
+| ren-r5turbo3e | puissance | [555] | partiel | texte en 218 ; tableau de 380–544 |
+| ren-r5turbo3e | poids | [1450] | partiel | wikipedia en 1350–1450 ; tableau de 980–1450 |
+| ren-rambler | puissance | [129, 150] | partiel | base rdw 130 |
+| ren-rambler | poids | [1385] | partiel | base rdw 1280–1490 |
+| ren-rs012 | puissance | [550] | partiel | tableau it 500–558 |
+| ren-rs012 | acc | [2.0, 5.0] | partiel | tableau de 2.5 |
+| ren-rs012 | poids | [1100] | partiel | tableau it 1145–1270 |
+| ren-scenicii | couple | [127, 340] | partiel | tableau de 107–380 |
+| ren-scenicii | vmax | [165, 206] | partiel | tableau de 152–210 |
+| ren-scenicii | acc | [8.6, 15.7] | partiel | tableau de 9.1–18.9 |
+| ren-scenicii | poids | [1315, 1560] | partiel | wikipedia it 1315–1430 |
+| ren-sceniciii | couple | [151, 380] | partiel | tableau de 107–380 |
+| ren-sceniciii | vmax | [165, 205] | partiel | tableau de 152–210 |
+| ren-sceniciii | acc | [9.1, 11.7] | partiel | tableau de 9.1–18.9 |
+| ren-sceniciv | puissance | [95, 160] | partiel | texte fr 110 ; texte it 8–14 ; tableau de 64–163 |
+| ren-sceniciv | couple | [220, 270] | partiel | tableau de 107–380 |
+| ren-sceniciv | vmax | [182, 200] | partiel | tableau de 152–210 |
+| ren-sceniciv | acc | [9.1, 11.3] | partiel | tableau de 9.1–18.9 |
+| ren-suprastella | poids | [1900] | partiel | wikipedia it 1905–2250 |
+| ren-symbioz | puissance | [120, 160] | partiel | wikipedia es 140–160 ; tableau de 94–140 ; base rdw 20–102 |
+| ren-symbioz | couple | [205, 265] | partiel | tableau de 250–265 |
+| ren-symbioz | vmax | [180] | partiel | tableau de 170–180 |
+| ren-symbioz | acc | [9.1, 12.0] | partiel | wikipedia es 8.2 ; tableau de 9.1–11 |
+| ren-symbol | couple | [105, 200] | partiel | tableau de 97–220 |
+| ren-symbol | vmax | [160, 185] | partiel | tableau de 151–179 |
+| ren-symbol | acc | [11.5, 16.5] | partiel | tableau de 11.1–14.5 |
+| ren-symbol | poids | [1065] | partiel | base rdw 879–1071 |
+| ren-traficiii | puissance | [82, 170] | partiel | wikipedia fr 110–170 ; tableau fr 90–170 ; tableau de 95–170 ; base ademe 150–170 ; base ademe_archives 82–145 ; base rdw 73–169 ; base nz 116–170 |
+| ren-traficiii | vmax | [115, 180] | partiel | tableau de 110–186 |
+| ren-triber | puissance | [72] | partiel | texte en 72–101 |
+| ren-vivagrandsport | poids | [1500, 1900] | partiel | wikipedia en 2000 ; base rdw 1739 |
+| ren-vivaquatre | puissance | [35] | partiel | texte it 56 ; base rdw 22–45 |
+| ren-vivasport | vmax | [125, 130] | partiel | texte en 124–125 |
+| ren-vivastella | puissance | [52, 85] | partiel | texte fr 85–95 ; tableau it 60–95 ; texte it 60–85 ; tableau es 60–95 ; tableau en 60–95 ; base rdw 89 |
+| ren-vivastella | vmax | [110, 135] | partiel | texte fr 105–130 ; tableau it 110–130 ; texte it 115 ; tableau es 109–130 ; tableau en 109–130 |
+| ren-1000kg | vmax | [85] | source unique | — |
+| ren-1000kg | poids | [800, 2290] | source unique | — |
+| ren-10cv | vmax | [45] | source unique | — |
+| ren-11cv | vmax | [55] | source unique | — |
+| ren-14cv | puissance | [14] | source unique | — |
+| ren-14cv | vmax | [70] | source unique | — |
+| ren-14cv | poids | [1550] | source unique | — |
+| ren-20cv | puissance | [20] | source unique | — |
+| ren-20cv | vmax | [70] | source unique | — |
+| ren-20cv | poids | [1400] | source unique | — |
+| ren-35cv | vmax | [80] | source unique | — |
+| ren-35cv | poids | [1550] | source unique | — |
+| ren-4evertrophy | puissance | [136] | source unique | — |
+| ren-4evertrophy | prod | 1 | source unique | texte fr 400000 |
+| ren-7 | couple | [73, 78] | source unique | — |
+| ren-9cv | puissance | [9] | source unique | — |
+| ren-9cv | vmax | [40] | source unique | — |
+| ren-adv | puissance | [30] | source unique | — |
+| ren-adv | vmax | [84] | source unique | — |
+| ren-adv | prod | 4980 | source unique | — |
+| ren-ak | vmax | [154] | source unique | — |
+| ren-ak | poids | [998] | source unique | — |
+| ren-ak | prod | 2 | source unique | — |
+| ren-alaskan | acc | [10.8, 12.0] | source unique | — |
+| ren-altica | prod | 1 | source unique | — |
+| ren-argos | puissance | [55] | source unique | — |
+| ren-argos | couple | [90] | source unique | — |
+| ren-boreal | vmax | [180] | source unique | — |
+| ren-boreal | acc | [9.6, 10.2] | source unique | — |
+| ren-celtaquatre | vmax | [100] | source unique | — |
+| ren-citykze | puissance | [45] | source unique | — |
+| ren-citykze | couple | [125] | source unique | — |
+| ren-citykze | vmax | [105] | source unique | — |
+| ren-domaine | vmax | [135] | source unique | — |
+| ren-egeus | puissance | [250] | source unique | — |
+| ren-egeus | prod | 1 | source unique | — |
+| ren-eolab | vmax | [120] | source unique | — |
+| ren-eolab | poids | [955] | source unique | — |
+| ren-etechelectric | puissance | [220] | source unique | — |
+| ren-expressi | vmax | [155] | source unique | — |
+| ren-ezultimo | poids | [1800] | source unique | — |
+| ren-fiftie | puissance | [60] | source unique | — |
+| ren-fiftie | couple | [93] | source unique | — |
+| ren-fiftie | poids | [790] | source unique | — |
+| ren-filante | poids | [1820] | source unique | — |
+| ren-frendzy | prod | 1 | source unique | — |
+| ren-initiale | prod | 1 | source unique | — |
+| ren-initialeparis | couple | [400] | source unique | — |
+| ren-kardian | acc | [10.9, 11.7] | source unique | — |
+| ren-kardian | poids | [1134, 1188] | source unique | — |
+| ren-kj | puissance | [6] | source unique | — |
+| ren-koleosi | puissance | [170, 175] | source unique | — |
+| ren-koleosi | couple | [233, 360] | source unique | — |
+| ren-koleosi | vmax | [184, 194] | source unique | — |
+| ren-koleosi | acc | [9.3, 10.4] | source unique | — |
+| ren-koleosi | poids | [1564, 1784] | source unique | — |
+| ren-koleosii | puissance | [130, 190] | source unique | — |
+| ren-koleosii | couple | [200, 380] | source unique | — |
+| ren-koleosii | vmax | [183, 202] | source unique | — |
+| ren-koleosii | acc | [9.3, 11.8] | source unique | — |
+| ren-koleosii | poids | [1540, 1770] | source unique | — |
+| ren-lagunaconcept | poids | [1685] | source unique | — |
+| ren-lagunaconcept | prod | 1 | source unique | — |
+| ren-lagunaroadster | prod | 1 | source unique | — |
+| ren-latitude | acc | [6.4, 10.7] | source unique | — |
+| ren-masterii | poids | [1590, 2338] | source unique | — |
+| ren-masterii | prod | 1150000 | source unique | — |
+| ren-masteriv | vmax | [120, 177] | source unique | — |
+| ren-meganeevision | couple | [300] | source unique | — |
+| ren-meganeevision | acc | [8.0] | source unique | — |
+| ren-meganeevision | poids | [1650] | source unique | — |
+| ren-meganeevision | prod | 1 | source unique | — |
+| ren-monaquatre | vmax | [90, 105] | source unique | — |
+| ren-morphoz | prod | 1 | source unique | — |
+| ren-nepta | poids | [1490] | source unique | — |
+| ren-nepta | prod | 1 | source unique | — |
+| ren-nervagrandsport | poids | [2400] | source unique | — |
+| ren-nervastella | vmax | [125, 145] | source unique | — |
+| ren-niagara | puissance | [156, 160] | source unique | — |
+| ren-niagara | couple | [270] | source unique | — |
+| ren-niagara | vmax | [180] | source unique | — |
+| ren-novaquatre | prod | 19931 | source unique | texte fr 10766 ; texte fr 4687 ; texte fr 4476 ; texte fr 202 ; registres (minimum) 4 |
+| ren-ondelios | puissance | [205] | source unique | — |
+| ren-ondelios | couple | [450] | source unique | — |
+| ren-ondelios | poids | [1452] | source unique | — |
+| ren-pk | poids | [730, 810] | source unique | — |
+| ren-primastella | prod | 6560 | source unique | texte it 2778 ; texte it 2349 ; texte it 1048 ; texte it 385 |
+| ren-pulse | vmax | [160] | source unique | — |
+| ren-pulse | acc | [16.0, 18.0] | source unique | — |
+| ren-r202 | puissance | [831] | source unique | — |
+| ren-r23 | poids | [600] | source unique | — |
+| ren-r24 | puissance | [892, 913] | source unique | — |
+| ren-r5turbo3e | couple | [700] | source unique | — |
+| ren-r5turbo3e | acc | [3.5] | source unique | — |
+| ren-rambler | couple | [244, 301] | source unique | — |
+| ren-rambler | vmax | [150, 160] | source unique | — |
+| ren-re20 | poids | [615] | source unique | — |
+| ren-re50 | poids | [540] | source unique | — |
+| ren-reinasport | acc | [21.6] | source unique | — |
+| ren-reinasport | poids | [2000] | source unique | — |
+| ren-rs17 | poids | [728] | source unique | — |
+| ren-rs20 | poids | [746] | source unique | — |
+| ren-scala | couple | [134, 200] | source unique | — |
+| ren-scala | vmax | [159, 175] | source unique | — |
+| ren-scala | acc | [14.0, 14.5] | source unique | — |
+| ren-sceniciii | poids | [1362, 3000] | source unique | — |
+| ren-sceniciii | prod | 986724 | source unique | texte de 695000 ; registres (minimum) 1 |
+| ren-sceniciv | poids | [1430] | source unique | — |
+| ren-talisman2 | puissance | [110, 224] | source unique | — |
+| ren-talisman2 | couple | [220, 400] | source unique | — |
+| ren-talisman2 | acc | [7.4, 11.9] | source unique | — |
+| ren-talisman2 | poids | [1600] | source unique | — |
+| ren-talisman2 | prod | 1 | source unique | — |
+| ren-traficiii | prod | 1200000 | source unique | registres (minimum) 4000 |
+| ren-triber | couple | [96] | source unique | — |
+| ren-twingoetech | couple | [175] | source unique | — |
+| ren-twingoetech | acc | [12.3] | source unique | — |
+| ren-typeaj | puissance | [8] | source unique | — |
+| ren-typeaj | vmax | [40] | source unique | — |
+| ren-typeb | poids | [350] | source unique | — |
+| ren-typebm | puissance | [25] | source unique | — |
+| ren-typebm | vmax | [80] | source unique | — |
+| ren-typebm | poids | [1800] | source unique | — |
+| ren-typec | puissance | [3] | source unique | — |
+| ren-typed | vmax | [40] | source unique | — |
+| ren-typed | poids | [500] | source unique | — |
+| ren-typee | poids | [480] | source unique | — |
+| ren-typeg | puissance | [6] | source unique | — |
+| ren-typeg | vmax | [53] | source unique | — |
+| ren-typeg | poids | [800] | source unique | — |
+| ren-typeh | puissance | [14] | source unique | — |
+| ren-typeh | vmax | [74] | source unique | — |
+| ren-typeh | poids | [800] | source unique | — |
+| ren-typei | puissance | [6] | source unique | — |
+| ren-typei | vmax | [74] | source unique | — |
+| ren-typei | poids | [800] | source unique | — |
+| ren-typej | puissance | [18] | source unique | — |
+| ren-typej | vmax | [74] | source unique | — |
+| ren-typek | puissance | [20, 24] | source unique | — |
+| ren-typek | couple | [161] | source unique | — |
+| ren-typek | vmax | [125] | source unique | — |
+| ren-typek | poids | [635] | source unique | — |
+| ren-typel | puissance | [8] | source unique | — |
+| ren-typel | prod | 25 | source unique | — |
+| ren-typem | puissance | [6] | source unique | — |
+| ren-typem | vmax | [40] | source unique | — |
+| ren-typem | poids | [800] | source unique | — |
+| ren-typen | puissance | [14] | source unique | — |
+| ren-typen | vmax | [70] | source unique | — |
+| ren-typen | poids | [1050] | source unique | — |
+| ren-typeq | puissance | [10, 16] | source unique | — |
+| ren-typeq | vmax | [50] | source unique | — |
+| ren-typeq | poids | [1050] | source unique | — |
+| ren-typer | puissance | [7] | source unique | — |
+| ren-typer | vmax | [50] | source unique | — |
+| ren-types | puissance | [14, 20] | source unique | — |
+| ren-types | vmax | [70] | source unique | — |
+| ren-types | poids | [1050] | source unique | — |
+| ren-typet | puissance | [7] | source unique | — |
+| ren-typet | vmax | [50] | source unique | — |
+| ren-typet | poids | [860] | source unique | — |
+| ren-typev | puissance | [20] | source unique | — |
+| ren-typev | vmax | [70] | source unique | — |
+| ren-typev | poids | [1400] | source unique | — |
+| ren-typex | puissance | [14] | source unique | — |
+| ren-typex | vmax | [70] | source unique | — |
+| ren-typex | poids | [1200] | source unique | — |
+| ren-typez | vmax | [40] | source unique | — |
+| ren-vivagrandsport | vmax | [130] | source unique | — |
+| ren-vivagrandsport | prod | 10782 | source unique | texte de 152 ; registres (minimum) 1 |
+| ren-vivaquatre | vmax | [100] | source unique | — |
+| ren-vivastella | prod | 192 | source unique | texte it 3752 ; texte it 2223 ; texte it 1128 ; texte it 1091 ; texte it 1028 ; texte it 1007 ; texte it 980 ; texte it 895 ; registres (minimum) 1 |
+| ren-wind2 | puissance | [137] | source unique | — |
+| ren-wind2 | poids | [850] | source unique | — |
+| ren-wind2 | prod | 1 | source unique | — |
+| ren-zo | couple | [188] | source unique | — |
+| ren-zo | poids | [1250] | source unique | — |
+
+## Cases vides (876), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| fr-renaultkangooiiinissanto | prod | texte en 374591 ; texte en 100000 ; texte en 48821 ; texte en 9125 ; texte en 6665 ; texte en 6658 ; texte en 2869 ; texte en 1400 |
+| ren-1000kg | prod | texte fr 70000 ; texte en 124570 ; texte de 250000 ; texte de 9500 |
+| ren-12cv | puissance | texte fr 12 |
+| ren-18cv | poids | wikipedia fr 1750 |
+| ren-18cv | puissance | wikipedia fr 18 |
+| ren-18cv | vmax | wikipedia fr 70 |
+| ren-7 | cylindree | base rdw 1.04–4.76 |
+| ren-ae | cylindree | base nz 12–12.02 |
+| ren-ae | energie | base nz Diesel 100 % |
+| ren-ae | prod | registres (minimum) 2 |
+| ren-altica | puissance | texte en 179 |
+| ren-b904x4 | puissance | texte fr 120 |
+| ren-bebop | poids | wikipedia fr 1300 |
+| ren-bebop | puissance | wikipedia fr 114–224 ; texte en 117–228 |
+| ren-celtaquatre | cylindree | base rdw 1.46 ; base nz 1.46 |
+| ren-celtaquatre | energie | base nz Essence 100 % |
+| ren-celtaquatre | puissance | base rdw 28–30 |
+| ren-domaine | cylindree | base rdw 2.14 |
+| ren-domaine | prod | registres (minimum) 1 |
+| ren-domaine | puissance | base rdw 79 |
+| ren-eg | cylindree | base rdw 2.46–2.95 |
+| ren-eg | poids | base rdw 2660–2970 |
+| ren-eg | prod | texte fr 978 ; texte de 1132 ; texte de 745 ; texte de 353 ; texte de 329 ; texte de 185 ; texte de 154 ; texte de 109 ; texte de 50 ; registres (minimum) 4 |
+| ren-eg | puissance | texte en 35–57 ; base rdw 113–125 |
+| ren-etechelectric | poids | base rdw 1175–1600 |
+| ren-etechelectric | prod | registres (minimum) 5 |
+| ren-fs | cylindree | base rdw 0.84 |
+| ren-fs | poids | wikipedia fr 1750 ; base rdw 650 |
+| ren-fs | prod | registres (minimum) 1 |
+| ren-fs | puissance | wikipedia fr 18 ; base rdw 31 |
+| ren-fs | vmax | wikipedia fr 70 |
+| ren-grandkoleos | prod | texte en 2600 |
+| ren-gs | prod | registres (minimum) 1 |
+| ren-gs | puissance | base rdw 15 |
+| ren-gs | vmax | texte en 39–55 |
+| ren-kangoocompactconcept | poids | wikipedia fr 1300 |
+| ren-kangoocompactconcept | puissance | wikipedia fr 114–224 |
+| ren-kangooii | prod | texte fr 1400 ; texte fr 460 ; texte de 100 |
+| ren-kz | cylindree | base rdw 2.1–2.12 |
+| ren-kz | prod | texte fr 2400 ; texte en 2400 ; texte de 2400 ; registres (minimum) 7 |
+| ren-kz | puissance | base rdw 33–37 |
+| ren-lagunaconcept | puissance | texte it 265 |
+| ren-lagunaroadster | puissance | texte it 210 |
+| ren-lagunaroadster | vmax | texte it 100–250 |
+| ren-latitude | cylindree | base rdw 2–3 ; base nz 2 |
+| ren-latitude | energie | base ademe_archives Diesel 100 % ; base nz Essence 50 %, Diesel 50 % |
+| ren-latitude | prod | texte fr 552 ; registres (minimum) 6 |
+| ren-masteriii | boite | base nz Automatique 6 100 % |
+| ren-masteriii | cylindree | base nz 2.3 |
+| ren-masteriii | energie | base nz Diesel 100 % |
+| ren-masteriii | prod | registres (minimum) 6 |
+| ren-masteriv | prod | texte fr 164 |
+| ren-monaquatre | cylindree | base rdw 1.29–1.46 |
+| ren-monaquatre | prod | texte fr 14158 ; texte fr 10849 ; texte fr 10652 ; texte fr 8964 ; texte fr 5030 ; texte fr 1870 ; registres (minimum) 21 |
+| ren-monasix | cylindree | base rdw 1.47–1.48 ; base nz 1.47 |
+| ren-monasix | energie | base nz Essence 100 % |
+| ren-monasix | prod | registres (minimum) 9 |
+| ren-monastella | cylindree | base rdw 1.48–1.78 |
+| ren-monastella | prod | texte it 781 ; texte it 381 ; registres (minimum) 2 |
+| ren-monastella | vmax | texte it 90 |
+| ren-mt | cylindree | base rdw 1 ; base nz 0.95 |
+| ren-mt | energie | base nz Essence 100 % |
+| ren-mt | prod | registres (minimum) 3 |
+| ren-nepta | puissance | texte en 420 |
+| ren-nepta | vmax | texte it 310 |
+| ren-nervagrandsport | prod | texte de 151 ; texte de 104 |
+| ren-nervastella | prod | texte it 540 ; texte it 118 ; texte it 73 ; texte it 52 ; texte it 48 ; texte it 6 ; texte de 126 ; texte de 46 |
+| ren-novaquatre | cylindree | base rdw 2.38–2.45 |
+| ren-pn | vmax | texte fr 35 |
+| ren-pr | prod | texte fr 582 |
+| ren-primaquatre | cylindree | base rdw 2.12–2.38 |
+| ren-primaquatre | prod | texte fr 901 ; texte fr 150 ; texte en 2400 ; registres (minimum) 7 |
+| ren-pulse | prod | texte en 90000 ; texte en 30 |
+| ren-r5turbo3e | prod | texte en 60 |
+| ren-rambler | cylindree | base rdw 3.2 |
+| ren-re20 | puissance | texte en 527 |
+| ren-re40 | puissance | texte en 659–760 |
+| ren-rs10 | puissance | texte en 1318–1419 |
+| ren-scenicii | cylindree | base nz 1.46–2 |
+| ren-scenicii | energie | base ademe_archives Diesel 71 %, Essence 25 %, GPL 4 % ; base nz Essence 87 %, Diesel 13 % |
+| ren-scenicii | prod | texte de 695000 ; registres (minimum) 46 |
+| ren-sceniciii | cylindree | base nz 1.46 |
+| ren-sceniciii | energie | base ademe_archives Diesel 86 %, Essence 10 %, Éthanol 3 % ; base nz Diesel 100 % |
+| ren-sceniciv | prod | texte fr 500 ; texte de 695000 |
+| ren-serieagx | prod | texte fr 13000 ; texte fr 3500 ; texte fr 3100 |
+| ren-serieagx | puissance | texte fr 44–66 |
+| ren-suprastella | prod | texte it 31 ; texte it 24 ; texte de 24 |
+| ren-sx | vmax | texte fr 70 |
+| ren-sy | puissance | texte fr 15 |
+| ren-symbioz | cylindree | base rdw 1.6–1.79 |
+| ren-symbioz | prod | registres (minimum) 5684 |
+| ren-symbol | cylindree | base rdw 1.15–1.6 |
+| ren-symbol | energie | base ademe_archives Essence 67 %, Diesel 33 % |
+| ren-symbol | prod | texte fr 600000 ; texte en 600000 ; texte en 75000 ; texte en 25000 ; registres (minimum) 5 |
+| ren-tl | cylindree | base rdw 0.78–1.56 ; base nz 1.56–1.59 |
+| ren-tl | energie | base nz Essence 100 % |
+| ren-tl | poids | base rdw 513–1023 |
+| ren-tl | prod | registres (minimum) 226 |
+| ren-tl | puissance | texte fr 23–60 ; base rdw 28–88 |
+| ren-traficiii | energie | base ademe Diesel 100 % ; base ademe_archives Diesel 88 %, Essence 12 % ; base nz Diesel 100 % |
+| ren-ts | cylindree | base rdw 1.4–1.56 |
+| ren-ts | poids | base rdw 750–1068 |
+| ren-ts | prod | texte fr 59 ; registres (minimum) 25 |
+| ren-ts | puissance | texte fr 23–25 ; base rdw 58–111 |
+| ren-typear | puissance | texte it 54 |
+| ren-typebh | puissance | texte it 50 |
+| ren-typer | prod | registres (minimum) 1 |
+| ren-vesta2 | prod | texte de 6 |
+| ren-vivagrandsport | puissance | base rdw 100 |
+| ren-vivaquatre | cylindree | base rdw 2.12–2.4 |
+| ren-vivaquatre | poids | base rdw 1490–1540 |
+| ren-vivaquatre | prod | registres (minimum) 2 |
+| ren-vivasport | poids | base rdw 1495 |
+| ren-vivasport | prod | texte en 181 ; registres (minimum) 1 |
+| ren-vivasport | puissance | texte en 91 ; base rdw 87 |
+| ren-vivastella | cylindree | base rdw 4.08 |
+| ren-zi | prod | texte fr 28 |
+| ren-zoom | vmax | texte fr 120 |
+| fr-renaultkangooiiinissanto | poids | aucune |
+| ren-1000kg | acc | aucune |
+| ren-1000kg | couple | aucune |
+| ren-10cv | acc | aucune |
+| ren-10cv | couple | aucune |
+| ren-10cv | poids | aucune |
+| ren-10cv | prod | aucune |
+| ren-10cv | puissance | aucune |
+| ren-11cv | acc | aucune |
+| ren-11cv | couple | aucune |
+| ren-11cv | poids | aucune |
+| ren-11cv | prod | aucune |
+| ren-11cv | puissance | aucune |
+| ren-12cv | acc | aucune |
+| ren-12cv | couple | aucune |
+| ren-12cv | poids | aucune |
+| ren-12cv | prod | aucune |
+| ren-12cv | vmax | aucune |
+| ren-14cv | acc | aucune |
+| ren-14cv | couple | aucune |
+| ren-14cv | prod | aucune |
+| ren-15cv | acc | aucune |
+| ren-15cv | couple | aucune |
+| ren-15cv | poids | aucune |
+| ren-15cv | prod | aucune |
+| ren-15cv | puissance | aucune |
+| ren-15cv | vmax | aucune |
+| ren-18cv | acc | aucune |
+| ren-18cv | couple | aucune |
+| ren-18cv | prod | aucune |
+| ren-20cv | acc | aucune |
+| ren-20cv | couple | aucune |
+| ren-20cv | prod | aucune |
+| ren-35cv | acc | aucune |
+| ren-35cv | couple | aucune |
+| ren-35cv | prod | aucune |
+| ren-4evertrophy | acc | aucune |
+| ren-4evertrophy | couple | aucune |
+| ren-4evertrophy | poids | aucune |
+| ren-4evertrophy | vmax | aucune |
+| ren-7 | acc | aucune |
+| ren-9cv | acc | aucune |
+| ren-9cv | couple | aucune |
+| ren-9cv | poids | aucune |
+| ren-9cv | prod | aucune |
+| ren-adk | acc | aucune |
+| ren-adk | couple | aucune |
+| ren-adk | poids | aucune |
+| ren-adk | prod | aucune |
+| ren-adk | puissance | aucune |
+| ren-adk | vmax | aucune |
+| ren-adv | acc | aucune |
+| ren-adv | couple | aucune |
+| ren-adv | poids | aucune |
+| ren-ae | acc | aucune |
+| ren-ae | couple | aucune |
+| ren-ae | poids | aucune |
+| ren-ae | puissance | aucune |
+| ren-ae | vmax | aucune |
+| ren-ak | acc | aucune |
+| ren-ak | couple | aucune |
+| ren-alaskan | prod | aucune |
+| ren-alpinecelebration | acc | aucune |
+| ren-alpinecelebration | couple | aucune |
+| ren-alpinecelebration | poids | aucune |
+| ren-alpinecelebration | prod | aucune |
+| ren-alpinecelebration | puissance | aucune |
+| ren-alpinecelebration | vmax | aucune |
+| ren-altica | acc | aucune |
+| ren-altica | couple | aucune |
+| ren-altica | vmax | aucune |
+| ren-argos | acc | aucune |
+| ren-argos | prod | aucune |
+| ren-argos | vmax | aucune |
+| ren-at | acc | aucune |
+| ren-at | couple | aucune |
+| ren-at | poids | aucune |
+| ren-at | prod | aucune |
+| ren-at | puissance | aucune |
+| ren-at | vmax | aucune |
+| ren-b904x4 | acc | aucune |
+| ren-b904x4 | couple | aucune |
+| ren-b904x4 | poids | aucune |
+| ren-b904x4 | prod | aucune |
+| ren-b904x4 | vmax | aucune |
+| ren-bebop | acc | aucune |
+| ren-bebop | couple | aucune |
+| ren-bebop | prod | aucune |
+| ren-bebop | vmax | aucune |
+| ren-boreal | poids | aucune |
+| ren-boreal | prod | aucune |
+| ren-celtaquatre | acc | aucune |
+| ren-celtaquatre | couple | aucune |
+| ren-citykze | acc | aucune |
+| ren-citykze | poids | aucune |
+| ren-citykze | prod | aucune |
+| ren-dcross | acc | aucune |
+| ren-dcross | couple | aucune |
+| ren-dcross | poids | aucune |
+| ren-dcross | prod | aucune |
+| ren-dcross | puissance | aucune |
+| ren-dcross | vmax | aucune |
+| ren-domaine | acc | aucune |
+| ren-domaine | couple | aucune |
+| ren-eg | acc | aucune |
+| ren-eg | couple | aucune |
+| ren-eg | vmax | aucune |
+| ren-egeus | acc | aucune |
+| ren-egeus | couple | aucune |
+| ren-egeus | poids | aucune |
+| ren-egeus | vmax | aucune |
+| ren-ellypse | acc | aucune |
+| ren-ellypse | couple | aucune |
+| ren-ellypse | poids | aucune |
+| ren-ellypse | prod | aucune |
+| ren-ellypse | puissance | aucune |
+| ren-ellypse | vmax | aucune |
+| ren-eolab | acc | aucune |
+| ren-eolab | couple | aucune |
+| ren-eolab | prod | aucune |
+| ren-etechelectric | acc | aucune |
+| ren-etechelectric | couple | aucune |
+| ren-etechelectric | vmax | aucune |
+| ren-evado | acc | aucune |
+| ren-evado | couple | aucune |
+| ren-evado | poids | aucune |
+| ren-evado | prod | aucune |
+| ren-evado | puissance | aucune |
+| ren-evado | vmax | aucune |
+| ren-expressii | prod | aucune |
+| ren-ezgo | acc | aucune |
+| ren-ezgo | couple | aucune |
+| ren-ezgo | poids | aucune |
+| ren-ezgo | prod | aucune |
+| ren-ezgo | puissance | aucune |
+| ren-ezgo | vmax | aucune |
+| ren-ezpro | acc | aucune |
+| ren-ezpro | couple | aucune |
+| ren-ezpro | poids | aucune |
+| ren-ezpro | prod | aucune |
+| ren-ezpro | puissance | aucune |
+| ren-ezpro | vmax | aucune |
+| ren-ezultimo | acc | aucune |
+| ren-ezultimo | couple | aucune |
+| ren-ezultimo | prod | aucune |
+| ren-ezultimo | puissance | aucune |
+| ren-ezultimo | vmax | aucune |
+| ren-fiftie | acc | aucune |
+| ren-fiftie | vmax | aucune |
+| ren-filante | acc | aucune |
+| ren-filante | couple | aucune |
+| ren-filante | prod | aucune |
+| ren-filante | vmax | aucune |
+| ren-fluenceconcept | acc | aucune |
+| ren-fluenceconcept | couple | aucune |
+| ren-fluenceconcept | poids | aucune |
+| ren-fluenceconcept | prod | aucune |
+| ren-fluenceconcept | puissance | aucune |
+| ren-fluenceconcept | vmax | aucune |
+| ren-frendzy | acc | aucune |
+| ren-frendzy | couple | aucune |
+| ren-frendzy | poids | aucune |
+| ren-frendzy | vmax | aucune |
+| ren-fs | acc | aucune |
+| ren-fs | couple | aucune |
+| ren-grandkoleos | couple | aucune |
+| ren-grandkoleos | poids | aucune |
+| ren-gs | acc | aucune |
+| ren-gs | couple | aucune |
+| ren-initiale | acc | aucune |
+| ren-initiale | couple | aucune |
+| ren-initialeparis | acc | aucune |
+| ren-initialeparis | poids | aucune |
+| ren-initialeparis | vmax | aucune |
+| ren-jy | acc | aucune |
+| ren-jy | couple | aucune |
+| ren-jy | poids | aucune |
+| ren-jy | prod | aucune |
+| ren-jy | puissance | aucune |
+| ren-jy | vmax | aucune |
+| ren-kangoocompactconcept | acc | aucune |
+| ren-kangoocompactconcept | couple | aucune |
+| ren-kangoocompactconcept | prod | aucune |
+| ren-kangoocompactconcept | vmax | aucune |
+| ren-kardian | prod | aucune |
+| ren-kiger | acc | aucune |
+| ren-kiger | prod | aucune |
+| ren-kiger | vmax | aucune |
+| ren-kj | acc | aucune |
+| ren-kj | couple | aucune |
+| ren-kj | prod | aucune |
+| ren-koleosi | prod | aucune |
+| ren-koleosii | prod | aucune |
+| ren-kwid | prod | aucune |
+| ren-kz | acc | aucune |
+| ren-kz | couple | aucune |
+| ren-kz | vmax | aucune |
+| ren-lagunaconcept | acc | aucune |
+| ren-lagunaconcept | couple | aucune |
+| ren-lagunaconcept | vmax | aucune |
+| ren-lagunaroadster | acc | aucune |
+| ren-lagunaroadster | couple | aucune |
+| ren-lagunaroadster | poids | aucune |
+| ren-manoir | acc | aucune |
+| ren-manoir | couple | aucune |
+| ren-manoir | poids | aucune |
+| ren-manoir | prod | aucune |
+| ren-manoir | puissance | aucune |
+| ren-manoir | vmax | aucune |
+| ren-masterii | acc | aucune |
+| ren-masterii | vmax | aucune |
+| ren-masteriii | acc | aucune |
+| ren-masteriii | poids | aucune |
+| ren-masteriii | vmax | aucune |
+| ren-masteriv | acc | aucune |
+| ren-masteriv | poids | aucune |
+| ren-meganeevision | vmax | aucune |
+| ren-mg | acc | aucune |
+| ren-mg | couple | aucune |
+| ren-mg | poids | aucune |
+| ren-mg | prod | aucune |
+| ren-mg | puissance | aucune |
+| ren-mg | vmax | aucune |
+| ren-monaquatre | acc | aucune |
+| ren-monaquatre | couple | aucune |
+| ren-monasix | acc | aucune |
+| ren-monasix | couple | aucune |
+| ren-monasix | vmax | aucune |
+| ren-monastella | acc | aucune |
+| ren-monastella | couple | aucune |
+| ren-morphoz | acc | aucune |
+| ren-morphoz | couple | aucune |
+| ren-morphoz | poids | aucune |
+| ren-morphoz | vmax | aucune |
+| ren-mt | acc | aucune |
+| ren-mt | couple | aucune |
+| ren-nepta | acc | aucune |
+| ren-nepta | couple | aucune |
+| ren-nervagrandsport | acc | aucune |
+| ren-nervagrandsport | couple | aucune |
+| ren-nervagrandsport | puissance | aucune |
+| ren-nervagrandsport | vmax | aucune |
+| ren-nervahuit | acc | aucune |
+| ren-nervahuit | couple | aucune |
+| ren-nervahuit | poids | aucune |
+| ren-nervahuit | prod | aucune |
+| ren-nervahuit | puissance | aucune |
+| ren-nervahuit | vmax | aucune |
+| ren-nervastella | acc | aucune |
+| ren-nervastella | couple | aucune |
+| ren-nervastella | poids | aucune |
+| ren-niagara | acc | aucune |
+| ren-niagara | poids | aucune |
+| ren-niagara | prod | aucune |
+| ren-novaquatre | acc | aucune |
+| ren-novaquatre | couple | aucune |
+| ren-ondelios | acc | aucune |
+| ren-ondelios | vmax | aucune |
+| ren-os | acc | aucune |
+| ren-os | couple | aucune |
+| ren-os | poids | aucune |
+| ren-os | prod | aucune |
+| ren-os | puissance | aucune |
+| ren-os | vmax | aucune |
+| ren-pk | acc | aucune |
+| ren-pk | couple | aucune |
+| ren-pk | prod | aucune |
+| ren-pk | puissance | aucune |
+| ren-pk | vmax | aucune |
+| ren-pn | acc | aucune |
+| ren-pn | couple | aucune |
+| ren-pn | poids | aucune |
+| ren-pn | prod | aucune |
+| ren-pr | acc | aucune |
+| ren-pr | couple | aucune |
+| ren-pr | poids | aucune |
+| ren-pr | puissance | aucune |
+| ren-pr | vmax | aucune |
+| ren-primaquatre | acc | aucune |
+| ren-primaquatre | couple | aucune |
+| ren-primastella | acc | aucune |
+| ren-primastella | couple | aucune |
+| ren-r202 | acc | aucune |
+| ren-r202 | couple | aucune |
+| ren-r202 | poids | aucune |
+| ren-r202 | prod | aucune |
+| ren-r202 | vmax | aucune |
+| ren-r23 | acc | aucune |
+| ren-r23 | couple | aucune |
+| ren-r23 | prod | aucune |
+| ren-r23 | puissance | aucune |
+| ren-r23 | vmax | aucune |
+| ren-r24 | acc | aucune |
+| ren-r24 | couple | aucune |
+| ren-r24 | poids | aucune |
+| ren-r24 | prod | aucune |
+| ren-r24 | vmax | aucune |
+| ren-r27 | acc | aucune |
+| ren-r27 | couple | aucune |
+| ren-r27 | poids | aucune |
+| ren-r27 | prod | aucune |
+| ren-r27 | puissance | aucune |
+| ren-r27 | vmax | aucune |
+| ren-r28 | acc | aucune |
+| ren-r28 | couple | aucune |
+| ren-r28 | poids | aucune |
+| ren-r28 | prod | aucune |
+| ren-r28 | puissance | aucune |
+| ren-r28 | vmax | aucune |
+| ren-r29 | acc | aucune |
+| ren-r29 | couple | aucune |
+| ren-r29 | poids | aucune |
+| ren-r29 | prod | aucune |
+| ren-r29 | puissance | aucune |
+| ren-r29 | vmax | aucune |
+| ren-r302 | acc | aucune |
+| ren-r302 | couple | aucune |
+| ren-r302 | poids | aucune |
+| ren-r302 | prod | aucune |
+| ren-r302 | puissance | aucune |
+| ren-r302 | vmax | aucune |
+| ren-r31 | acc | aucune |
+| ren-r31 | couple | aucune |
+| ren-r31 | poids | aucune |
+| ren-r31 | prod | aucune |
+| ren-r31 | puissance | aucune |
+| ren-r31 | vmax | aucune |
+| ren-rambler | acc | aucune |
+| ren-re20 | acc | aucune |
+| ren-re20 | couple | aucune |
+| ren-re20 | prod | aucune |
+| ren-re20 | vmax | aucune |
+| ren-re40 | acc | aucune |
+| ren-re40 | couple | aucune |
+| ren-re40 | prod | aucune |
+| ren-re40 | vmax | aucune |
+| ren-re50 | acc | aucune |
+| ren-re50 | couple | aucune |
+| ren-re50 | prod | aucune |
+| ren-re50 | puissance | aucune |
+| ren-re50 | vmax | aucune |
+| ren-re60 | acc | aucune |
+| ren-re60 | couple | aucune |
+| ren-re60 | prod | aucune |
+| ren-re60 | puissance | aucune |
+| ren-re60 | vmax | aucune |
+| ren-reinasport | couple | aucune |
+| ren-reinasport | prod | aucune |
+| ren-reinasport | puissance | aucune |
+| ren-rs012 | prod | aucune |
+| ren-rs10 | acc | aucune |
+| ren-rs10 | couple | aucune |
+| ren-rs10 | poids | aucune |
+| ren-rs10 | prod | aucune |
+| ren-rs10 | vmax | aucune |
+| ren-rs16 | acc | aucune |
+| ren-rs16 | couple | aucune |
+| ren-rs16 | poids | aucune |
+| ren-rs16 | prod | aucune |
+| ren-rs16 | puissance | aucune |
+| ren-rs16 | vmax | aucune |
+| ren-rs17 | acc | aucune |
+| ren-rs17 | couple | aucune |
+| ren-rs17 | prod | aucune |
+| ren-rs17 | puissance | aucune |
+| ren-rs17 | vmax | aucune |
+| ren-rs18 | acc | aucune |
+| ren-rs18 | couple | aucune |
+| ren-rs18 | poids | aucune |
+| ren-rs18 | prod | aucune |
+| ren-rs18 | puissance | aucune |
+| ren-rs18 | vmax | aucune |
+| ren-rs19 | acc | aucune |
+| ren-rs19 | couple | aucune |
+| ren-rs19 | poids | aucune |
+| ren-rs19 | prod | aucune |
+| ren-rs19 | puissance | aucune |
+| ren-rs19 | vmax | aucune |
+| ren-rs20 | acc | aucune |
+| ren-rs20 | couple | aucune |
+| ren-rs20 | prod | aucune |
+| ren-rs20 | puissance | aucune |
+| ren-rs20 | vmax | aucune |
+| ren-sanderors | couple | aucune |
+| ren-sanderors | poids | aucune |
+| ren-sanderors | prod | aucune |
+| ren-scala | poids | aucune |
+| ren-scala | prod | aucune |
+| ren-scala | puissance | aucune |
+| ren-serieagx | acc | aucune |
+| ren-serieagx | couple | aucune |
+| ren-serieagx | poids | aucune |
+| ren-serieagx | vmax | aucune |
+| ren-smile | acc | aucune |
+| ren-smile | couple | aucune |
+| ren-smile | poids | aucune |
+| ren-smile | prod | aucune |
+| ren-smile | puissance | aucune |
+| ren-smile | vmax | aucune |
+| ren-suprastella | acc | aucune |
+| ren-suprastella | couple | aucune |
+| ren-sx | acc | aucune |
+| ren-sx | couple | aucune |
+| ren-sx | poids | aucune |
+| ren-sx | prod | aucune |
+| ren-sx | puissance | aucune |
+| ren-sy | acc | aucune |
+| ren-sy | couple | aucune |
+| ren-sy | poids | aucune |
+| ren-sy | prod | aucune |
+| ren-sy | vmax | aucune |
+| ren-tl | acc | aucune |
+| ren-tl | couple | aucune |
+| ren-tl | vmax | aucune |
+| ren-triber | acc | aucune |
+| ren-triber | prod | aucune |
+| ren-triber | vmax | aucune |
+| ren-ts | acc | aucune |
+| ren-ts | couple | aucune |
+| ren-ts | vmax | aucune |
+| ren-twingoetech | prod | aucune |
+| ren-typeai | acc | aucune |
+| ren-typeai | couple | aucune |
+| ren-typeai | poids | aucune |
+| ren-typeai | prod | aucune |
+| ren-typeai | puissance | aucune |
+| ren-typeai | vmax | aucune |
+| ren-typeaj | acc | aucune |
+| ren-typeaj | couple | aucune |
+| ren-typeaj | poids | aucune |
+| ren-typeaj | prod | aucune |
+| ren-typeam | acc | aucune |
+| ren-typeam | couple | aucune |
+| ren-typeam | poids | aucune |
+| ren-typeam | prod | aucune |
+| ren-typeam | puissance | aucune |
+| ren-typeam | vmax | aucune |
+| ren-typeaq | acc | aucune |
+| ren-typeaq | couple | aucune |
+| ren-typeaq | poids | aucune |
+| ren-typeaq | prod | aucune |
+| ren-typeaq | puissance | aucune |
+| ren-typeaq | vmax | aucune |
+| ren-typear | acc | aucune |
+| ren-typear | couple | aucune |
+| ren-typear | poids | aucune |
+| ren-typear | prod | aucune |
+| ren-typear | vmax | aucune |
+| ren-typeax | acc | aucune |
+| ren-typeax | couple | aucune |
+| ren-typeax | prod | aucune |
+| ren-typeaz | acc | aucune |
+| ren-typeaz | couple | aucune |
+| ren-typeaz | poids | aucune |
+| ren-typeaz | prod | aucune |
+| ren-typeaz | puissance | aucune |
+| ren-typeaz | vmax | aucune |
+| ren-typeb | acc | aucune |
+| ren-typeb | couple | aucune |
+| ren-typeb | prod | aucune |
+| ren-typeb | puissance | aucune |
+| ren-typebh | acc | aucune |
+| ren-typebh | couple | aucune |
+| ren-typebh | poids | aucune |
+| ren-typebh | prod | aucune |
+| ren-typebh | vmax | aucune |
+| ren-typebm | acc | aucune |
+| ren-typebm | couple | aucune |
+| ren-typebm | prod | aucune |
+| ren-typeby | acc | aucune |
+| ren-typeby | couple | aucune |
+| ren-typeby | poids | aucune |
+| ren-typeby | prod | aucune |
+| ren-typeby | puissance | aucune |
+| ren-typeby | vmax | aucune |
+| ren-typebz | acc | aucune |
+| ren-typebz | couple | aucune |
+| ren-typebz | poids | aucune |
+| ren-typebz | prod | aucune |
+| ren-typebz | puissance | aucune |
+| ren-typebz | vmax | aucune |
+| ren-typec | acc | aucune |
+| ren-typec | couple | aucune |
+| ren-typec | poids | aucune |
+| ren-typecc | acc | aucune |
+| ren-typecc | couple | aucune |
+| ren-typecc | poids | aucune |
+| ren-typecc | prod | aucune |
+| ren-typecc | puissance | aucune |
+| ren-typecc | vmax | aucune |
+| ren-typece | acc | aucune |
+| ren-typece | couple | aucune |
+| ren-typece | poids | aucune |
+| ren-typece | prod | aucune |
+| ren-typece | puissance | aucune |
+| ren-typece | vmax | aucune |
+| ren-typecq | acc | aucune |
+| ren-typecq | couple | aucune |
+| ren-typecq | poids | aucune |
+| ren-typecq | prod | aucune |
+| ren-typecq | puissance | aucune |
+| ren-typecq | vmax | aucune |
+| ren-typed | acc | aucune |
+| ren-typed | couple | aucune |
+| ren-typed | prod | aucune |
+| ren-typed | puissance | aucune |
+| ren-typedg | acc | aucune |
+| ren-typedg | couple | aucune |
+| ren-typedg | poids | aucune |
+| ren-typedg | prod | aucune |
+| ren-typedg | puissance | aucune |
+| ren-typedg | vmax | aucune |
+| ren-typedj | acc | aucune |
+| ren-typedj | couple | aucune |
+| ren-typedj | poids | aucune |
+| ren-typedj | prod | aucune |
+| ren-typedj | puissance | aucune |
+| ren-typedj | vmax | aucune |
+| ren-typedm | acc | aucune |
+| ren-typedm | couple | aucune |
+| ren-typedm | poids | aucune |
+| ren-typedm | prod | aucune |
+| ren-typedm | puissance | aucune |
+| ren-typedm | vmax | aucune |
+| ren-typedp | acc | aucune |
+| ren-typedp | couple | aucune |
+| ren-typedp | poids | aucune |
+| ren-typedp | prod | aucune |
+| ren-typedp | puissance | aucune |
+| ren-typedp | vmax | aucune |
+| ren-typee | acc | aucune |
+| ren-typee | couple | aucune |
+| ren-typee | prod | aucune |
+| ren-typee | puissance | aucune |
+| ren-typee | vmax | aucune |
+| ren-typeed | acc | aucune |
+| ren-typeed | couple | aucune |
+| ren-typeed | poids | aucune |
+| ren-typeed | prod | aucune |
+| ren-typeed | puissance | aucune |
+| ren-typeed | vmax | aucune |
+| ren-typeee | acc | aucune |
+| ren-typeee | couple | aucune |
+| ren-typeee | poids | aucune |
+| ren-typeee | prod | aucune |
+| ren-typeee | puissance | aucune |
+| ren-typeee | vmax | aucune |
+| ren-typeef | acc | aucune |
+| ren-typeef | couple | aucune |
+| ren-typeef | poids | aucune |
+| ren-typeef | prod | aucune |
+| ren-typeef | puissance | aucune |
+| ren-typeef | vmax | aucune |
+| ren-typeei | acc | aucune |
+| ren-typeei | couple | aucune |
+| ren-typeei | poids | aucune |
+| ren-typeei | prod | aucune |
+| ren-typeei | puissance | aucune |
+| ren-typeei | vmax | aucune |
+| ren-typeek | acc | aucune |
+| ren-typeek | couple | aucune |
+| ren-typeek | poids | aucune |
+| ren-typeek | prod | aucune |
+| ren-typeek | puissance | aucune |
+| ren-typeek | vmax | aucune |
+| ren-typeeu | acc | aucune |
+| ren-typeeu | couple | aucune |
+| ren-typeeu | poids | aucune |
+| ren-typeeu | prod | aucune |
+| ren-typeeu | puissance | aucune |
+| ren-typeeu | vmax | aucune |
+| ren-typefd | acc | aucune |
+| ren-typefd | couple | aucune |
+| ren-typefd | poids | aucune |
+| ren-typefd | prod | aucune |
+| ren-typefd | puissance | aucune |
+| ren-typefd | vmax | aucune |
+| ren-typefk | acc | aucune |
+| ren-typefk | couple | aucune |
+| ren-typefk | poids | aucune |
+| ren-typefk | prod | aucune |
+| ren-typefk | puissance | aucune |
+| ren-typefk | vmax | aucune |
+| ren-typeg | acc | aucune |
+| ren-typeg | couple | aucune |
+| ren-typeg | prod | aucune |
+| ren-typeh | acc | aucune |
+| ren-typeh | couple | aucune |
+| ren-typeh | prod | aucune |
+| ren-typehg | acc | aucune |
+| ren-typehg | couple | aucune |
+| ren-typehg | poids | aucune |
+| ren-typehg | prod | aucune |
+| ren-typehg | puissance | aucune |
+| ren-typehg | vmax | aucune |
+| ren-typei | acc | aucune |
+| ren-typei | couple | aucune |
+| ren-typei | prod | aucune |
+| ren-typeig | acc | aucune |
+| ren-typeig | couple | aucune |
+| ren-typeig | poids | aucune |
+| ren-typeig | prod | aucune |
+| ren-typeig | puissance | aucune |
+| ren-typeig | vmax | aucune |
+| ren-typeii | acc | aucune |
+| ren-typeii | couple | aucune |
+| ren-typeii | poids | aucune |
+| ren-typeii | prod | aucune |
+| ren-typeii | puissance | aucune |
+| ren-typeii | vmax | aucune |
+| ren-typej | acc | aucune |
+| ren-typej | couple | aucune |
+| ren-typej | poids | aucune |
+| ren-typej | prod | aucune |
+| ren-typejd | acc | aucune |
+| ren-typejd | couple | aucune |
+| ren-typejd | poids | aucune |
+| ren-typejd | prod | aucune |
+| ren-typejd | puissance | aucune |
+| ren-typejd | vmax | aucune |
+| ren-typejp | acc | aucune |
+| ren-typejp | couple | aucune |
+| ren-typejp | poids | aucune |
+| ren-typejp | prod | aucune |
+| ren-typejp | puissance | aucune |
+| ren-typejp | vmax | aucune |
+| ren-typejt | acc | aucune |
+| ren-typejt | couple | aucune |
+| ren-typejt | poids | aucune |
+| ren-typejt | prod | aucune |
+| ren-typejt | puissance | aucune |
+| ren-typejt | vmax | aucune |
+| ren-typejv | acc | aucune |
+| ren-typejv | couple | aucune |
+| ren-typejv | poids | aucune |
+| ren-typejv | prod | aucune |
+| ren-typejv | puissance | aucune |
+| ren-typejv | vmax | aucune |
+| ren-typek | acc | aucune |
+| ren-typek | prod | aucune |
+| ren-typekr | acc | aucune |
+| ren-typekr | couple | aucune |
+| ren-typekr | poids | aucune |
+| ren-typekr | prod | aucune |
+| ren-typekr | puissance | aucune |
+| ren-typekr | vmax | aucune |
+| ren-typel | acc | aucune |
+| ren-typel | couple | aucune |
+| ren-typel | poids | aucune |
+| ren-typel | vmax | aucune |
+| ren-typem | acc | aucune |
+| ren-typem | couple | aucune |
+| ren-typem | prod | aucune |
+| ren-typemc | acc | aucune |
+| ren-typemc | couple | aucune |
+| ren-typemc | poids | aucune |
+| ren-typemc | prod | aucune |
+| ren-typemc | puissance | aucune |
+| ren-typemc | vmax | aucune |
+| ren-typeme | acc | aucune |
+| ren-typeme | couple | aucune |
+| ren-typeme | poids | aucune |
+| ren-typeme | prod | aucune |
+| ren-typeme | puissance | aucune |
+| ren-typeme | vmax | aucune |
+| ren-typen | acc | aucune |
+| ren-typen | couple | aucune |
+| ren-typen | prod | aucune |
+| ren-typenm | acc | aucune |
+| ren-typenm | couple | aucune |
+| ren-typenm | poids | aucune |
+| ren-typenm | prod | aucune |
+| ren-typenm | puissance | aucune |
+| ren-typenm | vmax | aucune |
+| ren-typeno | acc | aucune |
+| ren-typeno | couple | aucune |
+| ren-typeno | poids | aucune |
+| ren-typeno | prod | aucune |
+| ren-typeno | puissance | aucune |
+| ren-typeno | vmax | aucune |
+| ren-typeo | acc | aucune |
+| ren-typeo | couple | aucune |
+| ren-typeo | poids | aucune |
+| ren-typeo | prod | aucune |
+| ren-typeo | puissance | aucune |
+| ren-typeo | vmax | aucune |
+| ren-typep | acc | aucune |
+| ren-typep | couple | aucune |
+| ren-typep | poids | aucune |
+| ren-typep | prod | aucune |
+| ren-typep | puissance | aucune |
+| ren-typep | vmax | aucune |
+| ren-typeq | acc | aucune |
+| ren-typeq | couple | aucune |
+| ren-typeq | prod | aucune |
+| ren-typer | acc | aucune |
+| ren-typer | couple | aucune |
+| ren-types | acc | aucune |
+| ren-types | couple | aucune |
+| ren-types | prod | aucune |
+| ren-typet | acc | aucune |
+| ren-typet | couple | aucune |
+| ren-typet | prod | aucune |
+| ren-typeub | acc | aucune |
+| ren-typeub | couple | aucune |
+| ren-typeub | poids | aucune |
+| ren-typeub | prod | aucune |
+| ren-typeub | puissance | aucune |
+| ren-typeub | vmax | aucune |
+| ren-typev | acc | aucune |
+| ren-typev | couple | aucune |
+| ren-typev | prod | aucune |
+| ren-typex | acc | aucune |
+| ren-typex | couple | aucune |
+| ren-typex | prod | aucune |
+| ren-typey | acc | aucune |
+| ren-typey | couple | aucune |
+| ren-typey | poids | aucune |
+| ren-typey | prod | aucune |
+| ren-typey | vmax | aucune |
+| ren-typez | acc | aucune |
+| ren-typez | couple | aucune |
+| ren-typez | poids | aucune |
+| ren-typez | prod | aucune |
+| ren-vesta | acc | aucune |
+| ren-vesta | couple | aucune |
+| ren-vesta | poids | aucune |
+| ren-vesta | prod | aucune |
+| ren-vesta | puissance | aucune |
+| ren-vesta | vmax | aucune |
+| ren-vesta2 | acc | aucune |
+| ren-vivagrandsport | acc | aucune |
+| ren-vivagrandsport | couple | aucune |
+| ren-vivaquatre | acc | aucune |
+| ren-vivaquatre | couple | aucune |
+| ren-vivasix | acc | aucune |
+| ren-vivasix | couple | aucune |
+| ren-vivasix | prod | aucune |
+| ren-vivasport | acc | aucune |
+| ren-vivasport | couple | aucune |
+| ren-vivastella | acc | aucune |
+| ren-vivastella | couple | aucune |
+| ren-wind2 | acc | aucune |
+| ren-wind2 | couple | aucune |
+| ren-wind2 | vmax | aucune |
+| ren-zi | acc | aucune |
+| ren-zi | couple | aucune |
+| ren-zi | poids | aucune |
+| ren-zi | puissance | aucune |
+| ren-zi | vmax | aucune |
+| ren-zo | acc | aucune |
+| ren-zo | prod | aucune |
+| ren-zo | vmax | aucune |
+| ren-zoom | acc | aucune |
+| ren-zoom | couple | aucune |
+| ren-zoom | poids | aucune |
+| ren-zoom | prod | aucune |
+| ren-zoom | puissance | aucune |
+
+
+# Confirmations : simca-maj
+
+Pour chaque chiffre des cartes, combien de sources indépendantes donnent la même valeur (robot Confirmations, scripts/confirmations.py). Aucune carte n'est modifiée. Depuis le 24/12/2026 : tableaux de motorisations, article allemand, production citée dans le texte, minimum des registres, et comparaison de la cylindrée, de l'énergie, de la boîte et des roues motrices aux bases officielles.
+
+| Statut | Chiffres | Part |
+| --- | --- | --- |
+| confirmé | 7 | 58 % |
+| registre | 1 | 8 % |
+| partiel | 3 | 25 % |
+| contredit | 0 | 0 % |
+| source unique | 1 | 8 % |
+| cases vides | 40 | |
+
+## À vérifier à la main (contredit, registre, partiel, source unique)
+
+| Carte | Chiffre | Valeur de la carte | Statut | Autres sources |
+| --- | --- | --- | --- | --- |
+| fr-9 | cylindree | [1.221, 1.221] | registre | base rdw 1.22 |
+| fr-6 | poids | [560] | partiel | wikipedia it 610 ; base rdw 540–635 |
+| fr-9 | poids | [945] | partiel | base rdw 870–980 |
+| fr-abarth1150 | vmax | [150, 173] | partiel | texte it 150 |
+| fr-simcafiat11cv | poids | [1250, 1300] | source unique | — |
+
+## Cases vides (40), avec les pistes trouvées
+
+| Carte | Case | Pistes |
+| --- | --- | --- |
+| fr-6 | cylindree | base rdw 0.57–0.6 |
+| fr-9 | prod | registres (minimum) 5 |
+| fr-9 | puissance | base rdw 44–57 |
+| fr-alvorada | prod | texte en 42910 ; texte en 378 ; texte de 378 |
+| fr-alvorada | puissance | texte en 76 |
+| fr-alvorada | vmax | texte en 160 |
+| fr-ariane | cylindree | base rdw 1.29–4.95 ; base nz 1.3 |
+| fr-ariane | energie | base nz Essence 100 % |
+| fr-ariane | puissance | texte it 48 ; base rdw 49–126 |
+| fr-ariane | vmax | texte it 160 |
+| fr-simcafiat11cv | prod | texte fr 10000 ; texte fr 2200 ; texte de 2200 |
+| fr-simcafiat11cv | puissance | texte fr 54 |
+| fr-simcafiat6cv | prod | texte fr 74000 ; texte fr 71700 ; texte fr 58000 ; texte fr 57000 ; texte fr 41395 ; texte fr 26472 ; texte fr 25000 ; texte fr 11000 ; texte de 26472 |
+| fr-simcafiat6cv | puissance | texte it 20 |
+| fr-simcafiat6cv | vmax | texte it 80–85 |
+| fr-6 | acc | aucune |
+| fr-6 | couple | aucune |
+| fr-9 | acc | aucune |
+| fr-9 | couple | aucune |
+| fr-9 | vmax | aucune |
+| fr-abarth1150 | acc | aucune |
+| fr-abarth1150 | couple | aucune |
+| fr-abarth1150 | prod | aucune |
+| fr-abarth1150 | puissance | aucune |
+| fr-alvorada | acc | aucune |
+| fr-alvorada | couple | aucune |
+| fr-alvorada | poids | aucune |
+| fr-ariane | acc | aucune |
+| fr-ariane | couple | aucune |
+| fr-fulgur | acc | aucune |
+| fr-fulgur | couple | aucune |
+| fr-fulgur | poids | aucune |
+| fr-fulgur | prod | aucune |
+| fr-fulgur | puissance | aucune |
+| fr-fulgur | vmax | aucune |
+| fr-simcafiat11cv | acc | aucune |
+| fr-simcafiat11cv | couple | aucune |
+| fr-simcafiat11cv | vmax | aucune |
+| fr-simcafiat6cv | acc | aucune |
+| fr-simcafiat6cv | couple | aucune |

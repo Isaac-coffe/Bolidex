@@ -1,0 +1,963 @@
+{
+ "ds-citroends6": {
+  "nom": "DS Citroën DS6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     160,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_6",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DS_6",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_6",
+      "valeur": [
+       167.0,
+       203.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     240,
+     275
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_6",
+      "valeur": [
+       240.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     195,
+     210
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_6",
+      "valeur": [
+       195.0,
+       210.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.4,
+     9.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_6",
+      "valeur": [
+       8.4,
+       9.5
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1525,
+     1540
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/DS_6",
+      "valeur": [
+       2732.0,
+       2732.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/DS_6",
+      "valeur": [
+       1550.0,
+       1550.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_6",
+      "valeur": [
+       1525.0,
+       1540.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 35605,
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_6",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ds-5ls": {
+  "nom": "DS 5LS",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     134,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_5LS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DS_5LS",
+      "valeur": [
+       134.0,
+       134.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     170,
+     275
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_5LS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_5LS",
+      "valeur": [
+       170.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     192,
+     230
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_5LS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_5LS",
+      "valeur": [
+       192.0,
+       230.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.0,
+     12.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_5LS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_5LS",
+      "valeur": [
+       8.0,
+       10.6
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1420,
+     1520
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/DS_5LS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_5LS",
+      "valeur": [
+       1420.0,
+       1520.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 21420,
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_5LS",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ds-4s": {
+  "nom": "DS 4S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     136,
+     204
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_4S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DS_4S",
+      "valeur": [
+       138.0,
+       207.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     230,
+     280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_4S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_4S",
+      "valeur": [
+       230.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     195,
+     230
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_4S",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     8.5,
+     10.7
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_4S",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1421,
+     1512
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/DS_4S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_4S",
+      "valeur": [
+       1421.0,
+       1512.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 3389,
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_4S",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ds-n7": {
+  "nom": "DS Nº7",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     145,
+     375
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_N%C2%B07",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DS_N%C2%B07",
+      "valeur": [
+       145.0,
+       375.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       133.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     230,
+     509
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_N%C2%B07",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     190,
+     201
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_N%C2%B07",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DS_No._7",
+      "valeur": [
+       190.0,
+       201.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DS_N%C2%B07",
+      "valeur": [
+       190.0,
+       201.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.4,
+     10.4
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DS_N%C2%B07",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1556,
+     2252
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DS_No._7",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/DS_N%C2%B07",
+      "valeur": [
+       1556.0,
+       2252.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DS_N%C2%B07",
+      "valeur": [
+       1556.0,
+       2252.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1531.0,
+       2113.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_N%C2%BA7",
+      "valeur": [
+       198000.0,
+       198000.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       71,
+       71
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_N%C2%BA7",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.2
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "ds-n4": {
+  "nom": "DS N°4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     130,
+     225
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_N%C2%B04",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/DS_N%C2%B04",
+      "valeur": [
+       130.0,
+       225.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       146.0,
+       168.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     230,
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_N%C2%B04",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/DS_N%C2%B04",
+      "valeur": [
+       230.0,
+       360.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     203,
+     235
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_N%C2%B04",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/DS_N%C2%B04",
+      "valeur": [
+       203.0,
+       235.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.7,
+     11.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_N%C2%B04",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1353,
+     1653
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_N%C2%B04",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/DS_No._4",
+      "valeur": [
+       1360.0,
+       1496.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/DS_N%C2%B04",
+      "valeur": [
+       1278.0,
+       1578.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/DS_N%C2%B04",
+      "valeur": [
+       1352.0,
+       1653.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1438.0,
+       1767.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       169,
+       169
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_N%C2%B04",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.6
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "ds-wildrubis": {
+  "nom": "DS Wild Rubis",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     70,
+     225
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_Wild_Rubis",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     200,
+     275
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_Wild_Rubis",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ds-divine": {
+  "nom": "DS Divine",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     270
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_Divine",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     330
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_Divine",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ds-xetense": {
+  "nom": "DS X E-Tense",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1523.0,
+       1523.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Variation continue": 100
+      },
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ds-etenseperformanceconcept": {
+  "nom": "DS E-Tense Performance Concept",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     815
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_E-Tense_Performance_Concept",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DS_E-Tense_Performance_Concept",
+      "valeur": [
+       815.0,
+       815.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DS_E-Tense_Performance",
+      "valeur": [
+       408.0,
+       408.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": [
+     2.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_E-Tense_Performance_Concept",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1800
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DS_E-Tense_Performance",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ds-aerosportloungeconcept": {
+  "nom": "DS Aero Sport Lounge Concept",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     680
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_Aero_Sport_Lounge_concept",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DS_Aero_Sport_Lounge",
+      "valeur": [
+       680.0,
+       680.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": [
+     2.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_Aero_Sport_Lounge_concept",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}
