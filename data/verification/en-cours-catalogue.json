@@ -2921,6 +2921,12 @@
    ],
    "url": "https://zeperfs.com/fiche11795-renault-twingo-iii-sce.htm",
    "note": "zeperfs : 864 kg DIN (SCe 71) à 1 093 kg (Electric) ; haut de fourchette élargi"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/renault-twingo-iii-1.0-sce-70hp-20221",
+   "note": "91 Nm (SCe 70 : auto-data, caradisiac, ultimatespecs, zeperfs) et 170 Nm (TCe 110 : caradisiac, auto-data) concordent",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--renault-twingo-3-gt/2018/iii+0.9+tce+110+gt+e6c/"
   }
  },
  "ren-kadjar": {
@@ -8822,6 +8828,23 @@
    "url": "https://www.quotidianomotori.com/automobili/renault-clio-17-milioni/",
    "note": "2 462 918 : quotidianomotori et autofacil concordent",
    "url2": "https://www.autofacil.es/renault-clio-17-millones-unidades/"
+  },
+  "couple": {
+   "v": [
+    105,
+    240
+   ],
+   "url": "https://zeperfs.com/fiche10787-renault-clio-iii-1-2-16v.htm",
+   "note": "105 Nm (1.2 16V : zeperfs, auto-data) à 240 Nm (1.5 dCi 105 : zeperfs) ; 93 Nm non retrouvé, remplacé ; 240 Nm : zeperfs et la carte concordent",
+   "url2": "https://www.auto-data.net/fr/renault-clio-iii-phase-i-3-door-1.2-16v-75hp-25673"
+  },
+  "acc": {
+   "v": [
+    6.9
+   ],
+   "url": "https://zeperfs.com/duel1348-2309.htm",
+   "url2": "https://www.auto-data.net/fr/renault-clio-iii-phase-i-3-door-rs-2.0-16v-197hp-25037",
+   "note": "6,9 s (RS 197) : zeperfs, ultimatespecs, auto-data et caradisiac concordent ; le haut (15,0 s) non retrouvé, et 13,4 s (1.2 16V) n'est donné que par auto-data : retiré"
   }
  },
  "ren-floride": {
