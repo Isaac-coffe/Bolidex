@@ -308,6 +308,13 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Renault_Kwid",
    "note": "16,4 : la carte et une autre source indépendante (tableau Wikipédia en) concordent"
+  },
+  "poids": {
+   "v": [
+    669
+   ],
+   "url": "https://en.avtotachki.com/razmery-reno-kvid-i-ves/",
+   "note": "seul 669 kg est confirmé (Avtotachki : 670 kg, à une unité) ; 678 kg sans deuxième source (Kwid indien : 655 à 759 kg selon versions)"
   }
  },
  "ren-kardian": {
@@ -1623,6 +1630,75 @@
    "v": "vide",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "980 à 997 kg : seul le registre néerlandais en approche (1 010 kg), aucune autre source trouvée : case vidée"
+  }
+ },
+ "fer-500superfast": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "5,0 L : la carte et le registre néerlandais (4,96 L) concordent, arrondi de conversion"
+  }
+ },
+ "fi-70": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "2 001 cm³ : la carte et le registre néerlandais (2,0 L) concordent"
+  }
+ },
+ "fer-p": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.wikiland.org/wiki/330_P4",
+   "note": "310 ch ne vaut que pour la 250 P (la carte couvre 250 P à 330 P4 : 310 à 450 ch), aucun chiffre unique confirmé : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://supercarnostalgia.com/blog/ferrari-275-p-330-p",
+   "note": "820 kg ne vaut que pour une version (275 P : 755 kg, 330 P : 785 kg selon Supercar Nostalgia) : case vidée"
+  }
+ },
+ "pg-408berline": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356",
+   "note": "131 à 240 ch non confirmés (240 est un couple en Nm ; versions de 117 à 163 ch selon auto-data et Paultan) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://paultan.org/research/peugeot/408/mk1/turbo-2014/",
+   "note": "172 à 360 Nm : bouts non confirmés (auto-data : 150 Nm pour le 1.6 117 ch ; Paultan : 240 Nm pour le 1.6 THP) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356",
+   "note": "160 à 233 km/h non confirmés (auto-data : 189 km/h pour le 1.6 117 ch) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356",
+   "note": "7,2 à 11,5 s : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356",
+   "note": "1 390 à 1 425 kg non confirmés (tableau allemand : 1 467 kg et plus) : case vidée"
+  },
+  "cylindree": {
+   "v": "vide",
+   "url": "https://paultan.org/research/peugeot/408/mk1/turbo-2014/",
+   "note": "1,6 L confirmé mais 2,0 L sans deuxième source ; la carte mélange plusieurs moteurs",
+   "url2": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356"
+  },
+  "boite": {
+   "v": "vide",
+   "url": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356",
+   "note": "manuelle 5 et automatique 4 non confirmées (registre néo-zélandais : automatique 6) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Peugeot_408_(berline)",
+   "note": "688 018 : aucune deuxième source trouvée : case vidée"
   }
  }
 }
