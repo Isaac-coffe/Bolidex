@@ -5452,6 +5452,21 @@
    ],
    "url": "https://zeperfs.com/en/fiche653-fiat-uno-turbo-ie.htm",
    "note": "Uno Turbo ie : 200 km/h (105 ch) et 204 km/h (118 ch) selon zeperfs ; le bas de la fourchette n'est pas recoupé"
+  },
+  "couple": {
+   "v": [
+    65
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/484/Fiat-Uno-45.html",
+   "note": "65 Nm : ultimatespecs donne 66 Nm pour l'Uno 45 (une unité d'écart, accepté) ; 172 Nm non retrouvé (Turbo ie : 147 à 165 Nm), retiré"
+  },
+  "acc": {
+   "v": [
+    8.3
+   ],
+   "url": "https://www.ultimatespecs.com/car-specs/Fiat/14900/Fiat-Uno-Turbo-IE.html",
+   "note": "8,3 s (Turbo ie) : ultimatespecs et zeperfs concordent ; 20,6 s non retrouvé (Uno 45 : 17,9 s), retiré",
+   "url2": "https://zeperfs.com/fiche947-fiat-uno-turbo-ie.htm"
   }
  },
  "fi-127": {
@@ -6877,6 +6892,13 @@
    ],
    "url": "https://zeperfs.com/en/fiche3447-fiat-croma-turbo-d.htm",
    "note": "zeperfs : 1 180 (Turbo ie) à 1 340 kg (Turbo D) DIN ; la carte s'arrêtait à 1 240"
+  },
+  "acc": {
+   "v": [
+    7.8
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/15002/Fiat-Croma-I-2000-Turbo.html",
+   "note": "7,8 s (2000 Turbo i.e.) : ultimatespecs et la carte concordent ; 16,5 s non retrouvé, retiré"
   }
  },
  "fi-131abarth": {
@@ -9947,6 +9969,65 @@
    "v": "vide",
    "url": "https://www.auto-data.net/en/fiat-500-nuova-generation-1630",
    "note": "28 à 36 Nm : auto-data ne donne pas le couple de la Nuova 500 : case vidée"
+  }
+ },
+ "fi-tipo88": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/484/Fiat-Uno-45.html",
+   "note": "89 à 190 Nm : aucune fiche de couple de la Tipo 1988 trouvée : case vidée"
+  }
+ },
+ "fi-panda": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/fiat-panda-zaf-141-0.9-45hp-6921",
+   "note": "17,1 à 28,1 s non retrouvés (auto-data et ultimatespecs : 18,5 s et 23 s) : case vidée"
+  }
+ },
+ "fi-panda4x4": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/483/Fiat-Panda-4x4.html",
+   "note": "60 à 96 ch non retrouvés (Panda 4x4 de 1983-1991 : 44 à 50 ch) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/fiat-panda-zaf-141-facelift-1986-1000-ie-cat-4x4-50hp-6910",
+   "note": "159 à 177 km/h non retrouvés (125 à 135 km/h pour la première Panda 4x4) : case vidée"
+  }
+ },
+ "fi-cinquecento": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche765-fiat-cinquecento-sporting.htm",
+   "note": "47 à 80 Nm non retrouvés (Cinquecento Sporting : 86 Nm) : case vidée"
+  }
+ },
+ "fi-238": {
+  "couple": {
+   "v": "vide",
+   "url": "https://it.wikipedia.org/wiki/Fiat_238",
+   "note": "98 Nm : aucune fiche du Fiat 238 trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://it.wikipedia.org/wiki/Fiat_238",
+   "note": "105 à 110 km/h : aucune fiche du Fiat 238 trouvée : case vidée"
+  }
+ },
+ "fi-805": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.supercars.net/blog/?p=343129",
+   "note": "680 kg : non retrouvé pour la 805 (supercars.net ne donne que 660 kg pour la 804) : case vidée"
+  }
+ },
+ "fi-s76": {
+  "prod": {
+   "v": "vide",
+   "url": "https://africa.fiat.com/en/?p=896",
+   "note": "2 exemplaires : Fiat et les autres sources consultées n'en donnent pas le nombre : case vidée"
   }
  }
 }
