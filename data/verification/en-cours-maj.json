@@ -2047,6 +2047,32 @@
    "v": "Automatique 4 rapports",
    "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
    "note": "seule l'automatique 4 rapports est confirmée (registre néo-zélandais) ; les boîtes manuelles n'ont pas de deuxième source"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--renault-scenic-2/2003/ii+1.4+16s+pack+expression/",
+   "note": "127 à 340 Nm : Caradisiac (1.4 : 127 Nm) et Ultimate Specs (2.0 dCi 150 : 340 Nm) concordent",
+   "url2": "https://www.ultimatespecs.com/fr/car-specs/Renault/48271/Renault-Scenic-2-Phase-1-20-dCi-150HP-Confort-Dynamique.html"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-74-technique-renault-scenic-2.php",
+   "note": "165 à 206 km/h : Fiches-Auto (dCi 85 : 168 km/h) et Ultimate Specs (dCi 150 : 204 km/h) donnent une fourchette proche",
+   "url2": "https://www.ultimatespecs.com/fr/car-specs/Renault/48271/Renault-Scenic-2-Phase-1-20-dCi-150HP-Confort-Dynamique.html"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--renault-scenic-2/2003/ii+2.0+t+sport+privilege/",
+   "note": "8,6 à 15,7 s : Caradisiac (2.0 T : 8,6 s) et Fiches-Auto (dCi 80 : 15,4 s, à 0,3 près) donnent une fourchette proche",
+   "url2": "https://www.fiches-auto.fr/fiche-technique-renault/specs-74-technique-renault-scenic-2.php"
+  },
+  "poids": {
+   "v": [
+    1315
+   ],
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-74-technique-renault-scenic-2.php",
+   "note": "seul 1 315 kg est confirmé (Fiches-Auto, Wikipédia italien) ; 1 560 kg non confirmé",
+   "url2": "https://it.wikipedia.org/wiki/Renault_Sc%C3%A9nic_II"
   }
  },
  "ar-rz": {
@@ -3061,6 +3087,40 @@
    "v": "vide",
    "url": "https://en.wikipedia.org/wiki/Rayton_Fissore_Magnum",
    "note": "205 à 260 Nm : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ren-sceniciv": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/quelle-motorisation-choisir-163010.htm",
+   "note": "95 à 160 ch : Caradisiac (dCi 95) et AutoScout24 (TCe 160) concordent",
+   "url2": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/scenic/scenic-tce-160-energy-edc-monospace-essence-sans-plomb-6409/"
+  },
+  "couple": {
+   "v": [
+    270
+   ],
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/scenic/scenic-tce-160-energy-edc-monospace-essence-sans-plomb-6409/",
+   "note": "seul 270 Nm est confirmé (AutoScout24, TCe 160 ; tableau allemand) ; 220 Nm n'est pas un bout confirmé (Caradisiac : 190 à 240 Nm et plus)"
+  },
+  "vmax": {
+   "v": [
+    200
+   ],
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/scenic/scenic-tce-160-energy-edc-monospace-essence-sans-plomb-6409/",
+   "note": "seul 200 km/h est confirmé (AutoScout24, Auto-Data) ; 182 km/h non confirmé",
+   "url2": "https://www.auto-data.net/en/renault-scenic-iv-phase-i-1.6-energy-dci-160hp-edc-25814"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/renault/scenic/scenic-tce-160-energy-edc-monospace-essence-sans-plomb-6409/",
+   "note": "9,1 à 11,3 s : AutoScout24 (TCe 160 : 9,1 s) et Caradisiac (TCe 130 : 11,4 s) concordent",
+   "url2": "https://www.caradisiac.com/quelle-motorisation-choisir-163010.htm"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-554-technique-renault-scenic-4.php",
+   "note": "1 430 kg : la carte et Fiches-Auto (dCi 95) concordent"
   }
  }
 }
