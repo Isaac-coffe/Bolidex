@@ -709,6 +709,14 @@
    "v": "ok",
    "url": "data/confirmations/fiat.json",
    "note": "registre : versions essence 0,9 et 1,4"
+  },
+  "vmax": {
+   "v": [
+    160,
+    183
+   ],
+   "url": "https://zeperfs.com/fiche6972-fiat-500l-1-6-mjet.htm",
+   "note": "zeperfs : 183 km/h pour la 1.6 Mjet 120 ch (une seule source : doute)"
   }
  },
  "fr-serpollet": {
@@ -1976,6 +1984,16 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche8665-fiat-ulysse-2-2-jtd.htm",
+   "note": "182 km/h (2.2 JTD) selon zeperfs, dans la fourchette"
+  },
+  "poids": {
+   "v": "garde",
+   "url": "https://zeperfs.com/fiche8665-fiat-ulysse-2-2-jtd.htm",
+   "note": "zeperfs ne donne que la 2e génération (1 783 kg) : gardé"
   }
  },
  "fi-fiorino3": {
@@ -2139,6 +2157,16 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4018-porsche-panamera-turbo-s-pdk.htm",
+   "note": "306 km/h pour la Turbo S selon zeperfs"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4637-porsche-panamera-4s.htm",
+   "note": "1 870 à 1 970 kg DIN selon zeperfs, dans la fourchette"
   }
  },
  "991": {
@@ -2146,6 +2174,14 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "poids": {
+   "v": [
+    1380,
+    1670
+   ],
+   "url": "https://zeperfs.com/fiche4150-porsche-911-carrera.htm",
+   "note": "zeperfs : 1 380 kg DIN (Carrera) à 1 670 kg DIN (Turbo S cabriolet) (une seule source : doute)"
   }
  },
  "981": {
@@ -2167,6 +2203,14 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "poids": {
+   "v": [
+    1600,
+    1670
+   ],
+   "url": "https://zeperfs.com/fiche6169-porsche-911-turbo-s-pdk.htm",
+   "note": "zeperfs : 1 600 kg DIN coupé, 1 670 kg cabriolet (une seule source : doute)"
   }
  },
  "918": {
@@ -6253,6 +6297,38 @@
    ],
    "url": "https://newsroom.porsche.com/en/products/porsche-mission-e-cross-turismo-design-style-exterior-peter-varga-interior-ivo-van-hulten-weissach-emobility-off-road-cuv-cross-utility-vehicle-15121.html",
    "note": "250 km/h selon Porsche Newsroom"
+  }
+ },
+ "cayenne3": {
+  "vmax": {
+   "v": [
+    218,
+    295
+   ],
+   "url": "https://zeperfs.com/fiche12051-porsche-cayenne-iii-turbo-s-e-hybrid.htm",
+   "note": "zeperfs : 218 km/h (E-Hybrid) à 295 km/h (Turbo S E-Hybrid) (une seule source : doute)"
+  }
+ },
+ "fi-500b": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1600-fiat-500-1-4-16v.htm",
+   "note": "160 km/h (1.2) et 182 km/h (1.4) selon zeperfs"
+  },
+  "poids": {
+   "v": [
+    865,
+    980
+   ],
+   "url": "https://zeperfs.com/fiche8384-fiat-500-1-2.htm",
+   "note": "zeperfs : 865 kg DIN (1.2), 930 kg (1.4), 980 kg (Hybrid)"
+  }
+ },
+ "fi-600b": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/en/fiche12963-fiat-600-1-2-hybrid.htm",
+   "note": "100 et 136 ch (hybride) selon zeperfs, dans la fourchette"
   }
  }
 }
