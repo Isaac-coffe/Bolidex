@@ -1508,6 +1508,20 @@
    "v": "Automatique",
    "url": "https://carlabelling.ademe.fr",
    "note": "« manuelle 7 rapports » erroné : boîte automatique multimode de l'E-Tech hybride"
+  },
+  "vmax": {
+   "v": [
+    175
+   ],
+   "url": "https://zeperfs.com/fiche11139-renault-espace-vi-e-tech-full-hybrid.htm",
+   "note": "zeperfs : 175 km/h (limité), seule motorisation (une seule source : doute)"
+  },
+  "poids": {
+   "v": [
+    1587
+   ],
+   "url": "https://zeperfs.com/fiche11139-renault-espace-vi-e-tech-full-hybrid.htm",
+   "note": "zeperfs : 1 587 kg DIN (une seule source : doute)"
   }
  },
  "ren-clio6": {
@@ -2124,6 +2138,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche9571-peugeot-107-1-0.htm",
+   "note": "157 km/h confirmé par zeperfs (moyenne de 7 sources presse)"
   }
  },
  "pg-ion": {
@@ -2473,6 +2492,14 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "puissance": {
+   "v": [
+    88,
+    136
+   ],
+   "url": "https://zeperfs.com/fiche6307-renault-zoe.htm",
+   "note": "zeperfs : 88 ch (2013) à 135 ch (R135) ; bas de fourchette élargi"
   }
  },
  "ren-captur1": {
@@ -2494,6 +2521,22 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": [
+    181,
+    210
+   ],
+   "url": "https://zeperfs.com/fiche8337-renault-kadjar-1-5-dci-edc.htm",
+   "note": "zeperfs : 181 km/h (1.5 dCi EDC), 190 km/h (1.6 dCi 4x4) ; 210 gardé"
+  },
+  "poids": {
+   "v": [
+    1306,
+    1536
+   ],
+   "url": "https://zeperfs.com/fiche5858-renault-kadjar-1-6-dci-4x4.htm",
+   "note": "zeperfs : 1 407 à 1 536 kg DIN selon versions ; haut de fourchette élargi"
   }
  },
  "ren-megane4": {
@@ -2531,6 +2574,22 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": [
+    170,
+    195
+   ],
+   "url": "https://zeperfs.com/fiche8382-renault-captur-ii-tce.htm",
+   "note": "zeperfs : 170 km/h (E-Tech, limité) à 195 km/h (TCe 131) (une seule source : doute)"
+  },
+  "poids": {
+   "v": [
+    1190,
+    1438
+   ],
+   "url": "https://zeperfs.com/fiche9443-renault-captur-ii-e-tech.htm",
+   "note": "zeperfs : 1 190 kg DIN (TCe 100) à 1 438 kg (E-Tech 145) (une seule source : doute)"
   }
  },
  "ren-austral": {
@@ -4572,6 +4631,14 @@
    ],
    "url": "https://zeperfs.com/fiche3055-peugeot-104-zs2.htm",
    "note": "DIN : 770 kg (ZS2) à 810 kg (ZS 80 ch) selon plusieurs fiches zeperfs (une seule source : doute)"
+  },
+  "puissance": {
+   "v": [
+    66,
+    93
+   ],
+   "url": "https://zeperfs.com/fiche3055-peugeot-104-zs2.htm",
+   "note": "zeperfs : 66, 72 et 80 ch (ZS), 93 ch (ZS2)"
   }
  },
  "pg-305": {
@@ -6118,6 +6185,14 @@
    ],
    "url": "https://zeperfs.com/fiche1425-renault-espace-iv-3-5-v6.htm",
    "note": "150 ch (2.2 dCi) à 245 ch (3.5 V6) selon zeperfs ; petites versions non trouvées (doute)"
+  },
+  "vmax": {
+   "v": [
+    190,
+    225
+   ],
+   "url": "https://zeperfs.com/fiche1425-renault-espace-iv-3-5-v6.htm",
+   "note": "zeperfs : 190 km/h (2.2 dCi) à 225 km/h (3.5 V6), versions trouvées (une seule source : doute)"
   }
  },
  "cit-c41": {
@@ -6819,6 +6894,16 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche798-porsche-911-turbo.htm",
    "note": "1 500 kg DIN confirmé par zeperfs"
+  }
+ },
+ "pg-1007": {
+  "poids": {
+   "v": [
+    1216,
+    1291
+   ],
+   "url": "https://zeperfs.com/fiche1545-peugeot-1007-1-6e-16v.htm",
+   "note": "zeperfs : 1 216 kg DIN (1.6 16v) ; 1 291 kg en UE : la carte semble en poids UE (doute)"
   }
  }
 }
