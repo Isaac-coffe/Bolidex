@@ -1190,6 +1190,16 @@
    "v": "ok",
    "url": "data/confirmations/simca.json",
    "note": "les autres valeurs sont celles des Simca 1000 Rallye"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche13049-simca-1000-gls.htm",
+   "note": "64 Nm (zeperfs, ADAC), 65 Nm (ultimatecarpage)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/simca/1000-coupe/1generation/351227/",
+   "note": "36 à 62 ch au registre néerlandais, 39 à 60 ch selon auto-data hors Rallye"
   }
  },
  "cit-c31": {
@@ -1818,6 +1828,30 @@
    "v": "Automatique 8 rapports",
    "url": "https://fr.wikipedia.org/wiki/Maserati_Levante",
    "note": "boîte automatique ZF à 8 rapports : la base néo-zélandaise la classe en automatique pour 100 % des véhicules"
+  }
+ },
+ "fr-simcarallye": {
+  "puissance": {
+   "v": [
+    53,
+    103
+   ],
+   "url": "https://www.auto-data.net/fr/talbot-simca-1000-generation-293",
+   "note": "de 53 ch (1re Rallye 1.1, automobile-sportive et auto-data) à 103 ch (Rallye 3 de 1978, auto-data, Wikipédia anglaise)"
+  }
+ },
+ "fr-aronde": {
+  "prod": {
+   "v": "garde",
+   "url": "https://www.techno-science.net/fr/definitions/simca-aronde",
+   "note": "environ 1 400 000 (techno-science) contre 1 274 859 sur la carte"
+  }
+ },
+ "fr-simca8": {
+  "poids": {
+   "v": "garde",
+   "url": "",
+   "note": "pas de 2e source trouvée"
   }
  }
 }
