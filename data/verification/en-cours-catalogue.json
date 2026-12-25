@@ -105,6 +105,14 @@
    "v": "garde",
    "url": "data/confirmations/alpine.json",
    "note": "désaccord : 380 km/h dans le texte anglais ; non tranché"
+  },
+  "puissance": {
+   "v": [
+    520,
+    550
+   ],
+   "url": "https://media.alpinecars.com/alpines-heritage-in-action-at-le-mans-classic/?lang=fra",
+   "note": "Alpine : V6 turbo 2,2 litres de 550 ch (une seule source : doute)"
   }
  },
  "alp-gtalemans": {
@@ -545,6 +553,11 @@
    "v": "ok",
    "url": "data/confirmations/ferrari.json",
    "note": "le 659 du texte est une autre valeur"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/formula1/f2004",
+   "note": "605 kg avec liquides et pilote selon ferrari.com"
   }
  },
  "fer-fxx": {
@@ -6952,6 +6965,13 @@
    "v": "ok",
    "url": "https://zeperfs.com/en/fiche156-fiat-seicento-sporting.htm",
    "note": "150 km/h (Sporting) selon zeperfs"
+  }
+ },
+ "alp-a480": {
+  "poids": {
+   "v": "ok",
+   "url": "https://alpinecars.com/en/a460",
+   "note": "900 kg selon alpinecars.com (930 à 952 kg avec lest en course)"
   }
  }
 }
