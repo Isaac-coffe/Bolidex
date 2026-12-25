@@ -357,6 +357,18 @@
    "v": "ok",
    "url": "https://de.wikipedia.org/wiki/Renault_Kardian",
    "note": "180 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/renault-kardian-1.0-tce-120-125hp-flex-fuel-edc-52168",
+   "note": "10,9 à 11,7 s non confirmés (Auto-Data : 10,7 s à l'essence, 9,9 s à l'éthanol) : case vidée"
+  },
+  "poids": {
+   "v": [
+    1188
+   ],
+   "url": "https://www.auto-data.net/fr/compare&carId1=52168&carId2=&carId3=",
+   "note": "seul 1 188 kg est confirmé (Auto-Data : 1 166 à 1 186 kg) ; 1 134 kg non confirmé"
   }
  },
  "ren-symbioz": {
@@ -1584,6 +1596,18 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (1.98 à 2.0 L, arrondi de conversion)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.museonicolis.com/en/?p=77881",
+   "note": "185 à 193 km/h : Museo Nicolis (berline i.e. : 185 km/h) et le tableau français (195 km/h, à moins de 3 près) confirment les deux bouts",
+   "url2": "https://fr.wikipedia.org/wiki/Lancia_2000"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.museonicolis.com/en/?p=77881",
+   "note": "16 947 = 14 319 berlines (Museo Nicolis) + 1 399 coupés + 1 229 coupés HF (Wikipédia anglais)",
+   "url2": "https://en.wikipedia.org/wiki/Lancia_2000"
   }
  },
  "fer-365gtc4": {
