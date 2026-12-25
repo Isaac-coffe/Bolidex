@@ -4656,6 +4656,24 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche2406-peugeot-308-1-6-hdi.htm",
    "note": "1 312 à 1 408 kg DIN selon zeperfs, à peu près dans la fourchette"
+  },
+  "couple": {
+   "v": [
+    136,
+    275
+   ],
+   "url": "https://www.auto-data.net/en/peugeot-308-i-phase-ii-2011-1.4-16v-vti-98hp-42015",
+   "note": "136 Nm (1.4 VTi) et 275 Nm (GTi 200) : auto-data, ultimatespecs et caradisiac concordent ; 340 Nm non confirmé, retiré",
+   "url2": "https://www.ultimatespecs.com/fr/car-comparator/9692,10255/Peugeot-308-vs-Peugeot-308.html"
+  },
+  "acc": {
+   "v": [
+    7.7,
+    12.7
+   ],
+   "url": "https://www.auto-data.net/en/peugeot-308-i-phase-ii-2011-1.6-gti-thp-200hp-42019",
+   "note": "7,7 s (GTi 200) et 12,7 s (1.4 VTi 95) : auto-data, ultimatespecs et caradisiac concordent ; 13,0 s non confirmé",
+   "url2": "https://www.ultimatespecs.com/fr/car-comparator/9692,10255/Peugeot-308-vs-Peugeot-308.html"
   }
  },
  "pg-30081": {
@@ -6361,6 +6379,12 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche4383-peugeot-208-gti.htm",
    "note": "230 km/h confirmé par zeperfs (GTI 200 et GTI 30th)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/fr/peugeot-208-i-phase-i-2012-gti-1.6-thp-208hp-21013",
+   "note": "6,5 s (GTi 208 ch) : auto-data, ultimatespecs et caradisiac concordent",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-208-gti/2018/(2)+1.6+thp+208+s^s+gti+by+peugeot+sport+3p/"
   }
  },
  "ren-megane2": {
@@ -7374,6 +7398,19 @@
    "v": "vide",
    "url": "https://lautomobileancienne.com/la-page-de-la-peugeot-202/",
    "note": "23,9 s : une seule source, aucune deuxième trouvée : case vidée"
+  }
+ },
+ "pg-106gti": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/2072/Peugeot-106-GTI-16-16v.html",
+   "note": "205 km/h : ultimatespecs, zeperfs et automobile-sportive concordent",
+   "url2": "https://www.automobile-sportive.com/guide/peugeot/106s16.php"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/duel276-1256.htm",
+   "note": "8,7 s (zeperfs) contre 8,5 s (automobile-sportive) : aucune valeur confirmée, case vidée"
   }
  }
 }
