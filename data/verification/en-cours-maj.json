@@ -708,6 +708,17 @@
    "url": "https://www.automobile-propre.com/voitures/fiat-topolino/fiche-technique",
    "note": "8 ch (6 kW) : Automobile Propre et Ultimate Specs concordent ; le registre néerlandais donne la puissance de pointe",
    "url2": "https://www.ultimatespecs.com/car-specs/Fiat/M13886/Topolino"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.automobile-propre.com/voitures/fiat-topolino/fiche-technique",
+   "note": "44 Nm : la carte, Automobile Propre et auto-data concordent",
+   "url2": "https://www.auto-data.net/en/compare&carId1=50528&carId2=&carId3="
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.automobile-propre.com/voitures/fiat-topolino",
+   "note": "10 s est le 0 à 45 km/h (vitesse maximale de la voiture), pas un 0 à 100 km/h : case vidée"
   }
  },
  "fi-515": {
@@ -2423,6 +2434,38 @@
    "url": "https://www.ultimatespecs.com/fr/car-specs/Alfa-Romeo/445/Alfa-Romeo-Sprint-15-QV.html",
    "note": "seul 915 kg est confirmé (Ultimate Specs, Encycarpedia, Wikipédia) ; 838 kg sans deuxième source",
    "url2": "https://www.encycarpedia.com/fr/alfa-romeo/83-sprint-1-5-coupe"
+  }
+ },
+ "fi-pulse": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/br-pt/download-model-document/235",
+   "note": "100 à 130 ch : Stellantis (officiel : 1.3 de 98 ch) et Bem Paraná (1.0 turbo de 130 ch) donnent une fourchette proche",
+   "url2": "https://www.bemparana.com.br/carros/fiat-confirma-motor-1-0-turbo-no-pulse/"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.media.stellantis.com/br-pt/download-model-document/235",
+   "note": "140 à 196 Nm non confirmés (Stellantis : 129 à 134 Nm pour le 1.3 ; auto-data : 200 Nm pour le 1.0 turbo) : case vidée"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/br-pt/download-model-document/264",
+   "note": "173 à 215 km/h : Stellantis (officiel, 1.3 : 173 km/h) et Ficha Completa (Abarth : 215 km/h) concordent",
+   "url2": "https://www.fichacompleta.com.br/carros/comparativo/pulse-impetus-1-0-turbo-2024-vs-pulse-s-design-1-3-at-2024-vs-pulse-abarth-1-3-turbo-2025-vs-pulse-audace-1-0-turbo-2025"
+  }
+ },
+ "fi-fastback": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.bemparana.com.br/carros/fiat-confirma-motor-1-0-turbo-no-pulse/",
+   "note": "125 à 185 ch : moteur 1.0 Turbo 200 de 125 ch (Bem Paraná) et 1.3 turbo de 185 ch (texte italien, tableaux) concordent",
+   "url2": "https://jkcarros.com.br/?p=1733"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://carro.blog.br/carros/fiat/ficha-tecnica-do-fiat-fastback-1-0-2025-confira-preco-e-consumo-da-versao-mais-barata-do-suv-cupe-automatico.html?via=tag",
+   "note": "189 à 220 km/h non confirmés (Carro Blog : 196 km/h pour le 1.0) : case vidée"
   }
  }
 }
