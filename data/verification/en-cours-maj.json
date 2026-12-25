@@ -335,6 +335,19 @@
    "url": "https://www.motor-car.net/lancia/item/22076-lancia-artena",
    "note": "2,568 L était l'Astura ; l'Artena a 1 924 cm³ (motor-car, registre néerlandais, Prewarcar : 1,9 L)",
    "url2": "https://www.prewarcar.com/cars/lancia/vulcan"
+  },
+  "vmax": {
+   "v": [
+    115
+   ],
+   "url": "https://www.museonicolis.com/en/?p=19735",
+   "note": "seul 115 km/h est confirmé (Museo Nicolis, Conceptcarz) ; 95 km/h non confirmé (Wikipédia anglais : 105 km/h pour le châssis 341)",
+   "url2": "https://www.conceptcarz.com/s18423/Lancia-Artena.aspx"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.museonicolis.com/en/?p=19735",
+   "note": "860 à 2 080 kg non confirmés (Museo Nicolis : 1 150 kg ; Conceptcarz : 1 350 kg ; 860 kg est le poids du châssis nu) : case vidée"
   }
  },
  "ms-6cm": {
@@ -4331,6 +4344,52 @@
    "v": "vide",
    "url": "https://www.ultimatecarpage.com/spec/3956/Facel-Vega-FV3.html",
    "note": "1 660 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "it-mostromaserati": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://carrozzieri-italiani.com/?p=54565",
+   "note": "420 : la carte, Carrozzieri Italiani et Curbside Classic concordent (ces sites écrivent « horsepower », unité anglaise ambiguë ; Classic Driver estime environ 421)",
+   "url2": "https://www.curbsideclassic.com/curbside-classics-european/cc-capsule-2015-maserati-mostro-zagato-the-monster-returns/"
+  }
+ },
+ "fer-330gt22": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.joinsteer.com/fiches-techniques/ferrari-330-gt-2-2",
+   "note": "7,5 s non confirmé (Joinsteer : 6,3 s ; AccelerationTimes : 7,1 s) : case vidée"
+  }
+ },
+ "it-1500biposto": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.ultimatecarpage.com/spec/4612/Abarth-1500-Bertone-Biposto.html",
+   "note": "180 km/h : la carte, Ultimatecarpage et Carbaze concordent",
+   "url2": "https://carbaze.com/car-13869/abarth-1500-coup%C3%A9-biposto"
+  }
+ },
+ "it-dr60": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.automoli.com/it/vehicles/dr/6.0/6.0-8955/",
+   "note": "1 540 à 1 560 kg : la carte et Automoli (1 540 et 1 560 kg selon versions) concordent ; HDmotori donne aussi 1 540 kg",
+   "url2": "https://www.hdmotori.it/car/dr-dr-60-60-turbo-man-1/"
+  }
+ },
+ "it-dr50": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.quattroruote.it/auto/dr/dr-50/dr-50-s3-15-turbo-cvt-149493202307",
+   "note": "1 360 à 1 479 kg non confirmés (Quattroruote : 1 459 kg conducteur compris) : case vidée"
+  }
+ },
+ "ren-etechelectric": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.renault.fr/faq-vehicules/megane-e-tech-electrique/puissance-moteur.html",
+   "note": "220 ch : la carte et Renault (officiel, moteur E-Tech électrique 160 kW de la Mégane et du Scénic) concordent ; attention, la carte « Propulsion » semble fausse (Renault indique une traction)",
+   "url2": "https://www.renault.fr/vehicules-electriques/scenic-e-tech-electrique/motorisation.html"
   }
  }
 }
