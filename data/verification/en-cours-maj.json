@@ -5820,5 +5820,74 @@
    "url": "https://autoevolution.com/fiat/16-20-hp",
    "note": "65 à 70 km/h non confirmé (Autoevolution donne 75 km/h pour la version la plus rapide) : case vidée"
   }
+ },
+ "it-berlinetta": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.carscoops.com/2019/03/puritalia-berlinetta-951-hp-plug-in-hybrid-is-a-carbon-aluminum-fest/",
+   "note": "212 à 952 : Carscoops (212 hp du moteur électrique) et GTPlanet (952 HP combinés) confirment les deux bouts ; doute : la fourchette mélange le moteur électrique seul et la puissance combinée (965 ch)",
+   "url2": "https://www.gtplanet.net/forum/threads/puritalia-berlinetta-2019.392245/latest"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/compare&carId1=36387&carId2=&carId3=",
+   "note": "370 Nm : la carte, Auto-Data et Carscoops concordent ; doute : c'est le couple du seul moteur électrique (1 248 Nm combinés)",
+   "url2": "https://www.carscoops.com/2019/03/puritalia-berlinetta-951-hp-plug-in-hybrid-is-a-carbon-aluminum-fest/"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/308733/puritalia-berlinetta-hybride-rechargeable/",
+   "note": "335 km/h : la carte, Motor1 et Auto Motor und Sport concordent",
+   "url2": "https://www.auto-motor-und-sport.de/neuheiten/puritalia-berlinetta-sportwagen/"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/308733/puritalia-berlinetta-hybride-rechargeable/",
+   "note": "2,7 s : la carte, Motor1 et Auto Motor und Sport concordent",
+   "url2": "https://www.auto-motor-und-sport.de/neuheiten/puritalia-berlinetta-sportwagen/"
+  }
+ },
+ "fr-venturicoupe260": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1189-venturi-260-2-8-atlantique.htm",
+   "note": "260 ch : la carte, ZePerfs et Auto-Data concordent",
+   "url2": "https://www.auto-data.net/en/venturi-260-2.8-i-v6-260hp-7284"
+  },
+  "couple": {
+   "v": [
+    432
+   ],
+   "url": "https://zeperfs.com/fiche1189-venturi-260-2-8-atlantique.htm",
+   "note": "corrigé : ZePerfs et Cararac donnent tous deux 432 Nm (la carte disait 410) ; doute : une autre fiche ZePerfs donne 405 Nm",
+   "url2": "https://cararac.com/history/venturi/260/coupe.html"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/venturi-260-2.8-i-v6-260hp-7284",
+   "note": "270 km/h : la carte, Auto-Data et ZePerfs concordent",
+   "url2": "https://zeperfs.com/duel678-974.htm"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/venturi-260-cabrio-2.8-i-v6-260hp-7285",
+   "note": "5,2 s : la carte, Auto-Data (5,2 à 5,3 s) et Encycarpedia concordent",
+   "url2": "https://www.encycarpedia.com/pl/venturi/91-260-atlantique-coupe"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://zeperfs.com/duel678-974.htm",
+   "note": "1 275 kg non confirmé (ZePerfs annonce 1 255 kg) : case vidée"
+  }
+ },
+ "ms-350s": {
+  "puissance": {
+   "v": [
+    335
+   ],
+   "url": "https://www.conceptcarz.com/s23819/maserati-350s.aspx",
+   "note": "seul 335 ch est confirmé (Conceptcarz et Motor Car History, version V12) ; 290 ch non confirmé",
+   "url2": "https://www.motor-car.net/maserati/item/22279-maserati-350s"
+  }
  }
 }
