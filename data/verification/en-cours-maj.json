@@ -774,6 +774,14 @@
    "v": "ok",
    "url": "https://www.supercars.net/blog/1969-ferrari-312-p",
    "note": "450 ch : la carte et supercars.net concordent (Wikipédia français : 420 ch)"
+  },
+  "vmax": {
+   "v": [
+    320
+   ],
+   "url": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1960-to-1969/ferrari-312-p/",
+   "note": "seul 320 km/h est confirmé (SB Race Engineering, Wikipédia anglais) ; 310 km/h non confirmé",
+   "url2": "https://www.wikiwand.com/en/articles/Ferrari_312P"
   }
  },
  "fer-250gtberlinettaswb": {
@@ -1771,6 +1779,11 @@
    "v": "vide",
    "url": "https://www.automobile-sportive.com/guide/ferrari/195inter.php",
    "note": "135 ch non confirmé (Automobile Sportive : 130 ch ; texte français : 230 ch) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.wikipedia.com/wiki/Ferrari_195_S",
+   "note": "185 km/h : aucune deuxième source trouvée : case vidée"
   }
  },
  "fi-132": {
@@ -3445,6 +3458,33 @@
    "v": "vide",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "1 385 kg non confirmé (registre RDW : 1 280 à 1 490 kg selon voitures) : case vidée"
+  }
+ },
+ "pg-908rc": {
+  "couple": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/737330/peugeot-908-rc-v12-diesel/",
+   "note": "1 200 Nm : la carte, Motor1 et Diario Motor concordent",
+   "url2": "https://www.diariomotor.com/noticia/peugeot-908-rc/"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.carthrottle.com/post/w3m5q8k",
+   "note": "1 800 kg : la carte, Car Throttle et Za Rulem concordent",
+   "url2": "https://www.zr.ru/archive/zr/2007/01/inokhodiets"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/737330/peugeot-908-rc-v12-diesel/",
+   "note": "1 exemplaire : concept jamais produit (Motor1, Wikipédia ; règle des concepts uniques)",
+   "url2": "https://Www.wikipedia.org/wiki/Peugeot_908_RC"
+  }
+ },
+ "fer-225s": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Ferrari_225_S",
+   "note": "850 kg : aucune deuxième source trouvée : case vidée"
   }
  }
 }
