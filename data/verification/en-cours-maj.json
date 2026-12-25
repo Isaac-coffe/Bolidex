@@ -416,6 +416,23 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Nissan_Townstar",
    "note": "110 ; 183 : la carte et une autre source indépendante (tableau Wikipédia en) concordent"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/essai-renault-kangoo-van-2021-il-reprend-la-tete-10609397_p_2.html",
+   "note": "75 à 130 ch : la carte, L'argus et Fiches-Auto concordent",
+   "url2": "https://www.fiches-auto.fr/fiche-technique-renault/specs-706-technique-renault-kangoo-3.php"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/essai-renault-kangoo-van-2021-il-reprend-la-tete-10609397_p_2.html",
+   "note": "200 à 260 Nm : la carte et L'argus (TCe 100 : 200 Nm ; Blue dCi 95 : 260 Nm) concordent"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/essai-renault-kangoo-van-2021-il-reprend-la-tete-10609397_p_2.html",
+   "note": "11,8 à 18,9 s : L'argus (TCe 130 : 11,8 s) et Cararac (Blue dCi 75 : 19,2 s) donnent une fourchette proche",
+   "url2": "https://cararac.com/spec/renault/kangoo/kangoo-iii/"
   }
  },
  "ren-eolab": {
@@ -1851,6 +1868,23 @@
    ],
    "url": "https://fr.wikipedia.org/wiki/Fiat_Idea",
    "note": "seul 1 155 kg est confirmé (carte et Wikipédia français) ; 1 200 kg sans deuxième source"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/fiat/idea/idea-1-9-multijet-8v-monospace-diesel-2884/",
+   "note": "163 à 192 km/h non confirmés (AutoScout24 : 159 à 179 km/h selon versions) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.autoscout24.fr/voiture/caracteristiques-techniques/fiat/idea/idea-1-9-multijet-8v-monospace-diesel-2884/",
+   "note": "10,7 à 14,6 s non confirmés (AutoScout24 : 11,5 à 15,4 s selon versions) : case vidée"
+  },
+  "cylindree": {
+   "v": [
+    1.2
+   ],
+   "url": "https://www.caradisiac.com/Les-moteurs-41248.htm",
+   "note": "seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre)"
   }
  },
  "ren-scenicii": {
