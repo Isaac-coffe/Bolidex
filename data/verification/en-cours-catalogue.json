@@ -1150,6 +1150,33 @@
    "v": "ok",
    "url": "data/confirmations/renault.json",
    "note": "le 4 002 813 compte toutes les Clio I"
+  },
+  "acc": {
+   "v": [
+    7.8
+   ],
+   "url": "https://www.largus.fr/actualite-automobile/renault-clio-williams-vs-clio-rs-trophy-cetait-mieux-avant-8993395_p_2.html",
+   "note": "7,8 s (L'argus, motor1)"
+  },
+  "poids": {
+   "v": [
+    990
+   ],
+   "url": "https://www.largus.fr/actualite-automobile/renault-clio-williams-vs-clio-rs-trophy-cetait-mieux-avant-8993395_p_2.html",
+   "note": "990 kg (L'argus, zeperfs)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche530-renault-clio-williams.htm",
+   "note": "150 ch (zeperfs, L'argus) ; 147 ch selon motor1"
+  },
+  "couple": {
+   "v": [
+    175,
+    179
+   ],
+   "url": "https://zeperfs.com/fiche530-renault-clio-williams.htm",
+   "note": "179 Nm selon zeperfs ; 175 Nm selon le tableau allemand"
   }
  },
  "ren-laguna1": {
@@ -1190,6 +1217,18 @@
    "v": "ok",
    "url": "data/confirmations/renault.json",
    "note": "le tableau anglais est en mph de la Clio III"
+  },
+  "couple": {
+   "v": [
+    215
+   ],
+   "url": "https://zeperfs.com/fiche1348-renault-clio-iii-rs.htm",
+   "note": "215 Nm (zeperfs, techno-science)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://zeperfs.com/duel1348-2937.htm",
+   "note": "6,9 s (zeperfs, auto-swiat)"
   }
  },
  "ren-clio4rs": {
@@ -2672,6 +2711,87 @@
    "v": "ok",
    "url": "https://cars-data.com/en/renault/25/1988/v6-turbo-6606--6606",
    "note": "7,4 s pour la V6 Turbo (cars-data, auto-data)"
+  }
+ },
+ "ren-meganer26r": {
+  "couple": {
+   "v": [
+    310
+   ],
+   "url": "https://www.cliocup.fr/Legendary-models-The-Megane-R26-R.html",
+   "note": "310 Nm (cliocup, zeperfs)"
+  },
+  "vmax": {
+   "v": [
+    235,
+    237
+   ],
+   "url": "https://www.cliocup.fr/Legendary-models-The-Megane-R26-R.html",
+   "note": "235 km/h (cliocup) ; 237 km/h (planeterenault, auto-selection)"
+  },
+  "acc": {
+   "v": [
+    6.0
+   ],
+   "url": "https://www.automobile-sportive.com/guide/renault/megane-r26r.php",
+   "note": "6,0 s (automobile-sportive, auto-selection, cliocup)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.cliocup.fr/Legendary-models-The-Megane-R26-R.html",
+   "note": "230 ch (cliocup, Wikipédia anglaise)"
+  }
+ },
+ "ren-meganers2": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://wikipedia.com/wiki/Megane_Renault_Sport",
+   "note": "225 et 230 ch selon les versions (Wikipédia anglaise, zeperfs)"
+  },
+  "couple": {
+   "v": [
+    300,
+    310
+   ],
+   "url": "https://zeperfs.com/en/fiche1227-renault-megane-ii-rs.htm",
+   "note": "300 Nm (225 ch) et 310 Nm (230 ch) selon zeperfs ; la R26.R a sa propre carte"
+  },
+  "vmax": {
+   "v": [
+    236,
+    240
+   ],
+   "url": "https://cars-data.com/en/renault/megane/2006-hatchback-facelift-6994/2-0-16v-t-225-rs--41125",
+   "note": "236 km/h (cars-data) ; environ 240 km/h (Wikipédia anglaise)"
+  },
+  "acc": {
+   "v": [
+    6.5
+   ],
+   "url": "https://cars-data.com/en/renault/megane/2006-hatchback-facelift-6992/2-0-16v-t-225-rs--41083",
+   "note": "6,5 s (cars-data, Wikipédia anglaise)"
+  }
+ },
+ "ren-clio2rs": {
+  "vmax": {
+   "v": [
+    220,
+    222
+   ],
+   "url": "https://fr.motor1.com/news/625214/renault-sport-clio-moteur/",
+   "note": "220 km/h (172 ch) et 222 km/h (182 ch) selon motor1 et zeperfs"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/625214/renault-sport-clio-moteur/",
+   "note": "172 et 182 ch selon motor1"
+  }
+ },
+ "ren-clioV6": {
+  "acc": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/625214/renault-sport-clio-moteur/",
+   "note": "6,4 s pour la 230 ch selon motor1 ; 5,8 s pour la 255 ch"
   }
  }
 }
