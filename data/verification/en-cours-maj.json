@@ -3298,12 +3298,9 @@
  },
  "ds-citroends6": {
   "puissance": {
-   "v": [
-    200
-   ],
+   "v": "vide",
    "url": "https://cararac.com/spec/ds/6/",
-   "note": "seul 200 ch est confirmé (Cararac : 203 hp, à 3 près ; tableau allemand : 203 ch) ; 160 ch non confirmé (Auto-Data : 167 ch au plus bas)",
-   "url2": "https://www.auto-data.net/en/compare&carId1=30011&carId2=&carId3="
+   "note": "160 à 200 ch non confirmés (Cararac et Auto-Data : 167 et 203 hp ; tableau allemand : 167 à 203) : case vidée"
   },
   "prod": {
    "v": "vide",
@@ -3335,6 +3332,68 @@
    ],
    "url": "https://www.wandaloo.com/neuf/renault/boreal/fiche-technique/1-3-tce-145-edc-evolution/22998.html",
    "note": "seul 9,6 s est confirmé (Wandaloo, 145 ch) ; 10,2 s non confirmé (Auto-Data : 9,8 s)"
+  }
+ },
+ "ms-quattroporteiv": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.maserati.com/in/en/brand/maserati-classic-cars/quattroporte/quattroporte-iv-evoluzione",
+   "note": "284 à 335 ch : Maserati (officiel) donne 284 et 335 hp ; Italpassion concorde (284 ch)",
+   "url2": "https://www.italpassion.fr/en/cars/maserati-quattroporte-iv/"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/en/cars/maserati-quattroporte-iv/",
+   "note": "359 à 450 Nm non confirmés (Italpassion : 370 et 417 Nm) : case vidée"
+  },
+  "vmax": {
+   "v": [
+    270
+   ],
+   "url": "https://www.maserati.com/in/en/brand/maserati-classic-cars/quattroporte/quattroporte-iv-evoluzione",
+   "note": "seul 270 km/h est confirmé (Maserati, officiel, V8) ; 261 km/h non confirmé (Maserati : 255 et 260 km/h pour les V6)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.italpassion.fr/en/cars/maserati-quattroporte-iv/",
+   "note": "5,8 à 5,9 s : Italpassion (2.0 : 5,9 s) concorde à 0,1 près"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.maserati.com/in/en/brand/maserati-classic-cars/quattroporte/quattroporte-iv-evoluzione",
+   "note": "1 515 à 1 556 kg contredits : Maserati (officiel) donne 1 571 et 1 647 kg à sec : case vidée"
+  }
+ },
+ "pg-hoggarpickup": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.fichacompleta.com.br/es/carros/comparativo/hoggar-xr-1-4-2011-vs-partner-furgao-1-6-16v-2011",
+   "note": "82 à 113 ch : la carte et Ficha Completa (1.4 : 82 cv ; 1.6 : 113 cv à l'éthanol) concordent"
+  },
+  "couple": {
+   "v": [
+    155
+   ],
+   "url": "https://www.fichacompleta.com.br/es/carros/comparativo/hoggar-xr-1-4-2011-vs-partner-furgao-1-6-16v-2011",
+   "note": "seul 155 Nm est confirmé (Ficha Completa : 15,8 kgfm) ; 142 Nm non confirmé (1.4 : 12,8 kgfm, soit 125 Nm ; Auto-Data 1.6 : 146 Nm)"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://auto-data.net/en/peugeot-hoggar-1.6-106hp-43761",
+   "note": "179 km/h non confirmé (Auto-Data : 177 km/h ; Ficha Completa 1.4 : 156 km/h) : case vidée"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.fichacompleta.com.br/en/carros/comparativo/hoggar-escapade-1-6-16v-2012-vs-hoggar-xr-1-4-2012",
+   "note": "11,9 à 14,5 s : Ficha Completa (11,9 et 14,4 s) et Auto-Data (14,5 s) concordent",
+   "url2": "https://auto-data.net/en/peugeot-hoggar-1.6-106hp-43761"
+  },
+  "poids": {
+   "v": [
+    1135
+   ],
+   "url": "https://www.fichacompleta.com.br/es/carros/comparativo/hoggar-xr-1-4-2011-vs-partner-furgao-1-6-16v-2011",
+   "note": "seul 1 135 kg est confirmé (Ficha Completa, 1.4) ; 1 250 kg non confirmé (Auto-Data 1.6 : 1 218 kg)"
   }
  }
 }
