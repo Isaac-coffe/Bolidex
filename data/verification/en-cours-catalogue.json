@@ -1509,6 +1509,11 @@
    "v": "ok",
    "url": "data/confirmations/renault.json",
    "note": "électrique ; le registre néo-zélandais apparie un autre véhicule"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche12582-renault-twizy.htm",
+   "note": "474 kg DIN confirmé par zeperfs"
   }
  },
  "ren-espace6": {
@@ -2533,6 +2538,14 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": [
+    171,
+    192
+   ],
+   "url": "https://zeperfs.com/fiche5774-renault-captur-tce-edc.htm",
+   "note": "zeperfs : 171 km/h (TCe 90 et dCi 90) à 192 km/h (TCe EDC 120) (une seule source : doute)"
   }
  },
  "ren-twingo3": {
@@ -2540,6 +2553,14 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "poids": {
+   "v": [
+    864,
+    1093
+   ],
+   "url": "https://zeperfs.com/fiche11795-renault-twingo-iii-sce.htm",
+   "note": "zeperfs : 864 kg DIN (SCe 71) à 1 093 kg (Electric) ; haut de fourchette élargi"
   }
  },
  "ren-kadjar": {
@@ -7058,6 +7079,20 @@
    ],
    "url": "https://zeperfs.com/fiche3664-alfa-romeo-arna-1-5-ti.htm",
    "note": "zeperfs : 170 km/h (1.3 Ti) et 175 km/h (1.5 Ti) ; haut de fourchette élargi"
+  }
+ },
+ "ren-r4etech": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche13408-renault-4-e-tech.htm",
+   "note": "150 ch confirmé par zeperfs"
+  }
+ },
+ "ren-scenic1": {
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche7060-renault-scenic-2-0-16v.htm",
+   "note": "1 290 kg DIN (2.0 16V) selon zeperfs, dans la fourchette"
   }
  }
 }
