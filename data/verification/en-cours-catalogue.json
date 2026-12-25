@@ -140,9 +140,9 @@
  },
  "cit-2cvfourgonnette": {
   "prod": {
-   "v": "garde",
-   "url": "data/confirmations/citroen.json",
-   "note": "désaccord : 640 000 selon Wikipédia française ; non tranché"
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/citroen-2cv-1948-la-deuche-fete-ses-75-ans-30029642.html",
+   "note": "1 246 335 (L'argus, citroenvie, autotest) ; 640 000 non recoupé"
   }
  },
  "cit-mehari": {
@@ -812,14 +812,20 @@
  },
  "pg-proxima": {
   "puissance": {
-   "v": "garde",
-   "url": "data/confirmations/peugeot.json",
-   "note": "désaccord : 689 ch dans le texte anglais ; non tranché"
+   "v": [
+    600,
+    680
+   ],
+   "url": "https://fr.motor1.com/news/356167/peugeot-proxima-1986-concept/",
+   "note": "680 ch selon motor1 (France et Espagne) ; 600 ch selon Wikipédia française"
   },
   "poids": {
-   "v": "garde",
-   "url": "data/confirmations/peugeot.json",
-   "note": "désaccord : 1 080 kg selon Wikipédia anglaise ; non tranché"
+   "v": [
+    1080,
+    1374
+   ],
+   "url": "https://www.media.stellantis.com/it-it/peugeot/press/peugeot-proxima-40-anni-fa-il-leone-guardava-gia-al-futuro",
+   "note": "environ 1 080 kg selon Stellantis et Wikipédia anglaise ; 1 346–1 374 kg ailleurs (Car Design News)"
   }
  },
  "pg-405mi16": {
@@ -1098,9 +1104,12 @@
  },
  "fr-vedette": {
   "vmax": {
-   "v": "garde",
-   "url": "data/confirmations/simca.json",
-   "note": "désaccord : 160 km/h dans le texte anglais ; non tranché"
+   "v": [
+    135,
+    145
+   ],
+   "url": "https://www.caradisiac.com/Tous-les-modeles-50149.htm",
+   "note": "140 km/h (1re génération) et 145 km/h (2e) selon Caradisiac, autobild et auta5p ; 135 km/h pour le break Marly ; 139 et 160 non recoupés"
   }
  },
  "fr-simca1000": {
