@@ -1683,6 +1683,11 @@
    ],
    "url": "https://www.zeperfs.com",
    "note": "1 587 kg (5 places) : zeperfs et caradisiac concordent ; le haut (1 708 kg, caradisiac seul) est retiré faute de deuxième source"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche11139-renault-espace-vi-e-tech-full-hybrid.htm",
+   "note": "410 Nm non confirmé pour l'Espace VI (zeperfs : 300 Nm) : case vidée"
   }
  },
  "ren-clio6": {
@@ -3054,6 +3059,18 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.automobile-propre.com/voitures/renault-fluence-ze/fiche-technique",
+   "note": "95 ch : automobile-propre, auto-data et L'argus concordent",
+   "url2": "https://www.auto-data.net/fr/renault-fluence-z.e.-22-kwh-95hp-42342"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/le-courant-passe-1158368.html",
+   "note": "226 Nm : L'argus, auto-data et automobile-propre concordent",
+   "url2": "https://www.auto-data.net/fr/renault-fluence-z.e.-22-kwh-95hp-42342"
   }
  },
  "ms-levante": {
@@ -8264,6 +8281,12 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche9653-renault-clio-v-1-3-tce.htm",
    "note": "175 à 205 km/h selon zeperfs, dans la fourchette"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/134939/Renault-Clio-5-Phase-2-SCe-65.html",
+   "note": "95 Nm (SCe 65 : ultimatespecs, auto-data) et 260 Nm (TCe 140 : zeperfs) concordent avec la carte",
+   "url2": "https://zeperfs.com/fiche9653-renault-clio-v-1-3-tce.htm"
   }
  },
  "la-y": {
@@ -9017,6 +9040,24 @@
    "v": "vide",
    "url": "https://zeperfs.com/fiche671-renault-19-16v.htm",
    "note": "85 à 175 Nm non retrouvés (19 16V : 162 Nm) : case vidée"
+  }
+ },
+ "ren-rs01": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Renault_RS01",
+   "note": "510 ch : Wikipédia et f1single-seater concordent",
+   "url2": "https://f1single-seater.blogspot.com/2025/03/renault-rs01-turbo.html"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Renault_RS01",
+   "note": "372 Nm : seulement Wikipédia : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://f1single-seater.blogspot.com/2025/03/renault-rs01-turbo.html",
+   "note": "605 kg non confirmé (f1single-seater donne 615 kg) : case vidée"
   }
  }
 }
