@@ -32,8 +32,8 @@
  "alp-a108": {
   "prod": {
    "v": "garde",
-   "url": "data/confirmations/alpine.json",
-   "note": "désaccord : 2 322 selon Wikipédia française ; non tranché"
+   "url": "https://www.stationhaxo.fr/?p=8809",
+   "note": "environ 2 660 (stationhaxo) contre 2 322 (Wikipédia française) : pas de 3e source"
   }
  },
  "alp-a110": {
@@ -216,8 +216,8 @@
  "cit-survolt": {
   "poids": {
    "v": "garde",
-   "url": "data/confirmations/citroen.json",
-   "note": "désaccord : 1 150 kg selon Wikipédia française ; non tranché"
+   "url": "",
+   "note": "aucun poids publié trouvé ; les seules batteries pèsent 280 kg, ce qui rend 600 kg douteux"
   }
  },
  "cit-saxokit": {
@@ -860,9 +860,12 @@
  },
  "597": {
   "poids": {
-   "v": "garde",
-   "url": "data/confirmations/porsche.json",
-   "note": "désaccord : registre néerlandais 1 090 kg ; non tranché"
+   "v": [
+    990,
+    1090
+   ],
+   "url": "https://en.wikipedia.org/wiki/Porsche_597",
+   "note": "990 à 1 090 kg (Wikipédia anglaise, conceptcarz) ; 1 090 kg au registre néerlandais ; 870 non recoupé"
   }
  },
  "962": {
@@ -878,8 +881,8 @@
  "989": {
   "poids": {
    "v": "garde",
-   "url": "data/confirmations/porsche.json",
-   "note": "désaccord : 1 740 kg selon Wikipédia italienne ; non tranché"
+   "url": "",
+   "note": "aucune source trouvée pour 1 572 ou 1 740 kg"
   }
  },
  "993gt2": {
