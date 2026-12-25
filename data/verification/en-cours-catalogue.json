@@ -5136,20 +5136,18 @@
   },
   "couple": {
    "v": [
-    186,
     363
    ],
    "url": "https://zeperfs.com/fiche800-renault-safrane-biturbo.htm",
-   "note": "363 Nm (Biturbo : zeperfs, ultimatespecs, auto-data) ; 159 Nm non retrouvé, 186 Nm (2.0 16v, ultimatespecs) ; doute sur le bas",
+   "note": "363 Nm (Biturbo) : zeperfs, ultimatespecs et auto-data concordent ; bas de fourchette non confirmé, retiré",
    "url2": "https://www.auto-data.net/fr/renault-safrane-i-b54-3.0-biturbo-b545-263hp-4x4-10746"
   },
   "acc": {
    "v": [
-    7.2,
-    10.5
+    7.2
    ],
    "url": "https://zeperfs.com/duel800-1195.htm",
-   "note": "7,2 s (Biturbo : zeperfs, ultimatespecs, auto-data) ; 14,9 s non retrouvé, 10,5 s (2.0 16v, ultimatespecs seul) ; doute sur le haut",
+   "note": "7,2 s (Biturbo) : zeperfs, ultimatespecs et auto-data concordent ; haut de fourchette non confirmé, retiré",
    "url2": "https://www.auto-data.net/fr/renault-safrane-i-b54-3.0-biturbo-b545-263hp-4x4-10746"
   }
  },
@@ -5169,9 +5167,11 @@
    "url2": "https://www.auto-data.net/en/renault-avantime-2.2-dci-150hp-10277"
   },
   "acc": {
-   "v": "ok",
+   "v": [
+    8.6
+   ],
    "url": "https://www.ultimatespecs.com/car-specs/Renault/6400/Renault-Avantime-30-V6-24v.html",
-   "note": "8,6 s (V6 : ultimatespecs, auto-data, caradisiac) et 11,4 s (2.2 dCi : ultimatespecs) ; le haut ne repose que sur ultimatespecs (auto-data dit 11 s) : doute sur le haut",
+   "note": "8,6 s (V6) : ultimatespecs, auto-data et caradisiac concordent ; 11,4 s (2.2 dCi) n'est donné que par ultimatespecs (auto-data dit 11 s) : retiré",
    "url2": "https://www.caradisiac.com/fiches-techniques/modele--renault-avantime/2003/v6+24s+dynamique/"
   }
  },
