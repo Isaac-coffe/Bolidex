@@ -318,6 +318,21 @@
    "v": "ok",
    "url": "https://it.wikipedia.org/wiki/DR_4",
    "note": "115 : la carte et une autre source indépendante (article Wikipédia it) concordent"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/evo-4-1.6-115-106hp-lpg-46085",
+   "note": "155 Nm : la carte et Auto-Data concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/evo-4-1.6-115-106hp-lpg-46085",
+   "note": "10,5 s : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/evo-4-1.6-115-106hp-lpg-46085",
+   "note": "1 350 kg non confirmé (Auto-Data : 1 275 kg) : case vidée"
   }
  },
  "lb-350gtv": {
@@ -1520,6 +1535,16 @@
    "v": "vide",
    "url": "https://wikipedia.com/wiki/Renault_Primaquatre",
    "note": "105 km/h contredit (Wikipédia anglais : 100 puis 120 km/h selon versions) : case vidée"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Renault_Primaquatre",
+   "note": "48 ch : la carte (Wikipédia français) et Wikipédia anglais (48 hp pour le moteur 2 383 cm³ de 1936) concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://wikimonde.com/article/Renault_KZ",
+   "note": "1 350 à 1 500 kg : aucune deuxième source trouvée pour la Primaquatre : case vidée"
   }
  },
  "ren-suprastella": {
@@ -4450,6 +4475,37 @@
    "url": "https://lambocars.com/lm004-7000-specs-performance/",
    "note": "2 700 kg : la carte, Lambocars et Carbaze concordent",
    "url2": "https://carbaze.com/car-14591/lamborghini-lm004"
+  }
+ },
+ "cit-b2": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://citroenet.org.uk/passenger-cars/ac/10hp-b2-b10/10hp-type-b2-b10.html",
+   "note": "20 à 22 ch : la carte et Citroënët (20 bhp, 22 bhp pour la B2 Sport) concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://citroenet.org.uk/passenger-cars/ac/10hp-b2-b10/10hp-type-b2-b10.html",
+   "note": "850 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "it-minardim01": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Minardi_M01",
+   "note": "745 ch : seule la source de la carte (Wikipédia anglais, 735 hp) le donne : case vidée"
+  }
+ },
+ "it-minardim198": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Minardi_M198",
+   "note": "710 ch : seule la source de la carte (Wikipédia anglais) le donne : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Minardi_M198",
+   "note": "500 kg : seule la source de la carte (Wikipédia anglais) le donne : case vidée"
   }
  }
 }
