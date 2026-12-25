@@ -1318,6 +1318,11 @@
    "v": "garde",
    "url": "data/confirmations/renault.json",
    "note": "désaccord : 12 ch dans le texte italien ; non tranché"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://theoriginals.renault.com/en/type-ag1-taxi",
+   "note": "1 100 kg : pas de deuxième source trouvée : case vidée"
   }
  },
  "ren-40cv": {
@@ -1588,6 +1593,11 @@
    "v": "ok",
    "url": "data/confirmations/renault.json",
    "note": "le texte compte toutes les Clio II"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.ewrc-results.com/cars/75-renault-clio-s1600/",
+   "note": "250 ch : pas de deuxième source trouvée : case vidée"
   }
  },
  "ren-clio3rs": {
@@ -2886,6 +2896,14 @@
    "v": "ok",
    "url": "https://www.quotidianomotori.com/automobili/renault-clio-17-milioni/",
    "note": "2 917 799 : quotidianomotori et la carte (Wikipédia) concordent"
+  },
+  "acc": {
+   "v": [
+    6.6
+   ],
+   "url": "https://www.auto-data.net/fr/renault-clio-iv-phase-ii-2016-rs-trophy-1.6-220hp-edc-s-s-25172",
+   "note": "6,6 s (RS Trophy 220) : auto-data et ultimatespecs concordent ; 15,2 s non retrouvé (1.5 dCi 75 : 14,3 s), retiré",
+   "url2": "https://www.ultimatespecs.com/car-specs/Renault/73846/Renault-Clio-4-RS-Trophy-S-S-220-EDC.html"
   }
  },
  "ren-zoe": {
@@ -4896,6 +4914,11 @@
    ],
    "url": "https://zeperfs.com/fiche8191-renault-9-gts.htm",
    "note": "161 km/h pour la 9 GTS (zeperfs) ; 140 à 190 km/h selon les versions (Wikipédia allemande)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/car-specs/Renault/M37/9",
+   "note": "1 108 à 1 721 cm³ : ultimatespecs et la carte concordent"
   }
  },
  "ren-clio1": {
@@ -8277,6 +8300,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche7060-renault-scenic-2-0-16v.htm",
    "note": "1 290 kg DIN (2.0 16V) selon zeperfs, dans la fourchette"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Sc%C3%A9nic",
+   "note": "18,2 à 18,6 s : pas de deuxième source : case vidée"
   }
  },
  "pg-203": {
@@ -8824,6 +8852,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1.0, 1.0] : compris dans la base officielle rdw ([0.84, 1.6]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Juvaquatre",
+   "note": "95 km/h : pas de deuxième source trouvée : case vidée"
   }
  },
  "ren-estafette": {
@@ -8836,6 +8869,16 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1100] : compris dans la base officielle rdw ([980.0, 1750.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Estafette",
+   "note": "85 à 90 km/h : pas de deuxième source trouvée : case vidée"
+  },
+  "cylindree": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Estafette",
+   "note": "0,85 à 1,3 L : pas de deuxième source trouvée pour l'Estafette : case vidée"
   }
  },
  "ren-r10": {
@@ -8843,6 +8886,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1.1, 1.1] : compris dans la base officielle rdw ([1.11, 1.3]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_10",
+   "note": "130 à 135 km/h : pas de deuxième source trouvée : case vidée"
   }
  },
  "ren-master1": {
@@ -8855,6 +8903,16 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1670] : compris dans la base officielle rdw ([1736.0, 2855.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Master",
+   "note": "225 à 400 Nm : pas de source pour le Master I (les fiches trouvées sont celles des Master III et IV) : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Master",
+   "note": "120 km/h : pas de deuxième source pour le Master I : case vidée"
   }
  },
  "ren-espace5": {
@@ -9120,6 +9178,47 @@
    "v": "ok",
    "url": "https://fr.motor1.com/news/404826/concept-oublie-renault-racoon-1993/",
    "note": "concept-car unique : motor1 et Wikipédia concordent"
+  }
+ },
+ "ren-typea": {
+  "poids": {
+   "v": "vide",
+   "url": "https://theoriginals.renault.com/en/type-a",
+   "note": "280 kg : pas de deuxième source trouvée : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://theoriginals.renault.com/en/type-a",
+   "note": "290 exemplaires : pas de deuxième source trouvée : case vidée"
+  }
+ },
+ "ren-colorale": {
+  "couple": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Colorale",
+   "note": "131 Nm : pas de deuxième source trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Colorale",
+   "note": "100 km/h : pas de deuxième source trouvée : case vidée"
+  }
+ },
+ "ren-trafic1": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Trafic",
+   "note": "110 à 186 km/h : pas de deuxième source : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Trafic",
+   "note": "10,6 à 16,5 s : pas de deuxième source : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Trafic",
+   "note": "1 805 à 2 356 kg : pas de deuxième source : case vidée"
   }
  }
 }
