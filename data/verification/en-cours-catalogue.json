@@ -6,6 +6,18 @@
    ],
    "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_SZ",
    "note": "valeur de la carte erronée (6–7) ; 210 ch (Wikipédia italienne, registre néerlandais 201–210)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche1930-alfa-romeo-sz.htm",
+   "note": "245 km/h confirmé par zeperfs et automobile-sportive"
+  },
+  "poids": {
+   "v": [
+    1260
+   ],
+   "url": "https://www.automobile-sportive.com/guide/alfaromeo/szrz.php",
+   "note": "1 260 kg selon automobile-sportive et zeperfs (la carte : 1 256)"
   }
  },
  "ar-155": {
@@ -1479,6 +1491,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche431-alfa-romeo-156-gta.htm",
+   "note": "188 (JTD 105) à 250 km/h (GTA) selon zeperfs et automobile-sportive"
   }
  },
  "ar-mito": {
@@ -2308,6 +2325,11 @@
    ],
    "url": "https://www.auto-data.net/fr/talbot-simca-1000-generation-293",
    "note": "de 53 ch (1re Rallye 1.1, automobile-sportive et auto-data) à 103 ch (Rallye 3 de 1978, auto-data, Wikipédia anglaise)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/simca/1000rallye.php?essai=130",
+   "note": "150 km/h (Rallye 1) et 170 km/h (Rallye 2), automobile-sportive et zeperfs"
   }
  },
  "fr-aronde": {
@@ -5214,6 +5236,46 @@
    ],
    "url": "https://zeperfs.com/fiche4616-peugeot-rcz-r.htm",
    "note": "poids DIN : 1 280 kg (RCZ R) à 1 370 kg (HDi) selon zeperfs ; la carte donnait les poids UE"
+  }
+ },
+ "ar-sprintgt": {
+  "poids": {
+   "v": [
+    950,
+    1040
+   ],
+   "url": "https://zeperfs.com/en/fiche6581-alfa-romeo-giulia-sprint-gt-veloce.htm",
+   "note": "zeperfs : 971 kg (Sprint GT) et 1 040 kg DIN (GT Veloce)"
+  }
+ },
+ "ar-75": {
+  "vmax": {
+   "v": [
+    180,
+    222
+   ],
+   "url": "https://zeperfs.com/fiche3607-alfa-romeo-75-3-0-v6.htm",
+   "note": "zeperfs : 210 (Turbo) à 222 km/h (3.0 V6 192 ch) ; 180 gardé"
+  },
+  "poids": {
+   "v": [
+    1090,
+    1250
+   ],
+   "url": "https://zeperfs.com/en/fiche14056-alfa-romeo-75-1-6-ie.htm",
+   "note": "DIN : 1 090 kg (1.6 ie) à 1 250 kg (3.0 V6) selon zeperfs"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche3607-alfa-romeo-75-3-0-v6.htm",
+   "note": "107 à 192 ch selon zeperfs, dans la fourchette"
+  }
+ },
+ "fr-simca1100": {
+  "vmax": {
+   "v": "garde",
+   "url": "https://zeperfs.com/fiche4340-simca-1100-ti.htm",
+   "note": "pas de vitesse constructeur trouvée : case laissée vide"
   }
  }
 }
