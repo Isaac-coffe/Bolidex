@@ -177,6 +177,15 @@ def comparer_textes(card, bases):
                 acc = "confirme" if mots == set(vus) else ("partiel" if mots & set(vus) else "contredit")
             else:
                 tc, nc = type_boite(carte)
+                # Les registres classent les boîtes robotisées et à double embrayage en « automatique », et les
+                # réducteurs des électriques en « variation continue » (Claude, IA, 25/12/2026 : 100 faux contredits).
+                EQUIV = {"Robotisée": "Automatique", "Double embrayage": "Automatique", "Séquentielle": "Automatique",
+                         "Réducteur": "Variation continue"}
+                if "réducteur" in carte.lower():
+                    tc, nc = "Variation continue", None
+                tc = EQUIV.get(tc, tc)
+                vus = {(EQUIV.get(type_boite(v)[0], type_boite(v)[0]) + (" " + " ".join(map(str, type_boite(v)[1])) if type_boite(v)[1] else "")): n
+                       for v, n in vus.items()}
                 types = {type_boite(v)[0] for v in vus}
                 # « Manuelle 4 ou 5 rapports » : confirmé si la base voit l'un de ces nombres de rapports.
                 exact = any(type_boite(v)[0] == tc and set(type_boite(v)[1] or ()) & set(nc) for v in vus) if nc else tc in types
