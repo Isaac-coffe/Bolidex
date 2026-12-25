@@ -1027,6 +1027,11 @@
    ],
    "url": "https://cars-data.com/en/peugeot/405/1987/mi-16-4055--4055",
    "note": "8,6 s (phase 1) à 9,8 s (phase 2) selon cars-data, encycarpedia et automobile-sportive ; 7,1 s était le chiffre de la 405 T16"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche924-peugeot-405-mi16.htm",
+   "note": "1 110 à 1 240 kg DIN selon zeperfs, dans la fourchette"
   }
  },
  "typ64": {
@@ -1592,6 +1597,19 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": [
+    180,
+    210
+   ],
+   "url": "https://zeperfs.com/fiche1969-citroen-c4-picasso-1-6-hdi-fap.htm",
+   "note": "la 1.6 HDi 110 fait 180 km/h selon zeperfs ; la carte commençait à 185"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche3088-citroen-c4-picasso-2-0-hdi.htm",
+   "note": "110 et 150 ch confirmés par zeperfs"
   }
  },
  "cit-ccrosser": {
@@ -4253,6 +4271,14 @@
    ],
    "url": "https://zeperfs.com/fiche3055-peugeot-104-zs2.htm",
    "note": "104 ZS 66 ch : 155 km/h, ZS bv5 : 158 km/h, ZS2 93 ch : 173 km/h (zeperfs, données constructeur) ; la carte disait 160"
+  },
+  "poids": {
+   "v": [
+    770,
+    810
+   ],
+   "url": "https://zeperfs.com/fiche3055-peugeot-104-zs2.htm",
+   "note": "DIN : 770 kg (ZS2) à 810 kg (ZS 80 ch) selon plusieurs fiches zeperfs (une seule source : doute)"
   }
  },
  "pg-305": {
@@ -4384,6 +4410,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/Marque-Peugeot.htm",
    "note": "versions 250 ch et 270 ch (zeperfs)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche5852-peugeot-308-ii-gti.htm",
+   "note": "zeperfs : 1 205 kg (270 ch) et 1 315 kg (263 ch) DIN, dans la fourchette"
   }
  },
  "ren-r4": {
@@ -5637,6 +5668,113 @@
    "v": "ok",
    "url": "https://zeperfs.com/en/duel5288-4246.htm",
    "note": "355 et 390 ch selon zeperfs, dans la fourchette"
+  }
+ },
+ "it-primula": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/duel11656-13058.htm",
+   "note": "59 ch (berline) et 70 ch (Coupé S) selon zeperfs, dans la fourchette"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "http://www.zeperfs.com/en/fiche4608-autobianchi-primula-coupe-s.htm",
+   "note": "135 km/h (berline) et 155 km/h (Coupé S) confirmés par zeperfs"
+  }
+ },
+ "it-abarth500": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/fiat/500abarth.php",
+   "note": "1 035 kg confirmé par automobile-sportive et zeperfs"
+  }
+ },
+ "it-huayra": {
+  "vmax": {
+   "v": [
+    360,
+    383
+   ],
+   "url": "https://zeperfs.com/fiche4384-pagani-huayra.htm",
+   "note": "zeperfs donne 360 km/h pour la Huayra 730 ch ; 383 gardé (versions plus rapides)"
+  }
+ },
+ "it-zondar": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.pagani.com/zonda-r/",
+   "note": "750 ch confirmé par Pagani"
+  }
+ },
+ "pg-30082": {
+  "poids": {
+   "v": [
+    1250,
+    1853
+   ],
+   "url": "https://zeperfs.com/fiche6499-peugeot-3008-ii-1-2-puretech.htm",
+   "note": "DIN : 1 250 kg (1.2 PureTech) à 1 853 kg (Hybrid4) selon zeperfs (une seule source : doute)"
+  },
+  "vmax": {
+   "v": [
+    188,
+    208
+   ],
+   "url": "https://zeperfs.com/fiche13028-peugeot-3008-ii-2-0-bluehdi-eat8.htm",
+   "note": "188 km/h (1.2) à 208 km/h (2.0 BlueHDi 180) selon zeperfs ; hybrides non trouvées (doute)"
+  }
+ },
+ "pg-208gti": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4383-peugeot-208-gti.htm",
+   "note": "230 km/h confirmé par zeperfs (GTI 200 et GTI 30th)"
+  }
+ },
+ "ren-megane2": {
+  "vmax": {
+   "v": [
+    183,
+    236
+   ],
+   "url": "https://zeperfs.com/fiche6232-renault-megane-ii-1-4-16v.htm",
+   "note": "183 km/h (1.4 16V) à 236 km/h (RS 225) selon zeperfs (une seule source : doute)"
+  },
+  "poids": {
+   "v": [
+    1165,
+    1430
+   ],
+   "url": "https://zeperfs.com/fiche6232-renault-megane-ii-1-4-16v.htm",
+   "note": "DIN : 1 165 kg (1.4 16V) à 1 430 kg (RS dCi) selon zeperfs (une seule source : doute)"
+  }
+ },
+ "ren-espace4": {
+  "puissance": {
+   "v": [
+    150,
+    245
+   ],
+   "url": "https://zeperfs.com/fiche1425-renault-espace-iv-3-5-v6.htm",
+   "note": "150 ch (2.2 dCi) à 245 ch (3.5 V6) selon zeperfs ; petites versions non trouvées (doute)"
+  }
+ },
+ "cit-c41": {
+  "vmax": {
+   "v": [
+    192,
+    227
+   ],
+   "url": "https://zeperfs.com/en/fiche1265-citroen-c4-vts.htm",
+   "note": "192 km/h (1.6 HDi) à 227 km/h (VTS 180) selon zeperfs ; 1.4 non trouvée (doute)"
+  },
+  "poids": {
+   "v": [
+    1175,
+    1337
+   ],
+   "url": "https://zeperfs.com/fiche2721-citroen-c4-1-6i-16v.htm",
+   "note": "DIN : 1 175 kg (1.6i) à 1 337 kg (VTS) selon zeperfs ; 1.4 non trouvée (doute)"
   }
  }
 }
