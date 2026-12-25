@@ -307,6 +307,16 @@
    "v": "ok",
    "url": "https://de.wikipedia.org/wiki/Porsche_910",
    "note": "600 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://wikipedia.com/wiki/Porsche_910",
+   "note": "206 à 230 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://wikipedia.com/wiki/Porsche_910",
+   "note": "266 km/h non confirmé (tableau allemand : 255 à 280 km/h selon versions) : case vidée"
   }
  },
  "ren-kwid": {
@@ -1224,6 +1234,13 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (1.2 à 1.6 L, arrondi de conversion)"
+  },
+  "acc": {
+   "v": [
+    10.7
+   ],
+   "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+   "note": "seul 10,7 s est confirmé (tableaux allemand et anglais : 10,7 à 15,7 s) ; 13,4 s n'est pas un bout de fourchette confirmé"
   }
  },
  "la-gamma20hp": {
@@ -2666,6 +2683,49 @@
    "v": "vide",
    "url": "https://en.wikipedia.com/wiki/Ferrari_V10",
    "note": "600 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ren-twingoetech": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.automobile-propre.com/voitures/nouvelle-renault-twingo-electrique/fiche-technique/",
+   "note": "175 Nm : la carte, Automobile Propre et Renault (officiel) concordent",
+   "url2": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_Twingo_E-TECH_PL_FRA.pdf"
+  },
+  "acc": {
+   "v": [
+    12.1
+   ],
+   "url": "https://www.automobile-propre.com/voitures/nouvelle-renault-twingo-electrique/fiche-technique/",
+   "note": "12,3 s contredit : Automobile Propre, Fiches-Auto et Ultimate Specs donnent 12,1 s",
+   "url2": "https://www.fiches-auto.fr/fiches-techniques/electriques/f-666-renault-twingo-iv-e-tech-autonomie-urbaine-82-ch-30-kwh.php"
+  }
+ },
+ "po-907": {
+  "puissance": {
+   "v": [
+    220
+   ],
+   "url": "https://it.wikipedia.org/wiki/Porsche_907",
+   "note": "seul 220 ch est confirmé (texte italien, tableau allemand) ; 260 ch sans deuxième source",
+   "url2": "https://de.wikipedia.org/wiki/Porsche_907"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://de.wikipedia.org/wiki/Porsche_907",
+   "note": "210 Nm non confirmé (tableau allemand : 206 à 230 Nm selon moteurs) : case vidée"
+  }
+ },
+ "po-wsc95": {
+  "couple": {
+   "v": "vide",
+   "url": "https://en.Wikipedia.com/wiki/Porsche_racing",
+   "note": "600 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://en.Wikipedia.com/wiki/Porsche_racing",
+   "note": "886 kg : aucune deuxième source trouvée : case vidée"
   }
  }
 }
