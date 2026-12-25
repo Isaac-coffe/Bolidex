@@ -139,6 +139,24 @@
    "url": "https://de.wikipedia.org/wiki/Ferrari_250_GT_Coupé",
    "note": "400 contredit : Wikipédia allemand et article français donnent 350 (autres : 335 et 343)",
    "url2": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Coupé_Pinin_Farina"
+  },
+  "poids": {
+   "v": [
+    1300
+   ],
+   "url": "https://www.italpassion.fr/it/auto/ferrari-250/",
+   "note": "1 100 à 1 240 kg contredits : Italpassion et le tableau allemand donnent 1 300 kg",
+   "url2": "https://de.wikipedia.org/wiki/Ferrari_250_GT_Coup%C3%A9"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/it/auto/ferrari-250/",
+   "note": "260 Nm non confirmé (Italpassion : 265 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/it/auto/ferrari-250/",
+   "note": "7,1 s non confirmé (Italpassion : 7,8 s ; Conceptcarz : moins de 7 s selon Ferrari) : case vidée"
   }
  },
  "fi-type1": {
@@ -273,6 +291,16 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/De_Tomaso_Deauville",
    "note": "300 : la carte et une autre source indépendante (article Wikipédia en) concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/it/auto/de-tomaso-deauville/",
+   "note": "451 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.encycarpedia.com/br/de-tomaso/71-deauville-seda",
+   "note": "7,2 s non confirmé (Encycarpedia : 8,5 s) : case vidée"
   }
  },
  "it-4": {
@@ -721,6 +749,19 @@
    "v": "vide",
    "url": "https://www.ultimatespecs.com/fr/car-specs/Ferrari/20773/Ferrari-250-GT-SWB.html",
    "note": "250 km/h contredit (Ultimate Specs : 268 km/h ; article italien : 270 km/h) : case vidée"
+  },
+  "puissance": {
+   "v": [
+    280
+   ],
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ferrari/250-gt-berlinetta-swb/1generation/350463/",
+   "note": "270 ch contredit : l'ADAC, Italpassion et Ultimate Specs donnent 280 ch",
+   "url2": "https://www.italpassion.fr/it/auto/ferrari-250/"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/it/auto/ferrari-250/",
+   "note": "5,2 s non confirmé (Italpassion : 6 s) : case vidée"
   }
  },
  "fer-248f1": {
@@ -990,6 +1031,11 @@
    "v": "ok",
    "url": "https://www.auto-data.net/en/delage-d12-club-6.6-v12-1000hp-hybrid-automatic-57832",
    "note": "997 Nm (version Club) : la carte et auto-data concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Delage_D12",
+   "note": "1 320 kg : aucune deuxième source trouvée : case vidée"
   }
  },
  "pg-rchybrid4": {
@@ -1138,6 +1184,12 @@
    "v": "vide",
    "url": "https://fr.motor1.com/photos/746659/essai-hispano-suiza-carmen-boulogne/",
    "note": "3,0 s contredit (Wikipédia espagnol : 2,6 s), aucune autre source trouvée : case vidée"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/402443/hispano-suiza-carmen-boulogne/",
+   "note": "1 019 ch : la carte, Motor1 et Hispano Suiza (officiel) concordent",
+   "url2": "https://hispanosuiza.imascono.com/en/home/"
   }
  },
  "fr-03": {
@@ -2944,6 +2996,34 @@
    "v": "vide",
    "url": "https://en.wikipedia.org/wiki/Renault_R24",
    "note": "892 à 913 ch : seules des pages de Wikipédia anglais (source de la carte) donnent cette valeur ; aucune source indépendante trouvée : case vidée"
+  }
+ },
+ "it-f22024": {
+  "poids": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Dallara_F2_2024",
+   "note": "795 kg (pilote et carburant compris) : la carte et Wikipédia anglais (d'après Dallara) concordent"
+  }
+ },
+ "it-tatuusf4t421": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Tatuus_F4-T421",
+   "note": "252 ch : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "fer-f93a": {
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Ferrari_F93A",
+   "note": "505 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "bug-eb118": {
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Bugatti_EB_118",
+   "note": "2 177 kg : aucune deuxième source trouvée : case vidée"
   }
  }
 }
