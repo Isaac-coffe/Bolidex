@@ -974,6 +974,11 @@
    "v": "garde",
    "url": "",
    "note": "100 km/h (texte français) contre 110 : pas de 2e source trouvée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.kfz-tech.de/Engl\\Hersteller/Peugeot/Peugeot401Eclipse.htm",
+   "note": "1 120 kg non retrouvé (autres Wikipédia : 1 170 à 1 296 kg) : case vidée"
   }
  },
  "pg-402darlmat": {
@@ -986,6 +991,11 @@
    "v": "ok",
    "url": "data/confirmations/peugeot.json",
    "note": "les autres valeurs sont celles de la 402 de série"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/s9215/peugeot-402-darl-mat.aspx",
+   "note": "104 exemplaires (1937-1938) : conceptcarz et la carte concordent"
   }
  },
  "pg-205t16": {
@@ -6904,6 +6914,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche6487-peugeot-404-injection-kf2.htm",
    "note": "60 à 88 ch selon zeperfs, dans la fourchette"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche6487-peugeot-404-injection-kf2.htm",
+   "note": "17,0 s non retrouvé (404 Injection KF2 : 14 s chez zeperfs) : case vidée"
   }
  },
  "pg-204": {
@@ -8235,6 +8250,11 @@
    ],
    "url": "https://lautomobileancienne.com/peugeot-504-pick-up-1980-2005/",
    "note": "lautomobileancienne : 55 à 79 ch selon les moteurs ; 96 gardé (doute)"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/peugeot-504-model-579",
+   "note": "143 à 192 km/h non retrouvés (auto-data ne donne que 54 à 72 ch pour le pick-up) : case vidée"
   }
  },
  "la-d50": {
@@ -8489,6 +8509,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1.5, 1.8] : compris dans la base officielle rdw ([1.47, 2.3]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://wikimonde.com/article/Peugeot_J7",
+   "note": "100 km/h : seule une copie de Wikipédia le donne, pas de deuxième source : case vidée"
   }
  },
  "cit-c61928": {
@@ -8586,6 +8611,11 @@
    ],
    "url": "https://zeperfs.com/en/fiche12365-peugeot-203.htm",
    "note": "zeperfs : 900 kg DIN ; bas de fourchette élargi"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche12365-peugeot-203.htm",
+   "note": "36,5 s non retrouvé (zeperfs ne donne pas de 0 à 100 pour la 203) : case vidée"
   }
  },
  "ren-clio5": {
@@ -8769,6 +8799,12 @@
    "v": "ok",
    "url": "https://www.media.stellantis.com/em-en/peugeot/press/from-the-301-to-the-new-308-10-generations-of-the-most-comprehensive-series-in-the-history-of-peugeot",
    "note": "35 ch selon Stellantis (source officielle)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://kfz-tech.de/Engl/Hersteller/Peugeot/Peugeot301DCoupe1934.htm",
+   "note": "100 km/h : kfz-tech (301 D Coupé) et Wikipédia anglais (80 à 100 km/h selon la carrosserie) concordent",
+   "url2": "https://en.wikipedia.org/wiki/Peugeot_301_(1932%E2%80%931936)"
   }
  },
  "pg-306": {
@@ -9098,6 +9134,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[2.0, 2.3] : compris dans la base officielle rdw ([1.61, 2.5]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Peugeot_J9",
+   "note": "240 000 exemplaires : pas de deuxième source trouvée : case vidée"
   }
  },
  "pg-j5": {
@@ -9112,6 +9153,11 @@
    "v": "ok",
    "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
    "note": "[1397, 1429] : compris dans la base officielle ademe_archives ([1320.0, 1550.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-partner-2-fourgon/2006/ii+170c+fourgon+pack+cd+1.6+hdi/",
+   "note": "132 et 300 Nm non retrouvés (caradisiac et auto-data : 125 à 230 Nm) : case vidée"
   }
  },
  "cayenne2": {
@@ -9808,6 +9854,45 @@
    "v": "vide",
    "url": "https://www.motor1.com/features/135518/concept-we-forgot-porsche-panamericana/",
    "note": "1 474 kg non retrouvé (motor1 et Porsche ne donnent que 5,8 s et 257 km/h) : case vidée"
+  }
+ },
+ "pg-d4": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://Www.wikipedia.org/wiki/Peugeot_D3_and_D4",
+   "note": "45 à 55 ch non retrouvés (autres Wikipédia : 26 à 40 ch) : case vidée"
+  },
+  "cylindree": {
+   "v": "vide",
+   "url": "https://Www.wikipedia.org/wiki/Peugeot_D3_and_D4",
+   "note": "1,5 à 1,8 L non retrouvés (autre Wikipédia : 1,47 L) : case vidée"
+  }
+ },
+ "pg-404pickup": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Peugeot_404",
+   "note": "55 à 68 ch : aucune fiche du pick-up trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Peugeot_404",
+   "note": "108 à 135 km/h : aucune fiche du pick-up trouvée : case vidée"
+  }
+ },
+ "pg-rifter": {
+  "puissance": {
+   "v": [
+    130
+   ],
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-rifter/2018/1.5+bluehdi+130+s%5Es+gt+line/",
+   "note": "130 ch : caradisiac et ultimatespecs concordent ; 75 ch non retrouvé, retiré",
+   "url2": "https://www.ultimatespecs.com/fr/car-comparator/116780,23834/Peugeot-Rifter-vs-Peugeot-Partner-2.html"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-rifter/2018/1.5+bluehdi+130+s%5Es+gt+line/",
+   "note": "132 km/h non retrouvé (184 à 186 km/h pour les versions 130 ch) : case vidée"
   }
  }
 }
