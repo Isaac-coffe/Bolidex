@@ -6433,5 +6433,83 @@
    "url": "https://www.zwischengas.com/en/articles/cars/Talbot-Lago-T14-America.html",
    "note": "1 000 kg : Zwischengas donne un peu moins de 1 000 kg (version America V8) ; chiffre arrondi accepté"
   }
+ },
+ "bug-type49": {
+  "puissance": {
+   "v": [
+    85
+   ],
+   "url": "https://www.conceptcarz.com/s16786/bugatti-type-49.aspx",
+   "note": "seul 85 ch est confirmé (Conceptcarz et Supercars.net : 85 bhp) ; 110 ch non confirmé",
+   "url2": "https://www.supercars.net/blog/1934-bugatti-type-49"
+  },
+  "vmax": {
+   "v": [
+    137
+   ],
+   "url": "https://uniquecarsandparts.com.au/specifications/bugatti/1930_bugatti_type_49",
+   "note": "seul 137 km/h est confirmé (Unique Cars and Parts et Motorspec) ; 132 et 145 km/h non confirmés",
+   "url2": "https://www.motorspec.net/engine/bugatti/bugatti-type-49/bugatti-type-49-(1930---1934)/6035"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://uniquecarsandparts.com.au/specifications/bugatti/1930_bugatti_type_49",
+   "note": "1 200 kg : les sites trouvés donnent 1 270, 1 308 ou 1 337 kg selon la carrosserie, pas 1 200 : case vidée"
+  }
+ },
+ "bug-eb184veyron": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.topspeed.com/cars/bugatti/2000-bugatti-eb-18-4-veyron-ar369.html",
+   "note": "555 ch : la carte (Wikipédia français), Top Speed et Lambocars concordent"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://motorsdb.com/fiche-technique/auto/1604/Bugatti-EB-18-4-Veyron-Concept-1999.html",
+   "note": "650 Nm : la carte, MotorsDB et Lambocars concordent",
+   "url2": "https://www.lambocars.com/bugatti-18-4-veyron/"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://motorsdb.com/fiche-technique/auto/1604/Bugatti-EB-18-4-Veyron-Concept-1999.html",
+   "note": "300 km/h : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://motorsdb.com/fiche-technique/auto/1604/Bugatti-EB-18-4-Veyron-Concept-1999.html",
+   "note": "1 838 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "cit-osee": {
+  "puissance": {
+   "v": [
+    200
+   ],
+   "url": "https://fr.motor1.com/news/567132/citroen-osee-concept-oublie-2001/",
+   "note": "corrigé : 210 ch remplacé par 200 ch ; Motor1 (200 ch) et Wikipédia anglais (200 bhp) concordent",
+   "url2": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Os%C3%A9e"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://fr.motor1.com/news/567132/citroen-osee-concept-oublie-2001/",
+   "note": "220 km/h : aucune vitesse publiée trouvée : case vidée"
+  }
+ },
+ "fi-phylla": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/phylla-wloski-koncept-miejskiego-samochodu/b6l6ff1",
+   "note": "37 à 73 ch : la carte (Wikipédia français) et Auto Świat (37 KM, jusqu'à 73 KM) concordent"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://motor-car.net/fiat/item/21656-fiat-phylla",
+   "note": "12 s : Motor-car.net donne moins de 12 s pour le 0 à 100 km/h"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://motor-car.net/fiat/item/21656-fiat-phylla",
+   "note": "1 exemplaire : concept-car, Motor-car.net indique 1 produit"
+  }
  }
 }
