@@ -3279,5 +3279,62 @@
    "url": "https://en.wikipedia.com/wiki/Bugatti_Atlantic_(concept_car)",
    "note": "1 818 kg : aucune deuxième source trouvée : case vidée"
   }
+ },
+ "it-grandepunto": {
+  "puissance": {
+   "v": [
+    180
+   ],
+   "url": "https://www.km77.com/coches/abarth/grande-punto/informacion?amp=1",
+   "note": "seul 180 ch est confirmé (km77, Auto-Data : esseesse) ; 130 ch non confirmé (versions trouvées : 155 et 180 ch)",
+   "url2": "https://www.auto-data.net/en/compare?carId1=46800"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.km77.com/coches/abarth/grande-punto/informacion?amp=1",
+   "note": "7,5 s (esseesse) : la carte, km77 et Automobile-Sportive concordent",
+   "url2": "https://www.automobile-sportive.com/guide/fiat/grandepuntoabarthss.php"
+  }
+ },
+ "ds-citroends6": {
+  "puissance": {
+   "v": [
+    200
+   ],
+   "url": "https://cararac.com/spec/ds/6/",
+   "note": "seul 200 ch est confirmé (Cararac : 203 hp, à 3 près ; tableau allemand : 203 ch) ; 160 ch non confirmé (Auto-Data : 167 ch au plus bas)",
+   "url2": "https://www.auto-data.net/en/compare&carId1=30011&carId2=&carId3="
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/DS_6",
+   "note": "35 605 : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "ren-boreal": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://autotijd.be/fr/fiches-techniques/renault/boreal",
+   "note": "138 à 164 ch : Autotijd donne 138 à 163 ch",
+   "url2": "https://www.auto-data.net/en/renault-boreal-1.3-tce-156-163hp-flexfuel-dct-55873"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://autotijd.be/fr/fiches-techniques/renault/boreal",
+   "note": "170 Nm contredit (Autotijd : 240 à 270 Nm ; Wandaloo : 245 Nm) sans valeur commune : case vidée"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/renault-boreal-1.3-tce-156hp-dct-55874",
+   "note": "180 km/h : la carte, Auto-Data et Wandaloo concordent",
+   "url2": "https://www.wandaloo.com/neuf/renault/boreal/fiche-technique/1-3-tce-145-edc-evolution/22998.html"
+  },
+  "acc": {
+   "v": [
+    9.6
+   ],
+   "url": "https://www.wandaloo.com/neuf/renault/boreal/fiche-technique/1-3-tce-145-edc-evolution/22998.html",
+   "note": "seul 9,6 s est confirmé (Wandaloo, 145 ch) ; 10,2 s non confirmé (Auto-Data : 9,8 s)"
+  }
  }
 }
