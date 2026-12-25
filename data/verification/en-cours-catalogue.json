@@ -1104,6 +1104,25 @@
    "v": "ok",
    "url": "data/confirmations/peugeot.json",
    "note": "vendue en électrique et hybride : la carte donne l'électrique"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://store.peugeot.fr/selector/configurable/nouveau-3008-suv/gt/hybrid-136-e-dcs6-hybride/teinte-metallisee-noir-perla-nera/sellerie-alcantara-reflection-embosse",
+   "note": "230 Nm (Hybrid 136 : Peugeot, source officielle) et 509 Nm (E-3008 320 AWD : ultimatespecs) concordent avec la carte",
+   "url2": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/134965/Peugeot-3008-2024-e-3008-320-AWD.html"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.peugeot.fr/content/dam/peugeot/france/b2c/documentation/catalogues/2403/CT_-_Nouveau_3008_-_Applicable_au_04_mars_2024.pdf",
+   "note": "170 km/h (E-3008 210 : Peugeot, officiel) et 220 km/h (hybride rechargeable 195 : ultimatespecs) concordent avec la carte",
+   "url2": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/141856/Peugeot-3008-2024-16-Plug-In-Hybrid-195-e-DSC7.html"
+  },
+  "acc": {
+   "v": [
+    10.2
+   ],
+   "url": "https://www.peugeot.fr/content/dam/peugeot/france/b2c/documentation/catalogues/2403/CT_-_Nouveau_3008_-_Applicable_au_04_mars_2024.pdf",
+   "note": "10,2 s (Hybrid 136) : Peugeot (source officielle) ; 7,8 s non retrouvé, retiré"
   }
  },
  "pg-50083": {
@@ -5446,6 +5465,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche10609-peugeot-408-hybrid-e-eat8.htm",
    "note": "225 km/h (Hybrid 180) et 233 km/h (Hybrid 225) selon zeperfs"
+  },
+  "couple": {
+   "v": [
+    230
+   ],
+   "url": "https://www.ultimatespecs.com/car-specs/Peugeot/133942/Peugeot-408-12-PureTech-130-EAT8.html",
+   "note": "230 Nm (PureTech 130) : ultimatespecs et auto-data concordent ; 310 Nm non retrouvé (hybrides : 360 Nm), retiré",
+   "url2": "https://www.auto-data.net/fr/peugeot-408-crossover-1.2-puretech-130hp-eat8-46026"
   }
  },
  "cit-c52": {
@@ -6780,6 +6807,11 @@
    "url": "https://fr.motor1.com/news/757179/peugeot-406-francaise-signer-pininfarina/",
    "note": "1 667 364 : motor1 et stationhaxo concordent ; 1 700 000 était un arrondi",
    "url2": "https://www.stationhaxo.fr/?p=5608"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/fr/peugeot-406-coupe-phase-i-1997-3.0-v6-24v-190hp-5292",
+   "note": "7,9 s (406 Coupé V6 190) : auto-data et la carte concordent"
   }
  },
  "pg-407": {
@@ -7409,6 +7441,16 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche10308-peugeot-208-ii-1-2-puretech.htm",
    "note": "980 à 1 133 kg DIN selon zeperfs, dans la fourchette"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/peugeot-208-ii-1.2-puretech-75hp-stop-start-37585",
+   "note": "111 et 250 Nm non retrouvés (PureTech 75 : 118 Nm ; PureTech 130 : 230 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/peugeot-208-ii-phase-i-2019-1.2-puretech-130hp-stop-start-automatic-37602",
+   "note": "8,4 s non retrouvé (PureTech 130 : 8,7 s chez auto-data) : case vidée"
   }
  },
  "pg-3083": {
@@ -7511,6 +7553,16 @@
    "v": "ok",
    "url": "https://www.automobile-sportive.com/guide/peugeot/508pse.php",
    "note": "250 km/h confirmé (automobile-sportive)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://bhr.peugeot.com/en/our-models/508-peugeot-sport-engineered.html",
+   "note": "520 Nm : Peugeot (source officielle)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://bhr.peugeot.com/en/our-models/508-peugeot-sport-engineered.html",
+   "note": "5,2 s : Peugeot (source officielle)"
   }
  },
  "fer-f2002": {
@@ -7905,6 +7957,13 @@
    "url": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-508-2e-generation/2018/ii+1.5+bluehdi+130+s%5Es+active/",
    "note": "1 415 kg (1.5 BlueHDi 130 : zeperfs et caradisiac) à 1 720 kg (Hybrid 225 : zeperfs et ultimatespecs) ; le 1 736 kg vu sur zeperfs seul est retiré",
    "url2": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/118058/Peugeot-508-II-SW-HYbrid-225.html"
+  },
+  "acc": {
+   "v": [
+    5.2
+   ],
+   "url": "https://bhr.peugeot.com/en/our-models/508-peugeot-sport-engineered.html",
+   "note": "5,2 s (508 PSE) : Peugeot (officiel) ; 9,9 s non retrouvé, retiré"
   }
  },
  "pg-rczr": {
@@ -8146,6 +8205,11 @@
    ],
    "url": "https://zeperfs.com/fiche1545-peugeot-1007-1-6e-16v.htm",
    "note": "zeperfs : 1 216 kg DIN (1.6 16v) ; 1 291 kg en UE : la carte semble en poids UE (doute)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/peugeot-1007-generation-1220",
+   "note": "4,0 s est impossible et 16,0 s non retrouvé (auto-data : 11,1 à 15,4 s) : case vidée"
   }
  },
  "cit-saxo": {
@@ -8507,6 +8571,11 @@
    "url": "https://www.stationhaxo.fr/?p=4878",
    "note": "3 783 529 selon stationhaxo, « près de 3,8 millions » selon auto-forever ; 3 700 000 était un arrondi",
    "url2": "https://www.auto-forever.com/constructeurs/peugeot"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/fr/peugeot-307-1.4-75hp-5269",
+   "note": "120 Nm (1.4 75 ch) : auto-data et la carte concordent ; 320 Nm déjà confirmé par Wikipédia allemand"
   }
  },
  "pg-307wrc": {
@@ -9219,6 +9288,15 @@
    "v": "vide",
    "url": "https://fr.wikipedia.org/wiki/Renault_Trafic",
    "note": "1 805 à 2 356 kg : pas de deuxième source : case vidée"
+  }
+ },
+ "pg-3082": {
+  "acc": {
+   "v": [
+    6.0
+   ],
+   "url": "https://de.wikipedia.org/wiki/Peugeot_308_II",
+   "note": "6,0 s (308 GTi) : la carte et Wikipédia allemand concordent ; 13,3 s non retrouvé, retiré"
   }
  }
 }
