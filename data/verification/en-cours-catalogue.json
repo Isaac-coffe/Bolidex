@@ -1755,6 +1755,27 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.encycarpedia.com/fr/porsche/92-928-gts-coupe",
+   "note": "385 Nm (928 S) à 500 Nm (GTS) selon encycarpedia et zeperfs"
+  },
+  "vmax": {
+   "v": [
+    230,
+    275
+   ],
+   "url": "https://www.encycarpedia.com/fr/porsche/92-928-gts-coupe",
+   "note": "230 km/h (928 de base, tableau allemand) à 275 km/h (GTS, encycarpedia) ; 276 km/h non retrouvé"
+  },
+  "acc": {
+   "v": [
+    5.7,
+    7.2
+   ],
+   "url": "https://www.encycarpedia.com/fr/porsche/92-928-gts-coupe",
+   "note": "5,7 s pour la GTS (encycarpedia, tableau allemand) ; 7,2 s selon la carte"
   }
  },
  "996turbo": {
@@ -2538,6 +2559,26 @@
    "v": "ok",
    "url": "https://christophorus.porsche.com/en/2024/413/porsche-great-britain-718-cayman-style-edition-904-carrera-gts-goodwood.html",
    "note": "650 kg en version course selon le magazine Porsche Christophorus"
+  }
+ },
+ "912": {
+  "couple": {
+   "v": [
+    121,
+    135
+   ],
+   "url": "https://www.encycarpedia.com/fr/porsche/67-912-targa",
+   "note": "121 Nm (912, encycarpedia) et 135 Nm (912E, Classic & Sports Car)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.classicandsportscar.com/fr-fr/node/87987",
+   "note": "183 à 185 km/h (Classic & Sports Car, encycarpedia)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.encycarpedia.com/fr/porsche/67-912-targa",
+   "note": "13,5 s (encycarpedia, Classic & Sports Car)"
   }
  }
 }
