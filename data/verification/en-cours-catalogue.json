@@ -1151,6 +1151,11 @@
    "v": "ok",
    "url": "data/confirmations/porsche.json",
    "note": "le 2,8 s est celui de la 991 GT2 RS (article partagé)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche3409-porsche-911-gt2-rs.htm",
+   "note": "1 370 kg DIN confirmé par zeperfs"
   }
  },
  "918concept": {
@@ -1648,6 +1653,14 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "poids": {
+   "v": [
+    1505,
+    1739
+   ],
+   "url": "https://zeperfs.com/fiche11203-citroen-berlingo-iii-e.htm",
+   "note": "zeperfs : 1 505 kg DIN (1.5 BlueHDi EAT8) à 1 739 kg (ë-Berlingo) (une seule source : doute)"
   }
  },
  "cit-pluriel": {
@@ -2172,6 +2185,14 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche312-porsche-911-turbo.htm",
    "note": "1 540 kg DIN confirmé par zeperfs"
+  },
+  "vmax": {
+   "v": [
+    305,
+    307
+   ],
+   "url": "https://zeperfs.com/fiche3543-porsche-911-turbo-s.htm",
+   "note": "zeperfs : 307 km/h pour la Turbo S (996)"
   }
  },
  "997": {
@@ -5077,6 +5098,14 @@
    ],
    "url": "https://newsroom.porsche.com/dam/jcr:d1624934-f418-495a-bb8d-200e266ca5ca/PI20190520e_50%20Jahre%20914_The%20Porsche%20Museum%20celebrates%20the%20mid-engined%20sports%20car.pdf",
    "note": "Porsche : 940 kg à sec ; 980 kg selon une autre page Porsche"
+  },
+  "vmax": {
+   "v": [
+    201,
+    207
+   ],
+   "url": "https://zeperfs.com/en/fiche2179-porsche-914-6-2-0.htm",
+   "note": "zeperfs : 201 km/h annoncé ; 207 gardé"
   }
  },
  "914": {
@@ -5831,6 +5860,14 @@
    ],
    "url": "https://newsroom.porsche.com/en/2021/history/porsche-klassik-356-a-1600-super-speedster-history-ron-szasszer-23378.html",
    "note": "la 1600 Super fait 75 ch selon Porsche ; la carte s'arrêtait à 60"
+  },
+  "poids": {
+   "v": [
+    760,
+    770
+   ],
+   "url": "https://zeperfs.com/fiche3605-porsche-356-1500-s-speedster.htm",
+   "note": "zeperfs : 770 kg DIN (1500 S), 760 kg (A 1600)"
   }
  },
  "911-901": {
@@ -5841,6 +5878,16 @@
    ],
    "url": "https://press.porsche.com/prod/presse_pag/PressResources.nsf/Content?ReadForm&languageversionid=59872&archive=10",
    "note": "Porsche : 210 km/h (2.0 de 1964, deux pages) à 230 km/h (911 S 2.2, fiche Porsche)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "http://www.zeperfs.com/fiche3358-porsche-911-2-0.htm",
+   "note": "1 080 kg DIN pour la 911 2.0 selon zeperfs"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "http://www.zeperfs.com/fiche3358-porsche-911-2-0.htm",
+   "note": "130 ch pour la 911 2.0 selon zeperfs, dans la fourchette"
   }
  },
  "911g": {
@@ -6750,6 +6797,28 @@
    ],
    "url": "https://zeperfs.com/fiche4922-innocenti-cooper-1300.htm",
    "note": "zeperfs : 670 kg DIN (Cooper 1300), 710 kg (De Tomaso Turbo) ; haut de fourchette élargi"
+  }
+ },
+ "356": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4418-porsche-356-c-1600-sc.htm",
+   "note": "160 à 185 km/h selon zeperfs, dans la fourchette"
+  },
+  "poids": {
+   "v": [
+    680,
+    935
+   ],
+   "url": "https://zeperfs.com/fiche4417-porsche-356-c-1600-c.htm",
+   "note": "zeperfs : 760 kg DIN (Speedster) à 935 kg (356 C) ; haut de fourchette élargi"
+  }
+ },
+ "993turbo": {
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche798-porsche-911-turbo.htm",
+   "note": "1 500 kg DIN confirmé par zeperfs"
   }
  }
 }
