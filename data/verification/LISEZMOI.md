@@ -15,3 +15,7 @@ est interrompu. Pas encore appliqué aux cartes : il le sera en une fois, une fo
   Porsche Newsroom, ferrari.com, etc.) a plus de crédit qu'un site spécialisé plus généraliste : en cas de
   désaccord, c'est la valeur officielle qui est retenue, et elle suffit seule. Exemple : Lancia D50, 608 kg
   (Stellantis Heritage) plutôt que 620 kg (supercars.net, conceptcarz).
+
+### Tolérance d'arrondi (Isaac, 25/12/2026 ; écrit par Claude, IA)
+
+Deux valeurs qui diffèrent d'une seule unité (par exemple 135 et 136 Nm, ou 168 et 169 Nm) comptent comme la même valeur. Au-delà d'une unité, elles ne concordent pas. Les écarts de simple conversion (587,1 contre 588 Nm) passent aussi.

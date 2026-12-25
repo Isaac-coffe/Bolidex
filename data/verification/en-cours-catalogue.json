@@ -5725,9 +5725,9 @@
    "note": "570 kg DIN (1961) confirmé par zeperfs"
   },
   "couple": {
-   "v": "vide",
+   "v": "ok",
    "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/107/Renault-4-GTL.html",
-   "note": "73 Nm non retrouvé (GTL : 72 Nm ; 845 cm³ : 58,8 Nm ; 1.0 : 64 Nm ; 747 cm³ : 48 Nm) : case vidée"
+   "note": "73 Nm : ultimatespecs donne 72 Nm (GTL), écart d'une unité accepté selon la règle d'Isaac du 25/12"
   }
  },
  "ren-espace1": {
@@ -7062,11 +7062,10 @@
    "note": "la Frégate Transfluide pèse 1 391 kg DIN selon zeperfs"
   },
   "couple": {
-   "v": [
-    131
-   ],
+   "v": "ok",
    "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/18124/Renault-Fregate-.html",
-   "note": "131 Nm (Frégate 2.0 de 1951) : ultimatespecs et la carte concordent ; 169 Nm non retrouvé (zeperfs donne 168 Nm pour la Transfluide, écart au-delà de l'arrondi), retiré"
+   "url2": "https://zeperfs.com/fiche13936-renault-fregate-transfluide.htm",
+   "note": "131 Nm (Frégate 2.0, ultimatespecs) et 169 Nm (zeperfs donne 168 Nm, écart d'une unité accepté selon la règle d'Isaac du 25/12) concordent avec la carte"
   },
   "acc": {
    "v": "vide",
@@ -8826,9 +8825,9 @@
    "url2": "https://allcarindex.com/blog/1996-peugeot-asphalte-the-comic-book-roadster-that-defied-logic"
   },
   "couple": {
-   "v": "vide",
+   "v": "ok",
    "url": "https://www.forum-peugeot.com/histoire/anciens-concept-cars/peugeot-asphalte-1996/",
-   "note": "136 Nm (forum-peugeot) contre 135 Nm (allcarindex) : valeurs différentes d'un Nm, pas de concordance stricte : case vidée"
+   "note": "136 Nm (forum-peugeot) et 135 Nm (allcarindex) : écart d'une unité accepté selon la règle d'Isaac du 25/12"
   },
   "acc": {
    "v": "ok",
@@ -9709,11 +9708,10 @@
  },
  "fi-126": {
   "couple": {
-   "v": [
-    41
-   ],
+   "v": "ok",
    "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/478/Fiat-126-650cc.html",
-   "note": "41 Nm (126 650) : ultimatespecs et la carte concordent ; 50 Nm non retrouvé (126 700 : 49 Nm chez auto-data), retiré"
+   "url2": "https://www.auto-data.net/fr/fiat-126-700-26hp-6830",
+   "note": "41 Nm (126 650 : ultimatespecs) et 50 Nm (126 700 : auto-data donne 49 Nm, écart d'une unité accepté selon la règle d'Isaac du 25/12) concordent avec la carte"
   },
   "acc": {
    "v": "vide",
