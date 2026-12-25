@@ -149,9 +149,12 @@
    "note": "désaccord : 217–241 km/h dans le texte anglais ; non tranché"
   },
   "puissance": {
-   "v": "ok",
+   "v": [
+    250,
+    380
+   ],
    "url": "https://newsroom.bugatti.com/en/press-releases/bugatti-heritage-a-year-of-records",
-   "note": "environ 250 ch selon Bugatti (qui cite aussi des moteurs jusqu'à 380 ch : doute pour Isaac)"
+   "note": "Bugatti : environ 250 ch, jusqu'à 380 ch selon les versions du moteur (élargi sur décision d'Isaac)"
   }
  },
  "bug-noire": {
@@ -2049,6 +2052,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche312-porsche-911-turbo.htm",
+   "note": "1 540 kg DIN confirmé par zeperfs"
   }
  },
  "997": {
@@ -3819,6 +3827,19 @@
    ],
    "url": "https://www.ultimatespecs.com/car-specs/Facel-Vega/14834/Facel-Vega-HK500-.html",
    "note": "1 830 kg (ultimatespecs) ; 1 660 à 1 800 kg (Wikipédia italienne) ; registre RDW 1 660 à 1 880 kg"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4258-facel-vega-hk-500.htm",
+   "note": "360 ch confirmé par zeperfs"
+  },
+  "vmax": {
+   "v": [
+    235,
+    240
+   ],
+   "url": "https://zeperfs.com/fiche4258-facel-vega-hk-500.htm",
+   "note": "constructeur 240 km/h selon zeperfs"
   }
  },
  "pg-504": {
@@ -4704,6 +4725,14 @@
    ],
    "url": "https://newsroom.porsche.com/en/press-kits/Porsche-Museum/Porsche-924-Carrera-GT.html",
    "note": "240 km/h selon Porsche Museum, confirmé par l'article Porsche sur les 4 cylindres"
+  },
+  "poids": {
+   "v": [
+    1180,
+    1242
+   ],
+   "url": "https://zeperfs.com/fiche1827-porsche-924-carrera-gt.htm",
+   "note": "zeperfs : 1 180 kg DIN ; 1 242 gardé"
   }
  },
  "9146": {
@@ -4748,6 +4777,21 @@
    "v": "garde",
    "url": "https://newsroom.porsche.com/dam/jcr:3e6d394d-ba34-4103-838c-de0d94344410/PAG_Valencia_PM_EN.pdf",
    "note": "Porsche parle de 250 ch pour la SC RS ; la carte dit 255 — écart à trancher par Isaac"
+  },
+  "vmax": {
+   "v": [
+    250
+   ],
+   "url": "https://zeperfs.com/en/duel976-3400.htm",
+   "note": "250 km/h selon zeperfs (une seule source : doute)"
+  },
+  "poids": {
+   "v": [
+    960,
+    1057
+   ],
+   "url": "https://zeperfs.com/en/fiche3400-porsche-911-sc-rs-3-0.htm",
+   "note": "zeperfs : 1 057 kg DIN ; 960 gardé (poids à sec probable)"
   }
  },
  "911targa": {
@@ -5398,6 +5442,11 @@
    "v": "ok",
    "url": "https://newsroom.porsche.com/en/press-kits/60-Years-Porsche-911/30-Jahre-911-Carrera-der-Generation-993-%E2%80%93-Der-letzte-seiner-Art.html",
    "note": "300 ch confirmé par Porsche (deux pages)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche4992-porsche-911-carrera-rs.htm",
+   "note": "1 270 kg DIN confirmé par zeperfs"
   }
  },
  "911gt1route": {
@@ -5471,6 +5520,123 @@
    "v": "ok",
    "url": "https://newsroom.porsche.com/dam/jcr:d1624934-f418-495a-bb8d-200e266ca5ca/PI20190520e_50%20Jahre%20914_The%20Porsche%20Museum%20celebrates%20the%20mid-engined%20sports%20car.pdf",
    "note": "« environ 250 km/h » selon Porsche"
+  }
+ },
+ "986": {
+  "vmax": {
+   "v": [
+    240,
+    264
+   ],
+   "url": "https://zeperfs.com/fiche723-porsche-boxster-2-5.htm",
+   "note": "constructeur : 240 km/h (2.5) à 264 km/h (S 3.2 260 ch) selon zeperfs"
+  },
+  "poids": {
+   "v": [
+    1250,
+    1320
+   ],
+   "url": "https://zeperfs.com/fiche723-porsche-boxster-2-5.htm",
+   "note": "DIN : 1 250 kg (2.5) à 1 320 kg (S 260 ch) selon zeperfs"
+  }
+ },
+ "987": {
+  "vmax": {
+   "v": [
+    256,
+    272
+   ],
+   "url": "https://zeperfs.com/fiche1572-porsche-boxster-ii-s-3-4.htm",
+   "note": "256 km/h (2.7) à 272 km/h (S 3.4) selon zeperfs (une seule source : doute)"
+  },
+  "poids": {
+   "v": "garde",
+   "url": "https://zeperfs.com/fiche1321-porsche-boxster-ii-s-3-2.htm",
+   "note": "zeperfs : 1 305–1 380 kg DIN ; la carte (1 350–1 455) semble en poids UE, gardée"
+  }
+ },
+ "987c": {
+  "vmax": {
+   "v": [
+    263,
+    282
+   ],
+   "url": "https://zeperfs.com/fiche3706-porsche-cayman-r.htm",
+   "note": "263 km/h (Cayman PDK) à 282 km/h (Cayman R) selon zeperfs ; la 2.7 de 2005 non trouvée (doute)"
+  },
+  "poids": {
+   "v": "garde",
+   "url": "https://zeperfs.com/fiche2815-porsche-cayman.htm",
+   "note": "zeperfs : 1 330–1 350 kg DIN ; la carte semble en poids UE, gardée"
+  }
+ },
+ "996": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche457-porsche-911-carrera.htm",
+   "note": "280 et 285 km/h confirmés par zeperfs"
+  }
+ },
+ "fr-panhardpl17": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche11422-panhard-pl-17-tigre.htm",
+   "note": "145 km/h (Tigre) confirmé par zeperfs"
+  }
+ },
+ "fr-panhard24": {
+  "vmax": {
+   "v": [
+    140,
+    160
+   ],
+   "url": "https://www.automobile-sportive.com/guide/panhard/24.php",
+   "note": "automobile-sportive : 140 / 152 / 160 km/h selon la version ; zeperfs 150 (24 CT)"
+  },
+  "poids": {
+   "v": [
+    800,
+    805
+   ],
+   "url": "https://zeperfs.com/fiche5472-panhard-24-ct.htm",
+   "note": "800 kg (automobile-sportive), 805 kg DIN (zeperfs)"
+  }
+ },
+ "fr-dbhbr5": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche6610-db-hbr-5.htm",
+   "note": "58 ch dans la fourchette"
+  }
+ },
+ "it-pantera": {
+  "puissance": {
+   "v": [
+    270,
+    350
+   ],
+   "url": "https://www.automobile-sportive.com/guide/detomaso/pantera.php",
+   "note": "Pantera L 270 ch (automobile-sportive), 273 à 350 ch (zeperfs) ; la carte commençait à 330"
+  },
+  "vmax": {
+   "v": [
+    230,
+    265
+   ],
+   "url": "https://zeperfs.com/fiche2803-de-tomaso-pantera-gt5-s.htm",
+   "note": "230 km/h (L, automobile-sportive) à 265 km/h (GT5-S, zeperfs) ; la carte donnait 159–174 (sans doute des mph)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche3762-de-tomaso-pantera.htm",
+   "note": "1 420 à 1 454 kg selon zeperfs et automobile-sportive"
+  }
+ },
+ "it-grifo": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/en/duel5288-4246.htm",
+   "note": "355 et 390 ch selon zeperfs, dans la fourchette"
   }
  }
 }
