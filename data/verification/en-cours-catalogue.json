@@ -1259,6 +1259,23 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.alpine-cars.co.uk/range/a110-south-beach-colorway.html",
+   "note": "250 km/h pour l'A110 de base selon Alpine"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.alpine-cars.co.uk/range/a110-south-beach-colorway.html",
+   "note": "4,5 s pour l'A110 de base selon Alpine"
+  },
+  "couple": {
+   "v": [
+    320
+   ],
+   "url": "https://www.alpine-cars.co.uk/range/a110-south-beach-colorway.html",
+   "note": "320 Nm pour l'A110 de base (Alpine) ; 340 Nm pour les GT, S et R"
   }
  },
  "cit-evasion": {
@@ -2018,6 +2035,55 @@
    "v": "garde",
    "url": "https://openers.jp/en/car/7489",
    "note": "2,5 s annoncés (openers.jp) contre 2,7 s sur la carte"
+  }
+ },
+ "alp-a110r": {
+  "vmax": {
+   "v": [
+    285
+   ],
+   "url": "https://www.largus.fr/mondial/alpine-a110-r-2022-infos-essai-et-fiche-technique-officielle-11051390.html",
+   "note": "285 km/h sur circuit (L'argus, motor1, brochure Alpine)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://cdn.group.renault.com/alp/lu/brochure/LU_Brochure_Alpine_A110.pdf.asset.pdf/29d49c5811.pdf",
+   "note": "3,9 s (Alpine) ; 3,8 s pour la R Ultime (Caradisiac)"
+  },
+  "couple": {
+   "v": [
+    340
+   ],
+   "url": "https://www.alpine-cars.co.uk/range/a110-south-beach-colorway.html",
+   "note": "340 Nm (Alpine, L'argus, planeterenault)"
+  }
+ },
+ "alp-a290": {
+  "couple": {
+   "v": "ok",
+   "url": "https://cdn.group.renault.com/alp/fr/pdf/brochures/FR_Brochure_Alpine_A290.pdf.asset.pdf/8d8fba2648.pdf",
+   "note": "285 et 300 Nm selon la brochure Alpine"
+  }
+ },
+ "alp-a390": {
+  "couple": {
+   "v": "ok",
+   "url": "https://cdn.group.renault.com/alp/be/pdf/brochures/BE_FR_Brochure_A390.pdf.asset.pdf/de3c561db8.pdf",
+   "note": "661 Nm (GT) et 824 Nm (GTS) selon la brochure Alpine"
+  }
+ },
+ "alp-a424": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.largus.fr/actualite-automobile/alpine-a424-2024-l-hypercar-du-mans-prend-la-piste-30028922.html",
+   "note": "680 ch réglementaires (L'argus, Wikipédia anglaise, automobile-propre)"
+  }
+ },
+ "alp-a610": {
+  "couple": {
+   "v": "ok",
+   "url": "",
+   "note": "350 Nm compris dans le tableau anglais (221–350 Nm selon les versions de la famille A310/GTA/A610)"
   }
  }
 }
