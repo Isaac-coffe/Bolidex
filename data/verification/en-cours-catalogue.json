@@ -25,6 +25,11 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_155",
    "note": "le 300 km/h du texte est celui de la 155 V6 TI de course (DTM)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.6, 2.0] : compris dans la base officielle rdw ([1.6, 2.5]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ar-tonale": {
@@ -307,6 +312,11 @@
    "v": "ok",
    "url": "data/confirmations/ds.json",
    "note": "vendue en essence, diesel et électrique : la carte donne l'essence"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.2, 1.2] : compris dans la base officielle rdw ([1.2, 1.5]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ds-ds4": {
@@ -721,6 +731,11 @@
    "v": "Manuelle 5 rapports",
    "url": "https://www.nzta.govt.nz",
    "note": "« automatique » erroné : boîte manuelle 5 rapports (registre néo-zélandais 100 %)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.0, 2.0] : compris dans la base officielle rdw ([1.9, 2.8]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fi-strada": {
@@ -744,6 +759,11 @@
    "url": "https://www.largus.fr/fiche-technique/Fiat/500l/I/2018/Monospace+5+Portes/16+Mjt+120+Ss+Lounge-1737071.html",
    "note": "1.6 Multijet 120 : 183 km/h (zeperfs, auto-data, caradisiac, L'argus) et 189 km/h selon la finition (L'argus et caradisiac)",
    "url2": "https://www.caradisiac.com/fiches-techniques/modele--fiat-500-l/2014/1.6+multijet+120+s*s+easy/"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 57, 'Essence': 43}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fr-serpollet": {
@@ -809,6 +829,11 @@
    "v": "garde",
    "url": "data/confirmations/france.json",
    "note": "désaccord : 1 660–1 670 kg (Wikipédia française et italienne) ; non tranché"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[6.3, 6.3] : compris dans la base officielle rdw ([2.0, 6.29]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fr-vespa400": {
@@ -987,6 +1012,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+   "note": "Essence : compris dans la base officielle nz ({'Diesel': 51, 'Essence': 49}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "pg-905": {
@@ -1686,6 +1716,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche431-alfa-romeo-156-gta.htm",
    "note": "188 (JTD 105) à 250 km/h (GTA) selon zeperfs et automobile-sportive"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.6, 2.0] : compris dans la base officielle rdw ([1.6, 3.18]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ar-mito": {
@@ -1775,6 +1810,11 @@
    ],
    "url": "https://zeperfs.com/en/fiche13603-citroen-c1-1-4-hdi.htm",
    "note": "la C1 1.4 HDi fait 54 ch selon zeperfs ; 68 ch (1.0i) confirmé"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.0, 1.0] : compris dans la base officielle rdw ([1.0, 1.2]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "cit-c4picasso1": {
@@ -2190,6 +2230,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 60, 'GPL': 27, 'Essence': 13}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ms-ghibli92": {
@@ -2224,6 +2269,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche9571-peugeot-107-1-0.htm",
    "note": "157 km/h confirmé par zeperfs (moyenne de 7 sources presse)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "[68] : compris dans la base officielle ademe_archives ([54.0, 68.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "pg-ion": {
@@ -2325,6 +2375,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche4637-porsche-panamera-4s.htm",
    "note": "1 870 à 1 970 kg DIN selon zeperfs, dans la fourchette"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[3.6, 4.8] : compris dans la base officielle rdw ([2.97, 4.81]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "991": {
@@ -2341,6 +2396,11 @@
    "url": "https://zeperfs.com/fiche4150-porsche-911-carrera.htm",
    "note": "1 380 kg (Carrera, zeperfs et caradisiac) à 1 680 kg (Turbo S, caradisiac)",
    "url2": "https://www.caradisiac.com/fiches-techniques/modele--porsche-911-type-991-turbo/2016/(991)+3.8+560+turbo+s/"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[3.4, 3.8] : compris dans la base officielle rdw ([2.98, 3.8]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "981": {
@@ -2362,6 +2422,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche5185-porsche-boxster-iii-gts-pdk.htm",
    "note": "poids UE 1 385 à 1 450 kg selon zeperfs : fourchette de la carte compatible (poids UE)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.7, 3.4] : compris dans la base officielle rdw ([2.71, 3.8]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "981c": {
@@ -2374,6 +2439,11 @@
    "v": "garde",
    "url": "https://zeperfs.com/fiche5186-porsche-cayman-ii-gts.htm",
    "note": "seule la GTS (285 km/h) trouvée : case laissée vide"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1415, 1450] : compris dans la base officielle rdw ([1225.0, 1450.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "991turbos": {
@@ -2404,6 +2474,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.0, 2.9] : compris dans la base officielle rdw ([1.98, 3.6]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "991gt3rs": {
@@ -2431,6 +2506,11 @@
    "v": "ok",
    "url": "https://www.porsche.com/international/models/718/718-models/718-boxster-s/",
    "note": "poids UE 1 410 à 1 460 kg selon porsche.com, dans la fourchette"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.0, 2.5] : compris dans la base officielle rdw ([1.99, 4.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "718cayman": {
@@ -2438,6 +2518,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.0, 2.5] : compris dans la base officielle rdw ([1.99, 4.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "panamera2": {
@@ -2653,6 +2738,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.0, 1.3] : compris dans la base officielle rdw ([1.0, 1.62]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ren-arkana": {
@@ -2678,6 +2768,11 @@
    "url": "https://zeperfs.com/fiche9267-renault-arkana-e-tech.htm",
    "note": "1 336 kg (TCe 140) et 1 435 kg (E-Tech 145) : zeperfs et caradisiac concordent",
    "url2": "https://www.caradisiac.com/renault-arkana-2023-la-fiche-technique-205205.htm"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+   "note": "[1.3, 1.3] : compris dans la base officielle ademe ([1.33, 1.6]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ren-captur2": {
@@ -2699,6 +2794,11 @@
    "v": "vide",
    "url": "https://www.zeperfs.com",
    "note": "zeperfs seul (1 190 à 1 438 kg), pas de deuxième source : case laissée vide"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+   "note": "Essence : compris dans la base officielle ademe ({'Hybride': 76, 'Essence': 24}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ren-austral": {
@@ -2720,6 +2820,11 @@
    "v": "Automatique 8 rapports",
    "url": "https://fr.wikipedia.org/wiki/Maserati_Levante",
    "note": "boîte automatique ZF à 8 rapports : la base néo-zélandaise la classe en automatique pour 100 % des véhicules"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+   "note": "Essence : compris dans la base officielle nz ({'Diesel': 52, 'Essence': 37, 'Hybride': 10}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fr-simcarallye": {
@@ -2735,6 +2840,11 @@
    "v": "ok",
    "url": "https://www.automobile-sportive.com/guide/simca/1000rallye.php?essai=130",
    "note": "150 km/h (Rallye 1) et 170 km/h (Rallye 2), automobile-sportive et zeperfs"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.3, 1.3] : compris dans la base officielle rdw ([1.1, 1.3]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fr-aronde": {
@@ -2785,6 +2895,11 @@
    "v": "garde",
    "url": "",
    "note": "pas de 2e source trouvée"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.1, 1.1] : compris dans la base officielle rdw ([1.11, 1.4]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fr-matra530": {
@@ -2799,6 +2914,11 @@
    "v": "ok",
    "url": "https://www.automobile-sportive.com/guide/matra/murena.php",
    "note": "11,8 / 9,3 / 8,4 s selon les versions (automobile-sportive, Wikipédia anglaise)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.6, 2.2] : compris dans la base officielle rdw ([1.58, 2.96]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fr-ms80": {
@@ -2840,6 +2960,11 @@
    ],
    "url": "https://www.caradisiac.com/quelle-motorisation-choisir-189919.htm",
    "note": "couple cumulé 360 Nm (225 et 250 ch, Caradisiac, zeperfs) à 520 Nm (360 ch, journalauto) ; 300 Nm est le seul moteur essence"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+   "note": "Hybride : compris dans la base officielle ademe ({'Essence': 62, 'Hybride': 38}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ds-etense": {
@@ -2995,6 +3120,11 @@
    ],
    "url": "https://www.ultimatespecs.com/pl/samochody-dane-techniczne/Alpine/137/Alpine-A310-V6.html",
    "note": "1 018 kg (ultimatespecs, Wikipédia française) ; 980 kg sur la carte"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.664, 2.664] : compris dans la base officielle rdw ([2.65, 3.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "lb-sian": {
@@ -3322,6 +3452,11 @@
    "v": "ok",
    "url": "https://www.encycarpedia.com/fr/porsche/67-912-targa",
    "note": "13,5 s (encycarpedia, Classic & Sports Car)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.6, 1.6] : compris dans la base officielle rdw ([1.57, 3.2]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ms-mc12": {
@@ -3353,6 +3488,16 @@
    "v": "ok",
    "url": "https://theoriginals.renault.com/en/4cv",
    "note": "17 à 21 ch selon les versions (Renault)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[620] : compris dans la base officielle rdw ([500.0, 769.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[0.75, 0.75] : compris dans la base officielle rdw ([0.7, 1.29]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ren-etoilefilante": {
@@ -3554,6 +3699,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/duel949-1380.htm",
    "note": "790 kg DIN confirmé par zeperfs"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.3, 1.3] : compris dans la base officielle rdw ([1.29, 1.91]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "pg-309": {
@@ -3640,6 +3790,11 @@
    "v": "garde",
    "url": "",
    "note": "pas de source chiffrée hors texte italien (78 km/h)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[650, 800] : compris dans la base officielle rdw ([565.0, 880.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fi-balilla": {
@@ -3893,6 +4048,11 @@
    ],
    "url": "https://www.italpassion.fr/en/cars/alfa-romeo-147/",
    "note": "1.9 JTDm 170 ch : 330 N·m (italpassion, encycarpedia) ; la carte s'arrêtait à 305 N·m (version 150 ch)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.9, 1.9] : compris dans la base officielle rdw ([1.6, 3.18]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ar-155dtm": {
@@ -3961,6 +4121,11 @@
    "v": "ok",
    "url": "https://www.citroenorigins.fr/fr/vehicule/rosalie",
    "note": "1 165 kg à vide selon Citroën Origins (la carte : 1 160)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.5, 2.7] : compris dans la base officielle rdw ([1.45, 3.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "cit-traction": {
@@ -4007,6 +4172,11 @@
    ],
    "url": "https://www.quattroruote.it/auto/fiat/ritmo/ritmo-60-3p-cl-021983197804",
    "note": "143–145 km/h pour la Ritmo 60 (Quattroruote) ; 195 km/h pour l'Abarth 130 TC (Wikipédia anglaise)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.585, 1.585] : compris dans la base officielle rdw ([1.12, 2.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fi-600multipla": {
@@ -4025,6 +4195,11 @@
    ],
    "url": "https://www.stellantisheritage.com/fr-fr/heritage/histoires/fiat-600",
    "note": "100 km/h après 1959 (Stellantis Heritage) ; 90–105 km/h (Wikipédia française)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[0.767, 0.767] : compris dans la base officielle rdw ([0.63, 0.9]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fi-1400": {
@@ -4251,6 +4426,11 @@
    ],
    "url": "https://en.wikipedia.org/wiki/Panhard_Dyna_X",
    "note": "100 km/h pour la première Dyna (fac-similé zwischengas) à 110 km/h (Wikipédia anglaise)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[0.85, 0.85] : compris dans la base officielle rdw ([0.74, 0.85]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fr-hk500": {
@@ -4274,6 +4454,11 @@
    ],
    "url": "https://zeperfs.com/fiche4258-facel-vega-hk-500.htm",
    "note": "constructeur 240 km/h selon zeperfs"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[5.9, 6.3] : compris dans la base officielle rdw ([5.91, 6.77]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "pg-504": {
@@ -4469,6 +4654,11 @@
    "v": "ok",
    "url": "https://www.automobile-sportive.com/guide/renault/megane4rs280edc.php",
    "note": "280 ch (RS) et 300 ch (Trophy) selon automobile-sportive"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+   "note": "[1.8, 1.8] : compris dans la base officielle nz ([1.5, 1.8]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ren-laguna3": {
@@ -4815,6 +5005,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche6330-fiat-tipo-ii-1-4-t-jet-5p.htm",
    "note": "180 km/h (1.3 Mjet) à 200 km/h (1.4 T-Jet, 1.6 Mjet) selon zeperfs"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.3, 1.6] : compris dans la base officielle rdw ([1.0, 1.6]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "la-flaminia": {
@@ -5117,6 +5312,11 @@
    ],
    "url": "https://zeperfs.com/duel651-869.htm",
    "note": "190 km/h (100 ch) et 186 km/h (95 ch) selon zeperfs"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.4, 1.4] : compris dans la base officielle rdw ([1.36, 1.59]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "cit-visa1000pistes": {
@@ -5162,6 +5362,11 @@
    "v": "ok",
    "url": "https://www.porsche.com/stories/innovation/brief-history-of-porsche-911-turbo/",
    "note": "plus de 250 km/h (3.0, 260 ch) et plus de 260 km/h (3.3, 300 ch) selon porsche.com et Porsche Newsroom"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[3.3, 3.3] : compris dans la base officielle rdw ([2.99, 3.4]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "pg-106rallye": {
@@ -5472,6 +5677,11 @@
    "v": "ok",
    "url": "https://www.porsche.com/stories/innovation/porsche-transaxle-models/",
    "note": "125 ch de base confirmé par Porsche"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.0, 2.0] : compris dans la base officielle rdw ([1.35, 3.16]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "scrs": {
@@ -5508,6 +5718,16 @@
    ],
    "url": "https://newsroom.porsche.com/dam/jcr:a76c5e2e-815a-4aba-940b-9bfac8ca7120/Datenblatt%20Porsche%20911%202.0%20Targa.pdf",
    "note": "fiche Porsche 911 2.0 Targa 1967"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[130, 160] : compris dans la base officielle rdw ([125.0, 495.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.0, 2.0] : compris dans la base officielle rdw ([1.98, 3.59]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "718rsk": {
@@ -5573,6 +5793,11 @@
    "v": "ok",
    "url": "https://newsroom.porsche.com/en/press-kits/60-Years-Porsche-911/3.-Generation---Motoren.html",
    "note": "260 km/h (atmosphériques) confirmé par Porsche"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[3.6, 3.6] : compris dans la base officielle rdw ([3.12, 3.6]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "944": {
@@ -5794,6 +6019,11 @@
    ],
    "url": "https://zeperfs.com/fiche1828-alpine-a310-v6.htm",
    "note": "205 km/h (1600 VE, automobile-sportive) à 225 km/h (V6 150 ch, zeperfs) ; deux sites"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.605, 1.605] : compris dans la base officielle rdw ([1.6, 2.65]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "cit-visa": {
@@ -5874,6 +6104,11 @@
    "v": "ok",
    "url": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/2000-gran-turismo",
    "note": "maserati.com : A6G 2000, 1 100 kg à sec"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[65] : compris dans la base officielle rdw ([61.0, 76.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "la-flavia": {
@@ -5979,6 +6214,11 @@
    "v": "garde",
    "url": "https://zeperfs.com/fiche10057-peugeot-403-berline.htm",
    "note": "zeperfs donne 980 kg à sec ; la carte (1 030–1 230) est sans doute en ordre de marche, gardée"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.3, 1.5] : compris dans la base officielle rdw ([1.29, 1.82]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "pg-404": {
@@ -6007,6 +6247,11 @@
    "url": "https://laventure-association.com/en/modele/204/",
    "note": "1 604 296 : L'Aventure Peugeot (association du musée) et stationhaxo concordent",
    "url2": "https://www.stationhaxo.fr/?p=6458"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.1, 1.1] : compris dans la base officielle rdw ([1.1, 1.36]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "pg-406": {
@@ -6032,6 +6277,11 @@
    ],
    "url": "https://zeperfs.com/fiche1870-peugeot-407-1-8-16v.htm",
    "note": "la 407 1.8 pèse 1 400 kg DIN selon zeperfs"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 52, 'Essence': 48}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "pg-605": {
@@ -6286,6 +6536,11 @@
    "v": "ok",
    "url": "http://www.zeperfs.com/fiche3358-porsche-911-2-0.htm",
    "note": "130 ch pour la 911 2.0 selon zeperfs, dans la fourchette"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.0, 2.0] : compris dans la base officielle rdw ([1.98, 3.6]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "911g": {
@@ -6373,6 +6628,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche11422-panhard-pl-17-tigre.htm",
    "note": "145 km/h (Tigre) confirmé par zeperfs"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[0.85, 0.85] : compris dans la base officielle rdw ([0.85, 1.13]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fr-panhard24": {
@@ -6398,6 +6658,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche6610-db-hbr-5.htm",
    "note": "58 ch dans la fourchette"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[640] : compris dans la base officielle rdw ([611.0, 728.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "it-pantera": {
@@ -6553,6 +6818,11 @@
    ],
    "url": "https://zeperfs.com/fiche2721-citroen-c4-1-6i-16v.htm",
    "note": "DIN : 1 175 kg (1.6i) à 1 337 kg (VTS) selon zeperfs ; 1.4 non trouvée (doute)"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 61, 'Essence': 38, 'Éthanol': 1}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "cit-ds5": {
@@ -6589,6 +6859,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche9538-peugeot-308-iii-1-2-puretech.htm",
    "note": "198 et 235 km/h confirmés par zeperfs"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+   "note": "Hybride : compris dans la base officielle nz ({'Essence': 64, 'Hybride': 36}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ren-r5": {
@@ -6603,6 +6878,11 @@
    ],
    "url": "https://www.zeperfs.com",
    "note": "870 kg (Alpine Turbo) : zeperfs et automobile-sportive concordent ; le bas (830 kg, zeperfs seul) est retiré faute de deuxième source"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[36, 63] : compris dans la base officielle rdw ([34.0, 117.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "ren-r16": {
@@ -6990,6 +7270,11 @@
    "url": "https://zeperfs.com/fiche2737-renault-megane-iii-coupe-2-0-tce.htm",
    "note": "190 km/h (dCi 110 EDC : zeperfs et ultimatespecs) ; 230 km/h (coupé TCe 180 : zeperfs et automobile-sportive)",
    "url2": "https://www.ultimatespecs.com/fr/car-specs/Renault/23914/Renault-Megane-3-Phase-1-Coupe-Dynamique-dCi-110-EDC.html"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "[1205, 1409] : compris dans la base officielle ademe_archives ([1205.0, 1647.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "cit-c33": {
@@ -7147,6 +7432,11 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche11927-talbot-horizon-1-3-gls.htm",
    "note": "68 et 83 ch selon zeperfs"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.1, 1.5] : compris dans la base officielle rdw ([1.1, 1.89]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "fr-tagora": {
@@ -7315,6 +7605,16 @@
    ],
    "url": "https://lautomobileancienne.com/peugeot-j7-1965-1980/",
    "note": "lautomobileancienne : 53 à 65 ch selon moteurs (1965-1980) ; haut de fourchette élargi"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1800] : compris dans la base officielle rdw ([1510.0, 2373.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.5, 1.8] : compris dans la base officielle rdw ([1.47, 2.3]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "cit-c61928": {
@@ -7325,6 +7625,11 @@
    ],
    "url": "https://lautomobileancienne.com/citroen-ac6-1928-1932/",
    "note": "45 ch (lautomobileancienne), 42 ch (Citroën Origins, C6 faux cabriolet)"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.4, 2.4] : compris dans la base officielle rdw ([2.44, 2.65]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "pg-20081": {
@@ -7470,6 +7775,11 @@
    ],
    "url": "https://www.lamborghini.com/en-en/history/400-gt",
    "note": "Lamborghini (officiel) : 250 exemplaires de 1966 à 1968"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1472] : compris dans la base officielle rdw ([1260.0, 1640.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "lb-350gt": {
@@ -7479,6 +7789,11 @@
    ],
    "url": "https://www.lamborghini.com/en-en/history/350-gt",
    "note": "Lamborghini (officiel) : 150 exemplaires de série et 2 spiders Touring ; la carte disait 120"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1450] : compris dans la base officielle rdw ([1110.0, 1450.0]) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  },
  "lb-countach": {
@@ -7650,6 +7965,317 @@
    "v": "ok",
    "url": "https://www.topgear.com/car-news/concept/peugeot-concept-cars-21-wildest",
    "note": "concept unique (Top Gear, liste des concepts Peugeot)"
+  }
+ },
+ "ar-giulietta54": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.3, 1.3] : compris dans la base officielle rdw ([1.28, 2.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ar-gt": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.8, 2.0] : compris dans la base officielle rdw ([1.75, 3.18]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ar-159b": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.8, 2.2] : compris dans la base officielle rdw ([1.74, 3.19]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ar-giulietta10": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.4, 1.4] : compris dans la base officielle rdw ([1.37, 1.96]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ar-stelvio": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+   "note": "[2.2, 2.9] : compris dans la base officielle ademe ([2.0, 2.89]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "cit-b14": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[22] : compris dans la base officielle rdw ([15.0, 35.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1100] : compris dans la base officielle rdw ([980.0, 1290.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.5, 1.5] : compris dans la base officielle rdw ([1.3, 1.8]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "cit-2cv": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[0.6, 0.6] : compris dans la base officielle rdw ([0.37, 1.17]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "cit-jumpy1": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "[69, 109] : compris dans la base officielle ademe_archives ([69.0, 136.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "cit-berlingo1": {
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Diesel : compris dans la base officielle ademe_archives ({'Essence': 52, 'Diesel': 38, 'Gaz naturel': 10}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "cit-picasso": {
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Diesel : compris dans la base officielle ademe_archives ({'Essence': 52, 'Diesel': 48}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "cit-c6": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.7, 3.0] : compris dans la base officielle rdw ([2.18, 2.99]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "fi-campagnola": {
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1250, 1350] : compris dans la base officielle rdw ([1260.0, 1500.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "fi-125": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.608, 1.608] : compris dans la base officielle rdw ([1.29, 1.61]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "fi-ducato1": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[84] : compris dans la base officielle rdw ([58.0, 118.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.5, 2.5] : compris dans la base officielle rdw ([1.9, 2.8]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "fi-coupe": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.8, 1.8] : compris dans la base officielle rdw ([1.75, 2.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "fi-multipla98": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.6, 1.6] : compris dans la base officielle rdw ([1.58, 2.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 53, 'Essence': 35, 'Gaz naturel': 12}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "fi-grandepunto": {
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 64, 'Essence': 31, 'Gaz naturel': 6}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "fr-amilcar": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[33] : compris dans la base officielle rdw ([18.0, 62.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "it-daily": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[72] : compris dans la base officielle rdw ([66.0, 94.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "la-astura": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[72] : compris dans la base officielle rdw ([64.0, 94.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "la-kappa": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.4, 2.4] : compris dans la base officielle rdw ([2.0, 2.96]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "la-lybra": {
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 55, 'Essence': 45}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "la-ypsilon03": {
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 60, 'Essence': 40}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "la-musa": {
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 69, 'Essence': 31}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ms-mexico": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[260, 290] : compris dans la base officielle rdw ([207.0, 297.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ms-kyalami": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[4.2, 4.2] : compris dans la base officielle rdw ([4.14, 4.93]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ms-grecale": {
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+   "note": "Essence : compris dans la base officielle ademe ({'Hybride': 83, 'Essence': 17}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "pg-806": {
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 50, 'Essence': 50}) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "pg-j9": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[60, 70] : compris dans la base officielle rdw ([55.0, 110.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[2.0, 2.3] : compris dans la base officielle rdw ([1.61, 2.5]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "pg-j5": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[75, 95] : compris dans la base officielle rdw ([60.0, 113.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "pg-partner2": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "[1397, 1429] : compris dans la base officielle ademe_archives ([1320.0, 1550.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "cayenne2": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[3.6, 4.8] : compris dans la base officielle rdw ([2.97, 4.81]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ren-nn": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[15] : compris dans la base officielle rdw ([12.0, 16.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1050] : compris dans la base officielle rdw ([788.0, 1100.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ren-juvaquatre": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[21, 26] : compris dans la base officielle rdw ([23.0, 115.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.0, 1.0] : compris dans la base officielle rdw ([0.84, 1.6]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ren-estafette": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[32, 45] : compris dans la base officielle rdw ([33.0, 70.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1100] : compris dans la base officielle rdw ([980.0, 1750.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ren-r10": {
+  "cylindree": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1.1, 1.1] : compris dans la base officielle rdw ([1.11, 1.3]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ren-master1": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[66, 80] : compris dans la base officielle rdw ([61.0, 138.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+   "note": "[1670] : compris dans la base officielle rdw ([1736.0, 2855.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  }
+ },
+ "ren-espace5": {
+  "energie": {
+   "v": "ok",
+   "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+   "note": "Essence : compris dans la base officielle ademe_archives ({'Diesel': 78, 'Essence': 22}) ; la carte (Wikipédia) et cette base officielle concordent"
   }
  }
 }
