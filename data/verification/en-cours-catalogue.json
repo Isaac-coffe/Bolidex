@@ -147,6 +147,11 @@
    "v": "garde",
    "url": "data/confirmations/bugatti.json",
    "note": "désaccord : 217–241 km/h dans le texte anglais ; non tranché"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.bugatti.com/en/press-releases/bugatti-heritage-a-year-of-records",
+   "note": "environ 250 ch selon Bugatti (qui cite aussi des moteurs jusqu'à 380 ch : doute pour Isaac)"
   }
  },
  "bug-noire": {
@@ -1458,6 +1463,11 @@
    "v": "Manuelle 5 rapports ou robotisée 5 rapports ou automatique 4 rapports",
    "url": "https://www.nzta.govt.nz",
    "note": "boîte automatique 4 rapports aussi vendue (registre néo-zélandais 54 %)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche5489-citroen-c3-1-6-16v-sensodrive.htm",
+   "note": "165 (1.4 HDi 70) à 192 km/h (1.6 16v) selon zeperfs, dans la fourchette"
   }
  },
  "cit-c32": {
@@ -5326,6 +5336,48 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche1536-renault-5-maxi-turbo.htm",
    "note": "350 ch confirmé par zeperfs"
+  }
+ },
+ "bug-atlantic": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://newsroom.bugatti.com/press-releases/bugatti-type-57-sc-atlantic-a-style-icon",
+   "note": "« plus de 200 km/h » selon Bugatti (plusieurs communiqués)"
+  }
+ },
+ "cit-c15": {
+  "vmax": {
+   "v": [
+    133,
+    150
+   ],
+   "url": "https://zeperfs.com/fiche8032-citroen-c15-d.htm",
+   "note": "C15 D : 133 km/h selon zeperfs ; 150 gardé"
+  }
+ },
+ "cit-ami8": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://zeperfs.com/en/fiche12299-citroen-ami-8.htm",
+   "note": "32 ch confirmé par zeperfs"
+  },
+  "poids": {
+   "v": [
+    689,
+    725
+   ],
+   "url": "https://zeperfs.com/en/fiche12299-citroen-ami-8.htm",
+   "note": "725 kg DIN selon zeperfs ; 689 gardé"
+  }
+ },
+ "cit-ln": {
+  "puissance": {
+   "v": [
+    33,
+    36
+   ],
+   "url": "https://zeperfs.com/fiche10753-citroen-ln-a.htm",
+   "note": "la LNA (652 cm³) fait 36 ch selon zeperfs"
   }
  }
 }
