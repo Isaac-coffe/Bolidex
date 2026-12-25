@@ -4588,6 +4588,21 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche1366-peugeot-207-rc.htm",
    "note": "220 km/h pour la 207 RC et 180 km/h pour la 1.4 75 ch (zeperfs, données constructeur) ; le bas de la fourchette (166 km/h) n'est pas recoupé"
+  },
+  "couple": {
+   "v": [
+    118,
+    240
+   ],
+   "url": "https://www.auto-data.net/en/peugeot-207-facelift-2009-1.4-73hp-33969",
+   "note": "118 Nm (1.4) : auto-data et ultimatespecs ; 240 Nm (RC) : auto-data et caradisiac ; 285 Nm non confirmé, retiré",
+   "url2": "https://www.ultimatespecs.com/car-specs/Peugeot/939/Peugeot-207-14i.html"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/peugeot-207-rc-1.6-174hp-33994",
+   "note": "7,1 s (RC) : auto-data et caradisiac concordent",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-207-rc/2007/1.6+thp+16v+175+rc+3p/"
   }
  },
  "cit-c51": {
@@ -4644,6 +4659,17 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche5512-peugeot-508-2-0-bluehdi-eat6.htm",
    "note": "224 km/h (1.6 THP) et 230 km/h (2.0 BlueHDi 180) selon zeperfs, dans la fourchette"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.auto-data.net/en/peugeot-508-i-phase-i-2010-1.6-vti-120hp-17647",
+   "note": "160 Nm (1.6 VTi) et 450 Nm (2.2 HDi) : auto-data, ultimatespecs, zeperfs et caradisiac concordent",
+   "url2": "https://www.ultimatespecs.com/car-specs/Peugeot/12885/Peugeot-508-GT-22-HDi-204-FAP-Aut.html"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/peugeot-508-i-phase-i-2010-2.2-hdi-204hp-fap-automatic-17655",
+   "note": "8,2 s : auto-data seul ; 11,9 s non retrouvé (11,5 s pour le 1.6 VTi, auto-data et caradisiac) : rien de confirmé aux deux bouts, case vidée"
   }
  },
  "pg-3081": {
@@ -7411,6 +7437,31 @@
    "v": "vide",
    "url": "https://zeperfs.com/duel276-1256.htm",
    "note": "8,7 s (zeperfs) contre 8,5 s (automobile-sportive) : aucune valeur confirmée, case vidée"
+  }
+ },
+ "pg-50081": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/peugeot-5008-i-phase-ii-2013-generation-4241",
+   "note": "9,6 et 12,9 s : auto-data seul, pas de deuxième source : case vidée"
+  }
+ },
+ "pg-50082": {
+  "couple": {
+   "v": [
+    400
+   ],
+   "url": "https://www.auto-data.net/fr/peugeot-5008-ii-phase-i-2017-2.0-bluehdi-177hp-automatic-32469",
+   "note": "400 Nm (BlueHDi 180) : auto-data, caradisiac et ultimatespecs ; 230 Nm non confirmé, retiré (doute : la fourchette ne couvre plus les petits moteurs)",
+   "url2": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/107360/Peugeot-5008-II-GT-20-BlueHDi-180-EAT6.html"
+  },
+  "acc": {
+   "v": [
+    9.1
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/107360/Peugeot-5008-II-GT-20-BlueHDi-180-EAT6.html",
+   "note": "9,1 s (BlueHDi 180 EAT6) : ultimatespecs, caradisiac et auto-data ; 8,3 et 15,6 s non retrouvés",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-5008-2e-generation/2017/ii+2.0+bluehdi+180+gt+line+eat6/"
   }
  }
 }
