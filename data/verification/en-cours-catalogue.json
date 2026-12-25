@@ -1257,6 +1257,16 @@
    ],
    "url": "https://en.wikipedia.org/wiki/Porsche_597",
    "note": "990 à 1 090 kg (Wikipédia anglaise, conceptcarz) ; 1 090 kg au registre néerlandais ; 870 non recoupé"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/history/porsche-type-597-jagdwagen-50s-german-army-off-road-all-wheel-float-16073.html",
+   "note": "100 km/h : Porsche (source officielle)"
+  },
+  "prod": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/history/porsche-type-597-jagdwagen-50s-german-army-off-road-all-wheel-float-16073.html",
+   "note": "71 exemplaires : Porsche (source officielle)"
   }
  },
  "962": {
@@ -7232,6 +7242,11 @@
    ],
    "url": "https://zeperfs.com/fiche3605-porsche-356-1500-s-speedster.htm",
    "note": "zeperfs : 770 kg DIN (1500 S), 760 kg (A 1600)"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://supercars.net/blog/1954-porsche-3561500-speedster",
+   "note": "17,0 s non retrouvé (supercars.net : 0 à 96 km/h en 13,9 s environ) : case vidée"
   }
  },
  "911-901": {
@@ -9752,6 +9767,47 @@
    "v": "vide",
    "url": "https://www.ultimatespecs.com/fr/car-specs/Fiat/18186/Fiat-124-Sport-Spider-2000.html",
    "note": "138 à 206 Nm non retrouvés (124 Sport Spider 2000 : 141 Nm chez ultimatespecs) : case vidée"
+  }
+ },
+ "lohner": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://newsroom.porsche.com/en/2024/history/porsche-wheel-hub-motor-development-electric-vehicle-38129.html",
+   "note": "5 ch : deux moteurs de 2,5 ch chacun selon Porsche (source officielle)"
+  }
+ },
+ "c88": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://stuttcars.com/?p=376278",
+   "note": "67 ch (version boîte manuelle) : stuttcars et la carte concordent (motor1 donne 48 à 68 ch)",
+   "url2": "https://www.motor1.com/features/355539/porsche-c88-concept-we-forgot/about:blank"
+  }
+ },
+ "panameraconcept": {
+  "puissance": {
+   "v": [
+    416
+   ],
+   "url": "https://newsroom.porsche.com/dam/jcr:0648d77c-0ebf-400e-a175-154a0cc54bd0/Panamera_Sport_Turismo_Technical_Specifications.pdf.PDF",
+   "note": "416 ch (puissance combinée) : Porsche (source officielle) ; 300 à 570 ch remplacé"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://newsroom.porsche.com/dam/jcr:0648d77c-0ebf-400e-a175-154a0cc54bd0/Panamera_Sport_Turismo_Technical_Specifications.pdf.PDF",
+   "note": "259 km/h non retrouvé (Porsche ne donne que 130 km/h en mode électrique) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://newsroom.porsche.com/dam/jcr:0648d77c-0ebf-400e-a175-154a0cc54bd0/Panamera_Sport_Turismo_Technical_Specifications.pdf.PDF",
+   "note": "1 770 kg non retrouvé (ni chez Porsche, ni chez stuttcars) : case vidée"
+  }
+ },
+ "panamericana": {
+  "poids": {
+   "v": "vide",
+   "url": "https://www.motor1.com/features/135518/concept-we-forgot-porsche-panamericana/",
+   "note": "1 474 kg non retrouvé (motor1 et Porsche ne donnent que 5,8 s et 257 km/h) : case vidée"
   }
  }
 }
