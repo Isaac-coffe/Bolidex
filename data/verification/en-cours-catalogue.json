@@ -64,6 +64,16 @@
    "v": "garde",
    "url": "https://www.stationhaxo.fr/?p=8809",
    "note": "environ 2 660 (stationhaxo) contre 2 322 (Wikipédia française) : pas de 3e source"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Alpine",
+   "note": "130 et 153 km/h non confirmés (autre Wikipédia : 145 à 185 km/h) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Alpine",
+   "note": "550 kg non confirmé (autres Wikipédia : 530 à 600 kg) : case vidée"
   }
  },
  "alp-a110": {
@@ -103,6 +113,13 @@
    "v": "ok",
    "url": "https://theoriginals.renault.com/en/alpine-a-442-b",
    "note": "source officielle Renault ; le 380 du texte anglais vise la A442B ou la A443"
+  },
+  "poids": {
+   "v": [
+    715
+   ],
+   "url": "https://www.ultimatecarpage.com/forum/showthread.php?p=44223",
+   "note": "715 kg : la carte et Ultimatecarpage concordent ; 685 kg non retrouvé, retiré"
   }
  },
  "alp-a443": {
@@ -129,6 +146,22 @@
    "v": "ok",
    "url": "data/confirmations/alpine.json",
    "note": "le 6 494 de Wikipédia italienne compte toutes les GTA"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.automobile-sportive.com/guide/alpine/gtalemans.php",
+   "note": "185 ch : L'Automobile Sportive et Ultimate Specs concordent",
+   "url2": "https://www.ultimatespecs.com/car-specs/Alpine/6395/Alpine-GTA-V6-Le-Mans.html"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.ultimatespecs.com/car-specs/Alpine/6395/Alpine-GTA-V6-Le-Mans.html",
+   "note": "6,7 s : la carte et Ultimate Specs concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/car-specs/Alpine/6395/Alpine-GTA-V6-Le-Mans.html",
+   "note": "1 140 et 1 325 kg non confirmés : case vidée"
   }
  },
  "alp-a11050": {
@@ -2080,6 +2113,16 @@
    "v": "garde",
    "url": "https://en.wikipedia.org/wiki/Alpine_A210",
    "note": "pas de deuxième source pour la M64 (670 kg pour l'A210)"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.zwischengas.com/de/news/Traditionsreiche-Marke-Alpine-kehrt-in-den-Spitzenrennsport-zurueck.html",
+   "note": "105 ch : aucune deuxième source trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.zwischengas.com/de/news/Traditionsreiche-Marke-Alpine-kehrt-in-den-Spitzenrennsport-zurueck.html",
+   "note": "290 km/h non confirmé (Zwischengas : 240 km/h) : case vidée"
   }
  },
  "alp-a106": {
@@ -10958,6 +11001,16 @@
    "v": "ok",
    "url": "https://en.wikipedia.org/wiki/Willys_Interlagos",
    "note": "600 : la carte et une autre source indépendante (wikipedia en) concordent"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Willys_Interlagos",
+   "note": "40 à 70 ch : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Willys_Interlagos",
+   "note": "14,1 à 20,1 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "alp-a441": {
@@ -10965,6 +11018,11 @@
    "v": "ok",
    "url": "https://fr.wikipedia.org/wiki/Alpine_A441",
    "note": "285 : la carte et une autre source indépendante (article Wikipédia fr) concordent"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/Alpine_A441",
+   "note": "720 kg : aucune deuxième source trouvée : case vidée"
   }
  },
  "bug-type251": {
@@ -11244,6 +11302,77 @@
    "v": "vide",
    "url": "https://en.wikipedia.com/wiki/Alpine_Alpenglow",
    "note": "600 à 770 Nm : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "alp-vision": {
+  "acc": {
+   "v": "ok",
+   "url": "https://gran-turismo.com/us/news/00_5236183.html",
+   "note": "4,5 s : Gran Turismo et coches.com (chiffre du constructeur) concordent",
+   "url2": "https://noticias.coches.com/noticias-motor/alpine-vision-concept/199952"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.moniteurautomobile.be/actu-auto/prototypes-et-concepts/alpine-vision-ultime-concept-avant-modele-serie.html",
+   "note": "1 000 à 1 200 kg : Alpine n'a pas donné de poids officiel (Moniteur Automobile) : case vidée"
+  }
+ },
+ "alp-a220": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Alpine_A210",
+   "note": "680 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "alp-a110gr4": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://wikimonde.com/article/Alpine_A110",
+   "note": "155 et 175 ch : la carte et Wikimonde concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.supercars.net/blog/1971-alpine-a110-1600-group-4",
+   "note": "122 à 144 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.supercars.net/blog/1971-alpine-a110-1600-group-4",
+   "note": "6,3 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "alp-a110gt4": {
+  "prod": {
+   "v": "vide",
+   "url": "https://ixocollections.com/en/blog/alpine-1600s/alpine-gt4-",
+   "note": "278 non confirmé (IXO : 263 exemplaires) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.wikipedia.org/wiki/Alpine_A110",
+   "note": "600 kg non confirmé (autres Wikipédia : 625 à 715 kg) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://ixocollections.com/en/blog/alpine-1600s/alpine-gt4-",
+   "note": "122 à 144 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://ixocollections.com/en/blog/alpine-1600s/alpine-gt4-",
+   "note": "6,3 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "alp-a310gr4": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche1625-alpine-v6-gt.htm",
+   "note": "180 et 200 ch non confirmés : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche1625-alpine-v6-gt.htm",
+   "note": "1 030 et 1 060 kg non confirmés (autres Wikipédia : 840 à 1 018 kg) : case vidée"
   }
  }
 }
