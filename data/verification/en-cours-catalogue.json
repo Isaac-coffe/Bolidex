@@ -540,6 +540,11 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/auto/testarossa",
    "note": "390 ch confirmé par ferrari.com (deux pages)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://de.wikipedia.org/wiki/Ferrari_Testarossa",
+   "note": "5,8 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
   }
  },
  "fer-360": {
@@ -961,6 +966,16 @@
    "v": "ok",
    "url": "data/confirmations/italie.json",
    "note": "350 km/h est la Huayra de route"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://de.wikipedia.org/wiki/Pagani_Huayra",
+   "note": "750 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://de.wikipedia.org/wiki/Pagani_Huayra",
+   "note": "1050 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
   }
  },
  "lb-jarama": {
@@ -1014,6 +1029,11 @@
    ],
    "url": "https://www.kfz-tech.de/Engl/Hersteller/Maserati/Maserati250F.htm",
    "note": "environ 290 km/h (kfz-tech, conceptcarz) ; 265 km/h (Wikipédia italienne)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://fr.wikipedia.org/wiki/Maserati_250F",
+   "note": "240 : la carte et une autre source indépendante (tableau Wikipédia fr) concordent"
   }
  },
  "pg-bebe": {
@@ -2198,6 +2218,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://fr.wikipedia.org/wiki/Ferrari_458_Italia",
+   "note": "3,0 : la carte et une autre source indépendante (tableau Wikipédia fr) concordent"
   }
  },
  "fer-ff": {
@@ -5752,6 +5777,11 @@
    "v": "ok",
    "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/lancia-rally-037",
    "note": "220 km/h pour la 037 Stradale de 205 ch (Stellantis Heritage, Quattroruote 1983, italpassion)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Lancia_Rally_037",
+   "note": "225 : la carte et une autre source indépendante (tableau Wikipédia en) concordent"
   }
  },
  "la-newstratos": {
@@ -6178,6 +6208,11 @@
    ],
    "url": "https://zeperfs.com/fiche3545-citroen-ds3-racing.htm",
    "note": "228 km/h pour la version 202 ch (zeperfs) ; 235 km/h selon Wikipédia française et anglaise"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/DS_3",
+   "note": "6,5 : la carte et une autre source indépendante (tableau Wikipédia en) concordent"
   }
  },
  "cit-xm": {
@@ -8144,6 +8179,11 @@
    ],
    "url": "https://www.citroenorigins.fr/fr/vehicule/traction-15-six",
    "note": "1 325 kg selon Citroën Origins (source officielle, retenue : règle d'Isaac du 25/12)"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Traction_Avant",
+   "note": "130 : la carte et une autre source indépendante (article Wikipédia en) concordent"
   }
  },
  "cit-typeh": {
@@ -9160,6 +9200,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1.8, 2.0] : compris dans la base officielle rdw ([1.75, 3.18]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_GT",
+   "note": "6,7 : la carte et une autre source indépendante (tableau Wikipédia it) concordent"
   }
  },
  "ar-159b": {
@@ -9319,6 +9364,11 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[72] : compris dans la base officielle rdw ([66.0, 94.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://it.wikipedia.org/wiki/Iveco_Daily",
+   "note": "147 : la carte et une autre source indépendante (tableau Wikipédia it) concordent"
   }
  },
  "la-astura": {
@@ -9375,6 +9425,11 @@
    "v": "ok",
    "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
    "note": "Essence : compris dans la base officielle ademe ({'Hybride': 83, 'Essence': 17}) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://it.wikipedia.org/wiki/Maserati_Grecale",
+   "note": "450 : la carte et une autre source indépendante (tableau Wikipédia it) concordent"
   }
  },
  "pg-806": {
@@ -10562,6 +10617,83 @@
    "v": "vide",
    "url": "https://fr.wikipedia.org/wiki/Gordini_Type_15",
    "note": "680 kg : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "alp-interlagos": {
+  "poids": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Willys_Interlagos",
+   "note": "600 : la carte et une autre source indépendante (wikipedia en) concordent"
+  }
+ },
+ "alp-a441": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://fr.wikipedia.org/wiki/Alpine_A441",
+   "note": "285 : la carte et une autre source indépendante (article Wikipédia fr) concordent"
+  }
+ },
+ "bug-type251": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://it.wikipedia.org/wiki/Bugatti_Tipo_251",
+   "note": "230 : la carte et une autre source indépendante (tableau Wikipédia it) concordent"
+  }
+ },
+ "cit-typea": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Type_A",
+   "note": "18 : la carte et une autre source indépendante (article Wikipédia it) concordent"
+  }
+ },
+ "cit-activa": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Activa",
+   "note": "220 : la carte et une autre source indépendante (article Wikipédia en) concordent"
+  }
+ },
+ "cit-gt": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/GT_by_Citro%C3%ABn",
+   "note": "790 : la carte et une autre source indépendante (article Wikipédia en) concordent"
+  }
+ },
+ "it-zerouno": {
+  "vmax": {
+   "v": "ok",
+   "url": "https://it.wikipedia.org/wiki/Italdesign_Zerouno",
+   "note": "330 : la carte et une autre source indépendante (article Wikipédia it) concordent"
+  }
+ },
+ "it-dallara": {
+  "couple": {
+   "v": "ok",
+   "url": "https://de.wikipedia.org/wiki/Dallara_Stradale",
+   "note": "500 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
+  }
+ },
+ "lb-urus": {
+  "acc": {
+   "v": "ok",
+   "url": "https://de.wikipedia.org/wiki/Lamborghini_Urus",
+   "note": "3,6 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
+  }
+ },
+ "la-stratoszero": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Lancia_Stratos_Zero",
+   "note": "115 : la carte et une autre source indépendante (article Wikipédia en) concordent"
+  }
+ },
+ "ms-450s": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://it.wikipedia.org/wiki/Maserati_450S",
+   "note": "400 : la carte et une autre source indépendante (article Wikipédia it) concordent"
   }
  }
 }
