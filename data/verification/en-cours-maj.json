@@ -1537,6 +1537,34 @@
    ],
    "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
    "note": "2,5 L sans deuxième source ; seule la partie 2,4 L est confirmée (registre néo-zélandais)"
+  },
+  "puissance": {
+   "v": [
+    181
+   ],
+   "url": "https://www.encycarpedia.com/fr/top/la-fiat-la-plus-couple",
+   "note": "seul 181 ch est confirmé (Encycarpedia, texte italien 178 à 180) ; 110 ch sans deuxième source"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://larevueautomobile.com/comparatif/fiat-fullback-2-4-150-2019_VS_ford-puma-st-2024",
+   "note": "380 à 430 Nm : la carte, La Revue Automobile (380 Nm) et Encycarpedia (430 Nm) concordent",
+   "url2": "https://www.encycarpedia.com/fr/top/la-fiat-la-plus-couple"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://larevueautomobile.com/comparatif/fiat-fullback-2-4-150-2019_VS_ford-puma-st-2024",
+   "note": "169 à 179 km/h : aucune deuxième source trouvée : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://larevueautomobile.com/comparatif/fiat-fullback-2-4-150-2019_VS_ford-puma-st-2024",
+   "note": "10,2 s : aucune deuxième source trouvée : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Fiat_Fullback",
+   "note": "22 000 : aucune deuxième source trouvée : case vidée"
   }
  },
  "fi-cromaii": {
@@ -1958,6 +1986,86 @@
    "url": "https://www.automobile-propre.com/voitures/ferrari-luce/",
    "note": "990 Nm : la carte, Automobile Propre et AutoScout24 concordent",
    "url2": "https://www.autoscout24.be/fr/informer/actualite/ferrari-luce-l-electrique-qui-casse-les-codes-de-maranello-au-marteau-pic-2026/"
+  }
+ },
+ "fi-sedici": {
+  "acc": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--fiat-sedici/2011/(2)+2.0+16v+multijet+135+dynamic+4x2/",
+   "note": "10,5 à 11,5 s : la carte et Caradisiac (2.0 Multijet 4x2 : 10,5 s ; 1.6 4x4 : 11,5 s) concordent",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--fiat-sedici/2009/1.6+16v+120+4x4+dynamic/"
+  },
+  "cylindree": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/fiches-techniques/modele--fiat-sedici/2011/(2)+1.6+16v+120+dynamic+4x2/",
+   "note": "1,6 et 2,0 L : la carte et Caradisiac (1 586 et 1 956 cm³) concordent",
+   "url2": "https://www.caradisiac.com/fiches-techniques/modele--fiat-sedici/2011/(2)+2.0+16v+multijet+135ch+emotion+4x4/"
+  }
+ },
+ "fer-dino246gtgts": {
+  "puissance": {
+   "v": [
+    195
+   ],
+   "url": "https://zeperfs.com/fiche2069-ferrari-dino-246-gt.htm",
+   "note": "seul 195 ch est confirmé (ZePerfs, Wikipédia) ; 180 ch est la puissance de la Dino 206 GT, une autre voiture"
+  },
+  "couple": {
+   "v": [
+    225
+   ],
+   "url": "https://zeperfs.com/fiche2069-ferrari-dino-246-gt.htm",
+   "note": "seul 225 Nm est confirmé (ZePerfs) ; 186 Nm est le couple de la Dino 206 GT (Automobile Sportive)"
+  }
+ },
+ "fi-cronos": {
+  "puissance": {
+   "v": [
+    140
+   ],
+   "url": "https://www.media.stellantis.com/br-pt/download-model-document/42",
+   "note": "seul 140 ch est confirmé (Stellantis, officiel : 139 ch à l'éthanol) ; 101 ch non confirmé (1.3 : 98 à 107 ch)"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/br-pt/download-model-document/385",
+   "note": "130 à 190 Nm : Stellantis (officiel) donne 129 à 189 Nm, fourchette proche",
+   "url2": "https://www.media.stellantis.com/br-es/download-model-document/38"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/br-pt/download-model-document/44",
+   "note": "9,9 à 11,5 s : Stellantis (officiel, 9,9 s) et auto-data (1.3 : 11,5 s) concordent",
+   "url2": "https://auto-data.net/en/fiat-cronos-1.3-firefly-99hp-33943"
+  },
+  "poids": {
+   "v": [
+    1258
+   ],
+   "url": "https://www.media.stellantis.com/br-es/download-model-document/38",
+   "note": "seul 1 258 kg est confirmé (Stellantis, officiel : 1 255 kg pour le 1.8 AT6) ; 1 136 kg non confirmé (Stellantis : 1 140 kg)"
+  }
+ },
+ "fi-mobi": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/uploads/br/attachment/5554/fiatmobilike10n3gseflexacw-67896985cbd8d.pdf",
+   "note": "71 à 77 ch : Stellantis (officiel, 71 ch) et Ficha Completa (77 ch) concordent",
+   "url2": "https://www.fichacompleta.com.br/carros/comparativo/mobi-drive-1-0-2019-vs-mobi-drive-1-0-gsr-2019"
+  },
+  "couple": {
+   "v": [
+    107
+   ],
+   "url": "https://www.fichacompleta.com.br/carros/comparativo/mobi-drive-1-0-2019-vs-mobi-drive-1-0-gsr-2019",
+   "note": "seul 107 Nm est confirmé (Ficha Completa : 10,9 kgfm) ; 91 Nm non confirmé (Stellantis : 98 Nm minimum)"
+  },
+  "vmax": {
+   "v": [
+    164
+   ],
+   "url": "https://www.fichacompleta.com.br/carros/comparativo/mobi-drive-1-0-2019-vs-mobi-drive-1-0-gsr-2019",
+   "note": "seul 164 km/h est confirmé (Ficha Completa) ; 151 km/h sans deuxième source"
   }
  }
 }
