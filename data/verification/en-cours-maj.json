@@ -873,6 +873,22 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "cylindrée confirmée par le registre néerlandais (RDW) (2.26 à 2.3 L, arrondi de conversion)"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://en.wikipedia.com/wiki/Fiat_2300",
+   "note": "105 ch : la carte, Wikipédia anglais (105 hp CUNA) et l'ADAC (105 PS) concordent",
+   "url2": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/2300-coupe/1generation/350531/"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://de.wikipedia.org/wiki/Fiat_2300",
+   "note": "1 285 à 1 345 kg non confirmés (tableau allemand : 1 180 à 1 330 kg ; Wikipédia français : 1 235 kg) : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/Fiat_2300",
+   "note": "39 000 : aucune deuxième source trouvée : case vidée"
   }
  },
  "fi-tempra": {
@@ -2908,6 +2924,26 @@
    "v": "vide",
    "url": "https://de.wikipedia.org/wiki/Renault_Sc%C3%A9nic_III",
    "note": "986 724 : aucune deuxième source trouvée (texte allemand : 695 000) : case vidée"
+  }
+ },
+ "fer-f187": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://EN.wikipedia.com/wiki/Ferrari_F1/87",
+   "note": "659 à 963 ch : Wikipédia anglais donne 650 à 950 hp (1987-1988), soit 659 à 963 ch après conversion"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.f1technical.net/f1db/cars/592",
+   "note": "540 à 542 kg : F1Technical (542 kg) et Wikipédia anglais (540 et 542 kg) concordent",
+   "url2": "https://EN.wikipedia.com/wiki/Ferrari_F1/87"
+  }
+ },
+ "ren-r24": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://EN.wikipedia.com/wiki/Renault_R24",
+   "note": "892 à 913 ch : Wikipédia anglais donne 880 à 900 hp, soit 892 à 913 ch après conversion ; la carte concorde"
   }
  }
 }
