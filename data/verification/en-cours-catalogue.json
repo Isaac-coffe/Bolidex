@@ -117,6 +117,11 @@
    ],
    "url": "https://media.alpinecars.com/alpines-heritage-in-action-at-le-mans-classic/?lang=fra",
    "note": "550 ch selon Alpine (source officielle, retenue : règle d'Isaac du 25/12) ; L'argus donne 530 ch"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Alpine_A443",
+   "note": "1 exemplaire : aucune deuxième source trouvée : case vidée"
   }
  },
  "alp-gtalemans": {
@@ -1068,6 +1073,18 @@
    ],
    "url": "https://www.lamborghini.com/en-en/news/automobili-lamborghinis-history-on-the-ice-in-st-moritz",
    "note": "Lamborghini (officiel) : 327 exemplaires, 177 GT et 150 GTS"
+  },
+  "couple": {
+   "v": [
+    394
+   ],
+   "url": "https://zeperfs.com/fiche1691-lamborghini-jarama-400-gt.htm",
+   "note": "394 Nm : ZePerfs donne 393 Nm (une unité d'écart, accepté) ; 407 Nm non retrouvé, retiré"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche1691-lamborghini-jarama-400-gt.htm",
+   "note": "1 450 kg non confirmé (autres Wikipédia : 1 460 à 1 650 kg) : case vidée"
   }
  },
  "lb-jalpa": {
@@ -1085,6 +1102,11 @@
    ],
    "url": "https://lamborghini.com/ru-en/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/lamborghini-jalpa-40th-anniversary",
    "note": "Lamborghini (officiel) : 420 exemplaires vendus de 1982 à 1988"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "313 Nm : aucune deuxième source trouvée : case vidée"
   }
  },
  "lb-aventador": {
@@ -3847,6 +3869,11 @@
    "v": "ok",
    "url": "",
    "note": "concept ou prototype unique : un seul exemplaire construit"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Lamborghini_Cal%C3%A0",
+   "note": "5,0 s non confirmé (Wikipédia anglais : moins de 5 s sur 0-97 km/h) : case vidée"
   }
  },
  "lb-estoque": {
@@ -3854,6 +3881,16 @@
    "v": "ok",
    "url": "",
    "note": "concept ou prototype unique : un seul exemplaire construit"
+  },
+  "puissance": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/300574/concept-oublie-lamborghini-estoque-berline/",
+   "note": "560 ch : la carte et motor1 concordent"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://fr.motor1.com/news/300574/concept-oublie-lamborghini-estoque-berline/",
+   "note": "320 km/h : la carte et motor1 concordent"
   }
  },
  "lb-asterion": {
@@ -3866,6 +3903,11 @@
    "v": "ok",
    "url": "https://www.lamborghini.com/en-en/models/concept/asterion?ncid=txtlnkusaolp00000595",
    "note": "320 km/h (Lamborghini)"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.lamborghini.com/en-en/models/concept/asterion?ncid=txtlnkusaolp00000595",
+   "note": "3,0 s : site officiel Lamborghini"
   }
  },
  "lb-terzo": {
@@ -6520,6 +6562,13 @@
    ],
    "url": "https://www.lamborghini.com/en-en/news/lamborghini-miura-first-supercar-history",
    "note": "985 kg pour la Miura P400 (Lamborghini) ; jusqu'à 1 245 kg pour les dernières versions (Wikipédia italienne) ; la carte disait 1 292"
+  },
+  "acc": {
+   "v": [
+    6.7
+   ],
+   "url": "https://zeperfs.com/fiche2204-lamborghini-miura-p400.htm",
+   "note": "6,7 s (P400) : la carte et ZePerfs concordent ; 5,6 s non retrouvé, retiré"
   }
  },
  "cit-ds": {
@@ -9224,6 +9273,16 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1472] : compris dans la base officielle rdw ([1260.0, 1640.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/en/fiche5323-lamborghini-400-gt.htm",
+   "note": "6,4 s : aucune deuxième source lisible trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://zeperfs.com/en/fiche5323-lamborghini-400-gt.htm",
+   "note": "240 et 270 km/h non confirmés (autres Wikipédia : 258 à 280 km/h) : case vidée"
   }
  },
  "lb-350gt": {
@@ -9238,6 +9297,13 @@
    "v": "ok",
    "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
    "note": "[1450] : compris dans la base officielle rdw ([1110.0, 1450.0]) ; la carte (Wikipédia) et cette base officielle concordent"
+  },
+  "couple": {
+   "v": [
+    309
+   ],
+   "url": "https://de.wikipedia.org/wiki/Lamborghini_350_GT",
+   "note": "309 Nm : la carte et un autre Wikipédia concordent ; 325 Nm non retrouvé, retiré"
   }
  },
  "lb-countach": {
@@ -9247,6 +9313,13 @@
    ],
    "url": "https://www.lamborghini.com/en-en/news/lamborghini-countach-lp500-turns-50-the-story-of-a-legend",
    "note": "Lamborghini (officiel) : 1 999 Countach en cinq séries de 1974 à 1990 ; la carte disait 2 049"
+  },
+  "couple": {
+   "v": [
+    356
+   ],
+   "url": "http://www.zeperfs.com/fiche3836-lamborghini-countach-lp-400-s.htm",
+   "note": "356 Nm (LP 400 S) : la carte et ZePerfs concordent ; 500 Nm non retrouvé, retiré"
   }
  },
  "lb-espada": {
@@ -9256,6 +9329,17 @@
    ],
    "url": "https://media.lamborghini.com/english/latest-news/lamborghini-festeggia-i-50-anni-di-espada-e-di-islero-e-annuncia-un-tour-a-loro-dedicato/s/8cf7d9e2-0e56-4653-ad68-2fadb0f2f7ae",
    "note": "Lamborghini (officiel) : 1 226 Espada en 10 ans ; la carte disait 1 217"
+  },
+  "couple": {
+   "v": "ok",
+   "url": "https://zeperfs.com/fiche7212-lamborghini-espada-s1.htm",
+   "note": "374 Nm (S1) et 392 Nm (S2) : la carte et ZePerfs concordent",
+   "url2": "https://zeperfs.com/duel2346-4900.htm"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche7212-lamborghini-espada-s1.htm",
+   "note": "6,5 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "pg-202": {
@@ -11088,6 +11172,78 @@
    "v": "vide",
    "url": "https://www.ultimatespecs.com/es/car-specs/Abarth/16114/Abarth-Simca-1300-GT-Coupe.html",
    "note": "131 Nm : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "lb-sc63": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.lamborghini.com/en-en/motorsport/hypercar-gtp/sc63",
+   "note": "1 030 kg (poids à sec réglementaire) : site officiel Lamborghini"
+  }
+ },
+ "lb-veneno": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.lamborghini.com/en-en/history/few-off/veneno",
+   "note": "690 Nm : aucune deuxième source trouvée (le site officiel ne donne pas le couple) : case vidée"
+  }
+ },
+ "lb-essenza": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.lamborghini.com/fr-en/motorsport/modeles-de-competition/essenza-scv12",
+   "note": "720 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.lamborghini.com/fr-en/motorsport/modeles-de-competition/essenza-scv12",
+   "note": "305 km/h : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "lb-islero": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/duel2346-4900.htm",
+   "note": "355 et 375 Nm non confirmés (ZePerfs : 378 Nm) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://zeperfs.com/duel2346-4900.htm",
+   "note": "6,5 s : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "lb-silhouette": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/",
+   "note": "273 Nm : aucune deuxième source trouvée : case vidée"
+  }
+ },
+ "alp-a521": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.motorbox.com/auto/sport/f1/news/alpine-a521-scheda-tecnica",
+   "note": "752 kg (pilote compris) : Motorbox et Ultimatecarpage concordent",
+   "url2": "https://www.ultimatecarpage.com/spec/8103/Alpine-A521-Renault.html"
+  }
+ },
+ "alp-a500": {
+  "prod": {
+   "v": "ok",
+   "url": "https://lesvoitures.fr/alpine-a521-a500-alpine-gordini/",
+   "note": "prototype unique : la carte et lesvoitures.fr concordent"
+  }
+ },
+ "alp-alpenglow": {
+  "prod": {
+   "v": "ok",
+   "url": "https://en.wikipedia.com/wiki/Alpine_Alpenglow",
+   "note": "concept-car, exemplaire unique : la carte et CarExpert (pas de production prévue) concordent"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/Alpine_Alpenglow",
+   "note": "600 à 770 Nm : aucune deuxième source trouvée : case vidée"
   }
  }
 }
