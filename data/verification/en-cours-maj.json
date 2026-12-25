@@ -338,6 +338,21 @@
    "v": "ok",
    "url": "https://de.wikipedia.org/wiki/Renault_Symbioz",
    "note": "9,1 ; 12,0 : la carte et une autre source indépendante (tableau Wikipédia de) concordent"
+  },
+  "puissance": {
+   "v": [
+    160
+   ],
+   "url": "https://www.fiches-auto.fr/fiches-techniques/hybrides/f-537-renault-symbioz-18-e-tech-160-ch.php",
+   "note": "seul 160 ch est confirmé (Fiches-Auto, Renault) ; 120 ch non confirmé (plus petite version trouvée : 140 ch)",
+   "url2": "https://www.renault.fr/vehicules-hybrides/symbioz/motorisation.html"
+  },
+  "couple": {
+   "v": [
+    265
+   ],
+   "url": "https://www.fiches-auto.fr/fiche-technique-renault/specs-755-technique-renault-symbioz.php",
+   "note": "seul 265 Nm (E-Tech 160) est confirmé (Fiches-Auto, tableau allemand) ; 205 Nm est le couple du seul moteur électrique"
   }
  },
  "ren-triber": {
@@ -432,6 +447,16 @@
    "url": "https://en.wikipedia.org/wiki/Bugatti_Vision_Gran_Turismo",
    "note": "1 400 kg contredit : Wikipédia anglais et italien donnent tous deux 1 724 kg",
    "url2": "https://it.wikipedia.org/wiki/Bugatti_Vision_Gran_Turismo"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Bugatti_Vision_Gran_Turismo",
+   "note": "1 580 Nm : aucune deuxième source trouvée (concept virtuel) : case vidée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Bugatti_Vision_Gran_Turismo",
+   "note": "2,5 s : aucune deuxième source trouvée (concept virtuel) : case vidée"
   }
  },
  "fer-250gtcabrioletpininfarin": {
@@ -1876,6 +1901,23 @@
    "v": "ok",
    "url": "https://it.wikipedia.org/wiki/Fiat_Siena",
    "note": "85 à 115 ch : le texte italien donne 88 à 118 ch, fourchette proche (règle du 25/12)"
+  },
+  "couple": {
+   "v": [
+    122
+   ],
+   "url": "https://www.fichacompleta.com.br/en/carros/fiat/siena-el-1-4-2012",
+   "note": "seul 122 Nm est confirmé (Ficha Completa : 12,5 kgfm pour le 1.4) ; 160 Nm sans deuxième source"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.fichacompleta.com.br/carros/comparativo/siena-tetrafuel-1-4-2015-vs-siena-1-4-2021-vs-siena-essence-1-6-16v-2018-vs-siena-attractive-1-0-2021",
+   "note": "161 à 194 km/h : la carte et Ficha Completa (1.0 : 161 km/h ; 1.6 : 194 km/h) concordent"
+  },
+  "acc": {
+   "v": "ok",
+   "url": "https://www.fichacompleta.com.br/carros/comparativo/siena-tetrafuel-1-4-2015-vs-siena-1-4-2021-vs-siena-essence-1-6-16v-2018-vs-siena-attractive-1-0-2021",
+   "note": "10,0 à 13,1 s : Ficha Completa donne 9,9 à 12,9 s pour les versions correspondantes, fourchette proche (règle du 25/12)"
   }
  },
  "ren-latitude": {
@@ -1908,6 +1950,14 @@
    "v": "vide",
    "url": "https://www.fichacompleta.com.br/en/carros/comparativo/147-top-1-3-1982-vs-147-c-1-3-1986-vs-147-furgao-1-3-1985",
    "note": "796 à 850 kg non confirmés (Ficha Completa : 789 à 820 kg) : case vidée"
+  }
+ },
+ "fer-luce": {
+  "couple": {
+   "v": "ok",
+   "url": "https://www.automobile-propre.com/voitures/ferrari-luce/",
+   "note": "990 Nm : la carte, Automobile Propre et AutoScout24 concordent",
+   "url2": "https://www.autoscout24.be/fr/informer/actualite/ferrari-luce-l-electrique-qui-casse-les-codes-de-maranello-au-marteau-pic-2026/"
   }
  }
 }
