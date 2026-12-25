@@ -625,6 +625,11 @@
    "v": "ok",
    "url": "",
    "note": "les bases ne connaissent qu'une partie des boîtes, ou classent robotisée, double embrayage et réducteur sous « automatique » ou « variation continue » ; rien ne contredit la carte"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/sf90-stradale",
+   "note": "Ferrari : 1 000 ch et rapport 1,57 kg/ch, soit 1 570 kg à sec"
   }
  },
  "fer-296": {
@@ -3743,6 +3748,14 @@
    ],
    "url": "https://www.auto-motor-und-sport.de/oldtimer/maserati-quattroporte-speed-luxus-exklusivitaet-und-stil/technische-daten/",
    "note": "214 km/h (auto motor und sport) ; 230 km/h (Wikipédia italienne)"
+  },
+  "poids": {
+   "v": [
+    1780,
+    1975
+   ],
+   "url": "https://www.maserati.com/sa/en/brand/maserati-classic-cars/quattroporte/quattroporte-iii",
+   "note": "maserati.com : 1 780 à 1 975 kg en ordre de marche"
   }
  },
  "it-bizzarrini": {
@@ -5962,6 +5975,98 @@
    ],
    "url": "https://www.ferrari.com/en-EN/auto/312-p",
    "note": "ferrari.com : 320 km/h (312 P de 1971) ; 350 gardé (doute)"
+  }
+ },
+ "fer-250tdf": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/250-gt-berlinetta",
+   "note": "Ferrari : 240 ch (fiche) et « environ 260 ch » (article Ferrari) ; fourchette confirmée"
+  }
+ },
+ "fer-d50": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-FR/history/garage/1955/d50",
+   "note": "265 ch confirmé par Ferrari"
+  }
+ },
+ "la-fulvia": {
+  "puissance": {
+   "v": "garde",
+   "url": "https://zeperfs.com/en/fiche10270-lancia-fulvia.htm",
+   "note": "seule la berline 87 ch (162 km/h) trouvée sur zeperfs : cases laissées vides"
+  }
+ },
+ "ms-eldorado": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.maserati.com/nz/en/news/finding-eldorado",
+   "note": "758 kg confirmé par deux pages Maserati"
+  }
+ },
+ "ms-qp6": {
+  "vmax": {
+   "v": [
+    240,
+    326
+   ],
+   "url": "https://www.maserati.com/kw/en/models/quattroporte/quattroporte-trofeo",
+   "note": "Maserati : 252 km/h (diesel) à 326 km/h (Trofeo 580 ch) ; la carte s'arrêtait à 307"
+  }
+ },
+ "ar-6c": {
+  "puissance": {
+   "v": [
+    44,
+    102
+   ],
+   "url": "https://www.museoalfaromeo.com/en-us/collezione/Pages/6C-1750-Gran-Sport.aspx",
+   "note": "Museo Alfa Romeo : 6C 1750 Gran Sport 102 ch ; la carte s'arrêtait à 84"
+  },
+  "vmax": {
+   "v": [
+    110,
+    170
+   ],
+   "url": "https://www.museoalfaromeo.com/en-us/collezione/Pages/6C-1750-Gran-Sport.aspx",
+   "note": "Museo Alfa Romeo : 145 à 170 km/h (6C 1750 GS), 155 km/h (6C 2500) ; 110 gardé"
+  },
+  "poids": {
+   "v": [
+    840,
+    1550
+   ],
+   "url": "https://www.museoalfaromeo.com/en-us/collezione/Pages/6C-2500-Sport-%E2%80%9CFreccia-d%E2%80%99Oro%E2%80%9D.aspx",
+   "note": "Museo Alfa Romeo : 840 kg (6C 1750 GS) à 1 550 kg (6C 2500 Freccia d'Oro)"
+  }
+ },
+ "ar-8c2300": {
+  "vmax": {
+   "v": [
+    170,
+    210
+   ],
+   "url": "https://www.museoalfaromeo.com/en-us/collezione/Pages/8C-2300-Monza.aspx",
+   "note": "Museo Alfa Romeo : 185 à 210 km/h (Monza) ; 170 gardé"
+  },
+  "poids": {
+   "v": [
+    920,
+    1260
+   ],
+   "url": "https://www.museoalfaromeo.com/en-us/collezione/Pages/8C-2300-Monza.aspx",
+   "note": "Museo Alfa Romeo : 920 kg (Monza), 1 000 kg (Le Mans, Mille Miglia)"
+  }
+ },
+ "ar-tipo33": {
+  "vmax": {
+   "v": [
+    260,
+    352
+   ],
+   "url": "https://www.museoalfaromeo.com/en-us/collezione/Pages/Tipo-33-SC-12-Turbo-.aspx",
+   "note": "Museo Alfa Romeo : 298 km/h (33/2 Daytona) à 352 km/h (33 SC 12 Turbo) ; 260 gardé"
   }
  }
 }
