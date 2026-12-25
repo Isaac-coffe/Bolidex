@@ -2849,6 +2849,18 @@
    "v": "ok",
    "url": "https://www.planeterenault.com/1-gamme/4-collection/1597-actualite-automobile/11720-chez-renault-quelques-echecs-au-milieu-gros-succes/",
    "note": "665 339 : planeterenault et la carte concordent"
+  },
+  "acc": {
+   "v": [
+    11.2
+   ],
+   "url": "https://www.auto-data.net/fr/renault-modus-phase-ii-1.2-tce-16v-100hp-29882",
+   "note": "11,2 s (1.2 TCe 100) : auto-data et la carte concordent ; 15,3 s non confirmé, retiré"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/renault-modus-phase-ii-1.2-tce-16v-100hp-29882",
+   "note": "107 et 200 Nm non confirmés (1.2 TCe : 145 Nm) : case vidée"
   }
  },
  "ren-clio4": {
@@ -5574,6 +5586,11 @@
    ],
    "url": "https://zeperfs.com/fiche5025-renault-espace-txe-quadra.htm",
    "note": "DIN : 1 195 kg (2000 TSE) à 1 290 kg (TXE Quadra) selon zeperfs"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/renault-espace-i-j11-13-phase-ii-1988-2.0i-txe-120hp-10516",
+   "note": "163 Nm non retrouvé (2.0i 120 ch : 168 Nm chez auto-data) : case vidée"
   }
  },
  "ren-super5": {
@@ -5789,6 +5806,11 @@
    "v": "vide",
    "url": "https://fr.motor1.com/news/819419/renault-laguna-2-histoire-25ans/",
    "note": "1 108 278 non confirmé (motor1 donne environ 1,05 million) : case vidée"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/fr/renault-laguna-ii-grandtour-1.6-i-16v-107hp-10307",
+   "note": "142 et 267 Nm non retrouvés (1.6 16V : 148 et 151 Nm chez zeperfs, ultimatespecs et auto-data) : case vidée"
   }
  },
  "cit-bxgti": {
@@ -6319,6 +6341,13 @@
    "v": "vide",
    "url": "https://EN.wikipedia.com/wiki/Renault_Twingo",
    "note": "2 600 000 non confirmé (2 478 648 au 30 juin 2007 en France, puis production en Colombie jusqu'en 2012 sans total) : case vidée"
+  },
+  "acc": {
+   "v": [
+    11.7
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/45507/Renault-Twingo-I-Ph2-12-16v-Expression.html",
+   "note": "11,7 s (1.2 16V) : ultimatespecs et la carte concordent ; 14,0 s non confirmé, retiré"
   }
  },
  "ren-megane1": {
@@ -6816,6 +6845,18 @@
    ],
    "url": "https://zeperfs.com/fiche13936-renault-fregate-transfluide.htm",
    "note": "la Frégate Transfluide pèse 1 391 kg DIN selon zeperfs"
+  },
+  "couple": {
+   "v": [
+    131
+   ],
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/18124/Renault-Fregate-.html",
+   "note": "131 Nm (Frégate 2.0 de 1951) : ultimatespecs et la carte concordent ; 169 Nm non retrouvé (zeperfs donne 168 Nm pour la Transfluide, écart au-delà de l'arrondi), retiré"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Renault/18124/Renault-Fregate-.html",
+   "note": "28,8 s est le 0 à 96 km/h (0-60 mph) chez ultimatespecs, pas le 0 à 100 : case vidée"
   }
  },
  "ren-espace3": {
