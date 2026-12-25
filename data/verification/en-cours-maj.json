@@ -974,6 +974,11 @@
    "url": "https://en.wikipedia.org/wiki/Fiat_520",
    "note": "6,8 L était la Superfiat ; la 520 de 1927 a 2 244 cm³ (Wikipédia anglais et Classic Trader)",
    "url2": "https://www.classic-trader.com/es/coches/buscar/fiat"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Fiat_520",
+   "note": "1 280 kg non confirmé (Wikipédia anglais : 1 850 kg pour la Superfiat V12, 1 250 kg pour la 520 de 1927 ; Conceptcarz : 1 250 kg) ; la carte mélange peut-être les deux modèles : case vidée"
   }
  },
  "fi-1900": {
@@ -1232,6 +1237,16 @@
    "v": "vide",
    "url": "https://EN.wikipedia.com/wiki/Delage_D6",
    "note": "150 km/h contredit (texte anglais : 135 à 140 km/h), aucune autre source trouvée : case vidée"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/w22231/delage-d6-70.aspx",
+   "note": "82 à 100 ch non confirmés (Wikipédia anglais : 75 hp ; Conceptcarz : 68 à 90 hp selon versions) : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/s15266/Delage-D6-70.aspx",
+   "note": "1 210 à 1 500 kg non confirmés (Conceptcarz : 1 580 et 1 678 kg pour des D6-70 carrossées) : case vidée"
   }
  },
  "fr-type235": {
@@ -4616,6 +4631,47 @@
    "v": "ok",
    "url": "https://supercarnostalgia.com/blog/bizzarrini-p538",
    "note": "950 kg : la carte et Supercar Nostalgia (poids annoncé par Bizzarrini) concordent"
+  }
+ },
+ "ar-182": {
+  "couple": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_182",
+   "note": "343 Nm : la carte (Wikipédia allemand) et Wikipédia anglais concordent"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_182",
+   "note": "585 kg : la carte (Wikipédia allemand) et Wikipédia anglais concordent"
+  }
+ },
+ "it-alfaromeo183t": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_183T",
+   "note": "558 kg : seule la source de la carte (Wikipédia anglais) et ses copies le donnent : case vidée"
+  }
+ },
+ "it-alfaromeo185t": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_185T",
+   "note": "550 kg : seule la source de la carte (Wikipédia anglais) le donne : case vidée"
+  }
+ },
+ "ar-12c": {
+  "puissance": {
+   "v": [
+    370
+   ],
+   "url": "https://www.historicautopro.com/1936-alfa-romeo-tipo-12c",
+   "note": "seul 370 ch est confirmé (Historic Auto Pro : 370 bhp pour la 12C-36) ; 360 ch non confirmé"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_12C",
+   "note": "290 à 311 km/h : la carte (Wikipédia allemand) et Wikipédia anglais (290 km/h pour la 12C-36, 310 km/h pour la 12C-37) concordent à une unité près ; Historic Auto Pro donne aussi 290 km/h",
+   "url2": "https://www.historicautopro.com/1936-alfa-romeo-tipo-12c"
   }
  }
 }
