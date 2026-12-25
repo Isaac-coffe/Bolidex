@@ -386,13 +386,18 @@
  "fer-330p4": {
   "puissance": {
    "v": "ok",
-   "url": "data/confirmations/ferrari.json",
-   "note": "le 310 de Wikipédia anglaise est en kW (= 421 ch)"
+   "url": "https://www.ferrari.com/en-EN/auto/330-p4",
+   "note": "450 ch selon Ferrari"
   },
   "prod": {
    "v": "garde",
    "url": "data/confirmations/ferrari.json",
    "note": "3 neuves et une 330 P3 transformée : 4 selon Wikipédia anglaise"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/330-p4",
+   "note": "320 km/h selon Ferrari"
   }
  },
  "fer-dino246": {
@@ -2477,6 +2482,50 @@
    "v": "ok",
    "url": "https://www.ferrari.com/en-EN/formula1/158-f1",
    "note": "210 ch selon Ferrari"
+  }
+ },
+ "fer-296gt3": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-US/history/garage/2022/296-gt3",
+   "note": "600 ch selon Ferrari"
+  },
+  "couple": {
+   "v": [
+    712
+   ],
+   "url": "https://www.ferrari.com/en-US/history/garage/2022/296-gt3",
+   "note": "712 Nm selon Ferrari (deux pages)"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-LT/competizioni-gt/296-gt3",
+   "note": "1 250 kg sans carburant ni pilote selon Ferrari"
+  }
+ },
+ "fer-488gte": {
+  "puissance": {
+   "v": [
+    600,
+    608
+   ],
+   "url": "https://www.ferrari.com/en-EN/auto/488-gte",
+   "note": "« environ 600 ch », bridé par la balance de performance, selon Ferrari"
+  },
+  "poids": {
+   "v": "ok",
+   "url": "https://www.ferrari.com/en-EN/auto/488-gte",
+   "note": "1 245 kg selon Ferrari"
+  }
+ },
+ "fer-312t": {
+  "poids": {
+   "v": [
+    575,
+    595
+   ],
+   "url": "https://www.ferrari.com/en-EN/formula1/312-t",
+   "note": "575 kg avec les liquides selon Ferrari ; 595 kg selon la source de la carte"
   }
  }
 }
