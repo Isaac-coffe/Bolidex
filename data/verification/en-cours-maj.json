@@ -1666,6 +1666,11 @@
    "v": "vide",
    "url": "https://www.caradisiac.com/Tous-les-modeles-50100.htm",
    "note": "130 km/h contredit (texte anglais : 135 à 145 km/h), aucune autre source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Suprastella",
+   "note": "1 900 kg : aucune deuxième source trouvée : case vidée"
   }
  },
  "fer-250gtboanoellena": {
@@ -5290,6 +5295,43 @@
    "v": "vide",
    "url": "https://wiki.riteme.site/wiki/Porsche_934/5",
    "note": "900 kg : seule la source de la carte (Wikipédia anglais) et ses copies le donnent : case vidée"
+  }
+ },
+ "po-type754t7": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.motorious.com/articles/highlights/the-porsche-754-t7-prototype-is-the-911s-missing-link/",
+   "note": "130 ch : la carte et Motorious (environ 130 hp avec le 4 cylindres de la 356 Carrera 2) concordent"
+  }
+ },
+ "ar-caimano": {
+  "prod": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/em-en/alfa-romeo/press/alfa-romeo-at-the-bremen-classic-motor-show",
+   "note": "1 exemplaire : la carte et Alfa Romeo (officiel : seul exemplaire, au Musée Alfa Romeo) concordent"
+  }
+ },
+ "fi-12hp": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/Tous-les-modeles-50065.htm",
+   "note": "16 à 28 ch : la carte, Caradisiac (16 ch) et Motor Car History (28 bhp) concordent",
+   "url2": "https://www.motor-car.net/fiat/item/21561-fiat-12-hp"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.kfz-tech.de/Engl\\Hersteller/Fiat/Fiat12HP1901.htm",
+   "note": "70 à 90 km/h : la carte, Kfz-tech (70 km/h en 1901, 90 km/h en 1902) et Motor Car History (90 km/h) concordent",
+   "url2": "https://www.motor-car.net/fiat/item/21561-fiat-12-hp"
+  }
+ },
+ "ren-nervastella": {
+  "vmax": {
+   "v": [
+    125
+   ],
+   "url": "https://theoriginals.renault.com/en/nervastella-binder",
+   "note": "seul 125 km/h est confirmé (Renault officiel) ; 145 km/h non confirmé"
   }
  }
 }
