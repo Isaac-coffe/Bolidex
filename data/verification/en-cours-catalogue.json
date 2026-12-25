@@ -167,6 +167,11 @@
    ],
    "url": "https://newsroom.bugatti.com/en/press-releases/bugatti-heritage-a-year-of-records",
    "note": "Bugatti : environ 250 ch, jusqu'à 380 ch selon les versions du moteur (élargi sur décision d'Isaac)"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://bugatti.com/en/classic-icons/historic-models",
+   "note": "7 non confirmé : Bugatti (officiel) donne 12 châssis et 8 moteurs : case vidée"
   }
  },
  "bug-noire": {
@@ -179,6 +184,11 @@
    "v": "garde",
    "url": "",
    "note": "même moteur que la Chiron (1 600 Nm), mais aucune source propre à la Voiture Noire trouvée"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.bugatti.com/fr/models/tourbillon",
+   "note": "2,0 à 4,0 s : aucune deuxième source trouvée : case vidée"
   }
  },
  "cit-petiterosalie": {
@@ -380,6 +390,18 @@
    "v": "ok",
    "url": "https://zeperfs.com/fiche10642-ds-4-bluehdi.htm",
    "note": "203 km/h (BlueHDi 130) à 235 km/h (PureTech 225) selon zeperfs"
+  },
+  "couple": {
+   "v": [
+    160
+   ],
+   "url": "https://en.wikipedia.org/wiki/DS_4",
+   "note": "160 Nm : la carte et un autre Wikipédia concordent ; 340 Nm non retrouvé (officiel et auto-data : 230, 300, 360 Nm), retiré"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/ds-4-ii-1.6-puretech-225hp-e-tense-automatic-43474",
+   "note": "7,9 et 11,3 s non confirmés (auto-data : 7,7 s pour l'E-Tense 225) : case vidée"
   }
  },
  "fer-125s": {
@@ -1957,6 +1979,16 @@
    ],
    "url": "https://zeperfs.com/fiche10701-simca-vedette-v8.htm",
    "note": "1 152 kg à sec (zeperfs) ; 1 300 kg pour la Présidence (lautomobileancienne.com)"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-swiat.pl/klasyki/oldtimer/simca-13001500-wyrafinowany-styl-dla-kazdego/tg4ccle",
+   "note": "150 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.wikipedia.org/wiki/Simca_Vedette",
+   "note": "166 896 non confirmé (autres Wikipédia : 105 060 et 61 836) : case vidée"
   }
  },
  "fr-simca1000": {
@@ -3624,6 +3656,11 @@
    "v": "garde",
    "url": "https://allcarcentral.com/Bugatti_1950-1969.html",
    "note": "environ 1 450 kg carrossée selon Bugatti (cité par allcarcentral), contre 1 750 kg sur la carte"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.techno-science.net/fr/definitions/liste-des-modeles-de-bugatti",
+   "note": "540 Nm : aucune deuxième source trouvée : case vidée"
   }
  },
  "bug-galibier": {
@@ -3631,6 +3668,16 @@
    "v": "garde",
    "url": "https://openers.jp/en/car/7489",
    "note": "2,5 s annoncés (openers.jp) contre 2,7 s sur la carte"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/Bugatti_16C_Galibier",
+   "note": "1 200 Nm : aucune deuxième source trouvée : case vidée"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://fr.motor1.com/news/786832/berline-oubli%C3%A9e-bugatti-moteur-w16/",
+   "note": "2 100 kg : motor1 dit que le poids exact reste inconnu : case vidée"
   }
  },
  "alp-a110r": {
@@ -5952,6 +5999,11 @@
    ],
    "url": "https://louwmanmuseum.nl/?p=3640",
    "note": "première voiture de série à 160 km/h (Louwman Museum) ; 170 km/h (conceptcarz, techno-science) ; près de 180 km/h (Wikipédia anglaise)"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://bugatti.com/en/classic-icons/historic-models",
+   "note": "1 100 kg non confirmé (autres Wikipédia : 1 025 à 1 050 kg) : case vidée"
   }
  },
  "bug-type51": {
@@ -5962,6 +6014,12 @@
    ],
    "url": "https://en.wikipedia.org/wiki/Bugatti_Type_51",
    "note": "750 à 850 kg (Wikipédia anglaise) ; environ 750 kg (conceptcarz) ; la carte disait 780"
+  },
+  "vmax": {
+   "v": "ok",
+   "url": "https://www.kfz-tech.de/Engl/Hersteller/Bugatti/Bugatti51A.htm",
+   "note": "230 km/h : kfz-tech et conceptcarz concordent",
+   "url2": "https://www.conceptcarz.com/z19881/news.aspx"
   }
  },
  "fer-bb": {
@@ -10830,6 +10888,11 @@
    "v": "ok",
    "url": "https://it.wikipedia.org/wiki/Bugatti_Tipo_251",
    "note": "230 : la carte et une autre source indépendante (tableau Wikipédia it) concordent"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.com/wiki/Bugatti_Type_29",
+   "note": "2 exemplaires : aucune deuxième source trouvée : case vidée"
   }
  },
  "cit-typea": {
@@ -10972,6 +11035,59 @@
    ],
    "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_BX",
    "note": "1,9 l : la carte et deux autres Wikipédia concordent ; 1,1 l non confirmé, retiré"
+  }
+ },
+ "ds-fe": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://www.media.stellantis.com/em-en/ds/press/records-in-formula-e-and-new-developments-for-ds-automobiles",
+   "note": "250 kW (340 ch) : communiqué officiel Stellantis (338 ch dans un autre communiqué : simple écart de conversion)"
+  }
+ },
+ "bug-type41": {
+  "prod": {
+   "v": "ok",
+   "url": "https://newsroom.bugatti.com/api/fr/communiques-de-presse/pdf/la-l-gendaire-bugatti-royale-type-41-un-v-hicule-con-u-pour-les-rois",
+   "note": "6 exemplaires : communiqué officiel Bugatti"
+  }
+ },
+ "bug-type32": {
+  "puissance": {
+   "v": "ok",
+   "url": "https://en.wikipedia.org/wiki/Bugatti_Type_32",
+   "note": "90 ch : la carte (Wikipédia français) et Wikipédia anglais concordent"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.supercars.net/blog/?p=342891",
+   "note": "162 et 187 km/h non confirmés (supercars.net : 189,9 km/h) : case vidée"
+  }
+ },
+ "bug-57tank": {
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.conceptcarz.com/w15565/bugatti-type-57g.aspx",
+   "note": "170 ch non confirmé (conceptcarz : environ 200 ch) : case vidée"
+  }
+ },
+ "bug-type13": {
+  "vmax": {
+   "v": "vide",
+   "url": "https://Www.Wikipedia.org/wiki/Bugatti_Type_17",
+   "note": "100 km/h non confirmé (autres Wikipédia : 90 à 125 km/h) : case vidée"
+  }
+ },
+ "fr-simcaabarth": {
+  "poids": {
+   "v": "ok",
+   "url": "https://www.caradisiac.com/Miniature-1-43eme-SIMCA-ABARTH-coupe-25627.htm",
+   "note": "635 kg : Caradisiac et Ultimate Specs concordent",
+   "url2": "https://www.ultimatespecs.com/es/car-specs/Abarth/16114/Abarth-Simca-1300-GT-Coupe.html"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/es/car-specs/Abarth/16114/Abarth-Simca-1300-GT-Coupe.html",
+   "note": "131 Nm : aucune deuxième source trouvée : case vidée"
   }
  }
 }
