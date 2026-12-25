@@ -333,16 +333,16 @@
  },
  "fer-250lusso": {
   "couple": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "désaccord : 255 Nm selon Wikipédia française ; non tranché"
+   "v": "ok",
+   "url": "https://www.classic-trader.com/en/magazine/ferrari-250-gt-berlinetta-lusso-the-best-of-both-worlds",
+   "note": "242 Nm (classic-trader, Wikipédia anglaise) ; 255 Nm ailleurs"
   }
  },
  "fer-250lm": {
   "couple": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "désaccord : 314 Nm (tableau allemand) ; non tranché"
+   "v": "ok",
+   "url": "https://www.conceptcarz.com/s11439/news.aspx",
+   "note": "295 Nm (conceptcarz), 294 Nm (ultimatecarpage) ; 314 Nm pour certaines versions (mitorosso)"
   }
  },
  "fer-275gtb": {
@@ -408,16 +408,18 @@
  },
  "fer-testarossa": {
   "prod": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "7 177 Testarossa seules ; 9 957 avec 512 TR et F512 M ; non tranché"
+   "v": 7177,
+   "url": "https://ferrari.com/en-GB/auto/testarossa",
+   "note": "7 177 Testarossa (Ferrari, hagerty, conceptcarz) ; 9 957 comptait aussi les 512 TR et F512 M, qui auront leur propre carte"
   }
  },
  "fer-360": {
   "prod": {
-   "v": "garde",
-   "url": "data/confirmations/ferrari.json",
-   "note": "16 244 à 17 500 toutes versions ; 8 800 le coupé seul ; non tranché"
+   "v": [
+    8761
+   ],
+   "url": "https://www.ferrarichat.com/forum/threads/ferrari-quick-reference-models-production-s.133347",
+   "note": "8 761 coupés Modena, 7 483 Spider et 1 274 Challenge Stradale (ferrarichat) ; 16 244 à 17 500 toutes versions"
   }
  },
  "fer-f2004": {
