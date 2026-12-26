@@ -4529,45 +4529,6 @@
    "avis": []
   }
  },
- "fer-250p2": {
-  "liste": "ferrari-maj",
-  "nom": "Ferrari 250P",
-  "puissance": {
-   "valeur": [
-    310
-   ],
-   "source_carte": "https://de.wikipedia.org/wiki/Ferrari_250P",
-   "statut": "partiel",
-   "avis": [
-    {
-     "source": "texte it",
-     "url": "https://it.wikipedia.org/wiki/Ferrari_250_P",
-     "valeur": [
-      310.0,
-      370.0
-     ],
-     "accord": "partiel",
-     "registre": false
-    }
-   ]
-  },
-  "vmax": {
-   "valeur": [
-    270
-   ],
-   "source_carte": "https://de.wikipedia.org/wiki/Ferrari_250P",
-   "statut": "source unique",
-   "avis": []
-  },
-  "poids": {
-   "valeur": [
-    760
-   ],
-   "source_carte": "https://de.wikipedia.org/wiki/Ferrari_250P",
-   "statut": "source unique",
-   "avis": []
-  }
- },
  "fer-500tr": {
   "liste": "ferrari-maj",
   "nom": "Ferrari 500TR",
@@ -5257,66 +5218,6 @@
      "registre": false
     }
    ]
-  }
- },
- "fer-250gtberlinettaswb": {
-  "liste": "ferrari-maj",
-  "nom": "Ferrari 250 GT Berlinetta SWB",
-  "puissance": {
-   "valeur": [
-    270
-   ],
-   "source_carte": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
-   "statut": "partiel",
-   "avis": [
-    {
-     "source": "texte it",
-     "url": "https://it.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_passo_corto",
-     "valeur": [
-      280.0,
-      280.0
-     ],
-     "accord": "contredit",
-     "registre": false
-    },
-    {
-     "source": "texte fr",
-     "url": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
-     "valeur": [
-      270.0,
-      280.0
-     ],
-     "accord": "partiel",
-     "registre": false
-    }
-   ]
-  },
-  "vmax": {
-   "valeur": [
-    250
-   ],
-   "source_carte": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
-   "statut": "contredit",
-   "avis": [
-    {
-     "source": "texte it",
-     "url": "https://it.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_passo_corto",
-     "valeur": [
-      270.0,
-      270.0
-     ],
-     "accord": "contredit",
-     "registre": false
-    }
-   ]
-  },
-  "acc": {
-   "valeur": [
-    5.2
-   ],
-   "source_carte": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
-   "statut": "source unique",
-   "avis": []
   }
  },
  "fer-dino246gtgts": {
@@ -17849,16 +17750,6 @@
     285
    ],
    "source_carte": "https://fr.wikipedia.org/wiki/Maserati_Chicane",
-   "statut": "source unique",
-   "avis": []
-  }
- },
- "ms-chubasco2": {
-  "liste": "maserati-maj",
-  "nom": "Maserati Chubasco",
-  "prod": {
-   "valeur": 1,
-   "source_carte": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
    "statut": "source unique",
    "avis": []
   }

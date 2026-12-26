@@ -14337,7 +14337,7 @@
     "boite": "Manuelle 4 rapports",
     "wiki_fr": "Ferrari 250 GT SWB",
     "wiki_en": "Ferrari 250 GT SWB",
-    "wikidata": "",
+    "wikidata": "Q3069662",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_SWB_(1962)_(52569609412).jpg",
@@ -14353,7 +14353,8 @@
       "vmax": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
       "acc": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
       "poids": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
-      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_SWB"
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_SWB",
+      "wikidata": "https://www.wikidata.org/wiki/Q3069662"
     },
     "rar_algo": "rare",
     "scoreRarete": {
@@ -14387,7 +14388,8 @@
     "info": "Stirling Moss a gagné le Tourist Trophy deux années de suite avec une 250 SWB, en 1960 et 1961.",
     "rar_fige": true,
     "photo_validee": true,
-    "validee": true
+    "validee": true,
+    "doute": "Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte fer-250gtberlinettaswb était un doublon et a été retirée ; repris : wikidata ; à vérifier, valeurs différentes : wiki_fr \"Ferrari 250 GT Berlinetta SWB\" dans la carte retirée ; puissance [280] dans la carte retirée ; prod 167 dans la carte retirée ; moteur \"V12 60°, 24s\" dans la carte retirée. Doute de fer-250gtberlinettaswb : Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [5.2] retiré (5,2 s non confirmé (Italpassion : 6 s) : case vidée) ; puissance : [270] → [280] (270 ch contredit : l'ADAC, Italpassion et Ultimate Specs donnent 280 ch) ; vmax [250] retiré (250 km/h contredit (Ultimate Specs : 268 km/h ; article italien : 270 km/h) : case vidée)."
   },
   {
     "id": "fer-250gte",
@@ -14897,9 +14899,13 @@
       310
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      290
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      760
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -14909,7 +14915,7 @@
     "boite": "Manuelle 5 rapports",
     "wiki_fr": "Ferrari 250 P",
     "wiki_en": "Ferrari 250 P",
-    "wikidata": "",
+    "wikidata": "Q1407626",
     "sources": {
       "logo": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
       "image": "https://commons.wikimedia.org/wiki/File:1963_Ferrari_250_P_Simeone_(50144775837).png",
@@ -14921,7 +14927,13 @@
       "puissance": "https://en.wikipedia.org/wiki/Ferrari_250_P",
       "histo": "https://en.wikipedia.org/wiki/Ferrari_250_P",
       "info": "https://en.wikipedia.org/wiki/Ferrari_250_P",
-      "puissance.recoupement": "https://www.ferrari.com/en-EN/auto/250-p"
+      "puissance.recoupement": "https://www.ferrari.com/en-EN/auto/250-p",
+      "wikidata": "https://www.wikidata.org/wiki/Q1407626",
+      "poids": "https://de.wikipedia.org/wiki/Ferrari_250P",
+      "poids.recoupement": "https://www.ultimatespecs.com/car-specs/Ferrari/137999/Ferrari-250-P.html",
+      "poids.recoupement2": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-250-p",
+      "vmax": "https://www.ultimatespecs.com/car-specs/Ferrari/137999/Ferrari-250-P.html",
+      "vmax.recoupement": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-250-p"
     },
     "rar_algo": "leg",
     "scoreRarete": {
@@ -14956,7 +14968,7 @@
     "rar_fige": true,
     "photo_validee": true,
     "validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [820] retiré (820 kg : aucune deuxième source trouvée : case vidée) ; prod 4 retiré (4 exemplaires : aucune deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [820] retiré (820 kg : aucune deuxième source trouvée : case vidée) ; prod 4 retiré (4 exemplaires : aucune deuxième source trouvée : case vidée). Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte fer-250p2 était un doublon et a été retirée ; repris : wikidata, poids, vmax. Doute de fer-250p2 : Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : vmax : [270] → [290] (corrigé : Ultimate Specs et S Brace Engineering donnent tous deux 290 km/h (la carte disait 270))."
   },
   {
     "id": "fer-158f1",
@@ -54562,61 +54574,6 @@
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax [160] gardé sans deuxième source sûre (désaccord : 120–130 km/h (textes anglais et italien) ; non tranché)."
   },
   {
-    "id": "fr-delage15s8",
-    "marque": "Delage",
-    "pays": "France",
-    "nom": "15 S8",
-    "modele": "15 S8",
-    "code": "15 S8",
-    "debut": 1926,
-    "fin": "",
-    "cat": "Course",
-    "carro": "Monoplace",
-    "course": "Formule 1",
-    "etiq": [],
-    "energie": "Essence",
-    "sil": "proto",
-    "liste": "france",
-    "rar": "leg",
-    "verifie": false,
-    "puissance": [
-      170
-    ],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
-    "prod": null,
-    "prodTxt": "",
-    "prodApprox": false,
-    "moteur": "8 cylindres en ligne 1,5 L compresseur",
-    "position": "Avant",
-    "trans": "Propulsion",
-    "boite": "",
-    "wiki_fr": "Delage 15 S8",
-    "wiki_en": "Delage 15 S8",
-    "wikidata": "",
-    "histo": "La 15 S8 est la voiture de Grand Prix de Delage de 1926-1927. Son huit cylindres de 1,5 litre tourne à 8 000 tours par minute. En 1927, Robert Benoist remporte avec elle tous les Grands Prix du championnat du monde des constructeurs.",
-    "info": "Delage est devenu champion du monde des constructeurs en 1927.",
-    "image": "",
-    "sources": {
-      "position": "https://fr.wikipedia.org/wiki/Delage_15_S8",
-      "trans": "https://fr.wikipedia.org/wiki/Delage_15_S8",
-      "moteur": "https://fr.wikipedia.org/wiki/Delage_15_S8",
-      "puissance": "https://fr.wikipedia.org/wiki/Delage_15_S8",
-      "histo": "https://fr.wikipedia.org/wiki/Delage_15_S8",
-      "info": "https://fr.wikipedia.org/wiki/Delage_15_S8",
-      "puissance.recoupement": "https://www.supercars.net/blog/delage-15-s8-2",
-      "puissance.recoupement2": "https://goldenera.fi/c6.htm"
-    },
-    "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ».",
-    "scoreRarete": {
-      "score": 61.0,
-      "detail": "production estimée (type), notoriété inconnue"
-    },
-    "rar_algo": "leg"
-  },
-  {
     "id": "fr-delahaye135",
     "marque": "Delahaye",
     "pays": "France",
@@ -65454,7 +65411,7 @@
     "modele": "Chubasco",
     "code": "Chubasco",
     "debut": 1990,
-    "fin": "",
+    "fin": 1990,
     "cat": "Concept",
     "carro": "Coupé",
     "course": "",
@@ -65471,7 +65428,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V8 biturbo 3,2 L",
@@ -65480,7 +65437,7 @@
     "boite": "Manuelle 6 rapports",
     "wiki_fr": "Maserati Chubasco",
     "wiki_en": "Maserati Chubasco",
-    "wikidata": "",
+    "wikidata": "Q50397754",
     "histo": "Prototype de supercar dessiné par Marcello Gandini et présenté en décembre 1990. Son V8 biturbo de 3,2 litres, dérivé de celui de la Shamal, devait donner 430 ch. Le projet a été abandonné car la voiture aurait coûté trop cher à produire.",
     "info": "Son châssis a servi de base à la Maserati Barchetta de course. L'unique prototype est exposé au musée Panini, à Modène.",
     "image": "images/voitures/maserati/ms-chubasco.jpg",
@@ -65492,7 +65449,11 @@
       "position": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
       "boite": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
       "histo": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
-      "info": "https://it.wikipedia.org/wiki/Maserati_Chubasco"
+      "info": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "fin": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "wikidata": "https://www.wikidata.org/wiki/Q50397754",
+      "prod": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
+      "prod.recoupement": "https://supercarnostalgia.com/blog/maserati-chubasco"
     },
     "credit_image": {
       "auteur": "Arnaud 25",
@@ -65504,7 +65465,7 @@
     "empreinte_photo": "983b9dfa66f0b1f2",
     "photo_preparee": "Collection Panini Maserati 0088.JPG",
     "note_photo": 87,
-    "doute": "Prototype qui n'a jamais été produit ; l'article ne dit pas s'il a roulé. Recoupement du 25/12/2026 (Claude, IA) : prod 1 retiré (1 exemplaire : aucune deuxième source trouvée : case vidée)."
+    "doute": "Prototype qui n'a jamais été produit ; l'article ne dit pas s'il a roulé. Recoupement du 25/12/2026 (Claude, IA) : prod 1 retiré (1 exemplaire : aucune deuxième source trouvée : case vidée). Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte ms-chubasco2 était un doublon et a été retirée ; repris : fin, wikidata, prod ; à vérifier, valeurs différentes : debut 1950 dans la carte retirée. Doute de ms-chubasco2 : Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier."
   },
   {
     "id": "ms-barchetta",
@@ -82927,52 +82888,6 @@
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 301300 : deuxième source non trouvée (désaccord : motor1 parle de moins de 70 000 Bianchina vendues ; 301 300 non recoupé) ; puissance [20, 25] → [15, 22] : 15 ch (1957) à 21-22 ch (Special et Panoramica), Wikipédia et motor-car. Recoupement du 25/12/2026 (Claude, IA) : couple [28, 35] retiré (28 à 35 Nm : aucune deuxième source trouvée : case vidée) ; vmax [95, 105] retiré (95 à 105 km/h : aucune deuxième source trouvée : case vidée)."
   },
   {
-    "id": "it-abarth1000",
-    "marque": "Abarth",
-    "pays": "Italie",
-    "nom": "1000 Bialbero",
-    "modele": "1000 Bialbero",
-    "code": "1000 Bialbero",
-    "debut": 1960,
-    "fin": "",
-    "cat": "Course",
-    "carro": "Coupé",
-    "course": "GT/Endurance",
-    "etiq": [],
-    "energie": "Essence",
-    "sil": "sport",
-    "liste": "italie",
-    "rar": "com",
-    "verifie": false,
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": [],
-    "prod": null,
-    "prodTxt": "",
-    "prodApprox": false,
-    "moteur": "4 cylindres en ligne 982 cm³",
-    "position": "Arrière",
-    "trans": "",
-    "boite": "Manuelle 5 rapports",
-    "wiki_fr": "Abarth 1000 Bialbero",
-    "wiki_en": "Abarth 1000 Bialbero",
-    "wikidata": "",
-    "histo": "Petite sportive de course construite par Abarth de 1960 à 1966, avec un moteur arrière à double arbre à cames (« bialbero ») de 982 cm³. Sa première carrosserie, dessinée par Zagato, a reçu le Compas d'or du design.",
-    "info": "En 1962, elle remporte les 500 km du Nürburgring et la division jusqu'à un litre du championnat international des voitures de grand tourisme.",
-    "image": "",
-    "sources": {
-      "wiki_en": "https://fr.wikipedia.org/wiki/Abarth_1000_Bialbero",
-      "moteur": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
-      "position": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
-      "boite": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
-      "histo": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
-      "info": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero"
-    },
-    "doute": "Puissance, vitesse et poids manquent : aucune source de bon niveau trouvée pour l'instant."
-  },
-  {
     "id": "it-950spider",
     "marque": "Innocenti",
     "pays": "Italie",
@@ -94777,17 +94692,17 @@
     "debut": 1926,
     "fin": 1927,
     "cat": "Avant-guerre",
-    "carro": "",
-    "course": "",
-    "energie": "",
+    "carro": "Monoplace",
+    "course": "Formule 1",
+    "energie": "Essence",
     "etiq": [],
     "sil": "vintage",
     "wikidata": "Q10467805",
     "wiki_fr": "Delage 155B",
-    "wiki_en": "",
+    "wiki_en": "Delage 15 S8",
     "liste": "france-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte fr-delage15s8 était un doublon et a été retirée ; repris : carro, course, energie, wiki_en, histo, info ; à vérifier, valeurs différentes : moteur \"8 cylindres en ligne 1,5 L compresseur\" dans la carte retirée ; wiki_fr \"Delage 15 S8\" dans la carte retirée. Doute de fr-delage15s8 : Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ».",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q10467805",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q10467805",
@@ -94808,7 +94723,9 @@
       "poids.recoupement": "https://www.supercars.net/blog/delage-15-s8",
       "puissance.recoupement": "https://museum.revsinstitute.org/?p=645",
       "puissance.recoupement2": "https://www.supercars.net/blog/delage-15-s8-2",
-      "vmax.recoupement": "https://www.supercars.net/blog/delage-15-s8"
+      "vmax.recoupement": "https://www.supercars.net/blog/delage-15-s8",
+      "histo": "https://fr.wikipedia.org/wiki/Delage_15_S8",
+      "info": "https://fr.wikipedia.org/wiki/Delage_15_S8"
     },
     "scoreRarete": {
       "langues": 3,
@@ -94845,7 +94762,9 @@
     "prodTxt": "",
     "moteur": "8 cylindres en ligne 2ACT compressé",
     "trans": "Propulsion",
-    "boite": "Manuelle 5 rapports"
+    "boite": "Manuelle 5 rapports",
+    "histo": "La 15 S8 est la voiture de Grand Prix de Delage de 1926-1927. Son huit cylindres de 1,5 litre tourne à 8 000 tours par minute. En 1927, Robert Benoist remporte avec elle tous les Grands Prix du championnat du monde des constructeurs.",
+    "info": "Delage est devenu champion du monde des constructeurs en 1927."
   },
   {
     "id": "fr-di",
@@ -130297,71 +130216,6 @@
     "moteur": "V12 à 60°"
   },
   {
-    "id": "fer-250p2",
-    "nom": "250P",
-    "marque": "Ferrari",
-    "modele": "250P",
-    "pays": "Italie",
-    "debut": "",
-    "fin": "",
-    "cat": "Supercar",
-    "carro": "",
-    "course": "",
-    "energie": "",
-    "etiq": [],
-    "sil": "sport",
-    "wikidata": "Q1407626",
-    "wiki_fr": "",
-    "wiki_en": "",
-    "liste": "ferrari-maj",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : vmax : [270] → [290] (corrigé : Ultimate Specs et S Brace Engineering donnent tous deux 290 km/h (la carte disait 270)).",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q1407626",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1407626",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, it",
-      "image": "https://commons.wikimedia.org/wiki/File:1964_Ferrari_275_P_front_side.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:1964_Ferrari_275_P_front_side.jpg",
-      "puissance": "https://de.wikipedia.org/wiki/Ferrari_250P",
-      "poids": "https://de.wikipedia.org/wiki/Ferrari_250P",
-      "vmax": "https://www.ultimatespecs.com/car-specs/Ferrari/137999/Ferrari-250-P.html",
-      "poids.recoupement": "https://www.ultimatespecs.com/car-specs/Ferrari/137999/Ferrari-250-P.html",
-      "poids.recoupement2": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-250-p",
-      "puissance.recoupement": "https://it.wikipedia.org/wiki/Ferrari_250_P",
-      "vmax.recoupement": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-250-p"
-    },
-    "scoreRarete": {
-      "langues": 2,
-      "vuesAn": 5524
-    },
-    "logo_texte": "images/logos/ferrari-texte.svg",
-    "credit_logo_texte": {
-      "auteur": "Ferrari",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg"
-    },
-    "image": "images/voitures/ferrari-maj/fer-250p2.jpg",
-    "credit_image": {
-      "auteur": "pelican-actor",
-      "licence": "CC BY 2.0",
-      "lien": "https://commons.wikimedia.org/wiki/File:1964_Ferrari_275_P_front_side.jpg"
-    },
-    "image_a_verifier": true,
-    "image_choix": "auto",
-    "empreinte_photo": "040218c5472c1c36",
-    "photo_preparee": "1964 Ferrari 275 P front side.jpg",
-    "note_photo": 100,
-    "puissance": [
-      310
-    ],
-    "poids": [
-      760
-    ],
-    "vmax": [
-      290
-    ]
-  },
-  {
     "id": "fer-500tr",
     "nom": "500TR",
     "marque": "Ferrari",
@@ -132839,76 +132693,6 @@
     "photo_preparee": "Ferrari 340 Mexico Vignale Berlinetta (55046431354).jpg",
     "note_photo": 93,
     "trans": "Propulsion"
-  },
-  {
-    "id": "fer-250gtberlinettaswb",
-    "nom": "250 GT Berlinetta SWB",
-    "marque": "Ferrari",
-    "modele": "250 GT Berlinetta SWB",
-    "pays": "Italie",
-    "debut": "",
-    "fin": 1962,
-    "cat": "Supercar",
-    "carro": "",
-    "course": "",
-    "energie": "",
-    "etiq": [],
-    "sil": "sport",
-    "wikidata": "Q3069662",
-    "wiki_fr": "Ferrari 250 GT Berlinetta SWB",
-    "wiki_en": "",
-    "liste": "ferrari-maj",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [5.2] retiré (5,2 s non confirmé (Italpassion : 6 s) : case vidée) ; puissance : [270] → [280] (270 ch contredit : l'ADAC, Italpassion et Ultimate Specs donnent 280 ch) ; vmax [250] retiré (250 km/h contredit (Ultimate Specs : 268 km/h ; article italien : 270 km/h) : case vidée).",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q3069662",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3069662",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it, ja, ru, sv",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Ferrari_250_GT_Berlinetta_SWB/monthly/20251201/20261130",
-      "image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_SWB_(29751931213).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_SWB_(29751931213).jpg",
-      "fin": "https://it.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_passo_corto",
-      "poids": "https://it.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_passo_corto",
-      "puissance": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ferrari/250-gt-berlinetta-swb/1generation/350463/",
-      "prod": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
-      "puissance.recoupement": "https://www.italpassion.fr/it/auto/ferrari-250/"
-    },
-    "scoreRarete": {
-      "langues": 6,
-      "vuesAn": 33056,
-      "vues12m": 5958
-    },
-    "logo_texte": "images/logos/ferrari-texte.svg",
-    "credit_logo_texte": {
-      "auteur": "Ferrari",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg"
-    },
-    "image": "images/voitures/ferrari-maj/fer-250gtberlinettaswb.jpg",
-    "credit_image": {
-      "auteur": "Alexandre Prévot from Nancy, France",
-      "licence": "CC BY-SA 2.0",
-      "lien": "https://commons.wikimedia.org/wiki/File:Ferrari_250_GT_Berlinetta_SWB_(29751931213).jpg"
-    },
-    "image_a_verifier": true,
-    "image_choix": "auto",
-    "empreinte_photo": "c4f2e0e2839b47c6",
-    "photo_preparee": "Ferrari 250 GT Berlinetta SWB (29751931213).jpg",
-    "note_photo": 97,
-    "poids": [
-      960
-    ],
-    "puissance": [
-      280
-    ],
-    "vmax": [],
-    "acc": [],
-    "prod": 167,
-    "prodTxt": "",
-    "moteur": "V12 60°, 24s",
-    "boite": "Manuelle 4 rapports"
   },
   {
     "id": "fer-dino246gtgts",
@@ -143353,24 +143137,29 @@
     "debut": 1960,
     "fin": 1964,
     "cat": "Sportive",
-    "carro": "",
-    "course": "",
-    "energie": "",
+    "carro": "Coupé",
+    "course": "GT/Endurance",
+    "energie": "Essence",
     "etiq": [],
     "sil": "vintage",
     "wikidata": "Q123057586",
-    "wiki_fr": "",
-    "wiki_en": "",
+    "wiki_fr": "Abarth 1000 Bialbero",
+    "wiki_en": "Abarth 1000 Bialbero",
     "liste": "italie-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte it-abarth1000 était un doublon et a été retirée ; repris : carro, course, energie, prodApprox, moteur, boite, wiki_fr, wiki_en, histo, info. Doute de it-abarth1000 : Puissance, vitesse et poids manquent : aucune source de bon niveau trouvée pour l'instant.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q123057586",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q123057586",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : it",
       "image": "https://commons.wikimedia.org/wiki/File:Fiat_Abarth_1000_Bialbero.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_Abarth_1000_Bialbero.jpg",
-      "fin": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero"
+      "fin": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "moteur": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "boite": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "wiki_en": "https://fr.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "histo": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero",
+      "info": "https://it.wikipedia.org/wiki/Abarth_1000_Bialbero"
     },
     "scoreRarete": {
       "langues": 1,
@@ -143386,7 +143175,12 @@
     "image_choix": "auto",
     "empreinte_photo": "b66c0db1c3472e61",
     "photo_preparee": "Fiat Abarth 1000 Bialbero.jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "prodApprox": false,
+    "moteur": "4 cylindres en ligne 982 cm³",
+    "boite": "Manuelle 5 rapports",
+    "histo": "Petite sportive de course construite par Abarth de 1960 à 1966, avec un moteur arrière à double arbre à cames (« bialbero ») de 982 cm³. Sa première carrosserie, dessinée par Zagato, a reçu le Compas d'or du design.",
+    "info": "En 1962, elle remporte les 500 km du Nürburgring et la division jusqu'à un litre du championnat international des voitures de grand tourisme."
   },
   {
     "id": "it-fiat850",
@@ -156458,41 +156252,6 @@
     "puissance": [],
     "vmax": [],
     "moteur": "V8 Maserati GranTurismo"
-  },
-  {
-    "id": "ms-chubasco2",
-    "nom": "Chubasco",
-    "marque": "Maserati",
-    "modele": "Chubasco",
-    "pays": "Italie",
-    "debut": 1950,
-    "fin": 1990,
-    "cat": "Grand tourisme",
-    "carro": "",
-    "course": "",
-    "energie": "",
-    "etiq": [],
-    "sil": "vintage",
-    "wikidata": "Q50397754",
-    "wiki_fr": "",
-    "wiki_en": "",
-    "liste": "maserati-maj",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier.",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q50397754",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q50397754",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : it, ja, nl",
-      "fin": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
-      "prod": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
-      "prod.recoupement": "https://supercarnostalgia.com/blog/maserati-chubasco"
-    },
-    "scoreRarete": {
-      "langues": 3,
-      "vuesAn": 3933
-    },
-    "prod": 1,
-    "prodTxt": ""
   },
   {
     "id": "ms-200s",
