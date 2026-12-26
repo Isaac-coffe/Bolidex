@@ -16,7 +16,8 @@ Différences avec la version 1 (scripts/rarete.py) :
   restent appliqués après la note.
 Écrit data/rapport-rarete-v2.md : réglage trouvé, étalons, répartition, et chaque carte qui changerait.
 
-Usage : python scripts/rarete2.py
+Usage : python scripts/rarete2.py              (simulation)
+       python scripts/rarete2.py --appliquer  (écrit la rareté version 2 dans les cartes ; ajouté par Claude, IA, 26/12/2026)
 """
 import itertools
 import json
@@ -171,21 +172,33 @@ def main():
     for c, cible in cibles:
         s = sig[c["id"]]
         ok += v2[c["id"]] == cible
-        L.append(f"| {noms_et[c['id']]} | {NOMS[cible]} | {NOMS[c['rar']]} | {NOMS[v2[c['id']]]}{'' if v2[c['id']] == cible else ' ⚠'} | {note[c['id']]:.0f} | "
+        L.append(f"| {noms_et[c['id']]} | {NOMS[cible]} | {NOMS.get(c.get('rar'), 'aucune')} | {NOMS[v2[c['id']]]}{'' if v2[c['id']] == cible else ' ⚠'} | {note[c['id']]:.0f} | "
                  + " | ".join(f"{s[k]:.2f}" for k in SIGNAUX) + " |")
-    L += ["", f"Étalons respectés : {ok} sur {len(cibles)} (version 1 : {sum(c['rar'] == cible for c, cible in cibles)}).", "",
+    L += ["", f"Étalons respectés : {ok} sur {len(cibles)} (version 1 : {sum(c.get('rar') == cible for c, cible in cibles)}).", "",
           "## Répartition", "", "| Niveau | Visé | Version 1 | Version 2 |", "| --- | --- | --- | --- |"]
-    n1, n2, tot = Counter(c["rar"] for c in cartes), Counter(v2.values()), len(cartes)
+    n1, n2, tot = Counter(c.get("rar") for c in cartes), Counter(v2.values()), len(cartes)
     vise = {"leg": 5, "ultra": 10, "rare": 20, "peu": 25, "com": 40}
     for n in reversed(ORDRE):
         L.append(f"| {NOMS[n]} | {vise[n]} % | {100 * n1[n] / tot:.0f} % | {100 * n2[n] / tot:.0f} % |")
-    ch = [c for c in cartes if v2[c["id"]] != c["rar"]]
-    mont = sum(ORDRE.index(v2[c["id"]]) > ORDRE.index(c["rar"]) for c in ch)
+    ch = [c for c in cartes if v2[c["id"]] != c.get("rar")]
+    mont = sum(c.get("rar") in ORDRE and ORDRE.index(v2[c["id"]]) > ORDRE.index(c["rar"]) for c in ch)
     L += ["", f"## Cartes qui changeraient : {len(ch)} ({mont} montent, {len(ch) - mont} descendent)", "",
           "| Carte | Série | Version 1 | Version 2 | Note |", "| --- | --- | --- | --- | --- |",
-          *[f"| {c['marque']} {c['nom']} | {c.get('liste') or 'porsche'} | {NOMS[c['rar']]} | {NOMS[v2[c['id']]]} | {note[c['id']]:.0f} |"
+          *[f"| {c['marque']} {c['nom']} | {c.get('liste') or 'porsche'} | {NOMS.get(c.get('rar'), 'aucune')} | {NOMS[v2[c['id']]]} | {note[c['id']]:.0f} |"
             for c in sorted(ch, key=lambda c: (c.get('liste') or 'porsche', c['id']))], ""]
     RAPPORT.write_text("\n".join(L), encoding="utf-8")
+    if "--appliquer" in sys.argv:
+        # Rareté version 2 écrite dans les cartes (choix d'Isaac, 26/12/2026). Les cartes à rareté figée ne bougent pas.
+        n = 0
+        for c in cartes:
+            if c.get("rar_fige") is True or c.get("verifie") is True:
+                continue
+            c.setdefault("scoreRarete", {})["note_v2"] = round(note[c["id"]], 1)
+            if c.get("rar") != v2[c["id"]]:
+                c["rar"] = v2[c["id"]]
+                n += 1
+        V1.CARTES.write_text(json.dumps(cartes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"Rareté version 2 appliquée : {n} cartes changent de niveau.")
     print(f"Poids {dict(zip(SIGNAUX, poids))}, seuils {seuils}, étalons respectés {ok}/{len(cibles)}, {len(ch)} cartes changeraient.")
 
 
