@@ -1,0 +1,643 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "18 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "84 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "15 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "bug-type13": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      15,
+      30
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      335,
+      490
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-type18": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-type41": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      3100
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-type43": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "TYPE 43 GRAND SPORT"
+     ],
+     "annees": [
+      1929,
+      1929
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2300,
+      2300
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-type55": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "TYPE 55"
+     ],
+     "annees": [
+      1932,
+      1932
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      139,
+      139
+     ],
+     "poids": [
+      750,
+      750
+     ],
+     "cylindree": [
+      2261,
+      2261
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "TYPE 55 ROADSTER"
+     ],
+     "annees": [
+      1934,
+      1934
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2300,
+      2300
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      135
+     ],
+     "valeurs": {
+      "rdw": [
+       139,
+       139
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       750,
+       750
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bug-type50": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "TYPE 50"
+     ],
+     "annees": [
+      1932,
+      1932
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      175,
+      175
+     ],
+     "poids": [
+      1740,
+      1740
+     ],
+     "cylindree": [
+      4972,
+      4972
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      225
+     ],
+     "valeurs": {
+      "rdw": [
+       175,
+       175
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1740,
+       1740
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bug-type57": {
+   "bases": {
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "TYPE 57",
+      "TYPE 57 CABROLET",
+      "TYPE 57 VENTOUX"
+     ],
+     "annees": [
+      1934,
+      1937
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3257,
+      3300
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      135,
+      200
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-atlantic": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-type101": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      135,
+      190
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-eb110": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "EB 110"
+     ],
+     "annees": [
+      1994,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1730,
+      1730
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      560,
+      612
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1418,
+      1620
+     ],
+     "valeurs": {
+      "rdw": [
+       1730,
+       1730
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bug-veyron": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "BUGATTI VEYRON 16 4"
+     ],
+     "annees": [
+      2007,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      1004,
+      1004
+     ],
+     "poids": [
+      1895,
+      1895
+     ],
+     "cylindree": [
+      7993,
+      7993
+     ],
+     "cylindres": [
+      16,
+      16
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "VEYRON 16 4"
+     ],
+     "annees": [
+      2008,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      7993,
+      7993
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1001,
+      1200
+     ],
+     "valeurs": {
+      "rdw": [
+       1004,
+       1004
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1888
+     ],
+     "valeurs": {
+      "rdw": [
+       1895,
+       1895
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bug-chiron": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "BUGATTI CHIRON"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      1521,
+      1521
+     ]
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "BUGATTI CHIRON",
+      "BUGATTI CHIRON SUPER SPORT"
+     ],
+     "annees": [
+      2017,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      1492,
+      1604
+     ],
+     "poids": [
+      1970,
+      1970
+     ],
+     "cylindree": [
+      7993,
+      7993
+     ],
+     "cylindres": [
+      16,
+      16
+     ],
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1500
+     ],
+     "valeurs": {
+      "epa": [
+       1521,
+       1521
+      ],
+      "rdw": [
+       1492,
+       1604
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1995
+     ],
+     "valeurs": {
+      "rdw": [
+       1970,
+       1970
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bug-ss300": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1600
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-divo": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "BUGATTI DIVO"
+     ],
+     "annees": [
+      2020,
+      2020
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      1521,
+      1521
+     ]
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1500
+     ],
+     "valeurs": {
+      "epa": [
+       1521,
+       1521
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1961
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-noire": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1500
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-centodieci": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1600
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-mistral": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1600
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1977
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bug-tourbillon": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1800
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

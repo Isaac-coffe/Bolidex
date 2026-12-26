@@ -1,0 +1,517 @@
+{
+ "bases": {
+  "ademe": "40 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1301 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "790 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "3368 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "2765 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "po-type754t7": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "po-type12": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "po-macanii": {
+   "bases": {
+    "ademe": {
+     "lignes": 4,
+     "noms": [
+      "MACAN MACAN GTS MACAN GTS II",
+      "MACAN MACAN MACAN II",
+      "MACAN MACAN S MACAN S II",
+      "MACAN MACAN T MACAN T II"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      265,
+      441
+     ],
+     "poids": [
+      1845,
+      1960
+     ],
+     "cylindree": [
+      1984,
+      2894
+     ],
+     "energie": {
+      "Essence": 15
+     },
+     "boite": {
+      "Automatique 7": 15
+     }
+    },
+    "epa": {
+     "lignes": 18,
+     "noms": [
+      "MACAN",
+      "MACAN 4 ELECTRIC",
+      "MACAN 4S ELECTRIC",
+      "MACAN ELECTRIC",
+      "MACAN GTS",
+      "MACAN S",
+      "MACAN TURBO ELECTRIC"
+     ],
+     "annees": [
+      2025,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      265,
+      440
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "MACAN",
+      "MACAN 4",
+      "MACAN 4S",
+      "MACAN GTS",
+      "MACAN TURBO"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      135,
+      202
+     ],
+     "poids": [
+      2195,
+      2380
+     ],
+     "vehicules": 640
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "MACAN 100KWH EV AT",
+      "MACAN 4 100KWH EV 4WD AT",
+      "MACAN 4S 100KWH EV 4WD AT",
+      "MACAN GTS 100KWH EV 4WD FD",
+      "MACAN GTS 2 9PT 4WD 7AT",
+      "MACAN S 2 9PT 4WD 7AT",
+      "MACAN T 2 0PT 4WD 7AM",
+      "MACAN TURBO 100KWH EV 4WD"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      265,
+      441
+     ],
+     "cylindree": [
+      1984,
+      2894
+     ],
+     "energie": {
+      "Essence": 147,
+      "Électrique": 42
+     },
+     "boite": {
+      "Automatique 7": 147
+     },
+     "vehicules": 189
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       265,
+       441
+      ],
+      "epa": [
+       265,
+       440
+      ],
+      "rdw": [
+       135,
+       202
+      ],
+      "nz": [
+       265,
+       441
+      ]
+     },
+     "reference": [
+      "ademe",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      265,
+      441
+     ],
+     "source": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1845,
+       1960
+      ],
+      "rdw": [
+       2195,
+       2380
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1845,
+      1960
+     ],
+     "source": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "registres_au_dessus": [
+      "rdw"
+     ],
+     "rempli": true
+    }
+   }
+  },
+  "po-p1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "po-cayennecoupe": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "CAYENNE COUPE",
+      "CAYENNE COUPE E HYBRID"
+     ],
+     "annees": [
+      2020,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      340,
+      340
+     ]
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CAYENNE COUPE"
+     ],
+     "annees": [
+      2020,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      328,
+      328
+     ],
+     "poids": [
+      2090,
+      2090
+     ],
+     "cylindree": [
+      2995,
+      2995
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "CAYENNE COUPE",
+      "CAYENNE COUPE 3 0PT 4WD 8AT",
+      "CAYENNE COUPE BLACK EDITION",
+      "CAYENNE COUPE ELECTRIC",
+      "CAYENNE COUPE PE 3 0PT 4WD"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      340,
+      354
+     ],
+     "cylindree": [
+      2995,
+      2995
+     ],
+     "energie": {
+      "Essence": 175
+     },
+     "boite": {
+      "Automatique 8": 174
+     },
+     "vehicules": 176
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       340,
+       340
+      ],
+      "rdw": [
+       328,
+       328
+      ],
+      "nz": [
+       340,
+       354
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      340,
+      340
+     ],
+     "source": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2090,
+       2090
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "po-3512": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "po-2708": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "po-tapiro": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "po-645": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "po-542": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "po-targa": {
+   "bases": {
+    "rdw": {
+     "lignes": 60,
+     "noms": [
+      "2 7S TARGA",
+      "911CARRERA 2 TARGA",
+      "911CARRERA 2 TARGA AUTOMATIC U9",
+      "911E TARGA",
+      "911S TARGA",
+      "911S US TARGA",
+      "911SC TARGA",
+      "911T TARGA",
+      "911T TARGA SPORTOMATIC",
+      "911T TARGA US",
+      "964 TARGA C4",
+      "993 TARGA"
+     ],
+     "annees": [
+      1967,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      117,
+      255
+     ],
+     "poids": [
+      950,
+      1410
+     ],
+     "cylindree": [
+      1991,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 134
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "9 11 TARGA SC",
+      "91155 SPORT TARGA",
+      "9115CD TARGA",
+      "993 TARGA",
+      "996 TARGA",
+      "CARRERA 2 TARGA",
+      "CARRERA TARGA",
+      "SC TARGA",
+      "TARGA",
+      "TARGA 911T"
+     ],
+     "annees": [
+      1968,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2400,
+      3600
+     ],
+     "energie": {
+      "Essence": 14
+     },
+     "vehicules": 14
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       117,
+       255
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       950,
+       1410
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "po-972panamera": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

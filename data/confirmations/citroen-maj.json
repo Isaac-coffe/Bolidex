@@ -1,0 +1,5308 @@
+{
+ "cit-axel": {
+  "nom": "Citroën Axel",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     58,
+     62
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Oltcit_Club",
+      "valeur": [
+       34.0,
+       62.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Oltcit_Club_12",
+      "valeur": [
+       57.0,
+       61.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       51.0,
+       65.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     81,
+     98
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Oltcit_Club",
+      "valeur": [
+       49.0,
+       96.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     150,
+     157
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Oltcit_Club",
+      "valeur": [
+       121.0,
+       157.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Oltcit_Club_12",
+      "valeur": [
+       149.0,
+       157.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     13.1,
+     15.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     830,
+     875
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Oltcit_Club",
+      "valeur": [
+       835.0,
+       875.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       700.0,
+       852.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 60184,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+      "valeur": [
+       130000.0,
+       130000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+      "valeur": [
+       28115.0,
+       28115.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Oltcit_Club",
+      "valeur": [
+       60184.0,
+       60184.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       41,
+       41
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Axel",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.1,
+       1.3
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-c3picasso": {
+  "nom": "Citroën C3 Picasso",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     90,
+     120
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       90.0,
+       120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       91.0,
+       122.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       109.0,
+       109.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       92.0,
+       120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       90.0,
+       120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       87.0,
+       129.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     135,
+     270
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       147.0,
+       366.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       136.0,
+       270.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     173,
+     190
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       165.0,
+       188.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       174.0,
+       188.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.7,
+     13.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       10.9,
+       15.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       10.7,
+       15.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1201,
+     1318
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       1247.0,
+       1333.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       1176.0,
+       1408.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       1259.0,
+       1333.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1201.0,
+       1318.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1176.0,
+       1288.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       501956.0,
+       501956.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+      "valeur": [
+       110000.0,
+       110000.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       7412,
+       7412
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.6
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.56,
+       1.56
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Diesel": 52,
+       "Essence": 48
+      },
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Diesel": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 ou 6 rapports ou robotisée 6 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_Picasso",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Manuelle 5": 52,
+       "Manuelle 6": 48
+      },
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "cit-m35": {
+  "nom": "Citroën M35",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     49
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M35",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       49.0,
+       49.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       42.0,
+       52.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     69
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M35",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     144
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M35",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       144.0,
+       144.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     19.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M35",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       19.0,
+       19.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     815
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M35",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       815.0,
+       815.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       815.0,
+       815.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       630.0,
+       935.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 267,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M35",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       267.0,
+       267.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       267.0,
+       267.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       267.0,
+       267.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       6.0,
+       6.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%88%E3%83%AD%E3%82%A8%E3%83%B3%E3%83%BBM35",
+      "valeur": [
+       212.0,
+       212.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%88%E3%83%AD%E3%82%A8%E3%83%B3%E3%83%BBM35",
+      "valeur": [
+       6.0,
+       6.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       267.0,
+       267.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_M35",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       13,
+       13
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M35",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.99,
+       1.22
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-c4aircross": {
+  "nom": "Citroën C4 Aircross",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     114,
+     150
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       115.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       115.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       116.0,
+       156.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       114.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       114.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       113.0,
+       122.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       154.0,
+       154.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     154,
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Mitsubishi_ASX_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       154.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       154.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       154.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     182,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Mitsubishi_ASX_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       182.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       180.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       182.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       180.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.7,
+     11.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Mitsubishi_ASX_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       9.7,
+       11.4
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       10.2,
+       11.6
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       9.3,
+       11.3
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       10.2,
+       11.3
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1310,
+     1495
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       1270.0,
+       1480.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Aircross",
+      "valeur": [
+       1480.0,
+       1480.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1310.0,
+       1495.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1280.0,
+       1400.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1019,
+       1019
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.6,
+     1.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Mitsubishi_ASX_I",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.56,
+       1.59
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.0,
+       2.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Diesel": 67,
+       "Essence": 33
+      },
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 2 ou 5 ou 6 ou 8 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Mitsubishi_ASX_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Manuelle 6": 67,
+       "Manuelle 5": 33
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Variation continue": 100
+      },
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-c35": {
+  "nom": "Citroën C35",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       61.0,
+       96.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1615
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1720.0,
+       2480.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 145000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       32,
+       32
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.99,
+       2.0
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-acadiane": {
+  "nom": "Citroën Acadiane",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     31
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       24.0,
+       45.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     680
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+      "valeur": [
+       680.0,
+       680.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+      "valeur": [
+       590.0,
+       590.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       460.0,
+       792.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 253393,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+      "valeur": [
+       1250000.0,
+       1250000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+      "valeur": [
+       253393.0,
+       253393.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+      "valeur": [
+       253393.0,
+       253393.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+      "valeur": [
+       253393.0,
+       253393.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+      "valeur": [
+       260000.0,
+       260000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       71,
+       71
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Acadiane",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.6,
+       0.6
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       0.6,
+       0.6
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-emehari": {
+  "nom": "Citroën e-Méhari",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     68
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       40.0,
+       41.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     105
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       50.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1405
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       1405.0,
+       1405.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       1405.0,
+       1405.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1360.0,
+       1426.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       61.0,
+       61.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       1445.0,
+       1445.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       1000.0,
+       1000.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       385.0,
+       385.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       62.0,
+       62.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       61.0,
+       61.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       21.0,
+       21.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
+      "valeur": [
+       11.0,
+       11.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       31,
+       31
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "cit-cmetisse": {
+  "nom": "Citroën C-Métisse",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C-M%C3%A9tisse",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1400
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Citro%C3%ABn_C-M%C3%A9tisse",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-faf": {
+  "nom": "Citroën FAF",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     29
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_FAF",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_FAF",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     680,
+     750
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_FAF",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_FAF",
+      "valeur": [
+       650.0,
+       650.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_FAF",
+      "valeur": [
+       5000.0,
+       5000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_FAF",
+      "valeur": [
+       30000.0,
+       30000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_FAF",
+      "valeur": [
+       800.0,
+       800.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "cit-b2": {
+  "nom": "Citroën B2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     20,
+     22
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B2",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       13.0,
+       48.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     72
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B2",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B2",
+      "valeur": [
+       70.0,
+       70.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B2",
+      "valeur": [
+       20.0,
+       35.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Type_B2",
+      "valeur": [
+       72.0,
+       72.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     850
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B2",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B2",
+      "valeur": [
+       800.0,
+       900.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B2",
+      "valeur": [
+       800.0,
+       900.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       765.0,
+       1085.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 89841,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B2",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B2",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B2",
+      "valeur": [
+       81841.0,
+       81841.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B2",
+      "valeur": [
+       90000.0,
+       90000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B2",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       35,
+       35
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B2",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.45,
+       1.5
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-zabrus": {
+  "nom": "Citroën Zabrus",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Zabrus",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Zabrus",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Zabrus",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Zabrus",
+      "valeur": [
+       222.0,
+       222.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Zabrus",
+      "valeur": [
+       222.0,
+       222.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Zabrus",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Zabrus",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "cit-cxr": {
+  "nom": "Citroën C-XR",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     115,
+     165
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3-XR",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3-XR",
+      "valeur": [
+       116.0,
+       136.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_C3-XR",
+      "valeur": [
+       136.0,
+       136.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     150,
+     245
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3-XR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     186,
+     209
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3-XR",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3-XR",
+      "valeur": [
+       179.0,
+       209.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.3
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3-XR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1200,
+     1270
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3-XR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-b12": {
+  "nom": "Citroën B12",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     20
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       22.0,
+       22.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       13.0,
+       24.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     70
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       70.0,
+       75.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       70.0,
+       70.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Type_B12",
+      "valeur": [
+       70.0,
+       72.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1020
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       710.0,
+       1200.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 38381,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       38381.0,
+       38381.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       38381.0,
+       38381.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       38381.0,
+       38381.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B12",
+      "valeur": [
+       22000.0,
+       22000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_Typ_B12",
+      "valeur": [
+       38381.0,
+       38381.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_Typ_B12",
+      "valeur": [
+       17259.0,
+       17259.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       26,
+       26
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B12",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.86,
+       1.45
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.45,
+       1.45
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-c62016": {
+  "nom": "Citroën C6 (2016)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     167,
+     211
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C6_(Chine)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_C6_(China)",
+      "valeur": [
+       165.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_C6_(2016)",
+      "valeur": [
+       204.0,
+       204.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     245,
+     280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C6_(Chine)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_C6_(China)",
+      "valeur": [
+       245.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C6_(China)",
+      "valeur": [
+       245.0,
+       300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     215,
+     235
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C6_(Chine)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_C6_(China)",
+      "valeur": [
+       215.0,
+       235.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C6_(China)",
+      "valeur": [
+       215.0,
+       235.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.9,
+     9.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C6_(Chine)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_C6_(China)",
+      "valeur": [
+       8.9,
+       9.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C6_(China)",
+      "valeur": [
+       8.8,
+       9.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1590,
+     1655
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Citro%C3%ABn_C6_(China)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_C6_(2016)",
+      "valeur": [
+       1590.0,
+       1655.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C6_(China)",
+      "valeur": [
+       1590.0,
+       1655.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 33406,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C6_(Chine)",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.6,
+     1.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C6_(Chine)",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.7,
+       2.7
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-hypnos": {
+  "nom": "Citroën Hypnos",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": [
+     9.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-bijou": {
+  "nom": "Citroën Bijou",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       10.0,
+       31.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     72
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Bijou",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     490
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Bijou",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       600.0,
+       650.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 207,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Bijou",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Bijou",
+      "valeur": [
+       673.0,
+       673.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Bijou",
+      "valeur": [
+       340.0,
+       340.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Bijou",
+      "valeur": [
+       207.0,
+       207.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_Bijou",
+      "valeur": [
+       210.0,
+       210.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_Bijou",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       5,
+       5
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Bijou",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.42,
+       0.6
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-ds3r5": {
+  "nom": "Citroën DS3 R5",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     280,
+     284
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Citro%C3%ABn_DS3_R5",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_DS3_R5",
+      "valeur": [
+       280.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS3_R5",
+      "valeur": [
+       284.0,
+       284.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1200
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS3_R5",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-b10": {
+  "nom": "Citroën B10",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B10",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     70
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B10",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     810
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B10",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B10",
+      "valeur": [
+       810.0,
+       1080.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       930.0,
+       940.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 17259,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B10",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B10",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_B10",
+      "valeur": [
+       22000.0,
+       22000.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_Typ_B10",
+      "valeur": [
+       17259.0,
+       17259.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2,
+       2
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   }
+  }
+ },
+ "cit-cairplay": {
+  "nom": "Citroën C-Airplay",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-fukang": {
+  "nom": "Citroën Fukang",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-ctriomphe": {
+  "nom": "Citroën C-Triomphe",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-lacoste": {
+  "nom": "Citroën Lacoste",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-tubik": {
+  "nom": "Citroën Tubik",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Tubik",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Tubik",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "cit-metropolis": {
+  "nom": "Citroën Metropolis",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     367
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Metropolis",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Metropolis",
+      "valeur": [
+       466.0,
+       466.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Metropolis",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "cit-cbuggy": {
+  "nom": "Citroën C-Buggy",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     155
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C-Buggy",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     850
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C-Buggy",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_C-Buggy",
+      "valeur": [
+       850.0,
+       850.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-gscamargue": {
+  "nom": "Citroën GS Camargue",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Citro%C3%ABn_GS_Camargue",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "cit-c6lignage": {
+  "nom": "Citroën C6 Lignage",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-osee": {
+  "nom": "Citroën Osée",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     210
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Os%C3%A9e",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Os%C3%A9e",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-c3cc21": {
+  "nom": "Citroën C3 (CC21)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     61,
+     120
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       61.0,
+       120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       110.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       57.0,
+       130.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       8.0,
+       20.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     95,
+     270
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       95.0,
+       270.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       98.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     183
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       183.0,
+       183.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       107.0,
+       194.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.9,
+     16.5
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       8.9,
+       16.5
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       10.0,
+       10.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       487.0,
+       1080.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       4500000.0,
+       4500000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       1200.0,
+       1200.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_(CC21)",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       31,
+       31
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.85,
+       1.2
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       0.85,
+       0.85
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-technospace": {
+  "nom": "Citroën Technospace",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-citroenkegressep17": {
+  "nom": "Citroën Citroën-Kégresse P17",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn-K%C3%A9gresse_P17",
+      "valeur": [
+       10.0,
+       22.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn-K%C3%A9gresse_P17",
+      "valeur": [
+       1442.0,
+       1442.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn-K%C3%A9gresse_P17",
+      "valeur": [
+       1100.0,
+       1100.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn-K%C3%A9gresse_P17",
+      "valeur": [
+       1700.0,
+       1700.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn-K%C3%A9gresse_P17",
+      "valeur": [
+       638.0,
+       638.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn-K%C3%A9gresse_P17",
+      "valeur": [
+       600.0,
+       600.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn-K%C3%A9gresse_P17",
+      "valeur": [
+       70.0,
+       70.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn-K%C3%A9gresse_P17",
+      "valeur": [
+       40.0,
+       40.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn-K%C3%A9gresse_P17",
+      "valeur": [
+       24.0,
+       24.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "cit-aircross": {
+  "nom": "Citroën AirCross",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Aircross",
+      "valeur": [
+       313.0,
+       313.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     90
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Aircross",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     4.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Aircross",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-prototypec": {
+  "nom": "Citroën Prototype C",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     12
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Prototype_C",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     110
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Prototype_C",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     382
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Prototype_C",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 10,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Prototype_C",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "cit-cairdeam": {
+  "nom": "Citroën C-Airdeam",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C-Airdream",
+      "valeur": [
+       213.0,
+       213.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-typeg": {
+  "nom": "Citroën Type G",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-b15": {
+  "nom": "Citroën B15",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     22
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B15",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B15",
+      "valeur": [
+       22.0,
+       22.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     80
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B15",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B15",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B15",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 12566,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B15",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B15",
+      "valeur": [
+       12566.0,
+       12566.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       11,
+       11
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_B15",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.5,
+       2.0
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-7u": {
+  "nom": "Citroën 7U",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       39.0,
+       39.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1318.0,
+       1350.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_7U",
+      "valeur": [
+       7400.0,
+       7400.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.6,
+     1.6
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Citro%C3%ABn_7U",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.63,
+       1.63
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-yagan": {
+  "nom": "Citroën Yagán",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Yag%C3%A1n",
+      "valeur": [
+       1200.0,
+       1200.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Yag%C3%A1n",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "cit-cairlounge": {
+  "nom": "Citroën C-AirLounge",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     194
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C-AirLounge",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C-AirLounge",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "cit-tulip": {
+  "nom": "Citroën Tulip",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Tulip",
+      "valeur": [
+       75.0,
+       75.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-cactus2": {
+  "nom": "Citroën Cactus",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     30
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Cactus",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       86.0,
+       86.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Cactus",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1306
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Cactus",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       950.0,
+       950.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Cactus",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.2
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-eole": {
+  "nom": "Citroën éole",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     138
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Eole",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Eole",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "cit-dshighrider": {
+  "nom": "Citroën DS High Rider",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-c5airscape": {
+  "nom": "Citroën C5 Airscape",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-c60": {
+  "nom": "Citroën C60",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1720.0,
+       1720.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.18,
+       2.18
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cit-cxperience": {
+  "nom": "Citroën CXperience",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_CXperience",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-gq": {
+  "nom": "Citroën GQ",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_GQ",
+      "valeur": [
+       250.0,
+       250.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-eco2000": {
+  "nom": "Citroën Eco 2000",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     35
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Eco_2000",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Eco_2000",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Eco_2000",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     480
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Eco_2000",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 4,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Eco_2000",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "cit-ccactus": {
+  "nom": "Citroën C-Cactus",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-dsinside": {
+  "nom": "Citroën DS Inside",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     70,
+     208
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       70.0,
+       208.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       68.0,
+       208.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       234.0,
+       234.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       82.0,
+       210.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     118,
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       118.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       118.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       118.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     163,
+     235
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       163.0,
+       235.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       163.0,
+       235.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       150.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.5,
+     16.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       6.5,
+       16.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       6.5,
+       16.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       6.5,
+       14.2
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     974,
+     1165
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       974.0,
+       1165.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 500000,
+    "source_carte": "https://fr.wikipedia.org/wiki/DS_3_I",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       500000.0,
+       500000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       1400.0,
+       1400.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       750.0,
+       750.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS_Inside",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "cit-revolte": {
+  "nom": "Citroën Revolte",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     323
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Revolte",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Revolte",
+      "valeur": [
+       323.0,
+       323.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Revolte",
+      "valeur": [
+       225.0,
+       225.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Revolte",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-csportlounge": {
+  "nom": "Citroën C-Sportlounge",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C-SportLounge",
+      "valeur": [
+       1500.0,
+       1500.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-xanae": {
+  "nom": "Citroën Xanae",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     135
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Xanae",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Xanae",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "cit-xenia": {
+  "nom": "Citroën Xénia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "cit-amioneconcept": {
+  "nom": "Citroën Ami One Concept",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     45
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Ami_One_concept",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Ami_One_concept",
+      "valeur": [
+       45.0,
+       45.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Ami_One_Concept",
+      "valeur": [
+       45.0,
+       45.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     425
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Ami_One_concept",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Ami_One_Concept",
+      "valeur": [
+       425.0,
+       425.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Ami_One_concept",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Ami_One_Concept",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ }
+}

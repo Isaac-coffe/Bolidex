@@ -1,0 +1,589 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "354 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "25 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "fr-simca5": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "5",
+      "5 TOPOLINO",
+      "SIMCA 5"
+     ],
+     "annees": [
+      1937,
+      1948
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      8,
+      17
+     ],
+     "poids": [
+      450,
+      530
+     ],
+     "cylindree": [
+      569,
+      570
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      13
+     ],
+     "valeurs": {
+      "rdw": [
+       8,
+       17
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 31
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       450,
+       530
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-simca8": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "8",
+      "8 1200",
+      "8 1200 BERLINE",
+      "8 SEDAN",
+      "8 SPORT",
+      "SIMCA 8"
+     ],
+     "annees": [
+      1938,
+      1950
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      26,
+      54
+     ],
+     "poids": [
+      750,
+      900
+     ],
+     "cylindree": [
+      1089,
+      1221
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 18
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      32
+     ],
+     "valeurs": {
+      "rdw": [
+       26,
+       54
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 69
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       750,
+       900
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-aronde": {
+   "bases": {
+    "rdw": {
+     "lignes": 52,
+     "noms": [
+      "9 ARONDE",
+      "9 ARONDE LUXE 55",
+      "ARONDE",
+      "ARONDE 1300",
+      "ARONDE 1300 90A",
+      "ARONDE 1300 DELUXE",
+      "ARONDE 1300 ELYSEE",
+      "ARONDE 1300 MONTLHERY",
+      "ARONDE 9",
+      "ARONDE 90 G",
+      "ARONDE B A",
+      "ARONDE COMMERCIALE"
+     ],
+     "annees": [
+      1951,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      40,
+      68
+     ],
+     "poids": [
+      876,
+      1010
+     ],
+     "cylindree": [
+      1090,
+      1300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 66
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      70
+     ],
+     "valeurs": {
+      "rdw": [
+       40,
+       68
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       876,
+       1010
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-vedette": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "REGENCE VEDETTE",
+      "SIMCA VEDETTE BEAULIEU",
+      "SIMCA VEDETTE VERSAILLES",
+      "VEDETTE BEAULIEU",
+      "VEDETTE CHAMBORD"
+     ],
+     "annees": [
+      1955,
+      1960
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      69,
+      93
+     ],
+     "poids": [
+      1170,
+      1700
+     ],
+     "cylindree": [
+      2351,
+      2351
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 5
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "VEDETTE",
+      "VEDETTE VERSAILLES"
+     ],
+     "annees": [
+      1957,
+      1960
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1290,
+      2500
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      84
+     ],
+     "valeurs": {
+      "rdw": [
+       69,
+       93
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1175
+     ],
+     "valeurs": {
+      "rdw": [
+       1170,
+       1700
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fr-simca1000": {
+   "bases": {
+    "rdw": {
+     "lignes": 45,
+     "noms": [
+      "1000",
+      "1000 BERTONE",
+      "1000 COUPE",
+      "1000 GL",
+      "1000 GLE",
+      "1000 GLE AUTOMATIQUE",
+      "1000 GLS",
+      "1000 LS",
+      "1000 LS AUTOMATIQUE",
+      "1000 SPECIAL",
+      "S 1000",
+      "S 1000 900"
+     ],
+     "annees": [
+      1962,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      36,
+      62
+     ],
+     "poids": [
+      674,
+      808
+     ],
+     "cylindree": [
+      900,
+      1300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 94
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "1000",
+      "1000 GL",
+      "1000 SPECIAL",
+      "GL 1000"
+     ],
+     "annees": [
+      1967,
+      1972
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      994,
+      1298
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      35,
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       36,
+       62
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      730
+     ],
+     "valeurs": {
+      "rdw": [
+       674,
+       808
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fr-simcarallye": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "1000 RALLYE 1",
+      "1000 RALLYE 2",
+      "1000 RALLYE I",
+      "1000 RALLYE II"
+     ],
+     "annees": [
+      1972,
+      1978
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      91
+     ],
+     "poids": [
+      794,
+      860
+     ],
+     "cylindree": [
+      1100,
+      1298
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 50
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      86
+     ],
+     "valeurs": {
+      "rdw": [
+       49,
+       91
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       794,
+       860
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "fr-simca1100": {
+   "bases": {
+    "rdw": {
+     "lignes": 59,
+     "noms": [
+      "1100",
+      "1100 E S",
+      "1100 ES",
+      "1100 ES AUTOMATIQUE",
+      "1100 FOURGONNETTE",
+      "1100 GLE",
+      "1100 GLS",
+      "1100 GLS AUTOMATIQUE",
+      "1100 GLX",
+      "1100 GRAND LUXE SUPER",
+      "1100 LE",
+      "1100 LS"
+     ],
+     "annees": [
+      1968,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      87
+     ],
+     "poids": [
+      824,
+      988
+     ],
+     "cylindree": [
+      1100,
+      1294
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 103
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "1100 S1000",
+      "1100 VF2"
+     ],
+     "annees": [
+      1969,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1100,
+      1118
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      82
+     ],
+     "valeurs": {
+      "rdw": [
+       54,
+       87
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      918
+     ],
+     "valeurs": {
+      "rdw": [
+       824,
+       988
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "fr-simca1301": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      52,
+      81
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "fr-solara": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      59,
+      88
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1050
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

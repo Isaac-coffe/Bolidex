@@ -1,19 +1,21 @@
 {
  "bases": {
-  "ademe": "8 lignes ; entrepôt : à jour, données du 2026-12-23",
-  "ademe_archives": "1813 lignes ; entrepôt : à jour, données du 2026-12-23",
-  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-23 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
-  "epa": "58 lignes ; entrepôt : à jour, données du 2026-12-23",
-  "rdw": "7272 lignes ; entrepôt : à jour, données du 2026-12-23",
-  "nz": "5608 lignes ; entrepôt : à jour, données du 2026-12-23",
-  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-23"
+  "ademe": "8 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1813 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "58 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "7275 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "5608 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
  },
  "cartes": {
   "fi-3hp": {
    "bases": {},
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      4
+     ],
      "verdict": "introuvable"
     },
     "poids": {
@@ -52,9 +54,21 @@
       1925
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      20,
+      27
+     ],
      "poids": [
       900,
       1380
+     ],
+     "cylindree": [
+      1460,
+      1460
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 2
     },
@@ -70,13 +84,26 @@
       1925
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      998,
+      1500
+     ],
+     "energie": {
+      "Essence": 11
+     },
      "vehicules": 11
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       20,
+       27
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
      "actuel": [
@@ -109,9 +136,21 @@
       1928
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      23,
+      36
+     ],
      "poids": [
       565,
       880
+     ],
+     "cylindree": [
+      990,
+      990
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 4
     },
@@ -126,17 +165,37 @@
       1926
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      990,
+      995
+     ],
+     "energie": {
+      "Essence": 3
+     },
      "vehicules": 3
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      22,
+      30
+     ],
+     "valeurs": {
+      "rdw": [
+       23,
+       36
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
     },
     "poids": {
      "actuel": [
-      1085
+      650,
+      800
      ],
      "valeurs": {
       "rdw": [
@@ -145,7 +204,7 @@
       ]
      },
      "ecarts_pct": {
-      "rdw": 48
+      "rdw": 13
      },
      "verdict": "a verifier"
     }
@@ -163,9 +222,21 @@
       1934
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      21,
+      23
+     ],
      "poids": [
       685,
       760
+     ],
+     "cylindree": [
+      995,
+      995
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 5
     }
@@ -173,7 +244,13 @@
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       21,
+       23
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
      "actuel": [
@@ -205,9 +282,21 @@
       1949
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      16,
+      17
+     ],
      "poids": [
       490,
       600
+     ],
+     "cylindree": [
+      565,
+      569
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 6
     },
@@ -221,23 +310,48 @@
       1939
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      500,
+      697
+     ],
+     "energie": {
+      "Essence": 4
+     },
      "vehicules": 4
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      13,
+      16
+     ],
+     "valeurs": {
+      "rdw": [
+       16,
+       17
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      535,
+      610
+     ],
      "valeurs": {
       "rdw": [
        490,
        600
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -259,9 +373,21 @@
       1950
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      14,
+      51
+     ],
      "poids": [
       550,
       1080
+     ],
+     "cylindree": [
+      1086,
+      1090
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 13
     }
@@ -269,17 +395,28 @@
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       14,
+       51
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      890
+     ],
      "valeurs": {
       "rdw": [
        550,
        1080
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 38
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -296,9 +433,21 @@
       1957
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      44,
+      51
+     ],
      "poids": [
       990,
       1160
+     ],
+     "cylindree": [
+      1395,
+      1395
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 3
     }
@@ -306,17 +455,29 @@
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       44,
+       51
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1120,
+      1250
+     ],
      "valeurs": {
       "rdw": [
        990,
        1160
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -333,21 +494,46 @@
       1959
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      44,
+      58
+     ],
      "poids": [
       1260,
       1500
+     ],
+     "cylindree": [
+      1900,
+      1901
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 3
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      40,
+      63
+     ],
+     "valeurs": {
+      "rdw": [
+       44,
+       58
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
      "actuel": [
-      880
+      1250,
+      1350
      ],
      "valeurs": {
       "rdw": [
@@ -356,9 +542,9 @@
       ]
      },
      "ecarts_pct": {
-      "rdw": 30
+      "rdw": 1
      },
-     "verdict": "a verifier"
+     "verdict": "confirme"
     }
    }
   },
@@ -391,17 +577,41 @@
       1954
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      112,
+      114
+     ],
      "poids": [
       830,
       1080
+     ],
+     "cylindree": [
+      1996,
+      1998
+     ],
+     "cylindres": [
+      8,
+      8
      ],
      "vehicules": 3
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      105,
+      127
+     ],
+     "valeurs": {
+      "rdw": [
+       112,
+       114
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
      "actuel": [
@@ -424,7 +634,9 @@
    "bases": {},
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      300
+     ],
      "verdict": "introuvable"
     },
     "poids": {
@@ -458,9 +670,21 @@
       2020
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      19,
+      135
+     ],
      "poids": [
       557,
       3210
+     ],
+     "cylindree": [
+      633,
+      2800
+     ],
+     "cylindres": [
+      2,
+      4
      ],
      "vehicules": 241
     },
@@ -476,23 +700,48 @@
       1967
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      600,
+      1000
+     ],
+     "energie": {
+      "Essence": 8,
+      "Diesel": 1
+     },
      "vehicules": 9
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      21,
+      29
+     ],
+     "valeurs": {
+      "rdw": [
+       19,
+       135
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 366
+     },
+     "verdict": "a verifier"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      580
+     ],
      "valeurs": {
       "rdw": [
        557,
        3210
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -510,9 +759,21 @@
       1966
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      18,
+      68
+     ],
      "poids": [
       565,
       840
+     ],
+     "cylindree": [
+      633,
+      903
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 10
     },
@@ -526,23 +787,41 @@
       1958
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      600,
+      663
+     ],
+     "energie": {
+      "Essence": 2
+     },
      "vehicules": 2
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       18,
+       68
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      720
+     ],
      "valeurs": {
       "rdw": [
        565,
        840
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -564,9 +843,21 @@
       1970
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      14,
+      39
+     ],
      "poids": [
       469,
       520
+     ],
+     "cylindree": [
+      479,
+      650
+     ],
+     "cylindres": [
+      2,
+      2
      ],
      "vehicules": 695
     },
@@ -581,17 +872,31 @@
       1969
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      498,
+      2000
+     ],
+     "energie": {
+      "Essence": 18
+     },
      "vehicules": 18
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       14,
+       39
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
      "actuel": [
-      499
+      470,
+      530
      ],
      "valeurs": {
       "rdw": [
@@ -600,7 +905,7 @@
       ]
      },
      "ecarts_pct": {
-      "rdw": 6
+      "rdw": 0
      },
      "verdict": "confirme"
     }
@@ -629,9 +934,21 @@
       1975
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      31,
+      68
+     ],
      "poids": [
       630,
       760
+     ],
+     "cylindree": [
+      843,
+      903
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 391
     },
@@ -655,23 +972,47 @@
       1977
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      843,
+      4940
+     ],
+     "energie": {
+      "Essence": 65
+     },
      "vehicules": 67
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      47,
+      52
+     ],
+     "valeurs": {
+      "rdw": [
+       31,
+       68
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 31
+     },
+     "verdict": "a verifier"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      645
+     ],
      "valeurs": {
       "rdw": [
        630,
        760
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -698,9 +1039,21 @@
       1979
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      117
+     ],
      "poids": [
       820,
       1048
+     ],
+     "cylindree": [
+      1197,
+      1995
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 152
     },
@@ -725,23 +1078,41 @@
       1979
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1240,
+      2000
+     ],
+     "energie": {
+      "Essence": 177
+     },
      "vehicules": 177
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       54,
+       117
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      855
+     ],
      "valeurs": {
       "rdw": [
        820,
        1048
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -766,9 +1137,21 @@
       1979
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      76,
+      121
+     ],
      "poids": [
       901,
       1015
+     ],
+     "cylindree": [
+      1576,
+      1995
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 436
     },
@@ -782,13 +1165,26 @@
       1976
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1800,
+      1800
+     ],
+     "energie": {
+      "Essence": 1
+     },
      "vehicules": 1
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       76,
+       121
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
      "actuel": [
@@ -830,9 +1226,21 @@
       1976
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      158,
+      181
+     ],
      "poids": [
       1120,
       1389
+     ],
+     "cylindree": [
+      1972,
+      2418
+     ],
+     "cylindres": [
+      6,
+      6
      ],
      "vehicules": 62
     },
@@ -849,6 +1257,13 @@
       1973
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1987,
+      2418
+     ],
+     "energie": {
+      "Essence": 7
+     },
      "vehicules": 7
     }
    },
@@ -858,7 +1273,16 @@
       160,
       180
      ],
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       158,
+       181
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
     },
     "poids": {
      "actuel": [
@@ -895,9 +1319,21 @@
       1974
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      107
+     ],
      "poids": [
       880,
       1065
+     ],
+     "cylindree": [
+      1295,
+      1608
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 26
     },
@@ -918,13 +1354,26 @@
       1975
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1400,
+      2000
+     ],
+     "energie": {
+      "Essence": 76
+     },
      "vehicules": 76
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       53,
+       107
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
      "actuel": [
@@ -965,17 +1414,41 @@
       1980
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      38,
+      65
+     ],
      "poids": [
       1056,
       1948
+     ],
+     "cylindree": [
+      1427,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 48
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      43,
+      52
+     ],
+     "valeurs": {
+      "rdw": [
+       38,
+       65
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
     },
     "poids": {
      "actuel": [
@@ -1017,9 +1490,21 @@
       1982
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      48,
+      98
+     ],
      "poids": [
       755,
       860
+     ],
+     "cylindree": [
+      1100,
+      1300
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 161
     },
@@ -1043,23 +1528,42 @@
       1979
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1100,
+      2000
+     ],
+     "energie": {
+      "Essence": 60
+     },
      "vehicules": 60
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       48,
+       98
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      750,
+      770
+     ],
      "valeurs": {
       "rdw": [
        755,
        860
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -1086,9 +1590,21 @@
       1977
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      152,
+      189
+     ],
      "poids": [
       1480,
       1644
+     ],
+     "cylindree": [
+      2866,
+      3238
+     ],
+     "cylindres": [
+      6,
+      6
      ],
      "vehicules": 85
     },
@@ -1106,6 +1622,13 @@
       1977
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3200,
+      3235
+     ],
+     "energie": {
+      "Essence": 17
+     },
      "vehicules": 17
     }
    },
@@ -1115,7 +1638,16 @@
       160,
       165
      ],
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       152,
+       189
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
     },
     "poids": {
      "actuel": [
@@ -1158,9 +1690,21 @@
       1984
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      42,
+      69
+     ],
      "poids": [
       684,
       785
+     ],
+     "cylindree": [
+      900,
+      1049
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 261
     },
@@ -1176,54 +1720,91 @@
       1981
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      903,
+      1100
+     ],
+     "energie": {
+      "Essence": 26
+     },
      "vehicules": 26
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      45,
+      75
+     ],
+     "valeurs": {
+      "rdw": [
+       42,
+       69
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      705,
+      905
+     ],
      "valeurs": {
       "rdw": [
        684,
        785
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
     }
    }
   },
   "fi-126": {
    "bases": {
     "rdw": {
-     "lignes": 40,
+     "lignes": 41,
      "noms": [
       "126",
       "126 A",
       "126 A MINIMAXI MORETTI",
       "126 A1",
+      "126 A1 P4",
       "126 BAMBINO",
       "126 P",
       "126 P 650",
       "126 PERSONAL",
       "126 PERSONAL 4",
       "FIAT 126",
-      "FIAT 126 A",
-      "POLSKI FIAT 126 650"
+      "FIAT 126 A"
      ],
      "annees": [
       1972,
       1985
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      18,
+      37
+     ],
      "poids": [
       500,
       695
      ],
-     "vehicules": 294
+     "cylindree": [
+      594,
+      700
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 295
     },
     "nz": {
      "lignes": 6,
@@ -1236,23 +1817,42 @@
       1983
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      600,
+      652
+     ],
+     "energie": {
+      "Essence": 25
+     },
      "vehicules": 26
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       18,
+       37
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      580,
+      619
+     ],
      "valeurs": {
       "rdw": [
        500,
        695
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -1274,9 +1874,21 @@
       1985
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      99
+     ],
      "poids": [
       840,
       949
+     ],
+     "cylindree": [
+      1290,
+      1500
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 398
     },
@@ -1294,23 +1906,42 @@
       1984
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1100,
+      2000
+     ],
+     "energie": {
+      "Essence": 99
+     },
      "vehicules": 99
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       68,
+       99
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      880,
+      914
+     ],
      "valeurs": {
       "rdw": [
        840,
        949
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -1337,9 +1968,21 @@
       1983
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      114
+     ],
      "poids": [
       870,
       1240
+     ],
+     "cylindree": [
+      1288,
+      2455
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 49
     },
@@ -1362,23 +2005,48 @@
       1984
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1297,
+      2000
+     ],
+     "energie": {
+      "Essence": 40
+     },
      "vehicules": 40
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      60,
+      140
+     ],
+     "valeurs": {
+      "rdw": [
+       53,
+       114
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      965,
+      995
+     ],
      "valeurs": {
       "rdw": [
        870,
        1240
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -1391,8 +2059,8 @@
     },
     "poids": {
      "actuel": [
-      1250,
-      1350
+      1570,
+      1750
      ],
      "verdict": "introuvable"
     }
@@ -1414,6 +2082,10 @@
      "poids": [
       845,
       950
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 2
     }
@@ -1458,9 +2130,21 @@
       1988
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      137
+     ],
      "poids": [
       795,
       970
+     ],
+     "cylindree": [
+      1116,
+      1995
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 224
     }
@@ -1468,17 +2152,29 @@
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       49,
+       137
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      850,
+      955
+     ],
      "valeurs": {
       "rdw": [
        795,
        970
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -1505,9 +2201,21 @@
       2002
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      32,
+      60
+     ],
      "poids": [
       600,
       799
+     ],
+     "cylindree": [
+      770,
+      1242
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 1256
     },
@@ -1525,23 +2233,48 @@
       1993
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      750,
+      1100
+     ],
+     "energie": {
+      "Essence": 21
+     },
      "vehicules": 21
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      30,
+      54
+     ],
+     "valeurs": {
+      "rdw": [
+       32,
+       60
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      700,
+      810
+     ],
      "valeurs": {
       "rdw": [
        600,
        799
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -1568,9 +2301,21 @@
       1993
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      58,
+      118
+     ],
      "poids": [
       1620,
       2933
+     ],
+     "cylindree": [
+      1900,
+      2800
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 541
     },
@@ -1592,6 +2337,14 @@
       1992
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1930,
+      2600
+     ],
+     "energie": {
+      "Diesel": 25,
+      "Essence": 3
+     },
      "vehicules": 28
     }
    },
@@ -1600,17 +2353,32 @@
      "actuel": [
       84
      ],
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       58,
+       118
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 40
+     },
+     "verdict": "a verifier"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1380,
+      1524
+     ],
      "valeurs": {
       "rdw": [
        1620,
        2933
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -1637,9 +2405,21 @@
       1995
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      44,
+      106
+     ],
      "poids": [
       700,
       920
+     ],
+     "cylindree": [
+      903,
+      1498
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 466
     },
@@ -1668,6 +2448,16 @@
       46,
       71
      ],
+     "cylindree": [
+      903,
+      1580
+     ],
+     "energie": {
+      "Essence": 153
+     },
+     "boite": {
+      "Manuelle 5": 1
+     },
      "vehicules": 153
     }
    },
@@ -1675,6 +2465,10 @@
     "puissance": {
      "actuel": null,
      "valeurs": {
+      "rdw": [
+       44,
+       106
+      ],
       "nz": [
        46,
        71
@@ -1683,14 +2477,20 @@
      "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      710,
+      945
+     ],
      "valeurs": {
       "rdw": [
        700,
        920
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -1712,9 +2512,21 @@
       1996
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      43,
+      55
+     ],
      "poids": [
       640,
       873
+     ],
+     "cylindree": [
+      964,
+      1108
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 78
     },
@@ -1728,13 +2540,26 @@
       1985
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      965,
+      965
+     ],
+     "energie": {
+      "Essence": 1
+     },
      "vehicules": 1
     }
    },
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       43,
+       55
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
      "actuel": null,
@@ -1751,7 +2576,7 @@
   "fi-croma": {
    "bases": {
     "rdw": {
-     "lignes": 67,
+     "lignes": 68,
      "noms": [
       "CROMA 1 9 TD I D",
       "CROMA 2 0 I E 16V",
@@ -1771,11 +2596,23 @@
       1996
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      167
+     ],
      "poids": [
       1094,
       1318
      ],
-     "vehicules": 157
+     "cylindree": [
+      1498,
+      2499
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 158
     },
     "nz": {
      "lignes": 8,
@@ -1789,23 +2626,48 @@
       1990
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1995,
+      2000
+     ],
+     "energie": {
+      "Essence": 12
+     },
      "vehicules": 12
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      83,
+      159
+     ],
+     "valeurs": {
+      "rdw": [
+       70,
+       167
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1095,
+      1240
+     ],
      "valeurs": {
       "rdw": [
        1094,
        1318
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -1832,9 +2694,21 @@
       1996
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      61,
+      153
+     ],
      "poids": [
       950,
       1150
+     ],
+     "cylindree": [
+      1372,
+      1995
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 197
     },
@@ -1862,29 +2736,54 @@
       87,
       143
      ],
+     "cylindree": [
+      1400,
+      1995
+     ],
+     "energie": {
+      "Essence": 35,
+      "Diesel": 4
+     },
      "vehicules": 39
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      56,
+      145
+     ],
      "valeurs": {
+      "rdw": [
+       61,
+       153
+      ],
       "nz": [
        87,
        143
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 6,
+      "nz": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1030,
+      1190
+     ],
      "valeurs": {
       "rdw": [
        950,
        1150
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -1901,9 +2800,21 @@
       2001
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      63
+     ],
      "poids": [
       1040,
       1055
+     ],
+     "cylindree": [
+      1372,
+      1372
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 2
     },
@@ -1923,29 +2834,55 @@
       67,
       67
      ],
+     "cylindree": [
+      1300,
+      1301
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "boite": {
+      "Manuelle 5": 1
+     },
      "vehicules": 5
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      45,
+      50
+     ],
      "valeurs": {
+      "rdw": [
+       62,
+       63
+      ],
       "nz": [
        67,
        67
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 26,
+      "nz": 34
+     },
+     "verdict": "divergence"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      880
+     ],
      "valeurs": {
       "rdw": [
        1040,
        1055
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -1966,9 +2903,21 @@
       1999
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      34,
+      59
+     ],
      "poids": [
       610,
       790
+     ],
+     "cylindree": [
+      899,
+      1108
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 527
     }
@@ -1977,19 +2926,33 @@
     "puissance": {
      "actuel": [
       30,
-      41
+      54
      ],
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       34,
+       59
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      740
+     ],
      "valeurs": {
       "rdw": [
        610,
        790
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -2019,7 +2982,11 @@
      "puissance": [
       60,
       131
-     ]
+     ],
+     "energie": {
+      "Essence": 29,
+      "Diesel": 15
+     }
     },
     "rdw": {
      "lignes": 74,
@@ -2042,11 +3009,23 @@
       2006
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      51,
+      136
+     ],
      "poids": [
       832,
       1050
      ],
-     "vehicules": 8115
+     "cylindree": [
+      1108,
+      1747
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 8094
     },
     "nz": {
      "lignes": 89,
@@ -2073,6 +3052,18 @@
       54,
       133
      ],
+     "cylindree": [
+      1108,
+      1747
+     ],
+     "energie": {
+      "Essence": 230
+     },
+     "boite": {
+      "Manuelle 5": 106,
+      "Variation continue": 19,
+      "Manuelle 6": 19
+     },
      "vehicules": 231
     }
    },
@@ -2083,6 +3074,10 @@
       "ademe_archives": [
        60,
        131
+      ],
+      "rdw": [
+       51,
+       136
       ],
       "nz": [
        54,
@@ -2126,9 +3121,21 @@
       2001
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      137,
+      226
+     ],
      "poids": [
       1155,
       1295
+     ],
+     "cylindree": [
+      1747,
+      2000
+     ],
+     "cylindres": [
+      4,
+      5
      ],
      "vehicules": 364
     },
@@ -2157,19 +3164,41 @@
       141,
       220
      ],
+     "cylindree": [
+      1990,
+      1998
+     ],
+     "energie": {
+      "Essence": 89
+     },
+     "boite": {
+      "Manuelle 5": 36,
+      "Manuelle 6": 14
+     },
      "vehicules": 89
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      130,
+      220
+     ],
      "valeurs": {
+      "rdw": [
+       137,
+       226
+      ],
       "nz": [
        141,
        220
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
      "actuel": [
@@ -2215,7 +3244,11 @@
      "puissance": [
       84,
       127
-     ]
+     ],
+     "energie": {
+      "Diesel": 46,
+      "Essence": 13
+     }
     },
     "rdw": {
      "lignes": 327,
@@ -2238,9 +3271,21 @@
       2005
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      148
+     ],
      "poids": [
       1780,
       3641
+     ],
+     "cylindree": [
+      1900,
+      2800
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 1383
     },
@@ -2269,36 +3314,60 @@
       84,
       128
      ],
+     "cylindree": [
+      1800,
+      2800
+     ],
+     "energie": {
+      "Diesel": 638
+     },
+     "boite": {
+      "Manuelle 5": 487
+     },
      "vehicules": 638
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      68,
+      146
+     ],
      "valeurs": {
       "ademe_archives": [
        84,
        127
+      ],
+      "rdw": [
+       68,
+       148
       ],
       "nz": [
        84,
        128
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "couverture partielle"
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1500
+     ],
      "valeurs": {
       "rdw": [
        1780,
        3641
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -2328,7 +3397,11 @@
      "puissance": [
       107,
       136
-     ]
+     ],
+     "energie": {
+      "Diesel": 14,
+      "Essence": 6
+     }
     },
     "rdw": {
      "lignes": 13,
@@ -2343,9 +3416,21 @@
       2007
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      89,
+      202
+     ],
      "poids": [
       1478,
       1811
+     ],
+     "cylindree": [
+      1905,
+      2946
+     ],
+     "cylindres": [
+      4,
+      6
      ],
      "vehicules": 60
     },
@@ -2363,36 +3448,61 @@
       1358,
       1358
      ],
+     "cylindree": [
+      1997,
+      1997
+     ],
+     "energie": {
+      "Diesel": 1
+     },
+     "boite": {
+      "Manuelle 5": 1
+     },
      "vehicules": 1
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      90,
+      150
+     ],
      "valeurs": {
       "ademe_archives": [
        107,
        136
+      ],
+      "rdw": [
+       89,
+       202
       ],
       "nz": [
        1358,
        1358
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "couverture partielle"
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 35,
+      "nz": 805
+     },
+     "verdict": "divergence"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1485,
+      1590
+     ],
      "valeurs": {
       "rdw": [
        1478,
        1811
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -2412,7 +3522,10 @@
      "puissance": [
       131,
       131
-     ]
+     ],
+     "energie": {
+      "Essence": 4
+     }
     },
     "rdw": {
      "lignes": 34,
@@ -2430,9 +3543,21 @@
       2006
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      123,
+      131
+     ],
      "poids": [
       960,
       1100
+     ],
+     "cylindree": [
+      1747,
+      1747
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 1313
     },
@@ -2446,6 +3571,13 @@
       2004
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1740,
+      1748
+     ],
+     "energie": {
+      "Essence": 5
+     },
      "vehicules": 5
     }
    },
@@ -2458,10 +3590,15 @@
       "ademe_archives": [
        131,
        131
+      ],
+      "rdw": [
+       123,
+       131
       ]
      },
      "ecarts_pct": {
-      "ademe_archives": 0
+      "ademe_archives": 0,
+      "rdw": 0
      },
      "verdict": "confirme"
     },
@@ -2490,7 +3627,10 @@
      "verdict": "introuvable"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1010,
+      1190
+     ],
      "verdict": "introuvable"
     }
    }
@@ -2521,7 +3661,11 @@
      "puissance": [
       69,
       136
-     ]
+     ],
+     "energie": {
+      "Diesel": 12,
+      "Essence": 5
+     }
     },
     "rdw": {
      "lignes": 51,
@@ -2544,9 +3688,21 @@
       2006
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      146
+     ],
      "poids": [
       1350,
       1915
+     ],
+     "cylindree": [
+      1581,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 149
     }
@@ -2558,6 +3714,10 @@
       "ademe_archives": [
        69,
        136
+      ],
+      "rdw": [
+       63,
+       146
       ]
      },
      "reference": [
@@ -2589,9 +3749,21 @@
       1997
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      88
+     ],
      "poids": [
       1519,
       1519
+     ],
+     "cylindree": [
+      2500,
+      2500
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 1
     }
@@ -2599,7 +3771,13 @@
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       88,
+       88
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
      "actuel": null,
@@ -2635,7 +3813,12 @@
      "puissance": [
       92,
       120
-     ]
+     ],
+     "energie": {
+      "Diesel": 9,
+      "Essence": 6,
+      "Gaz naturel": 2
+     }
     },
     "rdw": {
      "lignes": 16,
@@ -2648,9 +3831,21 @@
       2011
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      96,
+      148
+     ],
      "poids": [
       1275,
       1458
+     ],
+     "cylindree": [
+      1581,
+      1998
+     ],
+     "cylindres": [
+      4,
+      5
      ],
      "vehicules": 275
     },
@@ -2679,43 +3874,62 @@
       103,
       120
      ],
+     "cylindree": [
+      1581,
+      1910
+     ],
+     "energie": {
+      "Diesel": 42,
+      "Essence": 13
+     },
+     "boite": {
+      "Manuelle 5": 48
+     },
      "vehicules": 55
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      92,
+      120
+     ],
      "valeurs": {
       "ademe_archives": [
        92,
        120
+      ],
+      "rdw": [
+       96,
+       148
       ],
       "nz": [
        103,
        120
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      92,
-      120
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 23,
+      "nz": 0
+     },
+     "verdict": "a verifier"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1300,
+      1490
+     ],
      "valeurs": {
       "rdw": [
        1275,
        1458
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -2738,7 +3952,10 @@
      "puissance": [
       54,
       54
-     ]
+     ],
+     "energie": {
+      "Essence": 9
+     }
     },
     "rdw": {
      "lignes": 21,
@@ -2751,36 +3968,62 @@
       2010
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      44,
+      56
+     ],
      "poids": [
       705,
       725
      ],
-     "vehicules": 2804
+     "cylindree": [
+      899,
+      1108
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2796
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      39,
+      54
+     ],
      "valeurs": {
       "ademe_archives": [
        54,
        54
+      ],
+      "rdw": [
+       44,
+       56
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "couverture partielle"
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 4
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      730,
+      750
+     ],
      "valeurs": {
       "rdw": [
        705,
        725
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -2810,10 +4053,15 @@
      "puissance": [
       63,
       120
-     ]
+     ],
+     "energie": {
+      "Diesel": 36,
+      "Essence": 18,
+      "Gaz naturel": 6
+     }
     },
     "rdw": {
-     "lignes": 15,
+     "lignes": 16,
      "noms": [
       "DOBLO",
       "DOBLO 1 9 JTD LANG",
@@ -2825,11 +4073,23 @@
       2009
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      115
+     ],
      "poids": [
       1195,
       1344
      ],
-     "vehicules": 1984
+     "cylindree": [
+      1242,
+      1910
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1983
     },
     "nz": {
      "lignes": 11,
@@ -2846,29 +4106,38 @@
       2008
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1200,
+      1910
+     ],
+     "energie": {
+      "Essence": 9,
+      "Diesel": 4
+     },
      "vehicules": 13
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      63,
+      120
+     ],
      "valeurs": {
       "ademe_archives": [
        63,
        120
+      ],
+      "rdw": [
+       70,
+       115
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      63,
-      120
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
      "actuel": null,
@@ -2908,7 +4177,11 @@
      "puissance": [
       80,
       170
-     ]
+     ],
+     "energie": {
+      "Diesel": 24,
+      "Essence": 22
+     }
     },
     "rdw": {
      "lignes": 10,
@@ -2921,11 +4194,23 @@
       2007
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      79,
+      171
+     ],
      "poids": [
       1065,
       1295
      ],
-     "vehicules": 712
+     "cylindree": [
+      1242,
+      2446
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 711
     },
     "nz": {
      "lignes": 24,
@@ -2951,45 +4236,62 @@
       103,
       1358
      ],
+     "cylindree": [
+      1600,
+      2446
+     ],
+     "energie": {
+      "Essence": 70
+     },
+     "boite": {
+      "Automatique 5": 36,
+      "Manuelle 5": 32
+     },
      "vehicules": 70
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      80,
+      170
+     ],
      "valeurs": {
       "ademe_archives": [
        80,
        170
+      ],
+      "rdw": [
+       79,
+       171
       ],
       "nz": [
        103,
        1358
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      80,
-      170
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [
-      "nz"
-     ],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1,
+      "nz": 699
+     },
+     "verdict": "a verifier"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1090,
+      1430
+     ],
      "valeurs": {
       "rdw": [
        1065,
        1295
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -3019,7 +4321,12 @@
      "puissance": [
       52,
       100
-     ]
+     ],
+     "energie": {
+      "Essence": 48,
+      "Gaz naturel": 18,
+      "Diesel": 17
+     }
     },
     "rdw": {
      "lignes": 16,
@@ -3034,11 +4341,23 @@
       2010
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      50,
+      100
+     ],
      "poids": [
       815,
       950
      ],
-     "vehicules": 37436
+     "cylindree": [
+      1108,
+      1368
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 37422
     },
     "nz": {
      "lignes": 5,
@@ -3051,39 +4370,53 @@
       2009
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1240,
+      1240
+     ],
+     "energie": {
+      "Essence": 8
+     },
      "vehicules": 8
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      52,
+      100
+     ],
      "valeurs": {
       "ademe_archives": [
        52,
        100
+      ],
+      "rdw": [
+       50,
+       100
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      52,
-      100
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      840,
+      1090
+     ],
      "valeurs": {
       "rdw": [
        815,
        950
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -3113,7 +4446,16 @@
      "puissance": [
       52,
       179
-     ]
+     ],
+     "energie": {
+      "Diesel": 218,
+      "Essence": 105,
+      "Gaz naturel": 20
+     },
+     "boite": {
+      "Manuelle 5": 97,
+      "Manuelle 6": 86
+     }
     },
     "rdw": {
      "lignes": 6,
@@ -3127,9 +4469,21 @@
       2009
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      59,
+      76
+     ],
      "poids": [
       990,
       1015
+     ],
+     "cylindree": [
+      1242,
+      1368
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 7
     },
@@ -3158,33 +4512,48 @@
       77,
       131
      ],
+     "cylindree": [
+      1248,
+      1910
+     ],
+     "energie": {
+      "Diesel": 104,
+      "Essence": 57
+     },
+     "boite": {
+      "Manuelle 6": 94,
+      "Manuelle 5": 50,
+      "Automatique 6": 10
+     },
      "vehicules": 161
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      52,
+      179
+     ],
      "valeurs": {
       "ademe_archives": [
        52,
        179
+      ],
+      "rdw": [
+       59,
+       76
       ],
       "nz": [
        77,
        131
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      52,
-      179
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
      "actuel": [
@@ -3234,7 +4603,15 @@
      "poids": [
       1935,
       2605
-     ]
+     ],
+     "energie": {
+      "Diesel": 935
+     },
+     "boite": {
+      "Manuelle 6": 578,
+      "Automatique 6": 188,
+      "Manuelle 5": 81
+     }
     },
     "rdw": {
      "lignes": 257,
@@ -3257,9 +4634,21 @@
       2019
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      89,
+      190
+     ],
      "poids": [
       1910,
       3211
+     ],
+     "cylindree": [
+      1956,
+      2999
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 3489
     },
@@ -3288,36 +4677,52 @@
       120,
       177
      ],
+     "cylindree": [
+      2237,
+      3000
+     ],
+     "energie": {
+      "Diesel": 7336
+     },
+     "boite": {
+      "Manuelle 6": 561,
+      "Automatique 6": 250
+     },
      "vehicules": 7343
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      101,
+      177
+     ],
      "valeurs": {
       "ademe_archives": [
        101,
        177
+      ],
+      "rdw": [
+       89,
+       190
       ],
       "nz": [
        120,
        177
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      101,
-      177
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 7,
+      "nz": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1935,
+      2605
+     ],
      "valeurs": {
       "ademe_archives": [
        1935,
@@ -3328,19 +4733,11 @@
        3211
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      1935,
-      2605
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [
-      "rdw"
-     ],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -3358,17 +4755,41 @@
       2007
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      99
+     ],
      "poids": [
       840,
       955
+     ],
+     "cylindree": [
+      1242,
+      1368
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 699
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      69,
+      105
+     ],
+     "valeurs": {
+      "rdw": [
+       64,
+       99
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
      "actuel": [
@@ -3417,7 +4838,16 @@
      "poids": [
       1180,
       1290
-     ]
+     ],
+     "energie": {
+      "Diesel": 82,
+      "Gaz naturel": 48,
+      "Essence": 10
+     },
+     "boite": {
+      "Manuelle 5": 151,
+      "Manuelle 6": 2
+     }
     },
     "rdw": {
      "lignes": 14,
@@ -3431,9 +4861,21 @@
       2018
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      74
+     ],
      "poids": [
       1155,
       1269
+     ],
+     "cylindree": [
+      1248,
+      1368
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 540
     },
@@ -3447,32 +4889,43 @@
       2013
      ],
      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1248,
+      1248
+     ],
+     "energie": {
+      "Diesel": 1
+     },
      "vehicules": 1
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      69,
+      95
+     ],
      "valeurs": {
       "ademe_archives": [
        69,
        95
+      ],
+      "rdw": [
+       68,
+       74
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      69,
-      95
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1180,
+      1290
+     ],
      "valeurs": {
       "ademe_archives": [
        1180,
@@ -3483,17 +4936,11 @@
        1269
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      1180,
-      1290
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -3527,7 +4974,14 @@
      "poids": [
       1901,
       2000
-     ]
+     ],
+     "energie": {
+      "Diesel": 217
+     },
+     "boite": {
+      "Manuelle 6": 147,
+      "Manuelle 5": 20
+     }
     },
     "rdw": {
      "lignes": 30,
@@ -3550,11 +5004,23 @@
       2016
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      165
+     ],
      "poids": [
       1645,
       2134
      ],
-     "vehicules": 145
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 144
     },
     "nz": {
      "lignes": 10,
@@ -3571,36 +5037,51 @@
       120,
       120
      ],
+     "cylindree": [
+      1997,
+      2000
+     ],
+     "energie": {
+      "Diesel": 124
+     },
+     "boite": {
+      "Manuelle 6": 120
+     },
      "vehicules": 124
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      90,
+      163
+     ],
      "valeurs": {
       "ademe_archives": [
        90,
        163
+      ],
+      "rdw": [
+       77,
+       165
       ],
       "nz": [
        120,
        120
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      90,
-      163
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1901,
+      2000
+     ],
      "valeurs": {
       "ademe_archives": [
        1901,
@@ -3611,17 +5092,11 @@
        2134
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      1901,
-      2000
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 13
+     },
+     "verdict": "a verifier"
     }
    }
   },
@@ -3655,7 +5130,16 @@
      "poids": [
       1340,
       1540
-     ]
+     ],
+     "energie": {
+      "Diesel": 198,
+      "Gaz naturel": 136,
+      "Essence": 54
+     },
+     "boite": {
+      "Manuelle 6": 371,
+      "Manuelle 5": 84
+     }
     },
     "rdw": {
      "lignes": 22,
@@ -3673,9 +5157,21 @@
       2023
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      82,
+      132
+     ],
      "poids": [
       1315,
       1839
+     ],
+     "cylindree": [
+      1248,
+      1956
+     ],
+     "cylindres": [
+      4,
+      4
      ],
      "vehicules": 453
     },
@@ -3697,36 +5193,54 @@
       90,
       105
      ],
+     "cylindree": [
+      1368,
+      1598
+     ],
+     "energie": {
+      "Diesel": 4,
+      "Essence": 1
+     },
+     "boite": {
+      "Manuelle 6": 1,
+      "Automatique 5": 1,
+      "Manuelle 5": 1
+     },
      "vehicules": 5
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      77,
+      135
+     ],
      "valeurs": {
       "ademe_archives": [
        77,
        135
+      ],
+      "rdw": [
+       82,
+       132
       ],
       "nz": [
        90,
        105
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      77,
-      135
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1340,
+      1540
+     ],
      "valeurs": {
       "ademe_archives": [
        1340,
@@ -3737,19 +5251,11 @@
        1839
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      1340,
-      1540
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [
-      "rdw"
-     ],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -3783,7 +5289,16 @@
      "poids": [
       860,
       1108
-     ]
+     ],
+     "energie": {
+      "Gaz naturel": 232,
+      "Essence": 48,
+      "GPL": 48,
+      "Diesel": 34
+     },
+     "boite": {
+      "Manuelle 5": 410
+     }
     },
     "rdw": {
      "lignes": 16,
@@ -3799,9 +5314,21 @@
       2024
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      56,
+      86
+     ],
      "poids": [
       915,
       993
+     ],
+     "cylindree": [
+      875,
+      1242
+     ],
+     "cylindres": [
+      2,
+      4
      ],
      "vehicules": 20789
     },
@@ -3826,36 +5353,52 @@
       86,
       86
      ],
+     "cylindree": [
+      875,
+      875
+     ],
+     "energie": {
+      "Essence": 170
+     },
+     "boite": {
+      "Automatique 5": 154,
+      "Manuelle 5": 14
+     },
      "vehicules": 172
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      69,
+      85
+     ],
      "valeurs": {
       "ademe_archives": [
        69,
        85
+      ],
+      "rdw": [
+       56,
+       86
       ],
       "nz": [
        86,
        86
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      69,
-      85
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1,
+      "nz": 1
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      860,
+      1108
+     ],
      "valeurs": {
       "ademe_archives": [
        860,
@@ -3866,17 +5409,11 @@
        993
       ]
      },
-     "reference": [
-      "ademe_archives"
-     ],
-     "verdict": "a remplir",
-     "valeur": [
-      860,
-      1108
-     ],
-     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-     "registres_au_dessus": [],
-     "rempli": true
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 6
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -3903,7 +5440,15 @@
      "poids": [
       1245,
       1425
-     ]
+     ],
+     "energie": {
+      "Diesel": 136,
+      "Essence": 102
+     },
+     "boite": {
+      "Manuelle 6": 138,
+      "Manuelle 5": 92
+     }
     },
     "epa": {
      "lignes": 7,
@@ -3935,16 +5480,31 @@
       2021
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      117
+     ],
      "poids": [
       1220,
       1350
      ],
-     "vehicules": 2709
+     "cylindree": [
+      875,
+      1368
+     ],
+     "cylindres": [
+      2,
+      4
+     ],
+     "vehicules": 2708
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      85,
+      120
+     ],
      "valeurs": {
       "ademe_archives": [
        84,
@@ -3953,13 +5513,18 @@
       "epa": [
        162,
        162
+      ],
+      "rdw": [
+       90,
+       117
       ]
      },
-     "reference": [
-      "ademe_archives",
-      "epa"
-     ],
-     "verdict": "desaccord"
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "epa": 35,
+      "rdw": 0
+     },
+     "verdict": "a verifier"
     },
     "poids": {
      "actuel": [
@@ -4015,11 +5580,23 @@
       2024
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      20,
+      164
+     ],
      "poids": [
       1250,
       1405
      ],
-     "vehicules": 6943
+     "cylindree": [
+      999,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 6944
     },
     "nz": {
      "lignes": 12,
@@ -4039,36 +5616,62 @@
       140,
       140
      ],
+     "cylindree": [
+      1360,
+      1400
+     ],
+     "energie": {
+      "Essence": 136
+     },
+     "boite": {
+      "Automatique 6": 73,
+      "Manuelle 6": 54
+     },
      "vehicules": 137
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      95,
+      184
+     ],
      "valeurs": {
       "epa": [
        162,
        182
+      ],
+      "rdw": [
+       20,
+       164
       ],
       "nz": [
        140,
        140
       ]
      },
-     "reference": [
-      "epa"
-     ],
-     "verdict": "desaccord"
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1275,
+      1495
+     ],
      "valeurs": {
       "rdw": [
        1250,
        1405
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -4087,9 +5690,21 @@
       2024
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      20,
+      138
+     ],
      "poids": [
       1125,
       1375
+     ],
+     "cylindree": [
+      999,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
      ],
      "vehicules": 2039
     }
@@ -4097,17 +5712,29 @@
    "decisions": {
     "puissance": {
      "actuel": null,
-     "verdict": "introuvable"
+     "valeurs": {
+      "rdw": [
+       20,
+       138
+      ]
+     },
+     "verdict": "registre seul"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1150,
+      1350
+     ],
      "valeurs": {
       "rdw": [
        1125,
        1375
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -4142,11 +5769,23 @@
       2019
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      138,
+      204
+     ],
      "poids": [
       1025,
       1061
      ],
-     "vehicules": 668
+     "cylindree": [
+      1368,
+      1368
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 669
     },
     "nz": {
      "lignes": 12,
@@ -4168,6 +5807,17 @@
       170,
       170
      ],
+     "cylindree": [
+      1368,
+      1368
+     ],
+     "energie": {
+      "Essence": 67
+     },
+     "boite": {
+      "Manuelle 6": 31,
+      "Automatique 6": 30
+     },
      "vehicules": 67
     }
    },
@@ -4182,6 +5832,10 @@
        162,
        162
       ],
+      "rdw": [
+       138,
+       204
+      ],
       "nz": [
        170,
        170
@@ -4189,19 +5843,25 @@
      },
      "ecarts_pct": {
       "epa": 0,
+      "rdw": 20,
       "nz": 0
      },
-     "verdict": "confirme"
+     "verdict": "a verifier"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1050
+     ],
      "valeurs": {
       "rdw": [
        1025,
        1061
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -4222,7 +5882,13 @@
      "poids": [
       1180,
       1325
-     ]
+     ],
+     "energie": {
+      "Électrique": 6
+     },
+     "boite": {
+      "Variation continue": 6
+     }
     },
     "epa": {
      "lignes": 8,
@@ -4260,12 +5926,21 @@
       118,
       118
      ],
+     "energie": {
+      "Électrique": 240
+     },
+     "boite": {
+      "Variation continue": 78
+     },
      "vehicules": 240
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
+     "actuel": [
+      95,
+      118
+     ],
      "valeurs": {
       "epa": [
        88,
@@ -4279,17 +5954,20 @@
      "verdict": "non compare (electrifiee)"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1255,
+      1405
+     ],
      "valeurs": {
       "ademe": [
        1180,
        1325
       ]
      },
-     "reference": [
-      "ademe"
-     ],
-     "verdict": "couverture partielle"
+     "ecarts_pct": {
+      "ademe": 6
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -4306,27 +5984,54 @@
       2026
      ],
      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      87,
+      129
+     ],
      "poids": [
       1255,
       1495
      ],
-     "vehicules": 1526
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 1540
     }
    },
    "decisions": {
     "puissance": {
-     "actuel": null,
-     "verdict": "introuvable"
+     "actuel": [
+      100,
+      156
+     ],
+     "valeurs": {
+      "rdw": [
+       87,
+       129
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1275,
+      1595
+     ],
      "valeurs": {
       "rdw": [
        1255,
        1495
       ]
      },
-     "verdict": "registre seul"
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
     }
    }
   },
@@ -4341,7 +6046,10 @@
      "verdict": "introuvable"
     },
     "poids": {
-     "actuel": null,
+     "actuel": [
+      1220,
+      1554
+     ],
      "verdict": "introuvable"
     }
    }

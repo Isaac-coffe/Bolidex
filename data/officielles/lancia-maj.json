@@ -1,0 +1,626 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "442 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "78 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "2590 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "2243 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "la-prisma": {
+   "bases": {
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "LANCIA PRISMA",
+      "PRISMA",
+      "PRISMA 1 3",
+      "PRISMA 1 6",
+      "PRISMA 1 6 I E",
+      "PRISMA 1 6 I E U9",
+      "PRISMA 1500",
+      "PRISMA 1600",
+      "PRISMA 4 WD",
+      "PRISMA 4WD",
+      "PRISMA TURBO DS"
+     ],
+     "annees": [
+      1984,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      71,
+      122
+     ],
+     "poids": [
+      909,
+      1240
+     ],
+     "cylindree": [
+      1301,
+      1995
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 31
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "PRISMA"
+     ],
+     "annees": [
+      1983,
+      1989
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1585,
+      1600
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       71,
+       122
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       909,
+       1240
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-trevi": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "TREVI",
+      "TREVI VOLUMEX"
+     ],
+     "annees": [
+      1983,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      137,
+      140
+     ],
+     "poids": [
+      1162,
+      1183
+     ],
+     "cylindree": [
+      1981,
+      1995
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       137,
+       140
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1162,
+       1183
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-artena": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "ARTENA"
+     ],
+     "annees": [
+      1931,
+      1938
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      58,
+      64
+     ],
+     "poids": [
+      1314,
+      1480
+     ],
+     "cylindree": [
+      1924,
+      1924
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       58,
+       64
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1314,
+       1480
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-2000": {
+   "bases": {
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "2000",
+      "2000 COUPE",
+      "2000 COUPE H F",
+      "2000 COUPE HF",
+      "2000 INIEZIONE",
+      "2000 LIE",
+      "COUPE 2000",
+      "COUPE 2000 HF",
+      "COUPE 2000 I E",
+      "FLAVIA 2000 INIEZIONE",
+      "FLAVIA SEDAN 2000 LX",
+      "HPEXECUTIVE 2000 I E"
+     ],
+     "annees": [
+      1963,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      131
+     ],
+     "poids": [
+      1080,
+      1325
+     ],
+     "cylindree": [
+      1977,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 82
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "2000",
+      "2000 COUPE HF",
+      "2000 FLAVIA",
+      "2000 SEDAN",
+      "HPE 2000"
+     ],
+     "annees": [
+      1973,
+      1981
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1991,
+      2000
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       88,
+       131
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1080,
+       1325
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-kappa1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-zeta": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-gamma20hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-epsilon": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-beta1520hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-dialogos": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-dialfa": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-medusa": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-trikappa": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-dikappa": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-eta": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-deltaii": {
+   "bases": {
+    "rdw": {
+     "lignes": 28,
+     "noms": [
+      "DELTA",
+      "DELTA 1 6",
+      "DELTA 1 6 E2",
+      "DELTA 1 8",
+      "DELTA HF 16 V INTERGRALE",
+      "DELTA HF E2",
+      "DELTA HPE 1 6",
+      "DELTA HPE 1 8",
+      "DELTA HPE 2 0",
+      "DELTA HPE 2 0 HF",
+      "DELTA HPE TD",
+      "DELTA TD"
+     ],
+     "annees": [
+      1995,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      82,
+      189
+     ],
+     "poids": [
+      1105,
+      1292
+     ],
+     "cylindree": [
+      1581,
+      1995
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 110
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "DELTA",
+      "DELTA INTEGRALE 4WD",
+      "DELTA INTERGRALE"
+     ],
+     "annees": [
+      1995,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1990,
+      1995
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       82,
+       189
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1105,
+       1292
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "la-jolly": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-bertonekayak": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-d20": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-loraymo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-zeta1215hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-ionos": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-stilnovo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "la-floridaii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "bases": {
+  "ademe": "22 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1454 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "6982 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "1506 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "ds-citroends6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ds-5ls": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ds-4s": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ds-n7": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "N 7"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      133,
+      150
+     ],
+     "poids": [
+      1531,
+      2113
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 71
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       133,
+       150
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1531,
+       2113
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ds-n4": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "N 4"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      146,
+      168
+     ],
+     "poids": [
+      1438,
+      1767
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 169
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       146,
+       168
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1438,
+       1767
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ds-wildrubis": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ds-divine": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ds-xetense": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "3 CROSSBACK DS 3 CROSSBACK 3 CROSSBACK E TENSE 57KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      1523,
+      1523
+     ],
+     "energie": {
+      "Électrique": 4
+     },
+     "boite": {
+      "Variation continue": 4
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1523,
+       1523
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  }
+ }
+}

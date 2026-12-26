@@ -1,0 +1,1563 @@
+{
+ "bases": {
+  "ademe": "14 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "598 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "36 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "2732 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "1370 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "ar-90": {
+   "bases": {
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "162 ALFA 90 QUADRIFOGLIO ORO",
+      "90",
+      "90 1 8",
+      "90 S 2 5",
+      "90 SUPER",
+      "ALFA 90",
+      "ALFA 90 2 0",
+      "ALFA 90 2 0 INIEZIONE",
+      "ALFA 90 QUADR ORO",
+      "ALFA 90 QUADRIFOGLIO ORO",
+      "ALFA 90 SUPER 2 0",
+      "ALFA 90 TURBO DIESEL INTERCOOLER"
+     ],
+     "annees": [
+      1984,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      115,
+      162
+     ],
+     "poids": [
+      1070,
+      1288
+     ],
+     "cylindree": [
+      1962,
+      2492
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 81
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "90",
+      "90 2 5 V6",
+      "ALFA 90"
+     ],
+     "annees": [
+      1985,
+      1986
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2492,
+      2500
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       115,
+       162
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1070,
+       1288
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ar-1750": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 7,
+     "noms": [
+      "159 159 1750 TBI 200CH",
+      "BRERA BRERA 1750 TBI 200CH"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      200,
+      200
+     ],
+     "poids": [
+      1430,
+      1480
+     ],
+     "energie": {
+      "Essence": 24
+     },
+     "boite": {
+      "Manuelle 6": 28
+     }
+    },
+    "rdw": {
+     "lignes": 55,
+     "noms": [
+      "1750",
+      "1750 105 48",
+      "1750 BELINA",
+      "1750 BERLINA",
+      "1750 COUPE",
+      "1750 GT",
+      "1750 GT VELOCE",
+      "1750 GT VELOCE 10544",
+      "1750 GT VLOCE",
+      "1750 GTV",
+      "1750 GTV BERTONE",
+      "1750 GTV COUPE"
+     ],
+     "annees": [
+      1967,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      108,
+      163
+     ],
+     "poids": [
+      945,
+      1190
+     ],
+     "cylindree": [
+      1750,
+      1800
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 283
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "1750",
+      "1750 GTV",
+      "1750 GTY",
+      "1750 STV",
+      "BERLINA 1750",
+      "GT 1750 VELOCE",
+      "GTV 1750",
+      "GTV 1750 GTV",
+      "GTV 1750 GUILA"
+     ],
+     "annees": [
+      1969,
+      1973
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1750,
+      2000
+     ],
+     "energie": {
+      "Essence": 33
+     },
+     "vehicules": 33
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       200,
+       200
+      ],
+      "rdw": [
+       108,
+       163
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      200,
+      200
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1430,
+       1480
+      ],
+      "rdw": [
+       945,
+       1190
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1430,
+      1480
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "ar-2000": {
+   "bases": {
+    "rdw": {
+     "lignes": 46,
+     "noms": [
+      "10 204 2000",
+      "2000",
+      "2000 BERLINA",
+      "2000 BERLINA AUTOMATIC",
+      "2000 BERLINA LHD",
+      "2000 BERLINA LUSSO",
+      "2000 COUPE",
+      "2000 GT",
+      "2000 GTV",
+      "2000 GTV USA",
+      "2000 SPORT SEDAN AUTOMATIC",
+      "ALFA ROMEO 2000"
+     ],
+     "annees": [
+      1961,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      289
+     ],
+     "poids": [
+      930,
+      1340
+     ],
+     "cylindree": [
+      1948,
+      5300
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 231
+    },
+    "nz": {
+     "lignes": 28,
+     "noms": [
+      "2000",
+      "2000 BERLINA",
+      "2000 COUPE",
+      "2000 GIULIETTA",
+      "2000 GTV",
+      "2000 GTV GD",
+      "2000 GTY",
+      "BERLINA 2000",
+      "COUPE 2000",
+      "GT 2000",
+      "GTV 2000"
+     ],
+     "annees": [
+      1967,
+      1984
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1962,
+      2000
+     ],
+     "energie": {
+      "Essence": 59
+     },
+     "vehicules": 59
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       111,
+       289
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       930,
+       1340
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ar-rm": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-sprint": {
+   "bases": {
+    "rdw": {
+     "lignes": 52,
+     "noms": [
+      "1600 SPRINT",
+      "1900C SPRINT",
+      "1900C SUPER SPRINT",
+      "AFASUD SPRINT VELOCE 1 5",
+      "ALFA GUILIA SPRINT SPECIALE",
+      "ALFA ROMEO SPRINT",
+      "GIULETTA SPRINT SPECIALE",
+      "GIULETTA SPRINT VELOCE",
+      "GIULLIA SPRINT GT 1300 JUNIOR",
+      "GUILETTA SPRINT VELOCE",
+      "GUILIA SPRINT",
+      "GUILIA SPRINT GT"
+     ],
+     "annees": [
+      1953,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      82,
+      116
+     ],
+     "poids": [
+      866,
+      1079
+     ],
+     "cylindree": [
+      1290,
+      1750
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 121
+    },
+    "nz": {
+     "lignes": 42,
+     "noms": [
+      "1 5 SPRINT",
+      "1 7 SPRINT QV",
+      "ALFA SPRINT Q",
+      "GIVLIETTA SPRINT 101",
+      "GT GUILIA SPRINT",
+      "GT SPRINT",
+      "GULIA SPRINT",
+      "SPRINT",
+      "SPRINT 1 5",
+      "SPRINT 1 5 QV",
+      "SPRINT 1 7",
+      "SPRINT 1 7QV"
+     ],
+     "annees": [
+      1958,
+      1989
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1300,
+      1962
+     ],
+     "energie": {
+      "Essence": 76
+     },
+     "vehicules": 76
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       82,
+       116
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       866,
+       1079
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ar-4060hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-g1g2": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-146": {
+   "bases": {
+    "rdw": {
+     "lignes": 26,
+     "noms": [
+      "146",
+      "ALFA 146 1 4",
+      "ALFA 146 1 4 T SPARK 16V",
+      "ALFA 146 1 6",
+      "ALFA 146 1 6 T SPARK 16V",
+      "ALFA 146 1 7 16V",
+      "ALFA 146 1 8 T SPARK 16V",
+      "ALFA 146 1 9 T D",
+      "ALFA 146 2 0 TI",
+      "ALFA ROMEO 146",
+      "ALFA ROMEO 146 1 7 16V",
+      "ALFA ROMEO 146 TI"
+     ],
+     "annees": [
+      1994,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      87,
+      147
+     ],
+     "poids": [
+      1124,
+      1250
+     ],
+     "cylindree": [
+      1351,
+      1970
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 186
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "146 1 6 16VTS 5DR 5S M P",
+      "146 1 6 L",
+      "146 1 6L 5DR",
+      "146 1 6TS 16V 5DR 5M P",
+      "146 1 7L 16V 5DR",
+      "146 2 0TI 5DR 5S M P",
+      "146 2 0TS 5DR 5S M P",
+      "146 TI"
+     ],
+     "annees": [
+      1995,
+      2000
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      103,
+      150
+     ],
+     "cylindree": [
+      1596,
+      1970
+     ],
+     "energie": {
+      "Essence": 26
+     },
+     "boite": {
+      "Manuelle 5": 22
+     },
+     "vehicules": 26
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       87,
+       147
+      ],
+      "nz": [
+       103,
+       150
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1124,
+       1250
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ar-2030hp": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "20 30 HP"
+     ],
+     "annees": [
+      1914,
+      1914
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      49
+     ],
+     "poids": [
+      1709,
+      1709
+     ],
+     "cylindree": [
+      4084,
+      4084
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       49,
+       49
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1709,
+       1709
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ar-tipoa": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-12c": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-scighera": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-p1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-grandprix": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-gloria": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-proteo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-12hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-pandion": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-gransportquattroruote": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-kamal": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-alfa15hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-2000sportiva": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-33bertonenavajo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-giuliettasprintspeciale": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "GIULIETTA SPRINT SPECIALE"
+     ],
+     "annees": [
+      1960,
+      1965
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      75,
+      93
+     ],
+     "poids": [
+      880,
+      1007
+     ],
+     "cylindree": [
+      1290,
+      1290
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       75,
+       93
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       880,
+       1007
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ar-tipo512": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-iguana": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-visconti": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-caimano": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-diva": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-332": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-canguro": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-tipo316": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-mille": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-tipo103": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-tipo312": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-vola": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-2uettottanta": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-newyorktaxi": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-sportut": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-tz3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-bella": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-alfa1520hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-cuorerosso": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-8c35": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-ar6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-delfino": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-80": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-rz": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "RZ",
+      "RZ E2"
+     ],
+     "annees": [
+      1993,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      201,
+      216
+     ],
+     "poids": [
+      1341,
+      1380
+     ],
+     "cylindree": [
+      2959,
+      2959
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 12
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "RZ",
+      "RZ ZAGATO"
+     ],
+     "annees": [
+      1992,
+      1993
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2950,
+      2959
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       201,
+       216
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1341,
+       1380
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ar-169": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-dauphine": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "DAUPHINE"
+     ],
+     "annees": [
+      1960,
+      1961
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      21,
+      29
+     ],
+     "poids": [
+      620,
+      681
+     ],
+     "cylindree": [
+      845,
+      845
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       21,
+       29
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       620,
+       681
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ar-dardo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-cuneo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-ar8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-eagle": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-spix": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-a12f12": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-issima": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-8c2600": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "8C 2600 MULETTO"
+     ],
+     "annees": [
+      1932,
+      1932
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      227,
+      227
+     ],
+     "poids": [
+      945,
+      945
+     ],
+     "cylindree": [
+      2600,
+      2600
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       227,
+       227
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       945,
+       945
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "ar-special": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-sszstradale": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "ar-gtv6": {
+   "bases": {
+    "rdw": {
+     "lignes": 35,
+     "noms": [
+      "ALFA GTV 6 3 0",
+      "GTV 6",
+      "GTV 6 2 5",
+      "GTV 6 2 8",
+      "GTV6",
+      "GTV6 2 5",
+      "GTV6 K6"
+     ],
+     "annees": [
+      1978,
+      1987
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      126,
+      180
+     ],
+     "poids": [
+      1080,
+      1270
+     ],
+     "cylindree": [
+      2464,
+      2500
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 339
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "ALFA GTV 6",
+      "G T V 6",
+      "GT V6",
+      "GTV 6",
+      "GTV 6 2 5",
+      "GTV 6 3 0",
+      "GTV GTV6",
+      "GTV6"
+     ],
+     "annees": [
+      1981,
+      1987
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2492,
+      3000
+     ],
+     "energie": {
+      "Essence": 27
+     },
+     "vehicules": 27
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       126,
+       180
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1080,
+       1270
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  }
+ }
+}

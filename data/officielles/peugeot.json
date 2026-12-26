@@ -1,0 +1,8910 @@
+{
+ "bases": {
+  "ademe": "24 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1692 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "5172 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "2148 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "pg-type3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      2
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-bebe": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      10
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      350
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-201": {
+   "bases": {
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "201",
+      "201 B",
+      "201 B R",
+      "201 B4",
+      "201 BC",
+      "201 BR",
+      "201 C",
+      "201 CAMIONETTE",
+      "201 COUPE",
+      "201 D",
+      "201 DECAPOTABLE",
+      "201 E"
+     ],
+     "annees": [
+      1929,
+      1937
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      14,
+      30
+     ],
+     "poids": [
+      630,
+      1044
+     ],
+     "cylindree": [
+      994,
+      1307
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 90
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      23,
+      35
+     ],
+     "valeurs": {
+      "rdw": [
+       14,
+       30
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      890
+     ],
+     "valeurs": {
+      "rdw": [
+       630,
+       1044
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 29
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "pg-301": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "301",
+      "301 C",
+      "301 C BERLINE",
+      "301 C LIMOUSINE",
+      "301 CR",
+      "301 D",
+      "301 D LIMOUSINE",
+      "301 G",
+      "301 L"
+     ],
+     "annees": [
+      1932,
+      1937
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      17,
+      51
+     ],
+     "poids": [
+      1000,
+      1235
+     ],
+     "cylindree": [
+      1465,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 27
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      35
+     ],
+     "valeurs": {
+      "rdw": [
+       17,
+       51
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 46
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1000,
+       1235
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-601": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "601",
+      "601 C",
+      "601 DL"
+     ],
+     "annees": [
+      1934,
+      1935
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      54
+     ],
+     "poids": [
+      1220,
+      1320
+     ],
+     "cylindree": [
+      2148,
+      2148
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       54,
+       54
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1400
+     ],
+     "valeurs": {
+      "rdw": [
+       1220,
+       1320
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "pg-401": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "401 D"
+     ],
+     "annees": [
+      1934,
+      1935
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      52,
+      52
+     ],
+     "poids": [
+      1170,
+      1180
+     ],
+     "cylindree": [
+      1700,
+      1720
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      44
+     ],
+     "valeurs": {
+      "rdw": [
+       52,
+       52
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1170,
+       1180
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-402": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "402",
+      "402 B",
+      "402 B E",
+      "402 B LEGERE",
+      "402 BE",
+      "402 BL",
+      "402 L",
+      "402 LEGERE"
+     ],
+     "annees": [
+      1935,
+      1939
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      16,
+      71
+     ],
+     "poids": [
+      1050,
+      1420
+     ],
+     "cylindree": [
+      1991,
+      2150
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      63
+     ],
+     "valeurs": {
+      "rdw": [
+       16,
+       71
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1050,
+       1420
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-402darlmat": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-302": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "302"
+     ],
+     "annees": [
+      1936,
+      1938
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      51
+     ],
+     "poids": [
+      1096,
+      1160
+     ],
+     "cylindree": [
+      1758,
+      1760
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 8
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "302"
+     ],
+     "annees": [
+      1937,
+      1937
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1758,
+      1758
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      43
+     ],
+     "valeurs": {
+      "rdw": [
+       49,
+       51
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1096,
+       1160
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-202": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "202",
+      "202 BERLINE",
+      "202 BERLINE DECOUVRABLE",
+      "202 BH",
+      "202 DECAPOTABLE",
+      "202 U",
+      "202 UH"
+     ],
+     "annees": [
+      1938,
+      1949
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      24,
+      34
+     ],
+     "poids": [
+      730,
+      1080
+     ],
+     "cylindree": [
+      1100,
+      1290
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 38
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "202 BH"
+     ],
+     "annees": [
+      1947,
+      1947
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1133,
+      1133
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      30
+     ],
+     "valeurs": {
+      "rdw": [
+       24,
+       34
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      890
+     ],
+     "valeurs": {
+      "rdw": [
+       730,
+       1080
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "pg-vlv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      3.3
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      365
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-203": {
+   "bases": {
+    "rdw": {
+     "lignes": 63,
+     "noms": [
+      "203",
+      "203 A",
+      "203 A DECOUVRABLE",
+      "203 C",
+      "203 C DE LUXE",
+      "203 C SEDAN",
+      "203 C5",
+      "203 C8",
+      "203 CL",
+      "203 CL FAMILIALE",
+      "203 COMMERCIALE",
+      "203 COUPE"
+     ],
+     "annees": [
+      1948,
+      1960
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      29,
+      60
+     ],
+     "poids": [
+      880,
+      1140
+     ],
+     "cylindree": [
+      1200,
+      1390
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 328
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "203",
+      "203 A",
+      "203 C"
+     ],
+     "annees": [
+      1949,
+      1959
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1000,
+      1460
+     ],
+     "energie": {
+      "Essence": 15
+     },
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      42,
+      45
+     ],
+     "valeurs": {
+      "rdw": [
+       29,
+       60
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 33
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       880,
+       1140
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-403": {
+   "bases": {
+    "rdw": {
+     "lignes": 73,
+     "noms": [
+      "403",
+      "403 7",
+      "403 B",
+      "403 B 7",
+      "403 B5",
+      "403 B7",
+      "403 BD",
+      "403 BERLINE GRAND LUXE B 8",
+      "403 BJ",
+      "403 BL",
+      "403 COMMERCIALE",
+      "403 FAMILIALE"
+     ],
+     "annees": [
+      1955,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      45,
+      71
+     ],
+     "poids": [
+      960,
+      1290
+     ],
+     "cylindree": [
+      1290,
+      1816
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 234
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "403"
+     ],
+     "annees": [
+      1955,
+      1962
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1468,
+      1600
+     ],
+     "energie": {
+      "Essence": 19
+     },
+     "vehicules": 19
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      48,
+      58
+     ],
+     "valeurs": {
+      "rdw": [
+       45,
+       71
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       960,
+       1290
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-404": {
+   "bases": {
+    "rdw": {
+     "lignes": 162,
+     "noms": [
+      "404",
+      "404 8 COMFORT",
+      "404 AUTOM",
+      "404 AUTOMATIQUA",
+      "404 AUTOMATIQUE",
+      "404 BERLINE GRAND TOURISMO",
+      "404 C",
+      "404 CKF",
+      "404 CONFORT",
+      "404 COUPE",
+      "404 COUPE C INJECTION",
+      "404 COUPE INJECTIE"
+     ],
+     "annees": [
+      1960,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      47,
+      128
+     ],
+     "poids": [
+      970,
+      1278
+     ],
+     "cylindree": [
+      1500,
+      1948
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1004
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "404",
+      "404 C",
+      "404 U10"
+     ],
+     "annees": [
+      1963,
+      1973
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1468,
+      5735
+     ],
+     "energie": {
+      "Essence": 81
+     },
+     "vehicules": 82
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      96
+     ],
+     "valeurs": {
+      "rdw": [
+       47,
+       128
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 33
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1070,
+      1250
+     ],
+     "valeurs": {
+      "rdw": [
+       970,
+       1278
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-204": {
+   "bases": {
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "204",
+      "204 B",
+      "204 BD",
+      "204 C",
+      "204 COUPE",
+      "204 D",
+      "204 GRANDE LUXE"
+     ],
+     "annees": [
+      1965,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      40,
+      80
+     ],
+     "poids": [
+      750,
+      950
+     ],
+     "cylindree": [
+      1100,
+      1357
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 184
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "204"
+     ],
+     "annees": [
+      1966,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1130,
+      1357
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      53
+     ],
+     "valeurs": {
+      "rdw": [
+       40,
+       80
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 51
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      851
+     ],
+     "valeurs": {
+      "rdw": [
+       750,
+       950
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "pg-504": {
+   "bases": {
+    "rdw": {
+     "lignes": 236,
+     "noms": [
+      "504",
+      "504 A 01",
+      "504 A 11",
+      "504 A 12",
+      "504 A 13",
+      "504 A 14",
+      "504 A 20",
+      "504 A 91",
+      "504 A01",
+      "504 A02",
+      "504 A03",
+      "504 A1 AUTOMATIQUE"
+     ],
+     "annees": [
+      1968,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      152
+     ],
+     "poids": [
+      1089,
+      1382
+     ],
+     "cylindree": [
+      1783,
+      2664
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 942
+    },
+    "nz": {
+     "lignes": 19,
+     "noms": [
+      "504",
+      "504 2000",
+      "504 AUTO",
+      "504 FI",
+      "504 GL",
+      "504 SALOON",
+      "504 TI"
+     ],
+     "annees": [
+      1970,
+      1980
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1971,
+      2300
+     ],
+     "energie": {
+      "Essence": 92
+     },
+     "vehicules": 93
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      106
+     ],
+     "valeurs": {
+      "rdw": [
+       53,
+       152
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 43
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1089,
+       1382
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-504coupe": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      104,
+      144
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-304": {
+   "bases": {
+    "rdw": {
+     "lignes": 71,
+     "noms": [
+      "304",
+      "304 B 02",
+      "304 B01",
+      "304 B02",
+      "304 B02 S",
+      "304 BO 1",
+      "304 BO 2",
+      "304 BO2",
+      "304 C 02",
+      "304 C01",
+      "304 C02",
+      "304 CO 1"
+     ],
+     "annees": [
+      1970,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      85
+     ],
+     "poids": [
+      866,
+      968
+     ],
+     "cylindree": [
+      1127,
+      1400
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 239
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "304"
+     ],
+     "annees": [
+      1972,
+      1977
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1288,
+      1300
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      75
+     ],
+     "valeurs": {
+      "rdw": [
+       55,
+       85
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       866,
+       968
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-104": {
+   "bases": {
+    "rdw": {
+     "lignes": 43,
+     "noms": [
+      "104",
+      "104 A01",
+      "104 AO1",
+      "104 C01",
+      "104 COUPE",
+      "104 GL",
+      "104 GR",
+      "104 SL",
+      "104 SR",
+      "104 Z",
+      "104 ZL",
+      "104 ZL CONFORT"
+     ],
+     "annees": [
+      1973,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      45,
+      72
+     ],
+     "poids": [
+      734,
+      804
+     ],
+     "cylindree": [
+      954,
+      1219
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 134
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      80
+     ],
+     "valeurs": {
+      "rdw": [
+       45,
+       72
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       734,
+       804
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-604": {
+   "bases": {
+    "rdw": {
+     "lignes": 59,
+     "noms": [
+      "604",
+      "604 A 31",
+      "604 A 33",
+      "604 A31",
+      "604 AUTOMATIQUE",
+      "604 D TURBO",
+      "604 GTD TURBO AUTOMATIQUE",
+      "604 GTI",
+      "604 GTI AUTOMATIQUE",
+      "604 HLZ LIMOUSINE",
+      "604 SL",
+      "604 SL A37"
+     ],
+     "annees": [
+      1975,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      84,
+      186
+     ],
+     "poids": [
+      1355,
+      1546
+     ],
+     "cylindree": [
+      1997,
+      2996
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 139
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "604",
+      "604 SL",
+      "604 STI",
+      "604 V6 TI AUTO"
+     ],
+     "annees": [
+      1976,
+      1982
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2600,
+      2664
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      144
+     ],
+     "valeurs": {
+      "rdw": [
+       84,
+       186
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 29
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1450
+     ],
+     "valeurs": {
+      "rdw": [
+       1355,
+       1546
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-305": {
+   "bases": {
+    "rdw": {
+     "lignes": 65,
+     "noms": [
+      "305",
+      "305 1300 GL",
+      "305 AUTO",
+      "305 AUTOMAAT",
+      "305 GL",
+      "305 GLD",
+      "305 GLS",
+      "305 GR",
+      "305 GRD",
+      "305 GT",
+      "305 GTX",
+      "305 GTX B6"
+     ],
+     "annees": [
+      1978,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      102
+     ],
+     "poids": [
+      900,
+      1140
+     ],
+     "cylindree": [
+      1290,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 247
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "305 SR"
+     ],
+     "annees": [
+      1981,
+      1981
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1600,
+      1600
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      105
+     ],
+     "valeurs": {
+      "rdw": [
+       55,
+       102
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       900,
+       1140
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-505": {
+   "bases": {
+    "rdw": {
+     "lignes": 144,
+     "noms": [
+      "505",
+      "505 AUTOMATIQUE",
+      "505 AUTOMATIQUE INJECTION",
+      "505 DIESEL",
+      "505 FAM GR INJ U9",
+      "505 FAMILIAL GR INJ K6",
+      "505 FAMILIALE GL",
+      "505 FAMILIALE GLD",
+      "505 FAMILIALE GR",
+      "505 FAMILIALE GR AUTOMATIC",
+      "505 FAMILIALE GRD",
+      "505 FAMILIALE GTI"
+     ],
+     "annees": [
+      1979,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      71,
+      175
+     ],
+     "poids": [
+      1170,
+      1412
+     ],
+     "cylindree": [
+      1796,
+      2849
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 392
+    },
+    "nz": {
+     "lignes": 34,
+     "noms": [
+      "505",
+      "505 GR",
+      "505 GR F A",
+      "505 GR FAMILY",
+      "505 GT",
+      "505 GT1 AUTO",
+      "505 GTI",
+      "505 GTI AUTO",
+      "505 GTI FE",
+      "505 GTI V6",
+      "505 S",
+      "505 ST1"
+     ],
+     "annees": [
+      1981,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1971,
+      2855
+     ],
+     "energie": {
+      "Essence": 58
+     },
+     "vehicules": 58
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      73,
+      180
+     ],
+     "valeurs": {
+      "rdw": [
+       71,
+       175
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1170,
+       1412
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-205": {
+   "bases": {
+    "rdw": {
+     "lignes": 329,
+     "noms": [
+      "205",
+      "205 1 1 FOREVER E2",
+      "205 1 4 FOREVER",
+      "205 1 4 PLUS",
+      "205 1 6 AUTOMAAT",
+      "205 1 6 FOREVER AUTOMAAT",
+      "205 1 8 GRD",
+      "205 1 8D FOREVER",
+      "205 ACCENT",
+      "205 ACCENT 1 1 U9",
+      "205 ACCENT 1 1I E2",
+      "205 ACCENT 1 8 D"
+     ],
+     "annees": [
+      1983,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      46,
+      109
+     ],
+     "poids": [
+      740,
+      947
+     ],
+     "cylindree": [
+      954,
+      1905
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1951
+    },
+    "nz": {
+     "lignes": 32,
+     "noms": [
+      "205",
+      "205 CJ",
+      "205 CT1",
+      "205 CTI",
+      "205 GJ",
+      "205 GR",
+      "205 GT",
+      "205 GT1",
+      "205 LE GT I",
+      "205 XE",
+      "205 XS"
+     ],
+     "annees": [
+      1987,
+      1994
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      954,
+      1905
+     ],
+     "energie": {
+      "Essence": 90
+     },
+     "vehicules": 91
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      130
+     ],
+     "valeurs": {
+      "rdw": [
+       46,
+       109
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       740,
+       947
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-205gti": {
+   "bases": {
+    "rdw": {
+     "lignes": 64,
+     "noms": [
+      "205 GTI",
+      "205 GTI 1",
+      "205 GTI 1 6",
+      "205 GTI 1 9",
+      "205 GTI 1 9 05 KAT",
+      "205 GTI 1 9 GRIFFE U9",
+      "205 GTI 1 9 U9",
+      "205 GTI 1 9 UG",
+      "205 GTI 105 S6",
+      "205 GTI 115",
+      "205 GTI 130",
+      "205 GTI 130 B6"
+     ],
+     "annees": [
+      1984,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      101,
+      157
+     ],
+     "poids": [
+      770,
+      950
+     ],
+     "cylindree": [
+      1580,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 609
+    },
+    "nz": {
+     "lignes": 19,
+     "noms": [
+      "205 GTI",
+      "205 GTI 1 6",
+      "205 GTI 1 9",
+      "205 GTI CLASSIC",
+      "205GTI"
+     ],
+     "annees": [
+      1985,
+      1994
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1580,
+      1990
+     ],
+     "energie": {
+      "Essence": 119
+     },
+     "vehicules": 119
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105,
+      130
+     ],
+     "valeurs": {
+      "rdw": [
+       101,
+       157
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      850,
+      910
+     ],
+     "valeurs": {
+      "rdw": [
+       770,
+       950
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-205rallye": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "205 RALLYE",
+      "205 RALLYE OS G KAT",
+      "20C 205 RALLYE",
+      "PEUGEOT 205 RALLYE"
+     ],
+     "annees": [
+      1988,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      97,
+      157
+     ],
+     "poids": [
+      794,
+      880
+     ],
+     "cylindree": [
+      1294,
+      1905
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 52
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      103
+     ],
+     "valeurs": {
+      "rdw": [
+       97,
+       157
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 52
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      790
+     ],
+     "valeurs": {
+      "rdw": [
+       794,
+       880
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-309": {
+   "bases": {
+    "rdw": {
+     "lignes": 158,
+     "noms": [
+      "309",
+      "309 1 6 GT",
+      "309 AUTOMATIC B6",
+      "309 GE S6",
+      "309 GL",
+      "309 GL 1 1 U9",
+      "309 GL 1 4 MAGNUM U9",
+      "309 GL 1 4 SELECT U9",
+      "309 GL 1 6 AUT",
+      "309 GL AUTOMAAT 1 6 U9",
+      "309 GL AUTOMATIC",
+      "309 GL PROFIL"
+     ],
+     "annees": [
+      1985,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      57,
+      157
+     ],
+     "poids": [
+      830,
+      1020
+     ],
+     "cylindree": [
+      1124,
+      1905
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 524
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "309 BLANCHE",
+      "309 GR",
+      "309 GTI",
+      "309 SR",
+      "309 SR1",
+      "309 SRI",
+      "309 XL"
+     ],
+     "annees": [
+      1988,
+      1993
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1300,
+      1995
+     ],
+     "energie": {
+      "Essence": 19
+     },
+     "vehicules": 19
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      160
+     ],
+     "valeurs": {
+      "rdw": [
+       57,
+       157
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       830,
+       1020
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-405": {
+   "bases": {
+    "rdw": {
+     "lignes": 176,
+     "noms": [
+      "405",
+      "405 1 6 AUTOMAAT U9",
+      "405 1 6 E2",
+      "405 1 6 U9",
+      "405 DL 1 9I AUTOMAAT U9",
+      "405 DL 1 9I U9",
+      "405 GL 1 4",
+      "405 GL 1 4I E2",
+      "405 GL 1 6",
+      "405 GL 1 6 AUT",
+      "405 GL 1 6 K6",
+      "405 GL 1 6 SELECTION E2"
+     ],
+     "annees": [
+      1987,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      201
+     ],
+     "poids": [
+      987,
+      1380
+     ],
+     "cylindree": [
+      1569,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 549
+    },
+    "nz": {
+     "lignes": 51,
+     "noms": [
+      "405",
+      "405 GL1 9",
+      "405 GLD",
+      "405 GLX",
+      "405 GLX4",
+      "405 GR",
+      "405 GR A",
+      "405 GRD",
+      "405 GRDT",
+      "405 GRDT EST",
+      "405 GRI",
+      "405 GRI AUTO"
+     ],
+     "annees": [
+      1989,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      91,
+      125
+     ],
+     "cylindree": [
+      1769,
+      2000
+     ],
+     "energie": {
+      "Diesel": 46,
+      "Essence": 44
+     },
+     "boite": {
+      "Manuelle 5": 20
+     },
+     "vehicules": 90
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      200
+     ],
+     "valeurs": {
+      "rdw": [
+       62,
+       201
+      ],
+      "nz": [
+       91,
+       125
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1020,
+      1430
+     ],
+     "valeurs": {
+      "rdw": [
+       987,
+       1380
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-605": {
+   "bases": {
+    "rdw": {
+     "lignes": 70,
+     "noms": [
+      "605",
+      "605 2 0 16V",
+      "605 3 0",
+      "605 3 0 AUTOMATIK",
+      "605 SLD",
+      "605 SLD 2 1",
+      "605 SLD 2 1 SELECTION",
+      "605 SLDT 2 1",
+      "605 SLI 2 0",
+      "605 SLI 2 0 ETOILE E2",
+      "605 SLI 2 0 SELECT",
+      "605 SLI 2 0 SELECTION E2"
+     ],
+     "annees": [
+      1990,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      201
+     ],
+     "poids": [
+      1292,
+      2200
+     ],
+     "cylindree": [
+      1998,
+      2975
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 165
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "605",
+      "605 SV",
+      "605 SV 3 0",
+      "605 SV 3 0 A SDN",
+      "605 SV3 0 A",
+      "605 SV3 O A",
+      "605 SVE 24V"
+     ],
+     "annees": [
+      1990,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      167,
+      167
+     ],
+     "cylindree": [
+      2963,
+      3000
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "boite": {
+      "Automatique 4": 2
+     },
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      200
+     ],
+     "valeurs": {
+      "rdw": [
+       77,
+       201
+      ],
+      "nz": [
+       167,
+       167
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1500
+     ],
+     "valeurs": {
+      "rdw": [
+       1292,
+       2200
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "pg-106": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "106 3P 1 1I",
+      "106 3P 1 4I",
+      "106 3P 1 5D",
+      "106 3P SPORT 1 4I",
+      "106 3P SPORT 1 6 16V",
+      "106 5P 1 1I",
+      "106 5P 1 4I",
+      "106 5P 1 5D"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      57,
+      118
+     ],
+     "energie": {
+      "Essence": 6,
+      "Diesel": 2
+     }
+    },
+    "rdw": {
+     "lignes": 164,
+     "noms": [
+      "106",
+      "106 1 0 KID",
+      "106 1 0 KID E2",
+      "106 1 0 PALM BEACH E2",
+      "106 1 0 SKETCH",
+      "106 1 1 3 DRS",
+      "106 1 1 5 DRS",
+      "106 1 1 E2",
+      "106 1 1 ETOILE E2",
+      "106 1 1 SUN LINE",
+      "106 1 4 3 DRS",
+      "106 1 5D SUN LINE"
+     ],
+     "annees": [
+      1991,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      29,
+      122
+     ],
+     "poids": [
+      748,
+      926
+     ],
+     "cylindree": [
+      954,
+      1587
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3803
+    },
+    "nz": {
+     "lignes": 33,
+     "noms": [
+      "106",
+      "106 1 5 DIESEL 5 DOOR",
+      "106 C SPORT",
+      "106 CLUB SPORT",
+      "106 CLUBSPORT",
+      "106 CS 1 3 3DR HTCH",
+      "106 CSPORT",
+      "106 ESCAPADE",
+      "106 S16",
+      "106 XND",
+      "106 XR",
+      "106 XR 1 1 5DR HTCH"
+     ],
+     "annees": [
+      1992,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      57,
+      118
+     ],
+     "cylindree": [
+      1124,
+      1600
+     ],
+     "energie": {
+      "Essence": 60,
+      "Diesel": 13
+     },
+     "boite": {
+      "Manuelle 5": 22
+     },
+     "vehicules": 73
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      120
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       57,
+       118
+      ],
+      "rdw": [
+       29,
+       122
+      ],
+      "nz": [
+       57,
+       118
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1000
+     ],
+     "valeurs": {
+      "rdw": [
+       748,
+       926
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "pg-306": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 20,
+     "noms": [
+      "306 3P 1 4I",
+      "306 3P 1 6I",
+      "306 3P 1 6I BVA",
+      "306 3P 1 8I 16S",
+      "306 3P 1 9D",
+      "306 3P 2 0HDI",
+      "306 3P 2 0HDI SPORT",
+      "306 4P 1 4I",
+      "306 4P 1 6I",
+      "306 4P 1 6I BVA",
+      "306 4P 1 8I 16S",
+      "306 4P 1 9D"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      110
+     ],
+     "energie": {
+      "Essence": 12,
+      "Diesel": 8
+     }
+    },
+    "rdw": {
+     "lignes": 166,
+     "noms": [
+      "306",
+      "306 1 4",
+      "306 1 4 4 DRS",
+      "306 1 4 5 DRS",
+      "306 1 6 3 DRS",
+      "306 1 9D TURBO 5 DRS",
+      "306 2 0",
+      "306 D TURBO 1 9",
+      "306 GENTRY 2 0 AUT",
+      "306 GTI 2 0 16V",
+      "306 PLUS 1 4",
+      "306 PLUS 1 9D"
+     ],
+     "annees": [
+      1993,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      66,
+      157
+     ],
+     "poids": [
+      985,
+      1270
+     ],
+     "cylindree": [
+      1360,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2907
+    },
+    "nz": {
+     "lignes": 96,
+     "noms": [
+      "306",
+      "306 1 4 XN 5DR 5SP M P",
+      "306 1 8 SDN MAN",
+      "306 1 9 DIESEL SEDAN",
+      "306 2 0 3DR HATCH",
+      "306 2 0 CAB 2DR 4SPD A P",
+      "306 2 0 CAB 2DR 54PD A P",
+      "306 2 0 CAB 2DR 5SPD M P",
+      "306 CAB",
+      "306 CAB 1 8 AUTO",
+      "306 CAB 1 8 MAN",
+      "306 CABA"
+     ],
+     "annees": [
+      1993,
+      2002
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      69,
+      163
+     ],
+     "cylindree": [
+      1360,
+      1998
+     ],
+     "energie": {
+      "Essence": 275,
+      "Diesel": 75
+     },
+     "boite": {
+      "Manuelle 5": 137,
+      "Automatique 4": 58,
+      "Manuelle 6": 25
+     },
+     "vehicules": 350
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      167
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       110
+      ],
+      "rdw": [
+       66,
+       157
+      ],
+      "nz": [
+       69,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      982,
+      1345
+     ],
+     "valeurs": {
+      "rdw": [
+       985,
+       1270
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-806": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "806 2 0HDI",
+      "806 2 0HDI 16V",
+      "806 2 0I 16V",
+      "806 2 0I 16V BVA"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      136
+     ],
+     "energie": {
+      "Diesel": 2,
+      "Essence": 2
+     }
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "806",
+      "806 1 9 SLDT",
+      "806 2 1 SRDT",
+      "806 SR 2 0",
+      "806 SRDT 1 9 SELECT",
+      "806 ST 1 9 DTURBO",
+      "806 ST 2 0",
+      "806 ST 2 0 TURBO",
+      "806 SV 2 0 TURBO"
+     ],
+     "annees": [
+      1994,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      89,
+      157
+     ],
+     "poids": [
+      1478,
+      1590
+     ],
+     "cylindree": [
+      1905,
+      2088
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 64
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "806 EDEN PARK"
+     ],
+     "annees": [
+      1997,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1905,
+      1905
+     ],
+     "energie": {
+      "Diesel": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      147
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       136
+      ],
+      "rdw": [
+       89,
+       157
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1478,
+       1590
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-406": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 20,
+     "noms": [
+      "406 1 8I 16S",
+      "406 1 8I 16S BVA",
+      "406 2 0HDI",
+      "406 2 0HDI BVA",
+      "406 2 0HDI FAP",
+      "406 2 0I 16S",
+      "406 2 0I 16S BVA",
+      "406 2 2HDI",
+      "406 2 2I 16S",
+      "406 3 0 V6",
+      "406 3 0 V6 BVA",
+      "406 FAMILIALE 1 8I 16S"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      207
+     ],
+     "energie": {
+      "Essence": 22,
+      "Diesel": 10
+     }
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "406",
+      "406 COUP",
+      "406 V6"
+     ],
+     "annees": [
+      1996,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      218
+     ],
+     "poids": [
+      1215,
+      1515
+     ],
+     "cylindree": [
+      1749,
+      2946
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1952
+    },
+    "nz": {
+     "lignes": 83,
+     "noms": [
+      "406",
+      "406 3 0 GLX V6",
+      "406 EXECUTIVE HDI",
+      "406 F",
+      "406 GLX",
+      "406 HDI 2 0 4DR 4S A D",
+      "406 HDI 2 0 4DR 5S M D",
+      "406 HDI 2 0 4DR M D",
+      "406 HDI 2 0 5DR 5S M D",
+      "406 HDI 2 0 EST 4S A D",
+      "406 HDI 2 0 EST 4SPD A D",
+      "406 HDI 2 0 EST 5S M D"
+     ],
+     "annees": [
+      1996,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      91,
+      190
+     ],
+     "cylindree": [
+      1905,
+      2946
+     ],
+     "energie": {
+      "Diesel": 178,
+      "Essence": 124
+     },
+     "boite": {
+      "Manuelle 5": 157,
+      "Automatique 4": 112
+     },
+     "vehicules": 302
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      210
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       207
+      ],
+      "rdw": [
+       90,
+       218
+      ],
+      "nz": [
+       91,
+       190
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1215,
+       1515
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-406coupe": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 7,
+     "noms": [
+      "406 COUPE 2 0I 16S",
+      "406 COUPE 2 0I 16S BVA",
+      "406 COUPE 2 2HDI",
+      "406 COUPE 2 2I 16S",
+      "406 COUPE 3 0 V6",
+      "406 COUPE 3 0 V6 BVA",
+      "406COUPE 2 2HDI FAP"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      133,
+      207
+     ],
+     "energie": {
+      "Essence": 8,
+      "Diesel": 1
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      135,
+      210
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       133,
+       207
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-206": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 67,
+     "noms": [
+      "206 3P 1 1E",
+      "206 3P 1 1I",
+      "206 3P 1 4E",
+      "206 3P 1 4E 16V",
+      "206 3P 1 4E 16V XS",
+      "206 3P 1 4E 75CH",
+      "206 3P 1 4E BVA",
+      "206 3P 1 4HDI",
+      "206 3P 1 4HDI 70CH",
+      "206 3P 1 4I",
+      "206 3P 1 4I BVA",
+      "206 3P 1 6E 16V"
+     ],
+     "annees": [
+      2003,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      136
+     ],
+     "energie": {
+      "Essence": 63,
+      "Diesel": 35
+     }
+    },
+    "rdw": {
+     "lignes": 46,
+     "noms": [
+      "206",
+      "206 1 4",
+      "206 1 4 PLUS URBAN",
+      "206 1 6",
+      "206 1 6 I",
+      "206 1 61",
+      "206 3P XR 75",
+      "206 5P 1 4E",
+      "206 5P XR",
+      "206 CAB2 0E",
+      "206 HDI",
+      "206 PLUS"
+     ],
+     "annees": [
+      1998,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      138
+     ],
+     "poids": [
+      885,
+      1152
+     ],
+     "cylindree": [
+      1124,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 40748
+    },
+    "nz": {
+     "lignes": 108,
+     "noms": [
+      "206",
+      "206 03B",
+      "206 1 4",
+      "206 1 6",
+      "206 1 6 CPE CAB 2DR AP",
+      "206 1 6L",
+      "206 2 0 CPE CAB 2DR MP",
+      "206 206CC",
+      "206 ALLURE",
+      "206 CPE CAB 1 6 2DR A P",
+      "206 CPE CAB 2 0 2DR M P",
+      "206 GLX"
+     ],
+     "annees": [
+      1999,
+      2007
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      75,
+      1088
+     ],
+     "cylindree": [
+      1360,
+      1999
+     ],
+     "energie": {
+      "Essence": 837
+     },
+     "boite": {
+      "Manuelle 5": 357,
+      "Automatique 4": 248,
+      "Automatique 6": 39
+     },
+     "vehicules": 838
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      177
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       136
+      ],
+      "rdw": [
+       54,
+       138
+      ],
+      "nz": [
+       75,
+       1088
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 515
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       885,
+       1152
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-607": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 32,
+     "noms": [
+      "607 2 0E 16V",
+      "607 2 0HDI",
+      "607 2 0HDI 16V 136CH FAP",
+      "607 2 0HDI FAP",
+      "607 2 0HDI FAP 136 CH",
+      "607 2 0I 16S",
+      "607 2 2E 16V",
+      "607 2 2E 16V 163 CH",
+      "607 2 2E 16V BVA",
+      "607 2 2HDI",
+      "607 2 2HDI 16V 170CH FAP",
+      "607 2 2HDI BVA"
+     ],
+     "annees": [
+      2003,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      107,
+      211
+     ],
+     "energie": {
+      "Diesel": 23,
+      "Essence": 22
+     }
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "607",
+      "607 3 0 V6"
+     ],
+     "annees": [
+      2000,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      107,
+      216
+     ],
+     "poids": [
+      1400,
+      1698
+     ],
+     "cylindree": [
+      1997,
+      2946
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 463
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "607",
+      "607 V6 3 0 4SPD 4DR A",
+      "607 V6 3 0 4SPD 4DR A P",
+      "607 V6 3 0 5DR 6SP A P",
+      "607 V6 SV3 0 5DR 6SP A P"
+     ],
+     "annees": [
+      2001,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      207,
+      211
+     ],
+     "cylindree": [
+      2230,
+      2946
+     ],
+     "energie": {
+      "Essence": 29
+     },
+     "boite": {
+      "Automatique 6": 14,
+      "Automatique 4": 13
+     },
+     "vehicules": 29
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      211
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       107,
+       211
+      ],
+      "rdw": [
+       107,
+       216
+      ],
+      "nz": [
+       207,
+       211
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 21,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1400,
+       1698
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-307": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 64,
+     "noms": [
+      "307 3P 1 4E",
+      "307 3P 1 4E 16V",
+      "307 3P 1 4E 16V 90CH",
+      "307 3P 1 4HDI",
+      "307 3P 1 4I",
+      "307 3P 1 6E 16V",
+      "307 3P 1 6E 16V 110CH",
+      "307 3P 1 6E 16V 110CH BVA",
+      "307 3P 1 6E 16V BVA",
+      "307 3P 1 6HDI 110CH",
+      "307 3P 1 6HDI 110CH FAP",
+      "307 3P 1 6HDI 16V 110CH"
+     ],
+     "annees": [
+      2003,
+      2007
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      140
+     ],
+     "energie": {
+      "Essence": 50,
+      "Diesel": 38
+     }
+    },
+    "rdw": {
+     "lignes": 26,
+     "noms": [
+      "307",
+      "307 03",
+      "307 1 6",
+      "307 1 6 I MPV",
+      "307 1 6I",
+      "307 1 6I ST CAR",
+      "307 2 0",
+      "307 2 0 1",
+      "307 5P XT 2 0 AUT",
+      "307 XR",
+      "307 XS",
+      "307 XT"
+     ],
+     "annees": [
+      2001,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      170
+     ],
+     "poids": [
+      1117,
+      1473
+     ],
+     "cylindree": [
+      1360,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 22449
+    },
+    "nz": {
+     "lignes": 98,
+     "noms": [
+      "307",
+      "307 1 6A",
+      "307 2 0",
+      "307 2 0 A",
+      "307 307CC",
+      "307 ACTIVA QUARTZ",
+      "307 CPE CAB 2 0 2DR A P",
+      "307 CPE CAB 2 0 2DR M P",
+      "307 CPE CAB 2 0 3DR A P",
+      "307 CPE CAB 2 0 3DR M P",
+      "307 FELINE",
+      "307 HDI"
+     ],
+     "annees": [
+      2001,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      90,
+      177
+     ],
+     "cylindree": [
+      1360,
+      1998
+     ],
+     "energie": {
+      "Essence": 1072,
+      "Diesel": 255
+     },
+     "boite": {
+      "Automatique 4": 678,
+      "Manuelle 5": 277,
+      "Automatique 6": 132
+     },
+     "vehicules": 1327
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      180
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       140
+      ],
+      "rdw": [
+       67,
+       170
+      ],
+      "nz": [
+       90,
+       177
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 9,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1117,
+       1473
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-807": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 41,
+     "noms": [
+      "807 2 0E 16V",
+      "807 2 0E 16V 141CH",
+      "807 2 0E 16V 141CH BVA",
+      "807 2 0E 16V BVA",
+      "807 2 0HDI",
+      "807 2 0HDI 120 CH",
+      "807 2 0HDI 16V 120CH",
+      "807 2 0HDI 16V 136CH FAP",
+      "807 2 0HDI 16V FAP 136CH",
+      "807 2 0HDI BVA",
+      "807 2 0HDI FAP 136 CH",
+      "807 2 0I 16V"
+     ],
+     "annees": [
+      2003,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      107,
+      204
+     ],
+     "poids": [
+      1770,
+      1900
+     ],
+     "energie": {
+      "Diesel": 41,
+      "Essence": 17
+     },
+     "boite": {
+      "Manuelle 6": 14,
+      "Automatique 6": 5
+     }
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "807",
+      "807 3 0 V6",
+      "PEUGEOT 807"
+     ],
+     "annees": [
+      2002,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      118,
+      205
+     ],
+     "poids": [
+      1545,
+      1945
+     ],
+     "cylindree": [
+      1997,
+      2946
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 590
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "807",
+      "807 NORWEST HDI"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1997,
+      1997
+     ],
+     "energie": {
+      "Essence": 1,
+      "Diesel": 1
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      107,
+      204
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       107,
+       204
+      ],
+      "rdw": [
+       118,
+       205
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1770,
+       1900
+      ],
+      "rdw": [
+       1545,
+       1945
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1770,
+      1900
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "pg-407": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 55,
+     "noms": [
+      "407 1 6HDI 16V",
+      "407 1 6HDI 16V 110CH FAP",
+      "407 1 6HDI 16V FAP 110CH",
+      "407 1 6HDI FAP BLUE LION 110 CH",
+      "407 1 8E 16V",
+      "407 1 8E 16V 125CH",
+      "407 2 0E 16V",
+      "407 2 0E 16V 141CH",
+      "407 2 0E 16V 141CH BVA",
+      "407 2 0E 16V BVA",
+      "407 2 0HDI 16V 126CH",
+      "407 2 0HDI 16V 136CH"
+     ],
+     "annees": [
+      2005,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      241
+     ],
+     "energie": {
+      "Diesel": 31,
+      "Essence": 29
+     },
+     "boite": {
+      "Manuelle 6": 1,
+      "Automatique 6": 1
+     }
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "407",
+      "407 3 0",
+      "407 COUPE 3 0 V6",
+      "PEUGEOT 407"
+     ],
+     "annees": [
+      2004,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      102,
+      242
+     ],
+     "poids": [
+      1375,
+      1681
+     ],
+     "cylindree": [
+      1560,
+      2992
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 3181
+    },
+    "nz": {
+     "lignes": 52,
+     "noms": [
+      "407",
+      "407 2 0 AUTO 5DR",
+      "407 COUPE 2 7 2DR 6SP A",
+      "407 COUPE 3 0 2DR 6SP A",
+      "407 COUPE 3 0 2DR 6SP M",
+      "407 D",
+      "407 EXECUTIVE 2 2 A",
+      "407 HDI 2 0 5DR 4SP A D",
+      "407 HDI 2 0 5DR 4SP A P",
+      "407 HDI 2 0 5DR 6SP A D",
+      "407 HDI 2 0 A 4D",
+      "407 HDI 2 7 4DR 6SP A D"
+     ],
+     "annees": [
+      2004,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      211
+     ],
+     "cylindree": [
+      1997,
+      2949
+     ],
+     "energie": {
+      "Diesel": 275,
+      "Essence": 184
+     },
+     "boite": {
+      "Automatique 6": 218,
+      "Automatique 4": 170,
+      "Manuelle 6": 22
+     },
+     "vehicules": 459
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      241
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       241
+      ],
+      "rdw": [
+       102,
+       242
+      ],
+      "nz": [
+       136,
+       211
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1415,
+      1585
+     ],
+     "valeurs": {
+      "rdw": [
+       1375,
+       1681
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-1007": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "1007 1 4E",
+      "1007 1 4E 16V 90CH",
+      "1007 1 4E 2 TRONIC",
+      "1007 1 4E 75CH",
+      "1007 1 4HDI",
+      "1007 1 4HDI 70CH",
+      "1007 1 4HDI BLUE LION 70CH",
+      "1007 1 6E 16V 110CH",
+      "1007 1 6E 16V 2 TRONIC",
+      "1007 1 6E 16V 2 TRONIC 110CH",
+      "1007 1 6HDI 16V 110CH FAP",
+      "1007 1 6HDI 16V FAP BLUE LION 110CH"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      109
+     ],
+     "energie": {
+      "Essence": 12,
+      "Diesel": 7
+     }
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "1007",
+      "1007 SPORTY 1 62TR",
+      "PEUGEOT 1007"
+     ],
+     "annees": [
+      2005,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      66,
+      105
+     ],
+     "poids": [
+      1115,
+      1191
+     ],
+     "cylindree": [
+      1360,
+      1587
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2093
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "1007"
+     ],
+     "annees": [
+      2008,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1360,
+      1360
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      110
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       109
+      ],
+      "rdw": [
+       66,
+       105
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1291
+     ],
+     "valeurs": {
+      "rdw": [
+       1115,
+       1191
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "pg-107": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 35,
+     "noms": [
+      "107 107 3P 1 0E BLUE LION",
+      "107 107 5P 1 0E 2 TRONIC BLUE LION",
+      "107 107 5P 1 0E 2 TRONIC BLUE LION BVMP",
+      "107 107 5P 1 0E BLUE LION",
+      "107 107 5P 1 0E BLUE LION BVM5",
+      "107 3P 1 0E 12V",
+      "107 3P 1 0E 12V 2 TRONIC",
+      "107 3P 1 0E 12V 2 TRONIC BLUE LION",
+      "107 3P 1 0E 12V BLUE LION",
+      "107 3P 1 0E BLUE LION",
+      "107 3P 1 4HDI",
+      "107 3P 1 4HDI BLUE LION"
+     ],
+     "annees": [
+      2007,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      54,
+      68
+     ],
+     "poids": [
+      800,
+      860
+     ],
+     "energie": {
+      "Essence": 33,
+      "Diesel": 10
+     },
+     "boite": {
+      "Manuelle 5": 16,
+      "Automatique 5": 7
+     }
+    },
+    "rdw": {
+     "lignes": 56,
+     "noms": [
+      "107",
+      "107 1 0",
+      "107 1 0 3 D 68HK",
+      "107 1 0 5 D",
+      "107 1 0 5 D 2 TRONIC",
+      "107 1 0 5 D 68 HK",
+      "107 1 0 5 D 68 HK AUT",
+      "107 1 0 I",
+      "107 1 0I",
+      "107 1 I",
+      "107 5P URBAN 1 0",
+      "107 URBAN 1 0 5T"
+     ],
+     "annees": [
+      2005,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      74
+     ],
+     "poids": [
+      765,
+      815
+     ],
+     "cylindree": [
+      998,
+      998
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 101224
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "107",
+      "107 ACTIVE",
+      "107 SPORT",
+      "107 URBAN"
+     ],
+     "annees": [
+      2008,
+      2014
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      998,
+      998
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       54,
+       68
+      ],
+      "rdw": [
+       62,
+       74
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 21,
+      "rdw": 9
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       800,
+       860
+      ],
+      "rdw": [
+       765,
+       815
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      800,
+      860
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "pg-207": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 100,
+     "noms": [
+      "207 1 6THP 16V 175 CH",
+      "207 207 1 6 HDI FAP 98 G BVM5 BLUE LION 92CH",
+      "207 207 3P 1 4 HDI FAP 70CH",
+      "207 207 3P 1 4 VTI 95CH",
+      "207 207 3P 1 4E 75CH",
+      "207 207 3P 1 6 HDI FAP 112CH BVM6",
+      "207 207 3P 1 6 HDI FAP 92CH",
+      "207 207 3P 1 6 THP 156CH BVM6",
+      "207 207 3P 1 6 VTI 120CH",
+      "207 207 5P 1 4 HDI FAP 70CH",
+      "207 207 5P 1 4 VTI 95CH",
+      "207 207 5P 1 4E 75CH"
+     ],
+     "annees": [
+      2007,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      174
+     ],
+     "poids": [
+      1126,
+      1184
+     ],
+     "energie": {
+      "Essence": 76,
+      "Diesel": 52
+     },
+     "boite": {
+      "Manuelle 5": 25,
+      "Manuelle 6": 5,
+      "Automatique 4": 1
+     }
+    },
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "207",
+      "207 1 4",
+      "207 1 4 16V",
+      "207 1 4I 16V",
+      "207 1 6I 120HK 5D",
+      "207 1 6I TURBO",
+      "207 5P CONFORT",
+      "207 5P CONFORT 1 4",
+      "207 5P SPORT 1 6",
+      "207 ALLURE",
+      "207 GTI",
+      "207 PREMIUM 1 4 16V5T"
+     ],
+     "annees": [
+      2006,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      66,
+      142
+     ],
+     "poids": [
+      1062,
+      1393
+     ],
+     "cylindree": [
+      1360,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 38063
+    },
+    "nz": {
+     "lignes": 54,
+     "noms": [
+      "207",
+      "207 1 6L",
+      "207 1600",
+      "207 207",
+      "207 207GT",
+      "207 GLASS ROOF 4AT",
+      "207 GT",
+      "207 GT SPORT",
+      "207 GT TURBO",
+      "207 GTI",
+      "207 GTI 1 6M 3DR 5SP M P",
+      "207 HDI"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      73,
+      174
+     ],
+     "cylindree": [
+      1360,
+      1599
+     ],
+     "energie": {
+      "Essence": 994,
+      "Diesel": 75
+     },
+     "boite": {
+      "Automatique 4": 623,
+      "Manuelle 5": 128
+     },
+     "vehicules": 1069
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      73,
+      175
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       174
+      ],
+      "rdw": [
+       66,
+       142
+      ],
+      "nz": [
+       73,
+       174
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1138,
+      1338
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1126,
+       1184
+      ],
+      "rdw": [
+       1062,
+       1393
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-4007": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 10,
+     "noms": [
+      "4007 2 2HDI 16V FAP",
+      "4007 2 2HDI 16V FAP 156 CH 7 PLACES",
+      "4007 2 2HDI 16V FAP 7 PLACES",
+      "4007 2 2HDI FAP 156 CH BVM6 7PL",
+      "4007 2 2HDI FAP 156 CH DCS6 7PL",
+      "4007 4007 2 2 HDI FAP 156CH BVM6",
+      "4007 4007 2 2 HDI FAP 156CH BVM6 5PL",
+      "4007 4007 2 2 HDI FAP 156CH BVM6 7PL",
+      "4007 4007 2 2 HDI FAP 156CH DCS6 5PL"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      156,
+      156
+     ],
+     "poids": [
+      1715,
+      1735
+     ],
+     "energie": {
+      "Diesel": 10
+     },
+     "boite": {
+      "Manuelle 6": 4,
+      "Automatique 6": 3
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "4007",
+      "PEUGEOT 4007"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      149,
+      179
+     ],
+     "poids": [
+      1550,
+      1745
+     ],
+     "cylindree": [
+      2179,
+      2360
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 382
+    },
+    "nz": {
+     "lignes": 15,
+     "noms": [
+      "4007",
+      "4007 2 2 4WD AUTO",
+      "4007 2 2 4WD MANUAL",
+      "4007 2 2 4WD SPORT SE",
+      "4007 HDI",
+      "4007 SE",
+      "4007 SPORT XS HDI"
+     ],
+     "annees": [
+      2008,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      212
+     ],
+     "cylindree": [
+      2179,
+      2179
+     ],
+     "energie": {
+      "Diesel": 173
+     },
+     "boite": {
+      "Automatique 6": 163
+     },
+     "vehicules": 173
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      156,
+      170
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       156,
+       156
+      ],
+      "rdw": [
+       149,
+       179
+      ],
+      "nz": [
+       156,
+       212
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5,
+      "nz": 25
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1715,
+       1735
+      ],
+      "rdw": [
+       1550,
+       1745
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1715,
+      1735
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "pg-3081": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 92,
+     "noms": [
+      "308 308 1 4 VTI BVM5 98CH",
+      "308 308 5P 1 6 HDI FAP BMP6 BLUE LION 112CH",
+      "308 308 5P 1 6 HDI FAP BVM5 BLUE LION 92CH",
+      "308 308 5P 1 6 HDI FAP BVM6 112CH",
+      "308 308 5P 1 6 HDI FAP BVP6 BLUE LION 112CH",
+      "308 308 5P 1 6 THP 156CH BVA6",
+      "308 308 5P 1 6 THP 156CH BVM6",
+      "308 308 5P 1 6 VTI 120CH",
+      "308 308 5P 1 6 VTI 120CH BVA4",
+      "308 308 5P 2 0 HDI FAP 163CH BVA6",
+      "308 308 5P 2 0 HDI FAP BVM6 150CH",
+      "308 3P 1 4VTI 95 CH"
+     ],
+     "annees": [
+      2008,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      174
+     ],
+     "poids": [
+      1200,
+      1428
+     ],
+     "energie": {
+      "Diesel": 50,
+      "Essence": 37,
+      "Éthanol": 3
+     },
+     "boite": {
+      "Manuelle 6": 18,
+      "Automatique 6": 11,
+      "Manuelle 5": 7,
+      "Automatique 4": 3
+     }
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "308",
+      "308 1 4E",
+      "308 1 6I",
+      "308 SP",
+      "308 SP SPORT HDI",
+      "PEUGEOT 308"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      92,
+      160
+     ],
+     "poids": [
+      1232,
+      1505
+     ],
+     "cylindree": [
+      1397,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 13865
+    },
+    "nz": {
+     "lignes": 43,
+     "noms": [
+      "308",
+      "308 1 6 TURBO",
+      "308 ACCESS",
+      "308 ACTIVE 1 6",
+      "308 ACTIVE 2 0",
+      "308 ALLURE 1 6",
+      "308 ALLURE 2 0",
+      "308 HDI",
+      "308 HDI AT 1 6",
+      "308 HDI AUTO",
+      "308 PREMIUM",
+      "308 S"
+     ],
+     "annees": [
+      2008,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      109,
+      200
+     ],
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "energie": {
+      "Essence": 476,
+      "Diesel": 361
+     },
+     "boite": {
+      "Automatique 4": 365,
+      "Automatique 6": 331,
+      "Manuelle 6": 55
+     },
+     "vehicules": 837
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      200
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       174
+      ],
+      "rdw": [
+       92,
+       160
+      ],
+      "nz": [
+       109,
+       200
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1200,
+       1428
+      ],
+      "rdw": [
+       1232,
+       1505
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1200,
+      1428
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "pg-rcz": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 21,
+     "noms": [
+      "RCZ RCZ 1 6 THP 156CH BVA6",
+      "RCZ RCZ 1 6 THP 156CH BVM6",
+      "RCZ RCZ 1 6 THP 200CH BVM6",
+      "RCZ RCZ 2 0 HDI FAP 163CH BVM6",
+      "RCZ RCZ GT LINE 2 0 HDI FAP 163CH BVM6"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      156,
+      200
+     ],
+     "poids": [
+      1275,
+      1370
+     ],
+     "energie": {
+      "Essence": 18,
+      "Diesel": 8
+     },
+     "boite": {
+      "Manuelle 6": 29,
+      "Automatique 6": 9
+     }
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "PEUGEOT RCZ",
+      "RCZ",
+      "RCZ 1 6",
+      "RCZ 1 6 TURBO",
+      "RCZ TURBO 200"
+     ],
+     "annees": [
+      2010,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      149,
+      276
+     ],
+     "poids": [
+      1250,
+      1345
+     ],
+     "cylindree": [
+      1598,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1274
+    },
+    "nz": {
+     "lignes": 32,
+     "noms": [
+      "RCZ",
+      "RCZ 1 6 TURBO",
+      "RCZ 1 6 TURBO AUTO",
+      "RCZ 1 6A",
+      "RCZ 1 6P 6MT SP 2DR 4S",
+      "RCZ 115KW AUTO PETROL",
+      "RCZ 200BHP 1 6 MANUAL",
+      "RCZ CK LE SPORTS CAR",
+      "RCZ GT HDI COUPE",
+      "RCZ GT THP",
+      "RCZ GT THP 156",
+      "RCZ HDI SPORT"
+     ],
+     "annees": [
+      2010,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      271
+     ],
+     "cylindree": [
+      1590,
+      2000
+     ],
+     "energie": {
+      "Essence": 147
+     },
+     "boite": {
+      "Automatique 6": 82,
+      "Manuelle 6": 30
+     },
+     "vehicules": 150
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      156,
+      270
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       156,
+       200
+      ],
+      "rdw": [
+       149,
+       276
+      ],
+      "nz": [
+       156,
+       271
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1394,
+      1474
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1275,
+       1370
+      ],
+      "rdw": [
+       1250,
+       1345
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 9,
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-30081": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 56,
+     "noms": [
+      "3008 1 6HDI FAP 110 CH BMP6",
+      "3008 1 6HDI FAP 110 CH BVM6",
+      "3008 1 6HDI FAP 110 CH BVM6 ENERGY SAVER MICHELIN",
+      "3008 1 6HDI FAP BLUE LION 110 CH BMP6",
+      "3008 1 6THP 156 CH BVM6",
+      "3008 1 6THP 156 CH BVM6 ENERGY SAVER MICHELIN",
+      "3008 1 6VTI 120 CH ENERGY SAVER MICHELIN",
+      "3008 2 0HDI FAP 150 CH BVM6",
+      "3008 2 0HDI FAP 150 CH BVM6 ENERGY SAVER MICHELIN",
+      "3008 3008 1 6 BLUEHDI 120CH BVM6",
+      "3008 3008 1 6 BLUEHDI 120CH EAT6",
+      "3008 3008 1 6 E HDI FAP 115CH BMP6"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      165
+     ],
+     "poids": [
+      1399,
+      1660
+     ],
+     "energie": {
+      "Diesel": 47,
+      "Essence": 27,
+      "Hybride": 14
+     },
+     "boite": {
+      "Automatique 6": 69,
+      "Manuelle 6": 46,
+      "Manuelle 5": 9
+     }
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "3008",
+      "3008 1 6 HDI ACTIVE 112BHP 5DR",
+      "3008 1 6 HDI STT",
+      "3008 1 6 I STT",
+      "3008 1 6 VTI ACTIVE",
+      "3008 1 6I TURBO",
+      "PEUGEOT 3008",
+      "PEUGEOT 3008 1 2I STT"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      24,
+      166
+     ],
+     "poids": [
+      1374,
+      1635
+     ],
+     "cylindree": [
+      1199,
+      1997
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 8699
+    },
+    "nz": {
+     "lignes": 34,
+     "noms": [
+      "3008",
+      "3008 1 6",
+      "3008 1 6 AT",
+      "3008 1 6 E HDI",
+      "3008 1 6 E HDI ACTIVE SUV",
+      "3008 1 6 E HDI ETG ACTIVE",
+      "3008 1 6 PETROL",
+      "3008 1 6E HD1",
+      "3008 2 0 HDI AUTO",
+      "3008 2 0 HDI XTE",
+      "3008 ACTIVE 1 6P 6AT HA 5",
+      "3008 ALLURE 1 6P 6AT HA 5"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      163
+     ],
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "energie": {
+      "Essence": 218,
+      "Diesel": 181
+     },
+     "boite": {
+      "Automatique 6": 355
+     },
+     "vehicules": 410
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      200
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       165
+      ],
+      "rdw": [
+       24,
+       166
+      ],
+      "nz": [
+       156,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1399,
+       1660
+      ],
+      "rdw": [
+       1374,
+       1635
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1399,
+      1660
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "pg-50081": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 73,
+     "noms": [
+      "5008 1 6 THP 156 CH BVM6 5PL",
+      "5008 1 6 THP 156 CH BVM6 7PL",
+      "5008 1 6 VTI 120 CH 5PL",
+      "5008 1 6DHI FAP 110 CH BMP6 7PL",
+      "5008 1 6HDI FAP 110 CH BMP6 5PL",
+      "5008 1 6HDI FAP 110 CH BMP6 7PL",
+      "5008 1 6HDI FAP 110 CH BVM6 5PL",
+      "5008 1 6HDI FAP 110 CH BVM6 7PL",
+      "5008 2 0HDI FAP 150 CH BVM6 5PL",
+      "5008 2 0HDI FAP 150 CH BVM6 7PL",
+      "5008 5008 1 2 PURETECH BVM6",
+      "5008 5008 1 2 PURETECH BVM6 7PL"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      165
+     ],
+     "poids": [
+      1405,
+      1619
+     ],
+     "energie": {
+      "Diesel": 88,
+      "Essence": 51,
+      "Hybride": 12
+     },
+     "boite": {
+      "Manuelle 6": 95,
+      "Automatique 6": 84,
+      "Manuelle 5": 13
+     }
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "5008",
+      "5008 1 6 HDI SUV 5 D",
+      "5008 PREMIUM HDI",
+      "PEUGEOT 5008"
+     ],
+     "annees": [
+      2009,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      102,
+      171
+     ],
+     "poids": [
+      1380,
+      1568
+     ],
+     "cylindree": [
+      1199,
+      1997
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 4130
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "5008",
+      "5008 1 6 BLUEHDI",
+      "5008 1 6 E HDI",
+      "5008 1 6 E HDI ACTIVE MPV",
+      "5008 1 6 TURBO",
+      "5008 1 6L PETROL AUTO",
+      "5008 ACTIVE",
+      "5008 E HDI"
+     ],
+     "annees": [
+      2010,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      163
+     ],
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "energie": {
+      "Essence": 16,
+      "Diesel": 10
+     },
+     "boite": {
+      "Automatique 6": 2
+     },
+     "vehicules": 26
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      163
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       165
+      ],
+      "rdw": [
+       102,
+       171
+      ],
+      "nz": [
+       163,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 5,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1405,
+       1619
+      ],
+      "rdw": [
+       1380,
+       1568
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1405,
+      1619
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "pg-ion": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "ION ION ELECTRIQUE 67CH"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "poids": [
+      1065,
+      1065
+     ],
+     "energie": {
+      "Électrique": 6
+     },
+     "boite": {
+      "Variation continue": 6
+     }
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "ION"
+     ],
+     "annees": [
+      2010,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      46,
+      49
+     ],
+     "poids": [
+      1040,
+      1095
+     ],
+     "vehicules": 187
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "ION"
+     ],
+     "annees": [
+      2012,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1,
+      1
+     ],
+     "energie": {
+      "Électrique": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      67
+     ],
+     "valeurs": {
+      "rdw": [
+       46,
+       49
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1080
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1065,
+       1065
+      ],
+      "rdw": [
+       1040,
+       1095
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-5081": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 49,
+     "noms": [
+      "508 508 1 6 BLUEHDI 120CH BVM6",
+      "508 508 1 6 E HDI FAP BLUE LION 112CH BMP6",
+      "508 508 1 6 E HDI FAP BMP6 BLUE LION",
+      "508 508 1 6 HDI FAP 112CH",
+      "508 508 1 6 HDI FAP 115CH",
+      "508 508 1 6 THP 155CH BVA6",
+      "508 508 1 6 THP 155CH BVM6",
+      "508 508 1 6 THP 156CH BVA6",
+      "508 508 1 6 THP 156CH BVM6",
+      "508 508 1 6 THP 165CH EAT6",
+      "508 508 1 6 VTI BMP6",
+      "508 508 1 6L E HDI FAP BVM6"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      111,
+      204
+     ],
+     "poids": [
+      1390,
+      1770
+     ],
+     "energie": {
+      "Diesel": 46,
+      "Essence": 24,
+      "Hybride": 16
+     },
+     "boite": {
+      "Automatique 6": 69,
+      "Manuelle 6": 38,
+      "Manuelle 5": 5
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "508",
+      "508 RXH",
+      "PEUGEOT 508"
+     ],
+     "annees": [
+      2010,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      24,
+      198
+     ],
+     "poids": [
+      1375,
+      1745
+     ],
+     "cylindree": [
+      1560,
+      2179
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5304
+    },
+    "nz": {
+     "lignes": 35,
+     "noms": [
+      "508",
+      "508 1 6 A E HDI ALLURE",
+      "508 ACTIVE PETROL",
+      "508 ALLURE",
+      "508 ALLURE 2 0D 6AT SL 4",
+      "508 ALLURE HDI",
+      "508 ALLURE SEDAN",
+      "508 ALTURE HDI 163",
+      "508 GT",
+      "508 GT 2 0D 6AT",
+      "508 GT 2 0D 6AT SL 4DR 5",
+      "508 GT 2 2A"
+     ],
+     "annees": [
+      2011,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      204
+     ],
+     "cylindree": [
+      1590,
+      2179
+     ],
+     "energie": {
+      "Diesel": 222,
+      "Essence": 35,
+      "Hybride": 18
+     },
+     "boite": {
+      "Automatique 6": 251
+     },
+     "vehicules": 275
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      112,
+      204
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       111,
+       204
+      ],
+      "rdw": [
+       24,
+       198
+      ],
+      "nz": [
+       156,
+       204
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1390,
+       1770
+      ],
+      "rdw": [
+       1375,
+       1745
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1390,
+      1770
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "pg-4008": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "4008 4008 1 6 HDI STT FAP 115CH BVM6",
+      "4008 4008 1 8 HDI STT 150CH FAP BVM6",
+      "4008 4008 1 8 HDI STT FAP 150CH BVM6"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      114,
+      150
+     ],
+     "poids": [
+      1425,
+      1495
+     ],
+     "energie": {
+      "Diesel": 12
+     },
+     "boite": {
+      "Manuelle 6": 16
+     }
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "4008",
+      "4008 1 6 HDI STT",
+      "4008 1 8 HDI STT"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      104,
+      156
+     ],
+     "poids": [
+      1400,
+      1535
+     ],
+     "cylindree": [
+      1560,
+      1798
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 7
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "4008",
+      "4008 2 0L 5 SP MANUAL",
+      "4008 ACTIVE 2WD 2 0I",
+      "4008 ACTIVE 2X4 2 0 CVT",
+      "4008 ALLURE 2X4 2 0 CVT",
+      "4008 FELINE 4X4 2 0 CVT"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      150
+     ],
+     "cylindree": [
+      1997,
+      1997
+     ],
+     "energie": {
+      "Essence": 795
+     },
+     "boite": {
+      "Variation continue": 777
+     },
+     "vehicules": 795
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      150
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       114,
+       150
+      ],
+      "rdw": [
+       104,
+       156
+      ],
+      "nz": [
+       150,
+       150
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1425,
+       1495
+      ],
+      "rdw": [
+       1400,
+       1535
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1425,
+      1495
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "pg-2081": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 67,
+     "noms": [
+      "208 208 1 0 VTI 68 CH BVM5",
+      "208 208 1 0 VTI 68CH BVM5",
+      "208 208 1 2 VTI 82CH BVM5",
+      "208 208 1 4 E HDI FAP 68CH BMP5 BLUE LION",
+      "208 208 1 4 HDI FAP 68CH BVM5",
+      "208 208 1 6 E HDI FAP 115CH BVM6",
+      "208 208 1 6 E HDI FAP 92 CH BMP6",
+      "208 208 1 6 E HDI FAP 92 CH BVM5",
+      "208 208 1 6 E HDI FAP 92CH BVM5",
+      "208 208 1 6 VTI 120CH BVM5",
+      "208 208 3P 1 0 PURETECH 68 CH BVM5",
+      "208 208 3P 1 0 VTI 68CH BVM5"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      200
+     ],
+     "poids": [
+      960,
+      1160
+     ],
+     "energie": {
+      "Essence": 72,
+      "Diesel": 68
+     },
+     "boite": {
+      "Manuelle 5": 114,
+      "Manuelle 6": 22,
+      "Automatique 5": 16,
+      "Automatique 4": 10,
+      "Automatique 6": 6
+     }
+    },
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "208",
+      "208 1 0 VTI",
+      "208 1 0 VTI 5 D",
+      "208 1 0 VTI 68 HK 6 D",
+      "208 1 0 VTI 68HK 5 D",
+      "208 1 2 VTI",
+      "208 1 2 VTI 82 HK 5 D",
+      "208 1 2 VTI SST",
+      "208 1 4 VTI",
+      "208 1 6 TURBO",
+      "208 1 6 VTI",
+      "208 3P ACTIVE VTI8"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      201
+     ],
+     "poids": [
+      935,
+      1135
+     ],
+     "cylindree": [
+      999,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 51375
+    },
+    "nz": {
+     "lignes": 50,
+     "noms": [
+      "208",
+      "208 1 2L PETROL",
+      "208 1600",
+      "208 ACCESS 1 2P 5AM HA 5",
+      "208 ACCESS 1 2P 5MT HA 5",
+      "208 ACTIVE 1 2 MANUAL",
+      "208 ACTIVE 1 2P 5AM HA 5",
+      "208 ACTIVE 1 2P 6AT HA 5",
+      "208 ACTIVE 1 6 5DR",
+      "208 ALLURE",
+      "208 ALLURE 1 2P 6AT",
+      "208 ALLURE 1 2P 6AT HA 5"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      110,
+      163
+     ],
+     "cylindree": [
+      1190,
+      1598
+     ],
+     "energie": {
+      "Essence": 803
+     },
+     "boite": {
+      "Automatique 4": 452,
+      "Automatique 6": 236,
+      "Manuelle 5": 53
+     },
+     "vehicules": 805
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      208
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       200
+      ],
+      "rdw": [
+       62,
+       201
+      ],
+      "nz": [
+       110,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      970,
+      1160
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       960,
+       1160
+      ],
+      "rdw": [
+       935,
+       1135
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-20081": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 23,
+     "noms": [
+      "2008 2008 1 2 E VTI ETG5",
+      "2008 2008 1 2 PURETECH BVM5",
+      "2008 2008 1 2 VTI BVM5",
+      "2008 2008 1 2 VTI ETG5",
+      "2008 2008 1 4 HDI FAP BVM5",
+      "2008 2008 1 6 BLUEHDI BVM6",
+      "2008 2008 1 6 E HDI FAP BMP6",
+      "2008 2008 1 6 E HDI FAP BVM5",
+      "2008 2008 1 6 E HDI FAP BVM6",
+      "2008 2008 1 6 E HDI FAP ETG6",
+      "2008 2008 1 6 VTI BVA",
+      "2008 2008 1 6 VTI BVM5"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      120
+     ],
+     "poids": [
+      1045,
+      1200
+     ],
+     "energie": {
+      "Essence": 26,
+      "Diesel": 26
+     },
+     "boite": {
+      "Manuelle 5": 26,
+      "Automatique 5": 8,
+      "Automatique 6": 8,
+      "Manuelle 6": 6,
+      "Automatique 4": 4
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "2008",
+      "2008 1 2",
+      "2008 1 2 PURETEC",
+      "2008 1 2I STT",
+      "PEUGEOT 2008 1 2"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      76,
+      134
+     ],
+     "poids": [
+      1020,
+      1165
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 30952
+    },
+    "nz": {
+     "lignes": 25,
+     "noms": [
+      "2008",
+      "2008 1 2L PETROL",
+      "2008 ACTIVE1 6AUTO 1 6P4A",
+      "2008 ALLURE",
+      "2008 ALLURE 1 2PT 6AT",
+      "2008 ALLURE1 6AUTO 1 6P4A",
+      "2008 E VTI",
+      "2008 FELINE MISTRALE",
+      "2008 GT LINE",
+      "2008 GT LINE 1 2PT 6AT",
+      "2008 OUTDOOR 1 6D 5MT HA",
+      "2008 SERIES"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      110,
+      120
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "energie": {
+      "Essence": 444
+     },
+     "boite": {
+      "Automatique 4": 216,
+      "Automatique 6": 209
+     },
+     "vehicules": 447
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82,
+      130
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       120
+      ],
+      "rdw": [
+       76,
+       134
+      ],
+      "nz": [
+       110,
+       120
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 17,
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1045,
+       1200
+      ],
+      "rdw": [
+       1020,
+       1165
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1045,
+      1200
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "pg-3082": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 21,
+     "noms": [
+      "308 308 GT 180 2 0L BLUEHDI EAT 6",
+      "308 308 GT 205 1 6L THP BVM6",
+      "308 NOUVELLE 308 1 2 PURETECH 130CH EAT6",
+      "308 NOUVELLE 308 1 2 PURETECH BVM5",
+      "308 NOUVELLE 308 1 2 THP 130CH BVM6",
+      "308 NOUVELLE 308 1 2 VTI 82CH BVM5",
+      "308 NOUVELLE 308 1 6 BLUEHDI 120CH BVM6",
+      "308 NOUVELLE 308 1 6 BLUEHDI 120CH EAT6",
+      "308 NOUVELLE 308 1 6 E HDI FAP 115CH BVM6",
+      "308 NOUVELLE 308 1 6 HDI 92CH BVM5",
+      "308 NOUVELLE 308 1 6 HDI 92CH BVM6",
+      "308 NOUVELLE 308 1 6 THP 125CH BVM6"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      82,
+      205
+     ],
+     "poids": [
+      1075,
+      1320
+     ],
+     "energie": {
+      "Diesel": 30,
+      "Essence": 26,
+      "Hybride": 4
+     },
+     "boite": {
+      "Manuelle 6": 34,
+      "Automatique 6": 16,
+      "Manuelle 5": 10
+     }
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "308",
+      "308 1 2I STT",
+      "308 GT",
+      "308 LIM 1 2I",
+      "PEUGEOT 308"
+     ],
+     "annees": [
+      2015,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      103,
+      208
+     ],
+     "poids": [
+      1055,
+      1295
+     ],
+     "cylindree": [
+      1199,
+      1997
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 26337
+    },
+    "nz": {
+     "lignes": 37,
+     "noms": [
+      "308",
+      "308 ACCESS 1 2P 6AT HA 5",
+      "308 ACCESS 1 2P 6MT HA 5",
+      "308 ACTIVE",
+      "308 ACTIVE 1 2P 6AT HA 5",
+      "308 ALLURE",
+      "308 ALLURE 1 2PT 6AT",
+      "308 ALLURE 1 2PT 6MT",
+      "308 ALLURE 1 6P 6AT HA 5",
+      "308 ALLURE 2 0D 6AT HA 5",
+      "308 BLUEHDI",
+      "308 GT 1 6PT 8AT"
+     ],
+     "annees": [
+      2015,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      131,
+      224
+     ],
+     "cylindree": [
+      1199,
+      1997
+     ],
+     "energie": {
+      "Essence": 612,
+      "Diesel": 151
+     },
+     "boite": {
+      "Automatique 6": 646,
+      "Automatique 8": 75
+     },
+     "vehicules": 763
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      270
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       82,
+       205
+      ],
+      "rdw": [
+       103,
+       208
+      ],
+      "nz": [
+       131,
+       224
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 25,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1075,
+       1320
+      ],
+      "rdw": [
+       1055,
+       1295
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1075,
+      1320
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "pg-108": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 12,
+     "noms": [
+      "108 108 3P 1 0L E VTI BVM5",
+      "108 108 3P 1 0L VTI BVM5",
+      "108 108 3P 1 2L VTI BVM5",
+      "108 108 3P DECOUVRABLE 1 0L VTI BVM5",
+      "108 108 3P DECOUVRABLE 1 2L VTI BVM5",
+      "108 108 5P 1 0L E VTI BVM5",
+      "108 108 5P 1 0L VTI BVM5",
+      "108 108 5P 1 0L VTI ETG5",
+      "108 108 5P 1 2L VTI BVM5",
+      "108 108 5P DECOUVRABLE 1 0L VTI BVM5",
+      "108 108 5P DECOUVRABLE 1 0L VTI ETG5",
+      "108 108 5P DECOUVRABLE 1 2L VTI BVM5"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      82
+     ],
+     "poids": [
+      840,
+      865
+     ],
+     "energie": {
+      "Essence": 24
+     },
+     "boite": {
+      "Manuelle 5": 20,
+      "Automatique 5": 4
+     }
+    },
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "108",
+      "108 VTI",
+      "108 VTI 68",
+      "108 VTI 82",
+      "PEUGEOT 108",
+      "PEUGEOT 108 STT",
+      "PEUGEOT 108 VTI",
+      "PEUGOT 108"
+     ],
+     "annees": [
+      2014,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      77
+     ],
+     "poids": [
+      815,
+      840
+     ],
+     "cylindree": [
+      998,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 57148
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "108"
+     ],
+     "annees": [
+      2018,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1200,
+      1200
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      69,
+      82
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       82
+      ],
+      "rdw": [
+       63,
+       77
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       840,
+       865
+      ],
+      "rdw": [
+       815,
+       840
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      840,
+      865
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "pg-30082": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "3008",
+      "3008 ALLURE PACKHYBR",
+      "3008 GT LINE",
+      "PEUGEOT 3008"
+     ],
+     "annees": [
+      2018,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      50,
+      208
+     ],
+     "poids": [
+      1225,
+      1815
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 22871
+    },
+    "nz": {
+     "lignes": 38,
+     "noms": [
+      "3008",
+      "3008 1 6DT 6AT",
+      "3008 1 6PT 6AT",
+      "3008 2 0DT 6AT",
+      "3008 ACTIVE 1 6PT 6AT",
+      "3008 ALLURE 1 6PT 6AT",
+      "3008 CROSSWAY 1 6PT 6AT",
+      "3008 GT 1 6PT 8AT",
+      "3008 GT 2 0DT 6AT",
+      "3008 GT 2 0DT 8AT",
+      "3008 GT 8 SPEED 2 0DT 8AT",
+      "3008 GT HYBRID4 220KW"
+     ],
+     "annees": [
+      2018,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      165,
+      181
+     ],
+     "cylindree": [
+      1598,
+      1997
+     ],
+     "energie": {
+      "Essence": 1695,
+      "Diesel": 413,
+      "Hybride": 133
+     },
+     "boite": {
+      "Automatique 6": 1493,
+      "Automatique 8": 741
+     },
+     "vehicules": 2241
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       50,
+       208
+      ],
+      "nz": [
+       165,
+       181
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1225,
+       1815
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-50082": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "5008",
+      "5008 1 2 AUT"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      121,
+      184
+     ],
+     "poids": [
+      1295,
+      1527
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 9947
+    },
+    "nz": {
+     "lignes": 22,
+     "noms": [
+      "5008",
+      "5008 1 6PT 6AT",
+      "5008 ALLURE 1 6PT 6AT",
+      "5008 CROSSWAY 1 6PT 6AT",
+      "5008 GT 1 6PT 8AT",
+      "5008 GT 2 0DT 6AT",
+      "5008 GT 2 0DT 8AT",
+      "5008 GT 2L DIESEL",
+      "5008 GT 8 SPEED 2 0DT 8AT",
+      "5008 GT LINE 1 6PT"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      165,
+      181
+     ],
+     "cylindree": [
+      1598,
+      1997
+     ],
+     "energie": {
+      "Essence": 234,
+      "Diesel": 131
+     },
+     "boite": {
+      "Automatique 8": 242,
+      "Automatique 6": 121
+     },
+     "vehicules": 365
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      180
+     ],
+     "valeurs": {
+      "rdw": [
+       121,
+       184
+      ],
+      "nz": [
+       165,
+       181
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2,
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1295,
+       1527
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-5082": {
+   "bases": {
+    "ademe": {
+     "lignes": 2,
+     "noms": [
+      "508 508 508 181CH PLUS 30KW",
+      "508 508 508 200CH PLUS 63KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      1720,
+      1850
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Hybride": 6
+     },
+     "boite": {
+      "Automatique 8": 6
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "508"
+     ],
+     "annees": [
+      2020,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      225
+     ],
+     "poids": [
+      1375,
+      1867
+     ],
+     "cylindree": [
+      1199,
+      1997
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 2852
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "508",
+      "508 ALLURE 1 6P 6AT",
+      "508 GT 1 6PT 8AT",
+      "508 GT LINE 1 6PT",
+      "508 GT PHEV 8AT"
+     ],
+     "annees": [
+      2020,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      224
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Essence": 175
+     },
+     "boite": {
+      "Automatique 8": 150,
+      "Automatique 6": 26
+     },
+     "vehicules": 179
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      360
+     ],
+     "valeurs": {
+      "rdw": [
+       49,
+       225
+      ],
+      "nz": [
+       156,
+       224
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1720,
+       1850
+      ],
+      "rdw": [
+       1375,
+       1867
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "pg-508pse": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      360
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-2082": {
+   "bases": {
+    "ademe": {
+     "lignes": 5,
+     "noms": [
+      "208 208 208 101CH",
+      "208 208 208 102CH",
+      "208 208 208 130CH",
+      "208 208 208 75CH",
+      "208 208 E 208 57KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      75,
+      131
+     ],
+     "poids": [
+      980,
+      1455
+     ],
+     "cylindree": [
+      1199,
+      1499
+     ],
+     "energie": {
+      "Essence": 14,
+      "Électrique": 6,
+      "Diesel": 5
+     },
+     "boite": {
+      "Manuelle 6": 13,
+      "Variation continue": 6,
+      "Automatique 8": 4,
+      "Manuelle 5": 2
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "208",
+      "208 ALLURE",
+      "208 E",
+      "208 GT 1 2 HYBRID 145",
+      "E 208"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      72,
+      142
+     ],
+     "poids": [
+      955,
+      1430
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 47628
+    },
+    "nz": {
+     "lignes": 30,
+     "noms": [
+      "208",
+      "208 ALLURE 1 2P 6AT",
+      "208 E",
+      "208 E GT",
+      "208 GT",
+      "208 GT 1 2P 6AT",
+      "208 GT 1 2PMHT 6AM",
+      "208 GT ELECTRIC 50KWH EV",
+      "208 GT LINE",
+      "E 208",
+      "E 208 208",
+      "E 208 ELECTRIC"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      131,
+      136
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "energie": {
+      "Électrique": 793,
+      "Essence": 376,
+      "Hybride": 118
+     },
+     "boite": {
+      "Automatique 6": 485
+     },
+     "vehicules": 1287
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      156
+     ],
+     "valeurs": {
+      "ademe": [
+       75,
+       131
+      ],
+      "rdw": [
+       72,
+       142
+      ],
+      "nz": [
+       131,
+       136
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       980,
+       1455
+      ],
+      "rdw": [
+       955,
+       1430
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "pg-20082": {
+   "bases": {
+    "ademe": {
+     "lignes": 3,
+     "noms": [
+      "2008 2008 2008 110CH",
+      "2008 2008 2008 130CH",
+      "2008 2008 E 2008 57KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      110,
+      131
+     ],
+     "poids": [
+      1205,
+      1548
+     ],
+     "cylindree": [
+      1199,
+      1499
+     ],
+     "energie": {
+      "Diesel": 23,
+      "Électrique": 4,
+      "Essence": 1
+     },
+     "boite": {
+      "Automatique 8": 14,
+      "Manuelle 6": 10,
+      "Variation continue": 4
+     }
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "2008"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      139
+     ],
+     "poids": [
+      1163,
+      1523
+     ],
+     "cylindree": [
+      1199,
+      1499
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 37066
+    },
+    "nz": {
+     "lignes": 38,
+     "noms": [
+      "2008",
+      "2008 ACTIVE 1 2PT 6AT",
+      "2008 ALLURE 1 2PMHT 6AM",
+      "2008 ALLURE 1 2PT 6AT",
+      "2008 ALLURE 1 2PT 8AT",
+      "2008 E",
+      "2008 E 2008",
+      "2008 GT",
+      "2008 GT 1 2PMHT 6AM",
+      "2008 GT 1 2PT 8AT",
+      "2008 GT 100KW EV AT",
+      "2008 GT ELECTRIC 50KWH EV"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      131,
+      155
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "energie": {
+      "Essence": 850,
+      "Électrique": 368,
+      "Hybride": 169
+     },
+     "boite": {
+      "Automatique 8": 528,
+      "Automatique 6": 491
+     },
+     "vehicules": 1387
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      156
+     ],
+     "valeurs": {
+      "ademe": [
+       110,
+       131
+      ],
+      "rdw": [
+       88,
+       139
+      ],
+      "nz": [
+       131,
+       155
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1205,
+       1548
+      ],
+      "rdw": [
+       1163,
+       1523
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "pg-3083": {
+   "bases": {
+    "ademe": {
+     "lignes": 2,
+     "noms": [
+      "308 308 308 110CH",
+      "308 308 308 130CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      110,
+      131
+     ],
+     "poids": [
+      1254,
+      1343
+     ],
+     "cylindree": [
+      1199,
+      1499
+     ],
+     "energie": {
+      "Diesel": 7,
+      "Essence": 3
+     },
+     "boite": {
+      "Manuelle 6": 10
+     }
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "308"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      47,
+      168
+     ],
+     "poids": [
+      1233,
+      1691
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 8855
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "308 ALLURE 1 2PT 8AT",
+      "308 GT 1 2PT 8AT",
+      "308 GT 54KWH EV AT",
+      "308 GT MHEV 1 2PMHT 6AT",
+      "308 GT PHEV 8AT"
+     ],
+     "annees": [
+      2023,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      131,
+      131
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "energie": {
+      "Essence": 90,
+      "Hybride": 51
+     },
+     "boite": {
+      "Automatique 8": 140
+     },
+     "vehicules": 142
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      225
+     ],
+     "valeurs": {
+      "ademe": [
+       110,
+       131
+      ],
+      "rdw": [
+       47,
+       168
+      ],
+      "nz": [
+       131,
+       131
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1254,
+       1343
+      ],
+      "rdw": [
+       1233,
+       1691
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "pg-408": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "408"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      48,
+      170
+     ],
+     "poids": [
+      1367,
+      1781
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 2567
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "408 GT 1 2PMHT 6AT",
+      "408 GT PHEV 8AT"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      136
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "energie": {
+      "Hybride": 5
+     },
+     "boite": {
+      "Automatique 6": 4,
+      "Automatique 8": 1
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      225
+     ],
+     "valeurs": {
+      "rdw": [
+       48,
+       170
+      ],
+      "nz": [
+       136,
+       136
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1367,
+       1781
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-30083": {
+   "bases": {
+    "ademe": {
+     "lignes": 2,
+     "noms": [
+      "3008 3008 3008 181CH PLUS 30KW",
+      "3008 3008 3008 200CH PLUS 63KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      1763,
+      1833
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Hybride": 6
+     },
+     "boite": {
+      "Automatique 8": 6
+     }
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "3008"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      132,
+      162
+     ],
+     "poids": [
+      1522,
+      2141
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 5259
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "3008 ALLURE 1 2PMHT 6AT",
+      "3008 GT 1 2PMHT 6AT",
+      "3008 GT 1 6PT 8AT"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      181
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "energie": {
+      "Hybride": 220
+     },
+     "boite": {
+      "Automatique 6": 220
+     },
+     "vehicules": 230
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      325
+     ],
+     "valeurs": {
+      "rdw": [
+       132,
+       162
+      ],
+      "nz": [
+       136,
+       181
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1763,
+       1833
+      ],
+      "rdw": [
+       1522,
+       2141
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1763,
+      1833
+     ],
+     "source": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "registres_au_dessus": [
+      "rdw"
+     ]
+    }
+   }
+  },
+  "pg-50083": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "5008"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      139,
+      157
+     ],
+     "poids": [
+      1600,
+      2216
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 1910
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "5008 GT MHEV 1 2PMHT 6HD"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      150
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "energie": {
+      "Hybride": 41
+     },
+     "boite": {
+      "Variation continue": 41
+     },
+     "vehicules": 41
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      325
+     ],
+     "valeurs": {
+      "rdw": [
+       139,
+       157
+      ],
+      "nz": [
+       150,
+       150
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1600,
+       2216
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-d4": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "D 4 B",
+      "D 4 BD MODIFIE"
+     ],
+     "annees": [
+      1963,
+      1964
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      23,
+      49
+     ],
+     "poids": [
+      1600,
+      1720
+     ],
+     "cylindree": [
+      1468,
+      1468
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      55
+     ],
+     "valeurs": {
+      "rdw": [
+       23,
+       49
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1600,
+       1720
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-404pickup": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      68
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-504pickup": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      96
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-j7": {
+   "bases": {
+    "rdw": {
+     "lignes": 49,
+     "noms": [
+      "J 7",
+      "J 7 B KAMPEERAUTO",
+      "J 7 E KAMPEERWAGEN",
+      "J 7 KAMPEERAUTO",
+      "J 7 PZ 10 KAMPEERAUTO",
+      "J 7 PZ 10 KAMPEERWAGEN",
+      "J7",
+      "J7 B KAMPEERAUTO",
+      "J7 CARROSSERIE COMMERCIALE",
+      "J7 HD KAMPEERAUTO",
+      "J7 KAMPEERAUTO",
+      "J7 LIVING CAR"
+     ],
+     "annees": [
+      1968,
+      1978
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      104
+     ],
+     "poids": [
+      1510,
+      2373
+     ],
+     "cylindree": [
+      1468,
+      2300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 68
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      55
+     ],
+     "valeurs": {
+      "rdw": [
+       49,
+       104
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 89
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1510,
+       2373
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-j9": {
+   "bases": {
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "J 9",
+      "J 9 A 10 KAMPEERAUTO",
+      "J 9 A31 FOURG B KAMPEERAUTO",
+      "J 9 B71 KAMPEERAUTO",
+      "J9",
+      "J9 A 31 KAMPEERAUTO",
+      "J9 A10 KAMPEERAUTO",
+      "J9 A31 KAMPEERAUTO",
+      "J9 A71",
+      "J9 A71 FOURG D KAMPEERAUTO",
+      "J9 CAMPEREVE",
+      "J9 DURISOTTI"
+     ],
+     "annees": [
+      1981,
+      1990
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      110
+     ],
+     "poids": [
+      1665,
+      2700
+     ],
+     "cylindree": [
+      1610,
+      2500
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 28
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      70
+     ],
+     "valeurs": {
+      "rdw": [
+       55,
+       110
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 57
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1665,
+       2700
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-j5": {
+   "bases": {
+    "rdw": {
+     "lignes": 409,
+     "noms": [
+      "290 J5",
+      "J 5",
+      "J 5 1300 280 B 22 LH KAMPEERAUTO",
+      "J 5 1300 KAMPEERWAGEN",
+      "J 5 1400 280 H 52 KAMPEERAUTO",
+      "J 5 1400 KAMPEERAUTO",
+      "J 5 280 G 22 KAMPEERAUTO",
+      "J 5 280 G22 KAMPEERAUTO",
+      "J 5 280 G52 KAMPEERAUTO",
+      "J 5 280 G92 KAMPEERAUTO",
+      "J 5 280G52 KAMPEERAUTO",
+      "J 5 922 KAMPEERAUTO"
+     ],
+     "annees": [
+      1982,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      60,
+      113
+     ],
+     "poids": [
+      1740,
+      2860
+     ],
+     "cylindree": [
+      1971,
+      2500
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 710
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "TALBOT J 5",
+      "TALBOT J5 COMPASS CAMPER"
+     ],
+     "annees": [
+      1991,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2490,
+      2498
+     ],
+     "energie": {
+      "Diesel": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      95
+     ],
+     "valeurs": {
+      "rdw": [
+       60,
+       113
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1740,
+       2860
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-boxer1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 10,
+     "noms": [
+      "BOXER COMBI COURT 10Q 2 0HDI",
+      "BOXER COMBI COURT 10Q 2 8HDI",
+      "BOXER COMBI COURT 10Q 2 8HDI 4X4",
+      "BOXER COMBI COURT 14Q 2 0HDI",
+      "BOXER COMBI COURT 14Q 2 8HDI",
+      "BOXER COMBI COURT 14Q 2 8HDI 4X4",
+      "BOXER COMBI MOYEN 10Q 2 0HDI",
+      "BOXER COMBI MOYEN 14Q 2 0HDI",
+      "BOXER COMBI MOYEN 14Q 2 8HDI",
+      "BOXER COMBI MOYEN 14Q 2 8HDI 4X4"
+     ],
+     "annees": [
+      2001,
+      2001
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      84,
+      127
+     ]
+    },
+    "rdw": {
+     "lignes": 187,
+     "noms": [
+      "BOXER",
+      "BOXER 2 0HDI",
+      "BOXER 2 2HDI",
+      "BOXER 2 8 HDI",
+      "BOXER 2 8HDI",
+      "BOXER 270C 1 9TD",
+      "BOXER 270C 1 9TD MINIBUS",
+      "BOXER 270C 2 0 MINIBUS",
+      "BOXER 270C 2 5D",
+      "BOXER 270C 2 5TD DI",
+      "BOXER 270C 2 5TD MINIBUS",
+      "BOXER 270C 2 5TDI COMM"
+     ],
+     "annees": [
+      1994,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      57,
+      146
+     ],
+     "poids": [
+      1810,
+      3239
+     ],
+     "cylindree": [
+      1905,
+      2800
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 461
+    },
+    "nz": {
+     "lignes": 37,
+     "noms": [
+      "BOXER",
+      "BOXER 2 2HDI 330",
+      "BOXER 2 5 TDI",
+      "BOXER 2 8HDI",
+      "BOXER 2 8HDI 350MWB",
+      "BOXER 2 8HDI350LWB",
+      "BOXER 2 8HDI350MWB",
+      "BOXER 270 MWB",
+      "BOXER 320",
+      "BOXER 320 MWB",
+      "BOXER 320 MWB MOTORCARAVAN",
+      "BOXER 350"
+     ],
+     "annees": [
+      1995,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1905,
+      2800
+     ],
+     "energie": {
+      "Diesel": 37,
+      "Essence": 5
+     },
+     "vehicules": 42
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      128
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       84,
+       127
+      ],
+      "rdw": [
+       57,
+       146
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1810,
+       3239
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-boxer2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 35,
+     "noms": [
+      "BOXER 4X4 BOXER COMBI PREMIUM 9P 333 L2H2 2 2 HDI 130CH 4X4 ",
+      "BOXER BOXER COMBI ACTIVE 9PL 2 2 E HDI 130CH 330 L1H1",
+      "BOXER BOXER COMBI ACTIVE 9PL 2 2 E HDI 130CH 333 L2H2",
+      "BOXER BOXER COMBI ACTIVE 9PL 2 2 E HDI 150CH 333 L2H2",
+      "BOXER BOXER COMBI CONFORT 8PL 2 2 HDI 110CH 330 L1H1",
+      "BOXER BOXER COMBI CONFORT 8PL 2 2 HDI 110CH 333 L2H2",
+      "BOXER BOXER COMBI CONFORT 8PL 2 2 HDI 130CH 330 L1H1",
+      "BOXER BOXER COMBI CONFORT 9PL 2 2 HDI 110CH 330 L1H1",
+      "BOXER BOXER COMBI CONFORT 9PL 2 2 HDI 110CH 333 L2H2",
+      "BOXER BOXER COMBI CONFORT 9PL 2 2 HDI 130CH 330 L1H1",
+      "BOXER BOXER COMBI PREMIUM 8PL 2 2 HDI 110CH 330 L1H1",
+      "BOXER BOXER COMBI PREMIUM 8PL 2 2 HDI 130CH 333 L2H2"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      110,
+      150
+     ],
+     "poids": [
+      1935,
+      2440
+     ],
+     "energie": {
+      "Diesel": 50
+     },
+     "boite": {
+      "Manuelle 6": 70
+     }
+    },
+    "rdw": {
+     "lignes": 142,
+     "noms": [
+      "BOXER",
+      "BOXER 2 2 2HDI",
+      "BOXER 2 2 HDI",
+      "BOXER 2 2 HDI 13 HK L2H2",
+      "BOXER 2 2 HDI 130 HK L2H2",
+      "BOXER 2 2 HDI L1H1",
+      "BOXER 2 2HDI 120",
+      "BOXER 3 0HDI",
+      "BOXER 330 2 2HDI",
+      "BOXER 330 2 2HDI 10 0",
+      "BOXER 330 2 2HDI 12 0",
+      "BOXER 330 3 0HDIF"
+     ],
+     "annees": [
+      2008,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      93,
+      191
+     ],
+     "poids": [
+      1910,
+      3084
+     ],
+     "cylindree": [
+      1997,
+      2999
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2319
+    },
+    "nz": {
+     "lignes": 127,
+     "noms": [
+      "BOXER",
+      "BOXER 115 ELDDIS AUTOQUEST",
+      "BOXER 130",
+      "BOXER 2 2 HDI",
+      "BOXER 2 AXLE HOSE TRUCK",
+      "BOXER 250HDI30",
+      "BOXER 3",
+      "BOXER 3 0 HDI",
+      "BOXER 3 AXLE HORSE BOX",
+      "BOXER 330",
+      "BOXER 330 SWB",
+      "BOXER 333"
+     ],
+     "annees": [
+      2008,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1997,
+      2999
+     ],
+     "energie": {
+      "Diesel": 185
+     },
+     "vehicules": 185
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      180
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       110,
+       150
+      ],
+      "rdw": [
+       93,
+       191
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1935,
+       2440
+      ],
+      "rdw": [
+       1910,
+       3084
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "pg-expert1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "EXPERT 1 9D",
+      "EXPERT 2 0HDI",
+      "EXPERT 2 0HDI 16V",
+      "EXPERT 2 0I 16V",
+      "EXPERT 2 0I 16V BVA",
+      "EXPERT COMBI 5 6PL 2 0HDI 110CH",
+      "EXPERT COMBI 5 6PL 2 0I 110CH",
+      "EXPERT COMBI 5 6PL 2 0I 110CH BVA",
+      "EXPERT COMBI 6 7PL 2 0HDI 95CH",
+      "EXPERT COMBI 8 9PL 2 0HDI 110CH",
+      "EXPERT COMBI 8 9PL 2 0HDI 95CH",
+      "EXPERT COMBI 8 9PL 2 0I 110CH"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      136
+     ],
+     "energie": {
+      "Diesel": 22,
+      "Essence": 14
+     }
+    },
+    "rdw": {
+     "lignes": 46,
+     "noms": [
+      "EXPERT",
+      "EXPERT 1 9 D",
+      "EXPERT 1 9D",
+      "EXPERT 220C 1 9D",
+      "EXPERT 220C 2 0HDI",
+      "EXPERT 220C CF 1 9D",
+      "EXPERT 220C CF 1 9DT",
+      "EXPERT 220L 1 9D",
+      "EXPERT 230 C 2 0 HDI 80 KW",
+      "EXPERT 230C 2 0HDI 80KW",
+      "EXPERT 230L 1 9 DT",
+      "EXPERT 230L 2 0 HDI"
+     ],
+     "annees": [
+      1996,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      142
+     ],
+     "poids": [
+      1360,
+      1760
+     ],
+     "cylindree": [
+      1581,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 153
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      69,
+      109
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       136
+      ],
+      "rdw": [
+       63,
+       142
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 25,
+      "rdw": 30
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1360,
+       1760
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-expert2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 67,
+     "noms": [
+      "EXPERT 4X4 EXPERT TEPEE COURT 8 9P 2 0 HDI 125CH FAP 4X4 DAN",
+      "EXPERT 4X4 EXPERT TEPEE LONG 8 9P 2 0 HDI 125CH FAP 4X4 DANG",
+      "EXPERT COMBI 5 6 8 9 PL COURT 1 6HDI 90 CH",
+      "EXPERT COMBI 5 6 8 9 PL COURT 2 0HDI 120 CH",
+      "EXPERT COMBI 5 6 8 9 PL COURT 2 0HDI 136 CH FAP",
+      "EXPERT COMBI 5 6 8 9 PL LONG 2 0DHI 136 CH FAP",
+      "EXPERT COMBI 5 6 8 9 PL LONG 2 0HDI 120 CH",
+      "EXPERT COMBI 5 6 PL COURT 1 6HDI 90 CH",
+      "EXPERT COMBI 5 6 PL COURT 2 0HDI 120 CH",
+      "EXPERT COMBI 5 6 PL LONG 1 6HDI 90 CH",
+      "EXPERT COMBI 5 6 PL LONG 2 0HDI 120 CH",
+      "EXPERT COMBI 8 9 PL LONG 1 6HDI 90 CH"
+     ],
+     "annees": [
+      2008,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      163
+     ],
+     "poids": [
+      1901,
+      2066
+     ],
+     "energie": {
+      "Diesel": 87
+     },
+     "boite": {
+      "Manuelle 6": 57,
+      "Automatique 6": 16,
+      "Manuelle 5": 2
+     }
+    },
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "EXPERT",
+      "EXPERT 227 L1H1 1 6HDI 16V 90",
+      "EXPERT 227 L1H1 2 0HDI 16V 120",
+      "EXPERT 227 L1H1 2 0HDIF 16V 120",
+      "EXPERT 229 2 0HDIF 16V 120",
+      "EXPERT 229 L1H1 2 0HDIF 16V 120",
+      "EXPERT 229 L2H1 2 0HDI 130",
+      "EXPERT 229 L2H1 2 0HDIF 16V 120",
+      "EXPERT 229 L2H1 2 0HDIF 16V 136",
+      "EXPERT 229 L2H2 1 6HDI 16V 90",
+      "EXPERT 229 L2H2 2 0HDI 16V 120",
+      "EXPERT 229 L2H2 2 0HDIF 16V 120"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      171
+     ],
+     "poids": [
+      1561,
+      2317
+     ],
+     "cylindree": [
+      1560,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 181
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "EXPERT AUTOMATIC 2 0D 6AT L",
+      "EXPERT MANUAL 2 0D 6MT LV 2",
+      "EXPERT VAN"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      120,
+      163
+     ],
+     "cylindree": [
+      1997,
+      1997
+     ],
+     "energie": {
+      "Diesel": 36
+     },
+     "boite": {
+      "Automatique 6": 22,
+      "Manuelle 6": 14
+     },
+     "vehicules": 36
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      163
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       163
+      ],
+      "rdw": [
+       77,
+       171
+      ],
+      "nz": [
+       120,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1901,
+       2066
+      ],
+      "rdw": [
+       1561,
+       2317
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1901,
+      2066
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "rdw"
+     ]
+    }
+   }
+  },
+  "pg-expert3": {
+   "bases": {
+    "ademe": {
+     "lignes": 2,
+     "noms": [
+      "TRAVELLER EXPERT TRAVELLER E TRAVELLER LONG 57KW",
+      "TRAVELLER EXPERT TRAVELLER E TRAVELLER STANDARD 57KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      2065,
+      2092
+     ],
+     "energie": {
+      "Électrique": 3
+     },
+     "boite": {
+      "Variation continue": 3
+     }
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "EXPERT",
+      "EXPERT TRAVELLER"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      188
+     ],
+     "poids": [
+      1546,
+      2474
+     ],
+     "cylindree": [
+      1499,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 863
+    },
+    "nz": {
+     "lignes": 22,
+     "noms": [
+      "EXPERT ASPHALT",
+      "EXPERT LWB 2 0DT 8AT",
+      "EXPERT LWB ELECTRIC 75KWH",
+      "EXPERT MWB 150HP AUTO 2 0DT",
+      "EXPERT MWB 2 0DT 8AT",
+      "EXPERT MWB ELECTRIC 75KWH"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      144,
+      150
+     ],
+     "cylindree": [
+      1997,
+      1997
+     ],
+     "energie": {
+      "Diesel": 295,
+      "Électrique": 79
+     },
+     "boite": {
+      "Automatique 8": 291
+     },
+     "vehicules": 374
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      180
+     ],
+     "valeurs": {
+      "rdw": [
+       63,
+       188
+      ],
+      "nz": [
+       144,
+       150
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       2065,
+       2092
+      ],
+      "rdw": [
+       1546,
+       2474
+      ]
+     },
+     "reference": [
+      "ademe"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "pg-partner1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 20,
+     "noms": [
+      "PARTNER 1 1I",
+      "PARTNER 1 4E",
+      "PARTNER 1 4E 75CH",
+      "PARTNER 1 4GNV",
+      "PARTNER 1 4I",
+      "PARTNER 1 6E 16V",
+      "PARTNER 1 6E 16V 110CH",
+      "PARTNER 1 6HDI 16V 75CH",
+      "PARTNER 1 6HDI 16V 90CH",
+      "PARTNER 1 6I 16V",
+      "PARTNER 1 9D",
+      "PARTNER 2 0HDI"
+     ],
+     "annees": [
+      2001,
+      2007
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      109
+     ],
+     "energie": {
+      "Essence": 16,
+      "Diesel": 14,
+      "Gaz naturel": 2
+     }
+    },
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "PARTNER",
+      "PARTNER 1 4",
+      "PARTNER 1 6",
+      "PARTNER 1 6 16V",
+      "PARTNER 1 9 D",
+      "PARTNER 170C 1 4",
+      "PARTNER 170C 2 0HDI",
+      "PARTNER OD RANCH",
+      "PARTNER TOTEM 1",
+      "PEUGEOT PARTNER"
+     ],
+     "annees": [
+      1997,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      112
+     ],
+     "poids": [
+      1100,
+      1273
+     ],
+     "cylindree": [
+      1360,
+      1868
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3438
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "PARTNER TOTEM D"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1868,
+      1868
+     ],
+     "energie": {
+      "Diesel": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      110
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       109
+      ],
+      "rdw": [
+       67,
+       112
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1100,
+       1273
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-partner2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 49,
+     "noms": [
+      "PARTNER PARTNER TEPEE 1 6 E HDI FAP 90CH 4X4 DANGEL",
+      "PARTNER PARTNER TEPEE 1 6 E HDI FAP 90CH DANGEL TREK",
+      "PARTNER PARTNER TEPEE 1 6 E HDI FAP 92CH",
+      "PARTNER PARTNER TEPEE 1 6 E HDI FAP BVM6 92CH",
+      "PARTNER PARTNER TEPEE 1 6 E HDI FAP BVP6 92CH",
+      "PARTNER PARTNER TEPEE 1 6 HDI FAP 112CH",
+      "PARTNER PARTNER TEPEE 1 6 HDI FAP 115CH",
+      "PARTNER PARTNER TEPEE 1 6 HDI FAP 115CH 4X4 DANGEL",
+      "PARTNER PARTNER TEPEE 1 6 HDI FAP 115CH 7PL",
+      "PARTNER PARTNER TEPEE 1 6 HDI FAP 115CH DANGEL TREK",
+      "PARTNER PARTNER TEPEE 1 6 HDI FAP 75CH",
+      "PARTNER PARTNER TEPEE 1 6 HDI FAP 75CH DANGEL TREK"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      120
+     ],
+     "poids": [
+      1320,
+      1550
+     ],
+     "energie": {
+      "Diesel": 68,
+      "Essence": 10
+     },
+     "boite": {
+      "Manuelle 5": 75,
+      "Automatique 6": 9
+     }
+    },
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "PARTNER",
+      "PARTNER 1 6 VTI",
+      "PARTNER 1 6I 16V",
+      "PARTNER B9 1 6 E HDI 92 HK ESG",
+      "PARTNER OD RANCH",
+      "PARTNER REC",
+      "PEUGEOT PARTNER"
+     ],
+     "annees": [
+      2010,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      46,
+      128
+     ],
+     "poids": [
+      1295,
+      1579
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 3464
+    },
+    "nz": {
+     "lignes": 29,
+     "noms": [
+      "PARTNER",
+      "PARTNER 1 6",
+      "PARTNER 1 6 DIESEL",
+      "PARTNER 1 6 HD1 EURO V",
+      "PARTNER 1 6 HDI",
+      "PARTNER 1 6 HDI ETG LWB",
+      "PARTNER 1 6 LWB",
+      "PARTNER 850 S L1 HDI",
+      "PARTNER LWB FACELIFT 1 6D",
+      "PARTNER LWB FACELIFT 1 6D 5M",
+      "PARTNER MAJESTIC",
+      "PARTNER TEPEE HORIZON RS WAV"
+     ],
+     "annees": [
+      2010,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      90,
+      120
+     ],
+     "cylindree": [
+      1560,
+      1600
+     ],
+     "energie": {
+      "Diesel": 155
+     },
+     "boite": {
+      "Manuelle 5": 123
+     },
+     "vehicules": 156
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      120
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       120
+      ],
+      "rdw": [
+       46,
+       128
+      ],
+      "nz": [
+       90,
+       120
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 7,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1320,
+       1550
+      ],
+      "rdw": [
+       1295,
+       1579
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1320,
+      1550
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "pg-rifter": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      130
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-bipper": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 13,
+     "noms": [
+      "BIPPER BIPPER TEPEE 1 3 HDI 75CH",
+      "BIPPER BIPPER TEPEE 1 3 HDI FAP STT BLUE LION 75CH",
+      "BIPPER BIPPER TEPEE 1 4E 75CH",
+      "BIPPER BIPPER TEPEE 1 4E 75CH BVM5",
+      "BIPPER BIPPER TEPEE COMBI 5PL 1 3 HDI 75CH BVM5",
+      "BIPPER TEPEE 1 4HDI BLUE LION 70 CH",
+      "BIPPER TEPEE 1 4HDI BLUE LION 70 CH OUTDOOR",
+      "BIPPER TREK BIPPER TEPEE ACCESS1 3 HDI FAP BVM5 DANGEL TREK",
+      "BIPPER TREK BIPPER TEPEE OUTDOOR 1 3 HDI FAP BVM5 DANGEL TRE"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      75
+     ],
+     "poids": [
+      1165,
+      1311
+     ],
+     "energie": {
+      "Diesel": 13,
+      "Essence": 2
+     },
+     "boite": {
+      "Manuelle 5": 21
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "BIPPER",
+      "PEUGEOT BIPPER"
+     ],
+     "annees": [
+      2008,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      71
+     ],
+     "poids": [
+      1140,
+      1205
+     ],
+     "cylindree": [
+      1248,
+      1399
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 635
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      80
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       75
+      ],
+      "rdw": [
+       67,
+       71
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1165,
+       1311
+      ],
+      "rdw": [
+       1140,
+       1205
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1165,
+      1311
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "pg-104zs": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "104 ZS",
+      "104ZS"
+     ],
+     "annees": [
+      1979,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      85,
+      85
+     ],
+     "poids": [
+      786,
+      794
+     ],
+     "cylindree": [
+      1360,
+      1360
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      66,
+      80
+     ],
+     "valeurs": {
+      "rdw": [
+       85,
+       85
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       786,
+       794
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-309gti": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "309 GTI 16 V"
+     ],
+     "annees": [
+      1991,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      980,
+      980
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      160
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       980,
+       980
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-405mi16": {
+   "bases": {
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "405 MI16",
+      "405MI16"
+     ],
+     "annees": [
+      1988,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      158,
+      158
+     ],
+     "cylindree": [
+      1900,
+      1998
+     ],
+     "energie": {
+      "Essence": 20
+     },
+     "boite": {
+      "Manuelle 5": 1
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160
+     ],
+     "valeurs": {
+      "nz": [
+       158,
+       158
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1020,
+      1430
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-106rallye": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "106 RALLYE",
+      "106 RALLYE 1 3 E2"
+     ],
+     "annees": [
+      1994,
+      1997
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      100,
+      100
+     ],
+     "poids": [
+      800,
+      816
+     ],
+     "cylindree": [
+      1294,
+      1587
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 122
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "106 RALLYE"
+     ],
+     "annees": [
+      1994,
+      1994
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1294,
+      1294
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      103
+     ],
+     "valeurs": {
+      "rdw": [
+       100,
+       100
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      825
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       816
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "pg-106gti": {
+   "bases": {
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "106 GTI 1 6",
+      "106 GTI 1 6 3DR 5S M P"
+     ],
+     "annees": [
+      1997,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      118,
+      118
+     ],
+     "cylindree": [
+      1587,
+      1587
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "boite": {
+      "Manuelle 5": 16
+     },
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120
+     ],
+     "valeurs": {
+      "nz": [
+       118,
+       118
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      950
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-306s16": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "306 S16 2 0",
+      "306 S16 2 0 E2",
+      "306 S16 2 0 LE MANS E2"
+     ],
+     "annees": [
+      1994,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      148,
+      148
+     ],
+     "poids": [
+      1110,
+      1110
+     ],
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 15
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "306 S16",
+      "306 S16 2 0 3DR HATCH",
+      "306 S16 RALLY"
+     ],
+     "annees": [
+      1994,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      158,
+      158
+     ],
+     "cylindree": [
+      1990,
+      1998
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "boite": {
+      "Manuelle 5": 2
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      167
+     ],
+     "valeurs": {
+      "rdw": [
+       148,
+       148
+      ],
+      "nz": [
+       158,
+       158
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1110,
+       1110
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-206rc": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "206 RC 180CH"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      177,
+      177
+     ],
+     "energie": {
+      "Essence": 2
+     }
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "206 RC 2 0"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      176,
+      176
+     ],
+     "poids": [
+      1077,
+      1077
+     ],
+     "cylindree": [
+      1997,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      177
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       177,
+       177
+      ],
+      "rdw": [
+       176,
+       176
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1077,
+       1077
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "pg-208gti": {
+   "bases": {
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "208 GTI",
+      "208 GTI 1 6 TURBO",
+      "208 GTI 30 1 6P 6MT HA 3"
+     ],
+     "annees": [
+      2013,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      200,
+      208
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Essence": 47
+     },
+     "boite": {
+      "Manuelle 6": 44
+     },
+     "vehicules": 47
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      208
+     ],
+     "valeurs": {
+      "nz": [
+       200,
+       208
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-308gti": {
+   "bases": {
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "308 GTI",
+      "308 GTI 270 1 6P 6MT HA"
+     ],
+     "annees": [
+      2016,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      272,
+      272
+     ],
+     "cylindree": [
+      1598,
+      1600
+     ],
+     "energie": {
+      "Essence": 18
+     },
+     "boite": {
+      "Manuelle 6": 17
+     },
+     "vehicules": 18
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250,
+      270
+     ],
+     "valeurs": {
+      "nz": [
+       272,
+       272
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "pg-rczr": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "RCZ RCZ R 1 6 THP 270CH BVM6"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      271,
+      271
+     ],
+     "poids": [
+      1280,
+      1280
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "boite": {
+      "Manuelle 6": 4
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      270
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       271,
+       271
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1394,
+      1474
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1280,
+       1280
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  }
+ }
+}

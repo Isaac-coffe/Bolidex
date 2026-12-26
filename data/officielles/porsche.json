@@ -1,0 +1,7984 @@
+{
+ "bases": {
+  "ademe": "40 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1301 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "790 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "3379 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "2765 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "lohner": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      5
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1500
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "typ64": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      35
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      535
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "cisitalia360": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      304,
+      390
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      720
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "356no1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      35
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      585
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "356": {
+   "bases": {
+    "rdw": {
+     "lignes": 153,
+     "noms": [
+      "1600 SUPER 356",
+      "356",
+      "356 1",
+      "356 10",
+      "356 13",
+      "356 1500",
+      "356 1500 PRE A",
+      "356 1500 S",
+      "356 1600",
+      "356 A",
+      "356 A 1500GS",
+      "356 A 1600"
+     ],
+     "annees": [
+      1950,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      140
+     ],
+     "poids": [
+      710,
+      970
+     ],
+     "cylindree": [
+      1286,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 368
+    },
+    "nz": {
+     "lignes": 38,
+     "noms": [
+      "356",
+      "356 1500 PRE A",
+      "356 1600",
+      "356 A",
+      "356 A 1600 GS CARRER",
+      "356 B",
+      "356 B 1600 S",
+      "356 B 90 1600 SUPER",
+      "356 B COUPE",
+      "356 C",
+      "356 C COUPE",
+      "356 CARREN 1500GS"
+     ],
+     "annees": [
+      1953,
+      1965
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1,
+      2582
+     ],
+     "energie": {
+      "Essence": 76
+     },
+     "vehicules": 76
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      110
+     ],
+     "valeurs": {
+      "rdw": [
+       39,
+       140
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 27
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      680,
+      880
+     ],
+     "valeurs": {
+      "rdw": [
+       710,
+       970
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "356speedster": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "356 SPEEDSTER",
+      "356 SPEEDSTER 1600"
+     ],
+     "annees": [
+      1955,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      87
+     ],
+     "poids": [
+      715,
+      875
+     ],
+     "cylindree": [
+      1488,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 12
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "356 SPEEDSTER"
+     ],
+     "annees": [
+      1957,
+      1958
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1600,
+      1600
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       55,
+       87
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 45
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      770
+     ],
+     "valeurs": {
+      "rdw": [
+       715,
+       875
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "597": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "597 JAGDWAGEN"
+     ],
+     "annees": [
+      1958,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      49
+     ],
+     "poids": [
+      1090,
+      1090
+     ],
+     "cylindree": [
+      1488,
+      1488
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50
+     ],
+     "valeurs": {
+      "rdw": [
+       49,
+       49
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      870
+     ],
+     "valeurs": {
+      "rdw": [
+       1090,
+       1090
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "dieseljunior": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "911-901": {
+   "bases": {
+    "rdw": {
+     "lignes": 116,
+     "noms": [
+      "911",
+      "911 2 7",
+      "911 2 7 COUPE",
+      "911 2 7 RS",
+      "911 901 2 0 COUPE",
+      "911 9ELECTRIC",
+      "911 CARRERA",
+      "911 COUPE",
+      "911 COUPE CARRERA 2 7",
+      "911 CV",
+      "911 E",
+      "911 E 2400"
+     ],
+     "annees": [
+      1964,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      107,
+      292
+     ],
+     "poids": [
+      920,
+      1220
+     ],
+     "cylindree": [
+      1977,
+      3600
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 809
+    },
+    "nz": {
+     "lignes": 43,
+     "noms": [
+      "9 11 E",
+      "911",
+      "911 2 4T",
+      "911 CARRERA",
+      "911 COUPE",
+      "911 COUPE 2 4",
+      "911 E",
+      "911 E COUPE",
+      "911 RS",
+      "911 S",
+      "911 S 2 7",
+      "911 S66"
+     ],
+     "annees": [
+      1965,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1990,
+      3200
+     ],
+     "energie": {
+      "Essence": 114
+     },
+     "vehicules": 114
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      190
+     ],
+     "valeurs": {
+      "rdw": [
+       107,
+       292
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 54
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1020,
+      1150
+     ],
+     "valeurs": {
+      "rdw": [
+       920,
+       1220
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "912": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "912",
+      "912 B",
+      "912 COUPE",
+      "912 ELECTRIC",
+      "912 KARMANN COUPE",
+      "912 SC",
+      "912 TARGA",
+      "PORSCHE 912"
+     ],
+     "annees": [
+      1965,
+      1969
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      69,
+      277
+     ],
+     "poids": [
+      850,
+      1162
+     ],
+     "cylindree": [
+      1571,
+      3200
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 302
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "912"
+     ],
+     "annees": [
+      1966,
+      1969
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1582,
+      2200
+     ],
+     "energie": {
+      "Essence": 20
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       69,
+       277
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 208
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      965
+     ],
+     "valeurs": {
+      "rdw": [
+       850,
+       1162
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "911targa": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "911 TARGA",
+      "911 TARGA 4 GTS"
+     ],
+     "annees": [
+      1967,
+      1968
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      125,
+      495
+     ],
+     "poids": [
+      920,
+      1720
+     ],
+     "cylindree": [
+      1977,
+      3591
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      160
+     ],
+     "valeurs": {
+      "rdw": [
+       125,
+       495
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 209
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       920,
+       1720
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "914": {
+   "bases": {
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "914",
+      "914 2 0",
+      "914 2 0 TARGA",
+      "914 2 0 US",
+      "914 4",
+      "914 COUPE",
+      "914 ELECTRIC",
+      "914 TARGA COUPE",
+      "PORSCHE 914"
+     ],
+     "annees": [
+      1970,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      115
+     ],
+     "poids": [
+      800,
+      1017
+     ],
+     "cylindree": [
+      1649,
+      2000
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 52
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "914",
+      "914 1 7",
+      "914 1 8L",
+      "914 2 0",
+      "914 4",
+      "914 S VOLKSWAGEN",
+      "914 VW 4"
+     ],
+     "annees": [
+      1970,
+      1976
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1600,
+      2000
+     ],
+     "energie": {
+      "Essence": 30
+     },
+     "vehicules": 30
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       70,
+       115
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      950
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       1017
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "9146": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "914 6"
+     ],
+     "annees": [
+      1970,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      110,
+      117
+     ],
+     "poids": [
+      840,
+      977
+     ],
+     "cylindree": [
+      1977,
+      1998
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 7
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "914 6"
+     ],
+     "annees": [
+      1970,
+      1970
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1991,
+      2000
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110
+     ],
+     "valeurs": {
+      "rdw": [
+       110,
+       117
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       840,
+       977
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "rs27": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      210
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      975
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "911g": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      231
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1060,
+      1365
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "930": {
+   "bases": {
+    "rdw": {
+     "lignes": 34,
+     "noms": [
+      "911 TURBO",
+      "911 TURBO 3 0 COUPE",
+      "911 TURBO 3 3",
+      "911 TURBO 3 3 COUP",
+      "911 TURBO 3 3 COUP US",
+      "911 TURBO 3 6 E2",
+      "911 TURBO CARRERA COUPE",
+      "911 TURBO COUPE",
+      "911 TURBO COUPE FB",
+      "911 TURBO COUPE U9",
+      "911 TURBO FB",
+      "911TURBO"
+     ],
+     "annees": [
+      1975,
+      1990
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      225,
+      441
+     ],
+     "poids": [
+      1140,
+      1420
+     ],
+     "cylindree": [
+      2993,
+      3400
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 181
+    },
+    "nz": {
+     "lignes": 15,
+     "noms": [
+      "9 11 TURBO",
+      "911 TURBO"
+     ],
+     "annees": [
+      1977,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2993,
+      3400
+     ],
+     "energie": {
+      "Essence": 31
+     },
+     "vehicules": 31
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      260,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       225,
+       441
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 47
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1140,
+      1335
+     ],
+     "valeurs": {
+      "rdw": [
+       1140,
+       1420
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "924": {
+   "bases": {
+    "rdw": {
+     "lignes": 52,
+     "noms": [
+      "924",
+      "924 125 PS",
+      "924 AUTOMATIC",
+      "924 COUPE",
+      "924 S",
+      "924 S AUTOMATIC",
+      "924 S AUTOMATIC K6",
+      "924 S K6",
+      "924 TURBO",
+      "931 924 TURBO",
+      "PORSCHE 924",
+      "PORSCHE 924 TURBO"
+     ],
+     "annees": [
+      1976,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      95,
+      175
+     ],
+     "poids": [
+      980,
+      1204
+     ],
+     "cylindree": [
+      1352,
+      3164
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1060
+    },
+    "nz": {
+     "lignes": 31,
+     "noms": [
+      "924",
+      "924 CDE",
+      "924 COUPE",
+      "924 LEMANS",
+      "924 LUX",
+      "924 S",
+      "924 S COUPE",
+      "924 T",
+      "924 TURBO"
+     ],
+     "annees": [
+      1976,
+      1988
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      984,
+      3500
+     ],
+     "energie": {
+      "Essence": 132
+     },
+     "vehicules": 132
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      125,
+      177
+     ],
+     "valeurs": {
+      "rdw": [
+       95,
+       175
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1080,
+      1205
+     ],
+     "valeurs": {
+      "rdw": [
+       980,
+       1204
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "928": {
+   "bases": {
+    "rdw": {
+     "lignes": 105,
+     "noms": [
+      "928",
+      "928 AUTOMAAT",
+      "928 AUTOMATIC",
+      "928 GT",
+      "928 GT U9",
+      "928 GTS",
+      "928 GTS AUTOMATIC",
+      "928 GTS AUTOMATIC U9",
+      "928 GTS U9",
+      "928 S",
+      "928 S 4",
+      "928 S 4 AUT U9"
+     ],
+     "annees": [
+      1977,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      217,
+      356
+     ],
+     "poids": [
+      1350,
+      1632
+     ],
+     "cylindree": [
+      4420,
+      5397
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 597
+    },
+    "nz": {
+     "lignes": 74,
+     "noms": [
+      "928",
+      "928 5",
+      "928 AUTO",
+      "928 COUPE",
+      "928 GT",
+      "928 GTS",
+      "928 GTS AUTO",
+      "928 GTS COUPE",
+      "928 GTS MAN",
+      "928 S",
+      "928 S 2",
+      "928 S 2 AUTO COUPE"
+     ],
+     "annees": [
+      1978,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      349,
+      349
+     ],
+     "cylindree": [
+      4400,
+      5400
+     ],
+     "energie": {
+      "Essence": 259
+     },
+     "boite": {
+      "Manuelle 5": 1
+     },
+     "vehicules": 259
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      240,
+      350
+     ],
+     "valeurs": {
+      "rdw": [
+       217,
+       356
+      ],
+      "nz": [
+       349,
+       349
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1470,
+      1640
+     ],
+     "valeurs": {
+      "rdw": [
+       1350,
+       1632
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "924cgt": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "924 CARRERA GT",
+      "937 924 CARRERA GT",
+      "G 924 CARRERA GT"
+     ],
+     "annees": [
+      1980,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      169,
+      211
+     ],
+     "poids": [
+      1090,
+      1230
+     ],
+     "cylindree": [
+      1960,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 13
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "924 CARRERA GT"
+     ],
+     "annees": [
+      1980,
+      1981
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1984,
+      2000
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      210
+     ],
+     "valeurs": {
+      "rdw": [
+       169,
+       211
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1090,
+       1230
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "944": {
+   "bases": {
+    "rdw": {
+     "lignes": 65,
+     "noms": [
+      "944",
+      "944 2",
+      "944 AUTO",
+      "944 AUTOMAAT U9",
+      "944 AUTOMATIC",
+      "944 AUTOMATIC K6",
+      "944 K6",
+      "944 S",
+      "944 S 2",
+      "944 S K6",
+      "944 S2",
+      "944 S2 U9"
+     ],
+     "annees": [
+      1982,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      146,
+      212
+     ],
+     "poids": [
+      1080,
+      1307
+     ],
+     "cylindree": [
+      2449,
+      2990
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1183
+    },
+    "nz": {
+     "lignes": 42,
+     "noms": [
+      "944",
+      "944 16 VENTILER",
+      "944 AUTO",
+      "944 COUPE",
+      "944 LUX",
+      "944 S",
+      "944 S 2",
+      "944 S COUPE",
+      "944 S2",
+      "944 S2 CAB",
+      "944 S2 COUPE",
+      "944 S21"
+     ],
+     "annees": [
+      1982,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1990,
+      5700
+     ],
+     "energie": {
+      "Essence": 232
+     },
+     "vehicules": 232
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      250
+     ],
+     "valeurs": {
+      "rdw": [
+       146,
+       212
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1200,
+      1390
+     ],
+     "valeurs": {
+      "rdw": [
+       1080,
+       1307
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "944turbo": {
+   "bases": {
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "944 TURBO",
+      "944 TURBO 2",
+      "944 TURBO K6",
+      "944 TURBO S",
+      "944 TURBO U9",
+      "944TURBO",
+      "PORSCHE 944 TURBO",
+      "PORSCHE 944 TURBO COUP"
+     ],
+     "annees": [
+      1985,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      171,
+      258
+     ],
+     "poids": [
+      1180,
+      1428
+     ],
+     "cylindree": [
+      2449,
+      2500
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 182
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "944 TURBO",
+      "944 TURBO COUPE",
+      "944 TURBO K6",
+      "944 TURBO S",
+      "944TURBO"
+     ],
+     "annees": [
+      1986,
+      1991
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2398,
+      2500
+     ],
+     "energie": {
+      "Essence": 43
+     },
+     "vehicules": 43
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      220,
+      250
+     ],
+     "valeurs": {
+      "rdw": [
+       171,
+       258
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1180,
+       1428
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "959": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "959"
+     ],
+     "annees": [
+      1987,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      440,
+      458
+     ],
+     "poids": [
+      1586,
+      1620
+     ],
+     "cylindree": [
+      2849,
+      2850
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      450
+     ],
+     "valeurs": {
+      "rdw": [
+       440,
+       458
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1450
+     ],
+     "valeurs": {
+      "rdw": [
+       1586,
+       1620
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "964": {
+   "bases": {
+    "rdw": {
+     "lignes": 91,
+     "noms": [
+      "911",
+      "911 3 6 CARRERA 2",
+      "911 964",
+      "911 C2 COUPE",
+      "911 CARRERA",
+      "911 CARRERA 2",
+      "911 CARRERA 2 COUPE",
+      "911 CARRERA 2 COUPE AUTOMATIC U9",
+      "911 CARRERA 2 COUPE U9",
+      "911 CARRERA 2 CS",
+      "911 CARRERA 2 SPEEDSTER",
+      "911 CARRERA 2 SPEEDSTER U9"
+     ],
+     "annees": [
+      1989,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      193,
+      360
+     ],
+     "poids": [
+      1100,
+      1464
+     ],
+     "cylindree": [
+      3125,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 953
+    },
+    "nz": {
+     "lignes": 53,
+     "noms": [
+      "911",
+      "911 964",
+      "911 964 CARRERA 2",
+      "911 C2",
+      "911 C4",
+      "911 C4 COUPE",
+      "911 CABRIORET",
+      "911 CARERRA",
+      "911 CARERRA 2",
+      "911 CARRARA 2",
+      "911 CARRERA",
+      "911 CARRERA 2"
+     ],
+     "annees": [
+      1989,
+      1993
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      250,
+      250
+     ],
+     "cylindree": [
+      3160,
+      4000
+     ],
+     "energie": {
+      "Essence": 179
+     },
+     "vehicules": 179
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250,
+      381
+     ],
+     "valeurs": {
+      "rdw": [
+       193,
+       360
+      ],
+      "nz": [
+       250,
+       250
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1210,
+      1470
+     ],
+     "valeurs": {
+      "rdw": [
+       1100,
+       1464
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "968": {
+   "bases": {
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "968",
+      "968 COUPE",
+      "968 COUPE AUTOMATIC U9",
+      "968 COUPE U9",
+      "968 COUPE UG",
+      "968 CS",
+      "968 CS U9",
+      "E 968",
+      "PORSCHE 968",
+      "PORSCHE 968 COUPE",
+      "PORSCHE 968 CS COUPE"
+     ],
+     "annees": [
+      1991,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      230,
+      308
+     ],
+     "poids": [
+      1220,
+      1540
+     ],
+     "cylindree": [
+      2900,
+      3000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 126
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "968",
+      "968 CAB",
+      "968 CLUBSPORT",
+      "968 COUPE",
+      "968 CS",
+      "968 CS COUPE"
+     ],
+     "annees": [
+      1991,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      239,
+      239
+     ],
+     "cylindree": [
+      1,
+      3000
+     ],
+     "energie": {
+      "Essence": 59
+     },
+     "vehicules": 59
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      240
+     ],
+     "valeurs": {
+      "rdw": [
+       230,
+       308
+      ],
+      "nz": [
+       239,
+       239
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 28,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1220,
+       1540
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "964rs": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "911 CARRERA RS",
+      "911 CARRERA RS U9"
+     ],
+     "annees": [
+      1992,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      249,
+      265
+     ],
+     "poids": [
+      1120,
+      1250
+     ],
+     "cylindree": [
+      3599,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 30
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "911 CARRERA RS"
+     ],
+     "annees": [
+      1992,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3598,
+      3600
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      260
+     ],
+     "valeurs": {
+      "rdw": [
+       249,
+       265
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1240
+     ],
+     "valeurs": {
+      "rdw": [
+       1120,
+       1250
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "993": {
+   "bases": {
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "911",
+      "911 C",
+      "911 CARRERA",
+      "911 CARRERA 2",
+      "911 CARRERA 4",
+      "911 CARRERA 4 4 COUPE",
+      "911 CARRERA 4 COUPE",
+      "911 CARRERA 4 S",
+      "911 CARRERA 4 S COUPE",
+      "911 CARRERA 4S",
+      "911 CARRERA 4S COUPE",
+      "911 CARRERA C"
+     ],
+     "annees": [
+      1996,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      249,
+      428
+     ],
+     "poids": [
+      1170,
+      1483
+     ],
+     "cylindree": [
+      3600,
+      3746
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 171
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "911",
+      "911 993",
+      "911 CABROLET",
+      "911 CARRERA",
+      "911 CARRERA 2",
+      "911 CARRERA 4S COUPE MAN",
+      "911 CARRERA COUPE MAN",
+      "911 CARRERA COUPE T T",
+      "911 RS C SPORT MAN",
+      "CARRERA 911 S"
+     ],
+     "annees": [
+      1996,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      272,
+      300
+     ],
+     "cylindree": [
+      3600,
+      3774
+     ],
+     "energie": {
+      "Essence": 30
+     },
+     "boite": {
+      "Manuelle 6": 12,
+      "Automatique 4": 4
+     },
+     "vehicules": 30
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      272,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       249,
+       428
+      ],
+      "nz": [
+       272,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 43,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1170,
+       1483
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "993turbo": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "911 TURBO",
+      "911 TURBO 3 6 E2",
+      "PORSCHE 911 TURBO"
+     ],
+     "annees": [
+      1995,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      352,
+      489
+     ],
+     "poids": [
+      1380,
+      1504
+     ],
+     "cylindree": [
+      3600,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 78
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "911 TURBO",
+      "911 TURBO COUPE 3 6"
+     ],
+     "annees": [
+      1995,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      408,
+      408
+     ],
+     "cylindree": [
+      3600,
+      3600
+     ],
+     "energie": {
+      "Essence": 23
+     },
+     "boite": {
+      "Manuelle 6": 12
+     },
+     "vehicules": 23
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      408
+     ],
+     "valeurs": {
+      "rdw": [
+       352,
+       489
+      ],
+      "nz": [
+       408,
+       408
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1500
+     ],
+     "valeurs": {
+      "rdw": [
+       1380,
+       1504
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "993gt2": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "911 GT2"
+     ],
+     "annees": [
+      1995,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      423,
+      426
+     ],
+     "poids": [
+      1195,
+      1263
+     ],
+     "cylindree": [
+      3600,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      430,
+      450
+     ],
+     "valeurs": {
+      "rdw": [
+       423,
+       426
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1295
+     ],
+     "valeurs": {
+      "rdw": [
+       1195,
+       1263
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "993rs": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "911 CARRERA RS",
+      "911 CARRERA RS U9"
+     ],
+     "annees": [
+      1995,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      263,
+      309
+     ],
+     "poids": [
+      1170,
+      1279
+     ],
+     "cylindree": [
+      3600,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 13
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "911 CARRERA RS"
+     ],
+     "annees": [
+      1995,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3746,
+      3746
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       263,
+       309
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1270
+     ],
+     "valeurs": {
+      "rdw": [
+       1170,
+       1279
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "986": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "BOXSTER 228CH",
+      "BOXSTER 228CH BVA",
+      "BOXSTER S 260CH",
+      "BOXSTER S 260CH BVA"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      228,
+      260
+     ],
+     "energie": {
+      "Essence": 4
+     }
+    },
+    "epa": {
+     "lignes": 8,
+     "noms": [
+      "BOXSTER",
+      "BOXSTER S"
+     ],
+     "annees": [
+      2000,
+      2003
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      220,
+      262
+     ]
+    },
+    "rdw": {
+     "lignes": 46,
+     "noms": [
+      "986 BOXSTER",
+      "986 BOXSTER CABRIOLET",
+      "986 BOXSTER S",
+      "986 KB11 01 BOXSTER",
+      "BOXSTER",
+      "BOXSTER 2 5",
+      "BOXSTER 3 2 S",
+      "BOXSTER AUTO",
+      "BOXSTER CABRIOLET",
+      "BOXSTER GTS",
+      "BOXSTER S",
+      "BOXSTER S 3 2"
+     ],
+     "annees": [
+      1996,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      194,
+      285
+     ],
+     "poids": [
+      1160,
+      1430
+     ],
+     "cylindree": [
+      2480,
+      3200
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1499
+    },
+    "nz": {
+     "lignes": 41,
+     "noms": [
+      "986 BOXSTER",
+      "986 BOXSTER MAN",
+      "986 BOXSTER TIPTRONIC",
+      "BOXSTER",
+      "BOXSTER 2 7",
+      "BOXSTER 2 7 2DR 5SP",
+      "BOXSTER 2 7 PETROL AUTO",
+      "BOXSTER 5SP MAN",
+      "BOXSTER 986",
+      "BOXSTER 986 S",
+      "BOXSTER S",
+      "BOXSTER S 3 2 2DR"
+     ],
+     "annees": [
+      1997,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      204,
+      260
+     ],
+     "cylindree": [
+      2480,
+      3200
+     ],
+     "energie": {
+      "Essence": 392
+     },
+     "boite": {
+      "Manuelle 5": 109,
+      "Manuelle 6": 75,
+      "Automatique 4": 25
+     },
+     "vehicules": 392
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      204,
+      266
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       228,
+       260
+      ],
+      "epa": [
+       220,
+       262
+      ],
+      "rdw": [
+       194,
+       285
+      ],
+      "nz": [
+       204,
+       260
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 7,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1250
+     ],
+     "valeurs": {
+      "rdw": [
+       1160,
+       1430
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "911gt1route": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      544
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "996": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 60,
+     "noms": [
+      "911 CARRERA 320CH",
+      "911 CARRERA 320CH 2PL",
+      "911 CARRERA 320CH 2PL BVA",
+      "911 CARRERA 320CH 2PL BVA PLUS SON SILENCIEUX AR",
+      "911 CARRERA 320CH 2PL PLUS SON SILENCIEUX AR",
+      "911 CARRERA 320CH 2PL RABAISSE",
+      "911 CARRERA 320CH 2PL RABAISSE BVA",
+      "911 CARRERA 320CH 2PL RABAISSE BVA PLUS SON SILENCIEUX AR",
+      "911 CARRERA 320CH 2PL RABAISSE PLUS SON SILENCIEUX AR",
+      "911 CARRERA 320CH BVA",
+      "911 CARRERA 320CH BVA PLUS SON SILENCIEUX AR",
+      "911 CARRERA 320CH PLUS SON SILENCIEUX AR"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      320,
+      345
+     ],
+     "energie": {
+      "Essence": 60
+     }
+    },
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "911 CARRERA",
+      "911 CARRERA 2 4"
+     ],
+     "annees": [
+      2000,
+      2002
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      300,
+      421
+     ]
+    },
+    "rdw": {
+     "lignes": 50,
+     "noms": [
+      "911",
+      "911 4S",
+      "911 CARERA 4",
+      "911 CARERRA",
+      "911 CARRERA",
+      "911 CARRERA 2",
+      "911 CARRERA 4",
+      "911 CARRERA 4 4S",
+      "911 CARRERA 4 CAB",
+      "911 CARRERA 4 S",
+      "911 CARRERA 4S",
+      "911 CARRERA 4S CAB"
+     ],
+     "annees": [
+      2000,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      290,
+      468
+     ],
+     "poids": [
+      1295,
+      1612
+     ],
+     "cylindree": [
+      3387,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1355
+    },
+    "nz": {
+     "lignes": 44,
+     "noms": [
+      "911",
+      "911 40 JAHRE",
+      "911 C2 TIP",
+      "911 CARERRA",
+      "911 CARREIRA",
+      "911 CARRERA",
+      "911 CARRERA 2",
+      "911 CARRERA 4",
+      "911 CARRERA 4 COUPE AUTO",
+      "911 CARRERA 4 COUPE MAN",
+      "911 CARRERA 4S",
+      "911 CARRERA COUPE AUTO"
+     ],
+     "annees": [
+      2000,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      300,
+      320
+     ],
+     "cylindree": [
+      3380,
+      3600
+     ],
+     "energie": {
+      "Essence": 142
+     },
+     "boite": {
+      "Manuelle 6": 74,
+      "Automatique 5": 4
+     },
+     "vehicules": 142
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300,
+      345
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       320,
+       345
+      ],
+      "epa": [
+       300,
+       421
+      ],
+      "rdw": [
+       290,
+       468
+      ],
+      "nz": [
+       300,
+       320
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 22,
+      "rdw": 36,
+      "nz": 0
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1375
+     ],
+     "valeurs": {
+      "rdw": [
+       1295,
+       1612
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "996gt3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "911 GT3 280CH"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      381,
+      381
+     ],
+     "energie": {
+      "Essence": 1
+     }
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "CARRERA 2 911 GT3"
+     ],
+     "annees": [
+      2004,
+      2005
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      385,
+      385
+     ]
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "911 GT3",
+      "911GT3",
+      "996 CR11 911 GT3"
+     ],
+     "annees": [
+      1999,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      365,
+      420
+     ],
+     "poids": [
+      1325,
+      1446
+     ],
+     "cylindree": [
+      3387,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 108
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "911 GT3",
+      "911 GT3 COUPE"
+     ],
+     "annees": [
+      1999,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      360,
+      381
+     ],
+     "cylindree": [
+      3200,
+      3605
+     ],
+     "energie": {
+      "Essence": 31
+     },
+     "boite": {
+      "Automatique 5": 17,
+      "Manuelle 6": 4
+     },
+     "vehicules": 31
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      360,
+      381
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       381,
+       381
+      ],
+      "epa": [
+       385,
+       385
+      ],
+      "rdw": [
+       365,
+       420
+      ],
+      "nz": [
+       360,
+       381
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 1,
+      "rdw": 10,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1350
+     ],
+     "valeurs": {
+      "rdw": [
+       1325,
+       1446
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "996turbo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 20,
+     "noms": [
+      "911 TURBO 420CH",
+      "911 TURBO 420CH 2PL",
+      "911 TURBO 420CH 2PL BVA",
+      "911 TURBO 420CH 2PL ECHAP SPORT",
+      "911 TURBO 420CH 2PL TIPTRONIC",
+      "911 TURBO 420CH BVA",
+      "911 TURBO 420CH ECHAP SPORT",
+      "911 TURBO 420CH TIPTRONIC",
+      "911 TURBO 450CH",
+      "911 TURBO 450CH 2PL",
+      "911 TURBO 450CH 2PL BVA",
+      "911 TURBO 450CH 2PL ECHAP SPORT"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      420,
+      450
+     ],
+     "energie": {
+      "Essence": 20
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "911 TURBO",
+      "TURBO 4 911 TURBO",
+      "TURBO 4 911 TURBO CAB"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      421,
+      421
+     ]
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "911 TURBO",
+      "PORSCHE 911 TURBO"
+     ],
+     "annees": [
+      2000,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      410,
+      553
+     ],
+     "poids": [
+      1440,
+      1675
+     ],
+     "cylindree": [
+      3600,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 280
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "911 TURBO",
+      "911 TURBO TRIPTRONIC"
+     ],
+     "annees": [
+      2001,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      420,
+      420
+     ],
+     "cylindree": [
+      3500,
+      3600
+     ],
+     "energie": {
+      "Essence": 20
+     },
+     "boite": {
+      "Manuelle 6": 2
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      420,
+      450
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       420,
+       450
+      ],
+      "epa": [
+       421,
+       421
+      ],
+      "rdw": [
+       410,
+       553
+      ],
+      "nz": [
+       420,
+       420
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 23,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1540
+     ],
+     "valeurs": {
+      "rdw": [
+       1440,
+       1675
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "996gt2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "911 GT2 462CH",
+      "911 GT2 483CH"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      462,
+      483
+     ],
+     "energie": {
+      "Essence": 2
+     }
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "TURBO 2 911 GT2"
+     ],
+     "annees": [
+      2004,
+      2005
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      421,
+      421
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "911 GT2"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      468,
+      528
+     ],
+     "poids": [
+      1395,
+      1395
+     ],
+     "cylindree": [
+      3600,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 15
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "911 GT2"
+     ],
+     "annees": [
+      2001,
+      2002
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      462,
+      462
+     ],
+     "cylindree": [
+      3600,
+      3600
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "boite": {
+      "Manuelle 6": 5
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      462,
+      483
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       462,
+       483
+      ],
+      "epa": [
+       421,
+       421
+      ],
+      "rdw": [
+       468,
+       528
+      ],
+      "nz": [
+       462,
+       462
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 9,
+      "rdw": 9,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1440
+     ],
+     "valeurs": {
+      "rdw": [
+       1395,
+       1395
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cayenne1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 42,
+     "noms": [
+      "CAYENNE 250CH",
+      "CAYENNE 250CH TIPTRONIC",
+      "CAYENNE DIESEL TIPTRONIC",
+      "CAYENNE GTS",
+      "CAYENNE GTS BVM6",
+      "CAYENNE GTS BVM6 SUSPENSION PILOTUE",
+      "CAYENNE GTS PCCB",
+      "CAYENNE GTS PCCB TIPTRONIC",
+      "CAYENNE GTS SUSPENSION PILOTEE",
+      "CAYENNE GTS SUSPENSION PILOTEE PLUS PCCB",
+      "CAYENNE GTS SUSPENSION PILOTEE PLUS PCCB TIPTRONIC",
+      "CAYENNE GTS SUSPENSION PILOTEE TIPTRONIC"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      239,
+      540
+     ],
+     "energie": {
+      "Essence": 41,
+      "Diesel": 1
+     }
+    },
+    "epa": {
+     "lignes": 22,
+     "noms": [
+      "CAYENNE",
+      "CAYENNE GTS",
+      "CAYENNE S",
+      "CAYENNE TRANSSYBERIA",
+      "CAYENNE TURBO"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      250,
+      507
+     ]
+    },
+    "rdw": {
+     "lignes": 63,
+     "noms": [
+      "CAYENNE",
+      "CAYENNE 5",
+      "CAYENNE CAYENNE GTS AUT",
+      "CAYENNE DIESEL",
+      "CAYENNE GTS",
+      "CAYENNE GTS AUT",
+      "CAYENNE GTS TIPTRONIC S",
+      "CAYENNE LIMOUSINE",
+      "CAYENNE S",
+      "CAYENNE S TIPTRONIC",
+      "CAYENNE TIPTRONIC",
+      "CAYENNE TIPTRONIC S"
+     ],
+     "annees": [
+      2002,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      243,
+      529
+     ],
+     "poids": [
+      2135,
+      2640
+     ],
+     "cylindree": [
+      3189,
+      4806
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 2286
+    },
+    "nz": {
+     "lignes": 98,
+     "noms": [
+      "CAYENNE",
+      "CAYENNE 3 2P 4WD 6MT",
+      "CAYENNE 3 2V6",
+      "CAYENNE 3 6 V6",
+      "CAYENNE 4 DOOR SUV",
+      "CAYENNE 4DR 4WD 6SP MAN",
+      "CAYENNE 4DR 4WD 6SP TIP",
+      "CAYENNE AUTO",
+      "CAYENNE GTS",
+      "CAYENNE GTS 4 8",
+      "CAYENNE GTS SUV 4 8P 6AT",
+      "CAYENNE GTS TIPTRONIC"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      239,
+      500
+     ],
+     "cylindree": [
+      480,
+      4806
+     ],
+     "energie": {
+      "Essence": 737
+     },
+     "boite": {
+      "Automatique 6": 376,
+      "Manuelle 6": 81
+     },
+     "vehicules": 769
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250,
+      550
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       239,
+       540
+      ],
+      "epa": [
+       250,
+       507
+      ],
+      "rdw": [
+       243,
+       529
+      ],
+      "nz": [
+       239,
+       500
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2160,
+      2355
+     ],
+     "valeurs": {
+      "rdw": [
+       2135,
+       2640
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cgt": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "CARRERA GT 612CH"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      612,
+      612
+     ],
+     "energie": {
+      "Essence": 1
+     }
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "CARRERA GT"
+     ],
+     "annees": [
+      2004,
+      2005
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      613,
+      613
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "CARRERA GT"
+     ],
+     "annees": [
+      2004,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      613,
+      620
+     ],
+     "poids": [
+      1355,
+      1420
+     ],
+     "cylindree": [
+      5733,
+      5733
+     ],
+     "cylindres": [
+      10,
+      10
+     ],
+     "vehicules": 18
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "CARRERA GT"
+     ],
+     "annees": [
+      2004,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5733,
+      5733
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      612
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       612,
+       612
+      ],
+      "epa": [
+       613,
+       613
+      ],
+      "rdw": [
+       613,
+       620
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1380
+     ],
+     "valeurs": {
+      "rdw": [
+       1355,
+       1420
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "987": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 89,
+     "noms": [
+      "987 BOXSTER 210 CH EURO 4",
+      "987 BOXSTER 210 CH EURO 5",
+      "987 BOXSTER 210CH PDK EURO 4",
+      "987 BOXSTER 210CH PDK EURO 5",
+      "987 BOXSTER EURO 4",
+      "987 BOXSTER EURO 5",
+      "987 BOXSTER PDK EURO 4",
+      "987 BOXSTER PDK EURO 5",
+      "987 BOXSTER S BLACK EDITION EURO 4",
+      "987 BOXSTER S BLACK EDITION EURO 5",
+      "987 BOXSTER S BLACK EDITION PDK EURO 4",
+      "987 BOXSTER S BLACK EDITION PDK EURO 5"
+     ],
+     "annees": [
+      2005,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      211,
+      320
+     ],
+     "energie": {
+      "Essence": 71
+     },
+     "boite": {
+      "Manuelle 6": 10,
+      "Automatique 7": 10
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "BOXSTER",
+      "BOXSTER S",
+      "BOXSTER SPYDER"
+     ],
+     "annees": [
+      2005,
+      2011
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      243,
+      324
+     ]
+    },
+    "rdw": {
+     "lignes": 36,
+     "noms": [
+      "987 BOXSTER",
+      "987 BOXSTER S",
+      "BOXSTER",
+      "BOXSTER 987",
+      "BOXSTER RS 60 SPIDER",
+      "BOXSTER RS 60 SPYDER",
+      "BOXSTER S",
+      "BOXSTER S A",
+      "BOXSTER S SPORT EDITION",
+      "BOXSTER SPYDER",
+      "PORSCHE BOXSTER",
+      "PORSCHE BOXSTER RS 60 SPYDER"
+     ],
+     "annees": [
+      2006,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      205,
+      326
+     ],
+     "poids": [
+      1175,
+      1457
+     ],
+     "cylindree": [
+      2687,
+      3436
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 602
+    },
+    "nz": {
+     "lignes": 54,
+     "noms": [
+      "BOXSTER",
+      "BOXSTER 987",
+      "BOXSTER 987 S",
+      "BOXSTER 987 S TIPTRONIC",
+      "BOXSTER CONVERTIBLE",
+      "BOXSTER LIMITED EDITION 2",
+      "BOXSTER RDSTR 2 7P 6MT",
+      "BOXSTER ROADSTER 2 9P 6MT",
+      "BOXSTER ROADSTER 2 9P 7AT",
+      "BOXSTER ROADSTER 3 4P 6MT",
+      "BOXSTER RS60",
+      "BOXSTER RS60 SPYDER ROADSTER"
+     ],
+     "annees": [
+      2006,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      239,
+      320
+     ],
+     "cylindree": [
+      2680,
+      3436
+     ],
+     "energie": {
+      "Essence": 175
+     },
+     "boite": {
+      "Manuelle 6": 52,
+      "Automatique 7": 17,
+      "Automatique 5": 12
+     },
+     "vehicules": 175
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      240,
+      320
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       211,
+       320
+      ],
+      "epa": [
+       243,
+       324
+      ],
+      "rdw": [
+       205,
+       326
+      ],
+      "nz": [
+       239,
+       320
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 12,
+      "epa": 1,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1350,
+      1455
+     ],
+     "valeurs": {
+      "rdw": [
+       1175,
+       1457
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "997": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 76,
+     "noms": [
+      "911 CARRERA 4 EURO 4",
+      "911 CARRERA 4 EURO 4 2 PL",
+      "911 CARRERA 4 EURO 5",
+      "911 CARRERA 4 EURO 5 2 PL",
+      "911 CARRERA 4 PDK EURO 4",
+      "911 CARRERA 4 PDK EURO 4 2 PL",
+      "911 CARRERA 4 PDK EURO 5",
+      "911 CARRERA 4 PDK EURO 5 2 PL",
+      "911 CARRERA 4S 355CH 2PL TIPTRONIC",
+      "911 CARRERA 4S 380CH",
+      "911 CARRERA 4S 380CH 2PL",
+      "911 CARRERA 4S 380CH 2PL TIPTRONIC"
+     ],
+     "annees": [
+      2007,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      345,
+      408
+     ],
+     "energie": {
+      "Essence": 76
+     }
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "911 CARRERA 3 6L",
+      "911 CARRERA S 3 8L"
+     ],
+     "annees": [
+      2010,
+      2010
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      350,
+      390
+     ]
+    },
+    "rdw": {
+     "lignes": 42,
+     "noms": [
+      "911",
+      "911 4SC",
+      "911 CARERRA 4S",
+      "911 CARREA COUPE",
+      "911 CARRERA",
+      "911 CARRERA 1S",
+      "911 CARRERA 2",
+      "911 CARRERA 2S",
+      "911 CARRERA 4",
+      "911 CARRERA 4 S",
+      "911 CARRERA 4S",
+      "911 CARRERA 4S 997"
+     ],
+     "annees": [
+      2007,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      313,
+      440
+     ],
+     "poids": [
+      1348,
+      1627
+     ],
+     "cylindree": [
+      3596,
+      3824
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1272
+    },
+    "nz": {
+     "lignes": 74,
+     "noms": [
+      "911",
+      "911 BOXTER",
+      "911 C2 COUPE 3 6P 7AT",
+      "911 C2S COUPE 3 8P 6MT",
+      "911 C2S COUPE 3 8P 7AT",
+      "911 C4 AWD COUPE",
+      "911 C4 COUPE 3 6P 4WD",
+      "911 C4S AWD COUPE",
+      "911 C4S COUPE 3 8P 4WD",
+      "911 CAB TIP",
+      "911 CARERRA",
+      "911 CARRERA"
+     ],
+     "annees": [
+      2007,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      325,
+      500
+     ],
+     "cylindree": [
+      3590,
+      3824
+     ],
+     "energie": {
+      "Essence": 250
+     },
+     "boite": {
+      "Manuelle 6": 99,
+      "Automatique 7": 37
+     },
+     "vehicules": 250
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      325,
+      408
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       345,
+       408
+      ],
+      "epa": [
+       350,
+       390
+      ],
+      "rdw": [
+       313,
+       440
+      ],
+      "nz": [
+       325,
+       500
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 8,
+      "nz": 23
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1348,
+       1627
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "987c": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 55,
+     "noms": [
+      "987 CAYMAN 210 CH EURO 4",
+      "987 CAYMAN 210 CH EURO 5",
+      "987 CAYMAN 210CH PDK EURO 4",
+      "987 CAYMAN 210CH PDK EURO 5",
+      "987 CAYMAN EURO 4",
+      "987 CAYMAN EURO 5",
+      "987 CAYMAN PDK EURO 4",
+      "987 CAYMAN PDK EURO 5",
+      "987 CAYMAN R EURO 4",
+      "987 CAYMAN R EURO 5",
+      "987 CAYMAN R PDK EURO 4",
+      "987 CAYMAN R PDK EURO 5"
+     ],
+     "annees": [
+      2007,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      211,
+      330
+     ],
+     "energie": {
+      "Essence": 35
+     },
+     "boite": {
+      "Manuelle 6": 10,
+      "Automatique 7": 10
+     }
+    },
+    "epa": {
+     "lignes": 13,
+     "noms": [
+      "CAYMAN",
+      "CAYMAN S"
+     ],
+     "annees": [
+      2006,
+      2012
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      248,
+      324
+     ]
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "CAYMAN",
+      "CAYMAN R",
+      "CAYMAN S",
+      "PORSCHE CAYMAN S"
+     ],
+     "annees": [
+      2005,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      206,
+      335
+     ],
+     "poids": [
+      1200,
+      1470
+     ],
+     "cylindree": [
+      2687,
+      3436
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 551
+    },
+    "nz": {
+     "lignes": 44,
+     "noms": [
+      "CAYMAN",
+      "CAYMAN COUPE",
+      "CAYMAN COUPE 2 7P 6MT",
+      "CAYMAN COUPE 2 9P 7AT",
+      "CAYMAN PDK",
+      "CAYMAN R",
+      "CAYMAN R COUPE 3 4P 7AT",
+      "CAYMAN RWD COUPE",
+      "CAYMAN S",
+      "CAYMAN S 3 4 TIP",
+      "CAYMAN S 3 4 TIPTRONIC",
+      "CAYMAN S BLACK EDITION"
+     ],
+     "annees": [
+      2005,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      245,
+      330
+     ],
+     "cylindree": [
+      2680,
+      3436
+     ],
+     "energie": {
+      "Essence": 258
+     },
+     "boite": {
+      "Manuelle 6": 65,
+      "Automatique 7": 6
+     },
+     "vehicules": 258
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      245,
+      330
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       211,
+       330
+      ],
+      "epa": [
+       248,
+       324
+      ],
+      "rdw": [
+       206,
+       335
+      ],
+      "nz": [
+       245,
+       330
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 14,
+      "epa": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1395,
+      1450
+     ],
+     "valeurs": {
+      "rdw": [
+       1200,
+       1470
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "panamera1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 171,
+     "noms": [
+      "PANAMERA 4 PANAMERA 4 BVA",
+      "PANAMERA 4 PANAMERA 4 BVA EURO 4",
+      "PANAMERA 4 PANAMERA 4 BVA EURO 5",
+      "PANAMERA 4 PANAMERA 4 BVA EURO 5 PNEU A FAIBLE RESISTANCE",
+      "PANAMERA 4 PANAMERA 4 BVA FONCTION STOP START EURO 4",
+      "PANAMERA 4 PANAMERA 4 BVA FONCTION STOP START EURO 5",
+      "PANAMERA 4S EURO4",
+      "PANAMERA 4S EURO5",
+      "PANAMERA 4S FONCTION STOP START EURO4",
+      "PANAMERA 4S FONCTION STOP START EURO5",
+      "PANAMERA 4S PANAMERA 4S",
+      "PANAMERA 4S PANAMERA 4S EU5"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      250,
+      570
+     ],
+     "poids": [
+      1730,
+      2095
+     ],
+     "energie": {
+      "Essence": 176,
+      "Diesel": 12,
+      "Hybride": 12
+     },
+     "boite": {
+      "Automatique 7": 240,
+      "Automatique 8": 32,
+      "Manuelle 6": 24
+     }
+    },
+    "epa": {
+     "lignes": 30,
+     "noms": [
+      "PANAMERA",
+      "PANAMERA 4",
+      "PANAMERA 4S",
+      "PANAMERA 4S EXECUTIVE",
+      "PANAMERA GTS",
+      "PANAMERA S E HYBRID",
+      "PANAMERA S HYBRID",
+      "PANAMERA TURBO",
+      "PANAMERA TURBO EXECUTIVE"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      304,
+      527
+     ]
+    },
+    "rdw": {
+     "lignes": 60,
+     "noms": [
+      "PANAMERA",
+      "PANAMERA 4",
+      "PANAMERA 4 S",
+      "PANAMERA 4S",
+      "PANAMERA 4S S A",
+      "PANAMERA DIESEL",
+      "PANAMERA GTS",
+      "PANAMERA S",
+      "PANAMERA S E HYBRID",
+      "PANAMERA S HYBRID",
+      "PANAMERA TURBO",
+      "PANAMERA TURBO EXECUTIVE"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      213,
+      563
+     ],
+     "poids": [
+      1735,
+      2070
+     ],
+     "cylindree": [
+      2967,
+      4806
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 1210
+    },
+    "nz": {
+     "lignes": 95,
+     "noms": [
+      "PANAMERA",
+      "PANAMERA 3 0 PLATINUM ED DV6A",
+      "PANAMERA 3 0 V6",
+      "PANAMERA 3 0D 8AT",
+      "PANAMERA 3 6P 4WD 7AT",
+      "PANAMERA 3 6P 7AT",
+      "PANAMERA 4",
+      "PANAMERA 4 3 6 A",
+      "PANAMERA 4 8P 7AT",
+      "PANAMERA 4 8PT 7AT",
+      "PANAMERA 4S",
+      "PANAMERA 4S 4 8L"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      250,
+      551
+     ],
+     "cylindree": [
+      2967,
+      4806
+     ],
+     "energie": {
+      "Essence": 169,
+      "Diesel": 36
+     },
+     "boite": {
+      "Automatique 7": 55,
+      "Automatique 8": 11
+     },
+     "vehicules": 215
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      299,
+      570
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       250,
+       570
+      ],
+      "epa": [
+       304,
+       527
+      ],
+      "rdw": [
+       213,
+       563
+      ],
+      "nz": [
+       250,
+       551
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 16,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 16
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1835,
+      2170
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1730,
+       2095
+      ],
+      "rdw": [
+       1735,
+       2070
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cayenne2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 54,
+     "noms": [
+      "CAYENNE CAYENNE",
+      "CAYENNE CAYENNE BOITE AUTOMATIQUE",
+      "CAYENNE CAYENNE BOITE AUTOMATIQUE STOP START",
+      "CAYENNE CAYENNE BVA EURO 5",
+      "CAYENNE CAYENNE BVA FONCTION STOP START EURO 5",
+      "CAYENNE CAYENNE EU5",
+      "CAYENNE CAYENNE EURO 5",
+      "CAYENNE CAYENNE TIPTRONIC",
+      "CAYENNE CAYENNE TIPTRONIC FONCTION STOP START",
+      "CAYENNE DIESEL CAYENNE DIESEL BOITE AUTOMATIQUE",
+      "CAYENNE DIESEL CAYENNE DIESEL BOITE AUTOMATIQUE EU5",
+      "CAYENNE DIESEL CAYENNE DIESEL TIPTRONIC"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      211,
+      551
+     ],
+     "poids": [
+      1995,
+      2350
+     ],
+     "energie": {
+      "Essence": 60,
+      "Diesel": 18,
+      "Hybride": 8
+     },
+     "boite": {
+      "Automatique 8": 103,
+      "Manuelle 6": 9
+     }
+    },
+    "epa": {
+     "lignes": 23,
+     "noms": [
+      "CAYENNE",
+      "CAYENNE GTS",
+      "CAYENNE S",
+      "CAYENNE S E HYBRID",
+      "CAYENNE TURBO",
+      "CAYENNE TURBO S"
+     ],
+     "annees": [
+      2011,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      304,
+      558
+     ]
+    },
+    "rdw": {
+     "lignes": 52,
+     "noms": [
+      "CAYENNE",
+      "CAYENNE 3 6 TIPT 300 HK 4WD TIPTRONIC",
+      "CAYENNE DIESEL",
+      "CAYENNE GTS",
+      "CAYENNE HYBRID",
+      "CAYENNE HYBRID S",
+      "CAYENNE S",
+      "CAYENNE S DIESEL",
+      "CAYENNE S E HYBRID",
+      "CAYENNE S HYBRID",
+      "CAYENNE S HYBRIDE",
+      "CAYENNE TURBO"
+     ],
+     "annees": [
+      2012,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      33,
+      672
+     ],
+     "poids": [
+      2005,
+      2325
+     ],
+     "cylindree": [
+      2967,
+      4806
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 2336
+    },
+    "nz": {
+     "lignes": 123,
+     "noms": [
+      "CAYENNE",
+      "CAYENNE 3 6P 4WD 8AT",
+      "CAYENNE 4 8L V8 TURBO",
+      "CAYENNE 4 DOOR SUV",
+      "CAYENNE 5",
+      "CAYENNE 92A",
+      "CAYENNE D PLAT ED V6 TIP S A",
+      "CAYENNE D PLAT V6 TIP SA",
+      "CAYENNE D V6 PLAT ED TIPTRON",
+      "CAYENNE DIESEL",
+      "CAYENNE DIESEL 3 0A",
+      "CAYENNE DIESEL 3 0D 4WD 8AT"
+     ],
+     "annees": [
+      2012,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      239,
+      551
+     ],
+     "cylindree": [
+      2590,
+      4806
+     ],
+     "energie": {
+      "Diesel": 617,
+      "Essence": 248
+     },
+     "boite": {
+      "Automatique 8": 599
+     },
+     "vehicules": 907
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      240,
+      570
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       211,
+       551
+      ],
+      "epa": [
+       304,
+       558
+      ],
+      "rdw": [
+       33,
+       672
+      ],
+      "nz": [
+       239,
+       551
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 12,
+      "epa": 0,
+      "rdw": 18,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2070,
+      2425
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1995,
+       2350
+      ],
+      "rdw": [
+       2005,
+       2325
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "997gt2rs": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "911 GT2 911 GT2 RS SIEGE BACQUET EURO 4",
+      "911 TURBO 911 GT2 RS EURO 4"
+     ],
+     "annees": [
+      2011,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      620,
+      620
+     ],
+     "boite": {
+      "Manuelle 6": 2
+     }
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "911 GT2 RS"
+     ],
+     "annees": [
+      2010,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      615,
+      629
+     ],
+     "poids": [
+      1270,
+      1345
+     ],
+     "cylindree": [
+      3600,
+      3600
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      620
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       620,
+       620
+      ],
+      "rdw": [
+       615,
+       629
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1370
+     ],
+     "valeurs": {
+      "rdw": [
+       1270,
+       1345
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "997rs40": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "911 GT3 RS 4 0"
+     ],
+     "annees": [
+      2011,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      507,
+      507
+     ],
+     "poids": [
+      1335,
+      1335
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      500
+     ],
+     "valeurs": {
+      "rdw": [
+       507,
+       507
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1360
+     ],
+     "valeurs": {
+      "rdw": [
+       1335,
+       1335
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "991": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 58,
+     "noms": [
+      "911 910 CARRERA S PDK KIT 430CH EURO6",
+      "911 911 CARRERA",
+      "911 911 CARRERA 4",
+      "911 911 CARRERA 4 EURO6",
+      "911 911 CARRERA 4 GTS",
+      "911 911 CARRERA 4 GTS EU5",
+      "911 911 CARRERA 4 GTS EU5 2PL",
+      "911 911 CARRERA 4 PDK",
+      "911 911 CARRERA 4 PDK EURO6",
+      "911 911 CARRERA 4S",
+      "911 911 CARRERA 4S EU5",
+      "911 911 CARRERA 4S EU6"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      349,
+      430
+     ],
+     "poids": [
+      1380,
+      1490
+     ],
+     "energie": {
+      "Essence": 180
+     },
+     "boite": {
+      "Automatique 7": 92,
+      "Manuelle 7": 88
+     }
+    },
+    "epa": {
+     "lignes": 34,
+     "noms": [
+      "911 CARRERA",
+      "911 CARRERA 4",
+      "911 CARRERA 4 GTS",
+      "911 CARRERA 4S",
+      "911 CARRERA 4S KIT",
+      "911 CARRERA GTS",
+      "911 CARRERA S",
+      "911 CARRERA S KIT",
+      "911 CARRERA T",
+      "911 GT3R"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      355,
+      507
+     ]
+    },
+    "rdw": {
+     "lignes": 39,
+     "noms": [
+      "911",
+      "911 CARRERA",
+      "911 CARRERA 2",
+      "911 CARRERA 4",
+      "911 CARRERA 4 GTS",
+      "911 CARRERA 4S",
+      "911 CARRERA 4SCAB",
+      "911 CARRERA GTS",
+      "911 CARRERA S",
+      "CARRERA 911 GTS",
+      "PORSCHE 911 CARRERA"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      340,
+      456
+     ],
+     "poids": [
+      1370,
+      1577
+     ],
+     "cylindree": [
+      2981,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1595
+    },
+    "nz": {
+     "lignes": 47,
+     "noms": [
+      "911",
+      "911 50TH 3 8P 7AT",
+      "911 50TH 3 8P 7MT",
+      "911 50TH ANNIVERSARY EDI",
+      "911 CARERRA 2S PDK",
+      "911 CARRER S S A",
+      "911 CARRERA",
+      "911 CARRERA 4",
+      "911 CARRERA 4 GTS",
+      "911 CARRERA 4S",
+      "911 CARRERA 4S S A",
+      "911 CARRERA GTS"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      400,
+      400
+     ],
+     "cylindree": [
+      380,
+      3800
+     ],
+     "energie": {
+      "Essence": 116
+     },
+     "boite": {
+      "Manuelle 7": 2,
+      "Automatique 7": 1
+     },
+     "vehicules": 116
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      350,
+      450
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       349,
+       430
+      ],
+      "epa": [
+       355,
+       507
+      ],
+      "rdw": [
+       340,
+       456
+      ],
+      "nz": [
+       400,
+       400
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 13,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1380,
+       1490
+      ],
+      "rdw": [
+       1370,
+       1577
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1380,
+      1490
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "981": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 18,
+     "noms": [
+      "BOXSTER BOXSTER",
+      "BOXSTER BOXSTER EURO6",
+      "BOXSTER BOXSTER PDK",
+      "BOXSTER BOXSTER PDK EURO6",
+      "BOXSTER GTS BOXSTER GTS EURO6",
+      "BOXSTER GTS BOXSTER GTS PDK EURO6",
+      "BOXSTER S BOXSTER S",
+      "BOXSTER S BOXSTER S EURO6",
+      "BOXSTER S BOXSTER S PDK",
+      "BOXSTER S BOXSTER S PDK EURO6"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      265,
+      330
+     ],
+     "poids": [
+      1310,
+      1375
+     ],
+     "energie": {
+      "Essence": 38
+     },
+     "boite": {
+      "Automatique 7": 20,
+      "Manuelle 6": 18
+     }
+    },
+    "epa": {
+     "lignes": 9,
+     "noms": [
+      "BOXSTER",
+      "BOXSTER S",
+      "BOXSTER SPYDER"
+     ],
+     "annees": [
+      2013,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      269,
+      380
+     ]
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "BOXSTER",
+      "BOXSTER 2 7",
+      "BOXSTER GTS",
+      "BOXSTER S",
+      "BOXSTER SPYDER",
+      "PORSCHE BOXSTER"
+     ],
+     "annees": [
+      2014,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      215,
+      378
+     ],
+     "poids": [
+      1275,
+      1465
+     ],
+     "cylindree": [
+      2706,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 325
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "BOXSTER",
+      "BOXSTER 2 7",
+      "BOXSTER 3 8 SPYDER",
+      "BOXSTER 981",
+      "BOXSTER BLACK EDITION 2 7P",
+      "BOXSTER CABRIOLET 2 7P 6MT",
+      "BOXSTER CABRIOLET 2 7P 7AT",
+      "BOXSTER GTS",
+      "BOXSTER GTS 3 4P 6MT",
+      "BOXSTER GTS 3 4P 7AT",
+      "BOXSTER GTS S A",
+      "BOXSTER RWD CABRIOLET"
+     ],
+     "annees": [
+      2014,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      265,
+      375
+     ],
+     "cylindree": [
+      2700,
+      3800
+     ],
+     "energie": {
+      "Essence": 44
+     },
+     "boite": {
+      "Automatique 7": 26,
+      "Manuelle 6": 4
+     },
+     "vehicules": 44
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      265,
+      375
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       265,
+       330
+      ],
+      "epa": [
+       269,
+       380
+      ],
+      "rdw": [
+       215,
+       378
+      ],
+      "nz": [
+       265,
+       375
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 1,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1390,
+      1425
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1310,
+       1375
+      ],
+      "rdw": [
+       1275,
+       1465
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "981c": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "CAYMAN CAYMAN",
+      "CAYMAN CAYMAN BOITE AUTOMATIQUE",
+      "CAYMAN CAYMAN EURO6",
+      "CAYMAN CAYMAN PDK",
+      "CAYMAN CAYMAN PDK EURO6",
+      "CAYMAN GTS CAYMAN GTS",
+      "CAYMAN GTS CAYMAN GTS PDK",
+      "CAYMAN S CAYMAN S",
+      "CAYMAN S CAYMAN S BOITE AUTOMATIQUE",
+      "CAYMAN S CAYMAN S PDK",
+      "CAYMAN S CAYMAN S PDK EURO6"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      275,
+      340
+     ],
+     "poids": [
+      1310,
+      1375
+     ],
+     "energie": {
+      "Essence": 32
+     },
+     "boite": {
+      "Manuelle 6": 16,
+      "Automatique 7": 16
+     }
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "CAYMAN GTS"
+     ],
+     "annees": [
+      2015,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      345,
+      345
+     ]
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "CAYMAN",
+      "CAYMAN GTS",
+      "CAYMAN S"
+     ],
+     "annees": [
+      2014,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      267,
+      348
+     ],
+     "poids": [
+      1225,
+      1450
+     ],
+     "cylindree": [
+      1988,
+      3436
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 145
+    },
+    "nz": {
+     "lignes": 22,
+     "noms": [
+      "CAYMAN",
+      "CAYMAN BASE GRADE",
+      "CAYMAN BLACK EDITION 2 7P",
+      "CAYMAN COUPE 2 7P 7AT",
+      "CAYMAN GTS",
+      "CAYMAN GTS 3 4P 6MT",
+      "CAYMAN GTS 3 4P 7AT",
+      "CAYMAN S",
+      "CAYMAN S COUPE 3 4P 7AT",
+      "CAYMAN S S A"
+     ],
+     "annees": [
+      2014,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      275,
+      340
+     ],
+     "cylindree": [
+      2700,
+      3436
+     ],
+     "energie": {
+      "Essence": 53
+     },
+     "boite": {
+      "Automatique 7": 29,
+      "Manuelle 6": 2
+     },
+     "vehicules": 53
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      275,
+      385
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       275,
+       340
+      ],
+      "epa": [
+       345,
+       345
+      ],
+      "rdw": [
+       267,
+       348
+      ],
+      "nz": [
+       275,
+       340
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1415,
+      1450
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1310,
+       1375
+      ],
+      "rdw": [
+       1225,
+       1450
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7,
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "991turbos": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 6,
+     "noms": [
+      "911 TURBO 911 TURBO S PDK",
+      "911 TURBO 911 TURBO S PDK 2PL",
+      "911 TURBO S 911 TURBO S",
+      "911 TURBO S 911 TURBO S EURO6"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      530,
+      560
+     ],
+     "poids": [
+      1585,
+      1605
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "boite": {
+      "Automatique 7": 12
+     }
+    },
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "911 TURBO S",
+      "911 TURBO S COUPE",
+      "911 TURBO S EXCLUSIVE"
+     ],
+     "annees": [
+      2013,
+      2019
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      537,
+      615
+     ]
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "911 TURBO S"
+     ],
+     "annees": [
+      2013,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      519,
+      615
+     ],
+     "poids": [
+      1560,
+      1650
+     ],
+     "cylindree": [
+      3800,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 376
+    },
+    "nz": {
+     "lignes": 18,
+     "noms": [
+      "911 TURBO S",
+      "911 TURBO S 3 8P 4WD 7AM",
+      "911 TURBO S 3 8P 4WD 7AT",
+      "911 TURBO S S A"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      560,
+      581
+     ],
+     "cylindree": [
+      3790,
+      3800
+     ],
+     "energie": {
+      "Essence": 40
+     },
+     "boite": {
+      "Automatique 7": 22
+     },
+     "vehicules": 40
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      560,
+      580
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       530,
+       560
+      ],
+      "epa": [
+       537,
+       615
+      ],
+      "rdw": [
+       519,
+       615
+      ],
+      "nz": [
+       560,
+       581
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "epa": 6,
+      "rdw": 6,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1585,
+       1605
+      ],
+      "rdw": [
+       1560,
+       1650
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1585,
+      1605
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": []
+    }
+   }
+  },
+  "918": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "918 SPYDER 918 SPYDER",
+      "918 SPYDER 918 SPYDER PACK WEISSACH"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      608,
+      608
+     ],
+     "poids": [
+      1634,
+      1675
+     ],
+     "energie": {
+      "Hybride": 8
+     },
+     "boite": {
+      "Automatique 7": 8
+     }
+    },
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "918 SPYDER"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      899,
+      899
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "918 SPYDER"
+     ],
+     "annees": [
+      2014,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      98,
+      214
+     ],
+     "poids": [
+      1609,
+      1709
+     ],
+     "cylindree": [
+      4593,
+      4593
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      887
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       608,
+       608
+      ],
+      "epa": [
+       899,
+       899
+      ],
+      "rdw": [
+       98,
+       214
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1674
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1634,
+       1675
+      ],
+      "rdw": [
+       1609,
+       1709
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "macan": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 12,
+     "noms": [
+      "MACAN S DIESEL MACAN S DIESEL",
+      "MACAN S DIESEL MACAN S DIESEL SUSPENSION PNEUMATIQUE",
+      "MACAN S MACAN S",
+      "MACAN S MACAN S SUSPENSION PNEUMATIQUE",
+      "MACAN TURBO MACAN TURBO",
+      "MACAN TURBO MACAN TURBO SUSPENSION PNEUMATIQUE"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      258,
+      400
+     ],
+     "poids": [
+      1865,
+      1925
+     ],
+     "energie": {
+      "Essence": 56,
+      "Diesel": 32
+     },
+     "boite": {
+      "Automatique 7": 88
+     }
+    },
+    "epa": {
+     "lignes": 35,
+     "noms": [
+      "MACAN",
+      "MACAN 4 ELECTRIC",
+      "MACAN GTS",
+      "MACAN S",
+      "MACAN TURBO",
+      "MACAN TURBO ELECTRIC",
+      "MACAN TURBO KIT"
+     ],
+     "annees": [
+      2015,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      242,
+      446
+     ]
+    },
+    "rdw": {
+     "lignes": 65,
+     "noms": [
+      "MACAN",
+      "MACAN 3 0 258 HK 4WD TIPTRONC",
+      "MACAN 3 0 V6 GTS",
+      "MACAN 4",
+      "MACAN 4S",
+      "MACAN AWD",
+      "MACAN GTS",
+      "MACAN S",
+      "MACAN S D S A",
+      "MACAN S DIESEL",
+      "MACAN T",
+      "MACAN TURBO"
+     ],
+     "annees": [
+      2014,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      131,
+      443
+     ],
+     "poids": [
+      1745,
+      2380
+     ],
+     "cylindree": [
+      1984,
+      3604
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 6212
+    },
+    "nz": {
+     "lignes": 124,
+     "noms": [
+      "MACAN",
+      "MACAN 100KWH EV AT",
+      "MACAN 2 0P 4WD 7AT",
+      "MACAN 2 0PT 4WD 7AM",
+      "MACAN 2 9 V6 GTS",
+      "MACAN 3 0 DIESEL",
+      "MACAN 3 0D 4WD",
+      "MACAN 4 100KWH EV 4WD AT",
+      "MACAN 4 100KWH EV AWD AT",
+      "MACAN 4S 100KWH EV 4WD AT",
+      "MACAN 4WD",
+      "MACAN 95B GTS"
+     ],
+     "annees": [
+      2014,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      252,
+      441
+     ],
+     "cylindree": [
+      1980,
+      3604
+     ],
+     "energie": {
+      "Essence": 1706,
+      "Diesel": 350
+     },
+     "boite": {
+      "Automatique 7": 1819
+     },
+     "vehicules": 2139
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      245,
+      440
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       258,
+       400
+      ],
+      "epa": [
+       242,
+       446
+      ],
+      "rdw": [
+       131,
+       443
+      ],
+      "nz": [
+       252,
+       441
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 1,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1795,
+      1945
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1865,
+       1925
+      ],
+      "rdw": [
+       1745,
+       2380
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "caymangt4": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "CAYMAN GT4"
+     ],
+     "annees": [
+      2016,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      390,
+      390
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "CAYMAN GT4"
+     ],
+     "annees": [
+      2015,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      385,
+      393
+     ],
+     "poids": [
+      1315,
+      1422
+     ],
+     "cylindree": [
+      3800,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 68
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "CAYMAN GT4",
+      "CAYMAN GT4 3 8P 6MT",
+      "CAYMAN GT4 3 8P 6MT SP 2DR"
+     ],
+     "annees": [
+      2015,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      385,
+      385
+     ],
+     "cylindree": [
+      3790,
+      3800
+     ],
+     "energie": {
+      "Essence": 37
+     },
+     "boite": {
+      "Manuelle 6": 23
+     },
+     "vehicules": 37
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      385
+     ],
+     "valeurs": {
+      "epa": [
+       390,
+       390
+      ],
+      "rdw": [
+       385,
+       393
+      ],
+      "nz": [
+       385,
+       385
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1315,
+       1422
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "991gt3rs": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "911 GT3 RS 911 GT3 RS",
+      "911 GT3 RS 911 GT3 RS EU5"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      500,
+      500
+     ],
+     "poids": [
+      1420,
+      1420
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "boite": {
+      "Automatique 7": 4
+     }
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "911 GT3 RS"
+     ],
+     "annees": [
+      2015,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      508,
+      530
+     ],
+     "poids": [
+      1395,
+      1405
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 186
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "911 GT3 RS",
+      "911 GT3 RS 4 0P 7AT",
+      "911 GT3 RS S A"
+     ],
+     "annees": [
+      2015,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      500,
+      500
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "energie": {
+      "Essence": 46
+     },
+     "boite": {
+      "Automatique 7": 44
+     },
+     "vehicules": 46
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      500,
+      520
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       500,
+       500
+      ],
+      "rdw": [
+       508,
+       530
+      ],
+      "nz": [
+       500,
+       500
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1420,
+      1430
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1420,
+       1420
+      ],
+      "rdw": [
+       1395,
+       1405
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "991r": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "911 R"
+     ],
+     "annees": [
+      2016,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      507,
+      507
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "911 R"
+     ],
+     "annees": [
+      2016,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      491,
+      491
+     ],
+     "poids": [
+      1345,
+      1345
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 11
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "911 R 4 0P 6MT"
+     ],
+     "annees": [
+      2016,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      500,
+      500
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "boite": {
+      "Manuelle 6": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      500
+     ],
+     "valeurs": {
+      "epa": [
+       507,
+       507
+      ],
+      "rdw": [
+       491,
+       491
+      ],
+      "nz": [
+       500,
+       500
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1370
+     ],
+     "valeurs": {
+      "rdw": [
+       1345,
+       1345
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "718boxster": {
+   "bases": {
+    "rdw": {
+     "lignes": 36,
+     "noms": [
+      "718 BOXSTER",
+      "718 BOXSTER GTS",
+      "718 BOXSTER S",
+      "718 BOXSTER SPYDER",
+      "718 BOXSTER T"
+     ],
+     "annees": [
+      2016,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      294,
+      427
+     ],
+     "poids": [
+      1310,
+      1425
+     ],
+     "cylindree": [
+      1988,
+      3995
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 806
+    },
+    "nz": {
+     "lignes": 39,
+     "noms": [
+      "718 BOXSTER",
+      "718 BOXSTER 2 0PT",
+      "718 BOXSTER 2 0PT 7AM",
+      "718 BOXSTER 25 YEARS 4 0",
+      "718 BOXSTER GTS",
+      "718 BOXSTER GTS 2 5PT",
+      "718 BOXSTER GTS 4 0 4 0P",
+      "718 BOXSTER S",
+      "718 BOXSTER S 2 5PT 7AM",
+      "718 BOXSTER S A",
+      "718 BOXSTER S PDK",
+      "718 BOXSTER S S A"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      299,
+      400
+     ],
+     "cylindree": [
+      1988,
+      3995
+     ],
+     "energie": {
+      "Essence": 97
+     },
+     "boite": {
+      "Automatique 7": 74,
+      "Manuelle 6": 10
+     },
+     "vehicules": 97
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300,
+      400
+     ],
+     "valeurs": {
+      "rdw": [
+       294,
+       427
+      ],
+      "nz": [
+       299,
+       400
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1410,
+      1525
+     ],
+     "valeurs": {
+      "rdw": [
+       1310,
+       1425
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "718cayman": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "718 CAYMAN GT4",
+      "718 CAYMAN GTS 4 0"
+     ],
+     "annees": [
+      2020,
+      2025
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      399,
+      420
+     ]
+    },
+    "rdw": {
+     "lignes": 35,
+     "noms": [
+      "718 CAYMAN",
+      "718 CAYMAN GT4",
+      "718 CAYMAN GTS",
+      "718 CAYMAN S",
+      "718 CAYMAN T"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      294,
+      427
+     ],
+     "poids": [
+      1310,
+      1425
+     ],
+     "cylindree": [
+      1988,
+      3995
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 349
+    },
+    "nz": {
+     "lignes": 42,
+     "noms": [
+      "718 CAYMAN",
+      "718 CAYMAN 2 0PT 7AM",
+      "718 CAYMAN GT4",
+      "718 CAYMAN GT4 4 0P 6MT",
+      "718 CAYMAN GT4 4 0P 7AM",
+      "718 CAYMAN GTS",
+      "718 CAYMAN GTS 2 5PT 7AM",
+      "718 CAYMAN GTS 4 0 4 0P",
+      "718 CAYMAN S",
+      "718 CAYMAN S 2 5PT 6MT",
+      "718 CAYMAN S 2 5PT 7AM",
+      "718 CAYMAN STYLE EDITION"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      299,
+      420
+     ],
+     "cylindree": [
+      1988,
+      3995
+     ],
+     "energie": {
+      "Essence": 133
+     },
+     "boite": {
+      "Automatique 7": 88,
+      "Manuelle 6": 29
+     },
+     "vehicules": 133
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300,
+      420
+     ],
+     "valeurs": {
+      "epa": [
+       399,
+       420
+      ],
+      "rdw": [
+       294,
+       427
+      ],
+      "nz": [
+       299,
+       420
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1365
+     ],
+     "valeurs": {
+      "rdw": [
+       1310,
+       1425
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "panamera2": {
+   "bases": {
+    "epa": {
+     "lignes": 57,
+     "noms": [
+      "PANAMERA",
+      "PANAMERA 4",
+      "PANAMERA 4 E HYBRID ST",
+      "PANAMERA 4 EXECUTIVE",
+      "PANAMERA 4 SPORT TURISMO",
+      "PANAMERA 4 ST",
+      "PANAMERA 4S",
+      "PANAMERA 4S E HYBRID ST",
+      "PANAMERA 4S EXECUTIVE",
+      "PANAMERA 4S SPORT TURISMO",
+      "PANAMERA 4S ST",
+      "PANAMERA GTS"
+     ],
+     "annees": [
+      2017,
+      2022
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      330,
+      629
+     ]
+    },
+    "rdw": {
+     "lignes": 40,
+     "noms": [
+      "PANAMERA",
+      "PANAMERA 4",
+      "PANAMERA 4 E HYBRID",
+      "PANAMERA 4 E HYBRIDE",
+      "PANAMERA 4S",
+      "PANAMERA 4S 2 9 V6 440 HK",
+      "PANAMERA 4S DIESEL",
+      "PANAMERA 4S E HYBRID",
+      "PANAMERA E HYBRID",
+      "PANAMERA GTS",
+      "PANAMERA GTS 4 0 460 HK",
+      "PANAMERA TURBO"
+     ],
+     "annees": [
+      2018,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      319,
+      615
+     ],
+     "poids": [
+      1845,
+      2385
+     ],
+     "cylindree": [
+      2894,
+      3996
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 1793
+    },
+    "nz": {
+     "lignes": 51,
+     "noms": [
+      "PANAMERA",
+      "PANAMERA 3 0PT 4WD 8AT",
+      "PANAMERA 3 0PT 8AM",
+      "PANAMERA 4",
+      "PANAMERA 4 2 9PT 4WD 8AT",
+      "PANAMERA 4 3 0PT 4WD 8AT",
+      "PANAMERA 4 E HYBRID",
+      "PANAMERA 4 E HYBRID PHEV 4WD",
+      "PANAMERA 4 E HYBRID ST PHEV",
+      "PANAMERA 4 PLATINUM EDITION",
+      "PANAMERA 4 ST 3 0PT 4WD 8AM",
+      "PANAMERA 4S"
+     ],
+     "annees": [
+      2018,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      330,
+      549
+     ],
+     "cylindree": [
+      2890,
+      3996
+     ],
+     "energie": {
+      "Essence": 48,
+      "Hybride": 36
+     },
+     "boite": {
+      "Automatique 8": 58
+     },
+     "vehicules": 88
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      330,
+      630
+     ],
+     "valeurs": {
+      "epa": [
+       330,
+       629
+      ],
+      "rdw": [
+       319,
+       615
+      ],
+      "nz": [
+       330,
+       549
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1890,
+      2520
+     ],
+     "valeurs": {
+      "rdw": [
+       1845,
+       2385
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "991gt2rs": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "911 GT2 RS"
+     ],
+     "annees": [
+      2018,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      693,
+      693
+     ],
+     "poids": [
+      1445,
+      1445
+     ],
+     "cylindree": [
+      3800,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 36
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "911 GT2 RS 3 8PT 6AM"
+     ],
+     "annees": [
+      2018,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      700,
+      700
+     ],
+     "cylindree": [
+      3800,
+      3800
+     ],
+     "energie": {
+      "Essence": 25
+     },
+     "boite": {
+      "Automatique 6": 25
+     },
+     "vehicules": 25
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      700
+     ],
+     "valeurs": {
+      "rdw": [
+       693,
+       693
+      ],
+      "nz": [
+       700,
+       700
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1470
+     ],
+     "valeurs": {
+      "rdw": [
+       1445,
+       1445
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cayenne3": {
+   "bases": {
+    "epa": {
+     "lignes": 79,
+     "noms": [
+      "CAYENNE",
+      "CAYENNE COUPE",
+      "CAYENNE COUPE E HYBRID",
+      "CAYENNE E HYBRID",
+      "CAYENNE E HYBRID COUPE",
+      "CAYENNE GT COUPE",
+      "CAYENNE GTS",
+      "CAYENNE GTS COUPE",
+      "CAYENNE PLATINUM",
+      "CAYENNE S",
+      "CAYENNE S COUPE",
+      "CAYENNE S E HYBRID"
+     ],
+     "annees": [
+      2018,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      304,
+      659
+     ]
+    },
+    "rdw": {
+     "lignes": 51,
+     "noms": [
+      "CAYENNE",
+      "CAYENNE COUPE",
+      "CAYENNE E HYBRID",
+      "CAYENNE GTS",
+      "CAYENNE S",
+      "CAYENNE S E HYBRID",
+      "CAYENNE TURBO",
+      "CAYENNE TURBO E HYBRID",
+      "CAYENNE TURBO GT",
+      "CAYENNE TURBO S E HYBRID"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      143,
+      655
+     ],
+     "poids": [
+      2025,
+      2578
+     ],
+     "cylindree": [
+      2995,
+      3996
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 9351
+    },
+    "nz": {
+     "lignes": 136,
+     "noms": [
+      "CAYENNE",
+      "CAYENNE 3",
+      "CAYENNE 3 0PT 4WD 8AT",
+      "CAYENNE BLACK EDITION 3 0PT",
+      "CAYENNE COUPE",
+      "CAYENNE COUPE 3 0PT 4WD 8AT",
+      "CAYENNE COUPE BLACK EDITION",
+      "CAYENNE COUPE PE 3 0PT 4WD",
+      "CAYENNE E HYBRID",
+      "CAYENNE E HYBRID 250KW PHEV",
+      "CAYENNE E HYBRID BE PHEV 4WD",
+      "CAYENNE E HYBRID COUPE BE"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      340,
+      659
+     ],
+     "cylindree": [
+      2894,
+      3996
+     ],
+     "energie": {
+      "Essence": 942,
+      "Hybride": 360
+     },
+     "boite": {
+      "Automatique 8": 1254
+     },
+     "vehicules": 1302
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      304,
+      640
+     ],
+     "valeurs": {
+      "epa": [
+       304,
+       659
+      ],
+      "rdw": [
+       143,
+       655
+      ],
+      "nz": [
+       340,
+       659
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 3,
+      "rdw": 2,
+      "nz": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2095,
+      2670
+     ],
+     "valeurs": {
+      "rdw": [
+       2025,
+       2578
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "992": {
+   "bases": {
+    "ademe": {
+     "lignes": 6,
+     "noms": [
+      "911 911 CARRERA 4 GTS 911 CARRERA 4 GTS PDK",
+      "911 911 CARRERA 4S 911 CARRERA 4S COUPE",
+      "911 911 CARRERA 911 CARRERA",
+      "911 911 CARRERA GTS 911 CARRERA GTS",
+      "911 911 CARRERA GTS 911 CARRERA GTS PDK",
+      "911 911 CARRERA S 911 CARRERA S COUPE"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      385,
+      480
+     ],
+     "poids": [
+      1505,
+      1595
+     ],
+     "cylindree": [
+      2981,
+      2981
+     ],
+     "energie": {
+      "Essence": 18
+     },
+     "boite": {
+      "Automatique 8": 17,
+      "Manuelle 7": 1
+     }
+    },
+    "epa": {
+     "lignes": 38,
+     "noms": [
+      "911 CARRERA",
+      "911 CARRERA 4",
+      "911 CARRERA 4 GTS",
+      "911 CARRERA 4S",
+      "911 CARRERA GTS",
+      "911 CARRERA S",
+      "911 CARRERA T",
+      "911 CARRERA T COUPE",
+      "911 T"
+     ],
+     "annees": [
+      2020,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      384,
+      485
+     ]
+    },
+    "rdw": {
+     "lignes": 40,
+     "noms": [
+      "911",
+      "911 CARRERA",
+      "911 CARRERA 4",
+      "911 CARRERA 4 GTS",
+      "911 CARRERA 4S",
+      "911 CARRERA GTS",
+      "911 CARRERA S",
+      "911 CARRERA T"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      45,
+      491
+     ],
+     "poids": [
+      1480,
+      1700
+     ],
+     "cylindree": [
+      2981,
+      3591
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1962
+    },
+    "nz": {
+     "lignes": 42,
+     "noms": [
+      "911 4 GTS COUPE 3 6PMHT",
+      "911 C2 COUPE 3 0PT 8AM",
+      "911 C2 GTS COUPE 3 0PT",
+      "911 C2S COUPE 3 0PT 8AM",
+      "911 C4 COUPE 3 0PT 8AM",
+      "911 C4 GTS COUPE 3 0PT",
+      "911 C4S COUPE 3 0PT 4WD",
+      "911 C4S COUPE 3 0PT AWD",
+      "911 CARREA 4S",
+      "911 CARRERA",
+      "911 CARRERA 4S",
+      "911 CARRERA GTS"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      385,
+      541
+     ],
+     "cylindree": [
+      2981,
+      3591
+     ],
+     "energie": {
+      "Essence": 130,
+      "Hybride": 34
+     },
+     "boite": {
+      "Automatique 8": 137,
+      "Manuelle 7": 9
+     },
+     "vehicules": 164
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      385,
+      480
+     ],
+     "valeurs": {
+      "ademe": [
+       385,
+       480
+      ],
+      "epa": [
+       384,
+       485
+      ],
+      "rdw": [
+       45,
+       491
+      ],
+      "nz": [
+       385,
+       541
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "epa": 1,
+      "rdw": 2,
+      "nz": 13
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1580,
+      1640
+     ],
+     "valeurs": {
+      "ademe": [
+       1505,
+       1595
+      ],
+      "rdw": [
+       1480,
+       1700
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 5,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "taycan": {
+   "bases": {
+    "ademe": {
+     "lignes": 11,
+     "noms": [
+      "TAYCAN TAYCAN 4 TAYCAN 4 CROSS TURISMO",
+      "TAYCAN TAYCAN 4S TAYCAN 4S",
+      "TAYCAN TAYCAN 4S TAYCAN 4S CROSS TURISMO",
+      "TAYCAN TAYCAN 4S TAYCAN 4S SPORT TURISMO",
+      "TAYCAN TAYCAN GTS TAYCAN GTS",
+      "TAYCAN TAYCAN TAYCAN",
+      "TAYCAN TAYCAN TAYCAN SPORT TURISMO",
+      "TAYCAN TAYCAN TURBO S TAYCAN TURBO S",
+      "TAYCAN TAYCAN TURBO S TAYCAN TURBO S CROSS TURISMO",
+      "TAYCAN TAYCAN TURBO S TAYCAN TURBO S SPORT TURISMO",
+      "TAYCAN TAYCAN TURBO TAYCAN TURBO CROSS TURISMO"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      2130,
+      2325
+     ],
+     "energie": {
+      "Électrique": 13
+     },
+     "boite": {
+      "Variation continue": 13
+     }
+    },
+    "epa": {
+     "lignes": 68,
+     "noms": [
+      "TAYCAN",
+      "TAYCAN 4 CROSS TURISMO",
+      "TAYCAN 4S",
+      "TAYCAN 4S CROSS TURISMO",
+      "TAYCAN 4S PERF BATTERY",
+      "TAYCAN 4S PERF BATTERY PLUS",
+      "TAYCAN GTS",
+      "TAYCAN GTS ST",
+      "TAYCAN PERF BATTERY",
+      "TAYCAN PERF BATTERY PLUS",
+      "TAYCAN PERFORMANCE BATTERY",
+      "TAYCAN PERFORMANCE BATTERY PLUS"
+     ],
+     "annees": [
+      2020,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      325,
+      775
+     ]
+    },
+    "rdw": {
+     "lignes": 42,
+     "noms": [
+      "TAYCAN",
+      "TAYCAN 4",
+      "TAYCAN 4S",
+      "TAYCAN GTS",
+      "TAYCAN TURBO",
+      "TAYCAN TURBO S"
+     ],
+     "annees": [
+      2020,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      94,
+      227
+     ],
+     "poids": [
+      2025,
+      2295
+     ],
+     "vehicules": 4010
+    },
+    "nz": {
+     "lignes": 56,
+     "noms": [
+      "TAYCAN",
+      "TAYCAN 105KWH EV 2AT",
+      "TAYCAN 4",
+      "TAYCAN 4 300KWH EV AWD 2AT",
+      "TAYCAN 4 CROSS TURISMO",
+      "TAYCAN 4 S",
+      "TAYCAN 4S",
+      "TAYCAN 4S 105KWH EV AWD 2AT",
+      "TAYCAN 4S 79KWH EV 4WD 2AT",
+      "TAYCAN 4S BLACK EDITION",
+      "TAYCAN 4S CROSS TURISMO",
+      "TAYCAN 4S ELECTRIC"
+     ],
+     "annees": [
+      2020,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      381,
+      625
+     ],
+     "energie": {
+      "Électrique": 245
+     },
+     "vehicules": 245
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      408,
+      1034
+     ],
+     "valeurs": {
+      "epa": [
+       325,
+       775
+      ],
+      "rdw": [
+       94,
+       227
+      ],
+      "nz": [
+       381,
+       625
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      2220,
+      2400
+     ],
+     "valeurs": {
+      "ademe": [
+       2130,
+       2325
+      ],
+      "rdw": [
+       2025,
+       2295
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 4,
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "992turbos": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "911 911 TURBO S 911 TURBO S COUPE"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      650,
+      650
+     ],
+     "poids": [
+      1640,
+      1640
+     ],
+     "cylindree": [
+      3745,
+      3745
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "boite": {
+      "Automatique 8": 3
+     }
+    },
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "911 TURBO S"
+     ],
+     "annees": [
+      2021,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      640,
+      649
+     ]
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "911 TURBO S"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      51,
+      655
+     ],
+     "poids": [
+      1615,
+      1785
+     ],
+     "cylindree": [
+      3591,
+      3745
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 721
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "911 TURBO S",
+      "911 TURBO S 3 6PMHT AWD",
+      "911 TURBO S COUPE 3 7PT"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      650,
+      711
+     ],
+     "cylindree": [
+      3591,
+      3745
+     ],
+     "energie": {
+      "Essence": 41,
+      "Hybride": 13
+     },
+     "boite": {
+      "Automatique 8": 50
+     },
+     "vehicules": 54
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      650,
+      711
+     ],
+     "valeurs": {
+      "ademe": [
+       650,
+       650
+      ],
+      "epa": [
+       640,
+       649
+      ],
+      "rdw": [
+       51,
+       655
+      ],
+      "nz": [
+       650,
+       711
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "epa": 2,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1640
+     ],
+     "valeurs": {
+      "ademe": [
+       1640,
+       1640
+      ],
+      "rdw": [
+       1615,
+       1785
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "992gt3": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "911 911 GT3 911 GT3"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      510,
+      510
+     ],
+     "poids": [
+      1435,
+      1435
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "boite": {
+      "Automatique 8": 1
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "911 GT3"
+     ],
+     "annees": [
+      2022,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      509,
+      509
+     ]
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "911 GT3",
+      "911 GT3 S C"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      501,
+      513
+     ],
+     "poids": [
+      1393,
+      1472
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 419
+    },
+    "nz": {
+     "lignes": 22,
+     "noms": [
+      "911 GT3 4 0P 6MT",
+      "911 GT3 4 0P 7AM",
+      "911 GT3 WITH TP 4 0P 6MT",
+      "911 GT3 WITH TP 4 0P 7AM"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      504,
+      510
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "energie": {
+      "Essence": 133
+     },
+     "boite": {
+      "Automatique 7": 84,
+      "Manuelle 6": 49
+     },
+     "vehicules": 133
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      510
+     ],
+     "valeurs": {
+      "ademe": [
+       510,
+       510
+      ],
+      "epa": [
+       509,
+       509
+      ],
+      "rdw": [
+       501,
+       513
+      ],
+      "nz": [
+       504,
+       510
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "epa": 0,
+      "rdw": 1,
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1418,
+      1435
+     ],
+     "valeurs": {
+      "ademe": [
+       1435,
+       1435
+      ],
+      "rdw": [
+       1393,
+       1472
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 1,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "718gt4rs": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "718 CAYMAN GT4 RS"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      506,
+      506
+     ],
+     "poids": [
+      1390,
+      1390
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 52
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "718 CAYMAN GT4 RS 4 0P"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      500,
+      500
+     ],
+     "cylindree": [
+      3995,
+      3995
+     ],
+     "energie": {
+      "Essence": 50
+     },
+     "boite": {
+      "Automatique 7": 50
+     },
+     "vehicules": 50
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      500
+     ],
+     "valeurs": {
+      "rdw": [
+       506,
+       506
+      ],
+      "nz": [
+       500,
+       500
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1415
+     ],
+     "valeurs": {
+      "rdw": [
+       1390,
+       1390
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "gt3rs992": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "911 GT3 RS"
+     ],
+     "annees": [
+      2023,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      525,
+      525
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "911 GT3 RS"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      518,
+      518
+     ],
+     "poids": [
+      1425,
+      1425
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 139
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "911 GT3 RS",
+      "911 GT3 RS 4 0P 7AM"
+     ],
+     "annees": [
+      2023,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      525,
+      525
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "energie": {
+      "Essence": 64
+     },
+     "boite": {
+      "Automatique 7": 63
+     },
+     "vehicules": 64
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      525
+     ],
+     "valeurs": {
+      "epa": [
+       525,
+       525
+      ],
+      "rdw": [
+       518,
+       518
+      ],
+      "nz": [
+       525,
+       525
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1450
+     ],
+     "valeurs": {
+      "rdw": [
+       1425,
+       1425
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "992dakar": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "911 DAKAR"
+     ],
+     "annees": [
+      2023,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      480,
+      480
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "911 DAKAR"
+     ],
+     "annees": [
+      2023,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      480,
+      480
+     ],
+     "poids": [
+      1580,
+      1580
+     ],
+     "cylindree": [
+      2981,
+      2981
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 34
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "911 DAKAR",
+      "911 DAKAR 3 0PT 4WD 8AM",
+      "911 DAKAR COUPE",
+      "911 DAKAR PDK"
+     ],
+     "annees": [
+      2023,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      480,
+      480
+     ],
+     "cylindree": [
+      2980,
+      2981
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "boite": {
+      "Automatique 8": 2
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      480
+     ],
+     "valeurs": {
+      "epa": [
+       480,
+       480
+      ],
+      "rdw": [
+       480,
+       480
+      ],
+      "nz": [
+       480,
+       480
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1605
+     ],
+     "valeurs": {
+      "rdw": [
+       1580,
+       1580
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "992sportclassic": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "911 SPORT CLASSIC"
+     ],
+     "annees": [
+      2023,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      551,
+      551
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "911 SPORT CLASSIC"
+     ],
+     "annees": [
+      2022,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      559,
+      559
+     ],
+     "poids": [
+      1545,
+      1545
+     ],
+     "cylindree": [
+      3745,
+      3745
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 21
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "911 SPORT CLASSIC",
+      "911 SPORT CLASSIC 3 7PT"
+     ],
+     "annees": [
+      2023,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      551,
+      551
+     ],
+     "cylindree": [
+      3745,
+      3745
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "boite": {
+      "Manuelle 7": 4
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      550
+     ],
+     "valeurs": {
+      "epa": [
+       551,
+       551
+      ],
+      "rdw": [
+       559,
+       559
+      ],
+      "nz": [
+       551,
+       551
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1570
+     ],
+     "valeurs": {
+      "rdw": [
+       1545,
+       1545
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "992st": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "911 S T"
+     ],
+     "annees": [
+      2024,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      525,
+      525
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "911 S T"
+     ],
+     "annees": [
+      2024,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      534,
+      534
+     ],
+     "poids": [
+      1355,
+      1355
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 23
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "911 S T 4 0PT 6MT"
+     ],
+     "annees": [
+      2024,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      525,
+      525
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "boite": {
+      "Manuelle 6": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      525
+     ],
+     "valeurs": {
+      "epa": [
+       525,
+       525
+      ],
+      "rdw": [
+       534,
+       534
+      ],
+      "nz": [
+       525,
+       525
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1380
+     ],
+     "valeurs": {
+      "rdw": [
+       1355,
+       1355
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "718spyderrs": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "718 SPYDER RS"
+     ],
+     "annees": [
+      2024,
+      2025
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      500,
+      500
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "718 SPYDER RS"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      505,
+      505
+     ],
+     "poids": [
+      1385,
+      1385
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 57
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "718 SPYDER RS 4 0P 6AM"
+     ],
+     "annees": [
+      2024,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      500,
+      500
+     ],
+     "cylindree": [
+      3995,
+      3995
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "boite": {
+      "Automatique 6": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      500
+     ],
+     "valeurs": {
+      "epa": [
+       500,
+       500
+      ],
+      "rdw": [
+       505,
+       505
+      ],
+      "nz": [
+       500,
+       500
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1410
+     ],
+     "valeurs": {
+      "rdw": [
+       1385,
+       1385
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "panamera3": {
+   "bases": {
+    "ademe": {
+     "lignes": 5,
+     "noms": [
+      "PANAMERA PANAMERA 4 E HYBRID PANAMERA 4 E HYBRID",
+      "PANAMERA PANAMERA 4 E HYBRID PANAMERA 4E HYBRID SPORT TURISM",
+      "PANAMERA PANAMERA 4S E HYBRID PANAMERA 4S E HYBRID",
+      "PANAMERA PANAMERA 4S E HYBRID PANAMERA 4S E HYBRID SPORT TUR",
+      "PANAMERA PANAMERA TURBO S E HYBRID PANAMERA TURBO S E HYBRID"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      2210,
+      2365
+     ],
+     "cylindree": [
+      2894,
+      3996
+     ],
+     "energie": {
+      "Hybride": 38
+     },
+     "boite": {
+      "Automatique 8": 38
+     }
+    },
+    "epa": {
+     "lignes": 18,
+     "noms": [
+      "PANAMERA",
+      "PANAMERA 4",
+      "PANAMERA 4 E HYBRID",
+      "PANAMERA 4S E HYBRID",
+      "PANAMERA GTS",
+      "PANAMERA TURBO PHEV",
+      "PANAMERA TURBO S PHEV"
+     ],
+     "annees": [
+      2024,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      353,
+      500
+     ]
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "PANAMERA 4",
+      "PANAMERA 4 E HYBRID",
+      "PANAMERA 4S E HYBRID",
+      "PANAMERA GTS",
+      "PANAMERA TURBO E HYBRID",
+      "PANAMERA TURBO S E HYBRID"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      353,
+      495
+     ],
+     "poids": [
+      2205,
+      2435
+     ],
+     "cylindree": [
+      2894,
+      3996
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 425
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "PANAMERA 2 9PT 8AM",
+      "PANAMERA 4 E HYBRID PHEV AWD",
+      "PANAMERA 4S E HYBRID PHEV AWD",
+      "PANAMERA E HYBRID",
+      "PANAMERA GTS 4 0P AWD 8AM",
+      "PANAMERA GTS 4 0PT AWD 8AM",
+      "PANAMERA TURBO E HYBRID PHEV",
+      "PANAMERA TURBO S E HYBRID"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      354,
+      500
+     ],
+     "cylindree": [
+      2894,
+      3996
+     ],
+     "energie": {
+      "Hybride": 13,
+      "Essence": 10
+     },
+     "boite": {
+      "Automatique 8": 22
+     },
+     "vehicules": 23
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      353,
+      500
+     ],
+     "valeurs": {
+      "epa": [
+       353,
+       500
+      ],
+      "rdw": [
+       353,
+       495
+      ],
+      "nz": [
+       354,
+       500
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": [
+      1960,
+      2535
+     ],
+     "valeurs": {
+      "ademe": [
+       2210,
+       2365
+      ],
+      "rdw": [
+       2205,
+       2435
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 11,
+      "rdw": 11
+     },
+     "verdict": "divergence"
+    }
+   }
+  },
+  "macanev": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      360,
+      639
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "taycanturbogt": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "TAYCAN TURBO GT",
+      "TAYCAN TURBO GT WITH WEISSACH PACKAGE"
+     ],
+     "annees": [
+      2025,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      788,
+      1033
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "TAYCAN TURBO GT"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      218,
+      225
+     ],
+     "poids": [
+      2195,
+      2265
+     ],
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1034
+     ],
+     "valeurs": {
+      "epa": [
+       788,
+       1033
+      ],
+      "rdw": [
+       218,
+       225
+      ]
+     },
+     "verdict": "non compare (electrifiee)"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2195,
+       2265
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "cayenneev": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "CAYENNE ELECTRIC",
+      "CAYENNE ELECTRIC COUPE"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CAYENNE ELECTRIC"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      2600,
+      2600
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "CAYENNE ELECTRIC 113KWH EV"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1156
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2600,
+       2600
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  }
+ }
+}
