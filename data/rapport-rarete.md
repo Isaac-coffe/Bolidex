@@ -2,10 +2,10 @@
 
 | Niveau | Cartes | Part | Repère |
 | --- | --- | --- | --- |
-| légendaire | 188 | 8 % | 6 % |
-| ultra rare | 273 | 12 % | 12 % |
-| rare | 518 | 22 % | 20 % |
-| peu commune | 587 | 25 % | 27 % |
+| légendaire | 181 | 8 % | 6 % |
+| ultra rare | 269 | 11 % | 12 % |
+| rare | 526 | 22 % | 20 % |
+| peu commune | 590 | 25 % | 27 % |
 | commune | 780 | 33 % | 35 % |
 
 ## Par série
@@ -13,36 +13,36 @@
 | Série | légendaire | ultra rare | rare | peu commune | commune |
 | --- | --- | --- | --- | --- | --- |
 | alfaromeo | 13 | 3 | 11 | 22 | 8 |
-| alfaromeo-maj | 3 | 7 | 22 | 7 | 25 |
+| alfaromeo-maj | 0 | 5 | 27 | 7 | 25 |
 | alpine | 2 | 7 | 6 | 15 | 1 |
 | alpine-maj | 0 | 2 | 0 | 1 | 0 |
 | bugatti | 18 | 4 | 5 | 0 | 0 |
-| bugatti-maj | 0 | 6 | 10 | 7 | 17 |
-| citroen | 2 | 6 | 16 | 23 | 46 |
+| bugatti-maj | 0 | 5 | 11 | 7 | 17 |
+| citroen | 2 | 5 | 17 | 23 | 46 |
 | citroen-maj | 0 | 1 | 14 | 19 | 21 |
 | ds | 0 | 0 | 1 | 4 | 2 |
 | ds-maj | 0 | 0 | 1 | 2 | 7 |
 | ferrari | 22 | 29 | 46 | 0 | 0 |
-| ferrari-maj | 12 | 46 | 43 | 1 | 1 |
+| ferrari-maj | 12 | 46 | 42 | 2 | 1 |
 | fiat | 3 | 3 | 10 | 43 | 13 |
 | fiat-maj | 0 | 1 | 13 | 42 | 68 |
 | france | 10 | 11 | 16 | 18 | 5 |
 | france-maj | 1 | 6 | 38 | 57 | 172 |
 | italie | 10 | 8 | 14 | 11 | 4 |
-| italie-maj | 2 | 30 | 49 | 61 | 62 |
+| italie-maj | 1 | 31 | 49 | 61 | 62 |
 | lamborghini | 21 | 15 | 9 | 0 | 0 |
-| lamborghini-maj | 6 | 4 | 13 | 3 | 0 |
+| lamborghini-maj | 4 | 4 | 15 | 3 | 0 |
 | lancia | 8 | 3 | 15 | 12 | 10 |
-| lancia-maj | 1 | 3 | 7 | 6 | 8 |
+| lancia-maj | 0 | 3 | 8 | 6 | 8 |
 | maserati | 12 | 8 | 27 | 0 | 0 |
-| maserati-maj | 2 | 7 | 13 | 13 | 0 |
+| maserati-maj | 2 | 7 | 12 | 14 | 0 |
 | matra | 2 | 0 | 0 | 5 | 0 |
 | peugeot | 9 | 6 | 12 | 36 | 49 |
 | peugeot-maj | 0 | 2 | 43 | 77 | 54 |
 | porsche | 21 | 21 | 26 | 38 | 8 |
-| porsche-maj | 2 | 7 | 3 | 1 | 8 |
+| porsche-maj | 2 | 6 | 4 | 1 | 8 |
 | renault | 6 | 8 | 14 | 40 | 38 |
-| renault-maj | 0 | 19 | 20 | 15 | 145 |
+| renault-maj | 0 | 19 | 19 | 16 | 145 |
 | simca | 0 | 0 | 1 | 7 | 1 |
 | simca-maj | 0 | 0 | 0 | 1 | 7 |
 
@@ -227,8 +227,8 @@
 | Florida II | peu commune | ultra rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Exemplaire unique, voiture personnelle de Battista Pininfarina. |
 | Delta HF Integrale | peu commune | ultra rare | Six titres constructeurs en rallye ; sa notoriété est sous-estimée parce que son article Wikipédia à part n'existe qu'en 3 langues (la plupart des langues en parlent dans l'article Lancia Delta). Choix d'Isaac du 26/12/2026, écrit par Claude (IA). |
 | Stilnovo | commune | rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Concept-car Lancia de salon. |
-| P132 | rare | rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Prototype Lamborghini jamais commercialisé. |
-| P147 Gandini | rare | rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Prototype Lamborghini jamais commercialisé. |
+| P132 | peu commune | rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Prototype Lamborghini jamais commercialisé. |
+| P147 Gandini | peu commune | rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Prototype Lamborghini jamais commercialisé. |
 | P147 Zagato | rare | rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Prototype Lamborghini jamais commercialisé. |
 | Lohner-Porsche | rare | ultra rare | Pionnière de la voiture hybride en 1900. |
 | Mission E Cross Turismo | rare | peu commune | Concept proche du modèle de série. |
@@ -321,21 +321,21 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - 911 SC Safari : ultra rare (score 59.0)
 - 944 : peu commune (score 34.9)
 - 911 (964) : peu commune (score 37.2)
-- 911 GT1 : légendaire (score 64.8)
-- Boxster (986) : peu commune (score 31.4)
-- 911 GT1 Strassenversion : légendaire (score 61.0)
+- 911 GT1 : légendaire (score 64.7)
+- Boxster (986) : peu commune (score 31.2)
+- 911 GT1 Strassenversion : légendaire (score 60.9)
 - Carrera GT Concept : rare (score 42.4)
-- 911 GT2 (996) : rare (score 42.2)
-- Boxster (987) : peu commune (score 31.7)
-- Cayman (987) : peu commune (score 32.9)
-- 911 GT3 R : ultra rare (score 55.4)
-- Panamera (970) : peu commune (score 34.6)
+- 911 GT2 (996) : rare (score 42.1)
+- Boxster (987) : peu commune (score 31.5)
+- Cayman (987) : peu commune (score 32.7)
+- 911 GT3 R : ultra rare (score 55.1)
+- Panamera (970) : peu commune (score 34.3)
 - Cayenne (2e génération) : commune (score 24.4)
 - 918 Spyder Concept : rare (score 42.6)
-- 911 (991) : peu commune (score 34.9)
-- Boxster (981) : peu commune (score 29.9)
-- Cayman (981) : peu commune (score 31.2)
-- 911 Turbo S (991) : peu commune (score 36.6)
+- 911 (991) : peu commune (score 34.6)
+- Boxster (981) : peu commune (score 29.6)
+- Cayman (981) : peu commune (score 30.8)
+- 911 Turbo S (991) : peu commune (score 36.3)
 - Mission E : peu commune (score 35.7)
 - 718 Boxster (982) : peu commune (score 23.8)
 - 718 Cayman (982) : peu commune (score 24.1)
@@ -353,13 +353,13 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - Mégane II : commune (score 21.8)
 - Mégane III : commune (score 21.3)
 - 205 Rallye : peu commune (score 25.0)
-- 306 Maxi : légendaire (score 59.5)
+- 306 Maxi : légendaire (score 59.3)
 - 806 : commune (score 23.6)
 - 807 : commune (score 23.0)
 - 4007 : commune (score 26.6)
 - 208 I : commune (score 26.6)
 - 2008 I : commune (score 20.0)
-- 2008 DKR : rare (score 50.4)
+- 2008 DKR : rare (score 50.0)
 - 3008 II : commune (score 20.1)
 - 3008 DKR : rare (score 49.7)
 - 508 II : commune (score 20.4)
@@ -377,8 +377,8 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - 106 GTI : peu commune (score 25.1)
 - 306 S16 : peu commune (score 28.9)
 - 206 RC : peu commune (score 31.9)
-- 208 GTi : peu commune (score 29.3)
-- 308 GTi : peu commune (score 26.9)
+- 208 GTi : peu commune (score 28.9)
+- 308 GTi : peu commune (score 26.5)
 - Rosalie : peu commune (score 30.6)
 - Petite Rosalie : légendaire (score 60.9)
 - Ami 8 : peu commune (score 31.4)
@@ -390,24 +390,24 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - Berlingo II : commune (score 16.6)
 - Berlingo III : commune (score 23.4)
 - Xsara : peu commune (score 28.1)
-- Xsara WRC : légendaire (score 61.9)
+- Xsara WRC : légendaire (score 61.7)
 - C8 : commune (score 23.0)
 - C4 I : commune (score 20.6)
-- C4 WRC : ultra rare (score 52.7)
+- C4 WRC : rare (score 52.5)
 - C-Crosser : commune (score 26.6)
 - Nemo : commune (score 19.9)
 - DS3 : peu commune (score 28.1)
 - C-Elysée : commune (score 25.0)
-- C-Elysée WTCC : ultra rare (score 56.3)
+- C-Elysée WTCC : ultra rare (score 55.9)
 - C3 III : commune (score 19.8)
 - C3 WRC : rare (score 50.2)
 - Visa GTi : peu commune (score 24.9)
 - Saxo VTS : peu commune (score 24.6)
-- DS3 Racing : peu commune (score 31.4)
+- DS3 Racing : peu commune (score 31.0)
 - FVS : rare (score 42.8)
-- HK500 : rare (score 43.4)
-- Huracán : rare (score 61.4)
-- A6GCS : légendaire (score 64.9)
+- HK500 : rare (score 43.5)
+- Huracán : rare (score 61.2)
+- A6GCS : légendaire (score 65.0)
 - 158 Alfetta : légendaire (score 72.9)
 - 159 Alfetta : légendaire (score 73.8)
 - Fiorino I : peu commune (score 31.2)
