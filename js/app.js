@@ -824,7 +824,16 @@ if (!ADMIN) {
     if (syncEnCours) { syncEncore = true; return; }
     syncEnCours = true;
     try {
-      if (lire('bolidex-reinit-attente', false)) { await SERVEUR.reinitialiser(); ecrire('bolidex-reinit-attente', false); }
+      if (lire('bolidex-reinit-attente', false)) {
+        ecrire('bolidex-reinit-vu', await SERVEUR.reinitialiser()); ecrire('bolidex-reinit-attente', false);
+      }
+      // Plusieurs appareils sur un même compte : si un autre appareil a réinitialisé la collection depuis
+      // la dernière fois, on vide celle de ce téléphone avant d'envoyer quoi que ce soit. (Claude, IA)
+      const profil = await SERVEUR.monProfil();
+      if (profil && profil.reinit_le && profil.reinit_le !== lire('bolidex-reinit-vu', null)) {
+        ecrire('bolidex-reinit-vu', profil.reinit_le);
+        if (lire('bolidex-sync', 0)) viderTelephone(); // un appareil qui n'avait encore rien envoyé garde ses cartes
+      }
       if (COLL.size) await SERVEUR.envoyerCollectionTest([...COLL]);
       const ids = new Set(CARS.map(c => c.id));
       let neuves = 0;
@@ -851,9 +860,11 @@ if (!ADMIN) {
   const etapeCx = n => { [1, 2, 3].forEach(i => { $('cx-' + i).hidden = i !== n; }); $('cx-err').textContent = ''; $('cx-' + ['email', 'code', 'pseudo'][n - 1]).focus(); };
   const occupe = (form, oui) => form.querySelectorAll('button,input').forEach(el => { el.disabled = oui; });
   async function apresConnexion() {
-    const pseudo = await SERVEUR.monPseudo();
-    if (!pseudo) { $('connexion').hidden = false; etapeCx(3); return; }
-    ecrire('bolidex-pseudo', pseudo);
+    const profil = await SERVEUR.monProfil();
+    if (!profil) { $('connexion').hidden = false; etapeCx(3); return; }
+    ecrire('bolidex-pseudo', profil.pseudo);
+    // Un appareil qui se connecte prend acte des réinitialisations déjà faites ailleurs.
+    if (!lire('bolidex-sync', 0)) ecrire('bolidex-reinit-vu', profil.reinit_le || null);
     $('connexion').hidden = true; document.body.classList.remove('fige');
     majCompte(); synchroniser();
   }
@@ -886,7 +897,7 @@ if (!ADMIN) {
       'Te déconnecter ? Ta collection reste sur ton compte, mais elle sera retirée de ce téléphone. Tu la retrouveras en te reconnectant.',
       async () => {
         await synchroniser(); // dernières cartes envoyées avant de partir
-        await SERVEUR.deconnecter(); ecrire('bolidex-pseudo', ''); ecrire('bolidex-sync', 0);
+        await SERVEUR.deconnecter(); ecrire('bolidex-pseudo', ''); ecrire('bolidex-sync', 0); ecrire('bolidex-reinit-vu', null);
         viderTelephone(); majCompte(); demanderConnexion();
       }));
     $('suppr-compte').addEventListener('click', () => confirmer(
@@ -894,7 +905,7 @@ if (!ADMIN) {
       async () => {
         try { await SERVEUR.supprimerCompte(); }
         catch (e) { $('compte-sync').textContent = (e.message || 'Le compte n\'a pas pu être supprimé.') + ' Rien n\'a été effacé.'; return; }
-        ecrire('bolidex-pseudo', ''); ecrire('bolidex-sync', 0); ecrire('bolidex-reinit-attente', false);
+        ecrire('bolidex-pseudo', ''); ecrire('bolidex-sync', 0); ecrire('bolidex-reinit-attente', false); ecrire('bolidex-reinit-vu', null);
         viderTelephone(); majCompte(); demanderConnexion();
       }));
     addEventListener('online', synchroniser);
