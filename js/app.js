@@ -707,7 +707,7 @@ if (!ADMIN) {
         + ss.map(([s, l]) => {
           // Série d'une marque : son logo ; série d'un pays (marques à moins de 5 cartes) : pas de logo, la marque devant chaque nom.
           const uneMarque = l.every(c => c.marque === s) || LOGOS[s];
-          return `<h4>${uneMarque ? brandLogo(s) : ''}<span>${NOMS_SERIE[l[0].liste] === s ? 'Série ' + esc(s) + ' (autres marques)' : esc(s)}</span><small>${eu(l)} / ${l.length}</small></h4><ul>`
+          return `<h4>${uneMarque ? brandLogo(s).replace('lg plate', 'lg plate' + (NOM_ENTIER.includes(s) ? ' long' : '')) : ''}<span>${NOMS_SERIE[l[0].liste] === s ? 'Série ' + esc(s) + ' (autres marques)' : esc(s)}</span><small>${eu(l)} / ${l.length}</small></h4><ul>`
             + l.map(c => { const ok = COLL.has(c.id); return `<li class="${ok ? 'eue' : 'manque'}"><span class="cat-nom">${c.marque !== s && !c.nom.startsWith(c.marque) ? `<i class="cat-mq">${esc(c.marque)}</i> ` : ''}${esc(c.nom)}</span><span class="cat-an">${!c.debut ? '' : c.fin === '' ? c.debut : years(c)}</span>${ok ? `<span class="cat-r" style="color:${RAR[c.rar].chip}">${RCODE[c.rar]}</span>` : '<span class="cat-r"></span>'}</li>`; }).join('')
             + '</ul>';
         }).join('') + '</section>';
