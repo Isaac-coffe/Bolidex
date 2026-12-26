@@ -359,7 +359,8 @@ const POOL = (m = '') => CARS.filter(c => c.validee && c.rar !== 'secret' && !CO
 // Série secrète : environ 1 paquet sur 150 (n'importe lequel) cache une carte secrète pas encore trouvée,
 // à la place de la carte la moins rare. Rien ne l'annonce avant. (Isaac, Claude IA, 26/12/2026)
 const SECRET = {chance: 1 / 150};
-const SECRETES = () => CARS.filter(c => c.validee && c.rar === 'secret' && !COLL.has(c.id));
+// En mode test, le bouton « Une carte secrète » prend aussi les cartes secrètes pas encore publiées, pour vérifier l'animation. (Isaac, Claude IA)
+const SECRETES = (test = false) => CARS.filter(c => (c.validee || test) && c.rar === 'secret' && !COLL.has(c.id));
 // Paquet choisi (idée d'Isaac) : une fois par jour, le premier paquet propose 3 paquets de marque.
 // Seulement les grandes marques (au moins MARQUE_MIN cartes en jeu) où il reste au moins 5 cartes à gagner.
 // Les 3 marques du jour sont tirées au hasard et ne changent pas avant le lendemain.
@@ -438,7 +439,7 @@ function nouveauPaquet(marque = '', theme = '') {
     const l = pool.filter(c => c.rar === 'leg'); if (l.length) out[out.length - 1] = l[Math.floor(Math.random() * l.length)];
   }
   ecrire('bolidex-test-leg', false);
-  const sec = SECRETES();
+  const sec = SECRETES(TEST && lire('bolidex-test-secret', false));
   if (out.length && sec.length && (Math.random() < SECRET.chance || lire('bolidex-test-secret', false))) {
     out.sort((a, b) => RAR[a.rar].ord - RAR[b.rar].ord);
     out[0] = sec[Math.floor(Math.random() * sec.length)];
