@@ -56,12 +56,12 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Niveau | Visé | Version 1 | Version 2 |
 | --- | --- | --- | --- |
 | légendaire | 5 % | 8 % | 3 % |
-| ultra rare | 10 % | 12 % | 17 % |
-| rare | 20 % | 21 % | 26 % |
-| peu commune | 25 % | 25 % | 28 % |
-| commune | 40 % | 34 % | 26 % |
+| ultra rare | 10 % | 12 % | 18 % |
+| rare | 20 % | 22 % | 27 % |
+| peu commune | 25 % | 25 % | 27 % |
+| commune | 40 % | 33 % | 25 % |
 
-## Cartes qui changeraient : 722 (440 montent, 282 descendent)
+## Cartes qui changeraient : 718 (440 montent, 278 descendent)
 
 | Carte | Série | Version 1 | Version 2 | Note |
 | --- | --- | --- | --- | --- |
@@ -264,7 +264,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Ferrari P80/C | ferrari-maj | légendaire | rare | 36 |
 | Ferrari Rossa | ferrari-maj | rare | ultra rare | 41 |
 | Ferrari SA Aperta | ferrari-maj | rare | peu commune | 28 |
-| Ferrari SF90 Spider | ferrari-maj | rare | peu commune | 30 |
 | Ferrari Sigma | ferrari-maj | ultra rare | rare | 39 |
 | Ferrari SP12 EC | ferrari-maj | légendaire | ultra rare | 43 |
 | Ferrari SP38 | ferrari-maj | ultra rare | rare | 32 |
@@ -406,7 +405,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Panhard & Levassor Dynamic | france-maj | commune | peu commune | 29 |
 | Talbot Express | france-maj | commune | peu commune | 26 |
 | Facel Vega Facel 6 | france-maj | rare | peu commune | 28 |
-| Mathis Hermès Simplex Hermès Simplex 90 CV biplace course | france-maj | ultra rare | rare | 32 |
 | Ligier JS60 | france-maj | rare | peu commune | 23 |
 | Michelin L'Éclair | france-maj | ultra rare | peu commune | 28 |
 | Hotchkiss M201 | france-maj | commune | peu commune | 30 |
@@ -515,7 +513,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Lamborghini Militaria | lamborghini-maj | rare | peu commune | 27 |
 | Lamborghini Minotauro | lamborghini-maj | peu commune | commune | 23 |
 | Lamborghini P140 | lamborghini-maj | peu commune | ultra rare | 42 |
-| Lamborghini P147 Zagato | lamborghini-maj | rare | peu commune | 28 |
 | Lamborghini Pregunta | lamborghini-maj | peu commune | rare | 32 |
 | Lamborghini QVX | lamborghini-maj | légendaire | rare | 39 |
 | Lamborghini Zagato Raptor | lamborghini-maj | légendaire | ultra rare | 43 |
@@ -714,7 +711,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Porsche 3512 | porsche-maj | commune | peu commune | 26 |
 | Porsche 645 | porsche-maj | commune | peu commune | 29 |
 | Porsche 909 Bergspyder | porsche-maj | légendaire | ultra rare | 45 |
-| Porsche 919 Street | porsche-maj | rare | peu commune | 30 |
 | Porsche Cayenne Coupé | porsche-maj | commune | peu commune | 28 |
 | Porsche Macan II | porsche-maj | commune | rare | 31 |
 | Porsche P1 | porsche-maj | commune | peu commune | 27 |
