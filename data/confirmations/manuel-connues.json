@@ -5016,5 +5016,79 @@
    "automatique": false,
    "decision": "vide"
   }
+ },
+ "911gt3r": {
+  "acc": {
+   "verdict": "cherché sans résultat",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [],
+   "url": "https://www.stuttcars.com/porsche-911-gt3-r-991-2016-2018/",
+   "url2": "",
+   "note": "recherche faite : aucun 0-100 publié : case laissée vide",
+   "automatique": false,
+   "decision": "vide"
+  },
+  "couple": {
+   "verdict": "cherché sans résultat",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [],
+   "url": "https://newsroom.porsche.com/en/2022/motorsports/porsche-911-gt3-r-generation-992-customer-racing-car-premiere-29201.html",
+   "url2": "",
+   "note": "recherche faite : Porsche ne publie pas le couple de ses voitures de course clients : case laissée vide",
+   "automatique": false,
+   "decision": "vide"
+  },
+  "poids": {
+   "verdict": "rempli",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    1200,
+    1265
+   ],
+   "url": "https://racing.porsche.com/cars/911-gt3-r-2026",
+   "url2": "https://download.newsroom.porsche.com/dam/jcr:c0c943cd-0e14-4d83-9375-a5e422ed7ae6/911%20GT3%20R%202016%20S-Version%20ENG.pdf",
+   "note": "1 200 kg (997) à environ 1 265 kg (évolution 2026), chiffres officiels Porsche (991 : 1 220 kg, 992 : 1 250 kg), poids réel fixé par la BoP",
+   "automatique": false,
+   "decision": [
+    1200,
+    1265
+   ]
+  },
+  "prod": {
+   "verdict": "cherché sans résultat",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": null,
+   "url": "https://stuttcars.com/porsche-911-gt3-r-997-2010-2013/",
+   "url2": "",
+   "note": "recherche faite : aucune production publiée : case laissée vide",
+   "automatique": false,
+   "decision": "vide"
+  },
+  "puissance": {
+   "verdict": "rempli",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    480,
+    565
+   ],
+   "url": "https://newsroom.porsche.com/en/2022/motorsports/porsche-911-gt3-r-generation-992-customer-racing-car-premiere-29201.html",
+   "url2": "https://www.supercars.net/blog/2010-porsche-911-gt3-r",
+   "note": "480 ch (997, 2010) à 565 ch (992, depuis 2023), chiffres officiels Porsche ; la 991 de 2016 annonce « plus de 500 ch » ; puissance réelle fixée par la BoP en course",
+   "automatique": false,
+   "decision": [
+    480,
+    565
+   ]
+  },
+  "vmax": {
+   "verdict": "cherché sans résultat",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [],
+   "url": "https://www.stuttcars.com/porsche-911-gt3-r-991-2016-2018/",
+   "url2": "",
+   "note": "recherche faite : aucune vitesse maximale publiée (« N/A ») : case laissée vide",
+   "automatique": false,
+   "decision": "vide"
+  }
  }
 }
