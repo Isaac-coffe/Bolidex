@@ -490,3 +490,9 @@ header h1 .wordmark{width:min(220px,57vw)}
 .cat-pays:not([open]) .chev{transform:rotate(-90deg)}
 .cat-pays:not([open]){margin-bottom:12px}
 .cat-pays:not([open]) h3{margin-bottom:0}
+/* Séries repliables, cadres semi-transparents (Isaac, Claude IA) */
+.cat-serie>summary{list-style:none;cursor:pointer}
+.cat-serie>summary::-webkit-details-marker{display:none}
+.cat-pays h4{background:linear-gradient(90deg,rgba(42,34,16,.55),rgba(21,19,13,.3) 70%);border-color:rgba(90,74,36,.6);border-left-color:rgba(232,198,106,.8)}
+.cat-serie .chev{width:20px;height:20px;margin-left:2px}
+.cat-serie:not([open]) .chev{transform:rotate(-90deg)}
