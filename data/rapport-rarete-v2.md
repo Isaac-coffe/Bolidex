@@ -32,7 +32,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Peugeot 205 Turbo 16 | ultra rare | légendaire | ultra rare | 62 | 0.54 | 0.52 | 0.82 | 0.45 | 0.80 |
 | Citroën DS | ultra rare | rare | ultra rare | 54 | 0.00 | 0.85 | 0.14 | 0.35 | 1.00 |
 | Citroën 2 CV | ultra rare | rare | ultra rare | 33 | 0.00 | 0.70 | 0.00 | 0.35 | 0.00 |
-| Lancia Delta HF Integrale | ultra rare | commune | peu commune ⚠ | 41 | 0.15 | 0.41 | 0.39 | 0.45 | 0.80 |
+| Lancia Delta HF Integrale | ultra rare | commune | ultra rare | 41 | 0.15 | 0.41 | 0.39 | 0.45 | 0.80 |
 | Fiat Nuova 500 | rare | commune | rare | 39 | 0.00 | 0.82 | 0.00 | 0.35 | 0.00 |
 | Renault 4 | rare | rare | rare | 38 | 0.00 | 0.81 | 0.00 | 0.20 | 0.00 |
 | Porsche 911 (996) | rare | peu commune | rare | 31 | 0.00 | 0.39 | 0.55 | 0.00 | 0.00 |
@@ -49,7 +49,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Peugeot 807 | commune | commune | commune | 22 | 0.15 | 0.43 | 0.00 | 0.00 | 0.00 |
 | Renault Kangoo I | commune | commune | commune | 15 | 0.00 | 0.32 | 0.00 | 0.00 | 0.00 |
 
-Étalons respectés : 29 sur 30 (version 1 : 19).
+Étalons respectés : 30 sur 30 (version 1 : 19).
 
 ## Répartition
 
@@ -1306,7 +1306,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Lancia Fulvia Coupé HF | lancia | commune | ultra rare | 54 |
 | Lancia Gamma | lancia | commune | peu commune | 25 |
 | Lancia Hyena | lancia | commune | rare | 40 |
-| Lancia Delta HF Integrale | lancia | commune | peu commune | 41 |
+| Lancia Delta HF Integrale | lancia | commune | ultra rare | 41 |
 | Lancia Kappa | lancia | commune | rare | 32 |
 | Lancia Lambda | lancia | commune | rare | 39 |
 | Lancia LC1 | lancia | commune | ultra rare | 51 |
