@@ -691,18 +691,24 @@ if (!ADMIN) {
   // pays puis par marque, dans l'ordre des années. Les cartes pas encore gagnées restent lisibles mais grisées,
   // sans leur rareté (pour garder la surprise du paquet).
   function dessineCatalogue() {
+    // Rangement par série (Isaac, 26/12/2026) : une série reste entière sous un même sous-titre, et le pays
+    // du titre est celui de la plupart de ses cartes (la 356 « No. 1 », autrichienne, reste avec les Porsche).
     const pub = CARS.filter(c => c.validee), a = (x, y) => x.localeCompare(y, 'fr');
+    const series = {};
+    pub.forEach(c => (series[c.serie] ||= []).push(c));
+    const paysDe = l => { const n = {}; l.forEach(c => { n[c.pays] = (n[c.pays] || 0) + 1; }); return Object.keys(n).sort((x, y) => n[y] - n[x])[0]; };
     const parPays = {};
-    pub.forEach(c => { ((parPays[c.pays] ||= {})[c.marque] ||= []).push(c); });
+    Object.entries(series).forEach(([s, l]) => { (parPays[paysDe(l)] ||= []).push([s, l.sort((x, y) => x.num - y.num)]); });
     const eu = l => l.filter(c => COLL.has(c.id)).length;
     $('cat-tot').innerHTML = `Tu as <b>${eu(pub)}</b> carte${eu(pub) > 1 ? 's' : ''} sur ${pub.length}.`;
     $('cat-liste').innerHTML = Object.keys(parPays).sort(a).map(p => {
-      const ms = parPays[p], tout = Object.values(ms).flat();
+      const ss = parPays[p].sort((x, y) => a(x[0], y[0])), tout = ss.flatMap(x => x[1]);
       return `<section class="cat-pays"><h3>${flag(p)}<span>${esc(p)}</span><small>${eu(tout)} / ${tout.length}</small></h3>`
-        + Object.keys(ms).sort(a).map(m => {
-          const l = ms[m].sort((x, y) => (x.debut || 9999) - (y.debut || 9999) || a(x.nom, y.nom));
-          return `<h4>${brandLogo(m)}<span>${esc(m)}</span><small>${eu(l)} / ${l.length}</small></h4><ul>`
-            + l.map(c => { const ok = COLL.has(c.id); return `<li class="${ok ? 'eue' : 'manque'}"><span class="cat-nom">${esc(c.nom)}</span><span class="cat-an">${!c.debut ? '' : c.fin === '' ? c.debut : years(c)}</span>${ok ? `<span class="cat-r" style="color:${RAR[c.rar].chip}">${RCODE[c.rar]}</span>` : '<span class="cat-r"></span>'}</li>`; }).join('')
+        + ss.map(([s, l]) => {
+          // Série d'une marque : son logo ; série d'un pays (marques à moins de 5 cartes) : pas de logo, la marque devant chaque nom.
+          const uneMarque = l.every(c => c.marque === s) || LOGOS[s];
+          return `<h4>${uneMarque ? brandLogo(s) : ''}<span>${NOMS_SERIE[l[0].liste] === s ? 'Série ' + esc(s) + ' (autres marques)' : esc(s)}</span><small>${eu(l)} / ${l.length}</small></h4><ul>`
+            + l.map(c => { const ok = COLL.has(c.id); return `<li class="${ok ? 'eue' : 'manque'}"><span class="cat-nom">${c.marque !== s && !c.nom.startsWith(c.marque) ? `<i class="cat-mq">${esc(c.marque)}</i> ` : ''}${esc(c.nom)}</span><span class="cat-an">${!c.debut ? '' : c.fin === '' ? c.debut : years(c)}</span>${ok ? `<span class="cat-r" style="color:${RAR[c.rar].chip}">${RCODE[c.rar]}</span>` : '<span class="cat-r"></span>'}</li>`; }).join('')
             + '</ul>';
         }).join('') + '</section>';
     }).join('');
