@@ -128,7 +128,7 @@ def performance(cartes):
     """Puissance comparée aux voitures de la même époque (à 10 ans près), tout le catalogue."""
     res = {}
     for c in cartes:
-        pm, an = puissance_max(c), c.get("debut")
+        pm, an = puissance_max(c), c.get("debut") or None  # une date vide ("") compte comme inconnue
         if c.get("cat") not in SPORTIVES:  # la puissance ne fait pas la rareté d'un SUV ou d'une berline
             res[c["id"]] = 0.2
             continue
@@ -136,7 +136,7 @@ def performance(cartes):
             res[c["id"]] = 0.4
             continue
         voisines = [puissance_max(v) for v in cartes if puissance_max(v) is not None
-                    and v.get("debut") is not None and abs(v["debut"] - an) <= 10]
+                    and isinstance(v.get("debut"), int) and abs(v["debut"] - an) <= 10]
         res[c["id"]] = rang(pm, voisines)
     return res
 
@@ -296,3 +296,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # Depuis le 26/12/2026 (choix d'Isaac, écrit par Claude IA), la rareté des cartes est celle de la version 2
+    # (scripts/rarete2.py). Le robot lance toujours ce script : la version 1 calcule les notes, puis la
+    # version 2 écrit le niveau de chaque carte.
+    if "--essai" not in sys.argv:
+        import subprocess
+        subprocess.run([sys.executable, str(Path(__file__).with_name("rarete2.py")), "--appliquer"], check=True)
