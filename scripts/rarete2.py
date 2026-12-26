@@ -170,6 +170,9 @@ def regler(cartes, sig, etalons, mini):
 
 def main():
     cartes = json.loads(V1.CARTES.read_text(encoding="utf-8"))
+    # Série secrète : rareté « secret » à part, hors calcul (Isaac, Claude IA, 26/12/2026).
+    secretes = [c for c in cartes if c.get("liste") == "secrete"]
+    cartes = [c for c in cartes if c.get("liste") != "secrete"]
     etalons = json.loads(ETALONS.read_text(encoding="utf-8"))["etalons"]
     palm = json.loads(PALMARES.read_text(encoding="utf-8"))["palmares"]
     ajust = json.loads(V1.AJUSTEMENTS.read_text(encoding="utf-8")) if V1.AJUSTEMENTS.exists() else {}
@@ -215,7 +218,7 @@ def main():
             if c.get("rar") != v2[c["id"]]:
                 c["rar"] = v2[c["id"]]
                 n += 1
-        V1.CARTES.write_text(json.dumps(cartes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        V1.CARTES.write_text(json.dumps(cartes + secretes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"Rareté version 2 appliquée : {n} cartes changent de niveau.")
     print(f"Poids {dict(zip(SIGNAUX, poids))}, seuils {seuils}, étalons respectés {ok}/{len(cibles)}, {len(ch)} cartes changeraient.")
 
