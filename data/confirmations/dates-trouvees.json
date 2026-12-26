@@ -1,0 +1,515 @@
+{
+ "auteur": "Claude (IA)",
+ "date": "2026-12-26",
+ "regle": "deux sites indépendants (ou une source officielle)",
+ "changements": [
+  {
+   "id": "bug-eb118",
+   "debut": 1998,
+   "source": "https://en.wikipedia.org/wiki/Bugatti_EB_118",
+   "recoupement": "https://newsroom.bugatti.com/press-releases/from-vision-to-veyron",
+   "note": "Salon de Paris 1998"
+  },
+  {
+   "id": "bug-type57aerolithe",
+   "debut": 1935,
+   "source": "https://automedia.revsinstitute.org/1935-bugatti-type-57-aerolithe?revs",
+   "recoupement": "https://www.supercars.net/blog/1934-bugatti-type-57-aerolithe/",
+   "note": "Salons de Paris et Londres 1935"
+  },
+  {
+   "id": "cit-cmetisse",
+   "debut": 2006,
+   "source": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C-M%C3%A9tisse",
+   "recoupement": "https://www.motor1.com/news/227536/concept-we-forgot-citroen-c-metisse/",
+   "note": "Salon de Paris 2006"
+  },
+  {
+   "id": "cit-hypnos",
+   "debut": 2008,
+   "source": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
+   "recoupement": "https://www.media.stellantis.com/em-en/citroen/press/citroen-hypnos-creativity-and-technologies",
+   "note": "Salon de Paris 2008"
+  },
+  {
+   "id": "cit-cairplay",
+   "debut": 2005,
+   "source": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C-Airplay",
+   "recoupement": "https://www.ultimatecarpage.com/car/2598/Citroen-C-Airplay-Concept.html",
+   "note": "Salon de Bologne 2005"
+  },
+  {
+   "id": "cit-cbuggy",
+   "debut": 2006,
+   "source": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C-Buggy",
+   "recoupement": "https://www.conceptcarz.com/vehicle/z11579/Citroen-C-Buggy-Concept.aspx",
+   "note": "Salon de Madrid 2006"
+  },
+  {
+   "id": "cit-c5airscape",
+   "debut": 2007,
+   "source": "https://www.supercars.net/blog/2007-citroen-c5-airscape",
+   "recoupement": "https://jalopnik.com/citroen-c5-airscape-concept-291148",
+   "note": "Salon de Francfort 2007 (concept-car)"
+  },
+  {
+   "id": "pg-908rc",
+   "debut": 2006,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_908_RC",
+   "recoupement": "https://www.topgear.com/car-news/concept/concepts-time-forgot-peugeot-908-rc",
+   "note": "Salon de Paris 2006"
+  },
+  {
+   "id": "pg-bb1",
+   "debut": 2009,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_BB1",
+   "recoupement": "https://www.topgear.com/car-news/frankfurt-motor-show/peugeot-bb1-concept-news-frankfurt-show-peugeot-bb1-concept-2009",
+   "note": "Salon de Francfort 2009"
+  },
+  {
+   "id": "pg-20cup",
+   "debut": 2005,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_20Cup",
+   "recoupement": "https://www.ultimatecarpage.com/spec/2428/Peugeot-20Cup.html",
+   "note": "Salon de Francfort 2005 (la date 2005 de la carte était juste)"
+  },
+  {
+   "id": "pg-flux",
+   "debut": 2007,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_Flux",
+   "recoupement": "https://www.allcarindex.com/concept/france/peugeot/flux",
+   "note": "concours Peugeot 2007, Salon de Francfort 2007"
+  },
+  {
+   "id": "pg-4002",
+   "debut": 2003,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_4002",
+   "recoupement": "https://www.motor1.com/features/185339/concept-we-forgot-peugeot-4002/",
+   "note": "Salon de Francfort 2003"
+  },
+  {
+   "id": "pg-moovie",
+   "debut": 2005,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_Moovie",
+   "recoupement": "https://www.allcarindex.com/concept/france/peugeot/moovie",
+   "note": "Salon de Francfort 2005 (la date 2005 de la carte était juste)"
+  },
+  {
+   "id": "pg-buggyhoggar",
+   "debut": 2003,
+   "source": "https://newatlas.com/go/1828",
+   "recoupement": "https://fr.motor1.com/news/757948/peugeot-hoggar-buggy-lion/",
+   "note": "Salon de Genève 2003 (Wikipédia en anglais indique 2004)"
+  },
+  {
+   "id": "pg-rc",
+   "debut": 2002,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_RC",
+   "recoupement": "https://goauto.com.au/future-models/peugeot/first-look-peugeot-039-s-hi-tech-coupes/2002-02-22/15497.html",
+   "note": "RC Pique et Carreau, Salon de Genève 2002 (la fin 2008 correspond à la RC HYmotion4, qui a sa propre carte)"
+  },
+  {
+   "id": "pg-quark",
+   "debut": 2004,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_Quark",
+   "recoupement": "https://www.auto123.com/en/news/2004-peugeot-quark-concept/28326/",
+   "note": "Salon de Paris 2004"
+  },
+  {
+   "id": "pg-rchymotion4",
+   "cat_avant": "Berline",
+   "cat": "Concept"
+  },
+  {
+   "id": "pg-rchymotion4",
+   "debut": 2008,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_RC",
+   "recoupement": "https://www.motorauthority.com/news/1023136_peugeot-rc-hymotion4-concept-makes-paris-motor-show-debut",
+   "note": "Salon de Paris 2008 ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "ren-altica",
+   "debut": 2006,
+   "source": "https://en.wikipedia.org/wiki/Renault_Altica",
+   "recoupement": "https://www.cardesignnews.com/cars/concept-car-of-the-week-renault-altica-2006/443289",
+   "note": "Salon de Genève 2006"
+  },
+  {
+   "id": "ren-egeus",
+   "debut": 2005,
+   "source": "https://en.wikipedia.org/wiki/Renault_Egeus",
+   "recoupement": "https://wardsauto.com/renault/renault-egeus-hints-at-future-cuvs",
+   "note": "Salon de Francfort 2005 (la date 2005 de la carte était juste)"
+  },
+  {
+   "id": "ren-nepta",
+   "debut": 2006,
+   "source": "https://en.wikipedia.org/wiki/Renault_Nepta",
+   "recoupement": "https://www.cardesignnews.com/cars/concept-car-of-the-week-renault-nepta-2006/443673",
+   "note": "Salon de Paris 2006 (la fin 2015 de la carte reste à vérifier)"
+  },
+  {
+   "id": "ren-zoom",
+   "debut": 1992,
+   "source": "https://en.wikipedia.org/wiki/Renault_Zoom",
+   "recoupement": "https://www.autocar.co.uk/node/101378",
+   "note": "Salon de Paris 1992"
+  },
+  {
+   "id": "ren-ondelios",
+   "debut": 2008,
+   "source": "https://www.ultimatecarpage.com/car/3841/Renault-Ondelios-Concept.html",
+   "recoupement": "https://www.topgear.com/car-news/paris-motor-show/renault-ondelios-paris-motor-show-news-2008",
+   "note": "Salon de Paris 2008"
+  },
+  {
+   "id": "ren-talisman2",
+   "debut": 2001,
+   "source": "https://www.allcarindex.com/concept/france/renault/talisman",
+   "recoupement": "https://www.renaultgroup.com/en/news-on-air/news/discover-renault-talisman-on-video/",
+   "note": "Salon de Francfort 2001"
+  },
+  {
+   "id": "ren-vesta",
+   "debut": 1983,
+   "source": "https://www.cardesignnews.com/cars/three-1980s-economy-concepts-by-renault-audi-and-citroeen/437984",
+   "recoupement": "https://classicandsportscar.com/node/59392",
+   "note": "premier Vesta ; 1982 selon planeterenault et lignesauto"
+  },
+  {
+   "id": "ar-scighera",
+   "debut": 1997,
+   "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_Scighera",
+   "recoupement": "https://www.italdesign.it/en/?p=1804",
+   "note": "Salon de Genève 1997"
+  },
+  {
+   "id": "ar-kamal",
+   "debut": 2003,
+   "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_Kamal",
+   "recoupement": "https://www.media.stellantis.com/em-en/alfa-romeo/press/kamal-where-opposites-meet",
+   "note": "Salon de Genève 2003"
+  },
+  {
+   "id": "ar-2000sportiva",
+   "debut": 1954,
+   "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_2000_Sportiva",
+   "recoupement": "https://www.stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-2000-sportiva",
+   "note": "prototypes Bertone de 1954"
+  },
+  {
+   "id": "ar-33bertonenavajo",
+   "debut": 1976,
+   "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_Navajo",
+   "recoupement": "https://www.motor1.com/features/393554/alfa-romeo-navajo-bertone-supercar-sunday/",
+   "note": "Salon de Genève 1976"
+  },
+  {
+   "id": "ar-iguana",
+   "debut": 1969,
+   "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_Iguana",
+   "recoupement": "https://www.italdesign.it/en/project/iguana/",
+   "note": "Salon de Turin 1969"
+  },
+  {
+   "id": "ar-caimano",
+   "debut": 1971,
+   "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_Caimano",
+   "recoupement": "https://www.museoalfaromeo.com/en-us/MostreTemporanee/Pages/AlfasudCaimano.aspx",
+   "note": "Salon de Turin 1971"
+  },
+  {
+   "id": "ar-332",
+   "cat_avant": "Berline",
+   "cat": "Concept"
+  },
+  {
+   "id": "ar-332",
+   "debut": 1969,
+   "source": "https://www.cardesignnews.com/cars/concept-cars-of-the-week-ferrari-250-p5-1968-alfa-romeo-tipo-33/2-coupe-speciale-1969/506000",
+   "recoupement": "https://library.revsinstitute.org/paris-motor-show/27723",
+   "note": "33/2 Coupé Speciale Pininfarina, Salon de Paris 1969 ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "ar-canguro",
+   "debut": 1964,
+   "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_Canguro",
+   "recoupement": "https://www.classicdriver.com/en/article/cars/classic-concepts-1964-alfa-romeo-canguro",
+   "note": "Salon de Paris 1964"
+  },
+  {
+   "id": "ar-vola",
+   "cat_avant": "Berline",
+   "cat": "Concept"
+  },
+  {
+   "id": "ar-vola",
+   "debut": 2001,
+   "source": "https://www.ultimatecarpage.com/car/2245/Alfa-Romeo-Vola-Concept.html",
+   "recoupement": "https://carrozzieri-italiani.com/?p=51638",
+   "note": "dessinée en 2000, présentée au Salon de Genève 2001 ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "ar-cuneo",
+   "debut": 1971,
+   "source": "https://www.museoalfaromeo.com/en-us/MostreTemporanee/Pages/SpiderCuneo.aspx",
+   "recoupement": "https://www.ultimatecarpage.com/chassis/834/Alfa-Romeo-33-Cuneo-Concept-75033.108.html",
+   "note": "Salon de Bruxelles 1971"
+  },
+  {
+   "id": "fer-rossa",
+   "debut": 2000,
+   "source": "https://www.conceptcarz.com/w1887/ferrari-rossa-concept.aspx",
+   "recoupement": "https://www.caradvice.com.au/778775/design-review-ferrari-rossa-2000/",
+   "note": "2000 (Salon de Turin ou de Paris selon les sources)"
+  },
+  {
+   "id": "fer-fioravantif100",
+   "debut": 1998,
+   "source": "https://www.cardesignnews.com/cars/concept-car-of-the-week-ferrari-f100-1998/446531",
+   "recoupement": "https://www.ultimatecarpage.com/car/4304/Fioravanti-F100-Concept.html",
+   "note": "Salon de Genève 1998"
+  },
+  {
+   "id": "fi-sedici",
+   "debut": 2005,
+   "source": "https://en.wikipedia.org/wiki/Fiat_Sedici",
+   "recoupement": "https://de.motor1.com/news/170149/suzuki-sx4-die-japanische-ausfuhrung-des-fiat-sedici/",
+   "note": "présentée et produite à partir de décembre 2005 (la date 2005 de la carte était juste)"
+  },
+  {
+   "id": "fi-phylla",
+   "debut": 2008,
+   "source": "https://en.wikipedia.org/wiki/Fiat_Phylla",
+   "recoupement": "https://www.autoblog.com/2008/05/26/video-fiat-phylla-powered-by-sunshine/",
+   "note": "présentée à Turin en 2008"
+  },
+  {
+   "id": "fi-downtown",
+   "cat_avant": "Berline",
+   "cat": "Concept"
+  },
+  {
+   "id": "fi-downtown",
+   "debut": 1993,
+   "source": "https://en.wikipedia.org/wiki/Fiat_Downtown",
+   "recoupement": "https://dyler.com/blog/237/the-fiat-downtown-an-unusual-model-from-chris-bangle",
+   "note": "Salon de Genève 1993 ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "fi-oltre",
+   "cat_avant": "Berline",
+   "cat": "Concept"
+  },
+  {
+   "id": "fi-oltre",
+   "debut": 2005,
+   "source": "https://en.wikipedia.org/wiki/Fiat_Oltre",
+   "recoupement": "https://www.topgear.com/car-news/concept/should-fiat-have-built-hummer-style-4x4",
+   "note": "Salon de Bologne 2005 (la date 2005 de la carte était juste) ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "fi-fccadventure",
+   "cat_avant": "Berline",
+   "cat": "Concept"
+  },
+  {
+   "id": "fi-fccadventure",
+   "debut": 2006,
+   "source": "https://en.wikipedia.org/wiki/Fiat_FCC_Adventure",
+   "recoupement": "https://www.autoblog.com/2006/10/17/fiat-brazil-showing-fcc-adventure-concept-in-sao-paulo/",
+   "note": "Salon de São Paulo 2006 ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "it-1500biposto",
+   "debut": 1952,
+   "source": "https://en.wikipedia.org/wiki/Abarth_1500_Biposto",
+   "recoupement": "https://www.ultimatecarpage.com/txt/4612/2/Abarth-1500-Bertone-Biposto.html",
+   "note": "Salon de Turin 1952"
+  },
+  {
+   "id": "it-manta",
+   "cat_avant": "Grand tourisme",
+   "cat": "Concept"
+  },
+  {
+   "id": "it-manta",
+   "debut": 1968,
+   "source": "https://en.wikipedia.org/wiki/Bizzarrini_Manta",
+   "recoupement": "https://www.italdesign.it/project/manta/",
+   "note": "Salon de Turin 1968 ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "it-bertonebirusa",
+   "debut": 2003,
+   "source": "https://en.wikipedia.org/wiki/Bertone_Birusa",
+   "recoupement": "https://www.motor1.com/features/180973/concept-we-forgot-bertone-birusa/",
+   "note": "Salon de Genève 2003"
+  },
+  {
+   "id": "it-skill",
+   "debut": 2006,
+   "source": "https://www.autobild.de/artikel/studie-fioravanti-skill-54403.html",
+   "recoupement": "https://allcarindex.com/concept/italy/fioravanti/skill",
+   "note": "Salon de Genève 2006"
+  },
+  {
+   "id": "it-x",
+   "cat_avant": "Sportive",
+   "cat": "Concept"
+  },
+  {
+   "id": "it-x",
+   "debut": 1960,
+   "source": "https://www.cardesignnews.com/cars/concept-car-of-the-week-pininfarina-x-1960/450876",
+   "recoupement": "https://www.louwmanmuseum.nl/en/news/louwman-museum-acquires-extraterrestrial-pininfarina-x",
+   "note": "Salon de Turin 1960 ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "lb-flyingstarii",
+   "debut": 1966,
+   "source": "https://en.wikipedia.org/wiki/Lamborghini_Flying_Star_II",
+   "recoupement": "https://www.ultimatecarpage.com/car/5577/Lamborghini-4000-GT-Touring-Flying-Star-II.html",
+   "note": "Salon de Turin 1966"
+  },
+  {
+   "id": "lb-zagatoraptor",
+   "cat_avant": "Sportive",
+   "cat": "Concept"
+  },
+  {
+   "id": "lb-zagatoraptor",
+   "debut": 1996,
+   "source": "https://en.wikipedia.org/wiki/Zagato_Raptor",
+   "recoupement": "https://rmsothebys.com/auctions/ad19/lots/r0024-1996-zagato-raptor-concept/",
+   "note": "Salon de Genève 1996 ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "lb-concepts",
+   "debut": 2005,
+   "source": "https://www.ultimatecarpage.com/spec/2219/Lamborghini-Concept-S.html",
+   "recoupement": "https://www.classicdriver.com/en/node/111096",
+   "note": "Salon de Genève 2005"
+  },
+  {
+   "id": "lb-faena",
+   "debut": 1978,
+   "source": "https://carrozzieri-italiani.com/listing/lamborghini-faena",
+   "recoupement": "https://www.lambocars.com/?p=24190",
+   "note": "Salon de Turin 1978"
+  },
+  {
+   "id": "lb-3500gtz",
+   "debut": 1965,
+   "source": "https://hagerty.com/media/?p=2363",
+   "recoupement": "https://www.classicandsportscar.com/node/66126",
+   "note": "Salon de Londres 1965"
+  },
+  {
+   "id": "lb-p132",
+   "debut": 1987,
+   "source": "https://carrozzieri-italiani.com/?p=52163",
+   "recoupement": "https://www.speedholics.com/post/saved-by-the-moon",
+   "note": "premier prototype sorti en avril 1987 (projet lancé en 1985)"
+  },
+  {
+   "id": "lb-p147gandini",
+   "debut": null,
+   "note": "recherche faite : 1997 ou 1998 selon des sources peu sûres (supercars.net, forum) ; laissé vide"
+  },
+  {
+   "id": "la-dialogos",
+   "cat_avant": "Berline",
+   "cat": "Concept"
+  },
+  {
+   "id": "la-dialogos",
+   "debut": 1998,
+   "source": "https://en.wikipedia.org/wiki/Lancia_Dialogos",
+   "recoupement": "https://www.cardesignnews.com/cars/concept-car-of-the-week-lancia-dialogos-1998/473322",
+   "note": "Salon de Turin 1998 ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "la-bertonekayak",
+   "cat_avant": "Sportive",
+   "cat": "Concept"
+  },
+  {
+   "id": "la-bertonekayak",
+   "debut": 1995,
+   "source": "https://carrozzieri-italiani.com/?p=50214",
+   "recoupement": "https://de.motor1.com/news/392620/vergessene-studien-lancia-kayak-1995/",
+   "note": "Salon de Genève 1995 (version roulante en 1996) ; c'est un concept-car (catégorie à corriger)"
+  },
+  {
+   "id": "la-floridaii",
+   "debut": 1957,
+   "source": "https://stellantisheritage.com/en-uk/heritage/stories/lancia-flaminia",
+   "recoupement": "https://www.carrozzieri-italiani.com/listing/lancia-florida-ii/",
+   "note": "présentée en 1957 (Turin selon Stellantis Heritage, Genève selon carrozzieri-italiani)"
+  },
+  {
+   "id": "ms-chicane",
+   "debut": 2008,
+   "source": "https://www.carscoops.com/2008/01/geneva-show-ied-maserati-chicane/",
+   "recoupement": "https://carbuzz.com/news/top-5-maserati-concepts",
+   "note": "Salon de Genève 2008, étude des élèves de l'IED (pas Italdesign)"
+  },
+  {
+   "id": "ms-a8gcsberlinetta",
+   "debut": 2008,
+   "source": "https://www.autoblog.com/2008/04/28/carrozzeria-touring-unveils-maserati-a8-gcs-at-villa-deste/",
+   "recoupement": "https://de.motor1.com/news/303994/maserati-a8gcs-berlinetta-touring/",
+   "note": "Concours de la Villa d'Este 2008"
+  },
+  {
+   "id": "po-type12",
+   "debut": 1932,
+   "source": "https://download.newsroom.porsche.com/en/christophorus/porsche-christophorus-history-ferdinand-professor-order-book-groundwork-legend-13183.html",
+   "recoupement": "https://www.prewarcar.de/zundapp-s-porsche-or-porsche-s-zundapp",
+   "note": "commande Zündapp et trois prototypes en 1932 selon Porsche (source officielle) ; Wikipédia (en) donne 1931 pour le début de l'étude"
+  },
+  {
+   "id": "cit-csportlounge",
+   "debut": 2005,
+   "source": "https://www.media.stellantis.com/uk-en/ds/press/c-sportlounge-grand-touring",
+   "recoupement": "https://www.ultimatecarpage.com/car/2410/Citroen-C-Sportlounge-Concept.html",
+   "note": "Salon de Francfort 2005 (la date 2005 de la carte était juste)"
+  },
+  {
+   "id": "cit-eco2000",
+   "debut": 1982,
+   "source": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Eco_2000",
+   "recoupement": "https://carstyling.ru/en/cars.1984_Citroen _Eco 2000.html",
+   "note": "programme lancé en 1981, premier prototype SA 103 montré en mars 1982 (fin 1984 cohérente)"
+  },
+  {
+   "id": "pg-moonster",
+   "debut": 2001,
+   "source": "https://en.wikipedia.org/wiki/Peugeot_Moonster",
+   "recoupement": "https://www.conceptcarz.com/vehicle/z4133/info/aboutUs.aspx",
+   "note": "Salon de Francfort, 11 septembre 2001"
+  },
+  {
+   "id": "pg-prologue",
+   "debut": 2008,
+   "source": "https://www.topgear.com/car-news/peugeot-prologue-concept-paris-motor-show-news-2008",
+   "recoupement": "https://www.autoblog.com/2008/10/03/paris-2008-peugeot-prologue-hymotion4-diesel-hybrid-concept/",
+   "note": "Salon de Paris 2008"
+  },
+  {
+   "id": "ren-fluenceconcept",
+   "debut": 2004,
+   "source": "https://www.planeterenault.com/1-gamme/9-concept-cars/4823-fluence-062004/",
+   "recoupement": "https://fr.motor1.com/news/764025/souvenir-concept-renault-fluence-2004/",
+   "note": "présenté en juin 2004 (Louis Vuitton Classic), puis Salon de Paris 2004"
+  },
+  {
+   "id": "ren-kangoocompactconcept",
+   "debut": 2007,
+   "source": "https://www.planeterenault.com/1-gamme/1615-showcars/4914-kangoo-compact-concept-092007/",
+   "recoupement": "https://www.autoblog.com/2007/09/10/frankfurt-2007-renault-kangoo-compact-concept/",
+   "note": "Salon de Francfort 2007"
+  }
+ ]
+}

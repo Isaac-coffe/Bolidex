@@ -56,12 +56,12 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Niveau | Visé | Version 1 | Version 2 |
 | --- | --- | --- | --- |
 | légendaire | 5 % | 8 % | 3 % |
-| ultra rare | 10 % | 11 % | 17 % |
+| ultra rare | 10 % | 12 % | 18 % |
 | rare | 20 % | 22 % | 27 % |
-| peu commune | 25 % | 25 % | 28 % |
+| peu commune | 25 % | 25 % | 27 % |
 | commune | 40 % | 33 % | 25 % |
 
-## Cartes qui changeraient : 710 (443 montent, 267 descendent)
+## Cartes qui changeraient : 718 (441 montent, 277 descendent)
 
 | Carte | Série | Version 1 | Version 2 | Note |
 | --- | --- | --- | --- | --- |
@@ -110,12 +110,13 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Alfa Romeo 179D | alfaromeo-maj | rare | peu commune | 26 |
 | Alfa Romeo 182 | alfaromeo-maj | ultra rare | rare | 40 |
 | Alfa Romeo 2000 | alfaromeo-maj | peu commune | rare | 38 |
+| Alfa Romeo 2000 Sportiva | alfaromeo-maj | légendaire | ultra rare | 45 |
 | Alfa Romeo 20-30 HP | alfaromeo-maj | peu commune | rare | 35 |
-| Alfa Romeo 33 Bertone Navajo | alfaromeo-maj | rare | ultra rare | 41 |
 | Alfa Romeo 40-60 HP | alfaromeo-maj | rare | ultra rare | 41 |
 | Alfa Romeo 90 | alfaromeo-maj | commune | rare | 38 |
 | Alfa Romeo ALFA 15 HP | alfaromeo-maj | commune | peu commune | 25 |
-| Alfa Romeo Cuneo | alfaromeo-maj | rare | peu commune | 29 |
+| Alfa Romeo Caimano | alfaromeo-maj | ultra rare | rare | 40 |
+| Alfa Romeo Canguro | alfaromeo-maj | ultra rare | rare | 39 |
 | Alfa Romeo Cuorerosso | alfaromeo-maj | rare | peu commune | 29 |
 | Alfa Romeo Giulietta Sprint Speciale | alfaromeo-maj | peu commune | rare | 34 |
 | Alfa Romeo Gloria | alfaromeo-maj | rare | ultra rare | 41 |
@@ -147,6 +148,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Bugatti EB 18/4 Veyron | bugatti-maj | rare | peu commune | 27 |
 | Bugatti Type 16 | bugatti-maj | peu commune | commune | 24 |
 | Bugatti Type 46 | bugatti-maj | peu commune | rare | 33 |
+| Bugatti Type 57 Aérolithe | bugatti-maj | ultra rare | rare | 35 |
 | Bugatti Type 64 | bugatti-maj | commune | peu commune | 25 |
 | Bugatti Type 68 | bugatti-maj | rare | peu commune | 30 |
 | Citroën Traction 15-Six | citroen | peu commune | rare | 37 |
@@ -158,7 +160,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Citroën C1 | citroen | peu commune | rare | 35 |
 | Citroën C15 | citroen | commune | peu commune | 30 |
 | Citroën C2 | citroen | commune | rare | 32 |
-| Citroën C4 WRC | citroen | rare | ultra rare | 47 |
 | Citroën C5 X | citroen | commune | peu commune | 28 |
 | Citroën C6 (1928) | citroen | commune | peu commune | 26 |
 | Citroën C-Crosser | citroen | commune | peu commune | 29 |
@@ -192,15 +193,16 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Citroën C6 Lignage | citroen-maj | peu commune | rare | 31 |
 | Citroën C-AirLounge | citroen-maj | rare | peu commune | 29 |
 | Citroën C-Airplay | citroen-maj | peu commune | rare | 30 |
+| Citroën C-Buggy | citroen-maj | peu commune | commune | 23 |
 | Citroën C-Triomphe | citroen-maj | peu commune | rare | 33 |
 | Citroën DS Inside | citroen-maj | peu commune | commune | 18 |
-| Citroën Eco 2000 | citroen-maj | rare | peu commune | 30 |
+| Citroën Eco 2000 | citroen-maj | rare | commune | 23 |
 | Citroën e-Méhari | citroen-maj | commune | rare | 34 |
 | Citroën éole | citroen-maj | rare | peu commune | 27 |
 | Citroën FAF | citroen-maj | commune | rare | 32 |
 | Citroën Fukang | citroen-maj | commune | peu commune | 28 |
 | Citroën GS Camargue | citroen-maj | ultra rare | rare | 40 |
-| Citroën Hypnos | citroen-maj | peu commune | rare | 33 |
+| Citroën Hypnos | citroen-maj | peu commune | rare | 31 |
 | Citroën M35 | citroen-maj | rare | ultra rare | 41 |
 | Citroën Xanae | citroen-maj | rare | peu commune | 30 |
 | Citroën Xénia | citroen-maj | peu commune | commune | 24 |
@@ -260,6 +262,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Ferrari P | ferrari-maj | légendaire | ultra rare | 49 |
 | Ferrari P540 Superfast Aperta | ferrari-maj | légendaire | rare | 40 |
 | Ferrari P80/C | ferrari-maj | légendaire | rare | 36 |
+| Ferrari Rossa | ferrari-maj | rare | ultra rare | 42 |
 | Ferrari SA Aperta | ferrari-maj | rare | peu commune | 28 |
 | Ferrari Sigma | ferrari-maj | ultra rare | rare | 39 |
 | Ferrari SP12 EC | ferrari-maj | légendaire | ultra rare | 43 |
@@ -341,10 +344,10 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Fiat Brevetti | fiat-maj | commune | rare | 31 |
 | Fiat Croma II | fiat-maj | commune | rare | 34 |
 | Fiat Cronos | fiat-maj | peu commune | rare | 36 |
-| Fiat Downtown | fiat-maj | commune | peu commune | 27 |
 | Fiat Duna | fiat-maj | peu commune | rare | 38 |
 | Fiat Elba | fiat-maj | commune | rare | 31 |
 | Fiat Fastback | fiat-maj | commune | rare | 33 |
+| Fiat FCC Adventure | fiat-maj | peu commune | commune | 23 |
 | Fiat Fullback | fiat-maj | peu commune | rare | 36 |
 | Fiat Grizzly | fiat-maj | commune | peu commune | 30 |
 | Fiat Idea | fiat-maj | peu commune | rare | 39 |
@@ -356,7 +359,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Fiat Panorama | fiat-maj | commune | rare | 30 |
 | Fiat Pulse | fiat-maj | commune | peu commune | 27 |
 | Fiat Regata | fiat-maj | peu commune | rare | 40 |
-| Fiat Sedici | fiat-maj | peu commune | rare | 38 |
 | Fiat Siena | fiat-maj | peu commune | rare | 40 |
 | Fiat Tempra | fiat-maj | peu commune | ultra rare | 41 |
 | Fiat Titano | fiat-maj | commune | peu commune | 27 |
@@ -445,6 +447,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | De Tomaso Vallelunga | italie | rare | ultra rare | 44 |
 | Abarth 1000 GT Coupé | italie-maj | ultra rare | rare | 40 |
 | Abarth 124 Spider | italie-maj | peu commune | rare | 34 |
+| Abarth 1500 Biposto | italie-maj | légendaire | ultra rare | 45 |
 | Dino 206 S | italie-maj | ultra rare | rare | 37 |
 | Siata 208 CS | italie-maj | rare | peu commune | 29 |
 | Abarth 209 A | italie-maj | rare | peu commune | 29 |
@@ -453,6 +456,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Abarth Alfa Romeo SE 048SP | italie-maj | commune | peu commune | 25 |
 | Andrea Moda Formula Andrea Moda S921 | italie-maj | ultra rare | rare | 40 |
 | Bandini Automobili Bandini formula junior | italie-maj | rare | peu commune | 27 |
+| Carrozzeria Bertone Bertone Birusa | italie-maj | rare | ultra rare | 45 |
 | Carrozzeria Bertone Bertone Mantide | italie-maj | ultra rare | rare | 38 |
 | CEMSA Caproni F.11 | italie-maj | rare | peu commune | 28 |
 | Italdesign DaVinci | italie-maj | rare | peu commune | 29 |
@@ -482,7 +486,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Isotta Fraschini Tipo 8A | italie-maj | peu commune | rare | 33 |
 | Isotta Fraschini Tipo KM | italie-maj | commune | peu commune | 25 |
 | Carrozzeria Touring Touring Berlinetta Lusso | italie-maj | rare | peu commune | 27 |
-| Pininfarina X | italie-maj | rare | peu commune | 27 |
+| Pininfarina X | italie-maj | rare | commune | 20 |
 | Lamborghini 350 GT | lamborghini | légendaire | ultra rare | 62 |
 | Lamborghini 400 GT | lamborghini | légendaire | ultra rare | 59 |
 | Lamborghini Aventador | lamborghini | ultra rare | légendaire | 66 |
@@ -503,6 +507,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Lamborghini Trattori | lamborghini | rare | ultra rare | 46 |
 | Lamborghini 400GT Monza | lamborghini-maj | légendaire | rare | 37 |
 | Lamborghini Ankonian | lamborghini-maj | rare | peu commune | 27 |
+| Lamborghini Faena | lamborghini-maj | ultra rare | rare | 38 |
 | Lamborghini Fenomeno | lamborghini-maj | légendaire | ultra rare | 57 |
 | Lamborghini LMA002 | lamborghini-maj | rare | ultra rare | 41 |
 | Lamborghini Militaria | lamborghini-maj | rare | peu commune | 27 |
@@ -566,6 +571,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Maserati Ghibli (1967) | maserati | rare | ultra rare | 53 |
 | Maserati Indy | maserati | rare | ultra rare | 51 |
 | Maserati Merak | maserati | rare | ultra rare | 47 |
+| Maserati Mexico | maserati | rare | ultra rare | 51 |
 | Maserati Mistral | maserati | rare | ultra rare | 52 |
 | Maserati Quattroporte I | maserati | rare | ultra rare | 62 |
 | Maserati Quattroporte III | maserati | rare | ultra rare | 55 |
@@ -630,7 +636,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Peugeot 408 (berline) | peugeot-maj | peu commune | ultra rare | 41 |
 | Peugeot 5CV | peugeot-maj | commune | peu commune | 30 |
 | Peugeot 806 Runabout | peugeot-maj | peu commune | commune | 24 |
-| Peugeot BB1 | peugeot-maj | peu commune | rare | 31 |
+| Peugeot BB1 | peugeot-maj | peu commune | commune | 24 |
 | Peugeot e-Legend | peugeot-maj | peu commune | rare | 33 |
 | Peugeot EX3 | peugeot-maj | peu commune | commune | 25 |
 | Peugeot Fractal | peugeot-maj | rare | peu commune | 27 |
@@ -642,7 +648,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Peugeot Moovie | peugeot-maj | peu commune | rare | 30 |
 | Peugeot Nautilus | peugeot-maj | rare | peu commune | 29 |
 | Peugeot Quadrilette | peugeot-maj | commune | peu commune | 28 |
-| Peugeot RC | peugeot-maj | peu commune | rare | 33 |
+| Peugeot RC | peugeot-maj | peu commune | rare | 30 |
 | Peugeot RC Hybrid4 | peugeot-maj | peu commune | commune | 24 |
 | Peugeot SR1 | peugeot-maj | peu commune | rare | 31 |
 | Peugeot Touareg | peugeot-maj | peu commune | commune | 23 |
@@ -684,6 +690,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Porsche 908 | porsche | légendaire | ultra rare | 57 |
 | Porsche 911 GT1 Strassenversion | porsche | légendaire | ultra rare | 53 |
 | Porsche 911 RSR | porsche | légendaire | ultra rare | 52 |
+| Porsche 911 SC Safari | porsche | légendaire | ultra rare | 44 |
 | Porsche 914/6 | porsche | peu commune | rare | 32 |
 | Porsche 918 Spyder Concept | porsche | rare | ultra rare | 54 |
 | Porsche 962 | porsche | légendaire | ultra rare | 56 |
@@ -706,6 +713,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Porsche Cayenne Coupé | porsche-maj | commune | peu commune | 28 |
 | Porsche Macan II | porsche-maj | commune | rare | 31 |
 | Porsche P1 | porsche-maj | commune | peu commune | 27 |
+| Porsche Type 12 | porsche-maj | ultra rare | rare | 34 |
 | Porsche Type 754 T7 | porsche-maj | légendaire | ultra rare | 47 |
 | Renault Fuego | renault | peu commune | rare | 35 |
 | Renault Kadjar | renault | commune | rare | 32 |
