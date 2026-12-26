@@ -830,16 +830,16 @@ if (!ADMIN) {
     syncEnCours = true;
     try {
       if (lire('bolidex-reinit-attente', false)) {
-        ecrire('bolidex-reinit-vu', await SERVEUR.reinitialiser()); ecrire('bolidex-reinit-attente', false);
+        await SERVEUR.reinitialiser(); ecrire('bolidex-reinit-attente', false); ecrire('bolidex-serveur-cartes', []);
       }
-      const profil = await SERVEUR.monProfil();
-      if (profil && profil.reinit_le && profil.reinit_le !== lire('bolidex-reinit-vu', null)) {
-        ecrire('bolidex-reinit-vu', profil.reinit_le); viderTelephone();
-      }
-      if (COLL.size) await SERVEUR.envoyerCollectionTest([...COLL]);
+      // Un seul aller-retour (connexion faible) : on n'envoie que les cartes que le serveur n'a pas encore,
+      // il renvoie toute la collection du compte. (Claude, IA, 27/12/2026)
+      const connues = new Set(lire('bolidex-serveur-cartes', []));
+      const r = await SERVEUR.synchroniser([...COLL].filter(id => !connues.has(id)));
+      ecrire('bolidex-serveur-cartes', r.cartes); ecrire('bolidex-pseudo', r.pseudo);
       const ids = new Set(CARS.map(c => c.id));
       let neuves = 0;
-      (await SERVEUR.mesCartes()).forEach(id => { if (ids.has(id) && !COLL.has(id)) { COLL.add(id); neuves++; } });
+      r.cartes.forEach(id => { if (ids.has(id) && !COLL.has(id)) { COLL.add(id); neuves++; } });
       if (neuves) { saveColl(); majGal(); majBrands(); majCats(); render(); }
       ecrire('bolidex-sync', Date.now());
     } catch (e) {
@@ -861,13 +861,13 @@ if (!ADMIN) {
   }
   // Oublie le compte sur cet appareil : la collection appartient au compte, elle quitte le téléphone.
   const oublier = () => {
-    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-reinit-vu'].forEach(k => ecrire(k, k === 'bolidex-sync' ? 0 : null));
+    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-serveur-cartes'].forEach(k => ecrire(k, k === 'bolidex-sync' ? 0 : null));
     ecrire('bolidex-reinit-attente', false); viderTelephone(); majCompte();
   };
   // Un seul appareil à la fois (décision d'Isaac, 27/12/2026) : si le compte a été ouvert ailleurs,
   // cet appareil est déconnecté et le dit au joueur. (Claude, IA)
   async function chasse(code) {
-    await SERVEUR.deconnecter(); oublier(); demanderConnexion();
+    SERVEUR.deconnecter(); oublier(); demanderConnexion();
     $('cx-err').textContent = code === 'autre_appareil'
       ? 'Ton compte a été ouvert sur un autre appareil : tu as été déconnecté ici. Reconnecte-toi pour reprendre la main.'
       : 'Ta connexion a expiré. Reconnecte-toi.';
@@ -890,7 +890,7 @@ if (!ADMIN) {
     await SERVEUR.prendreLaMain();
     // Le compte fait foi : la collection du téléphone est remplacée par celle du compte.
     oublier();
-    ecrire('bolidex-pseudo', profil.pseudo); ecrire('bolidex-reinit-vu', profil.reinit_le || null);
+    ecrire('bolidex-pseudo', profil.pseudo);
     entrer();
   }
   const soumettre = (n, action) => $('cx-' + n).addEventListener('submit', async e => {
@@ -919,17 +919,22 @@ if (!ADMIN) {
       try { pseudo = await SERVEUR.choisirPseudo($('cx-pseudo').value); } // un nouveau compte prend la main tout seul
       catch (e) { if (e.code !== 'pseudo_deja_choisi') throw e; pseudo = (await SERVEUR.monProfil()).pseudo; } // 1er essai arrivé, réponse perdue
       // Nouveau compte : les cartes déjà sur ce téléphone partent sur le compte (essai de l'étape 1).
-      ecrire('bolidex-pseudo', pseudo); ecrire('bolidex-reinit-vu', null); entrer();
+      ecrire('bolidex-pseudo', pseudo); entrer();
     });
     soumettre(4, async () => prendreLaMain(await SERVEUR.monProfil()));
     soumettre(5, async () => { etapeCx(5); await apresCode(); });
     $('cx-autre').addEventListener('click', () => etapeCx(1));
-    $('cx-annuler').addEventListener('click', async () => { await SERVEUR.deconnecter(); etapeCx(1); });
+    $('cx-annuler').addEventListener('click', () => { SERVEUR.deconnecter(); etapeCx(1); });
     $('deconnexion').addEventListener('click', () => confirmer(
       'Te déconnecter ? Ta collection reste sur ton compte, mais elle sera retirée de cet appareil. Tu la retrouveras en te reconnectant.',
       async () => {
-        await synchroniser(); // dernières cartes envoyées avant de partir
-        await SERVEUR.deconnecter(); oublier(); demanderConnexion();
+        // L'écran de connexion s'affiche tout de suite ; les dernières cartes partent en arrière-plan,
+        // puis l'appareil oublie le compte. (Avant, le joueur attendait le serveur : très lent en 4G faible.)
+        demanderConnexion(); $('cx-1').querySelectorAll('button,input').forEach(el => { el.disabled = true; });
+        $('cx-err').textContent = 'Déconnexion…';
+        try { await Promise.race([synchroniser(), new Promise(r => setTimeout(r, 8e3))]); } catch (e) {}
+        SERVEUR.deconnecter(); oublier(); demanderConnexion();
+        $('cx-1').querySelectorAll('button,input').forEach(el => { el.disabled = false; });
       }));
     $('suppr-compte').addEventListener('click', () => confirmer(
       `Supprimer ton compte ? Ton pseudo et <b>toutes tes cartes</b> (${COLL.size}) seront effacés, sur le serveur et sur cet appareil. <b>C'est définitif.</b>`,
