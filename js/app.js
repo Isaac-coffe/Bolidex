@@ -458,6 +458,7 @@ if (!ADMIN) {
 <section class="page" id="p-paquets" hidden><div class="pile" id="pile"></div><p class="minuteur" id="minuteur"></p></section>
 <section class="page" id="p-param" hidden><h2 class="pg-t">Paramètres</h2>
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
+<div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
 <label class="verrou"><input type="checkbox" id="verrou" checked> Verrouiller la réinitialisation</label>
 <button class="danger" id="reinit" disabled>Réinitialiser</button></div>
@@ -466,6 +467,7 @@ if (!ADMIN) {
 <div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button></div>
 <div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div>
 <button class="t-q" data-t="quitter">Quitter le mode test</button></div></section>
+<section class="page" id="p-catalogue" hidden><button class="retour" id="cat-retour" type="button">← Paramètres</button><h2 class="pg-t">Catalogue</h2><p class="cat-tot" id="cat-tot"></p><div id="cat-liste"></div></section>
 <nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
@@ -475,10 +477,11 @@ if (!ADMIN) {
   let page = 'bolidex', tick = 0;
   const aller = p => {
     page = p;
-    document.querySelectorAll('.nav-bas button').forEach(b => b.toggleAttribute('aria-current', b.dataset.p === p));
+    document.querySelectorAll('.nav-bas button').forEach(b => b.toggleAttribute('aria-current', b.dataset.p === (p === 'catalogue' ? 'param' : p)));
     document.body.dataset.page = p;
     majStock(); $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
-    $('p-paquets').hidden = p !== 'paquets'; $('p-param').hidden = p !== 'param';
+    $('p-paquets').hidden = p !== 'paquets'; $('p-param').hidden = p !== 'param'; $('p-catalogue').hidden = p !== 'catalogue';
+    if (p === 'catalogue') dessineCatalogue();
     clearInterval(tick);
     if (p === 'paquets') { dessinePile(); tick = setInterval(dessinePile, 1000); }
     scrollTo(0, 0);
@@ -683,6 +686,29 @@ if (!ADMIN) {
       saveStock(); aller('paquets');
     });
   }
+
+  // ----- Catalogue des cartes (idée d'Isaac, Claude IA, 26/12/2026) : toutes les cartes publiées, rangées par
+  // pays puis par marque, dans l'ordre des années. Les cartes pas encore gagnées restent lisibles mais grisées,
+  // sans leur rareté (pour garder la surprise du paquet).
+  function dessineCatalogue() {
+    const pub = CARS.filter(c => c.validee), a = (x, y) => x.localeCompare(y, 'fr');
+    const parPays = {};
+    pub.forEach(c => { ((parPays[c.pays] ||= {})[c.marque] ||= []).push(c); });
+    const eu = l => l.filter(c => COLL.has(c.id)).length;
+    $('cat-tot').innerHTML = `Tu as <b>${eu(pub)}</b> carte${eu(pub) > 1 ? 's' : ''} sur ${pub.length}.`;
+    $('cat-liste').innerHTML = Object.keys(parPays).sort(a).map(p => {
+      const ms = parPays[p], tout = Object.values(ms).flat();
+      return `<section class="cat-pays"><h3>${flag(p)}<span>${esc(p)}</span><small>${eu(tout)} / ${tout.length}</small></h3>`
+        + Object.keys(ms).sort(a).map(m => {
+          const l = ms[m].sort((x, y) => (x.debut || 9999) - (y.debut || 9999) || a(x.nom, y.nom));
+          return `<h4>${brandLogo(m)}<span>${esc(m)}</span><small>${eu(l)} / ${l.length}</small></h4><ul>`
+            + l.map(c => { const ok = COLL.has(c.id); return `<li class="${ok ? 'eue' : 'manque'}"><span class="cat-nom">${esc(c.nom)}</span><span class="cat-an">${!c.debut ? '' : c.fin === '' ? c.debut : years(c)}</span>${ok ? `<span class="cat-r" style="color:${RAR[c.rar].chip}">${RCODE[c.rar]}</span>` : '<span class="cat-r"></span>'}</li>`; }).join('')
+            + '</ul>';
+        }).join('') + '</section>';
+    }).join('');
+  }
+  $('cat-ouvrir').addEventListener('click', () => aller('catalogue'));
+  $('cat-retour').addEventListener('click', () => aller('param'));
 
   // ----- Paramètres : réinitialisation verrouillée + confirmation -----
   $('verrou').addEventListener('change', e => { $('reinit').disabled = e.target.checked; });
