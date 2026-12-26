@@ -23,3 +23,9 @@ Deux valeurs qui diffèrent d'une seule unité (par exemple 135 et 136 Nm, ou 16
 Pour le 0 à 100 km/h, la tolérance est d'un dixième de seconde (par exemple 10,0 contre 10,1 s) ; au-delà, les valeurs ne concordent pas (Isaac, 25/12/2026 ; écrit par Claude, IA).
 
 Fourchettes des voitures vendues en plusieurs versions : une fourchette est gardée si un site sérieux donne une fourchette proche, à quelques unités près sur chaque bout (au plus 3 ch, 3 Nm, 3 km/h ou 3 kg ; 0,3 s pour le 0 à 100 ; 0,05 l pour la cylindrée). Sinon on garde seulement le bout confirmé, ou on vide la case (Isaac, 25/12/2026 ; écrit par Claude, IA).
+
+## Report dans les cartes (Claude, IA, 26/12/2026)
+
+`en-cours-catalogue.json` a été reporté le 25/12/2026, `en-cours-maj.json` le 26/12/2026, avec
+`scripts/appliquer_verification.py` (argument `maj` pour les nouvelles cartes). Journaux :
+`data/confirmations/manuel-catalogue.json` et `data/confirmations/manuel-maj.json`.

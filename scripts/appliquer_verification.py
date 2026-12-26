@@ -1,7 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Reporte dans data/cartes.json la vérification des anciennes séries.
+"""Reporte dans data/cartes.json la vérification à la main des cartes.
 
 Écrit par Claude (IA) le 25/12/2026, à la demande d'Isaac Coffe.
+Étendu par Claude (IA) le 26/12/2026 aux nouvelles cartes (listes « -maj ») :
+  python3 scripts/appliquer_verification.py          → anciennes séries (comme avant)
+  python3 scripts/appliquer_verification.py maj      → nouvelles cartes
+Pour les nouvelles cartes, seul data/verification/en-cours-maj.json est lu (pas de
+règle automatique), et le journal est data/confirmations/manuel-maj.json.
 
 Deux fichiers sont lus :
   - data/verification/en-cours-catalogue.json : la vérification à la main
@@ -21,7 +26,7 @@ Ce que fait le script :
   - chaque changement est expliqué dans le doute de la carte (« Recoupement du
     25/12/2026 (Claude, IA) : … ») et dans le journal
     data/confirmations/manuel-catalogue.json.
-Il ne touche ni aux photos ni aux cartes de la mise à jour (« -maj »).
+Il ne touche pas aux photos, et chaque série ne touche que ses cartes.
 
 Le script peut être relancé après de nouvelles vérifications : les décisions
 déjà reportées (même carte, même champ, même décision, d'après le journal)
@@ -31,11 +36,22 @@ sont sautées, pour ne pas répéter les notes du doute.
 branche (règle d'Isaac : un seul robot qui écrit cartes.json à la fois).
 """
 import json
+import sys
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-DATE = "25/12/2026"
+DATES = {"catalogue": "25/12/2026", "maj": "26/12/2026"}
 ENTIERS = {"prod"}
+
+
+def case_vide(champ, ancienne):
+    """Claude (IA), 26/12/2026 : case vide au format du champ ([] pour les chiffres,
+    None pour la production, texte vide pour un texte comme la boîte)."""
+    if champ in ENTIERS:
+        return None
+    if isinstance(ancienne, str):
+        return ""
+    return []
 
 
 def valeur_propre(champ, v):
@@ -47,11 +63,16 @@ def valeur_propre(champ, v):
     return v
 
 
-def main():
+def main(serie="catalogue"):
+    if serie not in DATES:
+        sys.exit("série inconnue : " + serie + " (catalogue ou maj)")
+    DATE = DATES[serie]
     cartes = json.loads((RACINE / "data/cartes.json").read_text(encoding="utf-8"))
     par_id = {c["id"]: c for c in cartes}
-    manuel = json.loads((RACINE / "data/verification/en-cours-catalogue.json").read_text(encoding="utf-8"))
-    auto = json.loads((RACINE / "data/verification/auto-catalogue.json").read_text(encoding="utf-8"))
+    manuel = json.loads((RACINE / f"data/verification/en-cours-{serie}.json").read_text(encoding="utf-8"))
+    # Claude (IA), 26/12/2026 : les règles automatiques ne concernent que les anciennes séries.
+    auto = (json.loads((RACINE / "data/verification/auto-catalogue.json").read_text(encoding="utf-8"))
+            if serie == "catalogue" else {})
 
     decisions = {}
     for cid, champs in auto.items():
@@ -69,7 +90,7 @@ def main():
         for champ, d in champs.items():
             decisions[(cid, champ)] = dict(d, auto=False)
 
-    chemin_journal = RACINE / "data/confirmations/manuel-catalogue.json"
+    chemin_journal = RACINE / f"data/confirmations/manuel-{serie}.json"
     journal = json.loads(chemin_journal.read_text(encoding="utf-8")) if chemin_journal.exists() else {}
     compte, absentes = {"corrigé": 0, "confirmé": 0, "gardé": 0, "ignoré": 0, "déjà reporté": 0}, []
     notes = {}
@@ -78,7 +99,8 @@ def main():
         if c is None:
             absentes.append(cid)
             continue
-        if str(c.get("liste", "")).endswith("-maj"):
+        # Claude (IA), 26/12/2026 : chaque série ne touche que ses propres cartes.
+        if str(c.get("liste", "")).endswith("-maj") != (serie == "maj"):
             continue
         v = d["v"]
         deja = journal.get(cid, {}).get(champ)
@@ -109,7 +131,7 @@ def main():
             else:
                 verdict = "corrigé"
                 # Claude (IA), 25/12/2026 : case vide au format des cartes ([] pour les chiffres)
-                c[champ] = [] if champ != "prod" else None
+                c[champ] = case_vide(champ, ancienne)
                 c.get("sources", {}).pop(champ, None)
                 notes.setdefault(cid, []).append(f"{champ} {ancienne} retiré ({d.get('note', '')})")
         else:
@@ -141,4 +163,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1] if len(sys.argv) > 1 else "catalogue")
