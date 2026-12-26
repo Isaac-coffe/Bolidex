@@ -1660,5 +1660,145 @@
    "url": "https://www.ultimatecarpage.com/txt/157/2/Ferrari-312-T.html",
    "note": "recherche faite : 7 châssis pour la seule 312 T (Ultimatecarpage), pas de total pour toute la famille T à T5 : case laissée vide"
   }
+ },
+ "fi-bravo": {
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/de/fiat-bravo-182-generation-1618",
+   "note": "recherche faite : 8 à 13,9 s chez Auto-Data, mais aucun chiffre pour la version la moins puissante de la carte et pas de seconde source : case laissée vide"
+  }
+ },
+ "it-a112": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche3450-autobianchi-a-112-abarth.htm",
+   "note": "recherche faite : Abarth 70 ch à 85 Nm (ZePerfs, Cars-Data) contre 87 Nm (ADAC), rien pour les versions de base : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://cars-data.com/en/autobianchi/a112/1980/abarth--41851",
+   "note": "recherche faite : Abarth à 11,8 s (Cars-Data) contre 13,6 s (Cars-Data, version Lancia) : ne concordent pas, case laissée vide"
+  }
+ },
+ "cit-visa1000pistes": {
+  "acc": {
+   "v": [
+    10.4
+   ],
+   "url": "https://www.automobile-sportive.com/guide/citroen/visa1000pistes.php",
+   "note": "10,4 s (version de série 112 ch) : Automobile-Sportive et Autotitre concordent ; aucun chiffre pour l'Évolution 145 ch",
+   "url2": "https://www.autotitre.com/fiche-technique/Citro%C3%ABn/Visa/1000_pistes/1984-1985"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/car-specs/Citroen/65/Citroen-Visa-1000-PISTES-Evolution.html",
+   "note": "recherche faite : 131 Nm pour la 112 ch (Automobile-Sportive, Ultimate Specs) mais 150 Nm pour l'Évolution chez Ultimate Specs seulement : plage non confirmée, case laissée vide"
+  }
+ },
+ "cit-visagti": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.automobile-sportive.com/guide/citroen/visagti.php",
+   "note": "recherche faite : chiffres divergents (105 ch : 132 à 137 Nm ; 115 ch : 130 ou 133 Nm) : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.automobile-sportive.com/guide/citroen/visagti.php",
+   "note": "recherche faite : 9,1 s pour la 105 ch (Autotitre, Auto-Data, Ultimate Specs) mais 8,8 s pour la 115 ch chez Automobile-Sportive seulement : plage non confirmée, case laissée vide"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche1376-citroen-visa-gti.htm",
+   "note": "recherche faite : aucun nombre de Visa GTi construites trouvé : case laissée vide"
+  }
+ },
+ "cit-visa": {
+  "prod": {
+   "v": [
+    1254390
+   ],
+   "url": "https://www.classicandsportscar.com/node/39528",
+   "note": "1 254 390 exemplaires : Classic & Sports Car, et Citromuseum (1 254 000, arrondi) concordent ; doute : Techno-Science donne 1 291 837",
+   "url2": "https://www.citromuseum.com/1/visite/guided-visit-youngtimer/visa-bicylindres-of-1988-6873-km/"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.autotitre.com/fiche-technique/Citro%C3%ABn/Visa/-",
+   "note": "recherche faite : bas de gamme à 5,0 mkg (Autotitre seul), haut de gamme divergent : plage non confirmée, case laissée vide"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.autotitre.com/fiche-technique/Citro%C3%ABn/Visa/-",
+   "note": "recherche faite : 125 km/h pour la bicylindre chez Autotitre seulement : plage non confirmée, case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.autotitre.com/fiche-technique/Citro%C3%ABn/Visa/-",
+   "note": "recherche faite : 26,2 s pour la bicylindre chez Autotitre seulement : plage non confirmée, case laissée vide"
+  }
+ },
+ "bug-type35": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/car-specs/Bugatti/22952/Bugatti-Type-35-C.html",
+   "note": "recherche faite : aucun couple publié : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/car-specs/Bugatti/27194/Bugatti-Type-35-.html",
+   "note": "recherche faite : aucun 0 à 100 publié : case laissée vide"
+  }
+ },
+ "fr-oreca07": {
+  "couple": {
+   "v": [
+    555
+   ],
+   "url": "https://www.ultimatecarpage.com//spec/7290/Oreca-07-Gibson.html",
+   "note": "555 Nm : Ultimatecarpage et W Racing Team concordent (LapMeta donne 442 Nm)",
+   "url2": "https://w-racingteam.com/about/car/detail/6/oreca-07"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://lapmeta.com/pt/model/341/oreca-07-lmp2",
+   "note": "recherche faite : 330 km/h chez LapMeta seulement : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://lapmeta.com/pt/model/341/oreca-07-lmp2",
+   "note": "recherche faite : seulement un 0 à 60 mph (LapMeta) : case laissée vide"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Oreca_07",
+   "note": "recherche faite : nombre de châssis construits non publié : case laissée vide"
+  }
+ },
+ "fr-cugnot": {
+  "poids": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Nicolas-Joseph_Cugnot",
+   "note": "recherche faite : 2,5 t à vide (en.wikipedia, repris mot pour mot par Grace's Guide) contre 2,8 t (fr.wikipedia) : case laissée vide"
+  },
+  "puissance": {
+   "v": "vide",
+   "url": "https://www.techno-science.net/fr/definitions/joseph-cugnot",
+   "note": "recherche faite : aucune puissance chiffrée trouvée : case laissée vide"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.techno-science.net/fr/definitions/joseph-cugnot",
+   "note": "recherche faite : aucun couple chiffré : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.techno-science.net/fr/definitions/joseph-cugnot",
+   "note": "recherche faite : sans objet, aucun chiffre : case laissée vide"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://artsandculture.google.com/asset/fardier-nicolas-joseph-cugnot/dAGnxUKvx5PGAQ?hl=en",
+   "note": "recherche faite : un petit prototype puis un fardier en grandeur réelle ; pas de chiffre sûr pour la carte : case laissée vide"
+  }
  }
 }
