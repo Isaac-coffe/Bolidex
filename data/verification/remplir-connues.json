@@ -2022,5 +2022,82 @@
    "url": "https://historicdb.fia.com/range/a310",
    "note": "recherche faite : nombre de voitures Groupe 4 construites non publié : case laissée vide"
   }
+ },
+ "ren-r5etech": {
+  "prod": {
+   "v": "vide",
+   "url": "https://www.electrive.com/2026/12/17/renault-increases-production-in-douai-to-1130-vehicles-per-day/",
+   "note": "recherche faite : modèle toujours produit (200 000 atteints fin 2026) : pas de total final, case laissée vide"
+  }
+ },
+ "pg-2082": {
+  "prod": {
+   "v": "vide",
+   "url": "https://en.wikipedia.org/wiki/Stellantis_Trnava_Plant",
+   "note": "recherche faite : modèle toujours produit, aucun total publié : case laissée vide"
+  }
+ },
+ "pg-2081": {
+  "prod": {
+   "v": "vide",
+   "url": "https://www.media.stellantis.com/em-en/peugeot/press/peugeot-produces-its-300-000th-208",
+   "note": "recherche faite : 2 750 000 seulement chez fr.wikipedia (copie Areq) ; Peugeot ne publie que le cap des 300 000 : case laissée vide"
+  }
+ },
+ "pg-3082": {
+  "prod": {
+   "v": [
+    1380000
+   ],
+   "url": "https://www.largus.fr/actualite-automobile/economie/37",
+   "note": "1,38 million d'exemplaires : L'argus et Station Haxo concordent",
+   "url2": "https://www.stationhaxo.fr/?p=4878"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://cararac.com/torque/peugeot/308.html",
+   "note": "recherche faite : bas de gamme à 205 Nm (ZePerfs, Cararac, Auto-Data) mais le haut dépend des diesels (jusqu'à 400 Nm pour le 2.0 BlueHDi 180) : haut de plage non confirmé, case laissée vide"
+  }
+ },
+ "pg-309": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche1730-peugeot-309-sx.htm",
+   "note": "recherche faite : aucune valeur sûre pour le bas de gamme : plage non confirmée, case laissée vide"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://auto.ru/catalog/cars/peugeot/309/specifications/",
+   "note": "recherche faite : 835 à 1 000 kg chez Auto.ru seulement : case laissée vide"
+  }
+ },
+ "pg-403": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.autotitre.com/fiche-technique/Peugeot/403/Diesel/1960-1967",
+   "note": "recherche faite : aucun couple publié trouvé : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.autotitre.com/fiche-technique/Peugeot/403/Diesel/1960-1967",
+   "note": "recherche faite : aucun 0 à 100 publié : case laissée vide"
+  }
+ },
+ "cit-ami8": {
+  "prod": {
+   "v": "vide",
+   "url": "https://all-andorra.com/citroen-ami-super-from-1975/",
+   "note": "recherche faite : « environ 722 000 » chez All-Andorra seulement ; les autres sources ne donnent que le total Ami 6 + Ami 8 (1 840 396) : case laissée vide"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Citroen/M15978/Ami-8-Break",
+   "note": "recherche faite : aucun couple confirmé par deux sources : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/fr/car-specs/Citroen/M15978/Ami-8-Break",
+   "note": "recherche faite : aucun 0 à 100 publié : case laissée vide"
+  }
  }
 }
