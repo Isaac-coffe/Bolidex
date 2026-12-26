@@ -61,7 +61,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | peu commune | 25 % | 25 % | 27 % |
 | commune | 40 % | 33 % | 25 % |
 
-## Cartes qui changeraient : 718 (441 montent, 277 descendent)
+## Cartes qui changeraient : 717 (440 montent, 277 descendent)
 
 | Carte | Série | Version 1 | Version 2 | Note |
 | --- | --- | --- | --- | --- |
@@ -383,7 +383,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Rondeau M379 | france | légendaire | ultra rare | 50 |
 | Salmson Salmson GP | france | peu commune | rare | 36 |
 | Gardner-Serpollet Œuf de Pâques | france | légendaire | rare | 40 |
-| Talbot Sunbeam Lotus | france | rare | ultra rare | 43 |
 | Talbot Tagora | france | peu commune | rare | 30 |
 | Talbot-Lago T26 C | france | légendaire | ultra rare | 41 |
 | Venturi 400 GT | france | légendaire | ultra rare | 48 |

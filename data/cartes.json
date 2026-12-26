@@ -12021,7 +12021,7 @@
     "poids": [
       1100
     ],
-    "prod": 28701,
+    "prod": "",
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "4 cylindres 1,8 L turbo",
@@ -12033,9 +12033,9 @@
       "langues": 17,
       "vuesAn": 269787,
       "vues12m": 30009,
-      "score": 36.2,
-      "detail": "production connue, article partagé par 3 cartes",
-      "note_v2": 35.9
+      "score": 53.5,
+      "detail": "production estimée (type), article partagé par 3 cartes",
+      "note_v2": 43.3
     },
     "wiki_fr": "Alpine A110 (2017)",
     "wiki_en": "Alpine A110 (2017)",
@@ -12060,7 +12060,6 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "acc": "https://fr.wikipedia.org/wiki/Alpine_A110_(2017)",
-      "prod": "https://it.wikipedia.org/wiki/Alpine_A110_(2017)",
       "puissance.recoupement": "https://www.renaultgroup.com/en/magazine/our-group-news/alpine-a110-rally-a-new-a110-built-to-compete/"
     },
     "logo_texte": "images/logos/alpine-texte.png",
@@ -12069,7 +12068,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png"
     },
-    "rar_algo": "rare",
+    "rar_algo": "ultra",
     "image": "images/voitures/alpine/alp-a110rally.jpg",
     "credit_image": {
       "auteur": "Miloslav Rejha",
@@ -12090,7 +12089,8 @@
     },
     "logo_manuel": true,
     "photo_validee": true,
-    "validee": true
+    "validee": true,
+    "doute": "Corrigé le 26/12/2026 (Claude, IA, vérification demandée par Isaac) : prod 28701 retirée (c'était la production de l'A110 de route) ; nombre d'A110 Rally construites par Signatech introuvable dans les sources, case laissée vide."
   },
   {
     "id": "alp-a480",
@@ -58338,7 +58338,7 @@
       818,
       960
     ],
-    "prod": 200000,
+    "prod": 2308,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 2,2 L Lotus",
@@ -58368,17 +58368,18 @@
       "poids": "https://en.wikipedia.org/wiki/Chrysler_Sunbeam",
       "fin": "https://fr.wikipedia.org/wiki/Chrysler_Sunbeam",
       "couple": "https://fr.wikipedia.org/wiki/Chrysler_Sunbeam",
-      "prod": "https://fr.wikipedia.org/wiki/Chrysler_Sunbeam",
+      "prod": "https://lotusdriversguide.com/Genealogy/Sunbeam.php",
       "vmax": "https://fr.wikipedia.org/wiki/Chrysler_Sunbeam",
-      "puissance.recoupement": "https://zeperfs.com/fiche1823-talbot-sunbeam-lotus.htm"
+      "puissance.recoupement": "https://zeperfs.com/fiche1823-talbot-sunbeam-lotus.htm",
+      "prod.recoupement": "https://retrocaricons.com/article/Lotus_Talbot_Sunbeam_36"
     },
     "scoreRarete": {
       "langues": 15,
       "vuesAn": 55208,
       "vues12m": 628,
-      "score": 44.7,
+      "score": 56.1,
       "detail": "production connue, article propre",
-      "note_v2": 43.0
+      "note_v2": 47.9
     },
     "credit_image": {
       "auteur": "Charles01",
@@ -58390,8 +58391,8 @@
     "empreinte_photo": "c0e0cf7b68547419",
     "photo_preparee": "Chrysler Sunbeam back on the shelf in Glasgow.JPG",
     "note_photo": 94,
-    "rar_algo": "rare",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [8.3] retiré (8,3 s : aucune fiche de la Sunbeam Lotus trouvée : case vidée)."
+    "rar_algo": "ultra",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [8.3] retiré (8,3 s : aucune fiche de la Sunbeam Lotus trouvée : case vidée). Corrigé le 26/12/2026 (Claude, IA, vérification demandée par Isaac) : prod 200000 → 2308 (le chiffre précédent était celui de la Sunbeam de série ; 2308 dont 10 voitures d'usine, Lotus annonce « plus de 2300 »)."
   },
   {
     "id": "fr-horizon",

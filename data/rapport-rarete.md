@@ -3,8 +3,8 @@
 | Niveau | Cartes | Part | Repère |
 | --- | --- | --- | --- |
 | légendaire | 184 | 8 % | 6 % |
-| ultra rare | 274 | 12 % | 12 % |
-| rare | 520 | 22 % | 20 % |
+| ultra rare | 275 | 12 % | 12 % |
+| rare | 519 | 22 % | 20 % |
 | peu commune | 590 | 25 % | 27 % |
 | commune | 778 | 33 % | 35 % |
 
@@ -26,7 +26,7 @@
 | ferrari-maj | 12 | 46 | 43 | 1 | 1 |
 | fiat | 3 | 3 | 10 | 43 | 13 |
 | fiat-maj | 0 | 1 | 13 | 44 | 66 |
-| france | 10 | 11 | 16 | 18 | 5 |
+| france | 10 | 12 | 15 | 18 | 5 |
 | france-maj | 1 | 6 | 38 | 57 | 172 |
 | italie | 10 | 8 | 14 | 11 | 4 |
 | italie-maj | 2 | 30 | 49 | 61 | 62 |
@@ -94,7 +94,7 @@
 | A110 GT4 | rare | peu commune | Version 2+2 méconnue, mais rare. |
 | A110 | peu commune | rare | Renaissance d'Alpine saluée dans le monde entier, ligne d'icône ; jamais croisée tous les jours. |
 | A110 R | peu commune | peu commune | Version extrême de l'A110, petite série. |
-| A110 Rally | rare | peu commune | Version rallye client récente, palmarès modeste. |
+| A110 Rally | ultra rare | peu commune | Version rallye client récente, palmarès modeste. |
 | A220 | légendaire | peu commune | Programme V8 sans grand succès. |
 | A310 | rare | peu commune | Modèle de série 4 cylindres sans palmarès marquant. |
 | A310 V6 Groupe 4 | ultra rare | rare | Championne de France des rallyes 1977, mais pas de titre mondial. |
