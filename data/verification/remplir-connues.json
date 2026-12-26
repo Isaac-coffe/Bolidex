@@ -356,6 +356,26 @@
    "url": "https://en.wikipedia.org/wiki/Fiat_Punto",
    "note": "3,429 millions : en.wikipedia ; Stellantis Heritage donne environ 3 400 000 (arrondi concordant)",
    "url2": "https://www.media.stellantis.com/em-en/heritage-hub-italy/press/heritage-celebrates-the-30th-anniversary-of-the-legendary-fiat-punto"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://auto-data.net/en/fiat-punto-i-176-1.1-55hp-6997",
+   "note": "recherche faite : la Punto I va de 54 à 136 ch (85 à 208 Nm), mais la carte va jusqu'à 180 ch et 2018 : versions à vérifier, case laissée vide"
+  },
+  "vmax": {
+   "v": "vide",
+   "url": "https://www.encycarpedia.com/fiat/93-punto",
+   "note": "recherche faite : 150 à 205 km/h pour la Punto I, mais la carte couvre aussi des versions plus récentes jusqu'à 180 ch : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.encycarpedia.com/fiat/93-punto",
+   "note": "recherche faite : 7,9 à 17,5 s pour la Punto I seulement, carte plus large : case laissée vide"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://www.encycarpedia.com/fiat/93-punto",
+   "note": "recherche faite : 840 à 1 143 kg pour la Punto I seulement, carte plus large : case laissée vide"
   }
  },
  "la-stratos": {
@@ -1896,6 +1916,20 @@
    "v": "vide",
    "url": "https://fr.motor1.com/news/497380/renault-9-11-histoire-succes/",
    "note": "recherche faite : seuls des totaux R9 + R11 ensemble ; environ 1,8 million pour la seule R11 chez Motor1 Italie seulement : case laissée vide"
+  },
+  "acc": {
+   "v": [
+    8.5,
+    21.4
+   ],
+   "url": "https://www.autoevolution.com/cars/renault-11-3-door-1983.html",
+   "note": "8,5 s (Turbo 115 ch) à 21,4 s (1.1 de 48 ch) : Autoevolution et Cars-Data (21,4 s), automobile-sportive et Encycarpedia (8,5 s) concordent",
+   "url2": "https://www.automobile-sportive.com/guide/renault/r11turbo.php"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://cars-data.com/en/renault/11/1983-hatchback-6832/engines",
+   "note": "recherche faite : 165 Nm (Turbo 115 ch) confirmé, mais 80 Nm (1.1) chez Cars-Data seulement : case laissée vide"
   }
  },
  "ren-r18": {
@@ -2066,6 +2100,20 @@
    "v": "vide",
    "url": "https://www.media.stellantis.com/em-en/peugeot/press/peugeot-produces-its-300-000th-208",
    "note": "recherche faite : 2 750 000 seulement chez fr.wikipedia (copie Areq) ; Peugeot ne publie que le cap des 300 000 : case laissée vide"
+  },
+  "couple": {
+   "v": [
+    95,
+    300
+   ],
+   "url": "https://www.caradisiac.com/Quelle-motorisation-choisir-90976.htm",
+   "note": "95 Nm (1.0 VTi 68 ch) à 300 Nm (GTi 208 ch) : Caradisiac et L'argus (95 Nm), AutoScout24, Encycarpedia et Motor1 (300 Nm) concordent",
+   "url2": "https://fr.motor1.com/reviews/98820/essai-peugeot-208-gti-by-peugeot-sport-en-cours/"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.caradisiac.com/Quelle-motorisation-choisir-90976.htm",
+   "note": "recherche faite : 6,5 s (GTi 208) confirmé, mais la version la plus lente (82 ch ETG, 14,5 s) n'a qu'une source : case laissée vide"
   }
  },
  "pg-3082": {
@@ -2366,6 +2414,71 @@
    "v": "vide",
    "url": "https://vans.honestjohn.co.uk/fiat/scudo/2007/",
    "note": "recherche faite : aucun total de production publié : case laissée vide"
+  }
+ },
+ "pg-206": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche14583-peugeot-206-1-1.htm",
+   "note": "recherche faite : 91 Nm pour la 1.1 (Zeperfs, Auto-Data), mais la borne haute (GTi 180) n'a pas été trouvée : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/peugeot-206-1.1i-60hp-5247",
+   "note": "recherche faite : 15,2 s pour la 1.1, mais la borne basse (GTi 180) n'a pas été trouvée : case laissée vide"
+  },
+  "poids": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche14583-peugeot-206-1-1.htm",
+   "note": "recherche faite : 910 kg (Zeperfs) contre 985 kg (Encycarpedia) pour la 1.1, et borne haute non trouvée : case laissée vide"
+  }
+ },
+ "pg-205": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche279-peugeot-205-gti-1-9.htm",
+   "note": "recherche faite : 164 Nm (Zeperfs) contre 175 Nm (Auto-Data) pour la GTI 1.9, et 1.0 non chiffrée : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-motor-und-sport.de/test/peugeot-205-gti-1-9/technische-daten/",
+   "note": "recherche faite : 7,8 à 8,8 s pour la GTI 1.9 selon les sources, 1.0 non chiffrée : case laissée vide"
+  }
+ },
+ "pg-405": {
+  "couple": {
+   "v": "vide",
+   "url": "https://cars-data.com/en/peugeot/405/1992-sedan/t-16--9204",
+   "note": "recherche faite : 288 Nm (Cars-Data) contre 324 Nm (Zeperfs, avec surpression) pour la T16, borne basse non trouvée : case laissée vide"
+  }
+ },
+ "fi-124": {
+  "couple": {
+   "v": "vide",
+   "url": "https://www.ultimatespecs.com/it/auto-caratteristiche-tecniche/Fiat/20613/Fiat-124-1200.html",
+   "note": "recherche faite : 87 Nm pour la 1200 (Ultimate Specs, Autoevolution), borne haute (95 ch) non trouvée : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://autoevolution.com/cars/fiat-124-saloon-1966.html",
+   "note": "recherche faite : 13,6 à 17,6 s selon les versions chez Autoevolution seulement : case laissée vide"
+  },
+  "prod": {
+   "v": "vide",
+   "url": "https://it.motor1.com/photos/924717/fiat-124-berlina-1966-1975/",
+   "note": "recherche faite : seulement « des millions d'exemplaires », aucun total : case laissée vide"
+  }
+ },
+ "pg-504": {
+  "couple": {
+   "v": "vide",
+   "url": "https://zeperfs.com/fiche3909-peugeot-504-ti.htm",
+   "note": "recherche faite : 140 Nm (1.8) et 167 Nm (Ti 104 ch) chez des sources isolées, bornes de la carte (70 à 110 ch) non confirmées : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/504/1generation-facelift-2/350283/",
+   "note": "recherche faite : 15,8 s pour la 1.8 (ADAC, Cars-Data), autres bornes non trouvées : case laissée vide"
   }
  }
 }
