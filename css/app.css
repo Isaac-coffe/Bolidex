@@ -496,3 +496,22 @@ header h1 .wordmark{width:min(220px,57vw)}
 .cat-pays h4{background:linear-gradient(90deg,rgba(42,34,16,.55),rgba(21,19,13,.3) 70%);border-color:rgba(90,74,36,.6);border-left-color:rgba(232,198,106,.8)}
 .cat-serie .chev{width:20px;height:20px;margin-left:2px}
 .cat-serie:not([open]) .chev{transform:rotate(-90deg)}
+/* Série secrète (Isaac, Claude IA, 26/12/2026) : noir « Batman ». */
+.cat-secrete h3{color:#e9d88a;border-bottom-color:#3a3c44}
+.cat-secrete li.inconnue .cat-nom{letter-spacing:.3em;color:#4b4f58}
+/* Découverte : noir total, « ??? » qui grésille, puis un projecteur sur la carte. */
+.nuit{position:fixed;inset:0;z-index:30;pointer-events:none}
+.nuit-noir{position:absolute;inset:0;background:#000;opacity:0;transition:opacity .6s ease-in}
+.nuit.on .nuit-noir{opacity:1}
+.nuit.spot .nuit-noir{opacity:0;transition:opacity 1.2s ease-out}
+.nuit-spot{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 46% 40% at 50% 50%,rgba(255,236,160,.10) 0%,rgba(255,236,160,.05) 55%,rgba(0,0,0,.94) 78%,#000 100%);transition:opacity .9s}
+.nuit.spot .nuit-spot{opacity:1}
+.nuit.fin .nuit-spot{opacity:0;transition-duration:.8s}
+.nuit-t{position:absolute;left:0;right:0;top:50%;margin:-40px 0 0;text-align:center;font:700 72px 'Space Grotesk',sans-serif;letter-spacing:.25em;color:#e9d88a;opacity:0;text-shadow:0 0 18px rgba(233,216,138,.6)}
+.nuit.grille .nuit-t{animation:grille 1.6s steps(1) forwards}
+@keyframes grille{0%{opacity:0}8%{opacity:1;transform:translateX(-3px)}12%{opacity:.2}18%{opacity:1;transform:translateX(4px) skewX(-8deg)}24%{opacity:.6;transform:none}40%{opacity:1}55%{opacity:.15}62%{opacity:1;transform:translateX(-2px)}80%{opacity:1}92%{opacity:.3}100%{opacity:0}}
+.pc.secret .voile{transition:opacity 1.6s ease-out}
+.pc.secret.devoile{box-shadow:0 0 0 1px #5a5d66,0 0 60px 14px rgba(255,236,160,.16);animation:sec-sort 1.6s cubic-bezier(.2,.8,.2,1)}
+@keyframes sec-sort{0%{transform:scale(.94);filter:brightness(.2)}100%{transform:none;filter:none}}
+.sec-annonce{position:absolute;left:0;right:0;bottom:-38px;margin:0;text-align:center;font:700 13px 'Space Grotesk',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#e9d88a;animation:apparait .8s ease-out}
+@keyframes apparait{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}

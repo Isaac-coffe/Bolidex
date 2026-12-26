@@ -4,7 +4,9 @@ const RAR = {
   peu: {n:'PEU COMMUNE', ord:2, frame:'linear-gradient(150deg,#f0c49a,#8a5a32 50%,#d29a66)', badge:'#d29a66', stroke:'#d29a66', chip:'#e3b386', chipB:'#5a3d24', glow:'#3a2a1e'},
   rare: {n:'RARE', ord:3, frame:'linear-gradient(150deg,#d6ecff,#3f78a8 50%,#8cc4ee)', badge:'#8cc4ee', stroke:'#8cc4ee', chip:'#a9d4f3', chipB:'#2b4a66', glow:'#1c2c40'},
   ultra: {n:'ULTRA RARE', ord:4, frame:'conic-gradient(from 200deg,#e8c66a,#fff3cf,#b98a2e,#ffe9a8,#8f6a1f,#e8c66a)', badge:'#e8c66a', stroke:'#e8c66a', chip:'#e8c66a', chipB:'#5a4a24', glow:'#3d3220', shine:1},
-  leg: {n:'LÉGENDAIRE', ord:5, frame:'conic-gradient(from 120deg,#5ee7ff,#a77bff,#ff6ad5,#ffd36a,#6affb0,#5ee7ff)', badge:'linear-gradient(90deg,#5ee7ff,#a77bff,#ff6ad5,#ffd36a)', stroke:'url(#iris)', chip:'#d1b8ff', chipB:'#4a3a7a', glow:'#2e2456', shine:1}
+  leg: {n:'LÉGENDAIRE', ord:5, frame:'conic-gradient(from 120deg,#5ee7ff,#a77bff,#ff6ad5,#ffd36a,#6affb0,#5ee7ff)', badge:'linear-gradient(90deg,#5ee7ff,#a77bff,#ff6ad5,#ffd36a)', stroke:'url(#iris)', chip:'#d1b8ff', chipB:'#4a3a7a', glow:'#2e2456', shine:1},
+  // Série secrète (Isaac, Claude IA, 26/12/2026) : noir « Batman », hors des filtres de rareté, jamais montrée avant d'être trouvée.
+  secret: {n:'???', ord:6, frame:'linear-gradient(150deg,#3a3c44,#070708 38%,#16171b 62%,#45474f)', badge:'linear-gradient(90deg,#050506,#24252b)', txt:'#e9d88a', stroke:'#5a5d66', chip:'#c9ccd4', chipB:'#2c2e35', glow:'#000', shine:1}
 };
 
 const SIL = {
@@ -17,7 +19,7 @@ const sil = k => `<svg viewBox="0 0 300 110" width="300" height="110" aria-hidde
 
 const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Formule 1', rallye:'Rallye', dunes:'Rallye-raid', concept:'Concepts et fiction', avantguerre:'Avant-guerre', electrique:'Électriques', records:'Records de vitesse', utilitaire:'Utilitaires', toutterrain:'Tout-terrain et 4x4', prestige:'Prestige et limousines'};
 // Le fond est choisi automatiquement à partir des données, par ordre de priorité.
-const fondDe = c => c.etiq.includes('concept') ? 'concept'
+const fondDe = c => c.rar === 'secret' ? 'carbone' : c.etiq.includes('concept') ? 'concept'
   : c.debut < 1946 || c.cat2 === 'Avant-guerre' ? 'avantguerre' // même limite que la catégorie Avant-guerre (Isaac, Claude IA, 26/12/2026)
   : c.course === 'GT/Endurance' || c.course === 'Endurance' ? 'carbone' : c.course === 'Formule 1' || c.course === 'Formule E' ? 'f1' : c.course === 'Rallye' ? 'rallye' : c.course === 'Rallye-raid' ? 'dunes'
   : c.energie === 'Électrique' ? 'electrique'
@@ -34,7 +36,7 @@ CARS.forEach(c => { c.fond = fondDe(c); c.marque = c.marque || 'Porsche'; c.pays
 const SERIES = {};
 // Les séries qui mélangent plusieurs marques portent le nom de leur pays, pas celui de la marque la plus
 // nombreuse (avant : « série Simca » pour toutes les autres marques françaises). (Isaac, Claude IA)
-const NOMS_SERIE = {france: 'France', italie: 'Italie'};
+const NOMS_SERIE = {france: 'France', italie: 'Italie', secrete: 'Secrète'};
 // Dans une liste multi-marques (France, Italie), une marque de 5 cartes ou plus forme sa propre série
 // (Simca, Matra…). (Isaac, Claude IA)
 const NB_LISTE = {};
@@ -101,8 +103,8 @@ if (ADMIN) {
 
 const fr = n => n.toLocaleString('fr-FR').replace(/\u202f/g, '\u00a0');
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-const years = c => c.fin === null ? `depuis ${c.debut}` : c.fin === c.debut ? `${c.debut}` : `${c.debut} – ${c.fin}`;
-const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135'], Monaco:['#ce1126','#fff'], 'États-Unis':['#b22234','#fff','#3c3b6e'], Japon:['#fff','#bc002d','#fff'], Chine:['#de2910','#ffde00','#de2910'], 'Royaume-Uni':['#012169','#fff','#c8102e'], 'Corée du Sud':['#fff','#cd2e3a','#0047a0'], 'Suède':['#006aa7','#fecc00','#006aa7']}; // Monaco ajouté par Claude (IA) pour Venturi ; autres pays pour les paquets par pays
+const years = c => c.fin === null ? `depuis ${c.debut}` : c.fin === c.debut || c.fin === '' ? `${c.debut}` : `${c.debut} – ${c.fin}`; // fin inconnue : l'année seule, plus « 2020 – » (Claude, IA)
+const FLAGS = {Allemagne:['#000','#d00','#ffce00'], Autriche:['#c8102e','#fff','#c8102e'], Italie:['#009246','#fff','#ce2b37'], France:['#0055a4','#fff','#ef4135'], Monaco:['#ce1126','#fff'], Slovaquie:['#fff','#0b4ea2','#ee1c25'], 'Pays-Bas':['#ae1c28','#fff','#21468b'], 'États-Unis':['#b22234','#fff','#3c3b6e'], Japon:['#fff','#bc002d','#fff'], Chine:['#de2910','#ffde00','#de2910'], 'Royaume-Uni':['#012169','#fff','#c8102e'], 'Corée du Sud':['#fff','#cd2e3a','#0047a0'], 'Suède':['#006aa7','#fecc00','#006aa7']}; // Monaco ajouté par Claude (IA) pour Venturi ; autres pays pour les paquets par pays
 const VERT = ['Italie', 'France'];
 const flag = p => FLAGS[p] ? `<div class="flag" style="${VERT.includes(p) ? 'flex-direction:row' : ''}">${FLAGS[p].map(x => `<i style="background:${x}"></i>`).join('')}</div>` : '';
 
@@ -172,7 +174,7 @@ const brandMark = (c, cls) => c.logo
 function recto(c) {
   const r = RAR[c.rar];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">${r.shine ? '<div class="shine"></div>' : ''}
-<div class="c"><div class="top"><span class="bdg" style="background:${r.badge}">${r.n}</span><span class="yrs">${years(c)}</span></div>
+<div class="c"><div class="top"><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span><span class="yrs">${years(c)}</span></div>
 <div class="photo" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.nom)}">` : sil(c.sil)}</div></div>
 <div><div class="brand">${brandMark(c, 'logo')}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
 <div class="name">${esc(c.nom)}</div><div class="chips">${chips(c)}</div></div>
@@ -183,7 +185,7 @@ function verso(c) {
   const r = RAR[c.rar];
   const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [c.cat, c.cat2, c.carro].filter(Boolean).join(' · ')]];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>${PIXB('wm')}
-<div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}">${r.n}</span></div>
+<div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span></div>
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
 ${c.histo ? `<p class="histo">${esc(c.histo)}</p>` : '<p class="histo" style="color:#8d95a3">Historique à venir.</p>'}
 ${c.info ? `<div class="info" style="border:1px solid ${r.chipB}"><b style="color:${r.chip}">INFO</b>${esc(c.info)}</div>` : ''}
@@ -198,7 +200,7 @@ function lienWiki(c) {
 function tile(c) {
   const r = RAR[c.rar], pw = bestOf(c, STATS[0]);
   return `<button class="tile" data-id="${c.id}" style="background:${r.frame}" aria-label="${esc(c.nom)}"><div class="tile-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">
-<div class="t-top"><span class="badge" style="background:${r.badge}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
+<div class="t-top"><span class="badge" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
 <div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async">` : sil(c.sil)}</div></div>
 <div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}<span class="t-mq">${esc(c.marque)}</span></div>
 <div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
@@ -353,7 +355,11 @@ function majStock() {
   }
   saveStock();
 }
-const POOL = (m = '') => CARS.filter(c => c.validee && !COLL.has(c.id) && (!m || c.marque === m));
+const POOL = (m = '') => CARS.filter(c => c.validee && c.rar !== 'secret' && !COLL.has(c.id) && (!m || c.marque === m));
+// Série secrète : environ 1 paquet sur 150 (n'importe lequel) cache une carte secrète pas encore trouvée,
+// à la place de la carte la moins rare. Rien ne l'annonce avant. (Isaac, Claude IA, 26/12/2026)
+const SECRET = {chance: 1 / 150};
+const SECRETES = () => CARS.filter(c => c.validee && c.rar === 'secret' && !COLL.has(c.id));
 // Paquet choisi (idée d'Isaac) : une fois par jour, le premier paquet propose 3 paquets de marque.
 // Seulement les grandes marques (au moins MARQUE_MIN cartes en jeu) où il reste au moins 5 cartes à gagner.
 // Les 3 marques du jour sont tirées au hasard et ne changent pas avant le lendemain.
@@ -432,6 +438,12 @@ function nouveauPaquet(marque = '', theme = '') {
     const l = pool.filter(c => c.rar === 'leg'); if (l.length) out[out.length - 1] = l[Math.floor(Math.random() * l.length)];
   }
   ecrire('bolidex-test-leg', false);
+  const sec = SECRETES();
+  if (out.length && sec.length && (Math.random() < SECRET.chance || lire('bolidex-test-secret', false))) {
+    out.sort((a, b) => RAR[a.rar].ord - RAR[b.rar].ord);
+    out[0] = sec[Math.floor(Math.random() * sec.length)];
+  }
+  ecrire('bolidex-test-secret', false);
   return out.sort((a, b) => RAR[a.rar].ord - RAR[b.rar].ord); // la plus rare à la fin, pour le suspense
 }
 
@@ -464,7 +476,7 @@ if (!ADMIN) {
 <button class="danger" id="reinit" disabled>Réinitialiser</button></div>
 <div class="reglage apropos"><h3>À propos</h3><p>Les fiches de Bolidex sont rédigées à partir de sources libres et publiques : Wikipédia, Wikidata et les documents des constructeurs. Toutes les photos sont sous licence libre ; leurs auteurs sont crédités au dos de chaque carte.</p><p>Le jeu Bolidex, son design et ses textes sont protégés par le droit d'auteur. © 2026 Bolidex. Les noms et logos des marques appartiennent à leurs propriétaires.</p></div>
 <div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Le test a sa propre collection, séparée de la vraie, effacée quand tu quittes le mode test.</p>
-<div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button></div>
+<div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button><button data-t="secret">Une carte secrète dans le prochain paquet</button></div>
 <div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div>
 <button class="t-q" data-t="quitter">Quitter le mode test</button></div></section>
 <section class="page" id="p-catalogue" hidden><button class="retour" id="cat-retour" type="button">← Paramètres</button><h2 class="pg-t">Catalogue</h2><p class="cat-tot" id="cat-tot"></p><div id="cat-liste"></div></section>
@@ -608,12 +620,27 @@ if (!ADMIN) {
     const apres = scene().querySelector(`.pc[data-i="${idx + 1}"] > div`);
     if (apres && !apres.innerHTML) apres.innerHTML = recto(tirage[idx + 1]);
     etape = 'carte';
+    if (c.rar === 'secret') return secrete(el);
     el.classList.add('dessus', 'devoile', c.rar);
     if (c.rar === 'leg') {
       el.insertAdjacentHTML('beforeend', '<div class="eclat"></div>');
       setTimeout(() => { try { navigator.vibrate?.([60, 40, 120]); } catch (e) {} }, 900);
     }
     glisser(el);
+  }
+  // Découverte d'une carte secrète (Isaac, Claude IA) : les lumières s'éteignent, « ??? » grésille dans le noir,
+  // puis un projecteur s'allume sur la carte noire, qui sort de l'ombre. Le joueur ne peut rien toucher pendant ce temps.
+  function secrete(el) {
+    etape = 'anim';
+    const vibre = m => { try { navigator.vibrate?.(m); } catch (e) {} };
+    $('ouv').insertAdjacentHTML('beforeend', '<div class="nuit" id="nuit"><div class="nuit-noir"></div><div class="nuit-spot"></div><p class="nuit-t">???</p></div>');
+    el.classList.add('dessus', 'secret');
+    vibre(40);
+    requestAnimationFrame(() => $('nuit').classList.add('on'));
+    setTimeout(() => { $('nuit').classList.add('grille'); vibre([30, 60, 30]); }, 700);
+    setTimeout(() => { $('nuit').classList.add('spot'); el.classList.add('devoile'); vibre([80, 60, 220]); }, 2300);
+    setTimeout(() => { $('nuit').classList.add('fin'); el.insertAdjacentHTML('beforeend', '<p class="sec-annonce">Carte secrète découverte</p>'); }, 3900);
+    setTimeout(() => { $('nuit')?.remove(); etape = 'carte'; glisser(el); }, 4700);
   }
   // Balayer la carte vers la droite (un simple tap marche aussi, même pendant le dévoilement).
   function glisser(el) {
@@ -681,8 +708,9 @@ if (!ADMIN) {
       if (t === 'legende') ecrire('bolidex-special', 'legende');
       if (t === 'special') ecrire('bolidex-special', $('t-theme').value);
       if (t === 'leg') ecrire('bolidex-test-leg', true);
+      if (t === 'secret') ecrire('bolidex-test-secret', true);
       if (t === 'quitter') { try { Object.keys(localStorage).filter(k => k.startsWith('bolidex-test:')).forEach(k => localStorage.removeItem(k)); } catch (e) {} location.href = './?admin'; return; } // retour au menu admin (Isaac, Claude IA)
-      if (t !== 'leg' && t !== 'paquets' && stock.n < 1) stock.n = 1;
+      if (t !== 'leg' && t !== 'secret' && t !== 'paquets' && stock.n < 1) stock.n = 1;
       saveStock(); aller('paquets');
     });
   }
@@ -694,7 +722,8 @@ if (!ADMIN) {
     // Rangement par série (Isaac, 26/12/2026) : une série reste entière sous un même sous-titre, de la carte la plus récente
     // à la plus ancienne (numéros décroissants), et le pays
     // du titre est celui de la plupart de ses cartes (la 356 « No. 1 », autrichienne, reste avec les Porsche).
-    const pub = CARS.filter(c => c.validee), a = (x, y) => x.localeCompare(y, 'fr');
+    // La série secrète reste hors des pays et du total : elle n'apparaît, en bas, qu'après sa première carte trouvée.
+    const pub = CARS.filter(c => c.validee && c.rar !== 'secret'), sec = CARS.filter(c => c.validee && c.rar === 'secret').sort((x, y) => y.num - x.num), a = (x, y) => x.localeCompare(y, 'fr');
     const series = {};
     pub.forEach(c => (series[c.serie] ||= []).push(c));
     const paysDe = l => { const n = {}; l.forEach(c => { n[c.pays] = (n[c.pays] || 0) + 1; }); return Object.keys(n).sort((x, y) => n[y] - n[x])[0]; };
@@ -712,7 +741,10 @@ if (!ADMIN) {
             + l.map(c => { const ok = COLL.has(c.id); return `<li class="${ok ? 'eue' : 'manque'}"><span class="cat-nom">${c.marque !== s && !c.nom.startsWith(c.marque) ? `<i class="cat-mq">${esc(c.marque)}</i> ` : ''}${esc(c.nom)}</span><span class="cat-an">${!c.debut ? '' : c.fin === '' ? c.debut : years(c)}</span>${ok ? `<span class="cat-r" style="color:${RAR[c.rar].chip}">${RCODE[c.rar]}</span>` : '<span class="cat-r"></span>'}</li>`; }).join('')
             + '</ul></details>';
         }).join('') + '</details>';
-    }).join('');
+    }).join('')
+      + (eu(sec) ? `<details class="cat-pays cat-secrete" data-k="secrete"${replies.includes('secrete') ? '' : ' open'}><summary><h3><span>Série secrète</span><small>${eu(sec)} / ${sec.length}</small><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></h3></summary><ul>`
+        + sec.map(c => COLL.has(c.id) ? `<li class="eue"><span class="cat-nom"><i class="cat-mq">${esc(c.marque)}</i> ${esc(c.nom)}</span><span class="cat-an">${c.debut || ''}</span><span class="cat-r" style="color:${RAR.secret.txt}">???</span></li>` : '<li class="manque inconnue"><span class="cat-nom">???</span><span class="cat-an"></span><span class="cat-r"></span></li>').join('')
+        + '</ul></details>' : '');
   }
   // Pays et séries repliés (petite flèche à droite du titre) : gardés sur le téléphone pour la prochaine visite. (Isaac, Claude IA)
   $('cat-liste').addEventListener('toggle', e => {
