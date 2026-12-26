@@ -34,9 +34,9 @@ const SERVEUR = (() => {
   class Erreur extends Error { constructor(code, detail) { super(MESSAGES[code] || detail || code); this.code = code; } }
 
   async function appel(chemin, {methode = 'POST', corps, jeton} = {}) {
-    // Au bout de 20 secondes sans réponse, on abandonne avec un message, au lieu de laisser l'appli
+    // Au bout de 15 secondes sans réponse, on abandonne avec un message, au lieu de laisser l'appli
     // tourner sans fin (cas vu chez Isaac sur PC, 26/12/2026).
-    const arret = new AbortController(), minuterie = setTimeout(() => arret.abort(), 20e3);
+    const arret = new AbortController(), minuterie = setTimeout(() => arret.abort(), 15e3);
     let rep, texte;
     try {
       rep = await fetch(ADRESSE + chemin, {
@@ -112,12 +112,14 @@ const SERVEUR = (() => {
     prendreLaMain: () => rpc('prendre_la_main'),
     async mesCartes() { return (await rpc('mes_cartes')) || []; },
     envoyerCollectionTest: cartes => rpc('envoyer_collection_test', {cartes}),
+    // Un seul aller-retour : envoie les cartes que le serveur n'a pas, reçoit le profil et toute la collection.
+    synchroniser: nouvelles => rpc('synchroniser', {nouvelles}),
     reinitialiser: () => rpc('reinitialiser_collection'),
     async supprimerCompte() { await rpc('supprimer_mon_compte'); garder(null); },
-    async deconnecter() {
-      // scope=local : seulement cet appareil. Les autres appareils du même compte restent connectés.
-      try { if (session) await appel('/auth/v1/logout?scope=local', {corps: {}, jeton: session.access_token}); } catch (e) {}
-      garder(null);
+    // Déconnexion immédiate sur l'appareil ; le serveur est prévenu ensuite, sans faire attendre le joueur.
+    deconnecter() {
+      const s = session; garder(null);
+      if (s) appel('/auth/v1/logout?scope=local', {corps: {}, jeton: s.access_token}).catch(() => {});
     }
   };
 })();
