@@ -24,6 +24,7 @@ const SERVEUR = (() => {
     pseudo_invalide: 'Le pseudo doit faire entre 3 et 26 caractères.',
     pseudo_deja_choisi: 'Tu as déjà choisi ton pseudo.',
     non_connecte: 'Ta connexion a expiré. Reconnecte-toi.',
+    autre_appareil: 'Ton compte a été ouvert sur un autre appareil.',
     reseau: 'Le serveur ne répond pas. Vérifie ta connexion internet et réessaie.',
     trop_vite: 'Trop de demandes d\'un coup. Attends quelques minutes avant de réessayer.',
     code: 'Code incorrect ou expiré. Vérifie-le, ou demande un nouveau code.',
@@ -78,7 +79,17 @@ const SERVEUR = (() => {
     return session.access_token;
   }
 
-  const rpc = async (nom, args = {}) => appel('/rest/v1/rpc/' + nom, {corps: args, jeton: await jeton()});
+  // Appel d'une fonction du serveur. Toutes celles de Bolidex peuvent être refaites sans risque : si la
+  // réponse se perd (connexion faible, partage de connexion…), on réessaie deux fois avant d'abandonner.
+  async function rpc(nom, args = {}) {
+    for (let essai = 1; ; essai++) {
+      try { return await appel('/rest/v1/rpc/' + nom, {corps: args, jeton: await jeton()}); }
+      catch (e) {
+        if (e.code !== 'reseau' || essai >= 3) throw e;
+        await new Promise(r => setTimeout(r, 1500 * essai));
+      }
+    }
+  }
   // Pas de lecture GET : tout passe par des fonctions appelées en POST (voir migration 0004).
 
   return {
@@ -91,12 +102,14 @@ const SERVEUR = (() => {
     async verifierCode(email, code) {
       ouvrir(await appel('/auth/v1/verify', {corps: {type: 'email', email: email.trim().toLowerCase(), token: code.replace(/\D/g, '')}}));
     },
-    // Le profil du joueur ({pseudo, reinit_le}), ou null s'il n'a pas encore choisi de pseudo.
+    // Le profil du joueur ({pseudo, reinit_le, autre_appareil}), ou null s'il n'a pas encore choisi de pseudo.
     async monProfil() {
       const l = await rpc('mon_profil');
       return l && l[0] ? l[0] : null;
     },
     choisirPseudo: p => rpc('choisir_pseudo', {p}),
+    // Cet appareil devient le seul où le compte est ouvert : les autres sont déconnectés.
+    prendreLaMain: () => rpc('prendre_la_main'),
     async mesCartes() { return (await rpc('mes_cartes')) || []; },
     envoyerCollectionTest: cartes => rpc('envoyer_collection_test', {cartes}),
     reinitialiser: () => rpc('reinitialiser_collection'),

@@ -517,6 +517,11 @@ if (!ADMIN) {
 <form id="cx-3" hidden><p>Dernière étape : choisis ton pseudo. C'est le nom que verront tes amis. Tu ne pourras plus le changer.</p>
 <label for="cx-pseudo">Ton pseudo (3 à 26 caractères)</label><input id="cx-pseudo" minlength="3" maxlength="26" autocomplete="nickname" required>
 <button class="bouton" type="submit">C'est parti</button></form>
+<form id="cx-4" hidden><p>Le compte <b id="cx-p"></b> est déjà ouvert sur un autre appareil. Un compte ne s'ouvre que sur un appareil à la fois.</p>
+<p>Si tu te connectes ici, l'autre appareil sera déconnecté. Les cartes qu'il n'a pas encore envoyées au serveur seront perdues.</p>
+<button class="bouton" type="submit" id="cx-ici">Me connecter ici</button><button class="lien" type="button" id="cx-annuler">Annuler</button></form>
+<form id="cx-5" hidden><p>La réponse du serveur s'est perdue en route (connexion faible ?).</p>
+<button class="bouton" type="submit" id="cx-reessayer">Réessayer</button></form>
 <p class="cx-err" id="cx-err" role="alert"></p></div></div>
 <div class="ouverture" id="ouv" hidden role="dialog" aria-modal="true" aria-label="Ouverture d'un paquet"><div class="ouv-scene" id="ouv-scene"></div></div>`);
 
@@ -827,12 +832,9 @@ if (!ADMIN) {
       if (lire('bolidex-reinit-attente', false)) {
         ecrire('bolidex-reinit-vu', await SERVEUR.reinitialiser()); ecrire('bolidex-reinit-attente', false);
       }
-      // Plusieurs appareils sur un même compte : si un autre appareil a réinitialisé la collection depuis
-      // la dernière fois, on vide celle de ce téléphone avant d'envoyer quoi que ce soit. (Claude, IA)
       const profil = await SERVEUR.monProfil();
       if (profil && profil.reinit_le && profil.reinit_le !== lire('bolidex-reinit-vu', null)) {
-        ecrire('bolidex-reinit-vu', profil.reinit_le);
-        if (lire('bolidex-sync', 0)) viderTelephone(); // un appareil qui n'avait encore rien envoyé garde ses cartes
+        ecrire('bolidex-reinit-vu', profil.reinit_le); viderTelephone();
       }
       if (COLL.size) await SERVEUR.envoyerCollectionTest([...COLL]);
       const ids = new Set(CARS.map(c => c.id));
@@ -841,7 +843,8 @@ if (!ADMIN) {
       if (neuves) { saveColl(); majGal(); majBrands(); majCats(); render(); }
       ecrire('bolidex-sync', Date.now());
     } catch (e) {
-      if (e.code === 'non_connecte') demanderConnexion();
+      if (e.code === 'autre_appareil' || e.code === 'non_connecte') chasse(e.code);
+      // Pas de réseau ou réponse perdue : on réessaiera au prochain paquet, au retour du réseau ou au prochain lancement.
     } finally {
       syncEnCours = false; majCompte();
       if (syncEncore) { syncEncore = false; synchroniser(); }
@@ -856,63 +859,90 @@ if (!ADMIN) {
     $('compte-sync').textContent = !t ? 'Collection pas encore enregistrée en ligne.'
       : `Collection enregistrée en ligne le ${new Date(t).toLocaleString('fr-FR', {dateStyle: 'short', timeStyle: 'short'})}.`;
   }
-  // Écran de connexion : e-mail → code à 6 chiffres → pseudo (la première fois seulement).
-  const etapeCx = n => { [1, 2, 3].forEach(i => { $('cx-' + i).hidden = i !== n; }); $('cx-err').textContent = ''; $('cx-' + ['email', 'code', 'pseudo'][n - 1]).focus(); };
-  const occupe = (form, oui) => form.querySelectorAll('button,input').forEach(el => { el.disabled = oui; });
-  async function apresConnexion() {
-    const profil = await SERVEUR.monProfil();
-    if (!profil) { $('connexion').hidden = false; etapeCx(3); return; }
-    ecrire('bolidex-pseudo', profil.pseudo);
-    // Un appareil qui se connecte prend acte des réinitialisations déjà faites ailleurs.
-    if (!lire('bolidex-sync', 0)) ecrire('bolidex-reinit-vu', profil.reinit_le || null);
-    $('connexion').hidden = true; document.body.classList.remove('fige');
-    majCompte(); synchroniser();
+  // Oublie le compte sur cet appareil : la collection appartient au compte, elle quitte le téléphone.
+  const oublier = () => {
+    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-reinit-vu'].forEach(k => ecrire(k, k === 'bolidex-sync' ? 0 : null));
+    ecrire('bolidex-reinit-attente', false); viderTelephone(); majCompte();
+  };
+  // Un seul appareil à la fois (décision d'Isaac, 27/12/2026) : si le compte a été ouvert ailleurs,
+  // cet appareil est déconnecté et le dit au joueur. (Claude, IA)
+  async function chasse(code) {
+    await SERVEUR.deconnecter(); oublier(); demanderConnexion();
+    $('cx-err').textContent = code === 'autre_appareil'
+      ? 'Ton compte a été ouvert sur un autre appareil : tu as été déconnecté ici. Reconnecte-toi pour reprendre la main.'
+      : 'Ta connexion a expiré. Reconnecte-toi.';
   }
-  function demanderConnexion() {
-    $('connexion').hidden = false; document.body.classList.add('fige');
-    etapeCx(SERVEUR.connecte ? 3 : 1);
+  // Écran de connexion. Étapes : 1 e-mail, 2 code, 3 pseudo (la première fois), 4 compte ouvert ailleurs,
+  // 5 réponse du serveur perdue (on réessaie).
+  const CHAMP = {1: 'cx-email', 2: 'cx-code', 3: 'cx-pseudo', 4: 'cx-ici', 5: 'cx-reessayer'};
+  const etapeCx = n => { [1, 2, 3, 4, 5].forEach(i => { $('cx-' + i).hidden = i !== n; }); $('cx-err').textContent = ''; $(CHAMP[n]).focus(); };
+  const occupe = (form, oui) => form.querySelectorAll('button,input').forEach(el => { el.disabled = oui; });
+  function demanderConnexion() { $('connexion').hidden = false; document.body.classList.add('fige'); etapeCx(1); }
+  const entrer = () => { $('connexion').hidden = true; document.body.classList.remove('fige'); majCompte(); synchroniser(); };
+  // Après le code : faut-il un pseudo ? le compte est-il ouvert ailleurs ? Puis cet appareil prend la main.
+  async function apresCode() {
+    const profil = await SERVEUR.monProfil();
+    if (!profil) { etapeCx(3); return; }
+    if (profil.autre_appareil) { $('cx-p').textContent = profil.pseudo; etapeCx(4); return; }
+    await prendreLaMain(profil);
+  }
+  async function prendreLaMain(profil) {
+    await SERVEUR.prendreLaMain();
+    // Le compte fait foi : la collection du téléphone est remplacée par celle du compte.
+    oublier();
+    ecrire('bolidex-pseudo', profil.pseudo); ecrire('bolidex-reinit-vu', profil.reinit_le || null);
+    entrer();
   }
   const soumettre = (n, action) => $('cx-' + n).addEventListener('submit', async e => {
     e.preventDefault();
     const form = e.currentTarget; occupe(form, true); $('cx-err').textContent = '';
-    try { await action(); } catch (err) { $('cx-err').textContent = err.message || 'Erreur inconnue.'; }
+    try { await action(); } catch (err) {
+      if (err.code === 'reseau' && n !== 1) etapeCx(5);
+      $('cx-err').textContent = err.message || 'Erreur inconnue.';
+    }
     occupe(form, false);
   });
   if (COMPTES) {
     soumettre(1, async () => {
       const email = $('cx-email').value;
-      await SERVEUR.envoyerCode(email);
-      $('cx-a').textContent = email.trim(); $('cx-code').value = ''; etapeCx(2);
+      $('cx-a').textContent = email.trim(); $('cx-code').value = '';
+      try { await SERVEUR.envoyerCode(email); etapeCx(2); }
+      catch (e) {
+        if (e.code !== 'reseau') throw e;
+        // La demande est peut-être bien arrivée (mauvaise connexion) : on laisse taper le code s'il est reçu.
+        etapeCx(2); $('cx-err').textContent = 'La réponse du serveur s\'est perdue. Si tu as reçu un code par e-mail, tape-le ; sinon, change d\'adresse ou renvoie un code.';
+      }
     });
-    soumettre(2, async () => {
-      await SERVEUR.verifierCode($('cx-email').value, $('cx-code').value);
-      await apresConnexion();
-    });
+    soumettre(2, async () => { await SERVEUR.verifierCode($('cx-email').value, $('cx-code').value); await apresCode(); });
     soumettre(3, async () => {
-      await SERVEUR.choisirPseudo($('cx-pseudo').value);
-      await apresConnexion();
+      let pseudo;
+      try { pseudo = await SERVEUR.choisirPseudo($('cx-pseudo').value); } // un nouveau compte prend la main tout seul
+      catch (e) { if (e.code !== 'pseudo_deja_choisi') throw e; pseudo = (await SERVEUR.monProfil()).pseudo; } // 1er essai arrivé, réponse perdue
+      // Nouveau compte : les cartes déjà sur ce téléphone partent sur le compte (essai de l'étape 1).
+      ecrire('bolidex-pseudo', pseudo); ecrire('bolidex-reinit-vu', null); entrer();
     });
+    soumettre(4, async () => prendreLaMain(await SERVEUR.monProfil()));
+    soumettre(5, async () => { etapeCx(5); await apresCode(); });
     $('cx-autre').addEventListener('click', () => etapeCx(1));
+    $('cx-annuler').addEventListener('click', async () => { await SERVEUR.deconnecter(); etapeCx(1); });
     $('deconnexion').addEventListener('click', () => confirmer(
-      'Te déconnecter ? Ta collection reste sur ton compte, mais elle sera retirée de ce téléphone. Tu la retrouveras en te reconnectant.',
+      'Te déconnecter ? Ta collection reste sur ton compte, mais elle sera retirée de cet appareil. Tu la retrouveras en te reconnectant.',
       async () => {
         await synchroniser(); // dernières cartes envoyées avant de partir
-        await SERVEUR.deconnecter(); ecrire('bolidex-pseudo', ''); ecrire('bolidex-sync', 0); ecrire('bolidex-reinit-vu', null);
-        viderTelephone(); majCompte(); demanderConnexion();
+        await SERVEUR.deconnecter(); oublier(); demanderConnexion();
       }));
     $('suppr-compte').addEventListener('click', () => confirmer(
-      `Supprimer ton compte ? Ton pseudo et <b>toutes tes cartes</b> (${COLL.size}) seront effacés, sur le serveur et sur ce téléphone. <b>C'est définitif.</b>`,
+      `Supprimer ton compte ? Ton pseudo et <b>toutes tes cartes</b> (${COLL.size}) seront effacés, sur le serveur et sur cet appareil. <b>C'est définitif.</b>`,
       async () => {
         try { await SERVEUR.supprimerCompte(); }
         catch (e) { $('compte-sync').textContent = (e.message || 'Le compte n\'a pas pu être supprimé.') + ' Rien n\'a été effacé.'; return; }
-        ecrire('bolidex-pseudo', ''); ecrire('bolidex-sync', 0); ecrire('bolidex-reinit-attente', false); ecrire('bolidex-reinit-vu', null);
-        viderTelephone(); majCompte(); demanderConnexion();
+        oublier(); demanderConnexion();
       }));
     addEventListener('online', synchroniser);
     majCompte();
     // Premier lancement : le compte est obligatoire. Ensuite, on joue hors ligne comme avant.
     if (!SERVEUR.connecte) demanderConnexion();
-    else if (!lire('bolidex-pseudo', '')) apresConnexion().catch(() => demanderConnexion());
+    else if (!lire('bolidex-pseudo', '')) { $('connexion').hidden = false; document.body.classList.add('fige'); etapeCx(5); }
     else synchroniser();
   }
 }
