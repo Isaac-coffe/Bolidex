@@ -473,3 +473,20 @@ header h1 .wordmark{width:min(220px,57vw)}
 .cat-pays h4 .lg{display:flex;align-items:center;justify-content:center;border-radius:6px;background:#0c0d11;border:1px solid #2a2f3a;color:#c3c7d2;font-weight:700}
 .cat-pays h4 .lg img{max-width:90%;max-height:90%}
 .reglage h3+.bouton{margin-top:8px}
+.cat-mq{font-style:normal;opacity:.75}
+/* Sous-titres de série plus visibles (Isaac, Claude IA) : bandeau doré, texte plus grand en capitales. */
+.cat-pays h4{margin:22px 0 4px;padding:9px 12px;border-radius:10px;background:linear-gradient(90deg,#2a2210,#15130d 70%);border:1px solid #5a4a24;border-left:4px solid #e8c66a;font:700 19px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#f3d98a}
+.cat-pays h4 .lg{width:32px;height:32px}
+.cat-pays h4 small{color:#c9b27a}
+.cat-pays h4 .lg.plate{background:linear-gradient(160deg,#f4f5f7,#d9dce2);border:0;padding:4px}
+.cat-pays h4 .lg.plate img{width:100%;max-width:none;max-height:none}
+.cat-pays h4 .lg.plate.long{width:84px;height:26px;padding:4px 8px}
+.cat-pays h4 .lg:not(.plate):not(.ring){width:84px;height:30px;background:#0c0d11;border:1px solid #3a3220;padding:3px 6px}
+.cat-pays h4 .lg:not(.plate):not(.ring) img{max-width:100%;max-height:100%}
+/* Pays repliables (Isaac, Claude IA) */
+.cat-pays>summary{list-style:none;cursor:pointer}
+.cat-pays>summary::-webkit-details-marker{display:none}
+.cat-pays .chev{width:22px;height:22px;flex:none;color:#e8c66a;transition:transform .2s}
+.cat-pays:not([open]) .chev{transform:rotate(-90deg)}
+.cat-pays:not([open]){margin-bottom:12px}
+.cat-pays:not([open]) h3{margin-bottom:0}
