@@ -1634,9 +1634,11 @@
    "note": "recherche faite : 6,1 s pour la 250 (Automobile-Sportive, Planète Renault) mais 5,8 s pour la 275 chez ZePerfs seulement : plage non confirmée, case laissée vide"
   },
   "prod": {
-   "v": "vide",
-   "url": "https://www.automobile-sportive.com/guide/renault/megane3rs275.php",
-   "note": "recherche faite : aucun total de production publié : case laissée vide"
+   "v": [
+    30000
+   ],
+   "url": "https://cliocup.fr/The-Megane-III-R.S-a-genuine-success-story.html",
+   "note": "environ 30 000 exemplaires construits à Palencia (communiqué Renault Sport, chiffre arrondi)"
   }
  },
  "fer-312t": {
@@ -1839,6 +1841,64 @@
    "v": "vide",
    "url": "https://cars-data.com/en/peugeot/305/1982-sedan/gt--901",
    "note": "recherche faite : 11,7 s pour la GT (Cars-Data seul), rien d'autre : case laissée vide"
+  }
+ },
+ "ren-megane3": {
+  "prod": {
+   "v": "vide",
+   "url": "https://www.largus.fr/actualite-automobile/archive/renault-megane-mo-2770.html",
+   "note": "recherche faite : aucun total de production publié : case laissée vide"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/renault-megane-iii-generation-2145",
+   "note": "recherche faite : trop de versions, pas de bornes confirmées par deux sources : case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.auto-data.net/en/renault-megane-iii-generation-2145",
+   "note": "recherche faite : pas de bornes confirmées par deux sources : case laissée vide"
+  }
+ },
+ "ren-r9": {
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.motor1.com/news/497380/renault-9-11-histoire-succes/",
+   "note": "recherche faite : seuls des totaux R9 + R11 ensemble (2 405 246 en France et Espagne, 6,3 millions monde) ; environ 2,5 millions pour la seule R9 chez Motor1 Italie seulement : case laissée vide"
+  }
+ },
+ "ren-r11": {
+  "prod": {
+   "v": "vide",
+   "url": "https://fr.motor1.com/news/497380/renault-9-11-histoire-succes/",
+   "note": "recherche faite : seuls des totaux R9 + R11 ensemble ; environ 1,8 million pour la seule R11 chez Motor1 Italie seulement : case laissée vide"
+  }
+ },
+ "ren-r18": {
+  "prod": {
+   "v": [
+    2028964
+   ],
+   "url": "https://secret-classics.com/en/40-years-of-renault-18",
+   "note": "2 028 964 exemplaires produits en France : Secret Classics et Station Haxo concordent (sans les 132 956 d'Argentine)",
+   "url2": "https://www.stationhaxo.fr/?p=7406"
+  },
+  "couple": {
+   "v": "vide",
+   "url": "https://theoriginals.renault.com/en/r18-turbo",
+   "note": "recherche faite : aucune valeur sûre pour les deux bouts de la gamme : case laissée vide"
+  }
+ },
+ "ar-alfasud": {
+  "prod": {
+   "v": "vide",
+   "url": "https://www.auto.it/news/speciali/epoca/2020/06/17-3074100/alfa_romeo_alfasud_la_sua_storia",
+   "note": "recherche faite : « plus d'un million et 17 000 vendues » (Auto.it) et « plus d'un million » (Auto123) : pas de chiffre exact confirmé, case laissée vide"
+  },
+  "acc": {
+   "v": "vide",
+   "url": "https://www.italpassion.fr/voitures/alfa-romeo-alfasud/",
+   "note": "recherche faite : 9,5 à 14 s chez Italpassion seulement : plage non confirmée, case laissée vide"
   }
  }
 }
