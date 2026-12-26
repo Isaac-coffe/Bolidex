@@ -58,7 +58,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | légendaire | 5 % | 3 % | 3 % |
 | ultra rare | 10 % | 3 % | 17 % |
 | rare | 20 % | 7 % | 26 % |
-| peu commune | 25 % | 7 % | 27 % |
+| peu commune | 25 % | 7 % | 28 % |
 | commune | 40 % | 22 % | 26 % |
 
 ## Cartes qui changeraient : 1879 (480 montent, 1399 descendent)
@@ -153,7 +153,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Alfa Romeo Cuorerosso | alfaromeo-maj | aucune | peu commune | 29 |
 | Alfa Romeo Dardo | alfaromeo-maj | aucune | rare | 35 |
 | Alfa Romeo Dauphine | alfaromeo-maj | aucune | commune | 13 |
-| Alfa Romeo Delfino | alfaromeo-maj | aucune | commune | 22 |
+| Alfa Romeo Delfino | alfaromeo-maj | aucune | peu commune | 28 |
 | Alfa Romeo Diva | alfaromeo-maj | aucune | rare | 39 |
 | Alfa Romeo Eagle | alfaromeo-maj | aucune | rare | 33 |
 | Alfa Romeo G1-G2 | alfaromeo-maj | aucune | rare | 39 |
@@ -174,7 +174,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Alfa Romeo RZ | alfaromeo-maj | aucune | commune | 22 |
 | Alfa Romeo Scighera | alfaromeo-maj | aucune | légendaire | 65 |
 | Alfa Romeo Special | alfaromeo-maj | aucune | commune | 21 |
-| Alfa Romeo Spix | alfaromeo-maj | aucune | commune | 14 |
+| Alfa Romeo Spix | alfaromeo-maj | aucune | commune | 20 |
 | Alfa Romeo Sportut | alfaromeo-maj | aucune | rare | 35 |
 | Alfa Romeo Sprint | alfaromeo-maj | aucune | rare | 36 |
 | Alfa Romeo SSZ Stradale | alfaromeo-maj | aucune | commune | 19 |
@@ -207,7 +207,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Bugatti Type 55 | bugatti | rare | ultra rare | 52 |
 | Bugatti Type 57 | bugatti | rare | ultra rare | 52 |
 | Bugatti Type 59 | bugatti | légendaire | ultra rare | 56 |
-| Bugatti Atlantic 2015 | bugatti-maj | aucune | rare | 37 |
+| Bugatti Atlantic 2015 | bugatti-maj | aucune | rare | 35 |
 | Bugatti Brouillard | bugatti-maj | aucune | rare | 35 |
 | Bugatti EB118 | bugatti-maj | aucune | ultra rare | 41 |
 | Bugatti EB18/3 Chiron | bugatti-maj | aucune | ultra rare | 48 |
@@ -304,7 +304,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Citroën C60 | citroen-maj | aucune | commune | 21 |
 | Citroën C6 (2016) | citroen-maj | aucune | peu commune | 28 |
 | Citroën C6 Lignage | citroen-maj | aucune | rare | 31 |
-| Citroën Cactus | citroen-maj | aucune | commune | 19 |
+| Citroën Cactus | citroen-maj | aucune | peu commune | 25 |
 | Citroën C-Airdeam | citroen-maj | aucune | peu commune | 28 |
 | Citroën C-AirLounge | citroen-maj | aucune | peu commune | 29 |
 | Citroën C-Airplay | citroen-maj | aucune | rare | 30 |
@@ -460,14 +460,14 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Ferrari F93A | ferrari-maj | aucune | ultra rare | 44 |
 | Ferrari Fioravanti F100 | ferrari-maj | aucune | rare | 22 |
 | Ferrari FX | ferrari-maj | aucune | rare | 39 |
-| Ferrari FZ93 | ferrari-maj | aucune | ultra rare | 45 |
+| Ferrari FZ93 | ferrari-maj | aucune | ultra rare | 43 |
 | Ferrari J50 | ferrari-maj | aucune | rare | 38 |
 | Ferrari Luce | ferrari-maj | aucune | rare | 62 |
 | Ferrari Millechili | ferrari-maj | aucune | rare | 38 |
 | Ferrari P | ferrari-maj | aucune | ultra rare | 49 |
 | Ferrari P540 Superfast Aperta | ferrari-maj | aucune | rare | 40 |
 | Ferrari P80/C | ferrari-maj | aucune | rare | 36 |
-| Ferrari Rossa | ferrari-maj | aucune | ultra rare | 44 |
+| Ferrari Rossa | ferrari-maj | aucune | ultra rare | 41 |
 | Ferrari SA Aperta | ferrari-maj | aucune | peu commune | 28 |
 | Ferrari SF16-H | ferrari-maj | aucune | ultra rare | 46 |
 | Ferrari SF-23 | ferrari-maj | aucune | ultra rare | 47 |
@@ -772,7 +772,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Facel Vega Excellence | france-maj | aucune | rare | 36 |
 | Talbot Express | france-maj | aucune | peu commune | 26 |
 | Secma F-16 | france-maj | aucune | peu commune | 26 |
-| Secma F16 Turbo | france-maj | aucune | commune | 21 |
+| Secma F16 Turbo | france-maj | aucune | peu commune | 21 |
 | Facel Vega Facel 6 | france-maj | aucune | peu commune | 28 |
 | Facel Vega Facel III | france-maj | aucune | peu commune | 28 |
 | Ford France Ford Abeille | france-maj | aucune | commune | 17 |
@@ -785,7 +785,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | PGO Hemera | france-maj | aucune | peu commune | 19 |
 | Mathis Hermès Simplex Hermès Simplex 90 CV biplace course | france-maj | aucune | rare | 32 |
 | Société Française Hispano-Suiza Hispano-Suiza HS 26 | france-maj | aucune | peu commune | 17 |
-| Hispano-Suiza HS21-GTS | france-maj | aucune | rare | 21 |
+| Hispano-Suiza HS21-GTS | france-maj | aucune | peu commune | 27 |
 | Hispano-Suiza J12 | france-maj | aucune | rare | 38 |
 | Ligier JS2 R | france-maj | aucune | peu commune | 24 |
 | Ligier JS4/6/8 | france-maj | aucune | peu commune | 24 |
@@ -1016,7 +1016,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Innocenti 186 GT | italie-maj | aucune | rare | 33 |
 | Dallara 191 | italie-maj | aucune | rare | 38 |
 | Abarth 205A Berlinetta | italie-maj | aucune | peu commune | 28 |
-| Dino 206 S | italie-maj | aucune | rare | 35 |
+| Dino 206 S | italie-maj | aucune | rare | 37 |
 | Siata 208 CS | italie-maj | aucune | peu commune | 29 |
 | Abarth 209 A | italie-maj | aucune | peu commune | 29 |
 | Abarth 2200 | italie-maj | aucune | peu commune | 14 |
@@ -1066,9 +1066,9 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Bandini Automobili Bandini GT | italie-maj | aucune | peu commune | 17 |
 | Bandini Automobili Bandini Saloncino | italie-maj | aucune | peu commune | 20 |
 | Bandini Automobili Bandini s.p. 1000 | italie-maj | aucune | peu commune | 17 |
-| Puritalia Berlinetta | italie-maj | aucune | peu commune | 28 |
+| Puritalia Berlinetta | italie-maj | aucune | rare | 28 |
 | Carrozzeria Bertone Bertone Barchetta | italie-maj | aucune | peu commune | 21 |
-| Carrozzeria Bertone Bertone Birusa | italie-maj | aucune | ultra rare | 45 |
+| Carrozzeria Bertone Bertone Birusa | italie-maj | aucune | ultra rare | 44 |
 | Carrozzeria Bertone Bertone Blitz | italie-maj | aucune | peu commune | 20 |
 | Carrozzeria Bertone Bertone Freeclimber | italie-maj | aucune | peu commune | 14 |
 | Carrozzeria Bertone Bertone Freeclimber 2 | italie-maj | aucune | peu commune | 21 |
@@ -1110,7 +1110,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Dallara F3 2019 | italie-maj | aucune | rare | 39 |
 | Osella FA30 | italie-maj | aucune | peu commune | 23 |
 | Pininfarina Ferrari 365 P Berlinetta Speciale | italie-maj | aucune | rare | 39 |
-| Ferrari Ferrari Rainbow | italie-maj | aucune | rare | 35 |
+| Ferrari Ferrari Rainbow | italie-maj | aucune | rare | 33 |
 | Abarth Fiat 850 | italie-maj | aucune | peu commune | 14 |
 | Abarth Fiat Abarth 030 | italie-maj | aucune | rare | 34 |
 | Abarth Fiat Abarth 1000 Bialbero | italie-maj | aucune | peu commune | 19 |
@@ -1125,7 +1125,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Abarth Grande Punto | italie-maj | aucune | peu commune | 29 |
 | Abarth Grande Punto S2000 | italie-maj | aucune | rare | 35 |
 | Italdesign GTZERO | italie-maj | aucune | rare | 33 |
-| Pininfarina H2 Speed | italie-maj | aucune | commune | 22 |
+| Pininfarina H2 Speed | italie-maj | aucune | peu commune | 30 |
 | Iso Rivolta Iso A3C | italie-maj | aucune | peu commune | 15 |
 | Iso Rivolta IsoRivolta GTZ | italie-maj | aucune | rare | 35 |
 | ICH-X K2 | italie-maj | aucune | commune | 16 |
@@ -1165,7 +1165,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Abarth Punto Evo | italie-maj | aucune | peu commune | 28 |
 | Piaggio Quargo | italie-maj | aucune | peu commune | 26 |
 | Autobianchi Runabout | italie-maj | aucune | rare | 38 |
-| San Vito S1 | italie-maj | aucune | commune | 17 |
+| San Vito S1 | italie-maj | aucune | peu commune | 17 |
 | Sportequipe S1 | italie-maj | aucune | peu commune | 21 |
 | Bianchi S5 | italie-maj | aucune | commune | 14 |
 | Bianchi S9 | italie-maj | aucune | commune | 14 |
@@ -1175,7 +1175,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Abarth Simca 2000 | italie-maj | aucune | peu commune | 29 |
 | Pininfarina Sintesi | italie-maj | aucune | rare | 32 |
 | Sportequipe SK | italie-maj | aucune | peu commune | 21 |
-| Fioravanti Skill | italie-maj | aucune | commune | 14 |
+| Fioravanti Skill | italie-maj | aucune | commune | 20 |
 | EVO Spazio | italie-maj | aucune | commune | 14 |
 | Itala Special | italie-maj | aucune | commune | 14 |
 | Siata Spring | italie-maj | aucune | peu commune | 25 |
@@ -1203,7 +1203,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Scuderia Toro Rosso Toro Rosso STR11 | italie-maj | aucune | ultra rare | 41 |
 | Scuderia Toro Rosso Toro Rosso STR12 | italie-maj | aucune | ultra rare | 43 |
 | Scuderia Toro Rosso Toro Rosso STR13 | italie-maj | aucune | ultra rare | 42 |
-| Carrozzeria Touring Touring Berlinetta Lusso | italie-maj | aucune | rare | 27 |
+| Carrozzeria Touring Touring Berlinetta Lusso | italie-maj | aucune | peu commune | 27 |
 | Carrozzeria Touring Superleggera Touring Superleggera Veloce12 | italie-maj | aucune | peu commune | 18 |
 | Racing Bulls VCARB 01 | italie-maj | aucune | ultra rare | 44 |
 | Racing Bulls VCARB 03 | italie-maj | aucune | ultra rare | 41 |
@@ -1268,18 +1268,18 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Lamborghini Flying Star II | lamborghini-maj | aucune | ultra rare | 61 |
 | Lamborghini Gallardo Superleggera | lamborghini-maj | aucune | rare | 33 |
 | Lamborghini Invencible | lamborghini-maj | aucune | rare | 45 |
-| Lamborghini LM001 | lamborghini-maj | aucune | ultra rare | 47 |
+| Lamborghini LM001 | lamborghini-maj | aucune | ultra rare | 45 |
 | Lamborghini LM003 | lamborghini-maj | aucune | rare | 33 |
-| Lamborghini LM004 | lamborghini-maj | aucune | rare | 36 |
-| Lamborghini LMA002 | lamborghini-maj | aucune | ultra rare | 43 |
-| Lamborghini Marco Polo | lamborghini-maj | aucune | ultra rare | 45 |
+| Lamborghini LM004 | lamborghini-maj | aucune | rare | 34 |
+| Lamborghini LMA002 | lamborghini-maj | aucune | ultra rare | 41 |
+| Lamborghini Marco Polo | lamborghini-maj | aucune | ultra rare | 43 |
 | Lamborghini Militaria | lamborghini-maj | aucune | peu commune | 27 |
-| Lamborghini Minotauro | lamborghini-maj | aucune | peu commune | 25 |
+| Lamborghini Minotauro | lamborghini-maj | aucune | commune | 23 |
 | Lamborghini P132 | lamborghini-maj | aucune | rare | 23 |
-| Lamborghini P140 | lamborghini-maj | aucune | rare | 43 |
+| Lamborghini P140 | lamborghini-maj | aucune | ultra rare | 42 |
 | Lamborghini P147 Gandini | lamborghini-maj | aucune | rare | 23 |
 | Lamborghini P147 Zagato | lamborghini-maj | aucune | peu commune | 28 |
-| Lamborghini Pregunta | lamborghini-maj | aucune | rare | 34 |
+| Lamborghini Pregunta | lamborghini-maj | aucune | rare | 32 |
 | Lamborghini QVX | lamborghini-maj | aucune | rare | 39 |
 | Lamborghini V12 Vision Gran Turismo | lamborghini-maj | aucune | rare | 39 |
 | Lamborghini Zagato Raptor | lamborghini-maj | aucune | ultra rare | 43 |
@@ -1417,7 +1417,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Maserati 4CM | maserati-maj | aucune | rare | 31 |
 | Maserati 6C-34 | maserati-maj | aucune | peu commune | 21 |
 | Maserati 6CM | maserati-maj | aucune | rare | 37 |
-| Maserati 8C | maserati-maj | aucune | rare | 38 |
+| Maserati 8C | maserati-maj | aucune | rare | 40 |
 | Maserati 8CL | maserati-maj | aucune | rare | 33 |
 | Maserati 8CM | maserati-maj | aucune | rare | 38 |
 | Maserati A6G 2000 | maserati-maj | aucune | rare | 31 |
@@ -1751,8 +1751,8 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Renault Alaskan | renault-maj | aucune | rare | 34 |
 | Renault Alpine Célébration | renault-maj | aucune | commune | 24 |
 | Renault Altica | renault-maj | aucune | ultra rare | 41 |
-| Renault Argos | renault-maj | aucune | commune | 24 |
-| Renault AT | renault-maj | aucune | commune | 17 |
+| Renault Argos | renault-maj | aucune | peu commune | 30 |
+| Renault AT | renault-maj | aucune | peu commune | 17 |
 | Renault B90 4x4 | renault-maj | aucune | commune | 16 |
 | Renault Be Bop | renault-maj | aucune | commune | 23 |
 | Renault Boreal | renault-maj | aucune | rare | 31 |
@@ -1770,7 +1770,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Renault Express II | renault-maj | aucune | rare | 33 |
 | Renault EZ-GO | renault-maj | aucune | commune | 21 |
 | Renault EZ-Pro | renault-maj | aucune | commune | 21 |
-| Renault EZ-Ultimo | renault-maj | aucune | commune | 14 |
+| Renault EZ-Ultimo | renault-maj | aucune | commune | 20 |
 | Renault Fiftie | renault-maj | aucune | rare | 34 |
 | Renault Filante | renault-maj | aucune | peu commune | 30 |
 | Renault Fluence Concept | renault-maj | aucune | commune | 23 |
