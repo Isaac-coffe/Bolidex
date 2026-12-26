@@ -21,7 +21,7 @@ const SERVEUR = (() => {
   // Messages compréhensibles pour les erreurs connues (le serveur répond par un code).
   const MESSAGES = {
     pseudo_pris: 'Ce pseudo est déjà pris. Essaie un autre.',
-    pseudo_invalide: 'Le pseudo doit faire entre 3 et 16 caractères.',
+    pseudo_invalide: 'Le pseudo doit faire entre 3 et 26 caractères.',
     pseudo_deja_choisi: 'Tu as déjà choisi ton pseudo.',
     non_connecte: 'Ta connexion a expiré. Reconnecte-toi.',
     reseau: 'Pas de connexion internet. Réessaie quand tu auras du réseau.',

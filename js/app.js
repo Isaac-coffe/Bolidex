@@ -515,7 +515,7 @@ if (!ADMIN) {
 <label for="cx-code">Ton code</label><input id="cx-code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,10}" maxlength="10" required>
 <button class="bouton" type="submit">Valider</button><button class="lien" type="button" id="cx-autre">Changer d'adresse ou renvoyer un code</button></form>
 <form id="cx-3" hidden><p>Dernière étape : choisis ton pseudo. C'est le nom que verront tes amis. Tu ne pourras plus le changer.</p>
-<label for="cx-pseudo">Ton pseudo (3 à 16 caractères)</label><input id="cx-pseudo" minlength="3" maxlength="16" autocomplete="nickname" required>
+<label for="cx-pseudo">Ton pseudo (3 à 26 caractères)</label><input id="cx-pseudo" minlength="3" maxlength="26" autocomplete="nickname" required>
 <button class="bouton" type="submit">C'est parti</button></form>
 <p class="cx-err" id="cx-err" role="alert"></p></div></div>
 <div class="ouverture" id="ouv" hidden role="dialog" aria-modal="true" aria-label="Ouverture d'un paquet"><div class="ouv-scene" id="ouv-scene"></div></div>`);
