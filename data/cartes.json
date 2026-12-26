@@ -187,11 +187,12 @@
     "info": "Une partie de l'argent versé d'avance par Dusio a servi à faire libérer Ferdinand Porsche, emprisonné en France, en août 1947. L'unique exemplaire est aujourd'hui au musée Porsche de Stuttgart.",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
+      "langues": 10,
       "vues12m": null,
       "score": 45.0,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 46.0
+      "note_v2": 46.0,
+      "vuesAn": 9155
     },
     "wiki_fr": "",
     "wiki_en": "Cisitalia 360",
@@ -214,7 +215,9 @@
       "poids.recoupement": "https://www.stuttcars.com/?p=411417",
       "puissance.recoupement": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Porsche_360",
       "vmax.recoupement": "https://forums.autosport.com/topic/9548-cisitalia",
-      "wikidata": "https://www.wikidata.org/wiki/Q2579436"
+      "wikidata": "https://www.wikidata.org/wiki/Q2579436",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2579436",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, ja, ru, pl, sv, tr, uk, no"
     },
     "sil": "proto",
     "image_choix": "auto",
@@ -224,7 +227,8 @@
     "rar_algo": "rare",
     "photo_validee": true,
     "validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod 1 retiré (1 exemplaire non confirmé : une voiture complète au musée Porsche et les pièces d'une seconde à Donington : case vidée) ; puissance : [304, 390] → [300] (300 ch (puissance minimale garantie) : stuttcars et Wikipédia concordent ; 304 et 390 ch non retrouvés (un forum cite 385 ch), remplacés). Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q2579436, élément « Porsche 360 » (article fr « Cisitalia 360 »)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod 1 retiré (1 exemplaire non confirmé : une voiture complète au musée Porsche et les pièces d'une seconde à Donington : case vidée) ; puissance : [304, 390] → [300] (300 ch (puissance minimale garantie) : stuttcars et Wikipédia concordent ; 304 et 390 ch non retrouvés (un forum cite 385 ch), remplacés). Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q2579436, élément « Porsche 360 » (article fr « Cisitalia 360 »).",
+    "liste": "porsche"
   },
   {
     "id": "356no1",
@@ -631,11 +635,12 @@
     "info": "Jagdwagen signifie « voiture de chasse » : faute de contrat militaire, Porsche a tenté de le vendre aux chasseurs.",
     "rar": "com",
     "scoreRarete": {
-      "langues": null,
+      "langues": 11,
       "vues12m": null,
       "score": 40.5,
       "detail": "production connue, notoriété inconnue",
-      "note_v2": 23.2
+      "note_v2": 23.2,
+      "vuesAn": 24125
     },
     "wiki_fr": "",
     "wiki_en": "Porsche 597 Jagdwagen",
@@ -657,7 +662,9 @@
       "poids": "https://en.wikipedia.org/wiki/Porsche_597",
       "prod.recoupement": "https://newsroom.porsche.com/en/history/porsche-type-597-jagdwagen-50s-german-army-off-road-all-wheel-float-16073.html",
       "vmax.recoupement": "https://newsroom.porsche.com/en/history/porsche-type-597-jagdwagen-50s-german-army-off-road-all-wheel-float-16073.html",
-      "wikidata": "https://www.wikidata.org/wiki/Q1758481"
+      "wikidata": "https://www.wikidata.org/wiki/Q1758481",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1758481",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, es, ja, ru, pl, sv, fa, uk"
     },
     "sil": "suv",
     "image_choix": "auto",
@@ -667,7 +674,15 @@
     "rar_algo": "rare",
     "photo_validee": true,
     "validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [870] → [990, 1090] (990 à 1 090 kg (Wikipédia anglaise, conceptcarz) ; 1 090 kg au registre néerlandais ; 870 non recoupé). Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q1758481, élément « Porsche 597 »."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [870] → [990, 1090] (990 à 1 090 kg (Wikipédia anglaise, conceptcarz) ; 1 090 kg au registre néerlandais ; 870 non recoupé). Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q1758481, élément « Porsche 597 ».",
+    "liste": "porsche",
+    "logo_initiales": "images/logos/porsche-initiales.svg",
+    "logo_texte": "images/logos/porsche-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "dieseljunior",
@@ -701,11 +716,12 @@
     "info": "Ferdinand Porsche rêvait d'un « tracteur du peuple », l'équivalent agricole de la Coccinelle.",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
+      "langues": 12,
       "vues12m": null,
       "score": 36.0,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 28.0
+      "note_v2": 28.0,
+      "vuesAn": 14768
     },
     "wiki_fr": "",
     "wiki_en": "Porsche-Diesel",
@@ -721,7 +737,9 @@
       "histo": "https://en.wikipedia.org/wiki/Porsche-Diesel",
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Junior_F109_1963.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Junior_F109_1963.jpg",
-      "wikidata": "https://www.wikidata.org/wiki/Q3300092"
+      "wikidata": "https://www.wikidata.org/wiki/Q3300092",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3300092",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, es, pt, nl, pl, zh, tr, fa, no"
     },
     "sil": "vintage",
     "rar_algo": "rare",
@@ -730,7 +748,15 @@
     "image_choix": "manuel",
     "validee": true,
     "photo_validee": true,
-    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q3300092, élément « Porsche Junior » (catégorie Commons Porsche-Diesel Junior)."
+    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q3300092, élément « Porsche Junior » (catégorie Commons Porsche-Diesel Junior).",
+    "liste": "porsche",
+    "logo_initiales": "images/logos/porsche-initiales.svg",
+    "logo_texte": "images/logos/porsche-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "718rsk",
@@ -1304,7 +1330,7 @@
     "info": "En 2016, Porsche a ressuscité le nom 911 R pour une série limitée à boîte manuelle, très recherchée.",
     "rar": "rare",
     "scoreRarete": {
-      "langues": null,
+      "langues": 1,
       "vues12m": null,
       "score": 53.6,
       "detail": "production estimée (type), notoriété inconnue",
@@ -1326,7 +1352,8 @@
       "histo": "https://en.wikipedia.org/wiki/Porsche_911_R",
       "puissance": "https://newsroom.porsche.com/en/history/porsche-911-r-geneva-motorshow-racing-history-12282.html",
       "puissance.recoupement": "https://newsroom.porsche.com/en/history/porsche-911-r-geneva-motorshow-racing-history-12282.html",
-      "wikidata": "https://www.wikidata.org/wiki/Q23030132"
+      "wikidata": "https://www.wikidata.org/wiki/Q23030132",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q23030132"
     },
     "sil": "sport",
     "image_choix": "manuel",
@@ -1336,7 +1363,8 @@
     "rar_algo": "ultra",
     "validee": true,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [5.9] retiré (5,9 s : pas de deuxième source : case vidée) ; prod 19 retiré (19 exemplaires non confirmé (stuttcars : « environ 20 ») : case vidée). Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q23030132, élément « Porsche 911 R » (commun aux 911 R de 1967 et 2016)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [5.9] retiré (5,9 s : pas de deuxième source : case vidée) ; prod 19 retiré (19 exemplaires non confirmé (stuttcars : « environ 20 ») : case vidée). Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q23030132, élément « Porsche 911 R » (commun aux 911 R de 1967 et 2016).",
+    "liste": "porsche"
   },
   {
     "id": "911targa",
@@ -3131,11 +3159,12 @@
     "info": "L'idée d'une petite Porsche découvrable est revenue dix ans plus tard avec le Boxster.",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
+      "langues": 1,
       "vues12m": null,
       "score": 30.8,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 27.0
+      "note_v2": 27.0,
+      "vuesAn": 3078
     },
     "wiki_fr": "",
     "wiki_en": "",
@@ -3150,7 +3179,9 @@
     "sources": {
       "image": "https://commons.wikimedia.org/wiki/File:MG_1353_(52509990866).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:MG_1353_(52509990866).jpg",
-      "wikidata": "https://www.wikidata.org/wiki/Q126113044"
+      "wikidata": "https://www.wikidata.org/wiki/Q126113044",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q126113044",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en"
     },
     "sil": "sport",
     "image_choix": "auto",
@@ -3160,7 +3191,8 @@
     "rar_algo": "peu",
     "photo_validee": true,
     "validee": true,
-    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q126113044, élément « Porsche 984 »."
+    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q126113044, élément « Porsche 984 ».",
+    "liste": "porsche"
   },
   {
     "id": "944turbo",
@@ -7375,7 +7407,7 @@
     "info": "Sa cote a tellement grimpé qu'elle a poussé Porsche à proposer de nouveau une boîte manuelle sur la GT3.",
     "rar": "ultra",
     "scoreRarete": {
-      "langues": null,
+      "langues": 1,
       "vues12m": null,
       "score": 32.7,
       "detail": "production connue, notoriété inconnue",
@@ -7403,7 +7435,8 @@
       "vmax.recoupement": "https://newsroom.porsche.com/en/products/porsche-718-boxster-geneva-motorshow-world-premiere-12247.html",
       "acc.recoupement": "https://newsroom.porsche.com/en/products/porsche-911-r-geneva-international-motor-show-12266.html",
       "prod.recoupement": "https://newsroom.porsche.com/en/products/porsche-911-r-successful-model-motor-show-geneva-12325.html",
-      "wikidata": "https://www.wikidata.org/wiki/Q23030132"
+      "wikidata": "https://www.wikidata.org/wiki/Q23030132",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q23030132"
     },
     "sil": "sport",
     "image_choix": "auto",
@@ -7413,7 +7446,8 @@
     "rar_algo": "peu",
     "photo_validee": true,
     "validee": true,
-    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q23030132, élément « Porsche 911 R » (commun aux 911 R de 1967 et 2016)."
+    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q23030132, élément « Porsche 911 R » (commun aux 911 R de 1967 et 2016).",
+    "liste": "porsche"
   },
   {
     "id": "718boxster",
@@ -8297,11 +8331,12 @@
     "info": "Ces études montrent les idées que Porsche explore sans jamais les produire.",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
+      "langues": 1,
       "vues12m": null,
       "score": 30.8,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 27.0
+      "note_v2": 27.0,
+      "vuesAn": 1130
     },
     "wiki_fr": "",
     "wiki_en": "",
@@ -8314,11 +8349,14 @@
     },
     "verifie": false,
     "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q104873474"
+      "wikidata": "https://www.wikidata.org/wiki/Q104873474",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q104873474",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en"
     },
     "sil": "proto",
     "rar_algo": "peu",
-    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q104873474, élément « Porsche Unseen », décrit sur Wikidata comme le livre de photos qui a dévoilé ces concepts."
+    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q104873474, élément « Porsche Unseen », décrit sur Wikidata comme le livre de photos qui a dévoilé ces concepts.",
+    "liste": "porsche"
   },
   {
     "id": "992gt3",
@@ -9305,11 +9343,12 @@
     "info": "Son nom est un clin d'œil au chiffre suivant 356.",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
+      "langues": 2,
       "vues12m": null,
       "score": 30.8,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 27.0
+      "note_v2": 27.0,
+      "vuesAn": 2726
     },
     "wiki_fr": "",
     "wiki_en": "",
@@ -9324,7 +9363,9 @@
     "sources": {
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Vision_357_(10).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Vision_357_(10).jpg",
-      "wikidata": "https://www.wikidata.org/wiki/Q117718180"
+      "wikidata": "https://www.wikidata.org/wiki/Q117718180",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q117718180",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr"
     },
     "sil": "sport",
     "image_choix": "auto",
@@ -9334,7 +9375,15 @@
     "rar_algo": "peu",
     "photo_validee": true,
     "validee": true,
-    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q117718180, élément « Porsche Vision 357 »."
+    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q117718180, élément « Porsche Vision 357 ».",
+    "liste": "porsche",
+    "logo_initiales": "images/logos/porsche-initiales.svg",
+    "logo_texte": "images/logos/porsche-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "missionx",
@@ -9710,11 +9759,12 @@
     "info": "Ses jantes s'inspirent du célèbre dessin « en cadran de téléphone » de la 928, et son arrière évoque le ventilateur de la 917.",
     "rar": "peu",
     "scoreRarete": {
-      "langues": null,
+      "langues": 2,
       "vues12m": null,
       "score": 30.8,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 27.0
+      "note_v2": 27.0,
+      "vuesAn": 3372
     },
     "wiki_fr": "",
     "wiki_en": "",
@@ -9729,7 +9779,9 @@
     "sources": {
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Mission_S.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Mission_S.jpg",
-      "wikidata": "https://www.wikidata.org/wiki/Q141806414"
+      "wikidata": "https://www.wikidata.org/wiki/Q141806414",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q141806414",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr"
     },
     "sil": "sport",
     "rar_algo": "peu",
@@ -9738,7 +9790,15 @@
     "image_choix": "manuel",
     "validee": true,
     "photo_validee": true,
-    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q141806414, élément « Porsche Mission S »."
+    "doute": "Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q141806414, élément « Porsche Mission S ».",
+    "liste": "porsche",
+    "logo_initiales": "images/logos/porsche-initiales.svg",
+    "logo_texte": "images/logos/porsche-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg"
+    }
   },
   {
     "id": "alp-a106",
@@ -13813,12 +13873,18 @@
       "info": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta",
       "puissance.recoupement": "https://www.ferrari.com/en-EN/auto/250-gt-berlinetta",
       "prod.recoupement": "https://www.ferrarichat.com/forum/posts/139759817",
-      "wikidata": "https://www.wikidata.org/wiki/Q3069657"
+      "wikidata": "https://www.wikidata.org/wiki/Q3069657",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3069657",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, it, ja, sv",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Ferrari_250_GT_Berlinetta_Tour_de_France/monthly/20251201/20261130"
     },
     "scoreRarete": {
       "score": 51.8,
       "detail": "production connue, notoriété inconnue",
-      "note_v2": 42.7
+      "note_v2": 42.7,
+      "langues": 4,
+      "vuesAn": 10328,
+      "vues12m": 0
     },
     "rar_algo": "rare",
     "logo": "images/logos/ferrari.png",
@@ -14385,13 +14451,17 @@
       "acc": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
       "poids": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_Berlinetta_SWB",
       "puissance.recoupement": "https://fr.wikipedia.org/wiki/Ferrari_250_GT_SWB",
-      "wikidata": "https://www.wikidata.org/wiki/Q3069662"
+      "wikidata": "https://www.wikidata.org/wiki/Q3069662",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3069662",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it, ja, ru, sv"
     },
     "rar_algo": "rare",
     "scoreRarete": {
       "score": 48.8,
       "detail": "production connue, notoriété inconnue",
-      "note_v2": 42.1
+      "note_v2": 42.1,
+      "langues": 6,
+      "vuesAn": 33056
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -14471,13 +14541,17 @@
       "info": "https://en.wikipedia.org/wiki/Ferrari_250_GTE",
       "puissance.recoupement": "https://en.wikipedia.org/wiki/Ferrari_250_GTE",
       "prod.recoupement": "https://www.ziniounlimited.com/ar/publications/enzo/33492/issues/390987/articles",
-      "wikidata": "https://www.wikidata.org/wiki/Q2402655"
+      "wikidata": "https://www.wikidata.org/wiki/Q2402655",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2402655",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it"
     },
     "rar_algo": "rare",
     "scoreRarete": {
       "score": 39.1,
       "detail": "production connue, notoriété inconnue",
-      "note_v2": 37.2
+      "note_v2": 37.2,
+      "langues": 4,
+      "vuesAn": 11147
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -14964,13 +15038,17 @@
       "poids.recoupement": "https://www.ultimatespecs.com/car-specs/Ferrari/137999/Ferrari-250-P.html",
       "poids.recoupement2": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-250-p",
       "vmax": "https://www.ultimatespecs.com/car-specs/Ferrari/137999/Ferrari-250-P.html",
-      "vmax.recoupement": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-250-p"
+      "vmax.recoupement": "https://sbraceengineering.co.uk/ferrari-specialists/ferrari-models-1950-to-1959/ferrari-250-p",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1407626",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, it"
     },
     "rar_algo": "ultra",
     "scoreRarete": {
       "score": 57.4,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 54.2
+      "note_v2": 54.2,
+      "langues": 2,
+      "vuesAn": 5524
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -15256,13 +15334,17 @@
       "info": "https://www.ultimatecarpage.com/spec/708/Ferrari-330-P4.html",
       "puissance.recoupement": "https://www.ferrari.com/en-EN/auto/330-p4",
       "vmax.recoupement": "https://www.ferrari.com/en-EN/auto/330-p4",
-      "wikidata": "https://www.wikidata.org/wiki/Q1093511"
+      "wikidata": "https://www.wikidata.org/wiki/Q1093511",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1093511",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, it, es, fi"
     },
     "rar_algo": "leg",
     "scoreRarete": {
       "score": 70.6,
       "detail": "production connue, notoriété inconnue",
-      "note_v2": 51.9
+      "note_v2": 51.9,
+      "langues": 4,
+      "vuesAn": 26261
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -18736,13 +18818,17 @@
       "puissance.recoupement": "data/confirmations/ferrari.json",
       "couple.recoupement": "https://www.encycarpedia.com/fr/ferrari/05-fxx-coupe",
       "couple.recoupement2": "https://www.autoscout24.be/fr/voiture/ferrari/ferrari-fxx/",
-      "wikidata": "https://www.wikidata.org/wiki/Q830381"
+      "wikidata": "https://www.wikidata.org/wiki/Q830381",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q830381",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, sv, ko, cs, tr, ar, fa, uk, fi, no, da"
     },
     "rar_algo": "leg",
     "scoreRarete": {
       "score": 60.2,
       "detail": "production connue, notoriété inconnue",
-      "note_v2": 46.5
+      "note_v2": 46.5,
+      "langues": 29,
+      "vuesAn": 147429
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -19032,13 +19118,17 @@
       "info": "https://en.wikipedia.org/wiki/Ferrari_F430",
       "poids": "https://opendata.rdw.nl",
       "acc": "https://fr.wikipedia.org/wiki/Ferrari_F430",
-      "wikidata": "https://www.wikidata.org/wiki/Q12012837"
+      "wikidata": "https://www.wikidata.org/wiki/Q12012837",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q12012837",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : nl"
     },
     "rar_algo": "rare",
     "scoreRarete": {
       "score": 27.2,
       "detail": "production estimée (série), notoriété inconnue, plancher : marque de luxe (Ferrari)",
-      "note_v2": 30.2
+      "note_v2": 30.2,
+      "langues": 1,
+      "vuesAn": 839
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -19419,13 +19509,17 @@
       "acc": "https://fr.wikipedia.org/wiki/Ferrari_599_GTB_Fiorano",
       "couple.recoupement": "https://www.ferrari.com/corse-clienti/599xx",
       "poids.recoupement": "https://www.ferrari.com/corse-clienti/599xx",
-      "wikidata": "https://www.wikidata.org/wiki/Q2330906"
+      "wikidata": "https://www.wikidata.org/wiki/Q2330906",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2330906",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, ja, nl, pl, ko"
     },
     "rar_algo": "rare",
     "scoreRarete": {
       "score": 51.8,
       "detail": "production estimée (type), notoriété inconnue, plafond : voiture de série à production inconnue, plancher : marque de luxe (Ferrari)",
-      "note_v2": 41.7
+      "note_v2": 41.7,
+      "langues": 5,
+      "vuesAn": 20804
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -19516,13 +19610,17 @@
       "info": "https://en.wikipedia.org/wiki/Ferrari_599",
       "couple.recoupement": "https://www.ferrari.com/en-EN/auto/599-gto?newUrl=1&locale=en_GB&market=_ITALY&swf=configurator",
       "prod.recoupement": "https://www.ferrari.com/fr-FR/magazine/articles/ferrari-gto-bloodline",
-      "wikidata": "https://www.wikidata.org/wiki/Q2671675"
+      "wikidata": "https://www.wikidata.org/wiki/Q2671675",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2671675",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, ru, pt, nl, pl"
     },
     "rar_algo": "rare",
     "scoreRarete": {
       "score": 49.0,
       "detail": "production connue, notoriété inconnue",
-      "note_v2": 39.7
+      "note_v2": 39.7,
+      "langues": 6,
+      "vuesAn": 16090
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -19823,13 +19921,17 @@
       "acc.recoupement": "https://www.ferrari.com/en-EN/media-centre/articles/458-speciale-content-and-technical-specifications",
       "couple.recoupement": "https://www.ferrari.com/en-EN/auto/458-speciale",
       "vmax": "https://www.ferrari.com/en-EN/auto/458-speciale-a",
-      "wikidata": "https://www.wikidata.org/wiki/Q31885027"
+      "wikidata": "https://www.wikidata.org/wiki/Q31885027",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q31885027",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : es, sv"
     },
     "rar_algo": "rare",
     "scoreRarete": {
       "score": 27.3,
       "detail": "production estimée (série), notoriété inconnue, plancher : marque de luxe (Ferrari)",
-      "note_v2": 31.3
+      "note_v2": 31.3,
+      "langues": 3,
+      "vuesAn": 4244
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -20127,13 +20229,17 @@
       "couple.recoupement": "https://www.ferrari.com/en-EN/auto/fxx-k",
       "poids.recoupement": "https://ferrari.com/en-US/auto/fxx-k",
       "puissance.recoupement": "https://www.ferrari.com/en-EN/auto/fxx-k",
-      "wikidata": "https://www.wikidata.org/wiki/Q18605558"
+      "wikidata": "https://www.wikidata.org/wiki/Q18605558",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q18605558",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, ja, pl, sv, ko, cs, tr, ar, fa, fi"
     },
     "rar_algo": "leg",
     "scoreRarete": {
       "score": 59.4,
       "detail": "production connue, notoriété inconnue",
-      "note_v2": 48.0
+      "note_v2": 48.0,
+      "langues": 14,
+      "vuesAn": 99517
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -20723,13 +20829,17 @@
       "acc.recoupement": "https://www.ferrari.com/en-EN/auto/ferrari-488-pista",
       "couple.recoupement": "https://www.ferrari.com/en-EN/auto/ferrari-488-pista",
       "vmax.recoupement": "https://www.ferrari.com/en-EN/auto/ferrari-488-pista",
-      "wikidata": "https://www.wikidata.org/wiki/Q107996105"
+      "wikidata": "https://www.wikidata.org/wiki/Q107996105",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q107996105",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : ja"
     },
     "rar_algo": "rare",
     "scoreRarete": {
       "score": 28.6,
       "detail": "production estimée (série), notoriété inconnue, plancher : marque de luxe (Ferrari)",
-      "note_v2": 32.6
+      "note_v2": 32.6,
+      "langues": 2,
+      "vuesAn": 9287
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -21610,13 +21720,17 @@
       "info": "https://www.ferrari.com/en-EN/competizioni-gt/ferrari-296-gt3-evo",
       "poids.recoupement": "https://www.ferrari.com/en-LT/competizioni-gt/296-gt3",
       "puissance.recoupement": "https://www.ferrari.com/en-US/history/garage/2022/296-gt3",
-      "wikidata": "https://www.wikidata.org/wiki/Q111264318"
+      "wikidata": "https://www.wikidata.org/wiki/Q111264318",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q111264318",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it"
     },
     "rar_algo": "rare",
     "scoreRarete": {
       "score": 49.4,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 39.2
+      "note_v2": 39.2,
+      "langues": 3,
+      "vuesAn": 35555
     },
     "logo": "images/logos/ferrari.png",
     "credit_logo": {
@@ -42713,15 +42827,33 @@
       "moteur": "https://fr.wikipedia.org/wiki/Autochenille_Citroën-Kégresse",
       "histo": "https://fr.wikipedia.org/wiki/Autochenille_Citroën-Kégresse",
       "info": "https://fr.wikipedia.org/wiki/Autochenille_Citroën-Kégresse",
-      "wikidata": "https://www.wikidata.org/wiki/Q2974505"
+      "wikidata": "https://www.wikidata.org/wiki/Q2974505",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2974505",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it, es, nl, sv, uk",
+      "logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png",
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png"
     },
     "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q2974505, élément « Citroën Kégresse » (famille d'autochenilles, décrite aussi comme véhicule militaire).",
     "scoreRarete": {
       "score": 36.0,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 28.0
+      "note_v2": 28.0,
+      "langues": 7,
+      "vuesAn": 9736
     },
-    "rar_algo": "rare"
+    "rar_algo": "rare",
+    "logo": "images/logos/citroen.png",
+    "credit_logo": {
+      "auteur": "Unknown",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png"
+    },
+    "logo_texte": "images/logos/citroen-texte.svg",
+    "credit_logo_texte": {
+      "auteur": "Unknown author Unknown author PSA Peugeot Citroën AG",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Logo.svg"
+    }
   },
   {
     "id": "cit-c61928",
@@ -54514,7 +54646,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Avions_Voisin_C25_Aérodyne",
       "info": "https://fr.wikipedia.org/wiki/Avions_Voisin_C25_Aérodyne",
       "image": "https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2012_-_Voisin_type_C25_a%C3%A9rodyne_-_1934_-_005.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2012_-_Voisin_type_C25_a%C3%A9rodyne_-_1934_-_005.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2012_-_Voisin_type_C25_a%C3%A9rodyne_-_1934_-_005.jpg",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2874368",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, uk"
     },
     "credit_image": {
       "auteur": "Thesupermat",
@@ -54529,7 +54663,9 @@
     "scoreRarete": {
       "score": 23.8,
       "detail": "production estimée (série), notoriété inconnue",
-      "note_v2": 22.8
+      "note_v2": 22.8,
+      "langues": 3,
+      "vuesAn": 3756
     },
     "rar_algo": "com",
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance [100] retiré (100 ch : aucune deuxième source trouvée : case vidée)."
@@ -55309,13 +55445,19 @@
       "puissance": "https://flic.kr/photos/ericjohnston28/20695671525",
       "histo": "https://fr.wikipedia.org/wiki/Talbot-Lago_T26_Grand_Sport",
       "info": "https://fr.wikipedia.org/wiki/Talbot-Lago_T26_Grand_Sport",
-      "wikidata": "https://www.wikidata.org/wiki/Q18172502"
+      "wikidata": "https://www.wikidata.org/wiki/Q18172502",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q18172502",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Talbot-Lago_T26/monthly/20251201/20261130"
     },
     "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Recoupement du 25/12/2026 (Claude, IA) : puissance : [170, 190] → [190] (190 ch : la carte et un autre Wikipédia concordent ; 170 ch est la puissance de la Lago Record, retiré). Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q18172502, élément « Talbot-Lago T26 Grand Sport ».",
     "scoreRarete": {
       "score": 34.0,
       "detail": "production estimée (série), notoriété inconnue",
-      "note_v2": 33.0
+      "note_v2": 33.0,
+      "langues": 1,
+      "vuesAn": 2913,
+      "vues12m": 0
     },
     "rar_algo": "peu"
   },
@@ -59398,13 +59540,17 @@
       "pays": "https://en.wikipedia.org/wiki/Venturi_(company)",
       "puissance.recoupement": "https://www.futura-sciences.com/tech/actualites/voiture-electrique-voiture-electrique-venturi-vbb-3-bat-record-monde-plus-549-km-h-64467/",
       "vmax.recoupement": "https://www.futura-sciences.com/tech/actualites/voiture-electrique-voiture-electrique-venturi-vbb-3-bat-record-monde-plus-549-km-h-64467/",
-      "wikidata": "https://www.wikidata.org/wiki/Q15852542"
+      "wikidata": "https://www.wikidata.org/wiki/Q15852542",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15852542",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de"
     },
     "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q15852542, élément sans nom relié à l'article de « Venturi Buckeye Bullet 3.0 » (catégorie Commons Buckeye Bullet 3).",
     "scoreRarete": {
       "score": 62.5,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 48.8
+      "note_v2": 48.8,
+      "langues": 1,
+      "vuesAn": 930
     },
     "rar_algo": "leg"
   },
@@ -59807,13 +59953,17 @@
       "info": "https://fr.wikipedia.org/wiki/Microcar_M.Go",
       "vmax.recoupement": "https://www.justice.fr/fiche/certificat-dimmatriculation-faut-immatriculer-voiture-permis",
       "vmax.recoupement2": "https://www.caroom.fr/guide/voiture-neuve/comment-choisir/carrosserie/voiture-sans-permis",
-      "wikidata": "https://www.wikidata.org/wiki/Q11779527"
+      "wikidata": "https://www.wikidata.org/wiki/Q11779527",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q11779527",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : pl"
     },
     "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q11779527, élément sans nom relié à l'article « Microcar M.Go » (Wikipédia polonaise).",
     "scoreRarete": {
       "score": 29.0,
       "detail": "production estimée (type), notoriété inconnue",
-      "note_v2": 26.2
+      "note_v2": 26.2,
+      "langues": 1,
+      "vuesAn": 1343
     },
     "rar_algo": "peu"
   },
@@ -66201,7 +66351,10 @@
       "fin": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
       "wikidata": "https://www.wikidata.org/wiki/Q50397754",
       "prod": "https://it.wikipedia.org/wiki/Maserati_Chubasco",
-      "prod.recoupement": "https://supercarnostalgia.com/blog/maserati-chubasco"
+      "prod.recoupement": "https://supercarnostalgia.com/blog/maserati-chubasco",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q50397754",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : it, ja, nl",
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Maserati_Chubasco/monthly/20251201/20261130"
     },
     "credit_image": {
       "auteur": "Arnaud 25",
@@ -66217,7 +66370,10 @@
     "scoreRarete": {
       "note_v2": 33.8,
       "score": 46.5,
-      "detail": "production connue, notoriété inconnue"
+      "detail": "production connue, notoriété inconnue",
+      "langues": 3,
+      "vuesAn": 3933,
+      "vues12m": 0
     },
     "rar_algo": "rare"
   },
@@ -70950,7 +71106,9 @@
       "acc.recoupement": "https://www.classicdriver.com/en/car/alfa-romeo/155/1993/865733",
       "poids.recoupement": "https://automedia.revsinstitute.org/?p=86860",
       "puissance.recoupement": "https://www.stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-155v6",
-      "wikidata": "https://www.wikidata.org/wiki/Q3610959"
+      "wikidata": "https://www.wikidata.org/wiki/Q3610959",
+      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3610959",
+      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : it, ja"
     },
     "credit_image": {
       "auteur": "Tony Harrison from Farnborough, UK",
@@ -70966,7 +71124,9 @@
     "scoreRarete": {
       "note_v2": 41.1,
       "score": 54.5,
-      "detail": "production estimée (type), notoriété inconnue"
+      "detail": "production estimée (type), notoriété inconnue",
+      "langues": 2,
+      "vuesAn": 28661
     },
     "rar_algo": "ultra"
   },
