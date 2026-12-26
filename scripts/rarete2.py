@@ -86,6 +86,7 @@ def palmares(c, palm):
 
 
 def signaux(cartes, palm):
+    AVEC_PALMARES.update(k for k, v in palm.items() if v)
     partages = Counter(c.get("wikidata") for c in cartes if c.get("wikidata"))
     return {c["id"]: {"production": V1.production(c)[0], "notoriete": notoriete(c, partages),
                       "performance": performance(c), "prestige": V1.prestige(c), "palmares": palmares(c, palm)}
@@ -99,6 +100,21 @@ def niveau(score, seuils):
     return "com"
 
 
+# Plafond de grande série (règle d'Isaac, 26/12/2026, écrite par Claude IA) : une voiture produite entre 1 et
+# 3,5 millions d'exemplaires ne dépasse pas « peu commune », sauf si elle est connue dans le monde entier
+# (article dans 30 langues de Wikipédia ou plus) ou si elle a un palmarès. Au-delà de 3,5 millions, elle a été
+# assez produite pour être culte : pas de plafond. Un ajustement écrit à la main passe toujours avant.
+GRANDE_SERIE, CULTE_SERIE, LANGUES_MONDE = 1_000_000, 3_500_000, 30
+AVEC_PALMARES = set()
+
+
+def plafond_grande_serie(c):
+    p = c.get("prod")
+    langues = (c.get("scoreRarete") or {}).get("langues") or 0
+    return (isinstance(p, (int, float)) and GRANDE_SERIE <= p < CULTE_SERIE and langues < LANGUES_MONDE
+            and c["id"] not in AVEC_PALMARES)
+
+
 def appliquer(c, score, seuils, mini, ajust):
     """Note → niveau, puis les mêmes corrections que la version 1, dans le même ordre."""
     n = niveau(score, seuils)
@@ -109,6 +125,8 @@ def appliquer(c, score, seuils, mini, ajust):
     if c["id"] in mini and ORDRE.index(mini[c["id"]][0]) > ORDRE.index(n):
         n = mini[c["id"]][0]
     if V1.plafond_serie(c) and ORDRE.index(n) > ORDRE.index("peu"):
+        n = "peu"
+    if plafond_grande_serie(c) and ORDRE.index(n) > ORDRE.index("peu"):
         n = "peu"
     st = V1.plancher_standing(c)
     if st and ORDRE.index(st[0]) > ORDRE.index(n):
