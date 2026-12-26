@@ -507,9 +507,9 @@ if (!ADMIN) {
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
 <div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
 <div class="connexion" id="connexion" hidden role="dialog" aria-modal="true" aria-labelledby="cx-t"><div class="cx-in">
-<div class="cx-logo">${PIXB('cx-b')}</div><h2 id="cx-t">Bienvenue dans Bolidex</h2>
-<form id="cx-1"><p>Pour commencer ta collection, crée ton compte ou reconnecte-toi. Pas de mot de passe : on t'envoie un code par e-mail.</p>
-<label for="cx-email">Ton adresse e-mail</label><input id="cx-email" type="email" autocomplete="email" inputmode="email" required>
+<div class="cx-logo">${PIXB('cx-b')}</div><h2 id="cx-t">Bienvenue dans le Bolidex</h2>
+<form id="cx-1"><p>Créer un nouveau compte ou se connecter.</p>
+<label for="cx-email">Adresse e-mail</label><input id="cx-email" type="email" autocomplete="email" inputmode="email" required>
 <button class="bouton" type="submit">Recevoir mon code</button></form>
 <form id="cx-2" hidden><p>On t'a envoyé un code à <b id="cx-a"></b>. Regarde aussi dans les spams.</p>
 <label for="cx-code">Ton code</label><input id="cx-code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,10}" maxlength="10" required>
