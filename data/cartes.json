@@ -4691,7 +4691,7 @@
     "scoreRarete": {
       "langues": 35,
       "vues12m": 14998,
-      "score": 31.5,
+      "score": 31.4,
       "detail": "production estimée (série), article partagé par 4 cartes",
       "note_v2": 33.0
     },
@@ -5126,7 +5126,7 @@
     "poids": [
       1380
     ],
-    "prod": 1270,
+    "prod": null,
     "prodApprox": false,
     "prodTxt": "concept",
     "moteur": "V10 5,5 L",
@@ -5139,9 +5139,9 @@
     "scoreRarete": {
       "langues": 33,
       "vues12m": 152734,
-      "score": 36.5,
-      "detail": "production connue, article partagé par 2 cartes",
-      "note_v2": 52.8
+      "score": 42.4,
+      "detail": "production estimée (type), article partagé par 2 cartes",
+      "note_v2": 55.4
     },
     "wiki_fr": "Porsche Carrera GT",
     "wiki_en": "Porsche Carrera GT",
@@ -5157,7 +5157,6 @@
       "wikidata": "https://www.wikidata.org/wiki/Q748454",
       "vmax": "https://www.wikidata.org/wiki/Q748454#P2052",
       "poids": "https://www.wikidata.org/wiki/Q748454#P2067",
-      "prod": "https://www.wikidata.org/wiki/Q748454#P1092",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q748454",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Porsche_Carrera_GT/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Porsche_Carrera_GT_(39995187763).jpg",
@@ -5188,7 +5187,8 @@
     "empreinte_photo": "00000028a0e1400e",
     "rar_algo": "rare",
     "photo_validee": true,
-    "validee": true
+    "validee": true,
+    "doute": "Corrigé le 26/12/2026 (Claude, IA, relecture demandée par Isaac) : la production (1270) était celle de la Carrera GT de série, pas du concept : retirée."
   },
   {
     "id": "996gt2",
@@ -11930,7 +11930,7 @@
       "langues": 17,
       "vuesAn": 269787,
       "vues12m": 30009,
-      "score": 27.4,
+      "score": 27.5,
       "detail": "production connue, article partagé par 3 cartes, plancher : voiture de sport",
       "note_v2": 32.9
     },
@@ -20835,7 +20835,7 @@
     },
     "rar_algo": "rare",
     "scoreRarete": {
-      "score": 28.8,
+      "score": 28.9,
       "detail": "production estimée (série), article propre, plancher : marque de luxe (Ferrari)",
       "note_v2": 33.3,
       "langues": 2,
@@ -21040,7 +21040,7 @@
       "langues": 22,
       "vuesAn": 308368,
       "vues12m": 187471,
-      "score": 43.7,
+      "score": 43.8,
       "detail": "production estimée (série), article propre, plafond : voiture de série à production inconnue, plancher : marque de luxe (Ferrari)",
       "note_v2": 53.9
     },
@@ -27540,7 +27540,7 @@
       "langues": 37,
       "vuesAn": 725566,
       "vues12m": 155,
-      "score": 67.4,
+      "score": 67.3,
       "detail": "production estimée (type), article propre",
       "note_v2": 60.1
     },
@@ -38523,7 +38523,7 @@
       "langues": 3,
       "vuesAn": 65322,
       "vues12m": 178,
-      "score": 49.6,
+      "score": 49.7,
       "detail": "production estimée (type), article partagé par 2 cartes",
       "note_v2": 37.6
     },
@@ -77327,7 +77327,7 @@
       "vuesAn": 139567,
       "vues12m": 10944,
       "note_v2": 33.7,
-      "score": 27.0,
+      "score": 27.1,
       "detail": "production connue, article propre, plancher : voiture de sport"
     },
     "logo": "images/logos/fiat.svg",
@@ -79358,7 +79358,7 @@
       "vuesAn": 199037,
       "vues12m": 69475,
       "note_v2": 35.4,
-      "score": 31.5,
+      "score": 31.4,
       "detail": "production estimée (série), article propre"
     },
     "logo": "images/logos/fiat.svg",
@@ -111013,11 +111013,11 @@
     "marque": "Peugeot",
     "modele": "208 T16",
     "pays": "France",
-    "debut": "",
+    "debut": 2014,
     "fin": "",
-    "cat": "Berline",
+    "cat": "Course",
     "carro": "",
-    "course": "",
+    "course": "Rallye",
     "energie": "",
     "etiq": [],
     "sil": "sport",
@@ -111026,7 +111026,7 @@
     "wiki_en": "Peugeot 208 T16",
     "liste": "peugeot-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [1200] retiré (1 200 kg (minimum réglementaire) : seul Wikipédia anglais le donne : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [1200] retiré (1 200 kg (minimum réglementaire) : seul Wikipédia anglais le donne : case vidée). Corrigé le 26/12/2026 (Claude, IA, relecture demandée par Isaac) : voiture de rallye R5 de 2014 (catégorie « Berline » → « Course », discipline Rallye, début 2014).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q15993852",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15993852",
@@ -111035,15 +111035,21 @@
       "image": "https://commons.wikimedia.org/wiki/File:Espinasse_Lionel_in_Rallye_de_Marcillac_2017_(02).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Espinasse_Lionel_in_Rallye_de_Marcillac_2017_(02).jpg",
       "moteur": "https://en.wikipedia.org/wiki/Peugeot_208_T16",
-      "boite": "https://en.wikipedia.org/wiki/Peugeot_208_T16"
+      "boite": "https://en.wikipedia.org/wiki/Peugeot_208_T16",
+      "cat": "https://en.wikipedia.org/wiki/Peugeot_208_T16",
+      "cat.recoupement": "https://www.media.stellantis.com/em-en/peugeot-sport/press/peugeot-208-a-history-in-motorsport",
+      "course": "https://en.wikipedia.org/wiki/Peugeot_208_T16",
+      "course.recoupement": "https://www.automoto.it/prove/peugeot-208-t16-e-208-r2-la-prova-dei-leoni-da-rally.html",
+      "debut": "https://www.media.stellantis.com/em-en/peugeot-sport/press/peugeot-208-a-history-in-motorsport",
+      "debut.recoupement": "https://www.ewrc-results.com/cars/54-peugeot-208-t16-r5/?s=0&sct=6"
     },
     "scoreRarete": {
       "langues": 7,
       "vuesAn": 13477,
       "vues12m": 4673,
-      "note_v2": 28.7,
-      "score": 22.9,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 37.7,
+      "score": 51.7,
+      "detail": "production estimée (type), article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -111066,8 +111072,8 @@
     "poids": [],
     "moteur": "1.6 L 4-cylinder, 16-valve turbocharged engine (2014–2019)",
     "boite": "Séquentielle 5 rapports",
-    "rar": "peu",
-    "rar_algo": "com"
+    "rar": "rare",
+    "rar_algo": "rare"
   },
   {
     "id": "pg-type126",
@@ -117651,9 +117657,9 @@
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 22.8,
-      "score": 23.8,
-      "detail": "production estimée (série), notoriété inconnue"
+      "note_v2": 27.0,
+      "score": 30.8,
+      "detail": "production estimée (type), notoriété inconnue"
     },
     "image": "images/voitures/peugeot-maj/pg-tulip.jpg",
     "credit_image": {
@@ -117667,7 +117673,7 @@
     "photo_preparee": "PeugeotTulip.jpg",
     "note_photo": 60,
     "rar": "rare",
-    "rar_algo": "com"
+    "rar_algo": "peu"
   },
   {
     "id": "pg-308bgti",
@@ -120595,11 +120601,11 @@
     "marque": "Renault",
     "modele": "R.S.01",
     "pays": "France",
-    "debut": "",
+    "debut": 2014,
     "fin": 2016,
     "cat": "Course",
     "carro": "",
-    "course": "Formule 1",
+    "course": "GT/Endurance",
     "energie": "",
     "etiq": [],
     "sil": "proto",
@@ -120608,7 +120614,7 @@
     "wiki_en": "Renault Sport R.S. 01",
     "liste": "renault-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [2.0, 5.0] retiré (2,0 à 5,0 s non confirmés (tableau allemand : 2,5 s) : case vidée) ; poids [1100] retiré (1 100 kg non confirmé (tableau italien : 1 145 à 1 270 kg) : case vidée) ; puissance [550] retiré (550 ch : aucune deuxième source trouvée (tableau italien : 500 à 558 ch) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [2.0, 5.0] retiré (2,0 à 5,0 s non confirmés (tableau allemand : 2,5 s) : case vidée) ; poids [1100] retiré (1 100 kg non confirmé (tableau italien : 1 145 à 1 270 kg) : case vidée) ; puissance [550] retiré (550 ch : aucune deuxième source trouvée (tableau italien : 500 à 558 ch) : case vidée). Corrigé le 26/12/2026 (Claude, IA, relecture demandée par Isaac) : voiture de course GT de la Renault Sport Trophy présentée en 2014, pas une Formule 1 (discipline « Formule 1 » → « GT/Endurance », début  → 2014).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q18415173",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q18415173",
@@ -120621,7 +120627,11 @@
       "vmax": "https://fr.wikipedia.org/wiki/Renault_R.S.01",
       "moteur": "https://fr.wikipedia.org/wiki/Renault_R.S.01",
       "trans": "https://fr.wikipedia.org/wiki/Renault_R.S.01",
-      "boite": "https://fr.wikipedia.org/wiki/Renault_R.S.01"
+      "boite": "https://fr.wikipedia.org/wiki/Renault_R.S.01",
+      "course": "https://en.wikipedia.org/wiki/Renault_Sport_R.S._01",
+      "course.recoupement": "https://www.topgear.com/car-news/motorsport/meet-renaults-gorgeous-new-racer",
+      "debut": "https://en.wikipedia.org/wiki/Renault_Sport_R.S._01",
+      "debut.recoupement": "https://www.autoexpress.co.uk/renault/88358/renault-reveals-renaultsport-rs-01-racer-in-official-pics"
     },
     "scoreRarete": {
       "langues": 7,
@@ -139863,9 +139873,9 @@
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 30.0,
-      "score": 45.5,
-      "detail": "production estimée (type), notoriété inconnue"
+      "note_v2": 28.5,
+      "score": 42.0,
+      "detail": "production estimée (type), notoriété inconnue, plafond : voiture de série à production inconnue, plancher : marque de luxe (Ferrari)"
     },
     "logo_texte": "images/logos/ferrari-texte.svg",
     "credit_logo_texte": {
@@ -151055,9 +151065,9 @@
     "modele": "Bandini formula junior",
     "pays": "Italie",
     "debut": 1959,
-    "fin": "",
-    "cat": "SUV",
-    "carro": "",
+    "fin": 1962,
+    "cat": "Course",
+    "carro": "Monoplace",
     "course": "",
     "energie": "",
     "etiq": [],
@@ -151067,23 +151077,29 @@
     "wiki_en": "Bandini formula junior",
     "liste": "italie-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Corrigé le 26/12/2026 (Claude, IA, relecture demandée par Isaac) : monoplace de course Formula Junior (catégorie « SUV » → « Course », fin 1962 ; 9 ou 10 exemplaires selon les sources).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3634083",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3634083",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, it",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Bandini_formula_junior/monthly/20251201/20261130"
+      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Bandini_formula_junior/monthly/20251201/20261130",
+      "cat": "https://en.wikipedia.org/wiki/Bandini_Automobili",
+      "cat.recoupement": "https://formulajunior.com/marque/bandini/",
+      "fin": "https://en.wikipedia.org/wiki/Bandini_Automobili",
+      "fin.recoupement": "https://formulajunior.com/marque/bandini/",
+      "carro": "https://en.wikipedia.org/wiki/Bandini_Automobili",
+      "carro.recoupement": "https://www.classicdriver.com/en/car/bandini/750-sport/1960/884490"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 322,
       "vues12m": 67,
-      "note_v2": 18.5,
-      "score": 20.2,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 27.5,
+      "score": 49.0,
+      "detail": "production estimée (type), article propre"
     },
-    "rar": "com",
-    "rar_algo": "com"
+    "rar": "peu",
+    "rar_algo": "rare"
   },
   {
     "id": "it-bandinigt",
@@ -167303,8 +167319,8 @@
     "marque": "Citroën",
     "modele": "DS Inside",
     "pays": "France",
-    "debut": 2005,
-    "fin": 2019,
+    "debut": 2009,
+    "fin": null,
     "cat": "Concept",
     "carro": "",
     "course": "",
@@ -167318,7 +167334,7 @@
     "wiki_en": "Citroën DS Inside",
     "liste": "citroen-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA), concept de niveau A (3 langues et photo) : gardé par la règle d'Isaac du 25/12/2026 ; catégorie et silhouette devinées d'après le nom et l'année, à vérifier.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA), concept de niveau A (3 langues et photo) : gardé par la règle d'Isaac du 25/12/2026 ; catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Corrigé le 26/12/2026 (Claude, IA, relecture demandée par Isaac) : concept-car présenté en 2009 ; début, fin et production (2005, 2019, 500000) venaient de la DS3 de série et ont été retirés ou corrigés.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2974504",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2974504",
@@ -167326,25 +167342,25 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Citro%C3%ABn_DS_Inside/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png",
-      "fin": "https://fr.wikipedia.org/wiki/DS_3_I",
       "puissance": "https://fr.wikipedia.org/wiki/DS_3_I",
       "couple": "https://fr.wikipedia.org/wiki/DS_3_I",
       "vmax": "https://fr.wikipedia.org/wiki/DS_3_I",
       "acc": "https://fr.wikipedia.org/wiki/DS_3_I",
       "poids": "https://fr.wikipedia.org/wiki/DS_3_I",
-      "prod": "https://fr.wikipedia.org/wiki/DS_3_I",
       "moteur": "https://fr.wikipedia.org/wiki/DS_3_I",
       "trans": "https://fr.wikipedia.org/wiki/DS_3_I",
       "boite": "https://fr.wikipedia.org/wiki/DS_3_I",
-      "position": "https://en.wikipedia.org/wiki/DS_3"
+      "position": "https://en.wikipedia.org/wiki/DS_3",
+      "debut": "https://carmagazine.co.uk/car-news/industry-news/citroen/citroen-ds-reborn-with-new-ds-inside-concept",
+      "debut.recoupement": "https://www.moniteurautomobile.be/actu-auto/prototypes-et-concepts/citroen-ds-inside.html"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 1874,
       "vues12m": 206,
-      "note_v2": 10.2,
-      "score": 11.0,
-      "detail": "production connue, article propre"
+      "note_v2": 18.4,
+      "score": 30.3,
+      "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/citroen.png",
     "credit_logo": {
@@ -167378,14 +167394,14 @@
       974,
       1165
     ],
-    "prod": 500000,
+    "prod": null,
     "prodTxt": "",
     "moteur": "Essence ; 1.2 PureTech 82 ; 1.2 PureTech 82/110/130 S&S ; 1.4 VTi 95 ; 1.6 VTi 120 ; 1.6 T",
     "trans": "Traction",
     "boite": "Manuelle 5 ou 6 rapports ou automatique 4 ou 6 rapports ou robotisée 5 ou 6 rapports",
     "position": "Avant",
     "rar": "com",
-    "rar_algo": "com"
+    "rar_algo": "peu"
   },
   {
     "id": "cit-revolte",

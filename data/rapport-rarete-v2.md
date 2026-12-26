@@ -61,7 +61,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | peu commune | 25 % | 25 % | 27 % |
 | commune | 40 % | 33 % | 25 % |
 
-## Cartes qui changeraient : 718 (440 montent, 278 descendent)
+## Cartes qui changeraient : 719 (439 montent, 280 descendent)
 
 | Carte | Série | Version 1 | Version 2 | Note |
 | --- | --- | --- | --- | --- |
@@ -196,6 +196,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Citroën C-Airplay | citroen-maj | peu commune | rare | 30 |
 | Citroën C-Buggy | citroen-maj | peu commune | commune | 24 |
 | Citroën C-Triomphe | citroen-maj | peu commune | rare | 33 |
+| Citroën DS Inside | citroen-maj | peu commune | commune | 18 |
 | Citroën Eco 2000 | citroen-maj | rare | commune | 24 |
 | Citroën e-Méhari | citroen-maj | commune | rare | 34 |
 | Citroën éole | citroen-maj | rare | peu commune | 27 |
@@ -454,6 +455,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Benetton Alfa Romeo 185T | italie-maj | ultra rare | rare | 40 |
 | Abarth Alfa Romeo SE 048SP | italie-maj | commune | peu commune | 25 |
 | Andrea Moda Formula Andrea Moda S921 | italie-maj | ultra rare | rare | 40 |
+| Bandini Automobili Bandini formula junior | italie-maj | rare | peu commune | 27 |
 | Carrozzeria Bertone Bertone Birusa | italie-maj | rare | ultra rare | 44 |
 | Carrozzeria Bertone Bertone Mantide | italie-maj | ultra rare | rare | 38 |
 | CEMSA Caproni F.11 | italie-maj | rare | peu commune | 28 |
@@ -633,7 +635,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Peugeot Quasar | peugeot | rare | ultra rare | 51 |
 | Peugeot RCZ | peugeot | peu commune | rare | 35 |
 | Peugeot RCZ R | peugeot | peu commune | rare | 35 |
-| Peugeot 208 T16 | peugeot-maj | commune | peu commune | 29 |
 | Peugeot 301 | peugeot-maj | peu commune | rare | 40 |
 | Peugeot 4002 | peugeot-maj | peu commune | rare | 30 |
 | Peugeot 408 (berline) | peugeot-maj | peu commune | ultra rare | 41 |
@@ -703,7 +704,7 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Porsche Cayenne (2e génération) | porsche | commune | peu commune | 31 |
 | Porsche Cayenne (3e génération) | porsche | commune | peu commune | 33 |
 | Porsche Cayenne Electric | porsche | commune | peu commune | 36 |
-| Porsche Carrera GT Concept | porsche | rare | ultra rare | 53 |
+| Porsche Carrera GT Concept | porsche | rare | ultra rare | 55 |
 | Porsche Mission E | porsche | peu commune | ultra rare | 43 |
 | Porsche Taycan | porsche | commune | peu commune | 34 |
 | Porsche Typ 64 | porsche | légendaire | rare | 40 |

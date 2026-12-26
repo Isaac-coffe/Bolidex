@@ -4,9 +4,9 @@
 | --- | --- | --- | --- |
 | légendaire | 188 | 8 % | 6 % |
 | ultra rare | 273 | 12 % | 12 % |
-| rare | 516 | 22 % | 20 % |
-| peu commune | 586 | 25 % | 27 % |
-| commune | 783 | 33 % | 35 % |
+| rare | 518 | 22 % | 20 % |
+| peu commune | 587 | 25 % | 27 % |
+| commune | 780 | 33 % | 35 % |
 
 ## Par série
 
@@ -19,7 +19,7 @@
 | bugatti | 18 | 4 | 5 | 0 | 0 |
 | bugatti-maj | 0 | 6 | 10 | 7 | 17 |
 | citroen | 2 | 6 | 16 | 23 | 46 |
-| citroen-maj | 0 | 1 | 14 | 18 | 22 |
+| citroen-maj | 0 | 1 | 14 | 19 | 21 |
 | ds | 0 | 0 | 1 | 4 | 2 |
 | ds-maj | 0 | 0 | 1 | 2 | 7 |
 | ferrari | 22 | 29 | 46 | 0 | 0 |
@@ -29,7 +29,7 @@
 | france | 10 | 11 | 16 | 18 | 5 |
 | france-maj | 1 | 6 | 38 | 57 | 172 |
 | italie | 10 | 8 | 14 | 11 | 4 |
-| italie-maj | 2 | 30 | 48 | 61 | 63 |
+| italie-maj | 2 | 30 | 49 | 61 | 62 |
 | lamborghini | 21 | 15 | 9 | 0 | 0 |
 | lamborghini-maj | 6 | 4 | 13 | 3 | 0 |
 | lancia | 8 | 3 | 15 | 12 | 10 |
@@ -38,7 +38,7 @@
 | maserati-maj | 2 | 7 | 13 | 13 | 0 |
 | matra | 2 | 0 | 0 | 5 | 0 |
 | peugeot | 9 | 6 | 12 | 36 | 49 |
-| peugeot-maj | 0 | 2 | 42 | 77 | 55 |
+| peugeot-maj | 0 | 2 | 43 | 77 | 54 |
 | porsche | 21 | 21 | 26 | 38 | 8 |
 | porsche-maj | 2 | 7 | 3 | 1 | 8 |
 | renault | 6 | 8 | 14 | 40 | 38 |
@@ -241,7 +241,7 @@
 | 308 B GTi | peu commune | peu commune | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Version sportive de série d'un modèle courant. |
 | 504 | commune | peu commune | Légende des routes et rallyes africains, dessin Pininfarina. |
 | RC HYmotion 4 | commune | rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Concept-car Peugeot de salon. |
-| Tulip | commune | rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Concept-car Peugeot de salon (la date de début de la carte semble fausse : à vérifier). |
+| Tulip | peu commune | rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Concept-car Peugeot de salon (la date de début de la carte semble fausse : à vérifier). |
 | Type 3 | rare | ultra rare | Première Peugeot de série : 64 exemplaires en 1891. |
 | VLV | rare | rare | Électrique de l'Occupation : 377 exemplaires. |
 | 919 Street | rare | ultra rare | Estimation à vue de nez par Claude (IA) le 26/12/2026, demandée par Isaac : pas d'article Wikipédia, donc pas de notoriété mesurable. Concept routier tiré de la 919 du Mans, exemplaire unique. |
@@ -322,8 +322,9 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - 944 : peu commune (score 34.9)
 - 911 (964) : peu commune (score 37.2)
 - 911 GT1 : légendaire (score 64.8)
-- Boxster (986) : peu commune (score 31.5)
+- Boxster (986) : peu commune (score 31.4)
 - 911 GT1 Strassenversion : légendaire (score 61.0)
+- Carrera GT Concept : rare (score 42.4)
 - 911 GT2 (996) : rare (score 42.2)
 - Boxster (987) : peu commune (score 31.7)
 - Cayman (987) : peu commune (score 32.9)
@@ -360,7 +361,7 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - 2008 I : commune (score 20.0)
 - 2008 DKR : rare (score 50.4)
 - 3008 II : commune (score 20.1)
-- 3008 DKR : rare (score 49.6)
+- 3008 DKR : rare (score 49.7)
 - 508 II : commune (score 20.4)
 - 508 PSE : peu commune (score 25.2)
 - 504 Pick-up : peu commune (score 30.0)
