@@ -56,12 +56,12 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Niveau | Visé | Version 1 | Version 2 |
 | --- | --- | --- | --- |
 | légendaire | 5 % | 8 % | 3 % |
-| ultra rare | 10 % | 11 % | 17 % |
+| ultra rare | 10 % | 12 % | 17 % |
 | rare | 20 % | 21 % | 26 % |
 | peu commune | 25 % | 25 % | 28 % |
 | commune | 40 % | 34 % | 26 % |
 
-## Cartes qui changeraient : 735 (449 montent, 286 descendent)
+## Cartes qui changeraient : 722 (440 montent, 282 descendent)
 
 | Carte | Série | Version 1 | Version 2 | Note |
 | --- | --- | --- | --- | --- |
@@ -169,7 +169,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Citroën DS5 | citroen | commune | peu commune | 30 |
 | Citroën GS | citroen | peu commune | rare | 36 |
 | Citroën GT by Citroën | citroen | ultra rare | légendaire | 64 |
-| Citroën Autochenille Kégresse | citroen | rare | peu commune | 28 |
 | Citroën Méhari | citroen | peu commune | rare | 33 |
 | Citroën Petite Rosalie | citroen | légendaire | rare | 34 |
 | Citroën Xsara Picasso | citroen | commune | peu commune | 31 |
@@ -220,18 +219,14 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Ferrari 156 F1 | ferrari | légendaire | ultra rare | 61 |
 | Ferrari 158 | ferrari | légendaire | ultra rare | 60 |
 | Ferrari 212 Inter | ferrari | légendaire | ultra rare | 52 |
-| Ferrari 250 GT SWB | ferrari | rare | ultra rare | 42 |
-| Ferrari 250 GT Tour de France | ferrari | rare | ultra rare | 43 |
+| Ferrari 250 GT/E 2+2 | ferrari | rare | ultra rare | 41 |
 | Ferrari 288 GTO | ferrari | légendaire | ultra rare | 63 |
 | Ferrari 290 MM | ferrari | légendaire | ultra rare | 57 |
 | Ferrari 312 B | ferrari | légendaire | ultra rare | 44 |
-| Ferrari 328 | ferrari | rare | ultra rare | 47 |
-| Ferrari 330 P4 | ferrari | légendaire | ultra rare | 52 |
+| Ferrari 330 P4 | ferrari | légendaire | ultra rare | 58 |
 | Ferrari 333 SP | ferrari | légendaire | ultra rare | 60 |
-| Ferrari 348 | ferrari | rare | ultra rare | 50 |
 | Ferrari 500 F2 | ferrari | légendaire | ultra rare | 62 |
 | Ferrari Berlinetta Boxer | ferrari | légendaire | ultra rare | 58 |
-| Ferrari Mondial | ferrari | rare | ultra rare | 48 |
 | Ferrari 195 | ferrari-maj | légendaire | ultra rare | 45 |
 | Ferrari 208 GTB/GTS Turbo | ferrari-maj | rare | peu commune | 23 |
 | Ferrari 212 F2 | ferrari-maj | rare | peu commune | 24 |
@@ -315,7 +310,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Fiat 15 | fiat-maj | commune | peu commune | 29 |
 | Fiat 1500 | fiat-maj | commune | rare | 34 |
 | Fiat 16-20 HP | fiat-maj | peu commune | rare | 35 |
-| Fiat 1800/2100 | fiat-maj | peu commune | rare | 39 |
 | Fiat 2300 | fiat-maj | commune | rare | 35 |
 | Fiat 241 | fiat-maj | commune | rare | 31 |
 | Fiat 242 | fiat-maj | peu commune | rare | 36 |
@@ -392,7 +386,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Talbot Sunbeam Lotus | france | rare | ultra rare | 43 |
 | Talbot Tagora | france | peu commune | rare | 30 |
 | Talbot-Lago T26 C | france | légendaire | ultra rare | 41 |
-| Venturi VBB-3 | france | légendaire | ultra rare | 49 |
 | Venturi 400 GT | france | légendaire | ultra rare | 48 |
 | ACMA 400 | france | peu commune | rare | 35 |
 | WM P88 | france | légendaire | ultra rare | 55 |
@@ -544,7 +537,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Lancia Fulvia Coupé HF | lancia | rare | ultra rare | 54 |
 | Lancia Gamma | lancia | commune | peu commune | 25 |
 | Lancia Kappa | lancia | commune | rare | 32 |
-| Lancia Lambda | lancia | peu commune | rare | 39 |
 | Lancia LC1 | lancia | légendaire | ultra rare | 51 |
 | Lancia LC2 | lancia | légendaire | ultra rare | 59 |
 | Lancia Lybra | lancia | commune | peu commune | 30 |
@@ -562,7 +554,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Lancia Dialogos | lancia-maj | légendaire | ultra rare | 43 |
 | Lancia Dikappa | lancia-maj | peu commune | rare | 32 |
 | Lancia Epsilon | lancia-maj | peu commune | rare | 35 |
-| Lancia Gamma 20HP | lancia-maj | peu commune | rare | 35 |
 | Lancia Ionos | lancia-maj | rare | peu commune | 29 |
 | Lancia Jolly | lancia-maj | commune | peu commune | 26 |
 | Lancia Kappa 1 | lancia-maj | peu commune | rare | 35 |
@@ -586,7 +577,6 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Maserati Ghibli (1967) | maserati | rare | ultra rare | 53 |
 | Maserati Indy | maserati | rare | ultra rare | 51 |
 | Maserati Merak | maserati | rare | ultra rare | 47 |
-| Maserati Mexico | maserati | rare | ultra rare | 51 |
 | Maserati Mistral | maserati | rare | ultra rare | 52 |
 | Maserati Quattroporte I | maserati | rare | ultra rare | 62 |
 | Maserati Quattroporte III | maserati | rare | ultra rare | 55 |
@@ -699,19 +689,16 @@ Seuils de note : légendaire ≥ 63.6, ultra rare ≥ 40.5, rare ≥ 30.3, peu c
 | Peugeot Type 81 | peugeot-maj | peu commune | rare | 34 |
 | Peugeot Type 9 | peugeot-maj | peu commune | rare | 31 |
 | Porsche 550 Spyder | porsche | légendaire | ultra rare | 51 |
-| Porsche 597 Jagdwagen | porsche | rare | commune | 23 |
 | Porsche 804 | porsche | légendaire | ultra rare | 44 |
 | Porsche 904 Carrera GTS | porsche | légendaire | ultra rare | 48 |
 | Porsche 906 | porsche | légendaire | ultra rare | 48 |
 | Porsche 908 | porsche | légendaire | ultra rare | 57 |
 | Porsche 911 GT1 Strassenversion | porsche | légendaire | ultra rare | 53 |
-| Porsche 911 R | porsche | ultra rare | rare | 38 |
 | Porsche 911 RSR | porsche | légendaire | ultra rare | 52 |
 | Porsche 914/6 | porsche | peu commune | rare | 32 |
 | Porsche 918 Spyder Concept | porsche | rare | ultra rare | 54 |
 | Porsche 962 | porsche | légendaire | ultra rare | 56 |
 | Porsche 963 | porsche | légendaire | ultra rare | 56 |
-| Porsche 989 | porsche | peu commune | rare | 32 |
 | Porsche 911 (996) | porsche | peu commune | rare | 31 |
 | Porsche 911 GT2 (996) | porsche | rare | ultra rare | 43 |
 | Porsche C88 | porsche | rare | peu commune | 28 |

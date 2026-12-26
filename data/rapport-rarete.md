@@ -2,11 +2,11 @@
 
 | Niveau | Cartes | Part | Repère |
 | --- | --- | --- | --- |
-| légendaire | 189 | 8 % | 6 % |
-| ultra rare | 265 | 11 % | 12 % |
+| légendaire | 188 | 8 % | 6 % |
+| ultra rare | 270 | 12 % | 12 % |
 | rare | 499 | 21 % | 20 % |
-| peu commune | 593 | 25 % | 27 % |
-| commune | 800 | 34 % | 35 % |
+| peu commune | 587 | 25 % | 27 % |
+| commune | 802 | 34 % | 35 % |
 
 ## Par série
 
@@ -22,24 +22,24 @@
 | citroen-maj | 0 | 1 | 13 | 18 | 23 |
 | ds | 0 | 0 | 1 | 4 | 2 |
 | ds-maj | 0 | 0 | 0 | 2 | 8 |
-| ferrari | 22 | 25 | 50 | 0 | 0 |
+| ferrari | 22 | 29 | 46 | 0 | 0 |
 | ferrari-maj | 12 | 46 | 43 | 1 | 1 |
 | fiat | 3 | 3 | 10 | 43 | 13 |
-| fiat-maj | 0 | 1 | 12 | 43 | 68 |
-| france | 11 | 10 | 16 | 18 | 5 |
+| fiat-maj | 0 | 1 | 13 | 42 | 68 |
+| france | 10 | 11 | 16 | 18 | 5 |
 | france-maj | 1 | 5 | 31 | 56 | 181 |
 | italie | 10 | 8 | 14 | 11 | 4 |
 | italie-maj | 2 | 30 | 45 | 63 | 64 |
 | lamborghini | 21 | 15 | 9 | 0 | 0 |
 | lamborghini-maj | 6 | 4 | 13 | 3 | 0 |
-| lancia | 8 | 3 | 14 | 13 | 10 |
-| lancia-maj | 1 | 2 | 5 | 8 | 9 |
-| maserati | 12 | 7 | 28 | 0 | 0 |
+| lancia | 8 | 3 | 15 | 12 | 10 |
+| lancia-maj | 1 | 2 | 6 | 7 | 9 |
+| maserati | 12 | 8 | 27 | 0 | 0 |
 | maserati-maj | 2 | 7 | 13 | 13 | 0 |
 | matra | 2 | 0 | 0 | 5 | 0 |
 | peugeot | 9 | 6 | 12 | 36 | 49 |
 | peugeot-maj | 0 | 2 | 40 | 77 | 57 |
-| porsche | 21 | 22 | 24 | 41 | 6 |
+| porsche | 21 | 21 | 26 | 38 | 8 |
 | porsche-maj | 2 | 6 | 4 | 1 | 8 |
 | renault | 6 | 8 | 14 | 40 | 38 |
 | renault-maj | 0 | 19 | 17 | 15 | 148 |
@@ -132,6 +132,8 @@
 | Dino 308 GT4 | rare | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 312 PB | légendaire | rare | Prototype dominateur en 1972, mais peu connu du grand public. |
 | 312 T | légendaire | ultra rare | F1 des titres de Lauda, très connue, mais monoplace d'une longue lignée. |
+| 328 | rare | rare | Ferrari « courante » de son époque (7 412 exemplaires) : le calcul la met au niveau des grands mythes (Daytona, 275 GTB) parce que la notoriété et le prestige d'une Ferrari sont presque au maximum. Choix d'Isaac du 26/12/2026, écrit par Claude (IA). |
+| 348 | rare | rare | Ferrari « courante » de son époque (8 844 exemplaires) : le calcul la met au niveau des grands mythes (Daytona, 275 GTB) parce que la notoriété et le prestige d'une Ferrari sont presque au maximum. Choix d'Isaac du 26/12/2026, écrit par Claude (IA). |
 | 360 Modena | rare | rare | Ferrari de série produite à plusieurs milliers d'exemplaires (ou sans limite annoncée) : peu commune à l'échelle de la marque. |
 | 360 Challenge Stradale | rare | rare | 1 288 exemplaires, version spéciale recherchée ; sous-notée faute d'article propre. |
 | 375 F1 | légendaire | ultra rare | Première victoire Ferrari en championnat du monde de F1 : grande valeur historique, sans être une icône du grand public. |
@@ -168,6 +170,7 @@
 | FXX | légendaire | ultra rare | 30 exemplaires réservés au circuit : très rare, mais dérivée de l'Enzo. |
 | FXX-K | légendaire | ultra rare | 40 exemplaires réservés au circuit, dérivée de la LaFerrari. |
 | Modulo | ultra rare | ultra rare | Concept unique (1 exemplaire), célèbre pour son design. |
+| Mondial | rare | rare | Ferrari « courante » de son époque (6 149 exemplaires) : le calcul la met au niveau des grands mythes (Daytona, 275 GTB) parce que la notoriété et le prestige d'une Ferrari sont presque au maximum. Choix d'Isaac du 26/12/2026, écrit par Claude (IA). |
 | Monza SP1 / SP2 | légendaire | rare | Série Icona à 499 exemplaires, trop récente pour être ultra rare. |
 | Mythos | rare | ultra rare | Concept construit à 3 exemplaires plus le prototype. |
 | Pinin | ultra rare | ultra rare | Concept unique (1 exemplaire), première Ferrari à 4 portes. |
@@ -185,7 +188,7 @@
 | JS50 | peu commune | commune | Voiture sans permis produite en grande série. |
 | Épique GT1 | ultra rare | rare | Prototype unique peu connu : la puissance annoncée ne suffit pas à en faire une légende. |
 | Djet | rare | peu commune | Premier coupé de série à moteur central, produit en petite série. |
-| M.Go | peu commune | commune | Voiture sans permis produite en grande série. |
+| M.Go | commune | commune | Voiture sans permis produite en grande série. |
 | L'Obéissante | ultra rare | ultra rare | Véhicule à vapeur de 1873, exemplaire unique. |
 | Type A | rare | ultra rare | L'une des toutes premières automobiles à essence, inventrice du « système Panhard ». |
 | Sizaire-Naudin | peu commune | rare | Voiturette de course victorieuse des années 1900, rare aujourd'hui. |
@@ -275,37 +278,38 @@
 
 Production inconnue et article partagé : l'algorithme a peu d'informations sur ces cartes.
 
-- 911 SC Safari : ultra rare (score 58.9)
-- 944 : peu commune (score 34.8)
+- 911 R : rare (score 49.2)
+- 911 SC Safari : ultra rare (score 59.0)
+- 944 : peu commune (score 34.9)
 - 911 (964) : peu commune (score 37.2)
 - 911 GT1 : légendaire (score 64.8)
-- Boxster (986) : peu commune (score 31.4)
+- Boxster (986) : peu commune (score 31.5)
 - 911 GT1 Strassenversion : légendaire (score 61.0)
 - 911 GT2 (996) : rare (score 42.2)
-- Boxster (987) : peu commune (score 31.6)
-- Cayman (987) : peu commune (score 32.8)
-- 911 GT3 R : ultra rare (score 55.3)
-- Panamera (970) : peu commune (score 34.5)
-- Cayenne (2e génération) : commune (score 24.3)
+- Boxster (987) : peu commune (score 31.7)
+- Cayman (987) : peu commune (score 32.9)
+- 911 GT3 R : ultra rare (score 55.4)
+- Panamera (970) : peu commune (score 34.6)
+- Cayenne (2e génération) : commune (score 24.4)
 - 918 Spyder Concept : rare (score 42.6)
 - 911 (991) : peu commune (score 34.9)
 - Boxster (981) : peu commune (score 29.9)
-- Cayman (981) : peu commune (score 31.1)
-- 911 Turbo S (991) : peu commune (score 36.5)
-- Mission E : peu commune (score 35.6)
-- 718 Boxster (982) : peu commune (score 23.7)
-- 718 Cayman (982) : peu commune (score 24.0)
-- Panamera (971) : rare (score 34.0)
-- Cayenne (3e génération) : commune (score 24.3)
-- 911 (992) : peu commune (score 25.4)
+- Cayman (981) : peu commune (score 31.2)
+- 911 Turbo S (991) : peu commune (score 36.6)
+- Mission E : peu commune (score 35.7)
+- 718 Boxster (982) : peu commune (score 23.8)
+- 718 Cayman (982) : peu commune (score 24.1)
+- Panamera (971) : rare (score 34.1)
+- Cayenne (3e génération) : commune (score 24.4)
+- 911 (992) : peu commune (score 25.5)
 - Taycan : commune (score 22.9)
-- 911 Turbo S (992) : rare (score 30.9)
+- 911 Turbo S (992) : rare (score 31.0)
 - 911 GT3 (992) : rare (score 36.7)
-- Panamera (3e génération) : peu commune (score 29.5)
-- Macan électrique : commune (score 15.2)
-- Cayenne Electric : commune (score 24.3)
-- 11 : commune (score 26.0)
-- 9 : commune (score 26.0)
+- Panamera (3e génération) : peu commune (score 29.6)
+- Macan électrique : commune (score 15.3)
+- Cayenne Electric : commune (score 24.4)
+- 11 : commune (score 26.1)
+- 9 : commune (score 26.1)
 - Mégane II : commune (score 21.8)
 - Mégane III : commune (score 21.3)
 - 205 Rallye : peu commune (score 25.0)
@@ -314,8 +318,8 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - 807 : commune (score 23.0)
 - 4007 : commune (score 26.6)
 - 208 I : commune (score 26.6)
-- 2008 I : commune (score 19.9)
-- 2008 DKR : rare (score 50.3)
+- 2008 I : commune (score 20.0)
+- 2008 DKR : rare (score 50.4)
 - 3008 II : commune (score 20.1)
 - 3008 DKR : rare (score 49.6)
 - 508 II : commune (score 20.4)
@@ -324,56 +328,56 @@ Production inconnue et article partagé : l'algorithme a peu d'informations sur 
 - Boxer II : commune (score 17.6)
 - Expert I : commune (score 26.0)
 - Expert II : commune (score 26.0)
-- Expert III : commune (score 21.3)
+- Expert III : commune (score 21.4)
 - Partner I : commune (score 17.8)
 - Partner II : commune (score 16.6)
-- Partner III et Rifter : commune (score 23.3)
-- Bipper : commune (score 19.8)
+- Partner III et Rifter : commune (score 23.4)
+- Bipper : commune (score 19.9)
 - 106 Rallye : peu commune (score 23.8)
 - 106 GTI : peu commune (score 25.1)
 - 306 S16 : peu commune (score 28.9)
 - 206 RC : peu commune (score 31.9)
 - 208 GTi : peu commune (score 29.3)
 - 308 GTi : peu commune (score 26.9)
-- Rosalie : peu commune (score 30.5)
+- Rosalie : peu commune (score 30.6)
 - Petite Rosalie : légendaire (score 60.9)
 - Ami 8 : peu commune (score 31.4)
 - Jumper II : commune (score 17.6)
 - Jumpy I : commune (score 15.2)
-- Jumpy III : commune (score 21.3)
+- Jumpy III : commune (score 21.4)
 - Evasion : commune (score 23.6)
 - Berlingo I : commune (score 17.8)
 - Berlingo II : commune (score 16.6)
-- Berlingo III : commune (score 23.3)
+- Berlingo III : commune (score 23.4)
 - Xsara : peu commune (score 28.1)
 - Xsara WRC : légendaire (score 61.9)
 - C8 : commune (score 23.0)
 - C4 I : commune (score 20.6)
 - C4 WRC : ultra rare (score 52.7)
 - C-Crosser : commune (score 26.6)
-- Nemo : commune (score 19.8)
+- Nemo : commune (score 19.9)
 - DS3 : peu commune (score 28.1)
-- C-Elysée : commune (score 24.9)
-- C-Elysée WTCC : ultra rare (score 56.2)
-- C3 III : commune (score 19.7)
-- C3 WRC : rare (score 50.1)
+- C-Elysée : commune (score 25.0)
+- C-Elysée WTCC : ultra rare (score 56.3)
+- C3 III : commune (score 19.8)
+- C3 WRC : rare (score 50.2)
 - Visa GTi : peu commune (score 24.9)
 - Saxo VTS : peu commune (score 24.6)
 - DS3 Racing : peu commune (score 31.4)
-- FVS : rare (score 42.7)
+- FVS : rare (score 42.8)
 - HK500 : rare (score 43.4)
 - Huracán : rare (score 61.4)
-- A6GCS : légendaire (score 64.8)
-- 158 Alfetta : légendaire (score 72.8)
+- A6GCS : légendaire (score 64.9)
+- 158 Alfetta : légendaire (score 72.9)
 - 159 Alfetta : légendaire (score 73.8)
 - Fiorino I : peu commune (score 31.2)
-- Ducato I : commune (score 16.9)
+- Ducato I : commune (score 17.0)
 - Fiorino II : commune (score 22.3)
 - Ducato II : commune (score 17.3)
 - Scudo I : commune (score 15.2)
 - Doblò I : peu commune (score 28.0)
 - Ducato III : commune (score 17.6)
-- Fiorino III : commune (score 19.8)
+- Fiorino III : commune (score 19.9)
 - Doblò II : peu commune (score 28.0)
-- D50 : légendaire (score 67.1)
+- D50 : légendaire (score 67.2)
 - Phedra : commune (score 23.0)
