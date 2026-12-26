@@ -1,0 +1,107 @@
+// Bolidex : le lien avec le serveur Supabase (comptes et collection en ligne).
+// Étape 1 du plan « Amis et échanges » (Isaac Coffe et Claude, décembre 2026).
+//
+// L'adresse du projet et la clé publique sont faites pour être dans l'appli, à la vue de tous :
+// la clé publique ne permet que ce que les règles du serveur autorisent (voir supabase/migrations).
+// La clé secrète (« service role ») n'est jamais ici.
+// Pas de bibliothèque : quelques appels fetch suffisent, et l'appli reste légère. (Claude, IA)
+'use strict';
+const SERVEUR = (() => {
+  const ADRESSE = 'https://thaqewgzqttgnwnwzydc.supabase.co';
+  const CLE = 'sb_publishable_OlNaWBunaOvjuvzSHwYacA_8f7lMW76';
+  const CLE_SESSION = 'bolidex-session';
+
+  let session = null;
+  try { session = JSON.parse(localStorage.getItem(CLE_SESSION)); } catch (e) {}
+  const garder = s => {
+    session = s;
+    try { s ? localStorage.setItem(CLE_SESSION, JSON.stringify(s)) : localStorage.removeItem(CLE_SESSION); } catch (e) {}
+  };
+
+  // Messages compréhensibles pour les erreurs connues (le serveur répond par un code).
+  const MESSAGES = {
+    pseudo_pris: 'Ce pseudo est déjà pris. Essaie un autre.',
+    pseudo_invalide: 'Le pseudo doit faire entre 3 et 16 caractères.',
+    pseudo_deja_choisi: 'Tu as déjà choisi ton pseudo.',
+    non_connecte: 'Ta connexion a expiré. Reconnecte-toi.',
+    reseau: 'Pas de connexion internet. Réessaie quand tu auras du réseau.',
+    trop_vite: 'Trop de demandes d\'un coup. Attends quelques minutes avant de réessayer.',
+    code: 'Code incorrect ou expiré. Vérifie-le, ou demande un nouveau code.',
+    email: 'Cette adresse e-mail ne semble pas valide.',
+    non_autorise: 'Le serveur n\'envoie pas encore d\'e-mail à cette adresse (pendant les tests, seulement aux membres de l\'équipe Bolidex).'
+  };
+  class Erreur extends Error { constructor(code, detail) { super(MESSAGES[code] || detail || code); this.code = code; } }
+
+  async function appel(chemin, {methode = 'POST', corps, jeton} = {}) {
+    let rep;
+    try {
+      rep = await fetch(ADRESSE + chemin, {
+        method: methode,
+        headers: {apikey: CLE, 'Content-Type': 'application/json', ...(jeton ? {Authorization: 'Bearer ' + jeton} : {})},
+        body: corps === undefined ? undefined : JSON.stringify(corps)
+      });
+    } catch (e) { throw new Erreur('reseau'); }
+    const texte = await rep.text();
+    let donnees = null;
+    try { donnees = texte ? JSON.parse(texte) : null; } catch (e) {}
+    if (!rep.ok) {
+      const msg = (donnees && (donnees.message || donnees.msg || donnees.error_description || donnees.error)) || '';
+      const code = (donnees && donnees.error_code) || '';
+      if (rep.status === 429 || /rate limit/i.test(msg)) throw new Erreur('trop_vite');
+      if (/not authorized|not_authorized/i.test(msg + code)) throw new Erreur('non_autorise');
+      if (/otp_expired|invalid.*(otp|token)|token.*(expired|invalid)/i.test(msg + code)) throw new Erreur('code');
+      if (/email_address_invalid|invalid.*email/i.test(msg + code)) throw new Erreur('email');
+      if (MESSAGES[msg]) throw new Erreur(msg);
+      throw new Erreur('inconnu', msg || 'Erreur du serveur (' + rep.status + ').');
+    }
+    return donnees;
+  }
+
+  const ouvrir = d => garder({
+    access_token: d.access_token, refresh_token: d.refresh_token,
+    expire: Date.now() + (d.expires_in || 3600) * 1000, id: d.user && d.user.id, email: d.user && d.user.email
+  });
+
+  // Jeton valable au moins une minute de plus ; sinon on le renouvelle (il dure une heure).
+  async function jeton() {
+    if (!session) throw new Erreur('non_connecte');
+    if (Date.now() < session.expire - 60e3) return session.access_token;
+    try {
+      ouvrir(await appel('/auth/v1/token?grant_type=refresh_token', {corps: {refresh_token: session.refresh_token}}));
+    } catch (e) {
+      if (e.code !== 'reseau' && e.code !== 'trop_vite') garder(null); // renouvellement refusé : il faut se reconnecter
+      throw e.code === 'reseau' ? e : new Erreur('non_connecte');
+    }
+    return session.access_token;
+  }
+
+  const rpc = async (nom, args = {}) => appel('/rest/v1/rpc/' + nom, {corps: args, jeton: await jeton()});
+  const lireTable = async chemin => appel('/rest/v1/' + chemin, {methode: 'GET', jeton: await jeton()});
+
+  return {
+    Erreur,
+    get connecte() { return !!session; },
+    get email() { return session && session.email; },
+    // 1. On envoie un code à 6 chiffres par e-mail (le compte est créé s'il n'existe pas).
+    envoyerCode: email => appel('/auth/v1/otp', {corps: {email: email.trim().toLowerCase(), create_user: true}}),
+    // 2. On vérifie le code : la session s'ouvre.
+    async verifierCode(email, code) {
+      ouvrir(await appel('/auth/v1/verify', {corps: {type: 'email', email: email.trim().toLowerCase(), token: code.replace(/\D/g, '')}}));
+    },
+    // Le pseudo du joueur, ou null s'il n'en a pas encore choisi.
+    async monPseudo() {
+      await jeton(); // vérifie la session avant d'utiliser son identifiant
+      const l = await lireTable('joueurs?select=pseudo&id=eq.' + encodeURIComponent(session.id));
+      return l && l[0] ? l[0].pseudo : null;
+    },
+    choisirPseudo: p => rpc('choisir_pseudo', {p}),
+    async mesCartes() { return (await lireTable('cartes_possedees?select=carte')).map(l => l.carte); },
+    envoyerCollectionTest: cartes => rpc('envoyer_collection_test', {cartes}),
+    reinitialiser: () => rpc('reinitialiser_collection'),
+    async supprimerCompte() { await rpc('supprimer_mon_compte'); garder(null); },
+    async deconnecter() {
+      try { if (session) await appel('/auth/v1/logout', {corps: {}, jeton: session.access_token}); } catch (e) {}
+      garder(null);
+    }
+  };
+})();

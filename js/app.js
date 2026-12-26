@@ -70,6 +70,16 @@ const ADMIN = new URLSearchParams(location.search).has('admin');
 // la collection normale du téléphone n'est jamais touchée. Quitter le mode test efface ces cases. (Isaac, Claude IA)
 const TEST = new URLSearchParams(location.search).has('test');
 const cle = k => TEST ? 'bolidex-test:' + k : k;
+// Comptes joueurs (étape 1 du plan « Amis et échanges », Isaac Coffe et Claude) : en essai, activés seulement
+// sur un téléphone où l'on a ouvert une fois l'adresse …/?comptes (…/?comptes=non pour les couper).
+// Le mode test et la version admin restent hors serveur. Quand Isaac aura validé, le compte deviendra
+// obligatoire pour tout le monde.
+try {
+  const q = new URLSearchParams(location.search);
+  if (q.has('comptes')) localStorage.setItem('bolidex-comptes', q.get('comptes') === 'non' ? '0' : '1');
+} catch (e) {}
+const COMPTES = !TEST && !new URLSearchParams(location.search).has('admin') && typeof SERVEUR !== 'undefined'
+  && (() => { try { return localStorage.getItem('bolidex-comptes') === '1'; } catch (e) { return false; } })();
 try { localStorage.removeItem('bolidex-test'); } catch (e) {} // ancien interrupteur du mode test, plus utilisé
 const lire = (k, d) => { try { const v = JSON.parse(localStorage.getItem(cle(k))); return v ?? d; } catch (e) { return d; } };
 const ecrire = (k, v) => { try { localStorage.setItem(cle(k), JSON.stringify(v)); } catch (e) {} };
@@ -470,11 +480,22 @@ if (!ADMIN) {
   document.body.insertAdjacentHTML('beforeend', `
 <section class="page" id="p-paquets" hidden><div class="pile" id="pile"></div><p class="minuteur" id="minuteur"></p></section>
 <section class="page" id="p-param" hidden><h2 class="pg-t">Paramètres</h2>
+<div class="reglage" id="compte-bloc" hidden><h3>Mon compte</h3><p id="compte-info"></p><p class="compte-sync" id="compte-sync"></p>
+<button class="bouton" id="deconnexion" type="button">Se déconnecter</button>
+<p>Supprimer ton compte efface tout, sur le serveur et sur ce téléphone : ton pseudo et toute ta collection. <b>C'est définitif.</b></p>
+<button class="danger" id="suppr-compte" type="button">Supprimer mon compte</button></div>
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
 <div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
 <label class="verrou"><input type="checkbox" id="verrou" checked> Verrouiller la réinitialisation</label>
 <button class="danger" id="reinit" disabled>Réinitialiser</button></div>
+<div class="reglage" id="donnees-bloc" hidden><h3>Données personnelles</h3>
+<p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
+<ul><li><b>ton adresse e-mail</b>, seulement pour t'envoyer ton code de connexion. Elle n'est jamais montrée aux autres joueurs ;</li>
+<li><b>ton pseudo</b>, que verront tes amis ;</li>
+<li><b>ta collection</b> : les cartes que tu as, et quand tu les as eues.</li></ul>
+<p>Pas de nom, pas d'âge, pas de position, pas de publicité. Ces données sont gardées par Supabase, sur un serveur en Europe (Irlande). L'administrateur du jeu peut les voir, seulement pour aider un joueur ou lutter contre la triche, et ne les transmet à personne.</p>
+<p>Tu peux tout effacer à tout moment avec le bouton « Supprimer mon compte », en haut de cette page.</p></div>
 <div class="reglage apropos"><h3>À propos</h3><p>Les fiches de Bolidex sont rédigées à partir de sources libres et publiques : Wikipédia, Wikidata et les documents des constructeurs. Toutes les photos sont sous licence libre ; leurs auteurs sont crédités au dos de chaque carte.</p><p>Le jeu Bolidex, son design et ses textes sont protégés par le droit d'auteur. © 2026 Bolidex. Les noms et logos des marques appartiennent à leurs propriétaires.</p></div>
 <div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Le test a sa propre collection, séparée de la vraie, effacée quand tu quittes le mode test.</p>
 <div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button><button data-t="secret">Une carte secrète dans le prochain paquet</button></div>
@@ -485,6 +506,18 @@ if (!ADMIN) {
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
 <div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
+<div class="connexion" id="connexion" hidden role="dialog" aria-modal="true" aria-labelledby="cx-t"><div class="cx-in">
+<div class="cx-logo">${PIXB('cx-b')}</div><h2 id="cx-t">Bienvenue dans Bolidex</h2>
+<form id="cx-1"><p>Pour commencer ta collection, crée ton compte ou reconnecte-toi. Pas de mot de passe : on t'envoie un code par e-mail.</p>
+<label for="cx-email">Ton adresse e-mail</label><input id="cx-email" type="email" autocomplete="email" inputmode="email" required>
+<button class="bouton" type="submit">Recevoir mon code</button></form>
+<form id="cx-2" hidden><p>On t'a envoyé un code à <b id="cx-a"></b>. Regarde aussi dans les spams.</p>
+<label for="cx-code">Ton code</label><input id="cx-code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,10}" maxlength="10" required>
+<button class="bouton" type="submit">Valider</button><button class="lien" type="button" id="cx-autre">Changer d'adresse ou renvoyer un code</button></form>
+<form id="cx-3" hidden><p>Dernière étape : choisis ton pseudo. C'est le nom que verront tes amis. Tu ne pourras plus le changer.</p>
+<label for="cx-pseudo">Ton pseudo (3 à 16 caractères)</label><input id="cx-pseudo" minlength="3" maxlength="16" autocomplete="nickname" required>
+<button class="bouton" type="submit">C'est parti</button></form>
+<p class="cx-err" id="cx-err" role="alert"></p></div></div>
 <div class="ouverture" id="ouv" hidden role="dialog" aria-modal="true" aria-label="Ouverture d'un paquet"><div class="ouv-scene" id="ouv-scene"></div></div>`);
 
   let page = 'bolidex', tick = 0;
@@ -571,7 +604,7 @@ if (!ADMIN) {
     tirage = nouveauPaquet(marque, theme); if (!tirage.length) return;
     // Les cartes rejoignent la collection dès l'ouverture : rien n'est perdu si l'appli se ferme.
     stock.n--; if (!stock.prochain) stock.prochain = Date.now() + PAQUET.delai; saveStock();
-    tirage.forEach(c => COLL.add(c.id)); saveColl();
+    tirage.forEach(c => COLL.add(c.id)); saveColl(); synchroniser();
     pret = charge(tirage);
     clearInterval(tick);
     idx = -1; etape = 'paquet';
@@ -761,17 +794,116 @@ if (!ADMIN) {
   const grille3 = v => document.body.classList.toggle('grille-3', v);
   $('grille3').checked = !!lire('bolidex-grille3', false); grille3($('grille3').checked);
   $('grille3').addEventListener('change', e => { ecrire('bolidex-grille3', e.target.checked); grille3(e.target.checked); });
-  $('reinit').addEventListener('click', () => {
-    $('mod-p').innerHTML = `Tu es sûr de vouloir réinitialiser le Bolidex ? Tu vas perdre <b>toutes tes cartes</b> (${COLL.size}), tes favoris et tes paquets en réserve. C'est définitif.`;
-    $('modale').hidden = false;
-  });
-  $('mod-non').addEventListener('click', () => { $('modale').hidden = true; });
-  $('mod-oui').addEventListener('click', () => {
+  // Fenêtre de confirmation, partagée par « Réinitialiser » et « Supprimer mon compte ».
+  let siOui = null;
+  const confirmer = (html, action) => { $('mod-p').innerHTML = html; siOui = action; $('modale').hidden = false; };
+  $('mod-non').addEventListener('click', () => { $('modale').hidden = true; siOui = null; });
+  $('mod-oui').addEventListener('click', () => { $('modale').hidden = true; const a = siOui; siOui = null; if (a) a(); });
+  // Vide la collection du téléphone (le compte, s'il y en a un, est vidé à part).
+  const viderTelephone = () => {
     COLL.clear(); saveColl(); favs.clear(); saveFavs();
     stock = {n: PAQUET.offerts, prochain: null}; saveStock();
-    $('modale').hidden = true; $('verrou').checked = true; $('reinit').disabled = true;
-    majGal(); majBrands(); majCats(); brand = ''; render(); aller('paquets');
+    majGal(); majBrands(); majCats(); brand = ''; render();
+  };
+  $('reinit').addEventListener('click', () => confirmer(
+    `Tu es sûr de vouloir réinitialiser le Bolidex ? Tu vas perdre <b>toutes tes cartes</b> (${COLL.size}), tes favoris et tes paquets en réserve. C'est définitif.`,
+    () => {
+      viderTelephone();
+      // Avec un compte : la collection est vidée aussi sur le serveur, tout de suite ou au retour du réseau.
+      if (COMPTES) { ecrire('bolidex-reinit-attente', true); synchroniser(); }
+      $('verrou').checked = true; $('reinit').disabled = true; aller('paquets');
+    }));
+
+  // ----- Compte joueur (étape 1 du plan « Amis et échanges ») -----
+  // Le téléphone garde sa collection pour jouer hors ligne ; il la recopie sur le serveur dès qu'il a du réseau.
+  // Pendant cette étape d'essai, le serveur ne peut pas vérifier les cartes : elles sont marquées « test »
+  // et seront effacées avant la sortie publique, quand les dés du serveur arriveront (étape 2). (Claude, IA)
+  let syncEnCours = false, syncEncore = false;
+  async function synchroniser() {
+    if (!COMPTES || !SERVEUR.connecte) return;
+    if (syncEnCours) { syncEncore = true; return; }
+    syncEnCours = true;
+    try {
+      if (lire('bolidex-reinit-attente', false)) { await SERVEUR.reinitialiser(); ecrire('bolidex-reinit-attente', false); }
+      if (COLL.size) await SERVEUR.envoyerCollectionTest([...COLL]);
+      const ids = new Set(CARS.map(c => c.id));
+      let neuves = 0;
+      (await SERVEUR.mesCartes()).forEach(id => { if (ids.has(id) && !COLL.has(id)) { COLL.add(id); neuves++; } });
+      if (neuves) { saveColl(); majGal(); majBrands(); majCats(); render(); }
+      ecrire('bolidex-sync', Date.now());
+    } catch (e) {
+      if (e.code === 'non_connecte') demanderConnexion();
+    } finally {
+      syncEnCours = false; majCompte();
+      if (syncEncore) { syncEncore = false; synchroniser(); }
+    }
+  }
+  function majCompte() {
+    if (!COMPTES) return;
+    $('compte-bloc').hidden = $('donnees-bloc').hidden = false;
+    const pseudo = lire('bolidex-pseudo', '');
+    $('compte-info').innerHTML = SERVEUR.connecte ? `Connecté en tant que <b>${esc(pseudo)}</b> (${esc(SERVEUR.email || '')}).` : 'Pas connecté.';
+    const t = lire('bolidex-sync', 0);
+    $('compte-sync').textContent = !t ? 'Collection pas encore enregistrée en ligne.'
+      : `Collection enregistrée en ligne le ${new Date(t).toLocaleString('fr-FR', {dateStyle: 'short', timeStyle: 'short'})}.`;
+  }
+  // Écran de connexion : e-mail → code à 6 chiffres → pseudo (la première fois seulement).
+  const etapeCx = n => { [1, 2, 3].forEach(i => { $('cx-' + i).hidden = i !== n; }); $('cx-err').textContent = ''; $('cx-' + ['email', 'code', 'pseudo'][n - 1]).focus(); };
+  const occupe = (form, oui) => form.querySelectorAll('button,input').forEach(el => { el.disabled = oui; });
+  async function apresConnexion() {
+    const pseudo = await SERVEUR.monPseudo();
+    if (!pseudo) { $('connexion').hidden = false; etapeCx(3); return; }
+    ecrire('bolidex-pseudo', pseudo);
+    $('connexion').hidden = true; document.body.classList.remove('fige');
+    majCompte(); synchroniser();
+  }
+  function demanderConnexion() {
+    $('connexion').hidden = false; document.body.classList.add('fige');
+    etapeCx(SERVEUR.connecte ? 3 : 1);
+  }
+  const soumettre = (n, action) => $('cx-' + n).addEventListener('submit', async e => {
+    e.preventDefault();
+    const form = e.currentTarget; occupe(form, true); $('cx-err').textContent = '';
+    try { await action(); } catch (err) { $('cx-err').textContent = err.message || 'Erreur inconnue.'; }
+    occupe(form, false);
   });
+  if (COMPTES) {
+    soumettre(1, async () => {
+      const email = $('cx-email').value;
+      await SERVEUR.envoyerCode(email);
+      $('cx-a').textContent = email.trim(); $('cx-code').value = ''; etapeCx(2);
+    });
+    soumettre(2, async () => {
+      await SERVEUR.verifierCode($('cx-email').value, $('cx-code').value);
+      await apresConnexion();
+    });
+    soumettre(3, async () => {
+      await SERVEUR.choisirPseudo($('cx-pseudo').value);
+      await apresConnexion();
+    });
+    $('cx-autre').addEventListener('click', () => etapeCx(1));
+    $('deconnexion').addEventListener('click', () => confirmer(
+      'Te déconnecter ? Ta collection reste sur ton compte, mais elle sera retirée de ce téléphone. Tu la retrouveras en te reconnectant.',
+      async () => {
+        await synchroniser(); // dernières cartes envoyées avant de partir
+        await SERVEUR.deconnecter(); ecrire('bolidex-pseudo', ''); ecrire('bolidex-sync', 0);
+        viderTelephone(); majCompte(); demanderConnexion();
+      }));
+    $('suppr-compte').addEventListener('click', () => confirmer(
+      `Supprimer ton compte ? Ton pseudo et <b>toutes tes cartes</b> (${COLL.size}) seront effacés, sur le serveur et sur ce téléphone. <b>C'est définitif.</b>`,
+      async () => {
+        try { await SERVEUR.supprimerCompte(); }
+        catch (e) { $('compte-sync').textContent = (e.message || 'Le compte n\'a pas pu être supprimé.') + ' Rien n\'a été effacé.'; return; }
+        ecrire('bolidex-pseudo', ''); ecrire('bolidex-sync', 0); ecrire('bolidex-reinit-attente', false);
+        viderTelephone(); majCompte(); demanderConnexion();
+      }));
+    addEventListener('online', synchroniser);
+    majCompte();
+    // Premier lancement : le compte est obligatoire. Ensuite, on joue hors ligne comme avant.
+    if (!SERVEUR.connecte) demanderConnexion();
+    else if (!lire('bolidex-pseudo', '')) apresConnexion().catch(() => demanderConnexion());
+    else synchroniser();
+  }
 }
 
 render();
