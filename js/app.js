@@ -18,7 +18,7 @@ const sil = k => `<svg viewBox="0 0 300 110" width="300" height="110" aria-hidde
 const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Formule 1', rallye:'Rallye', dunes:'Rallye-raid', concept:'Concepts et fiction', avantguerre:'Avant-guerre', electrique:'Électriques', records:'Records de vitesse', utilitaire:'Utilitaires', toutterrain:'Tout-terrain et 4x4', prestige:'Prestige et limousines'};
 // Le fond est choisi automatiquement à partir des données, par ordre de priorité.
 const fondDe = c => c.etiq.includes('concept') ? 'concept'
-  : c.debut < 1940 ? 'avantguerre'
+  : c.debut < 1946 || c.cat2 === 'Avant-guerre' ? 'avantguerre' // même limite que la catégorie Avant-guerre (Isaac, Claude IA, 26/12/2026)
   : c.course === 'GT/Endurance' || c.course === 'Endurance' ? 'carbone' : c.course === 'Formule 1' || c.course === 'Formule E' ? 'f1' : c.course === 'Rallye' ? 'rallye' : c.course === 'Rallye-raid' ? 'dunes'
   : c.energie === 'Électrique' ? 'electrique'
   : c.etiq.includes('record') ? 'records' : c.etiq.includes('prestige') ? 'prestige' : c.etiq.includes('utilitaire') ? 'utilitaire' : c.etiq.includes('tout-terrain') ? 'toutterrain'
@@ -157,7 +157,7 @@ function dials(c) {
 }
 const chips = c => {
   const r = RAR[c.rar];
-  const list = [...new Set([c.cat, c.carro, c.course].filter(Boolean))]; // pas de « Berline · Berline » (Isaac, Claude IA)
+  const list = [...new Set([c.cat, c.cat2, c.carro, c.course].filter(Boolean))]; // pas de « Berline · Berline » (Isaac, Claude IA)
   return list.map((t, i) => `<span class="chip" style="${i === 0 ? `color:${r.chip};border-color:${r.chipB}` : ''}">${esc(t)}</span>`).join('');
 };
 
@@ -181,7 +181,7 @@ function recto(c) {
 }
 function verso(c) {
   const r = RAR[c.rar];
-  const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [c.cat, c.carro].join(' · ')]];
+  const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [c.cat, c.cat2, c.carro].filter(Boolean).join(' · ')]];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>${PIXB('wm')}
 <div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}">${r.n}</span></div>
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
@@ -250,7 +250,7 @@ $('brands-btn').addEventListener('click', () => { drawBrands(); $('bs').hidden =
 $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
 $('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
-const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.map(c => c.cat))].sort()); $('f-cat').value = v; };
+const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.flatMap(c => [c.cat, c.cat2]).filter(Boolean))].sort()); $('f-cat').value = v; };
 majCats();
 // Transmission : trois catégories fixes. Une carte « Propulsion ou intégrale » apparaît dans les deux.
 const TRANSMISSIONS = [['Propulsion', /propulsion|roues? arri[eè]re/i], ['Traction', /\btraction\b|roues? avant/i], ['Intégrale', /int[ée]grale|4\s*x\s*4/i]];
@@ -260,8 +260,8 @@ fill($('f-trans'), TRANSMISSIONS.map(([n]) => n));
 let onlyFav = false, list = [];
 function render() {
   const q = $('q').value.trim().toLowerCase(), fc = $('f-cat').value, ft = $('f-trans').value, fe = $('f-epoque').value, so = $('sort').value;
-  list = GAL.filter(c => (!q || (c.nom + ' ' + c.cat + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
-    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc) && (!ft || c.transCats.includes(ft))
+  list = GAL.filter(c => (!q || (c.nom + ' ' + c.cat + ' ' + (c.cat2 || '') + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
+    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc || c.cat2 === fc) && (!ft || c.transCats.includes(ft))
     && (!fe || (c.debut >= +fe.split('-')[0] && c.debut <= +fe.split('-')[1])) && (!onlyFav || favs.has(c.id)));
   const key = {
     num: ordreSerie, annee: c => c.debut, nom: c => c.nom, rar: c => RAR[c.rar].ord,
