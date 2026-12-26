@@ -108,10 +108,15 @@ def main():
                 if image:
                     from ia_photos import empreinte
                     card["empreinte_photo"] = empreinte(R.ROOT / card["image"])
-                    preparer(R.ROOT / card["image"], R.ROOT / card["image"])
+                    chemin = preparer(R.ROOT / card["image"], R.ROOT / card["image"])  # enregistrée en WebP (Claude, IA)
+                    card["image"] = chemin.relative_to(R.ROOT).as_posix()
                     card["photo_preparee"] = fichier
             except Exception as error:
                 print(f"Préparation impossible pour {cid} : {error}", file=sys.stderr)
+        chemin = R.ROOT / card["image"]
+        if chemin.suffix != ".webp" and chemin.exists():
+            from ia_photos import en_webp
+            card["image"] = en_webp(chemin).relative_to(R.ROOT).as_posix()  # jamais de photo brute laissée en JPEG
         card["image_choix"] = "manuel"
         if valeur != "garder":
             card.pop("photo_validee", None)  # nouvelle photo : à revoir

@@ -27,7 +27,7 @@ from urllib.parse import unquote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
-from ia_photos import autre_generation, distance, empreinte, encoder_noms, modele_probable, noter, preparer  # noqa: E402
+from ia_photos import autre_generation, distance, empreinte, en_webp, encoder_noms, modele_probable, noter, preparer  # noqa: E402
 
 CANDIDATS_DIR = R.ROOT / "data" / "candidats"
 RAPPORT = R.ROOT / "data" / "rapport-photos.md"
@@ -152,10 +152,13 @@ def preparer_carte(card):
     chemin = R.ROOT / card["image"]
     try:
         card["empreinte_photo"] = empreinte(chemin)  # avant recadrage, pour comparer avec les candidates
-        preparer(chemin, chemin)
+        chemin = preparer(chemin, chemin)  # enregistrée en WebP (Claude, IA)
         card["photo_preparee"] = nom_fichier(card)
     except Exception as error:
         print(f"  préparation impossible pour {card['id']} : {error}", file=sys.stderr)
+        if chemin.suffix != ".webp" and chemin.exists():
+            chemin = en_webp(chemin)  # au moins au bon format, même sans flou ni recadrage
+    card["image"] = chemin.relative_to(R.ROOT).as_posix()
 
 
 def poser(card, cand):
