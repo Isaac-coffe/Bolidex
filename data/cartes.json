@@ -11808,7 +11808,7 @@
       1082,
       1140
     ],
-    "prod": null,
+    "prod": 28701,
     "prodApprox": false,
     "prodTxt": "en production",
     "moteur": "4 cylindres 1,8 L turbo",
@@ -11849,7 +11849,9 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "acc.recoupement": "https://www.alpine-cars.co.uk/range/a110-south-beach-colorway.html",
       "couple": "https://www.alpine-cars.co.uk/range/a110-south-beach-colorway.html",
-      "vmax.recoupement": "https://www.alpine-cars.co.uk/range/a110-south-beach-colorway.html"
+      "vmax.recoupement": "https://www.alpine-cars.co.uk/range/a110-south-beach-colorway.html",
+      "prod": "https://www.renaultgroup.com/en/group/locations/dieppe-plant",
+      "prod.recoupement": "https://www.moniteurautomobile.be/actu-auto/marche/alpine.html"
     },
     "logo_texte": "images/logos/alpine-texte.png",
     "credit_logo_texte": {
@@ -11879,7 +11881,7 @@
     "logo_manuel": true,
     "photo_validee": true,
     "validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : case vide → [320] (320 Nm pour l'A110 de base (Alpine) ; 340 Nm pour les GT, S et R)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : case vide → [320] (320 Nm pour l'A110 de base (Alpine) ; 340 Nm pour les GT, S et R). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 28701 (28 701 A110 de deuxième génération : source officielle Renault Group, confirmée par Le Moniteur Automobile et La Gazette)."
   },
   {
     "id": "alp-a110rally",
@@ -15337,12 +15339,16 @@
     "puissance": [
       195
     ],
-    "couple": [],
+    "couple": [
+      225
+    ],
     "vmax": [
       230,
       235
     ],
-    "acc": [],
+    "acc": [
+      7.2
+    ],
     "poids": [
       900
     ],
@@ -15375,7 +15381,11 @@
       "poids": "https://it.wikipedia.org/wiki/Dino_206_GT",
       "poids.recoupement": "https://it.wikipedia.org/wiki/Dino_206_GT",
       "prod.recoupement": "https://www.ferrari.com/en-EN/auto/dino-246-gt",
-      "vmax": "https://www.ferrari.com/en-EN/auto/dino-246-gt"
+      "vmax": "https://www.ferrari.com/en-EN/auto/dino-246-gt",
+      "acc": "https://www.italpassion.fr/it/auto/ferrari-dino-246/",
+      "acc.recoupement": "https://www.autoscout24.it/auto/ferrari/ferrari-246/",
+      "couple": "https://zeperfs.com/fiche2069-ferrari-dino-246-gt.htm",
+      "couple.recoupement": "https://www.carsales.com.au/research/ferrari/dino/1972/246-gt/"
     },
     "scoreRarete": {
       "langues": 7,
@@ -15413,7 +15423,7 @@
     "rar_fige": true,
     "photo_validee": true,
     "validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [230, 235] (235 km/h selon Ferrari (fiches 246 GT et 246 GTS) ; 230 km/h selon Wikipédia italienne)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [230, 235] (235 km/h selon Ferrari (fiches 246 GT et 246 GTS) ; 230 km/h selon Wikipédia italienne). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [7.2] (7,2 s : Italpassion et AutoScout24 Italia concordent (Carsales : 7,1 s)) ; couple : case vide → [225] (225 Nm : ZePerfs et Carsales concordent (Italpassion : 226))."
   },
   {
     "id": "fer-312b",
@@ -15813,7 +15823,9 @@
       208,
       255
     ],
-    "couple": [],
+    "couple": [
+      284
+    ],
     "vmax": [
       250
     ],
@@ -15849,7 +15861,9 @@
       "histo": "https://www.ferrari.com/en-EN/auto/dino-308-gt4",
       "info": "https://www.ferrari.com/en-EN/auto/dino-308-gt4",
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Ferrari_Dino_GT4",
-      "vmax": "https://www.ferrari.com/en-EN/history/garage/1973/dino-308-gt4"
+      "vmax": "https://www.ferrari.com/en-EN/history/garage/1973/dino-308-gt4",
+      "couple": "https://www.italpassion.fr/it/auto/ferrari-308/",
+      "couple.recoupement": "https://autoevolution.com/cars/ferrari-dino-308-gt4-1973.html"
     },
     "scoreRarete": {
       "score": 37.6,
@@ -15887,7 +15901,7 @@
     "rar_fige": true,
     "photo_validee": true,
     "validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [250] (250 km/h selon Ferrari (fiche du modèle et page historique) ; Wikipédia anglaise donne 220 km/h, sans doute la version américaine)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [250] (250 km/h selon Ferrari (fiche du modèle et page historique) ; Wikipédia anglaise donne 220 km/h, sans doute la version américaine). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [284] (284 Nm : Italpassion et Autoevolution concordent (Fastestlaps 285, version américaine 283 chez Autoevolution))."
   },
   {
     "id": "fer-bb",
@@ -17809,7 +17823,9 @@
     "puissance": [
       400
     ],
-    "couple": [],
+    "couple": [
+      373
+    ],
     "vmax": [
       295
     ],
@@ -17848,7 +17864,9 @@
       "puissance": "https://en.wikipedia.org/wiki/Ferrari_360",
       "prod": "https://www.ferrarichat.com/forum/threads/ferrari-quick-reference-models-production-s.133347",
       "histo": "https://en.wikipedia.org/wiki/Ferrari_360",
-      "info": "https://en.wikipedia.org/wiki/Ferrari_360"
+      "info": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "couple": "https://zeperfs.com/fiche146-ferrari-360-modena.htm",
+      "couple.recoupement": "https://www.km77.com/coches/ferrari/360/1999/coupe/estandar/360-modena/datos"
     },
     "scoreRarete": {
       "langues": 34,
@@ -17886,7 +17904,7 @@
     "rar_fige": true,
     "photo_validee": true,
     "validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod : 8800 → 8761 (8 761 coupés Modena, 7 483 Spider et 1 274 Challenge Stradale (ferrarichat) ; 16 244 à 17 500 toutes versions). Recoupement du 25/12/2026 (Claude, IA) : poids : [1493] → [1290] (1 290 kg à sec (Ferrari, Wikipédia italienne et française) ; la carte disait 1 493 kg)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod : 8800 → 8761 (8 761 coupés Modena, 7 483 Spider et 1 274 Challenge Stradale (ferrarichat) ; 16 244 à 17 500 toutes versions). Recoupement du 25/12/2026 (Claude, IA) : poids : [1493] → [1290] (1 290 kg à sec (Ferrari, Wikipédia italienne et française) ; la carte disait 1 493 kg). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [373] (373 Nm : ZePerfs, km77, Quattroruote et Italpassion concordent)."
   },
   {
     "id": "fer-575m",
@@ -19591,7 +19609,7 @@
     "poids": [
       1525
     ],
-    "prod": null,
+    "prod": 5000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V12 6,3 L",
@@ -19620,7 +19638,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2014_Ferrari_F12_Berlinetta_in_Red,_front_right_(Brooklyn).jpg",
       "histo": "https://en.wikipedia.org/wiki/Ferrari_F12berlinetta",
       "info": "https://en.wikipedia.org/wiki/Ferrari_F12berlinetta",
-      "couple.recoupement": "https://www.ferrari.com/en-EN/auto/f12-berlinetta"
+      "couple.recoupement": "https://www.ferrari.com/en-EN/auto/f12-berlinetta",
+      "prod": "https://www.ferrarifl.com/blog/ferrari-f12/",
+      "prod.recoupement": "https://www.continentalautosports.com/ferrari-information/how-many-cars-does-ferrari-make-a-year/"
     },
     "scoreRarete": {
       "langues": 29,
@@ -19657,7 +19677,8 @@
     "info": "Sa version F12tdf, limitée à 799 exemplaires, rend hommage au Tour de France automobile des années 1950.",
     "rar_fige": true,
     "photo_validee": true,
-    "validee": true
+    "validee": true,
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 5000 (environ 5 000 exemplaires : Ferrari Fort Lauderdale et Continental Autosports donnent ce chiffre arrondi ; Ferrari n'a pas publié de total officiel (doute : c'est une estimation))."
   },
   {
     "id": "fer-458speciale",
@@ -24034,7 +24055,9 @@
     "puissance": [
       113
     ],
-    "couple": [],
+    "couple": [
+      140
+    ],
     "vmax": [
       185
     ],
@@ -24044,7 +24067,7 @@
     "poids": [
       980
     ],
-    "prod": null,
+    "prod": 5188,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 1,6 L",
@@ -24076,7 +24099,11 @@
       "acc.recoupement": "data/confirmations/renault.json",
       "puissance.recoupement": "https://theoriginals.renault.com/r12-gordini",
       "poids": "https://zeperfs.com/fiche2843-renault-12-gordini.htm",
-      "vmax.recoupement": "https://zeperfs.com/fiche2843-renault-12-gordini.htm"
+      "vmax.recoupement": "https://zeperfs.com/fiche2843-renault-12-gordini.htm",
+      "couple": "https://zeperfs.com/en/fiche2843-renault-12-gordini.htm",
+      "couple.recoupement": "https://www.planeterenault.com/1-gamme/4-collection/11300-renault-12-1969-1980-sage-berline-trop-meconnue/",
+      "prod": "https://www.wikipedia.org/wiki/Renault_12",
+      "prod.recoupement": "https://www.planeterenault.com/1-gamme/4-collection/11300-renault-12-1969-1980-sage-berline-trop-meconnue/amp/"
     },
     "credit_image": {
       "auteur": "Bergfalke2",
@@ -24104,7 +24131,7 @@
     "photo_preparee": "R12 Gordini 2009-05-21.jpg",
     "validee": true,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [980] (980 kg DIN (zeperfs, haut de la fourchette de Wikipédia française))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [980] (980 kg DIN (zeperfs, haut de la fourchette de Wikipédia française)). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [140] (140 Nm : ZePerfs, Ultimate Specs et Planète Renault concordent) ; prod : case vide → 5188 (5 188 R12 Gordini : en.wikipedia et Planète Renault concordent)."
   },
   {
     "id": "ren-r15r17",
@@ -24771,7 +24798,7 @@
       940,
       1100
     ],
-    "prod": null,
+    "prod": 2028964,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 1,4 à 2,2 L",
@@ -24801,7 +24828,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:Renault_18_(vert)_en_Espagne.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_18_(vert)_en_Espagne.jpg",
       "acc": "https://es.wikipedia.org/wiki/Renault_18",
-      "acc.recoupement": "https://www.ultimatespecs.com/car-specs/Renault/6308/Renault-18-Turbo.html"
+      "acc.recoupement": "https://www.ultimatespecs.com/car-specs/Renault/6308/Renault-18-Turbo.html",
+      "prod": "https://secret-classics.com/en/40-years-of-renault-18",
+      "prod.recoupement": "https://www.stationhaxo.fr/?p=7406"
     },
     "scoreRarete": {
       "langues": 24,
@@ -24829,7 +24858,7 @@
     "photo_preparee": "Renault 18 (vert) en Espagne.jpg",
     "validee": true,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [940] → [940, 1100] (DIN : 970 à 1 100 kg (Turbo D) selon zeperfs ; bas de fourchette gardé)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [940] → [940, 1100] (DIN : 970 à 1 100 kg (Turbo D) selon zeperfs ; bas de fourchette gardé). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 2028964 (2 028 964 exemplaires produits en France : Secret Classics et Station Haxo concordent (sans les 132 956 d'Argentine))."
   },
   {
     "id": "ren-fuego",
@@ -25229,7 +25258,10 @@
       140,
       193
     ],
-    "acc": [],
+    "acc": [
+      8.5,
+      21.4
+    ],
     "poids": [
       805,
       950
@@ -25261,7 +25293,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:Renault_9_1981-2_TL_1.4_Phase_1_(10444505973).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_9_1981-2_TL_1.4_Phase_1_(10444505973).jpg",
       "poids": "https://fr.wikipedia.org/wiki/Renault_11",
-      "vmax": "https://www.automobile-sportive.com/guide/renault/r11turbo.php"
+      "vmax": "https://www.automobile-sportive.com/guide/renault/r11turbo.php",
+      "acc": "https://www.autoevolution.com/cars/renault-11-3-door-1983.html",
+      "acc.recoupement": "https://www.automobile-sportive.com/guide/renault/r11turbo.php"
     },
     "scoreRarete": {
       "langues": 17,
@@ -25288,7 +25322,7 @@
     "empreinte_photo": "21d989c939038343",
     "note_photo": 90,
     "photo_preparee": "Renault 9 1981-2 TL 1.4 Phase 1 (10444505973).jpg",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [805, 950] (805 à 950 kg (Wikipédia française) ; 905–915 kg pour la 11 Turbo (zeperfs, automobile-sportive) ; registre RDW 800 à 915 kg) ; vmax : case vide → [140, 193] (190–193 km/h pour la 11 Turbo (automobile-sportive) ; versions de base à partir de 140 km/h (Wikipédia allemande))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [805, 950] (805 à 950 kg (Wikipédia française) ; 905–915 kg pour la 11 Turbo (zeperfs, automobile-sportive) ; registre RDW 800 à 915 kg) ; vmax : case vide → [140, 193] (190–193 km/h pour la 11 Turbo (automobile-sportive) ; versions de base à partir de 140 km/h (Wikipédia allemande)). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [8.5, 21.4] (8,5 s (Turbo 115 ch) à 21,4 s (1.1 de 48 ch) : Autoevolution et Cars-Data (21,4 s), automobile-sportive et Encycarpedia (8,5 s) concordent)."
   },
   {
     "id": "ren-r9",
@@ -26098,7 +26132,7 @@
       886,
       1175
     ],
-    "prod": null,
+    "prod": 5900000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 1,2 à 1,9 L",
@@ -26130,7 +26164,9 @@
       "acc": "https://es.wikipedia.org/wiki/Renault_19",
       "poids.recoupement": "https://fr.wikipedia.org/wiki/Renault_19",
       "vmax.recoupement": "https://en.wikipedia.org/wiki/Renault_19",
-      "acc.recoupement": "https://zeperfs.com/fiche671-renault-19-16v.htm"
+      "acc.recoupement": "https://zeperfs.com/fiche671-renault-19-16v.htm",
+      "prod": "https://theoriginals.renault.com/en/r19-cabriolet",
+      "prod.recoupement": "https://fr.motor1.com/features/273961/diaporama-la-renault-19-fete-ses-30-ans/"
     },
     "scoreRarete": {
       "langues": 30,
@@ -26157,7 +26193,7 @@
     "empreinte_photo": "f3b13af2c90f3ee0",
     "note_photo": 72,
     "photo_preparee": "Auto Renault 19 Kaliningrad Mussorgskogo street Н527ОЕ39 2021-08 538.jpg",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple [85, 175] retiré (85 à 175 Nm non retrouvés (19 16V : 162 Nm) : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple [85, 175] retiré (85 à 175 Nm non retrouvés (19 16V : 162 Nm) : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 5900000 (5,9 millions : source officielle Renault (The Originals) ; Motor1 France dit « près de 6 millions » (arrondi concordant))."
   },
   {
     "id": "ren-clio1",
@@ -29364,7 +29400,7 @@
       1205,
       1409
     ],
-    "prod": null,
+    "prod": 30000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 2,0 L turbo",
@@ -29393,7 +29429,8 @@
       "info": "https://fr.motor1.com/news/350677/renault-megane-rs-trophy-r-nurburgring/",
       "poids": "https://fr.wikipedia.org/wiki/Renault_M%C3%A9gane_III",
       "puissance.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
-      "vmax": "https://zeperfs.com/fiche2906-renault-megane-iii-rs.htm"
+      "vmax": "https://zeperfs.com/fiche2906-renault-megane-iii-rs.htm",
+      "prod": "https://cliocup.fr/The-Megane-III-R.S-a-genuine-success-story.html"
     },
     "credit_image": {
       "auteur": "Calreyn88",
@@ -29420,7 +29457,7 @@
     },
     "rar_algo": "peu",
     "photo_preparee": "2015 Renault Megane RS Trophy R (43884).jpg",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [250] (250 km/h limitée selon le constructeur (zeperfs, RS 250 ch) ; les séries 265 et 275 ch annoncent un peu plus, non vérifié)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [250] (250 km/h limitée selon le constructeur (zeperfs, RS 250 ch) ; les séries 265 et 275 ch annoncent un peu plus, non vérifié). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 30000 (environ 30 000 exemplaires construits à Palencia (communiqué Renault Sport, chiffre arrondi))."
   },
   {
     "id": "ren-wind",
@@ -34063,7 +34100,7 @@
       850,
       910
     ],
-    "prod": null,
+    "prod": 332942,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 1,6 à 1,9 L",
@@ -34095,7 +34132,9 @@
       "info": "https://fr.wikipedia.org/wiki/Peugeot_205_GTI",
       "couple": "https://zeperfs.com/fiche279-peugeot-205-gti-1-9.htm",
       "puissance.recoupement": "https://zeperfs.com/fiche277-peugeot-205-gti-1-6.htm",
-      "poids.recoupement": "https://zeperfs.com/fiche1380-peugeot-205-gti-1-6.htm"
+      "poids.recoupement": "https://zeperfs.com/fiche1380-peugeot-205-gti-1-6.htm",
+      "prod": "https://205gtidrivers.com/articles/articles-guides/205-gti-basics/history-and-statistics-r13",
+      "prod.recoupement": "https://autozine.org/Archive/Peugeot/classic/205GTI.html"
     },
     "scoreRarete": {
       "langues": 40,
@@ -34122,7 +34161,7 @@
     "photo_preparee": "1984-1993 Peugeot 205 GTI (31488915491).jpg",
     "note_photo": 76,
     "rar_algo": "peu",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : [7.8, 8.5] → [7.8, 9.5] (7,8 s (1.9, zeperfs) à 9,5 s (1.6 105 ch, automobile-sportive et auto-data)) ; couple : case vide → [133, 164] (133–134 Nm (1.6) à 164 Nm (1.9 130 ch) selon zeperfs ; 142 à 161 Nm pour les 1.9 selon cararac)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : [7.8, 8.5] → [7.8, 9.5] (7,8 s (1.9, zeperfs) à 9,5 s (1.6 105 ch, automobile-sportive et auto-data)) ; couple : case vide → [133, 164] (133–134 Nm (1.6) à 164 Nm (1.9 130 ch) selon zeperfs ; 142 à 161 Nm pour les 1.9 selon cararac). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 332942 (332 942 exemplaires : 205GTIDrivers et Autozine (environ 333 000) concordent ; Automobile-Sportive donne 294 514 par année (doute : total qui ne compte peut-être pas toutes les séries))."
   },
   {
     "id": "pg-205t16",
@@ -34248,7 +34287,9 @@
     "puissance": [
       103
     ],
-    "couple": [],
+    "couple": [
+      118
+    ],
     "vmax": [
       190
     ],
@@ -34291,7 +34332,9 @@
       "acc": "https://www.automobile-sportive.com/guide/peugeot/205rallye.php",
       "vmax.recoupement": "https://fr.motor1.com/news/458749/peugeot-205-rallye-photos-puissance/",
       "poids.recoupement": "https://zeperfs.com/duel949-1380.htm",
-      "puissance.recoupement": "https://zeperfs.com/fiche949-peugeot-205-rallye.htm"
+      "puissance.recoupement": "https://zeperfs.com/fiche949-peugeot-205-rallye.htm",
+      "couple": "https://www.automobile-sportive.com/guide/peugeot/205rallye.php",
+      "couple.recoupement": "https://fr.motor1.com/news/458749/peugeot-205-rallye-photos-puissance/"
     },
     "scoreRarete": {
       "langues": 40,
@@ -34319,7 +34362,7 @@
     "rar_algo": "peu",
     "validee": true,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : case vide → [9.2, 9.6] (9,2 s (automobile-sportive) ; 9,6 s (motor1, auto-data))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : case vide → [9.2, 9.6] (9,2 s (automobile-sportive) ; 9,6 s (motor1, auto-data)). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [118] (118 Nm : Automobile-Sportive et Motor1 concordent (ZePerfs : 120 Nm))."
   },
   {
     "id": "pg-309",
@@ -37327,7 +37370,10 @@
       68,
       208
     ],
-    "couple": [],
+    "couple": [
+      95,
+      300
+    ],
     "vmax": [
       185,
       190
@@ -37365,7 +37411,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Peugeot_208_I",
       "info": "https://fr.wikipedia.org/wiki/Peugeot_208_I",
       "poids": "https://fr.wikipedia.org/wiki/Peugeot_208_I",
-      "vmax": "https://www.zeperfs.com"
+      "vmax": "https://www.zeperfs.com",
+      "couple": "https://www.caradisiac.com/Quelle-motorisation-choisir-90976.htm",
+      "couple.recoupement": "https://fr.motor1.com/reviews/98820/essai-peugeot-208-gti-by-peugeot-sport-en-cours/"
     },
     "scoreRarete": {
       "langues": 34,
@@ -37393,7 +37441,7 @@
     "rar_algo": "com",
     "validee": true,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [185, 190] (185 et 190 km/h : zeperfs et caradisiac concordent ; 194 km/h (zeperfs seul) retiré faute de deuxième source)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [185, 190] (185 et 190 km/h : zeperfs et caradisiac concordent ; 194 km/h (zeperfs seul) retiré faute de deuxième source). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [95, 300] (95 Nm (1.0 VTi 68 ch) à 300 Nm (GTi 208 ch) : Caradisiac et L'argus (95 Nm), AutoScout24, Encycarpedia et Motor1 (300 Nm) concordent)."
   },
   {
     "id": "pg-208t16",
@@ -37418,13 +37466,19 @@
     "puissance": [
       875
     ],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
+    "couple": [
+      883
+    ],
+    "vmax": [
+      240
+    ],
+    "acc": [
+      1.8
+    ],
     "poids": [
       875
     ],
-    "prod": null,
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V6 3,2 L biturbo",
@@ -37453,7 +37507,15 @@
       "histo": "https://fr.wikipedia.org/wiki/Peugeot_208_T16_Pikes_Peak",
       "info": "https://fr.wikipedia.org/wiki/Peugeot_208_T16_Pikes_Peak",
       "poids.recoupement": "data/confirmations/peugeot.json",
-      "puissance.recoupement": "data/confirmations/peugeot.json"
+      "puissance.recoupement": "data/confirmations/peugeot.json",
+      "acc": "https://lesvoitures.fr/peugeot-208-t16-pikes-peak/",
+      "acc.recoupement": "https://www.evo.co.uk/peugeot/208/13188/peugeot-208-t16-pikes-peak-specs",
+      "couple": "https://www.alvolante.it/news/pikes-peak-peugeot-208-t16-305348",
+      "couple.recoupement": "https://www.pistonheads.com/news/general-pistonheads/peugeot-208-t16-tech-spec/27596",
+      "prod": "https://lesvoitures.fr/peugeot-208-t16-pikes-peak-nous-avons-retrouve-la-plus-puissante-des-lionnes/amp/",
+      "prod.recoupement": "https://www.topgear.com/car-news/motorsport/when-top-gear-drove-peugeot-208-t16",
+      "vmax": "https://lesvoitures.fr/peugeot-208-t16-pikes-peak/",
+      "vmax.recoupement": "https://www.ultimatecarpage.com/spec/5530/Peugeot-208-T16-Pikes-Peak.html"
     },
     "scoreRarete": {
       "langues": 34,
@@ -37478,7 +37540,7 @@
     "empreinte_photo": "06d688f0780c8476",
     "photo_preparee": "Festival automobile international 2014 - Peugeot 208 T16 Pikes Peak - 001.jpg",
     "note_photo": 100,
-    "doute": "Rattachée à l'article de la 208 I.",
+    "doute": "Rattachée à l'article de la 208 I. Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [1.8] (1,8 s : chiffres Peugeot repris par Les Voitures, Evo et Top Gear) ; couple : case vide → [883] (883 Nm : Alvolante et GTPlanet (883 Nm), communiqué Peugeot repris par PistonHeads (90 mkg, soit environ 883 Nm)) ; prod : case vide → 1 (prototype de course : Lesvoitures le présente comme un prototype gardé par Peugeot Sport, et Top Gear dit qu'une voiture a été conçue et construite en quatre mois) ; vmax : case vide → [240] (240 km/h : chiffres Peugeot repris par Les Voitures, Ultimatecarpage et Supercars.net).",
     "rar_algo": "leg",
     "validee": true,
     "photo_validee": true
@@ -37607,7 +37669,7 @@
       1075,
       1320
     ],
-    "prod": null,
+    "prod": 1380000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "3 cylindres en ligne 1,2 L ou 4 cylindres en ligne 1,5 à 2,0 L",
@@ -37637,7 +37699,9 @@
       "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "vmax": "https://fr.wikipedia.org/wiki/Peugeot_308_II",
       "acc": "https://de.wikipedia.org/wiki/Peugeot_308_II",
-      "puissance.recoupement": "https://it.wikipedia.org/wiki/Peugeot_308_(2013)"
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Peugeot_308_(2013)",
+      "prod": "https://www.largus.fr/actualite-automobile/economie/37",
+      "prod.recoupement": "https://www.stationhaxo.fr/?p=4878"
     },
     "scoreRarete": {
       "langues": 6,
@@ -37664,7 +37728,7 @@
     "photo_preparee": "2020 - Peugeot 308 II (B) - 04.jpg",
     "note_photo": 98,
     "rar_algo": "com",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : [6.0, 13.3] → [6.0] (6,0 s (308 GTi) : la carte et Wikipédia allemand concordent ; 13,3 s non retrouvé, retiré)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : [6.0, 13.3] → [6.0] (6,0 s (308 GTi) : la carte et Wikipédia allemand concordent ; 13,3 s non retrouvé, retiré). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 1380000 (1,38 million d'exemplaires : L'argus et Station Haxo concordent)."
   },
   {
     "id": "pg-108",
@@ -41205,7 +41269,10 @@
       130,
       160
     ],
-    "couple": [],
+    "couple": [
+      161,
+      177
+    ],
     "vmax": [
       205,
       220
@@ -41249,7 +41316,9 @@
       "poids": "https://www.automobile-sportive.com/guide/peugeot/309gti16.php",
       "puissance.recoupement": "https://zeperfs.com/fiche953-peugeot-309-gti.htm",
       "acc.recoupement": "https://www.auto-data.net/fr/peugeot-309-3c-3a-facelift-1989-1.9-gti-16v-158hp-5435",
-      "acc.recoupement2": "https://zeperfs.com/en/duel877-1011.htm"
+      "acc.recoupement2": "https://zeperfs.com/en/duel877-1011.htm",
+      "couple": "https://www.automobile-sportive.com/guide/peugeot/309gti.php",
+      "couple.recoupement": "https://www.mecatechnic.com/en-GB/b-peugeot/m-309-2977/motorizations"
     },
     "scoreRarete": {
       "langues": 23,
@@ -41275,7 +41344,7 @@
     "empreinte_photo": "120a8ace4d6b3f7c",
     "photo_preparee": "1989 Peugeot 309 (Helsinki, Finland) (1).jpg",
     "note_photo": 75,
-    "doute": "Rattachée à l'article de la 309. Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [975] (975 kg selon le constructeur (automobile-sportive, zeperfs)).",
+    "doute": "Rattachée à l'article de la 309. Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [975] (975 kg selon le constructeur (automobile-sportive, zeperfs)). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [161, 177] (161 Nm (GTI 8 soupapes, Automobile-Sportive et Cararac) à 177 Nm (GTI 16, Mecatechnic et Auto-Data) ; doute : ZePerfs donne 181 Nm pour la GTI 16).",
     "rar_algo": "peu"
   },
   {
@@ -41663,7 +41732,9 @@
     "puissance": [
       177
     ],
-    "couple": [],
+    "couple": [
+      202
+    ],
     "vmax": [
       220
     ],
@@ -41704,7 +41775,9 @@
       "info": "https://fr.wikipedia.org/wiki/Peugeot_206_RC",
       "poids": "https://zeperfs.com/duel1011-1101.htm",
       "acc.recoupement": "https://zeperfs.com/duel284-1101.htm",
-      "acc.recoupement2": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/2116/2004-Peugeot-206-RC.html"
+      "acc.recoupement2": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/2116/2004-Peugeot-206-RC.html",
+      "couple": "https://zeperfs.com/fiche1101-peugeot-206-rc.htm",
+      "couple.recoupement": "https://www.automobile-sportive.com/guide/peugeot/206rc.php"
     },
     "scoreRarete": {
       "langues": 41,
@@ -41730,7 +41803,7 @@
     "empreinte_photo": "e3a393d86c451303",
     "photo_preparee": "2000 Peugeot 206 LX 1.4 Front.jpg",
     "note_photo": 69,
-    "doute": "Rattachée à l'article de la 206. Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [1100] (1 100 kg DIN selon le constructeur (zeperfs, deux fiches) ; dans la fourchette de Wikipédia anglaise (950–1 145 kg pour la gamme 206)).",
+    "doute": "Rattachée à l'article de la 206. Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [1100] (1 100 kg DIN selon le constructeur (zeperfs, deux fiches) ; dans la fourchette de Wikipédia anglaise (950–1 145 kg pour la gamme 206)). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [202] (202 Nm : ZePerfs, L'argus et Automobile-Sportive concordent).",
     "rar_algo": "peu"
   },
   {
@@ -41755,7 +41828,9 @@
       200,
       208
     ],
-    "couple": [],
+    "couple": [
+      275
+    ],
     "vmax": [
       230
     ],
@@ -41797,7 +41872,9 @@
       "poids": "https://fr.wikipedia.org/wiki/Peugeot_208_I",
       "vmax.recoupement": "https://zeperfs.com/fiche4383-peugeot-208-gti.htm",
       "acc.recoupement": "https://www.auto-data.net/fr/peugeot-208-i-phase-i-2012-gti-1.6-thp-208hp-21013",
-      "acc.recoupement2": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-208-gti/2018/(2)+1.6+thp+208+s^s+gti+by+peugeot+sport+3p/"
+      "acc.recoupement2": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-208-gti/2018/(2)+1.6+thp+208+s^s+gti+by+peugeot+sport+3p/",
+      "couple": "https://www.caradisiac.com/fiches-techniques/modele--peugeot-208-gti/2012/1.6+thp+200+gti+3p/",
+      "couple.recoupement": "https://auto-data.net/en/peugeot-208-i-gti-1.6-thp-200hp-21012"
     },
     "scoreRarete": {
       "langues": 34,
@@ -41813,7 +41890,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Wordmark_Peugeot_2021.svg"
     },
-    "doute": "Rattachée à l'article de la 208 I. Photo : 208 de deuxième génération, pas la 208 GTi : à changer dans Choix des photos.",
+    "doute": "Rattachée à l'article de la 208 I. Photo : 208 de deuxième génération, pas la 208 GTi : à changer dans Choix des photos. Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [275] (275 Nm : Caradisiac, Auto-data, Automobile-Sportive et Wikipédia concordent (200 et 208 ch)).",
     "image": "images/voitures/peugeot/pg-208gti.jpg",
     "credit_image": {
       "auteur": "Matti Blume",
@@ -41849,7 +41926,9 @@
       250,
       270
     ],
-    "couple": [],
+    "couple": [
+      330
+    ],
     "vmax": [
       250
     ],
@@ -41894,7 +41973,9 @@
       "puissance.recoupement": "https://zeperfs.com/Marque-Peugeot.htm",
       "vmax.recoupement": "https://www.automobile-sportive.com/guide/peugeot/308gti270.php",
       "acc.recoupement": "https://www.ultimatespecs.com/fr/car-specs/Peugeot/72967/Peugeot-308-II-GTi-270.html",
-      "acc.recoupement2": "https://www.caradisiac.com/peugeot-308-ii-gti-2015-2020-la-derniere-gti-du-lion-des-17-000-eur-203794.htm"
+      "acc.recoupement2": "https://www.caradisiac.com/peugeot-308-ii-gti-2015-2020-la-derniere-gti-du-lion-des-17-000-eur-203794.htm",
+      "couple": "https://www.automobile-sportive.com/guide/peugeot/308gti270.php",
+      "couple.recoupement": "https://www.moniteurautomobile.be/actu-auto/nouveaux-modeles/peugeot-308-gti-pour-le-sport.html"
     },
     "scoreRarete": {
       "langues": 6,
@@ -41920,7 +42001,7 @@
     "empreinte_photo": "9b86b63c33338bc7",
     "photo_preparee": "Peugeot 308 GTI.jpg",
     "note_photo": 90,
-    "doute": "Rattachée à l'article de la 308 II.",
+    "doute": "Rattachée à l'article de la 308 II. Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [330] (330 Nm pour les 250 et 270 ch : Automobile-Sportive, ZePerfs, auto motor und sport et Le Moniteur Automobile concordent (Caradisiac seul donne 320)).",
     "rar_algo": "peu"
   },
   {
@@ -41944,7 +42025,9 @@
     "puissance": [
       270
     ],
-    "couple": [],
+    "couple": [
+      330
+    ],
     "vmax": [
       250
     ],
@@ -41987,7 +42070,8 @@
       "poids": "https://en.wikipedia.org/wiki/Peugeot_RCZ",
       "prod": "https://en.wikipedia.org/wiki/Peugeot_RCZ",
       "acc.recoupement": "https://www.auto-data.net/en/peugeot-rcz-facelift-2013-r-1.6-thp-270hp-21029",
-      "acc.recoupement2": "https://www.caradisiac.com/Voici-la-Peugeot-RCZ-R-et-ses-270-ch-enfin-87940.htm"
+      "acc.recoupement2": "https://www.caradisiac.com/Voici-la-Peugeot-RCZ-R-et-ses-270-ch-enfin-87940.htm",
+      "couple": "https://www.media.stellantis.com/de-de/peugeot/press/peugeot-rcz-r-top-sportler-fur-strasse-und-rennstrecke"
     },
     "scoreRarete": {
       "langues": 25,
@@ -42013,7 +42097,7 @@
     "empreinte_photo": "6c246bd31e2f1e1c",
     "photo_preparee": "RCZR (8093766672).jpg",
     "note_photo": 83,
-    "doute": "Rattachée à l'article du RCZ. Recoupement du 25/12/2026 (Claude, IA) : poids [1394, 1474] gardé sans deuxième source sûre (automobile-sportive : « sous la barre des 1 300 kg » ; la fourchette de la carte semble en poids UE (doute)).",
+    "doute": "Rattachée à l'article du RCZ. Recoupement du 25/12/2026 (Claude, IA) : poids [1394, 1474] gardé sans deuxième source sûre (automobile-sportive : « sous la barre des 1 300 kg » ; la fourchette de la carte semble en poids UE (doute)). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [330] (330 Nm : source officielle Peugeot (Stellantis Media)).",
     "rar_algo": "rare"
   },
   {
@@ -42881,7 +42965,9 @@
       9,
       29
     ],
-    "couple": [],
+    "couple": [
+      39
+    ],
     "vmax": [
       65,
       115
@@ -42922,7 +43008,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Citroën_2CV",
       "info": "https://fr.wikipedia.org/wiki/Citroën_2CV",
       "prodApprox": "https://fr.wikipedia.org/wiki/Citroën_2CV",
-      "poids": "https://en.wikipedia.org/wiki/Citro%C3%ABn_2CV"
+      "poids": "https://en.wikipedia.org/wiki/Citro%C3%ABn_2CV",
+      "couple": "https://zeperfs.com/fiche5803-citroen-2-cv-6.htm",
+      "couple.recoupement": "https://auto-data.net/en/citroen-2-cv-0.6-29hp-4x4-14891"
     },
     "scoreRarete": {
       "langues": 54,
@@ -42953,7 +43041,8 @@
     "empreinte_photo": "67f1b13d79198747",
     "photo_preparee": "Paris - Bonhams 2013 - Citroën 2CV A - 1950 - 002.jpg",
     "note_photo": 87,
-    "rar_algo": "rare"
+    "rar_algo": "rare",
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [39] (39 Nm (2CV 6, 602 cm³) : ZePerfs et Auto-data concordent ; couple des petits moteurs non trouvé)."
   },
   {
     "id": "cit-typeh",
@@ -43517,7 +43606,9 @@
       26,
       29
     ],
-    "couple": [],
+    "couple": [
+      42
+    ],
     "vmax": [
       100,
       105
@@ -43557,7 +43648,9 @@
       "info": "https://fr.wikipedia.org/wiki/Citroën_Méhari",
       "prodApprox": "https://fr.wikipedia.org/wiki/Citroën_Méhari",
       "poids": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M%C3%A9hari",
-      "fin": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M%C3%A9hari"
+      "fin": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_M%C3%A9hari",
+      "couple": "https://zeperfs.com/es/fiche14240-citroen-mehari.htm",
+      "couple.recoupement": "https://www.autofacil.es/citroen/2014/01/17/citroen-mehari-original/17237.html"
     },
     "scoreRarete": {
       "langues": 25,
@@ -43577,7 +43670,7 @@
     "photo_preparee": "1987 Citroen Mehari 600cc Front.jpg",
     "note_photo": 85,
     "rar_algo": "peu",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [100] → [100, 105] (105 km/h selon Wikipédia française, 100 km/h ailleurs). Recoupement du 25/12/2026 (Claude, IA) : puissance : [29] → [26, 29] (28 ch (zeperfs) ; 26 à 29 ch selon les années (Wikipédia française)). Recoupement du 25/12/2026 (Claude, IA) : acc [37.0] retiré (37 s : aucune deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [100] → [100, 105] (105 km/h selon Wikipédia française, 100 km/h ailleurs). Recoupement du 25/12/2026 (Claude, IA) : puissance : [29] → [26, 29] (28 ch (zeperfs) ; 26 à 29 ch selon les années (Wikipédia française)). Recoupement du 25/12/2026 (Claude, IA) : acc [37.0] retiré (37 s : aucune deuxième source trouvée : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [42] (42 Nm : ZePerfs et Autofácil concordent (Ultimate Specs : 39,2 Nm))."
   },
   {
     "id": "cit-ami8",
@@ -44171,7 +44264,7 @@
     "poids": [
       870
     ],
-    "prod": null,
+    "prod": 1254390,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Bicylindre à plat 0,65 L ou 4 cylindres en ligne 1,1 à 1,6 L",
@@ -44198,7 +44291,9 @@
       "puissance": "https://fr.wikipedia.org/wiki/Citroën_Visa",
       "histo": "https://fr.wikipedia.org/wiki/Citroën_Visa",
       "info": "https://fr.wikipedia.org/wiki/Citroën_Visa",
-      "poids": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Visa"
+      "poids": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Visa",
+      "prod": "https://www.classicandsportscar.com/node/39528",
+      "prod.recoupement": "https://www.citromuseum.com/1/visite/guided-visit-youngtimer/visa-bicylindres-of-1988-6873-km/"
     },
     "scoreRarete": {
       "langues": 27,
@@ -44217,7 +44312,8 @@
     "empreinte_photo": "acdcbcf07838a7a7",
     "photo_preparee": "1984 Citroen Visa 11 RE (40180467512).jpg",
     "note_photo": 81,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 1254390 (1 254 390 exemplaires : Classic & Sports Car, et Citromuseum (1 254 000, arrondi) concordent ; doute : Techno-Science donne 1 291 837)."
   },
   {
     "id": "cit-visa1000pistes",
@@ -44245,7 +44341,9 @@
     "vmax": [
       184
     ],
-    "acc": [],
+    "acc": [
+      10.4
+    ],
     "poids": [
       870
     ],
@@ -44279,7 +44377,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2017_-_Citro%C3%ABn_Visa_1000_pistes_-_1984_-_001.jpg",
       "poids": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Visa",
       "puissance.recoupement": "https://zeperfs.com/fiche4995-citroen-visa-1000-pistes.htm",
-      "vmax": "https://www.automobile-sportive.com/guide/citroen/visa1000pistes.php"
+      "vmax": "https://www.automobile-sportive.com/guide/citroen/visa1000pistes.php",
+      "acc": "https://www.automobile-sportive.com/guide/citroen/visa1000pistes.php",
+      "acc.recoupement": "https://www.autotitre.com/fiche-technique/Citro%C3%ABn/Visa/1000_pistes/1984-1985"
     },
     "scoreRarete": {
       "langues": 27,
@@ -44288,7 +44388,7 @@
       "score": 48.0,
       "detail": "production connue, article partagé par 3 cartes"
     },
-    "doute": "Rattachée à l'article de la Visa. Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [184] (184 km/h selon automobile-sportive ; deuxième source non trouvée (doute)).",
+    "doute": "Rattachée à l'article de la Visa. Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [184] (184 km/h selon automobile-sportive ; deuxième source non trouvée (doute)). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [10.4] (10,4 s (version de série 112 ch) : Automobile-Sportive et Autotitre concordent ; aucun chiffre pour l'Évolution 145 ch).",
     "image": "images/voitures/citroen/cit-visa1000pistes.jpg",
     "credit_image": {
       "auteur": "Thesupermat",
@@ -46078,7 +46178,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1230
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -46106,7 +46208,8 @@
       "info": "https://fr.wikipedia.org/wiki/Citroën_Xsara_WRC",
       "image": "https://commons.wikimedia.org/wiki/File:Citroen_Xsara_WRC_RETROMOBILE_2024_(53557870793).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Citroen_Xsara_WRC_RETROMOBILE_2024_(53557870793).jpg",
-      "puissance.recoupement": "data/confirmations/citroen.json"
+      "puissance.recoupement": "data/confirmations/citroen.json",
+      "poids": "https://citroenorigins.co.uk/en/cars/xsara-wrc"
     },
     "scoreRarete": {
       "langues": 35,
@@ -46125,7 +46228,8 @@
     "empreinte_photo": "9c35c3f0d1ebda4a",
     "photo_preparee": "Citroen Xsara WRC RETROMOBILE 2024 (53557870793).jpg",
     "note_photo": 73,
-    "rar_algo": "leg"
+    "rar_algo": "leg",
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : poids : case vide → [1230] (1 230 kg : fiche officielle Citroën Origins (concorde avec Juwra et Supercars.net))."
   },
   {
     "id": "cit-picasso",
@@ -46164,7 +46268,7 @@
     "poids": [
       1300
     ],
-    "prod": null,
+    "prod": 1700000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 1,6 à 2,0 L",
@@ -46196,7 +46300,8 @@
       "vmax": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso",
       "acc": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso",
       "couple": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso",
-      "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
+      "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "prod": "https://citroenorigins.at/fr/node/97315"
     },
     "scoreRarete": {
       "langues": 25,
@@ -46215,7 +46320,8 @@
     "empreinte_photo": "9f9d77d527239f3d",
     "photo_preparee": "Citroen Xsara Picasso SX 2009 (54258294029).jpg",
     "note_photo": 79,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 1700000 (plus de 1 700 000 exemplaires produits en Europe jusqu'en 2010 : fiche officielle Citroën Origins (chiffre arrondi, sans la Chine ni le Brésil))."
   },
   {
     "id": "cit-c51",
@@ -46926,7 +47032,7 @@
       800,
       865
     ],
-    "prod": null,
+    "prod": 1200000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "3 cylindres en ligne 1,0 L",
@@ -46957,7 +47063,9 @@
       "fin": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C1",
       "couple": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C1",
       "acc": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C1",
-      "vmax": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C1"
+      "vmax": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C1",
+      "prod": "https://www.media.stellantis.com/em-en/citroen/press/end-of-citroen-c1-ami-and-c3-offer-an-alternative-adapted-to-the-new-challenges-of-mobility",
+      "prod.recoupement": "https://autocar.co.uk/node/115538"
     },
     "scoreRarete": {
       "langues": 36,
@@ -46977,7 +47085,7 @@
     "photo_preparee": "Techno-Classica 2025, Essen (P1046000).jpg",
     "note_photo": 80,
     "rar_algo": "peu",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : [68, 72] → [54, 72] (la C1 1.4 HDi fait 54 ch selon zeperfs ; 68 ch (1.0i) confirmé)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : [68, 72] → [54, 72] (la C1 1.4 HDi fait 54 ch selon zeperfs ; 68 ch (1.0i) confirmé). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 1200000 (près de 1,2 million : source officielle Citroën (Stellantis) ; Autocar et Motor1 donnent le même chiffre)."
   },
   {
     "id": "cit-c6",
@@ -49809,11 +49917,15 @@
     "puissance": [
       168
     ],
-    "couple": [],
+    "couple": [
+      294
+    ],
     "vmax": [
       220
     ],
-    "acc": [],
+    "acc": [
+      8.0
+    ],
     "poids": [
       1385
     ],
@@ -49847,7 +49959,11 @@
       "info": "https://fr.wikipedia.org/wiki/Citroën_CX",
       "prod": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_CX",
       "poids": "https://zeperfs.com/fiche1110-citroen-cx-gti-turbo.htm",
-      "poids.recoupement": "https://www.auto-data.net/en/citroen-cx-ii-25-gti-turbo-168hp-14998"
+      "poids.recoupement": "https://www.auto-data.net/en/citroen-cx-ii-25-gti-turbo-168hp-14998",
+      "acc": "https://www.auto-data.net/en/citroen-cx-i-phase-i-1982-25-gti-turbo-168hp-28260",
+      "acc.recoupement": "https://www.ultimatespecs.com/fr/car-specs/Citroen/4120/Citroen-CX-25-GTI-Turbo.html",
+      "couple": "https://zeperfs.com/fiche1110-citroen-cx-gti-turbo.htm",
+      "couple.recoupement": "https://www.caradisiac.com/citroen-cx-gti-prestige-turbo-1984-1989-differente-et-performante-des-10-000-eur-206217.htm"
     },
     "scoreRarete": {
       "langues": 26,
@@ -49866,7 +49982,7 @@
     "empreinte_photo": "befafbdb030b9eda",
     "photo_preparee": "1978 Citroën CX 2400 Palas (4538420672).jpg",
     "note_photo": 74,
-    "doute": "Rattachée à l'article de la CX. Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [1385] (1 385 kg : zeperfs, auto-data, ultimatespecs et caradisiac concordent).",
+    "doute": "Rattachée à l'article de la CX. Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [1385] (1 385 kg : zeperfs, auto-data, ultimatespecs et caradisiac concordent). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [8.0] (8,0 s : auto-data et Ultimate Specs concordent) ; couple : case vide → [294] (294 Nm : ZePerfs, Caradisiac et auto-data concordent (Ultimate Specs : 290)).",
     "rar_algo": "peu"
   },
   {
@@ -49890,11 +50006,15 @@
     "puissance": [
       160
     ],
-    "couple": [],
+    "couple": [
+      181
+    ],
     "vmax": [
       218
     ],
-    "acc": [],
+    "acc": [
+      7.9
+    ],
     "poids": [
       870,
       1220
@@ -49929,7 +50049,11 @@
       "info": "https://fr.wikipedia.org/wiki/Citroën_BX",
       "poids": "https://en.wikipedia.org/wiki/Citro%C3%ABn_BX",
       "prod": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_BX",
-      "vmax.recoupement": "https://zeperfs.com/fiche919-citroen-bx-gti-16.htm"
+      "vmax.recoupement": "https://zeperfs.com/fiche919-citroen-bx-gti-16.htm",
+      "acc": "https://automobile-sportive.com/guide/citroen/bxgti16soupapes.php",
+      "acc.recoupement": "https://www.auto-data.net/en/citroen-bx-phase-ii-19-gti-16v-160hp-15258",
+      "couple": "https://zeperfs.com/fiche919-citroen-bx-gti-16.htm",
+      "couple.recoupement": "https://www.auto-data.net/en/citroen-bx-i-phase-ii-1987-19-gti-16v-160hp-15258"
     },
     "scoreRarete": {
       "langues": 26,
@@ -49948,7 +50072,7 @@
     "empreinte_photo": "27d6cb6c792d87c3",
     "photo_preparee": "1984 Citroen BX 14 1.4.jpg",
     "note_photo": 69,
-    "doute": "Rattachée à l'article de la BX.",
+    "doute": "Rattachée à l'article de la BX. Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [7.9] (7,9 s : Automobile-Sportive, auto-data et ZePerfs concordent) ; couple : case vide → [181] (181 Nm : ZePerfs et Auto-Data concordent ; doute : Automobile-Sportive donne 177 Nm).",
     "rar_algo": "peu"
   },
   {
@@ -49978,7 +50102,9 @@
       186,
       190
     ],
-    "acc": [],
+    "acc": [
+      10.0
+    ],
     "poids": [
       795
     ],
@@ -50011,7 +50137,9 @@
       "poids": "https://fr.wikipedia.org/wiki/Citroën_AX_GTI",
       "histo": "https://fr.wikipedia.org/wiki/Citroën_AX_GTI",
       "info": "https://fr.wikipedia.org/wiki/Citroën_AX_GTI",
-      "prod": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_AX"
+      "prod": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_AX",
+      "acc": "https://www.automobile-sportive.com/guide/citroen/axgti.php",
+      "acc.recoupement": "https://www.auto-motor-und-sport.de/oldtimer/citroen-ax-gti-ab-1500-euro-fahrspass-auf-dreieinhalb-metern/technische-daten/"
     },
     "scoreRarete": {
       "langues": 27,
@@ -50030,7 +50158,7 @@
     "empreinte_photo": "f3892d34525d1d0f",
     "photo_preparee": "1989 Citroen AX GT.jpg",
     "note_photo": 60,
-    "doute": "Rattachée à l'article de l'AX. Recoupement du 25/12/2026 (Claude, IA) : puissance : [100] → [95, 100] (100 ch de 1990 à 1992, 95 ch de 1992 à 1994 (zeperfs, deux fiches)) ; vmax : [188] → [186, 190] (190 km/h (100 ch) et 186 km/h (95 ch) selon zeperfs).",
+    "doute": "Rattachée à l'article de l'AX. Recoupement du 25/12/2026 (Claude, IA) : puissance : [100] → [95, 100] (100 ch de 1990 à 1992, 95 ch de 1992 à 1994 (zeperfs, deux fiches)) ; vmax : [188] → [186, 190] (190 km/h (100 ch) et 186 km/h (95 ch) selon zeperfs). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [10.0] (10 s : Automobile-Sportive ; auto motor und sport a mesuré 9,9 s (à 0,1 s près) ; Ultimate Specs donne 9,4 s).",
     "rar_algo": "peu"
   },
   {
@@ -50054,12 +50182,16 @@
     "puissance": [
       120
     ],
-    "couple": [],
+    "couple": [
+      145
+    ],
     "vmax": [
       193,
       205
     ],
-    "acc": [],
+    "acc": [
+      8.7
+    ],
     "poids": [
       935,
       980
@@ -50094,7 +50226,11 @@
       "vmax": "https://zeperfs.com/duel136-137.htm",
       "poids": "https://www.automobile-sportive.com/guide/citroen/saxovts.php",
       "histo": "https://fr.wikipedia.org/wiki/Citroën_Saxo",
-      "info": "https://fr.wikipedia.org/wiki/Citroën_Saxo"
+      "info": "https://fr.wikipedia.org/wiki/Citroën_Saxo",
+      "acc": "https://es.motor1.com/news/797566/citroen-saxo-vts-120cv-historia/",
+      "acc.recoupement": "https://automobile-sportive.com/guide/citroen/saxovts.php",
+      "couple": "https://automobile-sportive.com/guide/citroen/saxovts.php",
+      "couple.recoupement": "https://fr.motor1.com/news/794587/citroen-saxo-vts-30-ans/"
     },
     "scoreRarete": {
       "langues": 28,
@@ -50125,7 +50261,7 @@
     "empreinte_photo": "13cac3c543773c00",
     "photo_preparee": "Citroën Saxo en Marín.jpg",
     "note_photo": 79,
-    "doute": "Rattachée à l'article de la Saxo. Recoupement du 25/12/2026 (Claude, IA) : poids : [935] → [935, 980] (automobile-sportive donne 980 kg ; 935 gardé (doute)) ; vmax : [205] → [193, 205] (Saxo VTS 8 soupapes 100 ch : 193 km/h, VTS 16v 120 ch : 205 km/h (zeperfs)).",
+    "doute": "Rattachée à l'article de la Saxo. Recoupement du 25/12/2026 (Claude, IA) : poids : [935] → [935, 980] (automobile-sportive donne 980 kg ; 935 gardé (doute)) ; vmax : [205] → [193, 205] (Saxo VTS 8 soupapes 100 ch : 193 km/h, VTS 16v 120 ch : 205 km/h (zeperfs)). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [8.7] (8,7 s (chiffre officiel d'après Motor1) : Motor1 et Automobile-Sportive concordent) ; couple : case vide → [145] (145 Nm : Automobile-Sportive, ZePerfs et Motor1 concordent).",
     "rar_algo": "peu"
   },
   {
@@ -50238,7 +50374,9 @@
       202,
       207
     ],
-    "couple": [],
+    "couple": [
+      275
+    ],
     "vmax": [
       228,
       235
@@ -50279,7 +50417,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Citroën_DS3",
       "info": "https://fr.wikipedia.org/wiki/Citroën_DS3",
       "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-      "acc.recoupement": "https://en.wikipedia.org/wiki/DS_3"
+      "acc.recoupement": "https://en.wikipedia.org/wiki/DS_3",
+      "couple": "https://citroenet.org.uk/passenger-cars/psa/ds3/ds3-5.html",
+      "couple.recoupement": "https://www.ultimatespecs.com/fr/car-specs/Citroen/26037/Citroen-DS3--Racing.html"
     },
     "scoreRarete": {
       "langues": 30,
@@ -50298,7 +50438,7 @@
     "empreinte_photo": "0232199ce6e42483",
     "photo_preparee": "2013 Citroën DS3 DSport e-HDi 115 in Polar White, front right.jpg",
     "note_photo": 84,
-    "doute": "Rattachée à l'article de la DS3. Recoupement du 25/12/2026 (Claude, IA) : vmax : [235] → [228, 235] (228 km/h pour la version 202 ch (zeperfs) ; 235 km/h selon Wikipédia française et anglaise).",
+    "doute": "Rattachée à l'article de la DS3. Recoupement du 25/12/2026 (Claude, IA) : vmax : [235] → [228, 235] (228 km/h pour la version 202 ch (zeperfs) ; 235 km/h selon Wikipédia française et anglaise). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [275] (275 Nm : Citroënët (dossier Citroën), Ultimate Specs et L'argus concordent).",
     "rar_algo": "peu"
   },
   {
@@ -51974,7 +52114,9 @@
       215
     ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1265
+    ],
     "prod": 3,
     "prodTxt": "",
     "prodApprox": false,
@@ -52001,7 +52143,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Bugatti_Type_57",
       "info": "https://fr.wikipedia.org/wiki/Bugatti_Type_57",
       "prodApprox": "https://fr.wikipedia.org/wiki/Bugatti_Type_57",
-      "vmax": "https://fr.wikipedia.org/wiki/Bugatti_Type_57"
+      "vmax": "https://fr.wikipedia.org/wiki/Bugatti_Type_57",
+      "poids": "https://www.supercars.net/blog/bugatti-57g",
+      "poids.recoupement": "https://www.thesupercars.org/?p=39481"
     },
     "scoreRarete": {
       "langues": 23,
@@ -52016,7 +52160,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Bugatti_Logo.png"
     },
-    "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Recoupement du 25/12/2026 (Claude, IA) : puissance [170] retiré (170 ch non confirmé (conceptcarz : environ 200 ch) : case vidée).",
+    "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Recoupement du 25/12/2026 (Claude, IA) : puissance [170] retiré (170 ch non confirmé (conceptcarz : environ 200 ch) : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : poids : case vide → [1265] (1 265 kg : Supercars.net et TheSupercars.org concordent).",
     "rar_algo": "leg"
   },
   {
@@ -58429,7 +58573,9 @@
     "puissance": [
       600
     ],
-    "couple": [],
+    "couple": [
+      555
+    ],
     "vmax": [],
     "acc": [],
     "poids": [
@@ -58465,7 +58611,9 @@
       "poids.recoupement": "https://w-racingteam.com/about/car/detail/6/oreca-07",
       "poids.recoupement2": "https://www.tdsracing.fr/en/voitures",
       "puissance.recoupement": "https://direct.lapmeta.com/it/model/341",
-      "puissance.recoupement2": "https://www.tdsracing.fr/en/voitures"
+      "puissance.recoupement2": "https://www.tdsracing.fr/en/voitures",
+      "couple": "https://www.ultimatecarpage.com//spec/7290/Oreca-07-Gibson.html",
+      "couple.recoupement": "https://w-racingteam.com/about/car/detail/6/oreca-07"
     },
     "scoreRarete": {
       "langues": 10,
@@ -58484,7 +58632,8 @@
     "empreinte_photo": "30188e1a682d87f2",
     "photo_preparee": "AO LMP2 WGI25 04 (cropped).jpg",
     "note_photo": 100,
-    "rar_algo": "ultra"
+    "rar_algo": "ultra",
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [555] (555 Nm : Ultimatecarpage et W Racing Team concordent (LapMeta donne 442 Nm))."
   },
   {
     "id": "fr-venturi260",
@@ -58964,7 +59113,9 @@
     "puissance": [],
     "couple": [],
     "vmax": [],
-    "acc": [],
+    "acc": [
+      3.1
+    ],
     "poids": [],
     "prod": null,
     "prodTxt": "",
@@ -58987,7 +59138,9 @@
       "trans": "https://fr.wikipedia.org/wiki/De_Macross",
       "moteur": "https://fr.wikipedia.org/wiki/De_Macross",
       "histo": "https://fr.wikipedia.org/wiki/De_Macross",
-      "info": "https://fr.wikipedia.org/wiki/De_Macross"
+      "info": "https://fr.wikipedia.org/wiki/De_Macross",
+      "acc": "https://zephr.autocar.co.uk/car-news/goodwood-festival-speed/first-korean-supercar-takes-fos-bow",
+      "acc.recoupement": "https://www.highmotor.com/macross-epique-gt1-primer-super-deportivo-corea.html"
     },
     "scoreRarete": {
       "langues": 17,
@@ -58995,7 +59148,7 @@
       "score": 64.5,
       "detail": "production estimée (type), article propre"
     },
-    "doute": "Marque franco-canadienne, prototype unique : carte à garder ? Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Recoupement du 25/12/2026 (Claude, IA) : puissance [1600] retiré (1 600 ch : aucune deuxième source trouvée : case vidée).",
+    "doute": "Marque franco-canadienne, prototype unique : carte à garder ? Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Recoupement du 25/12/2026 (Claude, IA) : puissance [1600] retiré (1 600 ch : aucune deuxième source trouvée : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [3.1] (3,1 s (chiffre annoncé par De Macross) : Autocar et Highmotor concordent).",
     "rar_algo": "leg"
   },
   {
@@ -60282,7 +60435,9 @@
       259,
       260
     ],
-    "acc": [],
+    "acc": [
+      6.5
+    ],
     "poids": [
       1240
     ],
@@ -60316,7 +60471,9 @@
       "prod": "https://it.wikipedia.org/wiki/Lamborghini_Silhouette",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Silhouette",
       "puissance": "https://es.wikipedia.org/wiki/Lamborghini_Silhouette",
-      "vmax": "https://es.wikipedia.org/wiki/Lamborghini_Silhouette"
+      "vmax": "https://es.wikipedia.org/wiki/Lamborghini_Silhouette",
+      "acc": "https://www.automobile-sportive.com/guide/lamborghini/silhouette.php",
+      "acc.recoupement": "https://www.lambocars.com/silhouette-p300-specs-performance/"
     },
     "scoreRarete": {
       "langues": 21,
@@ -60339,7 +60496,7 @@
     "empreinte_photo": "313b296633a74732",
     "photo_preparee": "Lamborghini Silhouette 3000 targa at Classic Remise Berlin, front right.jpg",
     "note_photo": 96,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple [273] retiré (273 Nm : aucune deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple [273] retiré (273 Nm : aucune deuxième source trouvée : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [6.5] (6,5 s (chiffre officiel) : Automobile-Sportive, Lambocars, Italpassion et en.wikipedia concordent)."
   },
   {
     "id": "lb-cheetah",
@@ -60502,12 +60659,16 @@
       253,
       255
     ],
-    "couple": [],
+    "couple": [
+      314
+    ],
     "vmax": [
       234,
       249
     ],
-    "acc": [],
+    "acc": [
+      6.0
+    ],
     "poids": [
       1510
     ],
@@ -60541,7 +60702,11 @@
       "puissance": "https://it.wikipedia.org/wiki/Lamborghini_Jalpa",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Jalpa",
       "vmax": "https://en.wikipedia.org/wiki/Lamborghini_Jalpa",
-      "prod": "https://lamborghini.com/ru-en/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/lamborghini-jalpa-40th-anniversary"
+      "prod": "https://lamborghini.com/ru-en/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/lamborghini-jalpa-40th-anniversary",
+      "acc": "https://www.italpassion.fr/en/cars/lamborghini-jalpa/",
+      "acc.recoupement": "https://en.wikipedia.org/wiki/Lamborghini_Jalpa",
+      "couple": "https://www.auto-data.net/en/compare?carId1=3094",
+      "couple.recoupement": "https://www.italpassion.fr/en/cars/lamborghini-jalpa/"
     },
     "scoreRarete": {
       "langues": 25,
@@ -60564,7 +60729,7 @@
     "empreinte_photo": "4616d94c1113170f",
     "photo_preparee": "Lamborghini Jalpa, Techno-Classica 2018, Essen (IMG 9431).jpg",
     "note_photo": 79,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [234, 235] → [234, 249] (249 km/h annoncés par Lamborghini (Wikipédia anglaise), 248 km/h (auto-data) ; 234–235 km/h mesurés). Recoupement du 25/12/2026 (Claude, IA) : couple [313] retiré (313 Nm : aucune deuxième source trouvée : case vidée) ; prod : case vide → 420 (Lamborghini (officiel) : 420 exemplaires vendus de 1982 à 1988)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [234, 235] → [234, 249] (249 km/h annoncés par Lamborghini (Wikipédia anglaise), 248 km/h (auto-data) ; 234–235 km/h mesurés). Recoupement du 25/12/2026 (Claude, IA) : couple [313] retiré (313 Nm : aucune deuxième source trouvée : case vidée) ; prod : case vide → 420 (Lamborghini (officiel) : 420 exemplaires vendus de 1982 à 1988). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [6.0] (6,0 s, chiffre annoncé par Lamborghini : Italpassion et en.wikipedia concordent (doute : les essais de presse donnent de 6,4 à 7,3 s)) ; couple : case vide → [314] (314 Nm : auto-data 314, Italpassion 313 et Encycarpedia 315 concordent à une unité près)."
   },
   {
     "id": "lb-lm002",
@@ -61312,8 +61477,12 @@
     "liste": "lamborghini",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      650
+    ],
+    "couple": [
+      660
+    ],
     "vmax": [
       340
     ],
@@ -61354,7 +61523,11 @@
       "info": "https://en.wikipedia.org/wiki/Lamborghini_Revent%C3%B3n",
       "vmax": "https://fr.wikipedia.org/wiki/Lamborghini_Revent%C3%B3n",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Revent%C3%B3n",
-      "prod": "https://www.lamborghini.com/en-en/news/lamborghini-few-roadster-emotional-limited-and-open"
+      "prod": "https://www.lamborghini.com/en-en/news/lamborghini-few-roadster-emotional-limited-and-open",
+      "couple": "https://zeperfs.com/fiche2149-lamborghini-reventon.htm",
+      "couple.recoupement": "https://www.automobile-sportive.com/guide/lamborghini/reventon.php",
+      "puissance": "https://zeperfs.com/fiche2149-lamborghini-reventon.htm",
+      "puissance.recoupement": "https://www.italpassion.fr/voitures/lamborghini-reventon/"
     },
     "scoreRarete": {
       "langues": 31,
@@ -61377,7 +61550,7 @@
     "empreinte_photo": "080d1c7a3a1d8107",
     "photo_preparee": "2008 Lamborghini Reventon SCD 24.jpg",
     "note_photo": 86,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod : case vide → 35 (Lamborghini (officiel) : 20 coupés et 15 roadsters, soit 35 pour la carte (une carte par modèle))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod : case vide → 35 (Lamborghini (officiel) : 20 coupés et 15 roadsters, soit 35 pour la carte (une carte par modèle)). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [660] (660 Nm : ZePerfs, Italpassion, Automobile-Sportive et Lambocars concordent) ; puissance : case vide → [650] (650 ch (coupé) : ZePerfs, Italpassion, Automobile-Sportive et en.wikipedia concordent (le Roadster a 670 ch))."
   },
   {
     "id": "lb-estoque",
@@ -61487,9 +61660,13 @@
     "puissance": [
       570
     ],
-    "couple": [],
+    "couple": [
+      540
+    ],
     "vmax": [],
-    "acc": [],
+    "acc": [
+      2.5
+    ],
     "poids": [
       999
     ],
@@ -61522,7 +61699,10 @@
       "info": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento",
       "prod": "https://it.wikipedia.org/wiki/Lamborghini_Sesto_Elemento",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Sesto_Elemento",
-      "puissance": "https://lamborghini.com/en-en/news/lamborghini-sesto-elemento-lightest-few-all"
+      "puissance": "https://lamborghini.com/en-en/news/lamborghini-sesto-elemento-lightest-few-all",
+      "acc": "https://lamborghini.com/en-en/news/lamborghini-sesto-elemento-lightest-few-all",
+      "couple": "https://www.italpassion.fr/en/cars/lamborghini-sesto-elemento/",
+      "couple.recoupement": "https://it.motor1.com/news/201626/lamborghini-sesto-elemento-la-concept-e-di-serie/"
     },
     "scoreRarete": {
       "langues": 31,
@@ -61545,7 +61725,7 @@
     "empreinte_photo": "ceac16531b9d4766",
     "photo_preparee": "Lamborghini Sesto Elemento (16107850781).jpg",
     "note_photo": 80,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [570] (570 ch (Lamborghini, motor1 Italie, italpassion))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [570] (570 ch (Lamborghini, motor1 Italie, italpassion)). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [2.5] (2,5 s : source officielle Lamborghini) ; couple : case vide → [540] (540 Nm : Italpassion et Motor1 Italia concordent)."
   },
   {
     "id": "lb-aventador",
@@ -64254,7 +64434,7 @@
       1650,
       1810
     ],
-    "prod": null,
+    "prod": 776,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -64280,7 +64460,9 @@
       "fin": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(1963)",
       "poids": "https://www.maserati.com/in/en/brand/maserati-classic-cars/quattroporte/quattroporte-i-second-series",
       "puissance": "https://www.maserati.com/us/en/brand/maserati-classic-cars/quattroporte/quattroporte-i-first-series",
-      "vmax": "https://www.maserati.com/us/en/brand/maserati-classic-cars/quattroporte/quattroporte-i-first-series"
+      "vmax": "https://www.maserati.com/us/en/brand/maserati-classic-cars/quattroporte/quattroporte-i-first-series",
+      "prod": "https://www.ultimatecarpage.com/forum/showthread.php?p=993334",
+      "prod.recoupement": "https://carbuzz.com/news/maserati-quattroporte-evolution-out-with-the-old-in-with-the-new"
     },
     "scoreRarete": {
       "langues": 27,
@@ -64297,7 +64479,7 @@
     "empreinte_photo": "315296804d1f1f3e",
     "photo_preparee": "1964 Maserati Quattroporte rear.jpg",
     "note_photo": 96,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [1650] → [1650, 1810] (maserati.com : 1 810 kg à sec (2e série) ; 1 650 gardé) ; puissance : case vide → [260, 290] (4.2 : 260 ch (Maserati, italpassion) ; 4.7 : 290 ch (L'Automobile ACI, auto motor und sport)) ; vmax : case vide → [210, 255] (Maserati donne 210 km/h (4.2) et 230 km/h (4.7) ; la presse de l'époque annonçait 230 puis 245–255 km/h (L'Automobile ACI, auto motor und sport))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [1650] → [1650, 1810] (maserati.com : 1 810 kg à sec (2e série) ; 1 650 gardé) ; puissance : case vide → [260, 290] (4.2 : 260 ch (Maserati, italpassion) ; 4.7 : 290 ch (L'Automobile ACI, auto motor und sport)) ; vmax : case vide → [210, 255] (Maserati donne 210 km/h (4.2) et 230 km/h (4.7) ; la presse de l'époque annonçait 230 puis 245–255 km/h (L'Automobile ACI, auto motor und sport)). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 776 (776 exemplaires : Ultimatecarpage, CarBuzz, Autocade et Auto Świat concordent (Classic & Sports Car : 760))."
   },
   {
     "id": "ms-mexico",
@@ -65000,7 +65182,7 @@
       1780,
       1975
     ],
-    "prod": null,
+    "prod": 2145,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -65026,7 +65208,8 @@
       "fin": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(1979)",
       "poids": "https://www.maserati.com/sa/en/brand/maserati-classic-cars/quattroporte/quattroporte-iii",
       "puissance": "https://autozine.org/Archive/Maserati/classic/Quattroporte.html",
-      "vmax": "https://www.auto-motor-und-sport.de/oldtimer/maserati-quattroporte-speed-luxus-exklusivitaet-und-stil/technische-daten/"
+      "vmax": "https://www.auto-motor-und-sport.de/oldtimer/maserati-quattroporte-speed-luxus-exklusivitaet-und-stil/technische-daten/",
+      "prod": "https://www.maserati.com/id/en/brand/maserati-classic-cars/quattroporte/quattroporte-iii"
     },
     "scoreRarete": {
       "langues": 27,
@@ -65043,7 +65226,7 @@
     "empreinte_photo": "2b33e32161350fc7",
     "photo_preparee": "Maserati Quattroporte III Royale 1987-1990 schräg.JPG",
     "note_photo": 86,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [1969] → [1780, 1975] (maserati.com : 1 780 à 1 975 kg en ordre de marche) ; puissance : case vide → [255, 280] (4.2 : 255 ch, 4.9 : 280 ch (autozine) ; Wikipédia allemande 255–300 ch) ; vmax : case vide → [214, 230] (214 km/h (auto motor und sport) ; 230 km/h (Wikipédia italienne))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [1969] → [1780, 1975] (maserati.com : 1 780 à 1 975 kg en ordre de marche) ; puissance : case vide → [255, 280] (4.2 : 255 ch, 4.9 : 280 ch (autozine) ; Wikipédia allemande 255–300 ch) ; vmax : case vide → [214, 230] (214 km/h (auto motor und sport) ; 230 km/h (Wikipédia italienne)). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 2145 (2 145 exemplaires, Royale comprise : chiffre officiel Maserati (Conceptcarz : 2 155))."
   },
   {
     "id": "ms-biturbo",
@@ -65067,7 +65250,10 @@
       180,
       279
     ],
-    "couple": [],
+    "couple": [
+      253,
+      370
+    ],
     "vmax": [
       215,
       255
@@ -65107,7 +65293,9 @@
       "vmax": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
       "poids.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
-      "vmax.recoupement": "https://en.wikipedia.org/wiki/Maserati_Biturbo"
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "couple": "https://auto.ru/catalog/cars/maserati/biturbo/specifications/harakteristiki-dvigatelya/",
+      "couple.recoupement": "https://www.italpassion.fr/it/auto/maserati-biturbo/"
     },
     "scoreRarete": {
       "langues": 16,
@@ -65124,7 +65312,7 @@
     "empreinte_photo": "9df359f878330b86",
     "photo_preparee": "1989 Maserati 222 in silver, right front.jpg",
     "note_photo": 88,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1086, 1410] : deuxième source non trouvée (italpassion donne 1 200 à 1 350 kg)."
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1086, 1410] : deuxième source non trouvée (italpassion donne 1 200 à 1 350 kg). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [253, 370] (253 Nm (2.0 de 180 ch) à 370 Nm (2.8) : auto.ru donne cette plage pour 180 à 279 ch ; Italpassion concorde (255 et 370 Nm))."
   },
   {
     "id": "ms-shamal",
@@ -65562,7 +65750,7 @@
       1580,
       1720
     ],
-    "prod": null,
+    "prod": 13423,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4.2 L Ferrari-Maserati F136 R V8",
@@ -65594,7 +65782,9 @@
       "info": "https://en.wikipedia.org/wiki/Maserati_Coup%C3%A9",
       "vmax": "https://fr.wikipedia.org/wiki/Maserati_Coup%C3%A9",
       "fin": "https://it.wikipedia.org/wiki/Maserati_Coup%C3%A9",
-      "poids.recoupement": "https://it.wikipedia.org/wiki/Maserati_Coup%C3%A9"
+      "poids.recoupement": "https://it.wikipedia.org/wiki/Maserati_Coup%C3%A9",
+      "prod": "https://www.conceptcarz.com/w4622/maserati-coupe.aspx",
+      "prod.recoupement": "https://www.supercars.net/blog/all-brands/maserati/maserati-coupe-spyder-2001-2007/"
     },
     "scoreRarete": {
       "langues": 21,
@@ -65610,7 +65800,8 @@
     "image_choix": "auto",
     "empreinte_photo": "938b3e33630f1d1f",
     "photo_preparee": "Maserati-Coupe-4200-GT-V8-Blu-Nettuno-01-byRundvald.jpg",
-    "note_photo": 79
+    "note_photo": 79,
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 13423 (13 423 exemplaires (Coupé, Spyder et GranSport) : Conceptcarz et Supercars.net concordent ; doute : les fiches Maserati donnent 5 404 Coupé et 3 889 Spyder)."
   },
   {
     "id": "ms-kubang",
@@ -65714,7 +65905,7 @@
     "poids": [
       1335
     ],
-    "prod": null,
+    "prod": 50,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "5998 cc Ferrari-Maserati M144A V12",
@@ -65746,7 +65937,8 @@
       "histo": "https://en.wikipedia.org/wiki/Maserati_MC12",
       "info": "https://it.wikipedia.org/wiki/Maserati_MC12",
       "fin": "https://it.wikipedia.org/wiki/Maserati_MC12",
-      "vmax.recoupement": "https://www.maserati.com/az/en/brand/maserati-classic-cars/specials/mc12"
+      "vmax.recoupement": "https://www.maserati.com/az/en/brand/maserati-classic-cars/specials/mc12",
+      "prod": "https://www.maserati.com/ua/uk/brand/our-story/maserati-classic-cars/specials/mc12"
     },
     "scoreRarete": {
       "langues": 26,
@@ -65768,7 +65960,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b6262676cefc32c8",
     "photo_preparee": "Beauty (7917757146).jpg",
-    "note_photo": 100
+    "note_photo": 100,
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 50 (50 MC12 Stradale : source officielle Maserati (« Numbers produced 50 ») ; sans les 12 voitures de course)."
   },
   {
     "id": "ms-mc12gt1",
@@ -65861,12 +66054,16 @@
       401,
       450
     ],
-    "couple": [],
+    "couple": [
+      451
+    ],
     "vmax": [
       265,
       270
     ],
-    "acc": [],
+    "acc": [
+      5.2
+    ],
     "poids": [
       1990
     ],
@@ -65896,7 +66093,11 @@
       "histo": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2003)",
       "info": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2003)",
       "fin": "https://it.wikipedia.org/wiki/Maserati_Quattroporte_(2003)",
-      "vmax": "https://zeperfs.com/fiche5287-maserati-quattroporte-v-v8-auto.htm"
+      "vmax": "https://zeperfs.com/fiche5287-maserati-quattroporte-v-v8-auto.htm",
+      "acc": "https://www.carexpert.com.au/maserati/quattroporte/2004/4-2/features-and-specs",
+      "acc.recoupement": "https://www.italpassion.fr/en/cars/maserati-quattroporte-v/",
+      "couple": "https://www.carexpert.com.au/maserati/quattroporte/2004/4-2/powertrain-and-performance",
+      "couple.recoupement": "https://www.italpassion.fr/en/cars/maserati-quattroporte-v/"
     },
     "scoreRarete": {
       "langues": 27,
@@ -65913,7 +66114,7 @@
     "empreinte_photo": "b3b2b694907e9e00",
     "photo_preparee": "Maserati Quattroporte (39160379014).jpg",
     "note_photo": 67,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [265, 270] (265 (Sport GT) et 270 km/h (V8 Auto) selon zeperfs ; deuxième source non trouvée (doute))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [265, 270] (265 (Sport GT) et 270 km/h (V8 Auto) selon zeperfs ; deuxième source non trouvée (doute)). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [5.2] (5,2 s (V8 4,2 L) : CarExpert et Italpassion concordent ; le 4,7 L (5,0 s) n'a qu'une source) ; couple : case vide → [451] (451 Nm (V8 4,2 L) : CarExpert 451 et Italpassion 450 concordent ; 490 Nm (4,7 L) n'a qu'une source)."
   },
   {
     "id": "ms-birdcage75",
@@ -72029,7 +72230,7 @@
       535,
       610
     ],
-    "prod": null,
+    "prod": 520000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Fiat 500 - 4 cylindres essence 569 cm3",
@@ -72059,7 +72260,9 @@
       "info": "https://en.wikipedia.org/wiki/Fiat_500_%22Topolino%22",
       "image": "https://commons.wikimedia.org/wiki/File:1936Fiat500CoupeTopolino.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1936Fiat500CoupeTopolino.jpg",
-      "fin": "https://it.wikipedia.org/wiki/Fiat_500_%22Topolino%22"
+      "fin": "https://it.wikipedia.org/wiki/Fiat_500_%22Topolino%22",
+      "prod": "https://www.conceptcarz.com/vehicle/s16128/fiat-500.aspx",
+      "prod.recoupement": "https://it.motor1.com/news/617812/fiat-topolino-storia-evoluzione/"
     },
     "scoreRarete": {
       "langues": 8,
@@ -72084,7 +72287,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:1936Fiat500CoupeTopolino.jpg"
     },
     "image": "images/voitures/fiat/fi-topolino.jpg",
-    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 25/12/2026 (Claude, IA) : poids [535, 610] gardé sans deuxième source sûre (Stellantis parle de 740 puis 800 kg en charge ; poids à vide non trouvé : gardé).",
+    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 25/12/2026 (Claude, IA) : poids [535, 610] gardé sans deuxième source sûre (Stellantis parle de 740 puis 800 kg en charge ; poids à vide non trouvé : gardé). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 520000 (environ 520 000 : Conceptcarz et Motor1 Italia concordent).",
     "empreinte_photo": "6099f970707030d3",
     "photo_preparee": "1936Fiat500CoupeTopolino.jpg"
   },
@@ -72670,7 +72873,7 @@
     "poids": [
       580
     ],
-    "prod": null,
+    "prod": 2695197,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres FIAT Type 100 / 100.D",
@@ -72702,7 +72905,9 @@
       "info": "https://es.wikipedia.org/wiki/Fiat_600",
       "vmax": "https://stellantisheritage.com/en-uk/heritage/stories/fiat-600",
       "fin": "https://it.wikipedia.org/wiki/Fiat_600",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_600"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_600",
+      "prod": "https://en.wikipedia.org/wiki/Fiat_600",
+      "prod.recoupement": "https://en.ara.cat/cars/70-years-of-the-fiat-600-the-car-that-shaped-the-history-of-italy-yugoslavia-and-spain_1_5455638.html"
     },
     "scoreRarete": {
       "langues": 8,
@@ -72731,7 +72936,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
     },
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [21, 29] → [21, 29] : 21,5 ch (1955) à 24,5 ch (1959), puis 29 ch pour la 600D (Stellantis Heritage, motor1). Recoupement du 25/12/2026 (Claude, IA) : acc [35.5] retiré (35,5 s : aucune fiche de la 600 de 1955 trouvée : case vidée) ; couple [45, 56] retiré (45 à 56 Nm non retrouvés (aucune fiche de la 600 de 1955 trouvée ; la 600 Multipla fait 39 Nm) : case vidée)."
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [21, 29] → [21, 29] : 21,5 ch (1955) à 24,5 ch (1959), puis 29 ch pour la 600D (Stellantis Heritage, motor1). Recoupement du 25/12/2026 (Claude, IA) : acc [35.5] retiré (35,5 s : aucune fiche de la 600 de 1955 trouvée : case vidée) ; couple [45, 56] retiré (45 à 56 Nm non retrouvés (aucune fiche de la 600 de 1955 trouvée ; la 600 Multipla fait 39 Nm) : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 2695197 (2 695 197 exemplaires sortis de Mirafiori (1955-1969) : en.wikipedia et Ara.cat concordent ; ne compte pas les 600 faites sous licence (SEAT, Zastava, etc.))."
   },
   {
     "id": "fi-600multipla",
@@ -73331,7 +73536,7 @@
     "poids": [
       1055
     ],
-    "prod": null,
+    "prod": 603870,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "1.608 cc con doble árbol de levas a la cabeza",
@@ -73362,7 +73567,9 @@
       "puissance": "https://es.wikipedia.org/wiki/Fiat_125",
       "vmax": "https://es.wikipedia.org/wiki/Fiat_125",
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Fiat_125",
-      "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_125"
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_125",
+      "prod": "https://www.carandclassic.com/buyer-guides/fiat-125-models-and-specs",
+      "prod.recoupement": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Fiat_125.html"
     },
     "scoreRarete": {
       "langues": 24,
@@ -73387,7 +73594,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:1968_Fiat_125_1600_-_54376142595.jpg"
     },
     "image": "images/voitures/fiat/fi-125.jpg",
-    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 25/12/2026 (Claude, IA) : acc [11.2, 12.5] retiré (11,2 à 12,5 s : zeperfs ne donne pas de 0 à 100 pour la 125 : case vidée) ; couple [133, 153] retiré (133 à 153 Nm non retrouvés (125 S : 131 Nm chez zeperfs) : case vidée).",
+    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 25/12/2026 (Claude, IA) : acc [11.2, 12.5] retiré (11,2 à 12,5 s : zeperfs ne donne pas de 0 à 100 pour la 125 : case vidée) ; couple [133, 153] retiré (133 à 153 Nm non retrouvés (125 S : 131 Nm chez zeperfs) : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 603870 (603 870 Fiat 125 italiennes : Car & Classic ; une copie de en.wikipedia donne 603 877 (doute : écart de 7 unités entre les deux)).",
     "empreinte_photo": "ececce8c134b373c",
     "photo_preparee": "1968 Fiat 125 1600 - 54376142595.jpg"
   },
@@ -73516,7 +73723,7 @@
       750,
       770
     ],
-    "prod": null,
+    "prod": 3107000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 en línea de 1.1 a 1.5 L",
@@ -73549,7 +73756,9 @@
       "puissance": "https://de.wikipedia.org/wiki/Fiat_128",
       "couple": "https://www.ultimatespecs.com/car-specs/Fiat/21105/Fiat-128-1300SL-Coupe.html",
       "vmax": "https://de.wikipedia.org/wiki/Fiat_128",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_128"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_128",
+      "prod": "https://www.conceptcarz.com/vehicle/z2732/fiat-128.aspx",
+      "prod.recoupement": "https://it.motor1.com/features/344128/fiat-128-storia/"
     },
     "scoreRarete": {
       "langues": 29,
@@ -73578,7 +73787,7 @@
     "empreinte_photo": "c560eaf833d14d26",
     "photo_preparee": "Fiat 128 3P (ca 1980) at Schaffen-Diest Fly-drive 2017.jpg",
     "note_photo": 79,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [17.5, 19.2] → [17.5, 19.2] : 19,2 s (1.1 berline) et 17,5 s (break, ultimatespecs) ; 10,0 s ne correspondait à aucune version. Recoupement du 25/12/2026 (Claude, IA) : acc [17.5, 19.2] retiré (17,5 à 19,2 s non retrouvés (ultimatespecs ne donne que le 0 à 96 km/h, 14,8 s) : case vidée) ; couple : [68, 92] → [92] (92 Nm (128 1300 SL) : ultimatespecs et la carte concordent ; 68 Nm non retrouvé (128 de base : 77 à 78 Nm), retiré)."
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [17.5, 19.2] → [17.5, 19.2] : 19,2 s (1.1 berline) et 17,5 s (break, ultimatespecs) ; 10,0 s ne correspondait à aucune version. Recoupement du 25/12/2026 (Claude, IA) : acc [17.5, 19.2] retiré (17,5 à 19,2 s non retrouvés (ultimatespecs ne donne que le 0 à 96 km/h, 14,8 s) : case vidée) ; couple : [68, 92] → [92] (92 Nm (128 1300 SL) : ultimatespecs et la carte concordent ; 68 Nm non retrouvé (128 de base : 77 à 78 Nm), retiré). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 3107000 (3 107 000 faites par Fiat (sans les 1 031 671 Zastava) : Conceptcarz ; Motor1 Italia dit « plus de 3 millions » (arrondi concordant))."
   },
   {
     "id": "fi-130",
@@ -74713,7 +74922,7 @@
       710,
       945
     ],
-    "prod": null,
+    "prod": 8800000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne",
@@ -74747,7 +74956,9 @@
       "acc": "https://www.ultimatespecs.com/car-specs/Fiat/14900/Fiat-Uno-Turbo-IE.html",
       "vmax": "https://zeperfs.com/en/fiche653-fiat-uno-turbo-ie.htm",
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Fiat_Uno",
-      "acc.recoupement": "https://zeperfs.com/fiche947-fiat-uno-turbo-ie.htm"
+      "acc.recoupement": "https://zeperfs.com/fiche947-fiat-uno-turbo-ie.htm",
+      "prod": "https://autozine.org/Archive/Fiat/classic/Uno.html",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Fiat_Uno"
     },
     "scoreRarete": {
       "langues": 32,
@@ -74776,7 +74987,7 @@
     "empreinte_photo": "181d3e7a3c151362",
     "photo_preparee": "Fiat Uno Turbo i.e. 1994.jpg",
     "note_photo": 83,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [140, 200] → [140, 204] (Uno Turbo ie : 200 km/h (105 ch) et 204 km/h (118 ch) selon zeperfs ; le bas de la fourchette n'est pas recoupé). Recoupement du 25/12/2026 (Claude, IA) : acc : [8.3, 20.6] → [8.3] (8,3 s (Turbo ie) : ultimatespecs et zeperfs concordent ; 20,6 s non retrouvé (Uno 45 : 17,9 s), retiré) ; couple : [65, 172] → [65] (65 Nm : ultimatespecs donne 66 Nm pour l'Uno 45 (une unité d'écart, accepté) ; 172 Nm non retrouvé (Turbo ie : 147 à 165 Nm), retiré)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [140, 200] → [140, 204] (Uno Turbo ie : 200 km/h (105 ch) et 204 km/h (118 ch) selon zeperfs ; le bas de la fourchette n'est pas recoupé). Recoupement du 25/12/2026 (Claude, IA) : acc : [8.3, 20.6] → [8.3] (8,3 s (Turbo ie) : ultimatespecs et zeperfs concordent ; 20,6 s non retrouvé (Uno 45 : 17,9 s), retiré) ; couple : [65, 172] → [65] (65 Nm : ultimatespecs donne 66 Nm pour l'Uno 45 (une unité d'écart, accepté) ; 172 Nm non retrouvé (Turbo ie : 147 à 165 Nm), retiré). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 8800000 (environ 8,8 millions dans le monde : Autozine et en.wikipedia concordent (doute : Stellantis Heritage, cité par d'autres sites, parle d'environ 9,5 millions avec les productions tardives))."
   },
   {
     "id": "fi-panda4x4",
@@ -74808,7 +75019,9 @@
       11.2,
       15.7
     ],
-    "poids": [],
+    "poids": [
+      740
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -74832,7 +75045,9 @@
       "histo": "https://en.wikipedia.org/wiki/Fiat_Panda",
       "info": "https://it.wikipedia.org/wiki/Fiat_Panda",
       "couple": "https://en.wikipedia.org/wiki/Fiat_Panda",
-      "acc": "https://en.wikipedia.org/wiki/Fiat_Panda"
+      "acc": "https://en.wikipedia.org/wiki/Fiat_Panda",
+      "poids": "https://it.motor1.com/news/204948/fiat-panda-4x4-piccola-arrampicatrice/",
+      "poids.recoupement": "https://www.ultimatespecs.com/de/car-specs/Fiat/483/Fiat-Panda-4x4.html"
     },
     "scoreRarete": {
       "langues": 31,
@@ -74853,7 +75068,7 @@
     },
     "credit_image": {},
     "image": "",
-    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Le robot a de nouveau posé une photo d'une autre génération : retirée, aucune bonne photo trouvée sur Commons (Claude, IA). Recoupement du 25/12/2026 (Claude, IA) : puissance [60, 96] retiré (60 à 96 ch non retrouvés (Panda 4x4 de 1983-1991 : 44 à 50 ch) : case vidée) ; vmax [159, 177] retiré (159 à 177 km/h non retrouvés (125 à 135 km/h pour la première Panda 4x4) : case vidée)."
+    "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Le robot a de nouveau posé une photo d'une autre génération : retirée, aucune bonne photo trouvée sur Commons (Claude, IA). Recoupement du 25/12/2026 (Claude, IA) : puissance [60, 96] retiré (60 à 96 ch non retrouvés (Panda 4x4 de 1983-1991 : 44 à 50 ch) : case vidée) ; vmax [159, 177] retiré (159 à 177 km/h non retrouvés (125 à 135 km/h pour la première Panda 4x4) : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : poids : case vide → [740] (740 kg (première Panda 4x4, 1983) : Motor1, HDmotori et Ultimate Specs concordent ; attention, la carte mélange peut-être plusieurs générations (couple et 0 à 100))."
   },
   {
     "id": "fi-croma",
@@ -75260,7 +75475,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 3429000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -75288,7 +75503,9 @@
       "info": "https://en.wikipedia.org/wiki/Fiat_Punto",
       "fin": "https://it.wikipedia.org/wiki/Fiat_Punto",
       "puissance": "https://en.wikipedia.org/wiki/Fiat_Punto",
-      "puissance.recoupement": "https://es.wikipedia.org/wiki/Fiat_Punto"
+      "puissance.recoupement": "https://es.wikipedia.org/wiki/Fiat_Punto",
+      "prod": "https://en.wikipedia.org/wiki/Fiat_Punto",
+      "prod.recoupement": "https://www.media.stellantis.com/em-en/heritage-hub-italy/press/heritage-celebrates-the-30th-anniversary-of-the-legendary-fiat-punto"
     },
     "scoreRarete": {
       "langues": 39,
@@ -75316,7 +75533,8 @@
     "image_choix": "auto",
     "empreinte_photo": "e066a4d46a219123",
     "photo_preparee": "1995 Fiat Punto 60 S (8074041257).jpg",
-    "note_photo": 73
+    "note_photo": 73,
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 3429000 (3,429 millions : en.wikipedia ; Stellantis Heritage donne environ 3 400 000 (arrondi concordant))."
   },
   {
     "id": "fi-coupe",
@@ -76352,7 +76570,10 @@
       170
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      170,
+      215
+    ],
     "acc": [],
     "poids": [
       1090,
@@ -76387,7 +76608,9 @@
       "histo": "https://it.wikipedia.org/wiki/Fiat_Stilo",
       "info": "https://en.wikipedia.org/wiki/Fiat_Stilo",
       "fin": "https://it.wikipedia.org/wiki/Fiat_Stilo",
-      "poids.recoupement": "https://en.wikipedia.org/wiki/Fiat_Stilo"
+      "poids.recoupement": "https://en.wikipedia.org/wiki/Fiat_Stilo",
+      "vmax": "https://www.encycarpedia.com/fiat/01-stilo",
+      "vmax.recoupement": "https://www.quattroruote.it/auto/fiat/stilo/stilo-24-20v-3p-abarth-061028200601"
     },
     "scoreRarete": {
       "langues": 27,
@@ -76416,7 +76639,7 @@
     "empreinte_photo": "66648be85c908347",
     "photo_preparee": "Fiat120 TrojaPalace L03. FIAT Stilo 1,4 Racing 16V.jpg",
     "note_photo": 75,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1090, 1430] : deuxième source non trouvée (seuls les poids de l'Abarth (1 265 à 1 340 kg) ont été recoupés). Recoupement du 25/12/2026 (Claude, IA) : acc [8.5] retiré (8,5 s non retrouvé : case vidée) ; couple [114, 305] retiré (114 et 305 Nm non retrouvés (ultimatespecs et zeperfs : 150 et 220 Nm) : case vidée)."
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1090, 1430] : deuxième source non trouvée (seuls les poids de l'Abarth (1 265 à 1 340 kg) ont été recoupés). Recoupement du 25/12/2026 (Claude, IA) : acc [8.5] retiré (8,5 s non retrouvé : case vidée) ; couple [114, 305] retiré (114 et 305 Nm non retrouvés (ultimatespecs et zeperfs : 150 et 220 Nm) : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : vmax : case vide → [170, 215] (170 km/h (1.2) à 215 km/h (2.4 Abarth) : Encycarpedia (106 à 134 mph), Conceptcarz (170 km/h) et Quattroruote (215 km/h) concordent)."
   },
   {
     "id": "fi-panda2",
@@ -79568,7 +79791,9 @@
     "puissance": [
       190
     ],
-    "couple": [],
+    "couple": [
+      226
+    ],
     "vmax": [
       230,
       232
@@ -79611,7 +79836,9 @@
       "fin": "https://it.wikipedia.org/wiki/Lancia_Stratos",
       "poids.recoupement": "https://www.automobile-sportive.com/guide/lancia/stratos.php",
       "puissance": "https://www.automobile-sportive.com/guide/lancia/stratos.php",
-      "vmax": "https://www.automobile-sportive.com/guide/lancia/stratos.php"
+      "vmax": "https://www.automobile-sportive.com/guide/lancia/stratos.php",
+      "couple": "https://www.ultimatecarpage.com/spec/246/Lancia-Stratos-HF-Stradale.html",
+      "couple.recoupement": "https://www.italpassion.fr/en/cars/lancia-stratos/"
     },
     "scoreRarete": {
       "langues": 25,
@@ -79628,7 +79855,7 @@
     "empreinte_photo": "0f49f9fa773d1b0f",
     "photo_preparee": "Lancia Stratos HF 001.JPG",
     "note_photo": 72,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [6.8] → [6.8] : 6,8 s pour la Stradale (6 s ne se retrouve pas). Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [190] (190 ch pour la Stradale (automobile-sportive, supercars.net, italpassion) ; 270 à 320 ch pour les versions course) ; vmax : case vide → [230, 232] (230 km/h (automobile-sportive, italpassion, ruotevecchie) ; 232 km/h (Wikipédia anglaise))."
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [6.8] → [6.8] : 6,8 s pour la Stradale (6 s ne se retrouve pas). Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [190] (190 ch pour la Stradale (automobile-sportive, supercars.net, italpassion) ; 270 à 320 ch pour les versions course) ; vmax : case vide → [230, 232] (230 km/h (automobile-sportive, italpassion, ruotevecchie) ; 232 km/h (Wikipédia anglaise)). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [226] (226 Nm (Stradale) : Ultimatecarpage, Italpassion et Motor.es concordent)."
   },
   {
     "id": "la-montecarlo",
@@ -79655,7 +79882,9 @@
     "vmax": [
       190
     ],
-    "acc": [],
+    "acc": [
+      9.3
+    ],
     "poids": [
       970,
       1040
@@ -79691,7 +79920,9 @@
       "histo": "https://en.wikipedia.org/wiki/Lancia_Montecarlo",
       "info": "https://en.wikipedia.org/wiki/Lancia_Montecarlo",
       "fin": "https://it.wikipedia.org/wiki/Lancia_Montecarlo",
-      "puissance.recoupement": "https://zeperfs.com/fiche4067-lancia-montecarlo.htm"
+      "puissance.recoupement": "https://zeperfs.com/fiche4067-lancia-montecarlo.htm",
+      "acc": "https://www.automobile-sportive.com/guide/lancia/betamontecarlo.php",
+      "acc.recoupement": "https://www.auto-motor-und-sport.de/oldtimer/lancia-montecarlo/technische-daten/"
     },
     "scoreRarete": {
       "langues": 16,
@@ -79708,7 +79939,7 @@
     "empreinte_photo": "00d113c1c13b1e98",
     "photo_preparee": "Lancia Montecarlo (24750084830).jpg",
     "note_photo": 71,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [120] : deuxième source non trouvée (non retrouvé ailleurs). Recoupement du 25/12/2026 (Claude, IA) : couple [121, 171] retiré (121 à 171 Nm : aucune deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [120] : deuxième source non trouvée (non retrouvé ailleurs). Recoupement du 25/12/2026 (Claude, IA) : couple [121, 171] retiré (121 à 171 Nm : aucune deuxième source trouvée : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [9.3] (9,3 s : Automobile-Sportive, auto motor und sport, Italpassion et Encycarpedia concordent)."
   },
   {
     "id": "la-gamma",
@@ -80425,7 +80656,9 @@
       250
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      225
+    ],
     "acc": [],
     "poids": [
       1197
@@ -80459,7 +80692,9 @@
       "puissance": "https://fr.wikipedia.org/wiki/Lancia_Delta_S4",
       "histo": "https://en.wikipedia.org/wiki/Lancia_Delta_S4",
       "info": "https://it.wikipedia.org/wiki/Lancia_Delta_S4",
-      "fin": "https://it.wikipedia.org/wiki/Lancia_Delta_S4"
+      "fin": "https://it.wikipedia.org/wiki/Lancia_Delta_S4",
+      "vmax": "https://www.automobile-sportive.com/guide/lancia/delta-s4.php",
+      "vmax.recoupement": "https://wikipedia.com/wiki/Lancia_Delta_S4"
     },
     "scoreRarete": {
       "langues": 14,
@@ -80476,7 +80711,7 @@
     "empreinte_photo": "b2385c9cc87138c1",
     "photo_preparee": "1985 Lancia Delta S4 (ex-Toivonen), front right - Greenwich 2021.jpg",
     "note_photo": 90,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [6.0] retiré (6,0 s : aucune deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [6.0] retiré (6,0 s : aucune deuxième source trouvée : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : vmax : case vide → [225] (225 km/h (Stradale, chiffre annoncé par Lancia) : Automobile-Sportive, en.wikipedia et Auto.cz concordent)."
   },
   {
     "id": "la-ecv",
@@ -81776,7 +82011,10 @@
       150,
       194
     ],
-    "acc": [],
+    "acc": [
+      8.2,
+      9.3
+    ],
     "poids": [
       1282,
       1584
@@ -81813,7 +82051,9 @@
       "boite": "https://fr.wikipedia.org/wiki/Lancia_Ypsilon_III",
       "vmax": "https://it.wikipedia.org/wiki/Lancia_Ypsilon_(2024)",
       "couple.recoupement": "https://www.motor1.com/news/708579/2024-lancia-ypsilon-details-debut/",
-      "couple.recoupement2": "https://fr.motor1.com/news/708900/analyse-nouvelle-lancia-ypsilon-electrique/"
+      "couple.recoupement2": "https://fr.motor1.com/news/708900/analyse-nouvelle-lancia-ypsilon-electrique/",
+      "acc": "https://www.alvolante.it/news/lancia-ypsilon-2024-ora-anche-ibrida-393371",
+      "acc.recoupement": "https://wardsauto.com/stellantis/lancia-ypsilon-urban-hatchback-on-sale-as-bev-and-hybrid"
     },
     "credit_image": {
       "auteur": "Mihnea Lazăr",
@@ -81837,7 +82077,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Lancia_Logo_2023.svg"
     },
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [150, 194] (règle automatique 3 : deux sources indépendantes concordent)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [150, 194] (règle automatique 3 : deux sources indépendantes concordent). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [8.2, 9.3] (8,2 s (électrique 156 ch) à 9,3 s (hybride 100 ch) : Wards Auto donne les deux valeurs, Al Volante et Stellantis (9,3 s), Quotidiano Motori (8,2 s) concordent)."
   },
   {
     "id": "it-itala",
@@ -82508,12 +82748,14 @@
     "liste": "italie",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      9.5
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1000,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -82536,7 +82778,11 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:2017-03-04_BMW_Isetta_300.jpg",
       "histo": "https://en.wikipedia.org/wiki/Isetta",
       "info": "https://it.wikipedia.org/wiki/Iso_Isetta",
-      "fin": "https://it.wikipedia.org/wiki/Iso_Isetta"
+      "fin": "https://it.wikipedia.org/wiki/Iso_Isetta",
+      "prod": "https://rmsothebys.com/auctions/bw13/lots/r205-1955-iso-isetta/",
+      "prod.recoupement": "https://www.conceptcarz.com/z18893/view/racing.aspx",
+      "puissance": "https://en.wikipedia.org/wiki/Isetta",
+      "puissance.recoupement": "https://press.bmwgroup.com/austria/article/attachment/T0023493DE/43375"
     },
     "scoreRarete": {
       "langues": 24,
@@ -82552,7 +82798,8 @@
     "image_choix": "auto",
     "empreinte_photo": "b03076e6c6cc4b17",
     "photo_preparee": "2017-03-04 BMW Isetta 300.jpg",
-    "note_photo": 92
+    "note_photo": 92,
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 1000 (environ 1 000 Isetta faites en Italie : RM Sotheby's et Conceptcarz concordent) ; puissance : case vide → [9.5] (9,5 ch (moteur 236 cm³ deux temps) : en.wikipedia et le dossier de presse BMW « 50 Jahre BMW Isetta » (9,5 PS) concordent)."
   },
   {
     "id": "it-bianchina",
@@ -83404,7 +83651,10 @@
     "liste": "italie",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      230,
+      306
+    ],
     "couple": [],
     "vmax": [
       250
@@ -83442,7 +83692,9 @@
       "prod": "https://fr.wikipedia.org/wiki/De_Tomaso_Mangusta",
       "histo": "https://en.wikipedia.org/wiki/De_Tomaso_Mangusta",
       "info": "https://fr.wikipedia.org/wiki/De_Tomaso_Mangusta",
-      "fin": "https://it.wikipedia.org/wiki/De_Tomaso_Mangusta"
+      "fin": "https://it.wikipedia.org/wiki/De_Tomaso_Mangusta",
+      "puissance": "https://www.italpassion.fr/voitures/de-tomaso-mangusta/",
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/De_Tomaso_Mangusta"
     },
     "scoreRarete": {
       "langues": 17,
@@ -83465,7 +83717,7 @@
     "empreinte_photo": "f26ec6c2c561190f",
     "photo_preparee": "1970 DeTomaso Mangusta in Silver, front left (Greenwich 2024).jpg",
     "note_photo": 82,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 402 : deuxième source non trouvée (nombre non retrouvé ailleurs) ; vmax [260] → [250] : 250 km/h (italpassion, Wikipédia) ; 260 non recoupé. Recoupement du 25/12/2026 (Claude, IA) : acc [6.0] retiré (6,0 s : aucune deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 402 : deuxième source non trouvée (nombre non retrouvé ailleurs) ; vmax [260] → [250] : 250 km/h (italpassion, Wikipédia) ; 260 non recoupé. Recoupement du 25/12/2026 (Claude, IA) : acc [6.0] retiré (6,0 s : aucune deuxième source trouvée : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : puissance : case vide → [230, 306] (306 ch (V8 4,7 L des premières européennes) à 230 ch (V8 4,9 L, la plupart) : Italpassion, et en.wikipedia (306 hp, 230 hp) avec AutoScout24 Autriche (306 PS) concordent)."
   },
   {
     "id": "it-a112",
@@ -85026,7 +85278,7 @@
     "poids": [
       1280
     ],
-    "prod": null,
+    "prod": 99,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V12 a 60° Mercedes-AMG M158 biturbo de 6.0 L",
@@ -85057,7 +85309,9 @@
       "info": "https://fr.wikipedia.org/wiki/Pagani_Utopia",
       "vmax": "https://pagani.com/app/uploads/2024/07/Pagani-Utopia-Roadster-Technical-Specifications-ENG.pdf",
       "couple": "https://de.wikipedia.org/wiki/Pagani_Utopia",
-      "couple.recoupement": "https://www.pagani.com/pagani-utopia/"
+      "couple.recoupement": "https://www.pagani.com/pagani-utopia/",
+      "prod": "https://www.evo.co.uk/pagani/utopia/204841/852bhp-pagani-utopia-shown-at-goodwood-festival-of-speed",
+      "prod.recoupement": "https://www.italpassion.fr/en/pagani/four-years-after-placing-his-order-this-customer-has-finally-taken-delivery-of-copy-number-74-of-99-of-the-pagani-utopia/"
     },
     "scoreRarete": {
       "langues": 11,
@@ -85080,7 +85334,7 @@
     "empreinte_photo": "5e36343357563cb8",
     "photo_preparee": "2024 Pagani Utopia MF.jpg",
     "note_photo": 68,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [370] → [350] (350 km/h, bridée (Pagani, autotijd, auto-data))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [370] → [350] (350 km/h, bridée (Pagani, autotijd, auto-data)). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 99 (99 Utopia coupé : Evo, Car Magazine et Italpassion concordent (le Roadster, à part, est prévu à 130))."
   },
   {
     "id": "it-abarth600e",
@@ -85184,7 +85438,9 @@
     "couple": [
       710
     ],
-    "vmax": [],
+    "vmax": [
+      350
+    ],
     "acc": [
       2.6
     ],
@@ -85224,7 +85480,9 @@
       "info": "https://it.wikipedia.org/wiki/Pagani_Zonda_R",
       "fin": "https://it.wikipedia.org/wiki/Pagani_Zonda_R",
       "puissance.recoupement": "https://www.pagani.com/zonda-r/",
-      "couple.recoupement": "https://www.pagani.com/zonda-r/"
+      "couple.recoupement": "https://www.pagani.com/zonda-r/",
+      "vmax": "https://www.pagani.com/zonda-r/",
+      "vmax.recoupement": "https://gtspirit.com/2009/03/06/geneva-pagani-zonda-r-details/"
     },
     "scoreRarete": {
       "langues": 28,
@@ -85247,7 +85505,7 @@
     "empreinte_photo": "b0bc0f7b0dcd6353",
     "photo_preparee": "Pagani Zonda R Liquid (53552123149).jpg",
     "note_photo": 88,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [750] → [750] : Zonda R : 750 ch ; la carte reprenait les chiffres de toute la gamme Zonda ; couple [710] → [710] : Zonda R : 710 Nm ; poids [1070] → [1070] : Zonda R : 1 070 kg."
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [750] → [750] : Zonda R : 750 ch ; la carte reprenait les chiffres de toute la gamme Zonda ; couple [710] → [710] : Zonda R : 710 Nm ; poids [1070] → [1070] : Zonda R : 1 070 kg. Cases vides remplies le 26/12/2026 (Claude, IA) : vmax : case vide → [350] (350 km/h : Pagani (officiel, « plus de 350 km/h »), GoAuto et GTspirit donnent 350 km/h ; 375 km/h ailleurs non retenu)."
   },
   {
     "id": "it-huayrar",
@@ -131713,14 +131971,15 @@
     "wiki_en": "Ferrari SF-23",
     "liste": "ferrari-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Cases vides remplies le 26/12/2026 (Claude, IA) : poids : case vide → [798] (798 kg avec liquides et pilote : fiche officielle Ferrari).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q116685266",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q116685266",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, ru, pt, nl, pl, tr, uk, hu, fi",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Ferrari_SF-23/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Nr._55_(Post-Race).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Nr._55_(Post-Race).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Nr._55_(Post-Race).jpg",
+      "poids": "https://sf23.ferrari.com"
     },
     "scoreRarete": {
       "langues": 15,
@@ -131737,7 +131996,10 @@
     "image_choix": "auto",
     "empreinte_photo": "8484c3a5196da88a",
     "photo_preparee": "FIA F1 Austria 2023 Nr. 55 (Post-Race).jpg",
-    "note_photo": 90
+    "note_photo": 90,
+    "poids": [
+      798
+    ]
   },
   {
     "id": "fer-america",
@@ -132097,14 +132359,15 @@
     "wiki_en": "Ferrari SF-24",
     "liste": "ferrari-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Cases vides remplies le 26/12/2026 (Claude, IA) : poids : case vide → [798] (798 kg avec liquides et pilote : fiche officielle Ferrari).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q124518862",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q124518862",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, pt, nl, pl, uk, hu, fi",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Ferrari_SF-24/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:2024_Spanish_Grand_Prix_(53811382510).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:2024_Spanish_Grand_Prix_(53811382510).jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:2024_Spanish_Grand_Prix_(53811382510).jpg",
+      "poids": "https://www.ferrari.com/en-EN/formula1/sf-24"
     },
     "scoreRarete": {
       "langues": 12,
@@ -132121,7 +132384,10 @@
     "image_choix": "auto",
     "empreinte_photo": "cc3800c0eadbd760",
     "photo_preparee": "2024 Spanish Grand Prix (53811382510).jpg",
-    "note_photo": 65
+    "note_photo": 65,
+    "poids": [
+      798
+    ]
   },
   {
     "id": "fer-p",
@@ -132142,7 +132408,7 @@
     "wiki_en": "Ferrari P",
     "liste": "ferrari-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [820] retiré (820 kg ne vaut que pour une version (275 P : 755 kg, 330 P : 785 kg selon Supercar Nostalgia) : case vidée) ; puissance [310] retiré (310 ch ne vaut que pour la 250 P (la carte couvre 250 P à 330 P4 : 310 à 450 ch), aucun chiffre unique confirmé : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [820] retiré (820 kg ne vaut que pour une version (275 P : 755 kg, 330 P : 785 kg selon Supercar Nostalgia) : case vidée) ; puissance [310] retiré (310 ch ne vaut que pour la 250 P (la carte couvre 250 P à 330 P4 : 310 à 450 ch), aucun chiffre unique confirmé : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : vmax : case vide → [320] (320 km/h (330 P4) : Conceptcarz et More Cars concordent ; Supercarnostalgia parle de 198 mph (environ 319 km/h) au Mans (doute : Supercars.net donne 338 km/h)).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3069700",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3069700",
@@ -132154,7 +132420,9 @@
       "fin": "https://fr.wikipedia.org/wiki/Ferrari_P",
       "moteur": "https://fr.wikipedia.org/wiki/Ferrari_P",
       "trans": "https://fr.wikipedia.org/wiki/Ferrari_P",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_P"
+      "boite": "https://fr.wikipedia.org/wiki/Ferrari_P",
+      "vmax": "https://www.conceptcarz.com/s18694/ferrari-330-p4.aspx.aspx",
+      "vmax.recoupement": "https://more-cars.net/ferrari-330-p4__426654"
     },
     "scoreRarete": {
       "langues": 10,
@@ -132184,7 +132452,10 @@
     "prodTxt": "",
     "moteur": "V12 4.0",
     "trans": "Propulsion",
-    "boite": "Manuelle"
+    "boite": "Manuelle",
+    "vmax": [
+      320
+    ]
   },
   {
     "id": "fer-412t2",

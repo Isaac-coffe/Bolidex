@@ -5,6 +5,10 @@
 Étendu par Claude (IA) le 26/12/2026 aux nouvelles cartes (listes « -maj ») :
   python3 scripts/appliquer_verification.py          → anciennes séries (comme avant)
   python3 scripts/appliquer_verification.py maj      → nouvelles cartes
+  python3 scripts/appliquer_verification.py connues  → cases vides des cartes connues
+    (ajouté par Claude (IA) le 26/12/2026 : lit data/verification/remplir-connues.json,
+    remplit seulement les cases vides, ne remplace jamais un chiffre déjà présent ;
+    journal data/confirmations/manuel-connues.json)
 Pour les nouvelles cartes, seul data/verification/en-cours-maj.json est lu (pas de
 règle automatique), et le journal est data/confirmations/manuel-maj.json.
 
@@ -168,5 +172,60 @@ def main(serie="catalogue"):
     print(json.dumps(compte, ensure_ascii=False), "cartes absentes :", sorted(set(absentes)))
 
 
+def connues():
+    """Claude (IA), 26/12/2026 : reporte la recherche des cases vides des cartes connues.
+
+    Une valeur trouvée remplit la case seulement si elle est vide (règle d'Isaac :
+    un robot ne remplace jamais une valeur existante). Ses deux sources sont notées
+    (« <champ> » et « <champ>.recoupement ») et le remplissage est expliqué dans le
+    doute. Une case « vide » (recherche faite, rien de sûr) reste vide : la recherche
+    est seulement notée dans le journal, pour ne pas la refaire.
+    """
+    DATE = "26/12/2026"
+    cartes = json.loads((RACINE / "data/cartes.json").read_text(encoding="utf-8"))
+    par_id = {c["id"]: c for c in cartes}
+    resultats = json.loads((RACINE / "data/verification/remplir-connues.json").read_text(encoding="utf-8"))
+    chemin_journal = RACINE / "data/confirmations/manuel-connues.json"
+    journal = json.loads(chemin_journal.read_text(encoding="utf-8")) if chemin_journal.exists() else {}
+    compte, absentes, notes = {"rempli": 0, "cherché sans résultat": 0, "déjà plein": 0, "déjà reporté": 0}, [], {}
+    for cid, champs in sorted(resultats.items()):
+        c = par_id.get(cid)
+        if c is None:
+            absentes.append(cid)
+            continue
+        for champ, d in sorted(champs.items()):
+            v = d["v"]
+            if journal.get(cid, {}).get(champ, {}).get("decision") == v:
+                compte["déjà reporté"] += 1
+                continue
+            ancienne = c.get(champ)
+            vide = ancienne in (None, "", [])
+            if v == "vide":
+                verdict = "cherché sans résultat"
+            elif not vide:
+                verdict = "déjà plein"
+            else:
+                verdict = "rempli"
+                c[champ] = valeur_propre(champ, v)
+                if d.get("url"):
+                    c.setdefault("sources", {})[champ] = d["url"]
+                if d.get("url2"):
+                    c.setdefault("sources", {})[f"{champ}.recoupement"] = d["url2"]
+                notes.setdefault(cid, []).append(f"{champ} : case vide → {c[champ]} ({d.get('note', '')})")
+            compte[verdict] += 1
+            journal.setdefault(cid, {})[champ] = {"verdict": verdict, "ancienne_valeur": ancienne,
+                                                  "nouvelle_valeur": c.get(champ), "url": d.get("url", ""),
+                                                  "url2": d.get("url2", ""), "note": d.get("note", ""),
+                                                  "automatique": False, "decision": v}
+    for cid, lignes in notes.items():
+        c = par_id[cid]
+        c["doute"] = ((c.get("doute") or "") + f" Cases vides remplies le {DATE} (Claude, IA) : "
+                      + " ; ".join(lignes) + ".").strip()
+    (RACINE / "data/cartes.json").write_text(json.dumps(cartes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    chemin_journal.write_text(json.dumps(journal, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(compte, ensure_ascii=False), "cartes absentes :", sorted(set(absentes)))
+
+
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "catalogue")
+    serie = sys.argv[1] if len(sys.argv) > 1 else "catalogue"
+    connues() if serie == "connues" else main(serie)
