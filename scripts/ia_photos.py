@@ -17,6 +17,7 @@ puis recadre la photo au format de la carte, centrée sur la voiture.
 """
 import re
 import sys
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -522,10 +523,33 @@ def preparer(src, dest, largeur_max=1200):
         # couper la voiture — retour d'Isaac sur la FXX et la FXX K. (Claude, IA.)
         img, W, H, car = agrandir_fond(img, W, H, car)
         img = img.crop(tuple(round(v) for v in fenetre(W, H, car)))
+    return enregistrer(img, src, dest, largeur_max)
+
+
+# Format des photos des cartes : WebP qualité 85, 1 200 pixels de large au plus.
+# Décision d'Isaac (décembre 2026) : environ 35 % plus léger que le JPEG, sans perte visible,
+# et 1 200 pixels gardent la photo nette même agrandie sur un iPhone ou une tablette. (Claude, IA.)
+QUALITE_WEBP = 85
+
+
+def enregistrer(img, src, dest, largeur_max=1200):
+    """Enregistre la photo en WebP à côté de dest (extension .webp) et efface la photo brute.
+    Renvoie le chemin du fichier WebP."""
+    dest = Path(dest).with_suffix(".webp")
+    img = img.convert("RGB")
     if img.width > largeur_max:
         img = img.resize((largeur_max, round(img.height * largeur_max / img.width)), Image.LANCZOS)
-    img.save(dest, "JPEG", quality=88)
+    img.save(dest, "WEBP", quality=QUALITE_WEBP, method=6)
+    if Path(src).resolve() != dest.resolve():
+        Path(src).unlink(missing_ok=True)
     return dest
+
+
+def en_webp(src, largeur_max=1200):
+    """Sans flou ni recadrage : réduit et convertit seulement (si la préparation a échoué)."""
+    with Image.open(src) as img:
+        img.load()
+        return enregistrer(img, src, src, largeur_max)
 
 
 if __name__ == "__main__":
