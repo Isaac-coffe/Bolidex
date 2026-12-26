@@ -21,10 +21,10 @@ const SERVEUR = (() => {
   // Messages compréhensibles pour les erreurs connues (le serveur répond par un code).
   const MESSAGES = {
     pseudo_pris: 'Ce pseudo est déjà pris. Essaie un autre.',
-    pseudo_invalide: 'Le pseudo doit faire entre 3 et 16 caractères.',
+    pseudo_invalide: 'Le pseudo doit faire entre 3 et 26 caractères.',
     pseudo_deja_choisi: 'Tu as déjà choisi ton pseudo.',
     non_connecte: 'Ta connexion a expiré. Reconnecte-toi.',
-    reseau: 'Pas de connexion internet. Réessaie quand tu auras du réseau.',
+    reseau: 'Le serveur ne répond pas. Vérifie ta connexion internet et réessaie.',
     trop_vite: 'Trop de demandes d\'un coup. Attends quelques minutes avant de réessayer.',
     code: 'Code incorrect ou expiré. Vérifie-le, ou demande un nouveau code.',
     email: 'Cette adresse e-mail ne semble pas valide.',
@@ -33,15 +33,18 @@ const SERVEUR = (() => {
   class Erreur extends Error { constructor(code, detail) { super(MESSAGES[code] || detail || code); this.code = code; } }
 
   async function appel(chemin, {methode = 'POST', corps, jeton} = {}) {
-    let rep;
+    // Au bout de 20 secondes sans réponse, on abandonne avec un message, au lieu de laisser l'appli
+    // tourner sans fin (cas vu chez Isaac sur PC, 26/12/2026).
+    const arret = new AbortController(), minuterie = setTimeout(() => arret.abort(), 20e3);
+    let rep, texte;
     try {
       rep = await fetch(ADRESSE + chemin, {
-        method: methode,
+        method: methode, signal: arret.signal, cache: 'no-store',
         headers: {apikey: CLE, 'Content-Type': 'application/json', ...(jeton ? {Authorization: 'Bearer ' + jeton} : {})},
         body: corps === undefined ? undefined : JSON.stringify(corps)
       });
-    } catch (e) { throw new Erreur('reseau'); }
-    const texte = await rep.text();
+      texte = await rep.text();
+    } catch (e) { throw new Erreur('reseau'); } finally { clearTimeout(minuterie); }
     let donnees = null;
     try { donnees = texte ? JSON.parse(texte) : null; } catch (e) {}
     if (!rep.ok) {
@@ -76,7 +79,7 @@ const SERVEUR = (() => {
   }
 
   const rpc = async (nom, args = {}) => appel('/rest/v1/rpc/' + nom, {corps: args, jeton: await jeton()});
-  const lireTable = async chemin => appel('/rest/v1/' + chemin, {methode: 'GET', jeton: await jeton()});
+  // Pas de lecture GET : tout passe par des fonctions appelées en POST (voir migration 0004).
 
   return {
     Erreur,
@@ -88,19 +91,19 @@ const SERVEUR = (() => {
     async verifierCode(email, code) {
       ouvrir(await appel('/auth/v1/verify', {corps: {type: 'email', email: email.trim().toLowerCase(), token: code.replace(/\D/g, '')}}));
     },
-    // Le pseudo du joueur, ou null s'il n'en a pas encore choisi.
-    async monPseudo() {
-      await jeton(); // vérifie la session avant d'utiliser son identifiant
-      const l = await lireTable('joueurs?select=pseudo&id=eq.' + encodeURIComponent(session.id));
-      return l && l[0] ? l[0].pseudo : null;
+    // Le profil du joueur ({pseudo, reinit_le}), ou null s'il n'a pas encore choisi de pseudo.
+    async monProfil() {
+      const l = await rpc('mon_profil');
+      return l && l[0] ? l[0] : null;
     },
     choisirPseudo: p => rpc('choisir_pseudo', {p}),
-    async mesCartes() { return (await lireTable('cartes_possedees?select=carte')).map(l => l.carte); },
+    async mesCartes() { return (await rpc('mes_cartes')) || []; },
     envoyerCollectionTest: cartes => rpc('envoyer_collection_test', {cartes}),
     reinitialiser: () => rpc('reinitialiser_collection'),
     async supprimerCompte() { await rpc('supprimer_mon_compte'); garder(null); },
     async deconnecter() {
-      try { if (session) await appel('/auth/v1/logout', {corps: {}, jeton: session.access_token}); } catch (e) {}
+      // scope=local : seulement cet appareil. Les autres appareils du même compte restent connectés.
+      try { if (session) await appel('/auth/v1/logout?scope=local', {corps: {}, jeton: session.access_token}); } catch (e) {}
       garder(null);
     }
   };
