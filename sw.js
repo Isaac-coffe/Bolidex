@@ -1,6 +1,6 @@
 // À augmenter à chaque changement des fonds, des icônes ou de l'interface,
 // pour que les téléphones téléchargent la nouvelle version.
-const VERSION = 75;
+const VERSION = 76;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 const FILES = [
   './',
@@ -85,6 +85,12 @@ self.addEventListener('activate', event => {
   })());
 });
 
+// GitHub Pages laisse les navigateurs garder les fichiers 10 minutes sans rien redemander. Pour qu'une nouvelle
+// version arrive plus vite, l'appli redemande au serveur, au plus une fois toutes les 5 minutes, si son code et ses
+// cartes ont changé (petite question au serveur, rien n'est retéléchargé s'ils sont identiques). (Isaac, Claude IA)
+const VERIF_DELAI = 5 * 60e3;
+const derniereVerif = new Map(); // une date par fichier (code, style, cartes)
+
 self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET') return;
@@ -101,7 +107,11 @@ self.addEventListener('fetch', event => {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);
       try {
-        const response = await fetch(request);
+        let response;
+        if ((dataRequest || appShell) && Date.now() - (derniereVerif.get(url.pathname) || 0) > VERIF_DELAI) {
+          derniereVerif.set(url.pathname, Date.now());
+          response = await fetch(request.url, {cache: 'no-cache', credentials: 'same-origin'});
+        } else response = await fetch(request);
         if (response.ok) await cache.put(request, response.clone());
         return response;
       } catch (error) {
