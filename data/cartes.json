@@ -44419,7 +44419,7 @@
     "prod": 2315739,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres en ligne 1,1 à 1,9 L",
+    "moteur": "4 cylindres en ligne 1,9 L",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Manuelle 4 ou 5 rapports ou automatique 4 rapports",
@@ -44448,7 +44448,8 @@
       "prodApprox": "https://fr.wikipedia.org/wiki/Citroën_BX",
       "poids": "https://en.wikipedia.org/wiki/Citro%C3%ABn_BX",
       "puissance.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
-      "cylindree": "https://de.wikipedia.org/wiki/Citro%C3%ABn_BX"
+      "cylindree": "https://de.wikipedia.org/wiki/Citro%C3%ABn_BX",
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Citro%C3%ABn_BX"
     },
     "scoreRarete": {
       "langues": 26,
@@ -44468,10 +44469,7 @@
     "photo_preparee": "1989 Citroen BX 14E Leader 1.4 Front.jpg",
     "note_photo": 70,
     "rar_algo": "com",
-    "cylindree": [
-      1.9
-    ],
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : cylindree : case vide → [1.9] (1,9 l : la carte et deux autres Wikipédia concordent ; 1,1 l non confirmé, retiré)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (1,9 l : la carte et deux autres Wikipédia concordent ; 1,1 l non confirmé, retiré). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« 4 cylindres en ligne 1,1 à 1,9 L » → « 4 cylindres en ligne 1,9 L ») : 1,9 l : la carte et deux autres Wikipédia concordent ; 1,1 l non confirmé, retiré."
   },
   {
     "id": "cit-bx4tc",
@@ -63315,7 +63313,7 @@
     ],
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "1.5 L I6 ; 2.0 L I6",
+    "moteur": "6 cylindres en ligne 1,5 L",
     "position": "",
     "trans": "",
     "boite": "Manuelle 4 rapports",
@@ -63342,7 +63340,8 @@
       "prod": "https://www.maserati.com/maserati/ua/uk/brand/our-story/maserati-classic-cars/gran-turismo/1500-gran-turismo",
       "poids.recoupement": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/gran-turismo/2000-gran-turismo",
       "cylindree": "https://de.wikipedia.org/wiki/Maserati_A6",
-      "puissance.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2"
+      "puissance.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Maserati_A6"
     },
     "scoreRarete": {
       "langues": 12,
@@ -63359,10 +63358,7 @@
     "empreinte_photo": "3c32f0ccf09aea2a",
     "photo_preparee": "Maserati A6G 2000 Zagato white vl TCE.jpg",
     "note_photo": 92,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [65] → [65] : A6 1500 : 65 ch (supercars.net, motor1) ; 200 ch était l'A6GCS de course ; vmax [150] → [150] : 150 km/h (musée Nicolis, motor1) ; Maserati dit 141 ; prod [61] → [61] : 61 selon Maserati. Recoupement du 25/12/2026 (Claude, IA) : cylindree : case vide → [1.5] (1,5 l : la carte et un autre Wikipédia concordent ; 2,0 l non confirmé, retiré).",
-    "cylindree": [
-      1.5
-    ]
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [65] → [65] : A6 1500 : 65 ch (supercars.net, motor1) ; 200 ch était l'A6GCS de course ; vmax [150] → [150] : 150 km/h (musée Nicolis, motor1) ; Maserati dit 141 ; prod [61] → [61] : 61 selon Maserati. Recoupement du 25/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (1,5 l : la carte et un autre Wikipédia concordent ; 2,0 l non confirmé, retiré). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« 1.5 L I6 ; 2.0 L I6 » → « 6 cylindres en ligne 1,5 L ») : 1,5 l : la carte et un autre Wikipédia concordent ; 2,0 l non confirmé, retiré."
   },
   {
     "id": "ms-a6gcs",
@@ -104690,7 +104686,7 @@
     "wiki_en": "Peugeot 408 (saloon)",
     "liste": "peugeot-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [7.2, 11.5] retiré (7,2 à 11,5 s : aucune deuxième source trouvée : case vidée) ; boite Manuelle 5 rapports ou automatique 4 rapports retiré (manuelle 5 et automatique 4 non confirmées (registre néo-zélandais : automatique 6) : case vidée) ; couple [172, 360] retiré (172 à 360 Nm : bouts non confirmés (auto-data : 150 Nm pour le 1.6 117 ch ; Paultan : 240 Nm pour le 1.6 THP) : case vidée) ; cylindree : case vide → [1.6] (seul 1,6 L est confirmé (Paultan, auto-data, registre néo-zélandais) ; 2,0 L sans deuxième source) ; poids [1390, 1425] retiré (1 390 à 1 425 kg non confirmés (tableau allemand : 1 467 kg et plus) : case vidée) ; prod 688018 retiré (688 018 : aucune deuxième source trouvée : case vidée) ; puissance [131, 240] retiré (131 à 240 ch non confirmés (240 est un couple en Nm ; versions de 117 à 163 ch selon auto-data et Paultan) : case vidée) ; vmax [160, 233] retiré (160 à 233 km/h non confirmés (auto-data : 189 km/h pour le 1.6 117 ch) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [7.2, 11.5] retiré (7,2 à 11,5 s : aucune deuxième source trouvée : case vidée) ; boite Manuelle 5 rapports ou automatique 4 rapports retiré (manuelle 5 et automatique 4 non confirmées (registre néo-zélandais : automatique 6) : case vidée) ; couple [172, 360] retiré (172 à 360 Nm : bouts non confirmés (auto-data : 150 Nm pour le 1.6 117 ch ; Paultan : 240 Nm pour le 1.6 THP) : case vidée) ; cylindrée corrigée (voir le texte du moteur) (seul 1,6 L est confirmé (Paultan, auto-data, registre néo-zélandais) ; 2,0 L sans deuxième source) ; poids [1390, 1425] retiré (1 390 à 1 425 kg non confirmés (tableau allemand : 1 467 kg et plus) : case vidée) ; prod 688018 retiré (688 018 : aucune deuxième source trouvée : case vidée) ; puissance [131, 240] retiré (131 à 240 ch non confirmés (240 est un couple en Nm ; versions de 117 à 163 ch selon auto-data et Paultan) : case vidée) ; vmax [160, 233] retiré (160 à 233 km/h non confirmés (auto-data : 189 km/h pour le 1.6 117 ch) : case vidée). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Essence ; 1.6i 106 ; 1.6 THP 163/165 ; 2.0i 145/147/151 ; Diesel ; 1.6 HDi/e-HDi 112/115 ; » → « Essence 1,6 L (1.6i 106 ; 1.6 THP 163/165) ; Diesel 1,6 L (1.6 HDi/e-HDi 112/115) ») : seul 1,6 L est confirmé (Paultan, auto-data, registre néo-zélandais) ; 2,0 L sans deuxième source.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1339701",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1339701",
@@ -104703,7 +104699,9 @@
       "trans": "https://fr.wikipedia.org/wiki/Peugeot_408_(berline)",
       "position": "https://en.wikipedia.org/wiki/Peugeot_408_(saloon)",
       "cylindree": "https://paultan.org/research/peugeot/408/mk1/turbo-2014/",
-      "cylindree.recoupement": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356"
+      "cylindree.recoupement": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356",
+      "moteur.recoupement": "https://paultan.org/research/peugeot/408/mk1/turbo-2014/",
+      "moteur.recoupement2": "https://auto-data.net/en/peugeot-408-i-1.6-117hp-34356"
     },
     "scoreRarete": {
       "langues": 22,
@@ -104731,17 +104729,14 @@
     "poids": [],
     "prod": null,
     "prodTxt": "",
-    "moteur": "Essence ; 1.6i 106 ; 1.6 THP 163/165 ; 2.0i 145/147/151 ; Diesel ; 1.6 HDi/e-HDi 112/115 ;",
+    "moteur": "Essence 1,6 L (1.6i 106 ; 1.6 THP 163/165) ; Diesel 1,6 L (1.6 HDi/e-HDi 112/115)",
     "trans": "Traction",
     "boite": "",
     "position": "Avant",
     "couple": [],
     "vmax": [],
     "acc": [],
-    "puissance": [],
-    "cylindree": [
-      1.6
-    ]
+    "puissance": []
   },
   {
     "id": "pg-3012",
@@ -108484,7 +108479,7 @@
     "wiki_en": "Peugeot Quadrilette",
     "liste": "peugeot-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindree : case vide → [0.667] (0,72 L sans deuxième source ; seule la partie 0,667 L est confirmée (registre néerlandais : 0,67 L)).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (0,72 L sans deuxième source ; seule la partie 0,667 L est confirmée (registre néerlandais : 0,67 L)). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« 667 cc I4 ; 720 cc I4 » → « 4 cylindres 667 cm³ ») : 0,72 L sans deuxième source ; seule la partie 0,667 L est confirmée (registre néerlandais : 0,67 L).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1539200",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1539200",
@@ -108498,7 +108493,8 @@
       "boite": "https://en.wikipedia.org/wiki/Peugeot_Quadrilette",
       "cylindree": "https://opendata.rdw.nl/d/m9d7-ebf2",
       "prod.recoupement": "https://wiki.riteme.site/wiki/Peugeot_Quadrilette",
-      "prod.recoupement2": "https://www.classicdriver.com/de/cars/peugeot/quadrilette"
+      "prod.recoupement2": "https://www.classicdriver.com/de/cars/peugeot/quadrilette",
+      "moteur.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2"
     },
     "scoreRarete": {
       "langues": 6,
@@ -108525,11 +108521,8 @@
     "note_photo": 70,
     "prod": 12305,
     "prodTxt": "",
-    "moteur": "667 cc I4 ; 720 cc I4",
-    "boite": "Manuelle 3 rapports",
-    "cylindree": [
-      0.667
-    ]
+    "moteur": "4 cylindres 667 cm³",
+    "boite": "Manuelle 3 rapports"
   },
   {
     "id": "pg-type68",
@@ -124332,7 +124325,7 @@
     "wiki_en": "ALFA 20/30 HP",
     "liste": "alfaromeo-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindree : case vide → [4.082] (4,25 L contredit : Classic Trader (4 082 cm³) et le registre néerlandais (4,08 L) concordent).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (4,25 L contredit : Classic Trader (4 082 cm³) et le registre néerlandais (4,08 L) concordent). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Alfa 4 084 - 4 250 cm3 » → « Alfa 4 082 cm³ ») : 4,25 L contredit : Classic Trader (4 082 cm³) et le registre néerlandais (4,08 L) concordent.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q745591",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q745591",
@@ -124349,7 +124342,9 @@
       "cylindree": "https://www.classic-trader.com/es/coches/buscar/alfa-romeo",
       "cylindree.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
       "prod.recoupement": "https://en.wikipedia.org/wiki/ALFA_20/30_HP",
-      "prod.recoupement2": "https://museoalfaromeo.com/en-us/news/Pages/EventArchive2020/2030-ES.aspx"
+      "prod.recoupement2": "https://museoalfaromeo.com/en-us/news/Pages/EventArchive2020/2030-ES.aspx",
+      "moteur.recoupement": "https://www.classic-trader.com/es/coches/buscar/alfa-romeo",
+      "moteur.recoupement2": "https://opendata.rdw.nl/d/m9d7-ebf2"
     },
     "scoreRarete": {
       "langues": 13,
@@ -124369,12 +124364,9 @@
     ],
     "prod": 504,
     "prodTxt": "",
-    "moteur": "Alfa 4 084 - 4 250 cm3",
+    "moteur": "Alfa 4 082 cm³",
     "trans": "Propulsion",
-    "boite": "Manuelle 4 rapports",
-    "cylindree": [
-      4.082
-    ]
+    "boite": "Manuelle 4 rapports"
   },
   {
     "id": "ar-c41",
@@ -133793,7 +133785,7 @@
     "wiki_en": "Fiat Linea",
     "liste": "fiat-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindree : case vide → [1.4] (seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet)).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet)). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« 1.4L FIRE I4 (Petrol) ; 1.4L FIRE T-Jet I4 (Petrol) ; 1.8L E.torQ I4 (FlexFuel) ; 1.9L Tor » → « 1,4 L FIRE 4 cylindres (essence) ; 1,4 L FIRE T-Jet 4 cylindres (essence) ») : seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q864676",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q864676",
@@ -133814,7 +133806,9 @@
       "acc": "https://en.wikipedia.org/wiki/Fiat_Linea",
       "vmax": "https://en.wikipedia.org/wiki/Fiat_Linea",
       "cylindree": "https://www.caroom.fr/fiche-technique/fiat/linea/poids",
-      "cylindree.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2"
+      "cylindree.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "moteur.recoupement": "https://www.caroom.fr/fiche-technique/fiat/linea/poids",
+      "moteur.recoupement2": "https://opendata.rdw.nl/d/m9d7-ebf2"
     },
     "scoreRarete": {
       "langues": 23,
@@ -133852,7 +133846,7 @@
       1160,
       1185
     ],
-    "moteur": "1.4L FIRE I4 (Petrol) ; 1.4L FIRE T-Jet I4 (Petrol) ; 1.8L E.torQ I4 (FlexFuel) ; 1.9L Tor",
+    "moteur": "1,4 L FIRE 4 cylindres (essence) ; 1,4 L FIRE T-Jet 4 cylindres (essence)",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Manuelle 5 ou 6 rapports",
@@ -133867,9 +133861,6 @@
     "vmax": [
       165,
       203
-    ],
-    "cylindree": [
-      1.4
     ]
   },
   {
@@ -134061,7 +134052,7 @@
     "wiki_en": "Fiat Idea",
     "liste": "fiat-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [10.7, 14.6] retiré (10,7 à 14,6 s non confirmés (AutoScout24 : 11,5 à 15,4 s selon versions) : case vidée) ; cylindree : case vide → [1.2] (seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre)) ; poids : [1155, 1200] → [1155] (seul 1 155 kg est confirmé (carte et Wikipédia français) ; 1 200 kg sans deuxième source) ; vmax [163, 192] retiré (163 à 192 km/h non confirmés (AutoScout24 : 159 à 179 km/h selon versions) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [10.7, 14.6] retiré (10,7 à 14,6 s non confirmés (AutoScout24 : 11,5 à 15,4 s selon versions) : case vidée) ; cylindrée corrigée (voir le texte du moteur) (seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre)) ; poids : [1155, 1200] → [1155] (seul 1 155 kg est confirmé (carte et Wikipédia français) ; 1 200 kg sans deuxième source) ; vmax [163, 192] retiré (163 à 192 km/h non confirmés (AutoScout24 : 159 à 179 km/h selon versions) : case vidée). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Petrol engines: ; 1.2 L FIRE I4 ; 1.4 L FIRE I4 ; 1.6 L E.torQ I4 (Brazil only) ; 1.8 L X1 » → « 1,2 L FIRE 4 cylindres (essence) ») : seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q673533",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q673533",
@@ -134079,7 +134070,8 @@
       "trans": "https://en.wikipedia.org/wiki/Fiat_Idea",
       "boite": "https://en.wikipedia.org/wiki/Fiat_Idea",
       "couple": "https://en.wikipedia.org/wiki/Fiat_Idea",
-      "cylindree": "https://www.caradisiac.com/Les-moteurs-41248.htm"
+      "cylindree": "https://www.caradisiac.com/Les-moteurs-41248.htm",
+      "moteur.recoupement": "https://www.caradisiac.com/Les-moteurs-41248.htm"
     },
     "scoreRarete": {
       "langues": 21,
@@ -134116,7 +134108,7 @@
     "poids": [
       1155
     ],
-    "moteur": "Petrol engines: ; 1.2 L FIRE I4 ; 1.4 L FIRE I4 ; 1.6 L E.torQ I4 (Brazil only) ; 1.8 L X1",
+    "moteur": "1,2 L FIRE 4 cylindres (essence)",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Manuelle 5 ou 6 rapports",
@@ -134125,10 +134117,7 @@
       300
     ],
     "vmax": [],
-    "acc": [],
-    "cylindree": [
-      1.2
-    ]
+    "acc": []
   },
   {
     "id": "fi-marea",
@@ -137004,7 +136993,7 @@
     "wiki_en": "Fiat Fullback",
     "liste": "fiat-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [10.2] retiré (10,2 s : aucune deuxième source trouvée : case vidée) ; cylindree : case vide → [2.4] (2,5 L sans deuxième source ; seule la partie 2,4 L est confirmée (registre néo-zélandais)) ; prod 22000 retiré (22 000 : aucune deuxième source trouvée : case vidée) ; puissance : [110, 181] → [181] (seul 181 ch est confirmé (Encycarpedia, texte italien 178 à 180) ; 110 ch sans deuxième source) ; vmax [169, 179] retiré (169 à 179 km/h : aucune deuxième source trouvée : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [10.2] retiré (10,2 s : aucune deuxième source trouvée : case vidée) ; cylindrée corrigée (voir le texte du moteur) (2,5 L sans deuxième source ; seule la partie 2,4 L est confirmée (registre néo-zélandais)) ; prod 22000 retiré (22 000 : aucune deuxième source trouvée : case vidée) ; puissance : [110, 181] → [181] (seul 181 ch est confirmé (Encycarpedia, texte italien 178 à 180) ; 110 ch sans deuxième source) ; vmax [169, 179] retiré (169 à 179 km/h : aucune deuxième source trouvée : case vidée). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Essence : ; 2.4 L ; Diesel : ; 2.4 Multijet ; 2.5 Multijet » → « Essence 2,4 L ; Diesel 2,4 Multijet ») : 2,5 L sans deuxième source ; seule la partie 2,4 L est confirmée (registre néo-zélandais).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q26202613",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q26202613",
@@ -137023,7 +137012,8 @@
       "boite": "https://fr.wikipedia.org/wiki/Fiat_Fullback",
       "couple.recoupement": "https://larevueautomobile.com/comparatif/fiat-fullback-2-4-150-2019_VS_ford-puma-st-2024",
       "couple.recoupement2": "https://www.encycarpedia.com/fr/top/la-fiat-la-plus-couple",
-      "cylindree": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/"
+      "cylindree": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "moteur.recoupement": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/"
     },
     "scoreRarete": {
       "langues": 13,
@@ -137067,12 +137057,9 @@
     ],
     "vmax": [],
     "acc": [],
-    "moteur": "Essence : ; 2.4 L ; Diesel : ; 2.4 Multijet ; 2.5 Multijet",
+    "moteur": "Essence 2,4 L ; Diesel 2,4 Multijet",
     "trans": "Propulsion ou intégrale",
-    "boite": "Manuelle 6 rapports ou automatique 5 rapports",
-    "cylindree": [
-      2.4
-    ]
+    "boite": "Manuelle 6 rapports ou automatique 5 rapports"
   },
   {
     "id": "fi-autobianchistellina",
@@ -137334,7 +137321,7 @@
     "wiki_en": "Fiat 520",
     "liste": "fiat-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindree : case vide → [2.244] (6,8 L était la Superfiat ; la 520 de 1927 a 2 244 cm³ (Wikipédia anglais et Classic Trader)) ; moteur : 6.8 L V12 ; 6805 cc → 6 cylindres en ligne 2,2 L (2 244 cm³) (le moteur V12 de 6,8 L de la carte est celui de la Superfiat (1921), un autre modèle ; la 520 de 1927-1931 a un 6 cylindres de 2 244 cm³ (Wikipédia anglais et Classic Trader)) ; poids [1280] retiré (1 280 kg non confirmé (Wikipédia anglais : 1 850 kg pour la Superfiat V12, 1 250 kg pour la 520 de 1927 ; Conceptcarz : 1 250 kg) ; la carte mélange peut-être les deux modèles : case vidée) ; prod 21603 retiré (21 603 non confirmé (Classic & Sports Car : 20 996 ; Wikipédia anglais : plus de 20 000) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (6,8 L était la Superfiat ; la 520 de 1927 a 2 244 cm³ (Wikipédia anglais et Classic Trader)) ; moteur : 6.8 L V12 ; 6805 cc → 6 cylindres en ligne 2,2 L (2 244 cm³) (le moteur V12 de 6,8 L de la carte est celui de la Superfiat (1921), un autre modèle ; la 520 de 1927-1931 a un 6 cylindres de 2 244 cm³ (Wikipédia anglais et Classic Trader)) ; poids [1280] retiré (1 280 kg non confirmé (Wikipédia anglais : 1 850 kg pour la Superfiat V12, 1 250 kg pour la 520 de 1927 ; Conceptcarz : 1 250 kg) ; la carte mélange peut-être les deux modèles : case vidée) ; prod 21603 retiré (21 603 non confirmé (Classic & Sports Car : 20 996 ; Wikipédia anglais : plus de 20 000) : case vidée).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2660817",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2660817",
@@ -137385,10 +137372,7 @@
     "prodTxt": "",
     "moteur": "6 cylindres en ligne 2,2 L (2 244 cm³)",
     "boite": "Manuelle 3 rapports",
-    "trans": "Propulsion",
-    "cylindree": [
-      2.244
-    ]
+    "trans": "Propulsion"
   },
   {
     "id": "fi-527",
@@ -141095,7 +141079,7 @@
     "wiki_en": "",
     "liste": "fiat-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindree : case vide → [1.568] (1,625 L contredit : Wikipédia (1 568 cm³) et le registre néerlandais (1,57 L) concordent) ; poids [1020] retiré (1 020 kg non confirmé (Wikipédia : 905 à 1 050 kg selon versions ; registre néerlandais : 1 009 à 1 030 kg) : case vidée) ; prod 47991 retiré (47 991 : aucune deuxième source (Autocade : production non connue pour la Fiat 1600 argentine) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (1,625 L contredit : Wikipédia (1 568 cm³) et le registre néerlandais (1,57 L) concordent) ; poids [1020] retiré (1 020 kg non confirmé (Wikipédia : 905 à 1 050 kg selon versions ; registre néerlandais : 1 009 à 1 030 kg) : case vidée) ; prod 47991 retiré (47 991 : aucune deuxième source (Autocade : production non connue pour la Fiat 1600 argentine) : case vidée). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Fiat 115 C essence 1.625 cm3 » → « Fiat 115 C essence 1 568 cm³ ») : 1,625 L contredit : Wikipédia (1 568 cm³) et le registre néerlandais (1,57 L) concordent.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q5861470",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q5861470",
@@ -141109,7 +141093,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Fiat_1600",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_1600",
       "cylindree": "https://xxg.pages.dev/0xL0FiYXJ0aF8xNjAwX1NwaWRlcg",
-      "cylindree.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2"
+      "cylindree.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "moteur.recoupement": "https://xxg.pages.dev/0xL0FiYXJ0aF8xNjAwX1NwaWRlcg",
+      "moteur.recoupement2": "https://opendata.rdw.nl/d/m9d7-ebf2"
     },
     "scoreRarete": {
       "langues": 2,
@@ -141142,11 +141128,8 @@
     "poids": [],
     "prod": null,
     "prodTxt": "",
-    "moteur": "Fiat 115 C essence 1.625 cm3",
-    "trans": "Propulsion",
-    "cylindree": [
-      1.568
-    ]
+    "moteur": "Fiat 115 C essence 1 568 cm³",
+    "trans": "Propulsion"
   },
   {
     "id": "fi-spazio",
@@ -153910,7 +153893,7 @@
     "wiki_en": "Lancia Artena",
     "liste": "lancia-maj",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindree : case vide → [1.924] (2,568 L était l'Astura ; l'Artena a 1 924 cm³ (motor-car, registre néerlandais, Prewarcar : 1,9 L)) ; poids [860, 2080] retiré (860 à 2 080 kg non confirmés (Museo Nicolis : 1 150 kg ; Conceptcarz : 1 350 kg ; 860 kg est le poids du châssis nu) : case vidée) ; vmax : [95, 115] → [115] (seul 115 km/h est confirmé (Museo Nicolis, Conceptcarz) ; 95 km/h non confirmé (Wikipédia anglais : 105 km/h pour le châssis 341)).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (2,568 L était l'Astura ; l'Artena a 1 924 cm³ (motor-car, registre néerlandais, Prewarcar : 1,9 L)) ; poids [860, 2080] retiré (860 à 2 080 kg non confirmés (Museo Nicolis : 1 150 kg ; Conceptcarz : 1 350 kg ; 860 kg est le poids du châssis nu) : case vidée) ; vmax : [95, 115] → [115] (seul 115 km/h est confirmé (Museo Nicolis, Conceptcarz) ; 95 km/h non confirmé (Wikipédia anglais : 105 km/h pour le châssis 341)). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Essence V4 2119-2370-2568 cm3 » → « Essence V4 1 924 cm³ ») : 2,568 L était l'Astura ; l'Artena a 1 924 cm³ (motor-car, registre néerlandais, Prewarcar : 1,9 L).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1670185",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1670185",
@@ -153929,7 +153912,9 @@
       "cylindree": "https://www.motor-car.net/lancia/item/22076-lancia-artena",
       "cylindree.recoupement": "https://www.prewarcar.com/cars/lancia/vulcan",
       "puissance.recoupement": "https://fr.wikipedia.org/wiki/Lancia_Artena",
-      "vmax.recoupement": "https://www.conceptcarz.com/s18423/Lancia-Artena.aspx"
+      "vmax.recoupement": "https://www.conceptcarz.com/s18423/Lancia-Artena.aspx",
+      "moteur.recoupement": "https://www.motor-car.net/lancia/item/22076-lancia-artena",
+      "moteur.recoupement2": "https://www.prewarcar.com/cars/lancia/vulcan"
     },
     "scoreRarete": {
       "langues": 13,
@@ -153957,13 +153942,10 @@
     ],
     "prod": 5567,
     "prodTxt": "",
-    "moteur": "Essence V4 2119-2370-2568 cm3",
+    "moteur": "Essence V4 1 924 cm³",
     "trans": "Propulsion",
     "position": "Avant",
-    "boite": "Manuelle 4 rapports",
-    "cylindree": [
-      1.924
-    ]
+    "boite": "Manuelle 4 rapports"
   },
   {
     "id": "la-2000",

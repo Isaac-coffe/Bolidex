@@ -134,6 +134,12 @@ def main(serie="catalogue"):
                 c[champ] = case_vide(champ, ancienne)
                 c.get("sources", {}).pop(champ, None)
                 notes.setdefault(cid, []).append(f"{champ} {ancienne} retiré ({d.get('note', '')})")
+        elif champ == "cylindree":
+            # Claude (IA), 26/12/2026 : les cartes n'ont pas de case « cylindrée » (elle est dans
+            # le texte du moteur). On ne crée pas de case en double : la correction est signalée
+            # dans le doute, et le texte du moteur se corrige à la main (choix d'Isaac).
+            verdict = "corrigé"
+            notes.setdefault(cid, []).append(f"cylindrée à corriger dans le texte du moteur : {v} L ({d.get('note', '')})")
         else:
             verdict = "corrigé"
             nouvelle = valeur_propre(champ, v)
