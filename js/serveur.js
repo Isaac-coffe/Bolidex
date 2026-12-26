@@ -79,7 +79,7 @@ const SERVEUR = (() => {
   }
 
   const rpc = async (nom, args = {}) => appel('/rest/v1/rpc/' + nom, {corps: args, jeton: await jeton()});
-  const lireTable = async chemin => appel('/rest/v1/' + chemin, {methode: 'GET', jeton: await jeton()});
+  // Pas de lecture GET : tout passe par des fonctions appelées en POST (voir migration 0004).
 
   return {
     Erreur,
@@ -93,12 +93,11 @@ const SERVEUR = (() => {
     },
     // Le profil du joueur ({pseudo, reinit_le}), ou null s'il n'a pas encore choisi de pseudo.
     async monProfil() {
-      await jeton(); // vérifie la session avant d'utiliser son identifiant
-      const l = await lireTable('joueurs?select=pseudo,reinit_le&id=eq.' + encodeURIComponent(session.id));
+      const l = await rpc('mon_profil');
       return l && l[0] ? l[0] : null;
     },
     choisirPseudo: p => rpc('choisir_pseudo', {p}),
-    async mesCartes() { return (await lireTable('cartes_possedees?select=carte')).map(l => l.carte); },
+    async mesCartes() { return (await rpc('mes_cartes')) || []; },
     envoyerCollectionTest: cartes => rpc('envoyer_collection_test', {cartes}),
     reinitialiser: () => rpc('reinitialiser_collection'),
     async supprimerCompte() { await rpc('supprimer_mon_compte'); garder(null); },
