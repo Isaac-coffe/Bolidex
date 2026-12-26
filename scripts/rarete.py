@@ -273,6 +273,9 @@ def rapport(cartes, ajustements):
 
 def main():
     cartes = json.loads(CARTES.read_text(encoding="utf-8"))
+    # Série secrète (voitures volantes) : rareté « secret » à part, jamais calculée (Isaac, Claude IA, 26/12/2026).
+    secretes = [c for c in cartes if c.get("liste") == "secrete"]
+    cartes = [c for c in cartes if c.get("liste") != "secrete"]
     avant = {c["id"]: c.get("rar") for c in cartes}
     ajustements = json.loads(AJUSTEMENTS.read_text(encoding="utf-8")) if AJUSTEMENTS.exists() else {}
     ajustements = {k: v for k, v in ajustements.items() if not k.startswith("_")}
@@ -289,7 +292,7 @@ def main():
         print(f"Rareté figée pour {len(figees)} cartes de la série {liste}")
     if "--essai" in sys.argv:
         return cartes, avant
-    CARTES.write_text(json.dumps(cartes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    CARTES.write_text(json.dumps(cartes + secretes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     rapport(cartes, ajustements)
     print(Counter(c["rar"] for c in cartes))
 
