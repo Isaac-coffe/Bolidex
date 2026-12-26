@@ -187,7 +187,13 @@ function verso(c) {
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
 ${c.histo ? `<p class="histo">${esc(c.histo)}</p>` : '<p class="histo" style="color:#8d95a3">Historique à venir.</p>'}
 ${c.info ? `<div class="info" style="border:1px solid ${r.chipB}"><b style="color:${r.chip}">INFO</b>${esc(c.info)}</div>` : ''}
-<div class="foot"><a href="https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(c.wiki_fr || c.nom)}">Wikipédia ↗</a><span>${c.credit_image?.auteur ? `Photo : ${esc(c.credit_image.auteur)}` : c.image ? 'Photo : Wikimedia Commons' : 'Photo : à venir'}</span></div></div></div></div>`;
+<div class="foot">${lienWiki(c)}<span>${c.credit_image?.auteur ? `Photo : ${esc(c.credit_image.auteur)}` : c.image ? 'Photo : Wikimedia Commons' : 'Photo : à venir'}</span></div></div></div></div>`;
+}
+// Lien de la carte : article en français, sinon en anglais, sinon pas de lien (Claude, IA, 26/12/2026).
+function lienWiki(c) {
+  const t = c.wiki_fr ? ['fr', c.wiki_fr, 'Wikipédia ↗'] : c.wiki_en ? ['en', c.wiki_en, 'Wikipédia (en) ↗'] : null;
+  if (!t) return '<span></span>';
+  return `<a href="https://${t[0]}.wikipedia.org/wiki/${encodeURIComponent(t[1].replace(/ /g, '_'))}" target="_blank" rel="noopener">${t[2]}</a>`;
 }
 function tile(c) {
   const r = RAR[c.rar], pw = bestOf(c, STATS[0]);
