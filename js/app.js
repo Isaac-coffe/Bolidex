@@ -458,7 +458,7 @@ if (!ADMIN) {
 <section class="page" id="p-paquets" hidden><div class="pile" id="pile"></div><p class="minuteur" id="minuteur"></p></section>
 <section class="page" id="p-param" hidden><h2 class="pg-t">Paramètres</h2>
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
-<div class="reglage"><h3>Catalogue des cartes</h3><p>Toutes les cartes du jeu, rangées par pays et par marque. Celles que tu n'as pas encore sont grisées.</p><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
+<div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
 <label class="verrou"><input type="checkbox" id="verrou" checked> Verrouiller la réinitialisation</label>
 <button class="danger" id="reinit" disabled>Réinitialiser</button></div>
