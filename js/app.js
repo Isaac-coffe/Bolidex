@@ -348,6 +348,7 @@ function fit() {
   const s = Math.min((innerWidth - 24) / 360, (innerHeight - 90 - (ADMIN ? document.querySelector('.adm').offsetHeight : 0)) / 560, 1.4);
   $('flip').style.transform = `scale(${s})`;
   $('stage').style.width = 360 * s + 'px'; $('stage').style.height = 560 * s + 'px';
+  document.querySelectorAll('#stage .voisin > div').forEach(v => { v.style.transform = `scale(${s})`; });
 }
 function show(i) {
   cur = (i + list.length) % list.length; const c = list[cur];
@@ -356,6 +357,13 @@ function show(i) {
   const dos = !(AMI && !COLL.has(c.id));
   $('flipin').innerHTML = `<div class="face">${recto(c)}</div>${dos ? `<div class="face verso">${verso(c)}</div>` : ''}`;
   $('flipin').classList.toggle('sans-dos', !dos); $('turn').hidden = !dos;
+  // Les cartes voisines, collées de part et d'autre : en glissant, on voit arriver la suivante comme dans un
+  // paquet tenu en main (Isaac, Claude IA). Seulement sur écran tactile (voir le style .voisin).
+  const n = list.length;
+  ['g', 'd'].forEach((cote, k) => {
+    const v = $('voisin-' + cote);
+    v.innerHTML = n > 1 ? `<div>${recto(list[(cur + (k ? 1 : -1) + n) % n])}</div>` : '';
+  });
   const on = favs.has(c.id); $('star').textContent = on ? '★' : '☆'; $('star').classList.toggle('on', on);
   $('star').setAttribute('aria-label', on ? 'Retirer des favoris' : 'Ajouter aux favoris');
   $('ov').hidden = false; fit();
@@ -370,12 +378,13 @@ $('stage').addEventListener('pointerdown', e => {
   if (e.pointerType === 'mouse' || list.length < 2) return;
   glisse = {x: e.clientX, y: e.clientY, dx: 0, horiz: null};
 });
+const ECART = 14; // espace entre deux cartes voisines, en pixels
 $('stage').addEventListener('pointermove', e => {
   if (!glisse) return;
   glisse.dx = e.clientX - glisse.x;
   const dy = e.clientY - glisse.y;
   if (glisse.horiz === null && Math.hypot(glisse.dx, dy) > 10) glisse.horiz = Math.abs(glisse.dx) > Math.abs(dy);
-  if (glisse.horiz) { $('stage').style.transition = 'none'; $('stage').style.transform = `translateX(${glisse.dx}px) rotate(${glisse.dx / 40}deg)`; }
+  if (glisse.horiz) { $('stage').style.transition = 'none'; $('stage').style.transform = `translateX(${glisse.dx}px)`; }
 });
 const finGlisse = () => {
   if (!glisse) return;
@@ -383,14 +392,14 @@ const finGlisse = () => {
   const st = $('stage');
   if (!horiz) { st.style.transform = ''; return; }
   vientDeGlisser = true; setTimeout(() => { vientDeGlisser = false; }, 350);
-  if (Math.abs(dx) < 60) { st.style.transition = 'transform .2s'; st.style.transform = ''; return; }
+  if (Math.abs(dx) < 60) { st.style.transition = 'transform .2s ease-out'; st.style.transform = ''; return; }
   const sens = dx < 0 ? 1 : -1; // vers la gauche : carte suivante
-  st.style.transition = 'transform .18s ease-in'; st.style.transform = `translateX(${-sens * innerWidth}px) rotate(${-sens * 12}deg)`;
+  // La bande de cartes finit de glisser : la voisine prend la place du milieu, puis on recentre sans animation.
+  st.style.transition = 'transform .2s ease-out'; st.style.transform = `translateX(${-sens * (st.offsetWidth + ECART)}px)`;
   setTimeout(() => {
+    st.style.transition = 'none'; st.style.transform = '';
     show(cur + sens);
-    st.style.transition = 'none'; st.style.transform = `translateX(${sens * innerWidth * 0.6}px)`;
-    requestAnimationFrame(() => requestAnimationFrame(() => { st.style.transition = 'transform .22s ease-out'; st.style.transform = ''; }));
-  }, 180);
+  }, 200);
 };
 $('stage').addEventListener('pointerup', finGlisse);
 $('stage').addEventListener('pointercancel', finGlisse);

@@ -606,4 +606,11 @@ body.vue-ami header{display:none}
 .ami-mq{display:flex;justify-content:flex-end;margin:2px 0 10px}
 /* Glisser pour changer de carte : sur écran tactile, les flèches et « Retourner » deviennent inutiles (Isaac, Claude IA) */
 .stage{touch-action:pan-y}
-@media (pointer:coarse){#prev,#next,#turn{display:none!important}} /* téléphone : on glisse, et on touche la carte pour la retourner ; restent Favoris et la croix */
+@media (pointer:coarse){#prev,#next,#turn,#close{display:none!important}} /* téléphone : on glisse, on touche la carte pour la retourner, on touche à côté pour fermer ; reste Favoris */
+/* Cartes voisines, collées à 14 px de part et d'autre de la carte en grand (tactile seulement) */
+.voisin{position:absolute;top:0;width:100%;height:100%;pointer-events:none}
+.voisin.g{right:calc(100% + 14px)}
+.voisin.d{left:calc(100% + 14px)}
+.voisin>div{width:360px;height:560px;transform-origin:top left}
+@media (pointer:fine){.voisin{display:none}}
+.ov{overflow:hidden}
