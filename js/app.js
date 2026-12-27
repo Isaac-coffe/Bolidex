@@ -381,6 +381,8 @@ $('stage').addEventListener('pointerdown', e => {
 // Juste milieu voulu par Isaac : la carte part de travers en s'inclinant, et la suivante, glissée juste dessous
 // et à peine décalée (comme dans un paquet tenu en main), sort de derrière et prend sa place. Elles peuvent se chevaucher.
 const DECALAGE = .3; // décalage de la voisine au repos, en fraction de la largeur de carte
+// Enveloppe de la carte en grand : créée ici si la page est une ancienne version gardée en cache sans elle.
+if (!$('carte-c')) { const e = document.createElement('div'); e.className = 'carte-c'; e.id = 'carte-c'; $('flip').before(e); e.append($('flip')); }
 function poserGlisse(dx, anime) {
   const w = $('stage').offsetWidth, sens = dx < 0 ? 1 : -1, p = Math.min(1, Math.abs(dx) / (w * .7));
   const tr = anime ? 'transform .22s ease-out, opacity .22s ease-out' : 'none';
