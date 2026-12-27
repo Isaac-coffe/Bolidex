@@ -1,6 +1,8 @@
 // À augmenter à chaque changement des fonds, des icônes ou de l'interface,
 // pour que les téléphones téléchargent la nouvelle version.
-const VERSION = 105;
+// La page elle-même (index.html) est aussi revérifiée sans le cache du navigateur : sinon un téléphone pouvait
+// garder l'ancienne page avec le nouveau code, et le glissement des cartes ne marchait plus (Claude, IA).
+const VERSION = 106;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 // Les photos des cartes ont leur propre cache, gardé d'une version à l'autre : sinon chaque mise à jour
 // les effaçait, et il fallait tout retélécharger (et hors ligne, plus aucune photo). (Claude, IA, 27/12/2026)
@@ -113,7 +115,7 @@ self.addEventListener('fetch', event => {
       const cache = await caches.open(mediaRequest ? PHOTOS : CACHE_NAME);
       try {
         let response;
-        if ((dataRequest || appShell) && Date.now() - (derniereVerif.get(url.pathname) || 0) > VERIF_DELAI) {
+        if ((dataRequest || appShell || navigation) && Date.now() - (derniereVerif.get(url.pathname) || 0) > VERIF_DELAI) {
           derniereVerif.set(url.pathname, Date.now());
           response = await fetch(request.url, {cache: 'no-cache', credentials: 'same-origin'});
         } else response = await fetch(request);
