@@ -26,6 +26,8 @@ const SERVEUR = (() => {
     non_connecte: 'Ta connexion a expiré. Reconnecte-toi.',
     autre_appareil: 'Ton compte a été ouvert sur un autre appareil.',
     reseau: 'Le serveur ne répond pas. Vérifie ta connexion internet et réessaie.',
+    // (Sur un partage de connexion, certains réseaux perdent les réponses en HTTP/3 : vu chez Isaac le 27/12/2026,
+    // réglé en coupant HTTP/3 dans Firefox. Le jeu n'y peut rien : c'est le navigateur qui choisit.)
     trop_vite: 'Trop de demandes d\'un coup. Attends quelques minutes avant de réessayer.',
     code: 'Code incorrect ou expiré. Vérifie-le, ou demande un nouveau code.',
     email: 'Cette adresse e-mail ne semble pas valide.',

@@ -520,8 +520,7 @@ if (!ADMIN) {
 <form id="cx-4" hidden><p>Le compte <b id="cx-p"></b> est déjà ouvert sur un autre appareil. Un compte ne s'ouvre que sur un appareil à la fois.</p>
 <p>Si tu te connectes ici, l'autre appareil sera déconnecté. Les cartes qu'il n'a pas encore envoyées au serveur seront perdues.</p>
 <button class="bouton" type="submit" id="cx-ici">Me connecter ici</button><button class="lien" type="button" id="cx-annuler">Annuler</button></form>
-<form id="cx-5" hidden><p>La réponse du serveur s'est perdue en route (connexion faible ?).</p>
-<button class="bouton" type="submit" id="cx-reessayer">Réessayer</button></form>
+
 <p class="cx-err" id="cx-err" role="alert"></p></div></div>
 <div class="ouverture" id="ouv" hidden role="dialog" aria-modal="true" aria-label="Ouverture d'un paquet"><div class="ouv-scene" id="ouv-scene"></div></div>`);
 
@@ -872,10 +871,9 @@ if (!ADMIN) {
       ? 'Ton compte a été ouvert sur un autre appareil : tu as été déconnecté ici. Reconnecte-toi pour reprendre la main.'
       : 'Ta connexion a expiré. Reconnecte-toi.';
   }
-  // Écran de connexion. Étapes : 1 e-mail, 2 code, 3 pseudo (la première fois), 4 compte ouvert ailleurs,
-  // 5 réponse du serveur perdue (on réessaie).
-  const CHAMP = {1: 'cx-email', 2: 'cx-code', 3: 'cx-pseudo', 4: 'cx-ici', 5: 'cx-reessayer'};
-  const etapeCx = n => { [1, 2, 3, 4, 5].forEach(i => { $('cx-' + i).hidden = i !== n; }); $('cx-err').textContent = ''; $(CHAMP[n]).focus(); };
+  // Écran de connexion. Étapes : 1 e-mail, 2 code, 3 pseudo (la première fois), 4 compte ouvert ailleurs.
+  const CHAMP = {1: 'cx-email', 2: 'cx-code', 3: 'cx-pseudo', 4: 'cx-ici'};
+  const etapeCx = n => { [1, 2, 3, 4].forEach(i => { $('cx-' + i).hidden = i !== n; }); $('cx-err').textContent = ''; $(CHAMP[n]).focus(); };
   const occupe = (form, oui) => form.querySelectorAll('button,input').forEach(el => { el.disabled = oui; });
   function demanderConnexion() { $('connexion').hidden = false; document.body.classList.add('fige'); etapeCx(1); }
   const entrer = () => { $('connexion').hidden = true; document.body.classList.remove('fige'); majCompte(); synchroniser(); };
@@ -896,22 +894,14 @@ if (!ADMIN) {
   const soumettre = (n, action) => $('cx-' + n).addEventListener('submit', async e => {
     e.preventDefault();
     const form = e.currentTarget; occupe(form, true); $('cx-err').textContent = '';
-    try { await action(); } catch (err) {
-      if (err.code === 'reseau' && n !== 1) etapeCx(5);
-      $('cx-err').textContent = err.message || 'Erreur inconnue.';
-    }
+    try { await action(); } catch (err) { $('cx-err').textContent = err.message || 'Erreur inconnue.'; }
     occupe(form, false);
   });
   if (COMPTES) {
     soumettre(1, async () => {
       const email = $('cx-email').value;
-      $('cx-a').textContent = email.trim(); $('cx-code').value = '';
-      try { await SERVEUR.envoyerCode(email); etapeCx(2); }
-      catch (e) {
-        if (e.code !== 'reseau') throw e;
-        // La demande est peut-être bien arrivée (mauvaise connexion) : on laisse taper le code s'il est reçu.
-        etapeCx(2); $('cx-err').textContent = 'La réponse du serveur s\'est perdue. Si tu as reçu un code par e-mail, tape-le ; sinon, change d\'adresse ou renvoie un code.';
-      }
+      await SERVEUR.envoyerCode(email);
+      $('cx-a').textContent = email.trim(); $('cx-code').value = ''; etapeCx(2);
     });
     soumettre(2, async () => { await SERVEUR.verifierCode($('cx-email').value, $('cx-code').value); await apresCode(); });
     soumettre(3, async () => {
@@ -922,7 +912,6 @@ if (!ADMIN) {
       ecrire('bolidex-pseudo', pseudo); entrer();
     });
     soumettre(4, async () => prendreLaMain(await SERVEUR.monProfil()));
-    soumettre(5, async () => { etapeCx(5); await apresCode(); });
     $('cx-autre').addEventListener('click', () => etapeCx(1));
     $('cx-annuler').addEventListener('click', () => { SERVEUR.deconnecter(); etapeCx(1); });
     $('deconnexion').addEventListener('click', () => confirmer(
@@ -947,7 +936,7 @@ if (!ADMIN) {
     majCompte();
     // Premier lancement : le compte est obligatoire. Ensuite, on joue hors ligne comme avant.
     if (!SERVEUR.connecte) demanderConnexion();
-    else if (!lire('bolidex-pseudo', '')) { $('connexion').hidden = false; document.body.classList.add('fige'); etapeCx(5); }
+    else if (!lire('bolidex-pseudo', '')) { demanderConnexion(); apresCode().catch(e => { $('cx-err').textContent = e.message; }); }
     else synchroniser();
   }
 }
