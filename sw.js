@@ -1,7 +1,10 @@
 // À augmenter à chaque changement des fonds, des icônes ou de l'interface,
 // pour que les téléphones téléchargent la nouvelle version.
-const VERSION = 95;
+const VERSION = 96;
 const CACHE_NAME = `bolidex-v${VERSION}`;
+// Les photos des cartes ont leur propre cache, gardé d'une version à l'autre : sinon chaque mise à jour
+// les effaçait, et il fallait tout retélécharger (et hors ligne, plus aucune photo). (Claude, IA, 27/12/2026)
+const PHOTOS = 'bolidex-photos';
 const FILES = [
   './',
   './index.html',
@@ -81,7 +84,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const names = await caches.keys();
-    await Promise.all(names.filter(name => name.startsWith('bolidex-') && name !== CACHE_NAME)
+    await Promise.all(names.filter(name => name.startsWith('bolidex-') && name !== CACHE_NAME && name !== PHOTOS)
       .map(name => caches.delete(name)));
     await self.clients.claim();
   })());
@@ -107,7 +110,7 @@ self.addEventListener('fetch', event => {
 
   if (navigation || dataRequest || appShell || mediaRequest) {
     event.respondWith((async () => {
-      const cache = await caches.open(CACHE_NAME);
+      const cache = await caches.open(mediaRequest ? PHOTOS : CACHE_NAME);
       try {
         let response;
         if ((dataRequest || appShell) && Date.now() - (derniereVerif.get(url.pathname) || 0) > VERIF_DELAI) {

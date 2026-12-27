@@ -16,6 +16,11 @@ const SIL = {
   vintage:'<path d="M70 70L70 34L150 30L176 34L176 70Z" fill="#c9c4b8"/><path d="M82 40L164 38L164 60L82 62Z" fill="#1f2330"/><path d="M40 82L40 72L176 66L246 66L262 76L262 82Z" fill="#d3d7df"/><circle cx="84" cy="84" r="22" fill="none" stroke="#12141b" stroke-width="5"/><circle cx="84" cy="84" r="4" fill="#8d95a3"/><circle cx="226" cy="84" r="22" fill="none" stroke="#12141b" stroke-width="5"/><circle cx="226" cy="84" r="4" fill="#8d95a3"/>'
 };
 const sil = k => `<svg viewBox="0 0 300 110" width="300" height="110" aria-hidden="true"><ellipse cx="152" cy="99" rx="140" ry="6" fill="#000" opacity=".55"/>${SIL[k]}</svg>`;
+// Photo pas encore téléchargée (hors ligne) : on montre la silhouette de la voiture à la place. (Claude, IA)
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (img.tagName === 'IMG' && img.dataset.sil !== undefined && SIL[img.dataset.sil]) img.outerHTML = sil(img.dataset.sil);
+}, true);
 
 const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Formule 1', rallye:'Rallye', dunes:'Rallye-raid', concept:'Concepts et fiction', avantguerre:'Avant-guerre', electrique:'Électriques', records:'Records de vitesse', utilitaire:'Utilitaires', toutterrain:'Tout-terrain et 4x4', prestige:'Prestige et limousines'};
 // Le fond est choisi automatiquement à partir des données, par ordre de priorité.
@@ -185,7 +190,7 @@ function recto(c) {
   const r = RAR[c.rar];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">${r.shine ? '<div class="shine"></div>' : ''}
 <div class="c"><div class="top"><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span><span class="yrs">${years(c)}</span></div>
-<div class="photo" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.nom)}">` : sil(c.sil)}</div></div>
+<div class="photo" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.nom)}" data-sil="${esc(c.sil || '')}">` : sil(c.sil)}</div></div>
 <div><div class="brand">${brandMark(c, 'logo')}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
 <div class="name">${esc(c.nom)}</div><div class="chips">${chips(c)}</div></div>
 <div class="gauges">${dials(c)}</div>
@@ -211,7 +216,7 @@ function tile(c) {
   const r = RAR[c.rar], pw = bestOf(c, STATS[0]);
   return `<button class="tile" data-id="${c.id}" style="background:${r.frame}" aria-label="${esc(c.nom)}"><div class="tile-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">
 <div class="t-top"><span class="badge" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
-<div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async">` : sil(c.sil)}</div></div>
+<div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async" data-sil="${esc(c.sil || '')}">` : sil(c.sil)}</div></div>
 <div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}<span class="t-mq">${esc(c.marque)}</span></div>
 <div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
 <div class="t-foot"><span>${c.num ? 'N° ' + String(c.num).padStart(3, '0') : 'à publier'}</span>${PIXB('pixb')}</div></div></button>`;
@@ -850,6 +855,34 @@ if (!ADMIN) {
     ecrire('bolidex-rendus', lire('bolidex-rendus', []).filter(p => !faits.has(p.numero)));
     return r;
   }
+  // Photos des prochains paquets, téléchargées en arrière-plan tant qu'il y a du réseau, pour les voir même
+  // hors ligne. Les dés étant connus d'avance, on refait les tirages à venir (tous les choix proposés,
+  // en suivant le premier) ; si le joueur choisit autrement, il peut manquer quelques photos : la
+  // silhouette les remplace jusqu'au retour du réseau. (Isaac, Claude IA, 27/12/2026)
+  let prechargement = false;
+  async function prechargerPhotos() {
+    if (prechargement || !('caches' in self)) return;
+    prechargement = true;
+    try {
+      const coll = new Set(COLL), urls = new Set();
+      let premier = premierDuJour();
+      for (const d of lire('bolidex-des', [])) {
+        const o = TIRAGE.offre(CARS, coll, d.valeur, premier);
+        // La photo, et les logos de la marque (logo, logo écrit, initiales) dessinés sur la carte.
+        o.choix.forEach(ch => TIRAGE.paquet(CARS, coll, d.valeur, ch).forEach(c =>
+          [c.image, c.logo, c.logo_texte, c.logo_initiales].forEach(u => { if (u) urls.add(u); })));
+        TIRAGE.paquet(CARS, coll, d.valeur, o.choix[0]).forEach(c => coll.add(c.id));
+        if (o.type === 'marques') premier = false;
+      }
+      const cache = await caches.open('bolidex-photos');
+      for (const u of urls) {
+        if (!navigator.onLine) break;
+        const adresse = new URL(u, location.href).href;
+        if (await cache.match(adresse)) continue;
+        try { const rep = await fetch(adresse); if (rep.ok && !(await cache.match(adresse))) await cache.put(adresse, rep); } catch (e) { break; }
+      }
+    } catch (e) {} finally { prechargement = false; }
+  }
   async function synchroniser() {
     if (!COMPTES || !SERVEUR.connecte) return;
     if (syncEnCours) { syncEncore = true; return; }
@@ -875,6 +908,7 @@ if (!ADMIN) {
       stock = {n: Math.max(0, r.reserve.n - enAttente.length), prochain: r.reserve.prochain ? Date.parse(r.reserve.prochain) : null};
       saveStock(); majStock();
       if (r.jour_choix === jour()) choixFait();
+      prechargerPhotos();
       if (refus) annoncer(`${refus} paquet${refus > 1 ? 's n\'ont' : ' n\'a'} pas pu être vérifié${refus > 1 ? 's' : ''} par le serveur : ${refus > 1 ? 'leurs' : 'ses'} cartes ont été retirées.`);
       ecrire('bolidex-sync', Date.now());
     } catch (e) {
