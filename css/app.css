@@ -539,7 +539,8 @@ header h1 .wordmark{width:min(220px,57vw)}
 .cx-in .bouton:disabled{opacity:.5;cursor:wait}
 .lien{display:block;margin:14px auto 0;padding:8px;border:0;background:none;color:#a3abb9;font:500 14px Inter,sans-serif;text-decoration:underline;cursor:pointer}
 .cx-err{min-height:1.4em;margin:14px 0 0!important;color:#ff8a73!important;font-size:14px}
-#compte-bloc .bouton{margin:0 0 16px}
+#compte-bloc .bouton{margin:0}
+#compte-bloc h3{margin-bottom:10px}
 #compte-info b{color:#e8c66a}
 .reglage .compte-sync{font-size:13px;color:#7f8897}
 /* Données personnelles et À propos : titres cliquables, texte dans une petite fenêtre (Claude IA) */
