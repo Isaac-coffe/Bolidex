@@ -487,7 +487,7 @@ if (!ADMIN) {
 <div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Le test a sa propre collection, séparée de la vraie, effacée quand tu quittes le mode test.</p>
 <div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button><button data-t="secret">Une carte secrète dans le prochain paquet</button></div>
 <div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div>
-<button class="t-q" data-t="quitter">Quitter le mode test</button></div></section>
+<button class="t-q" data-t="quitter">Quitter le mode test</button></div><p class="version" id="version" hidden></p></section>
 <section class="page" id="p-catalogue" hidden><button class="retour" id="cat-retour" type="button">← Paramètres</button><h2 class="pg-t">Catalogue</h2><p class="cat-tot" id="cat-tot"></p><div id="cat-liste"></div></section>
 <nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
@@ -781,6 +781,14 @@ if (!ADMIN) {
     const r = new Set(lire('bolidex-cat-replies', [])); d.open ? r.delete(d.dataset.k) : r.add(d.dataset.k); ecrire('bolidex-cat-replies', [...r]);
   }, true);
   $('cat-ouvrir').addEventListener('click', () => aller('catalogue'));
+  // Numéro de version tout en bas des Paramètres : celui du service worker (sw.js), lu dans le nom de son
+  // cache « bolidex-vNN ». (Isaac, Claude IA, 27/12/2026)
+  try {
+    caches.keys().then(noms => {
+      const v = Math.max(0, ...noms.map(n => +(/^bolidex-v(\d+)$/.exec(n) || [])[1] || 0));
+      if (v) { $('version').textContent = 'Version ' + v; $('version').hidden = false; }
+    }).catch(() => {});
+  } catch (e) {}
   // Données personnelles et À propos : un titre dans les Paramètres, le texte dans une petite fenêtre.
   // On la ferme avec « Retour », en touchant à côté, ou avec Échap. (Isaac, Claude IA, 27/12/2026)
   const fermerFiche = () => { $('fiche').hidden = true; };

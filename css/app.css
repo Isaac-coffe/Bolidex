@@ -560,3 +560,5 @@ header h1 .wordmark{width:min(220px,57vw)}
 .modale.info .mod-in{border-color:rgba(232,198,106,.45)}
 .modale.info .mod-in h3{color:#e8c66a}
 .modale.info #mod-oui{padding:10px 18px;border:0;border-radius:10px;background:#e8c66a;color:#15171f;font:700 14px Inter,sans-serif;cursor:pointer}
+.version{margin:18px 0 4px;text-align:center;font:500 12px Inter,sans-serif;color:#6b7383}
+.version[hidden]{display:none}
