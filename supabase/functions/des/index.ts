@@ -87,7 +87,10 @@ Deno.serve(async (req) => {
 
   const reserve: Reserve = {n: etat.paquets_n, prochain: etat.paquets_prochain ? Date.parse(etat.paquets_prochain) : null};
   let tPrec = Date.parse(etat.paquets_maj) - MARGE, jourChoix: string | null = etat.jour_choix;
-  const possedees = new Set<string>(etat.cartes);
+  // Les tirages sont refaits avec la liste du téléphone : sa collection au dernier passage, plus les cartes
+  // qu'il attend d'un échange en cours (étape 4). Un échange accepté par un ami pendant que le téléphone
+  // était hors ligne ne change donc pas le tirage, et aucun doublon n'est possible.
+  const possedees = new Set<string>(etat.vue ?? etat.cartes);
   // deno-lint-ignore no-explicit-any
   const libres = new Map<number, any>(etat.des.filter((d: any) => d.session === session).map((d: any) => [d.numero, d]));
   // deno-lint-ignore no-explicit-any
@@ -144,12 +147,16 @@ Deno.serve(async (req) => {
   const {error: e2} = await admin.rpc('enregistrer_des', {p_joueur: joueur, p_session: session,
     p_resultats: resultats, p_reserve: reserveFinale, p_nouveaux: nouveaux});
   if (e2) return erreur(/de_deja_utilise|autre_appareil|pas_de_pseudo/.exec(e2.message)?.[0] || 'enregistrement', 409);
+  // La collection qui fait foi, et les cartes attendues d'un échange (la nouvelle liste du téléphone).
+  const {data: vue, error: e3} = await admin.rpc('vue_apres_des', {p_joueur: joueur});
+  if (e3 || !vue) return erreur('enregistrement', 409);
 
   return reponse({
     paquets: resultats.map(r => ({numero: r.numero, statut: r.statut, motif: r.motif || undefined, cartes: r.cartes})),
     des: [...[...libres.values()].map(d => ({numero: d.numero, valeur: d.valeur})), ...nouveaux],
     reserve: {n: reserveFinale.n, prochain: reserveFinale.prochain},
     jour_choix: jourChoix,
-    cartes: [...possedees] // la collection du compte, qui fait foi
+    cartes: vue.cartes,   // la collection du compte, qui fait foi
+    exclues: vue.exclues  // cartes attendues d'un échange en cours : elles ne sortent pas des paquets
   });
 });
