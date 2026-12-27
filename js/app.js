@@ -976,7 +976,7 @@ if (!ADMIN) {
     const de = l => amis.filter(a => a.lien === l);
     const ok = de('ami');
     $('ami-n').textContent = `(${ok.length} / 20)`;
-    $('ami-liste').innerHTML = ok.length ? ok.map(a => ligneAmi(a, bAmi('voir', 'Voir', 'or') + bAmi('retirer', 'Retirer', 'discret'))).join('')
+    $('ami-liste').innerHTML = ok.length ? ok.map(a => ligneAmi(a, bAmi('voir', 'Voir', 'or'))).join('')
       : '<p class="ami-vide">Pas encore d\'ami. Cherche un joueur par son pseudo pour lui envoyer une demande.</p>';
     $('ami-recues-b').hidden = !de('recue').length;
     $('ami-recues').innerHTML = de('recue').map(a => ligneAmi(a, bAmi('accepter', 'Accepter', 'or') + bAmi('refuser', 'Refuser', 'discret'))).join('');
@@ -1016,17 +1016,21 @@ if (!ADMIN) {
     $('nav-amis').hidden = false; document.querySelector('.nav-bas').classList.add('quatre');
     $('ami-f').addEventListener('submit', e => { e.preventDefault(); cherche(); });
     $('ami-retour').addEventListener('click', () => aller('amis'));
+    // Retirer un ami : une petite icône discrète dans sa collection, avec confirmation (on ne veut pas
+    // donner envie de retirer ses amis, mais il faut pouvoir le faire). (Isaac, Claude IA)
+    $('ami-retirer').addEventListener('click', () => {
+      if (!AMI) return;
+      const {id, pseudo} = AMI;
+      confirmer(`Tu es sûr de vouloir retirer <b>${esc(pseudo)}</b> de tes amis ? Vous ne verrez plus vos collections.`, async () => {
+        try { await SERVEUR.retirerAmi(id); aller('amis'); }
+        catch (err) { aller('amis'); $('ami-err').textContent = err.message; }
+      }, 'Retirer un ami', 'Retirer');
+    });
     $('ami-manque').addEventListener('change', e => { if (!AMI) return; AMI.manque = e.target.checked; majGal(); majBrands(); majCats(); render(); });
     $('p-amis').addEventListener('click', async e => {
       const b = e.target.closest('.ami-act'); if (!b) return;
       const id = b.closest('.ami').dataset.id, act = b.dataset.act;
       if (act === 'voir') return voirAmi(id);
-      if (act === 'retirer') {
-        const a = amis.find(x => x.id === id);
-        return confirmer(`Retirer <b>${esc(a ? a.pseudo : '')}</b> de tes amis ? Vous ne verrez plus vos collections.`, async () => {
-          try { await SERVEUR.retirerAmi(id); } catch (err) { $('ami-err').textContent = err.message; } dessineAmis();
-        }, 'Retirer un ami', 'Retirer');
-      }
       b.disabled = true; $('ami-err').textContent = '';
       try {
         if (act === 'demander') await SERVEUR.demanderAmi(id);
