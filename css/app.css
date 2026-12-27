@@ -590,7 +590,7 @@ header h1 .wordmark{width:min(220px,57vw)}
 .ami-c b{color:#eef0f4}
 .tile .ami-marque{position:absolute;z-index:3;bottom:9px;left:10px;padding:3px 8px;border-radius:999px;font:700 11px Inter,sans-serif;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.5)}
 .ami-marque.a{background:rgba(20,22,30,.9);color:#a3abb9;border:1px solid #3a3f4a}
-.ami-marque.m{background:#e8c66a;color:#15171f}
+.ami-marque.m{background:#3ecf8e;color:#0d1a13} /* vert « à gagner » : aucune rareté n'a cette couleur (Isaac, Claude IA) */
 body.grille-3 .tile .ami-marque{bottom:5px;left:5px;font-size:8px;padding:2px 5px}
 /* Collection d'un ami sur la page Bolidex (mêmes filtres et tris) — Claude IA */
 .ami-bandeau{display:none;max-width:1240px;margin:0 auto;padding:16px 18px 0}
@@ -658,3 +658,5 @@ body.vue-ami header{display:none}
 .ech-t.on .ech-ok{opacity:1;transform:none}
 .ech-loupe{position:absolute;top:4px;right:4px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:rgba(10,11,15,.75);color:#eef0f4;cursor:pointer}
 .ech-loupe svg{width:16px;height:16px}
+#star[hidden]{display:none}
+body.vue-ami #favs{display:none} /* pas de favoris dans la collection d'un ami (Isaac, Claude IA) */
