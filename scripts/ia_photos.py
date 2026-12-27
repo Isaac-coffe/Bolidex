@@ -492,7 +492,9 @@ def preparer(src, dest, largeur_max=1200):
             ph = max(12.0, y1 - y0, 2.5 * (x1 - x0))
             calque = Image.new("L", (W, H), 0)
             ImageDraw.Draw(calque).polygon([tuple(pt) for pt in o["masque"]], fill=255)
-            plume = max(2.0, ph * 0.05)  # bord qui s'efface doucement
+            # Retour d'Isaac sur la Ferrari 158 (27/12/2026) : flou encore un peu trop fort et bords un
+            # peu trop nets. Bords nettement plus progressifs, flou un peu plus léger. (Claude, IA)
+            plume = max(3.0, ph * 0.085)  # bord qui s'efface doucement
             corps = np.asarray(calque.filter(ImageFilter.MaxFilter(max(3, int(ph * 0.03) | 1)))
                                .filter(ImageFilter.GaussianBlur(plume)), dtype=np.float32) / 255
             tete = np.zeros((H, W), dtype=np.float32)
@@ -500,12 +502,12 @@ def preparer(src, dest, largeur_max=1200):
             tete[ht0:ht1, :] = 1
             tete = np.asarray(Image.fromarray((tete * corps * 255).astype("uint8"))
                               .filter(ImageFilter.GaussianBlur(plume)), dtype=np.float32) / 255
-            tete = np.clip(tete * 1.5, 0, 1)
+            tete = np.clip(tete * 1.3, 0, 1)
             if protege is not None:
                 corps *= 1 - protege
                 tete *= 1 - protege
-            r_corps = min(max(1.2, ph / 110), W / 250)  # à peine flou : la silhouette se fond dans le fond
-            r_tete = min(max(2.0, ph / 38), W / 110)  # le visage n'est plus reconnaissable
+            r_corps = min(max(1.0, ph / 140), W / 300)  # à peine flou : la silhouette se fond dans le fond
+            r_tete = min(max(1.8, ph / 46), W / 130)  # le visage n'est plus reconnaissable
             m = int(plume * 3 + r_tete * 3)
             bx0, by0 = max(0, int(x0) - m), max(0, int(y0) - m)
             bx1, by1 = min(W, int(x1) + m), min(H, int(y1) + m)
