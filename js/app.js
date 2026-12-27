@@ -216,9 +216,18 @@ function verso(c) {
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
 ${c.histo ? `<p class="histo">${esc(c.histo)}</p>` : '<p class="histo" style="color:#8d95a3">Historique à venir.</p>'}
 ${c.info ? `<div class="info" style="border:1px solid ${r.chipB}"><b style="color:${r.chip}">INFO</b>${esc(c.info)}</div>` : ''}
-<div class="foot">${lienWiki(c)}<span>${c.credit_image?.auteur ? `Photo : ${esc(c.credit_image.auteur)}` : c.image ? 'Photo : Wikimedia Commons' : 'Photo : à venir'}</span></div></div></div></div>`;
+<div class="foot">${lienWiki(c)}${creditPhoto(c)}</div></div></div></div>`;
 }
 // Lien de la carte : article en français, sinon en anglais, sinon pas de lien (Claude, IA, 26/12/2026).
+// Crédit photo au dos : une seule ligne, coupée par « … » s'il est trop long ; le toucher ouvre la page de la photo
+// sur Wikimedia Commons, où figurent l'auteur complet et la licence (Isaac, Claude IA).
+function creditPhoto(c) {
+  const ci = c.credit_image, txt = ci?.auteur ? `Photo : ${ci.auteur}` : c.image ? 'Photo : Wikimedia Commons' : 'Photo : à venir';
+  const complet = [txt, ci?.licence].filter(Boolean).join(' · ');
+  return ci?.lien
+    ? `<a class="credit" href="${esc(ci.lien)}" target="_blank" rel="noopener" title="${esc(complet)}">${esc(txt)}</a>`
+    : `<span class="credit" title="${esc(complet)}">${esc(txt)}</span>`;
+}
 function lienWiki(c) {
   const t = c.wiki_fr ? ['fr', c.wiki_fr, 'Wikipédia ↗'] : c.wiki_en ? ['en', c.wiki_en, 'Wikipédia (en) ↗'] : null;
   if (!t) return '<span></span>';
