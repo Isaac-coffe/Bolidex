@@ -1021,7 +1021,7 @@ if (!ADMIN) {
       : `Collection enregistrée en ligne le ${new Date(t).toLocaleString('fr-FR', {dateStyle: 'short', timeStyle: 'short'})}.`;
   }
   // ----- Amis (étape 3) : chercher un joueur par son pseudo, demandes, collection d'un ami -----
-  // 20 amis au plus. Les cartes secrètes d'un ami ne se voient que si on en a trouvé une soi-même
+  // 200 amis au plus (limite du serveur, jamais affichée). Les cartes secrètes d'un ami ne se voient que si on en a trouvé une soi-même
   // (décisions d'Isaac). (Claude, IA, 27/12/2026)
   let amis = [];
   const ligneAmi = (a, boutons) => `<div class="ami" data-id="${esc(a.id)}"><span class="ami-p">${esc(a.pseudo)}</span>${a.cartes != null ? `<span class="ami-k">${a.cartes} carte${a.cartes > 1 ? 's' : ''}</span>` : ''}<span class="ami-b">${boutons}</span></div>`;
@@ -1039,7 +1039,7 @@ if (!ADMIN) {
     try { await chargerAmis(); } catch (e) { $('ami-err').textContent = e.message; }
     const de = l => amis.filter(a => a.lien === l);
     const ok = de('ami');
-    $('ami-n').textContent = `(${ok.length} / 20)`;
+    $('ami-n').textContent = `(${ok.length})`;
     $('ami-liste').innerHTML = ok.length ? ok.map(a => ligneAmi(a, bAmi('voir', 'Voir', 'or'))).join('')
       : '<p class="ami-vide">Pas encore d\'ami. Cherche un joueur par son pseudo pour lui envoyer une demande.</p>';
     $('ami-recues-b').hidden = !de('recue').length;
