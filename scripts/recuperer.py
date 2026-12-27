@@ -370,6 +370,17 @@ def download_logo(filename, manufacturer_id):
     path = ROOT / "images" / "logos" / f"{manufacturer_id}{suffix}"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(response.content)
+    if suffix == ".png":
+        # Logos PNG : WebP sans perte, 480 × 240 pixels au plus (décision d'Isaac, 27/12/2026 ;
+        # voir scripts/logos_webp.py). Les SVG restent tels quels. (Claude, IA)
+        from PIL import Image
+        webp = path.with_suffix(".webp")
+        with Image.open(path) as im:
+            im = im.convert("RGBA")
+            im.thumbnail((480, 240), Image.LANCZOS)
+            im.save(webp, "WEBP", lossless=True, method=6)
+        path.unlink()
+        suffix = ".webp"
     return {
         "image": f"images/logos/{manufacturer_id}{suffix}",
         "credit": {"auteur": commons["auteur"], "licence": commons["licence"], "lien": commons["lien"]},
