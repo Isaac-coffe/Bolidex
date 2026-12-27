@@ -301,7 +301,7 @@ function render() {
   const q = $('q').value.trim().toLowerCase(), fc = $('f-cat').value, ft = $('f-trans').value, fe = $('f-epoque').value, so = $('sort').value;
   list = GAL.filter(c => (!q || (c.nom + ' ' + c.cat + ' ' + (c.cat2 || '') + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
     && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc || c.cat2 === fc) && (!ft || c.transCats.includes(ft))
-    && (!fe || (c.debut >= +fe.split('-')[0] && c.debut <= +fe.split('-')[1])) && (!onlyFav || favs.has(c.id)));
+    && (!fe || (c.debut >= +fe.split('-')[0] && c.debut <= +fe.split('-')[1])) && (!onlyFav || AMI || favs.has(c.id))); // (pas de favoris dans la collection d'un ami)
   const key = {
     num: ordreSerie, annee: c => c.debut, nom: c => c.nom, rar: c => RAR[c.rar].ord,
     puissance: c => bestOf(c, STATS[0]), vmax: c => bestOf(c, STATS[2]),
@@ -324,12 +324,13 @@ function render() {
   $('mq-cur').textContent = brand || 'Toutes';
   if (ADMIN) { const l = brand && GAL.find(c => c.marque === brand); $('adm-verif').href = './?admin&verif' + (l ? '=' + (l.liste || 'porsche') : ''); }
   $('active').innerHTML = brand ? `<button class="pill" aria-label="Retirer le filtre marque">${esc(brand)} ✕</button>` : '';
-  const filtres = q || fc || ft || fe || brand || rarSel.size || onlyFav || so !== 'num' || !dirAsc;
+  const filtres = q || fc || ft || fe || brand || rarSel.size || onlyFav || so !== 'rar' || dirAsc;
   $('reset').hidden = !filtres;
 }
 // Sens du tri : chaque critère a son sens naturel, que le bouton inverse.
 const DIR0 = {num: 1, annee: 0, nom: 1, rar: 0, puissance: 0, vmax: 0, acc: 1, poids: 1, prod: 1};
-let dirAsc = true;
+// Tri par défaut : par rareté, les plus rares d'abord (Isaac : le numéro n'a pas de sens entre plusieurs séries).
+let dirAsc = false;
 ['q', 'f-cat', 'f-trans', 'f-epoque'].forEach(id => $(id).addEventListener('input', render));
 $('sort').addEventListener('input', () => { dirAsc = !!DIR0[$('sort').value]; render(); });
 $('dir').addEventListener('click', () => { dirAsc = !dirAsc; render(); });
@@ -337,7 +338,7 @@ $('favs').addEventListener('click', () => { onlyFav = !onlyFav; $('favs').setAtt
 // Un seul bouton pour tout remettre à zéro : recherche, filtres, marque, rareté, favoris et tri.
 $('reset').addEventListener('click', () => {
   ['q', 'f-cat', 'f-trans', 'f-epoque'].forEach(id => { $(id).value = ''; });
-  $('sort').value = 'num'; dirAsc = true; brand = ''; rarSel.clear(); drawRars();
+  $('sort').value = 'rar'; dirAsc = false; brand = ''; rarSel.clear(); drawRars();
   onlyFav = false; $('favs').setAttribute('aria-pressed', 'false');
   render();
 });
@@ -352,7 +353,9 @@ function fit() {
 }
 function show(i) {
   cur = (i + list.length) % list.length; const c = list[cur];
-  $('flipin').classList.remove('back');
+  // Sans animation : si la carte précédente était retournée, la nouvelle arrive directement à l'endroit
+  // au lieu de se retourner sous les yeux du joueur (Isaac, Claude IA).
+  const fi = $('flipin'); fi.style.transition = 'none'; fi.classList.remove('back'); fi.offsetWidth; fi.style.transition = '';
   // Carte d'un ami que je n'ai pas : seulement la face avant, le dos reste une surprise (Isaac, Claude IA).
   const dos = !((AMI || listeTemp) && !COLL.has(c.id));
   $('flipin').innerHTML = `<div class="face">${recto(c)}</div>${dos ? `<div class="face verso">${verso(c)}</div>` : ''}`;
@@ -364,6 +367,8 @@ function show(i) {
     const v = $('voisin-' + cote);
     v.innerHTML = n > 1 ? `<div>${recto(list[(cur + (k ? 1 : -1) + n) % n])}</div>` : '';
   });
+  // Favoris : seulement pour mes propres cartes, pas dans la collection d'un ami ni dans un échange (Isaac).
+  $('star').hidden = !!(AMI || listeTemp);
   const on = favs.has(c.id); $('star').textContent = on ? '★' : '☆'; $('star').classList.toggle('on', on);
   $('star').setAttribute('aria-label', on ? 'Retirer des favoris' : 'Ajouter aux favoris');
   $('ov').hidden = false; fit();
@@ -1239,7 +1244,7 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
   const echanger = c => c.validee && c.rar !== 'secret';
   const demandables = () => CARS.filter(c => echanger(c) && ECH.cartes.has(c.id) && !COLL.has(c.id));
   const donnables = () => CARS.filter(c => echanger(c) && COLL.has(c.id) && !ECH.cartes.has(c.id));
-  const parMarque = (a, b) => a.marque.localeCompare(b.marque, 'fr') || ordreSerie(a) - ordreSerie(b);
+  const parMarque = (a, b) => a.marque.localeCompare(b.marque, 'fr') || ordreSerie(a).localeCompare(ordreSerie(b));
   function dessineComposer() {
     if (!ECH) return;
     const dem = cartesDe([...ECH.demande]), don = cartesDe([...ECH.donne]);
