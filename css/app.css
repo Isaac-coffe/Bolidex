@@ -412,7 +412,6 @@ body.grille-3 .tlogo{height:16px;max-width:44px}
 body.grille-3 .t-mq{display:none}
 body.grille-3 .t-foot{font-size:8.5px}
 }
-.reglage.apropos p{font-size:13px;color:#a9b0bd;line-height:1.5;margin:0 0 8px}
 /* Nom de marque entier (Peugeot) : plaque allongée, plus lisible sur les cartes (Isaac, Claude IA) */
 .logo.plate.long{width:104px;height:28px;padding:5px 9px;border-radius:6px}
 .tlogo.plate.long{width:64px;height:20px;padding:3px 6px;border-radius:4px}
@@ -543,5 +542,16 @@ header h1 .wordmark{width:min(220px,57vw)}
 #compte-bloc .bouton{margin:0 0 16px}
 #compte-info b{color:#e8c66a}
 .reglage .compte-sync{font-size:13px;color:#7f8897}
-#donnees-bloc ul{margin:0 0 12px;padding-left:18px;color:#a3abb9;font-size:14px;line-height:1.5}
-#donnees-bloc li b{color:#eef0f4}
+/* Données personnelles et À propos : titres cliquables, texte dans une petite fenêtre (Claude IA) */
+.reglage.infos{padding:4px 16px}
+.info-l{display:flex;width:100%;align-items:center;justify-content:space-between;padding:14px 0;border:0;background:none;color:#eef0f4;font:700 16px Inter,sans-serif;cursor:pointer;text-align:left}
+.info-l+.info-l:not([hidden]),.info-l:not([hidden])+.info-l{border-top:1px solid rgba(255,255,255,.08)}
+.info-l svg{width:20px;height:20px;color:#7d8696}
+.fiche{position:fixed;inset:0;z-index:42;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:20px}
+.fiche[hidden],.info-l[hidden]{display:none!important}
+.fiche-in{width:100%;max-width:460px;max-height:85vh;overflow-y:auto;background:#15171f;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px 20px 20px}
+.fiche-in .retour{margin:0 0 10px}
+.fiche-in h3{margin:0 0 10px;font:700 20px Inter,sans-serif;color:#eef0f4}
+.fiche-in p{margin:0 0 12px;color:#a3abb9;font-size:14px;line-height:1.5}
+.fiche-in ul{margin:0 0 12px;padding-left:18px;color:#a3abb9;font-size:14px;line-height:1.5}
+.fiche-in li b{color:#eef0f4}

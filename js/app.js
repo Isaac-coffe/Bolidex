@@ -488,14 +488,12 @@ if (!ADMIN) {
 <div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
 <div class="action-l"><button class="danger" id="reinit" disabled>Réinitialiser</button><label class="bascule verrou-b"><span>Verrou</span><b>On</b><input type="checkbox" id="ouvre-reinit" role="switch" aria-label="Déverrouiller la réinitialisation"><i></i><b>Off</b></label></div></div>
-<div class="reglage" id="donnees-bloc" hidden><h3>Données personnelles</h3>
-<p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
+<div class="reglage infos"><button class="info-l" id="donnees-bloc" data-fiche="donnees" type="button" hidden>Données personnelles<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="info-l" data-fiche="apropos" type="button">À propos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><template id="t-donnees"><h3>Données personnelles</h3><p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
 <ul><li><b>ton adresse e-mail</b>, seulement pour t'envoyer ton code de connexion. Elle n'est jamais montrée aux autres joueurs ;</li>
 <li><b>ton pseudo</b>, que verront tes amis ;</li>
 <li><b>ta collection</b> : les cartes que tu as, et quand tu les as eues.</li></ul>
 <p>Pas de nom, pas d'âge, pas de position, pas de publicité. Ces données sont gardées par Supabase, sur un serveur en Europe (Irlande). L'administrateur du jeu peut les voir, seulement pour aider un joueur ou lutter contre la triche, et ne les transmet à personne.</p>
-<p>Tu peux tout effacer à tout moment avec « Supprimer mon compte », en haut de cette page.</p></div>
-<div class="reglage apropos"><h3>À propos</h3><p>Les fiches de Bolidex sont rédigées à partir de sources libres et publiques : Wikipédia, Wikidata et les documents des constructeurs. Toutes les photos sont sous licence libre ; leurs auteurs sont crédités au dos de chaque carte.</p><p>Le jeu Bolidex, son design et ses textes sont protégés par le droit d'auteur. © 2026 Bolidex. Les noms et logos des marques appartiennent à leurs propriétaires.</p></div>
+<p>Tu peux tout effacer à tout moment avec « Supprimer mon compte », en haut des Paramètres.</p></template><template id="t-apropos"><h3>À propos</h3><p>Les fiches de Bolidex sont rédigées à partir de sources libres et publiques : Wikipédia, Wikidata et les documents des constructeurs. Toutes les photos sont sous licence libre ; leurs auteurs sont crédités au dos de chaque carte.</p><p>Le jeu Bolidex, son design et ses textes sont protégés par le droit d'auteur. © 2026 Bolidex. Les noms et logos des marques appartiennent à leurs propriétaires.</p></template>
 <div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Le test a sa propre collection, séparée de la vraie, effacée quand tu quittes le mode test.</p>
 <div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button><button data-t="secret">Une carte secrète dans le prochain paquet</button></div>
 <div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div>
@@ -504,6 +502,7 @@ if (!ADMIN) {
 <nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
+<div class="fiche" id="fiche" hidden role="dialog" aria-modal="true"><div class="fiche-in"><button class="retour" id="fiche-retour" type="button">← Retour</button><div id="fiche-corps"></div></div></div>
 <div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
 <div class="connexion" id="connexion" hidden role="dialog" aria-modal="true" aria-labelledby="cx-t"><div class="cx-in">
 <div class="cx-logo">${PIXB('cx-b')}</div><h2 id="cx-t">Bienvenue dans le Bolidex</h2>
@@ -789,6 +788,16 @@ if (!ADMIN) {
     const r = new Set(lire('bolidex-cat-replies', [])); d.open ? r.delete(d.dataset.k) : r.add(d.dataset.k); ecrire('bolidex-cat-replies', [...r]);
   }, true);
   $('cat-ouvrir').addEventListener('click', () => aller('catalogue'));
+  // Données personnelles et À propos : un titre dans les Paramètres, le texte dans une petite fenêtre.
+  // On la ferme avec « Retour », en touchant à côté, ou avec Échap. (Isaac, Claude IA, 27/12/2026)
+  const fermerFiche = () => { $('fiche').hidden = true; };
+  document.querySelectorAll('[data-fiche]').forEach(b => b.addEventListener('click', () => {
+    $('fiche-corps').replaceChildren($('t-' + b.dataset.fiche).content.cloneNode(true));
+    $('fiche').hidden = false; $('fiche-retour').focus();
+  }));
+  $('fiche-retour').addEventListener('click', fermerFiche);
+  $('fiche').addEventListener('click', e => { if (e.target === e.currentTarget) fermerFiche(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !$('fiche').hidden) fermerFiche(); });
   $('cat-retour').addEventListener('click', () => aller('param'));
 
   // ----- Paramètres : actions graves verrouillées (interrupteur Verrou On/Off) + confirmation -----
