@@ -480,20 +480,21 @@ if (!ADMIN) {
   document.body.insertAdjacentHTML('beforeend', `
 <section class="page" id="p-paquets" hidden><div class="pile" id="pile"></div><p class="minuteur" id="minuteur"></p></section>
 <section class="page" id="p-param" hidden><h2 class="pg-t">Paramètres</h2>
-<div class="reglage" id="compte-bloc" hidden><h3>Mon compte</h3><p id="compte-info"></p><p class="compte-sync" id="compte-sync"></p>
-<button class="bouton" id="deconnexion" type="button">Se déconnecter</button>
-<hr class="sep"><h4>Supprimer mon compte</h4><p>Efface tout, sur le serveur et sur cet appareil : ton pseudo et toute ta collection. <b>C'est définitif.</b></p>
-<div class="action-l"><button class="danger" id="suppr-compte" type="button" disabled>Supprimer</button><label class="bascule verrou-b"><span>Verrou</span><b>On</b><input type="checkbox" id="ouvre-suppr" role="switch" aria-label="Déverrouiller la suppression du compte"><i></i><b>Off</b></label></div></div>
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
+<div class="reglage" id="compte-bloc"><h3>Mon compte</h3>
+<div id="compte-haut" hidden><p id="compte-info"></p><p class="compte-sync" id="compte-sync"></p>
+<button class="bouton" id="deconnexion" type="button">Se déconnecter</button><hr class="sep"></div>
+<h4>Réinitialiser le Bolidex</h4><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
+<div class="action-l"><button class="danger" id="reinit" disabled>Réinitialiser</button><label class="bascule verrou-b"><span>Verrou</span><b>On</b><input type="checkbox" id="ouvre-reinit" role="switch" aria-label="Déverrouiller la réinitialisation"><i></i><b>Off</b></label></div>
+<div id="compte-suppr" hidden><hr class="sep"><h4>Supprimer mon compte</h4><p>Efface tout, sur le serveur et sur cet appareil : ton pseudo et toute ta collection. <b>C'est définitif.</b></p>
+<div class="action-l"><button class="danger" id="suppr-compte" type="button" disabled>Supprimer</button><label class="bascule verrou-b"><span>Verrou</span><b>On</b><input type="checkbox" id="ouvre-suppr" role="switch" aria-label="Déverrouiller la suppression du compte"><i></i><b>Off</b></label></div></div></div>
 <div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
-<div class="reglage"><h3>Réinitialiser le Bolidex</h3><p>Efface toutes tes cartes, tes favoris et tes paquets en réserve, pour repartir de zéro. <b>Tu perdras toute ta collection.</b></p>
-<div class="action-l"><button class="danger" id="reinit" disabled>Réinitialiser</button><label class="bascule verrou-b"><span>Verrou</span><b>On</b><input type="checkbox" id="ouvre-reinit" role="switch" aria-label="Déverrouiller la réinitialisation"><i></i><b>Off</b></label></div></div>
 <div class="reglage infos"><button class="info-l" id="donnees-bloc" data-fiche="donnees" type="button" hidden>Données personnelles<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="info-l" data-fiche="apropos" type="button">À propos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><template id="t-donnees"><h3>Données personnelles</h3><p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
 <ul><li><b>ton adresse e-mail</b>, seulement pour t'envoyer ton code de connexion. Elle n'est jamais montrée aux autres joueurs ;</li>
 <li><b>ton pseudo</b>, que verront tes amis ;</li>
 <li><b>ta collection</b> : les cartes que tu as, et quand tu les as eues.</li></ul>
 <p>Pas de nom, pas d'âge, pas de position, pas de publicité. Ces données sont gardées par Supabase, sur un serveur en Europe (Irlande). L'administrateur du jeu peut les voir, seulement pour aider un joueur ou lutter contre la triche, et ne les transmet à personne.</p>
-<p>Tu peux tout effacer à tout moment avec « Supprimer mon compte », en haut des Paramètres.</p></template><template id="t-apropos"><h3>À propos</h3><p>Les fiches de Bolidex sont rédigées à partir de sources libres et publiques : Wikipédia, Wikidata et les documents des constructeurs. Toutes les photos sont sous licence libre ; leurs auteurs sont crédités au dos de chaque carte.</p><p>Le jeu Bolidex, son design et ses textes sont protégés par le droit d'auteur. © 2026 Bolidex. Les noms et logos des marques appartiennent à leurs propriétaires.</p></template>
+<p>Tu peux tout effacer à tout moment avec « Supprimer mon compte », dans le bloc « Mon compte » des Paramètres.</p></template><template id="t-apropos"><h3>À propos</h3><p>Les fiches de Bolidex sont rédigées à partir de sources libres et publiques : Wikipédia, Wikidata et les documents des constructeurs. Toutes les photos sont sous licence libre ; leurs auteurs sont crédités au dos de chaque carte.</p><p>Le jeu Bolidex, son design et ses textes sont protégés par le droit d'auteur. © 2026 Bolidex. Les noms et logos des marques appartiennent à leurs propriétaires.</p></template>
 <div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Le test a sa propre collection, séparée de la vraie, effacée quand tu quittes le mode test.</p>
 <div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button><button data-t="secret">Une carte secrète dans le prochain paquet</button></div>
 <div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div>
@@ -863,7 +864,7 @@ if (!ADMIN) {
   }
   function majCompte() {
     if (!COMPTES) return;
-    $('compte-bloc').hidden = $('donnees-bloc').hidden = false;
+    $('compte-haut').hidden = $('compte-suppr').hidden = $('donnees-bloc').hidden = false;
     const pseudo = lire('bolidex-pseudo', '');
     $('compte-info').innerHTML = SERVEUR.connecte ? `Connecté en tant que <b>${esc(pseudo)}</b> (${esc(SERVEUR.email || '')}).` : 'Pas connecté.';
     const t = lire('bolidex-sync', 0);
