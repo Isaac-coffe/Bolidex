@@ -94,6 +94,11 @@ let GAL = [], N = 0;
 // que pour la sienne, et « Seulement celles qui me manquent ». Ses cartes secrètes ne se voient que si on en a
 // trouvé une soi-même (décision d'Isaac). (Claude, IA, 27/12/2026)
 let AMI = null; // {id, pseudo, cartes: Set, manque: bool}
+// Échange en préparation (étape 4) : {ami, pseudo, cartes: Set (les siennes), donne: Set, demande: Set, …}.
+// On le remplit en parcourant la collection de l'ami (bouton sur la carte en grand), puis on le complète et
+// on l'envoie depuis la page d'échange. (Isaac, Claude IA)
+let ECH = null;
+const demandable = c => !!(AMI && c.validee && c.rar !== 'secret' && AMI.cartes.has(c.id) && !COLL.has(c.id));
 const majGal = () => {
   if (AMI) {
     const secretOk = CARS.some(c => c.rar === 'secret' && COLL.has(c.id));
@@ -235,7 +240,8 @@ function lienWiki(c) {
 }
 function tile(c) {
   const r = RAR[c.rar], pw = bestOf(c, STATS[0]);
-  const marque = AMI ? (COLL.has(c.id) ? '<span class="ami-marque a">Je l\'ai aussi</span>' : '<span class="ami-marque m">Il me manque</span>') : '';
+  const marque = !AMI ? '' : COLL.has(c.id) ? '<span class="ami-marque a">Je l\'ai aussi</span>'
+    : ECH && ECH.ami === AMI.id && ECH.demande.has(c.id) ? '<span class="ami-marque e">✓ Dans l\'échange</span>' : '<span class="ami-marque m">Il me manque</span>';
   return `<button class="tile" data-id="${c.id}" style="background:${r.frame}" aria-label="${esc(c.nom)}"><div class="tile-in">${marque}<img class="bg" src="fonds/${c.fond}.jpg" alt="">
 <div class="t-top"><span class="badge" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
 <div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async" data-sil="${esc(c.sil || '')}">` : sil(c.sil)}</div></div>
@@ -369,9 +375,16 @@ function show(i) {
   });
   // Favoris : seulement pour mes propres cartes, pas dans la collection d'un ami ni dans un échange (Isaac).
   $('star').hidden = !!(AMI || listeTemp);
+  // Chez un ami : à la place du favori, un bouton pour demander cette carte dans un échange.
+  $('ech-add').hidden = !demandable(c) || listeTemp; majEchAdd(c);
   const on = favs.has(c.id); $('star').textContent = on ? '★' : '☆'; $('star').classList.toggle('on', on);
   $('star').setAttribute('aria-label', on ? 'Retirer des favoris' : 'Ajouter aux favoris');
   $('ov').hidden = false; fit();
+}
+function majEchAdd(c) {
+  const dedans = !!(ECH && AMI && ECH.ami === AMI.id && ECH.demande.has(c.id));
+  $('ech-add').textContent = dedans ? '✓ Dans l\'échange' : '+ Demander en échange';
+  $('ech-add').classList.toggle('on', dedans);
 }
 let listeTemp = false; // carte ouverte depuis un échange : la liste de la galerie est rétablie en fermant
 const hide = () => { $('ov').hidden = true; cur = -1; if (listeTemp) { listeTemp = false; render(); } };
@@ -585,18 +598,18 @@ if (!ADMIN) {
 <button class="t-q" data-t="quitter">Quitter le mode test</button></div><p class="version" id="version" hidden></p></section>
 <section class="page" id="p-catalogue" hidden><button class="retour" id="cat-retour" type="button">← Paramètres</button><h2 class="pg-t">Catalogue</h2><p class="cat-tot" id="cat-tot"></p><div id="cat-liste"></div></section>
 <section class="page" id="p-amis" hidden><h2 class="pg-t">Amis</h2>
-<div class="reglage" id="ech-b" hidden><h3>Échanges</h3><div id="ech-liste"></div></div>
 <div class="reglage"><h3>Ajouter un ami</h3><form class="ami-cherche" id="ami-f"><input id="ami-q" type="search" placeholder="Pseudo d'un joueur" aria-label="Pseudo d'un joueur" autocomplete="off" maxlength="26"><button class="bouton" type="submit">Chercher</button></form><div class="ami-l" id="ami-res"></div></div>
 <div class="reglage" id="ami-recues-b" hidden><h3>Demandes reçues</h3><div class="ami-l" id="ami-recues"></div></div>
 <div class="reglage"><h3>Mes amis <span class="ami-n" id="ami-n"></span></h3><div class="ami-l" id="ami-liste"></div></div>
 <div class="reglage" id="ami-env-b" hidden><h3>Demandes envoyées</h3><div class="ami-l" id="ami-env"></div></div>
+<div class="reglage" id="ech-b" hidden><h3>Échanges</h3><div id="ech-liste"></div></div>
 <p class="ami-err" id="ami-err" role="alert"></p></section>
 <section class="page" id="p-echange" hidden><button class="retour" id="ech-retour" type="button">← Retour</button><h2 class="pg-t" id="ech-t">Échange</h2>
 <div class="reglage ech-resume"><div class="ech-cote"><h3>Je demande <span class="ami-n" id="ech-nd"></span></h3><div class="ech-chips" id="ech-dem"></div></div>
 <div class="ech-cote"><h3>Je donne <span class="ami-n" id="ech-ng"></span></h3><div class="ech-chips" id="ech-don"></div></div>
 <p class="ami-err" id="ech-err" role="alert"></p><button class="bouton" id="ech-envoyer" type="button">Envoyer la proposition</button></div>
 <div class="ech-onglets" role="tablist"><button type="button" role="tab" data-o="demande" id="ech-o-dem"></button><button type="button" role="tab" data-o="donne" id="ech-o-don"></button></div>
-<input class="ech-q" id="ech-q" type="search" placeholder="Rechercher une carte…" aria-label="Rechercher une carte">
+<div class="ech-filtres"><input class="ech-q" id="ech-q" type="search" placeholder="Rechercher une carte…" aria-label="Rechercher une carte"><select id="ech-tri" aria-label="Trier"><option value="rar">Tri : rareté</option><option value="marque">Tri : marque</option><option value="nom">Tri : nom</option><option value="annee">Tri : année</option></select></div>
 <p class="ech-aide" id="ech-aide"></p><div class="ech-g" id="ech-g"></div></section>
 <nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
@@ -635,6 +648,7 @@ if (!ADMIN) {
     const mq = $('brands-btn');
     if (p === 'ami') $('ami-mq').appendChild(mq); else if (mq.parentElement !== document.querySelector('header')) document.querySelector('header').appendChild(mq);
     if (AMI && p !== 'ami') { AMI = null; majGal(); majBrands(); majCats(); brand = ''; render(); }
+    if (COMPTES) majBarreEch();
     if (p === 'amis') dessineAmis();
     if (p === 'catalogue') dessineCatalogue();
     clearInterval(tick);
@@ -1104,7 +1118,7 @@ if (!ADMIN) {
       AMI = {id, pseudo: a.pseudo, cartes: new Set(await SERVEUR.collectionAmi(id)), manque: false};
     } catch (e) { $('ami-err').textContent = e.message; return; }
     $('ami-manque').checked = false; brand = '';
-    majGal(); majBrands(); majCats(); majAmiBandeau(); aller('ami'); render();
+    majGal(); majBrands(); majCats(); majAmiBandeau(); aller('ami'); render(); majBarreEch();
   }
   function majAmiBandeau() {
     if (!AMI) return;
@@ -1227,24 +1241,36 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
 
   // La page « Proposer un échange » : je choisis ce que je demande (ses cartes qui me manquent) et ce que
   // je donne (mes cartes qui lui manquent). Les cartes secrètes n'y sont pas.
-  let ECH = null;
   async function composer({ami, pseudo, id = null, version = null, donne = [], demande = [], cartes = null, retour = 'amis'}) {
     $('ami-err').textContent = '';
     if (!cartes) {
       try { cartes = new Set(await SERVEUR.collectionAmi(ami)); } catch (e) { $('ami-err').textContent = e.message; return; }
     }
-    ECH = {ami, pseudo, id, version, cartes, donne: new Set(donne), demande: new Set(demande), onglet: id ? 'donne' : 'demande',
-      cle: crypto.randomUUID ? crypto.randomUUID() : TIRAGE.nouveauDe().toString(16).padStart(8, '0') + '-0000-4000-8000-' + Date.now().toString(16).padStart(12, '0').slice(-12),
-      retour};
+    if (!id && ECH && !ECH.id && ECH.ami === ami) { donne = [...ECH.donne]; demande = [...ECH.demande]; } // le brouillon en cours
+    ECH = {ami, pseudo, id, version, cartes, donne: new Set(donne), demande: new Set(demande), onglet: id || demande.length ? 'donne' : 'demande',
+      cle: nouvelleCle(), retour};
     $('ech-t').textContent = (id ? 'Modifier · ' : 'Échange · ') + pseudo;
     $('ech-envoyer').textContent = id ? 'Renvoyer ma version' : 'Envoyer la proposition';
     $('ech-q').value = ''; $('ech-err').textContent = '';
     aller('echange'); dessineComposer();
   }
   const echanger = c => c.validee && c.rar !== 'secret';
+  function nouvelleCle() { return crypto.randomUUID ? crypto.randomUUID() : TIRAGE.nouveauDe().toString(16).padStart(8, '0') + '-0000-4000-8000-' + Date.now().toString(16).padStart(12, '0').slice(-12); }
+  // Bandeau en bas de la collection de l'ami : l'échange en préparation, et le bouton pour le continuer.
+  function majBarreEch() {
+    const b = $('ech-barre'), ok = !!(ECH && !ECH.id && AMI && ECH.ami === AMI.id && (ECH.demande.size || ECH.donne.size));
+    b.hidden = !ok; document.body.classList.toggle('avec-barre-ech', ok);
+    if (ok) b.querySelector('p').innerHTML = `Échange en cours : tu demandes <b>${ECH.demande.size}</b> · tu donnes <b>${ECH.donne.size}</b>`;
+  }
   const demandables = () => CARS.filter(c => echanger(c) && ECH.cartes.has(c.id) && !COLL.has(c.id));
   const donnables = () => CARS.filter(c => echanger(c) && COLL.has(c.id) && !ECH.cartes.has(c.id));
   const parMarque = (a, b) => a.marque.localeCompare(b.marque, 'fr') || ordreSerie(a).localeCompare(ordreSerie(b));
+  const TRIS_ECH = {
+    rar: (a, b) => RAR[b.rar].ord - RAR[a.rar].ord || parMarque(a, b),
+    marque: parMarque,
+    nom: (a, b) => a.nom.localeCompare(b.nom, 'fr') || parMarque(a, b),
+    annee: (a, b) => (b.debut || 0) - (a.debut || 0) || parMarque(a, b)
+  };
   function dessineComposer() {
     if (!ECH) return;
     const dem = cartesDe([...ECH.demande]), don = cartesDe([...ECH.donne]);
@@ -1257,7 +1283,7 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
     $('ech-o-dem').setAttribute('aria-selected', ECH.onglet === 'demande'); $('ech-o-don').setAttribute('aria-selected', ECH.onglet === 'donne');
     const q = $('ech-q').value.trim().toLowerCase();
     const sel = ECH.onglet === 'demande' ? ECH.demande : ECH.donne;
-    const l = (ECH.onglet === 'demande' ? lD : lG).filter(c => !q || (c.marque + ' ' + c.nom).toLowerCase().includes(q)).sort(parMarque);
+    const l = (ECH.onglet === 'demande' ? lD : lG).filter(c => !q || (c.marque + ' ' + c.nom).toLowerCase().includes(q)).sort(TRIS_ECH[$('ech-tri').value] || parMarque);
     $('ech-aide').textContent = (ECH.onglet === 'demande' ? lD : lG).length
       ? (ECH.onglet === 'demande' ? 'Touche les cartes que tu veux demander.' : 'Touche les cartes que tu veux donner.')
       : (ECH.onglet === 'demande' ? `${ECH.pseudo} n'a aucune carte qui te manque.` : `Tu n'as aucune carte qui manque à ${ECH.pseudo}.`);
@@ -1265,9 +1291,20 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
   }
   if (COMPTES) {
     $('ami-echange').addEventListener('click', () => { if (AMI) composer({ami: AMI.id, pseudo: AMI.pseudo, cartes: AMI.cartes, retour: AMI.id}); });
-    $('ech-retour').addEventListener('click', () => { const r = ECH && ECH.retour; ECH = null; if (r && r !== 'amis') voirAmi(r); else aller('amis'); });
+    // Retour : le brouillon est gardé (on peut repartir chercher d'autres cartes chez l'ami).
+    $('ech-retour').addEventListener('click', () => { const r = ECH && ECH.retour; if (ECH && ECH.id) ECH = null; if (r && r !== 'amis') voirAmi(r); else aller('amis'); });
+    // Sur la carte en grand, chez l'ami : ajouter ou retirer la carte de l'échange en préparation.
+    $('ech-add').addEventListener('click', () => {
+      const c = list[cur]; if (!c || !demandable(c)) return;
+      if (!ECH || ECH.id || ECH.ami !== AMI.id) ECH = {ami: AMI.id, pseudo: AMI.pseudo, id: null, version: null, cartes: AMI.cartes, donne: new Set(), demande: new Set(), onglet: 'donne', cle: nouvelleCle(), retour: AMI.id};
+      if (ECH.demande.has(c.id)) ECH.demande.delete(c.id);
+      else if (ECH.demande.size >= ECH_MAX) return annoncer(`${ECH_MAX} cartes au plus de chaque côté.`);
+      else ECH.demande.add(c.id);
+      majEchAdd(c); majBarreEch(); const k = cur; render(); show(k);
+    });
+    $('ech-barre').addEventListener('click', e => { if (e.target.closest('button') && AMI) composer({ami: AMI.id, pseudo: AMI.pseudo, cartes: AMI.cartes, retour: AMI.id}); });
     document.querySelector('.ech-onglets').addEventListener('click', e => { const b = e.target.closest('button'); if (b && ECH) { ECH.onglet = b.dataset.o; dessineComposer(); } });
-    $('ech-q').addEventListener('input', dessineComposer);
+    $('ech-q').addEventListener('input', dessineComposer); $('ech-tri').addEventListener('input', dessineComposer);
     $('ech-g').addEventListener('click', e => {
       const t = e.target.closest('.ech-t'); if (!t || !ECH) return;
       const l = [...$('ech-g').querySelectorAll('.ech-t')].map(x => carteDe(x.dataset.id));

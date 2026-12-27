@@ -660,3 +660,16 @@ body.vue-ami header{display:none}
 .ech-loupe svg{width:16px;height:16px}
 #star[hidden]{display:none}
 body.vue-ami #favs{display:none} /* pas de favoris dans la collection d'un ami (Isaac, Claude IA) */
+.ami-marque.e{background:#eef0f4;color:#15171f}
+.ech-add{font:700 14px Inter,sans-serif;color:#e8c66a!important;border-color:#5a4a24!important;background:#211c10!important}
+.ech-add.on{color:#15171f!important;background:#e8c66a!important;border-color:#e8c66a!important}
+#ech-add[hidden]{display:none}
+.ech-barre{position:fixed;left:8px;right:8px;bottom:calc(66px + env(safe-area-inset-bottom));z-index:14;display:flex;align-items:center;gap:10px;max-width:620px;margin:0 auto;padding:10px 10px 10px 14px;border:1px solid #5a4a24;border-radius:14px;background:rgba(22,20,14,.96);box-shadow:0 8px 24px rgba(0,0,0,.5);backdrop-filter:blur(8px)}
+.ech-barre[hidden]{display:none}
+.ech-barre p{flex:1;margin:0;font-size:13px;color:#c3c7d2}
+.ech-barre p b{color:#e8c66a}
+.ech-barre .bouton{flex:none;padding:9px 12px;font-size:13px}
+body.avec-barre-ech main{padding-bottom:150px}
+.ech-filtres{display:flex;gap:6px;margin:0 0 8px}
+.ech-filtres .ech-q{flex:1;min-width:0;margin:0}
+.ech-filtres select{flex:none;max-width:42%;padding:0 10px;border:1px solid #2a2f3a;border-radius:10px;background:#12141b;color:#eef0f4;font:500 14px Inter,sans-serif}
