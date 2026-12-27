@@ -203,7 +203,7 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 body.jeu{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 body.jeu[data-page=paquets] header,body.jeu[data-page=paquets] .bar,body.jeu[data-page=paquets] main,
 body.jeu[data-page=param] header,body.jeu[data-page=param] .bar,body.jeu[data-page=param] main,body.jeu[data-page=catalogue] header,body.jeu[data-page=catalogue] .bar,body.jeu[data-page=catalogue] main,
-body.jeu[data-page=amis] header,body.jeu[data-page=amis] .bar,body.jeu[data-page=amis] main,body.jeu[data-page=ami] header,body.jeu[data-page=ami] .bar,body.jeu[data-page=ami] main{display:none}
+body.jeu[data-page=amis] header,body.jeu[data-page=amis] .bar,body.jeu[data-page=amis] main{display:none}
 body.fige{overflow:hidden}
 .nav-bas{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:repeat(3,1fr);background:rgba(12,13,17,.96);border-top:1px solid #2a2f3a;padding:6px 8px calc(6px + env(safe-area-inset-bottom));backdrop-filter:blur(8px)}
 .nav-bas button{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:#8d95a3;font:600 11px Inter,sans-serif;padding:6px 0;cursor:pointer}
@@ -589,3 +589,9 @@ header h1 .wordmark{width:min(220px,57vw)}
 .ami-marque.a{background:rgba(20,22,30,.9);color:#a3abb9;border:1px solid #3a3f4a}
 .ami-marque.m{background:#e8c66a;color:#15171f}
 body.grille-3 .tile .ami-marque{bottom:5px;left:5px;font-size:8px;padding:2px 5px}
+/* Collection d'un ami sur la page Bolidex (mêmes filtres et tris) — Claude IA */
+.ami-bandeau{display:none;max-width:1240px;margin:0 auto;padding:16px 18px 0}
+body.vue-ami .ami-bandeau{display:block}
+body.vue-ami header{display:none}
+.ami-bandeau .ami-barre{margin:0}
+#turn[hidden]{display:none}
