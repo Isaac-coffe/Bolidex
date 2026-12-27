@@ -549,6 +549,9 @@ if (!ADMIN) {
     $('p-paquets').hidden = p !== 'paquets'; $('p-param').hidden = p !== 'param'; $('p-catalogue').hidden = p !== 'catalogue';
     $('p-amis').hidden = p !== 'amis';
     document.body.classList.toggle('vue-ami', p === 'ami');
+    // Le bouton Marque suit : sous le pseudo de l'ami dans sa collection, en haut à droite sinon.
+    const mq = $('brands-btn');
+    if (p === 'ami') $('ami-mq').appendChild(mq); else if (mq.parentElement !== document.querySelector('header')) document.querySelector('header').appendChild(mq);
     if (AMI && p !== 'ami') { AMI = null; majGal(); majBrands(); majCats(); brand = ''; render(); }
     if (p === 'amis') dessineAmis();
     if (p === 'catalogue') dessineCatalogue();
