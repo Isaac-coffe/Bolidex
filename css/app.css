@@ -602,3 +602,6 @@ body.vue-ami header{display:none}
 .ami-retirer:hover,.ami-retirer:focus-visible{color:#a3abb9;background:rgba(255,255,255,.05)}
 .ami-retirer svg{width:22px;height:22px}
 .ami-mq{display:flex;justify-content:flex-end;margin:2px 0 10px}
+/* Glisser pour changer de carte : sur écran tactile, les flèches et « Retourner » deviennent inutiles (Isaac, Claude IA) */
+.stage{touch-action:pan-y}
+@media (pointer:coarse){#prev,#next,#turn{display:none!important}} /* téléphone : on glisse, et on touche la carte pour la retourner ; restent Favoris et la croix */
