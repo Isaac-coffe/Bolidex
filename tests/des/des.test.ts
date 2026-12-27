@@ -101,4 +101,25 @@ p = telephone(des10, new Set(BASE.cartes[A]), Date.now() - 14 * 3600e3, 40, 21 *
 let r10 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now()});
 const acc10 = r10.paquets.filter((x: any) => x.statut === 'accepte').length;
 verif(acc10 === 40, `${acc10} paquets sur 40 acceptés` + (acc10 < 40 ? ' : ' + JSON.stringify(r10.paquets.find((x: any) => x.statut !== 'accepte')) : ''));
+
+console.log('11. Échange accepté par un ami pendant que le téléphone est hors ligne (étape 4)');
+// J'ai proposé : je donne G, je demande X. Au passage du téléphone, X est dans la liste « exclues ».
+const G = [...BASE.cartes[A]][0];
+// X est choisie parmi les cartes que le prochain paquet donnerait sans cette règle : le test a du sens.
+const r11z = await appel(A, S1, {paquets: [], maintenant: Date.now()});
+const X = telephone(r11z.des, new Set(BASE.cartes[A]), Date.now(), 1)[0].cartes[0];
+BASE.joueurs[A].exclues = [X];
+const r11a = await appel(A, S1, {paquets: [], maintenant: Date.now()});
+verif(r11a.exclues.length === 1 && r11a.exclues[0] === X, 'le téléphone reçoit la carte attendue : ' + X);
+// Le téléphone tire avec sa collection + X ; pendant ce temps l'ami accepte : X arrive, G part.
+BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; BASE.joueurs[A].paquets_maj = new Date(Date.now() - 3 * 3600e3).toISOString(); BASE.joueurs[A].jour_choix = null;
+const vueTel = new Set<string>([...r11a.cartes, ...r11a.exclues]);
+p = telephone(r11a.des, vueTel, Date.now() - 2 * 3600e3, 5, 21 * 60e3);
+BASE.cartes[A].add(X); BASE.cartes[A].delete(G); BASE.joueurs[A].exclues = [];
+const sansRegle = telephone(r11a.des, new Set(BASE.cartes[A]), Date.now() - 2 * 3600e3, 5, 21 * 60e3);
+verif(JSON.stringify(sansRegle.map((x: any) => x.cartes)) !== JSON.stringify(p.map((x: any) => x.cartes)), 'sans la liste du téléphone, le serveur aurait trouvé d\'autres cartes (paquets refusés)');
+const r11 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now()});
+verif(r11.paquets.every((x: any) => x.statut === 'accepte'), '5 paquets acceptés malgré l\'échange : ' + r11.paquets.map((x: any) => x.motif || x.statut).join(', '));
+verif(!p.some((x: any) => x.cartes.includes(X) || x.cartes.includes(G)), 'ni X ni G ne sont sortis des paquets');
+verif(r11.cartes.includes(X) && !r11.cartes.includes(G) && r11.exclues.length === 0, 'collection renvoyée : X reçue, G donnée, plus rien d\'attendu');
 console.log(`\n${ok} vérifications réussies.`);

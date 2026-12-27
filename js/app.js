@@ -354,7 +354,7 @@ function show(i) {
   cur = (i + list.length) % list.length; const c = list[cur];
   $('flipin').classList.remove('back');
   // Carte d'un ami que je n'ai pas : seulement la face avant, le dos reste une surprise (Isaac, Claude IA).
-  const dos = !(AMI && !COLL.has(c.id));
+  const dos = !((AMI || listeTemp) && !COLL.has(c.id));
   $('flipin').innerHTML = `<div class="face">${recto(c)}</div>${dos ? `<div class="face verso">${verso(c)}</div>` : ''}`;
   $('flipin').classList.toggle('sans-dos', !dos); $('turn').hidden = !dos;
   // Les cartes voisines, collées de part et d'autre : en glissant, on voit arriver la suivante comme dans un
@@ -368,7 +368,9 @@ function show(i) {
   $('star').setAttribute('aria-label', on ? 'Retirer des favoris' : 'Ajouter aux favoris');
   $('ov').hidden = false; fit();
 }
-const hide = () => { $('ov').hidden = true; cur = -1; };
+let listeTemp = false; // carte ouverte depuis un échange : la liste de la galerie est rétablie en fermant
+const hide = () => { $('ov').hidden = true; cur = -1; if (listeTemp) { listeTemp = false; render(); } };
+function voirCartes(cartes, i) { list = cartes; listeTemp = true; show(i); }
 $('grid').addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) show(list.findIndex(c => c.id === t.dataset.id)); });
 const retourner = () => { if (!$('flipin').classList.contains('sans-dos')) $('flipin').classList.toggle('back'); };
 // Glisser la carte vers la gauche ou la droite pour passer à la suivante ou à la précédente (idée d'Isaac).
@@ -507,9 +509,13 @@ const THEMES = { // liste choisie par Isaac (décembre 2026)
 };
 // Les filtres des catégories viennent de js/tirage.js, comme tout le hasard des paquets (Claude, IA).
 Object.keys(THEMES).forEach(k => { THEMES[k].t = TIRAGE.FILTRES[k]; });
+// Ce que le tirage considère comme « déjà à moi » : ma collection, plus (avec un compte) les cartes que
+// j'attends d'un échange en cours : elles ne peuvent pas sortir d'un paquet, sinon un ami qui accepte
+// pendant que je suis hors ligne me donnerait un doublon. Le serveur refait le tirage avec la même liste.
+const POSS = () => { const s = new Set(COLL); if (COMPTES) lire('bolidex-exclues', []).forEach(id => s.add(id)); return s; };
 function nouveauPaquet(marque = '', theme = '') {
   const de = deCourant(); if (de == null) return [];
-  const out = TIRAGE.paquet(CARS, COLL, de, {marque, theme});
+  const out = TIRAGE.paquet(CARS, POSS(), de, {marque, theme});
   if (COMPTES) {
     // Le dé est utilisé : le paquet attend d'être rendu au serveur, qui le vérifiera (même hors ligne).
     const des = lire('bolidex-des', []), d = des.shift(); ecrire('bolidex-des', des);
@@ -574,11 +580,19 @@ if (!ADMIN) {
 <button class="t-q" data-t="quitter">Quitter le mode test</button></div><p class="version" id="version" hidden></p></section>
 <section class="page" id="p-catalogue" hidden><button class="retour" id="cat-retour" type="button">← Paramètres</button><h2 class="pg-t">Catalogue</h2><p class="cat-tot" id="cat-tot"></p><div id="cat-liste"></div></section>
 <section class="page" id="p-amis" hidden><h2 class="pg-t">Amis</h2>
+<div class="reglage" id="ech-b" hidden><h3>Échanges</h3><div id="ech-liste"></div></div>
 <div class="reglage"><h3>Ajouter un ami</h3><form class="ami-cherche" id="ami-f"><input id="ami-q" type="search" placeholder="Pseudo d'un joueur" aria-label="Pseudo d'un joueur" autocomplete="off" maxlength="26"><button class="bouton" type="submit">Chercher</button></form><div class="ami-l" id="ami-res"></div></div>
 <div class="reglage" id="ami-recues-b" hidden><h3>Demandes reçues</h3><div class="ami-l" id="ami-recues"></div></div>
 <div class="reglage"><h3>Mes amis <span class="ami-n" id="ami-n"></span></h3><div class="ami-l" id="ami-liste"></div></div>
 <div class="reglage" id="ami-env-b" hidden><h3>Demandes envoyées</h3><div class="ami-l" id="ami-env"></div></div>
 <p class="ami-err" id="ami-err" role="alert"></p></section>
+<section class="page" id="p-echange" hidden><button class="retour" id="ech-retour" type="button">← Retour</button><h2 class="pg-t" id="ech-t">Échange</h2>
+<div class="reglage ech-resume"><div class="ech-cote"><h3>Je demande <span class="ami-n" id="ech-nd"></span></h3><div class="ech-chips" id="ech-dem"></div></div>
+<div class="ech-cote"><h3>Je donne <span class="ami-n" id="ech-ng"></span></h3><div class="ech-chips" id="ech-don"></div></div>
+<p class="ami-err" id="ech-err" role="alert"></p><button class="bouton" id="ech-envoyer" type="button">Envoyer la proposition</button></div>
+<div class="ech-onglets" role="tablist"><button type="button" role="tab" data-o="demande" id="ech-o-dem"></button><button type="button" role="tab" data-o="donne" id="ech-o-don"></button></div>
+<input class="ech-q" id="ech-q" type="search" placeholder="Rechercher une carte…" aria-label="Rechercher une carte">
+<p class="ech-aide" id="ech-aide"></p><div class="ech-g" id="ech-g"></div></section>
 <nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="amis" id="nav-amis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.8" cy="9.6" r="2.7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.6 14.6c2.6-.3 4.8 1.2 5.4 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Amis</span><i class="pastille" id="pastille-amis" hidden></i></button>
@@ -606,11 +620,11 @@ if (!ADMIN) {
   let page = 'bolidex', tick = 0;
   const aller = p => {
     page = p;
-    document.querySelectorAll('.nav-bas button').forEach(b => b.toggleAttribute('aria-current', b.dataset.p === ({catalogue: 'param', ami: 'amis'}[p] || p)));
+    document.querySelectorAll('.nav-bas button').forEach(b => b.toggleAttribute('aria-current', b.dataset.p === ({catalogue: 'param', ami: 'amis', echange: 'amis'}[p] || p)));
     document.body.dataset.page = p;
     majStock(); $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
     $('p-paquets').hidden = p !== 'paquets'; $('p-param').hidden = p !== 'param'; $('p-catalogue').hidden = p !== 'catalogue';
-    $('p-amis').hidden = p !== 'amis';
+    $('p-amis').hidden = p !== 'amis'; $('p-echange').hidden = p !== 'echange';
     document.body.classList.toggle('vue-ami', p === 'ami');
     // Le bouton Marque suit : sous le pseudo de l'ami dans sa collection, en haut à droite sinon.
     const mq = $('brands-btn');
@@ -666,7 +680,7 @@ if (!ADMIN) {
       synchroniser(); return;
     }
     premierCourant = premierDuJour();
-    let o = TIRAGE.offre(CARS, COLL, deCourant(), premierCourant);
+    let o = TIRAGE.offre(CARS, POSS(), deCourant(), premierCourant);
     // Mode test : « Paquet légendaire » et « Paquet spécial » forcent le choix.
     const force = TEST && lire('bolidex-special', '');
     if (force) o = {type: 'special', choix: [{marque: '', theme: ''}, {marque: '', theme: force}]};
@@ -698,6 +712,21 @@ if (!ADMIN) {
     // Les cartes rejoignent la collection dès l'ouverture : rien n'est perdu si l'appli se ferme.
     stock.n--; if (!stock.prochain) stock.prochain = Date.now() + PAQUET.delai; saveStock();
     tirage.forEach(c => COLL.add(c.id)); saveColl(); synchroniser();
+    retourOuv = 'paquets';
+    animer(source, PACK_SVG(marque, false, theme));
+  }
+  // Cartes reçues d'un échange : elles arrivent avec l'animation d'ouverture habituelle, dans un paquet
+  // « Échange » (plan « Amis et échanges »). (Claude, IA)
+  function recevoir(cartes, pseudo) {
+    if (!cartes.length || !$('ouv').hidden) return false;
+    tirage = cartes; retourOuv = 'amis';
+    const pk = PACK_SVG('', false, '').replace(/<span class="pack-n">[^<]*<\/span>/,
+      `<span class="pack-th">Échange</span><span class="pack-n">${esc(pseudo)} · ${cartes.length} carte${cartes.length > 1 ? 's' : ''}</span>`);
+    animer(null, pk);
+    return true;
+  }
+  let retourOuv = 'paquets';
+  function animer(source, pk) {
     pret = charge(tirage);
     clearInterval(tick);
     idx = -1; etape = 'paquet';
@@ -712,8 +741,8 @@ if (!ADMIN) {
     const G = Math.min(1.35, innerHeight * 0.55 / PACK_H, (innerWidth - 60) / PACK_W);
     scene().innerHTML = `<div class="vol" style="--g:${G}"><div class="ouv-pack" style="width:${PACK_W}px;height:${PACK_H}px;--k0:${k}">
 <div class="dedans" style="width:${360 * s}px;height:${560 * s}px">${pile}${''}</div>
-<div class="pk-bas" style="clip-path:polygon(${poly},100% 100%,0 100%)">${PACK_SVG(marque, false, theme)}</div>
-<div class="pk-haut" style="clip-path:polygon(0 0,100% 0,${[...d].reverse().map(([x, y]) => `${x}% ${y}%`).join(',')})">${PACK_SVG(marque, false, theme)}</div>
+<div class="pk-bas" style="clip-path:polygon(${poly},100% 100%,0 100%)">${pk}</div>
+<div class="pk-haut" style="clip-path:polygon(0 0,100% 0,${[...d].reverse().map(([x, y]) => `${x}% ${y}%`).join(',')})">${pk}</div>
 <svg class="fissure" viewBox="0 0 ${PACK_W} ${PACK_H}"><polyline points="${d.map(([x, y]) => [Math.min(97.4, Math.max(2.6, x)), y]).map(([x, y]) => `${(x * PACK_W / 100).toFixed(1)},${(y * PACK_H / 100).toFixed(1)}`).join(' ')}" pathLength="100"/></svg></div></div>`;
     envol(source, G);
   }
@@ -792,7 +821,7 @@ if (!ADMIN) {
     scene().innerHTML = `<div class="resume"><div class="res-g">${tirage.map(c => `<div class="res-c" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${recto(c)}</div></div>`).join('')}</div></div>`;
   }
   // Correctif : la pile effacée pendant l'ouverture doit réapparaître au retour (sinon paquets invisibles). Claude (IA)
-  const fermer = () => { $('pile').classList.remove('efface'); $('ouv').hidden = true; document.body.classList.remove('fige'); majGal(); majBrands(); majCats(); render(); aller('paquets'); };
+  const fermer = () => { $('pile').classList.remove('efface'); $('ouv').hidden = true; document.body.classList.remove('fige'); majGal(); majBrands(); majCats(); render(); aller(retourOuv); };
   // Zoom du récapitulatif : la grande carte part exactement de la vignette et y revient (même position, même taille).
   let zoom = null;
   function zoomer(vignette, i) {
@@ -922,7 +951,7 @@ if (!ADMIN) {
   $('mod-oui').addEventListener('click', () => { $('modale').hidden = true; const a = siOui; siOui = null; if (a) a(); });
   // Vide la collection du téléphone (le compte, s'il y en a un, est vidé à part).
   const viderTelephone = () => {
-    COLL.clear(); saveColl(); favs.clear(); saveFavs();
+    COLL.clear(); saveColl(); favs.clear(); saveFavs(); ecrire('bolidex-exclues', []);
     stock = {n: PAQUET.offerts, prochain: null}; saveStock();
     majGal(); majBrands(); majCats(); brand = ''; render();
   };
@@ -957,7 +986,7 @@ if (!ADMIN) {
     if (prechargement || !('caches' in self)) return;
     prechargement = true;
     try {
-      const coll = new Set(COLL), urls = new Set();
+      const coll = POSS(), urls = new Set();
       let premier = premierDuJour();
       for (const d of lire('bolidex-des', [])) {
         const o = TIRAGE.offre(CARS, coll, d.valeur, premier);
@@ -992,6 +1021,7 @@ if (!ADMIN) {
       // Paquets ouverts pendant l'échange avec le serveur : leurs dés et leurs cartes restent en attente.
       const enAttente = lire('bolidex-rendus', []), pris = new Set(enAttente.map(p => p.numero));
       ecrire('bolidex-des', r.des.filter(d => !pris.has(d.numero)).sort((a, b) => a.numero - b.numero));
+      ecrire('bolidex-exclues', r.exclues || []);
       const ids = new Set(CARS.map(c => c.id));
       const coll = new Set([...r.cartes, ...enAttente.flatMap(p => p.cartes)].filter(id => ids.has(id)));
       if (coll.size !== COLL.size || [...coll].some(id => !COLL.has(id))) {
@@ -1001,7 +1031,7 @@ if (!ADMIN) {
       stock = {n: Math.max(0, r.reserve.n - enAttente.length), prochain: r.reserve.prochain ? Date.parse(r.reserve.prochain) : null};
       saveStock(); majStock();
       if (r.jour_choix === jour()) choixFait();
-      prechargerPhotos(); chargerAmis().catch(() => {});
+      prechargerPhotos(); chargerAmis().catch(() => {}); chargerEchanges().catch(() => {});
       if (refus) annoncer(`${refus} paquet${refus > 1 ? 's n\'ont' : ' n\'a'} pas pu être vérifié${refus > 1 ? 's' : ''} par le serveur : ${refus > 1 ? 'leurs' : 'ses'} cartes ont été retirées.`);
       ecrire('bolidex-sync', Date.now());
     } catch (e) {
@@ -1025,11 +1055,11 @@ if (!ADMIN) {
   // ----- Amis (étape 3) : chercher un joueur par son pseudo, demandes, collection d'un ami -----
   // 200 amis au plus (limite du serveur, jamais affichée). Les cartes secrètes d'un ami ne se voient que si on en a trouvé une soi-même
   // (décisions d'Isaac). (Claude, IA, 27/12/2026)
-  let amis = [];
+  let amis = [], echanges = [];
   const ligneAmi = (a, boutons) => `<div class="ami" data-id="${esc(a.id)}"><span class="ami-p">${esc(a.pseudo)}</span>${a.cartes != null ? `<span class="ami-k">${a.cartes} carte${a.cartes > 1 ? 's' : ''}</span>` : ''}<span class="ami-b">${boutons}</span></div>`;
   const bAmi = (act, txt, cls = '') => `<button class="ami-act ${cls}" data-act="${act}" type="button">${txt}</button>`;
   function majPastilleAmis() {
-    const n = amis.filter(a => a.lien === 'recue').length;
+    const n = amis.filter(a => a.lien === 'recue').length + echanges.filter(e => e.a_moi || !e.vu).length;
     $('pastille-amis').hidden = !n; $('pastille-amis').textContent = n;
   }
   async function chargerAmis() {
@@ -1038,7 +1068,8 @@ if (!ADMIN) {
   }
   async function dessineAmis() {
     $('ami-err').textContent = '';
-    try { await chargerAmis(); } catch (e) { $('ami-err').textContent = e.message; }
+    try { await Promise.all([chargerAmis(), chargerEchanges()]); } catch (e) { $('ami-err').textContent = e.message; }
+    dessineEchanges();
     const de = l => amis.filter(a => a.lien === l);
     const ok = de('ami');
     $('ami-n').textContent = `(${ok.length})`;
@@ -1094,8 +1125,8 @@ if (!ADMIN) {
     });
     $('ami-manque').addEventListener('change', e => { if (!AMI) return; AMI.manque = e.target.checked; majGal(); majBrands(); majCats(); render(); });
     $('p-amis').addEventListener('click', async e => {
-      const b = e.target.closest('.ami-act'); if (!b) return;
-      const id = b.closest('.ami').dataset.id, act = b.dataset.act;
+      const b = e.target.closest('.ami-act'), l = b && b.closest('.ami'); if (!l) return; // (les boutons des échanges ont leur propre gestion)
+      const id = l.dataset.id, act = b.dataset.act;
       if (act === 'voir') return voirAmi(id);
       b.disabled = true; $('ami-err').textContent = '';
       try {
@@ -1107,9 +1138,164 @@ if (!ADMIN) {
       await dessineAmis(); if ($('ami-q').value.trim().length >= 2) cherche();
     });
   }
+  // ----- Échanges (étape 4) : proposer, accepter, refuser, modifier, annuler (plan « Amis et échanges ») -----
+  // Une proposition = ce que je donne + ce que je demande, 15 cartes au plus de chaque côté, jamais de doublon,
+  // pas de carte secrète. Tout se vérifie sur le serveur ; ici on prépare et on affiche. (Claude, IA, 27/12/2026)
+  const ECH_MAX = 15;
+  const carteDe = id => CARS.find(c => c.id === id);
+  const cartesDe = ids => (ids || []).map(carteDe).filter(Boolean);
+  async function chargerEchanges() {
+    if (!COMPTES || !SERVEUR.connecte) return;
+    try { echanges = await SERVEUR.mesEchanges(); majPastilleAmis(); }
+    catch (e) { if (e.code === 'autre_appareil' || e.code === 'non_connecte') chasse(e.code); throw e; }
+  }
+  // Avant tout ce qui change ma collection ou mes cartes attendues : le serveur doit d'abord avoir vérifié
+  // mes paquets ouverts hors ligne (il refait leurs tirages avec la liste qu'avait le téléphone).
+  async function pretPourEchange() {
+    for (let i = 0; i < 40 && syncEnCours; i++) await new Promise(r => setTimeout(r, 250));
+    await synchroniser();
+    if (lire('bolidex-rendus', []).length || lire('bolidex-reinit-attente', false)) throw new SERVEUR.Erreur(navigator.onLine ? 'paquets_en_attente' : 'reseau');
+  }
+  const miniCarte = (c, act = 'voir') => `<button class="ech-mini" type="button" data-id="${esc(c.id)}" data-act="${act}" style="--r:${RAR[c.rar].chip}"><span class="ech-ph">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy">` : ''}</span><span class="ech-nm">${esc(c.nom)}</span>${act === 'retirer' ? '<i aria-hidden="true">×</i>' : ''}</button>`;
+  const rangee = (titre, cs) => `<div class="ech-r"><p class="ech-rt">${titre}</p><div class="ech-chips">${cs.length ? cs.map(c => miniCarte(c)).join('') : '<span class="ech-rien">Rien</span>'}</div></div>`;
+  const jours = t => { const j = Math.ceil((Date.parse(t) - Date.now()) / 864e5); return j <= 1 ? 'expire demain' : `expire dans ${j} jours`; };
+  const ETATS = {
+    acceptee: 'Échange fait', refusee: 'Refusé', expiree: 'Expiré : 7 jours sans réponse',
+    impossible: 'Impossible : une carte n\'était plus disponible',
+    annulee: {annulee: 'Annulé', ami_retire: 'Annulé : vous n\'êtes plus amis', reinit: 'Annulé : collection réinitialisée'}
+  };
+  const etat = e => e.statut === 'annulee' ? ETATS.annulee[e.motif] || 'Annulé' : ETATS[e.statut] || e.statut;
+  function ligneEchange(e) {
+    const attente = e.statut === 'attente';
+    const tete = attente ? (e.a_moi ? `<b>${esc(e.pseudo)}</b> te propose un échange` : `En attente de <b>${esc(e.pseudo)}</b>`)
+      : `Avec <b>${esc(e.pseudo)}</b> · <span class="ech-etat ${e.statut}">${etat(e)}</span>`;
+    const boutons = !attente ? '' : e.a_moi
+      ? bAmi('accepter', 'Accepter', 'or') + bAmi('modifier', 'Modifier') + bAmi('refuser', 'Refuser', 'discret')
+      : bAmi('annuler', 'Annuler la proposition', 'discret');
+    return `<div class="ech${attente && e.a_moi ? ' a-moi' : ''}${!e.vu ? ' nouveau' : ''}" data-e="${e.id}"><p class="ech-tete">${tete}${attente ? ` <span class="ech-exp">· ${jours(e.expire_le)}</span>` : ''}</p>
+${rangee(attente ? 'Tu reçois' : e.statut === 'acceptee' ? 'Tu as reçu' : 'Tu aurais reçu', cartesDe(e.je_recois))}${rangee(attente ? 'Tu donnes' : e.statut === 'acceptee' ? 'Tu as donné' : 'Tu aurais donné', cartesDe(e.je_donne))}
+${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
+  }
+  function dessineEchanges() {
+    const aMoi = echanges.filter(e => e.a_moi), envoyes = echanges.filter(e => e.statut === 'attente' && !e.a_moi);
+    const finis = echanges.filter(e => e.statut !== 'attente').slice(0, 10);
+    $('ech-b').hidden = !echanges.length;
+    const bloc = (t, l) => l.length ? `<p class="ech-st">${t}</p>${l.map(ligneEchange).join('')}` : '';
+    $('ech-liste').innerHTML = bloc('À toi de répondre', aMoi) + bloc('Tes propositions', envoyes) + bloc('Terminés', finis);
+    // Un échange fait pendant mon absence : les cartes reçues arrivent avec l'animation d'ouverture.
+    const recu = echanges.find(e => e.statut === 'acceptee' && !e.vu && e.je_recois.length);
+    const vus = echanges.filter(e => !e.vu && e !== recu && !(recu && e.id === recu.id)).map(e => e.id);
+    if (recu && page === 'amis' && recevoir(cartesDe(recu.je_recois), recu.pseudo)) vus.push(recu.id);
+    if (vus.length) SERVEUR.vuEchanges(vus).then(() => { vus.forEach(id => { const e = echanges.find(x => x.id === id); if (e) e.vu = true; }); majPastilleAmis(); }).catch(() => {});
+  }
+  $('ech-liste') && $('ech-liste').addEventListener('click', async ev => {
+    const m = ev.target.closest('.ech-mini');
+    if (m) { const l = [...m.parentElement.querySelectorAll('.ech-mini')].map(b => carteDe(b.dataset.id)).filter(Boolean); return voirCartes(l, l.findIndex(c => c.id === m.dataset.id)); }
+    const b = ev.target.closest('.ami-act'); if (!b) return;
+    const e = echanges.find(x => String(x.id) === b.closest('.ech').dataset.e); if (!e) return;
+    const act = b.dataset.act;
+    if (act === 'modifier') return composer({ami: e.ami, pseudo: e.pseudo, id: e.id, version: e.version, donne: e.je_donne, demande: e.je_recois});
+    const faire = async () => {
+      b.disabled = true; $('ami-err').textContent = '';
+      try {
+        if (act === 'annuler') await SERVEUR.annulerEchange(e.id);
+        if (act === 'refuser') await SERVEUR.repondreEchange(e.id, e.version, false);
+        if (act === 'accepter') {
+          await pretPourEchange();
+          const st = await SERVEUR.repondreEchange(e.id, e.version, true);
+          if (st === 'acceptee') {
+            // Comme le serveur : je perds ce que je donne, je gagne ce que je reçois.
+            e.je_donne.forEach(id => { COLL.delete(id); favs.delete(id); }); e.je_recois.forEach(id => COLL.add(id));
+            saveColl(); saveFavs(); majGal(); majBrands(); majCats(); render();
+            recevoir(cartesDe(e.je_recois), e.pseudo);
+            synchroniser();
+          } else if (st === 'impossible') annoncer('Échange impossible : une des cartes n\'est plus disponible (déjà échangée, ou obtenue entre-temps). Tu peux faire une nouvelle proposition.');
+        }
+      } catch (err) { $('ami-err').textContent = err.message; }
+      await dessineAmis();
+    };
+    if (act === 'accepter') {
+      const r = cartesDe(e.je_recois).length, d = cartesDe(e.je_donne).length;
+      confirmer(`Tu reçois <b>${r} carte${r > 1 ? 's' : ''}</b> et tu donnes <b>${d} carte${d > 1 ? 's' : ''}</b> à <b>${esc(e.pseudo)}</b>. ${d ? 'Les cartes données quittent ta collection.' : ''}`, faire, 'Accepter l\'échange', 'Accepter');
+    } else faire();
+  });
+
+  // La page « Proposer un échange » : je choisis ce que je demande (ses cartes qui me manquent) et ce que
+  // je donne (mes cartes qui lui manquent). Les cartes secrètes n'y sont pas.
+  let ECH = null;
+  async function composer({ami, pseudo, id = null, version = null, donne = [], demande = [], cartes = null, retour = 'amis'}) {
+    $('ami-err').textContent = '';
+    if (!cartes) {
+      try { cartes = new Set(await SERVEUR.collectionAmi(ami)); } catch (e) { $('ami-err').textContent = e.message; return; }
+    }
+    ECH = {ami, pseudo, id, version, cartes, donne: new Set(donne), demande: new Set(demande), onglet: id ? 'donne' : 'demande',
+      cle: crypto.randomUUID ? crypto.randomUUID() : TIRAGE.nouveauDe().toString(16).padStart(8, '0') + '-0000-4000-8000-' + Date.now().toString(16).padStart(12, '0').slice(-12),
+      retour};
+    $('ech-t').textContent = (id ? 'Modifier · ' : 'Échange · ') + pseudo;
+    $('ech-envoyer').textContent = id ? 'Renvoyer ma version' : 'Envoyer la proposition';
+    $('ech-q').value = ''; $('ech-err').textContent = '';
+    aller('echange'); dessineComposer();
+  }
+  const echanger = c => c.validee && c.rar !== 'secret';
+  const demandables = () => CARS.filter(c => echanger(c) && ECH.cartes.has(c.id) && !COLL.has(c.id));
+  const donnables = () => CARS.filter(c => echanger(c) && COLL.has(c.id) && !ECH.cartes.has(c.id));
+  const parMarque = (a, b) => a.marque.localeCompare(b.marque, 'fr') || ordreSerie(a) - ordreSerie(b);
+  function dessineComposer() {
+    if (!ECH) return;
+    const dem = cartesDe([...ECH.demande]), don = cartesDe([...ECH.donne]);
+    $('ech-nd').textContent = `(${dem.length} / ${ECH_MAX})`; $('ech-ng').textContent = `(${don.length} / ${ECH_MAX})`;
+    $('ech-dem').innerHTML = dem.length ? dem.map(c => miniCarte(c, 'retirer')).join('') : '<span class="ech-rien">Rien pour l\'instant</span>';
+    $('ech-don').innerHTML = don.length ? don.map(c => miniCarte(c, 'retirer')).join('') : '<span class="ech-rien">Rien pour l\'instant</span>';
+    $('ech-envoyer').disabled = !dem.length && !don.length;
+    const lD = demandables(), lG = donnables();
+    $('ech-o-dem').textContent = `Ses cartes qui me manquent (${lD.length})`; $('ech-o-don').textContent = `Mes cartes qui lui manquent (${lG.length})`;
+    $('ech-o-dem').setAttribute('aria-selected', ECH.onglet === 'demande'); $('ech-o-don').setAttribute('aria-selected', ECH.onglet === 'donne');
+    const q = $('ech-q').value.trim().toLowerCase();
+    const sel = ECH.onglet === 'demande' ? ECH.demande : ECH.donne;
+    const l = (ECH.onglet === 'demande' ? lD : lG).filter(c => !q || (c.marque + ' ' + c.nom).toLowerCase().includes(q)).sort(parMarque);
+    $('ech-aide').textContent = (ECH.onglet === 'demande' ? lD : lG).length
+      ? (ECH.onglet === 'demande' ? 'Touche les cartes que tu veux demander.' : 'Touche les cartes que tu veux donner.')
+      : (ECH.onglet === 'demande' ? `${ECH.pseudo} n'a aucune carte qui te manque.` : `Tu n'as aucune carte qui manque à ${ECH.pseudo}.`);
+    $('ech-g').innerHTML = l.map(c => `<div class="ech-t${sel.has(c.id) ? ' on' : ''}" data-id="${esc(c.id)}" style="--r:${RAR[c.rar].chip}"><button class="ech-tc" type="button" aria-pressed="${sel.has(c.id)}"><span class="ech-ph">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy">` : ''}</span><span class="ech-mq">${esc(c.marque)}</span><span class="ech-nm">${esc(c.nom)}</span><b class="ech-ok" aria-hidden="true">✓</b></button><button class="ech-loupe" type="button" aria-label="Voir la carte">${'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'}</button></div>`).join('');
+  }
+  if (COMPTES) {
+    $('ami-echange').addEventListener('click', () => { if (AMI) composer({ami: AMI.id, pseudo: AMI.pseudo, cartes: AMI.cartes, retour: AMI.id}); });
+    $('ech-retour').addEventListener('click', () => { const r = ECH && ECH.retour; ECH = null; if (r && r !== 'amis') voirAmi(r); else aller('amis'); });
+    document.querySelector('.ech-onglets').addEventListener('click', e => { const b = e.target.closest('button'); if (b && ECH) { ECH.onglet = b.dataset.o; dessineComposer(); } });
+    $('ech-q').addEventListener('input', dessineComposer);
+    $('ech-g').addEventListener('click', e => {
+      const t = e.target.closest('.ech-t'); if (!t || !ECH) return;
+      const l = [...$('ech-g').querySelectorAll('.ech-t')].map(x => carteDe(x.dataset.id));
+      if (e.target.closest('.ech-loupe')) return voirCartes(l, l.findIndex(c => c.id === t.dataset.id));
+      const sel = ECH.onglet === 'demande' ? ECH.demande : ECH.donne, id = t.dataset.id;
+      $('ech-err').textContent = '';
+      if (sel.has(id)) sel.delete(id);
+      else if (sel.size >= ECH_MAX) { $('ech-err').textContent = `${ECH_MAX} cartes au plus de chaque côté.`; return; }
+      else sel.add(id);
+      dessineComposer();
+    });
+    document.querySelector('.ech-resume').addEventListener('click', e => {
+      const m = e.target.closest('.ech-mini'); if (!m || !ECH) return;
+      ECH.demande.delete(m.dataset.id); ECH.donne.delete(m.dataset.id); dessineComposer();
+    });
+    $('ech-envoyer').addEventListener('click', async () => {
+      if (!ECH) return;
+      const {ami, pseudo, id, version, cle} = ECH, donne = [...ECH.donne], demande = [...ECH.demande];
+      $('ech-envoyer').disabled = true; $('ech-err').textContent = '';
+      try {
+        await pretPourEchange();
+        if (id) await SERVEUR.modifierEchange(id, version, donne, demande);
+        else await SERVEUR.proposerEchange(cle, ami, donne, demande);
+        // Comme le serveur : les cartes que je demande ne peuvent plus sortir de mes paquets.
+        ecrire('bolidex-exclues', [...new Set([...lire('bolidex-exclues', []), ...demande])]);
+        ECH = null; aller('amis');
+        annoncer(`Proposition envoyée à ${pseudo}. Tu verras sa réponse ici, dans l'onglet Amis.`);
+      } catch (err) { $('ech-err').textContent = err.message; $('ech-envoyer').disabled = false; }
+    });
+  }
   // Oublie le compte sur cet appareil : la collection appartient au compte, elle quitte le téléphone.
   const oublier = () => {
-    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-serveur-cartes', 'bolidex-des', 'bolidex-rendus', 'bolidex-choix']
+    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-serveur-cartes', 'bolidex-des', 'bolidex-rendus', 'bolidex-choix', 'bolidex-exclues']
       .forEach(k => ecrire(k, k === 'bolidex-sync' ? 0 : null));
     ecrire('bolidex-reinit-attente', false); ecrire('bolidex-reinit-avant', 0); viderTelephone(); majCompte();
   };
