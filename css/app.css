@@ -595,3 +595,6 @@ body.vue-ami .ami-bandeau{display:block}
 body.vue-ami header{display:none}
 .ami-bandeau .ami-barre{margin:0}
 #turn[hidden]{display:none}
+/* Glisser pour changer de carte : sur écran tactile, les flèches deviennent inutiles (Isaac, Claude IA) */
+.stage{touch-action:pan-y}
+@media (pointer:coarse){#prev,#next{display:none}}

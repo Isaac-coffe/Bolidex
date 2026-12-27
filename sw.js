@@ -1,6 +1,6 @@
 // À augmenter à chaque changement des fonds, des icônes ou de l'interface,
 // pour que les téléphones téléchargent la nouvelle version.
-const VERSION = 99;
+const VERSION = 100;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 // Les photos des cartes ont leur propre cache, gardé d'une version à l'autre : sinon chaque mise à jour
 // les effaçait, et il fallait tout retélécharger (et hors ligne, plus aucune photo). (Claude, IA, 27/12/2026)

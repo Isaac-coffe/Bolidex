@@ -139,7 +139,7 @@ const STATS = [
  {k:'couple', lb:'Couple', u:'Nm', best:'max', pct:v => v / 1400},
  {k:'vmax', lb:'Vmax', u:'km/h', best:'max', pct:v => v / 400},
  {k:'acc', lb:'0-100', u:'s', best:'min', pct:v => Math.log(15 / v) / Math.log(10)}, // échelle logarithmique : 1,5 s pleine, 15 s vide ; 1,5 s et 2,5 s bien distinctes, les voitures lentes restent basses (Isaac, Claude IA)
- {k:'poids', lb:'Poids', u:'kg', best:'min', pct:v => (2500 - v) / 2000}
+ {k:'poids', lb:'Poids', u:'kg', best:'min', pct:v => (v - 500) / 2000} // jauge pleine = voiture lourde (2,5 t), vide = légère (500 kg) ; seule la jauge du 0-100 est inversée (Isaac, Claude IA)
 ];
 const bestOf = (c, s) => (c[s.k] || []).length ? (s.best === 'max' ? Math.max(...c[s.k]) : Math.min(...c[s.k])) : null;
 const A = 122.5, C = 163.4;
@@ -171,8 +171,10 @@ function dials(c) {
     if (!arr.length) return dial(null, s.u, s.lb, 0, r.stroke, '');
     const lo = Math.min(...arr), hi = Math.max(...arr);
     if (arr.length > 1 && hi > lo) {
-      const modeste = s.best === 'max' ? lo : hi, fort = s.best === 'max' ? hi : lo;
-      return dial(`${fr(lo)}–${fr(hi)}`, s.u, s.lb, s.pct(modeste), r.stroke, 'selon version', s.pct(fort));
+      // Trait plein jusqu'à la jauge la plus courte, trait clair jusqu'à la plus longue, quel que soit le sens
+      // de la jauge (le 0-100 est inversé, le poids non). (Claude, IA)
+      const pa = s.pct(lo), pb = s.pct(hi);
+      return dial(`${fr(lo)}–${fr(hi)}`, s.u, s.lb, Math.min(pa, pb), r.stroke, 'selon version', Math.max(pa, pb));
     }
     return dial(fr(lo), s.u, s.lb, s.pct(lo), r.stroke, '');
   });
@@ -352,7 +354,38 @@ function show(i) {
 const hide = () => { $('ov').hidden = true; cur = -1; };
 $('grid').addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) show(list.findIndex(c => c.id === t.dataset.id)); });
 const retourner = () => { if (!$('flipin').classList.contains('sans-dos')) $('flipin').classList.toggle('back'); };
-$('flipin').addEventListener('click', e => { if (!e.target.closest('a')) retourner(); });
+// Glisser la carte vers la gauche ou la droite pour passer à la suivante ou à la précédente (idée d'Isaac).
+// La carte suit le doigt ; un simple toucher la retourne toujours. (Claude, IA, 27/12/2026)
+let glisse = null, vientDeGlisser = false;
+$('stage').addEventListener('pointerdown', e => {
+  if (e.pointerType === 'mouse' || list.length < 2) return;
+  glisse = {x: e.clientX, y: e.clientY, dx: 0, horiz: null};
+});
+$('stage').addEventListener('pointermove', e => {
+  if (!glisse) return;
+  glisse.dx = e.clientX - glisse.x;
+  const dy = e.clientY - glisse.y;
+  if (glisse.horiz === null && Math.hypot(glisse.dx, dy) > 10) glisse.horiz = Math.abs(glisse.dx) > Math.abs(dy);
+  if (glisse.horiz) { $('stage').style.transition = 'none'; $('stage').style.transform = `translateX(${glisse.dx}px) rotate(${glisse.dx / 40}deg)`; }
+});
+const finGlisse = () => {
+  if (!glisse) return;
+  const {dx, horiz} = glisse; glisse = null;
+  const st = $('stage');
+  if (!horiz) { st.style.transform = ''; return; }
+  vientDeGlisser = true; setTimeout(() => { vientDeGlisser = false; }, 350);
+  if (Math.abs(dx) < 60) { st.style.transition = 'transform .2s'; st.style.transform = ''; return; }
+  const sens = dx < 0 ? 1 : -1; // vers la gauche : carte suivante
+  st.style.transition = 'transform .18s ease-in'; st.style.transform = `translateX(${-sens * innerWidth}px) rotate(${-sens * 12}deg)`;
+  setTimeout(() => {
+    show(cur + sens);
+    st.style.transition = 'none'; st.style.transform = `translateX(${sens * innerWidth * 0.6}px)`;
+    requestAnimationFrame(() => requestAnimationFrame(() => { st.style.transition = 'transform .22s ease-out'; st.style.transform = ''; }));
+  }, 180);
+};
+$('stage').addEventListener('pointerup', finGlisse);
+$('stage').addEventListener('pointercancel', finGlisse);
+$('flipin').addEventListener('click', e => { if (!e.target.closest('a') && !vientDeGlisser) retourner(); });
 $('turn').addEventListener('click', retourner);
 $('prev').addEventListener('click', () => show(cur - 1));
 $('next').addEventListener('click', () => show(cur + 1));
