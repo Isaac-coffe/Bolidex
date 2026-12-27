@@ -277,12 +277,20 @@ body.fige{overflow:hidden}
 .zoom-c{position:fixed;transform-origin:top left;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
 .zoom .flip{width:360px;height:560px;transform-origin:top left;perspective:1400px}
 /* Paramètres */
-.reglage{background:#12141b;border:1px solid #2a2f3a;border-radius:14px;padding:16px}
+.reglage{background:rgba(22,24,32,.55);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:16px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+/* Blocs des Paramètres espacés et légèrement transparents (Isaac, Claude IA, 27/12/2026) */
+.page>.reglage+.reglage{margin-top:12px}
+.reglage .sep{border:0;border-top:1px solid rgba(255,255,255,.08);margin:16px 0 14px}
+/* Action grave + son verrou sur la même ligne, pour gagner de la hauteur */
+.action-l{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.reglage h4{margin:0 0 4px;font:700 15px Inter,sans-serif;color:#eef0f4}
+.verrou-b span{font:600 14px Inter,sans-serif;color:#a3abb9;margin-right:2px}
+.verrou-b input:checked+i{background:#3a1410;border-color:#a33a2a}
+.verrou-b input:checked+i::after{background:#ff8a73}
+.bascule.verrou-b:has(input:checked) b:last-of-type{color:#ff8a73}
 .reglage h3{margin:0 0 6px;font:700 17px Inter,sans-serif;color:#eef0f4}
 .reglage p{margin:0 0 14px;color:#a3abb9;font-size:14px;line-height:1.45}
 .reglage p b{color:#ff8a73}
-.verrou{display:flex;align-items:center;gap:8px;color:#c3c7d2;font-size:14px;margin-bottom:14px}
-.verrou input{width:20px;height:20px;accent-color:#e8c66a}
 .danger{padding:10px 18px;border:1px solid #a33a2a;border-radius:10px;background:#3a1410;color:#ffb3a5;font:700 14px Inter,sans-serif;cursor:pointer}
 .danger:disabled{opacity:.35;cursor:not-allowed}
 .modale{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;padding:20px}
