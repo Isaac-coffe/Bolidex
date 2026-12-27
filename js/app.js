@@ -90,7 +90,17 @@ const lire = (k, d) => { try { const v = JSON.parse(localStorage.getItem(cle(k))
 const ecrire = (k, v) => { try { localStorage.setItem(cle(k), JSON.stringify(v)); } catch (e) {} };
 const COLL = new Set(lire('bolidex-collection', []));
 let GAL = [], N = 0;
-const majGal = () => { GAL = CARS.filter(c => c.validee && (ADMIN || COLL.has(c.id))); N = GAL.length; };
+// Collection d'un ami (onglet Amis) : la page Bolidex montre alors ses cartes, avec les mêmes filtres et tris
+// que pour la sienne, et « Seulement celles qui me manquent ». Ses cartes secrètes ne se voient que si on en a
+// trouvé une soi-même (décision d'Isaac). (Claude, IA, 27/12/2026)
+let AMI = null; // {id, pseudo, cartes: Set, manque: bool}
+const majGal = () => {
+  if (AMI) {
+    const secretOk = CARS.some(c => c.rar === 'secret' && COLL.has(c.id));
+    GAL = CARS.filter(c => c.validee && AMI.cartes.has(c.id) && (c.rar !== 'secret' || secretOk) && (!AMI.manque || !COLL.has(c.id)));
+  } else GAL = CARS.filter(c => c.validee && (ADMIN || COLL.has(c.id)));
+  N = GAL.length;
+};
 majGal();
 if (ADMIN) {
   document.title = 'Bolidex · Admin';
@@ -214,7 +224,8 @@ function lienWiki(c) {
 }
 function tile(c) {
   const r = RAR[c.rar], pw = bestOf(c, STATS[0]);
-  return `<button class="tile" data-id="${c.id}" style="background:${r.frame}" aria-label="${esc(c.nom)}"><div class="tile-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">
+  const marque = AMI ? (COLL.has(c.id) ? '<span class="ami-marque a">Je l\'ai aussi</span>' : '<span class="ami-marque m">Il me manque</span>') : '';
+  return `<button class="tile" data-id="${c.id}" style="background:${r.frame}" aria-label="${esc(c.nom)}"><div class="tile-in">${marque}<img class="bg" src="fonds/${c.fond}.jpg" alt="">
 <div class="t-top"><span class="badge" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
 <div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async" data-sil="${esc(c.sil || '')}">` : sil(c.sil)}</div></div>
 <div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}<span class="t-mq">${esc(c.marque)}</span></div>
@@ -294,9 +305,10 @@ function render() {
   $('dir').innerHTML = dirAsc ? '<b>↑</b>Croissant' : '<b>↓</b>Décroissant';
   $('grid').innerHTML = list.map(tile).join('');
   $('empty').hidden = list.length > 0;
-  if (!ADMIN && !N) $('empty').innerHTML = 'Ton Bolidex est vide pour l\'instant.<br><button class="go-paquets" type="button">Ouvrir mon premier paquet</button>';
+  if (AMI && !N) $('empty').textContent = AMI.manque ? 'Aucune carte de ton ami ne te manque.' : 'Ton ami n\'a pas encore de carte.';
+  else if (!ADMIN && !N) $('empty').innerHTML = 'Ton Bolidex est vide pour l\'instant.<br><button class="go-paquets" type="button">Ouvrir mon premier paquet</button>';
   else $('empty').textContent = 'Aucune carte ne correspond à ces filtres.';
-  $('count').innerHTML = `${ADMIN ? 'Cartes validées' : 'Collection'} <b>${list.length}</b> / ${N}`;
+  $('count').innerHTML = `${ADMIN ? 'Cartes validées' : AMI ? 'Cartes de ' + esc(AMI.pseudo) : 'Collection'} <b>${list.length}</b> / ${N}`;
   $('hud').innerHTML = `<span><b>${N}</b>cartes</span><span><b>${GAL.filter(c => c.rar === 'leg').length}</b>légendaires</span><span><b>${BRANDS.length}</b>marques</span><span><b>${favs.size}</b>favoris</span>`;
   $('mq-cur').textContent = brand || 'Toutes';
   if (ADMIN) { const l = brand && GAL.find(c => c.marque === brand); $('adm-verif').href = './?admin&verif' + (l ? '=' + (l.liste || 'porsche') : ''); }
@@ -500,9 +512,6 @@ if (!ADMIN) {
 <div class="reglage"><h3>Mes amis <span class="ami-n" id="ami-n"></span></h3><div class="ami-l" id="ami-liste"></div></div>
 <div class="reglage" id="ami-env-b" hidden><h3>Demandes envoyées</h3><div class="ami-l" id="ami-env"></div></div>
 <p class="ami-err" id="ami-err" role="alert"></p></section>
-<section class="page" id="p-ami" hidden><button class="retour" id="ami-retour" type="button">← Amis</button><h2 class="pg-t" id="ami-t"></h2>
-<div class="ami-barre"><p class="ami-c" id="ami-c"></p><div class="bascule-l"><span>Seulement celles qui me manquent</span><label class="bascule"><input type="checkbox" id="ami-manque" role="switch" aria-label="Seulement les cartes qui me manquent"><i></i></label></div></div>
-<div class="grid" id="ami-grid"></div></section>
 <nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="amis" id="nav-amis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.8" cy="9.6" r="2.7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.6 14.6c2.6-.3 4.8 1.2 5.4 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Amis</span><i class="pastille" id="pastille-amis" hidden></i></button>
@@ -534,7 +543,9 @@ if (!ADMIN) {
     document.body.dataset.page = p;
     majStock(); $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
     $('p-paquets').hidden = p !== 'paquets'; $('p-param').hidden = p !== 'param'; $('p-catalogue').hidden = p !== 'catalogue';
-    $('p-amis').hidden = p !== 'amis'; $('p-ami').hidden = p !== 'ami';
+    $('p-amis').hidden = p !== 'amis';
+    document.body.classList.toggle('vue-ami', p === 'ami');
+    if (AMI && p !== 'ami') { AMI = null; majGal(); majBrands(); majCats(); brand = ''; render(); }
     if (p === 'amis') dessineAmis();
     if (p === 'catalogue') dessineCatalogue();
     clearInterval(tick);
@@ -980,32 +991,28 @@ if (!ADMIN) {
         : '<p class="ami-vide">Aucun joueur ne porte ce pseudo.</p>';
     } catch (e) { $('ami-err').textContent = e.message; }
   }
-  let amiVu = null;
   async function voirAmi(id) {
     const a = amis.find(x => x.id === id); if (!a) return;
-    amiVu = {id, pseudo: a.pseudo, cartes: null};
-    $('ami-t').textContent = a.pseudo; $('ami-grid').innerHTML = ''; $('ami-c').textContent = 'Chargement…';
-    aller('ami');
-    try { amiVu.cartes = new Set(await SERVEUR.collectionAmi(id)); dessineAmi(); }
-    catch (e) { $('ami-c').textContent = e.message; }
+    $('ami-err').textContent = '';
+    try {
+      AMI = {id, pseudo: a.pseudo, cartes: new Set(await SERVEUR.collectionAmi(id)), manque: false};
+    } catch (e) { $('ami-err').textContent = e.message; return; }
+    $('ami-manque').checked = false; brand = '';
+    majGal(); majBrands(); majCats(); majAmiBandeau(); aller('ami'); render();
   }
-  function dessineAmi() {
-    if (!amiVu || !amiVu.cartes) return;
-    const secretOk = [...COLL].some(id => (CARS.find(c => c.id === id) || {}).rar === 'secret');
-    let l = CARS.filter(c => amiVu.cartes.has(c.id) && (c.rar !== 'secret' || secretOk));
-    const manque = l.filter(c => !COLL.has(c.id)).length;
-    if ($('ami-manque').checked) l = l.filter(c => !COLL.has(c.id));
-    l.sort((x, y) => RAR[y.rar].ord - RAR[x.rar].ord || x.nom.localeCompare(y.nom, 'fr'));
-    $('ami-c').innerHTML = `<b>${amiVu.cartes.size}</b> carte${amiVu.cartes.size > 1 ? 's' : ''} · <b>${manque}</b> qui te manque${manque > 1 ? 'nt' : ''}`;
-    $('ami-grid').innerHTML = l.map(c => tile(c).replace('<div class="tile-in">', `<div class="tile-in">${COLL.has(c.id)
-      ? '<span class="ami-marque a">Je l\'ai aussi</span>' : '<span class="ami-marque m">Il me manque</span>'}`)).join('')
-      || '<p class="ami-vide">Aucune carte à montrer.</p>';
+  function majAmiBandeau() {
+    if (!AMI) return;
+    const secretOk = CARS.some(c => c.rar === 'secret' && COLL.has(c.id));
+    const siennes = CARS.filter(c => c.validee && AMI.cartes.has(c.id) && (c.rar !== 'secret' || secretOk));
+    const manque = siennes.filter(c => !COLL.has(c.id)).length;
+    $('ami-t').textContent = AMI.pseudo;
+    $('ami-c').innerHTML = `<b>${siennes.length}</b> carte${siennes.length > 1 ? 's' : ''} · <b>${manque}</b> qui me manque${manque > 1 ? 'nt' : ''}`;
   }
   if (COMPTES) {
     $('nav-amis').hidden = false; document.querySelector('.nav-bas').classList.add('quatre');
     $('ami-f').addEventListener('submit', e => { e.preventDefault(); cherche(); });
     $('ami-retour').addEventListener('click', () => aller('amis'));
-    $('ami-manque').addEventListener('change', dessineAmi);
+    $('ami-manque').addEventListener('change', e => { if (!AMI) return; AMI.manque = e.target.checked; majGal(); majBrands(); majCats(); render(); });
     $('p-amis').addEventListener('click', async e => {
       const b = e.target.closest('.ami-act'); if (!b) return;
       const id = b.closest('.ami').dataset.id, act = b.dataset.act;
