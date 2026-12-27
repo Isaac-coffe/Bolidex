@@ -1,0 +1,104 @@
+// Test de la fonction « des » avec un faux Supabase : un joueur honnête, puis des tricheurs. (Claude, IA)
+// Lancer : deno run -A --import-map=tests/des/import_map.json tests/des/des.test.ts
+// deno-lint-ignore-file no-explicit-any
+import {BASE} from './faux_supabase.ts';
+const cat = JSON.parse(Deno.readTextFileSync(new URL('../../data/cartes.json', import.meta.url)));
+Deno.env.set('SUPABASE_URL', 'x'); Deno.env.set('SUPABASE_SERVICE_ROLE_KEY', 'x');
+let gestion: any;
+(Deno as any).serve = (f: any) => { gestion = f; };
+const vraiFetch = globalThis.fetch;
+globalThis.fetch = (async (u: string) => u.includes('cartes.json') ? new Response(JSON.stringify(cat)) : vraiFetch(u)) as any;
+await import('../../supabase/functions/des/index.ts');
+const T = (globalThis as any).TIRAGE;
+const EMP = await T.empreinte(cat);
+const jeton = (sub: string, sid: string) => 'x.' + btoa(JSON.stringify({sub, session_id: sid})) + '.y';
+const appel = async (sub: string, sid: string, corps: any) => {
+  const r = await gestion(new Request('http://x', {method: 'POST', headers: {Authorization: 'Bearer ' + jeton(sub, sid)}, body: JSON.stringify(corps)}));
+  return {statut: r.status, ...(await r.json())};
+};
+let ok = 0; const verif = (c: boolean, m: string) => { if (!c) throw new Error('ÉCHEC : ' + m); ok++; console.log('  ✓', m); };
+const jour = (t: number) => new Date(t).toISOString().slice(0, 10);
+
+// Un téléphone honnête qui ouvre ses paquets avec les dés reçus (comme le fera l'appli).
+function telephone(des: any[], coll: Set<string>, debut: number, combien: number, ecart = 21 * 60e3) {
+  const out: any[] = []; let t = debut, premierFait = '';
+  for (const d of des.slice(0, combien)) {
+    const premier = premierFait !== jour(t);
+    const o = T.offre(cat, coll, d.valeur, premier);
+    const choix = o.choix[o.choix.length - 1];
+    const cartes = T.paquet(cat, coll, d.valeur, choix).map((c: any) => c.id);
+    cartes.forEach((id: string) => coll.add(id));
+    if (o.type === 'marques' && choix.marque) premierFait = jour(t);
+    out.push({numero: d.numero, ouvert_le: t, premier, jour: jour(t), choix, cartes}); t += ecart;
+  }
+  return out;
+}
+
+const A = 'joueur-a', S1 = 'session-1', S2 = 'session-2';
+BASE.joueurs[A] = {pseudo: 'Testeur', session_active: S1, paquets_n: 3, paquets_prochain: null, paquets_maj: new Date().toISOString(), jour_choix: null};
+BASE.cartes[A] = new Set();
+
+console.log('1. Premier appel : 40 dés');
+let r = await appel(A, S1, {paquets: [], maintenant: Date.now()});
+verif(r.statut === 200 && r.des.length === 40, '40 dés reçus');
+
+console.log('2. Joueur honnête : 3 paquets tout de suite (réserve pleine), envoyés au retour du réseau');
+const coll = new Set<string>();
+let p = telephone(r.des, coll, Date.now(), 3, 1000);
+let r2 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now() + 5000});
+verif(r2.paquets.every((x: any) => x.statut === 'accepte'), '3 paquets acceptés : ' + r2.paquets.map((x: any) => x.statut).join(', '));
+verif(BASE.cartes[A].size === coll.size, 'cartes enregistrées sur le compte (' + coll.size + ')');
+verif(r2.des.length === 40, 'de nouveau 40 dés d\'avance');
+
+console.log('3. Tricheur : un 4e paquet tout de suite (réserve vide)');
+p = telephone(r2.des, new Set(coll), Date.now() + 6000, 1);
+let r3 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now() + 7000});
+verif(r3.paquets[0].statut === 'refuse' && r3.paquets[0].motif === 'trop_tot', 'refusé : trop tôt');
+
+console.log('4. Tricheur : cartes inventées');
+const d4 = r3.des[0];
+const triche = telephone([d4], new Set(coll), Date.now(), 1)[0];
+triche.premier = false; triche.choix = {marque: '', theme: ''};
+triche.cartes = cat.filter((c: any) => c.rar === 'leg' && c.validee).slice(0, 5).map((c: any) => c.id);
+BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; // réserve pleine pour ce test
+let r4 = await appel(A, S1, {paquets: [triche], empreinte: EMP, maintenant: Date.now()});
+verif(r4.paquets[0].motif === 'cartes', 'refusé : ' + r4.paquets[0].motif);
+
+console.log('5. Tricheur : un choix qui n\'était pas proposé');
+const d5 = r4.des[0];
+const t5 = telephone([d5], new Set(coll), Date.now(), 1)[0];
+t5.choix = {marque: '', theme: 'legende'}; t5.premier = false;
+t5.cartes = T.paquet(cat, coll, d5.valeur, t5.choix).map((c: any) => c.id);
+const offre5 = T.offre(cat, coll, d5.valeur, false);
+let r5 = await appel(A, S1, {paquets: [t5], empreinte: EMP, maintenant: Date.now()});
+verif(offre5.type === 'special' ? true : r5.paquets[0].motif === 'choix', 'refusé : choix non proposé (' + (r5.paquets[0].motif || r5.paquets[0].statut) + ')');
+
+console.log('6. Tricheur : réutiliser un dé déjà rendu');
+let r6 = await appel(A, S1, {paquets: [p[0]], empreinte: EMP, maintenant: Date.now()});
+verif(r6.paquets.length === 0, 'dé déjà rendu : ignoré');
+
+console.log('7. Tricheur : avancer l\'horloge pour ouvrir 10 paquets d\'un coup');
+BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; BASE.joueurs[A].paquets_maj = new Date().toISOString();
+const avant = BASE.cartes[A].size;
+p = telephone(r6.des, new Set(BASE.cartes[A]), Date.now() + 1000, 10, 21 * 60e3); // le téléphone prétend 3 h 30 plus tard
+let r7 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now() + 10 * 21 * 60e3}); // et ment aussi sur « maintenant »
+const acc7 = r7.paquets.filter((x: any) => x.statut === 'accepte').length;
+verif(acc7 <= 3, `seulement ${acc7} paquets acceptés sur 10 (la réserve de 3), les autres refusés : ` + [...new Set(r7.paquets.filter((x: any) => x.statut === 'refuse').map((x: any) => x.motif))].join(', '));
+
+console.log('8. Autre appareil (session non active)');
+let r8 = await appel(A, S2, {paquets: [], maintenant: Date.now()});
+verif(r8.statut === 409 && r8.message === 'autre_appareil', 'refusé : autre_appareil');
+
+console.log('9. Catalogue inconnu');
+let r9 = await appel(A, S1, {paquets: [{numero: r7.des[0].numero, ouvert_le: Date.now(), cartes: []}], empreinte: 'inconnue', maintenant: Date.now()});
+verif(r9.statut === 409 && r9.message === 'catalogue_inconnu', 'mis de côté : catalogue_inconnu (le téléphone réessaiera)');
+
+console.log('10. Joueur honnête hors ligne une journée : 40 paquets, un toutes les 21 minutes');
+const des10 = (await appel(A, S1, {paquets: [], maintenant: Date.now()})).des;
+// Les dés ont été reçus il y a 15 heures, puis plus de réseau.
+BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; BASE.joueurs[A].paquets_maj = new Date(Date.now() - 15 * 3600e3).toISOString(); BASE.joueurs[A].jour_choix = null;
+p = telephone(des10, new Set(BASE.cartes[A]), Date.now() - 14 * 3600e3, 40, 21 * 60e3);
+let r10 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now()});
+const acc10 = r10.paquets.filter((x: any) => x.statut === 'accepte').length;
+verif(acc10 === 40, `${acc10} paquets sur 40 acceptés` + (acc10 < 40 ? ' : ' + JSON.stringify(r10.paquets.find((x: any) => x.statut !== 'accepte')) : ''));
+console.log(`\n${ok} vérifications réussies.`);

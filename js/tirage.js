@@ -148,7 +148,22 @@
     return t[0];
   };
 
-  const TIRAGE = {REGLES, FILTRES, nbCartes, hasard, reserve, offre, paquet, nouveauDe};
+  // Le catalogue réduit aux seuls champs dont le tirage a besoin, dans l'ordre du fichier (l'ordre compte).
+  // Le serveur garde chaque version vue, pour refaire un tirage fait avec un catalogue un peu ancien.
+  const CHAMPS = ['id', 'validee', 'rar', 'marque', 'course', 'cat', 'etiq', 'energie', 'carro', 'debut', 'pays'];
+  const alleger = cartes => cartes.map(c => {
+    const o = {};
+    CHAMPS.forEach(k => { if (c[k] !== undefined && c[k] !== '' && c[k] !== null && c[k] !== false) o[k] = c[k]; });
+    return o;
+  });
+  // Empreinte (SHA-256) du catalogue allégé : deux catalogues qui donnent les mêmes tirages ont la même empreinte.
+  async function empreinte(cartes) {
+    const texte = JSON.stringify(alleger(cartes).map(c => CHAMPS.map(k => c[k] === undefined ? null : c[k])));
+    const h = await (racine.crypto || globalThis.crypto).subtle.digest('SHA-256', new TextEncoder().encode(texte));
+    return Array.from(new Uint8Array(h), b => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  const TIRAGE = {REGLES, FILTRES, nbCartes, hasard, reserve, offre, paquet, nouveauDe, alleger, empreinte};
   if (typeof module === 'object' && module.exports) module.exports = TIRAGE;
   racine.TIRAGE = TIRAGE;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

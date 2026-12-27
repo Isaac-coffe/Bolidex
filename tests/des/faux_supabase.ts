@@ -1,0 +1,35 @@
+// Faux Supabase en mémoire pour tester la fonction « des » sans serveur. (Claude, IA)
+// deno-lint-ignore-file no-explicit-any
+export const BASE: any = {joueurs: {}, des: [], cartes: {}, catalogues: {}};
+export function createClient() {
+  return {
+    auth: {getUser: async (jeton: string) => {
+      try { const p = JSON.parse(atob(jeton.split('.')[1])); return {data: {user: {id: p.sub}}}; } catch { return {data: null}; }
+    }},
+    from: (_t: string) => ({select: () => ({eq: (_c: string, v: string) => ({maybeSingle: async () => ({data: BASE.catalogues[v] ? {cartes: BASE.catalogues[v]} : null})})})}),
+    rpc: async (nom: string, a: any) => {
+      if (nom === 'garder_catalogue') { BASE.catalogues[a.p_empreinte] ??= a.p_cartes; return {}; }
+      const j = BASE.joueurs[a.p_joueur];
+      if (nom === 'etat_des') {
+        if (!j) return {data: null, error: {message: 'x'}};
+        const mes = BASE.des.filter((d: any) => d.joueur === a.p_joueur);
+        return {data: {...j, cartes: [...(BASE.cartes[a.p_joueur] || [])],
+          des: mes.filter((d: any) => !d.statut).map((d: any) => ({numero: d.numero, valeur: d.valeur, session: d.session})),
+          dernier: Math.max(0, ...mes.map((d: any) => d.numero))}};
+      }
+      if (nom === 'enregistrer_des') {
+        if (j.session_active && j.session_active !== a.p_session) return {error: {message: 'autre_appareil'}};
+        for (const r of a.p_resultats) {
+          const d = BASE.des.find((d: any) => d.joueur === a.p_joueur && d.numero === r.numero && d.session === a.p_session && !d.statut);
+          if (!d) return {error: {message: 'de_deja_utilise'}};
+          Object.assign(d, {statut: r.statut, motif: r.motif});
+          if (r.statut === 'accepte') r.cartes.forEach((c: string) => BASE.cartes[a.p_joueur].add(c));
+        }
+        Object.assign(j, {paquets_n: a.p_reserve.n, paquets_prochain: a.p_reserve.prochain, paquets_maj: a.p_reserve.maj, jour_choix: a.p_reserve.jour_choix});
+        a.p_nouveaux.forEach((d: any) => BASE.des.push({...d, joueur: a.p_joueur, session: a.p_session}));
+        return {};
+      }
+      throw new Error('rpc inconnue ' + nom);
+    }
+  };
+}
