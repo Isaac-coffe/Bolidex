@@ -33,6 +33,15 @@ const SERVEUR = (() => {
     joueur_inconnu: 'Ce joueur n\'existe plus.',
     demande_introuvable: 'Cette demande n\'existe plus.',
     pas_ami: 'Vous n\'êtes plus amis.',
+    // Échanges (étape 4)
+    carte_indisponible: 'Une carte de l\'échange n\'est plus disponible : elle a déjà été échangée, ou obtenue entre-temps.',
+    carte_secrete: 'Les cartes secrètes ne s\'échangent pas.',
+    echange_vide: 'Choisis au moins une carte à donner ou à demander.',
+    trop_de_cartes: '15 cartes au plus de chaque côté.',
+    echange_invalide: 'Cette proposition n\'est pas valable.',
+    echange_introuvable: 'Cette proposition a changé entre-temps (modifiée, annulée ou expirée).',
+    trop_echanges: 'Tu as déjà 30 propositions en attente. Attends qu\'on te réponde.',
+    paquets_en_attente: 'Tes derniers paquets n\'ont pas encore été vérifiés par le serveur. Réessaie dans un instant.',
     reseau: 'Le serveur ne répond pas. Vérifie ta connexion internet et réessaie.',
     // (Sur un partage de connexion, certains réseaux perdent les réponses en HTTP/3 : vu chez Isaac le 27/12/2026,
     // réglé en coupant HTTP/3 dans Firefox. Le jeu n'y peut rien : c'est le navigateur qui choisit.)
@@ -127,6 +136,13 @@ const SERVEUR = (() => {
     retirerAmi: joueur => rpc('retirer_ami', {joueur}),
     mesAmis: () => rpc('mes_amis'),
     collectionAmi: async joueur => (await rpc('collection_ami', {joueur})) || [],
+    // Échanges (étape 4). « donne » : les cartes que je donne ; « demande » : celles que je demande.
+    proposerEchange: (cle, ami, donne, demande) => rpc('proposer_echange', {cle, ami, donne, demande}),
+    modifierEchange: (echange, version, donne, demande) => rpc('modifier_echange', {echange, version, donne, demande}),
+    repondreEchange: (echange, version, accepter) => rpc('repondre_echange', {echange, version, accepter}),
+    annulerEchange: echange => rpc('annuler_echange', {echange}),
+    async mesEchanges() { return (await rpc('mes_echanges')) || []; },
+    vuEchanges: ids => rpc('vu_echanges', {ids}),
     async mesCartes() { return (await rpc('mes_cartes')) || []; },
     // Dés tirés d'avance (étape 2) : on rend les paquets ouverts, le serveur les vérifie en refaisant le
     // tirage, et renvoie la collection du compte, la réserve et de quoi avoir 40 dés d'avance.
