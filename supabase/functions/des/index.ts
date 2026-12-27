@@ -127,7 +127,7 @@ Deno.serve(async (req) => {
           res.statut = 'accepte'; res.cartes = attendues;
           attendues.forEach((id: string) => possedees.add(id));
           reserve.n--; remplir(reserve, t);
-          if (o.type === 'marques' && premier && choix.marque) jourChoix = jour;
+          if (o.type === 'marques' && premier) jourChoix = jour; // comme l'appli : tout choix du paquet du jour compte
           tPrec = t;
         }
       }
@@ -149,6 +149,7 @@ Deno.serve(async (req) => {
     paquets: resultats.map(r => ({numero: r.numero, statut: r.statut, motif: r.motif || undefined, cartes: r.cartes})),
     des: [...[...libres.values()].map(d => ({numero: d.numero, valeur: d.valeur})), ...nouveaux],
     reserve: {n: reserveFinale.n, prochain: reserveFinale.prochain},
-    jour_choix: jourChoix
+    jour_choix: jourChoix,
+    cartes: [...possedees] // la collection du compte, qui fait foi
   });
 });

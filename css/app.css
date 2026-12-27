@@ -556,3 +556,7 @@ header h1 .wordmark{width:min(220px,57vw)}
 .fiche-in p{margin:0 0 12px;color:#a3abb9;font-size:14px;line-height:1.5}
 .fiche-in ul{margin:0 0 12px;padding-left:18px;color:#a3abb9;font-size:14px;line-height:1.5}
 .fiche-in li b{color:#eef0f4}
+/* Simple message (un seul bouton) : aux couleurs du jeu, pas en rouge comme une action dangereuse (Claude IA) */
+.modale.info .mod-in{border-color:rgba(232,198,106,.45)}
+.modale.info .mod-in h3{color:#e8c66a}
+.modale.info #mod-oui{padding:10px 18px;border:0;border-radius:10px;background:#e8c66a;color:#15171f;font:700 14px Inter,sans-serif;cursor:pointer}

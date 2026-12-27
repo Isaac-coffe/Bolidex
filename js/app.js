@@ -375,7 +375,13 @@ const SECRETES = (test = false) => CARS.filter(c => (c.validee || test) && c.rar
 const jour = () => new Date().toLocaleDateString('fr-CA');
 // Le dé du prochain paquet : tout le hasard du paquet vient de lui (js/tirage.js). Il reste le même tant
 // que le paquet n'est pas ouvert : fermer un choix sans choisir redonne exactement le même choix. (Claude, IA)
-const deCourant = () => { let d = lire('bolidex-de', null); if (d == null) { d = TIRAGE.nouveauDe(); ecrire('bolidex-de', d); } return d; };
+// Avec un compte (étape 2), les dés viennent du serveur, 40 d'avance ; sans compte et en mode test, le
+// téléphone lance le dé lui-même.
+const deCourant = () => {
+  if (COMPTES) { const d = lire('bolidex-des', [])[0]; return d ? d.valeur : null; }
+  let d = lire('bolidex-de', null); if (d == null) { d = TIRAGE.nouveauDe(); ecrire('bolidex-de', d); } return d;
+};
+let premierCourant = false; // le paquet en cours a-t-il été proposé comme premier paquet du jour ?
 const premierDuJour = () => { const ch = lire('bolidex-choix', null); return !(ch && ch.jour === jour() && ch.fait); };
 const choixFait = () => ecrire('bolidex-choix', {jour: jour(), fait: true});
 // Paquet spécial (idée d'Isaac) : environ 1 paquet sur 10, hors premier paquet du jour, on choisit entre
@@ -418,8 +424,14 @@ const THEMES = { // liste choisie par Isaac (décembre 2026)
 // Les filtres des catégories viennent de js/tirage.js, comme tout le hasard des paquets (Claude, IA).
 Object.keys(THEMES).forEach(k => { THEMES[k].t = TIRAGE.FILTRES[k]; });
 function nouveauPaquet(marque = '', theme = '') {
-  const out = TIRAGE.paquet(CARS, COLL, deCourant(), {marque, theme});
-  ecrire('bolidex-de', null); // dé utilisé
+  const de = deCourant(); if (de == null) return [];
+  const out = TIRAGE.paquet(CARS, COLL, de, {marque, theme});
+  if (COMPTES) {
+    // Le dé est utilisé : le paquet attend d'être rendu au serveur, qui le vérifiera (même hors ligne).
+    const des = lire('bolidex-des', []), d = des.shift(); ecrire('bolidex-des', des);
+    ecrire('bolidex-rendus', [...lire('bolidex-rendus', []), {numero: d.numero, ouvert_le: Date.now(), premier: premierCourant,
+      jour: jour(), choix: {marque, theme}, cartes: out.map(c => c.id)}]);
+  } else ecrire('bolidex-de', null); // dé utilisé
   // Mode test seulement (hors serveur) : forcer une légendaire ou une carte secrète.
   if (TEST && lire('bolidex-test-leg', false) && out.length && !out.some(c => c.rar === 'leg')) {
     const l = TIRAGE.reserve(CARS, COLL, marque).filter(c => c.rar === 'leg' && !out.includes(c));
@@ -549,7 +561,14 @@ if (!ADMIN) {
   }
   function choisir() {
     majStock(); if (!stock.n) return;
-    let o = TIRAGE.offre(CARS, COLL, deCourant(), premierDuJour());
+    if (deCourant() == null) {
+      // Plus de dé d'avance : il faut du réseau pour en recevoir d'autres.
+      annoncer(lire('bolidex-sync', 0) ? 'Quel passionné ! Tu as ouvert tous tes paquets d\'avance. Connecte-toi à internet pour en recharger 40 de plus.'
+        : 'Connexion au serveur en cours pour préparer tes paquets… Réessaie dans un instant.');
+      synchroniser(); return;
+    }
+    premierCourant = premierDuJour();
+    let o = TIRAGE.offre(CARS, COLL, deCourant(), premierCourant);
     // Mode test : « Paquet légendaire » et « Paquet spécial » forcent le choix.
     const force = TEST && lire('bolidex-special', '');
     if (force) o = {type: 'special', choix: [{marque: '', theme: ''}, {marque: '', theme: force}]};
@@ -786,7 +805,13 @@ if (!ADMIN) {
   $('grille3').addEventListener('change', e => { ecrire('bolidex-grille3', e.target.checked); grille3(e.target.checked); });
   // Fenêtre de confirmation, partagée par « Réinitialiser » et « Supprimer mon compte ».
   let siOui = null;
-  const confirmer = (html, action) => { $('mod-p').innerHTML = html; siOui = action; $('modale').hidden = false; };
+  const confirmer = (html, action, titre = 'Attention', oui = 'Oui, je suis sûr') => {
+    $('mod-t').textContent = titre; $('mod-p').innerHTML = html; $('mod-oui').textContent = oui;
+    $('mod-oui').classList.toggle('danger', !!action); $('mod-non').hidden = !action; $('modale').classList.toggle('info', !action);
+    siOui = action; $('modale').hidden = false;
+  };
+  // Simple message, avec un seul bouton.
+  function annoncer(texte) { confirmer(esc(texte), null, 'Bolidex', 'D\'accord'); }
   $('mod-non').addEventListener('click', () => { $('modale').hidden = true; siOui = null; });
   $('mod-oui').addEventListener('click', () => { $('modale').hidden = true; const a = siOui; siOui = null; if (a) a(); });
   // Vide la collection du téléphone (le compte, s'il y en a un, est vidé à part).
@@ -800,36 +825,54 @@ if (!ADMIN) {
     () => {
       viderTelephone();
       // Avec un compte : la collection est vidée aussi sur le serveur, tout de suite ou au retour du réseau.
-      if (COMPTES) { ecrire('bolidex-reinit-attente', true); synchroniser(); }
+      // Les paquets ouverts avant la réinitialisation sont d'abord rendus au serveur, puis le compte est vidé.
+      if (COMPTES) { ecrire('bolidex-reinit-avant', lire('bolidex-rendus', []).length); ecrire('bolidex-reinit-attente', true); synchroniser(); }
       reverrouiller(); aller('paquets');
     }));
 
-  // ----- Compte joueur (étape 1 du plan « Amis et échanges ») -----
-  // Le téléphone garde sa collection pour jouer hors ligne ; il la recopie sur le serveur dès qu'il a du réseau.
-  // Pendant cette étape d'essai, le serveur ne peut pas vérifier les cartes : elles sont marquées « test »
-  // et seront effacées avant la sortie publique, quand les dés du serveur arriveront (étape 2). (Claude, IA)
-  let syncEnCours = false, syncEncore = false;
+  // ----- Compte joueur et dés du serveur (étapes 1 et 2 du plan « Amis et échanges ») -----
+  // On joue hors ligne avec 40 dés d'avance. Au retour du réseau, les paquets ouverts sont rendus au serveur,
+  // qui refait chaque tirage avec le même dé : la collection du compte fait foi. (Claude, IA, 27/12/2026)
+  let syncEnCours = false, syncEncore = false, empreinte = null;
+  // Rend une liste de paquets au serveur et les retire de la liste d'attente. Renvoie la réponse du serveur.
+  async function rendre(paquets) {
+    empreinte = empreinte || await TIRAGE.empreinte(CARS);
+    const r = await SERVEUR.des({paquets, empreinte, maintenant: Date.now()});
+    const faits = new Set(paquets.map(p => p.numero));
+    ecrire('bolidex-rendus', lire('bolidex-rendus', []).filter(p => !faits.has(p.numero)));
+    return r;
+  }
   async function synchroniser() {
     if (!COMPTES || !SERVEUR.connecte) return;
     if (syncEnCours) { syncEncore = true; return; }
     syncEnCours = true;
     try {
+      let refus = 0;
       if (lire('bolidex-reinit-attente', false)) {
-        await SERVEUR.reinitialiser(); ecrire('bolidex-reinit-attente', false); ecrire('bolidex-serveur-cartes', []);
+        const avant = lire('bolidex-rendus', []).slice(0, lire('bolidex-reinit-avant', 0));
+        if (avant.length) refus += (await rendre(avant)).paquets.filter(p => p.statut === 'refuse').length;
+        await SERVEUR.reinitialiser(); ecrire('bolidex-reinit-attente', false); ecrire('bolidex-reinit-avant', 0);
       }
-      // Un seul aller-retour (connexion faible) : on n'envoie que les cartes que le serveur n'a pas encore,
-      // il renvoie toute la collection du compte. (Claude, IA, 27/12/2026)
-      const connues = new Set(lire('bolidex-serveur-cartes', []));
-      const r = await SERVEUR.synchroniser([...COLL].filter(id => !connues.has(id)));
-      ecrire('bolidex-serveur-cartes', r.cartes); ecrire('bolidex-pseudo', r.pseudo);
+      const r = await rendre(lire('bolidex-rendus', []));
+      refus += r.paquets.filter(p => p.statut === 'refuse').length;
+      // Paquets ouverts pendant l'échange avec le serveur : leurs dés et leurs cartes restent en attente.
+      const enAttente = lire('bolidex-rendus', []), pris = new Set(enAttente.map(p => p.numero));
+      ecrire('bolidex-des', r.des.filter(d => !pris.has(d.numero)).sort((a, b) => a.numero - b.numero));
       const ids = new Set(CARS.map(c => c.id));
-      let neuves = 0;
-      r.cartes.forEach(id => { if (ids.has(id) && !COLL.has(id)) { COLL.add(id); neuves++; } });
-      if (neuves) { saveColl(); majGal(); majBrands(); majCats(); render(); }
+      const coll = new Set([...r.cartes, ...enAttente.flatMap(p => p.cartes)].filter(id => ids.has(id)));
+      if (coll.size !== COLL.size || [...coll].some(id => !COLL.has(id))) {
+        COLL.clear(); coll.forEach(id => COLL.add(id)); saveColl(); majGal(); majBrands(); majCats(); render();
+      }
+      // La réserve et le paquet du jour suivent le serveur.
+      stock = {n: Math.max(0, r.reserve.n - enAttente.length), prochain: r.reserve.prochain ? Date.parse(r.reserve.prochain) : null};
+      saveStock(); majStock();
+      if (r.jour_choix === jour()) choixFait();
+      if (refus) annoncer(`${refus} paquet${refus > 1 ? 's n\'ont' : ' n\'a'} pas pu être vérifié${refus > 1 ? 's' : ''} par le serveur : ${refus > 1 ? 'leurs' : 'ses'} cartes ont été retirées.`);
       ecrire('bolidex-sync', Date.now());
     } catch (e) {
       if (e.code === 'autre_appareil' || e.code === 'non_connecte') chasse(e.code);
-      // Pas de réseau ou réponse perdue : on réessaiera au prochain paquet, au retour du réseau ou au prochain lancement.
+      // Pas de réseau, réponse perdue, ou version du jeu pas encore connue du serveur : les paquets restent
+      // en attente, on réessaiera au prochain paquet, au retour du réseau ou au prochain lancement.
     } finally {
       syncEnCours = false; majCompte();
       if (syncEncore) { syncEncore = false; synchroniser(); }
@@ -846,8 +889,9 @@ if (!ADMIN) {
   }
   // Oublie le compte sur cet appareil : la collection appartient au compte, elle quitte le téléphone.
   const oublier = () => {
-    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-serveur-cartes'].forEach(k => ecrire(k, k === 'bolidex-sync' ? 0 : null));
-    ecrire('bolidex-reinit-attente', false); viderTelephone(); majCompte();
+    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-serveur-cartes', 'bolidex-des', 'bolidex-rendus', 'bolidex-choix']
+      .forEach(k => ecrire(k, k === 'bolidex-sync' ? 0 : null));
+    ecrire('bolidex-reinit-attente', false); ecrire('bolidex-reinit-avant', 0); viderTelephone(); majCompte();
   };
   // Un seul appareil à la fois (décision d'Isaac, 27/12/2026) : si le compte a été ouvert ailleurs,
   // cet appareil est déconnecté et le dit au joueur. (Claude, IA)
@@ -894,8 +938,8 @@ if (!ADMIN) {
       let pseudo;
       try { pseudo = await SERVEUR.choisirPseudo($('cx-pseudo').value); } // un nouveau compte prend la main tout seul
       catch (e) { if (e.code !== 'pseudo_deja_choisi') throw e; pseudo = (await SERVEUR.monProfil()).pseudo; } // 1er essai arrivé, réponse perdue
-      // Nouveau compte : les cartes déjà sur ce téléphone partent sur le compte (essai de l'étape 1).
-      ecrire('bolidex-pseudo', pseudo); entrer();
+      // Nouveau compte : la collection commence avec le compte (les cartes jouées sans compte ne le suivent pas).
+      oublier(); ecrire('bolidex-pseudo', pseudo); entrer();
     });
     soumettre(4, async () => prendreLaMain(await SERVEUR.monProfil()));
     $('cx-autre').addEventListener('click', () => etapeCx(1));

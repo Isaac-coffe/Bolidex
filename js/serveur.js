@@ -25,6 +25,8 @@ const SERVEUR = (() => {
     pseudo_deja_choisi: 'Tu as déjà choisi ton pseudo.',
     non_connecte: 'Ta connexion a expiré. Reconnecte-toi.',
     autre_appareil: 'Ton compte a été ouvert sur un autre appareil.',
+    catalogue_inconnu: 'Le serveur ne connaît pas encore cette version du jeu.',
+    de_deja_utilise: 'Ce paquet a déjà été compté.',
     reseau: 'Le serveur ne répond pas. Vérifie ta connexion internet et réessaie.',
     // (Sur un partage de connexion, certains réseaux perdent les réponses en HTTP/3 : vu chez Isaac le 27/12/2026,
     // réglé en coupant HTTP/3 dans Firefox. Le jeu n'y peut rien : c'est le navigateur qui choisit.)
@@ -113,9 +115,14 @@ const SERVEUR = (() => {
     // Cet appareil devient le seul où le compte est ouvert : les autres sont déconnectés.
     prendreLaMain: () => rpc('prendre_la_main'),
     async mesCartes() { return (await rpc('mes_cartes')) || []; },
-    envoyerCollectionTest: cartes => rpc('envoyer_collection_test', {cartes}),
-    // Un seul aller-retour : envoie les cartes que le serveur n'a pas, reçoit le profil et toute la collection.
-    synchroniser: nouvelles => rpc('synchroniser', {nouvelles}),
+    // Dés tirés d'avance (étape 2) : on rend les paquets ouverts, le serveur les vérifie en refaisant le
+    // tirage, et renvoie la collection du compte, la réserve et de quoi avoir 40 dés d'avance.
+    async des(corps) {
+      for (let essai = 1; ; essai++) {
+        try { return await appel('/functions/v1/des', {corps, jeton: await jeton()}); }
+        catch (e) { if (e.code !== 'reseau' || essai >= 3) throw e; await new Promise(r => setTimeout(r, 1500 * essai)); }
+      }
+    },
     reinitialiser: () => rpc('reinitialiser_collection'),
     async supprimerCompte() { await rpc('supprimer_mon_compte'); garder(null); },
     // Déconnexion immédiate sur l'appareil ; le serveur est prévenu ensuite, sans faire attendre le joueur.
