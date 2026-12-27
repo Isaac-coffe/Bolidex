@@ -341,21 +341,25 @@ function fit() {
 function show(i) {
   cur = (i + list.length) % list.length; const c = list[cur];
   $('flipin').classList.remove('back');
-  $('flipin').innerHTML = `<div class="face">${recto(c)}</div><div class="face verso">${verso(c)}</div>`;
+  // Carte d'un ami que je n'ai pas : seulement la face avant, le dos reste une surprise (Isaac, Claude IA).
+  const dos = !(AMI && !COLL.has(c.id));
+  $('flipin').innerHTML = `<div class="face">${recto(c)}</div>${dos ? `<div class="face verso">${verso(c)}</div>` : ''}`;
+  $('flipin').classList.toggle('sans-dos', !dos); $('turn').hidden = !dos;
   const on = favs.has(c.id); $('star').textContent = on ? '★' : '☆'; $('star').classList.toggle('on', on);
   $('star').setAttribute('aria-label', on ? 'Retirer des favoris' : 'Ajouter aux favoris');
   $('ov').hidden = false; fit();
 }
 const hide = () => { $('ov').hidden = true; cur = -1; };
 $('grid').addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) show(list.findIndex(c => c.id === t.dataset.id)); });
-$('flipin').addEventListener('click', e => { if (!e.target.closest('a')) $('flipin').classList.toggle('back'); });
-$('turn').addEventListener('click', () => $('flipin').classList.toggle('back'));
+const retourner = () => { if (!$('flipin').classList.contains('sans-dos')) $('flipin').classList.toggle('back'); };
+$('flipin').addEventListener('click', e => { if (!e.target.closest('a')) retourner(); });
+$('turn').addEventListener('click', retourner);
 $('prev').addEventListener('click', () => show(cur - 1));
 $('next').addEventListener('click', () => show(cur + 1));
 $('close').addEventListener('click', hide);
 $('ov').addEventListener('click', e => { if (e.target === $('ov')) hide(); });
 $('star').addEventListener('click', () => { const id = list[cur].id; favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); const k = cur; render(); show(Math.max(0, Math.min(k, list.length - 1))); if (!list.length) hide(); });
-addEventListener('keydown', e => { if (e.key === 'Escape' && !$('bs').hidden) { $('bs').hidden = true; return; } if ($('ov').hidden) return; if (e.key === 'Escape') hide(); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); if (e.key === ' ') { e.preventDefault(); $('flipin').classList.toggle('back'); } });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !$('bs').hidden) { $('bs').hidden = true; return; } if ($('ov').hidden) return; if (e.key === 'Escape') hide(); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); if (e.key === ' ') { e.preventDefault(); retourner(); } });
 addEventListener('resize', () => { if (!$('ov').hidden) fit(); });
 
 // ===== Jeu (version joueur) : barre du bas, paquets, paramètres. Écrit par Claude (IA), décembre 2026. =====
