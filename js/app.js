@@ -350,8 +350,7 @@ const PAQUET = {cartes: 5, delai: 20 * 60e3, max: 3, offerts: 3}; // 1 paquet to
 // par paquet suivent donc la composition réelle du catalogue (avec 37 % de communes, environ 49 % des
 // cartes tirées sont communes) et restent cohérentes de 700 à 30 000 cartes. Détail et simulation : document
 // « Bolidex – rareté : méthode et cartes étalons ».
-const POIDS_CARTE = {com: 1, peu: 0.8, rare: 0.55, ultra: 0.35, leg: 0.2};
-const RARES = ['rare', 'ultra', 'leg'];
+// (Les poids et toutes les règles de tirage sont dans js/tirage.js, TIRAGE.REGLES.)
 let stock = lire('bolidex-paquets', null);
 if (!stock || typeof stock.n !== 'number') stock = {n: PAQUET.offerts, prochain: null};
 const saveStock = () => ecrire('bolidex-paquets', stock);
@@ -368,89 +367,67 @@ function majStock() {
 const POOL = (m = '') => CARS.filter(c => c.validee && c.rar !== 'secret' && !COLL.has(c.id) && (!m || c.marque === m));
 // Série secrète : environ 1 paquet sur 150 (n'importe lequel) cache une carte secrète pas encore trouvée,
 // à la place de la carte la moins rare. Rien ne l'annonce avant. (Isaac, Claude IA, 26/12/2026)
-const SECRET = {chance: 1 / 150};
 // En mode test, le bouton « Une carte secrète » prend aussi les cartes secrètes pas encore publiées, pour vérifier l'animation. (Isaac, Claude IA)
 const SECRETES = (test = false) => CARS.filter(c => (c.validee || test) && c.rar === 'secret' && !COLL.has(c.id));
 // Paquet choisi (idée d'Isaac) : une fois par jour, le premier paquet propose 3 paquets de marque.
 // Seulement les grandes marques (au moins MARQUE_MIN cartes en jeu) où il reste au moins 5 cartes à gagner.
 // Les 3 marques du jour sont tirées au hasard et ne changent pas avant le lendemain.
-const MARQUE_MIN = 50;
 const jour = () => new Date().toLocaleDateString('fr-CA');
-function marquesDuJour() {
-  let ch = lire('bolidex-choix', null);
-  if (!ch || ch.jour !== jour()) {
-    const n = {}; CARS.forEach(c => { if (c.validee) n[c.marque] = (n[c.marque] || 0) + 1; });
-    const ok = Object.keys(n).filter(m => n[m] >= MARQUE_MIN && POOL(m).length >= PAQUET.cartes);
-    for (let i = ok.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ok[i], ok[j]] = [ok[j], ok[i]]; }
-    ch = {jour: jour(), marques: ok.slice(0, 3), fait: false}; ecrire('bolidex-choix', ch);
-  }
-  return ch.fait ? [] : ch.marques.filter(m => POOL(m).length >= PAQUET.cartes);
-}
-const choixFait = () => { const ch = lire('bolidex-choix', {}); ch.fait = true; ecrire('bolidex-choix', ch); };
-function tirer(pool, niveaux = Object.keys(POIDS_CARTE)) {
-  const cand = pool.filter(c => niveaux.includes(c.rar));
-  if (!cand.length) return null;
-  let x = Math.random() * cand.reduce((t, c) => t + POIDS_CARTE[c.rar], 0);
-  return cand.find(c => (x -= POIDS_CARTE[c.rar]) < 0) || cand[cand.length - 1];
-}
+// Le dé du prochain paquet : tout le hasard du paquet vient de lui (js/tirage.js). Il reste le même tant
+// que le paquet n'est pas ouvert : fermer un choix sans choisir redonne exactement le même choix. (Claude, IA)
+const deCourant = () => { let d = lire('bolidex-de', null); if (d == null) { d = TIRAGE.nouveauDe(); ecrire('bolidex-de', d); } return d; };
+const premierDuJour = () => { const ch = lire('bolidex-choix', null); return !(ch && ch.jour === jour() && ch.fait); };
+const choixFait = () => ecrire('bolidex-choix', {jour: jour(), fait: true});
 // Paquet spécial (idée d'Isaac) : environ 1 paquet sur 10, hors premier paquet du jour, on choisit entre
 // 5 cartes au hasard et 3 cartes d'une catégorie. Une catégorie n'est proposée que si elle compte au
 // moins 10 cartes en jeu et qu'il en reste au moins 3 à gagner. (Claude, IA)
 const THEMES = { // liste choisie par Isaac (décembre 2026)
-  gt: {nom: 'GT et endurance', fond: 'carbone', t: c => c.course === 'GT/Endurance'},
-  rallye: {nom: 'Rallye', fond: 'rallye', t: c => c.course === 'Rallye'},
-  raid: {nom: 'Rallye-raid', fond: 'dunes', t: c => c.course === 'Rallye-raid'},
-  mono: {nom: 'Formule 1 et Formule E', fond: 'f1', t: c => c.course === 'Formule 1' || c.course === 'Formule E'},
-  supercar: {nom: 'Supercars', fond: 'defaut', t: c => c.cat === 'Supercar'},
-  gtroute: {nom: 'Grand tourisme', fond: 'defaut', t: c => c.cat === 'Grand tourisme'},
-  concept: {nom: 'Concepts', fond: 'concept', t: c => c.cat === 'Concept'},
-  citadine: {nom: 'Citadines', fond: 'defaut', t: c => c.cat === 'Citadine'},
-  berline: {nom: 'Berlines', fond: 'defaut', t: c => c.cat === 'Berline'},
-  suv: {nom: 'SUV', fond: 'defaut', t: c => c.cat === 'SUV'},
-  monospace: {nom: 'Monospaces', fond: 'defaut', t: c => c.cat === 'Monospace'},
-  utilitaire: {nom: 'Utilitaires', fond: 'utilitaire', t: c => c.cat === 'Utilitaire'},
-  curiosite: {nom: 'Curiosités', fond: 'defaut', t: c => c.cat === 'Curiosité'},
-  prestige: {nom: 'Prestige', fond: 'prestige', t: c => (c.etiq || []).includes('prestige')},
-  record: {nom: 'Records', fond: 'records', t: c => (c.etiq || []).includes('record')},
-  toutterrain: {nom: 'Tout-terrain', fond: 'toutterrain', t: c => (c.etiq || []).includes('tout-terrain')},
-  electrique: {nom: 'Électriques', fond: 'electrique', t: c => c.energie === 'Électrique'},
-  hybride: {nom: 'Hybrides', fond: 'defaut', t: c => c.energie === 'Hybride'},
-  cabriolet: {nom: 'Cabriolets et roadsters', fond: 'defaut', t: c => ['Cabriolet', 'Roadster', 'Targa', 'Barquette'].includes(c.carro)},
-  ancienne: {nom: 'Voitures anciennes', fond: 'avantguerre', t: c => c.debut < 1950},
+  gt: {nom: 'GT et endurance', fond: 'carbone'},
+  rallye: {nom: 'Rallye', fond: 'rallye'},
+  raid: {nom: 'Rallye-raid', fond: 'dunes'},
+  mono: {nom: 'Formule 1 et Formule E', fond: 'f1'},
+  supercar: {nom: 'Supercars', fond: 'defaut'},
+  gtroute: {nom: 'Grand tourisme', fond: 'defaut'},
+  concept: {nom: 'Concepts', fond: 'concept'},
+  citadine: {nom: 'Citadines', fond: 'defaut'},
+  berline: {nom: 'Berlines', fond: 'defaut'},
+  suv: {nom: 'SUV', fond: 'defaut'},
+  monospace: {nom: 'Monospaces', fond: 'defaut'},
+  utilitaire: {nom: 'Utilitaires', fond: 'utilitaire'},
+  curiosite: {nom: 'Curiosités', fond: 'defaut'},
+  prestige: {nom: 'Prestige', fond: 'prestige'},
+  record: {nom: 'Records', fond: 'records'},
+  toutterrain: {nom: 'Tout-terrain', fond: 'toutterrain'},
+  electrique: {nom: 'Électriques', fond: 'electrique'},
+  hybride: {nom: 'Hybrides', fond: 'defaut'},
+  cabriolet: {nom: 'Cabriolets et roadsters', fond: 'defaut'},
+  ancienne: {nom: 'Voitures anciennes', fond: 'avantguerre'},
   // Paquets par pays (grands pays constructeurs ; Isaac, décembre 2026) : fond aux couleurs du drapeau.
-  allemagne: {nom: 'Voitures allemandes', pays: 'Allemagne', t: c => c.pays === 'Allemagne'},
-  france: {nom: 'Voitures françaises', pays: 'France', t: c => c.pays === 'France'},
-  italie: {nom: 'Voitures italiennes', pays: 'Italie', t: c => c.pays === 'Italie'},
-  usa: {nom: 'Voitures américaines', pays: 'États-Unis', t: c => c.pays === 'États-Unis'},
-  japon: {nom: 'Voitures japonaises', pays: 'Japon', t: c => c.pays === 'Japon'},
-  chine: {nom: 'Voitures chinoises', pays: 'Chine', t: c => c.pays === 'Chine'},
-  ru: {nom: 'Voitures britanniques', pays: 'Royaume-Uni', t: c => c.pays === 'Royaume-Uni'},
-  coree: {nom: 'Voitures coréennes', pays: 'Corée du Sud', t: c => c.pays === 'Corée du Sud'},
-  suede: {nom: 'Voitures suédoises', pays: 'Suède', t: c => c.pays === 'Suède'},
+  allemagne: {nom: 'Voitures allemandes', pays: 'Allemagne'},
+  france: {nom: 'Voitures françaises', pays: 'France'},
+  italie: {nom: 'Voitures italiennes', pays: 'Italie'},
+  usa: {nom: 'Voitures américaines', pays: 'États-Unis'},
+  japon: {nom: 'Voitures japonaises', pays: 'Japon'},
+  chine: {nom: 'Voitures chinoises', pays: 'Chine'},
+  ru: {nom: 'Voitures britanniques', pays: 'Royaume-Uni'},
+  coree: {nom: 'Voitures coréennes', pays: 'Corée du Sud'},
+  suede: {nom: 'Voitures suédoises', pays: 'Suède'},
   // Paquet légendaire : 1 seule carte, forcément légendaire (événement rare, voir LEGENDE).
-  legende: {nom: 'Légendaire', cartes: 1, t: c => c.rar === 'leg'}
+  legende: {nom: 'Légendaire', cartes: 1}
 };
-const LEGENDE = {chance: 1 / 40};
-const SPECIAL = {chance: 1 / 6, cartes: 3, min: 10};
-const themesPossibles = () => Object.keys(THEMES).filter(k => k !== 'legende' && CARS.filter(c => c.validee && THEMES[k].t(c)).length >= SPECIAL.min
-  && POOL().filter(THEMES[k].t).length >= SPECIAL.cartes);
+// Les filtres des catégories viennent de js/tirage.js, comme tout le hasard des paquets (Claude, IA).
+Object.keys(THEMES).forEach(k => { THEMES[k].t = TIRAGE.FILTRES[k]; });
 function nouveauPaquet(marque = '', theme = '') {
-  const pool = POOL(marque).filter(c => !theme || THEMES[theme].t(c)), out = [], n = theme ? (THEMES[theme].cartes || SPECIAL.cartes) : PAQUET.cartes;
-  for (let i = 0; i < n && pool.length; i++) {
-    const c = tirer(pool); if (!c) break; out.push(c); pool.splice(pool.indexOf(c), 1);
-  }
-  // Au moins une rare ou mieux par paquet, tant qu'il en reste à découvrir.
-  if (out.length && !out.some(c => RARES.includes(c.rar))) {
-    const c = tirer(pool, RARES);
-    if (c) out[out.length - 1] = c;
-  }
-  // Mode test : « une légendaire dans le prochain paquet ».
-  if (lire('bolidex-test-leg', false) && out.length && !out.some(c => c.rar === 'leg')) {
-    const l = pool.filter(c => c.rar === 'leg'); if (l.length) out[out.length - 1] = l[Math.floor(Math.random() * l.length)];
+  const out = TIRAGE.paquet(CARS, COLL, deCourant(), {marque, theme});
+  ecrire('bolidex-de', null); // dé utilisé
+  // Mode test seulement (hors serveur) : forcer une légendaire ou une carte secrète.
+  if (TEST && lire('bolidex-test-leg', false) && out.length && !out.some(c => c.rar === 'leg')) {
+    const l = TIRAGE.reserve(CARS, COLL, marque).filter(c => c.rar === 'leg' && !out.includes(c));
+    if (l.length) out[0] = l[Math.floor(Math.random() * l.length)];
   }
   ecrire('bolidex-test-leg', false);
   const sec = SECRETES(TEST && lire('bolidex-test-secret', false));
-  if (out.length && sec.length && (Math.random() < SECRET.chance || lire('bolidex-test-secret', false))) {
+  if (TEST && lire('bolidex-test-secret', false) && out.length && sec.length && !out.some(c => c.rar === 'secret')) {
     out.sort((a, b) => RAR[a.rar].ord - RAR[b.rar].ord);
     out[0] = sec[Math.floor(Math.random() * sec.length)];
   }
@@ -471,7 +448,7 @@ function fondPaquet(theme) {
 // Le dégradé doré du logo est recopié ici : celui de l'en-tête ne s'affiche pas quand l'en-tête est caché (jeu).
 const PACK_VOL = `<svg class="pack-vol" viewBox="0 0 220 330" preserveAspectRatio="none" aria-hidden="true"><path d="M5.5,23 C3.5,90 3.5,240 5.5,307" fill="none" stroke="rgba(255,255,255,.17)" stroke-width="1.4"/><path d="M214.5,23 C216.5,90 216.5,240 214.5,307" fill="none" stroke="rgba(0,0,0,.5)" stroke-width="1.4"/><path d="M6,23.6 H214" stroke="rgba(255,255,255,.08)" stroke-width="1.1"/><path d="M6,306.4 H214" stroke="rgba(0,0,0,.32)" stroke-width="1.1"/></svg>`;
 document.body.insertAdjacentHTML('beforeend', '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><linearGradient id="gd-pk" x1="0" y1="0" x2="0" y2="7" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff3cf"/><stop offset=".45" stop-color="#e8c66a"/><stop offset="1" stop-color="#b98a2e"/></linearGradient><clipPath id="pk-forme" clipPathUnits="objectBoundingBox"><path transform="scale(.0045454545,.0030303030)" d="M4.3,0 Q110,5 215.7,0 Q215.3,12 214.5,22 C216.5,90 216.5,240 214.5,308 Q215.5,318 215.7,330 Q110,325 4.3,330 Q4.7,318 5.5,308 C3.5,240 3.5,90 5.5,22 Q4.7,12 4.3,0 Z"/></clipPath></svg>');
-const PACK_SVG = (m = '', surprise = false, theme = '') => `<div class="pack${m ? ' marque' : ''}${theme ? ' theme' : ''}${theme === 'legende' ? ' legende' : ''}${theme && (THEMES[theme].pays || theme === 'legende') ? ' voile-fond' : ''}"><div class="pack-in"><div class="pack-crimp"></div><div class="pack-body"${theme ? ` style="${fondPaquet(theme)}"` : ''}>${m ? brandLogo(m) : ''}${(document.querySelector('.wordmark')?.outerHTML || '<b>BOLIDEX</b>').replace(/url\(#gd\)/g, 'url(#gd-pk)')}${theme ? `<span class="pack-th">${esc(THEMES[theme].nom)}</span><span class="pack-n">${THEMES[theme].cartes || SPECIAL.cartes} carte${(THEMES[theme].cartes || SPECIAL.cartes) > 1 ? 's' : ''}</span>` : (surprise && !m ? `<span class="pack-th">Surprise</span><span class="pack-n">${PAQUET.cartes} cartes</span>` : `<span class="pack-n">${m ? esc(m) : PAQUET.cartes + ' cartes'}</span>`)}</div><div class="pack-crimp bas"></div><span class="pack-mention">Jeu de cartes automobile à collectionner</span>${PACK_VOL}</div></div>`;
+const PACK_SVG = (m = '', surprise = false, theme = '') => `<div class="pack${m ? ' marque' : ''}${theme ? ' theme' : ''}${theme === 'legende' ? ' legende' : ''}${theme && (THEMES[theme].pays || theme === 'legende') ? ' voile-fond' : ''}"><div class="pack-in"><div class="pack-crimp"></div><div class="pack-body"${theme ? ` style="${fondPaquet(theme)}"` : ''}>${m ? brandLogo(m) : ''}${(document.querySelector('.wordmark')?.outerHTML || '<b>BOLIDEX</b>').replace(/url\(#gd\)/g, 'url(#gd-pk)')}${theme ? `<span class="pack-th">${esc(THEMES[theme].nom)}</span><span class="pack-n">${TIRAGE.nbCartes(theme)} carte${TIRAGE.nbCartes(theme) > 1 ? 's' : ''}</span>` : (surprise && !m ? `<span class="pack-th">Surprise</span><span class="pack-n">${PAQUET.cartes} cartes</span>` : `<span class="pack-n">${m ? esc(m) : PAQUET.cartes + ' cartes'}</span>`)}</div><div class="pack-crimp bas"></div><span class="pack-mention">Jeu de cartes automobile à collectionner</span>${PACK_VOL}</div></div>`;
 const dosCarte = () => `<div class="card dos"><div class="card-in">${PIXB('dos-b')}</div></div>`;
 
 if (!ADMIN) {
@@ -572,20 +549,16 @@ if (!ADMIN) {
   }
   function choisir() {
     majStock(); if (!stock.n) return;
-    const ms = marquesDuJour();
-    if (!ms.length) {
-      // Paquet spécial : tiré une fois, il reste proposé jusqu'à ce que le joueur ait choisi.
-      let sp = lire('bolidex-special', '');
-      const ok = themesPossibles(), legOk = POOL().some(THEMES.legende.t);
-      if (sp && !(sp === 'legende' ? legOk : ok.includes(sp) || (TEST && POOL().filter(THEMES[sp].t).length >= SPECIAL.cartes))) sp = '';
-      if (!sp && legOk && Math.random() < LEGENDE.chance) { sp = 'legende'; ecrire('bolidex-special', sp); }
-      if (!sp && ok.length && Math.random() < SPECIAL.chance) { sp = ok[Math.floor(Math.random() * ok.length)]; ecrire('bolidex-special', sp); }
-      if (!sp) return ouvrir();
-      return afficheChoix(sp === 'legende' ? 'Paquet légendaire' : 'Paquet spécial', `<div class="choix duo"><button class="choix-p" data-m="" aria-label="Paquet surprise de ${PAQUET.cartes} cartes">${PACK_SVG('', true)}</button><button class="choix-p" data-th="${sp}" aria-label="Paquet ${esc(THEMES[sp].nom)} de ${THEMES[sp].cartes || SPECIAL.cartes} cartes">${PACK_SVG('', false, sp)}</button></div>`);
+    let o = TIRAGE.offre(CARS, COLL, deCourant(), premierDuJour());
+    // Mode test : « Paquet légendaire » et « Paquet spécial » forcent le choix.
+    const force = TEST && lire('bolidex-special', '');
+    if (force) o = {type: 'special', choix: [{marque: '', theme: ''}, {marque: '', theme: force}]};
+    if (o.type === 'aucun') return ouvrir();
+    if (o.type === 'special') {
+      const sp = o.choix[1].theme;
+      return afficheChoix(sp === 'legende' ? 'Paquet légendaire' : 'Paquet spécial', `<div class="choix duo"><button class="choix-p" data-m="" aria-label="Paquet surprise de ${PAQUET.cartes} cartes">${PACK_SVG('', true)}</button><button class="choix-p" data-th="${sp}" aria-label="Paquet ${esc(THEMES[sp].nom)} de ${TIRAGE.nbCartes(sp)} carte${TIRAGE.nbCartes(sp) > 1 ? 's' : ''}">${PACK_SVG('', false, sp)}</button></div>`);
     }
-    // Moins de 3 grandes marques disponibles : un paquet surprise (toutes marques) complète le choix.
-    const offre = [...ms, ...(ms.length < 3 && POOL().length >= PAQUET.cartes ? [''] : [])];
-    afficheChoix('Premier paquet de la journée', `<div class="choix">${offre.map(m => `<button class="choix-p" data-m="${esc(m)}" aria-label="Paquet ${esc(m || 'surprise')}">${PACK_SVG(m, !m)}</button>`).join('')}</div>`);
+    afficheChoix('Premier paquet de la journée', `<div class="choix">${o.choix.map(({marque: m}) => `<button class="choix-p" data-m="${esc(m)}" aria-label="Paquet ${esc(m || 'surprise')}">${PACK_SVG(m, !m)}</button>`).join('')}</div>`);
   }
   // Un paquet à choix s'annonce d'abord par un titre plein écran, pour casser le rythme et éviter de choisir
   // par réflexe ; puis le titre monte, les paquets apparaissent avec « Choisis ton paquet ». (Isaac, Claude IA)
