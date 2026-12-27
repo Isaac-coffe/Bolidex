@@ -202,7 +202,8 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 /* ===== Jeu : barre du bas, paquets, paramètres (Claude, IA, décembre 2026) ===== */
 body.jeu{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 body.jeu[data-page=paquets] header,body.jeu[data-page=paquets] .bar,body.jeu[data-page=paquets] main,
-body.jeu[data-page=param] header,body.jeu[data-page=param] .bar,body.jeu[data-page=param] main,body.jeu[data-page=catalogue] header,body.jeu[data-page=catalogue] .bar,body.jeu[data-page=catalogue] main{display:none}
+body.jeu[data-page=param] header,body.jeu[data-page=param] .bar,body.jeu[data-page=param] main,body.jeu[data-page=catalogue] header,body.jeu[data-page=catalogue] .bar,body.jeu[data-page=catalogue] main,
+body.jeu[data-page=amis] header,body.jeu[data-page=amis] .bar,body.jeu[data-page=amis] main,body.jeu[data-page=ami] header,body.jeu[data-page=ami] .bar,body.jeu[data-page=ami] main{display:none}
 body.fige{overflow:hidden}
 .nav-bas{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:repeat(3,1fr);background:rgba(12,13,17,.96);border-top:1px solid #2a2f3a;padding:6px 8px calc(6px + env(safe-area-inset-bottom));backdrop-filter:blur(8px)}
 .nav-bas button{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:#8d95a3;font:600 11px Inter,sans-serif;padding:6px 0;cursor:pointer}
@@ -562,3 +563,29 @@ header h1 .wordmark{width:min(220px,57vw)}
 .modale.info #mod-oui{padding:10px 18px;border:0;border-radius:10px;background:#e8c66a;color:#15171f;font:700 14px Inter,sans-serif;cursor:pointer}
 .version{margin:18px 4px 4px;text-align:left;font:500 12px Inter,sans-serif;color:#6b7383}
 .version[hidden]{display:none}
+/* Amis (étape 3) — Claude IA */
+.nav-bas.quatre{grid-template-columns:repeat(4,1fr)}
+.nav-bas button[hidden]{display:none}
+.ami-cherche{display:flex;gap:8px;margin:0 0 4px}
+.ami-cherche input{flex:1;min-width:0;padding:11px 12px;border:1px solid #2a2f3a;border-radius:10px;background:#12141b;color:#eef0f4;font:500 16px Inter,sans-serif}
+.ami-cherche input:focus{outline:2px solid #e8c66a;outline-offset:1px}
+.ami-l{display:flex;flex-direction:column}
+.ami{display:flex;align-items:center;gap:8px;padding:10px 0;border-top:1px solid rgba(255,255,255,.07)}
+.ami-l .ami:first-child{border-top:0}
+.ami-p{flex:1;min-width:0;font:700 15px Inter,sans-serif;color:#eef0f4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ami-k{font-size:13px;color:#8d95a3;white-space:nowrap}
+.ami-b{display:flex;gap:6px;flex:none}
+.ami-act{min-height:36px;padding:0 12px;border-radius:9px;border:1px solid #3a3f4a;background:none;color:#c3c7d2;font:600 13px Inter,sans-serif;cursor:pointer}
+.ami-act.or{border-color:#e8c66a;background:#e8c66a;color:#15171f}
+.ami-act:disabled{opacity:.5}
+.ami-etat{font-size:13px;color:#8d95a3}
+.ami-vide{margin:6px 0;color:#8d95a3;font-size:14px}
+.ami-n{font-weight:500;color:#8d95a3;font-size:14px}
+.ami-err{min-height:1.2em;margin:12px 4px 0;color:#ff8a73;font-size:14px}
+.ami-barre{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 14px}
+.ami-c{margin:0;color:#a3abb9;font-size:14px}
+.ami-c b{color:#eef0f4}
+.tile .ami-marque{position:absolute;z-index:3;bottom:9px;left:10px;padding:3px 8px;border-radius:999px;font:700 11px Inter,sans-serif;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+.ami-marque.a{background:rgba(20,22,30,.9);color:#a3abb9;border:1px solid #3a3f4a}
+.ami-marque.m{background:#e8c66a;color:#15171f}
+body.grille-3 .tile .ami-marque{bottom:5px;left:5px;font-size:8px;padding:2px 5px}

@@ -494,8 +494,18 @@ if (!ADMIN) {
 <div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div>
 <button class="t-q" data-t="quitter">Quitter le mode test</button></div><p class="version" id="version" hidden></p></section>
 <section class="page" id="p-catalogue" hidden><button class="retour" id="cat-retour" type="button">← Paramètres</button><h2 class="pg-t">Catalogue</h2><p class="cat-tot" id="cat-tot"></p><div id="cat-liste"></div></section>
+<section class="page" id="p-amis" hidden><h2 class="pg-t">Amis</h2>
+<div class="reglage"><h3>Ajouter un ami</h3><form class="ami-cherche" id="ami-f"><input id="ami-q" type="search" placeholder="Pseudo d'un joueur" aria-label="Pseudo d'un joueur" autocomplete="off" maxlength="26"><button class="bouton" type="submit">Chercher</button></form><div class="ami-l" id="ami-res"></div></div>
+<div class="reglage" id="ami-recues-b" hidden><h3>Demandes reçues</h3><div class="ami-l" id="ami-recues"></div></div>
+<div class="reglage"><h3>Mes amis <span class="ami-n" id="ami-n"></span></h3><div class="ami-l" id="ami-liste"></div></div>
+<div class="reglage" id="ami-env-b" hidden><h3>Demandes envoyées</h3><div class="ami-l" id="ami-env"></div></div>
+<p class="ami-err" id="ami-err" role="alert"></p></section>
+<section class="page" id="p-ami" hidden><button class="retour" id="ami-retour" type="button">← Amis</button><h2 class="pg-t" id="ami-t"></h2>
+<div class="ami-barre"><p class="ami-c" id="ami-c"></p><div class="bascule-l"><span>Seulement celles qui me manquent</span><label class="bascule"><input type="checkbox" id="ami-manque" role="switch" aria-label="Seulement les cartes qui me manquent"><i></i></label></div></div>
+<div class="grid" id="ami-grid"></div></section>
 <nav class="nav-bas" aria-label="Navigation"><button data-p="paquets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7.5h3.6a1.9 1.9 0 0 1 0 3.8H9.5zM9.5 11.3h4.1a2 2 0 0 1 0 4.2H9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Paquets</span><i class="pastille" id="pastille" hidden></i></button>
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
+<button data-p="amis" id="nav-amis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.8" cy="9.6" r="2.7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.6 14.6c2.6-.3 4.8 1.2 5.4 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Amis</span><i class="pastille" id="pastille-amis" hidden></i></button>
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
 <div class="fiche" id="fiche" hidden role="dialog" aria-modal="true"><div class="fiche-in"><button class="retour" id="fiche-retour" type="button">← Retour</button><div id="fiche-corps"></div></div></div>
 <div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
@@ -520,10 +530,12 @@ if (!ADMIN) {
   let page = 'bolidex', tick = 0;
   const aller = p => {
     page = p;
-    document.querySelectorAll('.nav-bas button').forEach(b => b.toggleAttribute('aria-current', b.dataset.p === (p === 'catalogue' ? 'param' : p)));
+    document.querySelectorAll('.nav-bas button').forEach(b => b.toggleAttribute('aria-current', b.dataset.p === ({catalogue: 'param', ami: 'amis'}[p] || p)));
     document.body.dataset.page = p;
     majStock(); $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
     $('p-paquets').hidden = p !== 'paquets'; $('p-param').hidden = p !== 'param'; $('p-catalogue').hidden = p !== 'catalogue';
+    $('p-amis').hidden = p !== 'amis'; $('p-ami').hidden = p !== 'ami';
+    if (p === 'amis') dessineAmis();
     if (p === 'catalogue') dessineCatalogue();
     clearInterval(tick);
     if (p === 'paquets') { dessinePile(); tick = setInterval(dessinePile, 1000); }
@@ -908,7 +920,7 @@ if (!ADMIN) {
       stock = {n: Math.max(0, r.reserve.n - enAttente.length), prochain: r.reserve.prochain ? Date.parse(r.reserve.prochain) : null};
       saveStock(); majStock();
       if (r.jour_choix === jour()) choixFait();
-      prechargerPhotos();
+      prechargerPhotos(); chargerAmis().catch(() => {});
       if (refus) annoncer(`${refus} paquet${refus > 1 ? 's n\'ont' : ' n\'a'} pas pu être vérifié${refus > 1 ? 's' : ''} par le serveur : ${refus > 1 ? 'leurs' : 'ses'} cartes ont été retirées.`);
       ecrire('bolidex-sync', Date.now());
     } catch (e) {
@@ -928,6 +940,91 @@ if (!ADMIN) {
     const t = lire('bolidex-sync', 0);
     $('compte-sync').textContent = !t ? 'Collection pas encore enregistrée en ligne.'
       : `Collection enregistrée en ligne le ${new Date(t).toLocaleString('fr-FR', {dateStyle: 'short', timeStyle: 'short'})}.`;
+  }
+  // ----- Amis (étape 3) : chercher un joueur par son pseudo, demandes, collection d'un ami -----
+  // 20 amis au plus. Les cartes secrètes d'un ami ne se voient que si on en a trouvé une soi-même
+  // (décisions d'Isaac). (Claude, IA, 27/12/2026)
+  let amis = [];
+  const ligneAmi = (a, boutons) => `<div class="ami" data-id="${esc(a.id)}"><span class="ami-p">${esc(a.pseudo)}</span>${a.cartes != null ? `<span class="ami-k">${a.cartes} carte${a.cartes > 1 ? 's' : ''}</span>` : ''}<span class="ami-b">${boutons}</span></div>`;
+  const bAmi = (act, txt, cls = '') => `<button class="ami-act ${cls}" data-act="${act}" type="button">${txt}</button>`;
+  function majPastilleAmis() {
+    const n = amis.filter(a => a.lien === 'recue').length;
+    $('pastille-amis').hidden = !n; $('pastille-amis').textContent = n;
+  }
+  async function chargerAmis() {
+    if (!COMPTES || !SERVEUR.connecte) return;
+    try { amis = await SERVEUR.mesAmis() || []; majPastilleAmis(); } catch (e) { if (e.code === 'autre_appareil' || e.code === 'non_connecte') chasse(e.code); throw e; }
+  }
+  async function dessineAmis() {
+    $('ami-err').textContent = '';
+    try { await chargerAmis(); } catch (e) { $('ami-err').textContent = e.message; }
+    const de = l => amis.filter(a => a.lien === l);
+    const ok = de('ami');
+    $('ami-n').textContent = `(${ok.length} / 20)`;
+    $('ami-liste').innerHTML = ok.length ? ok.map(a => ligneAmi(a, bAmi('voir', 'Voir', 'or') + bAmi('retirer', 'Retirer', 'discret'))).join('')
+      : '<p class="ami-vide">Pas encore d\'ami. Cherche un joueur par son pseudo pour lui envoyer une demande.</p>';
+    $('ami-recues-b').hidden = !de('recue').length;
+    $('ami-recues').innerHTML = de('recue').map(a => ligneAmi(a, bAmi('accepter', 'Accepter', 'or') + bAmi('refuser', 'Refuser', 'discret'))).join('');
+    $('ami-env-b').hidden = !de('envoyee').length;
+    $('ami-env').innerHTML = de('envoyee').map(a => ligneAmi(a, bAmi('annuler', 'Annuler', 'discret'))).join('');
+  }
+  async function cherche() {
+    const q = $('ami-q').value.trim();
+    $('ami-err').textContent = '';
+    if (q.length < 2) { $('ami-res').innerHTML = '<p class="ami-vide">Tape au moins 2 lettres du pseudo.</p>'; return; }
+    try {
+      const l = await SERVEUR.chercherJoueurs(q) || [];
+      $('ami-res').innerHTML = l.length ? l.map(a => ligneAmi(a, a.lien === 'ami' ? '<span class="ami-etat">Ami</span>'
+        : a.lien === 'envoyee' ? '<span class="ami-etat">Demande envoyée</span>'
+        : a.lien === 'recue' ? bAmi('accepter', 'Accepter', 'or') : bAmi('demander', 'Demander en ami', 'or'))).join('')
+        : '<p class="ami-vide">Aucun joueur ne porte ce pseudo.</p>';
+    } catch (e) { $('ami-err').textContent = e.message; }
+  }
+  let amiVu = null;
+  async function voirAmi(id) {
+    const a = amis.find(x => x.id === id); if (!a) return;
+    amiVu = {id, pseudo: a.pseudo, cartes: null};
+    $('ami-t').textContent = a.pseudo; $('ami-grid').innerHTML = ''; $('ami-c').textContent = 'Chargement…';
+    aller('ami');
+    try { amiVu.cartes = new Set(await SERVEUR.collectionAmi(id)); dessineAmi(); }
+    catch (e) { $('ami-c').textContent = e.message; }
+  }
+  function dessineAmi() {
+    if (!amiVu || !amiVu.cartes) return;
+    const secretOk = [...COLL].some(id => (CARS.find(c => c.id === id) || {}).rar === 'secret');
+    let l = CARS.filter(c => amiVu.cartes.has(c.id) && (c.rar !== 'secret' || secretOk));
+    const manque = l.filter(c => !COLL.has(c.id)).length;
+    if ($('ami-manque').checked) l = l.filter(c => !COLL.has(c.id));
+    l.sort((x, y) => RAR[y.rar].ord - RAR[x.rar].ord || x.nom.localeCompare(y.nom, 'fr'));
+    $('ami-c').innerHTML = `<b>${amiVu.cartes.size}</b> carte${amiVu.cartes.size > 1 ? 's' : ''} · <b>${manque}</b> qui te manque${manque > 1 ? 'nt' : ''}`;
+    $('ami-grid').innerHTML = l.map(c => tile(c).replace('<div class="tile-in">', `<div class="tile-in">${COLL.has(c.id)
+      ? '<span class="ami-marque a">Je l\'ai aussi</span>' : '<span class="ami-marque m">Il me manque</span>'}`)).join('')
+      || '<p class="ami-vide">Aucune carte à montrer.</p>';
+  }
+  if (COMPTES) {
+    $('nav-amis').hidden = false; document.querySelector('.nav-bas').classList.add('quatre');
+    $('ami-f').addEventListener('submit', e => { e.preventDefault(); cherche(); });
+    $('ami-retour').addEventListener('click', () => aller('amis'));
+    $('ami-manque').addEventListener('change', dessineAmi);
+    $('p-amis').addEventListener('click', async e => {
+      const b = e.target.closest('.ami-act'); if (!b) return;
+      const id = b.closest('.ami').dataset.id, act = b.dataset.act;
+      if (act === 'voir') return voirAmi(id);
+      if (act === 'retirer') {
+        const a = amis.find(x => x.id === id);
+        return confirmer(`Retirer <b>${esc(a ? a.pseudo : '')}</b> de tes amis ? Vous ne verrez plus vos collections.`, async () => {
+          try { await SERVEUR.retirerAmi(id); } catch (err) { $('ami-err').textContent = err.message; } dessineAmis();
+        }, 'Retirer un ami', 'Retirer');
+      }
+      b.disabled = true; $('ami-err').textContent = '';
+      try {
+        if (act === 'demander') await SERVEUR.demanderAmi(id);
+        if (act === 'accepter') await SERVEUR.repondreAmi(id, true);
+        if (act === 'refuser') await SERVEUR.repondreAmi(id, false);
+        if (act === 'annuler') await SERVEUR.retirerAmi(id);
+      } catch (err) { $('ami-err').textContent = err.message; }
+      await dessineAmis(); if ($('ami-q').value.trim().length >= 2) cherche();
+    });
   }
   // Oublie le compte sur cet appareil : la collection appartient au compte, elle quitte le téléphone.
   const oublier = () => {

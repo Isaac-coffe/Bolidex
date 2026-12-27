@@ -27,6 +27,12 @@ const SERVEUR = (() => {
     autre_appareil: 'Ton compte a été ouvert sur un autre appareil.',
     catalogue_inconnu: 'Le serveur ne connaît pas encore cette version du jeu.',
     de_deja_utilise: 'Ce paquet a déjà été compté.',
+    trop_amis_moi: 'Tu as déjà 20 amis, le maximum. Retire un ami pour en ajouter un autre.',
+    trop_amis_lui: 'Ce joueur a déjà 20 amis, le maximum.',
+    trop_demandes: 'Tu as déjà 20 demandes d\'ami en attente. Attends qu\'on te réponde.',
+    joueur_inconnu: 'Ce joueur n\'existe plus.',
+    demande_introuvable: 'Cette demande n\'existe plus.',
+    pas_ami: 'Vous n\'êtes plus amis.',
     reseau: 'Le serveur ne répond pas. Vérifie ta connexion internet et réessaie.',
     // (Sur un partage de connexion, certains réseaux perdent les réponses en HTTP/3 : vu chez Isaac le 27/12/2026,
     // réglé en coupant HTTP/3 dans Firefox. Le jeu n'y peut rien : c'est le navigateur qui choisit.)
@@ -114,6 +120,13 @@ const SERVEUR = (() => {
     choisirPseudo: p => rpc('choisir_pseudo', {p}),
     // Cet appareil devient le seul où le compte est ouvert : les autres sont déconnectés.
     prendreLaMain: () => rpc('prendre_la_main'),
+    // Amis (étape 3)
+    chercherJoueurs: texte => rpc('chercher_joueurs', {texte}),
+    demanderAmi: joueur => rpc('demander_ami', {joueur}),
+    repondreAmi: (joueur, accepter) => rpc('repondre_ami', {joueur, accepter}),
+    retirerAmi: joueur => rpc('retirer_ami', {joueur}),
+    mesAmis: () => rpc('mes_amis'),
+    collectionAmi: async joueur => (await rpc('collection_ami', {joueur})) || [],
     async mesCartes() { return (await rpc('mes_cartes')) || []; },
     // Dés tirés d'avance (étape 2) : on rend les paquets ouverts, le serveur les vérifie en refaisant le
     // tirage, et renvoie la collection du compte, la réserve et de quoi avoir 40 dés d'avance.
