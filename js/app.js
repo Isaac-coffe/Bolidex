@@ -481,7 +481,6 @@ if (!ADMIN) {
 <section class="page" id="p-paquets" hidden><div class="pile" id="pile"></div><p class="minuteur" id="minuteur"></p></section>
 <section class="page" id="p-param" hidden><h2 class="pg-t">Paramètres</h2>
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
-<div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage" id="compte-bloc"><h3>Mon compte</h3>
 <div id="compte-haut" hidden><p id="compte-info"></p><p class="compte-sync" id="compte-sync"></p>
 <button class="bouton" id="deconnexion" type="button">Se déconnecter</button><hr class="sep"></div>
@@ -489,6 +488,7 @@ if (!ADMIN) {
 <div class="action-l"><button class="danger" id="reinit" disabled>Réinitialiser</button><label class="bascule verrou-b"><span>Verrou</span><b>On</b><input type="checkbox" id="ouvre-reinit" role="switch" aria-label="Déverrouiller la réinitialisation"><i></i><b>Off</b></label></div>
 <div id="compte-suppr" hidden><hr class="sep"><h4>Supprimer mon compte</h4><p>Efface tout, sur le serveur et sur cet appareil : ton pseudo et toute ta collection. <b>C'est définitif.</b></p>
 <div class="action-l"><button class="danger" id="suppr-compte" type="button" disabled>Supprimer</button><label class="bascule verrou-b"><span>Verrou</span><b>On</b><input type="checkbox" id="ouvre-suppr" role="switch" aria-label="Déverrouiller la suppression du compte"><i></i><b>Off</b></label></div></div></div>
+<div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage infos"><button class="info-l" id="donnees-bloc" data-fiche="donnees" type="button" hidden>Données personnelles<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="info-l" data-fiche="apropos" type="button">À propos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><template id="t-donnees"><h3>Données personnelles</h3><p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
 <ul><li><b>ton adresse e-mail</b>, seulement pour t'envoyer ton code de connexion. Elle n'est jamais montrée aux autres joueurs ;</li>
 <li><b>ton pseudo</b>, que verront tes amis ;</li>
