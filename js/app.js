@@ -378,28 +378,38 @@ $('stage').addEventListener('pointerdown', e => {
   if (e.pointerType === 'mouse' || list.length < 2) return;
   glisse = {x: e.clientX, y: e.clientY, dx: 0, horiz: null};
 });
-const ECART = 14; // espace entre deux cartes voisines, en pixels
+// Juste milieu voulu par Isaac : la carte part de travers en s'inclinant, et la suivante, glissée juste dessous
+// et à peine décalée (comme dans un paquet tenu en main), sort de derrière et prend sa place. Elles peuvent se chevaucher.
+const DECALAGE = .3; // décalage de la voisine au repos, en fraction de la largeur de carte
+function poserGlisse(dx, anime) {
+  const w = $('stage').offsetWidth, sens = dx < 0 ? 1 : -1, p = Math.min(1, Math.abs(dx) / (w * .7));
+  const tr = anime ? 'transform .22s ease-out, opacity .22s ease-out' : 'none';
+  const c = $('carte-c'); c.style.transition = tr;
+  c.style.transform = dx ? `translateX(${dx}px) rotate(${dx / 16}deg)` : '';
+  ['g', 'd'].forEach(cote => {
+    const v = $('voisin-' + cote), actif = dx && (cote === 'd') === (sens === 1);
+    v.style.transition = tr;
+    v.style.opacity = actif ? Math.min(1, p * 2.5) : 0;
+    v.style.transform = actif ? `translateX(${sens * w * DECALAGE * (1 - p)}px) scale(${.92 + .08 * p})` : '';
+  });
+}
 $('stage').addEventListener('pointermove', e => {
   if (!glisse) return;
   glisse.dx = e.clientX - glisse.x;
   const dy = e.clientY - glisse.y;
   if (glisse.horiz === null && Math.hypot(glisse.dx, dy) > 10) glisse.horiz = Math.abs(glisse.dx) > Math.abs(dy);
-  if (glisse.horiz) { $('stage').style.transition = 'none'; $('stage').style.transform = `translateX(${glisse.dx}px)`; }
+  if (glisse.horiz) poserGlisse(glisse.dx, false);
 });
 const finGlisse = () => {
   if (!glisse) return;
   const {dx, horiz} = glisse; glisse = null;
-  const st = $('stage');
-  if (!horiz) { st.style.transform = ''; return; }
+  if (!horiz) return;
   vientDeGlisser = true; setTimeout(() => { vientDeGlisser = false; }, 350);
-  if (Math.abs(dx) < 60) { st.style.transition = 'transform .2s ease-out'; st.style.transform = ''; return; }
+  if (Math.abs(dx) < 60) { poserGlisse(0, true); return; }
   const sens = dx < 0 ? 1 : -1; // vers la gauche : carte suivante
-  // La bande de cartes finit de glisser : la voisine prend la place du milieu, puis on recentre sans animation.
-  st.style.transition = 'transform .2s ease-out'; st.style.transform = `translateX(${-sens * (st.offsetWidth + ECART)}px)`;
-  setTimeout(() => {
-    st.style.transition = 'none'; st.style.transform = '';
-    show(cur + sens);
-  }, 200);
+  // La carte s'envole de travers, la voisine finit d'arriver ; puis on affiche la nouvelle carte sans animation.
+  poserGlisse(-sens * $('stage').offsetWidth * 1.4, true);
+  setTimeout(() => { show(cur + sens); poserGlisse(0, false); }, 220);
 };
 $('stage').addEventListener('pointerup', finGlisse);
 $('stage').addEventListener('pointercancel', finGlisse);
