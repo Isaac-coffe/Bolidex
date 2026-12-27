@@ -595,3 +595,10 @@ body.vue-ami .ami-bandeau{display:block}
 body.vue-ami header{display:none}
 .ami-bandeau .ami-barre{margin:0}
 #turn[hidden]{display:none}
+/* Retirer un ami : icône discrète à droite du pseudo (Isaac, Claude IA) */
+.ami-tete{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ami-tete .pg-t{margin-bottom:0;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ami-retirer{flex:none;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:0;border-radius:10px;background:none;color:#5d6574;cursor:pointer}
+.ami-retirer:hover,.ami-retirer:focus-visible{color:#a3abb9;background:rgba(255,255,255,.05)}
+.ami-retirer svg{width:22px;height:22px}
+.ami-mq{display:flex;justify-content:flex-end;margin:2px 0 10px}
