@@ -586,6 +586,7 @@ if (!ADMIN) {
 <div class="action-l"><button class="danger" id="suppr-compte" type="button" disabled>Supprimer</button><label class="bascule verrou-b"><span>Verrou</span><b>On</b><input type="checkbox" id="ouvre-suppr" role="switch" aria-label="Déverrouiller la suppression du compte"><i></i><b>Off</b></label></div></div></div>
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
 <div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
+<div class="reglage" id="inst-b" hidden><h3>Application</h3><p class="inst-p">Installe Bolidex sur ton écran d'accueil : il s'ouvre en plein écran, comme une vraie appli, même sans internet.</p><button class="bouton" id="inst-btn" type="button">Installer Bolidex</button></div>
 <div class="reglage infos"><button class="info-l" id="donnees-bloc" data-fiche="donnees" type="button" hidden>Données personnelles<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="info-l" data-fiche="apropos" type="button">À propos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><template id="t-donnees"><h3>Données personnelles</h3><p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
 <ul><li><b>ton adresse e-mail</b>, seulement pour t'envoyer ton code de connexion. Elle n'est jamais montrée aux autres joueurs ;</li>
 <li><b>ton pseudo</b>, que verront tes amis ;</li>
@@ -966,6 +967,42 @@ if (!ADMIN) {
   };
   // Simple message, avec un seul bouton.
   function annoncer(texte) { confirmer(esc(texte), null, 'Bolidex', 'D\'accord'); }
+  // ----- Installer Bolidex sur le téléphone (idée d'Isaac) -----
+  // Beaucoup de joueurs ne savent pas qu'une appli web s'installe sur l'écran d'accueil : elle s'ouvre alors
+  // en plein écran, comme une vraie appli, même sans internet. Quand le navigateur sait installer tout seul
+  // (Chrome, Edge, Brave, Samsung Internet sur Android), un bouton suffit ; ailleurs (iPhone, Firefox), on
+  // explique les deux ou trois gestes. Rien ne s'affiche si l'appli est déjà installée. (Claude, IA)
+  const installee = () => matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches || navigator.standalone === true;
+  const UA = navigator.userAgent;
+  const IOS = /iPhone|iPad|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const ANDROID = /Android/.test(UA);
+  let invite = null; // proposé par le navigateur quand il sait installer lui-même
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite = e; majInstaller(); });
+  addEventListener('appinstalled', () => { invite = null; majInstaller(); });
+  const GESTES = () => IOS
+    ? '<ol class="inst-l"><li>Touche le bouton <strong>Partager</strong> <span class="inst-i">(un carré avec une flèche vers le haut ; selon ton iPhone, il est en bas de l\'écran ou dans le menu « ··· »)</span>.</li><li>Choisis <strong>« Sur l\'écran d\'accueil »</strong> (fais défiler la liste si tu ne le vois pas).</li><li>Touche <strong>« Ajouter »</strong>.</li></ol><p>Bolidex apparaît alors sur ton écran d\'accueil, comme une vraie appli.</p>'
+    : '<ol class="inst-l"><li>Touche le menu du navigateur <strong>⋮</strong> <span class="inst-i">(les trois points, en haut ou en bas de l\'écran)</span>.</li><li>Choisis <strong>« Installer l\'application »</strong> ou <strong>« Ajouter à l\'écran d\'accueil »</strong>.</li><li>Confirme.</li></ol><p>Bolidex apparaît alors sur ton écran d\'accueil, comme une vraie appli.</p>';
+  async function installer() {
+    if (invite) {
+      const e = invite; invite = null;
+      try { await e.prompt(); await e.userChoice; } catch (err) {}
+      majInstaller(); return;
+    }
+    confirmer(GESTES(), null, 'Installer Bolidex', 'J\'ai compris');
+  }
+  function majInstaller() {
+    const possible = !installee() && (invite || IOS || ANDROID);
+    $('inst-b').hidden = !possible;
+    const plusTard = lire('bolidex-installer-plus-tard', 0);
+    $('installer').hidden = !possible || !(IOS || ANDROID) || Date.now() - plusTard < 3 * 864e5;
+  }
+  document.body.insertAdjacentHTML('beforeend', `<div class="installer" id="installer" hidden role="dialog" aria-label="Installer Bolidex"><img src="images/icon-192.png" alt="" width="44" height="44"><p><b>Installe Bolidex</b> sur ton téléphone : il s'ouvre en plein écran, comme une vraie appli, même sans internet.</p><div class="inst-b"><button class="bouton or" id="inst-oui" type="button">Installer</button><button class="lien" id="inst-non" type="button">Plus tard</button></div></div>`);
+  $('inst-oui').addEventListener('click', () => { $('installer').hidden = true; installer(); });
+  $('inst-non').addEventListener('click', () => { ecrire('bolidex-installer-plus-tard', Date.now()); majInstaller(); });
+  $('inst-btn').addEventListener('click', installer);
+  // Le bandeau attend un peu : pas pendant la connexion ou l'ouverture d'un paquet.
+  setTimeout(function attendre() { if (document.body.classList.contains('fige')) return setTimeout(attendre, 5000); majInstaller(); }, 4000);
+  majInstaller();
   $('mod-non').addEventListener('click', () => { $('modale').hidden = true; siOui = null; });
   $('mod-oui').addEventListener('click', () => { $('modale').hidden = true; const a = siOui; siOui = null; if (a) a(); });
   // Vide la collection du téléphone (le compte, s'il y en a un, est vidé à part).

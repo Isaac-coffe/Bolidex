@@ -673,3 +673,17 @@ body.avec-barre-ech main{padding-bottom:150px}
 .ech-filtres{display:flex;gap:6px;margin:0 0 8px}
 .ech-filtres .ech-q{flex:1;min-width:0;margin:0}
 .ech-filtres select{flex:none;max-width:42%;padding:0 10px;border:1px solid #2a2f3a;border-radius:10px;background:#12141b;color:#eef0f4;font:500 14px Inter,sans-serif}
+/* Installer l'appli (Isaac, Claude IA) */
+.installer{position:fixed;left:8px;right:8px;bottom:calc(66px + env(safe-area-inset-bottom));z-index:14;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;max-width:620px;margin:0 auto;padding:12px 14px;border:1px solid #5a4a24;border-radius:14px;background:rgba(22,20,14,.97);box-shadow:0 8px 24px rgba(0,0,0,.5);backdrop-filter:blur(8px)}
+.installer[hidden],body[data-page]:not([data-page=bolidex]) .installer{display:none}
+.installer img{flex:none;border-radius:10px}
+.installer p{flex:1;min-width:180px;margin:0;font-size:13px;line-height:1.35;color:#c3c7d2}
+.installer p b{color:#e8c66a}
+.inst-b{display:flex;align-items:center;gap:6px;margin-left:auto}
+.bouton.or{background:#e8c66a;color:#15171f;border-color:#e8c66a}
+.inst-p{margin:0 0 4px;font-size:14px;color:#a3abb9}
+.inst-l{margin:6px 0 10px;padding-left:20px;text-align:left}
+.inst-l li{margin:0 0 8px}
+.inst-i{color:#8d95a3;font-size:.92em}
+.inst-b .lien{margin:0}
+.inst-l strong{color:#eef0f4;font-weight:700}
