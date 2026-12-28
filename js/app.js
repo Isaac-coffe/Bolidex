@@ -503,8 +503,13 @@ function majStock() {
 const POOL = (m = '') => CARS.filter(c => c.validee && c.rar !== 'secret' && !COLL.has(c.id) && (!m || c.marque === m));
 // Série secrète : environ 1 paquet sur 150 (n'importe lequel) cache une carte secrète pas encore trouvée,
 // à la place de la carte la moins rare. Rien ne l'annonce avant. (Isaac, Claude IA, 26/12/2026)
-// En mode test, le bouton « Une carte secrète » prend aussi les cartes secrètes pas encore publiées, pour vérifier l'animation. (Isaac, Claude IA)
-const SECRETES = (test = false) => CARS.filter(c => (c.validee || test) && c.rar === 'secret' && !COLL.has(c.id));
+// En mode test, le bouton « Une carte secrète » prend une carte secrète publiée pas encore trouvée ; il ne prend
+// une carte pas encore publiée que s'il n'en reste aucune de publiée (pour vérifier l'animation). (Isaac, Claude IA ;
+// publiées d'abord depuis le 29/12/2026, demande d'Isaac.)
+const SECRETES = (test = false) => {
+  const pub = CARS.filter(c => c.validee && c.rar === 'secret' && !COLL.has(c.id));
+  return pub.length || !test ? pub : CARS.filter(c => c.rar === 'secret' && !COLL.has(c.id));
+};
 // Paquet choisi (idée d'Isaac) : une fois par jour, le premier paquet propose 3 paquets de marque.
 // Seulement les grandes marques (au moins MARQUE_MIN cartes en jeu) où il reste au moins 5 cartes à gagner.
 // Les 3 marques du jour sont tirées au hasard et ne changent pas avant le lendemain.
