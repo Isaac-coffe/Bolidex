@@ -704,10 +704,10 @@ body.avec-barre-ech main{padding-bottom:150px}
 .jour .dem-sous{color:#5a3e12}.nuit .dem-sous{color:#e8c66a}
 .dem-scene{position:absolute;left:0;right:0;top:47%;height:33.8%}
 .dem-scene canvas{position:absolute;bottom:0;will-change:transform;image-rendering:pixelated;image-rendering:crisp-edges}
-.dem-sol{position:absolute;left:6%;right:6%;top:80.7%;height:4px;opacity:.25}
+.dem-sol{position:absolute;left:6%;right:6%;top:80.7%;height:4px;opacity:.25;clip-path:inset(0 100% 0 0)}
 .jour .dem-sol{background:repeating-linear-gradient(90deg,#5a3e12 0 12px,transparent 12px 24px)}
 .nuit .dem-sol{background:repeating-linear-gradient(90deg,#e8c66a 0 12px,transparent 12px 24px)}
 .dem-charge{position:absolute;left:0;right:0;top:83.5%;text-align:center;font-size:clamp(8px,3vw,12px);visibility:hidden}
 .jour .dem-charge{color:#3a2a10}.nuit .dem-charge{color:#cfc8b3}
-.dem-copy{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-size:clamp(7px,2.3vw,9px);opacity:.55}
+.dem-copy{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-size:clamp(7px,2.3vw,9px);opacity:.55;visibility:hidden}
 .jour .dem-copy{color:#6b5a3a}.nuit .dem-copy{color:#8d95a3}

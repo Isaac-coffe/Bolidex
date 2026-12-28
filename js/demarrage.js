@@ -8,9 +8,9 @@
   const el = document.getElementById('demarrage');
   if (!el) return;
   const q = new URLSearchParams(location.search).get('ouverture');
-  try { if (q === 'nuit' || q === 'jour') localStorage.setItem('bolidex-ouverture', q); } catch (e) {}
-  let fond = 'jour';
-  try { fond = localStorage.getItem('bolidex-ouverture') || 'jour'; } catch (e) {}
+  try { if (q === 'nuit' || q === 'jour') localStorage.setItem('bolidex-fond-ouverture', q); } catch (e) {}
+  let fond = 'nuit'; // fond noir choisi par Isaac (le crème reste possible avec ?ouverture=jour)
+  try { fond = localStorage.getItem('bolidex-fond-ouverture') || 'nuit'; } catch (e) {}
   el.className = 'demarrage ' + fond;
 
 const PAL = {
@@ -95,13 +95,12 @@ function voiture() {
 function pilote() {
   const P = PAL.pil;
   return sprite(28, 50, x => {
-    // Tête choisie par Isaac : cheveux mi-longs châtain foncé ; la frange en dents de scie fait les yeux,
-    // et une toute petite bouche ronde au centre.
-    rect(x, P.L, 9, 4, 10, 9); rect(x, P.L, 10, 13, 8, 1);                                          // visage
-    rect(x, P.y, 10, 1, 8, 1); rect(x, P.y, 9, 2, 10, 4); rect(x, P.z, 11, 3, 1, 2); rect(x, P.z, 15, 2, 1, 2); // dessus
-    rect(x, P.y, 8, 4, 1, 7); rect(x, P.y, 19, 4, 1, 7); rect(x, P.z, 8, 9, 1, 2); rect(x, P.z, 19, 9, 1, 2);   // côtés
-    rect(x, P.z, 9, 6, 10, 1); [9, 12, 15, 18].forEach(i => rect(x, P.z, i, 7, 1, 1));               // frange (les yeux)
-    rect(x, P.m, 13, 10, 2, 1);                                                                      // bouche
+    // Le pilote d'origine (préféré par Isaac) : cheveux courts bruns, yeux, sourcils, bouche simple.
+    rect(x, P.L, 9, 4, 10, 9); rect(x, P.L, 10, 13, 8, 1); rect(x, P.h, 10, 1, 8, 1); rect(x, P.h, 9, 2, 10, 3); rect(x, P.h, 9, 5, 1, 2); rect(x, P.h, 18, 5, 1, 2); // tête, cheveux
+    rect(x, P.K, 11, 8, 1, 2); rect(x, P.K, 15, 8, 1, 2);                                          // yeux
+    rect(x, P.h, 10, 6, 3, 1); rect(x, P.h, 14, 6, 3, 1);                                            // sourcils
+    rect(x, P.D, 12, 11, 3, 1);                                                                      // bouche
+    rect(x, P.L, 8, 8, 1, 2); rect(x, P.L, 19, 8, 1, 2);                                             // oreilles
     rect(x, P.L, 11, 12, 4, 2);                                                                      // cou
     poly(x, P.M, [[7,14],[19,14],[20,30],[6,30]]);                                                   // buste
     rect(x, P.C, 12, 14, 2, 16); rect(x, P.D, 6, 26, 14, 2);                                         // fermeture, ceinture
@@ -131,20 +130,27 @@ function pilote() {
   const logo = el.querySelector('.dem-logo'), sous = el.querySelector('.dem-sous'), charge = el.querySelector('.dem-charge'), pts = charge.querySelector('span');
   const cl = (n, a = 0, b = 1) => Math.max(a, Math.min(b, n)), lin = (t, a, b) => cl((t - a) / (b - a));
   const eo = n => 1 - Math.pow(1 - n, 3);
-  // Déroulé (retours d'Isaac : d'abord le fond seul, puis une animation posée, sans à-coups) :
-  // logo 0 → 0,6 s ; « COLLECTION » 0,8 → 1,3 ; voiture 1,3 → 2,1 ; pilote 1,45 → 2,15 ; « CHARGEMENT » 2,2 ;
-  // on laisse l'image complète jusqu'à 3,3 s, puis fondu de 0,4 s.
-  const FIN = 3.3;
+  // Déroulé (retours d'Isaac) : au départ, l'écran est vide. La route se trace tiret après tiret et la
+  // signature monte du bas (0 → 0,5 s) ; le logo tombe (0,4 → 1) ; « COLLECTION » s'écrit (1,2 → 1,7) ;
+  // la voiture et le pilote partent du bord de l'écran, quelle que soit sa taille, et viennent au centre
+  // (1,7 → 2,5) ; « CHARGEMENT » (2,6) ; on laisse l'image complète, puis fondu.
+  const FIN = 3.7;
+  const sol = el.querySelector('.dem-sol'), copy = el.querySelector('.dem-copy');
   function dessine(t) {
-    const u = cadre.clientWidth / 300;
-    const a = lin(t, 0, .6), reb = a < 1 ? 1 - Math.abs(Math.cos(a * Math.PI * 1.5)) * (1 - a) : 1;
-    logo.style.opacity = t > 0 ? 1 : 0;
+    const u = cadre.clientWidth / 300, r = cadre.getBoundingClientRect();
+    const tirets = Math.max(1, Math.round(sol.clientWidth / 24)), n = Math.floor(lin(t, 0, .5) * tirets);
+    sol.style.clipPath = `inset(0 ${100 - n / tirets * 100}% 0 0)`;
+    copy.style.transform = `translate3d(0,${(1 - eo(lin(t, .1, .5))) * 60}px,0)`; copy.style.visibility = t > .1 ? 'visible' : 'hidden';
+    const a = lin(t, .4, 1), reb = a < 1 ? 1 - Math.abs(Math.cos(a * Math.PI * 1.5)) * (1 - a) : 1;
+    logo.style.opacity = t > .4 ? 1 : 0;
     logo.style.transform = `translate3d(0,${(1 - reb) * -140 * u}px,0)`;
-    sous.textContent = 'COLLECTION'.slice(0, Math.floor(lin(t, .8, 1.3) * 10));
-    const vv = eo(lin(t, 1.3, 2.1)), pp = eo(lin(t, 1.45, 2.15));
-    v.style.transform = `translate3d(${(1 - vv) * -280 * u}px,0,0)`;
-    p.style.transform = `translate3d(${(1 - pp) * 160 * u}px,${t > 2.3 && t < 2.45 ? -5 * u : 0}px,0)`;
-    charge.style.visibility = t > 2.2 ? 'visible' : 'hidden';
+    sous.textContent = 'COLLECTION'.slice(0, Math.floor(lin(t, 1.2, 1.7) * 10));
+    // départs hors de l'écran : la voiture entièrement à gauche du bord gauche, le pilote à droite du bord droit
+    const dv = r.left + v.offsetLeft + v.offsetWidth + 4, dp = innerWidth - r.left - p.offsetLeft + 4;
+    const vv = eo(lin(t, 1.7, 2.5)), pp = eo(lin(t, 1.85, 2.55));
+    v.style.transform = `translate3d(${-(1 - vv) * dv}px,0,0)`;
+    p.style.transform = `translate3d(${(1 - pp) * dp}px,${t > 2.7 && t < 2.85 ? -5 * u : 0}px,0)`;
+    charge.style.visibility = t > 2.6 ? 'visible' : 'hidden';
     pts.textContent = '.'.repeat(1 + Math.floor(t * 3) % 3);
   }
   dessine(0); // l'écran s'affiche d'abord avec son fond seul
