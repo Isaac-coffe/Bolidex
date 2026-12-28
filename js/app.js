@@ -295,7 +295,8 @@ $('brands-btn').addEventListener('click', () => { drawBrands(); $('bs').hidden =
 $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
 $('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
-const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.flatMap(c => [c.cat, c.cat2]).filter(Boolean))].sort()); $('f-cat').value = v; };
+// Catégories du filtre : catégorie, catégorie secondaire, et discipline de course (Rallye, GT/Endurance, Formule 1…, Isaac).
+const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.flatMap(c => [c.cat, c.cat2, c.course]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr'))); $('f-cat').value = v; };
 majCats();
 // Transmission : trois catégories fixes. Une carte « Propulsion ou intégrale » apparaît dans les deux.
 const TRANSMISSIONS = [['Propulsion', /propulsion|roues? arri[eè]re/i], ['Traction', /\btraction\b|roues? avant/i], ['Intégrale', /int[ée]grale|4\s*x\s*4/i]];
@@ -306,7 +307,7 @@ let onlyFav = false, list = [];
 function render() {
   const q = $('q').value.trim().toLowerCase(), fc = $('f-cat').value, ft = $('f-trans').value, fe = $('f-epoque').value, so = $('sort').value;
   list = GAL.filter(c => (!q || (c.nom + ' ' + c.cat + ' ' + (c.cat2 || '') + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
-    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc || c.cat2 === fc) && (!ft || c.transCats.includes(ft))
+    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc || c.cat2 === fc || c.course === fc) && (!ft || c.transCats.includes(ft))
     && (!fe || (c.debut >= +fe.split('-')[0] && c.debut <= +fe.split('-')[1])) && (!onlyFav || AMI || favs.has(c.id))); // (pas de favoris dans la collection d'un ami)
   const key = {
     num: ordreSerie, annee: c => c.debut, nom: c => c.nom, rar: c => RAR[c.rar].ord,
@@ -489,8 +490,8 @@ let premierCourant = false; // le paquet en cours a-t-il été proposé comme pr
 const premierDuJour = () => { const ch = lire('bolidex-choix', null); return !(ch && ch.jour === jour() && ch.fait); };
 const choixFait = () => ecrire('bolidex-choix', {jour: jour(), fait: true});
 // Paquet spécial (idée d'Isaac) : environ 1 paquet sur 10, hors premier paquet du jour, on choisit entre
-// 5 cartes au hasard et 3 cartes d'une catégorie. Une catégorie n'est proposée que si elle compte au
-// moins 10 cartes en jeu et qu'il en reste au moins 3 à gagner. (Claude, IA)
+// 5 cartes au hasard, ou 5 cartes d'une catégorie (3 avant le 28/12/2026). Une catégorie n'est proposée que si
+// elle compte au moins 10 cartes en jeu et qu'il en reste au moins 5 à gagner. (Claude, IA)
 const THEMES = { // liste choisie par Isaac (décembre 2026)
   gt: {nom: 'GT et endurance', fond: 'carbone'},
   rallye: {nom: 'Rallye', fond: 'rallye'},

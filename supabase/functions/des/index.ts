@@ -119,12 +119,19 @@ Deno.serve(async (req) => {
     if (!res.motif && premier && (!jourPlausible(jour, t) || jour === jourChoix)) res.motif = 'jour';
     // 4. Le tirage, refait avec le même dé : le choix doit avoir été proposé, et les cartes être les mêmes.
     if (!res.motif) {
-      const o = T.offre(cartesCat, possedees, de.valeur, premier);
+      // Les paquets spéciaux sont passés de 3 à 5 cartes le 28/12/2026 (Isaac) : un paquet ouvert avant la
+      // mise à jour de l'appli est vérifié avec l'ancienne règle s'il ne correspond pas à la nouvelle.
+      const ancienne = <R>(f: () => R): R => { const n = T.REGLES.special.cartes; T.REGLES.special.cartes = 3; try { return f(); } finally { T.REGLES.special.cartes = n; } };
       // deno-lint-ignore no-explicit-any
-      if (!o.choix.some((c: any) => c.marque === choix.marque && c.theme === choix.theme)) res.motif = 'choix';
+      const propose = (o: any) => o.choix.some((c: any) => c.marque === choix.marque && c.theme === choix.theme);
+      const o = T.offre(cartesCat, possedees, de.valeur, premier);
+      if (!propose(o) && !(choix.theme && propose(ancienne(() => T.offre(cartesCat, possedees, de.valeur, premier))))) res.motif = 'choix';
       else {
         // deno-lint-ignore no-explicit-any
-        const attendues = T.paquet(cartesCat, possedees, de.valeur, choix).map((c: any) => c.id);
+        let attendues = T.paquet(cartesCat, possedees, de.valeur, choix).map((c: any) => c.id);
+        if (!memeListe(attendues, (p.cartes || []).map(String)) && choix.theme && choix.theme !== 'legende')
+          // deno-lint-ignore no-explicit-any
+          attendues = ancienne(() => T.paquet(cartesCat, possedees, de.valeur, choix).map((c: any) => c.id));
         if (!memeListe(attendues, (p.cartes || []).map(String))) res.motif = 'cartes';
         else {
           res.statut = 'accepte'; res.cartes = attendues;
