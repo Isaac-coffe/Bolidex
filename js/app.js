@@ -35,7 +35,34 @@ const response = await fetch('./data/cartes.json');
 if (!response.ok) throw new Error('Chargement des cartes impossible : ' + response.status);
 const CARS = await response.json();
 if (!Array.isArray(CARS)) throw new Error('Le fichier des cartes doit contenir un tableau.');
-CARS.forEach(c => { c.fond = fondDe(c); c.marque = c.marque || 'Porsche'; c.pays = c.pays || 'Allemagne'; });
+// Les 11 catégories du filtre, choisies par Isaac (28/12/2026). Elles sont calculées à partir des données des
+// cartes (catégorie, discipline de course, carrosserie), sans toucher au fichier des cartes ni aux robots.
+// Sportive ou Grand tourisme : version piste → Sportive ; moteur central ou arrière → Sportive ; moteur avant,
+// 2+2 ou 4 places, pensée pour le voyage → Grand tourisme ; en cas de doute, ce que dit le constructeur.
+const FAMILLES = ['Citadine', 'Berline et break', 'SUV et tout-terrain', 'Sportive', 'Grand tourisme', 'Supercar',
+  'Endurance', 'Monoplace', 'Rallye et raid', 'Concept', 'Utilitaire'];
+const FAMILLE_CARTE = { // cas particuliers, vérifiés un par un (anciennes « Curiosité » et voitures de course à part)
+  lohner: 'Citadine', 'ren-typea': 'Citadine', typ64: 'Endurance', '911r': 'Endurance', '356no1': 'Sportive',
+  'alp-interlagos': 'Sportive', '597': 'SUV et tout-terrain', dieseljunior: 'Utilitaire', 'pg-208t16': 'Rallye et raid'};
+function famille(c) {
+  if (FAMILLE_CARTE[c.id]) return FAMILLE_CARTE[c.id];
+  const k = c.course || '', carro = c.carro || '';
+  if (c.cat === 'Course' || (c.cat === 'Curiosité' && k)) {
+    if (/^Formule/.test(k) || carro === 'Monoplace') return 'Monoplace';
+    if (/^Rallye/.test(k)) return 'Rallye et raid';
+    return 'Endurance'; // GT/Endurance, prototypes, records
+  }
+  if (c.cat === 'Curiosité' || c.cat === 'Avant-guerre') {
+    if (['Tracteur', 'Fourgon', 'Pick-up', 'Ludospace'].includes(carro)) return 'Utilitaire';
+    if (['Tout-terrain', 'SUV', 'SUV et coupé'].includes(carro)) return 'SUV et tout-terrain';
+    if (carro === 'Monoplace') return 'Monoplace';
+    if (['Roadster', 'Coupé', 'Cabriolet', 'Barquette', 'Targa'].includes(carro)) return 'Sportive';
+    if (['Voiturette', 'Citadine', 'Quadricycle'].includes(carro)) return 'Citadine';
+    return 'Berline et break';
+  }
+  return {Berline: 'Berline et break', Monospace: 'Berline et break', SUV: 'SUV et tout-terrain'}[c.cat] || c.cat;
+}
+CARS.forEach(c => { c.fond = fondDe(c); c.marque = c.marque || 'Porsche'; c.pays = c.pays || 'Allemagne'; c.famille = famille(c); });
 // Numérotation par série, comme les séries de cartes à collectionner : une série par liste de marque
 // (la série Porsche contient aussi Lohner-Porsche, Cisitalia…). « N° 019 / 114 » = 19e carte d'une série de 114.
 const SERIES = {};
@@ -191,7 +218,7 @@ function dials(c) {
 }
 const chips = c => {
   const r = RAR[c.rar];
-  const list = [...new Set([c.cat, c.cat2, c.carro, c.course].filter(Boolean))]; // pas de « Berline · Berline » (Isaac, Claude IA)
+  const list = [...new Set([c.famille, c.carro, c.course].filter(Boolean))]; // pas de « Berline · Berline » (Isaac, Claude IA)
   return list.map((t, i) => `<span class="chip" style="${i === 0 ? `color:${r.chip};border-color:${r.chipB}` : ''}">${esc(t)}</span>`).join('');
 };
 
@@ -215,7 +242,7 @@ function recto(c) {
 }
 function verso(c) {
   const r = RAR[c.rar];
-  const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [c.cat, c.cat2, c.carro].filter(Boolean).join(' · ')]];
+  const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [...new Set([c.famille, c.carro].filter(Boolean))].join(' · ')]];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>${PIXB('wm')}
 <div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span></div>
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
@@ -297,7 +324,8 @@ $('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); i
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
 // Catégories du filtre : catégorie, catégorie secondaire, et discipline de course (Rallye, Rallye-raid,
 // GT/Endurance, Formule 1 ; pas « Record », Isaac).
-const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.flatMap(c => [c.cat, c.cat2, c.course]).filter(x => x && x !== 'Record'))].sort((a, b) => a.localeCompare(b, 'fr'))); $('f-cat').value = v; };
+const ordreF = f => { const i = FAMILLES.indexOf(f); return i < 0 ? 99 : i; };
+const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.map(c => c.famille).filter(Boolean))].sort((a, b) => ordreF(a) - ordreF(b) || a.localeCompare(b, 'fr'))); $('f-cat').value = v; };
 majCats();
 // Transmission : trois catégories fixes. Une carte « Propulsion ou intégrale » apparaît dans les deux.
 const TRANSMISSIONS = [['Propulsion', /propulsion|roues? arri[eè]re/i], ['Traction', /\btraction\b|roues? avant/i], ['Intégrale', /int[ée]grale|4\s*x\s*4/i]];
@@ -307,8 +335,8 @@ fill($('f-trans'), TRANSMISSIONS.map(([n]) => n));
 let onlyFav = false, list = [];
 function render() {
   const q = $('q').value.trim().toLowerCase(), fc = $('f-cat').value, ft = $('f-trans').value, fe = $('f-epoque').value, so = $('sort').value;
-  list = GAL.filter(c => (!q || (c.nom + ' ' + c.cat + ' ' + (c.cat2 || '') + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
-    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc || c.cat2 === fc || c.course === fc) && (!ft || c.transCats.includes(ft))
+  list = GAL.filter(c => (!q || (c.nom + ' ' + c.famille + ' ' + c.cat + ' ' + (c.cat2 || '') + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
+    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.famille === fc) && (!ft || c.transCats.includes(ft))
     && (!fe || (c.debut >= +fe.split('-')[0] && c.debut <= +fe.split('-')[1])) && (!onlyFav || AMI || favs.has(c.id))); // (pas de favoris dans la collection d'un ami)
   const key = {
     num: ordreSerie, annee: c => c.debut, nom: c => c.nom, rar: c => RAR[c.rar].ord,
