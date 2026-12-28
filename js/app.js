@@ -1478,7 +1478,9 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
   const etapeCx = n => { [1, 2, 3, 4].forEach(i => { $('cx-' + i).hidden = i !== n; }); $('cx-err').textContent = ''; $(CHAMP[n]).focus(); };
   const occupe = (form, oui) => form.querySelectorAll('button,input').forEach(el => { el.disabled = oui; });
   function demanderConnexion() { $('connexion').hidden = false; document.body.classList.add('fige'); etapeCx(1); }
-  const entrer = () => { $('connexion').hidden = true; document.body.classList.remove('fige'); majCompte(); synchroniser(); };
+  // Après une connexion, on arrive sur la page Bolidex, et non sur la page d'où l'on s'était déconnecté
+  // (Paramètres) (Isaac, Claude IA, 28/12/2026).
+  const entrer = () => { $('connexion').hidden = true; document.body.classList.remove('fige'); aller('bolidex'); majCompte(); synchroniser(); };
   // Après le code : faut-il un pseudo ? le compte est-il ouvert ailleurs ? Puis cet appareil prend la main.
   async function apresCode() {
     const profil = await SERVEUR.monProfil();
