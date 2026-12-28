@@ -133,7 +133,7 @@ function pilote() {
 
   // Fluidité (retour d'Isaac, téléphone peu puissant) : toutes les animations sont décrites une seule fois et
   // confiées au navigateur (Web Animations), qui les joue sur la puce graphique sans attendre le reste du jeu.
-  // Le logo et sa lueur sont dessinés une fois en image ; le jeu attend la fin de l'écran pour s'afficher.
+  // Le logo et sa lueur sont dessinés une fois en image. Pendant ce temps, le jeu se prépare derrière.
   async function logoEnImage() {
     const svg = logo.querySelector('svg'); if (!svg || !svg.viewBox) return;
     const vb = svg.viewBox.baseVal, w = logo.clientWidth, dpr = Math.min(devicePixelRatio || 1, 3);
@@ -159,12 +159,9 @@ function pilote() {
 
   const REDUIT = matchMedia('(prefers-reduced-motion: reduce)').matches; // sans animation : image finale, 1,2 s
   const FIN = 3700;
-  let fini = false, finiOk;
-  window.BOLIDEX_DEMARRAGE = new Promise(r => { finiOk = r; }); // le jeu attend ce signal pour s'afficher
-  setTimeout(() => finiOk(), 9000); // sécurité : le jeu ne reste jamais bloqué
+  let fini = false;
   function finir() {
     if (fini) return; fini = true;
-    finiOk(); // le jeu s'affiche pendant le fondu, qui est joué par le navigateur lui-même
     // (l'écran garde les touchers pendant le fondu : le toucher qui le passe n'appuie pas sur un bouton du jeu)
     const f = el.animate ? el.animate([{opacity: 1}, {opacity: 0}], {duration: 400, easing: 'ease-out', fill: 'forwards'}) : null;
     if (f) f.onfinish = () => el.remove(); else el.remove();
