@@ -1,13 +1,13 @@
 name: Extraits d'articles
 # Robot « Extraits » (Claude, IA, 28/12/2026) : rassemble le texte des articles Wikipédia des cartes, pour que
-# Claude rédige l'historique et l'anecdote en citant ses sources. Ne modifie aucune carte et ne dépose rien
-# dans le dépôt : le résultat est un fichier téléchargeable du lancement (gardé 3 jours).
+# Claude rédige l'historique et l'anecdote en citant ses sources. Ne modifie aucune carte : le résultat est
+# déposé dans data/extraits/ sur la branche serie/textes-extraits seulement (jamais fusionnée dans le jeu).
 on:
   push:
     branches: ["serie/textes-extraits"]
     paths: ["scripts/extraits.py", ".github/workflows/extraits.yml"]
 permissions:
-  contents: read
+  contents: write
 jobs:
   extraits:
     runs-on: ubuntu-latest
@@ -23,8 +23,13 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q requests
       - run: python scripts/extraits.py extraits.json "${{ matrix.lot }}" "718rsk,panamericana,987c,panameraconcept,99x"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: extraits-${{ strategy.job-index }}
-          path: extraits.json
-          retention-days: 3
+      - name: Déposer sur la branche
+        run: |
+          mkdir -p data/extraits && mv extraits.json "data/extraits/lot-${{ strategy.job-index }}.json"
+          git config user.name "Robot Extraits (Claude, IA)" && git config user.email "noreply@anthropic.com"
+          git add data/extraits && git commit -qm "Extraits d'articles, lot ${{ strategy.job-index }} (robot, Claude IA)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin serie/textes-extraits && git push -q origin HEAD:serie/textes-extraits && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
