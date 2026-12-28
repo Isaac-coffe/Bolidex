@@ -1,0 +1,30 @@
+name: Extraits d'articles
+# Robot « Extraits » (Claude, IA, 28/12/2026) : rassemble le texte des articles Wikipédia des cartes, pour que
+# Claude rédige l'historique et l'anecdote en citant ses sources. Ne modifie aucune carte et ne dépose rien
+# dans le dépôt : le résultat est un fichier téléchargeable du lancement (gardé 3 jours).
+on:
+  push:
+    branches: ["serie/textes-extraits"]
+    paths: ["scripts/extraits.py", ".github/workflows/extraits.yml"]
+permissions:
+  contents: read
+jobs:
+  extraits:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        lot:
+          - "alfaromeo-maj,alpine-maj,bugatti-maj,citroen-maj,ds-maj,lamborghini-maj,lancia-maj,maserati-maj,simca-maj,porsche-maj"
+          - "ferrari-maj,fiat-maj,peugeot-maj"
+          - "france-maj,italie-maj,renault-maj"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - run: python scripts/extraits.py extraits.json "${{ matrix.lot }}" "718rsk,panamericana,987c,panameraconcept,99x"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extraits-${{ strategy.job-index }}
+          path: extraits.json
+          retention-days: 3
