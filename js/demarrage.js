@@ -7,6 +7,13 @@
 (() => {
   const el = document.getElementById('demarrage');
   if (!el) return;
+  // Version admin : chaque onglet du menu (Cartes, Vérification, Messages…) recharge la page. L'écran
+  // d'ouverture n'y est joué qu'à l'ouverture, pas à chaque changement d'onglet (Isaac, Claude IA, 28/12/2026).
+  if (new URLSearchParams(location.search).has('admin')) {
+    let vu = false;
+    try { vu = sessionStorage.getItem('bolidex-ouverture-vue') === '1'; sessionStorage.setItem('bolidex-ouverture-vue', '1'); } catch (e) {}
+    if (vu) { el.remove(); return; }
+  }
   const q = new URLSearchParams(location.search).get('ouverture');
   try { if (q === 'nuit' || q === 'jour') localStorage.setItem('bolidex-fond-ouverture', q); } catch (e) {}
   let fond = 'nuit'; // fond noir choisi par Isaac (le crème reste possible avec ?ouverture=jour)
