@@ -995,12 +995,14 @@ if (!ADMIN) {
   function majInstaller() {
     const possible = !installee() && (invite || IOS || ANDROID);
     $('inst-b').hidden = !possible;
-    const plusTard = lire('bolidex-installer-plus-tard', 0);
-    $('installer').hidden = !possible || !(IOS || ANDROID) || Date.now() - plusTard < 3 * 864e5;
+    // « Plus tard » (Isaac) : le bandeau revient le lendemain, 3 fois au plus ; après le 3e « Plus tard », plus
+    // jamais : on peut jouer dans le navigateur. Le bouton « Installer Bolidex » reste dans Paramètres.
+    const r = lire('bolidex-installer-refus', {fois: 0, quand: 0}), attente = r.fois ? 864e5 : 0;
+    $('installer').hidden = !possible || !(IOS || ANDROID) || r.fois >= 3 || Date.now() - r.quand < attente;
   }
   document.body.insertAdjacentHTML('beforeend', `<div class="installer" id="installer" hidden role="dialog" aria-label="Installer Bolidex"><img src="images/icon-192.png" alt="" width="44" height="44"><p><b>Installe Bolidex</b> sur ton téléphone : il s'ouvre en plein écran, comme une vraie appli, même sans internet.</p><div class="inst-b"><button class="bouton or" id="inst-oui" type="button">Installer</button><button class="lien" id="inst-non" type="button">Plus tard</button></div></div>`);
   $('inst-oui').addEventListener('click', () => { $('installer').hidden = true; installer(); });
-  $('inst-non').addEventListener('click', () => { ecrire('bolidex-installer-plus-tard', Date.now()); majInstaller(); });
+  $('inst-non').addEventListener('click', () => { const r = lire('bolidex-installer-refus', {fois: 0, quand: 0}); ecrire('bolidex-installer-refus', {fois: r.fois + 1, quand: Date.now()}); majInstaller(); });
   $('inst-btn').addEventListener('click', installer);
   // Le bandeau attend un peu : pas pendant la connexion ou l'ouverture d'un paquet.
   setTimeout(function attendre() { if (document.body.classList.contains('fige')) return setTimeout(attendre, 5000); majInstaller(); }, 4000);

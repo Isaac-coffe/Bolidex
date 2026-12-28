@@ -158,7 +158,7 @@ function pilote() {
   }
 
   const REDUIT = matchMedia('(prefers-reduced-motion: reduce)').matches; // sans animation : image finale, 1,2 s
-  const FIN = 4400; // « CHARGEMENT… » reste affiché environ 1,8 s : on profite de l'écran (Isaac)
+  const FIN = 4100; // « CHARGEMENT… » reste affiché environ 1,5 s : on profite de l'écran (Isaac)
   let fini = false;
   function finir() {
     if (fini) return; fini = true;
@@ -171,7 +171,7 @@ function pilote() {
   // Déroulé (retours d'Isaac) : au départ, l'écran est vide. La route se trace tiret après tiret et la
   // signature monte du bas (0 → 0,5 s) ; le logo tombe (0,4 → 1) ; « COLLECTION » s'écrit (1,2 → 1,7) ;
   // la voiture et le pilote partent du bord de l'écran, quelle que soit sa taille, et viennent au centre
-  // (1,7 → 2,55) ; « CHARGEMENT » (2,6) ; on laisse l'image complète, les petits points défilent, puis fondu (4,4).
+  // (1,7 → 2,55) ; « CHARGEMENT » (2,6) ; on laisse l'image complète, les petits points défilent, puis fondu (4,1).
   function lancer() {
     const u = cadre.clientWidth / 300, r = cadre.getBoundingClientRect();
     cadre.classList.add('go');
