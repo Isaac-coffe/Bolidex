@@ -2,7 +2,7 @@
 // pour que les téléphones téléchargent la nouvelle version.
 // La page elle-même (index.html) est aussi revérifiée sans le cache du navigateur : sinon un téléphone pouvait
 // garder l'ancienne page avec le nouveau code, et le glissement des cartes ne marchait plus (Claude, IA).
-const VERSION = 110;
+const VERSION = 111;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 // Les photos des cartes ont leur propre cache, gardé d'une version à l'autre : sinon chaque mise à jour
 // les effaçait, et il fallait tout retélécharger (et hors ligne, plus aucune photo). (Claude, IA, 27/12/2026)
@@ -12,6 +12,7 @@ const FILES = [
   './index.html',
   './css/app.css',
   './js/app.js',
+  './js/demarrage.js',
   './js/serveur.js',
   './js/tirage.js',
   './manifest.json',
@@ -35,7 +36,7 @@ const FILES = [
   './fonds/toutterrain.jpg'
 ];
 const FONT_STYLESHEETS = [
-  'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap'
+  'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&family=Press+Start+2P&display=swap'
 ];
 
 async function cacheFonts(cache) {
@@ -105,7 +106,7 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url);
   const sameOrigin = url.origin === self.location.origin;
   const dataRequest = sameOrigin && url.pathname.endsWith('/data/cartes.json');
-  const appShell = sameOrigin && /\/(css\/app\.css|js\/(app|serveur|tirage)\.js|manifest(-admin)?\.json)$/.test(url.pathname);
+  const appShell = sameOrigin && /\/(css\/app\.css|js\/(app|serveur|tirage|demarrage)\.js|manifest(-admin)?\.json)$/.test(url.pathname);
   const mediaRequest = sameOrigin && /\/images\/(voitures|logos)\//.test(url.pathname);
   const navigation = request.mode === 'navigate';
   const googleFont = url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
