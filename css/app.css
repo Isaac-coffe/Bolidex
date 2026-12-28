@@ -742,3 +742,27 @@ body.avec-barre-ech main{padding-bottom:150px}
 /* Firefox Android dans le navigateur : le contenu défile à l'intérieur de la page (voir index.html) */
 html.defil-interne{height:100%;overflow:hidden}
 html.defil-interne body{height:100%;overflow-y:auto;overscroll-behavior-y:contain}
+
+/* Retour d'expérience (Isaac, Claude IA, 28/12/2026) */
+#avis-f textarea{box-sizing:border-box;width:100%;min-height:180px;max-height:50vh;resize:vertical;padding:12px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:#0e1016;color:#eef0f4;font:15px/1.45 Inter,sans-serif}
+#avis-f textarea:focus{outline:2px solid #e8c66a;outline-offset:1px}
+#avis-f h3{margin:0 0 6px;font:700 18px Inter,sans-serif;color:#eef0f4}
+#avis-f p{margin:0 0 12px;color:#a3abb9;font-size:14px;line-height:1.45}
+.avis-bas{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
+#avis-n{color:#7f8897;font-size:13px}#avis-n.plein{color:#ff8a73}
+#avis-f .avis-msg{margin:10px 0 0;min-height:1.4em}
+#avis-f .avis-msg.ok{color:#3ecf8e}#avis-f .avis-msg.err{color:#ff8a73}
+.reglage .avis-p{margin-bottom:12px}
+/* Messages des joueurs, version admin (Isaac, Claude IA, 28/12/2026) */
+.adm-pas{margin-left:6px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#e5484d;color:#fff;font:700 11px/18px Inter,sans-serif;text-align:center}
+body.adm-messages .bar,body.adm-messages #brands-btn,body.adm-messages .adm-prog,body.adm-messages main>:not(#msgs){display:none!important}
+#msgs{max-width:760px;margin:0 auto;padding:8px 16px 40px}
+.msgs-info{color:#a3abb9}
+.msg{background:rgba(22,24,32,.55);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:14px 16px;margin:0 0 12px}
+.msg.nouveau{border-color:#5a4a24}
+.msg-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#eef0f4}
+.msg-h time{margin-left:auto;color:#7f8897;font-size:13px}
+.msg-n{padding:1px 8px;border-radius:9px;background:#e8c66a;color:#15171f;font:700 11px/18px Inter,sans-serif}
+.msg-t{margin:10px 0;color:#e1e4ea;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5}
+.msg-m{margin:0 0 12px;color:#7f8897;font-size:13px}
+.msg-a{display:flex;gap:10px;flex-wrap:wrap}
