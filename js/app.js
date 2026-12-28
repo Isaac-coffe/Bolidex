@@ -656,7 +656,7 @@ if (!ADMIN) {
     if (p === 'catalogue') dessineCatalogue();
     clearInterval(tick);
     if (p === 'paquets') { dessinePile(); tick = setInterval(dessinePile, 1000); }
-    scrollTo(0, 0);
+    scrollTo(0, 0); document.body.scrollTop = 0; // (Firefox Android : c'est la page elle-même qui défile)
   };
   document.querySelector('.nav-bas').addEventListener('click', e => { const b = e.target.closest('button'); if (b) aller(b.dataset.p); });
   $('empty').addEventListener('click', e => { if (e.target.closest('.go-paquets')) aller('paquets'); });
