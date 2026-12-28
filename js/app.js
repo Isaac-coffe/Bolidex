@@ -295,8 +295,9 @@ $('brands-btn').addEventListener('click', () => { drawBrands(); $('bs').hidden =
 $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
 $('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
-// Catégories du filtre : catégorie, catégorie secondaire, et discipline de course (Rallye, GT/Endurance, Formule 1…, Isaac).
-const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.flatMap(c => [c.cat, c.cat2, c.course]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr'))); $('f-cat').value = v; };
+// Catégories du filtre : catégorie, catégorie secondaire, et discipline de course (Rallye, Rallye-raid,
+// GT/Endurance, Formule 1 ; pas « Record », Isaac).
+const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.flatMap(c => [c.cat, c.cat2, c.course]).filter(x => x && x !== 'Record'))].sort((a, b) => a.localeCompare(b, 'fr'))); $('f-cat').value = v; };
 majCats();
 // Transmission : trois catégories fixes. Une carte « Propulsion ou intégrale » apparaît dans les deux.
 const TRANSMISSIONS = [['Propulsion', /propulsion|roues? arri[eè]re/i], ['Traction', /\btraction\b|roues? avant/i], ['Intégrale', /int[ée]grale|4\s*x\s*4/i]];
