@@ -721,3 +721,15 @@ body.avec-barre-ech main{padding-bottom:150px}
 .dem-cadre.fixe .dem-logo{opacity:1}
 .dem-cadre.fixe .dem-sous span,.dem-cadre.fixe .dem-sol{clip-path:none}
 .dem-cadre.fixe .dem-copy,.dem-cadre.fixe .dem-charge{visibility:visible}
+/* Marques : 3 cases par ligne sur téléphone (Isaac, Claude IA) */
+@media (max-width:640px){
+  .bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .bt{width:auto;height:auto;aspect-ratio:1;gap:7px;padding:6px}
+  .bt .lg{height:44px;font-size:22px}
+  .bt .lg img{max-width:min(78px,90%);max-height:44px}
+  .bt .lg.plate{width:44px;height:44px;border-radius:9px;padding:4px}
+  .bt .lg.ring{width:42px;border-width:2px;font-size:16px}
+  .bt .bn{font-size:12px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bt .all{font-size:18px}
+  .bt .nb{top:4px;right:6px;font-size:11px}
+}
