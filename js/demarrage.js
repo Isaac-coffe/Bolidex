@@ -15,7 +15,7 @@
 
 const PAL = {
   car: {K:'#24180a', D:'#7a5418', M:'#d9a83e', L:'#fff1c4', T:'#17171c', R:'#8b8f9a', H:'#e9ecf2', G:'#2c3a4d', g:'#8fb3d9', S:'rgba(0,0,0,.28)'},
-  pil: {K:'#2a0f08', D:'#8f2c17', M:'#e0643a', L:'#ffd6b0', C:'#f6efe0', h:'#3a2414', V:'#2c3a4d', v:'#8fb3d9', B:'#2a2a30', S:'rgba(0,0,0,.28)'}
+  pil: {K:'#2a0f08', D:'#8f2c17', M:'#e0643a', L:'#ffd6b0', C:'#f6efe0', h:'#3a2414', V:'#2c3a4d', v:'#8fb3d9', B:'#2a2a30', y:'#5e3a21', z:'#3d2414', m:'#a3827c', S:'rgba(0,0,0,.28)'}
 };
 // Dessin vectoriel à petite échelle, puis chaque pixel est rabattu sur la palette : un vrai pixel art, avec un contour.
 function sprite(w, h, dessin, pal, contour = 'K') {
@@ -95,11 +95,13 @@ function voiture() {
 function pilote() {
   const P = PAL.pil;
   return sprite(28, 50, x => {
-    rect(x, P.L, 9, 4, 10, 9); rect(x, P.L, 10, 13, 8, 1); rect(x, P.h, 10, 1, 8, 1); rect(x, P.h, 9, 2, 10, 3); rect(x, P.h, 9, 5, 1, 2); rect(x, P.h, 18, 5, 1, 2);    // tête, cheveux
-    rect(x, P.K, 11, 8, 1, 2); rect(x, P.K, 15, 8, 1, 2);                                          // yeux
-    rect(x, P.h, 10, 6, 3, 1); rect(x, P.h, 14, 6, 3, 1);                                            // sourcils
-    rect(x, P.D, 12, 11, 3, 1);                                        // petit sourire confiant (coin relevé)
-    rect(x, P.L, 8, 8, 1, 2); rect(x, P.L, 19, 8, 1, 2);                                             // oreilles
+    // Tête choisie par Isaac : cheveux mi-longs châtain foncé ; la frange en dents de scie fait les yeux,
+    // et une toute petite bouche ronde au centre.
+    rect(x, P.L, 9, 4, 10, 9); rect(x, P.L, 10, 13, 8, 1);                                          // visage
+    rect(x, P.y, 10, 1, 8, 1); rect(x, P.y, 9, 2, 10, 4); rect(x, P.z, 11, 3, 1, 2); rect(x, P.z, 15, 2, 1, 2); // dessus
+    rect(x, P.y, 8, 4, 1, 7); rect(x, P.y, 19, 4, 1, 7); rect(x, P.z, 8, 9, 1, 2); rect(x, P.z, 19, 9, 1, 2);   // côtés
+    rect(x, P.z, 9, 6, 10, 1); [9, 12, 15, 18].forEach(i => rect(x, P.z, i, 7, 1, 1));               // frange (les yeux)
+    rect(x, P.m, 13, 10, 2, 1);                                                                      // bouche
     rect(x, P.L, 11, 12, 4, 2);                                                                      // cou
     poly(x, P.M, [[7,14],[19,14],[20,30],[6,30]]);                                                   // buste
     rect(x, P.C, 12, 14, 2, 16); rect(x, P.D, 6, 26, 14, 2);                                         // fermeture, ceinture
@@ -128,33 +130,50 @@ function pilote() {
   placer(); addEventListener('resize', placer);
   const logo = el.querySelector('.dem-logo'), sous = el.querySelector('.dem-sous'), charge = el.querySelector('.dem-charge'), pts = charge.querySelector('span');
   const cl = (n, a = 0, b = 1) => Math.max(a, Math.min(b, n)), lin = (t, a, b) => cl((t - a) / (b - a));
-  const marche = (n, k) => Math.round(n * k) / k; // mouvements par à-coups, comme sur console
+  const eo = n => 1 - Math.pow(1 - n, 3);
+  // Déroulé (retours d'Isaac : d'abord le fond seul, puis une animation posée, sans à-coups) :
+  // logo 0 → 0,6 s ; « COLLECTION » 0,8 → 1,3 ; voiture 1,3 → 2,1 ; pilote 1,45 → 2,15 ; « CHARGEMENT » 2,2 ;
+  // on laisse l'image complète jusqu'à 3,3 s, puis fondu de 0,4 s.
+  const FIN = 3.3;
   function dessine(t) {
     const u = cadre.clientWidth / 300;
-    const a = lin(t, 0, .5), reb = a < 1 ? 1 - Math.abs(Math.cos(a * Math.PI * 1.5)) * (1 - a) : 1;
-    logo.style.transform = `translateY(${marche((1 - reb) * -140 * u, 8)}px)`;
-    sous.textContent = 'COLLECTION'.slice(0, Math.floor(lin(t, .6, .95) * 10));
-    const vv = lin(t, .7, 1.3), pp = lin(t, .8, 1.35);
-    v.style.transform = `translateX(${marche((1 - vv) * -260 * u, 1 / 3)}px) translateY(${t > 1.3 && t < 1.45 ? -3 : 0}px)`;
-    p.style.transform = t > 1.6 && t < 1.75 ? 'translateY(-6px)' : `translateX(${marche((1 - pp) * 150 * u, 1 / 3)}px) translateY(${pp < 1 && Math.floor(t * 12) % 2 ? -3 : 0}px)`;
-    charge.style.visibility = t > 1.4 ? 'visible' : 'hidden';
+    const a = lin(t, 0, .6), reb = a < 1 ? 1 - Math.abs(Math.cos(a * Math.PI * 1.5)) * (1 - a) : 1;
+    logo.style.opacity = t > 0 ? 1 : 0;
+    logo.style.transform = `translate3d(0,${(1 - reb) * -140 * u}px,0)`;
+    sous.textContent = 'COLLECTION'.slice(0, Math.floor(lin(t, .8, 1.3) * 10));
+    const vv = eo(lin(t, 1.3, 2.1)), pp = eo(lin(t, 1.45, 2.15));
+    v.style.transform = `translate3d(${(1 - vv) * -280 * u}px,0,0)`;
+    p.style.transform = `translate3d(${(1 - pp) * 160 * u}px,${t > 2.3 && t < 2.45 ? -5 * u : 0}px,0)`;
+    charge.style.visibility = t > 2.2 ? 'visible' : 'hidden';
     pts.textContent = '.'.repeat(1 + Math.floor(t * 3) % 3);
   }
-  // ----- Déroulé : environ 2,4 s, puis le jeu apparaît en fondu ; un toucher passe directement au jeu -----
-  const REDUIT = matchMedia('(prefers-reduced-motion: reduce)').matches; // sans animation : image finale, 1 s
-  const t0 = performance.now();
+  dessine(0); // l'écran s'affiche d'abord avec son fond seul
+  const REDUIT = matchMedia('(prefers-reduced-motion: reduce)').matches; // sans animation : image finale, 1,2 s
   let fini = false;
   function finir() {
     if (fini) return; fini = true;
-    el.classList.add('fin');
-    setTimeout(() => el.remove(), 400);
+    // Fondu fait par le navigateur lui-même (indépendant du reste du jeu qui se charge), qui reste à 0
+    // jusqu'au retrait : pas d'image qui réapparaît une fraction de seconde.
+    el.style.pointerEvents = 'none';
+    const f = el.animate ? el.animate([{opacity: 1}, {opacity: 0}], {duration: 400, easing: 'ease-out', fill: 'forwards'}) : null;
+    if (f) f.onfinish = () => el.remove(); else el.remove();
   }
-  (function boucle(now) {
-    if (fini) return;
-    const t = (now - t0) / 1000;
-    dessine(REDUIT ? 2.4 : Math.min(t, 2.4));
-    if (t >= (REDUIT ? 1 : 2.4)) return finir();
-    requestAnimationFrame(boucle);
-  })(t0);
   el.addEventListener('pointerdown', finir);
+  // L'animation ne démarre qu'une fois le jeu chargé (sinon le chargement la fait saccader), après une courte
+  // pause sur le fond ; au plus tard 2 s après l'ouverture.
+  function demarrer() {
+    if (fini || demarrer.fait) return; demarrer.fait = true;
+    setTimeout(() => {
+      const t0 = performance.now();
+      (function boucle(now) {
+        if (fini) return;
+        const t = (now - t0) / 1000;
+        dessine(REDUIT ? FIN : Math.min(t, FIN));
+        if (t >= (REDUIT ? 1.2 : FIN)) return finir();
+        requestAnimationFrame(boucle);
+      })(t0);
+    }, 350);
+  }
+  if (document.readyState === 'complete') demarrer(); else addEventListener('load', demarrer);
+  setTimeout(demarrer, 2000);
 })();
