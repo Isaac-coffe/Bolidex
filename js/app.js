@@ -1454,10 +1454,12 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
     // Premier lancement : le compte est obligatoire. Ensuite, on joue hors ligne comme avant.
     if (!SERVEUR.connecte) demanderConnexion();
     else if (!lire('bolidex-pseudo', '')) { demanderConnexion(); apresCode().catch(e => { $('cx-err').textContent = e.message; }); }
-    else synchroniser();
+    else (window.BOLIDEX_DEMARRAGE || Promise.resolve()).then(synchroniser);
   }
 }
 
+// La galerie se dessine après l'écran d'ouverture : le téléphone ne fait qu'une chose à la fois (Isaac, Claude IA).
+await (window.BOLIDEX_DEMARRAGE || Promise.resolve());
 render();
 
 // Page de vérification (admin, …/?admin&verif=ferrari) : toutes les cartes d'une série, recto et verso côte à côte,

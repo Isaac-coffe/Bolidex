@@ -11,7 +11,7 @@
   try { if (q === 'nuit' || q === 'jour') localStorage.setItem('bolidex-fond-ouverture', q); } catch (e) {}
   let fond = 'nuit'; // fond noir choisi par Isaac (le crème reste possible avec ?ouverture=jour)
   try { fond = localStorage.getItem('bolidex-fond-ouverture') || 'nuit'; } catch (e) {}
-  el.className = 'demarrage ' + fond;
+  el.className = 'demarrage dem-' + fond;
 
 const PAL = {
   car: {K:'#24180a', D:'#7a5418', M:'#d9a83e', L:'#fff1c4', T:'#17171c', R:'#8b8f9a', H:'#e9ecf2', G:'#2c3a4d', g:'#8fb3d9', S:'rgba(0,0,0,.28)'},
@@ -127,58 +127,81 @@ function pilote() {
     p.style.width = 28 * 2.6 * u + 'px'; p.style.height = 50 * 2.6 * u + 'px'; p.style.left = 220 * u + 'px';
   }
   placer(); addEventListener('resize', placer);
-  const logo = el.querySelector('.dem-logo'), sous = el.querySelector('.dem-sous'), charge = el.querySelector('.dem-charge'), pts = charge.querySelector('span');
-  const cl = (n, a = 0, b = 1) => Math.max(a, Math.min(b, n)), lin = (t, a, b) => cl((t - a) / (b - a));
-  const eo = n => 1 - Math.pow(1 - n, 3);
-  // Déroulé (retours d'Isaac) : au départ, l'écran est vide. La route se trace tiret après tiret et la
-  // signature monte du bas (0 → 0,5 s) ; le logo tombe (0,4 → 1) ; « COLLECTION » s'écrit (1,2 → 1,7) ;
-  // la voiture et le pilote partent du bord de l'écran, quelle que soit sa taille, et viennent au centre
-  // (1,7 → 2,5) ; « CHARGEMENT » (2,6) ; on laisse l'image complète, puis fondu.
-  const FIN = 3.7;
+  const logo = el.querySelector('.dem-logo'), sous = el.querySelector('.dem-sous'), charge = el.querySelector('.dem-charge');
   const sol = el.querySelector('.dem-sol'), copy = el.querySelector('.dem-copy');
-  function dessine(t) {
-    const u = cadre.clientWidth / 300, r = cadre.getBoundingClientRect();
-    const tirets = Math.max(1, Math.round(sol.clientWidth / 24)), n = Math.floor(lin(t, 0, .5) * tirets);
-    sol.style.clipPath = `inset(0 ${100 - n / tirets * 100}% 0 0)`;
-    copy.style.transform = `translate3d(0,${(1 - eo(lin(t, .1, .5))) * 60}px,0)`; copy.style.visibility = t > .1 ? 'visible' : 'hidden';
-    const a = lin(t, .4, 1), reb = a < 1 ? 1 - Math.abs(Math.cos(a * Math.PI * 1.5)) * (1 - a) : 1;
-    logo.style.opacity = t > .4 ? 1 : 0;
-    logo.style.transform = `translate3d(0,${(1 - reb) * -140 * u}px,0)`;
-    sous.textContent = 'COLLECTION'.slice(0, Math.floor(lin(t, 1.2, 1.7) * 10));
-    // départs hors de l'écran : la voiture entièrement à gauche du bord gauche, le pilote à droite du bord droit
-    const dv = r.left + v.offsetLeft + v.offsetWidth + 4, dp = innerWidth - r.left - p.offsetLeft + 4;
-    const vv = eo(lin(t, 1.7, 2.5)), pp = eo(lin(t, 1.85, 2.55));
-    v.style.transform = `translate3d(${-(1 - vv) * dv}px,0,0)`;
-    p.style.transform = `translate3d(${(1 - pp) * dp}px,${t > 2.7 && t < 2.85 ? -5 * u : 0}px,0)`;
-    charge.style.visibility = t > 2.6 ? 'visible' : 'hidden';
-    pts.textContent = '.'.repeat(1 + Math.floor(t * 3) % 3);
+  sous.innerHTML = '<span>COLLECTION</span>'; charge.querySelector('span').textContent = '...';
+
+  // Fluidité (retour d'Isaac, téléphone peu puissant) : toutes les animations sont décrites une seule fois et
+  // confiées au navigateur (Web Animations), qui les joue sur la puce graphique sans attendre le reste du jeu.
+  // Le logo et sa lueur sont dessinés une fois en image ; le jeu attend la fin de l'écran pour s'afficher.
+  async function logoEnImage() {
+    const svg = logo.querySelector('svg'); if (!svg || !svg.viewBox) return;
+    const vb = svg.viewBox.baseVal, w = logo.clientWidth, dpr = Math.min(devicePixelRatio || 1, 3);
+    const W = Math.round(w * dpr), H = Math.round(w * vb.height / vb.width * dpr), pad = Math.round(16 * dpr);
+    const clone = svg.cloneNode(true);
+    clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); clone.setAttribute('width', W); clone.setAttribute('height', H);
+    const img = new Image();
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(clone));
+    await img.decode();
+    const c = document.createElement('canvas'); c.width = W + 2 * pad; c.height = H + 2 * pad;
+    const x = c.getContext('2d');
+    if (fond === 'nuit') { x.shadowColor = 'rgba(232,198,106,.35)'; x.shadowBlur = 10 * dpr; x.drawImage(img, pad, pad); x.shadowBlur = 0; x.drawImage(img, pad, pad); }
+    else {
+      // contour brun foncé : le logo teinté, décalé autour, puis le logo par-dessus
+      const t = document.createElement('canvas'); t.width = W; t.height = H;
+      const tx = t.getContext('2d'); tx.drawImage(img, 0, 0); tx.globalCompositeOperation = 'source-in'; tx.fillStyle = '#3a2a10'; tx.fillRect(0, 0, W, H);
+      [[2, 2], [-1, -1], [1, -1], [-1, 1], [2, 0], [0, 2]].forEach(([a, b]) => x.drawImage(t, pad + a * dpr, pad + b * dpr));
+      x.drawImage(img, pad, pad);
+    }
+    c.style.cssText = `display:block;width:${c.width / dpr}px;height:${c.height / dpr}px;margin:${-pad / dpr}px`;
+    logo.replaceChildren(c); logo.classList.add('image');
   }
-  dessine(0); // l'écran s'affiche d'abord avec son fond seul
+
   const REDUIT = matchMedia('(prefers-reduced-motion: reduce)').matches; // sans animation : image finale, 1,2 s
-  let fini = false;
+  const FIN = 3700;
+  let fini = false, finiOk;
+  window.BOLIDEX_DEMARRAGE = new Promise(r => { finiOk = r; }); // le jeu attend ce signal pour s'afficher
+  setTimeout(() => finiOk(), 9000); // sécurité : le jeu ne reste jamais bloqué
   function finir() {
     if (fini) return; fini = true;
-    // Fondu fait par le navigateur lui-même (indépendant du reste du jeu qui se charge), qui reste à 0
-    // jusqu'au retrait : pas d'image qui réapparaît une fraction de seconde.
-    el.style.pointerEvents = 'none';
+    finiOk(); // le jeu s'affiche pendant le fondu, qui est joué par le navigateur lui-même
+    // (l'écran garde les touchers pendant le fondu : le toucher qui le passe n'appuie pas sur un bouton du jeu)
     const f = el.animate ? el.animate([{opacity: 1}, {opacity: 0}], {duration: 400, easing: 'ease-out', fill: 'forwards'}) : null;
     if (f) f.onfinish = () => el.remove(); else el.remove();
   }
   el.addEventListener('pointerdown', finir);
-  // L'animation ne démarre qu'une fois le jeu chargé (sinon le chargement la fait saccader), après une courte
-  // pause sur le fond ; au plus tard 2 s après l'ouverture.
+
+  // Déroulé (retours d'Isaac) : au départ, l'écran est vide. La route se trace tiret après tiret et la
+  // signature monte du bas (0 → 0,5 s) ; le logo tombe (0,4 → 1) ; « COLLECTION » s'écrit (1,2 → 1,7) ;
+  // la voiture et le pilote partent du bord de l'écran, quelle que soit sa taille, et viennent au centre
+  // (1,7 → 2,55) ; « CHARGEMENT » (2,6) ; on laisse l'image complète, puis fondu (3,7).
+  function lancer() {
+    const u = cadre.clientWidth / 300, r = cadre.getBoundingClientRect();
+    cadre.classList.add('go');
+    if (REDUIT || !el.animate) { cadre.classList.add('fixe'); return setTimeout(finir, 1200); }
+    const an = (e, kf, delay, duration, easing = 'linear', o = {}) => e.animate(kf, {delay, duration, easing, fill: 'both', ...o});
+    const tirets = Math.max(1, Math.round(sol.clientWidth / 24));
+    an(sol, [{clipPath: 'inset(0 100% 0 0)'}, {clipPath: 'inset(0 0% 0 0)'}], 0, 500, `steps(${tirets}, end)`);
+    an(copy, [{transform: 'translate3d(0,60px,0)', opacity: 0}, {transform: 'translate3d(0,0,0)', opacity: .55}], 100, 400, 'cubic-bezier(.33,1,.68,1)');
+    const h = -140 * u, y = k => `translate3d(0,${k * h}px,0)`;
+    an(logo, [{opacity: 0}, {opacity: 1}], 400, 1);
+    an(logo, [
+      {transform: y(1), easing: 'ease-in'}, {transform: y(0), offset: .5, easing: 'ease-out'},
+      {transform: y(.18), offset: .7, easing: 'ease-in'}, {transform: y(0), offset: .86, easing: 'ease-out'},
+      {transform: y(.05), offset: .94, easing: 'ease-in'}, {transform: y(0)}], 400, 600);
+    an(sous.firstChild, [{clipPath: 'inset(0 100% 0 0)'}, {clipPath: 'inset(0 0% 0 0)'}], 1200, 500, 'steps(10, end)');
+    const dv = r.left + v.offsetLeft + v.offsetWidth + 4, dp = innerWidth - r.left - p.offsetLeft + 4;
+    an(v, [{transform: `translate3d(${-dv}px,0,0)`}, {transform: 'translate3d(0,0,0)'}], 1700, 800, 'cubic-bezier(.33,1,.68,1)');
+    an(p, [{transform: `translate3d(${dp}px,0,0)`}, {transform: 'translate3d(0,0,0)'}], 1850, 700, 'cubic-bezier(.33,1,.68,1)');
+    p.animate([{transform: 'translate3d(0,0,0)'}, {transform: `translate3d(0,${-5 * u}px,0)`}, {transform: 'translate3d(0,0,0)'}], {delay: 2700, duration: 150});
+    an(charge, [{opacity: 0}, {opacity: 1}], 2600, 1);
+    charge.querySelector('span').animate([{clipPath: 'inset(0 66% 0 0)'}, {clipPath: 'inset(0 -1% 0 0)'}], {duration: 1000, iterations: Infinity, easing: 'steps(3, jump-none)'});
+    setTimeout(finir, FIN);
+  }
+  // L'animation démarre une fois la page chargée, après une courte pause sur le fond ; au plus tard après 2 s.
   function demarrer() {
     if (fini || demarrer.fait) return; demarrer.fait = true;
-    setTimeout(() => {
-      const t0 = performance.now();
-      (function boucle(now) {
-        if (fini) return;
-        const t = (now - t0) / 1000;
-        dessine(REDUIT ? FIN : Math.min(t, FIN));
-        if (t >= (REDUIT ? 1.2 : FIN)) return finir();
-        requestAnimationFrame(boucle);
-      })(t0);
-    }, 350);
+    Promise.race([logoEnImage().catch(() => {}), new Promise(r => setTimeout(r, 600))]).then(() => setTimeout(lancer, 250));
   }
   if (document.readyState === 'complete') demarrer(); else addEventListener('load', demarrer);
   setTimeout(demarrer, 2000);
