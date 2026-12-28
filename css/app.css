@@ -766,3 +766,34 @@ body.adm-messages .bar,body.adm-messages #brands-btn,body.adm-messages .adm-prog
 .msg-t{margin:10px 0;color:#e1e4ea;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5}
 .msg-m{margin:0 0 12px;color:#7f8897;font-size:13px}
 .msg-a{display:flex;gap:10px;flex-wrap:wrap}
+/* Messages admin : liste compacte et détail ; réponses du développeur côté joueur (Isaac, Claude IA, 28/12/2026) */
+.msg-li{display:flex;align-items:center;gap:6px;padding:6px 6px 6px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.msg-o{flex:1 1 auto;min-width:0;overflow:hidden;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 8px;border:0;border-radius:8px;background:none;color:#c9ced8;font:15px Inter,sans-serif;text-align:left;cursor:pointer}
+.msg-o:hover{background:rgba(255,255,255,.04)}
+.msg-o b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.msg-li.nouveau .msg-o b{color:#fff;font-weight:800}
+.msg-pt{flex:none;width:8px;height:8px;border-radius:50%}
+.msg-li.nouveau .msg-pt{background:#e8c66a}
+.msg-o time{display:block;white-space:nowrap;color:#7f8897;font-size:12px;margin-top:2px}
+.msg-o .msg-q{min-width:0;display:flex;flex-direction:column}
+.msg-o .msg-q>span{display:flex;align-items:center;gap:6px;min-width:0}
+.msg-r{color:#3ecf8e;font-size:13px}
+.msg-b{flex:none;padding:6px 9px;font-size:12px;border-radius:8px;line-height:1.2}
+.msg-b:not(.danger){border:1px solid #5a4a24;background:#211c10;color:#e8c66a;font-weight:700;cursor:pointer}
+#msg-f .fiche-in{max-width:620px}
+.msg-ft{margin:0 0 4px;font:700 20px Inter,sans-serif;color:#eef0f4}
+.msg-rep{margin:12px 0;padding:10px 14px;border-left:3px solid #3ecf8e;border-radius:8px;background:#0e1016}
+.msg-rep .msg-t{margin:4px 0 0}
+#msg-rep{box-sizing:border-box;width:100%;min-height:130px;resize:vertical;padding:12px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:#0e1016;color:#eef0f4;font:15px/1.45 Inter,sans-serif}
+.msg-ecrire .msg-m{margin:6px 0 10px}
+.msg-err{margin:10px 0 0;color:#a3abb9;font-size:14px}
+.avis-l{display:flex;flex-wrap:wrap;gap:10px}
+.rep-pas{display:inline-block;margin-left:8px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#e5484d;color:#fff;font:700 11px/18px Inter,sans-serif;text-align:center;vertical-align:1px}
+#rep-f h3{margin:0 0 12px;font:700 18px Inter,sans-serif;color:#eef0f4}
+.rep{padding:12px 14px;margin:0 0 12px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:#0e1016}
+.rep.nouveau{border-color:#5a4a24}
+.rep-d{display:flex;align-items:center;gap:8px;margin:0 0 6px;color:#7f8897;font-size:13px}
+.rep-t{margin:0;color:#eef0f4;font-size:15px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.rep-q{margin-top:10px;color:#a3abb9;font-size:13px}
+.rep-q summary{cursor:pointer}
+.rep-q p{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45}

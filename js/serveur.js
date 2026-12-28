@@ -47,6 +47,7 @@ const SERVEUR = (() => {
     avis_trop_long: 'Ton message est trop long : 5 000 caractères au plus.',
     trop_d_avis: 'Tu as déjà envoyé 10 messages aujourd\'hui. Merci beaucoup ! Réessaie demain.',
     reserve_admin: 'Réservé au compte administrateur.',
+    avis_introuvable: 'Ce message n\'existe plus.',
     reseau: 'Le serveur ne répond pas. Vérifie ta connexion internet et réessaie.',
     // (Sur un partage de connexion, certains réseaux perdent les réponses en HTTP/3 : vu chez Isaac le 27/12/2026,
     // réglé en coupant HTTP/3 dans Firefox. Le jeu n'y peut rien : c'est le navigateur qui choisit.)
@@ -169,6 +170,9 @@ const SERVEUR = (() => {
     async lireAvis() { return (await rpc('lire_avis')) || []; },
     marquerAvis: (id, lu) => rpc('marquer_avis', {p_id: id, p_lu: lu}),
     supprimerAvis: id => rpc('supprimer_avis', {p_id: id}),
+    repondreAvis: (id, texte) => rpc('repondre_avis', {p_avis: id, p_texte: texte}),
+    async mesReponses() { return (await rpc('mes_reponses')) || []; },
+    vuReponses: ids => rpc('vu_reponses', {ids}),
     reinitialiser: () => rpc('reinitialiser_collection'),
     async supprimerCompte() { await rpc('supprimer_mon_compte'); garder(null); },
     // Déconnexion immédiate sur l'appareil ; le serveur est prévenu ensuite, sans faire attendre le joueur.

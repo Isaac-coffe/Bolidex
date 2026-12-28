@@ -39,3 +39,5 @@ La clé « service role » ne va jamais dans ce dépôt ni dans une conversation
 - Noter un compte administrateur (dans l'éditeur SQL de Supabase, avec son pseudo) :
   `insert into public.admins (joueur) select id from public.joueurs where pseudo = 'Le pseudo';`
 - Test : `tests/0014_test_avis.sql` (dans une transaction annulée à la fin).
+- `migrations/0015_reponses.sql` : les réponses de l'administrateur. Le joueur les voit à sa prochaine ouverture
+  du jeu ; le texte de son message est recopié avec la réponse. Test : `tests/0015_test_reponses.sql`.
