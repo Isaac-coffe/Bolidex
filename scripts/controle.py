@@ -97,10 +97,17 @@ def controler(carte):
         avertissements.append("année de début sans source")
     if not carte.get("image"):
         erreurs.append("pas de photo")
+    # Historique obligatoire, anecdote facultative (décision d'Isaac, 28/12/2026) : une case vide n'est acceptée que
+    # si le doute de la carte dit qu'aucune source n'a été trouvée, pour qu'aucun texte ne soit oublié.
+    doute = carte.get("doute") or ""
+    notes = {"histo": "Historique : aucune source trouvée", "info": "Anecdote : aucune trouvée"}
     for champ, minimum in (("histo", 150), ("info", 40)):
         texte = carte.get(champ) or ""
-        if len(texte) < minimum:
-            erreurs.append(f"{champ} absent ou trop court ({len(texte)} caractères)")
+        if not texte:
+            if notes[champ] not in doute:
+                erreurs.append(f"{champ} absent, sans la note « {notes[champ]} » dans le doute")
+        elif len(texte) < minimum:
+            erreurs.append(f"{champ} trop court ({len(texte)} caractères)")
         elif not sources.get(champ):
             erreurs.append(f"{champ} sans source")
     # Place sur le verso (mesurée en décembre 2026) : environ 650 caractères d'historique avec une
