@@ -15,6 +15,12 @@
   if (new URLSearchParams(location.search).has('admin')) {
     document.getElementById('manifest').href = './manifest-admin.json';
   }
+  // Firefox sur Android, dans le navigateur : sa barre d'adresse se cache et réapparaît quand la page défile, et la
+  // barre de menus du bas tressaute avec elle. On fait défiler le contenu à l'intérieur de la page plutôt que la
+  // page elle-même : la barre d'adresse reste en place, le menu du bas ne bouge plus (Isaac, Claude IA).
+  if (/Android/.test(navigator.userAgent) && /Firefox/.test(navigator.userAgent) && !matchMedia('(display-mode: standalone)').matches) {
+    document.documentElement.classList.add('defil-interne');
+  }
   </script>
   <meta name="theme-color" content="#0c0d11">
   <link rel="icon" href="./images/icon-192.png">

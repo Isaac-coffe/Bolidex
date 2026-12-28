@@ -677,7 +677,7 @@ body.avec-barre-ech main{padding-bottom:150px}
 .ech-filtres .ech-q{flex:1;min-width:0;margin:0}
 .ech-filtres select{flex:none;max-width:42%;padding:0 10px;border:1px solid #2a2f3a;border-radius:10px;background:#12141b;color:#eef0f4;font:500 14px Inter,sans-serif}
 /* Installer l'appli (Isaac, Claude IA) */
-.installer{position:fixed;left:8px;right:8px;bottom:calc(66px + env(safe-area-inset-bottom));z-index:14;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;max-width:620px;margin:0 auto;padding:12px 14px;border:1px solid #5a4a24;border-radius:14px;background:rgba(22,20,14,.97);box-shadow:0 8px 24px rgba(0,0,0,.5);backdrop-filter:blur(8px)}
+.installer{position:fixed;left:8px;right:8px;bottom:calc(82px + env(safe-area-inset-bottom));z-index:14;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;max-width:620px;margin:0 auto;padding:12px 14px;border:1px solid #5a4a24;border-radius:14px;background:rgba(22,20,14,.97);box-shadow:0 8px 24px rgba(0,0,0,.5);backdrop-filter:blur(8px)}
 .installer[hidden],body[data-page]:not([data-page=bolidex]) .installer{display:none}
 .installer img{flex:none;border-radius:10px}
 .installer p{flex:1;min-width:180px;margin:0;font-size:13px;line-height:1.35;color:#c3c7d2}
@@ -739,3 +739,6 @@ body.avec-barre-ech main{padding-bottom:150px}
 }
 }
 #bgrid{margin-top:18px} /* (la phrase sous le titre « Marques » a été retirée) */
+/* Firefox Android dans le navigateur : le contenu défile à l'intérieur de la page (voir index.html) */
+html.defil-interne{height:100%;overflow:hidden}
+html.defil-interne body{height:100%;overflow-y:auto;overscroll-behavior-y:contain}
