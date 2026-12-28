@@ -1,7 +1,8 @@
 -- Réponses du développeur aux messages « Donner mon avis » (Isaac Coffe et Claude, 28/12/2026).
 -- L'administrateur peut répondre à un message ; le joueur la trouve à sa prochaine ouverture du jeu (fenêtre
 -- « Message du développeur », et un bouton qui n'apparaît dans les Paramètres que s'il a reçu une réponse).
--- Le texte du message d'origine est recopié : la réponse reste lisible même si l'administrateur efface le message.
+-- Le texte du message d'origine est recopié avec la réponse. (Depuis la migration 0016, supprimer le message
+-- efface aussi ses réponses.)
 -- Effacées avec le compte du joueur.
 create table public.reponses (
   id bigint generated always as identity primary key,

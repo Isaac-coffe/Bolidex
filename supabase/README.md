@@ -41,3 +41,4 @@ La clé « service role » ne va jamais dans ce dépôt ni dans une conversation
 - Test : `tests/0014_test_avis.sql` (dans une transaction annulée à la fin).
 - `migrations/0015_reponses.sql` : les réponses de l'administrateur. Le joueur les voit à sa prochaine ouverture
   du jeu ; le texte de son message est recopié avec la réponse. Test : `tests/0015_test_reponses.sql`.
+- `migrations/0016_reponses_effacees_avec_le_message.sql` : supprimer un message efface aussi ses réponses.

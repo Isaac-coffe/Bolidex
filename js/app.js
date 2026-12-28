@@ -1629,7 +1629,7 @@ ${reps.map(r => `<div class="msg-rep"><p class="msg-m">Ta réponse, le ${quand(r
     };
     const fermerDetail = () => { $('msg-f').hidden = true; ouvert = null; };
     const agir = async (m, a, b) => {
-      if (a === 'suppr' && !confirm(`Supprimer le message de ${m.pseudo} ? C'est définitif.`)) return;
+      if (a === 'suppr' && !confirm(`Supprimer le message de ${m.pseudo} ?${(m.reponses || []).length ? ' Ta réponse sera aussi effacée : le joueur ne la verra plus.' : ''} C'est définitif.`)) return;
       b.disabled = true;
       try {
         if (a === 'lu') { await SERVEUR.marquerAvis(m.id, !m.lu); m.lu = !m.lu; }
