@@ -691,23 +691,33 @@ body.avec-barre-ech main{padding-bottom:150px}
 /* ----- Écran d'ouverture (idée d'Isaac, Claude IA) : pixel art façon console des années 90 ----- */
 .demarrage{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:'Press Start 2P',monospace;
   animation:dem-secours .3s 9s forwards} /* si le script ne se lance pas, l'écran disparaît seul */
-.demarrage.jour{background:#f3ead2}
-.demarrage.nuit{background:#0e0f14}
-.demarrage::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.05) 0 1px,transparent 1px 3px)}
+.demarrage.dem-jour{background:#f3ead2}
+.demarrage.dem-nuit{background:#0e0f14}
+.demarrage.dem-jour::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.05) 0 1px,transparent 1px 3px)}
 @keyframes dem-secours{to{opacity:0;visibility:hidden}}
 .dem-cadre{position:relative;width:min(92vw,420px);height:min(100vh,calc(min(92vw,420px) * 1.78))}
 .dem-logo{position:absolute;left:8%;right:8%;top:23%;opacity:0;will-change:transform}
 .dem-logo svg{width:100%;height:auto;display:block;overflow:visible}
-.jour .dem-logo svg{filter:drop-shadow(2px 2px 0 #3a2a10) drop-shadow(-1px -1px 0 #3a2a10) drop-shadow(1px -1px 0 #3a2a10) drop-shadow(-1px 1px 0 #3a2a10)}
-.nuit .dem-logo svg{filter:drop-shadow(0 0 10px rgba(232,198,106,.35))}
+.dem-jour .dem-logo svg{filter:drop-shadow(2px 2px 0 #3a2a10) drop-shadow(-1px -1px 0 #3a2a10) drop-shadow(1px -1px 0 #3a2a10) drop-shadow(-1px 1px 0 #3a2a10)}
+.dem-nuit .dem-logo svg{filter:drop-shadow(0 0 10px rgba(232,198,106,.35))}
 .dem-sous{position:absolute;left:0;right:0;top:37.5%;text-align:center;font-size:clamp(10px,3.7vw,15px);letter-spacing:.1em;min-height:1em}
-.jour .dem-sous{color:#5a3e12}.nuit .dem-sous{color:#e8c66a}
+.dem-jour .dem-sous{color:#5a3e12}.dem-nuit .dem-sous{color:#e8c66a}
 .dem-scene{position:absolute;left:0;right:0;top:47%;height:33.8%}
 .dem-scene canvas{position:absolute;bottom:0;will-change:transform;image-rendering:pixelated;image-rendering:crisp-edges}
 .dem-sol{position:absolute;left:6%;right:6%;top:80.7%;height:4px;opacity:.25;clip-path:inset(0 100% 0 0)}
-.jour .dem-sol{background:repeating-linear-gradient(90deg,#5a3e12 0 12px,transparent 12px 24px)}
-.nuit .dem-sol{background:repeating-linear-gradient(90deg,#e8c66a 0 12px,transparent 12px 24px)}
-.dem-charge{position:absolute;left:0;right:0;top:83.5%;text-align:center;font-size:clamp(8px,3vw,12px);visibility:hidden}
-.jour .dem-charge{color:#3a2a10}.nuit .dem-charge{color:#cfc8b3}
-.dem-copy{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-size:clamp(7px,2.3vw,9px);opacity:.55;visibility:hidden}
-.jour .dem-copy{color:#6b5a3a}.nuit .dem-copy{color:#8d95a3}
+.dem-jour .dem-sol{background:repeating-linear-gradient(90deg,#5a3e12 0 12px,transparent 12px 24px)}
+.dem-nuit .dem-sol{background:repeating-linear-gradient(90deg,#e8c66a 0 12px,transparent 12px 24px)}
+.dem-charge{position:absolute;left:0;right:0;top:83.5%;text-align:center;font-size:clamp(8px,3vw,12px)}
+.dem-jour .dem-charge{color:#3a2a10}.dem-nuit .dem-charge{color:#cfc8b3}
+.dem-copy{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-size:clamp(7px,2.3vw,9px);opacity:.55}
+.dem-jour .dem-copy{color:#6b5a3a}.dem-nuit .dem-copy{color:#8d95a3}
+/* Écran d'ouverture fluide : rien n'apparaît avant le départ de l'animation ; image finale si « réduire les animations » */
+.dem-cadre{visibility:hidden}
+.dem-cadre.go{visibility:visible}
+.dem-sous span,.dem-charge span{display:inline-block}
+.dem-sous span{clip-path:inset(0 100% 0 0)}
+.dem-scene canvas{will-change:transform}
+.dem-logo.image{filter:none}
+.dem-cadre.fixe .dem-logo{opacity:1}
+.dem-cadre.fixe .dem-sous span,.dem-cadre.fixe .dem-sol{clip-path:none}
+.dem-cadre.fixe .dem-copy,.dem-cadre.fixe .dem-charge{visibility:visible}
