@@ -296,8 +296,10 @@ $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
 $('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
 // Catégories du filtre : catégorie, catégorie secondaire, et discipline de course (Rallye, Rallye-raid,
-// GT/Endurance, Formule 1 ; pas « Record », Isaac).
-const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.flatMap(c => [c.cat, c.cat2, c.course]).filter(x => x && x !== 'Record'))].sort((a, b) => a.localeCompare(b, 'fr'))); $('f-cat').value = v; };
+// GT/Endurance, Monoplace ; pas « Record »). « Monoplace » regroupe la Formule 1, la Formule E, les autres
+// formules et toutes les monoplaces (Isaac).
+const discipline = c => /^Formule/.test(c.course || '') || c.carro === 'Monoplace' ? 'Monoplace' : c.course === 'Record' ? '' : c.course;
+const majCats = () => { const v = $('f-cat').value; $('f-cat').innerHTML = '<option value="">Toutes catégories</option>'; fill($('f-cat'), [...new Set(GAL.flatMap(c => [c.cat, c.cat2, discipline(c)]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr'))); $('f-cat').value = v; };
 majCats();
 // Transmission : trois catégories fixes. Une carte « Propulsion ou intégrale » apparaît dans les deux.
 const TRANSMISSIONS = [['Propulsion', /propulsion|roues? arri[eè]re/i], ['Traction', /\btraction\b|roues? avant/i], ['Intégrale', /int[ée]grale|4\s*x\s*4/i]];
@@ -308,7 +310,7 @@ let onlyFav = false, list = [];
 function render() {
   const q = $('q').value.trim().toLowerCase(), fc = $('f-cat').value, ft = $('f-trans').value, fe = $('f-epoque').value, so = $('sort').value;
   list = GAL.filter(c => (!q || (c.nom + ' ' + c.cat + ' ' + (c.cat2 || '') + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
-    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc || c.cat2 === fc || c.course === fc) && (!ft || c.transCats.includes(ft))
+    && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.cat === fc || c.cat2 === fc || discipline(c) === fc) && (!ft || c.transCats.includes(ft))
     && (!fe || (c.debut >= +fe.split('-')[0] && c.debut <= +fe.split('-')[1])) && (!onlyFav || AMI || favs.has(c.id))); // (pas de favoris dans la collection d'un ami)
   const key = {
     num: ordreSerie, annee: c => c.debut, nom: c => c.nom, rar: c => RAR[c.rar].ord,
