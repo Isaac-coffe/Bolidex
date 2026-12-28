@@ -40,14 +40,14 @@ do $$ declare x record; begin
   insert into r values (8, (select bool_and(lu) from public.mes_reponses())::text);
 end $$;
 reset role;
--- le message effacé par l'administrateur : la réponse reste chez B
+-- le message effacé par l'administrateur : sa réponse disparaît aussi chez B (migration 0016)
 select set_config('request.jwt.claims', current_setting('test.a'), true);
 set local role authenticated;
 do $$ begin perform public.supprimer_avis(current_setting('test.id')::bigint); end $$;
 reset role;
 select set_config('request.jwt.claims', current_setting('test.b'), true);
 set local role authenticated;
-do $$ begin insert into r values (9, (select count(*)=1 from public.mes_reponses())::text); end $$;
+do $$ begin insert into r values (9, (select count(*)=0 from public.mes_reponses())::text); end $$;
 reset role;
 select string_agg(n||':'||ok, ' ' order by n) from r;
 rollback;
