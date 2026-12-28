@@ -1680,9 +1680,24 @@ if (VERIF !== null) {
   CARS.forEach(c => { const k = basePays(c.liste || 'porsche') + '|' + c.marque; NB_VERIF[k] = (NB_VERIF[k] || 0) + 1; });
   const cleVerif = c => { const l = c.liste || 'porsche'; return NOMS_SERIE[basePays(l)] && NB_VERIF[basePays(l) + '|' + c.marque] >= SEUIL_VERIF ? l + '|' + c.marque : l; };
   const series = [...new Set(CARS.map(cleVerif))];
-  // Ancien lien « verif=france » : il ouvre ce qui reste de la liste France.
-  const serie = series.includes(VERIF) ? VERIF : series[series.length - 1];
+  // Ancien lien « verif=france » : il ouvre ce qui reste de la liste France. Les listes « -maj » sont rangées
+  // dans leur série depuis le 29/12/2026 (scripts/fusionner_maj.py) : « verif=peugeot-maj » ouvre Peugeot.
+  const voulu = VERIF.replace(/-maj(?=\||$)/, '');
+  const serie = series.includes(voulu) ? voulu : series[series.length - 1];
   const liste = serie.split('|')[0];
+  // Ce qui était coché ou choisi dans la page « -maj » et pas encore envoyé rejoint la page de la série
+  // (une seule fois, puis l'ancienne mémoire est effacée). Claude (IA), 29/12/2026.
+  try {
+    const fondre = (ancienne, nouvelle, ensemble) => {
+      const a = localStorage.getItem(ancienne); if (a === null) return;
+      const n = JSON.parse(localStorage.getItem(nouvelle) || (ensemble ? '[]' : '{}')), v = JSON.parse(a);
+      localStorage.setItem(nouvelle, JSON.stringify(ensemble ? [...new Set([...n, ...v])] : {...v, ...n}));
+      localStorage.removeItem(ancienne);
+    };
+    fondre('bolidex-vus-' + liste + '-maj', 'bolidex-vus-' + liste, true);
+    fondre('bolidex-choix-photos-' + liste + '-maj', 'bolidex-choix-photos-' + liste, false);
+    fondre('bolidex-choix-photos-' + liste + '-maj-remarques', 'bolidex-choix-photos-' + liste + '-remarques', false);
+  } catch (e) {}
   const dansSerie = c => cleVerif(c) === serie;
   let vus = new Set();
   try { vus = new Set(JSON.parse(localStorage.getItem('bolidex-vus-' + liste) || '[]')); } catch (e) {}

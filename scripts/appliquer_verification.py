@@ -104,7 +104,9 @@ def main(serie="catalogue"):
             absentes.append(cid)
             continue
         # Claude (IA), 26/12/2026 : chaque série ne touche que ses propres cartes.
-        if str(c.get("liste", "")).endswith("-maj") != (serie == "maj"):
+        # Claude (IA), 29/12/2026 : les listes « -maj » sont rangées dans leur série (scripts/fusionner_maj.py) ;
+        # une nouvelle carte se reconnaît désormais à son champ « maj_inventaire ».
+        if bool(c.get("maj_inventaire")) != (serie == "maj"):
             continue
         v = d["v"]
         deja = journal.get(cid, {}).get(champ)
