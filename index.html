@@ -14,6 +14,12 @@
   // Version admin : sa propre appli à installer (nom, icône et page d'accueil à part).
   if (new URLSearchParams(location.search).has('admin')) {
     document.getElementById('manifest').href = './manifest-admin.json';
+    // Verrou (js/verrou-admin.js) : rien ne s'affiche tant que le compte administrateur n'est pas reconnu.
+    if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
+      let ok = false; try { ok = !!localStorage.getItem('bolidex-admin-ok'); } catch (e) {}
+      if (!ok) document.documentElement.classList.add('verrou-admin');
+      document.head.insertAdjacentHTML('beforeend', '<style>html.verrou-admin body>*:not(#verrou){display:none!important}</style>');
+    }
   }
   // Firefox sur Android, dans le navigateur : sa barre d'adresse se cache et réapparaît quand la page défile, et la
   // barre de menus du bas tressaute avec elle. On fait défiler le contenu à l'intérieur de la page plutôt que la
@@ -87,6 +93,7 @@
 <script src="./js/demarrage.js" defer></script>
 <script src="./js/tirage.js" defer></script>
 <script src="./js/serveur.js" defer></script>
+<script src="./js/verrou-admin.js" defer></script>
 <script src="./js/app.js" defer></script>
 </body>
 </html>

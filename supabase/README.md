@@ -27,3 +27,15 @@ La clé « service role » ne va jamais dans ce dépôt ni dans une conversation
   cours** ; le serveur garde la même liste (`joueurs.vue`) et la fonction « des » refait les tirages avec elle.
   Ainsi un ami qui accepte pendant que je suis hors ligne ne peut jamais me faire avoir un doublon.
 - Test pirate : `tests/0013_test_echanges.sql` (25 vérifications, toutes réussies le 27/12/2026).
+
+## Retour d'expérience (« Donner mon avis ») et compte administrateur
+
+- `migrations/0014_avis.sql` : la liste des messages des joueurs (5 000 caractères au plus, 10 par jour et par
+  joueur, effacés avec le compte), et la liste des comptes administrateurs. Seul un administrateur peut lire,
+  marquer comme lu ou supprimer les messages ; lui seul ouvre aussi la version admin (`js/verrou-admin.js`).
+- `functions/avis/index.ts` : enregistre le message au nom du joueur, puis envoie un e-mail à l'adresse du compte
+  administrateur par la boîte Gmail de Bolidex (port 465). Réglages secrets à entrer dans Supabase
+  (Edge Functions → Secrets), jamais dans ce dépôt : `GMAIL_ADRESSE` et `GMAIL_MOT_DE_PASSE`.
+- Noter un compte administrateur (dans l'éditeur SQL de Supabase, avec son pseudo) :
+  `insert into public.admins (joueur) select id from public.joueurs where pseudo = 'Le pseudo';`
+- Test : `tests/0014_test_avis.sql` (dans une transaction annulée à la fin).

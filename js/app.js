@@ -142,7 +142,7 @@ if (ADMIN) {
   const nav = document.createElement('nav');
   nav.className = 'adm';
   nav.setAttribute('aria-label', 'Outils admin');
-  nav.innerHTML = '<span class="adm-t"><span class="adm-long">Mode </span>admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-verif" href="./?admin&verif">Vérif<span class="adm-long">ication</span></a><a href="./?test">Test<span class="adm-long"> du jeu</span></a>';
+  nav.innerHTML = '<span class="adm-t"><span class="adm-long">Mode </span>admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-verif" href="./?admin&verif">Vérif<span class="adm-long">ication</span></a><a href="./?test">Test<span class="adm-long"> du jeu</span></a><a id="adm-msg" href="./?admin&messages">Messages</a>';
   document.body.prepend(nav);
   // Jauge de motivation : où en est le Bolidex sur les ~30 000 voitures visées (estimation).
   const OBJECTIF = 30000, pct = Math.min(100, CARS.length / OBJECTIF * 100);
@@ -617,10 +617,12 @@ if (!ADMIN) {
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
 <div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage" id="inst-b" hidden><h3>Application</h3><p class="inst-p">Installe Bolidex sur ton écran d'accueil : il s'ouvre en plein écran, comme une vraie appli, même sans internet.</p><button class="bouton" id="inst-btn" type="button">Installer Bolidex</button></div>
+<div class="reglage" id="avis-bloc" hidden><h3>Retour d'expérience</h3><p class="avis-p">Une idée, un bug, une remarque ? Écris directement au développeur : il lit tous les messages.</p><button class="bouton" id="avis-ouvrir" type="button">Donner mon avis</button></div>
 <div class="reglage infos"><button class="info-l" id="donnees-bloc" data-fiche="donnees" type="button" hidden>Données personnelles<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="info-l" data-fiche="apropos" type="button">À propos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><template id="t-donnees"><h3>Données personnelles</h3><p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
 <ul><li><b>ton adresse e-mail</b>, seulement pour t'envoyer ton code de connexion. Elle n'est jamais montrée aux autres joueurs ;</li>
 <li><b>ton pseudo</b>, que verront tes amis ;</li>
-<li><b>ta collection</b> : les cartes que tu as, et quand tu les as eues.</li></ul>
+<li><b>ta collection</b> : les cartes que tu as, et quand tu les as eues ;</li>
+<li><b>les messages que tu envoies</b> avec « Donner mon avis », avec le type de ton appareil et la version du jeu. Seul l'administrateur les lit.</li></ul>
 <p>Pas de nom, pas d'âge, pas de position, pas de publicité. Ces données sont gardées par Supabase, sur un serveur en Europe (Irlande). L'administrateur du jeu peut les voir, seulement pour aider un joueur ou lutter contre la triche, et ne les transmet à personne.</p>
 <p>Tu peux tout effacer à tout moment avec « Supprimer mon compte », dans le bloc « Mon compte » des Paramètres.</p></template><template id="t-apropos"><h3>À propos</h3><p>Les fiches de Bolidex sont rédigées à partir de sources libres et publiques : Wikipédia, Wikidata et les documents des constructeurs. Toutes les photos sont sous licence libre ; leurs auteurs sont crédités au dos de chaque carte.</p><p>Le jeu Bolidex, son design et ses textes sont protégés par le droit d'auteur. © 2026 Bolidex. Les noms et logos des marques appartiennent à leurs propriétaires.</p></template>
 <div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Le test a sa propre collection, séparée de la vraie, effacée quand tu quittes le mode test.</p>
@@ -646,6 +648,7 @@ if (!ADMIN) {
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="amis" id="nav-amis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.8" cy="9.6" r="2.7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.6 14.6c2.6-.3 4.8 1.2 5.4 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Amis</span><i class="pastille" id="pastille-amis" hidden></i></button>
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
+<div class="fiche" id="avis-f" hidden role="dialog" aria-modal="true" aria-labelledby="avis-t"><div class="fiche-in"><button class="retour" id="avis-retour" type="button">← Retour</button><h3 id="avis-t">Donner mon avis</h3><p>Ce qui te plaît, ce qui ne marche pas, ce que tu aimerais voir dans le jeu : tout est bienvenu.</p><textarea id="avis-txt" maxlength="5000" rows="9" placeholder="Ton message…" aria-label="Ton message"></textarea><div class="avis-bas"><span id="avis-n">0 / 5 000</span><button class="bouton or" id="avis-env" type="button">Envoyer</button></div><p class="avis-msg" id="avis-msg" role="status"></p></div></div>
 <div class="fiche" id="fiche" hidden role="dialog" aria-modal="true"><div class="fiche-in"><button class="retour" id="fiche-retour" type="button">← Retour</button><div id="fiche-corps"></div></div></div>
 <div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
 <div class="connexion" id="connexion" hidden role="dialog" aria-modal="true" aria-labelledby="cx-t"><div class="cx-in">
@@ -977,6 +980,52 @@ if (!ADMIN) {
   $('fiche').addEventListener('click', e => { if (e.target === e.currentTarget) fermerFiche(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !$('fiche').hidden) fermerFiche(); });
   $('cat-retour').addEventListener('click', () => aller('param'));
+
+  // ----- Retour d'expérience (Isaac, Claude IA, 28/12/2026) -----
+  // Une petite fenêtre pour écrire au développeur. Le message part avec le pseudo, le type d'appareil et la
+  // version du jeu ; l'administrateur le lit dans la version admin et le reçoit par e-mail. Le brouillon est
+  // gardé sur l'appareil tant qu'il n'est pas parti (fenêtre fermée, pas de réseau…).
+  if (COMPTES) {
+    $('avis-bloc').hidden = false;
+    const MAX = 5000, fmt = n => n.toLocaleString('fr-FR');
+    let cleAvis = null;
+    const compter = () => { const n = $('avis-txt').value.length; $('avis-n').textContent = `${fmt(n)} / ${fmt(MAX)}`; $('avis-n').classList.toggle('plein', n >= MAX); };
+    const fermerAvis = () => { $('avis-f').hidden = true; };
+    const appareil = () => {
+      const ua = navigator.userAgent;
+      const sys = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'iPhone/iPad'
+        : /Android/.test(ua) ? 'Android' : /Windows/.test(ua) ? 'Windows' : /Mac OS X/.test(ua) ? 'Mac' : /Linux/.test(ua) ? 'Linux' : 'Autre';
+      const nav = /EdgA?\//.test(ua) ? 'Edge' : /SamsungBrowser/.test(ua) ? 'Samsung Internet' : /OPR\//.test(ua) ? 'Opera'
+        : /Firefox|FxiOS/.test(ua) ? 'Firefox' : /CriOS|Chrome/.test(ua) ? (navigator.brave ? 'Brave' : 'Chrome') : /Safari/.test(ua) ? 'Safari' : 'autre navigateur';
+      const appli = matchMedia('(display-mode: standalone)').matches || navigator.standalone ? 'appli installée' : 'navigateur';
+      return `${sys} · ${nav} · ${appli} · écran ${screen.width}×${screen.height}`;
+    };
+    const version = async () => { try { return Math.max(0, ...(await caches.keys()).map(n => +(/^bolidex-v(\d+)$/.exec(n) || [])[1] || 0)) || null; } catch (e) { return null; } };
+    $('avis-ouvrir').addEventListener('click', () => {
+      if ($('avis-msg').classList.contains('ok')) { $('avis-msg').textContent = ''; $('avis-msg').className = 'avis-msg'; }
+      $('avis-txt').value = lire('bolidex-avis-brouillon', ''); compter();
+      $('avis-f').hidden = false; $('avis-txt').focus();
+    });
+    $('avis-txt').addEventListener('input', () => { compter(); if ($('avis-msg').classList.contains('err')) { $('avis-msg').textContent = ''; $('avis-msg').className = 'avis-msg'; } ecrire('bolidex-avis-brouillon', $('avis-txt').value); cleAvis = null; });
+    $('avis-env').addEventListener('click', async () => {
+      const texte = $('avis-txt').value.trim();
+      if (!texte) { $('avis-msg').className = 'avis-msg err'; $('avis-msg').textContent = 'Écris ton message avant de l\'envoyer.'; return; }
+      $('avis-env').disabled = true; $('avis-msg').className = 'avis-msg'; $('avis-msg').textContent = 'Envoi…';
+      cleAvis = cleAvis || (crypto.randomUUID ? crypto.randomUUID() : 'xxxxxxxx-xxxx-4xxx-8xxx-xxxxxxxxxxxx'.replace(/x/g, () => (Math.random() * 16 | 0).toString(16)));
+      try {
+        await SERVEUR.envoyerAvis({cle: cleAvis, texte, appareil: appareil(), version: await version()});
+        cleAvis = null; ecrire('bolidex-avis-brouillon', ''); $('avis-txt').value = ''; compter();
+        $('avis-msg').className = 'avis-msg ok'; $('avis-msg').textContent = 'Merci ! Ton message est bien parti.';
+      } catch (e) {
+        $('avis-msg').className = 'avis-msg err';
+        $('avis-msg').textContent = (e.message || 'Le message n\'a pas pu partir.') + (e.code === 'reseau' ? ' Ton message est gardé : tu pourras le renvoyer plus tard.' : '');
+      }
+      $('avis-env').disabled = false;
+    });
+    $('avis-retour').addEventListener('click', fermerAvis);
+    $('avis-f').addEventListener('click', e => { if (e.target === e.currentTarget) fermerAvis(); });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && !$('avis-f').hidden) fermerAvis(); });
+  }
 
   // ----- Paramètres : actions graves verrouillées (interrupteur Verrou On/Off) + confirmation -----
   // Le verrou se referme tout seul après l'action, et quand on quitte la page. (Isaac, Claude IA)
@@ -1501,6 +1550,45 @@ render();
 // Page de vérification (admin, …/?admin&verif=ferrari) : toutes les cartes d'une série, recto et verso côte à côte,
 // avec les doutes signalés par Claude et les cases vides. Chaque carte peut être cochée « vue » (gardé dans ce navigateur).
 // Ajoutée par Claude (IA) pour accélérer la vérification finale d'une série.
+// Messages des joueurs (bouton « Donner mon avis »), lus seulement par le compte administrateur : le serveur
+// refuse tout autre compte. Pastille sur l'onglet : messages pas encore lus. (Isaac, Claude IA, 28/12/2026)
+const MSG_ADM = ADMIN && new URLSearchParams(location.search).has('messages');
+if (ADMIN && typeof SERVEUR !== 'undefined') {
+  const pastille = n => { $('adm-msg').querySelector('.adm-pas')?.remove(); if (n) $('adm-msg').insertAdjacentHTML('beforeend', `<span class="adm-pas">${n}</span>`); };
+  if (!MSG_ADM && SERVEUR.connecte) SERVEUR.lireAvis().then(l => pastille(l.filter(m => !m.lu).length)).catch(() => {});
+  if (MSG_ADM) {
+    document.body.classList.add('adm-messages');
+    $('adm-msg').setAttribute('aria-current', 'page'); document.querySelector('.adm a[href="./?admin"]').removeAttribute('aria-current');
+    document.querySelector('main').insertAdjacentHTML('beforeend', '<section id="msgs" aria-live="polite"><h2 class="pg-t">Messages des joueurs</h2><div id="msgs-l"><p class="msgs-info">Chargement…</p></div></section>');
+    let liste = [];
+    const info = t => { $('msgs-l').innerHTML = `<p class="msgs-info">${t}</p>`; };
+    const quand = d => new Date(d).toLocaleString('fr-FR', {dateStyle: 'medium', timeStyle: 'short'});
+    const dessine = () => {
+      pastille(liste.filter(m => !m.lu).length);
+      if (!liste.length) return info('Aucun message pour l\'instant.');
+      $('msgs-l').innerHTML = liste.map(m => `<article class="msg${m.lu ? '' : ' nouveau'}" data-id="${m.id}"><div class="msg-h"><b>${esc(m.pseudo)}</b>${m.lu ? '' : '<span class="msg-n">Nouveau</span>'}<time>${quand(m.envoye_le)}</time></div>
+<p class="msg-t">${esc(m.texte)}</p><p class="msg-m">${esc(m.appareil || 'Appareil inconnu')} · ${m.version ? 'version ' + m.version : 'version inconnue'}</p>
+<div class="msg-a"><button class="bouton" data-a="lu" type="button">${m.lu ? 'Marquer non lu' : 'Marquer comme lu'}</button><button class="danger" data-a="suppr" type="button">Supprimer</button></div></article>`).join('');
+    };
+    const charger = async () => {
+      if (!SERVEUR.connecte) return info('Connecte-toi au jeu avec le compte administrateur pour lire les messages.');
+      try { liste = await SERVEUR.lireAvis(); dessine(); } catch (e) { info(esc(e.message || 'Les messages n\'ont pas pu être chargés.')); }
+    };
+    $('msgs-l').addEventListener('click', async e => {
+      const b = e.target.closest('button[data-a]'); if (!b) return;
+      const m = liste.find(x => String(x.id) === b.closest('.msg').dataset.id); if (!m) return;
+      if (b.dataset.a === 'suppr' && !confirm(`Supprimer le message de ${m.pseudo} ? C'est définitif.`)) return;
+      b.disabled = true;
+      try {
+        if (b.dataset.a === 'lu') { await SERVEUR.marquerAvis(m.id, !m.lu); m.lu = !m.lu; }
+        else { await SERVEUR.supprimerAvis(m.id); liste = liste.filter(x => x !== m); }
+        dessine();
+      } catch (er) { b.disabled = false; alert(er.message || 'Erreur.'); }
+    });
+    charger();
+  }
+}
+
 const VERIF = ADMIN ? new URLSearchParams(location.search).get('verif') : null;
 if (VERIF !== null) {
   // Dans une liste multi-marques (France, Italie, et leurs listes « -maj »), une marque de 10 cartes ou plus,
