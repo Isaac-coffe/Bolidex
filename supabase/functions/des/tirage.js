@@ -15,7 +15,7 @@
     rares: ['rare', 'ultra', 'leg'], // au moins une de ces cartes par paquet, tant qu'il en reste
     secret: 1 / 150,              // une carte secrète remplace la moins rare, environ 1 paquet sur 150
     legende: 1 / 40,              // paquet légendaire proposé (1 carte légendaire)
-    special: {chance: 1 / 6, cartes: 3, min: 10}, // paquet spécial proposé, 3 cartes d'une catégorie
+    special: {chance: 1 / 6, cartes: 5, min: 10}, // paquet spécial proposé, 5 cartes d'une catégorie (3 avant le 28/12/2026, Isaac)
     marqueMin: 50                 // marques du jour : seulement les marques d'au moins 50 cartes en jeu
   };
   // Filtres des paquets spéciaux (liste choisie par Isaac). Les noms et les fonds sont dans l'appli.
