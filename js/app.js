@@ -125,6 +125,8 @@ let AMI = null; // {id, pseudo, cartes: Set, manque: bool}
 // On le remplit en parcourant la collection de l'ami (bouton sur la carte en grand), puis on le complète et
 // on l'envoie depuis la page d'échange. (Isaac, Claude IA)
 let ECH = null;
+// Réponses du développeur (bouton « Donner mon avis ») : rechargées à chaque passage au serveur. (Isaac, Claude IA)
+let chargerReponses = async () => {};
 const demandable = c => !!(AMI && c.validee && c.rar !== 'secret' && AMI.cartes.has(c.id) && !COLL.has(c.id));
 const majGal = () => {
   if (AMI) {
@@ -617,7 +619,7 @@ if (!ADMIN) {
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
 <div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage" id="inst-b" hidden><h3>Application</h3><p class="inst-p">Installe Bolidex sur ton écran d'accueil : il s'ouvre en plein écran, comme une vraie appli, même sans internet.</p><button class="bouton" id="inst-btn" type="button">Installer Bolidex</button></div>
-<div class="reglage" id="avis-bloc" hidden><h3>Retour d'expérience</h3><p class="avis-p">Une idée, un bug, une remarque ? Écris directement au développeur : il lit tous les messages.</p><button class="bouton" id="avis-ouvrir" type="button">Donner mon avis</button></div>
+<div class="reglage" id="avis-bloc" hidden><h3>Retour d'expérience</h3><p class="avis-p">Une idée, un bug, une remarque ? Écris directement au développeur : il lit tous les messages.</p><div class="avis-l"><button class="bouton" id="avis-ouvrir" type="button">Donner mon avis</button><button class="bouton" id="rep-ouvrir" type="button" hidden>Messages du développeur<span class="rep-pas" id="rep-pas" hidden></span></button></div></div>
 <div class="reglage infos"><button class="info-l" id="donnees-bloc" data-fiche="donnees" type="button" hidden>Données personnelles<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="info-l" data-fiche="apropos" type="button">À propos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><template id="t-donnees"><h3>Données personnelles</h3><p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
 <ul><li><b>ton adresse e-mail</b>, seulement pour t'envoyer ton code de connexion. Elle n'est jamais montrée aux autres joueurs ;</li>
 <li><b>ton pseudo</b>, que verront tes amis ;</li>
@@ -648,6 +650,7 @@ if (!ADMIN) {
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="amis" id="nav-amis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.8" cy="9.6" r="2.7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.6 14.6c2.6-.3 4.8 1.2 5.4 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Amis</span><i class="pastille" id="pastille-amis" hidden></i></button>
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
+<div class="fiche" id="rep-f" hidden role="dialog" aria-modal="true" aria-labelledby="rep-titre"><div class="fiche-in"><button class="retour" id="rep-retour" type="button">← Retour</button><h3 id="rep-titre">Message du développeur</h3><div id="rep-l"></div></div></div>
 <div class="fiche" id="avis-f" hidden role="dialog" aria-modal="true" aria-labelledby="avis-t"><div class="fiche-in"><button class="retour" id="avis-retour" type="button">← Retour</button><h3 id="avis-t">Donner mon avis</h3><p>Ce qui te plaît, ce qui ne marche pas, ce que tu aimerais voir dans le jeu : tout est bienvenu.</p><textarea id="avis-txt" maxlength="5000" rows="9" placeholder="Ton message…" aria-label="Ton message"></textarea><div class="avis-bas"><span id="avis-n">0 / 5 000</span><button class="bouton or" id="avis-env" type="button">Envoyer</button></div><p class="avis-msg" id="avis-msg" role="status"></p></div></div>
 <div class="fiche" id="fiche" hidden role="dialog" aria-modal="true"><div class="fiche-in"><button class="retour" id="fiche-retour" type="button">← Retour</button><div id="fiche-corps"></div></div></div>
 <div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
@@ -1023,6 +1026,45 @@ if (!ADMIN) {
       $('avis-env').disabled = false;
     });
     $('avis-retour').addEventListener('click', fermerAvis);
+
+    // Réponses du développeur. Le bouton « Messages du développeur » n'existe que pour un joueur qui a reçu
+    // une réponse ; une réponse pas encore lue s'ouvre toute seule dès que le joueur est sur le jeu (pas pendant
+    // la connexion, l'écran d'ouverture ou l'ouverture d'un paquet). (Isaac, Claude IA, 28/12/2026)
+    const date = d => d ? new Date(d).toLocaleDateString('fr-FR', {day: 'numeric', month: 'long', year: 'numeric'}) : '';
+    const majBoutonRep = () => {
+      const l = lire('bolidex-reponses', []) || [], n = l.filter(r => !r.lu).length;
+      $('rep-ouvrir').hidden = !l.length; $('rep-pas').hidden = !n; $('rep-pas').textContent = n;
+    };
+    const ouvrirReponses = () => {
+      const l = lire('bolidex-reponses', []) || [], nouv = l.filter(r => !r.lu);
+      $('rep-titre').textContent = nouv.length ? (nouv.length > 1 ? 'Nouveaux messages du développeur' : 'Un message du développeur') : 'Messages du développeur';
+      $('rep-l').innerHTML = l.map(r => `<article class="rep${r.lu ? '' : ' nouveau'}"><p class="rep-d">${r.lu ? '' : '<span class="msg-n">Nouveau</span>'}Le ${date(r.envoye_le)}</p>
+<p class="rep-t">${esc(r.texte)}</p>${r.avis_texte ? `<details class="rep-q"><summary>En réponse à ton message${r.avis_le ? ' du ' + date(r.avis_le) : ''}</summary><p>${esc(r.avis_texte)}</p></details>` : ''}</article>`).join('');
+      $('rep-f').hidden = false; $('rep-retour').focus();
+      if (nouv.length) {
+        SERVEUR.vuReponses(nouv.map(r => r.id)).then(() => {
+          const ids = new Set(nouv.map(r => r.id));
+          ecrire('bolidex-reponses', (lire('bolidex-reponses', []) || []).map(r => ids.has(r.id) ? {...r, lu: true} : r)); majBoutonRep();
+        }).catch(() => {});
+      }
+    };
+    let essais = 0;
+    const annoncerReponse = () => {
+      if (!(lire('bolidex-reponses', []) || []).some(r => !r.lu) || !$('rep-f').hidden) return;
+      const occupe = !$('connexion').hidden || document.getElementById('demarrage') || !$('ouv')?.hidden || !$('modale').hidden || !$('avis-f').hidden;
+      if (occupe) { if (++essais < 40) setTimeout(annoncerReponse, 3000); return; }
+      essais = 0; ouvrirReponses();
+    };
+    chargerReponses = async () => {
+      const l = await SERVEUR.mesReponses();
+      ecrire('bolidex-reponses', l); majBoutonRep(); annoncerReponse();
+    };
+    majBoutonRep();
+    $('rep-ouvrir').addEventListener('click', ouvrirReponses);
+    const fermerRep = () => { $('rep-f').hidden = true; };
+    $('rep-retour').addEventListener('click', fermerRep);
+    $('rep-f').addEventListener('click', e => { if (e.target === e.currentTarget) fermerRep(); });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && !$('rep-f').hidden) fermerRep(); });
     $('avis-f').addEventListener('click', e => { if (e.target === e.currentTarget) fermerAvis(); });
     addEventListener('keydown', e => { if (e.key === 'Escape' && !$('avis-f').hidden) fermerAvis(); });
   }
@@ -1174,7 +1216,7 @@ if (!ADMIN) {
       stock = {n: Math.max(0, r.reserve.n - enAttente.length), prochain: r.reserve.prochain ? Date.parse(r.reserve.prochain) : null};
       saveStock(); majStock();
       if (r.jour_choix === jour()) choixFait();
-      prechargerPhotos(); chargerAmis().catch(() => {}); chargerEchanges().catch(() => {});
+      prechargerPhotos(); chargerAmis().catch(() => {}); chargerEchanges().catch(() => {}); chargerReponses().catch(() => {});
       if (refus) annoncer(`${refus} paquet${refus > 1 ? 's n\'ont' : ' n\'a'} pas pu être vérifié${refus > 1 ? 's' : ''} par le serveur : ${refus > 1 ? 'leurs' : 'ses'} cartes ont été retirées.`);
       ecrire('bolidex-sync', Date.now());
     } catch (e) {
@@ -1461,7 +1503,7 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
   }
   // Oublie le compte sur cet appareil : la collection appartient au compte, elle quitte le téléphone.
   const oublier = () => {
-    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-serveur-cartes', 'bolidex-des', 'bolidex-rendus', 'bolidex-choix', 'bolidex-exclues']
+    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-serveur-cartes', 'bolidex-des', 'bolidex-rendus', 'bolidex-choix', 'bolidex-exclues', 'bolidex-reponses']
       .forEach(k => ecrire(k, k === 'bolidex-sync' ? 0 : null));
     ecrire('bolidex-reinit-attente', false); ecrire('bolidex-reinit-avant', 0); viderTelephone(); majCompte();
   };
@@ -1565,28 +1607,63 @@ if (ADMIN && typeof SERVEUR !== 'undefined') {
     let liste = [];
     const info = t => { $('msgs-l').innerHTML = `<p class="msgs-info">${t}</p>`; };
     const quand = d => new Date(d).toLocaleString('fr-FR', {dateStyle: 'medium', timeStyle: 'short'});
+    // Liste compacte : expéditeur, date, « lu » et « supprimer ». Toucher une ligne ouvre le message en entier,
+    // avec ses infos et le bouton « Répondre ». (Isaac, Claude IA, 28/12/2026)
+    // Date courte pour la liste : « 28/12 · 10:00 » (l'année seulement si ce n'est pas l'année en cours).
+    const court = d => { const t = new Date(d); return t.toLocaleString('fr-FR', {day: '2-digit', month: '2-digit', ...(t.getFullYear() !== new Date().getFullYear() ? {year: '2-digit'} : {}), hour: '2-digit', minute: '2-digit'}).replace(' ', ' · '); };
     const dessine = () => {
       pastille(liste.filter(m => !m.lu).length);
       if (!liste.length) return info('Aucun message pour l\'instant.');
-      $('msgs-l').innerHTML = liste.map(m => `<article class="msg${m.lu ? '' : ' nouveau'}" data-id="${m.id}"><div class="msg-h"><b>${esc(m.pseudo)}</b>${m.lu ? '' : '<span class="msg-n">Nouveau</span>'}<time>${quand(m.envoye_le)}</time></div>
-<p class="msg-t">${esc(m.texte)}</p><p class="msg-m">${esc(m.appareil || 'Appareil inconnu')} · ${m.version ? 'version ' + m.version : 'version inconnue'}</p>
-<div class="msg-a"><button class="bouton" data-a="lu" type="button">${m.lu ? 'Marquer non lu' : 'Marquer comme lu'}</button><button class="danger" data-a="suppr" type="button">Supprimer</button></div></article>`).join('');
+      $('msgs-l').innerHTML = liste.map(m => `<div class="msg-li${m.lu ? '' : ' nouveau'}" data-id="${m.id}"><button class="msg-o" data-a="ouvrir" type="button"><span class="msg-pt" aria-hidden="true"></span><span class="msg-q"><span><b>${esc(m.pseudo)}</b>${(m.reponses || []).length ? '<span class="msg-r" title="Répondu">↩</span>' : ''}</span><time>${court(m.envoye_le)}</time></span></button>
+<button class="msg-b" data-a="lu" type="button">${m.lu ? 'Marquer non lu' : 'Marquer comme lu'}</button><button class="msg-b danger" data-a="suppr" type="button" aria-label="Supprimer le message de ${esc(m.pseudo)}">Supprimer</button></div>`).join('');
+    };
+    document.body.insertAdjacentHTML('beforeend', '<div class="fiche" id="msg-f" hidden role="dialog" aria-modal="true" aria-labelledby="msg-ft"><div class="fiche-in"><button class="retour" id="msg-retour" type="button">← Messages</button><div id="msg-corps"></div></div></div>');
+    let ouvert = null;
+    const detail = () => {
+      const m = ouvert, reps = m.reponses || [];
+      $('msg-corps').innerHTML = `<h3 id="msg-ft" class="msg-ft">${esc(m.pseudo)}</h3><p class="msg-m">${quand(m.envoye_le)} · ${esc(m.appareil || 'Appareil inconnu')} · ${m.version ? 'version ' + m.version : 'version inconnue'}</p>
+<p class="msg-t">${esc(m.texte)}</p>
+${reps.map(r => `<div class="msg-rep"><p class="msg-m">Ta réponse, le ${quand(r.envoye_le)} · ${r.lu ? 'lue' : 'pas encore lue'}</p><p class="msg-t">${esc(r.texte)}</p></div>`).join('')}
+<div class="msg-ecrire" id="msg-ecrire" hidden><textarea id="msg-rep" maxlength="5000" rows="6" placeholder="Ta réponse…" aria-label="Ta réponse"></textarea><p class="msg-m">Le joueur la verra à sa prochaine ouverture du jeu.</p></div>
+<div class="msg-a"><button class="bouton or" id="msg-repondre" type="button">${reps.length ? 'Répondre encore' : 'Répondre'}</button><button class="bouton" data-a="lu" type="button">${m.lu ? 'Marquer non lu' : 'Marquer comme lu'}</button></div><p class="msg-err" id="msg-err" role="status"></p>`;
+    };
+    const fermerDetail = () => { $('msg-f').hidden = true; ouvert = null; };
+    const agir = async (m, a, b) => {
+      if (a === 'suppr' && !confirm(`Supprimer le message de ${m.pseudo} ? C'est définitif.`)) return;
+      b.disabled = true;
+      try {
+        if (a === 'lu') { await SERVEUR.marquerAvis(m.id, !m.lu); m.lu = !m.lu; }
+        else { await SERVEUR.supprimerAvis(m.id); liste = liste.filter(x => x !== m); if (ouvert === m) fermerDetail(); }
+        dessine(); if (ouvert === m) detail();
+      } catch (er) { b.disabled = false; alert(er.message || 'Erreur.'); }
     };
     const charger = async () => {
       if (!SERVEUR.connecte) return info('Connecte-toi au jeu avec le compte administrateur pour lire les messages.');
       try { liste = await SERVEUR.lireAvis(); dessine(); } catch (e) { info(esc(e.message || 'Les messages n\'ont pas pu être chargés.')); }
     };
-    $('msgs-l').addEventListener('click', async e => {
+    $('msgs-l').addEventListener('click', e => {
       const b = e.target.closest('button[data-a]'); if (!b) return;
-      const m = liste.find(x => String(x.id) === b.closest('.msg').dataset.id); if (!m) return;
-      if (b.dataset.a === 'suppr' && !confirm(`Supprimer le message de ${m.pseudo} ? C'est définitif.`)) return;
-      b.disabled = true;
-      try {
-        if (b.dataset.a === 'lu') { await SERVEUR.marquerAvis(m.id, !m.lu); m.lu = !m.lu; }
-        else { await SERVEUR.supprimerAvis(m.id); liste = liste.filter(x => x !== m); }
-        dessine();
-      } catch (er) { b.disabled = false; alert(er.message || 'Erreur.'); }
+      const m = liste.find(x => String(x.id) === b.closest('.msg-li').dataset.id); if (!m) return;
+      if (b.dataset.a === 'ouvrir') { ouvert = m; detail(); $('msg-f').hidden = false; $('msg-retour').focus(); }
+      else agir(m, b.dataset.a, b);
     });
+    $('msg-f').addEventListener('click', async e => {
+      if (e.target === e.currentTarget || e.target.id === 'msg-retour') return fermerDetail();
+      const m = ouvert; if (!m) return;
+      if (e.target.dataset.a === 'lu') return agir(m, 'lu', e.target);
+      if (e.target.id !== 'msg-repondre') return;
+      if ($('msg-ecrire').hidden) { $('msg-ecrire').hidden = false; e.target.textContent = 'Envoyer la réponse'; $('msg-rep').focus(); return; }
+      const texte = $('msg-rep').value.trim();
+      if (!texte) { $('msg-err').textContent = 'Écris ta réponse avant de l\'envoyer.'; return; }
+      e.target.disabled = true; $('msg-err').textContent = 'Envoi…';
+      try {
+        await SERVEUR.repondreAvis(m.id, texte);
+        m.reponses = [...(m.reponses || []), {texte, envoye_le: new Date().toISOString(), lu: false}];
+        if (!m.lu) { try { await SERVEUR.marquerAvis(m.id, true); m.lu = true; } catch (er) {} }
+        dessine(); detail(); $('msg-err').textContent = 'Réponse envoyée.';
+      } catch (er) { e.target.disabled = false; $('msg-err').textContent = er.message || 'La réponse n\'a pas pu partir.'; }
+    });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && !$('msg-f').hidden) fermerDetail(); });
     charger();
   }
 }
