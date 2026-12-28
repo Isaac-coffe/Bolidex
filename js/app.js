@@ -978,6 +978,12 @@ if (!ADMIN) {
   const UA = navigator.userAgent;
   const IOS = /iPhone|iPad|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const ANDROID = /Android/.test(UA);
+  // Chrome, Brave, Edge, Samsung Internet… savent installer eux-mêmes : ils ne proposent l'installation (événement
+  // « beforeinstallprompt ») que si l'appli n'est PAS déjà installée. Chez eux, pas d'invitation = rien à proposer.
+  // Firefox et l'iPhone ne disent jamais si l'appli est installée : on montre le bandeau (3 fois au plus).
+  const CHROMIUM = /Chrome\/|CriOS|EdgA|SamsungBrowser/.test(UA) && !/Firefox|FxiOS/.test(UA) && !IOS;
+  let dejaInstallee = false;
+  if (navigator.getInstalledRelatedApps) navigator.getInstalledRelatedApps().then(l => { if (l.length) { dejaInstallee = true; majInstaller(); } }).catch(() => {});
   let invite = null; // proposé par le navigateur quand il sait installer lui-même
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite = e; majInstaller(); });
   addEventListener('appinstalled', () => { invite = null; majInstaller(); });
@@ -993,7 +999,7 @@ if (!ADMIN) {
     confirmer(GESTES(), null, 'Installer Bolidex', 'J\'ai compris');
   }
   function majInstaller() {
-    const possible = !installee() && (invite || IOS || ANDROID);
+    const possible = !installee() && !dejaInstallee && (invite || IOS || (ANDROID && !CHROMIUM));
     $('inst-b').hidden = !possible;
     // « Plus tard » (Isaac) : le bandeau revient le lendemain, 3 fois au plus ; après le 3e « Plus tard », plus
     // jamais : on peut jouer dans le navigateur. Le bouton « Installer Bolidex » reste dans Paramètres.
