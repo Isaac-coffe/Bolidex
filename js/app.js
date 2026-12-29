@@ -1770,7 +1770,7 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
 render();
 
 // Page de vérification (admin, …/?admin&verif=ferrari) : toutes les cartes d'une série, recto et verso côte à côte,
-// avec les doutes signalés par Claude et les cases vides. Chaque carte peut être cochée « vue » (gardé dans ce navigateur).
+// avec les doutes signalés par Claude, les plus complètes en tête. Chaque carte peut être cochée « vue » (gardé dans ce navigateur).
 // Ajoutée par Claude (IA) pour accélérer la vérification finale d'une série.
 // Messages des joueurs (bouton « Donner mon avis »), lus seulement par le compte administrateur : le serveur
 // refuse tout autre compte. Pastille sur l'onglet : messages pas encore lus. (Isaac, Claude IA, 28/12/2026)
@@ -1949,12 +1949,20 @@ if (VERIF !== null) {
     const c = CARS.find(x => x.id === sec.dataset.id);
     sec.hidden = !!recherche && !norm(`${c.nom} ${c.id} ${c.marque} ${c.modele || ''}`).includes(norm(recherche));
   });
-  const VIDES = [['prod', 'production'], ['puissance', 'puissance'], ['couple', 'couple'], ['vmax', 'Vmax'], ['acc', '0-100'], ['poids', 'poids'], ['moteur', 'moteur'], ['boite', 'boîte']];
-  const vides = c => VIDES.filter(([k]) => c[k] == null || c[k] === '' || (Array.isArray(c[k]) && !c[k].length)).map(([, n]) => n);
+  // Tri par complétude, toujours (Isaac, Claude IA, 29/12/2026). On compte tout ce que montre la carte : la photo
+  // et le logo, les 6 compteurs du recto, toutes les lignes du verso et l'historique.
+  const VIDES = [['image', 'photo'], ['logo', 'logo'], ['prod', 'production'], ['puissance', 'puissance'], ['couple', 'couple'], ['vmax', 'Vmax'],
+    ['acc', '0-100'], ['poids', 'poids'], ['moteur', 'moteur'], ['energie', 'énergie'], ['position', 'position du moteur'], ['trans', 'transmission'],
+    ['boite', 'boîte'], ['categorie', 'catégorie'], ['histo', 'historique']]; // l'anecdote ne compte pas (Isaac)
+  const PLEIN = {logo: c => c.logo || c.logo_initiales, prod: c => c.prod || c.prodTxt, categorie: c => c.famille || c.carro};
+  const vide = (c, k) => { const v = PLEIN[k] ? PLEIN[k](c) : c[k]; return v == null || v === '' || (Array.isArray(v) && !v.length); };
+  // Tri par complétude : les cartes complètes en tête, puis de moins en moins remplies ; tout en bas, celles
+  // sans photo (elles aussi de la plus remplie à la moins remplie). À égalité, l'ordre de la série.
+  const manques = c => VIDES.filter(([k]) => vide(c, k)).length + (vide(c, 'image') ? 100 : 0);
   let seulDoutes = false, masquerVus = false;
   try { masquerVus = localStorage.getItem('bolidex-masquer-vus') === '1'; } catch (e) {}
   const dessine = () => {
-    const cartes = CARS.filter(dansSerie).sort((a, b) => ordreSerie(a).localeCompare(ordreSerie(b)))
+    const cartes = CARS.filter(dansSerie).sort((a, b) => manques(a) - manques(b) || ordreSerie(a).localeCompare(ordreSerie(b)))
       .filter(c => (!seulDoutes || c.doute) && (!masquerVus || !vus.has(c.id)));
     const s = Math.min(1, (innerWidth - 32) / 360);
     $('count').innerHTML = `Vérification · ${esc(serie.replace('|', ' · '))} <b>${CARS.filter(c => dansSerie(c) && vus.has(c.id)).length}</b> / ${CARS.filter(dansSerie).length} vues`;
@@ -1962,7 +1970,7 @@ if (VERIF !== null) {
     $('grid').innerHTML = `<div class="vf-bar"><label class="vf-serie"><span>Série</span><select id="vf-serie" aria-label="Série">${series.map(x => `<option value="${esc(x)}"${x === serie ? ' selected' : ''}>${esc(x.replace('|', ' · '))}</option>`).join('')}</select></label><button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button><button id="vf-vus" aria-pressed="${masquerVus}">Masquer les vues</button><button id="vf-envoi"${nEnvoi() ? '' : ' disabled'}>${libelleEnvoi()}</button><input id="vf-q" type="search" placeholder="Rechercher une carte" aria-label="Rechercher une carte" value="${esc(recherche)}"></div>`
       + (!cartes.length ? '<p class="empty">Plus aucune carte à vérifier ici. Bravo !</p>' : '') + cartes.map(c => `<section class="vf-c${vus.has(c.id) ? ' vu' : ''}" data-id="${c.id}"><div class="vf-h"><b>${esc(c.nom)}</b><span>${c.id}</span>
 <label><input type="checkbox"${vus.has(c.id) ? ' checked' : ''}> vue</label></div>
-${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length ? `<p class="vf-vide">Vide : ${vides(c).join(', ')}</p>` : ''}
+${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}
 <div class="vf-cartes">${[recto(c), verso(c)].map(h => `<div class="vf-k" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${h}</div></div>`).join('')}</div>
 <div class="vf-act"><input class="vf-rem" data-rem="${c.id}" type="text" placeholder="Remarque pour Claude (ce qu'il faut corriger)…" value="${esc(remarques[c.id] || '')}" aria-label="Remarque pour Claude"><button type="button" class="vf-ph" data-ph="${c.id}" aria-expanded="${ouverts.has(c.id)}">${choix[c.id] ? '📷 Photo choisie' : '📷 Changer la photo'}</button></div>
 <div class="vf-pick"${ouverts.has(c.id) ? '' : ' hidden'}>${ouverts.has(c.id) ? selecteur(c) : ''}</div></section>`).join('');
