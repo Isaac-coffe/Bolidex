@@ -856,7 +856,7 @@ if (!ADMIN) {
     const vibre = m => { try { navigator.vibrate?.(m); } catch (e) {} };
     const ouv = $('ouv'), au = (x, y) => x + Math.random() * (y - x);
     const lignes = Array.from({length: 26}, () => `<i style="--y:${au(0, 100).toFixed(1)}%;--h:${au(1.5, 4).toFixed(1)}px;--o:${au(.35, .9).toFixed(2)};--d:${au(.35, .75).toFixed(2)}s;--r:-${au(0, .75).toFixed(2)}s"></i>`).join('');
-    ouv.insertAdjacentHTML('afterbegin', `<div class="sec-fx" id="sec-fx"><div class="sec-lignes">${lignes}</div><div class="sec-halo"></div></div>`);
+    ouv.insertAdjacentHTML('afterbegin', `<div class="sec-fx" id="sec-fx"><div class="sec-lignes">${lignes}</div><div class="sec-halo"></div><div class="sec-rayons"><i class="r1"></i><i class="r2"></i></div></div>`);
     ouv.insertAdjacentHTML('beforeend', '<div class="nuit" id="nuit"><div class="nuit-noir"></div><p class="nuit-t">???</p></div>');
     el.classList.add('dessus', 'secret');
     vibre(40);
@@ -865,17 +865,16 @@ if (!ADMIN) {
     setTimeout(() => {
       ouv.classList.add('sec'); $('sec-fx').classList.add('on');
       $('nuit').classList.add('porte');
-      el.classList.add('devoile', 'jaillit'); vibre([40, 300, 60, 300, 90, 300, 260]);
+      el.classList.add('devoile', 'jaillit', 'petite'); vibre([40, 300, 60, 300, 90, 300, 140, 300, 260]);
     }, 2250);
-    // L'ouverture et l'arrivée de la carte durent 2,4 s (revue le 29/12/2026 : plus lent, pour marquer l'événement).
-    setTimeout(() => { el.classList.remove('jaillit'); el.classList.add('tremble'); vibre([25, 25, 25, 25, 25]); }, 4700);
-    setTimeout(() => {
-      el.classList.remove('tremble'); $('nuit')?.remove();
-      el.insertAdjacentHTML('beforeend', '<p class="sec-annonce">Carte secrète découverte</p>');
-      etape = 'carte'; glisser(el);
-    }, 5450);
-    // Le halo s'adoucit ; les lignes de vitesse restent tant que la carte est à l'écran (demande d'Isaac).
-    setTimeout(() => $('sec-fx')?.classList.add('calme'), 7200);
+    // L'ouverture et l'arrivée de la carte durent 3,4 s (revue le 29/12/2026 : plus lent, pour marquer l'événement).
+    // La carte arrive à 70 % de sa taille, tremble, puis grandit lentement (3 s) jusqu'à sa taille normale.
+    setTimeout(() => { el.classList.remove('jaillit'); el.classList.add('tremble'); vibre([25, 25, 25, 25, 25, 25]); $('nuit')?.remove(); }, 5700);
+    setTimeout(() => { el.classList.add('grandit'); }, 6100);
+    setTimeout(() => { el.classList.remove('tremble'); etape = 'carte'; glisser(el); }, 6650);
+    setTimeout(() => { if (el.isConnected) el.insertAdjacentHTML('beforeend', '<p class="sec-annonce">Carte secrète découverte</p>'); }, 9000);
+    // Le halo s'adoucit ; les rayons et les lignes de vitesse restent tant que la carte est à l'écran (demande d'Isaac).
+    setTimeout(() => $('sec-fx')?.classList.add('calme'), 11000);
   }
   // Balayer la carte vers la droite (un simple tap marche aussi, même pendant le dévoilement).
   function glisser(el) {
