@@ -656,7 +656,7 @@ if (!ADMIN) {
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="amis" id="nav-amis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.8" cy="9.6" r="2.7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.6 14.6c2.6-.3 4.8 1.2 5.4 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Amis</span><i class="pastille" id="pastille-amis" hidden></i></button>
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
-<div class="fiche" id="nouv-f" hidden role="dialog" aria-modal="true" aria-labelledby="nouv-titre"><div class="fiche-in" id="nouv-in" tabindex="-1"><h3 id="nouv-titre">Nouvelles cartes</h3><div id="nouv-l"></div></div></div>
+<div class="fiche" id="nouv-f" hidden role="dialog" aria-modal="true" aria-labelledby="nouv-titre"><div class="fiche-in"><h3 id="nouv-titre">Nouvelles cartes</h3><div id="nouv-l"></div><button class="nouv-ok" id="nouv-ok" type="button">OK</button></div></div>
 <div class="fiche" id="rep-f" hidden role="dialog" aria-modal="true" aria-labelledby="rep-titre"><div class="fiche-in"><button class="retour" id="rep-retour" type="button">← Retour</button><h3 id="rep-titre">Message du développeur</h3><div id="rep-l"></div></div></div>
 <div class="fiche" id="avis-f" hidden role="dialog" aria-modal="true" aria-labelledby="avis-t"><div class="fiche-in"><button class="retour" id="avis-retour" type="button">← Retour</button><h3 id="avis-t">Donner mon avis</h3><p>Ce qui te plaît, ce qui ne marche pas, ce que tu aimerais voir dans le jeu : tout est bienvenu.</p><textarea id="avis-txt" maxlength="5000" rows="9" placeholder="Ton message…" aria-label="Ton message"></textarea><div class="avis-bas"><span id="avis-n">0 / 5 000</span><button class="bouton or" id="avis-env" type="button">Envoyer</button></div><p class="avis-msg" id="avis-msg" role="status"></p></div></div>
 <div class="fiche" id="fiche" hidden role="dialog" aria-modal="true"><div class="fiche-in"><button class="retour" id="fiche-retour" type="button">← Retour</button><div id="fiche-corps"></div></div></div>
@@ -1115,7 +1115,7 @@ if (!ADMIN) {
         return `<article class="rep nouv"><p class="nouv-p"><b>${esc(p)}</b> · ${nb(total)}</p><p class="nouv-m">${Object.entries(m).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], 'fr')).map(([q, n]) => `${esc(q)} <span>${n}</span>`).join(' · ')}</p></article>`;
       }).join('');
     };
-    const ouvrir = l => { remplir(l); $('nouv-f').hidden = false; $('nouv-in').focus(); ecrire('bolidex-publiees-vues', publiees().map(c => c.id)); };
+    const ouvrir = l => { remplir(l); $('nouv-f').hidden = false; $('nouv-ok').focus(); ecrire('bolidex-publiees-vues', publiees().map(c => c.id)); };
     let essais = 0;
     annoncerNouvelles = (test = false) => {
       // Mode test : on fait comme si 6 cartes publiées venaient d'arriver (rien n'est changé).
@@ -1127,7 +1127,8 @@ if (!ADMIN) {
       essais = 0; if (!test) nouvelles = []; ouvrir(l);
     };
     const fermerNouv = () => { $('nouv-f').hidden = true; };
-    // Pas de bouton (demande d'Isaac) : on ferme en touchant à côté de la fenêtre, ou avec Échap.
+    // Bouton OK ; on peut aussi fermer en touchant à côté de la fenêtre, ou avec Échap (Isaac).
+    $('nouv-ok').addEventListener('click', fermerNouv);
     $('nouv-f').addEventListener('click', e => { if (e.target === e.currentTarget) fermerNouv(); });
     addEventListener('keydown', e => { if (e.key === 'Escape' && !$('nouv-f').hidden) fermerNouv(); });
     setTimeout(annoncerNouvelles, 1500);
