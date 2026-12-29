@@ -148,14 +148,16 @@ if (ADMIN) {
   nav.setAttribute('aria-label', 'Outils admin');
   nav.innerHTML = '<span class="adm-t"><span class="adm-long">Mode </span>admin</span><a href="./?admin" aria-current="page">Cartes</a><a id="adm-verif" href="./?admin&verif">Vérif<span class="adm-long">ication</span></a><a href="./?test">Test<span class="adm-long"> du jeu</span></a><a id="adm-msg" href="./?admin&messages">Messages</a>';
   document.body.prepend(nav);
-  // Jauge de motivation : où en est le Bolidex sur les ~30 000 voitures visées (estimation).
-  const OBJECTIF = 30000, pct = Math.min(100, CARS.length / OBJECTIF * 100);
+  // Jauge de motivation : où en est le Bolidex sur les ~30 000 voitures visées (estimation). Seules les cartes
+  // publiées comptent, pas les cartes en préparation (Isaac, Claude IA, 29/12/2026).
+  const PUBLIEES = CARS.filter(c => c.validee).length;
+  const OBJECTIF = 30000, pct = Math.min(100, PUBLIEES / OBJECTIF * 100);
   const jauge = document.createElement('div');
   jauge.className = 'adm-prog';
   jauge.setAttribute('role', 'progressbar');
-  jauge.setAttribute('aria-valuemin', '0'); jauge.setAttribute('aria-valuemax', OBJECTIF); jauge.setAttribute('aria-valuenow', CARS.length);
+  jauge.setAttribute('aria-valuemin', '0'); jauge.setAttribute('aria-valuemax', OBJECTIF); jauge.setAttribute('aria-valuenow', PUBLIEES);
   jauge.setAttribute('aria-label', 'Avancement du Bolidex');
-  jauge.innerHTML = `<span class="adm-prog-l">Bolidex</span><span class="adm-prog-t"><i style="width:${Math.max(pct, 0.6).toFixed(2)}%"></i></span><span class="adm-prog-n"><b>${CARS.length.toLocaleString('fr-FR')}</b>/<span class="adm-long">${OBJECTIF.toLocaleString('fr-FR')}</span><span class="adm-court">30k</span> <span class="adm-prog-p">· ${pct.toLocaleString('fr-FR', {maximumFractionDigits: 1})} %</span></span>`;
+  jauge.innerHTML = `<span class="adm-prog-l">Bolidex</span><span class="adm-prog-t"><i style="width:${Math.max(pct, 0.6).toFixed(2)}%"></i></span><span class="adm-prog-n"><b>${PUBLIEES.toLocaleString('fr-FR')}</b>/<span class="adm-long">${OBJECTIF.toLocaleString('fr-FR')}</span><span class="adm-court">30k</span> <span class="adm-prog-p">· ${pct.toLocaleString('fr-FR', {maximumFractionDigits: 1})} %</span></span>`;
   nav.append(jauge);
   // Le bandeau reste en haut : la barre de filtres, l'écran des marques et la carte ouverte se placent juste dessous.
   const hauteur = () => document.documentElement.style.setProperty('--adm-h', nav.offsetHeight + 'px');
