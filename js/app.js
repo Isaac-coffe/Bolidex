@@ -26,8 +26,9 @@ const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Monoplaces',
   pionnieres:'Pionnières', entredeuxguerres:'Entre-deux-guerres', apresguerre:'Après-guerre', electrique:'Électriques', hybrides:'Hybrides',
   supercars:'Supercars', records:'Records de vitesse', utilitaire:'Utilitaires', toutterrain:'Tout-terrain et 4x4', prestige:'Prestige et limousines',
   succes:'Succès commercial', mythique:'Voiture mythique'};
-// Voitures mythiques : liste écrite à la main (Voiture du siècle 1999, complétée par Isaac et Claude). À établir.
-const MYTHIQUES = new Set([]);
+// Voitures mythiques : liste écrite à la main (Voiture du siècle 1999, complétée par Isaac et Claude).
+// Liste validée par Isaac le 29/12/2026 (doc « Bolidex – voitures mythiques »), cartes déjà présentes. Claude (IA)
+const MYTHIQUES = new Set(['cit-ds','911-901','bug-type35','cit-traction','cit-2cv','fer-250swb','fi-topolino','ren-espace1','ar-giulietta54','lb-miura','918']);
 // Le fond est choisi automatiquement à partir des données, par ordre de priorité (Isaac, Claude IA, 29/12/2026 :
 // 7 nouveaux fonds, Avant-guerre divisé en trois époques, toutes les monoplaces prennent l'ancien fond Formule 1).
 // Ordre validé par Isaac le 29/12/2026 : secrète, concept, mythique, records, époques d'avant 1946, course,
