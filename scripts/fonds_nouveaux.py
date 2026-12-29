@@ -652,7 +652,7 @@ def mythique_v2():
         pts = [(cx + (r0 + 7 * math.sin(t * 48 + k * 0.42)) * math.cos(t), cy + (r0 + 7 * math.sin(t * 48 + k * 0.42)) * math.sin(t))
                for t in np.linspace(0, 2 * math.pi, 1081)]
         d.line(pts, fill=255, width=2)
-    img = fondre(img, m.filter(ImageFilter.GaussianBlur(0.6)), (176, 136, 64), 0.22)
+    img = fondre(img, m.filter(ImageFilter.GaussianBlur(0.6)), (176, 136, 64), 0.28)      # guillochage un peu plus visible (Isaac)
     ml, dl = calque()
     R = WS * 0.30
     for cote in (-1, 1):
@@ -666,7 +666,7 @@ def mythique_v2():
                 ImageDraw.Draw(feuille).ellipse([20, 45, 100, 75], fill=255)
                 feuille = feuille.rotate(-(tangente + cote * dehors * 28), resample=Image.BICUBIC)
                 ml.paste(255, (int(px - 60), int(py - 60)), feuille)
-    img = relief(img, ml.filter(ImageFilter.GaussianBlur(1.2)), (200, 158, 74), (2, 2, 2), 0.30)
+    img = relief(img, ml.filter(ImageFilter.GaussianBlur(1.2)), (200, 158, 74), (2, 2, 2), 0.17)  # lauriers plus discrets (Isaac)
     return vignette(img, 0.55)
 
 
@@ -1489,6 +1489,26 @@ def supercars_v5():
         for rr in (1.0, 0.64, 0.25):
             dc_.ellipse([cx - r * rr, cy - r * rr, cx + r * rr, cy + r * rr], outline=255, width=3)
     img = fondre(img, c_.filter(ImageFilter.GaussianBlur(0.8)), (240, 140, 64), 0.20)
+    # Petit chronomètre, discret, au milieu à droite (dans le vide entre la photo et le compteur Vmax) : la performance.
+    ch_, dh = calque()
+    cx, cy, r = WS * 0.83, HS * 0.505, WS * 0.065
+    dh.ellipse([cx - r, cy - r, cx + r, cy + r], outline=255, width=4)
+    dh.ellipse([cx - r * 0.88, cy - r * 0.88, cx + r * 0.88, cy + r * 0.88], outline=170, width=2)
+    for k in range(60):
+        a = math.radians(k * 6 - 90)
+        l = 0.16 if k % 5 == 0 else 0.07
+        dh.line([cx + r * 0.86 * math.cos(a), cy + r * 0.86 * math.sin(a), cx + r * (0.86 - l) * math.cos(a), cy + r * (0.86 - l) * math.sin(a)], fill=230, width=3 if k % 5 == 0 else 1)
+    dh.rectangle([cx - r * 0.12, cy - r * 1.28, cx + r * 0.12, cy - r * 1.04], outline=255, width=3)      # poussoir
+    dh.line([cx - r * 0.2, cy - r * 1.30, cx + r * 0.2, cy - r * 1.30], fill=255, width=4)
+    for sgn in (-1, 1):                                                                                     # poussoirs latéraux
+        a = math.radians(-90 + sgn * 42)
+        dh.line([cx + r * 1.0 * math.cos(a), cy + r * 1.0 * math.sin(a), cx + r * 1.16 * math.cos(a), cy + r * 1.16 * math.sin(a)], fill=255, width=6)
+    sx, sy = cx, cy + r * 0.38                                                                              # petit compteur
+    dh.ellipse([sx - r * 0.22, sy - r * 0.22, sx + r * 0.22, sy + r * 0.22], outline=200, width=2)
+    a = math.radians(-90 + 6 * 23)                                                                          # aiguille des secondes
+    dh.line([cx - r * 0.15 * math.cos(a), cy - r * 0.15 * math.sin(a), cx + r * 0.78 * math.cos(a), cy + r * 0.78 * math.sin(a)], fill=255, width=3)
+    dh.ellipse([cx - 7, cy - 7, cx + 7, cy + 7], fill=255)
+    img = fondre(img, ch_.filter(ImageFilter.GaussianBlur(0.7)), (240, 140, 64), 0.22)
     return vignette(img, 0.45)
 
 
