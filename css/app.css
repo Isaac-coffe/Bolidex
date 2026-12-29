@@ -816,3 +816,10 @@ body.adm-messages .bar,body.adm-messages #brands-btn,body.adm-messages .adm-prog
 .rep-q{margin-top:10px;color:#a3abb9;font-size:13px}
 .rep-q summary{cursor:pointer}
 .rep-q p{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45}
+/* Annonce des nouvelles cartes publiées (Isaac, Claude IA, 29/12/2026) */
+#nouv-f h3{margin:0 0 12px;font:700 18px Inter,sans-serif;color:#eef0f4}
+.nouv-p{margin:0 0 4px;color:#eef0f4;font-size:15px}
+.nouv-p b{color:#e8c66a}
+.nouv-m{margin:0;color:#a3abb9;font-size:14px;line-height:1.6}
+.nouv-m span{color:#eef0f4;font-weight:700}
+.nouv-ok{display:block;width:100%;margin-top:6px;padding:12px;border:0;border-radius:12px;background:#e8c66a;color:#1a1408;font:700 15px Inter,sans-serif;cursor:pointer}
