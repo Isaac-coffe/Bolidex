@@ -6,7 +6,9 @@
 // compte administrateur.
 (() => {
   const ici = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname); // ordinateur de développement : pas de verrou
-  const admin = new URLSearchParams(location.search).has('admin') || /photos\.html$/.test(location.pathname);
+  // Le mode test (…/?test) est réservé aussi aux administrateurs depuis que le compte est obligatoire (30/12/2026).
+  const q = new URLSearchParams(location.search);
+  const admin = q.has('admin') || q.has('test') || /photos\.html$/.test(location.pathname);
   if (!admin || ici || typeof SERVEUR === 'undefined') return;
   const CLE = 'bolidex-admin-ok';
   const deja = () => { try { return !!localStorage.getItem(CLE); } catch (e) { return false; } };
@@ -22,10 +24,10 @@
     }
     v.innerHTML = '<div style="max-width:380px"><p style="font-size:40px;margin:0 0 8px" aria-hidden="true">🔒</p>'
       + '<h1 style="font-size:20px;margin:0 0 10px">Accès réservé</h1><p style="color:#a3abb9;margin:0 0 20px"></p>'
-      + '<a href="./?comptes" style="display:inline-block;padding:10px 18px;border:1px solid #5a4a24;border-radius:10px;background:#211c10;color:#e8c66a;font-weight:700;text-decoration:none">Ouvrir le jeu</a></div>';
+      + '<a href="./" style="display:inline-block;padding:10px 18px;border:1px solid #5a4a24;border-radius:10px;background:#211c10;color:#e8c66a;font-weight:700;text-decoration:none">Ouvrir le jeu</a></div>';
     v.querySelector('p+h1+p').textContent = texte;
   };
-  const SANS = 'La version admin est réservée au compte administrateur. Connecte-toi au jeu avec ce compte, puis reviens ici.';
+  const SANS = (q.has('test') ? 'Le mode test est réservé' : 'La version admin est réservée') + ' au compte administrateur. Connecte-toi au jeu avec ce compte, puis reviens ici.';
   if (!SERVEUR.connecte) { if (deja()) ouvrir(); else fermer(SANS); return; }
   SERVEUR.estAdmin().then(oui => oui ? ouvrir() : fermer(SANS)).catch(e => {
     if (deja()) ouvrir();

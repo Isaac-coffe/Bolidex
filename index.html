@@ -12,8 +12,9 @@
   <link rel="manifest" href="./manifest.json" id="manifest">
   <script>
   // Version admin : sa propre appli à installer (nom, icône et page d'accueil à part).
-  if (new URLSearchParams(location.search).has('admin')) {
-    document.getElementById('manifest').href = './manifest-admin.json';
+  const qAdm = new URLSearchParams(location.search);
+  if (qAdm.has('admin')) document.getElementById('manifest').href = './manifest-admin.json';
+  if (qAdm.has('admin') || qAdm.has('test')) { // le mode test aussi est réservé aux administrateurs (30/12/2026)
     // Verrou (js/verrou-admin.js) : rien ne s'affiche tant que le compte administrateur n'est pas reconnu.
     if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
       let ok = false; try { ok = !!localStorage.getItem('bolidex-admin-ok'); } catch (e) {}

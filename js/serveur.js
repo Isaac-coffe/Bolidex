@@ -47,6 +47,7 @@ const SERVEUR = (() => {
     avis_trop_long: 'Ton message est trop long : 5 000 caractères au plus.',
     trop_d_avis: 'Tu as déjà envoyé 10 messages aujourd\'hui. Merci beaucoup ! Réessaie demain.',
     reserve_admin: 'Réservé au compte administrateur.',
+    jeu_ferme: 'Le Bolidex n\'est pas encore sorti : seuls les comptes administrateurs peuvent se connecter pour l\'instant.',
     avis_introuvable: 'Ce message n\'existe plus.',
     // Parrainage
     code_inconnu: 'Ce code de parrainage n\'existe pas. Vérifie-le.',
@@ -177,6 +178,9 @@ const SERVEUR = (() => {
     monParrainage: () => rpc('mon_parrainage'),
     utiliserCode: code => rpc('utiliser_code_parrainage', {code}),
     estAdmin: () => rpc('est_admin'),
+    // Sortie du jeu (migration 0019) : la date se lit sans compte ; l'accès se vérifie avec le compte.
+    dateOuverture: () => appel('/rest/v1/rpc/date_ouverture', {corps: {}}),
+    jeuOuvert: () => rpc('jeu_ouvert'),
     async lireAvis() { return (await rpc('lire_avis')) || []; },
     marquerAvis: (id, lu) => rpc('marquer_avis', {p_id: id, p_lu: lu}),
     supprimerAvis: id => rpc('supprimer_avis', {p_id: id}),

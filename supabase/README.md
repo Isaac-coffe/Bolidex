@@ -66,3 +66,13 @@ Si un jour c'est un problème : chaque paquet est gardé avec son heure (liste `
   tirage : pas de doublon, même hors ligne.
 - Tests : `tests/0017_test_parrainage.sql` (16 vérifications, toutes réussies le 29/12/2026) et les étapes 12-13
   de `tests/des/des.test.ts` (paquet offert ouvert entre deux paquets ordinaires, tricheurs).
+
+## Sortie du jeu (migration 0019, 30/12/2026)
+
+Le compte est obligatoire pour jouer. Tant que le jeu n'est pas sorti, seuls les comptes de la table `admins` entrent :
+un autre joueur ne peut ni créer de compte (`choisir_pseudo` répond `jeu_ferme`) ni faire compter ses paquets
+(la fonction « des » répond `jeu_ferme`). L'appli affiche « Le Bolidex arrive bientôt ».
+
+Fixer la date de sortie (l'appli affiche alors la date et un compte à rebours, sans nouvelle version) :
+`update public.reglages set ouverture = '2027-06-01 18:00+02';` — `ouverture = null` referme le jeu.
+Un nouvel administrateur ne peut pas créer son compte tant que le jeu est fermé : créer son compte à la main.

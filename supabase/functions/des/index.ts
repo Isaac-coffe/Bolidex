@@ -72,6 +72,9 @@ Deno.serve(async (req) => {
   const {data: u} = await admin.auth.getUser(jeton);
   const joueur = u?.user?.id, session = sessionDuJeton(jeton);
   if (!joueur || !session) return erreur('non_connecte', 401);
+  // Avant la sortie du jeu, seuls les comptes administrateurs jouent (migration 0019). Claude (IA), 30/12/2026.
+  const {data: ouvert} = await admin.rpc('jeu_ouvert_pour', {p_joueur: joueur});
+  if (ouvert !== true) return erreur('jeu_ferme', 403);
 
   // deno-lint-ignore no-explicit-any
   let corps: any;

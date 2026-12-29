@@ -147,4 +147,12 @@ const autre = cat.find((c: any) => c.validee && c.rar === 'leg' && !BASE.cartes[
 const r13 = await appel(A, S1, {paquets: [{numero: -8, cadeau: 8, ouvert_le: Date.now(), choix: {marque: '', theme: 'legende'}, cartes: [autre]},
   {numero: -99, cadeau: 99, ouvert_le: Date.now(), choix: {marque: '', theme: 'legende'}, cartes: [autre]}], empreinte: EMP, maintenant: Date.now()});
 verif(r13.paquets.length === 1 && r13.paquets[0].statut === 'refuse' && r13.paquets[0].motif === 'cartes' && !r13.cartes.includes(autre), 'carte choisie refusée, paquet inventé ignoré');
+console.log('14. Jeu pas encore sorti : seul un administrateur enregistre ses paquets (migration 0019)');
+BASE.ferme = true; BASE.admins = [];
+const r14 = await appel(A, S1, {paquets: [], maintenant: Date.now()});
+verif(r14.message === 'jeu_ferme', 'joueur non administrateur refusé : ' + r14.message);
+BASE.admins = [A];
+const r14b = await appel(A, S1, {paquets: [], maintenant: Date.now()});
+verif(Array.isArray(r14b.des), 'administrateur accepté');
+BASE.ferme = false;
 console.log(`\n${ok} vérifications réussies.`);
