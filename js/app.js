@@ -1949,20 +1949,29 @@ if (VERIF !== null) {
     const c = CARS.find(x => x.id === sec.dataset.id);
     sec.hidden = !!recherche && !norm(`${c.nom} ${c.id} ${c.marque} ${c.modele || ''}`).includes(norm(recherche));
   });
-  const VIDES = [['prod', 'production'], ['puissance', 'puissance'], ['couple', 'couple'], ['vmax', 'Vmax'], ['acc', '0-100'], ['poids', 'poids'], ['moteur', 'moteur'], ['boite', 'boîte']];
-  const vides = c => VIDES.filter(([k]) => c[k] == null || c[k] === '' || (Array.isArray(c[k]) && !c[k].length)).map(([, n]) => n);
-  let seulDoutes = false, masquerVus = false;
-  try { masquerVus = localStorage.getItem('bolidex-masquer-vus') === '1'; } catch (e) {}
+  // Tout ce que montre la carte : la photo et le logo, les 6 compteurs du recto, toutes les lignes du verso,
+  // l'historique et l'anecdote. Sert aussi au tri par complétude (Isaac, Claude IA, 29/12/2026).
+  const VIDES = [['image', 'photo'], ['logo', 'logo'], ['prod', 'production'], ['puissance', 'puissance'], ['couple', 'couple'], ['vmax', 'Vmax'],
+    ['acc', '0-100'], ['poids', 'poids'], ['moteur', 'moteur'], ['energie', 'énergie'], ['position', 'position du moteur'], ['trans', 'transmission'],
+    ['boite', 'boîte'], ['categorie', 'catégorie'], ['histo', 'historique'], ['info', 'anecdote']];
+  const PLEIN = {logo: c => c.logo || c.logo_initiales, prod: c => c.prod || c.prodTxt, categorie: c => c.famille || c.carro};
+  const vide = (c, k) => { const v = PLEIN[k] ? PLEIN[k](c) : c[k]; return v == null || v === '' || (Array.isArray(v) && !v.length); };
+  const vides = c => VIDES.filter(([k]) => vide(c, k)).map(([, n]) => n);
+  // Tri par complétude : les cartes complètes en tête, puis de moins en moins remplies ; tout en bas, celles
+  // sans photo (elles aussi de la plus remplie à la moins remplie). À égalité, l'ordre de la série.
+  const manques = c => VIDES.filter(([k]) => vide(c, k)).length + (vide(c, 'image') ? 100 : 0);
+  let seulDoutes = false, masquerVus = false, parCompletude = true;
+  try { masquerVus = localStorage.getItem('bolidex-masquer-vus') === '1'; parCompletude = localStorage.getItem('bolidex-tri-verif') !== 'serie'; } catch (e) {}
   const dessine = () => {
-    const cartes = CARS.filter(dansSerie).sort((a, b) => ordreSerie(a).localeCompare(ordreSerie(b)))
+    const cartes = CARS.filter(dansSerie).sort((a, b) => (parCompletude ? manques(a) - manques(b) : 0) || ordreSerie(a).localeCompare(ordreSerie(b)))
       .filter(c => (!seulDoutes || c.doute) && (!masquerVus || !vus.has(c.id)));
     const s = Math.min(1, (innerWidth - 32) / 360);
     $('count').innerHTML = `Vérification · ${esc(serie.replace('|', ' · '))} <b>${CARS.filter(c => dansSerie(c) && vus.has(c.id)).length}</b> / ${CARS.filter(dansSerie).length} vues`;
     $('grid').className = 'vf';
-    $('grid').innerHTML = `<div class="vf-bar"><label class="vf-serie"><span>Série</span><select id="vf-serie" aria-label="Série">${series.map(x => `<option value="${esc(x)}"${x === serie ? ' selected' : ''}>${esc(x.replace('|', ' · '))}</option>`).join('')}</select></label><button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button><button id="vf-vus" aria-pressed="${masquerVus}">Masquer les vues</button><button id="vf-envoi"${nEnvoi() ? '' : ' disabled'}>${libelleEnvoi()}</button><input id="vf-q" type="search" placeholder="Rechercher une carte" aria-label="Rechercher une carte" value="${esc(recherche)}"></div>`
+    $('grid').innerHTML = `<div class="vf-bar"><label class="vf-serie"><span>Série</span><select id="vf-serie" aria-label="Série">${series.map(x => `<option value="${esc(x)}"${x === serie ? ' selected' : ''}>${esc(x.replace('|', ' · '))}</option>`).join('')}</select></label><button id="vf-tri" aria-pressed="${parCompletude}" title="Les cartes complètes d'abord, celles sans photo à la fin">Trier par complétude</button><button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button><button id="vf-vus" aria-pressed="${masquerVus}">Masquer les vues</button><button id="vf-envoi"${nEnvoi() ? '' : ' disabled'}>${libelleEnvoi()}</button><input id="vf-q" type="search" placeholder="Rechercher une carte" aria-label="Rechercher une carte" value="${esc(recherche)}"></div>`
       + (!cartes.length ? '<p class="empty">Plus aucune carte à vérifier ici. Bravo !</p>' : '') + cartes.map(c => `<section class="vf-c${vus.has(c.id) ? ' vu' : ''}" data-id="${c.id}"><div class="vf-h"><b>${esc(c.nom)}</b><span>${c.id}</span>
 <label><input type="checkbox"${vus.has(c.id) ? ' checked' : ''}> vue</label></div>
-${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length ? `<p class="vf-vide">Vide : ${vides(c).join(', ')}</p>` : ''}
+${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length ? `<p class="vf-vide">Vide : ${vides(c).join(', ')}</p>` : '<p class="vf-plein">✓ Carte complète</p>'}
 <div class="vf-cartes">${[recto(c), verso(c)].map(h => `<div class="vf-k" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${h}</div></div>`).join('')}</div>
 <div class="vf-act"><input class="vf-rem" data-rem="${c.id}" type="text" placeholder="Remarque pour Claude (ce qu'il faut corriger)…" value="${esc(remarques[c.id] || '')}" aria-label="Remarque pour Claude"><button type="button" class="vf-ph" data-ph="${c.id}" aria-expanded="${ouverts.has(c.id)}">${choix[c.id] ? '📷 Photo choisie' : '📷 Changer la photo'}</button></div>
 <div class="vf-pick"${ouverts.has(c.id) ? '' : ' hidden'}>${ouverts.has(c.id) ? selecteur(c) : ''}</div></section>`).join('');
@@ -1988,6 +1997,7 @@ ${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}${vides(c).length
     if (masquerVus && e.target.checked) setTimeout(dessine, 600);
   });
   $('grid').addEventListener('click', e => {
+    if (e.target.id === 'vf-tri') { parCompletude = !parCompletude; try { localStorage.setItem('bolidex-tri-verif', parCompletude ? 'completude' : 'serie'); } catch (er) {} dessine(); }
     if (e.target.id === 'vf-doutes') { seulDoutes = !seulDoutes; dessine(); }
     const ph = e.target.closest('.vf-ph');
     if (ph) {
