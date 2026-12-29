@@ -291,8 +291,11 @@ const fill = (sel, vals, fmt) => sel.insertAdjacentHTML('beforeend', vals.map(v 
 // Rareté : initiales à sélection multiple, comme sur Wikimaster.
 const RCODE = {leg:'L', ultra:'UR', rare:'R', peu:'PC', com:'C'};
 const rarSel = new Set();
+// Bouton « ? » des cartes secrètes : seulement quand la collection affichée en contient une (Isaac, Claude IA, 29/12/2026).
+let avecSecretes = false;
 function drawRars() {
-  $('rars').innerHTML = Object.keys(RCODE).map(k => `<button class="rc ${k === 'leg' ? 'leg' : ''}" data-r="${k}" aria-pressed="${rarSel.has(k)}" title="${RAR[k].n.charAt(0) + RAR[k].n.slice(1).toLowerCase()}" style="color:${k === 'leg' ? '' : RAR[k].badge}"><span>${RCODE[k]}</span></button>`).join('')
+  const codes = avecSecretes ? {...RCODE, secret: '?'} : RCODE;
+  $('rars').innerHTML = Object.keys(codes).map(k => `<button class="rc ${k === 'leg' || k === 'secret' ? k : ''}" data-r="${k}" aria-pressed="${rarSel.has(k)}" title="${k === 'secret' ? 'Cartes secrètes' : RAR[k].n.charAt(0) + RAR[k].n.slice(1).toLowerCase()}" style="color:${k === 'leg' || k === 'secret' ? '' : RAR[k].badge}"><span>${codes[k]}</span></button>`).join('')
     + (rarSel.size ? '<button class="rst" id="rst">✕ Réinitialiser rareté</button>' : '');
 }
 $('rars').addEventListener('click', e => {
@@ -338,6 +341,8 @@ fill($('f-trans'), TRANSMISSIONS.map(([n]) => n));
 
 let onlyFav = false, list = [];
 function render() {
+  const sec = GAL.some(c => c.rar === 'secret');
+  if (sec !== avecSecretes) { avecSecretes = sec; if (!sec) rarSel.delete('secret'); drawRars(); }
   const q = $('q').value.trim().toLowerCase(), fc = $('f-cat').value, ft = $('f-trans').value, fe = $('f-epoque').value, so = $('sort').value;
   list = GAL.filter(c => (!q || (c.nom + ' ' + c.famille + ' ' + c.cat + ' ' + (c.cat2 || '') + ' ' + c.carro + ' ' + c.course).toLowerCase().includes(q))
     && (!rarSel.size || rarSel.has(c.rar)) && (!brand || c.marque === brand) && (!fc || c.famille === fc) && (!ft || c.transCats.includes(ft))
@@ -349,6 +354,9 @@ function render() {
   }[so];
   const sign = dirAsc ? 1 : -1;
   list.sort((a, b) => {
+    // Tri par rareté : les cartes secrètes toujours à la fin, pour que le Bolidex s'ouvre sur les plus belles
+    // voitures (Isaac, Claude IA, 29/12/2026).
+    if (so === 'rar' && (a.rar === 'secret') !== (b.rar === 'secret')) return a.rar === 'secret' ? 1 : -1;
     const x = key(a), y = key(b);
     if (x === null || y === null) return x === y ? ordreSerie(a).localeCompare(ordreSerie(b)) : x === null ? 1 : -1; // les données manquantes toujours à la fin
     return sign * (typeof x === 'string' ? x.localeCompare(y, 'fr') : x - y) || ordreSerie(a).localeCompare(ordreSerie(b));
