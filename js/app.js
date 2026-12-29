@@ -1950,10 +1950,10 @@ if (VERIF !== null) {
     sec.hidden = !!recherche && !norm(`${c.nom} ${c.id} ${c.marque} ${c.modele || ''}`).includes(norm(recherche));
   });
   // Tri par complétude, toujours (Isaac, Claude IA, 29/12/2026). On compte tout ce que montre la carte : la photo
-  // et le logo, les 6 compteurs du recto, toutes les lignes du verso, l'historique et l'anecdote.
+  // et le logo, les 6 compteurs du recto, toutes les lignes du verso et l'historique.
   const VIDES = [['image', 'photo'], ['logo', 'logo'], ['prod', 'production'], ['puissance', 'puissance'], ['couple', 'couple'], ['vmax', 'Vmax'],
     ['acc', '0-100'], ['poids', 'poids'], ['moteur', 'moteur'], ['energie', 'énergie'], ['position', 'position du moteur'], ['trans', 'transmission'],
-    ['boite', 'boîte'], ['categorie', 'catégorie'], ['histo', 'historique'], ['info', 'anecdote']];
+    ['boite', 'boîte'], ['categorie', 'catégorie'], ['histo', 'historique']]; // l'anecdote ne compte pas (Isaac)
   const PLEIN = {logo: c => c.logo || c.logo_initiales, prod: c => c.prod || c.prodTxt, categorie: c => c.famille || c.carro};
   const vide = (c, k) => { const v = PLEIN[k] ? PLEIN[k](c) : c[k]; return v == null || v === '' || (Array.isArray(v) && !v.length); };
   // Tri par complétude : les cartes complètes en tête, puis de moins en moins remplies ; tout en bas, celles
