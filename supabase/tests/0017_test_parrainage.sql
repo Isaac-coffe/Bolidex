@@ -71,17 +71,18 @@ do $$ declare ja uuid := current_setting('test.ida')::uuid; jb uuid := current_s
   insert into r values (15, (public.empreinte_email('I.Saac+bolidex@GoogleMail.com') = public.empreinte_email('isaac@gmail.com')
                           and public.empreinte_email('a+1@proton.me') = public.empreinte_email('A@proton.me')
                           and public.empreinte_email('a.b@proton.me') <> public.empreinte_email('ab@proton.me'))::text);
-  -- Le paquet offert, rendu et accepté : la carte est marquée « parrainage » et ne s'échange pas
+  -- Le paquet offert, rendu et accepté : la carte est marquée « parrainage »
   select id into n from public.cadeaux where joueur = jb and raison = 'filleul';
   perform public.enregistrer_des(jb, (select session_active from public.joueurs where id = jb),
     jsonb_build_array(jsonb_build_object('cadeau', n, 'statut', 'accepte', 'ouvert_le', now(), 'cartes', jsonb_build_array('zz-test-leg'))),
     jsonb_build_object('n', 3, 'prochain', null, 'maj', now(), 'jour_choix', null), '[]'::jsonb);
   insert into public.amities (de, a, statut) values (ja, jb, 'ami') on conflict do nothing;
   update public.amities am set statut = 'ami' where (am.de = ja and am.a = jb) or (am.de = jb and am.a = ja);
-  begin perform public.verifier_proposition(jb, ja, array['zz-test-leg'], '{}'); insert into r values (16,'false');
-  exception when others then insert into r values (16,(sqlerrm='carte_parrainage'
-    and (public.vue_apres_des(jb)->'parrainage')::jsonb ? 'zz-test-leg'
-    and jsonb_array_length((public.vue_apres_des(jb)->'cadeaux')::jsonb) = 0)::text); end;
+  -- depuis la migration 0018, elle s'échange comme les autres
+  begin perform public.verifier_proposition(jb, ja, array['zz-test-leg'], '{}');
+    insert into r values (16, ((public.vue_apres_des(jb)->'parrainage')::jsonb ? 'zz-test-leg'
+      and jsonb_array_length((public.vue_apres_des(jb)->'cadeaux')::jsonb) = 0)::text);
+  exception when others then insert into r values (16, 'false : ' || sqlerrm); end;
 end $$;
 select string_agg(n || ':' || ok, ' ' order by n) from r;
 rollback;

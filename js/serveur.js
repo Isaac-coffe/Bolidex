@@ -55,7 +55,6 @@ const SERVEUR = (() => {
     parrainage_trop_tard: 'Le code d\'un parrain s\'entre dans les 7 jours qui suivent la création du compte.',
     parrainage_croise: 'Tu as parrainé ce joueur : il ne peut pas être aussi ton parrain.',
     email_deja_parraine: 'Cette adresse e-mail a déjà profité d\'un parrainage.',
-    carte_parrainage: 'Une carte gagnée grâce au parrainage ne s\'échange pas.',
     reseau: 'Le serveur ne répond pas. Vérifie ta connexion internet et réessaie.',
     // (Sur un partage de connexion, certains réseaux perdent les réponses en HTTP/3 : vu chez Isaac le 27/12/2026,
     // réglé en coupant HTTP/3 dans Firefox. Le jeu n'y peut rien : c'est le navigateur qui choisit.)
