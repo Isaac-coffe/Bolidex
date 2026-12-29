@@ -848,16 +848,32 @@ if (!ADMIN) {
   // Découverte d'une carte secrète (Isaac, Claude IA) : les lumières s'éteignent, « ??? » grésille dans le noir,
   // puis un projecteur s'allume sur la carte noire, qui sort de l'ombre. Le joueur ne peut rien toucher pendant ce temps.
   function secrete(el) {
+    // Revue le 29/12/2026 (Isaac ; Claude, IA) : noir, « ??? » qui grésille, puis le noir s'ouvre depuis le centre
+    // et la carte jaillit en tremblant, devant un halo blanc et des lignes de vitesse en diagonale.
     etape = 'anim';
     const vibre = m => { try { navigator.vibrate?.(m); } catch (e) {} };
-    $('ouv').insertAdjacentHTML('beforeend', '<div class="nuit" id="nuit"><div class="nuit-noir"></div><div class="nuit-spot"></div><p class="nuit-t">???</p></div>');
+    const ouv = $('ouv'), au = (x, y) => x + Math.random() * (y - x);
+    const lignes = Array.from({length: 26}, () => `<i style="--y:${au(0, 100).toFixed(1)}%;--h:${au(1.5, 4).toFixed(1)}px;--o:${au(.35, .9).toFixed(2)};--d:${au(.35, .75).toFixed(2)}s;--r:-${au(0, .75).toFixed(2)}s"></i>`).join('');
+    ouv.insertAdjacentHTML('afterbegin', `<div class="sec-fx" id="sec-fx"><div class="sec-lignes">${lignes}</div><div class="sec-halo"></div></div>`);
+    ouv.insertAdjacentHTML('beforeend', '<div class="nuit" id="nuit"><div class="nuit-noir"></div><p class="nuit-t">???</p></div>');
     el.classList.add('dessus', 'secret');
     vibre(40);
     requestAnimationFrame(() => $('nuit').classList.add('on'));
     setTimeout(() => { $('nuit').classList.add('grille'); vibre([30, 60, 30]); }, 700);
-    setTimeout(() => { $('nuit').classList.add('spot'); el.classList.add('devoile'); vibre([80, 60, 220]); }, 2300);
-    setTimeout(() => { $('nuit').classList.add('fin'); el.insertAdjacentHTML('beforeend', '<p class="sec-annonce">Carte secrète découverte</p>'); }, 3900);
-    setTimeout(() => { $('nuit')?.remove(); etape = 'carte'; glisser(el); }, 4700);
+    setTimeout(() => {
+      ouv.classList.add('sec'); $('sec-fx').classList.add('on');
+      $('nuit').classList.add('porte');
+      el.classList.add('devoile', 'jaillit'); vibre([70, 40, 240]);
+    }, 2250);
+    setTimeout(() => { el.classList.remove('jaillit'); el.classList.add('tremble'); vibre([25, 25, 25, 25, 25]); }, 2870);
+    setTimeout(() => {
+      el.classList.remove('tremble'); $('nuit')?.remove();
+      el.insertAdjacentHTML('beforeend', '<p class="sec-annonce">Carte secrète découverte</p>');
+      etape = 'carte'; glisser(el);
+    }, 3600);
+    // Le halo et les lignes s'effacent doucement, puis tout est retiré.
+    setTimeout(() => $('sec-fx')?.classList.remove('on'), 4600);
+    setTimeout(() => { $('sec-fx')?.remove(); ouv.classList.remove('sec'); }, 5600);
   }
   // Balayer la carte vers la droite (un simple tap marche aussi, même pendant le dévoilement).
   function glisser(el) {
@@ -873,6 +889,7 @@ if (!ADMIN) {
   }
   function suivante(el) {
     if (etape !== 'carte') return; etape = 'anim';
+    $('sec-fx')?.classList.remove('on'); // fond de la carte secrète : il s'efface dès qu'on passe à la suivante
     el.style.transform = ''; el.classList.add('part');
     setTimeout(() => { el.remove(); devoile(); }, 280);
   }
