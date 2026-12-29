@@ -18,6 +18,16 @@ La clé « service role » ne va jamais dans ce dépôt ni dans une conversation
 - Test sans serveur, avec un joueur honnête et des tricheurs :
   `deno run -A --import-map=tests/des/import_map.json tests/des/des.test.ts`
 
+### Limite acceptée : l'horloge du téléphone (décision d'Isaac, 29/12/2026)
+
+Le serveur recale l'heure de chaque paquet sur sa propre horloge (écart mesuré à la reconnexion), refuse les paquets
+« dans le futur » ou d'avant la dernière connexion, et rejoue la règle « réserve de 3, puis 1 toutes les 20 minutes ».
+Un joueur hors ligne qui avance l'horloge de son téléphone peut donc seulement **rattraper** les paquets qu'il n'a pas
+ouverts à temps (contourner le plafond de 3 en réserve) : jamais plus qu'un joueur présent à chaque recharge depuis
+sa dernière connexion, et 40 paquets au plus (les dés d'avance). Pour le serveur, c'est le même historique qu'un joueur
+honnête qui joue hors ligne toute la journée (en avion) : le bloquer obligerait à être en ligne pour ouvrir un paquet.
+Si un jour c'est un problème : chaque paquet est gardé avec son heure (liste `des`), on pourrait repérer ces comptes.
+
 ## Les échanges (étape 4)
 
 - `migrations/0013_echanges.sql` : la liste des propositions et les seules opérations permises : proposer,
