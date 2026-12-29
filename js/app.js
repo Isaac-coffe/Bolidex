@@ -30,7 +30,7 @@ const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Monoplaces',
 const MYTHIQUES = new Set([]);
 // Le fond est choisi automatiquement à partir des données, par ordre de priorité (Isaac, Claude IA, 29/12/2026 :
 // 7 nouveaux fonds, Avant-guerre divisé en trois époques, toutes les monoplaces prennent l'ancien fond Formule 1).
-// Ordre provisoire, à valider par Isaac : secrète, concept, mythique, records (décidé), époques d'avant 1946, course,
+// Ordre validé par Isaac le 29/12/2026 : secrète, concept, mythique, records, époques d'avant 1946, course,
 // supercars (une hypercar hybride ou électrique reste une supercar), électriques, hybrides, après-guerre,
 // succès commercial, prestige, utilitaires, tout-terrain, puis le fond par défaut.
 const fondDe = c => {
