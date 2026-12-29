@@ -22,14 +22,39 @@ document.addEventListener('error', e => {
   if (img.tagName === 'IMG' && img.dataset.sil !== undefined && SIL[img.dataset.sil]) img.outerHTML = sil(img.dataset.sil);
 }, true);
 
-const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Formule 1', rallye:'Rallye', dunes:'Rallye-raid', concept:'Concepts et fiction', avantguerre:'Avant-guerre', electrique:'Électriques', records:'Records de vitesse', utilitaire:'Utilitaires', toutterrain:'Tout-terrain et 4x4', prestige:'Prestige et limousines'};
-// Le fond est choisi automatiquement à partir des données, par ordre de priorité.
-const fondDe = c => c.rar === 'secret' ? 'carbone' : c.etiq.includes('concept') ? 'concept'
-  : (c.debut !== '' && c.debut < 1946) || c.cat2 === 'Avant-guerre' ? 'avantguerre' // même limite que la catégorie Avant-guerre (Isaac, Claude IA, 26/12/2026) ; une carte sans année n'est pas d'avant-guerre (29/12/2026)
-  : c.course === 'GT/Endurance' || c.course === 'Endurance' ? 'carbone' : c.course === 'Formule 1' || c.course === 'Formule E' ? 'f1' : c.course === 'Rallye' ? 'rallye' : c.course === 'Rallye-raid' ? 'dunes'
-  : c.energie === 'Électrique' ? 'electrique'
-  : c.etiq.includes('record') ? 'records' : c.etiq.includes('prestige') ? 'prestige' : c.etiq.includes('utilitaire') ? 'utilitaire' : c.etiq.includes('tout-terrain') ? 'toutterrain'
-  : 'defaut';
+const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Monoplaces', rallye:'Rallye', dunes:'Rallye-raid', concept:'Concepts et fiction',
+  pionnieres:'Pionnières', entredeuxguerres:'Entre-deux-guerres', apresguerre:'Après-guerre', electrique:'Électriques', hybrides:'Hybrides',
+  supercars:'Supercars', records:'Records de vitesse', utilitaire:'Utilitaires', toutterrain:'Tout-terrain et 4x4', prestige:'Prestige et limousines',
+  succes:'Succès commercial', mythique:'Voiture mythique'};
+// Voitures mythiques : liste écrite à la main (Voiture du siècle 1999, complétée par Isaac et Claude). À établir.
+const MYTHIQUES = new Set([]);
+// Le fond est choisi automatiquement à partir des données, par ordre de priorité (Isaac, Claude IA, 29/12/2026 :
+// 7 nouveaux fonds, Avant-guerre divisé en trois époques, toutes les monoplaces prennent l'ancien fond Formule 1).
+// Ordre provisoire, à valider par Isaac : secrète, concept, mythique, époques d'avant 1946, course, records,
+// supercars (une hypercar hybride ou électrique reste une supercar), électriques, hybrides, après-guerre,
+// succès commercial, prestige, utilitaires, tout-terrain, puis le fond par défaut.
+const fondDe = c => {
+  const an = typeof c.debut === 'number' ? c.debut : null, k = c.course || '';
+  if (c.rar === 'secret') return 'carbone';
+  if (c.etiq.includes('concept')) return 'concept';
+  if (MYTHIQUES.has(c.id)) return 'mythique';
+  if (an !== null && an < 1919) return 'pionnieres';
+  if ((an !== null && an < 1946) || (an === null && c.cat2 === 'Avant-guerre')) return 'entredeuxguerres';
+  if (k === 'GT/Endurance' || k === 'Endurance') return 'carbone';
+  if (/^Formule/.test(k) || c.carro === 'Monoplace') return 'f1';
+  if (k === 'Rallye') return 'rallye';
+  if (k === 'Rallye-raid') return 'dunes';
+  if (c.etiq.includes('record')) return 'records';
+  if (c.cat === 'Supercar') return 'supercars';
+  if (c.energie === 'Électrique') return 'electrique';
+  if (c.energie === 'Hybride') return 'hybrides';
+  if (an !== null && an < 1960) return 'apresguerre';
+  if (typeof c.prod === 'number' && c.prod > 6e6) return 'succes';
+  if (c.etiq.includes('prestige')) return 'prestige';
+  if (c.etiq.includes('utilitaire')) return 'utilitaire';
+  if (c.etiq.includes('tout-terrain')) return 'toutterrain';
+  return 'defaut';
+};
 
 const response = await fetch('./data/cartes.json');
 if (!response.ok) throw new Error('Chargement des cartes impossible : ' + response.status);
@@ -558,9 +583,9 @@ const THEMES = { // liste choisie par Isaac (décembre 2026)
   record: {nom: 'Records', fond: 'records'},
   toutterrain: {nom: 'Tout-terrain', fond: 'toutterrain'},
   electrique: {nom: 'Électriques', fond: 'electrique'},
-  hybride: {nom: 'Hybrides', fond: 'defaut'},
+  hybride: {nom: 'Hybrides', fond: 'hybrides'},
   cabriolet: {nom: 'Cabriolets et roadsters', fond: 'defaut'},
-  ancienne: {nom: 'Voitures anciennes', fond: 'avantguerre'},
+  ancienne: {nom: 'Voitures anciennes', fond: 'entredeuxguerres'},
   // Paquets par pays (grands pays constructeurs ; Isaac, décembre 2026) : fond aux couleurs du drapeau.
   allemagne: {nom: 'Voitures allemandes', pays: 'Allemagne'},
   france: {nom: 'Voitures françaises', pays: 'France'},
