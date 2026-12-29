@@ -639,7 +639,7 @@ def succes_v2():
         y -= s * 0.50
         s *= 0.95
         rang += 1
-    img = fondre(img, m.filter(ImageFilter.GaussianBlur(0.7)), (48, 56, 72), 0.42)
+    img = fondre(img, m.filter(ImageFilter.GaussianBlur(0.7)), (48, 56, 72), 0.28)   # moins présent sur la carte (Isaac)
     return vignette(img, 0.55)
 
 
