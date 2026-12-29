@@ -854,3 +854,9 @@ body.adm-messages .bar,body.adm-messages #brands-btn,body.adm-messages .adm-prog
 .cx-in .cx-note{margin:16px 0 0;font-size:13px}
 #parr-bloc .avis-p strong{color:#e8c66a}
 .modale.info .mod-in p b{display:inline;font:inherit;letter-spacing:0;color:#eef0f4}
+/* Le Bolidex pas encore sorti (Isaac Coffe et Claude, 30/12/2026) */
+.cx-ferme{margin:0 0 20px;padding:16px 16px 4px;border:1px solid #5a4a24;border-radius:12px;background:#211c10}
+.cx-ferme[hidden]{display:none}
+.cx-ferme p{margin:0 0 12px}
+.cx-ferme p b{color:#e8c66a;font-size:17px}
+.cx-in .cx-rebours{font:700 24px 'Space Grotesk',Inter,sans-serif;color:#e8c66a;letter-spacing:.5px}

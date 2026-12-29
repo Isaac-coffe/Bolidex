@@ -8,6 +8,8 @@ export function createClient() {
     }},
     from: (_t: string) => ({select: () => ({eq: (_c: string, v: string) => ({maybeSingle: async () => ({data: BASE.catalogues[v] ? {cartes: BASE.catalogues[v]} : null})})})}),
     rpc: async (nom: string, a: any) => {
+      // Ouverture du jeu (migration 0019) : ouvert à tous, sauf si BASE.ferme (alors seulement BASE.admins).
+      if (nom === 'jeu_ouvert_pour') return {data: !BASE.ferme || (BASE.admins || []).includes(a.p_joueur)};
       if (nom === 'garder_catalogue') { BASE.catalogues[a.p_empreinte] ??= a.p_cartes; return {}; }
       const j = BASE.joueurs[a.p_joueur];
       if (nom === 'etat_des') {

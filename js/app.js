@@ -128,16 +128,11 @@ const ADMIN = new URLSearchParams(location.search).has('admin');
 // la collection normale du téléphone n'est jamais touchée. Quitter le mode test efface ces cases. (Isaac, Claude IA)
 const TEST = new URLSearchParams(location.search).has('test');
 const cle = k => TEST ? 'bolidex-test:' + k : k;
-// Comptes joueurs (étape 1 du plan « Amis et échanges », Isaac Coffe et Claude) : en essai, activés seulement
-// sur un téléphone où l'on a ouvert une fois l'adresse …/?comptes (…/?comptes=non pour les couper).
-// Le mode test et la version admin restent hors serveur. Quand Isaac aura validé, le compte deviendra
-// obligatoire pour tout le monde.
-try {
-  const q = new URLSearchParams(location.search);
-  if (q.has('comptes')) localStorage.setItem('bolidex-comptes', q.get('comptes') === 'non' ? '0' : '1');
-} catch (e) {}
-const COMPTES = !TEST && !new URLSearchParams(location.search).has('admin') && typeof SERVEUR !== 'undefined'
-  && (() => { try { return localStorage.getItem('bolidex-comptes') === '1'; } catch (e) { return false; } })();
+// Comptes joueurs (Isaac Coffe et Claude). Depuis le 30/12/2026, le compte est obligatoire pour tout le monde :
+// sans compte, on arrive sur l'écran de connexion. Le mode test et la version admin restent hors serveur
+// (ils sont réservés aux administrateurs, voir js/verrou-admin.js).
+try { localStorage.removeItem('bolidex-comptes'); } catch (e) {} // ancien interrupteur « …/?comptes », plus utilisé
+const COMPTES = !TEST && !new URLSearchParams(location.search).has('admin') && typeof SERVEUR !== 'undefined';
 try { localStorage.removeItem('bolidex-test'); } catch (e) {} // ancien interrupteur du mode test, plus utilisé
 const lire = (k, d) => { try { const v = JSON.parse(localStorage.getItem(cle(k))); return v ?? d; } catch (e) { return d; } };
 const ecrire = (k, v) => { try { localStorage.setItem(cle(k), JSON.stringify(v)); } catch (e) {} };
@@ -707,7 +702,8 @@ if (!ADMIN) {
 <div class="modale" id="modale" hidden role="alertdialog" aria-modal="true" aria-labelledby="mod-t"><div class="mod-in"><h3 id="mod-t">Attention</h3><p id="mod-p"></p><div class="mod-b"><button id="mod-non">Annuler</button><button class="danger" id="mod-oui">Oui, je suis sûr</button></div></div></div>
 <div class="connexion" id="connexion" hidden role="dialog" aria-modal="true" aria-labelledby="cx-t"><div class="cx-in">
 <div class="cx-logo">${PIXB('cx-b')}</div><h2 id="cx-t">Bienvenue dans le Bolidex</h2>
-<form id="cx-1"><p>Créer un nouveau compte ou se connecter.</p>
+<div class="cx-ferme" id="cx-ferme" hidden><p><b>Le Bolidex arrive bientôt !</b></p><p>Le jeu est encore en cours de développement : il n'est pas encore disponible. <span id="cx-date">Sa date de sortie n'est pas encore fixée.</span></p><p class="cx-rebours" id="cx-rebours" hidden></p></div>
+<form id="cx-1"><p id="cx-1-t">Créer un nouveau compte ou se connecter.</p>
 <label for="cx-email">Adresse e-mail</label><input id="cx-email" type="email" autocomplete="email" inputmode="email" required>
 <button class="bouton" type="submit">Recevoir mon code</button></form>
 <form id="cx-2" hidden><p>On t'a envoyé un code à <b id="cx-a"></b>. Regarde aussi dans les spams.</p>
@@ -1729,6 +1725,7 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
   // Après le code : faut-il un pseudo ? le compte est-il ouvert ailleurs ? Puis cet appareil prend la main.
   async function apresCode() {
     const profil = await SERVEUR.monProfil();
+    if (!(await accesOuvert(profil))) return;
     if (!profil) { etapeCx(3); return; }
     if (profil.autre_appareil) { $('cx-p').textContent = profil.pseudo; etapeCx(4); return; }
     await prendreLaMain(profil);
@@ -1739,6 +1736,40 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
     oublier();
     ecrire('bolidex-pseudo', profil.pseudo);
     entrer();
+  }
+  // Sortie du jeu (Isaac Coffe et Claude, 30/12/2026). Tant que le Bolidex n'est pas sorti, seuls les comptes
+  // administrateurs entrent. La date de sortie est réglée sur le serveur (table reglages, migration 0019) :
+  // vide, l'écran dit « date pas encore fixée » ; remplie, il affiche la date et un compte à rebours.
+  let OUVERTURE = lire('bolidex-ouverture', null), rebours = 0;
+  const sorti = () => !!OUVERTURE && Date.now() >= Date.parse(OUVERTURE);
+  const majSortie = () => {
+    const ferme = !sorti();
+    $('cx-ferme').hidden = !ferme;
+    $('cx-1-t').textContent = ferme ? 'Pour l\'instant, seuls les comptes administrateurs peuvent se connecter.' : 'Créer un nouveau compte ou se connecter.';
+    clearInterval(rebours); $('cx-rebours').hidden = true;
+    if (!ferme || !OUVERTURE) { $('cx-date').textContent = 'Sa date de sortie n\'est pas encore fixée.'; return; }
+    const d = new Date(OUVERTURE);
+    const jour = d.toLocaleDateString('fr-FR', {day: 'numeric', month: 'long', year: 'numeric'}).replace(/^1 /, '1er ');
+    $('cx-date').textContent = 'Sortie prévue le ' + jour.replace(/ /g, '\u00a0')
+      + ' à ' + d.toLocaleTimeString('fr-FR', {hour: '2-digit', minute: '2-digit'}).replace(':', '\u00a0h\u00a0') + '.';
+    const tic = () => {
+      const r = Math.max(0, Date.parse(OUVERTURE) - Date.now()), s = Math.floor(r / 1e3);
+      if (!r) { clearInterval(rebours); location.reload(); return; }
+      const j = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
+      $('cx-rebours').textContent = (j ? j + ' j ' : '') + [h, m, sec].map(n => String(n).padStart(2, '0')).join(' : ');
+    };
+    $('cx-rebours').hidden = false; tic(); rebours = setInterval(tic, 1000);
+  };
+  if (COMPTES) { majSortie();
+  SERVEUR.dateOuverture().then(d => { OUVERTURE = d || null; ecrire('bolidex-ouverture', OUVERTURE); majSortie(); }).catch(() => {}); }
+  const FERME = 'Le Bolidex n\'est pas encore sorti : seuls les comptes administrateurs peuvent se connecter pour l\'instant.';
+  function fermerJeu() { demanderConnexion(); $('cx-err').textContent = FERME; }
+  // Juste après le code : ce compte peut-il entrer ? Sinon il est déconnecté, sans créer de compte.
+  async function accesOuvert(profil) {
+    if (sorti()) return true;
+    if (profil && await SERVEUR.jeuOuvert()) return true;
+    SERVEUR.deconnecter(); etapeCx(1); $('cx-err').textContent = FERME;
+    return false;
   }
   const soumettre = (n, action) => $('cx-' + n).addEventListener('submit', async e => {
     e.preventDefault();
@@ -1789,7 +1820,11 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
     // Premier lancement : le compte est obligatoire. Ensuite, on joue hors ligne comme avant.
     if (!SERVEUR.connecte) demanderConnexion();
     else if (!lire('bolidex-pseudo', '')) { demanderConnexion(); apresCode().catch(e => { $('cx-err').textContent = e.message; }); }
-    else synchroniser();
+    else {
+      synchroniser();
+      // Avant la sortie, un compte qui n'est pas administrateur est déconnecté (revérifié à chaque ouverture en ligne).
+      if (!sorti()) SERVEUR.jeuOuvert().then(oui => { if (!oui) { SERVEUR.deconnecter(); oublier(); fermerJeu(); } }).catch(() => {});
+    }
   }
 }
 
