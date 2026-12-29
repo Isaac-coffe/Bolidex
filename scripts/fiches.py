@@ -293,6 +293,25 @@ def fin_de(champs, debut=None):
     return None
 
 
+# Année de début de production dans l'infobox (Claude, IA, 29/12/2026 : 1 195 cartes de l'inventaire du 28/12
+# n'avaient pas d'année, Wikidata n'en donnant pas et le robot ne lisant que l'année de fin). Mêmes clés.
+CLES_DEBUT = ["inizio produzione", "inizio_produzione", "début de production", "debut de production", "début production",
+              "debut production", "début", "debut", "production start", "launch"]
+
+
+def debut_de(champs):
+    """Année de début de production lue dans l'infobox, ou None (rien de sûr)."""
+    an_max = time.gmtime().tm_year + 1
+    for cles in (CLES_DEBUT, CLES_PERIODE):
+        for cle in cles:
+            t = nettoyer(champs.get(cle, ""))
+            annees = [int(a) for a in re.findall(r"(?<!\d)(18[89]\d|19\d\d|20[0-4]\d)(?!\d)", t)]
+            annees = [a for a in annees if a <= an_max]
+            if annees:
+                return min(annees)
+    return None
+
+
 def boite_fr(t):
     """Traduit les boîtes de vitesses des articles anglais."""
     t = re.sub(r"(\d+)[- ]speed", r"\1 rapports", t, flags=re.I)
@@ -593,7 +612,7 @@ def main(marque, cibles=None):
     textes = json.loads(textes_path.read_text(encoding="utf-8")) if textes_path.exists() else {}
     journal = []
     debut_suivi = time.time()
-    SUIVIS = ("puissance", "couple", "vmax", "acc", "poids", "prod", "prodTxt", "fin")
+    SUIVIS = ("puissance", "couple", "vmax", "acc", "poids", "prod", "prodTxt", "debut", "fin")
     avant = {c["id"]: {k: json.loads(json.dumps(c.get(k))) for k in SUIVIS} for c in cards}
     sources_avant = {c["id"]: dict(c.get("sources") or {}) for c in cards}
     for numero, row in enumerate(rows, 1):
@@ -625,6 +644,16 @@ def main(marque, cibles=None):
                     continue
                 en_texte.append((langue, url, corps(texte)))
                 ib = infobox(texte)
+                # Année de début (seulement si la case est vide). Article partagé par plusieurs cartes
+                # (générations) : l'année vaut pour tout le modèle, piste seulement.
+                if card.get("debut") in ("", None):
+                    deb = debut_de(ib)
+                    if deb and partage:
+                        rempli.append(f"debut à vérifier, infobox {langue} (article partagé) : {deb}")
+                    elif deb:
+                        card["debut"] = deb
+                        card.setdefault("sources", {})["debut"] = url
+                        rempli.append(f"debut ({langue})")
                 # Année de fin (vide = inconnue ; None = encore produite, on n'y touche pas).
                 fin = fin_de(ib, card.get("debut") if isinstance(card.get("debut"), int) else None)
                 if fin and card.get("fin") == "" and card.get("prodTxt") != "en production":

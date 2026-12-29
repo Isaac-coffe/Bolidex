@@ -25,7 +25,7 @@ document.addEventListener('error', e => {
 const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Formule 1', rallye:'Rallye', dunes:'Rallye-raid', concept:'Concepts et fiction', avantguerre:'Avant-guerre', electrique:'Électriques', records:'Records de vitesse', utilitaire:'Utilitaires', toutterrain:'Tout-terrain et 4x4', prestige:'Prestige et limousines'};
 // Le fond est choisi automatiquement à partir des données, par ordre de priorité.
 const fondDe = c => c.rar === 'secret' ? 'carbone' : c.etiq.includes('concept') ? 'concept'
-  : c.debut < 1946 || c.cat2 === 'Avant-guerre' ? 'avantguerre' // même limite que la catégorie Avant-guerre (Isaac, Claude IA, 26/12/2026)
+  : (c.debut !== '' && c.debut < 1946) || c.cat2 === 'Avant-guerre' ? 'avantguerre' // même limite que la catégorie Avant-guerre (Isaac, Claude IA, 26/12/2026) ; une carte sans année n'est pas d'avant-guerre (29/12/2026)
   : c.course === 'GT/Endurance' || c.course === 'Endurance' ? 'carbone' : c.course === 'Formule 1' || c.course === 'Formule E' ? 'f1' : c.course === 'Rallye' ? 'rallye' : c.course === 'Rallye-raid' ? 'dunes'
   : c.energie === 'Électrique' ? 'electrique'
   : c.etiq.includes('record') ? 'records' : c.etiq.includes('prestige') ? 'prestige' : c.etiq.includes('utilitaire') ? 'utilitaire' : c.etiq.includes('tout-terrain') ? 'toutterrain'
