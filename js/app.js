@@ -863,17 +863,17 @@ if (!ADMIN) {
     setTimeout(() => {
       ouv.classList.add('sec'); $('sec-fx').classList.add('on');
       $('nuit').classList.add('porte');
-      el.classList.add('devoile', 'jaillit'); vibre([70, 40, 240]);
+      el.classList.add('devoile', 'jaillit'); vibre([40, 300, 60, 300, 90, 300, 260]);
     }, 2250);
-    setTimeout(() => { el.classList.remove('jaillit'); el.classList.add('tremble'); vibre([25, 25, 25, 25, 25]); }, 2870);
+    // L'ouverture et l'arrivée de la carte durent 2,4 s (revue le 29/12/2026 : plus lent, pour marquer l'événement).
+    setTimeout(() => { el.classList.remove('jaillit'); el.classList.add('tremble'); vibre([25, 25, 25, 25, 25]); }, 4700);
     setTimeout(() => {
       el.classList.remove('tremble'); $('nuit')?.remove();
       el.insertAdjacentHTML('beforeend', '<p class="sec-annonce">Carte secrète découverte</p>');
       etape = 'carte'; glisser(el);
-    }, 3600);
-    // Le halo et les lignes s'effacent doucement, puis tout est retiré.
-    setTimeout(() => $('sec-fx')?.classList.remove('on'), 4600);
-    setTimeout(() => { $('sec-fx')?.remove(); ouv.classList.remove('sec'); }, 5600);
+    }, 5450);
+    // Le halo s'adoucit ; les lignes de vitesse restent tant que la carte est à l'écran (demande d'Isaac).
+    setTimeout(() => $('sec-fx')?.classList.add('calme'), 7200);
   }
   // Balayer la carte vers la droite (un simple tap marche aussi, même pendant le dévoilement).
   function glisser(el) {
@@ -889,7 +889,8 @@ if (!ADMIN) {
   }
   function suivante(el) {
     if (etape !== 'carte') return; etape = 'anim';
-    $('sec-fx')?.classList.remove('on'); // fond de la carte secrète : il s'efface dès qu'on passe à la suivante
+    // Fond de la carte secrète : il s'efface dès qu'on passe à la suivante, puis il est retiré.
+    if ($('sec-fx')) { $('sec-fx').classList.remove('on'); setTimeout(() => { $('sec-fx')?.remove(); $('ouv').classList.remove('sec'); }, 1000); }
     el.style.transform = ''; el.classList.add('part');
     setTimeout(() => { el.remove(); devoile(); }, 280);
   }

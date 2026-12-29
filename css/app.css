@@ -519,8 +519,9 @@ header h1 .wordmark{width:min(220px,57vw)}
 .nuit{position:fixed;inset:0;z-index:30;pointer-events:none}
 .nuit-noir{position:absolute;inset:0;background:#000;opacity:0;transition:opacity .5s ease-in}
 .nuit.on .nuit-noir{opacity:1}
-.nuit.porte .nuit-noir{opacity:0;transition:none;-webkit-mask:radial-gradient(ellipse 60% 75% at 50% 50%,transparent var(--porte),#000 calc(var(--porte) + 6%));mask:radial-gradient(ellipse 60% 75% at 50% 50%,transparent var(--porte),#000 calc(var(--porte) + 6%));animation:porte .42s cubic-bezier(.5,0,.75,0) both}
-@keyframes porte{0%{--porte:0%;opacity:1}85%{--porte:110%;opacity:1}100%{--porte:130%;opacity:0}}
+/* L'ouverture part du noir complet (comme de l'infini) et s'agrandit lentement, bord doux (2,4 s, revue le 29/12/2026). */
+.nuit.porte .nuit-noir{opacity:0;transition:none;-webkit-mask:radial-gradient(ellipse 60% 75% at 50% 50%,transparent var(--porte),#000 calc(var(--porte) + 14%));mask:radial-gradient(ellipse 60% 75% at 50% 50%,transparent var(--porte),#000 calc(var(--porte) + 14%));animation:porte 2.4s cubic-bezier(.55,0,.35,1) both}
+@keyframes porte{0%{--porte:-16%;opacity:1}90%{--porte:115%;opacity:1}100%{--porte:135%;opacity:0}}
 .nuit-t{position:absolute;left:0;right:0;top:50%;margin:-40px 0 0;text-align:center;font:700 72px 'Space Grotesk',sans-serif;letter-spacing:.25em;color:#e9d88a;opacity:0;text-shadow:0 0 18px rgba(233,216,138,.6)}
 .nuit.grille .nuit-t{animation:grille 1.6s steps(1) forwards}
 @keyframes grille{0%{opacity:0}8%{opacity:1;transform:translateX(-3px)}12%{opacity:.2}18%{opacity:1;transform:translateX(4px) skewX(-8deg)}24%{opacity:.6;transform:none}40%{opacity:1}55%{opacity:.15}62%{opacity:1;transform:translateX(-2px)}80%{opacity:1}92%{opacity:.3}100%{opacity:0}}
@@ -529,15 +530,19 @@ header h1 .wordmark{width:min(220px,57vw)}
 .sec-fx{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:0;transition:opacity .9s ease-out}
 .sec-fx.on{opacity:1;transition:none}
 .sec-halo{position:absolute;left:50%;top:50%;width:150vmin;height:150vmin;margin:-75vmin 0 0 -75vmin;border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(255,255,255,.75) 14%,rgba(240,244,255,.28) 34%,rgba(255,255,255,0) 62%);transform:scale(.2)}
-.sec-fx.on .sec-halo{animation:halo-in .5s cubic-bezier(.2,.9,.3,1.2) both,halo-pulse 1.4s .5s ease-in-out infinite}
-@keyframes halo-in{from{transform:scale(.1);opacity:0}to{transform:scale(1);opacity:1}}
+.sec-fx.on .sec-halo{animation:halo-in 2.4s ease-in both,halo-pulse 1.6s 2.4s ease-in-out infinite}
+@keyframes halo-in{from{transform:scale(.25);opacity:0}to{transform:scale(1);opacity:1}}
+.sec-lignes{opacity:0;transition:opacity 2s ease-in .4s}
+.sec-fx.on .sec-lignes{opacity:1}
+.sec-fx.calme .sec-halo{opacity:.45;transition:opacity 1.5s ease-out;animation:none;transform:scale(1)}
 @keyframes halo-pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.08);opacity:.82}}
 .sec-lignes{position:absolute;inset:-60%;transform:rotate(-32deg)}
 .sec-lignes i{position:absolute;left:0;width:45%;height:var(--h);top:var(--y);border-radius:3px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.95) 70%,#fff);opacity:var(--o);transform:translateX(-110%);animation:vitesse var(--d) var(--r) linear infinite}
 @keyframes vitesse{to{transform:translateX(330%)}}
 .pc.secret .voile{transition:none}
-.pc.secret.jaillit{box-shadow:0 0 0 1px #5a5d66,0 0 70px 18px rgba(255,255,255,.35);animation:jaillit .62s cubic-bezier(.17,.9,.3,1.25) both}
-@keyframes jaillit{0%{transform:scale(.08) rotate(-14deg);filter:brightness(4) blur(2px)}60%{transform:scale(1.1) rotate(2deg);filter:brightness(1.6)}100%{transform:none;filter:none}}
+/* La carte arrive du fond pendant que le noir s'ouvre, puis grossit un peu et se pose. */
+.pc.secret.jaillit{box-shadow:0 0 0 1px #5a5d66,0 0 70px 18px rgba(255,255,255,.35);animation:jaillit 2.4s cubic-bezier(.4,0,.2,1) both}
+@keyframes jaillit{0%{transform:scale(.45);filter:brightness(.15) blur(3px)}70%{transform:scale(1.08);filter:brightness(1.5)}85%{transform:scale(.98);filter:brightness(1.15)}100%{transform:none;filter:none}}
 .pc.secret.tremble{animation:tremble .7s linear both}
 @keyframes tremble{0%,100%{transform:none}10%{transform:translate(-4px,2px) rotate(-1.2deg)}20%{transform:translate(4px,-2px) rotate(1.2deg)}30%{transform:translate(-3px,-1px) rotate(-.8deg)}40%{transform:translate(3px,2px) rotate(.8deg)}50%{transform:translate(-2px,1px) rotate(-.5deg)}60%{transform:translate(2px,-1px) rotate(.5deg)}75%{transform:translate(-1px,0) rotate(-.2deg)}90%{transform:translate(1px,0)}}
 @media (prefers-reduced-motion:reduce){.sec-lignes{display:none}}
