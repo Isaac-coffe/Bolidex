@@ -835,3 +835,21 @@ body.adm-messages .bar,body.adm-messages #brands-btn,body.adm-messages .adm-prog
 .nouv-m{margin:0;color:#a3abb9;font-size:14px;line-height:1.6}
 .nouv-m span{color:#eef0f4;font-weight:700}
 .nouv-ok{display:block;margin:6px 0 0 auto;padding:8px 22px;border:0;border-radius:10px;background:#e8c66a;color:#1a1408;font:700 14px Inter,sans-serif;cursor:pointer} /* petit, en bas à droite (Isaac) */
+/* Parrainage (Isaac, Claude IA, 29/12/2026) */
+.parr-code{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;padding:12px 14px;border:1px dashed #e8c66a66;border-radius:12px;background:#12141b}
+.parr-code span{color:#a3abb9;font:500 14px Inter,sans-serif}
+.parr-code b{color:#e8c66a;font:700 24px 'Space Grotesk',Inter,sans-serif;letter-spacing:.18em}
+.parr-p{margin:14px 0 6px;color:#c3c7d2;font-size:14px}.parr-p b{color:#eef0f4}
+.parr-f{margin:0;padding:0 0 0 18px;color:#a3abb9;font-size:14px;line-height:1.7}.parr-f b{color:#eef0f4}
+.parr-saisie{margin-top:16px}.parr-saisie .avis-p{margin-bottom:8px}
+.parr-ligne{display:flex;gap:8px}
+.parr-ligne input{flex:1;min-width:0;padding:10px 12px;border:1px solid #2a2f3a;border-radius:10px;background:#12141b;color:#eef0f4;font:600 16px 'Space Grotesk',Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.parr-ligne input::placeholder{letter-spacing:0;text-transform:none;font-weight:500}
+.parr-ligne input:focus{outline:2px solid #e8c66a;outline-offset:1px}
+.parr-ligne .bouton{margin:0}
+#parr-msg{margin:10px 0 0;min-height:0;font-size:14px;color:#3ecf8e}#parr-msg.err{color:#ff8a73}#parr-msg:empty{display:none}
+#cx-parr{font:700 22px 'Space Grotesk',Inter,sans-serif;letter-spacing:.2em;text-align:center;text-transform:uppercase}
+.cx-in .cx-note{margin:16px 0 0;font-size:13px}
+#parr-bloc .avis-p strong{color:#e8c66a}
+.parr-l:not(:empty){margin-top:4px}
+.modale.info .mod-in p b{display:inline;font:inherit;letter-spacing:0;color:#eef0f4}

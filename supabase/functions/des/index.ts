@@ -1,4 +1,5 @@
 // Bolidex : la fonction « des » du serveur (Supabase Edge Function). (Isaac Coffe et Claude, 27/12/2026)
+// Paquets offerts du parrainage ajoutés le 29/12/2026 (migration 0017).
 //
 // L'appli l'appelle à chaque retour du réseau avec les paquets ouverts depuis la dernière fois.
 // Pour chaque paquet, elle refait le tirage avec le même dé grâce à js/tirage.js (copié ici tel quel au
@@ -77,9 +78,12 @@ Deno.serve(async (req) => {
   try { corps = await req.json(); } catch { return erreur('demande_illisible'); }
   const maintenant = Date.now();
   const decalage = Number.isFinite(corps.maintenant) ? maintenant - corps.maintenant : 0; // horloge du téléphone → serveur
-  const rapports = (Array.isArray(corps.paquets) ? corps.paquets : []).slice(0, AVANCE)
-    // deno-lint-ignore no-explicit-any
-    .sort((a: any, b: any) => a.numero - b.numero);
+  // deno-lint-ignore no-explicit-any
+  const liste: any[] = (Array.isArray(corps.paquets) ? corps.paquets : []).slice(0, AVANCE);
+  // Les paquets sont refaits dans l'ordre où le téléphone les a ouverts. Sans paquet offert, c'est l'ordre des
+  // numéros de dés (comme avant) ; un paquet offert (parrainage) garde sa place dans la liste du téléphone.
+  // deno-lint-ignore no-explicit-any
+  const rapports = liste.some((p: any) => p && p.cadeau) ? liste : liste.sort((a: any, b: any) => a.numero - b.numero);
 
   const {data: etat, error} = await admin.rpc('etat_des', {p_joueur: joueur});
   if (error || !etat) return erreur('pas_de_pseudo');
@@ -101,7 +105,29 @@ Deno.serve(async (req) => {
     if (!cartesCat) return erreur('catalogue_inconnu', 409); // le téléphone réessaiera après sa mise à jour
   }
 
+  // Paquets offerts pas encore ouverts (parrainage) : un dé à part, qui tire une carte légendaire.
+  // deno-lint-ignore no-explicit-any
+  const cadeaux = new Map<number, any>((etat.cadeaux ?? []).map((k: any) => [Number(k.id), k]));
+  const LEGENDE = {marque: '', theme: 'legende'};
+
   for (const p of rapports) {
+    if (p.cadeau) {
+      const k = cadeaux.get(Number(p.cadeau));
+      if (!k) continue; // inconnu ou déjà ouvert : ignoré
+      cadeaux.delete(Number(p.cadeau));
+      const t = Number(p.ouvert_le) + decalage;
+      const res = {cadeau: Number(p.cadeau), numero: p.numero, statut: 'refuse', motif: '',
+        ouvert_le: new Date(Math.min(Number.isFinite(t) ? t : maintenant, maintenant)).toISOString(), cartes: [] as string[]};
+      if (!Number.isFinite(t) || t > maintenant + MARGE) res.motif = 'heure';
+      else {
+        // deno-lint-ignore no-explicit-any
+        const attendues = T.paquet(cartesCat, possedees, k.valeur, LEGENDE).map((c: any) => c.id);
+        if (!attendues.length || !memeListe(attendues, (p.cartes || []).map(String))) res.motif = 'cartes';
+        else { res.statut = 'accepte'; res.cartes = attendues; attendues.forEach((id: string) => possedees.add(id)); }
+      }
+      resultats.push(res);
+      continue;
+    }
     const de = libres.get(p.numero);
     if (!de) continue; // dé inconnu, déjà rendu ou d'un autre appareil : ignoré
     libres.delete(p.numero);
@@ -164,6 +190,8 @@ Deno.serve(async (req) => {
     reserve: {n: reserveFinale.n, prochain: reserveFinale.prochain},
     jour_choix: jourChoix,
     cartes: vue.cartes,   // la collection du compte, qui fait foi
-    exclues: vue.exclues  // cartes attendues d'un échange en cours : elles ne sortent pas des paquets
+    exclues: vue.exclues, // cartes attendues d'un échange en cours : elles ne sortent pas des paquets
+    cadeaux: vue.cadeaux ?? [],      // paquets offerts pas encore ouverts (parrainage)
+    parrainage: vue.parrainage ?? [] // cartes gagnées par parrainage : elles ne s'échangent pas
   });
 });

@@ -42,3 +42,17 @@ La clé « service role » ne va jamais dans ce dépôt ni dans une conversation
 - `migrations/0015_reponses.sql` : les réponses de l'administrateur. Le joueur les voit à sa prochaine ouverture
   du jeu ; le texte de son message est recopié avec la réponse. Test : `tests/0015_test_reponses.sql`.
 - `migrations/0016_reponses_effacees_avec_le_message.sql` : supprimer un message efface aussi ses réponses.
+
+## Le parrainage (29/12/2026)
+
+- `migrations/0017_parrainage.sql` : un code permanent par joueur, un parrain par compte (code entré juste après
+  le pseudo, ou dans les Paramètres pendant 7 jours). Le filleul reçoit tout de suite un paquet légendaire ; le
+  parrain reçoit le sien quand le filleul a ouvert 5 paquets, pour 5 filleuls au plus. Une même adresse e-mail ne
+  profite qu'une fois du parrainage, même après suppression du compte (on garde une empreinte SHA-256 de
+  l'adresse, jamais l'adresse ; « nom+1@… » et les points de Gmail comptent pour la même boîte). Pas de
+  parrainage croisé. Les cartes gagnées par parrainage ne s'échangent pas.
+- Le paquet offert est un « cadeau » (liste `cadeaux`) : un dé à part que la fonction « des » envoie au téléphone,
+  qui tire la légendaire avec sa collection du moment, puis le rend comme un paquet ordinaire. Le serveur refait le
+  tirage : pas de doublon, même hors ligne.
+- Tests : `tests/0017_test_parrainage.sql` (16 vérifications, toutes réussies le 29/12/2026) et les étapes 12-13
+  de `tests/des/des.test.ts` (paquet offert ouvert entre deux paquets ordinaires, tricheurs).

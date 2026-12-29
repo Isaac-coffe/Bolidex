@@ -128,6 +128,7 @@ let ECH = null;
 // Réponses du développeur (bouton « Donner mon avis ») : rechargées à chaque passage au serveur. (Isaac, Claude IA)
 let chargerReponses = async () => {};
 let annoncerNouvelles = () => {};
+let ouvrirCadeau = () => {}, chargerParrainage = async () => {};
 const demandable = c => !!(AMI && c.validee && c.rar !== 'secret' && AMI.cartes.has(c.id) && !COLL.has(c.id));
 const majGal = () => {
   if (AMI) {
@@ -625,17 +626,23 @@ if (!ADMIN) {
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
 <div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage" id="inst-b" hidden><h3>Application</h3><p class="inst-p">Installe Bolidex sur ton écran d'accueil : il s'ouvre en plein écran, comme une vraie appli, même sans internet.</p><button class="bouton" id="inst-btn" type="button">Installer Bolidex</button></div>
+<div class="reglage" id="parr-bloc" hidden><h3>Parrainage</h3><p class="avis-p">Invite tes amis avec ton code. Ton ami reçoit un <strong>paquet légendaire</strong> en créant son compte. Toi, tu reçois aussi un paquet légendaire <strong>quand il a ouvert 5 paquets</strong> (pour 5 amis parrainés au plus).</p>
+<div class="parr-code"><span>Ton code</span><b id="parr-code">······</b></div><div class="avis-l"><button class="bouton" id="parr-partager" type="button" disabled>Partager mon code</button></div>
+<div class="parr-l" id="parr-l"></div>
+<form class="parr-saisie" id="parr-saisie" hidden><p class="avis-p" id="parr-saisie-p"></p><div class="parr-ligne"><input id="parr-entree" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Code d'un ami" aria-label="Code de parrainage d'un ami"><button class="bouton or" type="submit">Valider</button></div></form>
+<p class="avis-msg" id="parr-msg" role="status"></p></div>
 <div class="reglage" id="avis-bloc" hidden><h3>Retour d'expérience</h3><p class="avis-p">Une idée, un bug, une remarque ? Écris directement au développeur : il lit tous les messages.</p><div class="avis-l"><button class="bouton" id="avis-ouvrir" type="button">Donner mon avis</button><button class="bouton" id="rep-ouvrir" type="button" hidden>Messages du développeur<span class="rep-pas" id="rep-pas" hidden></span></button></div></div>
 <div class="reglage infos"><button class="info-l" id="donnees-bloc" data-fiche="donnees" type="button" hidden>Données personnelles<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="info-l" data-fiche="apropos" type="button">À propos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><template id="t-donnees"><h3>Données personnelles</h3><p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
 <ul><li><b>ton adresse e-mail</b>, seulement pour t'envoyer ton code de connexion. Elle n'est jamais montrée aux autres joueurs ;</li>
 <li><b>ton pseudo</b>, que verront tes amis ;</li>
 <li><b>ta collection</b> : les cartes que tu as, et quand tu les as eues ;</li>
-<li><b>les messages que tu envoies</b> avec « Donner mon avis », avec le type de ton appareil et la version du jeu. Seul l'administrateur les lit.</li></ul>
+<li><b>les messages que tu envoies</b> avec « Donner mon avis », avec le type de ton appareil et la version du jeu. Seul l'administrateur les lit ;</li>
+<li><b>le parrainage</b> : ton code, ton parrain et tes filleuls. Si tu as utilisé un code, on garde aussi une empreinte chiffrée de ton adresse e-mail (pas l'adresse elle-même), même après la suppression du compte : une même adresse ne profite qu'une fois du parrainage.</li></ul>
 <p>Pas de nom, pas d'âge, pas de position, pas de publicité. Ces données sont gardées par Supabase, sur un serveur en Europe (Irlande). L'administrateur du jeu peut les voir, seulement pour aider un joueur ou lutter contre la triche, et ne les transmet à personne.</p>
 <p>Tu peux tout effacer à tout moment avec « Supprimer mon compte », dans le bloc « Mon compte » des Paramètres.</p></template><template id="t-apropos"><h3>À propos</h3><p>Les fiches de Bolidex sont rédigées à partir de sources libres et publiques : Wikipédia, Wikidata et les documents des constructeurs. Toutes les photos sont sous licence libre ; leurs auteurs sont crédités au dos de chaque carte.</p><p>Le jeu Bolidex, son design et ses textes sont protégés par le droit d'auteur. © 2026 Bolidex. Les noms et logos des marques appartiennent à leurs propriétaires.</p></template>
 <div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Le test a sa propre collection, séparée de la vraie, effacée quand tu quittes le mode test.</p>
 <div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button><button data-t="secret">Une carte secrète dans le prochain paquet</button></div>
-<div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div><div class="t-g"><button data-t="nouvelles">Annonce de nouvelles cartes</button></div>
+<div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div><div class="t-g"><button data-t="nouvelles">Annonce de nouvelles cartes</button><button data-t="parrainage">Paquet de parrainage</button></div>
 <button class="t-q" data-t="quitter">Quitter le mode test</button></div><p class="version" id="version" hidden></p></section>
 <section class="page" id="p-catalogue" hidden><button class="retour" id="cat-retour" type="button">← Paramètres</button><h2 class="pg-t">Catalogue</h2><p class="cat-tot" id="cat-tot"></p><div id="cat-liste"></div></section>
 <section class="page" id="p-amis" hidden><h2 class="pg-t">Amis</h2>
@@ -672,6 +679,9 @@ if (!ADMIN) {
 <form id="cx-3" hidden><p>Dernière étape : choisis ton pseudo. C'est le nom que verront tes amis. Tu ne pourras plus le changer.</p>
 <label for="cx-pseudo">Ton pseudo (3 à 26 caractères)</label><input id="cx-pseudo" minlength="3" maxlength="26" autocomplete="nickname" required>
 <button class="bouton" type="submit">C'est parti</button></form>
+<form id="cx-5" hidden><p>Un ami t'a invité ? Entre son code de parrainage : vous recevrez chacun un <b>paquet légendaire</b>.</p>
+<label for="cx-parr">Code de parrainage</label><input id="cx-parr" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+<button class="bouton" type="submit">Valider</button><button class="lien" type="button" id="cx-passer">Passer</button><p class="cx-note">Tu pourras aussi l'entrer plus tard dans les Paramètres, pendant 7 jours.</p></form>
 <form id="cx-4" hidden><p>Le compte <b id="cx-p"></b> est déjà ouvert sur un autre appareil. Un compte ne s'ouvre que sur un appareil à la fois.</p>
 <p>Si tu te connectes ici, l'autre appareil sera déconnecté. Les cartes qu'il n'a pas encore envoyées au serveur seront perdues.</p>
 <button class="bouton" type="submit" id="cx-ici">Me connecter ici</button><button class="lien" type="button" id="cx-annuler">Annuler</button></form>
@@ -687,6 +697,7 @@ if (!ADMIN) {
     majStock(); $('pastille').hidden = !stock.n; $('pastille').textContent = stock.n;
     $('p-paquets').hidden = p !== 'paquets'; $('p-param').hidden = p !== 'param'; $('p-catalogue').hidden = p !== 'catalogue';
     $('p-amis').hidden = p !== 'amis'; $('p-echange').hidden = p !== 'echange';
+    if (p === 'param') chargerParrainage().catch(() => {});
     document.body.classList.toggle('vue-ami', p === 'ami');
     // Le bouton Marque suit : sous le pseudo de l'ami dans sa collection, en haut à droite sinon.
     const mq = $('brands-btn');
@@ -788,6 +799,37 @@ if (!ADMIN) {
     animer(null, pk);
     return true;
   }
+  // Paquet légendaire offert par le parrainage (Isaac, Claude IA, 29/12/2026). C'est un dé à part, donné par le
+  // serveur : la carte est tirée ici, avec la collection du moment, comme un paquet ordinaire, puis rendue au
+  // serveur qui refait le tirage (aucun doublon possible, même hors ligne). Un petit message dit d'où il vient.
+  let essaisCadeau = 0;
+  ouvrirCadeau = (test = false) => {
+    const l = test ? [{id: 0, valeur: TIRAGE.nouveauDe(), raison: Math.random() < .5 ? 'filleul' : 'parrain', de_qui: 'Max'}] : (COMPTES ? lire('bolidex-cadeaux', []) : []);
+    const k = l[0]; if (!k) return;
+    const occupe = !test && (($('connexion') && !$('connexion').hidden) || document.getElementById('demarrage') || !$('ouv').hidden
+      || !$('modale').hidden || ($('avis-f') && !$('avis-f').hidden) || ($('rep-f') && !$('rep-f').hidden) || !$('nouv-f').hidden);
+    if (occupe) { if (++essaisCadeau < 60) setTimeout(ouvrirCadeau, 3000); return; }
+    essaisCadeau = 0;
+    const LEG = {marque: '', theme: 'legende'};
+    const cartes = TIRAGE.paquet(CARS, POSS(), k.valeur, LEG);
+    if (!cartes.length) return; // toutes les légendaires déjà trouvées : le paquet attend les prochaines
+    const qui = esc(k.de_qui || 'ton ami');
+    confirmer(k.raison === 'parrain'
+      ? `<b>${qui}</b> a ouvert ses 5 premiers paquets : merci de l'avoir invité ! Voici ton paquet légendaire de parrainage.`
+      : `Bienvenue dans le Bolidex ! Grâce au code de <b>${qui}</b>, voici ton paquet légendaire de parrainage.`,
+      () => {
+        if (!test) {
+          // Le paquet est ouvert : il attend d'être rendu au serveur, comme les autres.
+          ecrire('bolidex-cadeaux', lire('bolidex-cadeaux', []).filter(x => x.id !== k.id));
+          ecrire('bolidex-rendus', [...lire('bolidex-rendus', []), {numero: -k.id, cadeau: k.id, ouvert_le: Date.now(), premier: false,
+            jour: jour(), choix: LEG, cartes: cartes.map(c => c.id)}]);
+        }
+        cartes.forEach(c => COLL.add(c.id)); saveColl(); if (!test) synchroniser();
+        tirage = cartes; retourOuv = 'paquets';
+        animer(null, PACK_SVG('', false, 'legende').replace(/<span class="pack-n">[^<]*<\/span>/, '<span class="pack-n">Parrainage</span>'));
+      }, 'Parrainage', 'Ouvrir mon paquet');
+    $('mod-non').hidden = true; $('mod-oui').classList.remove('danger'); $('modale').classList.add('info'); // message doré, un seul bouton
+  };
   let retourOuv = 'paquets';
   function animer(source, pk) {
     pret = charge(tirage);
@@ -946,6 +988,7 @@ if (!ADMIN) {
       if (t === 'leg') ecrire('bolidex-test-leg', true);
       if (t === 'secret') ecrire('bolidex-test-secret', true);
       if (t === 'nouvelles') { annoncerNouvelles(true); return; }
+      if (t === 'parrainage') { ouvrirCadeau(true); return; }
       if (t === 'quitter') { try { Object.keys(localStorage).filter(k => k.startsWith('bolidex-test:')).forEach(k => localStorage.removeItem(k)); } catch (e) {} location.href = './?admin'; return; } // retour au menu admin (Isaac, Claude IA)
       if (t !== 'leg' && t !== 'secret' && t !== 'paquets' && stock.n < 1) stock.n = 1;
       saveStock(); aller('paquets');
@@ -1092,6 +1135,49 @@ if (!ADMIN) {
     addEventListener('keydown', e => { if (e.key === 'Escape' && !$('rep-f').hidden) fermerRep(); });
     $('avis-f').addEventListener('click', e => { if (e.target === e.currentTarget) fermerAvis(); });
     addEventListener('keydown', e => { if (e.key === 'Escape' && !$('avis-f').hidden) fermerAvis(); });
+  }
+
+  // ----- Parrainage (Isaac, Claude IA, 29/12/2026) -----
+  // Mon code (toujours le même), un bouton pour le partager, mes filleuls, et pendant les 7 jours qui suivent la
+  // création du compte, un champ pour entrer le code d'un ami. Le serveur vérifie tout et donne les paquets.
+  if (COMPTES) {
+    $('parr-bloc').hidden = false;
+    const msg = (t, err = false) => { $('parr-msg').textContent = t; $('parr-msg').className = 'avis-msg' + (err ? ' err' : ''); };
+    const dessine = m => {
+      if (!m) return;
+      $('parr-code').textContent = m.code; $('parr-partager').disabled = false;
+      const f = m.filleuls || [];
+      $('parr-l').innerHTML = (m.mon_parrain ? `<p class="parr-p">Ton parrain : <b>${esc(m.mon_parrain)}</b></p>` : '')
+        + (f.length ? `<p class="parr-p">Amis parrainés (${f.length}) :</p><ul class="parr-f">${f.map(x => `<li><b>${esc(x.pseudo)}</b> · ${x.recompense
+          ? 'paquet reçu' : `${x.paquets} paquet${x.paquets > 1 ? 's' : ''} ouvert${x.paquets > 1 ? 's' : ''} sur 5`}</li>`).join('')}</ul>`
+          + (m.recompenses >= 5 ? '<p class="parr-p">Tu as reçu tes 5 paquets de parrainage, le maximum. Merci d\'avoir fait connaître le Bolidex !</p>' : '') : '');
+      const jusqu = m.saisie_jusqu && new Date(m.saisie_jusqu);
+      $('parr-saisie').hidden = !jusqu;
+      if (jusqu) $('parr-saisie-p').textContent = `Un ami t'a donné son code ? Tu as jusqu'au ${jusqu.toLocaleDateString('fr-FR', {day: 'numeric', month: 'long'})} pour l'entrer.`;
+    };
+    chargerParrainage = async () => {
+      if (!SERVEUR.connecte || !lire('bolidex-pseudo', '')) return;
+      const m = await SERVEUR.monParrainage(); ecrire('bolidex-parrainage', m); dessine(m);
+    };
+    dessine(lire('bolidex-parrainage', null));
+    $('parr-partager').addEventListener('click', async () => {
+      const code = $('parr-code').textContent, url = location.origin + location.pathname;
+      const texte = `Viens jouer au Bolidex, le jeu de cartes automobile à collectionner ! Crée ton compte avec mon code de parrainage ${code} : tu recevras un paquet légendaire.`;
+      try {
+        if (navigator.share) { await navigator.share({title: 'Bolidex', text: texte, url}); return; }
+        await navigator.clipboard.writeText(texte + ' ' + url); msg('Message copié : colle-le où tu veux pour l\'envoyer à tes amis.');
+      } catch (e) { if (e && e.name !== 'AbortError') msg('Ton code : ' + code); }
+    });
+    $('parr-saisie').addEventListener('submit', async e => {
+      e.preventDefault();
+      const b = $('parr-saisie').querySelector('button'); b.disabled = true; msg('');
+      try {
+        const qui = await SERVEUR.utiliserCode($('parr-entree').value);
+        $('parr-entree').value = ''; msg(`C'est fait : ${qui} est ton parrain. Ton paquet légendaire arrive !`);
+        await chargerParrainage().catch(() => {}); synchroniser();
+      } catch (err) { msg(err.message, true); }
+      b.disabled = false;
+    });
   }
 
   // ----- Nouvelles cartes publiées (Isaac, Claude IA, 29/12/2026) -----
@@ -1272,16 +1358,21 @@ if (!ADMIN) {
       const enAttente = lire('bolidex-rendus', []), pris = new Set(enAttente.map(p => p.numero));
       ecrire('bolidex-des', r.des.filter(d => !pris.has(d.numero)).sort((a, b) => a.numero - b.numero));
       ecrire('bolidex-exclues', r.exclues || []);
+      // Paquets offerts (parrainage) pas encore ouverts, et cartes de parrainage (elles ne s'échangent pas).
+      const ouverts = new Set(enAttente.filter(p => p.cadeau).map(p => p.cadeau));
+      ecrire('bolidex-cadeaux', (r.cadeaux || []).filter(k => !ouverts.has(k.id)));
+      ecrire('bolidex-non-ech', r.parrainage || []);
       const ids = new Set(CARS.map(c => c.id));
       const coll = new Set([...r.cartes, ...enAttente.flatMap(p => p.cartes)].filter(id => ids.has(id)));
       if (coll.size !== COLL.size || [...coll].some(id => !COLL.has(id))) {
         COLL.clear(); coll.forEach(id => COLL.add(id)); saveColl(); majGal(); majBrands(); majCats(); render();
       }
       // La réserve et le paquet du jour suivent le serveur.
-      stock = {n: Math.max(0, r.reserve.n - enAttente.length), prochain: r.reserve.prochain ? Date.parse(r.reserve.prochain) : null};
+      stock = {n: Math.max(0, r.reserve.n - enAttente.filter(p => !p.cadeau).length), prochain: r.reserve.prochain ? Date.parse(r.reserve.prochain) : null};
       saveStock(); majStock();
       if (r.jour_choix === jour()) choixFait();
-      prechargerPhotos(); chargerAmis().catch(() => {}); chargerEchanges().catch(() => {}); chargerReponses().catch(() => {});
+      prechargerPhotos(); chargerAmis().catch(() => {}); chargerEchanges().catch(() => {}); chargerReponses().catch(() => {}); ouvrirCadeau();
+      if (page === 'param') chargerParrainage().catch(() => {});
       if (refus) annoncer(`${refus} paquet${refus > 1 ? 's n\'ont' : ' n\'a'} pas pu être vérifié${refus > 1 ? 's' : ''} par le serveur : ${refus > 1 ? 'leurs' : 'ses'} cartes ont été retirées.`);
       ecrire('bolidex-sync', Date.now());
     } catch (e) {
@@ -1494,7 +1585,8 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
     if (ok) b.querySelector('p').innerHTML = `Échange en cours : tu demandes <b>${ECH.demande.size}</b> · tu donnes <b>${ECH.donne.size}</b>`;
   }
   const demandables = () => CARS.filter(c => echanger(c) && ECH.cartes.has(c.id) && !COLL.has(c.id));
-  const donnables = () => CARS.filter(c => echanger(c) && COLL.has(c.id) && !ECH.cartes.has(c.id));
+  // Une carte gagnée par parrainage ne s'échange pas (le serveur le vérifie aussi).
+  const donnables = () => { const p = new Set(lire('bolidex-non-ech', [])); return CARS.filter(c => echanger(c) && COLL.has(c.id) && !ECH.cartes.has(c.id) && !p.has(c.id)); };
   const parMarque = (a, b) => a.marque.localeCompare(b.marque, 'fr') || ordreSerie(a).localeCompare(ordreSerie(b));
   const TRIS_ECH = {
     rar: (a, b) => RAR[b.rar].ord - RAR[a.rar].ord || parMarque(a, b),
@@ -1568,7 +1660,8 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
   }
   // Oublie le compte sur cet appareil : la collection appartient au compte, elle quitte le téléphone.
   const oublier = () => {
-    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-serveur-cartes', 'bolidex-des', 'bolidex-rendus', 'bolidex-choix', 'bolidex-exclues', 'bolidex-reponses']
+    ['bolidex-pseudo', 'bolidex-sync', 'bolidex-serveur-cartes', 'bolidex-des', 'bolidex-rendus', 'bolidex-choix', 'bolidex-exclues', 'bolidex-reponses',
+      'bolidex-cadeaux', 'bolidex-non-ech', 'bolidex-parrainage']
       .forEach(k => ecrire(k, k === 'bolidex-sync' ? 0 : null));
     ecrire('bolidex-reinit-attente', false); ecrire('bolidex-reinit-avant', 0); viderTelephone(); majCompte();
   };
@@ -1580,9 +1673,10 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
       ? 'Ton compte a été ouvert sur un autre appareil : tu as été déconnecté ici. Reconnecte-toi pour reprendre la main.'
       : 'Ta connexion a expiré. Reconnecte-toi.';
   }
-  // Écran de connexion. Étapes : 1 e-mail, 2 code, 3 pseudo (la première fois), 4 compte ouvert ailleurs.
-  const CHAMP = {1: 'cx-email', 2: 'cx-code', 3: 'cx-pseudo', 4: 'cx-ici'};
-  const etapeCx = n => { [1, 2, 3, 4].forEach(i => { $('cx-' + i).hidden = i !== n; }); $('cx-err').textContent = ''; $(CHAMP[n]).focus(); };
+  // Écran de connexion. Étapes : 1 e-mail, 2 code, 3 pseudo (la première fois), 4 compte ouvert ailleurs,
+  // 5 code de parrainage (facultatif, juste après le pseudo).
+  const CHAMP = {1: 'cx-email', 2: 'cx-code', 3: 'cx-pseudo', 4: 'cx-ici', 5: 'cx-parr'};
+  const etapeCx = n => { [1, 2, 3, 4, 5].forEach(i => { $('cx-' + i).hidden = i !== n; }); $('cx-err').textContent = ''; $(CHAMP[n]).focus(); };
   const occupe = (form, oui) => form.querySelectorAll('button,input').forEach(el => { el.disabled = oui; });
   function demanderConnexion() { $('connexion').hidden = false; document.body.classList.add('fige'); etapeCx(1); }
   // Après une connexion, on arrive sur la page Bolidex, et non sur la page d'où l'on s'était déconnecté
@@ -1620,8 +1714,11 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
       try { pseudo = await SERVEUR.choisirPseudo($('cx-pseudo').value); } // un nouveau compte prend la main tout seul
       catch (e) { if (e.code !== 'pseudo_deja_choisi') throw e; pseudo = (await SERVEUR.monProfil()).pseudo; } // 1er essai arrivé, réponse perdue
       // Nouveau compte : la collection commence avec le compte (les cartes jouées sans compte ne le suivent pas).
-      oublier(); ecrire('bolidex-pseudo', pseudo); entrer();
+      // Puis le code de parrainage, facultatif (Isaac, Claude IA, 29/12/2026).
+      oublier(); ecrire('bolidex-pseudo', pseudo); $('cx-parr').value = ''; etapeCx(5);
     });
+    soumettre(5, async () => { await SERVEUR.utiliserCode($('cx-parr').value); entrer(); });
+    $('cx-passer').addEventListener('click', entrer);
     soumettre(4, async () => prendreLaMain(await SERVEUR.monProfil()));
     $('cx-autre').addEventListener('click', () => etapeCx(1));
     $('cx-annuler').addEventListener('click', () => { SERVEUR.deconnecter(); etapeCx(1); });
