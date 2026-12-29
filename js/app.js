@@ -626,10 +626,11 @@ if (!ADMIN) {
 <div class="reglage tel"><h3>Affichage</h3><div class="bascule-l"><span>Cartes par ligne</span><label class="bascule"><b>2</b><input type="checkbox" id="grille3" role="switch" aria-label="3 cartes par ligne"><i></i><b>3</b></label></div></div>
 <div class="reglage"><h3>Catalogue des cartes</h3><button class="bouton" id="cat-ouvrir" type="button">Voir le catalogue</button></div>
 <div class="reglage" id="inst-b" hidden><h3>Application</h3><p class="inst-p">Installe Bolidex sur ton écran d'accueil : il s'ouvre en plein écran, comme une vraie appli, même sans internet.</p><button class="bouton" id="inst-btn" type="button">Installer Bolidex</button></div>
-<div class="reglage" id="parr-bloc" hidden><h3>Parrainage</h3><p class="avis-p">Invite tes amis avec ton code. Ton ami reçoit un <strong>paquet légendaire</strong> en créant son compte. Toi, tu reçois aussi un paquet légendaire <strong>quand il a ouvert 5 paquets</strong> (pour 5 amis parrainés au plus).</p>
-<div class="parr-code"><span>Ton code</span><b id="parr-code">······</b></div><div class="avis-l"><button class="bouton" id="parr-partager" type="button" disabled>Partager mon code</button></div>
-<div class="parr-l" id="parr-l"></div>
-<form class="parr-saisie" id="parr-saisie" hidden><p class="avis-p" id="parr-saisie-p"></p><div class="parr-ligne"><input id="parr-entree" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Code d'un ami" aria-label="Code de parrainage d'un ami"><button class="bouton or" type="submit">Valider</button></div></form>
+<div class="reglage" id="parr-bloc" hidden><h3>Parrainage</h3><p class="avis-p">Invite un ami : vous gagnez chacun un <strong>paquet légendaire</strong>.</p>
+<div class="avis-l"><button class="bouton" id="parr-voir" type="button" aria-expanded="false" aria-controls="parr-det">Mon code de parrainage</button><button class="bouton" id="parr-avoir" type="button" hidden aria-expanded="false" aria-controls="parr-saisie">J'ai un code</button></div>
+<div class="parr-det" id="parr-det" hidden><div class="parr-code"><b id="parr-code">······</b><button class="bouton or" id="parr-partager" type="button" disabled>Partager</button></div>
+<p class="parr-regle">Ton ami reçoit son paquet en créant son compte avec ton code ; toi, quand il a ouvert 5 paquets (5 amis au plus).</p><div class="parr-l" id="parr-l"></div></div>
+<form class="parr-saisie" id="parr-saisie" hidden><p class="parr-regle" id="parr-saisie-p"></p><div class="parr-ligne"><input id="parr-entree" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Code d'un ami" aria-label="Code de parrainage d'un ami"><button class="bouton or" type="submit">Valider</button></div></form>
 <p class="avis-msg" id="parr-msg" role="status"></p></div>
 <div class="reglage" id="avis-bloc" hidden><h3>Retour d'expérience</h3><p class="avis-p">Une idée, un bug, une remarque ? Écris directement au développeur : il lit tous les messages.</p><div class="avis-l"><button class="bouton" id="avis-ouvrir" type="button">Donner mon avis</button><button class="bouton" id="rep-ouvrir" type="button" hidden>Messages du développeur<span class="rep-pas" id="rep-pas" hidden></span></button></div></div>
 <div class="reglage infos"><button class="info-l" id="donnees-bloc" data-fiche="donnees" type="button" hidden>Données personnelles<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="info-l" data-fiche="apropos" type="button">À propos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><template id="t-donnees"><h3>Données personnelles</h3><p>Pour jouer, tu as un compte Bolidex. Voici tout ce qu'on garde, et rien d'autre :</p>
@@ -1152,14 +1153,23 @@ if (!ADMIN) {
           ? 'paquet reçu' : `${x.paquets} paquet${x.paquets > 1 ? 's' : ''} ouvert${x.paquets > 1 ? 's' : ''} sur 5`}</li>`).join('')}</ul>`
           + (m.recompenses >= 5 ? '<p class="parr-p">Tu as reçu tes 5 paquets de parrainage, le maximum. Merci d\'avoir fait connaître le Bolidex !</p>' : '') : '');
       const jusqu = m.saisie_jusqu && new Date(m.saisie_jusqu);
-      $('parr-saisie').hidden = !jusqu;
-      if (jusqu) $('parr-saisie-p').textContent = `Un ami t'a donné son code ? Tu as jusqu'au ${jusqu.toLocaleDateString('fr-FR', {day: 'numeric', month: 'long'})} pour l'entrer.`;
+      // Le bouton « J'ai un code » disparaît dès qu'on a un parrain, ou 7 jours après la création du compte.
+      $('parr-avoir').hidden = !jusqu; if (!jusqu) { $('parr-saisie').hidden = true; $('parr-avoir').setAttribute('aria-expanded', 'false'); }
+      if (jusqu) $('parr-saisie-p').textContent = `Tu as jusqu'au ${jusqu.toLocaleDateString('fr-FR', {day: 'numeric', month: 'long'})} pour entrer le code d'un ami.`;
     };
     chargerParrainage = async () => {
       if (!SERVEUR.connecte || !lire('bolidex-pseudo', '')) return;
       const m = await SERVEUR.monParrainage(); ecrire('bolidex-parrainage', m); dessine(m);
     };
     dessine(lire('bolidex-parrainage', null));
+    // Compact (Isaac) : le code et la saisie ne s'ouvrent qu'à la demande, un seul à la fois.
+    const basculer = (b, bloc, autre, autreB) => {
+      const ouvre = $(bloc).hidden; $(bloc).hidden = !ouvre; $(b).setAttribute('aria-expanded', String(ouvre));
+      if (ouvre) { $(autre).hidden = true; $(autreB).setAttribute('aria-expanded', 'false'); } msg('');
+      if (ouvre && bloc === 'parr-saisie') $('parr-entree').focus();
+    };
+    $('parr-voir').addEventListener('click', () => basculer('parr-voir', 'parr-det', 'parr-saisie', 'parr-avoir'));
+    $('parr-avoir').addEventListener('click', () => basculer('parr-avoir', 'parr-saisie', 'parr-det', 'parr-voir'));
     $('parr-partager').addEventListener('click', async () => {
       const code = $('parr-code').textContent, url = location.origin + location.pathname;
       const texte = `Viens jouer au Bolidex, le jeu de cartes automobile à collectionner ! Crée ton compte avec mon code de parrainage ${code} : tu recevras un paquet légendaire.`;
@@ -1358,10 +1368,9 @@ if (!ADMIN) {
       const enAttente = lire('bolidex-rendus', []), pris = new Set(enAttente.map(p => p.numero));
       ecrire('bolidex-des', r.des.filter(d => !pris.has(d.numero)).sort((a, b) => a.numero - b.numero));
       ecrire('bolidex-exclues', r.exclues || []);
-      // Paquets offerts (parrainage) pas encore ouverts, et cartes de parrainage (elles ne s'échangent pas).
+      // Paquets offerts (parrainage) pas encore ouverts.
       const ouverts = new Set(enAttente.filter(p => p.cadeau).map(p => p.cadeau));
       ecrire('bolidex-cadeaux', (r.cadeaux || []).filter(k => !ouverts.has(k.id)));
-      ecrire('bolidex-non-ech', r.parrainage || []);
       const ids = new Set(CARS.map(c => c.id));
       const coll = new Set([...r.cartes, ...enAttente.flatMap(p => p.cartes)].filter(id => ids.has(id)));
       if (coll.size !== COLL.size || [...coll].some(id => !COLL.has(id))) {
@@ -1585,8 +1594,7 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
     if (ok) b.querySelector('p').innerHTML = `Échange en cours : tu demandes <b>${ECH.demande.size}</b> · tu donnes <b>${ECH.donne.size}</b>`;
   }
   const demandables = () => CARS.filter(c => echanger(c) && ECH.cartes.has(c.id) && !COLL.has(c.id));
-  // Une carte gagnée par parrainage ne s'échange pas (le serveur le vérifie aussi).
-  const donnables = () => { const p = new Set(lire('bolidex-non-ech', [])); return CARS.filter(c => echanger(c) && COLL.has(c.id) && !ECH.cartes.has(c.id) && !p.has(c.id)); };
+  const donnables = () => CARS.filter(c => echanger(c) && COLL.has(c.id) && !ECH.cartes.has(c.id));
   const parMarque = (a, b) => a.marque.localeCompare(b.marque, 'fr') || ordreSerie(a).localeCompare(ordreSerie(b));
   const TRIS_ECH = {
     rar: (a, b) => RAR[b.rar].ord - RAR[a.rar].ord || parMarque(a, b),

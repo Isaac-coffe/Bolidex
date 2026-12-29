@@ -50,7 +50,7 @@ La clé « service role » ne va jamais dans ce dépôt ni dans une conversation
   parrain reçoit le sien quand le filleul a ouvert 5 paquets, pour 5 filleuls au plus. Une même adresse e-mail ne
   profite qu'une fois du parrainage, même après suppression du compte (on garde une empreinte SHA-256 de
   l'adresse, jamais l'adresse ; « nom+1@… » et les points de Gmail comptent pour la même boîte). Pas de
-  parrainage croisé. Les cartes gagnées par parrainage ne s'échangent pas.
+  parrainage croisé. Les cartes gagnées par parrainage s'échangent comme les autres (migration 0018).
 - Le paquet offert est un « cadeau » (liste `cadeaux`) : un dé à part que la fonction « des » envoie au téléphone,
   qui tire la légendaire avec sa collection du moment, puis le rend comme un paquet ordinaire. Le serveur refait le
   tirage : pas de doublon, même hors ligne.
