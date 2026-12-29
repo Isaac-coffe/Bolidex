@@ -1,6 +1,6 @@
 name: Récupérer les données
 # Titre de chaque lancement : la marque (et la branche) traitées, pour savoir ce qui tourne (Isaac, Claude IA)
-run-name: "Données : ${{ inputs.marque }}${{ inputs.fiches && ' (articles)' || '' }}${{ inputs.branche && format(' → {0}', inputs.branche) || '' }}"
+run-name: "Données : ${{ inputs.marque }}${{ inputs.fiches && (inputs.annees && ' (années)' || ' (articles)') || '' }}${{ inputs.branche && format(' → {0}', inputs.branche) || '' }}"
 
 on:
   workflow_dispatch:
@@ -21,6 +21,11 @@ on:
         default: true
       fiches:
         description: "Seulement compléter les cases vides (couple, puissance…) avec les fiches techniques de Wikipédia, sans rien d'autre."
+        required: false
+        type: boolean
+        default: false
+      annees:
+        description: "Avec « fiches » : seulement les années de début et de fin, aucune autre case (Claude, IA, 29/12/2026)."
         required: false
         type: boolean
         default: false
@@ -99,6 +104,7 @@ jobs:
         env:
           MARQUE: ${{ matrix.liste }}
           CARTES: ${{ inputs.cartes }}
+          ANNEES: ${{ inputs.annees && '1' || '0' }}
         run: |
           # Cartes demandées : seulement celles de cette liste ; aucune → rien à faire pour cette copie.
           if [ -n "$CARTES" ]; then CARTES=$(python scripts/paquet.py cartes "$MARQUE" "$CARTES"); [ -z "$CARTES" ] && echo "Aucune carte demandée dans $MARQUE" && exit 0; fi

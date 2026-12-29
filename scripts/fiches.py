@@ -26,6 +26,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
 import normes  # noqa: E402
 import avancement as A  # noqa: E402
+import os  # noqa: E402
+
+# Mode « années seulement » (Claude, IA, 29/12/2026, à la demande d'Isaac) : le robot ne remplit que les années
+# de début et de fin. Les autres cases vides restent vides : certaines ont été vidées exprès au recoupement
+# (valeur fausse ou pas assez sûre), le robot ne doit pas les remplir à nouveau.
+ANNEES = os.environ.get("ANNEES") == "1"
 
 TEXTES_DIR = R.ROOT / "data" / "textes"
 RAPPORT = R.ROOT / "data" / "rapport-fiches.md"
@@ -626,7 +632,7 @@ def main(marque, cibles=None):
             lus = [a for a in liste if a[0] in LANGUES_INFOBOX][:MAX_ARTICLES]
             # Liens Wikipédia manquants pris dans Wikidata (Claude, IA, 24/12/2026 : 548 cartes sans lien anglais).
             for langue, titre_l, _ in liste:
-                if langue in ("fr", "en") and not card.get(f"wiki_{langue}") and card.get("verifie") is not True:
+                if langue in ("fr", "en") and not card.get(f"wiki_{langue}") and card.get("verifie") is not True and not ANNEES:
                     card[f"wiki_{langue}"] = titre_l
                     rempli.append(f"wiki_{langue}")
             # L'article allemand est lu aussi pour ses tableaux, sa période de production et son texte.
@@ -636,7 +642,7 @@ def main(marque, cibles=None):
             for langue, titre, taille in lus_tout:
                 texte = wikitexte(titre, langue)
                 url = R.wikipedia_url(VRAI_TITRE.get((langue, titre), titre), langue)
-                if langue in LANGUES_INFOBOX:
+                if langue in LANGUES_INFOBOX and not ANNEES:
                     intro = introduction(titre, langue)
                     if intro:
                         sources_txt[langue] = {"titre": titre, "lien": url, "taille": taille, "introduction": intro[:2500]}
@@ -660,6 +666,8 @@ def main(marque, cibles=None):
                     card["fin"] = fin
                     card.setdefault("sources", {})["fin"] = url
                     rempli.append(f"fin ({langue})")
+                if ANNEES:
+                    continue
                 # Production citée dans le texte : piste pour le recoupement à la main, jamais écrite.
                 if R.is_missing(card.get("prod")) or card.get("prod") in (None, 0):
                     vus = productions(texte)
@@ -685,7 +693,7 @@ def main(marque, cibles=None):
                     card[champ] = valeur
                     card.setdefault("sources", {})[champ] = url
                     rempli.append(f"{champ} (tableau {langue})")
-            titre = titre_de(card) if card.get("verifie") is not True else None
+            titre = titre_de(card) if card.get("verifie") is not True and not ANNEES else None
             if titre:
                 url = R.wikipedia_url(titre, "de")
                 for champ, valeur in tableau_de(titre).items():
@@ -699,7 +707,7 @@ def main(marque, cibles=None):
             # New Stratos…) : le texte mélange toutes les versions.
             partage = any(a is not card and any(a.get(k) and a.get(k) == card.get(k) for k in ("wikidata", "wiki_fr", "wiki_en"))
                           for a in cards)
-            if card.get("verifie") is not True and not partage:
+            if card.get("verifie") is not True and not partage and not ANNEES:
                 # Le texte seul se trompe trop souvent (autre version, voiture concurrente citée) : une valeur
                 # n'est reprise que si deux articles de langues différentes donnent la même à 10 % près.
                 # Sinon elle est seulement signalée dans le rapport, pour que Claude la vérifie.
