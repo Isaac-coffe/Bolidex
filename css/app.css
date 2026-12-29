@@ -520,7 +520,7 @@ header h1 .wordmark{width:min(220px,57vw)}
 .nuit-noir{position:absolute;inset:0;background:#000;opacity:0;transition:opacity .5s ease-in}
 .nuit.on .nuit-noir{opacity:1}
 /* L'ouverture part du noir complet (comme de l'infini) et s'agrandit lentement, bord doux (2,4 s, revue le 29/12/2026). */
-.nuit.porte .nuit-noir{opacity:0;transition:none;-webkit-mask:radial-gradient(ellipse 60% 75% at 50% 50%,transparent var(--porte),#000 calc(var(--porte) + 14%));mask:radial-gradient(ellipse 60% 75% at 50% 50%,transparent var(--porte),#000 calc(var(--porte) + 14%));animation:porte 2.4s cubic-bezier(.55,0,.35,1) both}
+.nuit.porte .nuit-noir{opacity:0;transition:none;-webkit-mask:radial-gradient(ellipse 60% 75% at 50% 50%,transparent var(--porte),#000 calc(var(--porte) + 14%));mask:radial-gradient(ellipse 60% 75% at 50% 50%,transparent var(--porte),#000 calc(var(--porte) + 14%));animation:porte 3.4s cubic-bezier(.55,0,.35,1) both} /* 3,4 s : encore ralentie (Isaac, 29/12/2026) */
 @keyframes porte{0%{--porte:-16%;opacity:1}90%{--porte:115%;opacity:1}100%{--porte:135%;opacity:0}}
 .nuit-t{position:absolute;left:0;right:0;top:50%;margin:-40px 0 0;text-align:center;font:700 72px 'Space Grotesk',sans-serif;letter-spacing:.25em;color:#e9d88a;opacity:0;text-shadow:0 0 18px rgba(233,216,138,.6)}
 .nuit.grille .nuit-t{animation:grille 1.6s steps(1) forwards}
@@ -530,20 +530,32 @@ header h1 .wordmark{width:min(220px,57vw)}
 .sec-fx{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:0;transition:opacity .9s ease-out}
 .sec-fx.on{opacity:1;transition:none}
 .sec-halo{position:absolute;left:50%;top:50%;width:150vmin;height:150vmin;margin:-75vmin 0 0 -75vmin;border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(255,255,255,.75) 14%,rgba(240,244,255,.28) 34%,rgba(255,255,255,0) 62%);transform:scale(.2)}
-.sec-fx.on .sec-halo{animation:halo-in 2.4s ease-in both,halo-pulse 1.6s 2.4s ease-in-out infinite}
+.sec-fx.on .sec-halo{animation:halo-in 3.4s ease-in both,halo-pulse 1.6s 3.4s ease-in-out infinite}
 @keyframes halo-in{from{transform:scale(.25);opacity:0}to{transform:scale(1);opacity:1}}
 .sec-lignes{opacity:0;transition:opacity 2s ease-in .4s}
 .sec-fx.on .sec-lignes{opacity:1}
 .sec-fx.calme .sec-halo{opacity:.45;transition:opacity 1.5s ease-out;animation:none;transform:scale(1)}
+/* Rayons de lumière (Isaac, 29/12/2026) : comme un phare dans le brouillard. Quelques rayons, pas symétriques,
+   qui partent du centre de la carte vers l'extérieur et tournent, à deux vitesses différentes. */
+.sec-rayons{position:absolute;left:50%;top:50%;width:220vmax;height:220vmax;margin:-110vmax 0 0 -110vmax;opacity:0;transition:opacity 3s ease-in .8s;-webkit-mask:radial-gradient(circle,#000 0,rgba(0,0,0,.9) 12%,rgba(0,0,0,.35) 30%,transparent 46%);mask:radial-gradient(circle,#000 0,rgba(0,0,0,.9) 12%,rgba(0,0,0,.35) 30%,transparent 46%)}
+.sec-fx.on .sec-rayons{opacity:1}
+.sec-rayons i{position:absolute;inset:0;border-radius:50%;mix-blend-mode:screen}
+.sec-rayons .r1{background:conic-gradient(from 0deg,transparent 0deg,transparent 14deg,rgba(255,255,255,.18) 19deg,rgba(255,255,255,.62) 25deg,rgba(255,255,255,.18) 33deg,transparent 40deg,transparent 168deg,rgba(255,255,255,.12) 171deg,rgba(255,255,255,.4) 175deg,rgba(255,255,255,.1) 180deg,transparent 184deg,transparent 360deg);animation:phare 9s linear infinite}
+.sec-rayons .r2{background:conic-gradient(from 75deg,transparent 0deg,transparent 30deg,rgba(236,242,255,.14) 36deg,rgba(236,242,255,.5) 46deg,rgba(236,242,255,.12) 58deg,transparent 66deg,transparent 360deg);animation:phare 15s linear infinite}
+@keyframes phare{to{transform:rotate(360deg)}}
+.sec-fx.calme .sec-rayons{opacity:.75;transition:opacity 1.5s ease-out}
 @keyframes halo-pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.08);opacity:.82}}
 .sec-lignes{position:absolute;inset:-60%;transform:rotate(-32deg)}
 .sec-lignes i{position:absolute;left:0;width:45%;height:var(--h);top:var(--y);border-radius:3px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.95) 70%,#fff);opacity:var(--o);transform:translateX(-110%);animation:vitesse var(--d) var(--r) linear infinite}
 @keyframes vitesse{to{transform:translateX(330%)}}
 .pc.secret .voile{transition:none}
 /* La carte arrive du fond pendant que le noir s'ouvre, puis grossit un peu et se pose. */
-.pc.secret.jaillit{box-shadow:0 0 0 1px #5a5d66,0 0 70px 18px rgba(255,255,255,.35);animation:jaillit 2.4s cubic-bezier(.4,0,.2,1) both}
+/* La carte arrive plus petite que sa taille (70 %), tremble, puis grandit lentement sur son halo (Isaac, 29/12/2026). */
+.pc.secret.petite{scale:.7}
+.pc.secret.grandit{scale:1;transition:scale 3s cubic-bezier(.45,0,.25,1),transform .25s ease-out}
+.pc.secret.jaillit{box-shadow:0 0 0 1px #5a5d66,0 0 70px 18px rgba(255,255,255,.35);animation:jaillit 3.4s cubic-bezier(.4,0,.2,1) both}
 @keyframes jaillit{0%{transform:scale(.45);filter:brightness(.15) blur(3px)}70%{transform:scale(1.08);filter:brightness(1.5)}85%{transform:scale(.98);filter:brightness(1.15)}100%{transform:none;filter:none}}
-.pc.secret.tremble{animation:tremble .7s linear both}
+.pc.secret.tremble{animation:tremble .9s linear both}
 @keyframes tremble{0%,100%{transform:none}10%{transform:translate(-4px,2px) rotate(-1.2deg)}20%{transform:translate(4px,-2px) rotate(1.2deg)}30%{transform:translate(-3px,-1px) rotate(-.8deg)}40%{transform:translate(3px,2px) rotate(.8deg)}50%{transform:translate(-2px,1px) rotate(-.5deg)}60%{transform:translate(2px,-1px) rotate(.5deg)}75%{transform:translate(-1px,0) rotate(-.2deg)}90%{transform:translate(1px,0)}}
 @media (prefers-reduced-motion:reduce){.sec-lignes{display:none}}
 .sec-annonce{position:absolute;left:0;right:0;bottom:-38px;margin:0;text-align:center;font:700 13px 'Space Grotesk',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#e9d88a;animation:apparait .8s ease-out}
