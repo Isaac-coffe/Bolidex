@@ -30,7 +30,7 @@ const FONDS = {defaut:'Par défaut', carbone:'Endurance et GT', f1:'Monoplaces',
 const MYTHIQUES = new Set([]);
 // Le fond est choisi automatiquement à partir des données, par ordre de priorité (Isaac, Claude IA, 29/12/2026 :
 // 7 nouveaux fonds, Avant-guerre divisé en trois époques, toutes les monoplaces prennent l'ancien fond Formule 1).
-// Ordre provisoire, à valider par Isaac : secrète, concept, mythique, époques d'avant 1946, course, records,
+// Ordre validé par Isaac le 29/12/2026 : secrète, concept, mythique, records, époques d'avant 1946, course,
 // supercars (une hypercar hybride ou électrique reste une supercar), électriques, hybrides, après-guerre,
 // succès commercial, prestige, utilitaires, tout-terrain, puis le fond par défaut.
 const fondDe = c => {
@@ -38,13 +38,13 @@ const fondDe = c => {
   if (c.rar === 'secret') return 'carbone';
   if (c.etiq.includes('concept')) return 'concept';
   if (MYTHIQUES.has(c.id)) return 'mythique';
+  if (c.etiq.includes('record')) return 'records';   // un record compte plus que l'époque ou la course (Isaac)
   if (an !== null && an < 1919) return 'pionnieres';
   if ((an !== null && an < 1946) || (an === null && c.cat2 === 'Avant-guerre')) return 'entredeuxguerres';
   if (k === 'GT/Endurance' || k === 'Endurance') return 'carbone';
   if (/^Formule/.test(k) || c.carro === 'Monoplace') return 'f1';
   if (k === 'Rallye') return 'rallye';
   if (k === 'Rallye-raid') return 'dunes';
-  if (c.etiq.includes('record')) return 'records';
   if (c.cat === 'Supercar') return 'supercars';
   if (c.energie === 'Électrique') return 'electrique';
   if (c.energie === 'Hybride') return 'hybrides';
