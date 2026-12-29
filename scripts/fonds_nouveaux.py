@@ -1480,7 +1480,7 @@ def supercars_v5():
             c = (int(40 + 200 * t[a] ** 1.6), int(100 + 70 * t[a]), int(170 - 130 * t[a] ** 1.6))
             d.line([(xs[a], y[a]), (xs[a + 1], y[a + 1])], fill=c, width=2)
     l = np.asarray(lignes.filter(ImageFilter.GaussianBlur(0.8)), np.float32)
-    img = img + l * 0.34
+    img = img + l * 0.24                                  # moins présent sur la carte (Isaac)
     c_, dc_ = calque()
     dc_.line([(ox + x * L_, oy - y * H_) for x, y in HYPERCAR + HYPERCAR[:1]], fill=255, width=3)
     dc_.line([(ox + x * L_, oy - y * H_) for x, y in VITRE + VITRE[:1]], fill=200, width=2)
@@ -1488,7 +1488,7 @@ def supercars_v5():
         cx, cy, r = ox + x0_ * L_, oy - 0.13 * H_, 0.17 * H_
         for rr in (1.0, 0.64, 0.25):
             dc_.ellipse([cx - r * rr, cy - r * rr, cx + r * rr, cy + r * rr], outline=255, width=3)
-    img = fondre(img, c_.filter(ImageFilter.GaussianBlur(0.8)), (240, 140, 64), 0.20)
+    img = fondre(img, c_.filter(ImageFilter.GaussianBlur(0.8)), (240, 140, 64), 0.14)
     # Petit chronomètre, discret, au milieu à droite (dans le vide entre la photo et le compteur Vmax) : la performance.
     ch_, dh = calque()
     cx, cy, r = WS * 0.82, HS * 0.535, WS * 0.085
@@ -1508,7 +1508,7 @@ def supercars_v5():
     a = math.radians(-90 + 6 * 23)                                                                          # aiguille des secondes
     dh.line([cx - r * 0.15 * math.cos(a), cy - r * 0.15 * math.sin(a), cx + r * 0.78 * math.cos(a), cy + r * 0.78 * math.sin(a)], fill=255, width=3)
     dh.ellipse([cx - 7, cy - 7, cx + 7, cy + 7], fill=255)
-    img = fondre(img, ch_.filter(ImageFilter.GaussianBlur(0.7)), (240, 140, 64), 0.22)
+    img = fondre(img, ch_.filter(ImageFilter.GaussianBlur(0.7)), (240, 140, 64), 0.16)
     return vignette(img, 0.45)
 
 
