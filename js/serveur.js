@@ -48,6 +48,14 @@ const SERVEUR = (() => {
     trop_d_avis: 'Tu as déjà envoyé 10 messages aujourd\'hui. Merci beaucoup ! Réessaie demain.',
     reserve_admin: 'Réservé au compte administrateur.',
     avis_introuvable: 'Ce message n\'existe plus.',
+    // Parrainage
+    code_inconnu: 'Ce code de parrainage n\'existe pas. Vérifie-le.',
+    propre_code: 'Tu ne peux pas utiliser ton propre code.',
+    deja_parraine: 'Tu as déjà un parrain.',
+    parrainage_trop_tard: 'Le code d\'un parrain s\'entre dans les 7 jours qui suivent la création du compte.',
+    parrainage_croise: 'Tu as parrainé ce joueur : il ne peut pas être aussi ton parrain.',
+    email_deja_parraine: 'Cette adresse e-mail a déjà profité d\'un parrainage.',
+    carte_parrainage: 'Une carte gagnée grâce au parrainage ne s\'échange pas.',
     reseau: 'Le serveur ne répond pas. Vérifie ta connexion internet et réessaie.',
     // (Sur un partage de connexion, certains réseaux perdent les réponses en HTTP/3 : vu chez Isaac le 27/12/2026,
     // réglé en coupant HTTP/3 dans Firefox. Le jeu n'y peut rien : c'est le navigateur qui choisit.)
@@ -166,6 +174,9 @@ const SERVEUR = (() => {
         catch (e) { if (e.code !== 'reseau' || essai >= 3) throw e; await new Promise(r => setTimeout(r, 1500 * essai)); }
       }
     },
+    // Parrainage (29/12/2026)
+    monParrainage: () => rpc('mon_parrainage'),
+    utiliserCode: code => rpc('utiliser_code_parrainage', {code}),
     estAdmin: () => rpc('est_admin'),
     async lireAvis() { return (await rpc('lire_avis')) || []; },
     marquerAvis: (id, lu) => rpc('marquer_avis', {p_id: id, p_lu: lu}),

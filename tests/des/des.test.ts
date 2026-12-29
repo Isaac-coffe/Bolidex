@@ -20,8 +20,8 @@ let ok = 0; const verif = (c: boolean, m: string) => { if (!c) throw new Error('
 const jour = (t: number) => new Date(t).toISOString().slice(0, 10);
 
 // Un téléphone honnête qui ouvre ses paquets avec les dés reçus (comme le fera l'appli).
-function telephone(des: any[], coll: Set<string>, debut: number, combien: number, ecart = 21 * 60e3) {
-  const out: any[] = []; let t = debut, premierFait = '';
+function telephone(des: any[], coll: Set<string>, debut: number, combien: number, ecart = 21 * 60e3, premierFait = '') {
+  const out: any[] = []; let t = debut;
   for (const d of des.slice(0, combien)) {
     const premier = premierFait !== jour(t);
     const o = T.offre(cat, coll, d.valeur, premier);
@@ -122,4 +122,29 @@ const r11 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now
 verif(r11.paquets.every((x: any) => x.statut === 'accepte'), '5 paquets acceptés malgré l\'échange : ' + r11.paquets.map((x: any) => x.motif || x.statut).join(', '));
 verif(!p.some((x: any) => x.cartes.includes(X) || x.cartes.includes(G)), 'ni X ni G ne sont sortis des paquets');
 verif(r11.cartes.includes(X) && !r11.cartes.includes(G) && r11.exclues.length === 0, 'collection renvoyée : X reçue, G donnée, plus rien d\'attendu');
+console.log('12. Paquet légendaire offert (parrainage), ouvert hors ligne entre deux paquets ordinaires');
+BASE.cadeaux.push({id: 7, joueur: A, valeur: 123456789, raison: 'filleul', de_qui: 'Parrain'});
+const r12a = await appel(A, S1, {paquets: [], maintenant: Date.now()});
+verif(r12a.cadeaux.length === 1 && r12a.cadeaux[0].id === 7 && r12a.cadeaux[0].de_qui === 'Parrain', 'le téléphone reçoit le paquet offert');
+BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; BASE.joueurs[A].paquets_maj = new Date(Date.now() - 3 * 3600e3).toISOString(); BASE.joueurs[A].jour_choix = null;
+const tel12 = new Set<string>([...r12a.cartes, ...r12a.exclues]);
+const t12 = Date.now() - 2 * 3600e3;
+const avant12 = telephone(r12a.des, tel12, t12, 1, 21 * 60e3);
+const leg = T.paquet(cat, tel12, 123456789, {marque: '', theme: 'legende'}).map((c: any) => c.id);
+leg.forEach((id: string) => tel12.add(id));
+const cad12 = {numero: -7, cadeau: 7, ouvert_le: t12 + 60e3, premier: false, jour: jour(t12), choix: {marque: '', theme: 'legende'}, cartes: leg};
+const dejaJour = avant12[0].premier && avant12[0].choix.marque ? jour(t12) : '';
+const apres12 = telephone(r12a.des.slice(1), tel12, t12 + 21 * 60e3, 2, 21 * 60e3, dejaJour);
+verif(leg.length === 1 && ['leg', 'secret'].includes(cat.find((c: any) => c.id === leg[0]).rar), 'le paquet offert donne une légendaire : ' + leg[0]);
+const r12 = await appel(A, S1, {paquets: [...avant12, cad12, ...apres12], empreinte: EMP, maintenant: Date.now()});
+verif(r12.paquets.length === 4 && r12.paquets.every((x: any) => x.statut === 'accepte'), '4 paquets acceptés, dans l\'ordre du téléphone : ' + r12.paquets.map((x: any) => x.motif || x.statut).join(', '));
+verif(r12.cartes.includes(leg[0]) && r12.cadeaux.length === 0 && BASE.joueurs[A].paquets_n === r12.reserve.n, 'la légendaire est sur le compte, plus de paquet offert en attente');
+const r12b = await appel(A, S1, {paquets: [cad12], empreinte: EMP, maintenant: Date.now()});
+verif(r12b.paquets.length === 0, 'le même paquet offert renvoyé une 2e fois : ignoré');
+console.log('13. Tricheur : paquet offert avec une autre carte, ou inventé');
+BASE.cadeaux.push({id: 8, joueur: A, valeur: 987654321, raison: 'parrain', de_qui: 'Filleul'});
+const autre = cat.find((c: any) => c.validee && c.rar === 'leg' && !BASE.cartes[A].has(c.id) && c.id !== T.paquet(cat, new Set(BASE.cartes[A]), 987654321, {marque: '', theme: 'legende'})[0]?.id).id;
+const r13 = await appel(A, S1, {paquets: [{numero: -8, cadeau: 8, ouvert_le: Date.now(), choix: {marque: '', theme: 'legende'}, cartes: [autre]},
+  {numero: -99, cadeau: 99, ouvert_le: Date.now(), choix: {marque: '', theme: 'legende'}, cartes: [autre]}], empreinte: EMP, maintenant: Date.now()});
+verif(r13.paquets.length === 1 && r13.paquets[0].statut === 'refuse' && r13.paquets[0].motif === 'cartes' && !r13.cartes.includes(autre), 'carte choisie refusée, paquet inventé ignoré');
 console.log(`\n${ok} vérifications réussies.`);
