@@ -127,6 +127,7 @@ let AMI = null; // {id, pseudo, cartes: Set, manque: bool}
 let ECH = null;
 // Réponses du développeur (bouton « Donner mon avis ») : rechargées à chaque passage au serveur. (Isaac, Claude IA)
 let chargerReponses = async () => {};
+let annoncerNouvelles = () => {};
 const demandable = c => !!(AMI && c.validee && c.rar !== 'secret' && AMI.cartes.has(c.id) && !COLL.has(c.id));
 const majGal = () => {
   if (AMI) {
@@ -634,7 +635,7 @@ if (!ADMIN) {
 <p>Tu peux tout effacer à tout moment avec « Supprimer mon compte », dans le bloc « Mon compte » des Paramètres.</p></template><template id="t-apropos"><h3>À propos</h3><p>Les fiches de Bolidex sont rédigées à partir de sources libres et publiques : Wikipédia, Wikidata et les documents des constructeurs. Toutes les photos sont sous licence libre ; leurs auteurs sont crédités au dos de chaque carte.</p><p>Le jeu Bolidex, son design et ses textes sont protégés par le droit d'auteur. © 2026 Bolidex. Les noms et logos des marques appartiennent à leurs propriétaires.</p></template>
 <div class="reglage test" id="mode-test" hidden><h3>Mode test</h3><p>Pour vérifier les événements rares sans attendre le hasard. Le test a sa propre collection, séparée de la vraie, effacée quand tu quittes le mode test.</p>
 <div class="t-g"><button data-t="paquets">Remplir la réserve</button><button data-t="jour">Premier paquet du jour</button><button data-t="legende">Paquet légendaire</button><button data-t="leg">Une légendaire dans le prochain paquet</button><button data-t="secret">Une carte secrète dans le prochain paquet</button></div>
-<div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div>
+<div class="t-g"><select id="t-theme" aria-label="Catégorie"></select><button data-t="special">Paquet spécial</button></div><div class="t-g"><button data-t="nouvelles">Annonce de nouvelles cartes</button></div>
 <button class="t-q" data-t="quitter">Quitter le mode test</button></div><p class="version" id="version" hidden></p></section>
 <section class="page" id="p-catalogue" hidden><button class="retour" id="cat-retour" type="button">← Paramètres</button><h2 class="pg-t">Catalogue</h2><p class="cat-tot" id="cat-tot"></p><div id="cat-liste"></div></section>
 <section class="page" id="p-amis" hidden><h2 class="pg-t">Amis</h2>
@@ -655,6 +656,7 @@ if (!ADMIN) {
 <button data-p="bolidex" aria-current="page">${PIXB('nav-b')}<span>Bolidex</span></button>
 <button data-p="amis" id="nav-amis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.8" cy="9.6" r="2.7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.6 14.6c2.6-.3 4.8 1.2 5.4 4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Amis</span><i class="pastille" id="pastille-amis" hidden></i></button>
 <button data-p="param"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2.5h3.4l.5 2.6 1.6.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.6 2.6.5v3.4l-2.6.5-.7 1.6 1.5 2.2-2.4 2.4-2.2-1.5-1.6.7-.5 2.6h-3.4l-.5-2.6-1.6-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.6-2.6-.5v-3.4l2.6-.5.7-1.6-1.5-2.2 2.4-2.4 2.2 1.5 1.6-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Paramètres</span></button></nav>
+<div class="fiche" id="nouv-f" hidden role="dialog" aria-modal="true" aria-labelledby="nouv-titre"><div class="fiche-in"><h3 id="nouv-titre">Nouvelles cartes</h3><div id="nouv-l"></div><button class="nouv-ok" id="nouv-ok" type="button">OK</button></div></div>
 <div class="fiche" id="rep-f" hidden role="dialog" aria-modal="true" aria-labelledby="rep-titre"><div class="fiche-in"><button class="retour" id="rep-retour" type="button">← Retour</button><h3 id="rep-titre">Message du développeur</h3><div id="rep-l"></div></div></div>
 <div class="fiche" id="avis-f" hidden role="dialog" aria-modal="true" aria-labelledby="avis-t"><div class="fiche-in"><button class="retour" id="avis-retour" type="button">← Retour</button><h3 id="avis-t">Donner mon avis</h3><p>Ce qui te plaît, ce qui ne marche pas, ce que tu aimerais voir dans le jeu : tout est bienvenu.</p><textarea id="avis-txt" maxlength="5000" rows="9" placeholder="Ton message…" aria-label="Ton message"></textarea><div class="avis-bas"><span id="avis-n">0 / 5 000</span><button class="bouton or" id="avis-env" type="button">Envoyer</button></div><p class="avis-msg" id="avis-msg" role="status"></p></div></div>
 <div class="fiche" id="fiche" hidden role="dialog" aria-modal="true"><div class="fiche-in"><button class="retour" id="fiche-retour" type="button">← Retour</button><div id="fiche-corps"></div></div></div>
@@ -943,6 +945,7 @@ if (!ADMIN) {
       if (t === 'special') ecrire('bolidex-special', $('t-theme').value);
       if (t === 'leg') ecrire('bolidex-test-leg', true);
       if (t === 'secret') ecrire('bolidex-test-secret', true);
+      if (t === 'nouvelles') { annoncerNouvelles(true); return; }
       if (t === 'quitter') { try { Object.keys(localStorage).filter(k => k.startsWith('bolidex-test:')).forEach(k => localStorage.removeItem(k)); } catch (e) {} location.href = './?admin'; return; } // retour au menu admin (Isaac, Claude IA)
       if (t !== 'leg' && t !== 'secret' && t !== 'paquets' && stock.n < 1) stock.n = 1;
       saveStock(); aller('paquets');
@@ -1089,6 +1092,46 @@ if (!ADMIN) {
     addEventListener('keydown', e => { if (e.key === 'Escape' && !$('rep-f').hidden) fermerRep(); });
     $('avis-f').addEventListener('click', e => { if (e.target === e.currentTarget) fermerAvis(); });
     addEventListener('keydown', e => { if (e.key === 'Escape' && !$('avis-f').hidden) fermerAvis(); });
+  }
+
+  // ----- Nouvelles cartes publiées (Isaac, Claude IA, 29/12/2026) -----
+  // Le jeu retient les cartes publiées qu'il a déjà montrées. Quand de nouvelles cartes sont publiées, une fenêtre
+  // s'ouvre toute seule dès que le joueur est sur le jeu (pas pendant la connexion, l'écran d'ouverture, l'ouverture
+  // d'un paquet ou une autre fenêtre) : combien de nouvelles cartes, par pays puis par marque. Les cartes secrètes
+  // ne sont jamais comptées (elles restent cachées). Au tout premier lancement, rien n'est annoncé.
+  {
+    const publiees = () => CARS.filter(c => c.validee && c.rar !== 'secret');
+    const deja = lire('bolidex-publiees-vues', null);
+    let nouvelles = [];
+    if (deja === null) ecrire('bolidex-publiees-vues', publiees().map(c => c.id));
+    else { const vu = new Set(deja); nouvelles = publiees().filter(c => !vu.has(c.id)); }
+    const remplir = l => {
+      const pays = {};
+      l.forEach(c => { const p = c.pays || 'Autres'; (pays[p] = pays[p] || {})[c.marque] = (pays[p][c.marque] || 0) + 1; });
+      const nb = n => n + (n > 1 ? ' nouvelles cartes' : ' nouvelle carte');
+      $('nouv-titre').textContent = l.length > 1 ? l.length + ' nouvelles cartes publiées !' : '1 nouvelle carte publiée !';
+      $('nouv-l').innerHTML = Object.entries(pays).sort((x, y) => x[0].localeCompare(y[0], 'fr')).map(([p, m]) => {
+        const total = Object.values(m).reduce((a, b) => a + b, 0);
+        return `<article class="rep nouv"><p class="nouv-p"><b>${esc(p)}</b> · ${nb(total)}</p><p class="nouv-m">${Object.entries(m).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], 'fr')).map(([q, n]) => `${esc(q)} <span>${n}</span>`).join(' · ')}</p></article>`;
+      }).join('');
+    };
+    const ouvrir = l => { remplir(l); $('nouv-f').hidden = false; $('nouv-ok').focus(); ecrire('bolidex-publiees-vues', publiees().map(c => c.id)); };
+    let essais = 0;
+    annoncerNouvelles = (test = false) => {
+      // Mode test : on fait comme si 6 cartes publiées venaient d'arriver (rien n'est changé).
+      const l = test ? publiees().sort(() => Math.random() - .5).slice(0, 6) : nouvelles;
+      if (!l.length || !$('nouv-f').hidden) return;
+      const occupe = !test && (($('connexion') && !$('connexion').hidden) || document.getElementById('demarrage') || !$('ouv')?.hidden
+        || !$('modale')?.hidden || ($('avis-f') && !$('avis-f').hidden) || ($('rep-f') && !$('rep-f').hidden));
+      if (occupe) { if (++essais < 40) setTimeout(annoncerNouvelles, 3000); return; }
+      essais = 0; if (!test) nouvelles = []; ouvrir(l);
+    };
+    const fermerNouv = () => { $('nouv-f').hidden = true; };
+    // Bouton OK ; on peut aussi fermer en touchant à côté de la fenêtre, ou avec Échap (Isaac).
+    $('nouv-ok').addEventListener('click', fermerNouv);
+    $('nouv-f').addEventListener('click', e => { if (e.target === e.currentTarget) fermerNouv(); });
+    addEventListener('keydown', e => { if (e.key === 'Escape' && !$('nouv-f').hidden) fermerNouv(); });
+    setTimeout(annoncerNouvelles, 1500);
   }
 
   // ----- Paramètres : actions graves verrouillées (interrupteur Verrou On/Off) + confirmation -----
