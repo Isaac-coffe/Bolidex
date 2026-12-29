@@ -1491,7 +1491,7 @@ def supercars_v5():
     img = fondre(img, c_.filter(ImageFilter.GaussianBlur(0.8)), (240, 140, 64), 0.20)
     # Petit chronomètre, discret, au milieu à droite (dans le vide entre la photo et le compteur Vmax) : la performance.
     ch_, dh = calque()
-    cx, cy, r = WS * 0.83, HS * 0.505, WS * 0.065
+    cx, cy, r = WS * 0.82, HS * 0.535, WS * 0.085
     dh.ellipse([cx - r, cy - r, cx + r, cy + r], outline=255, width=4)
     dh.ellipse([cx - r * 0.88, cy - r * 0.88, cx + r * 0.88, cy + r * 0.88], outline=170, width=2)
     for k in range(60):
