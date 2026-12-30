@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       pays:
-        description: "Pays (france, italie, allemagne…) ou QID Wikidata"
+        description: "Pays (france, italie, allemagne…) ou QID Wikidata ; plusieurs séparés par des virgules"
         required: false
         type: string
         default: "france"
@@ -20,13 +20,26 @@ permissions:
   contents: write
 
 jobs:
+  listes:
+    # Plusieurs pays séparés par des virgules : une copie par pays (Claude, IA, 30/12/2026).
+    runs-on: ubuntu-latest
+    outputs:
+      pays: ${{ steps.l.outputs.pays }}
+    steps:
+      - id: l
+        env:
+          PAYS: ${{ inputs.pays }}
+        run: |
+          echo "pays=$(python3 -c 'import json,sys; l=[p.strip().lower() for p in sys.argv[1].split(",") if p.strip()]; print(json.dumps(l or ["france","italie","porsche"]))' "$PAYS")" >> "$GITHUB_OUTPUT"
   inventaire:
+    needs: listes
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
+      # 4 pays à la fois, pour ménager le service de requêtes de Wikidata.
+      max-parallel: 4
       matrix:
-        # Lancement à la main : le pays demandé ; envoi sur la branche : toutes les séries déjà faites.
-        pays: ${{ fromJSON(inputs.pays && format('["{0}"]', inputs.pays) || '["france","italie","porsche"]') }}
+        pays: ${{ fromJSON(needs.listes.outputs.pays) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

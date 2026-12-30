@@ -31,7 +31,15 @@ RACINE = Path(__file__).resolve().parent.parent
 SPARQL = "https://query.wikidata.org/sparql"
 AGENT = "BolidexInventaire/1.0 (https://github.com/Isaac-coffe/Bolidex; personal collection app) python-requests"
 PAYS = {"france": "Q142", "italie": "Q38", "allemagne": "Q183", "royaume-uni": "Q145", "etats-unis": "Q30",
-        "japon": "Q17", "espagne": "Q29", "suede": "Q34"}
+        "japon": "Q17", "espagne": "Q29", "suede": "Q34",
+        # Lot Europe (Isaac, Claude IA, 30/12/2026), avec les États disparus dont Wikidata garde les voitures.
+        "pays-bas": "Q55", "belgique": "Q31", "autriche": "Q40", "suisse": "Q39", "tchequie": "Q213",
+        "slovaquie": "Q214", "pologne": "Q36", "hongrie": "Q28", "roumanie": "Q218", "russie": "Q159",
+        "ukraine": "Q212", "bielorussie": "Q184", "serbie": "Q403", "croatie": "Q224", "slovenie": "Q215",
+        "bulgarie": "Q219", "grece": "Q41", "portugal": "Q45", "danemark": "Q35", "norvege": "Q20",
+        "finlande": "Q33", "irlande": "Q27", "monaco": "Q235", "liechtenstein": "Q347", "lettonie": "Q211",
+        "lituanie": "Q37", "estonie": "Q191", "turquie": "Q43",
+        "urss": "Q15180", "rda": "Q16957", "tchecoslovaquie": "Q33946", "yougoslavie": "Q83286"}
 # Une seule marque au lieu d'un pays (série Porsche) : son QID de constructeur.
 MARQUES = {"porsche": "Q40993"}
 # Natures « voiture » : automobile, modèle d'automobile, voiture de course, concept-car.
