@@ -418,5 +418,97 @@
    "automatique": false,
    "decision": "vide"
   }
+ },
+ "la-d20": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    217,
+    240
+   ],
+   "url": "https://stellantisheritage.com/en-uk/heritage/stories/lancia-d24-spider-sport",
+   "url2": "https://en.wikipedia.org/wiki/Lancia_V6_engine",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    217,
+    240
+   ]
+  },
+  "moteur": {
+   "verdict": "corrigé",
+   "ancienne_valeur": "V6",
+   "nouvelle_valeur": "V6 2,7 à 3,0 L",
+   "url": "https://stellantisheritage.com/en-uk/heritage/stories/lancia-d24-spider-sport",
+   "url2": "",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "V6 2,7 à 3,0 L"
+  }
+ },
+ "la-d24": {
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    260,
+    265
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lancia_D24",
+   "url2": "https://www.supercars.net/blog/1953%E2%86%921954-lancia-d24-sport/",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    260,
+    265
+   ]
+  }
+ },
+ "la-medusa": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    120
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lancia_Medusa",
+   "url2": "https://it.wikipedia.org/wiki/Lancia_Medusa",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    120
+   ]
+  },
+  "couple": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    170
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lancia_Medusa",
+   "url2": "https://it.wikipedia.org/wiki/Lancia_Medusa",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    170
+   ]
+  }
+ },
+ "la-jolly": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    36.5
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lancia_Jolly",
+   "url2": "https://fr.wikipedia.org/wiki/Lancia_Jolly",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    36.5
+   ]
+  }
  }
 }

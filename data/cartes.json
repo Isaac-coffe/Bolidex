@@ -61981,7 +61981,9 @@
     "liste": "lamborghini",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      455
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -62006,14 +62008,16 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, it, es, ja, pl, fa, no",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Lamborghini_Genesis/monthly/20251201/20261130",
       "moteur": "https://en.wikipedia.org/wiki/Bertone_Genesis",
-      "boite": "https://en.wikipedia.org/wiki/Lamborghini_Genesis",
+      "boite": "https://en.wikipedia.org/wiki/Bertone_Genesis",
       "image": "https://commons.wikimedia.org/wiki/File:Bertone194_(41916518702).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Bertone194_(41916518702).jpg",
-      "histo": "https://en.wikipedia.org/wiki/Lamborghini_Genesis",
-      "info": "https://en.wikipedia.org/wiki/Lamborghini_Genesis",
+      "histo": "https://en.wikipedia.org/wiki/Bertone_Genesis",
+      "info": "https://en.wikipedia.org/wiki/Bertone_Genesis",
       "fin": "https://it.wikipedia.org/wiki/Bertone_Genesis",
-      "debut": "https://en.wikipedia.org/wiki/Lamborghini_Genesis",
-      "trans": "https://en.wikipedia.org/wiki/Bertone_Genesis"
+      "debut": "https://en.wikipedia.org/wiki/Bertone_Genesis",
+      "trans": "https://en.wikipedia.org/wiki/Bertone_Genesis",
+      "puissance": "https://en.wikipedia.org/wiki/Bertone_Genesis",
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Bertone_Genesis"
     },
     "scoreRarete": {
       "langues": 9,
@@ -62034,7 +62038,7 @@
     "photo_preparee": "Bertone194 (41916518702).jpg",
     "note_photo": 76,
     "rar_algo": "ultra",
-    "doute": "Recoupement du 30/12/2026 (Claude, IA) : production : 1 → case vide (1 exemplaire selon Wikipédia italienne seule : case vidée)."
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : production : 1 → case vide (1 exemplaire selon Wikipédia italienne seule : case vidée). Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [455] (deux sources)."
   },
   {
     "id": "lb-diablo",
@@ -65418,14 +65422,18 @@
     "liste": "maserati",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      410
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      350
+    ],
     "acc": [],
     "poids": [
       758
     ],
-    "prod": null,
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V8 4,2 L",
@@ -65435,7 +65443,7 @@
     "wiki_fr": "",
     "wiki_en": "Maserati 420M/58",
     "wikidata": "Q85784140",
-    "histo": "L'Eldorado est une monoplace unique construite par Maserati en 1958 pour les 500 miles de Monza. Son nom de code, 420/M/58, signifie 4,2 litres, monoplace et 1958.",
+    "histo": "L'Eldorado est une monoplace unique, construite en 1958 pour la Course des Deux Mondes de Monza, où les Européens défient les Américains d'Indianapolis. Son V8 de 4,2 litres n'a que deux rapports, le premier servant juste à quitter les stands. Stirling Moss est l'Européen le plus rapide, mais sa direction casse vers 250 km/h ; il s'en sort indemne. Repeinte en rouge, elle échoue à se qualifier à Indianapolis en 1959.",
     "info": "Peinte aux couleurs des glaces Eldorado, elle ouvre la voie aux sponsors venus d'ailleurs que de l'automobile.",
     "image": "images/voitures/maserati/ms-eldorado.webp",
     "sources": {
@@ -65447,13 +65455,16 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q85784140",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Maserati_420M%2F58/monthly/20251201/20261130",
-      "histo": "https://en.wikipedia.org/wiki/Maserati_420M%2F58",
       "info": "https://en.wikipedia.org/wiki/Maserati_420M%2F58",
       "poids.recoupement": "https://www.maserati.com/nz/en/news/finding-eldorado",
       "debut": "https://en.wikipedia.org/wiki/Maserati_420M%2F58",
       "moteur": "https://en.wikipedia.org/wiki/Maserati_420M/58",
       "position": "https://en.wikipedia.org/wiki/Maserati_420M/58",
-      "boite": "https://en.wikipedia.org/wiki/Maserati_420M/58"
+      "boite": "https://en.wikipedia.org/wiki/Maserati_420M/58",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/post-war-racing-cars/410m-58-eldorado",
+      "vmax": "https://www.maserati.com/id/en/brand/maserati-classic-cars/post-war-racing-cars/410m-58-eldorado",
+      "prod": "https://www.maserati.com/id/en/brand/maserati-classic-cars/post-war-racing-cars/410m-58-eldorado",
+      "histo": "https://www.maserati.com/id/en/brand/maserati-classic-cars/post-war-racing-cars/410m-58-eldorado"
     },
     "credit_image": {
       "auteur": "Thesupermat",
@@ -65474,7 +65485,7 @@
       "detail": "production estimée (type), article propre"
     },
     "rar_algo": "rare",
-    "doute": ""
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [410] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [350] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : production : case vide → 1 (constructeur)."
   },
   {
     "id": "ms-birdcage",
@@ -66869,7 +66880,10 @@
     "liste": "maserati",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      180,
+      220
+    ],
     "couple": [
       253,
       370
@@ -66883,7 +66897,7 @@
       1086,
       1410
     ],
-    "prod": null,
+    "prod": 11919,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V6 2,0 à 2,8 L biturbo",
@@ -66915,7 +66929,9 @@
       "couple": "https://auto.ru/catalog/cars/maserati/biturbo/specifications/harakteristiki-dvigatelya/",
       "couple.recoupement": "https://www.italpassion.fr/it/auto/maserati-biturbo/",
       "debut": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
-      "moteur": "https://nl.wikipedia.org/wiki/Maserati_Biturbo"
+      "moteur": "https://nl.wikipedia.org/wiki/Maserati_Biturbo",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/biturbo",
+      "prod": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/biturbo"
     },
     "scoreRarete": {
       "langues": 16,
@@ -66935,7 +66951,7 @@
     "empreinte_photo": "9df359f878330b86",
     "photo_preparee": "1989 Maserati 222 in silver, right front.jpg",
     "note_photo": 88,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1086, 1410] : deuxième source non trouvée (italpassion donne 1 200 à 1 350 kg). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [253, 370] (253 Nm (2.0 de 180 ch) à 370 Nm (2.8) : auto.ru donne cette plage pour 180 à 279 ch ; Italpassion concorde (255 et 370 Nm)). Recoupement du 30/12/2026 (Claude, IA) : puissance : [180, 279] → case vide (aucune deuxième source trouvée, case vidée). Confirmé seulement par Wikipédia (en, it) : vitesse maximale.",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1086, 1410] : deuxième source non trouvée (italpassion donne 1 200 à 1 350 kg). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [253, 370] (253 Nm (2.0 de 180 ch) à 370 Nm (2.8) : auto.ru donne cette plage pour 180 à 279 ch ; Italpassion concorde (255 et 370 Nm)). Recoupement du 30/12/2026 (Claude, IA) : puissance : [180, 279] → case vide (aucune deuxième source trouvée, case vidée). Confirmé seulement par Wikipédia (en, it) : vitesse maximale. Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [180, 220] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : production : case vide → 11919 (constructeur).",
     "rar_algo": "rare"
   },
   {
@@ -68268,8 +68284,12 @@
     "liste": "maserati",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      460
+    ],
+    "couple": [
+      520
+    ],
     "vmax": [],
     "acc": [],
     "poids": [],
@@ -68302,7 +68322,11 @@
       "trans": "https://en.wikipedia.org/wiki/Maserati_Alfieri",
       "boite": "https://en.wikipedia.org/wiki/Maserati_Alfieri",
       "prod.recoupement": "https://www.maserati.com/my/en/brand/maserati-classic-cars/prototypes/alfieri-concept-car",
-      "debut": "https://de.wikipedia.org/wiki/Maserati_Alfieri"
+      "debut": "https://de.wikipedia.org/wiki/Maserati_Alfieri",
+      "puissance": "https://en.wikipedia.org/wiki/Maserati_Alfieri",
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Maserati_Alfieri_Concept",
+      "couple": "https://en.wikipedia.org/wiki/Maserati_Alfieri",
+      "couple.recoupement": "https://it.wikipedia.org/wiki/Maserati_Alfieri_Concept"
     },
     "scoreRarete": {
       "langues": 1,
@@ -68322,7 +68346,7 @@
     "empreinte_photo": "a4e46ea63199c3c7",
     "photo_preparee": "Maserati Alfieri - 2015 NAIAS (16087661039).jpg",
     "note_photo": 82,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [] retiré : 2,0 s pour un concept de 2014 n'est confirmé nulle part : retiré ; vmax [300] : deuxième source non trouvée (vitesse non retrouvée ailleurs). Recoupement du 25/12/2026 (Claude, IA) : acc [2.0] retiré (2,0 s : aucune deuxième source trouvée : case vidée) ; vmax [300] retiré (300 km/h : aucune deuxième source trouvée : case vidée).",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [] retiré : 2,0 s pour un concept de 2014 n'est confirmé nulle part : retiré ; vmax [300] : deuxième source non trouvée (vitesse non retrouvée ailleurs). Recoupement du 25/12/2026 (Claude, IA) : acc [2.0] retiré (2,0 s : aucune deuxième source trouvée : case vidée) ; vmax [300] retiré (300 km/h : aucune deuxième source trouvée : case vidée). Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [460] (deux sources). Recoupement du 30/12/2026 (Claude, IA) : couple : case vide → [520] (deux sources).",
     "rar_algo": "rare"
   },
   {
@@ -81521,7 +81545,10 @@
       245
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      260,
+      265
+    ],
     "acc": [],
     "poids": [],
     "prod": null,
@@ -81551,7 +81578,9 @@
       "puissance": "https://www.stellantisheritage.com/it-it/heritage/storie/lancia-d24-spider-sport",
       "debut": "https://en.wikipedia.org/wiki/Lancia_D24",
       "moteur": "https://en.wikipedia.org/wiki/Lancia_D24",
-      "boite": "https://en.wikipedia.org/wiki/Lancia_D24"
+      "boite": "https://en.wikipedia.org/wiki/Lancia_D24",
+      "vmax": "https://en.wikipedia.org/wiki/Lancia_D24",
+      "vmax.recoupement": "https://www.supercars.net/blog/1953%E2%86%921954-lancia-d24-sport/"
     },
     "scoreRarete": {
       "langues": 5,
@@ -81571,7 +81600,7 @@
     "empreinte_photo": "e8e9d97c729e8cf9",
     "photo_preparee": "1953 Lancia D24 Spider Pinin Farina Museo Nazionale dell'Automobile di Torino 02.jpg",
     "note_photo": 100,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [750] : deuxième source non trouvée (non retrouvé ailleurs) ; prod 9 : deuxième source non trouvée (non retrouvé ailleurs). Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [245] (245 ch selon Stellantis Heritage (source officielle, retenue : règle d'Isaac du 25/12)). Recoupement du 25/12/2026 (Claude, IA) : poids [750] retiré (750 kg : aucune deuxième source trouvée : case vidée) ; prod 9 retiré (9 exemplaires : aucune deuxième source trouvée : case vidée).",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [750] : deuxième source non trouvée (non retrouvé ailleurs) ; prod 9 : deuxième source non trouvée (non retrouvé ailleurs). Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [245] (245 ch selon Stellantis Heritage (source officielle, retenue : règle d'Isaac du 25/12)). Recoupement du 25/12/2026 (Claude, IA) : poids [750] retiré (750 kg : aucune deuxième source trouvée : case vidée) ; prod 9 retiré (9 exemplaires : aucune deuxième source trouvée : case vidée). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [260, 265] (deux sources).",
     "rar_algo": "leg"
   },
   {
@@ -171394,7 +171423,7 @@
     "wiki_en": "Lancia Medusa",
     "liste": "lancia",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikipedia en, wikipedia es).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikipedia en, wikipedia es). Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [120] (deux sources). Recoupement du 30/12/2026 (Claude, IA) : couple : case vide → [170] (deux sources).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q5937078",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q5937078",
@@ -171412,7 +171441,11 @@
       "carro.recoupement": "https://en.wikipedia.org/wiki/Lancia_Medusa",
       "histo": "https://en.wikipedia.org/wiki/Lancia_Medusa",
       "info": "https://en.wikipedia.org/wiki/Lancia_Medusa",
-      "debut": "https://it.wikipedia.org/wiki/Lancia_Medusa"
+      "debut": "https://it.wikipedia.org/wiki/Lancia_Medusa",
+      "puissance": "https://en.wikipedia.org/wiki/Lancia_Medusa",
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Lancia_Medusa",
+      "couple": "https://en.wikipedia.org/wiki/Lancia_Medusa",
+      "couple.recoupement": "https://it.wikipedia.org/wiki/Lancia_Medusa"
     },
     "scoreRarete": {
       "langues": 8,
@@ -171439,8 +171472,12 @@
     "rar_algo": "ultra",
     "histo": "La Medusa est un concept-car dessiné par Giorgetto Giugiaro et présenté au Salon de Turin 1980. Elle reprend le châssis et le moteur central de 120 ch de la Lancia Montecarlo. Giugiaro la veut la plus aérodynamique possible : elle atteint un Cx de 0,263.",
     "info": "Sa maquette en argile faisait encore mieux, 0,255 ; les rétroviseurs et le radiateur ont fait perdre ce record.",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      120
+    ],
+    "couple": [
+      170
+    ],
     "vmax": [],
     "acc": [],
     "poids": []
@@ -171703,7 +171740,7 @@
     "wiki_en": "Lancia Jolly",
     "liste": "lancia",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1500] retiré (1 500 kg : Classic Driver donne 1,5 t pour le Superjolly (autre modèle) ; rien trouvé pour le Jolly : case vidée). Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Utilitaire (wikidata, wikipedia fr). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, fr) : production.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1500] retiré (1 500 kg : Classic Driver donne 1,5 t pour le Superjolly (autre modèle) ; rien trouvé pour le Jolly : case vidée). Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Utilitaire (wikidata, wikipedia fr). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, fr) : production. Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [36.5] (deux sources).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q372661",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q372661",
@@ -171725,7 +171762,9 @@
       "trans": "https://it.wikipedia.org/wiki/Lancia_Appia_commerciali",
       "trans.recoupement": "https://fr.wikipedia.org/wiki/Lancia_Jolly",
       "boite": "https://it.wikipedia.org/wiki/Lancia_Appia_commerciali",
-      "boite.recoupement": "https://fr.wikipedia.org/wiki/Lancia_Jolly"
+      "boite.recoupement": "https://fr.wikipedia.org/wiki/Lancia_Jolly",
+      "puissance": "https://en.wikipedia.org/wiki/Lancia_Jolly",
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Lancia_Jolly"
     },
     "scoreRarete": {
       "langues": 5,
@@ -171753,7 +171792,9 @@
     "rar": "peu",
     "rar_algo": "com",
     "histo": "Le Jolly est un véhicule utilitaire produit par Lancia de 1959 à 1963. Il remplace les utilitaires dérivés de l'Appia : la croissance économique demande alors de vrais véhicules de transport, conçus pour ce métier. Il reprend le moteur quatre-cylindres de la Lancia Appia.",
-    "puissance": [],
+    "puissance": [
+      36.5
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -171846,7 +171887,7 @@
     "wiki_en": "",
     "liste": "lancia",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [190, 243] retiré (190 à 243 ch : seul Wikipédia italien (source de la carte) le donne ; Motor1 Italie dit « plus de 185 CV » : case vidée) ; vmax [75, 230] retiré (75 à 230 km/h : aucune deuxième source trouvée : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [190, 243] retiré (190 à 243 ch : seul Wikipédia italien (source de la carte) le donne ; Motor1 Italie dit « plus de 185 CV » : case vidée) ; vmax [75, 230] retiré (75 à 230 km/h : aucune deuxième source trouvée : case vidée). Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [217, 240] (deux sources).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q646909",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q646909",
@@ -171854,7 +171895,10 @@
       "histo": "https://it.wikipedia.org/wiki/Lancia_D20",
       "info": "https://it.wikipedia.org/wiki/Lancia_D20",
       "debut": "https://it.wikipedia.org/wiki/Lancia_D20",
-      "moteur": "https://it.wikipedia.org/wiki/Lancia_D20"
+      "puissance": "https://stellantisheritage.com/en-uk/heritage/stories/lancia-d24-spider-sport",
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Lancia_V6_engine",
+      "puissance.recoupement2": "https://de.wikipedia.org/wiki/Lancia_D20",
+      "moteur": "https://stellantisheritage.com/en-uk/heritage/stories/lancia-d24-spider-sport"
     },
     "scoreRarete": {
       "langues": 3,
@@ -171870,7 +171914,10 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Lancia_Logo_2023.svg"
     },
-    "puissance": [],
+    "puissance": [
+      217,
+      240
+    ],
     "vmax": [],
     "rar": "com",
     "rar_algo": "com",
@@ -171879,7 +171926,7 @@
     "couple": [],
     "acc": [],
     "poids": [],
-    "moteur": "V6"
+    "moteur": "V6 2,7 à 3,0 L"
   },
   {
     "id": "la-loraymo",
@@ -172059,7 +172106,7 @@
     "wiki_en": "Maserati Karif",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Confirmé seulement par Wikipédia (en, it) : vitesse maximale, poids. Confirmé seulement par Wikipédia (de, en, fr, it) : production.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Confirmé seulement par Wikipédia (en, it) : vitesse maximale, poids. Confirmé seulement par Wikipédia (de, en, fr, it) : production. Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [255] (constructeur).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q613488",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q613488",
@@ -172083,7 +172130,8 @@
       "prod.recoupement": "https://it.wikipedia.org/wiki/Maserati_Karif",
       "prod.recoupement2": "https://fr.wikipedia.org/wiki/Maserati_Karif",
       "prod.recoupement3": "https://de.wikipedia.org/wiki/Maserati_Karif",
-      "moteur.recoupement": "https://de.wikipedia.org/wiki/Maserati_Karif"
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Maserati_Karif",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/karif"
     },
     "scoreRarete": {
       "langues": 11,
@@ -172121,7 +172169,9 @@
     "rar_algo": "rare",
     "histo": "La Karif est un coupé court à deux places présenté en 1988 et construit jusqu'en 1990. Il reprend le châssis du cabriolet Zagato et surtout le V6 biturbo de 2,8 litres. Sa diffusion reste confidentielle : environ 221 exemplaires.",
     "info": "Maserati la voulait luxueuse mais agile, pour que son conducteur se sente « de nouveau pilote, ou pour la première fois ».",
-    "puissance": [],
+    "puissance": [
+      255
+    ],
     "couple": [],
     "acc": []
   },
@@ -172219,7 +172269,7 @@
     "wiki_en": "Maserati 4CLT",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [260] (deux sources). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [270] (deux sources).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1766761",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1766761",
@@ -172232,7 +172282,12 @@
       "debut": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%BB%E3%83%A9%E3%83%86%E3%82%A3%E3%83%BB4CLT",
       "moteur": "https://es.wikipedia.org/wiki/Maserati_4CL_y_4CLT",
       "boite": "https://es.wikipedia.org/wiki/Maserati_4CL_y_4CLT",
-      "position": "https://es.wikipedia.org/wiki/Maserati_4CL_y_4CLT"
+      "position": "https://es.wikipedia.org/wiki/Maserati_4CL_y_4CLT",
+      "puissance": "https://www.conceptcarz.com/s13505/maserati-4clt/48.aspx",
+      "puissance.recoupement": "https://supercars.net/blog/?p=197477",
+      "vmax": "https://www.conceptcarz.com/s13505/maserati-4clt/48.aspx",
+      "vmax.recoupement": "https://www.ultimatecarpage.com//spec/761/Maserati-4CLT.html",
+      "trans": "https://www.conceptcarz.com/s13505/maserati-4clt/48.aspx"
     },
     "scoreRarete": {
       "langues": 7,
@@ -172263,14 +172318,19 @@
     "rar_algo": "rare",
     "histo": "La 4CLT est une monoplace de Grand Prix dérivée de la 4CL de 1939, rivale de l'Alfa Romeo 158. Avec un compresseur à deux étages et un châssis tubulaire, elle arrive en 1948, puis évolue jusqu'à la 4CLT/50 pour la première saison du championnat du monde de Formule 1, en 1950. C'est la monoplace préférée des pilotes privés de l'époque.",
     "info": "Sa première version a été surnommée « Sanremo », du nom de sa toute première course, le Grand Prix de San Remo 1948.",
-    "puissance": [],
+    "puissance": [
+      260
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      270
+    ],
     "acc": [],
     "poids": [],
     "moteur": "4 cylindres en ligne 1,5 L compresseur",
     "boite": "Manuelle 4 rapports",
-    "position": "Avant"
+    "position": "Avant",
+    "trans": "Propulsion"
   },
   {
     "id": "ms-6cm",
@@ -172707,7 +172767,7 @@
     "wiki_en": "Maserati Racing",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [5.9] retiré (5,9 s : aucune deuxième source trouvée (Maserati donne seulement le 1 000 m départ arrêté en 25,9 s) : case vidée) ; couple [38] retiré (38 : unité douteuse (sans doute 38 mkg, soit environ 373 Nm) et aucune deuxième source trouvée : case vidée) ; poids : [1240] → [1323] (1 240 kg contredit : Maserati (officiel) donne 1 323 kg à sec : valeur corrigée). Confirmé seulement par Wikipédia (de, en, fr, it) : production.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [5.9] retiré (5,9 s : aucune deuxième source trouvée (Maserati donne seulement le 1 000 m départ arrêté en 25,9 s) : case vidée) ; couple [38] retiré (38 : unité douteuse (sans doute 38 mkg, soit environ 373 Nm) et aucune deuxième source trouvée : case vidée) ; poids : [1240] → [1323] (1 240 kg contredit : Maserati (officiel) donne 1 323 kg à sec : valeur corrigée). Confirmé seulement par Wikipédia (de, en, fr, it) : production. Recoupement du 30/12/2026 (Claude, IA) : puissance : [285] → [283] (constructeur).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2123025",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2123025",
@@ -172719,20 +172779,19 @@
       "poids": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/biturbo-and-derivates/racing",
       "position": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
       "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
-      "puissance": "https://fr.wikipedia.org/wiki/Maserati_Racing",
       "vmax": "https://fr.wikipedia.org/wiki/Maserati_Racing",
       "prod": "https://fr.wikipedia.org/wiki/Maserati_Racing",
       "moteur": "https://fr.wikipedia.org/wiki/Maserati_Racing",
-      "puissance.recoupement": "https://zeperfs.com/duel2215-1068.htm",
-      "puissance.recoupement2": "https://www.ultimatespecs.com/car-specs/Maserati/15558/Maserati-Racing-.html",
       "vmax.recoupement": "https://zeperfs.com/duel2215-1068.htm",
-      "histo": "https://fr.wikipedia.org/wiki/Maserati_Racing",
       "info": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
       "debut": "https://it.wikipedia.org/wiki/Maserati_Racing",
       "prod.recoupement": "https://it.wikipedia.org/wiki/Maserati_Racing",
       "prod.recoupement2": "https://en.wikipedia.org/wiki/Maserati_Racing",
       "prod.recoupement3": "https://de.wikipedia.org/wiki/Maserati_Racing",
-      "moteur.recoupement": "https://de.wikipedia.org/wiki/Maserati_Racing"
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Maserati_Racing",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/racing",
+      "histo": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/racing",
+      "histo.recoupement": "https://fr.wikipedia.org/wiki/Maserati_Racing"
     },
     "scoreRarete": {
       "langues": 5,
@@ -172759,7 +172818,7 @@
     "position": "Avant",
     "trans": "Propulsion",
     "puissance": [
-      285
+      283
     ],
     "couple": [],
     "vmax": [
@@ -172771,7 +172830,7 @@
     "moteur": "V6 2,0 L biturbo",
     "rar": "rare",
     "rar_algo": "rare",
-    "histo": "La Racing est la dernière évolution des Maserati Biturbo, produite à 230 exemplaires de 1990 à 1992, surtout pour l'Italie. Contrairement aux Maserati qui portent un nom de vent, comme la Ghibli ou le Khamsin, elle s'appelle simplement « Racing ». Elle fait la transition entre deux générations de Maserati.",
+    "histo": "Dernière évolution des Biturbo, la Racing est présentée en décembre 1990 et produite à 230 exemplaires jusqu'en 1992. Son nez s'inspire de la Shamal, et son V6 de 2 litres reçoit un nouveau vilebrequin, des bielles allégées et des turbos modifiés : 283 ch. Contrairement aux Maserati qui portent un nom de vent, comme la Ghibli ou le Khamsin, elle s'appelle simplement « Racing ».",
     "info": "Elle descend de la Biturbo, l'une des premières voitures de série à moteur à deux turbos."
   },
   {
@@ -173122,7 +173181,7 @@
     "modele": "420",
     "pays": "Italie",
     "debut": 1985,
-    "fin": 1987,
+    "fin": 1988,
     "cat": "Grand tourisme",
     "carro": "Berline",
     "course": "",
@@ -173134,7 +173193,7 @@
     "wiki_en": "Maserati 420",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Claude (IA), 25/12/2026 : chiffres du robot tirés de l'article de toute la famille Biturbo : fourchettes trop larges pour la seule 420. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Recoupement du 30/12/2026 (Claude, IA) : puissance : [180, 279] → case vide (chiffres de toute la famille Biturbo, pas de la 420 : case vidée). Recoupement du 30/12/2026 (Claude, IA) : vmax : [215, 255] → case vide (chiffres de toute la famille Biturbo, pas de la 420 : case vidée). Recoupement du 30/12/2026 (Claude, IA) : poids : [1086, 1410] → case vide (chiffres de toute la famille Biturbo, pas de la 420 : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Claude (IA), 25/12/2026 : chiffres du robot tirés de l'article de toute la famille Biturbo : fourchettes trop larges pour la seule 420. Recoupement du 30/12/2026 (Claude, IA) : puissance : [180, 279] → case vide (chiffres de toute la famille Biturbo, pas de la 420 : case vidée). Recoupement du 30/12/2026 (Claude, IA) : vmax : [215, 255] → case vide (chiffres de toute la famille Biturbo, pas de la 420 : case vidée). Recoupement du 30/12/2026 (Claude, IA) : poids : [1086, 1410] → case vide (chiffres de toute la famille Biturbo, pas de la 420 : case vidée). Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [180, 220] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [215, 228] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : poids : case vide → [1180] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : production : case vide → 3588 (constructeur).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3850745",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3850745",
@@ -173142,12 +173201,18 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Maserati_420/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2017_-_Maserati_Tipo_420_M58_Eldorado_-_002.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2017_-_Maserati_Tipo_420_M58_Eldorado_-_002.jpg",
-      "fin": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+      "fin": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
       "position": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
       "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
-      "histo": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
       "debut": "https://www.maserati.com/gb/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
-      "moteur": "https://it.wikipedia.org/wiki/Maserati_Biturbo"
+      "moteur": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+      "vmax": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+      "poids": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+      "prod": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+      "histo": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+      "histo.recoupement": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+      "info": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420"
     },
     "scoreRarete": {
       "langues": 5,
@@ -173168,17 +173233,27 @@
     "empreinte_photo": "d9d99c78e5cc8821",
     "photo_preparee": "Festival automobile international 2017 - Maserati Tipo 420 M58 Eldorado - 002.jpg",
     "note_photo": 91,
-    "poids": [],
-    "puissance": [],
-    "vmax": [],
+    "poids": [
+      1180
+    ],
+    "puissance": [
+      180,
+      220
+    ],
+    "vmax": [
+      215,
+      228
+    ],
     "position": "Avant",
     "trans": "Propulsion",
     "rar": "peu",
     "rar_algo": "peu",
-    "histo": "La 420 est la version berline quatre portes de la Maserati Biturbo, vendue seulement en Italie avec un V6 biturbo de 2 litres et 180 ch. Elle appartient à la famille Biturbo, produite de 1981 à 1994. Une 420 S de 205 ch arrive en 1986. 2 810 exemplaires de la 420 et 254 de la 420 S sont produits avant les nouveaux moteurs à injection.",
+    "histo": "La 420 est la version berline quatre portes de la Biturbo, lancée en 1985. Son V6 biturbo reste sous les 2 litres, car l'Italie taxe alors très lourdement les plus grosses cylindrées. La 420 S y ajoute deux échangeurs d'air, reconnaissables à deux prises sur le capot. L'injection arrive en 1986.",
     "couple": [],
     "acc": [],
-    "moteur": "V6 2,0 L biturbo"
+    "moteur": "V6 2,0 L biturbo",
+    "prod": 3588,
+    "info": "Deux petites prises d'air sur le capot trahissent la version S, plus musclée."
   },
   {
     "id": "ms-228",
@@ -173199,7 +173274,7 @@
     "wiki_en": "",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids : [1240, 1307] → [1240] (seul 1 240 kg est confirmé (Maserati officiel) ; 1 307 kg non confirmé). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, it) : production.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids : [1240, 1307] → [1240] (seul 1 240 kg est confirmé (Maserati officiel) ; 1 307 kg non confirmé). Confirmé seulement par Wikipédia (de, it) : production. Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [250] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [235] (constructeur).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1906980",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1906980",
@@ -173212,7 +173287,10 @@
       "prod.recoupement": "https://de.wikipedia.org/wiki/Maserati_228",
       "moteur": "https://it.wikipedia.org/wiki/Maserati_228",
       "trans": "https://it.wikipedia.org/wiki/Maserati_228",
-      "position": "https://en.wikipedia.org/wiki/Maserati_Biturbo"
+      "position": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/228",
+      "vmax": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/228",
+      "info": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/228"
     },
     "scoreRarete": {
       "langues": 3,
@@ -173235,13 +173313,18 @@
     "rar": "peu",
     "rar_algo": "peu",
     "histo": "La 228 est un grand coupé de la famille Biturbo, produit de 1986 à 1992. Son prototype est présenté le 14 décembre 1984 pour les 70 ans de Maserati. Coupé tricorps à cinq places, spacieux et luxueux, avec cuir et ronce de noyer, elle a surtout été conçue pour les États-Unis, où la Biturbo semblait trop petite.",
-    "puissance": [],
+    "puissance": [
+      250
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      235
+    ],
     "acc": [],
     "moteur": "V6 2,8 L biturbo",
     "trans": "Propulsion",
-    "position": "Avant"
+    "position": "Avant",
+    "info": "Maserati la destinait aux clients des grands coupés Mercedes et BMW."
   },
   {
     "id": "ms-250s",
@@ -173864,7 +173947,7 @@
     "modele": "430",
     "pays": "Italie",
     "debut": 1987,
-    "fin": "",
+    "fin": 1994,
     "cat": "Grand tourisme",
     "carro": "Berline",
     "course": "",
@@ -173876,16 +173959,21 @@
     "wiki_en": "",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [250] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [240] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : poids : case vide → [1180] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : production : case vide → 995 (constructeur).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q11340343",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q11340343",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, ja",
-      "histo": "https://de.wikipedia.org/wiki/Maserati_430",
       "debut": "https://de.wikipedia.org/wiki/Maserati_430",
       "moteur": "https://de.wikipedia.org/wiki/Maserati_430",
       "position": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
-      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo"
+      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+      "vmax": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+      "poids": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+      "prod": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+      "fin": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+      "histo": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430"
     },
     "scoreRarete": {
       "langues": 2,
@@ -173896,15 +173984,22 @@
     },
     "rar": "peu",
     "rar_algo": "peu",
-    "histo": "La 430 est la berline quatre portes de la famille Biturbo, proposée de 1987 à 1992 pour succéder à la Biturbo 425. Version quatre portes du coupé 222 E, elle est surtout destinée à l'exportation. En 1991 arrive une version plus puissante à quatre soupapes par cylindre, la 430 4v.",
-    "puissance": [],
+    "histo": "La 430 est la berline la plus huppée de la famille Biturbo. Lancée en 1987 à côté de la 425, qu'elle remplace en 1989, elle reçoit le V6 biturbo de 2,8 litres de la 228 et vise surtout l'exportation. Avec 250 ch, près de 240 km/h et un intérieur raffiné, elle joue dans la cour des grandes berlines sportives. En 1991 arrive la 430 4v, à quatre soupapes par cylindre.",
+    "puissance": [
+      250
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      240
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1180
+    ],
     "moteur": "V6 2,8 L biturbo",
     "position": "Avant",
-    "trans": "Propulsion"
+    "trans": "Propulsion",
+    "prod": 995
   },
   {
     "id": "ms-grancabrioii",
@@ -173992,7 +174087,7 @@
     "wiki_en": "",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [249] (deux sources).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q17582676",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q17582676",
@@ -174002,7 +174097,10 @@
       "histo": "https://de.wikipedia.org/wiki/Maserati_200SI",
       "info": "https://de.wikipedia.org/wiki/Maserati_200SI",
       "debut": "https://de.wikipedia.org/wiki/Maserati_200SI",
-      "moteur": "https://de.wikipedia.org/wiki/Maserati_200SI"
+      "moteur": "https://de.wikipedia.org/wiki/Maserati_200SI",
+      "vmax": "https://www.supercars.net/blog/1955%E2%86%921957-maserati-200si-barchetta/",
+      "vmax.recoupement": "https://www.topspeed.com/cars/maserati/1956-maserati-200-si/",
+      "boite": "https://www.supercars.net/blog/1955%E2%86%921957-maserati-200si-barchetta/"
     },
     "scoreRarete": {
       "langues": 1,
@@ -174034,10 +174132,13 @@
     "info": "Sa première victoire arrive aux États-Unis, avec Jim Kimberly, dans une course nationale de voitures de sport.",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      249
+    ],
     "acc": [],
     "poids": [],
-    "moteur": "4 cylindres en ligne 2,0 L"
+    "moteur": "4 cylindres en ligne 2,0 L",
+    "boite": "Manuelle 4 ou 5 rapports"
   },
   {
     "id": "ms-tipo154",
@@ -174100,7 +174201,7 @@
     "modele": "222",
     "pays": "Italie",
     "debut": 1988,
-    "fin": "",
+    "fin": 1990,
     "cat": "Grand tourisme",
     "carro": "Coupé",
     "course": "",
@@ -174112,7 +174213,7 @@
     "wiki_en": "",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [220] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [225] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : poids : case vide → [1172] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : production : case vide → 1156 (constructeur).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q39080130",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q39080130",
@@ -174120,11 +174221,16 @@
       "image": "https://commons.wikimedia.org/wiki/File:Maserati_222_SE,_1990_(1).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Maserati_222_SE,_1990_(1).jpg",
       "histo": "https://de.wikipedia.org/wiki/Maserati_222",
-      "info": "https://de.wikipedia.org/wiki/Maserati_222",
       "debut": "https://de.wikipedia.org/wiki/Maserati_222",
       "moteur": "https://de.wikipedia.org/wiki/Maserati_222",
       "position": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
-      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo"
+      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+      "vmax": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+      "poids": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+      "prod": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+      "fin": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+      "info": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v"
     },
     "scoreRarete": {
       "langues": 1,
@@ -174147,15 +174253,22 @@
     "rar": "peu",
     "rar_algo": "peu",
     "histo": "La 222 est un coupé de la famille Biturbo produit de 1988 à 1990, pour le seul marché italien, avec un six-cylindres de 2 litres à injection et deux turbos. Avec la Biturbo, Alejandro De Tomaso voulait faire de Maserati un constructeur de série, avec des voitures bien moins chères et une production très automatisée.",
-    "info": "Lancée trop vite, la Biturbo a d'abord souffert de nombreux défauts parfois graves, qui ont terni sa réputation.",
-    "puissance": [],
+    "info": "Son nom se lit comme un code : deux portes, 2 litres, deuxième étape de la Biturbo.",
+    "puissance": [
+      220
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      225
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1172
+    ],
     "moteur": "V6 2,0 L biturbo",
     "position": "Avant",
-    "trans": "Propulsion"
+    "trans": "Propulsion",
+    "prod": 1156
   },
   {
     "id": "ms-a8gcsberlinetta",
@@ -174305,7 +174418,7 @@
     "modele": "222 SE",
     "pays": "Italie",
     "debut": 1990,
-    "fin": "",
+    "fin": 1991,
     "cat": "Grand tourisme",
     "carro": "Coupé",
     "course": "",
@@ -174317,16 +174430,21 @@
     "wiki_en": "",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [250] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [230] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : poids : case vide → [1308] (constructeur).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2657643",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2657643",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : nl",
-      "histo": "https://maserati.com/ua/uk/brand/our-story/maserati-classic-cars/biturbo-and-derivates/222-export ; https://www.supercars.net/blog/1990→1991-maserati-222-se/",
       "debut": "https://maserati.com/ua/uk/brand/our-story/maserati-classic-cars/biturbo-and-derivates/222-export ; https://www.supercars.net/blog/1990→1991-maserati-222-se/",
       "moteur": "https://maserati.com/ua/uk/brand/our-story/maserati-classic-cars/biturbo-and-derivates/222-export ; https://www.supercars.net/blog/1990→1991-maserati-222-se/",
       "position": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
-      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo"
+      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-export",
+      "vmax": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-export",
+      "poids": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-export",
+      "fin": "https://maserati.com/ua/uk/brand/our-story/maserati-classic-cars/biturbo-and-derivates/222-export ; https://www.supercars.net/blog/1990→1991-maserati-222-se/",
+      "histo": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-export",
+      "histo.recoupement": "https://maserati.com/ua/uk/brand/our-story/maserati-classic-cars/biturbo-and-derivates/222-export"
     },
     "scoreRarete": {
       "langues": 1,
@@ -174337,12 +174455,18 @@
     },
     "rar": "peu",
     "rar_algo": "peu",
-    "histo": "La 222 SE est une version plus sportive de la Maserati 222, lancée en 1990. La 222 était un coupé de la famille Biturbo, redessiné par Marcello Gandini en 1988. La SE a un V6 biturbo de 2,8 litres et des détails noirs : calandre, phares et contours de vitres. Dès 1991, elle est remplacée par la 222 SR.",
-    "puissance": [],
+    "histo": "Moins de deux ans après la 222 d'exportation, Maserati en tire en 1990 une version plus sportive, la SE, dans l'esprit de l'ancienne Biturbo S. Son V6 biturbo de 2,8 litres passe à 250 ch, et des détails noirs habillent la calandre, les phares et les contours de vitres. Dès 1991, elle devient 222 SR, avec un nouveau regard et un petit déflecteur au pied du pare-brise.",
+    "puissance": [
+      250
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      230
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1308
+    ],
     "moteur": "V6 2,8 L biturbo",
     "position": "Avant",
     "trans": "Propulsion"
@@ -174354,7 +174478,7 @@
     "modele": "430 4v",
     "pays": "Italie",
     "debut": 1991,
-    "fin": "",
+    "fin": 1994,
     "cat": "Grand tourisme",
     "carro": "Berline",
     "course": "",
@@ -174366,7 +174490,7 @@
     "wiki_en": "",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [279] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [255] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : poids : case vide → [1414] (constructeur).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q44954416",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q44954416",
@@ -174376,7 +174500,11 @@
       "debut": "https://de.wikipedia.org/wiki/Maserati_430_4v",
       "moteur": "https://de.wikipedia.org/wiki/Maserati_430_4v",
       "position": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
-      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo"
+      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+      "vmax": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+      "poids": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+      "fin": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430"
     },
     "scoreRarete": {
       "langues": 1,
@@ -174389,11 +174517,17 @@
     "rar_algo": "peu",
     "histo": "La 430 4v est une berline quatre portes proposée de 1991 à 1994, dernière nouvelle quatre portes de la famille Biturbo. Évolution de la 430, elle reçoit le moteur plus puissant à quatre soupapes par cylindre du coupé 222 4v. Après l'arrêt de la 430, elle reste la seule berline de Maserati à l'exportation.",
     "info": "Ses amortisseurs Koni pouvaient être réglés depuis l'habitacle.",
-    "puissance": [],
+    "puissance": [
+      279
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      255
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1414
+    ],
     "moteur": "V6 2,8 L biturbo",
     "position": "Avant",
     "trans": "Propulsion"
@@ -174405,7 +174539,7 @@
     "modele": "422",
     "pays": "Italie",
     "debut": 1988,
-    "fin": "",
+    "fin": 1992,
     "cat": "Grand tourisme",
     "carro": "Berline",
     "course": "",
@@ -174417,7 +174551,7 @@
     "wiki_en": "",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 30/12/2026 (Claude, IA) : puissance : case vide → [220] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : vmax : case vide → [225] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : poids : case vide → [1257] (constructeur). Recoupement du 30/12/2026 (Claude, IA) : production : case vide → 978 (constructeur).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q44954448",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q44954448",
@@ -174427,7 +174561,12 @@
       "debut": "https://de.wikipedia.org/wiki/Maserati_422",
       "moteur": "https://de.wikipedia.org/wiki/Maserati_422",
       "position": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
-      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo"
+      "trans": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "puissance": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/422-418v-424v",
+      "vmax": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/422-418v-424v",
+      "poids": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/422-418v-424v",
+      "prod": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/422-418v-424v",
+      "fin": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/422-418v-424v"
     },
     "scoreRarete": {
       "langues": 1,
@@ -174440,14 +174579,21 @@
     "rar_algo": "peu",
     "histo": "La 422 est une berline quatre portes de la famille Biturbo, proposée de 1988 à 1992, version quatre portes du coupé 222. Réservée au marché italien, elle complète la 430, plus puissante et surtout exportée. Une version spéciale a été vendue sous le nom de 4.18 v.",
     "info": "Malgré son nom, son moteur ne fait pas 2,2 mais seulement 2 litres.",
-    "puissance": [],
+    "puissance": [
+      220
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      225
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1257
+    ],
     "moteur": "V6 2,0 L biturbo",
     "position": "Avant",
-    "trans": "Propulsion"
+    "trans": "Propulsion",
+    "prod": 978
   },
   {
     "id": "po-907",
