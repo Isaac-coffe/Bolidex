@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sonde vues (Claude, IA, 30/12/2026) : ne modifie aucune carte. Assemble les photos proposées en planches, pour que Claude les regarde une par une."""
+"""Sonde vues, etape 2 (Claude, IA, 31/12/2026) : ne modifie aucune carte. Assemble les photos proposées en planches, pour que Claude les regarde une par une."""
 import io, json, re, time
 from pathlib import Path
 import requests
@@ -33,7 +33,7 @@ for a in range(0, len(lignes), 8):
     for y, (i, nom, z, l) in enumerate(lignes[a:a + 8]):
         d.text((4, y * 175 + 2), f"{i} - {nom}", fill="red", font_size=15)
         for x, (f, u, *_ ) in enumerate(l):
-            r = get(u.split("?")[0].replace("/960px-", "/330px-")) or get(u); time.sleep(.3)
+            r = get(u.split("?")[0].replace("/960px-", "/330px-")) or get(u); time.sleep(.15)
             try: im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((156, 135)); s.paste(im, (x * 160 + 2, y * 175 + 36))
             except Exception: pass
             d.text((x * 160 + 4, y * 175 + 20), f"{z + x + 1}", fill="black", font_size=13)
