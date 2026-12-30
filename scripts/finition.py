@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Contrôle de finition (Claude, IA, 31/12/2026, demande d'Isaac : « que la création des nouvelles séries arrive à un
+niveau de détail qui égale ce que tu fais avec tes finitions »).
+
+À lancer après controle.py et avant la pull request d'un pays. controle.py cherche ce qui est FAUX ; ce script cherche
+ce qui n'est PAS FINI : classement deviné, moteur mal écrit, histoire trop courte, double emploi, carte sans photo ni
+proposition. Il ne modifie rien. Le niveau attendu est décrit dans le document « Bolidex – protocole et outils ».
+
+Usage : python3 scripts/finition.py <liste>[,<liste>…] [--resume]
+"""
+import collections
+import json
+import re
+import sys
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+HISTO_MIN = 200          # en dessous, l'histoire est presque toujours une simple phrase de définition
+TECHNIQUE = ("moteur", "position", "trans", "boite")
+CHIFFRES = ("puissance", "couple", "vmax", "acc", "poids", "prod")
+# Forme commune d'un moteur : « V8 4,2 L », « 4 cylindres en ligne 1,3 à 2,0 L », « 4 moteurs électriques »…
+MOTEUR = re.compile(r"^(V\d+|W\d+|Mono\w+|Bicyl\w+|Moteur électrique|Électrique|Turbine|Pile à|\d( ou \d+|, \d+ ou \d+| à \d+)? ?(cyl|moteurs?|V\d)|\d+ cylindres|\d,\d+ L)")
+ETRANGER = re.compile(r"\b(inline|straight|petrol|gasoline|with|and|cc|speed|DOHC|SOHC|OHV|en línea|gasolina|cilindri|Reihen|"
+                      r"Essence :|Diesel :|cm ?3|cm³)|\d\.\d| ; |\||\{", re.I)
+
+
+def vide(c, k):
+    return c.get(k) in (None, "", [], {})
+
+
+def manques(c, candidats):
+    """Ce qui empêche la carte d'être « finie »."""
+    m = []
+    for k, nom in (("cat", "catégorie"), ("carro", "carrosserie"), ("energie", "énergie")):
+        if vide(c, k):
+            m.append(f"{nom} vide")
+    if re.search(r"silhouette devinées|sûrement fausse|» à revoir", c.get("doute") or ""):
+        m.append("classement deviné, jamais relu")
+    mot = c.get("moteur") or ""
+    if mot and (ETRANGER.search(mot) or not MOTEUR.match(mot) or len(mot) > 70):
+        m.append(f"moteur à réécrire : « {mot[:50]} »")
+    h = c.get("histo") or ""
+    if h and len(h) < HISTO_MIN:
+        m.append(f"histoire trop courte ({len(h)} caractères)")
+    # « Rien sans source » passe avant tout : une carte bien remplie mais mal sourcée n'est pas finie (Isaac, 31/12/2026).
+    sans = [k for k in TECHNIQUE + CHIFFRES + ("histo", "info") if not vide(c, k) and vide(c.get("sources") or {}, k)]
+    if sans:
+        m.append("valeur sans source : " + ", ".join(sans))
+    if vide(c, "image") and not candidats.get(c["id"]):
+        m.append("ni photo ni proposition")
+    return m
+
+
+def main():
+    listes = sys.argv[1].split(",") if len(sys.argv) > 1 else []
+    if not listes:
+        raise SystemExit(__doc__)
+    cartes = json.loads((RACINE / "data/cartes.json").read_text(encoding="utf-8"))
+    par_fiche = collections.defaultdict(list)
+    for c in cartes:
+        if c.get("wikidata"):
+            par_fiche[c["wikidata"]].append(c)
+    total = 0
+    for liste in listes:
+        f = RACINE / f"data/candidats/{liste}.json"
+        candidats = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        serie = [c for c in cartes if c.get("liste") == liste]
+        compte, lignes, doubles = collections.Counter(), [], []
+        for c in serie:
+            m = manques(c, candidats)
+            jumelles = [x["id"] for x in par_fiche.get(c.get("wikidata"), []) if x["id"] != c["id"]]
+            if jumelles:
+                doubles.append(f"- {c['id']} et {', '.join(jumelles)}")
+            if m:
+                lignes.append(f"- {c['id']} ({c['nom']}) : " + " ; ".join(m))
+                compte.update(re.split(r" :| \(", x)[0] for x in m)
+        n = len(serie) or 1
+        tech = sum(not vide(c, k) for c in serie for k in TECHNIQUE) * 100 // (n * len(TECHNIQUE))
+        chif = sum(not vide(c, k) for c in serie for k in CHIFFRES) * 100 // (n * len(CHIFFRES))
+        rien = sum(all(vide(c, k) for k in CHIFFRES) for c in serie)
+        print(f"\n## {liste} : {len(serie)} cartes, {len(lignes)} à finir")
+        print(f"Cases techniques remplies : {tech} % ; chiffres remplis : {chif} % ; sans aucun chiffre : {rien} ; "
+              f"sans photo posée : {sum(vide(c, 'image') for c in serie)} ; sans anecdote : {sum(vide(c, 'info') for c in serie)}")
+        for k, v in compte.most_common():
+            print(f"  {v:4} × {k}")
+        if "--resume" not in sys.argv:
+            print("\n".join(lignes))
+            if doubles:
+                print("À regarder, même fiche Wikidata (double emploi, ou deux cartes voulues) :\n" + "\n".join(doubles))
+        total += len(lignes)
+    print(f"\nÀ finir : {total} carte(s)")
+
+
+if __name__ == "__main__":
+    main()
