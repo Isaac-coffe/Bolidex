@@ -1,0 +1,23 @@
+name: Sonde textes
+# Sonde (Claude, IA, 30/12/2026) : lit Wikipédia et dépose sonde/textes.json sur sa branche. Aucune carte modifiée. Jamais fusionnée.
+on:
+  push:
+    branches: ["robots/sonde-textes"]
+    paths: ["sonde/textes.py"]
+permissions:
+  contents: write
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          pip install requests
+          cp sonde/cibles_textes.txt /tmp/tout.txt
+          head -67 /tmp/tout.txt > sonde/cibles_textes.txt; python -u sonde/textes.py; cp sonde/textes.json sonde/textes1.json
+          git add sonde/textes1.json && git commit -m "Sonde textes : étape 1" && git push
+          tail -n +68 /tmp/tout.txt > sonde/cibles_textes.txt; python -u sonde/textes.py; cp sonde/textes.json sonde/textes2.json
+          git add sonde/textes2.json && git commit -m "Sonde textes : autres étapes" && git push
