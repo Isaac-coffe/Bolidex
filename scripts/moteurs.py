@@ -86,7 +86,7 @@ def main():
         t = c.get("moteur") or ""
         if c.get("liste") not in listes or not t or c.get("validee") or c.get("photo_validee"):
             continue
-        if MOTEUR.match(t) and not ETRANGER.search(t) and len(t) <= 70:
+        if MOTEUR.match(t) and not ETRANGER.search(t) and len(t) <= 90:
             continue
         # Plusieurs moteurs, ou essence et diesel : la fourchette doit être écrite à la main.
         p = prepare(t)
