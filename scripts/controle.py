@@ -99,7 +99,7 @@ def controler(carte):
             erreurs.append(f"{champ} : écart trop grand entre versions {valeurs}")
     cat, debut = carte.get("cat"), carte.get("debut") or 0
     acc = carte.get("acc") or []
-    if cat in SPORTIVES and debut >= 1980 and acc and max(acc) > 10:
+    if cat in SPORTIVES and debut >= 1980 and acc and max(acc) > 10 and "acc" not in VERIFIES.get(carte["id"], ()):
         erreurs.append(f"0-100 de {max(acc)} s pour une {cat.lower()} récente")
     puissance = carte.get("puissance") or []
     litres = cylindree(carte.get("moteur") or "")

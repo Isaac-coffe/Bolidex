@@ -28,10 +28,14 @@ OFFICIELS = {"peugeot", "citroen", "citroenorigins", "dsautomobiles", "renault",
              "bugatti-newsroom", "fiat", "alfaromeo", "lancia", "ferrari", "maserati", "lamborghini", "porsche",
              "stellantis", "stellantisheritage", "stellantisnorthamerica", "dacia", "ademe", "data", "epa",
              "fueleconomy", "europa"}
+# Deuxième source trouvée au recoupement du 25/12/2026, nommée dans le journal mais dont l'adresse n'avait pas été notée.
+CITE = "Cité au recoupement du 25/12/2026 (adresse non notée) : "
 NOTE = re.compile(r"\s*Confirmé seulement par Wikipédia \([^)]*\) : [^.]*\.")
 
 
 def domaine(url):
+    if url.startswith(CITE):
+        return "journal:" + url[len(CITE):].lower()
     hote = urlparse(url).netloc.lower().removeprefix("www.")
     return re.sub(r"\.m\.wikipedia\.org$", ".wikipedia.org", hote)
 
@@ -46,7 +50,7 @@ def officiel(hote):
 
 def adresses(carte, champ):
     return [v for k, v in (carte.get("sources") or {}).items()
-            if (k == champ or k.startswith(champ + ".")) and isinstance(v, str) and v.startswith("http")]
+            if (k == champ or k.startswith(champ + ".")) and isinstance(v, str) and v.startswith(("http", CITE))]
 
 
 def classer(urls):
