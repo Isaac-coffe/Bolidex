@@ -72102,7 +72102,7 @@
     ],
     "acc": [
       8.3,
-      12.0
+      12.8
     ],
     "poids": [
       1140,
@@ -72140,7 +72140,10 @@
       "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146",
       "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146",
-      "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_145"
+      "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_145",
+      "acc.fusion": "https://de.wikipedia.org/wiki/Alfa_Romeo_146",
+      "acc.recoupement": "https://cars-data.com/en/alfa-romeo/146/1995",
+      "acc.recoupement2": "https://www.italpassion.fr/voitures/alfa-romeo-146/"
     },
     "scoreRarete": {
       "langues": 23,
@@ -72160,7 +72163,7 @@
     "empreinte_photo": "5343d83c7c588cc7",
     "photo_preparee": "Alfa Romeo 145 1.6 T.Spark - front view.jpg",
     "note_photo": 86,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [178, 210] → [178, 210] : 178 km/h (1.9 TD) à 210 km/h (2.0 TS).",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [178, 210] → [178, 210] : 178 km/h (1.9 TD) à 210 km/h (2.0 TS). Carte « 146 » fondue dans celle-ci le 31/12/2026 (accord d’Isaac ; Claude, IA).",
     "rar_algo": "com"
   },
   {
@@ -86678,78 +86681,6 @@
     "note_photo": 96,
     "doute": "",
     "rar_algo": "peu"
-  },
-  {
-    "id": "it-modulo",
-    "marque": "Pininfarina",
-    "pays": "Italie",
-    "nom": "Modulo",
-    "modele": "Modulo",
-    "code": "Modulo",
-    "debut": 1970,
-    "fin": 1970,
-    "cat": "Concept",
-    "carro": "Coupé",
-    "course": "",
-    "etiq": [
-      "concept"
-    ],
-    "energie": "Essence",
-    "sil": "proto",
-    "liste": "italie",
-    "rar": "ultra",
-    "verifie": false,
-    "puissance": [
-      558
-    ],
-    "couple": [],
-    "vmax": [
-      354
-    ],
-    "acc": [],
-    "poids": [
-      900
-    ],
-    "prod": 1,
-    "prodTxt": "",
-    "prodApprox": false,
-    "moteur": "V12 de Ferrari 512 S",
-    "position": "Centrale arrière",
-    "trans": "Propulsion",
-    "boite": "Manuelle 5 rapports",
-    "wiki_fr": "Ferrari Modulo",
-    "wiki_en": "Ferrari Modulo",
-    "wikidata": "Q1295958",
-    "histo": "La Modulo est un concept-car réalisé par Pininfarina avec Ferrari, sur la base d'une Ferrari 512 S de course. Imaginée en 1967 par le designer Paolo Martin, elle est présentée au salon de Genève 1970.",
-    "info": "Elle a été dessinée par Paolo Martin chez Pininfarina.",
-    "image": "",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q1295958",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1295958",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, es, ja, pl, fa",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Ferrari_Modulo/monthly/20251201/20261130",
-      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
-      "trans": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
-      "boite": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
-      "puissance": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
-      "poids": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
-      "position": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
-      "prod": "https://it.wikipedia.org/wiki/Ferrari_512_S_Pininfarina_Modulo",
-      "vmax": "https://fr.wikipedia.org/wiki/Ferrari_Modulo",
-      "histo": "https://it.wikipedia.org/wiki/Ferrari_512_S_Pininfarina_Modulo",
-      "info": "https://en.wikipedia.org/wiki/Ferrari_Modulo",
-      "fin": "https://it.wikipedia.org/wiki/Ferrari_512_S_Pininfarina_Modulo"
-    },
-    "scoreRarete": {
-      "langues": 10,
-      "vuesAn": 41003,
-      "vues12m": 2272,
-      "note_v2": 60.9,
-      "score": 57.0,
-      "detail": "production connue, article partagé par 2 cartes"
-    },
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [] retiré : aucune performance mesurée pour ce concept : 3,1 s retiré. Recoupement du 25/12/2026 (Claude, IA) : acc [3.1] retiré (3,1 s : aucune deuxième source trouvée : case vidée).",
-    "rar_algo": "ultra"
   },
   {
     "id": "it-505",
@@ -134555,89 +134486,6 @@
     "position": "Avant"
   },
   {
-    "id": "ar-146",
-    "nom": "146",
-    "marque": "Alfa Romeo",
-    "modele": "146",
-    "pays": "Italie",
-    "debut": 1995,
-    "fin": 2001,
-    "cat": "Citadine",
-    "carro": "Berline",
-    "energie": "Essence ou diesel",
-    "etiq": [],
-    "sil": "sport",
-    "wikidata": "Q1292503",
-    "wiki_fr": "Alfa Romeo 146",
-    "wiki_en": "",
-    "liste": "alfaromeo",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1140, 1275] retiré (1 140 à 1 275 kg : seul le registre néerlandais en approche (1 124 à 1 250 kg), aucune autre source trouvée : case vidée) ; prod 233790 retiré (233 790 : aucune deuxième source trouvée : case vidée) ; vmax : [179, 216] → [179] (seul 179 km/h est confirmé (Wikipédia anglais ; Italpassion : 178 km/h) ; 216 km/h non confirmé (Italpassion : 210 km/h au plus)). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q1292503",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1292503",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it, ja, pt, nl, pl, sv, ar, da",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alfa_Romeo_146/monthly/20251201/20261130",
-      "image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_146_in_Monopoli,_Italy.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_146_in_Monopoli,_Italy.jpg",
-      "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_146",
-      "puissance": "https://de.wikipedia.org/wiki/Alfa_Romeo_146",
-      "couple": "https://de.wikipedia.org/wiki/Alfa_Romeo_146",
-      "acc": "https://de.wikipedia.org/wiki/Alfa_Romeo_146",
-      "vmax": "https://wikiwand.com/en/articles/Alfa_Romeo_145",
-      "acc.recoupement": "https://cars-data.com/en/alfa-romeo/146/1995",
-      "acc.recoupement2": "https://www.italpassion.fr/voitures/alfa-romeo-146/",
-      "couple.recoupement": "https://www.italpassion.fr/voitures/alfa-romeo-146/",
-      "couple.recoupement2": "https://www.auto-data.net/it/alfa-romeo-146-930-facelift-1999-1.9-jtd-105hp-16686",
-      "puissance.recoupement": "https://www.italpassion.fr/voitures/alfa-romeo-146/",
-      "puissance.recoupement2": "https://cars-data.com/en/alfa-romeo/146/1995",
-      "vmax.recoupement": "https://www.italpassion.fr/voitures/alfa-romeo-146/",
-      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_146",
-      "debut": "https://it.wikipedia.org/wiki/Alfa_Romeo_146",
-      "energie": "https://de.wikipedia.org/wiki/Alfa_Romeo_146"
-    },
-    "scoreRarete": {
-      "langues": 13,
-      "vuesAn": 40872,
-      "vues12m": 2696,
-      "note_v2": 34.8,
-      "score": 27.1,
-      "detail": "production estimée (série), article propre"
-    },
-    "image": "images/voitures/alfaromeo-maj/ar-146.webp",
-    "credit_image": {
-      "auteur": "2538O",
-      "licence": "CC0",
-      "lien": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_146_in_Monopoli,_Italy.jpg"
-    },
-    "image_a_verifier": true,
-    "image_choix": "auto",
-    "empreinte_photo": "6272729b5ccf0790",
-    "photo_preparee": "Alfa Romeo 146 in Monopoli, Italy.jpg",
-    "note_photo": 78,
-    "poids": [],
-    "prod": null,
-    "prodTxt": "",
-    "puissance": [
-      90,
-      155
-    ],
-    "couple": [
-      115,
-      255
-    ],
-    "acc": [
-      8.4,
-      12.8
-    ],
-    "vmax": [
-      179
-    ],
-    "rar": "rare",
-    "rar_algo": "com",
-    "histo": "La 146 est une compacte cinq portes produite de 1995 à 2001, jumelle de la 145 à trois portes, toutes deux dessinées par le Centro Stile Alfa Romeo. Restylée une dernière fois en 1999, elle est remplacée par la 147, arrivée en 2001."
-  },
-  {
     "id": "ar-177",
     "nom": "177",
     "marque": "Alfa Romeo",
@@ -139040,57 +138888,6 @@
     "couple": [],
     "vmax": [],
     "acc": []
-  },
-  {
-    "id": "fer-412t",
-    "nom": "412 T",
-    "marque": "Ferrari",
-    "modele": "412 T",
-    "pays": "Italie",
-    "debut": 1994,
-    "fin": "",
-    "cat": "Course",
-    "carro": "Monoplace",
-    "course": "Formule 1",
-    "energie": "Essence",
-    "etiq": [],
-    "sil": "proto",
-    "wikidata": "Q2293118",
-    "wiki_fr": "",
-    "wiki_en": "",
-    "liste": "ferrari",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Carte « 412 T » : texte écrit pour la 412 T1 (1994) ; il existe aussi une 412 T2 (1995), à vérifier.",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q2293118",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2293118",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : ru, pt, pl, tr, uk, fi",
-      "histo": "https://www.ferrari.com/formula1/412-t1 ; https://en.wikipedia.org/wiki/Ferrari_412_T1",
-      "info": "https://www.ferrari.com/formula1/412-t1",
-      "debut": "https://www.ferrari.com/formula1/412-t1 ; https://en.wikipedia.org/wiki/Ferrari_412_T1"
-    },
-    "scoreRarete": {
-      "langues": 7,
-      "vuesAn": 4908,
-      "note_v2": 35.5,
-      "score": 50.1,
-      "detail": "production estimée (type), article propre"
-    },
-    "logo_texte": "images/logos/ferrari-texte.svg",
-    "credit_logo_texte": {
-      "auteur": "Ferrari",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg"
-    },
-    "rar": "rare",
-    "rar_algo": "rare",
-    "histo": "La 412 T1 est la Formule 1 de Ferrari pour la saison 1994, dessinée par John Barnard puis développée par Gustav Brunner. Elle a un V12 atmosphérique de 3,5 litres. Gerhard Berger gagne avec elle le Grand Prix d'Allemagne 1994, le retour de Ferrari à la victoire après une longue attente.",
-    "info": "Son nom s'explique : 4 soupapes par cylindre, 12 cylindres, et T pour la boîte de vitesses transversale.",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": []
   },
   {
     "id": "fer-365gtc4",
@@ -144413,7 +144210,7 @@
     "wiki_en": "Ferrari 412 T1",
     "liste": "ferrari",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Carte « 412 T » fondue dans celle-ci le 31/12/2026 (accord d’Isaac ; Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q15673988",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15673988",
@@ -144422,10 +144219,10 @@
       "image": "https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1994_Silverstone_2.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1994_Silverstone_2.jpg",
       "histo": "https://fr.wikipedia.org/wiki/Ferrari_412_T1",
-      "info": "https://en.wikipedia.org/wiki/Ferrari_412_T1",
       "debut": "https://es.wikipedia.org/wiki/Ferrari_412_T1",
       "boite": "https://nl.wikipedia.org/wiki/Ferrari_412_T1",
-      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_412_T1"
+      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_412_T1",
+      "info": "https://www.ferrari.com/formula1/412-t1"
     },
     "scoreRarete": {
       "langues": 8,
@@ -144449,7 +144246,7 @@
     "rar": "ultra",
     "rar_algo": "ultra",
     "histo": "La 412 T1 est la Formule 1 de Ferrari pour 1994, pilotée par Jean Alesi et Gerhard Berger, avec Nicola Larini pour deux courses. Conçue par John Barnard, elle permet à Berger de gagner en Allemagne, partant de la pole : la première victoire de Ferrari depuis le Grand Prix d'Espagne 1990.",
-    "info": "Son V12 était célèbre pour sa puissance, plus de 830 ch, et son cri caractéristique.",
+    "info": "Son nom s'explique : 4 soupapes par cylindre, 12 cylindres, et T pour la boîte de vitesses transversale.",
     "puissance": [],
     "couple": [],
     "vmax": [],
@@ -144749,97 +144546,6 @@
     "poids": [],
     "position": "Avant",
     "moteur": "V12"
-  },
-  {
-    "id": "fer-dino246gtgts",
-    "nom": "Dino 246 GT/GTS",
-    "marque": "Ferrari",
-    "modele": "Dino 246 GT/GTS",
-    "pays": "Italie",
-    "debut": 1969,
-    "fin": 1973,
-    "cat": "Sportive",
-    "carro": "Coupé",
-    "energie": "Essence",
-    "etiq": [],
-    "sil": "sport",
-    "wikidata": "Q10352191",
-    "wiki_fr": "Dino 246 GT/GTS",
-    "wiki_en": "Ferrari Dino 246",
-    "liste": "ferrari",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple : [186, 225] → [225] (seul 225 Nm est confirmé (ZePerfs) ; 186 Nm est le couple de la Dino 206 GT (Automobile Sportive)) ; puissance : [180, 195] → [195] (seul 195 ch est confirmé (ZePerfs, Wikipédia) ; 180 ch est la puissance de la Dino 206 GT, une autre voiture).",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q10352191",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q10352191",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de, fr, it, ru",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Dino_246_GT%2FGTS/monthly/20251201/20261130",
-      "image": "https://commons.wikimedia.org/wiki/File:Dino_(39183167590).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Dino_(39183167590).jpg",
-      "fin": "https://it.wikipedia.org/wiki/Dino_246",
-      "poids": "https://it.wikipedia.org/wiki/Dino_246",
-      "moteur": "https://en.wikipedia.org/wiki/Dino_206_GT_and_246_GT",
-      "position": "https://en.wikipedia.org/wiki/Dino_206_GT_and_246_GT",
-      "trans": "https://en.wikipedia.org/wiki/Dino_206_GT_and_246_GT",
-      "vmax": "https://fr.wikipedia.org/wiki/Dino_246_GT%2FGTS",
-      "acc": "https://fr.wikipedia.org/wiki/Dino_246_GT%2FGTS",
-      "boite": "https://fr.wikipedia.org/wiki/Dino_246_GT%2FGTS",
-      "puissance": "https://zeperfs.com/fiche2069-ferrari-dino-246-gt.htm",
-      "couple": "https://zeperfs.com/fiche2069-ferrari-dino-246-gt.htm",
-      "histo": "https://fr.wikipedia.org/wiki/Dino_246_GT/GTS",
-      "info": "https://fr.wikipedia.org/wiki/Dino_246_GT/GTS",
-      "debut": "https://fr.wikipedia.org/wiki/Dino_246_GT/GTS",
-      "energie": "https://fr.wikipedia.org/wiki/Dino_246_GT/GTS",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Ferrari_Dino_246"
-    },
-    "scoreRarete": {
-      "langues": 6,
-      "vuesAn": 76537,
-      "vues12m": 18027,
-      "note_v2": 31.8,
-      "score": 28.7,
-      "detail": "production estimée (série), article propre"
-    },
-    "logo_texte": "images/logos/ferrari-texte.svg",
-    "credit_logo_texte": {
-      "auteur": "Ferrari",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg"
-    },
-    "image": "images/voitures/ferrari-maj/fer-dino246gtgts.webp",
-    "credit_image": {
-      "auteur": "Thomas Vogt from Paderborn, Deutschland",
-      "licence": "CC BY-SA 2.0",
-      "lien": "https://commons.wikimedia.org/wiki/File:Dino_(39183167590).jpg"
-    },
-    "image_a_verifier": true,
-    "image_choix": "auto",
-    "empreinte_photo": "7d67cb993f7cc0c0",
-    "photo_preparee": "Dino (39183167590).jpg",
-    "note_photo": 91,
-    "poids": [
-      1125
-    ],
-    "moteur": "V6",
-    "position": "Centrale arrière",
-    "trans": "Propulsion",
-    "vmax": [
-      235
-    ],
-    "acc": [
-      7.4
-    ],
-    "boite": "Manuelle 5 rapports",
-    "puissance": [
-      195
-    ],
-    "couple": [
-      225
-    ],
-    "rar": "rare",
-    "rar_algo": "peu",
-    "histo": "La Dino 246 GT, avec sa version découvrable GTS, est une sportive à moteur V6 de 2,4 litres, d'où son nom. Vendue sous la marque Dino, du prénom du fils d'Enzo Ferrari, elle est présentée au Salon de Genève 1969 et succède à la 206 GT. 3 569 exemplaires sont produits jusqu'en 1974.",
-    "info": "Dans la série « Amicalement vôtre », Tony Curtis conduit une Dino 246 GT, face à l'Aston Martin de Roger Moore."
   },
   {
     "id": "fer-sp12ec",
@@ -146601,7 +146307,7 @@
     "wiki_en": "Fiat 1800 and 2100",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [150, 170] retiré (150 à 170 Nm non confirmés (tableau allemand : 113 à 144 Nm) : case vidée) ; puissance [75, 86] retiré (75 à 86 ch non confirmés (textes : 60 à 132 ch ; tableau allemand : 82 ch) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [150, 170] retiré (150 à 170 Nm non confirmés (tableau allemand : 113 à 144 Nm) : case vidée) ; puissance [75, 86] retiré (75 à 86 ch non confirmés (textes : 60 à 132 ch ; tableau allemand : 82 ch) : case vidée). Carte « 2100 » fondue dans celle-ci le 31/12/2026 (accord d’Isaac ; Claude, IA). Confirmé seulement par Wikipédia (de, fr) : puissance (75 ch pour la 1800, 82 ch pour la 2100).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1410468",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1410468",
@@ -146619,7 +146325,11 @@
       "boite": "https://fr.wikipedia.org/wiki/Fiat_1800%2F2100",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_1800/2100",
       "info": "https://fr.wikipedia.org/wiki/Fiat_1800/2100",
-      "energie": "https://fr.wikipedia.org/wiki/Fiat_1800/2100"
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_1800/2100",
+      "couple": "https://de.wikipedia.org/wiki/Fiat_1800",
+      "poids.fusion": "https://de.wikipedia.org/wiki/Fiat_1800",
+      "puissance": "https://de.wikipedia.org/wiki/Fiat_1800",
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Fiat_1800/2100"
     },
     "scoreRarete": {
       "langues": 18,
@@ -146653,13 +146363,19 @@
     "photo_preparee": "1964 Fiat 1800 B at the Fiat120 celebration, front right cropped.jpg",
     "note_photo": 66,
     "poids": [
-      1265,
+      1180,
       1415
     ],
     "position": "Avant",
     "trans": "Propulsion",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      75,
+      82
+    ],
+    "couple": [
+      113,
+      144
+    ],
     "moteur": "6 cylindres en ligne",
     "boite": "Manuelle 4 rapports",
     "vmax": [],
@@ -151684,7 +151400,7 @@
     "wiki_en": "Fiat Phylla",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Concept (wikidata, wikipedia it). Date de début 2005 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 2008 — présentée à Turin en 2008.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Concept (wikidata, wikipedia it). Date de début 2005 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 2008 — présentée à Turin en 2008. Carte « Phyllis » fondue dans celle-ci le 31/12/2026 (accord d’Isaac ; Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3381838",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3381838",
@@ -154058,74 +153774,6 @@
     "poids": []
   },
   {
-    "id": "fi-2472viberti",
-    "nom": "2472 Viberti",
-    "marque": "Fiat",
-    "modele": "2472 Viberti",
-    "pays": "Italie",
-    "debut": 1958,
-    "fin": 1965,
-    "cat": "Utilitaire",
-    "carro": "",
-    "course": "",
-    "energie": "",
-    "etiq": [
-      "utilitaire"
-    ],
-    "sil": "suv",
-    "wikidata": "Q930373",
-    "wiki_fr": "Fiat 2472 Viberti",
-    "wiki_en": "",
-    "liste": "fiat",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Carte à revoir : c'est un trolleybus ; les poids lourds ont été retirés du Bolidex (décision d'Isaac). À retirer ? (Claude, IA, 28/12/2026).",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q930373",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q930373",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : fr, it, ru",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_2472_Viberti/monthly/20251201/20261130",
-      "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "fin": "https://fr.wikipedia.org/wiki/Fiat_2472_Viberti",
-      "moteur": "https://fr.wikipedia.org/wiki/Fiat_2472_Viberti",
-      "trans": "https://fr.wikipedia.org/wiki/Fiat_2472_Viberti",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_2472_Viberti",
-      "info": "https://it.wikipedia.org/wiki/Fiat_2472_Viberti_CGE",
-      "debut": "https://fr.wikipedia.org/wiki/Fiat_2472_Viberti"
-    },
-    "scoreRarete": {
-      "langues": 3,
-      "vuesAn": 1237,
-      "vues12m": 152,
-      "note_v2": 19.0,
-      "score": 15.8,
-      "detail": "production estimée (série), article propre"
-    },
-    "logo": "images/logos/fiat.svg",
-    "credit_logo": {
-      "auteur": "FIAT",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg"
-    },
-    "logo_texte": "images/logos/fiat-texte.svg",
-    "credit_logo_texte": {
-      "auteur": "Unknown author Unknown author",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
-    },
-    "moteur": "Electrique CGE",
-    "trans": "Propulsion",
-    "rar": "com",
-    "rar_algo": "com",
-    "histo": "Le 2472 Viberti est un trolleybus articulé fabriqué par Fiat et le carrossier Viberti de 1958 à 1965. Il mesure 18 mètres de long et a quatre portes. Peu répandu, il a surtout servi dans les transports publics de Milan.",
-    "info": "Pour sa grande taille, on le surnommait « Vibertone ».",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": []
-  },
-  {
     "id": "fi-1900",
     "nom": "1900",
     "marque": "Fiat",
@@ -155144,155 +154792,6 @@
     },
     "rar": "com",
     "rar_algo": "com",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
-    "poids": []
-  },
-  {
-    "id": "fi-2100",
-    "nom": "2100",
-    "marque": "Fiat",
-    "modele": "2100",
-    "pays": "Italie",
-    "debut": 1959,
-    "fin": "",
-    "cat": "Berline",
-    "carro": "Berline",
-    "energie": "Essence",
-    "etiq": [],
-    "sil": "sport",
-    "wikidata": "Q3271411",
-    "wiki_fr": "",
-    "wiki_en": "",
-    "liste": "fiat",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Carte à revoir : elle semble faire double emploi avec la carte Fiat 1800/2100 (Claude, IA, 28/12/2026).",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q3271411",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3271411",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de",
-      "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "image": "https://commons.wikimedia.org/wiki/File:Fiat_2100_Speciale_(7872685676).jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_2100_Speciale_(7872685676).jpg",
-      "puissance": "https://de.wikipedia.org/wiki/Fiat_1800",
-      "couple": "https://de.wikipedia.org/wiki/Fiat_1800",
-      "poids": "https://de.wikipedia.org/wiki/Fiat_1800",
-      "histo": "https://de.wikipedia.org/wiki/Fiat_1800",
-      "debut": "https://de.wikipedia.org/wiki/Fiat_1800",
-      "position": "https://fr.wikipedia.org/wiki/Fiat_1800/2100",
-      "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_1800/2100",
-      "trans": "https://fr.wikipedia.org/wiki/Fiat_1800/2100",
-      "trans.recoupement": "https://es.wikipedia.org/wiki/Fiat_1800/2100",
-      "energie": "https://fr.wikipedia.org/wiki/Fiat_1800/2100",
-      "moteur": "https://fr.wikipedia.org/wiki/Fiat_1800/2100"
-    },
-    "scoreRarete": {
-      "langues": 1,
-      "vuesAn": 1547,
-      "note_v2": 15.1,
-      "score": 12.6,
-      "detail": "production estimée (série), article propre"
-    },
-    "logo": "images/logos/fiat.svg",
-    "credit_logo": {
-      "auteur": "FIAT",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg"
-    },
-    "logo_texte": "images/logos/fiat-texte.svg",
-    "credit_logo_texte": {
-      "auteur": "Unknown author Unknown author",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
-    },
-    "image": "images/voitures/fiat-maj/fi-2100.webp",
-    "credit_image": {
-      "auteur": "Andrew Bone from Weymouth, England",
-      "licence": "CC BY 2.0",
-      "lien": "https://commons.wikimedia.org/wiki/File:Fiat_2100_Speciale_(7872685676).jpg"
-    },
-    "image_a_verifier": true,
-    "image_choix": "auto",
-    "empreinte_photo": "c1d3d5b3b2d013d0",
-    "photo_preparee": "Fiat 2100 Speciale (7872685676).jpg",
-    "note_photo": 79,
-    "puissance": [
-      82
-    ],
-    "couple": [
-      113,
-      144
-    ],
-    "poids": [
-      1180,
-      1250
-    ],
-    "vmax": [],
-    "rar": "com",
-    "rar_algo": "com",
-    "histo": "La 2100 est la version six-cylindres de 2,1 litres de la grande berline Fiat 1800, produite à Mirafiori à partir de 1959. Avec sa carrosserie autoporteuse, elle marque un changement de style vers des lignes nettes, la « ligne trapèze » imaginée par Pininfarina.",
-    "acc": [],
-    "position": "Avant",
-    "trans": "Propulsion",
-    "moteur": "6 cylindres en ligne"
-  },
-  {
-    "id": "fi-phyllis",
-    "nom": "Phyllis",
-    "marque": "Fiat",
-    "modele": "Phyllis",
-    "pays": "Italie",
-    "debut": 2008,
-    "fin": "",
-    "cat": "Concept",
-    "carro": "Citadine",
-    "energie": "Électrique",
-    "etiq": [
-      "concept"
-    ],
-    "sil": "sport",
-    "wikidata": "Q5446336",
-    "wiki_fr": "",
-    "wiki_en": "Fiat Phyllis",
-    "liste": "fiat",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Carte à revoir : elle semble faire double emploi avec la carte Fiat Phylla (Claude, IA, 28/12/2026).",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q5446336",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q5446336",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, es",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Fiat_Phyllis/monthly/20251201/20261130",
-      "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "histo": "https://en.wikipedia.org/wiki/Fiat_Phylla",
-      "debut": "https://en.wikipedia.org/wiki/Fiat_Phylla"
-    },
-    "scoreRarete": {
-      "langues": 2,
-      "vuesAn": 291,
-      "vues12m": 142,
-      "note_v2": 16.7,
-      "score": 13.1,
-      "detail": "production estimée (série), article propre"
-    },
-    "logo": "images/logos/fiat.svg",
-    "credit_logo": {
-      "auteur": "FIAT",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg"
-    },
-    "logo_texte": "images/logos/fiat-texte.svg",
-    "credit_logo_texte": {
-      "auteur": "Unknown author Unknown author",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
-    },
-    "rar": "com",
-    "rar_algo": "com",
-    "histo": "La Phylla est un concept de petite citadine présenté par Fiat en 2008, qui devait donner une voiture de série en 2010. Recyclable, elle est alimentée par une pile à combustible à hydrogène et 340 W de cellules solaires, pour 750 kg.",
     "puissance": [],
     "couple": [],
     "vmax": [],
