@@ -20,7 +20,7 @@ out = {}
 for i, c in json.loads((R / "f1_cibles.json").read_text(encoding="utf-8")).items():
     t = {l: c[l] for l in ("en", "fr") if c.get(l)}
     if c.get("qid"):
-        d = S.get(f"https://www.wikidata.org/w/api.php", params={"action": "wbgetentities", "ids": c["qid"], "props": "sitelinks", "format": "json"}, timeout=60).json()
+        d = api("www.wikidata.org", action="wbgetentities", ids=c["qid"], props="sitelinks")
         for l in ("en", "fr", "it", "de"):
             s = (d.get("entities", {}).get(c["qid"], {}).get("sitelinks") or {}).get(l + "wiki")
             if s: t[l] = s["title"]
@@ -39,5 +39,5 @@ for i, c in json.loads((R / "f1_cibles.json").read_text(encoding="utf-8")).items
             if K.search(m[1]) and m[2].strip(): e[m[1]] = m[2].strip()[:160]
         x = re.split(r"(?<=[.!?])\s+|\n+", p.get("extract") or "")
         r[l] = {"titre": p.get("title"), "taille": len(p.get("extract") or ""), "langues": len(p.get("langlinks", [])) + 1, "encadre": e, "phrases": [s.strip()[:260] for s in x if len(s) > 25 and P.search(s)][:14]}
-    out[i] = r; print(i, {l: v["encadre"].get("Wins", v["encadre"].get("wins")) for l, v in r.items()}, flush=True)
+    time.sleep(.3); out[i] = r; print(i, {l: v["encadre"].get("Wins", v["encadre"].get("wins")) for l, v in r.items()}, flush=True)
     (R / "f1.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

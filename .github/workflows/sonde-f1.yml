@@ -15,4 +15,4 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          pip install requests; python -u sonde/f1.py; git add sonde/f1.json && git commit -m "Sonde F1 : résultat" && git push
+          pip install requests; python -u sonde/f1.py || true; git add sonde/f1.json && git commit -m "Sonde F1 : résultat" && git push
