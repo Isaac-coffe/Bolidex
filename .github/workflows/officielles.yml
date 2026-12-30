@@ -31,7 +31,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: ${{ github.workflow }}-${{ inputs.branche || github.ref }}-${{ inputs.marque }}
+  group: ${{ github.workflow }}-${{ inputs.branche || github.ref }}-${{ (contains(inputs.marque, ',') && 'plusieurs') || inputs.marque }}
   cancel-in-progress: false
 
 env:

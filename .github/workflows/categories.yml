@@ -27,7 +27,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: categories-${{ inputs.branche || github.ref }}-${{ inputs.marque }}
+  group: categories-${{ inputs.branche || github.ref }}-${{ (contains(inputs.marque, ',') && 'plusieurs') || inputs.marque }}
   cancel-in-progress: false
 
 jobs:
