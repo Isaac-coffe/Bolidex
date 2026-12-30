@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Planches de photos (Claude, IA, 30/12/2026, demande d'Isaac : « 604 cartes sans photo, aller chercher plus loin »).
 
-Pour chaque carte SANS photo d'une liste, ce robot rassemble des photos candidates et en fait une planche
-numérotée, que Claude regarde pour choisir la bonne (ou conclure qu'il n'y en a pas). Il ne modifie aucune
-carte : le choix est ensuite posé par le robot « Appliquer les choix ».
+Pour chaque carte SANS photo d'une liste, ce robot cherche plus loin des photos candidates et les AJOUTE aux
+propositions de la page Vérif (data/candidats/<liste>.json), sans en choisir aucune : Isaac choisit (décision
+d'Isaac du 30/12/2026). Il ne modifie aucune carte.
 
 Candidates, dans cet ordre (sans doublon, licences libres seulement) :
   1. celles déjà trouvées par le robot Photos (data/candidats/<liste>.json), même mal notées ;
@@ -11,13 +11,10 @@ Candidates, dans cet ordre (sans doublon, licences libres seulement) :
   3. les photos des articles Wikipédia de la carte, dans toutes les langues ;
   4. une recherche par nom (« marque + nom ») dans Wikimedia Commons.
 
-Sortie (branche de travail, jamais fusionnée) :
-  planches/<liste>/<id>.jpg     : la planche, 9 photos au plus, chacune avec son numéro ;
-  data/planches/<liste>.json    : pour chaque carte, la liste numérotée des fichiers, licences et auteurs.
+Sortie : data/candidats/<liste>.json, complété (les candidates déjà présentes restent en tête, sans doublon).
 
 Usage : python scripts/planches.py <liste> [id,id…]
 """
-import io
 import json
 import re
 import sys
@@ -25,15 +22,14 @@ import time
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageDraw, ImageFont
 
 RACINE = Path(__file__).resolve().parent.parent
 CARTES = RACINE / "data" / "cartes.json"
 AGENT = "Bolidex/1.0 (https://github.com/Isaac-coffe/Bolidex; planches de photos)"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 LIBRES = re.compile(r"^(cc[ -]by|cc[ -]by-sa|cc0|public domain|domaine public|pd|attribution|gfdl|fal|free art)", re.I)
-MAX = 9
-TAILLE = 420
+MAX = 8   # candidates ajoutées par carte, au plus
+TAILLE = 960
 
 session = requests.Session()
 session.headers.update({"User-Agent": AGENT})
@@ -105,74 +101,47 @@ def recherche(card):
             if re.search(r"\.(jpe?g|png|webp)$", r["title"], re.I)]
 
 
-def planche(card, cands, chemin):
-    cols = 3
-    lignes = (len(cands) + cols - 1) // cols
-    W, H = cols * TAILLE, 40 + lignes * (TAILLE * 3 // 4 + 34)
-    im = Image.new("RGB", (W, H), (20, 22, 28))
-    d = ImageDraw.Draw(im)
-    try:
-        f = ImageFont.truetype("DejaVuSans.ttf", 18)
-        g = ImageFont.truetype("DejaVuSans-Bold.ttf", 26)
-    except OSError:
-        f = g = ImageFont.load_default()
-    titre = f"{card['id']} — {card.get('marque', '')} {card.get('nom', '')} ({card.get('debut') or '?'}–{card.get('fin') or ''})"
-    d.text((10, 6), titre[:95], fill=(232, 198, 106), font=f)
-    for n, c in enumerate(cands):
-        x, y = (n % cols) * TAILLE, 40 + (n // cols) * (TAILLE * 3 // 4 + 34)
-        try:
-            r = session.get(c["miniature"], timeout=60)
-            ph = Image.open(io.BytesIO(r.content)).convert("RGB")
-            ph.thumbnail((TAILLE - 8, TAILLE * 3 // 4 - 4))
-            im.paste(ph, (x + 4, y + 2))
-        except Exception:  # noqa: BLE001 — une miniature illisible n'empêche pas la planche
-            d.text((x + 20, y + 60), "illisible", fill=(200, 80, 80), font=f)
-        d.rectangle((x + 4, y + 2, x + 44, y + 34), fill=(0, 0, 0))
-        d.text((x + 10, y + 3), str(n + 1), fill=(255, 255, 255), font=g)
-        d.text((x + 6, y + TAILLE * 3 // 4 + 6), f"{c.get('origine', '')} · {c['fichier']}"[:46], fill=(170, 176, 190), font=f)
-    chemin.parent.mkdir(parents=True, exist_ok=True)
-    im.save(chemin, "JPEG", quality=82)
-
-
 def main(liste, cibles=None):
     if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", liste):
         raise SystemExit("Nom de liste invalide")
     cards = json.loads(CARTES.read_text(encoding="utf-8"))
     choix = [c for c in cards if (c.get("liste") or "porsche") == liste and not c.get("image")
              and (not cibles or c["id"] in cibles)]
-    deja = {}
     fc = RACINE / "data" / "candidats" / f"{liste}.json"
-    if fc.exists():
-        deja = json.loads(fc.read_text(encoding="utf-8"))
-    sortie_json = RACINE / "data" / "planches" / f"{liste}.json"
-    sortie = json.loads(sortie_json.read_text(encoding="utf-8")) if sortie_json.exists() else {}
+    candidats = json.loads(fc.read_text(encoding="utf-8")) if fc.exists() else {}
+    ajoutees = 0
     for i, card in enumerate(choix, 1):
         print(f"▶ {i}/{len(choix)} {card['id']}", flush=True)
-        ordre = [(c["fichier"], "robot") for c in (deja.get(card["id"]) or [])]
-        ordre += [(n, "article") for n in articles_images(card)]
-        ordre += [(n, "recherche") for n in recherche(card)]
-        vus, noms = set(), []
+        deja = candidats.get(card["id"]) or []
+        vus = {c["fichier"].replace("_", " ") for c in deja}
+        ordre = [(n, "article") for n in articles_images(card)] + [(n, "recherche Commons") for n in recherche(card)]
+        noms = []
         for nom, origine in ordre:
             cle = nom.replace("_", " ")
             if cle not in vus:
                 vus.add(cle)
                 noms.append((cle, origine))
         info = infos([n for n, _ in noms])
-        cands = []
+        nouvelles = []
         for nom, origine in noms:
             c = info.get(nom)
             if c and c.get("miniature") and LIBRES.search(c.get("licence") or "") and (c.get("largeur") or 0) >= 800:
-                cands.append({**c, "origine": origine})
-            if len(cands) >= MAX:
+                nouvelles.append({"fichier": nom, "miniature": c["miniature"],
+                                  "lien": "https://commons.wikimedia.org/wiki/File:" + nom.replace(" ", "_"),
+                                  "largeur": c["largeur"], "hauteur": c["hauteur"], "auteur": c["auteur"],
+                                  "licence": c["licence"], "qualite": False, "note": None,
+                                  "raisons": [f"recherche élargie ({origine})"]})
+            if len(nouvelles) >= MAX:
                 break
-        sortie[card["id"]] = [{"n": n + 1, **{k: c[k] for k in ("fichier", "licence", "auteur", "origine")}}
-                              for n, c in enumerate(cands)]
-        if cands:
-            planche(card, cands, RACINE / "planches" / liste / f"{card['id']}.jpg")
-        print(f"  {len(cands)} candidate(s)", flush=True)
-    sortie_json.parent.mkdir(parents=True, exist_ok=True)
-    sortie_json.write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{len(choix)} cartes sans photo ; {sum(1 for c in choix if sortie.get(c['id']))} avec au moins une candidate")
+        if nouvelles:
+            candidats[card["id"]] = deja + nouvelles
+            ajoutees += len(nouvelles)
+        print(f"  {len(deja)} déjà proposée(s), {len(nouvelles)} ajoutée(s)", flush=True)
+    fc.parent.mkdir(parents=True, exist_ok=True)
+    fc.write_text(json.dumps(candidats, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    sans = [c["id"] for c in choix if not candidats.get(c["id"])]
+    print(f"{len(choix)} cartes sans photo ; {ajoutees} candidates ajoutées ; {len(sans)} toujours sans aucune proposition :")
+    print(", ".join(sans))
 
 
 if __name__ == "__main__":
