@@ -1,0 +1,71 @@
+name: Planches de photos
+# Robot « Planches de photos » (Claude, IA, 30/12/2026, demande d'Isaac) : pour chaque carte sans photo, rassemble
+# des candidates (robot Photos, Wikidata, articles de toutes les langues, recherche Commons) et en fait une planche
+# numérotée que Claude regarde. Ne modifie aucune carte ; écrit sur la branche de travail, jamais fusionnée.
+run-name: "Planches de photos : ${{ inputs.listes }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      listes:
+        description: "Liste(s) de cartes, séparées par des virgules (france,peugeot)"
+        required: true
+        type: string
+      cartes:
+        description: "Facultatif : identifiants des cartes, séparés par des virgules"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+env:
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  listes:
+    runs-on: ubuntu-latest
+    outputs:
+      listes: ${{ steps.l.outputs.listes }}
+    steps:
+      - id: l
+        env:
+          LISTES: ${{ inputs.listes }}
+        run: |
+          echo "listes=$(python3 -c 'import json,sys; print(json.dumps([l.strip().lower() for l in sys.argv[1].split(",") if l.strip()]))' "$LISTES")" >> "$GITHUB_OUTPUT"
+  planches:
+    needs: listes
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        liste: ${{ fromJSON(needs.listes.outputs.listes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install requests pillow
+      - name: Planches
+        env:
+          LISTE: ${{ matrix.liste }}
+          CARTES: ${{ inputs.cartes }}
+        run: python scripts/planches.py "$LISTE" "$CARTES"
+      - name: Déposer sur la branche
+        env:
+          LISTE: ${{ matrix.liste }}
+        run: |
+          case "$GITHUB_REF_NAME" in serie/*) ;; *) echo "La branche doit commencer par serie/"; exit 1;; esac
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/planches planches || true
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Planches de photos : $LISTE"
+          for essai in 1 2 3 4 5 6; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git pull --rebase origin "${GITHUB_REF_NAME}" || exit 1
+          done
+          exit 1
