@@ -63475,7 +63475,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1230
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -63502,7 +63504,8 @@
       "fin": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
       "debut": "https://de.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n_GT3",
       "position": "https://fr.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n_GT3",
-      "boite": "https://fr.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n_GT3"
+      "boite": "https://fr.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n_GT3",
+      "poids": "https://squadracorse.lamborghini.com/cars/huracan-gt3"
     },
     "scoreRarete": {
       "langues": 3,
@@ -63529,7 +63532,7 @@
     "photo_preparee": "GT Race 2 - British GT Championship - Lamborghini (51372322062).jpg",
     "note_photo": 97,
     "rar_algo": "ultra",
-    "doute": "Recoupement du 30/12/2026 (Claude, IA) : puissance : [580, 640] → case vide (aucune deuxième source trouvée, case vidée). Recoupement du 30/12/2026 (Claude, IA) : couple : [540, 600] → case vide (aucune deuxième source trouvée, case vidée). Recoupement du 30/12/2026 (Claude, IA) : vmax : [260, 325] → case vide (aucune deuxième source trouvée, case vidée)."
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : puissance : [580, 640] → case vide (aucune deuxième source trouvée, case vidée). Recoupement du 30/12/2026 (Claude, IA) : couple : [540, 600] → case vide (aucune deuxième source trouvée, case vidée). Recoupement du 30/12/2026 (Claude, IA) : vmax : [260, 325] → case vide (aucune deuxième source trouvée, case vidée). Finition du 30/12/2026 (Claude, IA) : poids : case vide → [1230] (constructeur)."
   },
   {
     "id": "lb-centenario",
@@ -64697,11 +64700,18 @@
     "liste": "maserati",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      280,
+      305
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      260
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1050
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -64727,7 +64737,12 @@
       "info": "https://de.wikipedia.org/wiki/Maserati_V4",
       "debut": "https://de.wikipedia.org/wiki/Maserati_V4",
       "moteur": "https://it.wikipedia.org/wiki/Maserati_Tipo_V4_e_V5",
-      "boite": "https://it.wikipedia.org/wiki/Maserati_Tipo_V4_e_V5"
+      "boite": "https://it.wikipedia.org/wiki/Maserati_Tipo_V4_e_V5",
+      "puissance": "https://www.supercars.net/blog/90th-anniversary-of-borzacchinis-maserati-record-run/",
+      "puissance.recoupement": "https://www.hagerty.com/media/?p=6791",
+      "vmax": "https://www.maserati.com/gb/en/news/maserati-tipo-v4-cremona-record-borzacchini",
+      "vmax.recoupement": "https://www.media.stellantis.com/em-en/maserati/press/maserati-tipo-v4-and-mario-umberto-baconin-borzacchinis-cremona-record",
+      "poids": "https://www.maserati.com/gb/en/news/maserati-tipo-v4-cremona-record-borzacchini"
     },
     "scoreRarete": {
       "langues": 4,
@@ -64755,7 +64770,7 @@
     "note_photo": 78,
     "rar_algo": "ultra",
     "cat2": "Avant-guerre",
-    "doute": "Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946."
+    "doute": "Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Finition du 30/12/2026 (Claude, IA) : puissance : case vide → [280, 305]. Finition du 30/12/2026 (Claude, IA) : vitesse maximale : case vide → [260]. Finition du 30/12/2026 (Claude, IA) : poids : case vide → [1050] (constructeur)."
   },
   {
     "id": "ms-8ctf",
@@ -67787,11 +67802,15 @@
     "liste": "maserati",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      600
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1100
+    ],
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
@@ -67821,7 +67840,10 @@
       "fin": "https://en.wikipedia.org/wiki/Maserati_MC12",
       "moteur.recoupement": "https://en.wikipedia.org/wiki/Maserati_MC12",
       "histo": "https://en.wikipedia.org/wiki/Maserati_MC12",
-      "histo.recoupement": "https://fr.wikipedia.org/wiki/Maserati_MC12_GT1"
+      "histo.recoupement": "https://fr.wikipedia.org/wiki/Maserati_MC12_GT1",
+      "puissance": "https://www.media.stellantis.com/us-en/maserati/press/mc12-versione-corse",
+      "poids": "https://www.supercars.net/blog/2004-maserati-mc12-competizione/",
+      "poids.recoupement": "https://www.media.stellantis.com/us-en/maserati/press/mc12-versione-corse"
     },
     "scoreRarete": {
       "langues": 2,
@@ -67841,7 +67863,7 @@
     "empreinte_photo": "e6fca3a5331b87c2",
     "photo_preparee": "Maserati MC12 Corsa Street Legal... or not (17253724929).jpg",
     "note_photo": 88,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1497] : deuxième source non trouvée (poids de la version course non retrouvé ailleurs). Recoupement du 25/12/2026 (Claude, IA) : poids [1497] retiré (1 497 kg est le poids de la MC12 de route (Ultimate Specs), pas de la GT1 de course : case vidée).",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1497] : deuxième source non trouvée (poids de la version course non retrouvé ailleurs). Recoupement du 25/12/2026 (Claude, IA) : poids [1497] retiré (1 497 kg est le poids de la MC12 de route (Ultimate Specs), pas de la GT1 de course : case vidée). Finition du 30/12/2026 (Claude, IA) : puissance : case vide → [600] (constructeur). Finition du 30/12/2026 (Claude, IA) : poids : case vide → [1100].",
     "rar_algo": "rare"
   },
   {
@@ -84371,7 +84393,7 @@
     "wiki_fr": "",
     "wiki_en": "Lancia Ypsilon",
     "wikidata": "Q1137048",
-    "histo": "Offrir le chic d'une Lancia dans moins de quatre mètres : voilà le rôle de l'Ypsilon, modèle d'entrée de la marque en 2003. Sa silhouette rappelle l'Ardea de 1939 et ses versions à deux couleurs reprennent une tradition maison. Elle est aussi la dernière voiture sortie de l'usine sicilienne de Termini Imerese, le 24 novembre 2011. Vendue encore deux ans, elle prend alors le nom d'Ypsilon Unyca.",
+    "histo": "Offrir le chic d'une Lancia dans une petite citadine : voilà le rôle de l'Ypsilon, modèle d'entrée de la marque en 2003. Sa silhouette rappelle l'Ardea de 1939 et ses versions à deux couleurs reprennent une tradition maison. Elle est aussi la dernière voiture sortie de l'usine sicilienne de Termini Imerese, le 24 novembre 2011. Vendue encore deux ans, elle prend alors le nom d'Ypsilon Unyca.",
     "info": "Elle a été vendue deux ans en même temps que la génération suivante.",
     "image": "images/voitures/lancia/la-ypsilon03.webp",
     "sources": {
@@ -169736,7 +169758,7 @@
     "wiki_en": "",
     "liste": "lamborghini",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Supercar → Concept (wikidata, wikipedia es).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Supercar → Concept (wikidata, wikipedia es). Finition du 30/12/2026 (Claude, IA) : puissance : case vide → [530]. Finition du 30/12/2026 (Claude, IA) : couple : case vide → [605]. Finition du 30/12/2026 (Claude, IA) : vitesse maximale : case vide → [333]. Finition du 30/12/2026 (Claude, IA) : 0-100 : case vide → [3.9]. Finition du 30/12/2026 (Claude, IA) : production : case vide → 1.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q911661",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q911661",
@@ -169751,7 +169773,17 @@
       "moteur": "https://de.wikipedia.org/wiki/Lamborghini_Pregunta",
       "moteur.recoupement": "https://fr.wikipedia.org/wiki/Lamborghini_Pregunta",
       "position": "https://fr.wikipedia.org/wiki/Lamborghini_Pregunta",
-      "trans": "https://fr.wikipedia.org/wiki/Lamborghini_Pregunta"
+      "trans": "https://fr.wikipedia.org/wiki/Lamborghini_Pregunta",
+      "puissance": "https://www.classicdriver.com/en/node/690280",
+      "puissance.recoupement": "https://www.carscoops.com/2025/09/this-fighter-jet-inspired-lamborghini-concept-needs-a-new-home/",
+      "couple": "https://www.carscoops.com/2025/09/this-fighter-jet-inspired-lamborghini-concept-needs-a-new-home/",
+      "couple.recoupement": "https://www.lambocars.com/heuliez-pregunta-roadster/",
+      "vmax": "https://www.classicdriver.com/en/node/690280",
+      "vmax.recoupement": "https://www.lambocars.com/heuliez-pregunta-roadster/",
+      "acc": "https://www.carscoops.com/2025/09/this-fighter-jet-inspired-lamborghini-concept-needs-a-new-home/",
+      "acc.recoupement": "https://www.evo.co.uk/lamborghini/murcielago/13162/lamborghini-pregunta-concept-car-for-sale",
+      "prod": "https://carbuzz.com/news/one-off-lamborghini-pregunta-for-sale",
+      "prod.recoupement": "https://www.timeslive.co.za/motoring/news/2025-09-17-one-off-lamborghini-pregunta-concept-heads-to-auction/"
     },
     "scoreRarete": {
       "langues": 7,
@@ -169782,14 +169814,23 @@
     "rar_algo": "peu",
     "histo": "La Pregunta est un concept-car unique construit à Turin par Heuliez Torino, sous la direction de Marc Deschamps, sur la base d'une Diablo. Le contrat est signé en juin 1998, juste avant le rachat de Lamborghini par Volkswagen. Il interdit de vendre le prototype ou d'en construire un second.",
     "info": "Marc Deschamps avait dirigé le style de Bertone pendant une vingtaine d'années, après Marcello Gandini, le styliste favori de Lamborghini.",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
-    "acc": [],
+    "puissance": [
+      530
+    ],
+    "couple": [
+      605
+    ],
+    "vmax": [
+      333
+    ],
+    "acc": [
+      3.9
+    ],
     "poids": [],
     "moteur": "V12 5,7 L",
     "position": "Centrale arrière",
-    "trans": "Propulsion"
+    "trans": "Propulsion",
+    "prod": 1
   },
   {
     "id": "lb-gallardosuperleggera",
