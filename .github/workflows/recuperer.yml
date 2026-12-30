@@ -1,6 +1,6 @@
 name: Récupérer les données
 # Titre de chaque lancement : la marque (et la branche) traitées, pour savoir ce qui tourne (Isaac, Claude IA)
-run-name: "Données : ${{ inputs.marque }}${{ inputs.fiches && (inputs.annees && ' (années)' || ' (articles)') || '' }}${{ inputs.branche && format(' → {0}', inputs.branche) || '' }}"
+run-name: "Données : ${{ inputs.marque }}${{ inputs.annees && ' (années)' || (inputs.fiches && ' (articles)' || '') }}${{ inputs.branche && format(' → {0}', inputs.branche) || '' }}"
 
 on:
   workflow_dispatch:
@@ -14,18 +14,13 @@ on:
         required: false
         type: string
         default: ""
-      leger:
-        description: "Mode léger : liens, dates et notoriété seulement (les chiffres techniques sont remplis par Claude)."
-        required: false
-        type: boolean
-        default: true
       fiches:
-        description: "Seulement compléter les cases vides (couple, puissance…) avec les fiches techniques de Wikipédia, sans rien d'autre."
+        description: "Seulement relire les articles (sans repasser par Wikidata), sur des cartes déjà créées. Par défaut, le robot fait tout en une passe (Claude, IA, 30/12/2026)."
         required: false
         type: boolean
         default: false
       annees:
-        description: "Avec « fiches » : seulement les années de début et de fin, aucune autre case (Claude, IA, 29/12/2026)."
+        description: "Seulement les années de début et de fin, aucune autre case, même sur une série déjà recoupée (Claude, IA, 29/12/2026)."
         required: false
         type: boolean
         default: false
@@ -88,19 +83,20 @@ jobs:
       - name: Installer requests
         run: python -m pip install requests cairosvg numpy pillow
       - name: Récupérer les données Wikidata et Commons
-        if: ${{ !inputs.fiches }}
+        if: ${{ !inputs.fiches && !inputs.annees }}
         env:
           MARQUE: ${{ matrix.liste }}
           CARTES: ${{ inputs.cartes }}
-          LEGER: ${{ inputs.leger && '1' || '0' }}
+          # Les chiffres de Wikidata ne sont jamais pris tels quels : seulement les liens, les dates et la notoriété.
+          LEGER: "1"
         run: |
           # Cartes demandées : seulement celles de cette liste ; aucune → rien à faire pour cette copie.
           if [ -n "$CARTES" ]; then CARTES=$(python scripts/paquet.py cartes "$MARQUE" "$CARTES"); [ -z "$CARTES" ] && echo "Aucune carte demandée dans $MARQUE" && exit 0; fi
           python scripts/recuperer.py "$MARQUE" "$CARTES"
       - name: Lire les fiches techniques Wikipédia
-        # Mode « fiches » (ajouté par Claude, IA) : ne remplit que les cases vides, jamais une valeur
-        # déjà relevée à la main. Sert à compléter le couple, souvent absent.
-        if: ${{ !inputs.leger || inputs.fiches }}
+        # Une seule passe (Isaac, Claude IA, 30/12/2026) : après Wikidata, le robot lit toujours les articles
+        # (fiches techniques de toutes les langues, tableaux, texte, années). Ne remplit que les cases vides, et
+        # ne touche jamais une carte déjà recoupée ou publiée (scripts/fiches.py).
         env:
           MARQUE: ${{ matrix.liste }}
           CARTES: ${{ inputs.cartes }}
