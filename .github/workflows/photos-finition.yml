@@ -1,0 +1,23 @@
+name: Photos finition
+# Temporaire (Claude, IA, 30/12/2026) : applique 14 choix de photos en un seul passage. Jamais fusionné tel quel.
+on:
+  push:
+    branches: ["robots/photos-finition"]
+    paths: ["choix-temp/**"]
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.x"}
+      - run: |
+          python -m pip install -q requests pillow numpy
+          python -m pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q ultralytics
+          for f in choix-temp/*.txt; do CORPS="$(cat "$f")" python scripts/appliquer_choix.py; done
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A -- data images; git commit -m "Photos : 14 choix de la finition appliqués (Claude (IA))"; git push
