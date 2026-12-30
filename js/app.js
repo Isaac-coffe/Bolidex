@@ -47,6 +47,8 @@ const fondDe = c => {
   if (k === 'Rallye') return 'rallye';
   if (k === 'Rallye-raid') return 'dunes';
   if (c.cat === 'Supercar') return 'supercars';
+  // « energie » est l'énergie qui représente la voiture (fond, thèmes) ; « energies », facultatif, liste toutes celles
+  // qui ont existé et s'affiche au verso (« Essence, diesel, hybride »). Isaac, Claude IA, 31/12/2026.
   if (c.energie === 'Électrique') return 'electrique';
   if (c.energie === 'Hybride') return 'hybrides';
   if (an !== null && an < 1960) return 'apresguerre';
@@ -269,7 +271,7 @@ function recto(c) {
 }
 function verso(c) {
   const r = RAR[c.rar];
-  const rows = [['Moteur', c.moteur], ['Énergie', c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [...new Set([c.famille, c.carro].filter(Boolean))].join(' · ')]];
+  const rows = [['Moteur', c.moteur], ['Énergie', c.energies || c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [...new Set([c.famille, c.carro].filter(Boolean))].join(' · ')]];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>${PIXB('wm')}
 <div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span></div>
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
