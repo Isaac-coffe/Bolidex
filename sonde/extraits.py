@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sonde extraits (Claude, IA, 30/12/2026) : ne modifie aucune carte. Début des articles Wikipédia des cartes au texte trop court, pour les réécrire à la main."""
+"""Sonde extraits, étape 2 (Claude, IA, 31/12/2026) : ne modifie aucune carte. Début des articles Wikipédia des cartes au texte trop court, pour les réécrire à la main."""
 import json, re, time
 from pathlib import Path
 import requests
