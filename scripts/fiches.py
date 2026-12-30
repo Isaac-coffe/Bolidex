@@ -626,6 +626,12 @@ def main(marque, cibles=None):
         card = by_id.get((row.get("id") or "").strip())
         if not card:
             continue
+        # Règle du protocole (Isaac, 30/12/2026) : le robot ne repasse jamais sur une carte déjà recoupée
+        # ou publiée, il y remplirait à nouveau des cases vidées exprès. Seul le mode « années seulement »
+        # y est permis. (Claude, IA)
+        if not ANNEES and (card.get("validee") or card.get("verifie") is True or "Recoupement du" in (card.get("doute") or "")):
+            print(f"  {card['id']} : déjà recoupée ou publiée, ignorée")
+            continue
         rempli, sources_txt, en_texte = [], {}, []
         try:
             liste = articles(card, row)
