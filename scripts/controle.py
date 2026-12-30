@@ -7,7 +7,13 @@ Erreurs (bloquantes, le script répond 1) :
   - chiffre invraisemblable (bornes larges, ou incohérent avec le type de voiture) ;
   - carte sans photo, sans histoire ou sans anecdote, ou texte trop court ;
   - histoire, anecdote, moteur, position, transmission ou boîte sans source (règle « rien sans source »,
-    décidée par Isaac en décembre 2026 : une information sans source n'est pas publiée).
+    décidée par Isaac en décembre 2026 : une information sans source n'est pas publiée) ;
+  - (30/12/2026) année de début absente sans la note « Année de début : aucune source trouvée », ou après
+    l'année de fin ;
+  - (30/12/2026) poids lourd, véhicule militaire ou tracteur sans la note « Intérêt historique : » (règle d'Isaac) ;
+  - (30/12/2026) étiquette de fond manquante : catégorie Concept sans « concept », Utilitaire sans « utilitaire »,
+    carrosserie Tout-terrain sans « tout-terrain » (le fond de la carte serait faux) ;
+  - (30/12/2026) carte de la liste MYTHIQUES (js/app.js) qui n'existe pas.
 Avertissements (à regarder, non bloquants) :
   - case vide (production, couple…) : parfois la donnée n'existe pas, il faut le vérifier ;
   - concept-car sans nombre d'exemplaires ;
@@ -32,6 +38,11 @@ CHIFFRES = ("puissance", "couple", "vmax", "acc", "poids")
 # Bornes larges : en dehors, c'est presque toujours une erreur de lecture ou d'unité.
 BORNES = {"puissance": (5, 2000), "couple": (20, 2500), "vmax": (30, 500), "acc": (1.5, 40), "poids": (300, 3500)}
 SPORTIVES = {"Supercar", "Sportive", "Course"}
+# Règle d'Isaac (25/12/2026, précisée le 30/12/2026) : pas de poids lourds, de véhicules militaires ni de tracteurs,
+# sauf intérêt historique pour l'automobile. Repérés par la première phrase de l'historique. (Claude, IA)
+POIDS_LOURD = re.compile(r"\b(est|sont) (un|une|le|la|les|des)( petit| grand| gros)? (camion|autobus|autocar|tracteur|"
+                         r"poids lourd|véhicule militaire|tout-terrain militaire|engin|char)\b(?! léger)|tracteur d'artillerie|"
+                         r"version militaire|\b4x4 militaire", re.I)
 
 
 def cylindree(moteur):
@@ -95,6 +106,23 @@ def controler(carte):
             erreurs.append(f"{champ} sans source")
     if not sources.get("debut"):
         avertissements.append("année de début sans source")
+    # Protocole du 30/12/2026 (Isaac, Claude IA) : années, règle des poids lourds, étiquettes des fonds.
+    doute_ = carte.get("doute") or ""
+    fin = carte.get("fin")
+    if not isinstance(carte.get("debut"), int):
+        if "Année de début : aucune source trouvée" not in doute_:
+            erreurs.append("année de début absente, sans la note « Année de début : aucune source trouvée »")
+    elif isinstance(fin, int) and carte["debut"] > fin:
+        erreurs.append(f"année de début {carte['debut']} après l'année de fin {fin}")
+    if (POIDS_LOURD.search((carte.get("histo") or "")[:200]) or carte.get("carro") == "Tracteur") \
+            and "Intérêt historique :" not in doute_:
+        erreurs.append("poids lourd, véhicule militaire ou tracteur : à écarter, ou note « Intérêt historique : » "
+                       "dans le doute si Isaac l'a gardé")
+    etiq = carte.get("etiq") or []
+    for cond, tag in ((cat == "Concept", "concept"), (cat == "Utilitaire", "utilitaire"),
+                      (carte.get("carro") == "Tout-terrain", "tout-terrain")):
+        if cond and tag not in etiq:
+            erreurs.append(f"étiquette « {tag} » manquante (le fond de la carte serait faux)")
     if not carte.get("image"):
         erreurs.append("pas de photo")
     # Historique obligatoire, anecdote facultative (décision d'Isaac, 28/12/2026) : une case vide n'est acceptée que
@@ -129,6 +157,14 @@ def main(serie):
     total_err = len(hors)
     if hors:
         lignes += ["## Valeurs hors norme", ""] + [f"- {h}" for h in hors] + [""]
+    # Liste des voitures mythiques (js/app.js) : chaque identifiant doit être une carte. (Claude, IA, 30/12/2026)
+    app = (RACINE / "js" / "app.js").read_text(encoding="utf-8")
+    m = re.search(r"const MYTHIQUES = new Set\(\[(.*?)\]\)", app, re.S)
+    ids = {c["id"] for c in cartes}
+    inconnus = [i for i in re.findall(r"'([^']+)'", m.group(1) if m else "") if i not in ids]
+    if inconnus:
+        total_err += len(inconnus)
+        lignes += ["## Mythiques inconnues", ""] + [f"- {i} : dans MYTHIQUES mais pas dans les cartes" for i in inconnus] + [""]
     blocs_err, blocs_av = [], []
     for c in choix:
         err, av = controler(c)
