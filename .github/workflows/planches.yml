@@ -2,9 +2,14 @@ name: Planches de photos
 # Robot « Planches de photos » (Claude, IA, 30/12/2026, demande d'Isaac) : pour chaque carte sans photo, rassemble
 # des candidates (robot Photos, Wikidata, articles de toutes les langues, recherche Commons) et en fait une planche
 # numérotée que Claude regarde. Ne modifie aucune carte ; écrit sur la branche de travail, jamais fusionnée.
-run-name: "Planches de photos : ${{ inputs.listes }}"
+run-name: "Planches de photos : ${{ inputs.listes || 'demande' }}"
 
 on:
+  # Lancement par un envoi sur la branche serie/planches (le lancement à la main n'existe qu'une fois ce
+  # fichier sur main) : les listes sont lues dans planches/demande.txt.
+  push:
+    branches: ["serie/planches"]
+    paths: ["planches/demande.txt"]
   workflow_dispatch:
     inputs:
       listes:
@@ -33,6 +38,7 @@ jobs:
         env:
           LISTES: ${{ inputs.listes }}
         run: |
+          [ -z "$LISTES" ] && LISTES=$(curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/planches/demande.txt" | head -1)
           echo "listes=$(python3 -c 'import json,sys; print(json.dumps([l.strip().lower() for l in sys.argv[1].split(",") if l.strip()]))' "$LISTES")" >> "$GITHUB_OUTPUT"
   planches:
     needs: listes
