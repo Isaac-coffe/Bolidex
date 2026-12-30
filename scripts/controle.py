@@ -45,6 +45,20 @@ POIDS_LOURD = re.compile(r"\b(est|sont) (un|une|le|la|les|des)( petit| grand| gr
                          r"version militaire|\b4x4 militaire", re.I)
 
 
+_CANDIDATS = {}
+
+
+def _candidats(liste):
+    """Les photos proposées pour une liste (data/candidats/<liste>.json), lues une fois."""
+    if liste not in _CANDIDATS:
+        f = Path(__file__).resolve().parent.parent / "data" / "candidats" / f"{liste}.json"
+        try:
+            _CANDIDATS[liste] = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _CANDIDATS[liste] = {}
+    return _CANDIDATS[liste]
+
+
 def cylindree(moteur):
     """Plus grande cylindrée lue dans le moteur (« V12 3,0 L », « 1 296 cm³ »), en litres."""
     litres = [float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:,\d+)?) ?L\b", moteur)]
@@ -85,7 +99,7 @@ def controler(carte):
             erreurs.append(f"{champ} : écart trop grand entre versions {valeurs}")
     cat, debut = carte.get("cat"), carte.get("debut") or 0
     acc = carte.get("acc") or []
-    if cat in SPORTIVES and debut >= 1980 and acc and max(acc) > 10:
+    if cat in SPORTIVES and debut >= 1980 and acc and max(acc) > 10 and "acc" not in VERIFIES.get(carte["id"], ()):
         erreurs.append(f"0-100 de {max(acc)} s pour une {cat.lower()} récente")
     puissance = carte.get("puissance") or []
     litres = cylindree(carte.get("moteur") or "")
@@ -123,8 +137,10 @@ def controler(carte):
                       (carte.get("carro") == "Tout-terrain", "tout-terrain")):
         if cond and tag not in etiq:
             erreurs.append(f"étiquette « {tag} » manquante (le fond de la carte serait faux)")
-    if not carte.get("image"):
-        erreurs.append("pas de photo")
+    # Une carte sans photo posée passe si des photos lui sont proposées : Isaac choisit sur la page Vérif (décision
+    # d'Isaac du 30/12/2026). Seule une carte sans photo ET sans aucune proposition est bloquée.
+    if not carte.get("image") and not _candidats(carte.get("liste") or "porsche").get(carte["id"]):
+        erreurs.append("pas de photo ni de photo proposée")
     # Historique obligatoire, anecdote facultative (décision d'Isaac, 28/12/2026) : une case vide n'est acceptée que
     # si le doute de la carte dit qu'aucune source n'a été trouvée, pour qu'aucun texte ne soit oublié.
     doute = carte.get("doute") or ""
