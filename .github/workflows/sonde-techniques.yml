@@ -1,8 +1,8 @@
-name: Sonde fiches
+name: Sonde techniques
 # Sonde (Claude, IA, 30/12/2026) : lit Wikipédia et dépose sonde/fiches.json sur sa branche. Aucune carte modifiée. Jamais fusionnée.
 on:
   push:
-    branches: ["robots/sonde-fiches"]
+    branches: ["robots/sonde-techniques"]
     paths: ["sonde/fiches.py"]
 permissions:
   contents: write
