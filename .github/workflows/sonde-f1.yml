@@ -1,0 +1,18 @@
+name: Sonde F1
+# Sonde (Claude, IA, 30/12/2026) : lit Wikipédia et dépose sonde/f1.json sur sa branche. Aucune carte modifiée. Jamais fusionnée.
+on:
+  push:
+    branches: ["robots/sonde-f1"]
+    paths: ["sonde/f1.py"]
+permissions:
+  contents: write
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          pip install requests; python -u sonde/f1.py; git add sonde/f1.json && git commit -m "Sonde F1 : résultat" && git push
