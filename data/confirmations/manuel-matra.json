@@ -1,0 +1,115 @@
+{
+ "fr-matradjet": {
+  "puissance": {
+   "verdict": "confirmé",
+   "ancienne_valeur": [
+    70,
+    105
+   ],
+   "nouvelle_valeur": [
+    70,
+    105
+   ],
+   "url": "https://carbaze.com/car-16435/matra-bonnet-djet",
+   "url2": "https://it.wikipedia.org/wiki/Matra_Djet",
+   "note": "confirmé par deux sources",
+   "automatique": false,
+   "decision": [
+    70,
+    105
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [
+    165,
+    210
+   ],
+   "nouvelle_valeur": [
+    165,
+    200
+   ],
+   "url": "https://en.wikipedia.org/wiki/Matra_Djet",
+   "url2": "https://www.automobile-sportive.com/guide/matra/djet.php",
+   "note": "165 km/h (Djet V) à 200 km/h (Jet 6 : Automobile-Sportive et Matra Club) ; 210 km/h dans Wikipédia seulement",
+   "automatique": false,
+   "decision": [
+    165,
+    200
+   ]
+  },
+  "acc": {
+   "verdict": "vidé",
+   "ancienne_valeur": [
+    11.7
+   ],
+   "nouvelle_valeur": [],
+   "url": "",
+   "url2": "",
+   "note": "11,7 s : Wikipédia française seule, Automobile-Sportive donne 6,5 s ; case vidée",
+   "automatique": false,
+   "decision": "vide"
+  }
+ },
+ "fr-matra530": {
+  "acc": {
+   "verdict": "vidé",
+   "ancienne_valeur": [
+    14.6
+   ],
+   "nouvelle_valeur": [],
+   "url": "",
+   "url2": "",
+   "note": "14,6 s : Wikipédia française seule ; case vidée",
+   "automatique": false,
+   "decision": "vide"
+  }
+ },
+ "fr-rancho": {
+  "prod": {
+   "verdict": "vidé",
+   "ancienne_valeur": 56700,
+   "nouvelle_valeur": null,
+   "url": "",
+   "url2": "",
+   "note": "56 700 : Wikipédia française seule (56 457 dans son texte) ; case vidée",
+   "automatique": false,
+   "decision": "vide"
+  }
+ },
+ "fr-ms670": {
+  "puissance": {
+   "verdict": "confirmé",
+   "ancienne_valeur": [
+    450
+   ],
+   "nouvelle_valeur": [
+    450
+   ],
+   "url": "https://fr.wikipedia.org/wiki/Matra_MS670",
+   "url2": "https://www.conceptcarz.com/s21131/matra-ms670.aspx",
+   "note": "confirmé par deux sources",
+   "automatique": false,
+   "decision": [
+    450
+   ]
+  },
+  "poids": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [
+    675,
+    700
+   ],
+   "nouvelle_valeur": [
+    700
+   ],
+   "url": "https://en.wikipedia.org/wiki/Matra-Simca_MS670",
+   "url2": "https://www.conceptcarz.com/s21131/matra-ms670.aspx",
+   "note": "700 kg (1972) ; 675 à 678 kg ensuite selon Wikipédia anglaise seule",
+   "automatique": false,
+   "decision": [
+    700
+   ]
+  }
+ }
+}
