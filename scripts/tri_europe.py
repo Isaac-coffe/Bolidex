@@ -231,7 +231,7 @@ Sunbeam=Sunbeam-Talbot
 Hillman=
 Humber=
 Talbot (Royaume-Uni)=Clément-Talbot
-Chrysler (Royaume-Uni)=Chrysler UK|Groupe Rootes
+Chrysler (Royaume-Uni)=Chrysler UK|Chrysler Sunbeam|Talbot Sunbeam|Groupe Rootes
 Vauxhall=
 Bedford=
 Alvis=Alvis Car and Engineering Company Ltd
@@ -739,9 +739,21 @@ def charger():
     N = {k: v[0] for k, v in F["natures"].items()}
     O = F["organisations"]
     M = {m["qid"]: m for m in F["modeles"]}
+    # Deuxième passage du robot Filets : fiches rattrapées, petites marques d'un seul modèle, pistes de photos.
+    F2 = json.loads((RACINE / "data" / "inventaire" / "filets2-europe.json").read_text(encoding="utf-8"))
+    N.update({k: v[0] for k, v in F2["natures"].items()})
+    O.update(F2["organisations"])
+    from tri_europe_main import MARQUES_CARTES, PHOTOS_TROUVEES
+    for m in F2["modeles"]:
+        if m["voiture"] or m["qid"] in MARQUES_CARTES:
+            m["voiture"] = True
+            M[m["qid"]] = m
+    for q in PHOTOS_TROUVEES:
+        if q in M:
+            M[q]["image"] = True
     # Fiches que Wikidata n'a pas rendues au robot : on reprend l'inventaire.
     for f in (RACINE / "data" / "inventaire").glob("*.json"):
-        if f.stem in ("france", "italie", "porsche", "filets-europe") or f.stem.startswith("delta"):
+        if f.stem in ("france", "italie", "porsche", "filets-europe", "filets2-europe") or f.stem.startswith("delta"):
             continue
         for d in json.loads(f.read_text(encoding="utf-8")):
             if d["qid"] not in M:
@@ -773,6 +785,9 @@ def charger():
             if tr and premier in AUTRES:
                 tr = None
         m["marque"], m["pays"] = tr or ("", "")
+        if m["qid"] in MARQUES_CARTES:
+            m["marque"], m["modele"], m["pays"] = MARQUES_CARTES[m["qid"]]
+            m["nom"] = f'{m["marque"]} {m["modele"]}' if m["modele"] != m["marque"] else m["marque"]
         res.append(m)
     return res, O
 
@@ -810,6 +825,8 @@ def trier():
         e = ec.get(m["qid"])
         if m["qid"] in cartes:
             m["dec"] = "carte"
+        elif "modele" in m:
+            m["dec"] = "ajouter"
         elif e and e["categorie_raison"] not in ("autre marque", "autre série"):
             m["dec"] = "écartée"
         elif "A" not in niveau(m):
@@ -825,7 +842,7 @@ def trier():
     inconnus = []
     for mq, txt in DECISIONS.items():
         cible = [m for m in L if m["marque"] == mq]
-        for ligne in txt.strip().split("\n"):
+        for ligne in filter(str.strip, txt.split("\n")):
             code, noms = ligne.split("|", 1)
             for n in noms.split(";"):
                 n = n.strip().split("=")[-1] if "=Q" in n else n.strip()

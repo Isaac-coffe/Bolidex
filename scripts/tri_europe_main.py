@@ -187,3 +187,70 @@ DECISIONS["Anadol"] = "R| A1"
 DECISIONS["Bogdan"] = "R| Bogdan-2312"
 DECISIONS["LuAZ"] = "X| LuAZ-967"
 DECISIONS["ZAZ"] = "H| Forza\nR| 1105; ZAZ-11055; ZAZ-1102 Tavria Nova; ZAZ-966; ZAZ-969"
+# Ajouts du deuxième passage
+DECISIONS["GAZ"] += "\nR| Tchaïka"
+DECISIONS["BMW"] += "\nR| Z"
+DECISIONS["Volvo"] += "\nX| L340"
+DECISIONS["Lotus"] += "\nF| 27"
+DECISIONS["SEAT"] += "\nR| Q25380969"
+DECISIONS["Fittipaldi"] += "\nP| FD04"
+DECISIONS["Rolls-Royce"] += "\nR| Q26161035"
+DECISIONS["GAZ"] += "\nR| Q16635175"
+DECISIONS["Mini"] += "\nR| Q125931910"
+DECISIONS["Pal-V"] = "R| *"
+DECISIONS["AeroMobil"] = "R| *"
+DECISIONS["Panther"] += "\nH| Panther 6"
+DECISIONS["Mini"] += "\nR| Q10322510"
+DECISIONS["Unipower"] = "+| Unipower"
+DECISIONS["Carver"] = "+| Carver One"
+DECISIONS["Lyncar"] = "+| Lyncar 006"
+DECISIONS["TVR"] += "\nR| Tuscan V8"
+# Marques d'un seul modèle marquant, que Wikidata décrit comme « constructeur » : la fiche de la marque sert de départ.
+# Le robot Données y lirait les chiffres de l'entreprise : ces cartes sont remplies par la recherche de Claude.
+MARQUES_CARTES = {
+    "Q861187": ('Gordon-Keeble', 'GK1', 'Royaume-Uni'),
+    "Q173093": ('Vanwall', 'VW5', 'Royaume-Uni'),
+    "Q1129856": ('HRG', '1500', 'Royaume-Uni'),
+    "Q1178340": ('Davrian', 'Imp', 'Royaume-Uni'),
+    "Q1393391": ('Fairthorpe', 'Electron', 'Royaume-Uni'),
+    "Q1626052": ('Squire', '1½ Litre', 'Royaume-Uni'),
+    "Q1737682": ('Trident', 'Clipper', 'Royaume-Uni'),
+    "Q2127679": ('Railton', 'Eight', 'Royaume-Uni'),
+    "Q2461355": ('Turner', '950 Sports', 'Royaume-Uni'),
+    "Q677147": ('Vale', 'Special', 'Royaume-Uni'),
+    "Q731862": ('Elva', 'Courier', 'Royaume-Uni'),
+    "Q778103": ('Clyno', '10.8 HP', 'Royaume-Uni'),
+    "Q812961": ('Bean', '11.9 HP', 'Royaume-Uni'),
+    "Q842941": ('Trojan', 'Utility Car', 'Royaume-Uni'),
+    "Q1484191": ('GN', 'Cyclecar', 'Royaume-Uni'),
+    "Q384559": ('Africar', 'Africar', 'Royaume-Uni'),
+    "Q1381513": ('Evante', '140 TC', 'Royaume-Uni'),
+    "Q861164": ('Peerless', 'GT', 'Royaume-Uni'),
+    "Q738226": ('Asquith', 'Shire', 'Royaume-Uni'),
+    "Q15682762": ('Barkas', 'V 901/2', 'Allemagne'),
+    "Q2025040": ('Opel', 'RAK.1', 'Allemagne'),
+    "Q568675": ('YES!', 'Roadster', 'Allemagne'),
+    "Q469739": ('Loremo', 'LS', 'Allemagne'),
+    "Q2293556": ('Slaby-Beringer', 'Elektrowagen', 'Allemagne'),
+    "Q121665": ('AFM', 'AFM (1948)', 'Allemagne'),
+    "Q1017103": ('Burton', 'Burton', 'Pays-Bas'),
+    "Q1814703": ('Minerva', 'AF', 'Belgique'),
+    "Q787624": ('Imperia', 'TA-8', 'Belgique'),
+    "Q1389299": ('FN', '1400', 'Belgique'),
+    "Q665239": ('Enzmann', '506', 'Suisse'),
+    "Q2460695": ('Turicum', 'D1', 'Suisse'),
+    "Q3705643": ('Denzel', '1300', 'Autriche'),
+    "Q866278": ('Biscúter', 'Série 100', 'Espagne'),
+    "Q1328397": ('Hurtan', 'Albaycín', 'Espagne'),
+    "Q1328368": ('Nacional Pescara', '8 cylindres', 'Espagne'),
+    "Q1130027": ('PTV', '250', 'Espagne'),
+    "Q1462357": ('FSO', 'Warszawa', 'Pologne'),
+    "Q1578308": ('Syrena', 'Syrena 100 à 105', 'Pologne'),
+    "Q1390910": ('Ralf-Stetysz', 'Type TA', 'Pologne'),
+    "Q1162255": ('Portaro', 'Portaro 4x4', 'Portugal'),
+    "Q2276716": ('Shamrock', 'Shamrock', 'Irlande'),
+    "Q1003606": ('Bulgaralpine', 'A110', 'Bulgarie'),
+    "Q433446": ('Alta (Grèce)', 'A200', 'Grèce'),
+}
+# Modèles « sans photo » pour lesquels Claude a trouvé une piste de photo du bon modèle dans Commons (à confirmer par le robot Photos).
+PHOTOS_TROUVEES = {"Q109041924", "Q110605406", "Q111211823", "Q112228310", "Q113903824", "Q114608124", "Q1272638", "Q120727395", "Q121742722", "Q130302222", "Q130377212", "Q131675980", "Q131676078", "Q131701748", "Q131926753", "Q132132490", "Q133269933", "Q135486787", "Q135581043", "Q136412299", "Q138012421", "Q138807868", "Q141104102", "Q141777991", "Q15110335", "Q1512177", "Q1551406", "Q1620671", "Q1628027", "Q1786491", "Q18616394", "Q1878770", "Q2016171", "Q2396175", "Q2669721", "Q4051558", "Q3012105", "Q30765694", "Q30637241", "Q31839430", "Q3372992", "Q3882848", "Q41815127", "Q56297698", "Q56316776", "Q60762726", "Q60982766", "Q7408947", "Q760902", "Q818447", "Q85859635", "Q87897308", "Q908987", "Q908991", "Q908994", "Q7045749", "Q97367279", "Q5205522"}
