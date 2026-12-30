@@ -15,9 +15,9 @@ def api(lg, **p):
         except (requests.RequestException, ValueError): pass
         time.sleep(3 * (i + 1))
     return {}
-M = re.compile(r"\bfirst\b|\bonly\b|\bnever\b|\brecord|fastest|most \w+|\bworld|premi[eè]re?s?\b|jamais|\bseule?\b|plus (?:rapide|puissant|cher|vendu)|\bmonde\b|\bprim[aoie]\b|\bmai\b|\bunic[ao]\b|\bmondo\b|più (?:veloce|potente|costos|vendut)|\berste[rns]?\b|\bnie\b|schnellste|\bWelt|stärkste|teuerste|\bprimer[ao]?\b|nunca|más (?:rápid|potente|car|vendid)|\bmundo\b|\beerste\b|snelste|\bnooit\b", re.I)
+M = re.compile(r"one-off|only one|single example|sole |unique|\bunic[oa]\b|esemplare|seul exemplaire|einzel|único|uniek|rear.wheel|front.wheel|all.wheel|four.wheel|front.engine|mid.engine|rear.engine|transaxle|propulsion|traction|quatre roues|trazione|posteriore|anteriore|Hinterr|Hinterach|Allrad|Frontmotor|Mittelmotor|Frontantrieb|tracción|trasero|delantero|à l'avant|à l'arrière|Heckmotor|V6|V8|V10|V12|cambio|gearbox|Getriebe|boîte", re.I)
 cs = {c["id"]: c for c in json.loads((R / "data/cartes.json").read_text(encoding="utf-8"))}
-F = R / "sonde/textes.json"; sortie = {}
+F = R / "sonde/textes3.json"; sortie = {}
 for n, i in enumerate((R / "sonde/cibles_textes.txt").read_text().split()):
     c = cs.get(i)
     if not c: continue

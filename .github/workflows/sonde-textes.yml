@@ -16,8 +16,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           pip install requests
-          cp sonde/cibles_textes.txt /tmp/tout.txt
-          head -67 /tmp/tout.txt > sonde/cibles_textes.txt; python -u sonde/textes.py; cp sonde/textes.json sonde/textes1.json
-          git add sonde/textes1.json && git commit -m "Sonde textes : étape 1" && git push
-          tail -n +68 /tmp/tout.txt > sonde/cibles_textes.txt; python -u sonde/textes.py; cp sonde/textes.json sonde/textes2.json
-          git add sonde/textes2.json && git commit -m "Sonde textes : autres étapes" && git push
+          python -u sonde/textes.py; git add sonde/textes3.json && git commit -m "Sonde textes : étape 3" && git push
