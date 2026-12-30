@@ -37,11 +37,12 @@ def fichiers(cat, prof=1):
         for s in sous[:8]: f += fichiers(s, prof - 1)
     return f
 cards = json.loads((R / "data/cartes.json").read_text(encoding="utf-8")); sortie = {"sans": {}, "avec": {}}
+CIBLES = set((R / "sonde/cibles.txt").read_text().split())
 for c in cards:
     l = c.get("liste") or "porsche"
-    if c.get("image") or l == "secrete": continue
+    if c["id"] not in CIBLES: continue
     f = R / "data/candidats" / f"{l}.json"; props = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).get(c["id"]) or []
-    if props:
+    if False:
         sortie["avec"][c["id"]] = infos([p["fichier"] for p in props]); continue
     cats, trouve = [], {}
     q = c.get("wikidata")
@@ -66,4 +67,4 @@ for c in cards:
     i = infos(noms)
     sortie["sans"][c["id"]] = {"nom": nom, "debut": c.get("debut"), "cats": cats, "photos": {n: {**i.get(n, {}), "via": vus[n]} for n in noms}}
     print(c["id"], len(cats), len(noms), flush=True)
-(R / "sonde/photos.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=0), encoding="utf-8")
+(R / "sonde/photos2.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=0), encoding="utf-8")
