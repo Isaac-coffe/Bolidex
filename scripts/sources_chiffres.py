@@ -40,7 +40,8 @@ def officiel(hote):
     morceaux = hote.split(".")
     if hote == "data.gouv.fr" or hote.endswith((".data.gouv.fr", ".europa.eu", "epa.gov")):
         return True
-    return len(morceaux) > 1 and morceaux[-2] in OFFICIELS - {"data", "epa", "europa"}
+    nom = morceaux[-3] if len(morceaux) > 2 and morceaux[-2] in ("co", "com") else morceaux[-2] if len(morceaux) > 1 else ""
+    return nom in OFFICIELS - {"data", "epa", "europa"}
 
 
 def adresses(carte, champ):
