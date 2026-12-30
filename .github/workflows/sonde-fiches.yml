@@ -1,0 +1,23 @@
+name: Sonde fiches
+# Sonde (Claude, IA, 30/12/2026) : lit Wikipédia et dépose sonde/fiches.json sur sa branche. Aucune carte modifiée. Jamais fusionnée.
+on:
+  push:
+    branches: ["robots/sonde-fiches"]
+    paths: ["sonde/fiches.py"]
+permissions:
+  contents: write
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          pip install requests
+          cp sonde/cibles_fiches.txt /tmp/tout.txt
+          head -275 /tmp/tout.txt > sonde/cibles_fiches.txt; python -u sonde/fiches.py; cp sonde/fiches.json sonde/fiches1.json
+          git add sonde/fiches1.json && git commit -m "Sonde fiches : étape 1" && git push
+          tail -n +276 /tmp/tout.txt > sonde/cibles_fiches.txt; python -u sonde/fiches.py; cp sonde/fiches.json sonde/fiches2.json
+          git add sonde/fiches2.json && git commit -m "Sonde fiches : autres étapes" && git push
