@@ -61298,7 +61298,8 @@
       "prod": "https://it.wikipedia.org/wiki/Lamborghini_Urraco_Bertone_Bravo",
       "poids.recoupement": "https://it.wikipedia.org/wiki/Lamborghini_Urraco_Bertone_Bravo",
       "poids.recoupement2": "https://es.wikipedia.org/wiki/Lamborghini_Bravo",
-      "debut": "https://en.wikipedia.org/wiki/Lamborghini_Bravo"
+      "debut": "https://en.wikipedia.org/wiki/Lamborghini_Bravo",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Lamborghini_Bravo"
     },
     "scoreRarete": {
       "langues": 10,
@@ -61315,7 +61316,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark%2Bpayoff_(Italy,_1963-).svg"
     },
     "rar_algo": "ultra",
-    "doute": "Production : 1 (concept unique), confirmée par une seule source, Wikipédia italienne (Claude, IA, 30/12/2026). Confirmé seulement par Wikipédia (en, es, it) : poids."
+    "doute": "Confirmé seulement par Wikipédia (en, es, it) : poids. Confirmé seulement par Wikipédia (en, it) : production."
   },
   {
     "id": "lb-countach",
@@ -61544,9 +61545,7 @@
     "liste": "lamborghini",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [
-      180
-    ],
+    "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -61577,7 +61576,6 @@
       "trans": "https://en.wikipedia.org/wiki/Lamborghini_Cheetah",
       "histo": "https://it.wikipedia.org/wiki/Lamborghini_Cheetah",
       "info": "https://en.wikipedia.org/wiki/Lamborghini_LM002",
-      "puissance": "https://en.wikipedia.org/wiki/Lamborghini_Cheetah",
       "prod": "https://fr.wikipedia.org/wiki/Lamborghini_Cheetah",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Cheetah",
       "poids.recoupement": "https://it.wikipedia.org/wiki/Lamborghini_Cheetah",
@@ -61586,7 +61584,8 @@
       "debut": "https://it.wikipedia.org/wiki/Lamborghini_Cheetah",
       "moteur.recoupement": "https://fr.wikipedia.org/wiki/Lamborghini_Cheetah",
       "position": "https://en.wikipedia.org/wiki/Lamborghini_Cheetah",
-      "position.recoupement": "https://fr.wikipedia.org/wiki/Lamborghini_Cheetah"
+      "position.recoupement": "https://fr.wikipedia.org/wiki/Lamborghini_Cheetah",
+      "prod.recoupement": "https://es.wikipedia.org/wiki/Lamborghini_Cheetah"
     },
     "scoreRarete": {
       "langues": 13,
@@ -61602,7 +61601,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark%2Bpayoff_(Italy,_1963-).svg"
     },
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [180] → [180] : V8 Chrysler 5,9 l de 180 ch ; 360 était sa cylindrée en pouces cubes. Intérêt historique : premier tout-terrain Lamborghini, ancêtre du LM002, voulu pour l'armée américaine mais jamais adopté. Confirmé seulement par Wikipédia (en, es, fr, it) : poids.",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [180] → [180] : V8 Chrysler 5,9 l de 180 ch ; 360 était sa cylindrée en pouces cubes. Intérêt historique : premier tout-terrain Lamborghini, ancêtre du LM002, voulu pour l'armée américaine mais jamais adopté. Recoupement du 30/12/2026 (Claude, IA) : puissance : [180] → case vide (180 ch selon Wikipédia anglaise seule : case vidée). Confirmé seulement par Wikipédia (en, es, fr, it) : poids. Confirmé seulement par Wikipédia (es, fr) : production.",
     "rar_algo": "leg"
   },
   {
@@ -61632,7 +61631,7 @@
     "poids": [
       1350
     ],
-    "prod": 1,
+    "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V8 3,0 L",
@@ -61658,7 +61657,6 @@
       "poids": "https://es.wikipedia.org/wiki/Lamborghini_Athon",
       "histo": "https://it.wikipedia.org/wiki/Lamborghini_Bertone_Athon",
       "info": "https://it.wikipedia.org/wiki/Lamborghini_Bertone_Athon",
-      "prod": "https://it.wikipedia.org/wiki/Lamborghini_Bertone_Athon",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Bertone_Athon",
       "poids.recoupement": "https://it.wikipedia.org/wiki/Lamborghini_Bertone_Athon",
       "debut": "https://it.wikipedia.org/wiki/Lamborghini_Bertone_Athon"
@@ -61678,7 +61676,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark%2Bpayoff_(Italy,_1963-).svg"
     },
     "rar_algo": "ultra",
-    "doute": "Production : 1 (concept unique), confirmée par une seule source, Wikipédia italienne (Claude, IA, 30/12/2026). Confirmé seulement par Wikipédia (es, it) : poids."
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : production : 1 → case vide (1 exemplaire selon Wikipédia italienne seule : case vidée). Confirmé seulement par Wikipédia (es, it) : poids."
   },
   {
     "id": "lb-jalpa",
@@ -61987,12 +61985,12 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": 1,
+    "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V12 5,2 L",
     "position": "",
-    "trans": "",
+    "trans": "Propulsion",
     "boite": "Automatique 3 rapports",
     "wiki_fr": "Lamborghini Genesis",
     "wiki_en": "Lamborghini Genesis",
@@ -62012,9 +62010,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Bertone194_(41916518702).jpg",
       "histo": "https://en.wikipedia.org/wiki/Lamborghini_Genesis",
       "info": "https://en.wikipedia.org/wiki/Lamborghini_Genesis",
-      "prod": "https://it.wikipedia.org/wiki/Bertone_Genesis",
       "fin": "https://it.wikipedia.org/wiki/Bertone_Genesis",
-      "debut": "https://en.wikipedia.org/wiki/Lamborghini_Genesis"
+      "debut": "https://en.wikipedia.org/wiki/Lamborghini_Genesis",
+      "trans": "https://en.wikipedia.org/wiki/Bertone_Genesis"
     },
     "scoreRarete": {
       "langues": 9,
@@ -62035,7 +62033,7 @@
     "photo_preparee": "Bertone194 (41916518702).jpg",
     "note_photo": 76,
     "rar_algo": "ultra",
-    "doute": "Production : 1 (concept unique), confirmée par une seule source, Wikipédia italienne (Claude, IA, 30/12/2026)."
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : production : 1 → case vide (1 exemplaire selon Wikipédia italienne seule : case vidée)."
   },
   {
     "id": "lb-diablo",
@@ -62253,7 +62251,7 @@
     "poids": [
       1290
     ],
-    "prod": 1,
+    "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V10 3,9 L",
@@ -62280,7 +62278,6 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Lamborghini_Cal%C3%A0_1.jpg",
       "histo": "https://en.wikipedia.org/wiki/Lamborghini_Cal%C3%A0",
       "info": "https://en.wikipedia.org/wiki/Lamborghini_Cal%C3%A0",
-      "prod": "https://it.wikipedia.org/wiki/Lamborghini_Cal%C3%A0",
       "puissance": "https://it.wikipedia.org/wiki/Lamborghini_Cal%C3%A0",
       "vmax": "https://it.wikipedia.org/wiki/Lamborghini_Cal%C3%A0",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Cal%C3%A0",
@@ -62311,7 +62308,7 @@
     "empreinte_photo": "c3244eccc8f3e36e",
     "photo_preparee": "Lamborghini Calà 1.jpg",
     "note_photo": 90,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [5.0] retiré (5,0 s non confirmé (Wikipédia anglais : moins de 5 s sur 0-97 km/h) : case vidée). Production : 1 (concept unique), confirmée par une seule source, Wikipédia italienne (Claude, IA, 30/12/2026). Confirmé seulement par Wikipédia (de, en, it) : puissance, vitesse maximale. Confirmé seulement par Wikipédia (en, es, it) : poids.",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [5.0] retiré (5,0 s non confirmé (Wikipédia anglais : moins de 5 s sur 0-97 km/h) : case vidée). Recoupement du 30/12/2026 (Claude, IA) : production : 1 → case vide (1 exemplaire selon Wikipédia italienne seule : case vidée). Confirmé seulement par Wikipédia (de, en, it) : puissance, vitesse maximale. Confirmé seulement par Wikipédia (en, es, it) : poids.",
     "rar_algo": "ultra"
   },
   {
@@ -62794,7 +62791,8 @@
       "vmax.recoupement": "https://fr.motor1.com/news/300574/concept-oublie-lamborghini-estoque-berline/",
       "poids.recoupement": "https://it.wikipedia.org/wiki/Lamborghini_Estoque",
       "debut": "https://fr.wikipedia.org/wiki/Lamborghini_Estoque",
-      "trans": "https://en.wikipedia.org/wiki/Lamborghini_Estoque"
+      "trans": "https://en.wikipedia.org/wiki/Lamborghini_Estoque",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Lamborghini_Estoque"
     },
     "scoreRarete": {
       "langues": 24,
@@ -62820,7 +62818,7 @@
     "empreinte_photo": "b2f6ce5719c3e2f0",
     "photo_preparee": "Lamborghini Estoque Concept (14416951489).jpg",
     "note_photo": 96,
-    "doute": "Production : 1 (concept unique), confirmée par une seule source, Wikipédia italienne (Claude, IA, 30/12/2026). Confirmé seulement par Wikipédia (en, it) : poids.",
+    "doute": "Confirmé seulement par Wikipédia (en, it) : poids, production.",
     "rar_algo": "leg"
   },
   {
@@ -63352,7 +63350,7 @@
     "poids": [
       1800
     ],
-    "prod": 1,
+    "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V10 5,2 L et 3 moteurs électriques",
@@ -63380,7 +63378,6 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Lamborghini_Asterion_-_Mondial_de_l%27Automobile_de_Paris_2014_-_001.jpg",
       "histo": "https://en.wikipedia.org/wiki/Lamborghini_Asterion",
       "info": "https://fr.wikipedia.org/wiki/Lamborghini_Asterion",
-      "prod": "https://it.wikipedia.org/wiki/Lamborghini_Asterion",
       "vmax": "https://fr.wikipedia.org/wiki/Lamborghini_Asterion",
       "acc": "https://fr.wikipedia.org/wiki/Lamborghini_Asterion",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Asterion",
@@ -63416,7 +63413,7 @@
     "empreinte_photo": "2d3c0d1f4b2183e7",
     "photo_preparee": "Lamborghini Asterion - Mondial de l'Automobile de Paris 2014 - 001.jpg",
     "note_photo": 84,
-    "doute": "Production : 1 (concept unique), confirmée par une seule source, Wikipédia italienne (Claude, IA, 30/12/2026). Confirmé seulement par Wikipédia (en, fr) : puissance. Confirmé seulement par Wikipédia (en, es) : poids.",
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : production : 1 → case vide (1 exemplaire selon Wikipédia italienne seule : case vidée). Confirmé seulement par Wikipédia (en, fr) : puissance. Confirmé seulement par Wikipédia (en, es) : poids.",
     "rar_algo": "ultra"
   },
   {
@@ -63628,7 +63625,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": 1,
+    "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Électrique, 4 moteurs dans les roues",
@@ -63651,7 +63648,6 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2018_-_Lamborghini_Terzo_Millennio_-_014.jpg",
       "histo": "https://en.wikipedia.org/wiki/Lamborghini_Terzo_Millennio",
       "info": "https://en.wikipedia.org/wiki/Lamborghini_Terzo_Millennio",
-      "prod": "https://it.wikipedia.org/wiki/Lamborghini_Terzo_Millennio",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Terzo_Millennio",
       "debut": "https://en.wikipedia.org/wiki/Lamborghini_Terzo_Millennio",
       "moteur.recoupement": "https://es.wikipedia.org/wiki/Lamborghini_Terzo_Millennio",
@@ -63682,7 +63678,7 @@
     "photo_preparee": "Festival automobile international 2018 - Lamborghini Terzo Millennio - 014.jpg",
     "note_photo": 78,
     "rar_algo": "ultra",
-    "doute": "Production : 1 (concept unique), confirmée par une seule source, Wikipédia italienne (Claude, IA, 30/12/2026)."
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : production : 1 → case vide (1 exemplaire selon Wikipédia italienne seule : case vidée)."
   },
   {
     "id": "lb-urus",
@@ -64321,7 +64317,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": 1,
+    "prod": null,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "Électrique, 2 moteurs",
@@ -64343,7 +64339,6 @@
       "trans": "https://fr.wikipedia.org/wiki/Lamborghini_Lanzador",
       "histo": "https://fr.wikipedia.org/wiki/Lamborghini_Lanzador",
       "info": "https://en.wikipedia.org/wiki/Lamborghini_Lanzador",
-      "prod": "https://it.wikipedia.org/wiki/Lamborghini_Lanzador",
       "fin": "https://it.wikipedia.org/wiki/Lamborghini_Lanzador",
       "debut": "https://fr.wikipedia.org/wiki/Lamborghini_Lanzador",
       "position": "https://fr.wikipedia.org/wiki/Lamborghini_Lanzador",
@@ -64364,7 +64359,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark%2Bpayoff_(Italy,_1963-).svg"
     },
     "rar_algo": "ultra",
-    "doute": "Recoupement du 30/12/2026 (Claude, IA) : puissance : [1359] → case vide (aucune deuxième source trouvée, case vidée). Production : 1 (concept unique), confirmée par une seule source, Wikipédia italienne (Claude, IA, 30/12/2026)."
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : puissance : [1359] → case vide (aucune deuxième source trouvée, case vidée). Recoupement du 30/12/2026 (Claude, IA) : production : 1 → case vide (1 exemplaire selon Wikipédia italienne seule : case vidée)."
   },
   {
     "id": "lb-sc63",
@@ -81530,7 +81525,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V6",
+    "moteur": "V6 3,3 L",
     "position": "",
     "trans": "",
     "boite": "Manuelle 4 rapports",
@@ -84597,9 +84592,10 @@
       "debut": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
       "moteur": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
       "moteur.recoupement": "https://de.wikipedia.org/wiki/New_Stratos",
-      "position": "https://de.wikipedia.org/wiki/New_Stratos",
+      "position": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
       "boite": "https://it.wikipedia.org/wiki/Pininfarina_New_Stratos",
-      "boite.recoupement": "https://de.wikipedia.org/wiki/New_Stratos"
+      "boite.recoupement": "https://de.wikipedia.org/wiki/New_Stratos",
+      "position.recoupement": "https://de.wikipedia.org/wiki/New_Stratos"
     },
     "scoreRarete": {
       "langues": 25,
@@ -89625,7 +89621,9 @@
       "prod.recoupement2": "https://de.wikipedia.org/wiki/Bugatti_Type_49",
       "moteur.recoupement": "https://de.wikipedia.org/wiki/Bugatti_Type_49",
       "position": "https://fr.wikipedia.org/wiki/Bugatti_Type_49",
-      "position.recoupement": "https://de.wikipedia.org/wiki/Bugatti_Type_49"
+      "position.recoupement": "https://de.wikipedia.org/wiki/Bugatti_Type_49",
+      "trans": "https://it.wikipedia.org/wiki/Bugatti_Tipo_49",
+      "trans.recoupement": "https://de.wikipedia.org/wiki/Bugatti_Type_49"
     },
     "scoreRarete": {
       "langues": 5,
@@ -89657,7 +89655,8 @@
     "histo": "La Type 49, présentée au Salon de Paris 1930, est une Bugatti de route qui succède aux Types 43 et 44, avec un huit-cylindres de 3,3 litres dérivé de celui de la Type 35 de course. Avec la « Petite Royale » Type 46, elle marque un pas de la marque vers le confort, le luxe et le silence. 470 exemplaires sont produits jusqu'en 1934.",
     "couple": [],
     "acc": [],
-    "position": "Avant"
+    "position": "Avant",
+    "trans": "Propulsion"
   },
   {
     "id": "bug-type30",
@@ -89946,7 +89945,8 @@
       "fin": "https://it.wikipedia.org/wiki/Bugatti_Tipo_64",
       "histo": "https://fr.wikipedia.org/wiki/Bugatti_Type_64",
       "info": "https://fr.wikipedia.org/wiki/Bugatti_Type_64",
-      "debut": "https://fr.wikipedia.org/wiki/Bugatti_Type_64"
+      "debut": "https://fr.wikipedia.org/wiki/Bugatti_Type_64",
+      "trans": "https://de.wikipedia.org/wiki/Bugatti_Type_64"
     },
     "scoreRarete": {
       "langues": 5,
@@ -89982,7 +89982,8 @@
     "info": "Elle est classée monument historique depuis 1978, avec la collection Schlumpf de la Cité de l'automobile de Mulhouse.",
     "couple": [],
     "vmax": [],
-    "acc": []
+    "acc": [],
+    "trans": "Propulsion"
   },
   {
     "id": "bug-type38",
@@ -90104,7 +90105,8 @@
       "debut": "https://it.wikipedia.org/wiki/Bugatti_Tipo_56",
       "moteur": "https://de.wikipedia.org/wiki/Bugatti_Type_56",
       "moteur.recoupement": "https://it.wikipedia.org/wiki/Bugatti_Tipo_56",
-      "trans": "https://it.wikipedia.org/wiki/Bugatti_Tipo_56"
+      "trans": "https://de.wikipedia.org/wiki/Bugatti_Type_56",
+      "position": "https://de.wikipedia.org/wiki/Bugatti_Type_56"
     },
     "scoreRarete": {
       "langues": 3,
@@ -90128,7 +90130,8 @@
     "acc": [],
     "poids": [],
     "moteur": "Électrique, 1 moteur",
-    "trans": "Propulsion"
+    "trans": "Propulsion",
+    "position": "Arrière"
   },
   {
     "id": "bug-type73",
@@ -90238,7 +90241,8 @@
       "debut": "https://fr.wikipedia.org/wiki/Bugatti_Type_45",
       "puissance": "https://fr.wikipedia.org/wiki/Bugatti_Type_45",
       "puissance.recoupement": "https://en.wikipedia.org/wiki/List_of_Bugatti_prototypes",
-      "position": "https://fr.wikipedia.org/wiki/Bugatti_Type_45"
+      "position": "https://fr.wikipedia.org/wiki/Bugatti_Type_45",
+      "trans": "https://de.wikipedia.org/wiki/Bugatti_Type_45"
     },
     "scoreRarete": {
       "langues": 3,
@@ -90277,7 +90281,8 @@
     "histo": "La Type 45 est une voiture de Grand Prix construite à quelques prototypes de 1928 à 1930 par Ettore et Jean Bugatti, avec sa version de route, la Type 47. Elle a un moteur à 16 cylindres en U, inspiré des moteurs d'avion conçus par Ettore pendant la guerre : 3 litres et 200 ch, ou 3,8 litres et 250 ch. Le krach de 1929 met fin au projet.",
     "couple": [],
     "acc": [],
-    "position": "Avant"
+    "position": "Avant",
+    "trans": "Propulsion"
   },
   {
     "id": "bug-type37",
@@ -91531,8 +91536,8 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Bugatti_Type_36/monthly/20251201/20261130",
       "moteur": "https://fr.wikipedia.org/wiki/Bugatti_Type_36",
-      "trans": "https://fr.wikipedia.org/wiki/Bugatti_Type_36",
-      "boite": "https://fr.wikipedia.org/wiki/Bugatti_Type_36",
+      "trans": "https://de.wikipedia.org/wiki/Bugatti_Type_36",
+      "boite": "https://de.wikipedia.org/wiki/Bugatti_Type_36",
       "histo": "https://de.wikipedia.org/wiki/Bugatti_Type_36",
       "info": "https://de.wikipedia.org/wiki/Bugatti_Type_36",
       "debut": "https://fr.wikipedia.org/wiki/Bugatti_Type_36"
@@ -91557,7 +91562,7 @@
     "prod": null,
     "prodTxt": "",
     "moteur": "8 cylindres en ligne 1,1 L",
-    "trans": "Traction",
+    "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
     "rar": "com",
     "rar_algo": "com",
@@ -97039,7 +97044,7 @@
     "wiki_en": "Amilcar M",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1000] retiré (1 000 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Catégorie « Sportive » à revoir : c'est surtout une berline.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [1000] retiré (1 000 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Catégorie « Sportive » à revoir : c'est surtout une berline.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3614304",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3614304",
@@ -134531,7 +134536,8 @@
       "vmax.recoupement": "https://en.wikipedia.org/wiki/Simca_6",
       "vmax.recoupement2": "https://it.wikipedia.org/wiki/Simca_6",
       "prod.recoupement": "https://de.wikipedia.org/wiki/Simca_6",
-      "position": "https://fr.wikipedia.org/wiki/Simca_6"
+      "position": "https://fr.wikipedia.org/wiki/Simca_6",
+      "trans": "https://it.wikipedia.org/wiki/Simca_6"
     },
     "scoreRarete": {
       "langues": 7,
@@ -134574,7 +134580,8 @@
     "histo": "La Simca 6 est une évolution de la Simca 5, dérivée de la petite Fiat « Topolino ». Conçue par Fiat, elle est produite de 1948 à 1950 en France, et en Italie jusqu'en 1955 sous le nom de Fiat 500 C. Son avant est modernisé, « américanisé », avec une calandre plus large et plus basse.",
     "couple": [],
     "acc": [],
-    "position": "Avant"
+    "position": "Avant",
+    "trans": "Propulsion"
   },
   {
     "id": "fr-simcafiat6cv",
@@ -134611,7 +134618,9 @@
       "trans": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV",
       "histo": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV",
       "debut": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV",
-      "poids.recoupement": "https://it.wikipedia.org/wiki/Simca-Fiat_6CV"
+      "poids.recoupement": "https://it.wikipedia.org/wiki/Simca-Fiat_6CV",
+      "position": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV",
+      "boite": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV"
     },
     "scoreRarete": {
       "langues": 3,
@@ -134650,7 +134659,9 @@
     "puissance": [],
     "couple": [],
     "vmax": [],
-    "acc": []
+    "acc": [],
+    "position": "Avant",
+    "boite": "Manuelle 3 ou 4 rapports"
   },
   {
     "id": "fr-abarth1150",
@@ -134841,7 +134852,9 @@
       "trans": "https://fr.wikipedia.org/wiki/Simca-Fiat_11_CV",
       "histo": "https://fr.wikipedia.org/wiki/Simca-Fiat_11_CV",
       "info": "https://fr.wikipedia.org/wiki/Simca-Fiat_11_CV",
-      "debut": "https://fr.wikipedia.org/wiki/Simca-Fiat_11_CV"
+      "debut": "https://fr.wikipedia.org/wiki/Simca-Fiat_11_CV",
+      "position": "https://fr.wikipedia.org/wiki/Simca-Fiat_11_CV",
+      "boite": "https://fr.wikipedia.org/wiki/Simca-Fiat_11_CV"
     },
     "scoreRarete": {
       "langues": 2,
@@ -134867,7 +134880,9 @@
     "puissance": [],
     "couple": [],
     "vmax": [],
-    "acc": []
+    "acc": [],
+    "position": "Avant",
+    "boite": "Manuelle 4 rapports"
   },
   {
     "id": "ar-90",
@@ -171284,7 +171299,7 @@
     "cat": "Concept",
     "carro": "Berline",
     "course": "",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [
       "concept"
     ],
@@ -171310,7 +171325,9 @@
       "debut.recoupement": "https://www.cardesignnews.com/cars/concept-car-of-the-week-lancia-dialogos-1998/473322",
       "cat": "https://en.wikipedia.org/wiki/Lancia_Dialogos",
       "cat.recoupement": "https://www.cardesignnews.com/cars/concept-car-of-the-week-lancia-dialogos-1998/473322",
-      "histo": "https://en.wikipedia.org/wiki/Lancia_Dialogos"
+      "histo": "https://en.wikipedia.org/wiki/Lancia_Dialogos",
+      "moteur": "https://en.wikipedia.org/wiki/Lancia_Dialogos",
+      "moteur.recoupement": "https://it.wikipedia.org/wiki/Lancia_Dialogos"
     },
     "scoreRarete": {
       "langues": 8,
@@ -171347,7 +171364,8 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "moteur": "V6 3,0 L"
   },
   {
     "id": "la-dialfa",
@@ -171604,7 +171622,8 @@
       "moteur": "https://en.wikipedia.org/wiki/Lancia_Ypsilon_Rally2_HF_Integrale",
       "moteur.recoupement": "https://it.wikipedia.org/wiki/Lancia_Ypsilon_Rally2_HF_Integrale",
       "boite": "https://en.wikipedia.org/wiki/Lancia_Ypsilon_Rally2_HF_Integrale",
-      "boite.recoupement": "https://it.wikipedia.org/wiki/Lancia_Ypsilon_Rally2_HF_Integrale"
+      "boite.recoupement": "https://it.wikipedia.org/wiki/Lancia_Ypsilon_Rally2_HF_Integrale",
+      "trans": "https://it.wikipedia.org/wiki/Lancia_Ypsilon_Rally2_HF_Integrale"
     },
     "scoreRarete": {
       "langues": 6,
@@ -171644,7 +171663,8 @@
     "vmax": [],
     "acc": [],
     "moteur": "4 cylindres en ligne 1,6 L turbo",
-    "boite": "Séquentielle 5 rapports"
+    "boite": "Séquentielle 5 rapports",
+    "trans": "Intégrale"
   },
   {
     "id": "la-deltaii",
@@ -172606,7 +172626,9 @@
       "histo": "https://en.wikipedia.org/wiki/Maserati_Medici",
       "info": "https://en.wikipedia.org/wiki/Maserati_Medici",
       "debut": "https://en.wikipedia.org/wiki/Maserati_Medici",
-      "moteur.recoupement": "https://nl.wikipedia.org/wiki/Maserati_Medici"
+      "moteur.recoupement": "https://nl.wikipedia.org/wiki/Maserati_Medici",
+      "position": "https://it.wikipedia.org/wiki/Maserati_Medici",
+      "trans": "https://it.wikipedia.org/wiki/Maserati_Medici"
     },
     "scoreRarete": {
       "langues": 5,
@@ -172645,7 +172667,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "position": "Avant",
+    "trans": "Propulsion"
   },
   {
     "id": "ms-v8ri",
