@@ -7,12 +7,12 @@ ne remplit pas la règle d'Isaac du 30/12/2026 ; + = repêché (écarté à tort
 """
 DECISIONS = {}
 DECISIONS["Mercedes-Benz"] = """
-R| Brabus Bodo; Brabus Bullit; Brabus Rocket 900; Mercedes AMG SL 43; Mercedes Marco Polo; Mercedes S63 AMG; Mercedes-AMG C190; Mercedes-AMG E-Class; Mercedes-AMG G 65; Mercedes-AMG SL-Class; 500K Spezialroadster; C 117; C 63 AMG; C-Class All-Terrain; CL 63 AMG; CL 65 AMG; CLS 55 AMG; CLS 63 AMG; CLS Shooting Brake; Classe A; Classe B; Classe C; Classe CLA; Classe CLC; Classe CLK; Classe CLS; Classe E; Classe G; Classe GL; Classe GLE; Classe GLS; Classe S; Classe SL; Classe SLC; Classe SLK; Classe T; Classe V; Citan; Concept EQT; E 63 AMG; GLA; GLC; GLE 350; GLS 350; Heckflosse; ML; S 65 AMG; SL 63 AMG; SL 65 AMG Black Series; SL73 AMG; SLR McLaren 722 Edition; Sprinter; Sprinter (2006–2013); Sprinter (2018); Sprinter Classic; Type 109; Q117130805; Q23475064; Q67112091; Type 292; Q64568873; Type 461; Type 464; V 297; Viano; Vito; W 07; W 128; W 150; W 186; W 24; W06; W198; W207; W212 E63 AMG; W23; W251; X204; classe CL; ponton; 300; Mercedes-Maybach GLS
-H| Monospaces Chrysler; Sterling Bullet; liste des modèles Mercedes-Benz; musée Mercedes-Benz de Stuttgart; Vision 6; S2000
+R| Brabus Bodo; Brabus Bullit; Brabus Rocket 900; Mercedes AMG SL 43; Mercedes Marco Polo; Mercedes S63 AMG; Mercedes-AMG C190; Mercedes-AMG E-Class; Mercedes-AMG G 65; Mercedes-AMG SL-Class; 500K Spezialroadster; C 117; C 63 AMG; C-Class All-Terrain; CL 63 AMG; CL 65 AMG; CLS 55 AMG; CLS 63 AMG; CLS Shooting Brake; Classe A; Classe B; Classe C; Classe CLA; Classe CLC; Classe CLK; Classe CLS; Classe E; Classe G; Classe GL; Classe GLE; Classe GLS; Classe S; Classe SL; Classe SLC; Classe SLK; Classe T; Classe V; Citan; Concept EQT; E 63 AMG; GLA; GLC; GLE 350; GLS 350; Heckflosse; ML; S 65 AMG; SL 63 AMG; SL 65 AMG Black Series; SL73 AMG; SLR McLaren 722 Edition; Sprinter; Sprinter (2006–2013); Sprinter (2018); Sprinter Classic; Type 109; Q117130805; Q23475064; Q67112091; Type 292; Q64568873; Type 461; Type 464; V 297; Viano; Vito; W 07; W 128; W 150; W 24; W06; W198; W207; W212 E63 AMG; W23; W251; X204; classe CL; ponton; 300; Mercedes-Maybach GLS
+H| Monospaces Chrysler; Sterling Bullet; liste des modèles Mercedes-Benz; musée Mercedes-Benz de Stuttgart; S2000
 X| Busscar «BusStar»; Lo 2000; MB700; Tourrider
 C| F500 Mind
 F| MGP W02; Mercedes AMG F1 W04; Mercedes-AMG F1 W14 E Performance
-+| Benz Patent Motorwagen; Mercedes-Benz W 186
++| Benz Patent Motorwagen
 """
 DECISIONS["Volkswagen"] = """
 R| KdF Wagen; MAN TGE; VW Amarok I; Amarok II; VW Santana B2; Q10392361; Caddy; California; Golf; Golf R; Golf R32; Golf Variant; ID; ID.3 Neo; Jetta; Karmann-Ghia; Lupo GTI; Multivan; Passat; Passat Alltrack; Passat Variant; Passat R36; Polo; Polo G40; Race Touareg; Scirocco; Sharan; T2 electric; Tiguan; Tiguan Allspace; Tiguan X; Touareg; Touareg R50; Touran; Variant; e-Golf; e-up!; Transporter=Q719895
@@ -94,7 +94,7 @@ DECISIONS["Arrows"] = "F| A3; A4; A5; A6; A7; A8; A9; A10; A11; A19; A20; A21; A
 DECISIONS["BAR"] = "F| PR01; 003; 005; 007"
 DECISIONS["BRM"] = "F| P48; P67; P126; P133; P138; P139; P180; P201; P207"
 DECISIONS["Benetton"] = "F| B188; B196; B200\nP| B197"
-DECISIONS["Brabham"] = "F| BT2; BT10; BT11; BT18; BT21; BT23; BT25; BT30; BT34; BT37; BT42; BT45; BT48; BT56; BT58; BT60Y"
+DECISIONS["Brabham"] = "F| BT2; BT10; BT11; BT18; BT21; BT22; BT23; BT25; BT30; BT34; BT37; BT42; BT45; BT48; BT56; BT58; BT60Y"
 DECISIONS["Connaught"] = "F| A; Type C"
 DECISIONS["Alta"] = "F| F2; GP"
 DECISIONS["JBW"] = "F| JBW-Maserati"
@@ -117,7 +117,7 @@ DECISIONS["Hesketh"] = "F| 308C; 308D; 308E"
 DECISIONS["Hill"] = "H| aide au démarrage en côte"
 DECISIONS["Jordan"] = "F| 192; 193; 195; 196; 197; EJ10; EJ11; EJ12; EJ14; EJ15"
 DECISIONS["Leyton House"] = "F| CG911"
-DECISIONS["Lola"] = "F| T102; T370; T400; T900; T88/00; T89/00; T94/00; T95/00; T93/30; T95/30; LC88; LC89; THL1; THL2; FN06; B03/51"
+DECISIONS["Lola"] = "F| T102; T370; T400; T900; T88/00; T89/00; T94/00; T95/00; T93/30; T95/30; LC88; LC89; THL1; THL2; FN06; B03/51; B02/50; B99/50"
 DECISIONS["March"] = "F| 693; 711; 721; 721X; 722; 731; 732; 741; 742; 781; 782; 811; 821; CG891\nR| 84C; 86C\nP| Nissan R86V"
 DECISIONS["McLaren"] = "F| M5A; M9A; M10; M14A; M15; M21; M22; M24; M28; M29; M30; MP4-9; MP4-10; MP4-11; MP4-18; MP4-21; MP4-28; MP4-29; MP4-30; MP4-31; MCL32; MCL33; MCL34; MCL35; MCL36; MCL60\nR| 570GT; 620R; 788HS; GTS; MP4-1C; MP4-17D; MP4/5B"
 DECISIONS["Marussia"] = "F| MR01; MR02"
@@ -175,7 +175,7 @@ DECISIONS["Monteverdi"] = "R| 375 S Fissore; 375 S Frua"
 DECISIONS["Koenigsegg"] = "R| Agera S; CCXR Trevita"
 DECISIONS["Saab"] = "R| Q122923662; 9-3 Sport-Hatch; 9-3X; Saab-Valmet Horizon\nH| musée Saab"
 DECISIONS["Scania-Vabis"] = "X| *"
-DECISIONS["Volvo"] = "R| Volvo; 460; 700 Series; S40/V40; Q2065397; Q9369131; Q3563060; P1800 ES; PV4\nM| EM90; XC70 (2025)\nX| Brage; C303; F4; F85; L3314; LV4; LV60-series; LV66-series; LV71-series; LV76-series; LV81-series; Longnose; Roundnose; Sharpnose; Snabbe; VN"
+DECISIONS["Volvo"] = "R| 460; 700 Series; S40/V40; Q2065397; Q9369131; Q3563060; P1800 ES; PV4\nM| EM90; XC70 (2025)\nX| Brage; C303; F4; F85; L3314; LV4; LV60-series; LV66-series; LV71-series; LV76-series; LV81-series; Longnose; Roundnose; Sharpnose; Snabbe; VN"
 DECISIONS["Aero"] = "H| Willys Aero; voiture à air comprimé; voiture à moteur d'avion"
 DECISIONS["Praga"] = "X| T; AV"
 DECISIONS["Tatra"] = "X| NW First Truck; 22; 92; V809 in the Technical Museum Tatra"
