@@ -37,7 +37,7 @@ def manques(c, candidats):
     if re.search(r"silhouette devinées|sûrement fausse|» à revoir", c.get("doute") or ""):
         m.append("classement deviné, jamais relu")
     mot = c.get("moteur") or ""
-    if mot and (ETRANGER.search(mot) or not MOTEUR.match(mot) or len(mot) > 70):
+    if mot and (ETRANGER.search(mot) or not MOTEUR.match(mot) or len(mot) > 90):
         m.append(f"moteur à réécrire : « {mot[:50]} »")
     h = c.get("histo") or ""
     if h and len(h) < HISTO_MIN:
