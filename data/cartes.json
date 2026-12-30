@@ -56261,7 +56261,11 @@
       "boite": "https://fr.wikipedia.org/wiki/Simca_5",
       "fin": "https://fr.wikipedia.org/wiki/Simca_5",
       "poids": "https://fr.wikipedia.org/wiki/Simca_5",
-      "prod": "https://fr.wikipedia.org/wiki/Simca_5"
+      "prod": "https://fr.wikipedia.org/wiki/Simca_5",
+      "prod.recoupement": "https://thesahb.com/?p=7402",
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Simca_5",
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Simca_5",
+      "poids.recoupement": "https://it.wikipedia.org/wiki/Simca_5"
     },
     "scoreRarete": {
       "langues": 9,
@@ -56287,7 +56291,8 @@
     "empreinte_photo": "981f0f0731131313",
     "photo_preparee": "Simca 5.jpg",
     "note_photo": 100,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : prod : 46472 → 46472 (46 472 exemplaires : Wikipédia française et The SAHB ; Aguttes dit « près de 46 000 » ; Caradisiac donne 52 507 (écart non expliqué)). Confirmé seulement par Wikipédia (fr, it) : puissance, vitesse maximale, poids."
   },
   {
     "id": "fr-simca8",
@@ -56316,10 +56321,7 @@
       120
     ],
     "acc": [],
-    "poids": [
-      850,
-      890
-    ],
+    "poids": [],
     "prod": 113165,
     "prodTxt": "",
     "prodApprox": false,
@@ -56351,9 +56353,11 @@
       "boite": "https://fr.wikipedia.org/wiki/Simca_8",
       "fin": "https://fr.wikipedia.org/wiki/Simca_8",
       "vmax": "https://fr.wikipedia.org/wiki/Simca_8",
-      "poids": "https://fr.wikipedia.org/wiki/Simca_8",
       "prod": "https://fr.wikipedia.org/wiki/Simca_8",
-      "vmax.recoupement": "https://it.wikipedia.org/wiki/Simca_8"
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Simca_8",
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Simca_8",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Simca_8",
+      "prod.recoupement2": "https://de.wikipedia.org/wiki/Simca_8"
     },
     "scoreRarete": {
       "langues": 11,
@@ -56380,7 +56384,7 @@
     "photo_preparee": "Rétromobile 2015 - Simca 8 1200 Cabriolet - 1950 - 004.jpg",
     "note_photo": 77,
     "rar_algo": "com",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [850, 890] gardé sans deuxième source sûre (pas de 2e source trouvée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [850, 890] gardé sans deuxième source sûre (pas de 2e source trouvée). Recoupement du 30/12/2026 (Claude, IA) : poids : [850, 890] → case vide (850 à 890 kg : Wikipédia italienne donne 880 à 950 kg, aucune deuxième source ne confirme : case vidée). Confirmé seulement par Wikipédia (fr, it) : puissance, vitesse maximale. Confirmé seulement par Wikipédia (de, en, fr) : production."
   },
   {
     "id": "fr-aronde",
@@ -56401,22 +56405,21 @@
     "rar": "peu",
     "verifie": false,
     "puissance": [
-      45,
+      40,
       70
     ],
     "couple": [],
     "vmax": [
-      110,
-      142
+      120,
+      135
     ],
     "acc": [],
     "poids": [
-      930,
-      1090
+      940
     ],
-    "prod": 1274859,
+    "prod": 1400000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,2 à 1,3 L",
     "position": "Avant",
     "trans": "Propulsion",
@@ -56424,7 +56427,7 @@
     "wiki_fr": "Simca Aronde",
     "wiki_en": "Simca Aronde",
     "wikidata": "Q1537010",
-    "histo": "L'Aronde est la première Simca conçue entièrement par Simca, lancée en 1951. Son nom vient de l'ancien mot français pour hirondelle, l'emblème de la marque. Plus de 1,2 million d'exemplaires sont produits.",
+    "histo": "L'Aronde est la première Simca conçue entièrement par Simca, lancée en 1951. Son nom vient de l'ancien mot français pour hirondelle, l'emblème de la marque. Environ 1,4 million d'exemplaires sont produits.",
     "info": "Une Aronde a roulé 100 000 km à Montlhéry en 1953 à plus de 117 km/h de moyenne.",
     "image": "images/voitures/france/fr-aronde.webp",
     "sources": {
@@ -56440,16 +56443,20 @@
       "trans": "https://fr.wikipedia.org/wiki/Simca_Aronde",
       "moteur": "https://fr.wikipedia.org/wiki/Simca_Aronde",
       "boite": "https://fr.wikipedia.org/wiki/Simca_Aronde",
-      "puissance": "https://fr.wikipedia.org/wiki/Simca_Aronde",
-      "prod": "https://fr.wikipedia.org/wiki/Simca_Aronde",
       "histo": "https://fr.wikipedia.org/wiki/Simca_Aronde",
       "info": "https://fr.wikipedia.org/wiki/Simca_Aronde",
-      "prodApprox": "https://fr.wikipedia.org/wiki/Simca_Aronde",
+      "prodApprox": "https://simcatalbotclub.org/simca-aronde-p60",
       "fin": "https://fr.wikipedia.org/wiki/Simca_Aronde",
-      "poids": "https://zeperfs.com/en/fiche9939-simca-aronde-grand-large.htm",
-      "vmax": "https://it.wikipedia.org/wiki/Simca_Aronde",
-      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Simca_Aronde",
-      "vmax.recoupement": "https://it.wikipedia.org/wiki/Simca_Aronde"
+      "puissance": "https://www.caradisiac.com/Tous-les-modeles-50149.htm",
+      "puissance.recoupement": "https://autocade.net/index.php/Simca_Aronde_P60",
+      "vmax": "https://www.caradisiac.com/Tous-les-modeles-50149.htm",
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/Simca_Aronde",
+      "vmax.recoupement2": "https://it.wikipedia.org/wiki/Simca_Aronde",
+      "poids": "https://fr.wikipedia.org/wiki/Simca_Aronde",
+      "poids.recoupement": "https://zeperfs.com/fiche10068-simca-aronde-p60-montlhery.htm",
+      "prod": "https://simcatalbotclub.org/simca-aronde-p60",
+      "prod.recoupement": "https://www.caradisiac.com/Tous-les-modeles-50149.htm",
+      "histo.recoupement": "https://simcatalbotclub.org/simca-aronde-p60"
     },
     "scoreRarete": {
       "langues": 17,
@@ -56476,7 +56483,7 @@
     "photo_preparee": "Rétromobile 2011 - Simca 9 Aronde - 1952 - 001.jpg",
     "note_photo": 95,
     "rar_algo": "peu",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod 1274859 gardé sans deuxième source sûre (environ 1 400 000 (techno-science) contre 1 274 859 sur la carte). Recoupement du 25/12/2026 (Claude, IA) : poids : [940, 1090] → [930, 1090] (zeperfs : 930 kg (Grand Large), 950 kg à sec (P60) ; bas de fourchette élargi)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod 1274859 gardé sans deuxième source sûre (environ 1 400 000 (techno-science) contre 1 274 859 sur la carte). Recoupement du 25/12/2026 (Claude, IA) : poids : [940, 1090] → [930, 1090] (zeperfs : 930 kg (Grand Large), 950 kg à sec (P60) ; bas de fourchette élargi). Recoupement du 30/12/2026 (Claude, IA) : puissance : [45, 70] → [40, 70] (de 40 ch (P60 1,1 L, Caradisiac et registre néerlandais) à 70 ch (Montlhéry Spéciale, Autocade et motor-car.net)). Recoupement du 30/12/2026 (Claude, IA) : vmax : [110, 142] → [120, 135] (120 km/h (Caradisiac ; 119 selon Wikipédia anglaise) à 135 km/h (Wikipédia anglaise et italienne) ; 110 et 142 non confirmés). Recoupement du 30/12/2026 (Claude, IA) : poids : [930, 1090] → [940] (940 kg (Wikipédia française), 930 à 950 kg à sec selon zeperfs ; 1 090 kg non confirmé). Recoupement du 30/12/2026 (Claude, IA) : prod : 1274859 → 1400000 (environ 1,4 million : Simca Talbot Club, et total des trois générations chez Caradisiac (1 415 690) ; 1 274 859 (Wikipédia française seule) non confirmé)."
   },
   {
     "id": "fr-vedette",
@@ -56502,7 +56509,7 @@
     ],
     "couple": [],
     "vmax": [
-      135,
+      140,
       145
     ],
     "acc": [],
@@ -56539,9 +56546,14 @@
       "puissance": "https://fr.wikipedia.org/wiki/Simca_Vedette",
       "histo": "https://fr.wikipedia.org/wiki/Simca_Vedette",
       "info": "https://fr.wikipedia.org/wiki/Simca_Vedette",
-      "poids": "https://zeperfs.com/fiche10701-simca-vedette-v8.htm",
       "fin": "https://fr.wikipedia.org/wiki/Simca_Vedette",
-      "vmax": "https://www.caradisiac.com/Tous-les-modeles-50149.htm"
+      "vmax": "https://www.caradisiac.com/Tous-les-modeles-50149.htm",
+      "vmax.recoupement": "https://auta5p.eu/lang/en/katalog/s/simca-07.php",
+      "vmax.recoupement2": "https://www.autobild.de/klassik/artikel/simca-vedette-chambord-5145353.html",
+      "poids": "https://zeperfs.com/fiche10701-simca-vedette-v8.htm",
+      "poids.recoupement": "https://www.carwhere.com/marques/simca/vedette",
+      "poids.recoupement2": "https://www.zwischengas.com/en/facsimile/null/4ea83bb3-6b63-4026-9a40-d564cd142617",
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Simca_Vedette"
     },
     "scoreRarete": {
       "langues": 18,
@@ -56568,7 +56580,7 @@
     "photo_preparee": "Simca Chambord (4636698318).jpg",
     "note_photo": 74,
     "rar_algo": "rare",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [139] → [135, 145] (140 km/h (1re génération) et 145 km/h (2e) selon Caradisiac, autobild et auta5p ; 135 km/h pour le break Marly ; 139 et 160 non recoupés). Recoupement du 25/12/2026 (Claude, IA) : poids : [1175] → [1152, 1300] (1 152 kg à sec (zeperfs) ; 1 300 kg pour la Présidence (lautomobileancienne.com)). Recoupement du 25/12/2026 (Claude, IA) : couple [150] retiré (150 Nm : aucune deuxième source trouvée : case vidée) ; prod 166896 retiré (166 896 non confirmé (autres Wikipédia : 105 060 et 61 836) : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [139] → [135, 145] (140 km/h (1re génération) et 145 km/h (2e) selon Caradisiac, autobild et auta5p ; 135 km/h pour le break Marly ; 139 et 160 non recoupés). Recoupement du 25/12/2026 (Claude, IA) : poids : [1175] → [1152, 1300] (1 152 kg à sec (zeperfs) ; 1 300 kg pour la Présidence (lautomobileancienne.com)). Recoupement du 25/12/2026 (Claude, IA) : couple [150] retiré (150 Nm : aucune deuxième source trouvée : case vidée) ; prod 166896 retiré (166 896 non confirmé (autres Wikipédia : 105 060 et 61 836) : case vidée). Recoupement du 30/12/2026 (Claude, IA) : vmax : [135, 145] → [140, 145] (140 km/h (1re génération) et 145 km/h (2e) ; break Marly : 135 km/h (auta5p) ou 120 km/h (Revue automobile), désaccord, retiré). Recoupement du 30/12/2026 (Claude, IA) : poids : [1152, 1300] → [1152, 1300] (1 152 kg (zeperfs ; 1 150 selon Carwhere) à 1 300 kg (Présidence, lautomobileancienne.com ; break Marly 1 285 kg selon la Revue automobile)). Confirmé seulement par Wikipédia (fr, it) : puissance."
   },
   {
     "id": "fr-simca1000",
@@ -56636,11 +56648,14 @@
       "prodApprox": "https://fr.wikipedia.org/wiki/Simca_1000",
       "poids": "https://es.wikipedia.org/wiki/Simca_1000",
       "fin": "https://fr.wikipedia.org/wiki/Simca_1000",
-      "vmax": "https://fr.wikipedia.org/wiki/Simca_1000",
       "couple": "https://fr.wikipedia.org/wiki/Simca_1000",
       "couple.recoupement": "https://zeperfs.com/fiche13049-simca-1000-gls.htm",
       "puissance.recoupement": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/simca/1000-coupe/1generation/351227/",
-      "vmax.recoupement": "data/confirmations/simca.json"
+      "vmax": "https://fr.wikipedia.org/wiki/Simca_1000",
+      "vmax.recoupement": "https://www.caradisiac.com/Tous-les-modeles-50149.htm",
+      "poids.recoupement": "https://fr.wikipedia.org/wiki/Simca_1000",
+      "poids.recoupement2": "https://en.wikipedia.org/wiki/Simca_1000",
+      "prod.recoupement": "https://it.wikipedia.org/wiki/Simca_1000"
     },
     "scoreRarete": {
       "langues": 25,
@@ -56666,7 +56681,8 @@
     "empreinte_photo": "66b2597c3e3b0bc3",
     "photo_preparee": "1966 Simca 1000 Coupé in Red, front right high (Lime Rock).jpg",
     "note_photo": 80,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "doute": "Recoupement du 30/12/2026 (Claude, IA) : vmax : [120] → [120] (120 km/h : Wikipédia française et Caradisiac (berlines 944 cm³)). Confirmé seulement par Wikipédia (en, es, fr) : poids. Confirmé seulement par Wikipédia (fr, it) : production."
   },
   {
     "id": "fr-simcarallye",
@@ -56726,13 +56742,16 @@
       "trans": "https://fr.wikipedia.org/wiki/Simca_1000_Rallye",
       "moteur": "https://fr.wikipedia.org/wiki/Simca_1000_Rallye",
       "boite": "https://fr.wikipedia.org/wiki/Simca_1000_Rallye",
-      "puissance": "https://www.auto-data.net/fr/talbot-simca-1000-generation-293",
       "histo": "https://fr.wikipedia.org/wiki/Simca_1000_Rallye",
       "info": "https://fr.wikipedia.org/wiki/Simca_1000_Rallye",
       "fin": "https://fr.wikipedia.org/wiki/Simca_1000_Rallye",
       "vmax": "https://fr.wikipedia.org/wiki/Simca_1000_Rallye",
       "poids": "https://fr.wikipedia.org/wiki/Simca_1000_Rallye",
-      "vmax.recoupement": "https://www.automobile-sportive.com/guide/simca/1000rallye.php?essai=130"
+      "vmax.recoupement": "https://www.automobile-sportive.com/guide/simca/1000rallye.php?essai=130",
+      "puissance": "https://www.auto-data.net/fr/talbot-simca-1000-generation-293",
+      "puissance.recoupement": "https://www.automobile-sportive.com/guide/simca/1000rallye.php",
+      "puissance.recoupement2": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/simca/1000/1generation/351224/",
+      "poids.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2"
     },
     "scoreRarete": {
       "langues": 1,
@@ -56759,7 +56778,7 @@
     "photo_preparee": "Rétromobile 2018 - Simca 1000 Rallye 2 - 1973 - 001.jpg",
     "note_photo": 99,
     "rar_algo": "peu",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : [60, 86] → [53, 103] (de 53 ch (1re Rallye 1.1, automobile-sportive et auto-data) à 103 ch (Rallye 3 de 1978, auto-data, Wikipédia anglaise))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : [60, 86] → [53, 103] (de 53 ch (1re Rallye 1.1, automobile-sportive et auto-data) à 103 ch (Rallye 3 de 1978, auto-data, Wikipédia anglaise)). Recoupement du 30/12/2026 (Claude, IA) : puissance : [53, 103] → [53, 103] (53 ch (auto-data et automobile-sportive) à 103 ch (Rallye 3, auto-data et ADAC))."
   },
   {
     "id": "fr-simca1100",
@@ -56818,7 +56837,9 @@
       "info": "https://fr.wikipedia.org/wiki/Simca_1100",
       "poids": "https://en.wikipedia.org/wiki/Simca_1100",
       "fin": "https://fr.wikipedia.org/wiki/Simca_1100",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Simca_1100"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Simca_1100",
+      "poids.recoupement": "https://fr.wikipedia.org/wiki/Simca_1100",
+      "poids.recoupement2": "https://it.wikipedia.org/wiki/Simca_1100"
     },
     "scoreRarete": {
       "langues": 23,
@@ -56838,7 +56859,8 @@
     "empreinte_photo": "c1ce6771333f78c6",
     "photo_preparee": "Simca 1100 (22548121699).jpg",
     "note_photo": 82,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "doute": "Confirmé seulement par Wikipédia (en, fr) : puissance. Confirmé seulement par Wikipédia (en, fr, it) : poids."
   },
   {
     "id": "fr-simca1301",
@@ -133091,7 +133113,7 @@
     "wiki_en": "Simca Ariane",
     "liste": "simca",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Confirmé seulement par Wikipédia (fr, it) : poids, production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q593697",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q593697",
@@ -133109,7 +133131,9 @@
       "boite": "https://fr.wikipedia.org/wiki/Simca_Ariane",
       "histo": "https://fr.wikipedia.org/wiki/Simca_Ariane",
       "info": "https://fr.wikipedia.org/wiki/Simca_Ariane",
-      "debut": "https://fr.wikipedia.org/wiki/Simca_Ariane"
+      "debut": "https://fr.wikipedia.org/wiki/Simca_Ariane",
+      "poids.recoupement": "https://it.wikipedia.org/wiki/Simca_Ariane",
+      "prod.recoupement": "https://it.wikipedia.org/wiki/Simca_Ariane"
     },
     "scoreRarete": {
       "langues": 10,
@@ -133172,7 +133196,7 @@
     "wiki_en": "Simca 6",
     "liste": "simca",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [560] retiré (560 kg non confirmé (Wikipédia italien : 610 kg ; registre RDW : 540 à 635 kg) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [560] retiré (560 kg non confirmé (Wikipédia italien : 610 kg ; registre RDW : 540 à 635 kg) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (fr, it) : puissance. Confirmé seulement par Wikipédia (en, fr, it) : vitesse maximale. Confirmé seulement par Wikipédia (de, fr) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1132224",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1132224",
@@ -133189,7 +133213,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Simca_6",
       "boite": "https://en.wikipedia.org/wiki/Simca_6",
       "histo": "https://fr.wikipedia.org/wiki/Simca_6",
-      "debut": "https://fr.wikipedia.org/wiki/Simca_6"
+      "debut": "https://fr.wikipedia.org/wiki/Simca_6",
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Simca_6",
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/Simca_6",
+      "vmax.recoupement2": "https://it.wikipedia.org/wiki/Simca_6",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Simca_6"
     },
     "scoreRarete": {
       "langues": 7,
@@ -133252,7 +133280,7 @@
     "wiki_en": "Simca Alvorada",
     "liste": "simca",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Photos : aucune photo libre légendée « Alvorada » dans Commons ; les propositions montrent des modèles voisins (Chambord, Tufão…) (Claude, IA, 30/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3322803",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3322803",
@@ -133311,7 +133339,7 @@
     "wiki_en": "",
     "liste": "simca",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (fr, it) : poids.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3961025",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3961025",
@@ -133326,7 +133354,8 @@
       "moteur": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV",
       "trans": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV",
       "histo": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV",
-      "debut": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV"
+      "debut": "https://fr.wikipedia.org/wiki/Simca-Fiat_6_CV",
+      "poids.recoupement": "https://it.wikipedia.org/wiki/Simca-Fiat_6CV"
     },
     "scoreRarete": {
       "langues": 3,
@@ -133386,7 +133415,7 @@
     "wiki_en": "",
     "liste": "simca",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : vmax : [150, 173] → [150] (seul 150 km/h est confirmé (Motor-car.net : 151 km/h pour la 1150 de base) ; 173 km/h non confirmé). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : vmax : [150, 173] → [150] (seul 150 km/h est confirmé (Motor-car.net : 151 km/h pour la 1150 de base) ; 173 km/h non confirmé). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Recoupement du 30/12/2026 (Claude, IA) : vmax : [150] → [150] (150 km/h : motor-car.net et Wikipédia italienne (1150 de base)). Confirmé seulement par Wikipédia (fr, it) : poids.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q28496390",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q28496390",
@@ -133397,13 +133426,15 @@
       "image": "https://commons.wikimedia.org/wiki/File:Simca_1150-Abarth.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Simca_1150-Abarth.jpg",
       "fin": "https://fr.wikipedia.org/wiki/Simca_Abarth_1150",
-      "vmax": "https://www.motor-car.net/french-makes/simca/item/22749-simca-abarth-1150",
       "poids": "https://fr.wikipedia.org/wiki/Simca_Abarth_1150",
       "moteur": "https://fr.wikipedia.org/wiki/Simca_Abarth_1150",
       "trans": "https://fr.wikipedia.org/wiki/Simca_Abarth_1150",
       "boite": "https://fr.wikipedia.org/wiki/Simca_Abarth_1150",
       "histo": "https://fr.wikipedia.org/wiki/Simca_Abarth_1150",
-      "debut": "https://fr.wikipedia.org/wiki/Simca_Abarth_1150"
+      "debut": "https://fr.wikipedia.org/wiki/Simca_Abarth_1150",
+      "vmax": "https://www.motor-car.net/french-makes/simca/item/22749-simca-abarth-1150",
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Simca_Abarth_1150",
+      "poids.recoupement": "https://it.wikipedia.org/wiki/Simca_Abarth_1150"
     },
     "scoreRarete": {
       "langues": 2,
@@ -133586,18 +133617,20 @@
     "pays": "France",
     "debut": 1958,
     "fin": "",
-    "cat": "Berline",
+    "cat": "Concept",
     "carro": "",
     "course": "",
     "energie": "",
-    "etiq": [],
+    "etiq": [
+      "concept"
+    ],
     "sil": "sport",
     "wikidata": "Q56344575",
     "wiki_fr": "",
     "wiki_en": "",
     "liste": "simca",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Catégorie corrigée le 30/12/2026 (Claude, IA) : Berline → Concept. Aucune photo libre trouvée (Commons, articles de toutes les langues) : à supprimer si Isaac est d'accord.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q56344575",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56344575",
@@ -133605,7 +133638,9 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Simca_logo_1970.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Simca_logo_1970.svg",
       "histo": "https://de.wikipedia.org/wiki/Simca_Fulgur",
-      "debut": "https://de.wikipedia.org/wiki/Simca_Fulgur"
+      "debut": "https://de.wikipedia.org/wiki/Simca_Fulgur",
+      "cat": "https://de.wikipedia.org/wiki/Simca_Fulgur",
+      "cat.recoupement": "https://carstyling.ru/ru/car/1958_simca_fulgur/"
     },
     "scoreRarete": {
       "langues": 2,
