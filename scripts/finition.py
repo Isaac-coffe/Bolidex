@@ -42,8 +42,10 @@ def manques(c, candidats):
     h = c.get("histo") or ""
     if h and len(h) < HISTO_MIN:
         m.append(f"histoire trop courte ({len(h)} caractères)")
-    if h and vide(c.get("sources") or {}, "histo"):
-        m.append("histoire sans source")
+    # « Rien sans source » passe avant tout : une carte bien remplie mais mal sourcée n'est pas finie (Isaac, 31/12/2026).
+    sans = [k for k in TECHNIQUE + CHIFFRES + ("histo", "info") if not vide(c, k) and vide(c.get("sources") or {}, k)]
+    if sans:
+        m.append("valeur sans source : " + ", ".join(sans))
     if vide(c, "image") and not candidats.get(c["id"]):
         m.append("ni photo ni proposition")
     return m
