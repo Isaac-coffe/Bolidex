@@ -178,17 +178,30 @@
  },
  "ms-biturbo": {
   "puissance": {
-   "verdict": "vidé",
-   "ancienne_valeur": [
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
     180,
-    279
+    220
    ],
-   "nouvelle_valeur": [],
-   "url": "",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/biturbo",
    "url2": "",
-   "note": "aucune deuxième source trouvée, case vidée",
+   "note": "constructeur",
    "automatique": false,
-   "decision": "vide"
+   "decision": [
+    180,
+    220
+   ]
+  },
+  "prod": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": 11919,
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/biturbo",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": 11919
   }
  },
  "ms-qp3": {
@@ -225,43 +238,80 @@
  },
  "ms-420": {
   "puissance": {
-   "verdict": "vidé",
-   "ancienne_valeur": [
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
     180,
-    279
+    220
    ],
-   "nouvelle_valeur": [],
-   "url": "",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
    "url2": "",
-   "note": "chiffres de toute la famille Biturbo, pas de la 420 : case vidée",
+   "note": "constructeur",
    "automatique": false,
-   "decision": "vide"
+   "decision": [
+    180,
+    220
+   ]
   },
   "vmax": {
-   "verdict": "vidé",
-   "ancienne_valeur": [
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
     215,
-    255
+    228
    ],
-   "nouvelle_valeur": [],
-   "url": "",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
    "url2": "",
-   "note": "chiffres de toute la famille Biturbo, pas de la 420 : case vidée",
+   "note": "constructeur",
    "automatique": false,
-   "decision": "vide"
+   "decision": [
+    215,
+    228
+   ]
   },
   "poids": {
-   "verdict": "vidé",
-   "ancienne_valeur": [
-    1086,
-    1410
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    1180
    ],
-   "nouvelle_valeur": [],
-   "url": "",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
    "url2": "",
-   "note": "chiffres de toute la famille Biturbo, pas de la 420 : case vidée",
+   "note": "constructeur",
    "automatique": false,
-   "decision": "vide"
+   "decision": [
+    1180
+   ]
+  },
+  "prod": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": 3588,
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": 3588
+  },
+  "histo": {
+   "verdict": "corrigé",
+   "ancienne_valeur": "La 420 est la version berline quatre portes de la Maserati Biturbo, vendue seulement en Italie avec un V6 biturbo de 2 litres et 180 ch. Elle appartient à la famille Biturbo, produite de 1981 à 1994. Une 420 S de 205 ch arrive en 1986. 2 810 exemplaires de la 420 et 254 de la 420 S sont produits avant les nouveaux moteurs à injection.",
+   "nouvelle_valeur": "La 420 est la version berline quatre portes de la Biturbo, lancée en 1985. Son V6 biturbo reste sous les 2 litres, car l'Italie taxe alors très lourdement les plus grosses cylindrées. La 420 S y ajoute deux échangeurs d'air, reconnaissables à deux prises sur le capot. L'injection arrive en 1986. Elle met ainsi une berline au trident à la portée des familles italiennes aisées.",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+   "url2": "https://it.wikipedia.org/wiki/Maserati_Biturbo",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "La 420 est la version berline quatre portes de la Biturbo, lancée en 1985. Son V6 biturbo reste sous les 2 litres, car l'Italie taxe alors très lourdement les plus grosses cylindrées. La 420 S y ajoute deux échangeurs d'air, reconnaissables à deux prises sur le capot. L'injection arrive en 1986. Elle met ainsi une berline au trident à la portée des familles italiennes aisées."
+  },
+  "info": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": "Deux petites prises d'air sur le capot trahissent la version S, plus musclée.",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+   "url2": "",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "Deux petites prises d'air sur le capot trahissent la version S, plus musclée."
   }
  },
  "ms-kubang": {
@@ -319,6 +369,516 @@
    "note": "13 (constructeur)",
    "automatique": false,
    "decision": 13
+  }
+ },
+ "ms-222": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    220
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    220
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    225
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    225
+   ]
+  },
+  "poids": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    1172
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    1172
+   ]
+  },
+  "prod": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": 1156,
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": 1156
+  },
+  "info": {
+   "verdict": "corrigé",
+   "ancienne_valeur": "Lancée trop vite, la Biturbo a d'abord souffert de nombreux défauts parfois graves, qui ont terni sa réputation.",
+   "nouvelle_valeur": "Son nom se lit comme un code : deux portes, 2 litres, deuxième étape de la Biturbo.",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-224v",
+   "url2": "",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "Son nom se lit comme un code : deux portes, 2 litres, deuxième étape de la Biturbo."
+  }
+ },
+ "ms-222se": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    250
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-export",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    250
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    230
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-export",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    230
+   ]
+  },
+  "poids": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    1308
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-export",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    1308
+   ]
+  },
+  "histo": {
+   "verdict": "corrigé",
+   "ancienne_valeur": "La 222 SE est une version plus sportive de la Maserati 222, lancée en 1990. La 222 était un coupé de la famille Biturbo, redessiné par Marcello Gandini en 1988. La SE a un V6 biturbo de 2,8 litres et des détails noirs : calandre, phares et contours de vitres. Dès 1991, elle est remplacée par la 222 SR.",
+   "nouvelle_valeur": "Moins de deux ans après la 222 d'exportation, Maserati en tire en 1990 une version plus sportive, la SE, dans l'esprit de l'ancienne Biturbo S. Son V6 biturbo de 2,8 litres passe à 250 ch, et des détails noirs habillent la calandre, les phares et les contours de vitres. Dès 1991, elle devient 222 SR, avec un nouveau regard et un petit déflecteur au pied du pare-brise.",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/222-export",
+   "url2": "https://maserati.com/ua/uk/brand/our-story/maserati-classic-cars/biturbo-and-derivates/222-export",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "Moins de deux ans après la 222 d'exportation, Maserati en tire en 1990 une version plus sportive, la SE, dans l'esprit de l'ancienne Biturbo S. Son V6 biturbo de 2,8 litres passe à 250 ch, et des détails noirs habillent la calandre, les phares et les contours de vitres. Dès 1991, elle devient 222 SR, avec un nouveau regard et un petit déflecteur au pied du pare-brise."
+  }
+ },
+ "ms-228": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    250
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/228",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    250
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    235
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/228",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    235
+   ]
+  },
+  "info": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": "Maserati la destinait aux clients des grands coupés Mercedes et BMW.",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/228",
+   "url2": "",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "Maserati la destinait aux clients des grands coupés Mercedes et BMW."
+  }
+ },
+ "ms-karif": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    255
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/karif",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    255
+   ]
+  }
+ },
+ "ms-422": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    220
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/422-418v-424v",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    220
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    225
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/422-418v-424v",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    225
+   ]
+  },
+  "poids": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    1257
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/422-418v-424v",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    1257
+   ]
+  },
+  "prod": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": 978,
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/422-418v-424v",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": 978
+  }
+ },
+ "ms-430": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    250
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    250
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    240
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    240
+   ]
+  },
+  "poids": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    1180
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    1180
+   ]
+  },
+  "prod": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": 995,
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": 995
+  },
+  "histo": {
+   "verdict": "corrigé",
+   "ancienne_valeur": "La 430 est la berline quatre portes de la famille Biturbo, proposée de 1987 à 1992 pour succéder à la Biturbo 425. Version quatre portes du coupé 222 E, elle est surtout destinée à l'exportation. En 1991 arrive une version plus puissante à quatre soupapes par cylindre, la 430 4v.",
+   "nouvelle_valeur": "La 430 est la berline la plus huppée de la famille Biturbo. Lancée en 1987 à côté de la 425, qu'elle remplace en 1989, elle reçoit le V6 biturbo de 2,8 litres de la 228 et vise surtout l'exportation. Avec 250 ch, près de 240 km/h et un intérieur de cuir et de bois, elle joue dans la cour des grandes berlines sportives. En 1991 arrive la 430 4v, à quatre soupapes par cylindre.",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+   "url2": "",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "La 430 est la berline la plus huppée de la famille Biturbo. Lancée en 1987 à côté de la 425, qu'elle remplace en 1989, elle reçoit le V6 biturbo de 2,8 litres de la 228 et vise surtout l'exportation. Avec 250 ch, près de 240 km/h et un intérieur de cuir et de bois, elle joue dans la cour des grandes berlines sportives. En 1991 arrive la 430 4v, à quatre soupapes par cylindre."
+  }
+ },
+ "ms-4304v": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    279
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    279
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    255
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    255
+   ]
+  },
+  "poids": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    1414
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/430",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    1414
+   ]
+  }
+ },
+ "ms-racing": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [
+    285
+   ],
+   "nouvelle_valeur": [
+    283
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/racing",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    283
+   ]
+  },
+  "histo": {
+   "verdict": "corrigé",
+   "ancienne_valeur": "La Racing est la dernière évolution des Maserati Biturbo, produite à 230 exemplaires de 1990 à 1992, surtout pour l'Italie. Contrairement aux Maserati qui portent un nom de vent, comme la Ghibli ou le Khamsin, elle s'appelle simplement « Racing ». Elle fait la transition entre deux générations de Maserati.",
+   "nouvelle_valeur": "Dernière évolution des Biturbo, la Racing est présentée en décembre 1990 et produite à 230 exemplaires jusqu'en 1992. Son nez s'inspire de la Shamal, et son V6 de 2 litres reçoit un nouveau vilebrequin, des bielles allégées et des turbos modifiés : 283 ch. Contrairement aux Maserati qui portent un nom de vent, comme la Ghibli ou le Khamsin, elle s'appelle simplement « Racing ».",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/racing",
+   "url2": "https://fr.wikipedia.org/wiki/Maserati_Racing",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "Dernière évolution des Biturbo, la Racing est présentée en décembre 1990 et produite à 230 exemplaires jusqu'en 1992. Son nez s'inspire de la Shamal, et son V6 de 2 litres reçoit un nouveau vilebrequin, des bielles allégées et des turbos modifiés : 283 ch. Contrairement aux Maserati qui portent un nom de vent, comme la Ghibli ou le Khamsin, elle s'appelle simplement « Racing »."
+  }
+ },
+ "ms-eldorado": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    410
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/post-war-racing-cars/410m-58-eldorado",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    410
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    350
+   ],
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/post-war-racing-cars/410m-58-eldorado",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": [
+    350
+   ]
+  },
+  "prod": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": 1,
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/post-war-racing-cars/410m-58-eldorado",
+   "url2": "",
+   "note": "constructeur",
+   "automatique": false,
+   "decision": 1
+  },
+  "histo": {
+   "verdict": "corrigé",
+   "ancienne_valeur": "L'Eldorado est une monoplace unique construite par Maserati en 1958 pour les 500 miles de Monza. Son nom de code, 420/M/58, signifie 4,2 litres, monoplace et 1958.",
+   "nouvelle_valeur": "L'Eldorado est une monoplace unique, construite en 1958 pour la Course des Deux Mondes de Monza, où les Européens défient les Américains d'Indianapolis. Son V8 de 4,2 litres n'a que deux rapports, le premier servant juste à quitter les stands. Stirling Moss est l'Européen le plus rapide, mais sa direction casse vers 250 km/h ; il s'en sort indemne. Repeinte en rouge, elle échoue à se qualifier à Indianapolis en 1959.",
+   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/post-war-racing-cars/410m-58-eldorado",
+   "url2": "",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "L'Eldorado est une monoplace unique, construite en 1958 pour la Course des Deux Mondes de Monza, où les Européens défient les Américains d'Indianapolis. Son V8 de 4,2 litres n'a que deux rapports, le premier servant juste à quitter les stands. Stirling Moss est l'Européen le plus rapide, mais sa direction casse vers 250 km/h ; il s'en sort indemne. Repeinte en rouge, elle échoue à se qualifier à Indianapolis en 1959."
+  }
+ },
+ "ms-200si": {
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    249
+   ],
+   "url": "https://www.supercars.net/blog/1955%E2%86%921957-maserati-200si-barchetta/",
+   "url2": "https://www.topspeed.com/cars/maserati/1956-maserati-200-si/",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    249
+   ]
+  },
+  "boite": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": "Manuelle 4 ou 5 rapports",
+   "url": "https://www.supercars.net/blog/1955%E2%86%921957-maserati-200si-barchetta/",
+   "url2": "",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "Manuelle 4 ou 5 rapports"
+  }
+ },
+ "ms-4clt": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    260
+   ],
+   "url": "https://www.conceptcarz.com/s13505/maserati-4clt/48.aspx",
+   "url2": "https://supercars.net/blog/?p=197477",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    260
+   ]
+  },
+  "vmax": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    270
+   ],
+   "url": "https://www.conceptcarz.com/s13505/maserati-4clt/48.aspx",
+   "url2": "https://www.ultimatecarpage.com//spec/761/Maserati-4CLT.html",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    270
+   ]
+  },
+  "trans": {
+   "verdict": "corrigé",
+   "ancienne_valeur": null,
+   "nouvelle_valeur": "Propulsion",
+   "url": "https://www.conceptcarz.com/s13505/maserati-4clt/48.aspx",
+   "url2": "",
+   "note": "champ technique ou texte repris depuis les sources citées",
+   "automatique": false,
+   "decision": "Propulsion"
+  }
+ },
+ "ms-alfieri": {
+  "puissance": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    460
+   ],
+   "url": "https://en.wikipedia.org/wiki/Maserati_Alfieri",
+   "url2": "https://it.wikipedia.org/wiki/Maserati_Alfieri",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    460
+   ]
+  },
+  "couple": {
+   "verdict": "corrigé",
+   "ancienne_valeur": [],
+   "nouvelle_valeur": [
+    520
+   ],
+   "url": "https://en.wikipedia.org/wiki/Maserati_Alfieri",
+   "url2": "https://it.wikipedia.org/wiki/Maserati_Alfieri",
+   "note": "deux sources",
+   "automatique": false,
+   "decision": [
+    520
+   ]
   }
  }
 }
