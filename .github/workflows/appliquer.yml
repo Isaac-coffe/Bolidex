@@ -42,7 +42,7 @@ jobs:
       - name: Installer Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: "3.12"  # onnxruntime (plaques) n'existe pas encore pour les versions plus récentes (Claude, IA)
       - name: Installer les outils (requêtes, IA de détection)
         run: |
           python -m pip install requests pillow numpy
