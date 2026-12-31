@@ -159,6 +159,20 @@ def preparer_carte(card):
         if chemin.suffix != ".webp" and chemin.exists():
             chemin = en_webp(chemin)  # au moins au bon format, même sans flou ni recadrage
     card["image"] = chemin.relative_to(R.ROOT).as_posix()
+    effacer_plaque(card)
+
+
+def effacer_plaque(card):
+    """Efface la plaque d'immatriculation de la photo d'une carte (demande d'Isaac, Claude IA, 31/12/2026).
+    Un échec n'empêche jamais de poser la photo : il est seulement signalé."""
+    try:
+        from plaques import flouter_fichier
+        n = flouter_fichier(R.ROOT / card["image"], (card.get("marque"), card.get("nom"), card.get("modele")),
+                            card.get("cat") == "Course")
+        if n:
+            print(f"  {card['id']} : {n} plaque(s) effacée(s)")
+    except Exception as error:
+        print(f"  plaque non vérifiée pour {card['id']} : {error}", file=sys.stderr)
 
 
 def poser(card, cand):

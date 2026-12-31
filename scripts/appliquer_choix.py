@@ -117,6 +117,9 @@ def main():
         if chemin.suffix != ".webp" and chemin.exists():
             from ia_photos import en_webp
             card["image"] = en_webp(chemin).relative_to(R.ROOT).as_posix()  # jamais de photo brute laissée en JPEG
+        if valeur != "garder":
+            from photos import effacer_plaque
+            effacer_plaque(card)
         card["image_choix"] = "manuel"
         if valeur != "garder":
             card.pop("photo_validee", None)  # nouvelle photo : à revoir
