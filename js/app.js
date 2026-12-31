@@ -96,7 +96,7 @@ CARS.forEach(c => { c.fond = fondDe(c); c.marque = c.marque || 'Porsche'; c.pays
 const SERIES = {};
 // Les séries qui mélangent plusieurs marques portent le nom de leur pays, pas celui de la marque la plus
 // nombreuse (avant : « série Simca » pour toutes les autres marques françaises). (Isaac, Claude IA)
-const NOMS_SERIE = {france: 'France', italie: 'Italie', secrete: 'Secrète'};
+const NOMS_SERIE = {france: 'France', italie: 'Italie', secrete: 'Secrète', europe: 'Europe', allemagne: 'Allemagne', royaumeuni: 'Royaume-Uni', espagne: 'Espagne', russie: 'Russie', autriche: 'Autriche', suisse: 'Suisse', paysbas: 'Pays-Bas', belgique: 'Belgique', pologne: 'Pologne', ukraine: 'Ukraine', turquie: 'Turquie'}; // pays du lot Europe : Claude (IA), 31/12/2026
 // Dans une liste multi-marques (France, Italie), une marque de 5 cartes ou plus forme sa propre série
 // (Simca, Matra…). (Isaac, Claude IA)
 const NB_LISTE = {};
