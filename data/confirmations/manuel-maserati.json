@@ -19,9 +19,8 @@
  },
  "ms-250f": {
   "vmax": {
-   "verdict": "corrigé",
+   "verdict": "confirmé",
    "ancienne_valeur": [
-    265,
     290
    ],
    "nouvelle_valeur": [
@@ -62,8 +61,8 @@
  },
  "ms-birdcage": {
   "prod": {
-   "verdict": "corrigé",
-   "ancienne_valeur": 16,
+   "verdict": "confirmé",
+   "ancienne_valeur": 17,
    "nouvelle_valeur": 17,
    "url": "Cité au recoupement du 25/12/2026 (adresse non notée) : Maserati",
    "url2": "",
@@ -74,10 +73,9 @@
  },
  "ms-sebring": {
   "vmax": {
-   "verdict": "corrigé",
+   "verdict": "confirmé",
    "ancienne_valeur": [
-    235,
-    245
+    235
    ],
    "nouvelle_valeur": [
     235
@@ -92,10 +90,7 @@
   },
   "acc": {
    "verdict": "vidé",
-   "ancienne_valeur": [
-    7.5,
-    8.5
-   ],
+   "ancienne_valeur": [],
    "nouvelle_valeur": [],
    "url": "",
    "url2": "",
@@ -107,10 +102,7 @@
  "ms-tipo151": {
   "poids": {
    "verdict": "vidé",
-   "ancienne_valeur": [
-    973,
-    981
-   ],
+   "ancienne_valeur": [],
    "nouvelle_valeur": [],
    "url": "",
    "url2": "",
@@ -122,10 +114,7 @@
  "ms-indy": {
   "acc": {
    "verdict": "vidé",
-   "ancienne_valeur": [
-    6.2,
-    7.0
-   ],
+   "ancienne_valeur": [],
    "nouvelle_valeur": [],
    "url": "",
    "url2": "",
@@ -137,10 +126,7 @@
  "ms-merak": {
   "acc": {
    "verdict": "vidé",
-   "ancienne_valeur": [
-    7.0,
-    7.9
-   ],
+   "ancienne_valeur": [],
    "nouvelle_valeur": [],
    "url": "",
    "url2": "",
@@ -152,10 +138,7 @@
  "ms-qp5": {
   "vmax": {
    "verdict": "vidé",
-   "ancienne_valeur": [
-    265,
-    270
-   ],
+   "ancienne_valeur": [],
    "nouvelle_valeur": [],
    "url": "",
    "url2": "",
@@ -167,7 +150,7 @@
  "ms-8c": {
   "prod": {
    "verdict": "vidé",
-   "ancienne_valeur": 2,
+   "ancienne_valeur": null,
    "nouvelle_valeur": null,
    "url": "",
    "url2": "",
@@ -178,20 +161,14 @@
  },
  "ms-biturbo": {
   "puissance": {
-   "verdict": "corrigé",
+   "verdict": "vidé",
    "ancienne_valeur": [],
-   "nouvelle_valeur": [
-    180,
-    220
-   ],
-   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/biturbo",
+   "nouvelle_valeur": [],
+   "url": "",
    "url2": "",
-   "note": "constructeur",
+   "note": "aucune deuxième source trouvée, case vidée",
    "automatique": false,
-   "decision": [
-    180,
-    220
-   ]
+   "decision": "vide"
   },
   "prod": {
    "verdict": "corrigé",
@@ -206,10 +183,9 @@
  },
  "ms-qp3": {
   "puissance": {
-   "verdict": "corrigé",
+   "verdict": "confirmé",
    "ancienne_valeur": [
-    255,
-    280
+    255
    ],
    "nouvelle_valeur": [
     255
@@ -224,10 +200,7 @@
   },
   "vmax": {
    "verdict": "vidé",
-   "ancienne_valeur": [
-    214,
-    230
-   ],
+   "ancienne_valeur": [],
    "nouvelle_valeur": [],
    "url": "",
    "url2": "",
@@ -238,50 +211,34 @@
  },
  "ms-420": {
   "puissance": {
-   "verdict": "corrigé",
+   "verdict": "vidé",
    "ancienne_valeur": [],
-   "nouvelle_valeur": [
-    180,
-    220
-   ],
-   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+   "nouvelle_valeur": [],
+   "url": "",
    "url2": "",
-   "note": "constructeur",
+   "note": "chiffres de toute la famille Biturbo, pas de la 420 : case vidée",
    "automatique": false,
-   "decision": [
-    180,
-    220
-   ]
+   "decision": "vide"
   },
   "vmax": {
-   "verdict": "corrigé",
+   "verdict": "vidé",
    "ancienne_valeur": [],
-   "nouvelle_valeur": [
-    215,
-    228
-   ],
-   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+   "nouvelle_valeur": [],
+   "url": "",
    "url2": "",
-   "note": "constructeur",
+   "note": "chiffres de toute la famille Biturbo, pas de la 420 : case vidée",
    "automatique": false,
-   "decision": [
-    215,
-    228
-   ]
+   "decision": "vide"
   },
   "poids": {
-   "verdict": "corrigé",
+   "verdict": "vidé",
    "ancienne_valeur": [],
-   "nouvelle_valeur": [
-    1180
-   ],
-   "url": "https://www.maserati.com/id/en/brand/maserati-classic-cars/biturbo-and-derivates/420",
+   "nouvelle_valeur": [],
+   "url": "",
    "url2": "",
-   "note": "constructeur",
+   "note": "chiffres de toute la famille Biturbo, pas de la 420 : case vidée",
    "automatique": false,
-   "decision": [
-    1180
-   ]
+   "decision": "vide"
   },
   "prod": {
    "verdict": "corrigé",
@@ -317,7 +274,7 @@
  "ms-kubang": {
   "prod": {
    "verdict": "vidé",
-   "ancienne_valeur": 2,
+   "ancienne_valeur": null,
    "nouvelle_valeur": null,
    "url": "",
    "url2": "",
@@ -340,10 +297,10 @@
  },
  "ms-a6g2000": {
   "vmax": {
-   "verdict": "corrigé",
+   "verdict": "confirmé",
    "ancienne_valeur": [
-    180,
-    235
+    160,
+    180
    ],
    "nouvelle_valeur": [
     160,

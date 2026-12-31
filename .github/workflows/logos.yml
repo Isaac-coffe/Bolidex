@@ -1,0 +1,60 @@
+name: Logos des marques
+# Robot des logos (Claude, IA, 31/12/2026, demande d'Isaac). Voir scripts/logos.py.
+# « chercher » dépose des planches de candidats ; Claude regarde, écrit logos/choix.txt, puis « poser ».
+run-name: "Logos : ${{ inputs.action || 'demande' }} ${{ inputs.listes }}"
+
+on:
+  push:
+    branches: ["serie/logos"]
+    paths: ["logos/demande.txt"]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "chercher (planches de candidats) ou poser (applique logos/choix.txt)"
+        required: true
+        type: choice
+        options: [chercher, poser]
+      listes:
+        description: "Facultatif : liste(s) de cartes, séparées par des virgules"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+env:
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install requests pillow
+      - name: Logos
+        env:
+          ACTION: ${{ inputs.action }}
+          LISTES: ${{ inputs.listes }}
+        run: |
+          [ -z "$ACTION" ] && ACTION=$(head -1 logos/demande.txt)
+          python scripts/logos.py "$ACTION" "$LISTES"
+      - name: Déposer sur la branche
+        run: |
+          case "$GITHUB_REF_NAME" in serie/*) ;; *) echo "La branche doit commencer par serie/"; exit 1;; esac
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          rm -rf scripts/__pycache__
+          git add logos images/logos data/cartes.json
+          [ -f data/logos-cherches.json ] && git add data/logos-cherches.json
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -m "Logos des marques"
+          for essai in 1 2 3 4 5 6; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git pull --rebase origin "${GITHUB_REF_NAME}" || exit 1
+          done
+          exit 1
