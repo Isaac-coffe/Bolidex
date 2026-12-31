@@ -128,7 +128,7 @@ def infos(titres):
                 "miniature": info.get("thumburl") or info["url"],
                 "lien": info.get("descriptionurl", ""),
                 "largeur": info["width"], "hauteur": info["height"],
-                "auteur": R.plain_text(meta.get("Artist", {}).get("value", "")),
+                "auteur": R.auteur_propre(R.plain_text((meta.get("Artist") or meta.get("Attribution") or {}).get("value", ""))),
                 "licence": licence,
                 "qualite": any(q in cats for q in QUALITE),
             })
