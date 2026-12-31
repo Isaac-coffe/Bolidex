@@ -860,3 +860,10 @@ body.adm-messages .bar,body.adm-messages #brands-btn,body.adm-messages .adm-prog
 .cx-ferme p{margin:0 0 12px}
 .cx-ferme p b{color:#e8c66a;font-size:17px}
 .cx-in .cx-rebours{font:700 24px 'Space Grotesk',Inter,sans-serif;color:#e8c66a;letter-spacing:.5px}
+
+/* Logos entièrement noirs (DS, Autobianchi) : passés en blanc, avec un fin contour sombre, pour ressortir aussi
+   bien sur les fonds foncés que sur les fonds clairs (Isaac, Claude IA, 31/12/2026). Un nouveau logo noir
+   s'ajoute simplement à cette liste. */
+:is(.logo,.tlogo,.lg img,.logo img):is([src$="logos/ds.svg"],[src$="logos/autobianchi.svg"]){filter:brightness(0) invert(1) drop-shadow(0 0 1px rgba(0,0,0,.75)) drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+/* Logos sombres en couleur : un peu éclaircis. */
+:is(.logo,.tlogo,.lg img):is([src$="logos/aixam.webp"],[src$="logos/welter-racing.webp"],[src$="logos/fiat.svg"]){filter:brightness(1.4)}
