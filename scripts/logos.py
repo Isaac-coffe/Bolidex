@@ -12,6 +12,7 @@ anciennes n'en ont pas, alors que Wikimedia Commons possède souvent le logo. Ce
         Marque = File:Nom du fichier.svg | fond     même chose, avec un fond blanc (logo sombre, illisible sur le noir)
         Marque = File:Photo.jpg | rogner 10 5 90 95 garde ce rectangle de la photo (en % : gauche haut droite bas)
         Marque = File:Photo.jpg | ovale 10 5 90 95  même chose, découpé en rond ou en ovale (écusson pris en photo)
+        Marque = File:Photo.jpg | forme 10 5 90 5 50 95  découpé suivant des points (x y, en %) : écusson pointu
         Marque = texte | fond                       reprend le logo écrit déjà trouvé (logo_texte de la carte)
         Marque = aucun | raison                     cherché, rien de libre : noté pour ne plus chercher
 
@@ -155,6 +156,18 @@ def fond_blanc(chemin):
         f.save(chemin, "WEBP", lossless=True, method=6)
 
 
+def sans_marges(im):
+    """Retire les bords transparents ou tout blancs : le logo remplit sa place."""
+    from PIL import Image, ImageChops
+    cadre = im.getchannel("A").getbbox()
+    im = im.crop(cadre) if cadre else im
+    if im.getchannel("A").getextrema()[0] == 255:
+        ecart = ImageChops.difference(im.convert("RGB"), Image.new("RGB", im.size, "white")).convert("L")
+        cadre = ecart.point(lambda v: 255 * (v > 16)).getbbox()
+        im = im.crop(cadre) if cadre else im
+    return im
+
+
 def telecharger(fichier, slug, option=""):
     """Prend un logo libre ; SVG tel quel, le reste en WebP (480 × 240 au plus). Garde l'original dans logos/brut/."""
     import planches as P
@@ -171,7 +184,11 @@ def telecharger(fichier, slug, option=""):
         if not ii or not P.LIBRES.match(propre("LicenseShortName")):
             raise ValueError(f"introuvable ou non libre : {fichier}")
         svg = fichier.lower().endswith(".svg") and ii["size"] < 200_000   # au-delà, l'image calculée par Commons suffit
-        rep = P.session.get(ii["url"] if svg or not ii.get("thumburl") else ii["thumburl"], timeout=60)
+        for essai in range(6):             # Commons demande de ralentir (429) : on attend, puis on réessaie
+            time.sleep(2 + 20 * essai)
+            rep = P.session.get(ii["url"] if svg or not ii.get("thumburl") else ii["thumburl"], timeout=60)
+            if rep.status_code != 429:
+                break
         rep.raise_for_status()
         nom = f"{slug}{'.svg' if svg else '.img'}"
         (brut / nom).write_bytes(rep.content)
@@ -193,6 +210,13 @@ def telecharger(fichier, slug, option=""):
                 masque = Image.new("L", (im.width * 4, im.height * 4), 0)
                 ImageDraw.Draw(masque).ellipse((0, 0, im.width * 4 - 1, im.height * 4 - 1), fill=255)
                 im.putalpha(masque.resize(im.size, Image.LANCZOS))
+        forme = re.match(r"forme ([\d. ]+)", option)
+        if forme:
+            n = [float(x) / 100 for x in forme.group(1).split()]
+            masque = Image.new("L", (im.width * 2, im.height * 2), 0)
+            ImageDraw.Draw(masque).polygon([(x * im.width * 2, y * im.height * 2) for x, y in zip(n[::2], n[1::2])], fill=255)
+            im.putalpha(masque.resize(im.size, Image.LANCZOS))
+        im = sans_marges(im)
         im.thumbnail((480, 240), Image.LANCZOS)
         im.save(chemin, "WEBP", lossless=True, method=6)
     return chemin, {k: c[k] for k in ("auteur", "licence", "lien")}
@@ -219,6 +243,9 @@ def poser():
                 source = RACINE / avec["logo_texte"]
                 chemin = source.with_name(R.filename_slug(marque) + source.suffix)
                 chemin.write_bytes(source.read_bytes())
+                if source.suffix == ".webp":
+                    from PIL import Image
+                    sans_marges(Image.open(source).convert("RGBA")).save(chemin, "WEBP", lossless=True, method=6)
                 credit = avec["credit_logo_texte"]
             else:
                 chemin, credit = telecharger(re.sub(r"^File:", "", choix), R.filename_slug(marque), option)

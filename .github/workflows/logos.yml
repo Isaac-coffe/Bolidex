@@ -41,7 +41,7 @@ jobs:
           ACTION: ${{ inputs.action }}
           LISTES: ${{ inputs.listes }}
         run: |
-          [ -z "$ACTION" ] && ACTION=$(head -1 logos/demande.txt)
+          [ -z "$ACTION" ] && ACTION=$(head -1 logos/demande.txt | xargs)
           python scripts/logos.py "$ACTION" "$LISTES"
       - name: Déposer sur la branche
         run: |
