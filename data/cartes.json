@@ -14493,7 +14493,7 @@
     "info": "Stirling Moss a gagné le Tourist Trophy deux années de suite avec une 250 SWB, en 1960 et 1961.",
     "photo_validee": true,
     "validee": null,
-    "doute": "Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte fer-250gtberlinettaswb était un doublon et a été retirée ; repris : wikidata ; à vérifier, valeurs différentes : wiki_fr \"Ferrari 250 GT Berlinetta SWB\" dans la carte retirée ; puissance [280] dans la carte retirée ; prod 167 dans la carte retirée ; moteur \"V12 60°, 24s\" dans la carte retirée. Doute de fer-250gtberlinettaswb : Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [5.2] retiré (5,2 s non confirmé (Italpassion : 6 s) : case vidée) ; puissance : [270] → [280] (270 ch contredit : l'ADAC, Italpassion et Ultimate Specs donnent 280 ch) ; vmax [250] retiré (250 km/h contredit (Ultimate Specs : 268 km/h ; article italien : 270 km/h) : case vidée)."
+    "doute": "Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte fer-250gtberlinettaswb était un doublon et a été retirée ; repris : wikidata ; à vérifier, valeurs différentes : wiki_fr \"Ferrari 250 GT Berlinetta SWB\" dans la carte retirée ; puissance [280] dans la carte retirée ; prod 167 dans la carte retirée ; moteur \"V12 60°, 24s\" dans la carte retirée. Doute de fer-250gtberlinettaswb : Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [5.2] retiré (5,2 s non confirmé (Italpassion : 6 s) : case vidée) ; puissance : [270] → [280] (270 ch contredit : l'ADAC, Italpassion et Ultimate Specs donnent 280 ch) ; vmax [250] retiré (250 km/h contredit (Ultimate Specs : 268 km/h ; article italien : 270 km/h) : case vidée)."
   },
   {
     "id": "fer-250gte",
@@ -15080,7 +15080,7 @@
     "info": "Les quatre voitures ont ensuite été transformées en 275 P et 330 P pour les saisons suivantes.",
     "photo_validee": true,
     "validee": null,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [820] retiré (820 kg : aucune deuxième source trouvée : case vidée) ; prod 4 retiré (4 exemplaires : aucune deuxième source trouvée : case vidée). Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte fer-250p2 était un doublon et a été retirée ; repris : wikidata, poids, vmax. Doute de fer-250p2 : Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : vmax : [270] → [290] (corrigé : Ultimate Specs et S Brace Engineering donnent tous deux 290 km/h (la carte disait 270))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [820] retiré (820 kg : aucune deuxième source trouvée : case vidée) ; prod 4 retiré (4 exemplaires : aucune deuxième source trouvée : case vidée). Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte fer-250p2 était un doublon et a été retirée ; repris : wikidata, poids, vmax. Doute de fer-250p2 : Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : vmax : [270] → [290] (corrigé : Ultimate Specs et S Brace Engineering donnent tous deux 290 km/h (la carte disait 270))."
   },
   {
     "id": "fer-158f1",
@@ -22291,7 +22291,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V6 1,6 L turbo hybride",
+    "moteur": "V6 1,6 L turbo avec moteur électrique",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Séquentielle 8 rapports",
@@ -70083,7 +70083,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres 1,3 L essence ou 1,2 L diesel",
+    "moteur": "2 ou 4 cylindres en ligne 1,2 à 1,6 L",
     "position": "Avant",
     "trans": "Traction",
     "boite": "",
@@ -70109,7 +70109,11 @@
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Romeo",
       "position": "https://en.wikipedia.org/wiki/Alfa_Romeo_Romeo",
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Romeo",
-      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Romeo"
+      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Romeo",
+      "energie": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Romeo",
+      "energie.recoupement": "https://en.wikipedia.org/wiki/Alfa_Romeo_Romeo",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Romeo",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Alfa_Romeo_Romeo"
     },
     "scoreRarete": {
       "langues": 16,
@@ -70130,7 +70134,8 @@
     "photo_preparee": "Alfa Romeo Romeo F12 (40324584864).jpg",
     "note_photo": 90,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [30, 37] : deuxième source non trouvée (deuxième source non trouvée) ; vmax [94] : deuxième source non trouvée (deuxième source non trouvée) ; poids [1400] : deuxième source non trouvée (désaccord : le registre néerlandais donne 895-1 024 kg ; 1 400 kg est peut-être un poids en charge ; non tranché). Recoupement du 25/12/2026 (Claude, IA) : vmax [94] retiré (94 km/h non confirmé (autres Wikipédia : 75 à 115 km/h) : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-giulietta54",
@@ -70379,7 +70384,9 @@
       "acc.recoupement": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
       "couple.recoupement": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
-      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia"
+      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(1962)",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Giulia_Limousine_(105/115)"
     },
     "scoreRarete": {
       "langues": 24,
@@ -70400,7 +70407,8 @@
     "photo_preparee": "Italian police car, Alfa Romeo, polizia 43485 photo-2.JPG",
     "note_photo": 82,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [155, 180] → [155, 180] : 155 km/h (1300) à 180 km/h (Super) ; acc [10.5, 12] → [10.5, 12] : 10,5 à 12 s. Recoupement du 25/12/2026 (Claude, IA) : prod 572646 retiré (572 646 exemplaires : aucune deuxième source trouvée : case vidée).",
-    "rar_algo": "rare"
+    "rar_algo": "rare",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-tz",
@@ -70838,7 +70846,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 essence à quatre arbres à cames en tête",
+    "moteur": "V8",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 6 rapports",
@@ -71214,7 +71222,9 @@
       "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
       "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
       "puissance": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
-      "vmax.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta"
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfetta",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Alfetta"
     },
     "scoreRarete": {
       "langues": 22,
@@ -71235,7 +71245,8 @@
     "photo_preparee": "1979 Alfa Romeo Alfetta 2000L GLE sedan (2015-06-03) 01.jpg",
     "note_photo": 84,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [165, 195] → [165, 195] : 165 km/h (diesel) à 195 km/h (2.0). Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [82, 130] (règle automatique 3 : deux sources indépendantes concordent). Recoupement du 25/12/2026 (Claude, IA) : acc [10.2, 11.8] retiré (10,2 et 11,8 s : aucune deuxième source trouvée : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-gtv",
@@ -71359,7 +71370,7 @@
     "prod": 12070,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V6 2.5 et 2.0 essence ; 5 cyl. en ligne diesel",
+    "moteur": "V6 2,0 à 2,5 L ou 5 cylindres en ligne 2,5 L",
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "",
@@ -71386,7 +71397,9 @@
       "puissance": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
       "couple": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
-      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfa_6"
+      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Alfa_6",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Alfa_6"
     },
     "scoreRarete": {
       "langues": 24,
@@ -71406,7 +71419,8 @@
     "empreinte_photo": "9d99b8f67836a98b",
     "photo_preparee": "Arese Museo Storico Alfa Romeo 01.jpg",
     "note_photo": 97,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-179",
@@ -71521,7 +71535,7 @@
     "prod": 989324,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres à plat",
+    "moteur": "4 cylindres à plat 1,2 à 1,7 L ou 3 cylindres en ligne 1,8 L",
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "Manuelle 5 rapports",
@@ -71552,7 +71566,9 @@
       "couple.recoupement": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33",
       "vmax.recoupement": "https://en.wikipedia.org/wiki/Alfa_Romeo_33",
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33",
-      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_33"
+      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_33",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_33"
     },
     "scoreRarete": {
       "langues": 25,
@@ -71573,7 +71589,8 @@
     "photo_preparee": "Alfa Romeo 33 6.jpg",
     "note_photo": 76,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [8.2, 12.5] retiré (8,2 et 12,5 s : aucune deuxième source trouvée : case vidée).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-arna",
@@ -71735,7 +71752,9 @@
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_75",
       "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_75",
       "couple": "https://zeperfs.com/fiche3607-alfa-romeo-75-3-0-v6.htm",
-      "puissance.recoupement": "https://zeperfs.com/fiche3607-alfa-romeo-75-3-0-v6.htm"
+      "puissance.recoupement": "https://zeperfs.com/fiche3607-alfa-romeo-75-3-0-v6.htm",
+      "energies": "https://de.wikipedia.org/wiki/Alfa_Romeo_75",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Alfa_Romeo_75"
     },
     "scoreRarete": {
       "langues": 25,
@@ -71756,7 +71775,8 @@
     "photo_preparee": "AR-75-01.jpg",
     "note_photo": 77,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 548370 : deuxième source non trouvée (deuxième source non trouvée). Recoupement du 25/12/2026 (Claude, IA) : poids : [1090] → [1090, 1250] (DIN : 1 090 kg (1.6 ie) à 1 250 kg (3.0 V6) selon zeperfs) ; vmax : [180, 218] → [180, 222] (zeperfs : 210 (Turbo) à 222 km/h (3.0 V6 192 ch) ; 180 gardé). Recoupement du 25/12/2026 (Claude, IA) : acc : [7.5, 12.4] → [7.5] (7,5 s (3.0 V6) : la carte et ZePerfs concordent ; 12,4 s non retrouvé, retiré) ; couple : [137, 250] → [250] (250 Nm (3.0 V6) : la carte et ZePerfs concordent ; 137 Nm non retrouvé, retiré) ; prod 548370 retiré (548 370 exemplaires : aucune deuxième source trouvée : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-164",
@@ -71824,7 +71844,9 @@
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_164",
       "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_164",
       "puissance.recoupement": "https://fr.wikipedia.org/wiki/Alfa_Romeo_164",
-      "vmax": "https://www.italpassion.fr/it/auto/alfa-romeo-164/"
+      "vmax": "https://www.italpassion.fr/it/auto/alfa-romeo-164/",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_164",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_164"
     },
     "scoreRarete": {
       "langues": 28,
@@ -71845,7 +71867,8 @@
     "photo_preparee": "Alfa Romeo 164 07-27-2019.jpg",
     "note_photo": 68,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [200, 240] (2.5 TD : 200 km/h (italpassion) ; 2.0 TS : 210–215 km/h ; 3.0 V6 Q4 : 240 km/h (ultimatespecs, automoto.it, automobile-sportive) ; italpassion donne 245 pour la Q4). Recoupement du 25/12/2026 (Claude, IA) : acc [7.2, 11.1] retiré (7,2 et 11,1 s non confirmés (ZePerfs : 7,5 et 7,9 s) : case vidée).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-sz",
@@ -72002,7 +72025,9 @@
       "vmax": "https://en.wikipedia.org/wiki/Alfa_Romeo_155",
       "vmax.recoupement": "https://en.wikipedia.org/wiki/Alfa_Romeo_155",
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_155",
-      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_155"
+      "histo.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_155",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_155",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_155"
     },
     "scoreRarete": {
       "langues": 29,
@@ -72023,7 +72048,8 @@
     "photo_preparee": "Alfa Romeo 155 (11571381835).jpg",
     "note_photo": 69,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 195526 : deuxième source non trouvée (deuxième source non trouvée). Recoupement du 25/12/2026 (Claude, IA) : acc : [7.0, 13.5] → [7.0] (7,0 s (Q4) : la carte et ZePerfs concordent ; 13,5 s non retrouvé, retiré).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-155dtm",
@@ -72185,7 +72211,9 @@
       "acc.fusion": "https://de.wikipedia.org/wiki/Alfa_Romeo_146",
       "acc.recoupement": "https://cars-data.com/en/alfa-romeo/146/1995",
       "acc.recoupement2": "https://www.italpassion.fr/voitures/alfa-romeo-146/",
-      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145"
+      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_145",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_145"
     },
     "scoreRarete": {
       "langues": 23,
@@ -72206,7 +72234,8 @@
     "photo_preparee": "Alfa Romeo 145 1.6 T.Spark - front view.jpg",
     "note_photo": 86,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [178, 210] → [178, 210] : 178 km/h (1.9 TD) à 210 km/h (2.0 TS). Carte « 146 » fondue dans celle-ci le 31/12/2026 (accord d’Isaac ; Claude, IA).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-gtv916",
@@ -72437,7 +72466,9 @@
       "vmax.recoupement": "https://zeperfs.com/fiche431-alfa-romeo-156-gta.htm",
       "position": "https://fr.wikipedia.org/wiki/Alfa_Romeo_156",
       "position.recoupement": "https://es.wikipedia.org/wiki/Alfa_Romeo_156",
-      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_156"
+      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_156",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_156",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_156"
     },
     "scoreRarete": {
       "langues": 29,
@@ -72457,7 +72488,8 @@
     "empreinte_photo": "8df372397c292507",
     "photo_preparee": "2004 Alfa Romeo 156 (MY04) JTS sedan (2015-07-09) 01.jpg",
     "note_photo": 91,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-166",
@@ -72529,7 +72561,9 @@
       "vmax": "https://it.wikipedia.org/wiki/Alfa_Romeo_166",
       "acc": "https://it.wikipedia.org/wiki/Alfa_Romeo_166",
       "couple": "https://en.wikipedia.org/wiki/Alfa_Romeo_166",
-      "boite": "https://en.wikipedia.org/wiki/Alfa_Romeo_166"
+      "boite": "https://en.wikipedia.org/wiki/Alfa_Romeo_166",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_166",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_166"
     },
     "scoreRarete": {
       "langues": 24,
@@ -72549,7 +72583,8 @@
     "empreinte_photo": "e213d9f472399983",
     "photo_preparee": "2005 Alfa Romeo 166 Silver.jpg",
     "note_photo": 74,
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-147",
@@ -72622,7 +72657,9 @@
       "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_147",
       "couple": "https://www.italpassion.fr/en/cars/alfa-romeo-147/",
       "acc.recoupement": "https://es.wikipedia.org/wiki/Alfa_Romeo_147",
-      "boite": "https://en.wikipedia.org/wiki/Alfa_Romeo_147"
+      "boite": "https://en.wikipedia.org/wiki/Alfa_Romeo_147",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_147",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_147"
     },
     "scoreRarete": {
       "langues": 31,
@@ -72643,7 +72680,8 @@
     "photo_preparee": "Alfa 147 19.09.20 JM (2).jpg",
     "note_photo": 95,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : [140, 305] → [140, 330] (1.9 JTDm 170 ch : 330 N·m (italpassion, encycarpedia) ; la carte s'arrêtait à 305 N·m (version 150 ch)).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-gt",
@@ -72714,7 +72752,9 @@
       "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_GT",
       "vmax": "https://it.wikipedia.org/wiki/Alfa_Romeo_GT",
       "couple": "https://en.wikipedia.org/wiki/Alfa_Romeo_GT",
-      "acc.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_GT"
+      "acc.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_GT",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_GT",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_GT"
     },
     "scoreRarete": {
       "langues": 24,
@@ -72734,7 +72774,8 @@
     "empreinte_photo": "80c22030982f47a2",
     "photo_preparee": "Alfa Romeo GT V6 (Franschhoek, South Africa).jpg",
     "note_photo": 72,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-brera",
@@ -72805,7 +72846,9 @@
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
       "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_Brera",
       "position": "https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider",
-      "position.recoupement": "https://es.wikipedia.org/wiki/Alfa_Romeo_Brera"
+      "position.recoupement": "https://es.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Brera",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Brera"
     },
     "scoreRarete": {
       "langues": 25,
@@ -72826,7 +72869,8 @@
     "photo_preparee": "\" 12 - ITALY - Alfa Romeo Brera Milan Design Week.JPG",
     "note_photo": 95,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [220, 240] → [220, 240] : 220 à 240 km/h ; acc [6.8, 8.8] → [6.8, 8.8] : 6,8 s (3.2 V6) à 8,8 s (2.0 JTDM). Recoupement du 25/12/2026 (Claude, IA) : couple : [230, 400] → [230] (230 Nm : la carte et un autre Wikipédia concordent ; 400 Nm non retrouvé, retiré).",
-    "rar_algo": "rare"
+    "rar_algo": "rare",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-159b",
@@ -72899,7 +72943,9 @@
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_159",
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
       "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_159",
-      "vmax.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_159"
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_159",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_159",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_159"
     },
     "scoreRarete": {
       "langues": 29,
@@ -72920,7 +72966,8 @@
     "photo_preparee": "200? Alfa Romeo 159 (6322065709).jpg",
     "note_photo": 85,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [190, 240] → [190, 240] : 190 à 240 km/h.",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-8c",
@@ -73081,7 +73128,9 @@
       "vmax": "https://fr.wikipedia.org/wiki/Alfa_Romeo_MiTo",
       "info": "https://it.wikipedia.org/wiki/Alfa_Romeo_MiTo",
       "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_MiTo",
-      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_MiTo"
+      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_MiTo"
     },
     "scoreRarete": {
       "langues": 30,
@@ -73102,7 +73151,8 @@
     "photo_preparee": "Alfa Romeo MiTo en Marín.jpg",
     "note_photo": 87,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [7.3, 13.0] → [7.3, 13.0] : 7,5 s (QV) à 13 s (1.4 78 ch).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-giulietta10",
@@ -73174,7 +73224,9 @@
       "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
-      "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)"
+      "fin": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(2010)",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(Typ_940)"
     },
     "scoreRarete": {
       "langues": 23,
@@ -73194,7 +73246,8 @@
     "empreinte_photo": "4b6331f8780c8586",
     "photo_preparee": "\" 12 - ITALY - Carsharing Alfa Romeo Giulietta 3.JPG",
     "note_photo": 58,
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-4c",
@@ -73352,7 +73405,9 @@
       "histo": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
       "info": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2016)",
       "couple": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2016)",
-      "vmax": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2016)"
+      "vmax": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2016)",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)"
     },
     "scoreRarete": {
       "langues": 28,
@@ -73373,7 +73428,8 @@
     "photo_preparee": "550Challenge4312 (51566508704).jpg",
     "note_photo": 100,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : acc [3.6, 9.0] → [3.6, 9.0] : 3,9 s (Quadrifoglio) à 9 s (136 ch) ; 3,6 s pour la GTA.",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-stelvio",
@@ -73445,7 +73501,9 @@
       "couple": "https://it.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
       "fin": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
       "poids.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
-      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
+      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
     },
     "scoreRarete": {
       "langues": 23,
@@ -73465,7 +73523,8 @@
     "empreinte_photo": "94d4c37165517738",
     "photo_preparee": "2017 Alfa Romeo Stelvio Milano Edizione TD Automatic 2.1.jpg",
     "note_photo": 91,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-tonale",
@@ -73507,7 +73566,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres en ligne, hybride ou diesel",
+    "moteur": "4 cylindres en ligne 1,3 à 1,6 L, seul ou avec moteur électrique",
     "position": "Avant",
     "trans": "Traction ou intégrale",
     "boite": "Robotisée 6 ou 7 rapports",
@@ -73535,7 +73594,9 @@
       "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tonale",
       "fin": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale",
       "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale",
-      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale"
+      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Tonale"
     },
     "scoreRarete": {
       "langues": 21,
@@ -73556,7 +73617,8 @@
     "photo_preparee": "2023-AR-Tonale-01 (bearb Sp 2).jpg",
     "note_photo": 100,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [181, 202] → [194, 212] : 194 km/h (1.6 Multijet) à 212 km/h (1.5 Hybrid 160 ch, auto.it) ; bornes 181 et 202 non recoupées. Recoupement du 25/12/2026 (Claude, IA) : couple [270] gardé sans deuxième source sûre (désaccord : 250 Nm (tableau allemand) contre 270 ; non tranché).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel, hybride"
   },
   {
     "id": "ar-33s23",
@@ -73598,7 +73660,7 @@
     "prod": 33,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 a 90° de",
+    "moteur": "V6 3,0 L biturbo, ou moteurs électriques",
     "position": "Centrale arrière",
     "trans": "Propulsion ou intégrale",
     "boite": "Double embrayage 8 rapports",
@@ -73627,7 +73689,10 @@
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
       "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
       "vmax.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
-      "histo": "https://it.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)"
+      "histo": "https://it.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)",
+      "moteur.recoupement": "https://fr.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_(2023)"
     },
     "scoreRarete": {
       "langues": 12,
@@ -73647,7 +73712,8 @@
     "empreinte_photo": "3866c4f1e1cc641c",
     "photo_preparee": "Alfa Romeo 33 Stradale (cropped).jpg",
     "note_photo": 85,
-    "rar_algo": "leg"
+    "rar_algo": "leg",
+    "energies": "Essence, électrique"
   },
   {
     "id": "ar-junior",
@@ -73690,7 +73756,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3 cylindres 1,2 L hybride, ou électrique",
+    "moteur": "3 cylindres en ligne 1,2 L avec moteur électrique, ou moteur électrique seul",
     "position": "",
     "trans": "Traction ou intégrale",
     "boite": "Réducteur",
@@ -73716,7 +73782,9 @@
       "acc": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
       "info": "https://en.wikipedia.org/wiki/Alfa_Romeo_Junior_(2024)",
       "couple": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
-      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior"
+      "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Junior",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Junior"
     },
     "scoreRarete": {
       "langues": 16,
@@ -73737,7 +73805,8 @@
     "photo_preparee": "Alfa Romeo Junior IMG 0462.jpg",
     "note_photo": 72,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [150, 206] → [150, 206] : 150 km/h (électrique 156 ch) à 206 km/h (hybride).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Hybride, électrique"
   },
   {
     "id": "fi-3hp",
@@ -74643,7 +74712,9 @@
       "info": "https://en.wikipedia.org/wiki/Fiat_1400_and_1900",
       "fin": "https://it.wikipedia.org/wiki/Fiat_1400",
       "puissance": "https://it.wikipedia.org/wiki/Fiat_1400",
-      "vmax": "https://it.wikipedia.org/wiki/Fiat_1400"
+      "vmax": "https://it.wikipedia.org/wiki/Fiat_1400",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_1400",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_1400"
     },
     "scoreRarete": {
       "langues": 15,
@@ -74676,7 +74747,8 @@
     "photo_preparee": "Fiat 1400, anteriore sinistra (Rovigo).JPG",
     "note_photo": 74,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1120, 1250] → [1120, 1250] : 1 120 kg à vide pour la 1400 (Wikipedia) ; 1 150 à 1 250 kg selon versions (motor-car) ; 1 130 kg non recoupé. Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [44, 58] (44 ch au lancement (registre RDW 44–51 ch), 58 ch pour la 1400 B (Wikipédia italienne) ; Stellantis Heritage annonce 80 ch dans un article sur le salon 1950, chiffre isolé non retenu) ; vmax : case vide → [103, 120] (120 km/h (Wikipédia italienne et anglaise) ; 103 km/h pour la diesel (Wikipédia anglaise)).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-campagnola",
@@ -74743,7 +74815,9 @@
       "fin": "https://it.wikipedia.org/wiki/Fiat_Campagnola",
       "puissance.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
       "poids.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Campagnola"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
+      "energies.recoupement": "https://nl.wikipedia.org/wiki/Fiat_Campagnola"
     },
     "scoreRarete": {
       "langues": 16,
@@ -74776,7 +74850,8 @@
     "photo_preparee": "Fiat Campagnola HT version.jpg",
     "note_photo": 76,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [40, 63] → [40, 63] : essence 53 à 63 ch, diesel 40 à 47 ch (Wikipedia, motor1 : diesel 39-40 ch) ; poids [1250, 1350] : deuxième source non trouvée (1 250 à 1 350 kg seulement chez Wikipedia et ses copies).",
-    "rar_algo": "rare"
+    "rar_algo": "rare",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-615",
@@ -74830,7 +74905,9 @@
       "vmax": "https://it.wikipedia.org/wiki/Fiat_615",
       "info": "https://fr.wikipedia.org/wiki/Fiat_615",
       "fin": "https://en.wikipedia.org/wiki/Fiat_615",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_615"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_615",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_615",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_615"
     },
     "scoreRarete": {
       "langues": 9,
@@ -74863,7 +74940,8 @@
     "photo_preparee": "Fiat 615.jpg",
     "note_photo": 88,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1560, 1657] : deuxième source non trouvée (poids à vide non trouvé dans une deuxième source). Recoupement du 25/12/2026 (Claude, IA) : poids [1560, 1657] retiré (1 560 à 1 657 kg : aucune fiche du Fiat 615 trouvée : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-8v",
@@ -76094,7 +76172,7 @@
     "prod": 19584,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V6 2.8 140 ch ; V6 3.2 165 ch",
+    "moteur": "V6 2,9 à 3,2 L",
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Automatique 3 rapports ou manuelle 5 rapports",
@@ -76111,7 +76189,6 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_130/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "moteur": "https://fr.wikipedia.org/wiki/Fiat_130",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_130",
       "boite": "https://fr.wikipedia.org/wiki/Fiat_130",
       "position": "https://en.wikipedia.org/wiki/Fiat_130",
@@ -76124,7 +76201,8 @@
       "info": "https://it.wikipedia.org/wiki/Fiat_130",
       "fin": "https://it.wikipedia.org/wiki/Fiat_130",
       "puissance.recoupement": "https://zeperfs.com/fiche4914-fiat-130-coupe.htm",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_130"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_130",
+      "moteur": "https://de.wikipedia.org/wiki/Fiat_130"
     },
     "scoreRarete": {
       "langues": 19,
@@ -76230,7 +76308,9 @@
       "poids.recoupement": "https://fr.wikipedia.org/wiki/Fiat_127",
       "vmax.recoupement": "https://zeperfs.com/fiche3453-fiat-127-sport.htm",
       "prod.recoupement": "https://www.carwhere.com/marques/fiat/127",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_127"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_127",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_127",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_127"
     },
     "scoreRarete": {
       "langues": 29,
@@ -76263,7 +76343,8 @@
     "photo_preparee": "1978 Fiat 127 L 1.05 Front.jpg",
     "note_photo": 87,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [705, 905] → [705, 905] : 705 kg (première série, handwiki/Wikipedia) à 905 kg selon versions (automoto) ; 800 kg ne correspondait à aucune source. Recoupement du 25/12/2026 (Claude, IA) : acc [12.0, 19.1] retiré (12,0 à 19,1 s non retrouvés (auto-data : 18,7 s et 21 s) : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-126",
@@ -76634,7 +76715,9 @@
       "fin": "https://it.wikipedia.org/wiki/Fiat_131",
       "couple": "https://www.ultimatespecs.com/fr/car-specs/Fiat/26974/Fiat-131-Mirafiori-1300.html",
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Fiat_131",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_131"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_131",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_131",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_131"
     },
     "scoreRarete": {
       "langues": 24,
@@ -76667,7 +76750,8 @@
     "photo_preparee": "Fiat 131.JPG",
     "note_photo": 85,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : [102, 124] → [102] (102 Nm (Mirafiori 1300) : ultimatespecs et la carte concordent ; 124 Nm non retrouvé (1.6 : 126 Nm), retiré).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-campagnola74",
@@ -76723,7 +76807,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_%22Campagnola%22_attempted_murder_of_Pope_John_Paul_II.jpg",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Nuova_Campagnola",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Nuova_Campagnola",
-      "moteur": "https://nl.wikipedia.org/wiki/Fiat_Campagnola"
+      "moteur": "https://nl.wikipedia.org/wiki/Fiat_Campagnola",
+      "energies": "https://nl.wikipedia.org/wiki/Fiat_Campagnola",
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Campagnola"
     },
     "scoreRarete": {
       "langues": 16,
@@ -76756,7 +76842,8 @@
     "photo_preparee": "Fiat \"Campagnola\" attempted murder of Pope John Paul II.jpg",
     "note_photo": 94,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1570, 1750] → [1570, 1750] : 1 570 kg à vide (Iveco) ; 1 750 kg (Wikipedia) ; 1 250-1 350 était le poids de l'ancienne Campagnola.",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-131abarth",
@@ -76900,7 +76987,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat120_TrojaPalace_D01._Fiat_127_Fiorino.jpg",
       "position": "https://es.wikipedia.org/wiki/Fiat_Fiorino",
       "trans": "https://es.wikipedia.org/wiki/Fiat_Fiorino",
-      "histo": "https://it.wikipedia.org/wiki/Fiat_Fiorino"
+      "histo": "https://it.wikipedia.org/wiki/Fiat_Fiorino",
+      "energies": "https://it.wikipedia.org/wiki/Fiat_Fiorino",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Fiat_Fiorino"
     },
     "scoreRarete": {
       "langues": 23,
@@ -76931,7 +77020,8 @@
     "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA).",
     "empreinte_photo": "ef4d8185a5a79e4d",
     "photo_preparee": "Fiat120 TrojaPalace D01. Fiat 127 Fiorino.jpg",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-ritmo",
@@ -76996,7 +77086,9 @@
       "puissance": "https://www.quattroruote.it/auto/fiat/ritmo/ritmo-60-5p-cl-001708198404",
       "vmax": "https://www.quattroruote.it/auto/fiat/ritmo/ritmo-60-3p-cl-021983197804",
       "boite": "https://en.wikipedia.org/wiki/Fiat_Ritmo",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Ritmo"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Ritmo",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Ritmo",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Ritmo"
     },
     "scoreRarete": {
       "langues": 22,
@@ -77029,7 +77121,8 @@
     "photo_preparee": "Fiat Ritmo 2d Utrecht.JPG",
     "note_photo": 84,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [55, 130] (55–60 ch pour la Ritmo 60 (Quattroruote) à 130 ch pour l'Abarth 130 TC (Wikipédia anglaise ; registre RDW 49–137 ch)) ; vmax : case vide → [143, 195] (143–145 km/h pour la Ritmo 60 (Quattroruote) ; 195 km/h pour l'Abarth 130 TC (Wikipédia anglaise)).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-panda",
@@ -77094,7 +77187,8 @@
       "fin": "https://it.wikipedia.org/wiki/Fiat_Panda_(1980)",
       "puissance.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Panda_I",
       "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_Panda_(1980)",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Panda_I"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Panda_I",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Panda_I"
     },
     "scoreRarete": {
       "langues": 5,
@@ -77127,7 +77221,8 @@
     "photo_preparee": "Fiat Panda 750 CL (17019290421).jpg",
     "note_photo": 78,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [115, 147] → [115, 147] : 115 km/h (Panda 30, dépliant Fiat 1980) à 147 km/h (1.1, fiches-auto) ; puissance [30, 45] → [30, 54] : 30 ch (Panda 30) à 54 ch (1.1), cohérent avec la vitesse déjà corrigée. Recoupement du 25/12/2026 (Claude, IA) : acc [17.1, 28.1] retiré (17,1 à 28,1 s non retrouvés (auto-data et ultimatespecs : 18,5 s et 23 s) : case vidée).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-ducato1",
@@ -77187,7 +77282,8 @@
       "info": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
       "fin": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
       "puissance.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I"
     },
     "scoreRarete": {
       "langues": 2,
@@ -77208,7 +77304,8 @@
     "photo_preparee": "1989 Bürstner on Ducato 14 TD basis.jpg",
     "note_photo": 72,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [84] : deuxième source non trouvée (84 ch non recoupé ; le turbodiesel 2,5 l atteignait 95 ch (alvolante), la carte devrait sans doute donner une fourchette) ; prod 1085136 : deuxième source non trouvée (total non recoupé ; Fiat cite seulement le 500 000e exemplaire en octobre 1991) ; poids [1380, 1524] : deuxième source non trouvée (désaccord : le registre néerlandais donne 1 620-2 933 kg selon carrosserie ; non tranché). Recoupement du 25/12/2026 (Claude, IA) : prod 1085136 retiré (1 085 136 exemplaires : non retrouvé (Fiat ne donne que des totaux toutes générations) : case vidée).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-uno",
@@ -77282,7 +77379,9 @@
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Fiat_Uno",
       "acc.recoupement": "https://zeperfs.com/fiche947-fiat-uno-turbo-ie.htm",
       "prod": "https://autozine.org/Archive/Fiat/classic/Uno.html",
-      "prod.recoupement": "https://en.wikipedia.org/wiki/Fiat_Uno"
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Fiat_Uno",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Uno",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Uno_(Typ_146)"
     },
     "scoreRarete": {
       "langues": 32,
@@ -77315,7 +77414,8 @@
     "photo_preparee": "Fiat Uno Turbo i.e. 1994.jpg",
     "note_photo": 83,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [140, 200] → [140, 204] (Uno Turbo ie : 200 km/h (105 ch) et 204 km/h (118 ch) selon zeperfs ; le bas de la fourchette n'est pas recoupé). Recoupement du 25/12/2026 (Claude, IA) : acc : [8.3, 20.6] → [8.3] (8,3 s (Turbo ie) : ultimatespecs et zeperfs concordent ; 20,6 s non retrouvé (Uno 45 : 17,9 s), retiré) ; couple : [65, 172] → [65] (65 Nm : ultimatespecs donne 66 Nm pour l'Uno 45 (une unité d'écart, accepté) ; 172 Nm non retrouvé (Turbo ie : 147 à 165 Nm), retiré). Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 8800000 (environ 8,8 millions dans le monde : Autozine et en.wikipedia concordent (doute : Stellantis Heritage, cité par d'autres sites, parle d'environ 9,5 millions avec les productions tardives)).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-panda4x4",
@@ -77473,7 +77573,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
       "info": "https://it.wikipedia.org/wiki/Fiat_Croma",
       "fin": "https://it.wikipedia.org/wiki/Fiat_Croma",
-      "acc": "https://www.ultimatespecs.com/fr/car-specs/Fiat/15002/Fiat-Croma-I-2000-Turbo.html"
+      "acc": "https://www.ultimatespecs.com/fr/car-specs/Fiat/15002/Fiat-Croma-I-2000-Turbo.html",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Croma_(1985)",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Croma_(Typ_154)"
     },
     "scoreRarete": {
       "langues": 5,
@@ -77506,7 +77608,8 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
     },
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 438000 : deuxième source non trouvée (total de production non trouvé dans une deuxième source). Recoupement du 25/12/2026 (Claude, IA) : poids : [1095, 1240] → [1095, 1340] (zeperfs : 1 180 (Turbo ie) à 1 340 kg (Turbo D) DIN ; la carte s'arrêtait à 1 240). Recoupement du 25/12/2026 (Claude, IA) : acc : [7.8, 16.5] → [7.8] (7,8 s (2000 Turbo i.e.) : ultimatespecs et la carte concordent ; 16,5 s non retrouvé, retiré).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-tipo88",
@@ -77567,7 +77670,9 @@
       "histo": "https://en.wikipedia.org/wiki/Fiat_Tipo_(Type_160)",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Tipo_(1988)",
       "fin": "https://it.wikipedia.org/wiki/Fiat_Tipo",
-      "boite": "https://en.wikipedia.org/wiki/Fiat_Tipo_(Type_160)"
+      "boite": "https://en.wikipedia.org/wiki/Fiat_Tipo_(Type_160)",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Tipo_(1988)",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Tipo_(Typ_160)"
     },
     "scoreRarete": {
       "langues": 28,
@@ -77600,7 +77705,8 @@
     "photo_preparee": "1990 ish Battered first generation Fiat Tipo (10242719063).jpg",
     "note_photo": 80,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple [89, 190] retiré (89 à 190 Nm : aucune fiche de couple de la Tipo 1988 trouvée : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-fiorino2",
@@ -77664,7 +77770,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_Fiorino_1988.JPG",
       "couple": "https://fr.wikipedia.org/wiki/Fiat_Fiorino",
       "energie.recoupement": "data/confirmations/fiat.json",
-      "position": "https://es.wikipedia.org/wiki/Fiat_Fiorino"
+      "position": "https://es.wikipedia.org/wiki/Fiat_Fiorino",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Fiorino",
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Fiorino"
     },
     "scoreRarete": {
       "langues": 5,
@@ -77695,7 +77803,8 @@
     "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 23/12/2026 (Claude, IA) : puissance [45, 50] : deuxième source non trouvée (non trouvé dans une deuxième source) ; poids [880] : deuxième source non trouvée (désaccord : le registre néerlandais donne 1 040-1 055 kg ; 880 kg non tranché). Recoupement du 25/12/2026 (Claude, IA) : couple : case vide → [64, 103] (règle automatique 3 : deux sources indépendantes concordent).",
     "empreinte_photo": "f4ecf8dac4e12f3c",
     "photo_preparee": "Fiat Fiorino 1988.JPG",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-cinquecento",
@@ -77855,7 +77964,9 @@
       "puissance": "https://fr.wikipedia.org/wiki/Fiat_Punto",
       "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_Punto",
       "prod": "https://en.wikipedia.org/wiki/Fiat_Punto",
-      "prod.recoupement": "https://www.media.stellantis.com/em-en/heritage-hub-italy/press/heritage-celebrates-the-30th-anniversary-of-the-legendary-fiat-punto"
+      "prod.recoupement": "https://www.media.stellantis.com/em-en/heritage-hub-italy/press/heritage-celebrates-the-30th-anniversary-of-the-legendary-fiat-punto",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Punto_I",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Fiat_Punto"
     },
     "scoreRarete": {
       "langues": 39,
@@ -77888,7 +77999,8 @@
     "photo_preparee": "1995 Fiat Punto 60 S (8074041257).jpg",
     "note_photo": 73,
     "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 3429000 (3,429 millions : en.wikipedia ; Stellantis Heritage donne environ 3 400 000 (arrondi concordant)). Relecture du 31/12/2026 (Claude, IA) : puissance : [54, 180] → [54, 136] (180 ch est celle d’une génération suivante ; 136 ch pour la GT).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-coupe",
@@ -78055,7 +78167,8 @@
       "poids": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II",
-      "fin": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II"
+      "fin": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Ducato_II"
     },
     "scoreRarete": {
       "langues": 2,
@@ -78076,7 +78189,8 @@
     "photo_preparee": "Fiat Ducato II Bianco (2).jpg",
     "note_photo": 74,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [110, 310] : deuxième source non trouvée (les fiches automoto vont de 120 à 300 Nm ; bornes 110 et 310 non recoupées) ; vmax [120, 159] : deuxième source non trouvée (les fiches automoto vont de 133 à 152 km/h ; bornes 120 et 159 non recoupées) ; prod 1985659 : deuxième source non trouvée (total par génération non trouvé) ; poids [1500] : deuxième source non trouvée (désaccord : le registre néerlandais donne 1 780-3 641 kg selon carrosserie ; non tranché). Recoupement du 25/12/2026 (Claude, IA) : boite : Automatique → Manuelle 5 rapports (« automatique » erroné : boîte manuelle 5 rapports (registre néo-zélandais 100 %)). Recoupement du 25/12/2026 (Claude, IA) : couple [110, 310] retiré (110 à 310 Nm : aucune fiche du Ducato II trouvée : case vidée) ; prod 1985659 retiré (1 985 659 exemplaires : non retrouvé (Fiat ne donne que des totaux toutes générations) : case vidée) ; vmax [120, 159] retiré (120 à 159 km/h : aucune fiche du Ducato II trouvée : case vidée).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-ulysse",
@@ -78152,7 +78266,8 @@
       "puissance.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "vmax.recoupement": "https://zeperfs.com/fiche8665-fiat-ulysse-2-2-jtd.htm",
       "couple.recoupement": "https://www.auto-data.net/fr/fiat-ulysse-i-22-220-2.1-td-109hp-7161",
-      "position": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion"
+      "position": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_%C3%89vasion",
+      "energies": "https://fr.wikipedia.org/wiki/Citroën_Évasion"
     },
     "scoreRarete": {
       "langues": 3,
@@ -78183,7 +78298,8 @@
     "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 25/12/2026 (Claude, IA) : poids [1485, 1590] gardé sans deuxième source sûre (zeperfs ne donne que la 2e génération (1 783 kg) : gardé).",
     "empreinte_photo": "b1f5f53e4f170b47",
     "photo_preparee": "Fiat Ulysse I (40709523185).jpg",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-barchetta",
@@ -78221,7 +78337,7 @@
     "prod": 57791,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres en ligne ; de coupé Fiat",
+    "moteur": "4 cylindres en ligne 1,8 L",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Manuelle 5 rapports",
@@ -78238,7 +78354,6 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Fiat_Barchetta/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:FIAT_logo_(2020).svg",
-      "moteur": "https://fr.wikipedia.org/wiki/Fiat_Barchetta",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Barchetta",
       "boite": "https://fr.wikipedia.org/wiki/Fiat_Barchetta",
       "poids": "https://en.wikipedia.org/wiki/Fiat_Barchetta",
@@ -78253,7 +78368,8 @@
       "info": "https://en.wikipedia.org/wiki/Fiat_Barchetta",
       "fin": "https://it.wikipedia.org/wiki/Fiat_Barchetta",
       "couple.recoupement": "https://www.ultimatespecs.com/fr/car-specs/Fiat/41428/Fiat-Barchetta-18-16v.html",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Barchetta"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Barchetta",
+      "moteur": "https://en.wikipedia.org/wiki/Fiat_Barchetta"
     },
     "scoreRarete": {
       "langues": 21,
@@ -78352,7 +78468,9 @@
       "fin": "https://it.wikipedia.org/wiki/Fiat_Bravo%2FBrava",
       "puissance": "https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava",
       "couple": "https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava",
-      "histo": "https://it.wikipedia.org/wiki/Fiat_Bravo/Brava"
+      "histo": "https://it.wikipedia.org/wiki/Fiat_Bravo/Brava",
+      "energies": "https://de.wikipedia.org/wiki/Fiat_Brava",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava"
     },
     "scoreRarete": {
       "langues": 23,
@@ -78385,7 +78503,8 @@
     "photo_preparee": "FIAT BRAVO (TYPE 198) China (2).jpg",
     "note_photo": 75,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 1300780 : deuxième source non trouvée (total non recoupé ; la production italienne 1995-1999 seule dépasse déjà 1 million, chiffre cohérent). Recoupement du 25/12/2026 (Claude, IA) : prod 1300780 retiré (1 300 780 exemplaires : pas de deuxième source trouvée : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-scudo1",
@@ -78415,7 +78534,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "1,6 à 2,0 L, essence ou diesel",
+    "moteur": "1,6 à 2,0 L",
     "position": "",
     "trans": "Traction",
     "boite": "Manuelle 5 rapports",
@@ -78437,7 +78556,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_Scudo_en_Pontevedra.jpg",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Scudo_I",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Scudo_I",
-      "fin": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Jumpy_I"
+      "fin": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Jumpy_I",
+      "energies": "https://fr.wikipedia.org/wiki/Citroën_Jumpy_I",
+      "moteur.recoupement": "https://fr.wikipedia.org/wiki/Citroën_Jumpy_I"
     },
     "scoreRarete": {
       "langues": 1,
@@ -78457,7 +78578,8 @@
     "empreinte_photo": "16c45b82a42f1c6c",
     "photo_preparee": "Fiat Scudo en Pontevedra.jpg",
     "note_photo": 77,
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-strada",
@@ -78514,7 +78636,9 @@
       "fin": "https://fr.wikipedia.org/wiki/Fiat_Strada",
       "puissance": "https://de.wikipedia.org/wiki/Fiat_Strada",
       "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_Strada",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Strada"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Strada",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Strada",
+      "energies.recoupement": "https://nl.wikipedia.org/wiki/Fiat_Strada"
     },
     "scoreRarete": {
       "langues": 20,
@@ -78539,7 +78663,8 @@
     "credit_image": {},
     "image": "",
     "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Le robot a de nouveau posé une photo d'une autre génération : retirée, aucune bonne photo trouvée sur Commons (Claude, IA). Recoupement du 25/12/2026 (Claude, IA) : acc [9.8, 18.0] retiré (9,8 et 18,0 s non retrouvés (1.9 JTD : 15,0 s) : case vidée) ; couple [102, 200] retiré (102 et 200 Nm non retrouvés (1.9 JTD : 196 Nm) : case vidée) ; vmax [141, 180] retiré (141 et 180 km/h non retrouvés (1.9 JTD : 163 km/h) : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-multipla98",
@@ -78582,7 +78707,7 @@
     "prod": 343841,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres en ligne 1,6 L",
+    "moteur": "4 cylindres en ligne 1,6 à 1,9 L",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Manuelle 5 rapports",
@@ -78614,7 +78739,10 @@
       "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "position": "https://es.wikipedia.org/wiki/Fiat_Multipla",
       "boite": "https://en.wikipedia.org/wiki/Fiat_Multipla",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Multipla"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Multipla",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Multipla",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Multipla",
+      "moteur.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Multipla"
     },
     "scoreRarete": {
       "langues": 27,
@@ -78647,7 +78775,8 @@
     "photo_preparee": "Fiat Multipla I in Alberobello, Italy (1).jpg",
     "note_photo": 84,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 343841 : deuxième source non trouvée (total de production non trouvé dans une deuxième source).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-seicento",
@@ -78688,7 +78817,7 @@
     "prod": 1328973,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres en ligne 0,9 à 1,1 L",
+    "moteur": "4 cylindres en ligne 0,9 à 1,1 L, ou moteur électrique",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Manuelle",
@@ -78721,7 +78850,10 @@
       "vmax": "https://fr.wikipedia.org/wiki/Fiat_Seicento",
       "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_Seicento",
       "vmax.recoupement": "https://zeperfs.com/en/fiche156-fiat-seicento-sporting.htm",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Seicento"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Seicento",
+      "energies": "https://de.wikipedia.org/wiki/Fiat_Seicento",
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Seicento",
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Fiat_Seicento"
     },
     "scoreRarete": {
       "langues": 22,
@@ -78754,7 +78886,8 @@
     "photo_preparee": "Fiat-seicento-50th-anniversary-2007-front 01.jpg",
     "note_photo": 86,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : [14.5, 16.4] → [14.5] (14,5 s : ultimatespecs (Seicento Brush) et la carte concordent ; 16,4 s non retrouvé, retiré) ; couple : [65, 88] → [65] (65 Nm : la carte et un autre Wikipédia concordent ; 88 Nm non retrouvé (ultimatespecs : 86 et 92 Nm), retiré).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, électrique"
   },
   {
     "id": "fi-ecobasic",
@@ -78794,7 +78927,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres diesel",
+    "moteur": "4 cylindres en ligne 1,2 L turbo",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Automatique 5 rapports",
@@ -78920,7 +79053,9 @@
       "position.recoupement": "https://nl.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
       "trans": "https://es.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
       "trans.recoupement": "https://nl.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
-      "histo": "https://it.wikipedia.org/wiki/Fiat_Doblò"
+      "histo": "https://it.wikipedia.org/wiki/Fiat_Doblò",
+      "energies": "https://nl.wikipedia.org/wiki/Fiat_Doblò",
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Doblò"
     },
     "scoreRarete": {
       "langues": 26,
@@ -78952,7 +79087,8 @@
     "empreinte_photo": "d3d5b4a3291c3dce",
     "photo_preparee": "Fiat-Doblo.jpg",
     "note_photo": 77,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-stilo",
@@ -79021,7 +79157,9 @@
       "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_Stilo",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Stilo",
       "trans.recoupement": "https://en.wikipedia.org/wiki/Fiat_Stilo",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Stilo"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Stilo",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Stilo",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Stilo"
     },
     "scoreRarete": {
       "langues": 27,
@@ -79054,7 +79192,8 @@
     "photo_preparee": "Fiat120 TrojaPalace L03. FIAT Stilo 1,4 Racing 16V.jpg",
     "note_photo": 75,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1090, 1430] : deuxième source non trouvée (seuls les poids de l'Abarth (1 265 à 1 340 kg) ont été recoupés). Recoupement du 25/12/2026 (Claude, IA) : acc [8.5] retiré (8,5 s non retrouvé : case vidée) ; couple [114, 305] retiré (114 et 305 Nm non retrouvés (ultimatespecs et zeperfs : 150 et 220 Nm) : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : vmax : case vide → [170, 215] (170 km/h (1.2) à 215 km/h (2.4 Abarth) : Encycarpedia (106 à 134 mph), Conceptcarz (170 km/h) et Quattroruote (215 km/h) concordent).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-panda2",
@@ -79129,7 +79268,9 @@
       "poids.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
       "vmax.recoupement": "https://zeperfs.com/fiche1912-fiat-panda-ii-100-hp.htm",
       "acc.recoupement": "https://www.ultimatespecs.com/car-specs/Fiat/768/Fiat-Panda-2003-11.html",
-      "acc.recoupement2": "https://zeperfs.com/fiche1912-fiat-panda-ii-100-hp.htm"
+      "acc.recoupement2": "https://zeperfs.com/fiche1912-fiat-panda-ii-100-hp.htm",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Panda_II",
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Panda_(2003)"
     },
     "scoreRarete": {
       "langues": 6,
@@ -79162,7 +79303,8 @@
     "photo_preparee": "2004 Fiat Panda Dynamic 1.2.jpg",
     "note_photo": 82,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [840, 1090] : deuxième source non trouvée (poids non trouvé dans une deuxième source). Recoupement du 25/12/2026 (Claude, IA) : couple : [88, 145] → [88] (88 Nm (1.1) : ultimatespecs et la carte concordent ; 145 Nm non retrouvé, retiré).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-trepiuno",
@@ -79318,7 +79460,9 @@
       "fin": "https://it.wikipedia.org/wiki/Fiat_Grande_Punto",
       "acc": "https://fr.wikipedia.org/wiki/Fiat_Grande_Punto",
       "vmax": "https://fr.wikipedia.org/wiki/Fiat_Grande_Punto",
-      "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
+      "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Punto_III",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Punto_(Typ_199)"
     },
     "scoreRarete": {
       "langues": 15,
@@ -79351,7 +79495,8 @@
     "photo_preparee": "Fiat Grande Punto 1.2 2006.jpg",
     "note_photo": 79,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : case vide → [8.5, 14.5] (règle automatique 3 : deux sources indépendantes concordent) ; vmax : case vide → [155, 200] (règle automatique 3 : deux sources indépendantes concordent).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-ducato3",
@@ -79407,7 +79552,8 @@
       "puissance": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Ducato_III",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Ducato_III"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Ducato_III",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Ducato_III"
     },
     "scoreRarete": {
       "langues": 2,
@@ -79427,7 +79573,8 @@
     "empreinte_photo": "c4c08a9585262e0f",
     "photo_preparee": "Camión de Bimbo, Mazatlán, 24 de octubre de 2022.jpg",
     "note_photo": 60,
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel, électrique"
   },
   {
     "id": "fi-500b",
@@ -79468,7 +79615,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "2, 3 ou 4 cylindres en ligne",
+    "moteur": "2, 3 ou 4 cylindres en ligne, seul ou avec petit moteur électrique",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Manuelle 5 ou 6 rapports",
@@ -79498,7 +79645,9 @@
       "acc": "https://www.media.stellantis.com/uk-en/fiat/press/new-fiat-500-goes-on-sale-in-the-uk",
       "info": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
       "vmax.recoupement": "https://zeperfs.com/fiche1600-fiat-500-1-4-16v.htm",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_500_(2007)",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_500_(2007)"
     },
     "scoreRarete": {
       "langues": 28,
@@ -79531,7 +79680,8 @@
     "photo_preparee": "2015 Fiat 500 Pop hatchback (2018-09-03) 01.jpg",
     "note_photo": 80,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [980] → [865, 980] (zeperfs : 865 kg DIN (1.2), 930 kg (1.4), 980 kg (Hybrid)). Recoupement du 25/12/2026 (Claude, IA) : acc : [10.5, 12.9] → [12.9] (12,9 s (1.2 69 ch) : Fiat (source officielle) ; 10,5 s non retrouvé (TwinAir 105 : 10,0 s), retiré) ; couple : [92, 250] → [92] (92 Nm : la carte et Wikipédia italien concordent ; 250 Nm non retrouvé, retiré).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel, hybride"
   },
   {
     "id": "fi-fiorino3",
@@ -79593,7 +79743,8 @@
       "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Fiorino_III",
       "info": "https://it.wikipedia.org/wiki/Fiat_Qubo",
-      "fin": "https://it.wikipedia.org/wiki/Fiat_Qubo"
+      "fin": "https://it.wikipedia.org/wiki/Fiat_Qubo",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Qubo"
     },
     "scoreRarete": {
       "langues": 5,
@@ -79626,7 +79777,8 @@
     "photo_preparee": "\" 12 - ITALY - A Fiat Qubo - profile.jpg",
     "note_photo": 84,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [104, 200] : deuxième source non trouvée (fiches trouvées : 115 à 200 Nm ; borne basse 104 Nm non recoupée). Recoupement du 25/12/2026 (Claude, IA) : acc [12.2, 18.2] retiré (12,2 et 18,2 s non retrouvés : case vidée) ; couple [104, 200] retiré (104 et 200 Nm non retrouvés (1.3 Multijet 75 : 190 Nm) : case vidée) ; vmax [149, 170] retiré (149 et 170 km/h non retrouvés (1.3 Multijet 75 : 157 km/h) : case vidée).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-scudo2",
@@ -79778,7 +79930,9 @@
       "position": "https://es.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
       "position.recoupement": "https://nl.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
       "trans": "https://es.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
-      "trans.recoupement": "https://nl.wikipedia.org/wiki/Fiat_Dobl%C3%B2"
+      "trans.recoupement": "https://nl.wikipedia.org/wiki/Fiat_Dobl%C3%B2",
+      "energies": "https://nl.wikipedia.org/wiki/Fiat_Doblò",
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Doblò"
     },
     "scoreRarete": {
       "langues": 26,
@@ -79810,7 +79964,8 @@
     "empreinte_photo": "102ccdcdb6687d3c",
     "photo_preparee": "0510vdtd09.jpg",
     "note_photo": 72,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-panda3",
@@ -79847,7 +80002,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "2, 3 ou 4 cylindres en ligne",
+    "moteur": "2, 3 ou 4 cylindres en ligne, seul ou avec petit moteur électrique",
     "position": "Avant",
     "trans": "Traction ou intégrale",
     "boite": "Manuelle 5 ou 6 rapports ou automatique 5 rapports",
@@ -79875,7 +80030,9 @@
       "info": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
       "vmax.recoupement": "https://zeperfs.com/fiche4329-fiat-panda-iii-0-9-twinair.htm",
       "position": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Panda_III"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Panda_(2012)"
     },
     "scoreRarete": {
       "langues": 4,
@@ -79908,7 +80065,8 @@
     "photo_preparee": "2012 Fiat Panda Easy 1.2 Front.jpg",
     "note_photo": 86,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [11.0, 15.3] retiré (11,0 et 15,3 s non retrouvés (1.2 69 ch : 14,2 s) : case vidée) ; couple [88, 200] retiré (88 et 200 Nm non retrouvés (auto-data et zeperfs : 102 et 124 Nm) : case vidée).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel, hybride"
   },
   {
     "id": "fi-500l",
@@ -79978,7 +80136,9 @@
       "fin": "https://it.wikipedia.org/wiki/Fiat_500L",
       "vmax.recoupement": "https://www.caradisiac.com/fiches-techniques/modele--fiat-500-l/2014/1.6+multijet+120+s*s+easy/",
       "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_500L"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_500L",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_500L",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_500L"
     },
     "scoreRarete": {
       "langues": 22,
@@ -80011,7 +80171,8 @@
     "photo_preparee": "\" 12 - ITALY - Fiat 500 L Fiera di Milano 01.JPG",
     "note_photo": 96,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [85, 120] → [85, 120] : 85 ch (1.3 MultiJet) à 120 ch (1.4 T-Jet, 1.6 MultiJet) ; vmax [160, 175] : deuxième source non trouvée (non retrouvé ailleurs) ; acc [12.0, 15.3] : deuxième source non trouvée (non retrouvé ailleurs). Recoupement du 25/12/2026 (Claude, IA) : vmax : [160, 175] → [160, 189] (1.6 Multijet 120 : 183 km/h (zeperfs, auto-data, caradisiac, L'argus) et 189 km/h selon la finition (L'argus et caradisiac)). Recoupement du 25/12/2026 (Claude, IA) : acc [12.0, 15.3] retiré (12,0 et 15,3 s non retrouvés (TwinAir 105 : 12,3 s chez ultimatespecs) : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-500x",
@@ -80054,7 +80215,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "3 ou 4 cylindres en ligne",
+    "moteur": "3 ou 4 cylindres en ligne, seul ou avec petit moteur électrique",
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "Manuelle 5 ou 6 rapports ou double embrayage 6 ou 7 rapports ou automatique 9 rapports",
@@ -80087,7 +80248,9 @@
       "acc.recoupement": "https://en.wikipedia.org/wiki/Fiat_500X",
       "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_500X",
       "vmax.recoupement": "https://en.wikipedia.org/wiki/Fiat_500X",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_500X"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_500X",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_500X",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_500X"
     },
     "scoreRarete": {
       "langues": 20,
@@ -80120,7 +80283,8 @@
     "photo_preparee": "2016 Fiat 500X (334) Lounge AWD wagon (2018-10-01) 01.jpg",
     "note_photo": 89,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : vmax [172, 200] → [172, 200] : 172 km/h (95 ch) à 200 km/h (1.4 Turbo).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, diesel, hybride"
   },
   {
     "id": "fi-tipo15",
@@ -80160,7 +80324,7 @@
     "prod": 1417047,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres en ligne 1,3 à 1,6 L",
+    "moteur": "3 ou 4 cylindres en ligne 1,0 à 1,6 L, seul ou avec petit moteur électrique",
     "position": "Avant",
     "trans": "Traction",
     "boite": "",
@@ -80191,7 +80355,10 @@
       "couple": "https://en.wikipedia.org/wiki/Fiat_Tipo_(2015)",
       "vmax": "https://de.wikipedia.org/wiki/Fiat_Tipo_(Typ_356)",
       "vmax.recoupement": "https://zeperfs.com/fiche6330-fiat-tipo-ii-1-4-t-jet-5p.htm",
-      "histo": "https://it.wikipedia.org/wiki/Fiat_Tipo_(2015)"
+      "histo": "https://it.wikipedia.org/wiki/Fiat_Tipo_(2015)",
+      "energies": "https://de.wikipedia.org/wiki/Fiat_Tipo_(Typ_356)",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Fiat_Tipo_(2015)",
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Fiat_Tipo_(Typ_356)"
     },
     "scoreRarete": {
       "langues": 19,
@@ -80224,7 +80391,8 @@
     "photo_preparee": "PETLAS TYA 2(1).jpg",
     "note_photo": 79,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : prod 1417047 : deuxième source non trouvée (total non recoupé ; le millionième exemplaire est sorti en novembre 2022). Recoupement du 25/12/2026 (Claude, IA) : acc [9.7] retiré (9,7 s non retrouvé : case vidée).",
-    "rar_algo": "com"
+    "rar_algo": "com",
+    "energies": "Essence, diesel, hybride"
   },
   {
     "id": "fi-124s16",
@@ -80362,7 +80530,7 @@
     "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Électrique",
+    "moteur": "Moteur électrique",
     "position": "Avant",
     "trans": "Traction",
     "boite": "",
@@ -80450,7 +80618,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Électrique",
+    "moteur": "1 moteur électrique, ou 3 cylindres en ligne 1,0 L avec petit moteur électrique",
     "position": "",
     "trans": "Traction",
     "boite": "Réducteur",
@@ -80478,7 +80646,10 @@
       "puissance.recoupement": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
       "vmax.recoupement": "https://zeperfs.com/fiche8912-fiat-500-e.htm",
       "couple.recoupement": "https://zeperfs.com/fiche8912-fiat-500-e.htm",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_500_(2020)"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_500_(2020)",
+      "energies": "https://de.wikipedia.org/wiki/Fiat_500_(2020)",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Fiat_500e",
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Fiat_500_(2020)"
     },
     "scoreRarete": {
       "langues": 15,
@@ -80499,7 +80670,8 @@
     "photo_preparee": "2025 Cleveland Auto Show (54383562016).jpg",
     "note_photo": 81,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [9.0, 9.5] retiré (9,0 et 9,5 s non retrouvés : case vidée).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Hybride, électrique"
   },
   {
     "id": "fi-600b",
@@ -80541,7 +80713,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Électrique, ou 3 cylindres 1,2 L hybride",
+    "moteur": "3 cylindres en ligne 1,2 L et/ou 1 moteur électrique",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Manuelle 6 rapports",
@@ -80573,7 +80745,10 @@
       "puissance.recoupement": "https://zeperfs.com/en/fiche12963-fiat-600-1-2-hybrid.htm",
       "position": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
       "position.recoupement": "https://en.wikipedia.org/wiki/Fiat_600_(2023)",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_600_(2023)",
+      "energies": "https://it.wikipedia.org/wiki/Fiat_600_(2023)",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Fiat_600_(2023)",
+      "moteur.recoupement": "https://it.wikipedia.org/wiki/Fiat_600_(2023)"
     },
     "scoreRarete": {
       "langues": 16,
@@ -80606,7 +80781,8 @@
     "photo_preparee": "Auto 2024, Zurich (PANA0120).jpg",
     "note_photo": 100,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [205, 260] → [205, 260] : 205 à 230 Nm (hybride), 260 Nm (600e) ; poids [1275, 1595] → [1275, 1595] : 1 275 kg (hybride, hdmotori) à 1 595 kg (600e, automoto). Recoupement du 25/12/2026 (Claude, IA) : acc : [9.0, 10.0] → [9.0] (9,0 s (600e) : auto-data et la carte concordent ; 10,0 s non retrouvé (hybride : 10,5 à 10,6 s), retiré).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, hybride, électrique"
   },
   {
     "id": "fi-grandepanda",
@@ -80649,7 +80825,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Électrique, ou 3 cylindres 1,2 L",
+    "moteur": "3 cylindres en ligne 1,2 L et/ou 1 moteur électrique",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Double embrayage 6 rapports",
@@ -80678,7 +80854,9 @@
       "acc": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
       "info": "https://it.wikipedia.org/wiki/Fiat_Grande_Panda",
       "position": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Grande_Panda",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Grande_Panda"
     },
     "scoreRarete": {
       "langues": 16,
@@ -80711,7 +80889,8 @@
     "photo_preparee": "Auto 2024, Zurich (PANA0469).jpg",
     "note_photo": 88,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : couple [120, 205] → [120, 205] : 120 Nm (électrique) à 205 Nm (hybride). Recoupement du 25/12/2026 (Claude, IA) : vmax : [160] → [132, 160] (zeperfs : 132 km/h (Elec, limité) et 160 km/h (Hybrid, limité)).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Essence, hybride, électrique"
   },
   {
     "id": "la-alpha",
@@ -85394,7 +85573,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Monocylindre 2 temps, ou diesel",
+    "moteur": "1 cylindre",
     "position": "",
     "trans": "Propulsion",
     "boite": "",
@@ -85416,7 +85595,8 @@
       "image": "https://commons.wikimedia.org/wiki/File:Piaggio_Ape_Kasten.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Piaggio_Ape_Kasten.jpg",
       "histo": "https://en.wikipedia.org/wiki/Piaggio_Ape",
-      "info": "https://en.wikipedia.org/wiki/Piaggio_Ape"
+      "info": "https://en.wikipedia.org/wiki/Piaggio_Ape",
+      "energies": "https://fr.wikipedia.org/wiki/Piaggio_Ape"
     },
     "scoreRarete": {
       "langues": 19,
@@ -85448,7 +85628,8 @@
     "empreinte_photo": "894c450547172f3f",
     "photo_preparee": "Piaggio Ape Kasten.jpg",
     "note_photo": 75,
-    "rar_algo": "rare"
+    "rar_algo": "rare",
+    "energies": "Essence, diesel"
   },
   {
     "id": "it-oscamt4",
@@ -85625,7 +85806,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V8 2.0L Fiat tipo 104",
+    "moteur": "V8 2,0 L",
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -86957,7 +87138,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres en ligne diesel",
+    "moteur": "4 cylindres en ligne, ou moteur électrique",
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "Manuelle 5 rapports",
@@ -86981,7 +87162,10 @@
       "info": "https://it.wikipedia.org/wiki/Iveco_Daily",
       "fin": "https://fr.wikipedia.org/wiki/Iveco_Daily",
       "couple.recoupement": "https://it.wikipedia.org/wiki/Iveco_Daily",
-      "puissance.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2"
+      "puissance.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "energies": "https://it.wikipedia.org/wiki/Iveco_Daily",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Iveco_Daily",
+      "moteur.recoupement": "https://it.wikipedia.org/wiki/Iveco_Daily"
     },
     "scoreRarete": {
       "langues": 24,
@@ -86994,7 +87178,8 @@
     "credit_image": {},
     "image": "",
     "doute": "Photo retirée le 23/12/2026 : mauvais modèle ou mauvaise génération (ou maquette/illustration) ; remplacée par une photo choisie dans Commons (Claude, IA). Recoupement du 23/12/2026 (Claude, IA) : couple [147] : deuxième source non trouvée (couple non trouvé dans une deuxième source).",
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "energies": "Diesel, électrique"
   },
   {
     "id": "it-aztec",
@@ -87891,7 +88076,7 @@
     "prod": 600,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "4 cylindres en ligne 2.3 Ford EcoBoost",
+    "moteur": "4 cylindres en ligne 2,3 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 6 rapports ou séquentielle 6 rapports",
@@ -88258,7 +88443,7 @@
     "prod": 99,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "V12 a 60° Mercedes-AMG M158 biturbo de 6.0 L",
+    "moteur": "V12 6,0 L biturbo",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle ou robotisée 7 rapports",
@@ -88351,7 +88536,7 @@
     "prod": null,
     "prodTxt": "",
     "prodApprox": false,
-    "moteur": "Électrique",
+    "moteur": "1 moteur électrique",
     "position": "Avant",
     "trans": "Traction",
     "boite": "Manuelle 6 rapports",
@@ -88367,7 +88552,6 @@
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, ru, pl",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Abarth_600e/monthly/20251201/20261130",
       "boite": "https://en.wikipedia.org/wiki/Abarth_600e",
-      "moteur": "https://fr.wikipedia.org/wiki/Abarth_600e",
       "trans": "https://fr.wikipedia.org/wiki/Abarth_600e",
       "image": "https://commons.wikimedia.org/wiki/File:Abarth_600e_Scorpionissima_Autofr%C3%BChling_Ulm_2025_DSC_8702.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Abarth_600e_Scorpionissima_Autofr%C3%BChling_Ulm_2025_DSC_8702.jpg",
@@ -88377,7 +88561,8 @@
       "histo": "https://fr.wikipedia.org/wiki/Abarth_600e",
       "info": "https://fr.wikipedia.org/wiki/Abarth_600e",
       "puissance.recoupement": "https://en.wikipedia.org/wiki/Abarth_600e",
-      "position": "https://fr.wikipedia.org/wiki/Abarth_600e"
+      "position": "https://fr.wikipedia.org/wiki/Abarth_600e",
+      "moteur": "https://en.wikipedia.org/wiki/Fiat_600_(2023)"
     },
     "scoreRarete": {
       "langues": 5,
@@ -134024,7 +134209,7 @@
     "fin": 1987,
     "cat": "Berline",
     "carro": "Berline",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q1474175",
@@ -134051,7 +134236,10 @@
       "position": "https://en.wikipedia.org/wiki/Alfa_Romeo_90",
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_90",
       "debut": "https://it.wikipedia.org/wiki/Alfa_Romeo_90",
-      "energie": "https://de.wikipedia.org/wiki/Alfa_Romeo_90"
+      "energie": "https://de.wikipedia.org/wiki/Alfa_Romeo_90",
+      "energie.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_90",
+      "energies": "https://de.wikipedia.org/wiki/Alfa_Romeo_90",
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_90"
     },
     "scoreRarete": {
       "langues": 23,
@@ -134092,7 +134280,8 @@
     "position": "Avant",
     "rar": "rare",
     "rar_algo": "com",
-    "histo": "L'Alfa 90 est une berline produite de 1984 à 1987 à Arese, près de Milan, pour remplacer la légendaire Alfetta. Alfa Romeo, alors entreprise d'État, a de graves difficultés financières. Faute de moyens pour une plateforme nouvelle, la 90 reprend celle de l'Alfetta, avec une carrosserie retouchée par Bertone."
+    "histo": "L'Alfa 90 est une berline produite de 1984 à 1987 à Arese, près de Milan, pour remplacer la légendaire Alfetta. Alfa Romeo, alors entreprise d'État, a de graves difficultés financières. Faute de moyens pour une plateforme nouvelle, la 90 reprend celle de l'Alfetta, avec une carrosserie retouchée par Bertone.",
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-1750",
@@ -134881,7 +135070,7 @@
     "cat": "Concept",
     "carro": "Coupé",
     "course": "",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [
       "concept"
     ],
@@ -134891,7 +135080,7 @@
     "wiki_en": "Alfa Romeo Scighera",
     "liste": "alfaromeo",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Concept (wikidata, wikipedia en, wikipedia es, wikipedia fr, wikipedia it). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Coupé (wikipedia en, wikipedia es). Date de début 1950 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 1997 — Salon de Genève 1997.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Concept (wikidata, wikipedia en, wikipedia es, wikipedia fr, wikipedia it). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Coupé (wikipedia en, wikipedia es). Date de début 1950 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 1997 — Salon de Genève 1997.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2010791",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2010791",
@@ -134920,7 +135109,10 @@
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Scighera",
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Scighera",
       "position": "https://fr.wikipedia.org/wiki/Alfa_Romeo_Scighera",
-      "position.recoupement": "https://es.wikipedia.org/wiki/Alfa_Romeo_Scighera"
+      "position.recoupement": "https://es.wikipedia.org/wiki/Alfa_Romeo_Scighera",
+      "energie": "https://de.wikipedia.org/wiki/Alfa_Romeo_Scighera",
+      "energie.recoupement": "https://es.wikipedia.org/wiki/Alfa_Romeo_Scighera",
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Alfa_Romeo_Scighera"
     },
     "scoreRarete": {
       "langues": 12,
@@ -134949,7 +135141,7 @@
     "acc": [
       3.7
     ],
-    "moteur": "V6 a 60° biturbo Alfa Romeo de",
+    "moteur": "V6 3,0 L biturbo",
     "trans": "Propulsion",
     "boite": "Séquentielle 6 rapports",
     "puissance": [
@@ -136524,7 +136716,7 @@
     "poids": [
       1220
     ],
-    "moteur": "4 cylindres en ligne ; TBi 16 soupapes",
+    "moteur": "4 cylindres en ligne 1,75 L",
     "trans": "Propulsion",
     "boite": "Séquentielle 6 rapports",
     "rar": "rare",
@@ -136884,7 +137076,7 @@
     "poids": [
       1750
     ],
-    "moteur": "V6 2,9 L biturbo hybride",
+    "moteur": "V6 2,9 L biturbo avec moteur électrique",
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "Automatique",
@@ -136986,7 +137178,7 @@
     "fin": 1989,
     "cat": "Utilitaire",
     "carro": "Fourgon",
-    "energie": "Essence ou diesel",
+    "energie": "Diesel",
     "etiq": [
       "utilitaire"
     ],
@@ -137008,7 +137200,11 @@
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
       "boite": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
-      "debut": "https://it.motor1.com/news/725579/alfa-romeo-ducato-daily-storia/"
+      "debut": "https://it.motor1.com/news/725579/alfa-romeo-ducato-daily-storia/",
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
+      "energie.recoupement": "https://en.wikipedia.org/wiki/Fiat_Ducato",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Fiat_Ducato"
     },
     "scoreRarete": {
       "langues": 3,
@@ -137041,7 +137237,8 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "L'AR6 est la version Alfa Romeo, réservée à l'Italie, du grand utilitaire né de l'accord Fiat-PSA de 1978, cousin du Fiat Ducato, du Citroën C25 et du Peugeot J5. Elle est produite dans l'ancienne usine Alfa Romeo de véhicules industriels de Naples jusqu'en 1994.",
-    "acc": []
+    "acc": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-rz",
@@ -137237,7 +137434,7 @@
     "fin": 1988,
     "cat": "Utilitaire",
     "carro": "Fourgon",
-    "energie": "Essence ou diesel",
+    "energie": "Diesel",
     "etiq": [
       "utilitaire"
     ],
@@ -137263,7 +137460,8 @@
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_AR8",
       "info": "https://fr.wikipedia.org/wiki/Alfa_Romeo_AR8",
       "debut": "https://fr.wikipedia.org/wiki/Alfa_Romeo_AR8",
-      "position": "https://fr.wikipedia.org/wiki/Alfa_Romeo_AR8"
+      "position": "https://fr.wikipedia.org/wiki/Alfa_Romeo_AR8",
+      "energie": "https://fr.wikipedia.org/wiki/Alfa_Romeo_AR8"
     },
     "scoreRarete": {
       "langues": 2,
@@ -137289,7 +137487,7 @@
       95
     ],
     "couple": [],
-    "moteur": "4 cylindres diesel",
+    "moteur": "4 cylindres en ligne 2,4 L",
     "trans": "Intégrale",
     "boite": "Manuelle 5 rapports",
     "rar": "com",
@@ -137311,7 +137509,7 @@
     "fin": 1983,
     "cat": "Utilitaire",
     "carro": "Fourgon",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [
       "utilitaire"
     ],
@@ -137338,7 +137536,12 @@
       "cat": "https://it.wikipedia.org/wiki/Alfa_Romeo_A12_e_F12",
       "cat.recoupement": "https://fr.wikipedia.org/wiki/Alfa_Romeo_A12%2FF12",
       "histo": "https://fr.wikipedia.org/wiki/Alfa_Romeo_A12/F12",
-      "debut": "https://fr.wikipedia.org/wiki/Alfa_Romeo_A12/F12"
+      "debut": "https://fr.wikipedia.org/wiki/Alfa_Romeo_A12/F12",
+      "energie": "https://fr.wikipedia.org/wiki/Alfa_Romeo_A12/F12",
+      "energie.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_A12_e_F12",
+      "energies": "https://fr.wikipedia.org/wiki/Alfa_Romeo_A12/F12",
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_A12_e_F12",
+      "moteur.recoupement": "https://fr.wikipedia.org/wiki/Alfa_Romeo_A12/F12"
     },
     "scoreRarete": {
       "langues": 2,
@@ -137357,13 +137560,14 @@
     "poids": [],
     "prod": 17300,
     "prodTxt": "",
-    "moteur": "4 cylindres essence ou diesel",
+    "moteur": "4 cylindres en ligne 1,3 à 1,8 L",
     "trans": "Traction",
     "rar": "com",
     "rar_algo": "com",
     "histo": "Les A12 et F12 sont des fourgons et camionnettes qui remplacent les Alfa Romeo Romeo à partir de 1967, et restent au catalogue jusqu'en 1983. Ils sont aussi fabriqués en Espagne par Ebro. Ils ont d'abord le moteur de la Giulia, réduit à 52 ch pour un usage utilitaire.",
     "couple": [],
-    "acc": []
+    "acc": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "ar-8c2600",
@@ -137602,7 +137806,7 @@
       "histo": "https://fr.wikipedia.org/wiki/Ferrari_F14_T",
       "debut": "https://en.wikipedia.org/wiki/Ferrari_F14_T",
       "position": "https://fr.wikipedia.org/wiki/Ferrari_F14_T",
-      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_F14_T"
+      "moteur": "https://en.wikipedia.org/wiki/Ferrari_F14_T"
     },
     "scoreRarete": {
       "langues": 19,
@@ -137642,7 +137846,7 @@
     "vmax": [],
     "acc": [],
     "position": "Centrale arrière",
-    "moteur": "V6 1,6 L"
+    "moteur": "V6 1,6 L turbo avec 2 moteurs électriques"
   },
   {
     "id": "fer-f2005",
@@ -137743,7 +137947,7 @@
     "wiki_en": "Ferrari F2012",
     "liste": "ferrari",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Poids : site officiel de Ferrari (Claude, IA, 31/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q171791",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q171791",
@@ -137755,7 +137959,8 @@
       "info": "https://fr.wikipedia.org/wiki/Ferrari_F2012",
       "debut": "https://es.wikipedia.org/wiki/Ferrari_F2012",
       "boite": "https://nl.wikipedia.org/wiki/Ferrari_F2012",
-      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_F2012"
+      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_F2012",
+      "poids": "https://www.ferrari.com/en-EN/formula1/f2012"
     },
     "scoreRarete": {
       "langues": 19,
@@ -137790,7 +137995,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      640
+    ],
     "boite": "Robotisée 7 rapports",
     "moteur": "V8 2,4 L"
   },
@@ -137813,7 +138020,7 @@
     "wiki_en": "Ferrari SF70H",
     "liste": "ferrari",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Poids : site officiel de Ferrari (Claude, IA, 31/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q28834991",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q28834991",
@@ -137825,7 +138032,8 @@
       "info": "https://fr.wikipedia.org/wiki/Ferrari_SF70H",
       "debut": "https://fr.wikipedia.org/wiki/Ferrari_SF70H",
       "position": "https://fr.wikipedia.org/wiki/Ferrari_SF70H",
-      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_SF70H"
+      "moteur": "https://de.wikipedia.org/wiki/Ferrari_SF70H",
+      "poids": "https://www.ferrari.com/en-EN/formula1/sf70h"
     },
     "scoreRarete": {
       "langues": 19,
@@ -137854,9 +138062,11 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      728
+    ],
     "position": "Centrale arrière",
-    "moteur": "V6 1,6 L"
+    "moteur": "V6 1,6 L turbo avec moteur électrique"
   },
   {
     "id": "fer-248f1",
@@ -137952,7 +138162,7 @@
     "wiki_en": "Ferrari F300",
     "liste": "ferrari",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [816] retiré (816 ch : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [816] retiré (816 ch : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Poids avec liquides et pilote : site officiel de Ferrari (Claude, IA, 31/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q173573",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q173573",
@@ -137964,7 +138174,9 @@
       "debut": "https://en.wikipedia.org/wiki/Ferrari_F300",
       "boite": "https://nl.wikipedia.org/wiki/Ferrari_F300",
       "moteur": "https://it.wikipedia.org/wiki/Ferrari_F300",
-      "moteur.recoupement": "https://de.wikipedia.org/wiki/Ferrari_F300"
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Ferrari_F300",
+      "poids": "https://www.ferrari.com/en-EN/formula1/f300",
+      "puissance": "https://www.ferrari.com/en-EN/formula1/f300"
     },
     "scoreRarete": {
       "langues": 17,
@@ -137991,14 +138203,18 @@
     "empreinte_photo": "e141b869214b4b0e",
     "photo_preparee": "1998 F1 car Ferrari F300 Goodwood 2009.jpg",
     "note_photo": 88,
-    "puissance": [],
+    "puissance": [
+      805
+    ],
     "rar": "ultra",
     "rar_algo": "ultra",
     "histo": "La F300 est la Formule 1 de Ferrari pour 1998, pilotée par Michael Schumacher et Eddie Irvine. Compétitive et fiable, elle est moins efficace en aérodynamique que la McLaren MP4-13 : Schumacher gagne six courses, dont trois de suite, mais perd le titre face à Mika Häkkinen. Ferrari finit deuxième des constructeurs.",
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      600
+    ],
     "boite": "Robotisée 7 rapports",
     "moteur": "V10 3,0 L"
   },
@@ -138021,7 +138237,7 @@
     "wiki_en": "Ferrari F2003-GA",
     "liste": "ferrari",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Poids avec liquides et pilote : site officiel de Ferrari (Claude, IA, 31/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q595050",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q595050",
@@ -138032,7 +138248,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Ferrari_F2003-GA",
       "debut": "https://fr.wikipedia.org/wiki/Ferrari_F2003-GA",
       "boite": "https://nl.wikipedia.org/wiki/Ferrari_F2003-GA",
-      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_F2003-GA"
+      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_F2003-GA",
+      "poids": "https://www.ferrari.com/en-EN/formula1/f2003-ga",
+      "puissance": "https://www.ferrari.com/en-EN/formula1/f2003-ga"
     },
     "scoreRarete": {
       "langues": 17,
@@ -138062,11 +138280,15 @@
     "rar": "ultra",
     "rar_algo": "ultra",
     "histo": "La F2003-GA est la Formule 1 de Ferrari pour 2003, pilotée par Michael Schumacher et Rubens Barrichello. Elle arrive en Espagne, où elle signe la pole et la victoire dès sa première course. Malgré la forte opposition de Williams et McLaren, Schumacher remporte avec elle son sixième titre mondial.",
-    "puissance": [],
+    "puissance": [
+      845
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      600
+    ],
     "boite": "Robotisée 7 rapports",
     "moteur": "V10 3,0 L"
   },
@@ -140546,7 +140768,7 @@
     "puissance": [
       395
     ],
-    "moteur": "V12 4.9 Litres à plat de la Ferrari 512TR",
+    "moteur": "V12 à plat 4,9 L",
     "rar": "ultra",
     "rar_algo": "rare",
     "histo": "La FZ93, pour « Formule Zagato 93 », est un concept exposé au Salon de Genève 1993. Dessinée par Ercole Spada chez Zagato, elle est construite sur la base et le moteur de la Ferrari 512 TR.",
@@ -141956,7 +142178,7 @@
     ],
     "prod": 437,
     "prodTxt": "",
-    "moteur": "V8 turbocompressé à 90°, 2.0 L, 16 S",
+    "moteur": "V8 2,0 L turbo",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
     "rar": "peu",
@@ -141992,7 +142214,12 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Ferrari_400i_(1980)_(52560788951).jpg",
       "histo": "https://ferrari.com/en-EN/auto/400-automatic-i ; https://en.wikipedia.org/wiki/Ferrari_400",
       "info": "https://en.wikipedia.org/wiki/Ferrari_400 ; https://www.conceptcarz.com/w23763/ferrari-400i.aspx",
-      "debut": "https://ferrari.com/en-EN/auto/400-automatic-i ; https://en.wikipedia.org/wiki/Ferrari_400"
+      "debut": "https://ferrari.com/en-EN/auto/400-automatic-i ; https://en.wikipedia.org/wiki/Ferrari_400",
+      "puissance": "https://www.ferrari.com/en-EN/auto/400-gti",
+      "vmax": "https://www.ferrari.com/en-EN/auto/400-gti",
+      "moteur": "https://www.ferrari.com/en-EN/auto/400-gti",
+      "position": "https://www.ferrari.com/en-EN/auto/400-gti",
+      "vmax.recoupement": "https://www.ferrari.com/en-EN/auto/400-automatic-i"
     },
     "scoreRarete": {
       "langues": 1,
@@ -142016,11 +142243,18 @@
     "rar_algo": "rare",
     "histo": "La 400 i est une grande Ferrari 2+2 à moteur V12 avant, qui succède à la 400 en novembre 1979. Le « i » veut dire « injection » : l'injection remplace les six carburateurs Weber. Son V12 fait 4,8 litres. Elle est produite jusqu'en 1985, à plus de 1 300 exemplaires, en boîte manuelle ou automatique.",
     "info": "La 400 avait été la première Ferrari avec une boîte automatique.",
-    "puissance": [],
+    "puissance": [
+      310
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      240,
+      245
+    ],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "moteur": "V12 4,8 L",
+    "position": "Avant"
   },
   {
     "id": "fer-f2008",
@@ -142485,7 +142719,7 @@
     "wiki_en": "Ferrari F310",
     "liste": "ferrari",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [725] retiré (725 ch non confirmé (F1Technical, F1-Fansite : plus de 600 ch) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [725] retiré (725 ch non confirmé (F1Technical, F1-Fansite : plus de 600 ch) : case vidée). Poids avec liquides et pilote : site officiel de Ferrari (Claude, IA, 31/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q521425",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q521425",
@@ -142498,7 +142732,9 @@
       "debut": "https://es.wikipedia.org/wiki/Ferrari_F310",
       "boite": "https://nl.wikipedia.org/wiki/Ferrari_F310",
       "moteur": "https://it.wikipedia.org/wiki/Ferrari_F310",
-      "moteur.recoupement": "https://nl.wikipedia.org/wiki/Ferrari_F310"
+      "moteur.recoupement": "https://nl.wikipedia.org/wiki/Ferrari_F310",
+      "poids": "https://www.ferrari.com/en-EN/formula1/f310",
+      "puissance": "https://www.ferrari.com/en-EN/formula1/f310"
     },
     "scoreRarete": {
       "langues": 17,
@@ -142525,7 +142761,9 @@
     "empreinte_photo": "10b003001607a81e",
     "photo_preparee": "Michael Schumacher - Imola 1996 (1).jpg",
     "note_photo": 98,
-    "puissance": [],
+    "puissance": [
+      715
+    ],
     "rar": "ultra",
     "rar_algo": "ultra",
     "histo": "La F310 est la Formule 1 de Ferrari pour 1996, pilotée par Michael Schumacher, champion du monde venu de Benetton, et Eddie Irvine. Bonne monoplace, elle n'a ni le rythme ni la fiabilité de la Williams FW18, qui domine la saison. Schumacher gagne pourtant trois Grands Prix. C'est la première Ferrari de F1 à moteur V10.",
@@ -142533,7 +142771,9 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      600
+    ],
     "boite": "Robotisée 7 rapports",
     "moteur": "V10"
   },
@@ -142626,7 +142866,7 @@
     "wiki_en": "Ferrari F399",
     "liste": "ferrari",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Poids avec liquides et pilote : site officiel de Ferrari (Claude, IA, 31/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q172222",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q172222",
@@ -142639,7 +142879,9 @@
       "position": "https://fr.wikipedia.org/wiki/Ferrari_F399",
       "boite": "https://nl.wikipedia.org/wiki/Ferrari_F399",
       "moteur": "https://it.wikipedia.org/wiki/Ferrari_F399",
-      "moteur.recoupement": "https://de.wikipedia.org/wiki/Ferrari_F399"
+      "moteur.recoupement": "https://de.wikipedia.org/wiki/Ferrari_F399",
+      "poids": "https://www.ferrari.com/en-EN/formula1/f399",
+      "puissance": "https://www.ferrari.com/en-EN/formula1/f399"
     },
     "scoreRarete": {
       "langues": 17,
@@ -142669,11 +142911,15 @@
     "rar": "ultra",
     "rar_algo": "ultra",
     "histo": "La F399 est la Formule 1 de Ferrari pour 1999, presque identique à la F300. Eddie Irvine gagne la première course, en Australie. Michael Schumacher, victime d'une fracture de la jambe à Silverstone, est remplacé trois mois par Mika Salo. Irvine joue alors le titre des pilotes, et Ferrari gagne celui des constructeurs.",
-    "puissance": [],
+    "puissance": [
+      790
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      600
+    ],
     "position": "Centrale arrière",
     "boite": "Robotisée 7 rapports",
     "moteur": "V10 3,0 L"
@@ -142710,7 +142956,7 @@
       "info": "https://en.wikipedia.org/wiki/Ferrari_SF-23",
       "debut": "https://en.wikipedia.org/wiki/Ferrari_SF-23",
       "position": "https://fr.wikipedia.org/wiki/Ferrari_SF-23",
-      "moteur": "https://it.wikipedia.org/wiki/Ferrari_SF-23"
+      "moteur": "https://de.wikipedia.org/wiki/Ferrari_SF-23"
     },
     "scoreRarete": {
       "langues": 15,
@@ -142743,7 +142989,7 @@
     "vmax": [],
     "acc": [],
     "position": "Centrale arrière",
-    "moteur": "V6"
+    "moteur": "V6 1,6 L turbo avec moteur électrique"
   },
   {
     "id": "fer-america",
@@ -142905,7 +143151,7 @@
     "wiki_en": "Ferrari F93A",
     "liste": "ferrari",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [505] retiré (505 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [505] retiré (505 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Poids en ordre de course : site officiel de Ferrari (Claude, IA, 31/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q173411",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q173411",
@@ -142917,7 +143163,9 @@
       "debut": "https://es.wikipedia.org/wiki/Ferrari_F93A",
       "position": "https://fr.wikipedia.org/wiki/Ferrari_F93A",
       "boite": "https://nl.wikipedia.org/wiki/Ferrari_F93A",
-      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_F93A"
+      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_F93A",
+      "poids": "https://www.ferrari.com/en-EN/formula1/f93-a",
+      "puissance": "https://www.ferrari.com/en-EN/formula1/f93-a"
     },
     "scoreRarete": {
       "langues": 14,
@@ -142944,11 +143192,15 @@
     "empreinte_photo": "0dbb2e6ec65b5b5b",
     "photo_preparee": "Jean Alesi - Ferrari F193 during practice for the 1993 British Grand Prix (33686706485).jpg",
     "note_photo": 89,
-    "poids": [],
+    "poids": [
+      505
+    ],
     "rar": "ultra",
     "rar_algo": "ultra",
     "histo": "La F93A est la Formule 1 de Ferrari pour 1993, pilotée par Jean Alesi et Gerhard Berger, de retour chez Ferrari. Sa livrée rouge et blanche la distingue des autres Ferrari. La saison est difficile, et la Scuderia finit quatrième du championnat des constructeurs avec 28 points.",
-    "puissance": [],
+    "puissance": [
+      745
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -143210,8 +143462,7 @@
       "info": "https://en.wikipedia.org/wiki/Ferrari_SF-24",
       "debut": "https://en.wikipedia.org/wiki/Ferrari_SF-24",
       "position": "https://fr.wikipedia.org/wiki/Ferrari_SF-24",
-      "moteur": "https://it.wikipedia.org/wiki/Ferrari_SF-24",
-      "moteur.recoupement": "https://nl.wikipedia.org/wiki/Ferrari_SF-24"
+      "moteur": "https://de.wikipedia.org/wiki/Ferrari_SF-24"
     },
     "scoreRarete": {
       "langues": 12,
@@ -143244,7 +143495,7 @@
     "vmax": [],
     "acc": [],
     "position": "Centrale arrière",
-    "moteur": "V6"
+    "moteur": "V6 1,6 L turbo avec moteur électrique"
   },
   {
     "id": "fer-p",
@@ -143313,7 +143564,7 @@
     "poids": [],
     "prod": 4,
     "prodTxt": "",
-    "moteur": "V12 4.0",
+    "moteur": "V12 4,0 L",
     "trans": "Propulsion",
     "boite": "Manuelle",
     "vmax": [
@@ -143413,7 +143664,7 @@
     "wiki_en": "Ferrari 412 T1",
     "liste": "ferrari",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Carte « 412 T » fondue dans celle-ci le 31/12/2026 (accord d’Isaac ; Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Carte « 412 T » fondue dans celle-ci le 31/12/2026 (accord d’Isaac ; Claude, IA). Poids en ordre de course : site officiel de Ferrari (Claude, IA, 31/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q15673988",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15673988",
@@ -143425,7 +143676,9 @@
       "debut": "https://es.wikipedia.org/wiki/Ferrari_412_T1",
       "boite": "https://nl.wikipedia.org/wiki/Ferrari_412_T1",
       "moteur": "https://nl.wikipedia.org/wiki/Ferrari_412_T1",
-      "info": "https://www.ferrari.com/formula1/412-t1"
+      "info": "https://www.ferrari.com/formula1/412-t1",
+      "poids": "https://www.ferrari.com/en-EN/formula1/412-t1",
+      "puissance": "https://www.ferrari.com/en-EN/formula1/412-t1"
     },
     "scoreRarete": {
       "langues": 8,
@@ -143450,11 +143703,15 @@
     "rar_algo": "ultra",
     "histo": "La 412 T1 est la Formule 1 de Ferrari pour 1994, pilotée par Jean Alesi et Gerhard Berger, avec Nicola Larini pour deux courses. Conçue par John Barnard, elle permet à Berger de gagner en Allemagne, partant de la pole : la première victoire de Ferrari depuis le Grand Prix d'Espagne 1990.",
     "info": "Son nom s'explique : 4 soupapes par cylindre, 12 cylindres, et T pour la boîte de vitesses transversale.",
-    "puissance": [],
+    "puissance": [
+      750
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      505
+    ],
     "boite": "Robotisée 6 rapports",
     "moteur": "V12 3,5 L"
   },
@@ -144480,7 +144737,9 @@
       "debut": "https://corporate.ferrari.com/en/sf90-spider-beyond-imagination",
       "debut.recoupement": "https://www.autoblog.com/2020/11/12/ferrari-sf90-spider-revealed/",
       "histo": "https://corporate.ferrari.com/en/sf90-spider-beyond-imagination ; https://www.autoblog.com/2020/11/12/ferrari-sf90-spider-revealed/",
-      "info": "https://jalopnik.com/the-ferrari-sf90-spider-makes-986-hp-and-can-retract-it-1845656413 ; https://autocar.co.uk/node/118377"
+      "info": "https://jalopnik.com/the-ferrari-sf90-spider-makes-986-hp-and-can-retract-it-1845656413 ; https://autocar.co.uk/node/118377",
+      "puissance": "https://www.ferrari.com/en-EN/auto/sf90-spider",
+      "acc": "https://www.ferrari.com/en-EN/auto/sf90-spider"
     },
     "scoreRarete": {
       "langues": 0,
@@ -144509,10 +144768,14 @@
     "rar_algo": "rare",
     "histo": "La SF90 Spider est la version décapotable de la SF90 Stradale, dévoilée en ligne en novembre 2020. C'est le premier spider hybride rechargeable de Ferrari. Son V8 turbo de 780 ch est aidé par trois moteurs électriques, pour 1 000 ch en tout. Son toit rigide en aluminium se replie électriquement.",
     "info": "Son toit s'ouvre ou se ferme en seulement 14 secondes.",
-    "puissance": [],
+    "puissance": [
+      1000
+    ],
     "couple": [],
     "vmax": [],
-    "acc": [],
+    "acc": [
+      2.5
+    ],
     "poids": []
   },
   {
@@ -144546,7 +144809,7 @@
       "info": "https://fr.wikipedia.org/wiki/Ferrari_SF71H",
       "debut": "https://fr.wikipedia.org/wiki/Ferrari_SF71H",
       "position": "https://fr.wikipedia.org/wiki/Ferrari_SF71H",
-      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_SF71H"
+      "moteur": "https://de.wikipedia.org/wiki/Ferrari_SF71H"
     },
     "scoreRarete": {
       "langues": 18,
@@ -144577,7 +144840,7 @@
     "acc": [],
     "poids": [],
     "position": "Centrale arrière",
-    "moteur": "V6 1,6 L"
+    "moteur": "V6 1,6 L turbo avec moteur électrique"
   },
   {
     "id": "fer-sf16h",
@@ -144610,7 +144873,7 @@
       "info": "https://fr.wikipedia.org/wiki/Ferrari_SF16-H",
       "debut": "https://fr.wikipedia.org/wiki/Ferrari_SF16-H",
       "position": "https://fr.wikipedia.org/wiki/Ferrari_SF16-H",
-      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_SF16-H"
+      "moteur": "https://fr.wikipedia.org/wiki/Ferrari_SF16-H"
     },
     "scoreRarete": {
       "langues": 17,
@@ -144641,7 +144904,7 @@
     "acc": [],
     "poids": [],
     "position": "Centrale arrière",
-    "moteur": "V6 1,6 L"
+    "moteur": "V6 1,6 L turbo avec 2 moteurs électriques"
   },
   {
     "id": "fer-sf26",
@@ -144674,8 +144937,7 @@
       "info": "https://en.wikipedia.org/wiki/Ferrari_SF-26",
       "debut": "https://en.wikipedia.org/wiki/Ferrari_SF-26",
       "position": "https://fr.wikipedia.org/wiki/Ferrari_SF-26",
-      "moteur": "https://it.wikipedia.org/wiki/Ferrari_SF-26",
-      "moteur.recoupement": "https://nl.wikipedia.org/wiki/Ferrari_SF-26"
+      "moteur": "https://nl.wikipedia.org/wiki/Ferrari_SF-26"
     },
     "scoreRarete": {
       "langues": 13,
@@ -144706,7 +144968,7 @@
     "vmax": [],
     "acc": [],
     "position": "Centrale arrière",
-    "moteur": "V6"
+    "moteur": "V6 1,6 L turbo avec moteur électrique"
   },
   {
     "id": "fi-13001500",
@@ -144808,7 +145070,7 @@
     "fin": 1981,
     "cat": "Berline",
     "carro": "Berline",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q493069",
@@ -144838,7 +145100,11 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_132",
       "debut": "https://it.wikipedia.org/wiki/Fiat_132",
       "position": "https://fr.wikipedia.org/wiki/Fiat_132",
-      "position.recoupement": "https://en.wikipedia.org/wiki/Fiat_132"
+      "position.recoupement": "https://en.wikipedia.org/wiki/Fiat_132",
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_132",
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_132",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_132",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_132"
     },
     "scoreRarete": {
       "langues": 24,
@@ -144890,7 +145156,8 @@
     "rar": "ultra",
     "rar_algo": "peu",
     "histo": "La 132 est une berline à moteur avant et propulsion lancée en 1972 pour remplacer la très classique Fiat 125. Son projet remonte à 1965 ; c'est son retard qui a poussé Fiat à lancer la 125 rapidement. Elle connaît trois séries, avant de devenir l'Argenta en 1981.",
-    "position": "Avant"
+    "position": "Avant",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-tempra",
@@ -144902,7 +145169,7 @@
     "fin": 1997,
     "cat": "Berline",
     "carro": "Berline et break",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q1132604",
@@ -144931,7 +145198,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Tempra",
       "debut": "https://it.wikipedia.org/wiki/Fiat_Tempra",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Tempra",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Tempra"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Tempra",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Tempra",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Tempra"
     },
     "scoreRarete": {
       "langues": 23,
@@ -144981,7 +145250,8 @@
     ],
     "rar": "ultra",
     "rar_algo": "peu",
-    "histo": "La Tempra est la berline moyenne de Fiat de la première moitié des années 1990, entre la Uno et la Croma. Présentée au Salon de Genève en mars 1990, c'est la version quatre portes de la Tipo, dont elle partage la plateforme. Une version break, la Tempra SW, arrive deux mois plus tard."
+    "histo": "La Tempra est la berline moyenne de Fiat de la première moitié des années 1990, entre la Uno et la Croma. Présentée au Salon de Genève en mars 1990, c'est la version quatre portes de la Tipo, dont elle partage la plateforme. Une version break, la Tempra SW, arrive deux mois plus tard.",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-linea",
@@ -144994,7 +145264,7 @@
     "cat": "Berline",
     "carro": "Berline",
     "course": "",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q864676",
@@ -145002,7 +145272,7 @@
     "wiki_en": "Fiat Linea",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet)). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« 1.4L FIRE I4 (Petrol) ; 1.4L FIRE T-Jet I4 (Petrol) ; 1.8L E.torQ I4 (FlexFuel) ; 1.9L Tor » → « 1,4 L FIRE 4 cylindres (essence) ; 1,4 L FIRE T-Jet 4 cylindres (essence) ») : seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia en).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet)). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« 1.4L FIRE I4 (Petrol) ; 1.4L FIRE T-Jet I4 (Petrol) ; 1.8L E.torQ I4 (FlexFuel) ; 1.9L Tor » → « 1,4 L FIRE 4 cylindres (essence) ; 1,4 L FIRE T-Jet 4 cylindres (essence) ») : seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia en).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q864676",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q864676",
@@ -145032,7 +145302,9 @@
       "info": "https://en.wikipedia.org/wiki/Fiat_Linea",
       "debut": "https://it.wikipedia.org/wiki/Fiat_Linea",
       "energie": "https://en.wikipedia.org/wiki/Fiat_Linea",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Linea"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Linea",
+      "energies": "https://en.wikipedia.org/wiki/Fiat_Linea",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Linea"
     },
     "scoreRarete": {
       "langues": 23,
@@ -145092,7 +145364,8 @@
     "rar": "rare",
     "rar_algo": "peu",
     "histo": "La Linea est une berline du segment C dessinée par le Centro Stile Fiat et présentée au Salon d'Istanbul en novembre 2006. Construite sur la plateforme de la Grande Punto, longue de 4,56 m avec un coffre de 500 litres, elle est produite en Turquie par Tofaş jusqu'en 2016, puis au Brésil et en Inde jusqu'en 2018.",
-    "info": "Au Brésil, c'est la première voiture avec un GPS intégré."
+    "info": "Au Brésil, c'est la première voiture avec un GPS intégré.",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-siena",
@@ -145205,7 +145478,7 @@
     "fin": 1995,
     "cat": "Berline",
     "carro": "Berline et break",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q1359659",
@@ -145236,7 +145509,10 @@
       "debut": "https://it.wikipedia.org/wiki/Fiat_Regata",
       "position": "https://en.wikipedia.org/wiki/Fiat_Regata",
       "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_Regata",
-      "energie": "https://de.wikipedia.org/wiki/Fiat_Regata"
+      "energie": "https://de.wikipedia.org/wiki/Fiat_Regata",
+      "energie.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Regata",
+      "energies": "https://de.wikipedia.org/wiki/Fiat_Regata",
+      "energies.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Regata"
     },
     "scoreRarete": {
       "langues": 20,
@@ -145290,7 +145566,8 @@
     "rar": "rare",
     "rar_algo": "peu",
     "histo": "La Regata est une berline tricorps à traction avant produite de 1983 à 1990, sur la plateforme de la Fiat Ritmo. Elle affronte notamment les Audi 80, Citroën BX, Opel Kadett et Volkswagen Jetta. Une voiture très proche, la Seat Málaga, est vendue par Seat après la fin de ses accords de licence avec Fiat.",
-    "position": "Avant"
+    "position": "Avant",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-idea",
@@ -145303,7 +145580,7 @@
     "cat": "Monospace",
     "carro": "Monospace",
     "course": "",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "suv",
     "wikidata": "Q673533",
@@ -145311,7 +145588,7 @@
     "wiki_en": "Fiat Idea",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc [10.7, 14.6] retiré (10,7 à 14,6 s non confirmés (AutoScout24 : 11,5 à 15,4 s selon versions) : case vidée) ; cylindrée corrigée (voir le texte du moteur) (seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre)) ; poids : [1155, 1200] → [1155] (seul 1 155 kg est confirmé (carte et Wikipédia français) ; 1 200 kg sans deuxième source) ; vmax [163, 192] retiré (163 à 192 km/h non confirmés (AutoScout24 : 159 à 179 km/h selon versions) : case vidée). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Petrol engines: ; 1.2 L FIRE I4 ; 1.4 L FIRE I4 ; 1.6 L E.torQ I4 (Brazil only) ; 1.8 L X1 » → « 1,2 L FIRE 4 cylindres (essence) ») : seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Monospace (wikipedia en, wikipedia es).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [10.7, 14.6] retiré (10,7 à 14,6 s non confirmés (AutoScout24 : 11,5 à 15,4 s selon versions) : case vidée) ; cylindrée corrigée (voir le texte du moteur) (seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre)) ; poids : [1155, 1200] → [1155] (seul 1 155 kg est confirmé (carte et Wikipédia français) ; 1 200 kg sans deuxième source) ; vmax [163, 192] retiré (163 à 192 km/h non confirmés (AutoScout24 : 159 à 179 km/h selon versions) : case vidée). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Petrol engines: ; 1.2 L FIRE I4 ; 1.4 L FIRE I4 ; 1.6 L E.torQ I4 (Brazil only) ; 1.8 L X1 » → « 1,2 L FIRE 4 cylindres (essence) ») : seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Monospace (wikipedia en, wikipedia es).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q673533",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q673533",
@@ -145337,7 +145614,9 @@
       "info": "https://fr.wikipedia.org/wiki/Fiat_Idea",
       "debut": "https://it.wikipedia.org/wiki/Fiat_Idea",
       "energie": "https://en.wikipedia.org/wiki/Fiat_Idea",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Idea"
+      "energie.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Idea",
+      "energies": "https://en.wikipedia.org/wiki/Fiat_Idea",
+      "energies.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Idea"
     },
     "scoreRarete": {
       "langues": 21,
@@ -145390,7 +145669,8 @@
     "rar": "rare",
     "rar_algo": "peu",
     "histo": "L'Idea est un petit monospace de Fiat, jumeau de la Lancia Musa, sur une plateforme dérivée de la Punto II. Seules leurs faces avant et arrière diffèrent : l'Idea est la version populaire, la Musa la version luxueuse. Elle est produite jusqu'en 2016, aussi au Brésil.",
-    "info": "En 2004, une série limitée « Skydome » de 1 300 exemplaires proposait un grand toit ouvrant panoramique."
+    "info": "En 2004, une série limitée « Skydome » de 1 300 exemplaires proposait un grand toit ouvrant panoramique.",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-marea",
@@ -145402,7 +145682,7 @@
     "fin": 2007,
     "cat": "Berline",
     "carro": "Berline et break",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q1361099",
@@ -145432,7 +145712,11 @@
       "acc": "https://fr.wikipedia.org/wiki/Fiat_Marea",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Marea",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Marea",
-      "debut": "https://it.wikipedia.org/wiki/Fiat_Marea"
+      "debut": "https://it.wikipedia.org/wiki/Fiat_Marea",
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_Marea",
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Marea",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Marea",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Marea"
     },
     "scoreRarete": {
       "langues": 20,
@@ -145490,7 +145774,8 @@
     "rar": "rare",
     "rar_algo": "peu",
     "histo": "La Marea, produite de 1996 à 2007, et jusqu'en 2002 en Europe, remplace la Tempra. Déclinée des Fiat Bravo et Brava, elle existe en berline tricorps et en break Weekend. Au Brésil, elle reste en production plus longtemps.",
-    "info": "De 1998 à 2002, c'était la voiture la plus utilisée par les forces de police italiennes."
+    "info": "De 1998 à 2002, c'était la voiture la plus utilisée par les forces de police italiennes.",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-18002100",
@@ -145598,7 +145883,7 @@
     "fin": 2000,
     "cat": "Berline",
     "carro": "Berline",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q1481464",
@@ -145625,7 +145910,9 @@
       "position": "https://fr.wikipedia.org/wiki/Fiat_Duna",
       "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_Duna",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Duna",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Duna"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Duna",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Duna",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Duna"
     },
     "scoreRarete": {
       "langues": 18,
@@ -145669,7 +145956,8 @@
     "rar": "rare",
     "rar_algo": "peu",
     "histo": "La Duna est une berline à coffre construite sur la base de la Fiat Uno pour l'Amérique du Sud. Elle est lancée au Brésil en 1985 sous le nom de Prêmio, puis fabriquée en Argentine à partir de 1987, en quatre portes plus luxueuses. Elle est aussi exportée en Europe sous le nom de Duna.",
-    "position": "Avant"
+    "position": "Avant",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-albea",
@@ -145681,7 +145969,7 @@
     "fin": 2012,
     "cat": "Berline",
     "carro": "Berline",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q976058",
@@ -145707,7 +145995,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Albea",
       "debut": "https://it.wikipedia.org/wiki/Fiat_Albea",
       "energie": "https://en.wikipedia.org/wiki/Fiat_Albea",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Albea"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Albea",
+      "energies": "https://en.wikipedia.org/wiki/Fiat_Albea",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Albea"
     },
     "scoreRarete": {
       "langues": 19,
@@ -145745,7 +146035,8 @@
     "rar_algo": "peu",
     "histo": "L'Albea est une berline de Fiat pour la Turquie et l'Europe de l'Est, produite à partir de 2002 par Tofaş en Turquie, puis en Russie. Variante de la Siena, issue du projet 178, elle est un peu plus longue et plus large, pour plus de confort. Ses retouches de style sont signées Giorgetto Giugiaro.",
     "vmax": [],
-    "acc": []
+    "acc": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-argo",
@@ -145755,8 +146046,8 @@
     "pays": "Italie",
     "debut": 2017,
     "fin": 2022,
-    "cat": "Berline",
-    "carro": "Berline",
+    "cat": "Citadine",
+    "carro": "Citadine",
     "course": "",
     "energie": "Essence",
     "etiq": [],
@@ -145766,7 +146057,7 @@
     "wiki_en": "Fiat Argo",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q30013813",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q30013813",
@@ -145865,7 +146156,7 @@
     "fin": 1985,
     "cat": "Berline",
     "carro": "Berline",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q1410528",
@@ -145891,8 +146182,11 @@
       "info": "https://fr.wikipedia.org/wiki/Fiat_Argenta",
       "debut": "https://it.wikipedia.org/wiki/Fiat_Argenta",
       "position": "https://es.wikipedia.org/wiki/Fiat_Argenta",
-      "energie": "https://de.wikipedia.org/wiki/Fiat_Argenta",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Argenta"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Argenta",
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_Argenta",
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Argenta",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Argenta",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Argenta"
     },
     "scoreRarete": {
       "langues": 16,
@@ -145941,7 +146235,8 @@
     "puissance": [],
     "couple": [],
     "vmax": [],
-    "position": "Avant"
+    "position": "Avant",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-242",
@@ -145954,7 +146249,7 @@
     "cat": "Utilitaire",
     "carro": "Fourgon",
     "course": "",
-    "energie": "Essence ou diesel",
+    "energie": "Diesel",
     "etiq": [
       "utilitaire"
     ],
@@ -145964,7 +146259,7 @@
     "wiki_en": "Fiat 242",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [1660] retiré (1 660 kg contredit (registre néerlandais : 1 860 kg et plus), aucune autre source trouvée : case vidée). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Fourgon (wikidata, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1660] retiré (1 660 kg contredit (registre néerlandais : 1 860 kg et plus), aucune autre source trouvée : case vidée). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Fourgon (wikidata, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1408882",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1408882",
@@ -145981,7 +146276,10 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_242",
       "debut": "https://it.wikipedia.org/wiki/Fiat_242",
       "position": "https://fr.wikipedia.org/wiki/Fiat_242",
-      "energie": "https://de.wikipedia.org/wiki/Fiat_242"
+      "energie": "https://de.wikipedia.org/wiki/Fiat_242",
+      "energie.recoupement": "https://fr.wikipedia.org/wiki/Fiat_242",
+      "energies": "https://de.wikipedia.org/wiki/Fiat_242",
+      "energies.recoupement": "https://fr.wikipedia.org/wiki/Fiat_242"
     },
     "scoreRarete": {
       "langues": 17,
@@ -146014,7 +146312,8 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "position": "Avant"
+    "position": "Avant",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-sedici",
@@ -146026,7 +146325,7 @@
     "fin": 2014,
     "cat": "SUV",
     "carro": "SUV",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "suv",
     "wikidata": "Q369293",
@@ -146061,7 +146360,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Sedici",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Sedici",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Sedici",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Sedici"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Sedici",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Sedici",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Sedici"
     },
     "scoreRarete": {
       "langues": 17,
@@ -146121,7 +146422,8 @@
     "rar": "peu",
     "rar_algo": "peu",
     "histo": "Le Sedici est un SUV produit de 2006 à 2014, jumeau du Suzuki SX4, né de l'alliance entre Fiat et Suzuki de 2003. Son style, plus baroudeur, a été conçu avec Giugiaro. Restylé en 2009 et 2012, il est remplacé par la Fiat 500X en 2015.",
-    "info": "Son nom veut dire « seize » en italien, pour 4x4."
+    "info": "Son nom veut dire « seize » en italien, pour 4x4.",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-12hp",
@@ -146326,8 +146628,8 @@
     "pays": "Italie",
     "debut": 2016,
     "fin": "",
-    "cat": "Berline",
-    "carro": "Berline",
+    "cat": "Citadine",
+    "carro": "Citadine",
     "course": "",
     "energie": "Essence",
     "etiq": [],
@@ -146337,7 +146639,7 @@
     "wiki_en": "Fiat Mobi",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : couple : [91, 107] → [107] (seul 107 Nm est confirmé (Ficha Completa : 10,9 kgfm) ; 91 Nm non confirmé (Stellantis : 98 Nm minimum)) ; vmax : [151, 164] → [164] (seul 164 km/h est confirmé (Ficha Completa) ; 151 km/h sans deuxième source). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikipedia en, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple : [91, 107] → [107] (seul 107 Nm est confirmé (Ficha Completa : 10,9 kgfm) ; 91 Nm non confirmé (Stellantis : 98 Nm minimum)) ; vmax : [151, 164] → [164] (seul 164 km/h est confirmé (Ficha Completa) ; 151 km/h sans deuxième source). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikipedia en, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q23837806",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q23837806",
@@ -146504,7 +146806,7 @@
     "cat": "Utilitaire",
     "carro": "Pick-up",
     "course": "",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [
       "utilitaire"
     ],
@@ -146514,7 +146816,7 @@
     "wiki_en": "Fiat Toro",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : acc : [9.5, 12.2] → [12.2] (seul 12,2 s est confirmé (Webmotors, 1.8 manuelle) ; 9,5 s sans deuxième source (Fiat : 9,8 à 10,7 s)) ; vmax : [172, 202] → [202] (seul 202 km/h est confirmé (Fiat via Autoentusiastas, tableau allemand) ; 172 km/h non confirmé (1.8 : 175 km/h)). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Pick-up (wikidata, wikipedia en, wikipedia es).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc : [9.5, 12.2] → [12.2] (seul 12,2 s est confirmé (Webmotors, 1.8 manuelle) ; 9,5 s sans deuxième source (Fiat : 9,8 à 10,7 s)) ; vmax : [172, 202] → [202] (seul 202 km/h est confirmé (Fiat via Autoentusiastas, tableau allemand) ; 172 km/h non confirmé (1.8 : 175 km/h)). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Pick-up (wikidata, wikipedia en, wikipedia es).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q22968866",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q22968866",
@@ -146542,7 +146844,9 @@
       "info": "https://en.wikipedia.org/wiki/Fiat_Toro",
       "debut": "https://it.wikipedia.org/wiki/Fiat_Toro",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Toro",
-      "energie.recoupement": "https://en.wikipedia.org/wiki/Fiat_Toro"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Toro",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Toro",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Toro"
     },
     "scoreRarete": {
       "langues": 15,
@@ -146600,7 +146904,8 @@
     "rar": "rare",
     "rar_algo": "peu",
     "histo": "Le Toro est un pick-up à quatre portes dévoilé le 14 octobre 2015 par la filiale brésilienne de Fiat, vendu à partir de 2016 en Amérique latine. Fiat voulait un pick-up moyen au-dessus du petit Strada.",
-    "info": "Au Brésil, il s'en est vendu plus de 100 000 dans ses deux premières années."
+    "info": "Au Brésil, il s'en est vendu plus de 100 000 dans ses deux premières années.",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-502",
@@ -147804,7 +148109,7 @@
     "wiki_en": "Fiat Cronos",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids : [1136, 1258] → [1258] (seul 1 258 kg est confirmé (Stellantis, officiel : 1 255 kg pour le 1.8 AT6) ; 1 136 kg non confirmé (Stellantis : 1 140 kg)) ; puissance : [101, 140] → [140] (seul 140 ch est confirmé (Stellantis, officiel : 139 ch à l'éthanol) ; 101 ch non confirmé (1.3 : 98 à 107 ch)). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia en). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids : [1136, 1258] → [1258] (seul 1 258 kg est confirmé (Stellantis, officiel : 1 255 kg pour le 1.8 AT6) ; 1 136 kg non confirmé (Stellantis : 1 140 kg)) ; puissance : [101, 140] → [140] (seul 140 ch est confirmé (Stellantis, officiel : 139 ch à l'éthanol) ; 101 ch non confirmé (1.3 : 98 à 107 ch)). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia en). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q48017598",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q48017598",
@@ -148735,7 +149040,8 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Fullback",
       "debut": "https://it.wikipedia.org/wiki/Fiat_Fullback",
       "position": "https://fr.wikipedia.org/wiki/Fiat_Fullback",
-      "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_Fullback"
+      "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_Fullback",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Fullback"
     },
     "scoreRarete": {
       "langues": 13,
@@ -148788,7 +149094,8 @@
     "rar": "rare",
     "rar_algo": "peu",
     "histo": "Le Fullback est un pick-up moyen de Fiat Professional présenté au Salon de Dubaï le 10 novembre 2015, pour l'Europe, le Moyen-Orient, l'Afrique et le Chili. Proche dérivé du Mitsubishi L200, il est produit de 2016 à 2019. Seuls la calandre et quelques détails intérieurs le distinguent du L200.",
-    "position": "Avant"
+    "position": "Avant",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-autobianchistellina",
@@ -148930,7 +149237,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Pulse",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Pulse",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Pulse",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Pulse"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Pulse",
+      "energies": "https://en.wikipedia.org/wiki/Fiat_Pulse",
+      "moteur.recoupement": "https://en.wikipedia.org/wiki/Fiat_Pulse"
     },
     "scoreRarete": {
       "langues": 12,
@@ -148974,7 +149283,7 @@
       130
     ],
     "couple": [],
-    "moteur": "3 ou 4 cylindres en ligne",
+    "moteur": "3 ou 4 cylindres en ligne, seul ou avec petit moteur électrique",
     "boite": "Manuelle 5 rapports ou automatique 6 rapports",
     "vmax": [
       173,
@@ -148984,7 +149293,8 @@
     "rar_algo": "com",
     "histo": "Le Pulse est un SUV compact produit depuis 2021 par Fiat, surtout pour l'Amérique du Sud, sous le code « Project 363 ». Révélé sans nom au Brésil en mai 2021, il est baptisé en juin. En 2022, Fiat en tire un SUV coupé, le Fastback.",
     "info": "Son nom a été choisi par le public : Pulse l'emporte avec 65 % des voix, devant Domo et Tuo.",
-    "acc": []
+    "acc": [],
+    "energies": "Essence, hybride"
   },
   {
     "id": "fi-aegea",
@@ -148996,7 +149306,7 @@
     "fin": 2026,
     "cat": "Berline",
     "carro": "Berline",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q20020674",
@@ -149022,7 +149332,11 @@
       "moteur": "https://es.wikipedia.org/wiki/Fiat_Tipo_(2016)",
       "vmax": "https://de.wikipedia.org/wiki/Fiat_Tipo_(Typ_356)",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Aegea",
-      "debut": "https://fr.wikipedia.org/wiki/Fiat_Aegea"
+      "debut": "https://fr.wikipedia.org/wiki/Fiat_Aegea",
+      "energie": "https://de.wikipedia.org/wiki/Fiat_Tipo_(Typ_356)",
+      "energie.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Aegea",
+      "energies": "https://de.wikipedia.org/wiki/Fiat_Tipo_(Typ_356)",
+      "energies.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Aegea"
     },
     "scoreRarete": {
       "langues": 13,
@@ -149066,7 +149380,8 @@
     "rar": "peu",
     "rar_algo": "com",
     "histo": "Le projet Ægea est une nouvelle gamme de voitures du segment C lancée en 2014 par FCA avec le turc Tofaş, pour l'Europe, le Moyen-Orient et l'Afrique. Le premier modèle, la berline Egea, est présenté au Salon d'Istanbul en mai 2015 et appelé Tipo hors de Turquie. Elle remplace la Linea en Turquie.",
-    "poids": []
+    "poids": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-520",
@@ -149146,7 +149461,7 @@
     ],
     "prod": null,
     "prodTxt": "",
-    "moteur": "6 cylindres en ligne 2,2 L (2 244 cm³)",
+    "moteur": "6 cylindres en ligne 2,2 L",
     "boite": "Manuelle 3 rapports",
     "trans": "Propulsion",
     "rar": "rare",
@@ -149242,7 +149557,7 @@
     "fin": 1974,
     "cat": "Utilitaire",
     "carro": "Fourgon",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [
       "utilitaire"
     ],
@@ -149267,7 +149582,9 @@
       "boite": "https://en.wikipedia.org/wiki/Fiat_241",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_241",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_241",
-      "debut": "https://it.wikipedia.org/wiki/Fiat_241"
+      "debut": "https://it.wikipedia.org/wiki/Fiat_241",
+      "energie": "https://en.wikipedia.org/wiki/Fiat_241",
+      "energies": "https://en.wikipedia.org/wiki/Fiat_241"
     },
     "scoreRarete": {
       "langues": 12,
@@ -149310,7 +149627,8 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-518ardita",
@@ -149406,7 +149724,7 @@
     "fin": 2001,
     "cat": "Utilitaire",
     "carro": "Break",
-    "energie": "Essence ou diesel",
+    "energie": "Diesel",
     "etiq": [
       "utilitaire"
     ],
@@ -149433,7 +149751,8 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Marengo",
       "debut": "https://it.wikipedia.org/wiki/Fiat_Marengo",
       "position": "https://fr.wikipedia.org/wiki/Fiat_Marengo",
-      "energie": "https://fr.wikipedia.org/wiki/Fiat_Marengo"
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_Marengo",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Marengo"
     },
     "scoreRarete": {
       "langues": 11,
@@ -149477,7 +149796,8 @@
     "histo": "Marengo est le nom des versions utilitaires des breaks Fiat. Comme ses Ducato, Talento ou Fiorino, Fiat lui donne le nom d'une ancienne monnaie, le marengo étant une pièce d'or. La première version, de 1979, est une fourgonnette trois portes tirée de la Fiat 131, à la carrosserie unique.",
     "vmax": [],
     "acc": [],
-    "position": "Avant"
+    "position": "Avant",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-1200",
@@ -149660,7 +149980,7 @@
     "fin": 2010,
     "cat": "Berline",
     "carro": "Break",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q2672675",
@@ -149688,7 +150008,9 @@
       "debut": "https://fr.wikipedia.org/wiki/Fiat_Croma_%282005%29",
       "position": "https://es.wikipedia.org/wiki/Fiat_Croma_(2005)",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Croma_(2005)",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Croma_(Typ_194)"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Croma_(Typ_194)",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Croma_(2005)",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Croma_(Typ_194)"
     },
     "scoreRarete": {
       "langues": 10,
@@ -149740,7 +150062,8 @@
     "rar": "rare",
     "rar_algo": "com",
     "histo": "La Croma de deuxième génération, produite de 2005 à 2010, ne partage que son nom avec la première. Dessinée par Italdesign Giugiaro sur la plateforme Epsilon de General Motors, c'est une grande familiale à hayon qui vise le haut de gamme, à la manière de la Renault Vel Satis.",
-    "position": "Avant"
+    "position": "Avant",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-viaggio",
@@ -150023,7 +150346,7 @@
     "wiki_en": "Alfa Romeo 2300",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : couple : [214, 235] → [235] (seul 235 Nm est confirmé (Ficha Completa : 24 kgfm ; JK Carros : 24 kgfm) ; 214 Nm non confirmé (versions trouvées : 21 à 24 kgfm)) ; puissance : [140, 163] → [140] (seul 140 ch est confirmé (Autoentusiastas, Ficha Completa : 140 cv SAE) ; 163 ch non confirmé (Ficha Completa ti4 : 149 cv)) ; vmax : [170, 195] → [170] (seul 170 km/h est confirmé (Autoentusiastas, texte français) ; 195 km/h sans source indépendante). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikipedia en, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple : [214, 235] → [235] (seul 235 Nm est confirmé (Ficha Completa : 24 kgfm ; JK Carros : 24 kgfm) ; 214 Nm non confirmé (versions trouvées : 21 à 24 kgfm)) ; puissance : [140, 163] → [140] (seul 140 ch est confirmé (Autoentusiastas, Ficha Completa : 140 cv SAE) ; 163 ch non confirmé (Ficha Completa ti4 : 149 cv)) ; vmax : [170, 195] → [170] (seul 170 km/h est confirmé (Autoentusiastas, texte français) ; 195 km/h sans source indépendante). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikipedia en, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2834751",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2834751",
@@ -150108,7 +150431,7 @@
     "fin": 1987,
     "cat": "Citadine",
     "carro": "Break",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "suv",
     "wikidata": "Q2707429",
@@ -150136,7 +150459,8 @@
       "info": "https://en.wikipedia.org/wiki/Fiat_Panorama",
       "debut": "https://it.wikipedia.org/wiki/Fiat_147_Panorama",
       "position": "https://fr.wikipedia.org/wiki/Fiat_Panorama",
-      "energie": "https://fr.wikipedia.org/wiki/Fiat_Panorama"
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_Panorama",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Panorama"
     },
     "scoreRarete": {
       "langues": 9,
@@ -150181,7 +150505,8 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "position": "Avant"
+    "position": "Avant",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-elba",
@@ -150193,7 +150518,7 @@
     "fin": 1997,
     "cat": "Berline",
     "carro": "Break",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q7489152",
@@ -150217,7 +150542,11 @@
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Duna",
       "boite": "https://fr.wikipedia.org/wiki/Fiat_Duna",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Duna",
-      "debut": "https://it.wikipedia.org/wiki/Innocenti_Elba"
+      "debut": "https://it.wikipedia.org/wiki/Innocenti_Elba",
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_Duna",
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Duna",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Duna",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Duna"
     },
     "scoreRarete": {
       "langues": 9,
@@ -150262,7 +150591,8 @@
     "acc": [],
     "rar": "rare",
     "rar_algo": "com",
-    "histo": "L'Elba est la version break de la Fiat Duna, berline construite sur la base de la Uno pour l'Amérique du Sud. Lancée en mars 1986 au Brésil, puis en cinq portes en 1991, elle a un succès honorable à l'exportation. En Italie, à partir de 1991, elle est vendue sous la marque Innocenti."
+    "histo": "L'Elba est la version break de la Fiat Duna, berline construite sur la base de la Uno pour l'Amérique du Sud. Lancée en mars 1986 au Brésil, puis en cinq portes en 1991, elle a un succès honorable à l'exportation. En Italie, à partir de 1991, elle est vendue sous la marque Innocenti.",
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-fastback",
@@ -150388,7 +150718,9 @@
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Grizzly",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Grizzly",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Grizzly",
-      "energie.recoupement": "https://en.wikipedia.org/wiki/Fiat_Grizzly"
+      "energie.recoupement": "https://en.wikipedia.org/wiki/Fiat_Grizzly",
+      "energies": "https://en.wikipedia.org/wiki/Fiat_Grizzly",
+      "energies.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Grizzly"
     },
     "scoreRarete": {
       "langues": 8,
@@ -150421,7 +150753,7 @@
     "empreinte_photo": "8a2a98d2da5a098f",
     "photo_preparee": "Fiat Grizzly Fastback Auto Zuerich 2026 IMG 9185.jpg",
     "note_photo": 87,
-    "moteur": "3 cylindres en ligne 1,2 L",
+    "moteur": "3 cylindres en ligne 1,2 L et/ou moteur électrique",
     "trans": "Traction",
     "rar": "peu",
     "rar_algo": "com",
@@ -150430,7 +150762,8 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "energies": "Essence, hybride, électrique"
   },
   {
     "id": "fi-2030hp",
@@ -150599,7 +150932,7 @@
     "acc": [
       12.0
     ],
-    "moteur": "Électrique",
+    "moteur": "Moteur électrique",
     "trans": "Intégrale",
     "rar": "rare",
     "rar_algo": "rare",
@@ -150617,7 +150950,7 @@
     "fin": 1985,
     "cat": "Berline",
     "carro": "Berline",
-    "energie": "Essence ou diesel",
+    "energie": "Essence",
     "etiq": [],
     "sil": "suv",
     "wikidata": "Q3125864",
@@ -150641,7 +150974,8 @@
       "boite": "https://en.wikipedia.org/wiki/Fiat_Oggi",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Oggi",
       "debut": "https://en.wikipedia.org/wiki/Fiat_Oggi",
-      "energie": "https://fr.wikipedia.org/wiki/Fiat_Oggi"
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_Oggi",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Oggi"
     },
     "scoreRarete": {
       "langues": 8,
@@ -150685,7 +151019,8 @@
     "rar_algo": "com",
     "histo": "L'Oggi est une berline deux portes à coffre dérivée de la Fiat 147, produite à Betim, au Brésil, de 1983 à 1985. Vendue en Amérique du Sud face à la Chevrolet Monza, la Volkswagen Gol et la Ford Escort, elle a un coffre de 440 litres, très prisé des automobilistes sud-américains.",
     "couple": [],
-    "acc": []
+    "acc": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-50hp",
@@ -150955,7 +151290,7 @@
     "cat": "Sportive",
     "carro": "Coupé",
     "course": "",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q1638843",
@@ -150963,7 +151298,7 @@
     "wiki_en": "Fiat 124 Sport Coupé",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Coupé (wikidata, wikipedia en). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Coupé (wikidata, wikipedia en). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1638843",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1638843",
@@ -150982,7 +151317,9 @@
       "carro": "https://www.wikidata.org/wiki/Q1638843",
       "carro.recoupement": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Coup%C3%A9",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_124_Coup%C3%A9",
-      "debut": "https://fr.wikipedia.org/wiki/Fiat_124_Coup%C3%A9"
+      "debut": "https://fr.wikipedia.org/wiki/Fiat_124_Coup%C3%A9",
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_124_Coupé",
+      "moteur.recoupement": "https://fr.wikipedia.org/wiki/Fiat_124_Coupé"
     },
     "scoreRarete": {
       "langues": 7,
@@ -151636,7 +151973,9 @@
       "trans": "https://fr.wikipedia.org/wiki/Peugeot_Landtrek",
       "boite": "https://fr.wikipedia.org/wiki/Peugeot_Landtrek",
       "histo": "https://fr.wikipedia.org/wiki/Peugeot_Landtrek",
-      "debut": "https://www.media.stellantis.com/ar-es/fiat/press/fiat-titano-se-presenta-al-mercado-brasileno"
+      "debut": "https://www.media.stellantis.com/ar-es/fiat/press/fiat-titano-se-presenta-al-mercado-brasileno",
+      "energies": "https://fr.wikipedia.org/wiki/Peugeot_Landtrek",
+      "energies.recoupement": "https://en.wikipedia.org/wiki/Peugeot_Landtrek"
     },
     "scoreRarete": {
       "langues": 5,
@@ -151691,7 +152030,8 @@
     "rar": "peu",
     "rar_algo": "com",
     "histo": "Le Titano est la version Fiat du pick-up moyen Peugeot Landtrek, conçu avec le chinois Changan et fabriqué en Chine à partir de 2019. Pour Fiat, il est assemblé en Uruguay sur la même ligne que le Landtrek, pour le seul marché brésilien, où Fiat est le leader des pick-ups.",
-    "poids": []
+    "poids": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-citycarx123",
@@ -151870,7 +152210,7 @@
     "fin": 2020,
     "cat": "Berline",
     "carro": "Break",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q4811015",
@@ -151893,7 +152233,9 @@
       "position": "https://en.wikipedia.org/wiki/Fiat_Palio",
       "trans": "https://en.wikipedia.org/wiki/Fiat_Palio",
       "histo": "https://en.wikipedia.org/wiki/Fiat_Palio",
-      "debut": "https://en.wikipedia.org/wiki/Fiat_Palio"
+      "debut": "https://en.wikipedia.org/wiki/Fiat_Palio",
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_Palio_(1996)",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Palio_(1996)"
     },
     "scoreRarete": {
       "langues": 5,
@@ -151937,7 +152279,8 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-topolino2023",
@@ -151970,7 +152313,6 @@
       "poids": "https://it.wikipedia.org/wiki/Fiat_Topolino_(2023)",
       "puissance": "https://fr.wikipedia.org/wiki/Fiat_Topolino_(2023)",
       "couple": "https://fr.wikipedia.org/wiki/Fiat_Topolino_(2023)",
-      "moteur": "https://fr.wikipedia.org/wiki/Fiat_Topolino_(2023)",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Topolino_(2023)",
       "boite": "https://fr.wikipedia.org/wiki/Fiat_Topolino_(2023)",
       "vmax": "https://fr.wikipedia.org/wiki/Fiat_Topolino_(2023)",
@@ -151983,7 +152325,8 @@
       "debut": "https://it.wikipedia.org/wiki/Fiat_Topolino_(2023)",
       "position": "https://fr.wikipedia.org/wiki/Fiat_Topolino_(2023)",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Topolino_(2023)",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Topolino_(2023)"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Topolino_(2023)",
+      "moteur": "https://de.wikipedia.org/wiki/Fiat_Topolino_(2023)"
     },
     "scoreRarete": {
       "langues": 4,
@@ -152025,7 +152368,7 @@
     "couple": [
       44
     ],
-    "moteur": "Électrique",
+    "moteur": "1 moteur électrique",
     "trans": "Traction",
     "boite": "Réducteur",
     "vmax": [
@@ -152140,13 +152483,13 @@
       "image": "https://commons.wikimedia.org/wiki/File:Fiat_6640_AMDS_Vigili_del_Fuoco,_vista_anteriore_destra.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_6640_AMDS_Vigili_del_Fuoco,_vista_anteriore_destra.jpg",
       "fin": "https://fr.wikipedia.org/wiki/Fiat_6640A",
-      "moteur": "https://fr.wikipedia.org/wiki/Fiat_6640A",
       "trans": "https://fr.wikipedia.org/wiki/Fiat_6640A",
       "position": "https://en.wikipedia.org/wiki/Fiat_6640A",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_6640A",
       "info": "https://fr.wikipedia.org/wiki/Fiat_6640A",
       "debut": "https://fr.wikipedia.org/wiki/Fiat_6640A",
-      "energie": "https://en.wikipedia.org/wiki/Fiat_6640A"
+      "energie": "https://en.wikipedia.org/wiki/Fiat_6640A",
+      "moteur": "https://en.wikipedia.org/wiki/Fiat_6640A"
     },
     "scoreRarete": {
       "langues": 4,
@@ -152179,7 +152522,7 @@
     "empreinte_photo": "104a6c39f0160e86",
     "photo_preparee": "Fiat 6640 AMDS Vigili del Fuoco, vista anteriore destra.jpg",
     "note_photo": 67,
-    "moteur": "6 cylindres en ligne 5,2 L diesel",
+    "moteur": "6 cylindres en ligne 5,5 L",
     "trans": "Intégrale",
     "position": "Avant",
     "rar": "com",
@@ -152361,7 +152704,7 @@
     "vmax": [
       130
     ],
-    "moteur": "4 cylindres en ligne 3,0 L diesel",
+    "moteur": "4 cylindres en ligne 3,0 L",
     "trans": "Intégrale",
     "boite": "Automatique 6 rapports",
     "position": "Avant",
@@ -152630,7 +152973,8 @@
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Mille",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Mille",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Mille",
-      "debut": "https://it.wikipedia.org/wiki/Fiat_Mille"
+      "debut": "https://it.wikipedia.org/wiki/Fiat_Mille",
+      "energies": "https://fr.wikipedia.org/wiki/Fiat_Mille"
     },
     "scoreRarete": {
       "langues": 3,
@@ -152676,7 +153020,8 @@
     "puissance": [],
     "couple": [],
     "vmax": [],
-    "acc": []
+    "acc": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "fi-850t900t",
@@ -153526,7 +153871,7 @@
     "acc": [
       8.6
     ],
-    "moteur": "16 soupapes",
+    "moteur": "1,7 L",
     "trans": "Traction",
     "boite": "Manuelle 5 rapports",
     "rar": "peu",
@@ -155491,7 +155836,7 @@
     "wiki_en": "Abarth 1000 Bialbero",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte it-abarth1000 était un doublon et a été retirée ; repris : carro, course, energie, prodApprox, moteur, boite, wiki_fr, wiki_en, histo, info. Doute de it-abarth1000 : Puissance, vitesse et poids manquent : aucune source de bon niveau trouvée pour l'instant. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Fusion du 26/12/2026 (Claude, IA, choix d'Isaac) : la carte it-abarth1000 était un doublon et a été retirée ; repris : carro, course, energie, prodApprox, moteur, boite, wiki_fr, wiki_en, histo, info. Doute de it-abarth1000 : Puissance, vitesse et poids manquent : aucune source de bon niveau trouvée pour l'instant. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q123057586",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q123057586",
@@ -155524,7 +155869,7 @@
     "photo_preparee": "Fiat Abarth 1000 Bialbero.jpg",
     "note_photo": 100,
     "prodApprox": false,
-    "moteur": "4 cylindres en ligne 982 cm³",
+    "moteur": "4 cylindres en ligne 1,0 L",
     "boite": "Manuelle 5 rapports",
     "histo": "La 1000 Bialbero est une sportive produite par Abarth de 1960 à 1966, présentée au Salon de Turin 1961. Ce coupé dérive de la Fiat 600, avec un moteur Abarth de 982 cm³ placé à l'arrière, à double arbre à cames en tête, mis au point avec Gioacchino Colombo.",
     "info": "En 1962, elle remporte les 500 km du Nürburgring et la division jusqu'à un litre du championnat international des voitures de grand tourisme.",
@@ -155840,7 +156185,7 @@
     ],
     "prod": 12,
     "prodTxt": "",
-    "moteur": "V8 3.8 L à 90° bi-turbo",
+    "moteur": "V8 3,8 L biturbo",
     "trans": "Propulsion",
     "position": "Centrale arrière",
     "boite": "Double embrayage 7 rapports",
@@ -157812,7 +158157,7 @@
     "fin": 1993,
     "cat": "SUV",
     "carro": "Tout-terrain",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [
       "tout-terrain"
     ],
@@ -157834,7 +158179,9 @@
       "poids.recoupement": "https://www.ultimatespecs.com/car-specs/Bertone/M45/Freeclimber",
       "poids.recoupement2": "https://www.autotitre.com/fiche-technique/Bertone",
       "histo": "https://it.wikipedia.org/wiki/Bertone_Freeclimber_2",
-      "debut": "https://it.wikipedia.org/wiki/Bertone_Freeclimber_2"
+      "debut": "https://it.wikipedia.org/wiki/Bertone_Freeclimber_2",
+      "energie": "https://it.wikipedia.org/wiki/Bertone_Freeclimber_2",
+      "moteur": "https://it.wikipedia.org/wiki/Bertone_Freeclimber_2"
     },
     "scoreRarete": {
       "langues": 2,
@@ -157870,7 +158217,8 @@
     "puissance": [],
     "couple": [],
     "vmax": [],
-    "acc": []
+    "acc": [],
+    "moteur": "4 cylindres en ligne 1,6 L"
   },
   {
     "id": "it-bertonefreeclimber",
@@ -158697,7 +159045,7 @@
     "fin": 2013,
     "cat": "Citadine",
     "carro": "Citadine",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q2423521",
@@ -158722,7 +159070,9 @@
       "boite": "https://en.wikipedia.org/wiki/Riich_M1",
       "vmax": "https://fr.wikipedia.org/wiki/Dr_1",
       "histo": "https://en.wikipedia.org/wiki/Riich_M1",
-      "debut": "https://it.wikipedia.org/wiki/DR_1_(2009)"
+      "debut": "https://it.wikipedia.org/wiki/DR_1_(2009)",
+      "energie": "https://en.wikipedia.org/wiki/Riich_M1",
+      "energie.recoupement": "https://it.wikipedia.org/wiki/DR_1_(2009)"
     },
     "scoreRarete": {
       "langues": 6,
@@ -158886,7 +159236,6 @@
       "puissance": "https://www.alvolante.it/fuori-listino/dr-zero-serie-1-2015-2019/1.0-69-cv-bifuel-gpl-90348",
       "vmax": "https://fr.wikipedia.org/wiki/Dr_Zero",
       "poids": "https://fr.wikipedia.org/wiki/Dr_Zero",
-      "moteur": "https://fr.wikipedia.org/wiki/Dr_Zero",
       "couple": "https://de.wikipedia.org/wiki/DR_Zero",
       "acc": "https://de.wikipedia.org/wiki/DR_Zero",
       "acc.recoupement": "https://www.alvolante.it/fuori-listino/dr-zero-serie-1-2015-2019/1.0-69-cv-bifuel-gpl-90348",
@@ -158897,7 +159246,8 @@
       "histo": "https://it.wikipedia.org/wiki/DR_Zero",
       "debut": "https://it.wikipedia.org/wiki/DR_Zero",
       "position": "https://fr.wikipedia.org/wiki/Dr_Zero",
-      "energie": "https://de.wikipedia.org/wiki/DR_Zero"
+      "energie": "https://de.wikipedia.org/wiki/DR_Zero",
+      "moteur": "https://it.wikipedia.org/wiki/DR_Zero"
     },
     "scoreRarete": {
       "langues": 3,
@@ -158933,7 +159283,7 @@
     "poids": [
       945
     ],
-    "moteur": "1,0 L essence",
+    "moteur": "3 cylindres en ligne 1,0 L",
     "couple": [
       93
     ],
@@ -158955,7 +159305,7 @@
     "fin": 2014,
     "cat": "Citadine",
     "carro": "Citadine",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q56316148",
@@ -158984,7 +159334,9 @@
       "vmax.recoupement2": "https://www.auto-data.net/it/dr-2-1.3-83hp-47323",
       "histo": "https://it.wikipedia.org/wiki/DR_2",
       "debut": "https://it.wikipedia.org/wiki/DR_2",
-      "position": "https://fr.wikipedia.org/wiki/Dr_2"
+      "position": "https://fr.wikipedia.org/wiki/Dr_2",
+      "energie": "https://fr.wikipedia.org/wiki/Dr_2",
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Chery_A1"
     },
     "scoreRarete": {
       "langues": 3,
@@ -159020,7 +159372,7 @@
     "vmax": [
       156
     ],
-    "moteur": "1,3 L essence",
+    "moteur": "1,3 L",
     "rar": "com",
     "rar_algo": "com",
     "histo": "La DR 2 est une petite citadine cinq portes produite par DR Automobiles de 2010 à 2014, présentée au Salon de Genève 2010. Fabriquée en Chine comme Chery A1, elle mesure 3,70 m, un peu plus qu'une Fiat Panda. Elle a un 1,3 litre de 75 à 83 ch.",
@@ -159038,7 +159390,7 @@
     "fin": "",
     "cat": "SUV",
     "carro": "SUV",
-    "energie": "Hybride",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q97171485",
@@ -159057,7 +159409,8 @@
       "cat.recoupement": "https://it.wikipedia.org/wiki/DR_5.0",
       "histo": "https://it.wikipedia.org/wiki/DR_5.0",
       "debut": "https://it.wikipedia.org/wiki/DR_5.0",
-      "energie": "https://de.wikipedia.org/wiki/DR_5.0"
+      "energie": "https://de.wikipedia.org/wiki/DR_5.0",
+      "energies": "https://de.wikipedia.org/wiki/DR_5.0"
     },
     "scoreRarete": {
       "langues": 3,
@@ -159079,7 +159432,8 @@
     "acc": [],
     "rar": "com",
     "rar_algo": "com",
-    "histo": "Le DR 5.0, devenu DR 5 après son restylage de 2026, est un SUV crossover produit par DR Automobiles à partir de 2020. Il se place entre les DR 3.0 et DR 6.0. Après la mise à jour de 2022, l'ancien modèle continue sous le nom DR 4.0 jusqu'en 2024."
+    "histo": "Le DR 5.0, devenu DR 5 après son restylage de 2026, est un SUV crossover produit par DR Automobiles à partir de 2020. Il se place entre les DR 3.0 et DR 6.0. Après la mise à jour de 2022, l'ancien modèle continue sous le nom DR 4.0 jusqu'en 2024.",
+    "energies": "Essence, hybride"
   },
   {
     "id": "it-dr70",
@@ -159091,7 +159445,7 @@
     "fin": "",
     "cat": "SUV",
     "carro": "SUV",
-    "energie": "Hybride",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q115668517",
@@ -159110,7 +159464,8 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:DR_7.0_2024.jpg",
       "histo": "https://it.wikipedia.org/wiki/DR_7.0",
       "debut": "https://it.wikipedia.org/wiki/DR_7.0",
-      "energie": "https://de.wikipedia.org/wiki/DR_7.0"
+      "energie": "https://de.wikipedia.org/wiki/DR_7.0",
+      "energies": "https://de.wikipedia.org/wiki/DR_7.0"
     },
     "scoreRarete": {
       "langues": 2,
@@ -159143,7 +159498,8 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "Le DR 7.0 est un SUV familial vendu par DR Automobiles à partir de 2023, présenté au salon Milano Monza 2022. C'est le plus grand et le plus cher de la marque, et son premier modèle à sept places. Il est très proche du DR 6.0, sa version cinq places, et du Chery Tiggo 8 Plus.",
-    "poids": []
+    "poids": [],
+    "energies": "Essence, hybride"
   },
   {
     "id": "it-dr60",
@@ -159155,7 +159511,7 @@
     "fin": "",
     "cat": "SUV",
     "carro": "SUV",
-    "energie": "Hybride",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q122774173",
@@ -159179,8 +159535,9 @@
       "cat.recoupement": "https://it.wikipedia.org/wiki/DR_6.0",
       "info": "https://it.wikipedia.org/wiki/DR_6.0",
       "debut": "https://it.wikipedia.org/wiki/DR_6.0",
+      "histo": "https://it.wikipedia.org/wiki/DR_6.0",
       "energie": "https://de.wikipedia.org/wiki/DR_6.0",
-      "histo": "https://it.wikipedia.org/wiki/DR_6.0"
+      "energies": "https://de.wikipedia.org/wiki/DR_6.0"
     },
     "scoreRarete": {
       "langues": 2,
@@ -159217,7 +159574,8 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "DR est une petite marque italienne qui adapte des voitures chinoises. Le 6.0 dérive du Chery Tiggo 7 Plus, avec une calandre noire, des phares et un pare-chocs retouchés. Lancé en avril 2022, ce SUV compact prend la tête de la gamme. Avec deux sièges de plus, il devient le DR 7.0.",
-    "info": "C'est le premier modèle de la marque vendu uniquement avec une boîte automatique."
+    "info": "C'est le premier modèle de la marque vendu uniquement avec une boîte automatique.",
+    "energies": "Essence, hybride"
   },
   {
     "id": "it-dr30",
@@ -159641,7 +159999,7 @@
     "wiki_en": "Dallara SF14",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [660] retiré (660 kg : aucune deuxième source trouvée : case vidée) ; puissance [558] retiré (558 ch : aucune deuxième source trouvée : case vidée). Carte regroupée avec SF19, SF23 (décision d'Isaac du 30/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [660] retiré (660 kg : aucune deuxième source trouvée : case vidée) ; puissance [558] retiré (558 ch : aucune deuxième source trouvée : case vidée). Carte regroupée avec SF19, SF23 (décision d'Isaac du 30/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q15724564",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15724564",
@@ -159700,7 +160058,7 @@
     "wiki_en": "Dallara GP2/11",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Carte regroupée avec F2 2018, F2 2024 (décision d'Isaac du 30/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Carte regroupée avec F2 2018, F2 2024 (décision d'Isaac du 30/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q17085047",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q17085047",
@@ -159786,7 +160144,7 @@
     "wiki_en": "Dallara GP3/16",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Carte regroupée avec F3 2019 (décision d'Isaac du 30/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Carte regroupée avec F3 2019 (décision d'Isaac du 30/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q28670537",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q28670537",
@@ -160010,7 +160368,7 @@
     "wiki_en": "Dallara T05",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : puissance [431] retiré (431 ch : seul Wikipédia anglais (source de la carte) le donne ; Planète Renault dit 425 ch : case vidée). Carte regroupée avec T08 (décision d'Isaac du 30/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [431] retiré (431 ch : seul Wikipédia anglais (source de la carte) le donne ; Planète Renault dit 425 ch : case vidée). Carte regroupée avec T08 (décision d'Isaac du 30/12/2026).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q56399108",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56399108",
@@ -160389,7 +160747,7 @@
     "fin": "",
     "cat": "SUV",
     "carro": "SUV",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q107357059",
@@ -160415,7 +160773,9 @@
       "puissance.recoupement": "https://www.auto.it/marche/evo-evo/modelli/evo-3-2027/evo-3-15-113cv-2127903",
       "vmax.recoupement": "https://www.alvolante.it/listino_auto/evo-3/1.5-sommario",
       "histo": "https://it.wikipedia.org/wiki/EVO_3",
-      "debut": "https://it.wikipedia.org/wiki/EVO_3"
+      "debut": "https://it.wikipedia.org/wiki/EVO_3",
+      "energie": "https://de.wikipedia.org/wiki/EVO_3",
+      "energies": "https://de.wikipedia.org/wiki/EVO_3"
     },
     "scoreRarete": {
       "langues": 3,
@@ -160458,7 +160818,8 @@
     ],
     "rar": "com",
     "rar_algo": "com",
-    "histo": "L'EVO 3 est un crossover vendu à partir de 2020 par EVO, marque à petits prix créée par le groupe DR. C'est le premier modèle de la marque, d'abord vendu uniquement en électrique, puis en thermique. Il est très proche du JAC S2 chinois."
+    "histo": "L'EVO 3 est un crossover vendu à partir de 2020 par EVO, marque à petits prix créée par le groupe DR. C'est le premier modèle de la marque, d'abord vendu uniquement en électrique, puis en thermique. Il est très proche du JAC S2 chinois.",
+    "energies": "Essence, électrique"
   },
   {
     "id": "it-4",
@@ -160683,7 +161044,7 @@
     "fin": "",
     "cat": "SUV",
     "carro": "SUV",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q133828814",
@@ -160703,7 +161064,9 @@
       "cat": "https://www.wikidata.org/wiki/Q133828814",
       "cat.recoupement": "https://it.wikipedia.org/wiki/EVO_6_(2024)",
       "histo": "https://it.wikipedia.org/wiki/EVO_6_%282024%29",
-      "debut": "https://it.wikipedia.org/wiki/EVO_6_(2024)"
+      "debut": "https://it.wikipedia.org/wiki/EVO_6_(2024)",
+      "energie": "https://it.wikipedia.org/wiki/EVO_6_(2024)",
+      "energies": "https://it.wikipedia.org/wiki/EVO_6_(2024)"
     },
     "scoreRarete": {
       "langues": 1,
@@ -160738,7 +161101,8 @@
     "puissance": [],
     "couple": [],
     "vmax": [],
-    "acc": []
+    "acc": [],
+    "energies": "Essence, hybride"
   },
   {
     "id": "it-spazio",
@@ -161393,7 +161757,7 @@
       "debut": "https://es.wikipedia.org/wiki/Isotta_Fraschini_Tipo_6_LMH-C",
       "position": "https://es.wikipedia.org/wiki/Isotta_Fraschini_Tipo_6_LMH-C",
       "energie": "https://fr.wikipedia.org/wiki/Isotta_Fraschini_Tipo_6_LMH-C",
-      "moteur": "https://it.wikipedia.org/wiki/Isotta_Fraschini_Tipo_6_LMH_Competizione"
+      "moteur": "https://en.wikipedia.org/wiki/Isotta_Fraschini_Tipo_6_LMH-C"
     },
     "scoreRarete": {
       "langues": 8,
@@ -161433,7 +161797,7 @@
     "vmax": [],
     "acc": [],
     "position": "Centrale arrière",
-    "moteur": "V6 3,0 L"
+    "moteur": "V6 3,0 L turbo avec 1 moteur électrique"
   },
   {
     "id": "it-tipo8a",
@@ -161972,13 +162336,13 @@
       "image": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2013_-_Italdesign_-_Giugiaro_Brivido_Concept_-_007.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2013_-_Italdesign_-_Giugiaro_Brivido_Concept_-_007.jpg",
       "fin": "https://it.wikipedia.org/wiki/Italdesign_Giugiaro_Brivido",
-      "moteur": "https://en.wikipedia.org/wiki/Italdesign_Brivido",
       "position": "https://en.wikipedia.org/wiki/Italdesign_Brivido",
       "trans": "https://en.wikipedia.org/wiki/Italdesign_Brivido",
       "boite": "https://en.wikipedia.org/wiki/Italdesign_Brivido",
       "histo": "https://en.wikipedia.org/wiki/Italdesign_Brivido",
       "info": "https://en.wikipedia.org/wiki/Italdesign_Brivido",
-      "debut": "https://it.wikipedia.org/wiki/Italdesign_Giugiaro_Brivido"
+      "debut": "https://it.wikipedia.org/wiki/Italdesign_Giugiaro_Brivido",
+      "moteur": "https://en.wikipedia.org/wiki/Italdesign_Brivido"
     },
     "scoreRarete": {
       "langues": 3,
@@ -162007,7 +162371,7 @@
     "note_photo": 83,
     "prod": null,
     "prodTxt": "",
-    "moteur": "V6 3,0 L",
+    "moteur": "V6 3,0 L à compresseur avec moteur électrique",
     "position": "Avant",
     "trans": "Propulsion",
     "boite": "Automatique 8 rapports",
@@ -162104,7 +162468,7 @@
     "fin": "",
     "cat": "Concept",
     "carro": "Berline",
-    "energie": "",
+    "energie": "Électrique",
     "etiq": [
       "concept"
     ],
@@ -162127,7 +162491,8 @@
       "trans": "https://en.wikipedia.org/wiki/Italdesign_Gea",
       "poids.recoupement": "https://www.autoexpress.co.uk/car-news/geneva-motor-show/90710/giugiaro-gea-concept-ultimate-luxury-at-geneva-2015",
       "histo": "https://en.wikipedia.org/wiki/Italdesign_Gea",
-      "debut": "https://en.wikipedia.org/wiki/Italdesign_Gea"
+      "debut": "https://en.wikipedia.org/wiki/Italdesign_Gea",
+      "energie": "https://en.wikipedia.org/wiki/Italdesign_Gea"
     },
     "scoreRarete": {
       "langues": 1,
@@ -162519,7 +162884,7 @@
     "fin": "",
     "cat": "Utilitaire",
     "carro": "Fourgon",
-    "energie": "",
+    "energie": "Essence",
     "etiq": [
       "utilitaire"
     ],
@@ -162542,7 +162907,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Piaggio_Porter",
       "histo": "https://fr.wikipedia.org/wiki/Piaggio_Porter",
       "debut": "https://it.wikipedia.org/wiki/Piaggio_Porter",
-      "trans": "https://es.wikipedia.org/wiki/Piaggio_Porter"
+      "trans": "https://es.wikipedia.org/wiki/Piaggio_Porter",
+      "energie": "https://fr.wikipedia.org/wiki/Piaggio_Porter",
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Piaggio_Porter",
+      "energies": "https://fr.wikipedia.org/wiki/Piaggio_Porter",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Piaggio_Porter"
     },
     "scoreRarete": {
       "langues": 9,
@@ -162578,13 +162947,14 @@
     "puissance": [],
     "vmax": [],
     "poids": [],
-    "moteur": "3 ou 4 cylindres en ligne",
+    "moteur": "2 à 4 cylindres en ligne, ou moteur électrique",
     "rar": "rare",
     "rar_algo": "com",
     "histo": "Le Porter est un petit utilitaire lancé en 1992 par Piaggio et produit à Pontedera, près de Pise. Il est conçu avec le japonais Daihatsu pour remplacer l'Ape Porter et le Daihatsu Hijet : petit mais capable de porter beaucoup. Sa première génération est produite jusqu'en 2020.",
     "couple": [],
     "acc": [],
-    "trans": "Propulsion ou intégrale"
+    "trans": "Propulsion ou intégrale",
+    "energies": "Essence, diesel, électrique"
   },
   {
     "id": "it-quargo",
@@ -162820,7 +163190,7 @@
     "fin": 2004,
     "cat": "Concept",
     "carro": "Citadine",
-    "energie": "",
+    "energie": "Électrique",
     "etiq": [
       "concept"
     ],
@@ -162843,7 +163213,11 @@
       "histo": "https://en.wikipedia.org/wiki/Pininfarina_Nido",
       "debut": "https://it.wikipedia.org/wiki/Pininfarina_Nido",
       "position": "https://en.wikipedia.org/wiki/Pininfarina_Nido",
-      "trans": "https://en.wikipedia.org/wiki/Pininfarina_Nido"
+      "trans": "https://en.wikipedia.org/wiki/Pininfarina_Nido",
+      "energie": "https://en.wikipedia.org/wiki/Pininfarina_Nido",
+      "energie.recoupement": "https://it.wikipedia.org/wiki/Pininfarina_Nido",
+      "moteur": "https://en.wikipedia.org/wiki/Pininfarina_Nido",
+      "moteur.recoupement": "https://it.wikipedia.org/wiki/Pininfarina_Nido"
     },
     "scoreRarete": {
       "langues": 4,
@@ -162872,7 +163246,7 @@
     "note_photo": 77,
     "prod": null,
     "prodTxt": "",
-    "moteur": "",
+    "moteur": "Moteur électrique",
     "boite": "Automatique",
     "rar": "peu",
     "rar_algo": "peu",
@@ -163160,7 +163534,7 @@
     "fin": "",
     "cat": "Supercar",
     "carro": "Coupé",
-    "energie": "Électrique",
+    "energie": "Hybride",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q62811733",
@@ -163197,7 +163571,8 @@
       "cat.recoupement": "https://fr.wikipedia.org/wiki/Puritalia_Berlinetta",
       "histo": "https://fr.wikipedia.org/wiki/Puritalia_Berlinetta",
       "debut": "https://en.wikipedia.org/wiki/Puritalia_Berlinetta",
-      "energie": "https://fr.wikipedia.org/wiki/Puritalia_Berlinetta"
+      "energie": "https://en.wikipedia.org/wiki/Puritalia_Berlinetta",
+      "energie.recoupement": "https://fr.wikipedia.org/wiki/Puritalia_Berlinetta"
     },
     "scoreRarete": {
       "langues": 3,
@@ -163223,7 +163598,7 @@
     ],
     "prod": 150,
     "prodTxt": "",
-    "moteur": "V8 5,0 L à compresseur hybride",
+    "moteur": "V8 5,0 L à compresseur avec 1 moteur électrique",
     "position": "Centrale arrière",
     "trans": "Intégrale",
     "boite": "Manuelle 7 rapports",
@@ -163430,7 +163805,7 @@
     "fin": 2003,
     "cat": "SUV",
     "carro": "SUV",
-    "energie": "Essence ou diesel",
+    "energie": "Diesel",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q3930699",
@@ -163457,7 +163832,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Rayton_Fissore_Magnum",
       "debut": "https://it.wikipedia.org/wiki/Rayton_Fissore_Magnum",
       "energie": "https://de.wikipedia.org/wiki/Magnum_(SUV)",
-      "energie.recoupement": "https://nl.wikipedia.org/wiki/Rayton_Fissore_Magnum"
+      "energie.recoupement": "https://nl.wikipedia.org/wiki/Rayton_Fissore_Magnum",
+      "energies": "https://de.wikipedia.org/wiki/Magnum_(SUV)",
+      "energies.recoupement": "https://nl.wikipedia.org/wiki/Rayton_Fissore_Magnum"
     },
     "scoreRarete": {
       "langues": 7,
@@ -163496,7 +163873,8 @@
     "rar_algo": "com",
     "histo": "Le Magnum est un 4x4 fabriqué par Rayton Fissore, présenté au Salon de Turin 1985 et vendu aussi aux États-Unis sous le nom LaForza. Dessiné par Tom Tjaarda, il est construit sur le châssis raccourci et abaissé de l'Iveco Daily 4x4, dont il garde une grande partie de la mécanique.",
     "vmax": [],
-    "acc": []
+    "acc": [],
+    "energies": "Essence, diesel"
   },
   {
     "id": "it-minardips02",
@@ -163692,7 +164070,7 @@
     "fin": 2014,
     "cat": "Utilitaire",
     "carro": "Fourgon",
-    "energie": "",
+    "energie": "Diesel",
     "etiq": [
       "utilitaire"
     ],
@@ -163718,7 +164096,11 @@
       "carro.recoupement": "https://en.wikipedia.org/wiki/Eurovans",
       "histo": "https://en.wikipedia.org/wiki/Eurovans",
       "info": "https://en.wikipedia.org/wiki/Eurovans",
-      "debut": "https://en.wikipedia.org/wiki/Eurovans"
+      "debut": "https://en.wikipedia.org/wiki/Eurovans",
+      "energie": "https://en.wikipedia.org/wiki/Eurovans",
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Eurovan_(PSA/Fiat)",
+      "energies": "https://en.wikipedia.org/wiki/Eurovans",
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Eurovan_(PSA/Fiat)"
     },
     "scoreRarete": {
       "langues": 13,
@@ -163753,7 +164135,8 @@
     "rar": "rare",
     "rar_algo": "com",
     "histo": "Les « Eurovans » sont une famille de grands monospaces des marques Citroën, Peugeot, Fiat et Lancia, produits à l'usine Sevel Nord, en France, de 1994 à 2014. Presque identiques, ils ne diffèrent que par le badge : Citroën Evasion, Fiat Ulysse, Lancia Zeta et Peugeot 806, puis leurs successeurs.",
-    "info": "Le nom « Eurovan » n'était pas utilisé par les marques, mais par la presse automobile."
+    "info": "Le nom « Eurovan » n'était pas utilisé par les marques, mais par la presse automobile.",
+    "energies": "Essence, diesel"
   },
   {
     "id": "it-daina",
@@ -163984,7 +164367,7 @@
     "empreinte_photo": "2b75f3b2ac6527c3",
     "photo_preparee": "1952 SIATA 208 CS 2+2 Berlinetta Bertone at 2004 Pebble Beach Tour d'Elegance.jpg",
     "note_photo": 86,
-    "moteur": "V8 Fiat tipo 104 2.0 L",
+    "moteur": "V8 2,0 L",
     "prod": 18,
     "prodTxt": "",
     "boite": "Manuelle 5 rapports",
