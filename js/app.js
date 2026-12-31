@@ -245,8 +245,10 @@ function dials(c) {
     return dial(fr(lo), s.u, s.lb, s.pct(lo), r.stroke, '');
   });
   const pv = c.prod ? (c.prodApprox ? '≈ ' : '') + fr(c.prod) : null;
+  // Rien sur la jauge Production : « ? inconnu », comme les autres compteurs. (Isaac, 31/12/2026 ; Claude, IA)
   out.push(c.prod
     ? dial(pv, 'ex.', 'Production', 1 - Math.log10(c.prod) / 6, r.stroke, '')
+    : !c.prodTxt ? dial(null, 'ex.', 'Production', 0, r.stroke, '')
     : `<div class="g"><div class="dial"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="#262b36" stroke-width="4" stroke-dasharray="${A} ${C}" transform="rotate(135 32 32)"/></svg><div class="val">${prodVal(c.prodTxt)}</div></div><span class="lb">Production</span><span class="rg"></span></div>`);
   return out.join('');
 }
