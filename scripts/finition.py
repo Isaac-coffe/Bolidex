@@ -39,6 +39,15 @@ def manques(c, candidats):
     mot = c.get("moteur") or ""
     if mot and (ETRANGER.search(mot) or not MOTEUR.match(mot) or len(mot) > 90):
         m.append(f"moteur à réécrire : « {mot[:50]} »")
+    # Chaque case a son rôle (Isaac, 31/12/2026) : le moteur décrit les moteurs, l'énergie dit essence, diesel, hybride…
+    if re.search(r"\b(essence|diesel|hybride|gazole)\b", mot, re.I):
+        m.append(f"énergie écrite dans la case moteur : « {mot[:50]} »")
+    toutes = (c.get("energies") or c.get("energie") or "").lower()
+    if ("hybride" in toutes or "électrique" in toutes) and mot and not re.search(r"électrique|hydrogène", mot) \
+            and "Hybride léger :" not in (c.get("doute") or ""):
+        m.append("hybride ou électrique, mais aucun moteur électrique dans la case moteur")
+    if " ou " in (c.get("energie") or ""):
+        m.append("plusieurs énergies dans « energie » : les lister dans « energies »")
     h = c.get("histo") or ""
     if h and len(h) < HISTO_MIN:
         m.append(f"histoire trop courte ({len(h)} caractères)")
