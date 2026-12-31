@@ -38,6 +38,8 @@ def manques(c, candidats):
         m.append("classement deviné, jamais relu")
     if "Plaque : coup d'œil" in (c.get("doute") or ""):
         m.append("plaque d'immatriculation à regarder")
+    if "Cadrage : coup d'œil" in (c.get("doute") or ""):
+        m.append("cadrage de la photo à regarder")
     mot = c.get("moteur") or ""
     if mot and (ETRANGER.search(mot) or not MOTEUR.match(mot) or len(mot) > 90):
         m.append(f"moteur à réécrire : « {mot[:50]} »")
