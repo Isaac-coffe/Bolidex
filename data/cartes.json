@@ -94136,7 +94136,7 @@
     "wiki_en": "Bugatti Vision Gran Turismo",
     "liste": "bugatti",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [2.5] retiré (2,5 s : aucune deuxième source trouvée (concept virtuel) : case vidée) ; couple [1580] retiré (1 580 Nm : aucune deuxième source trouvée (concept virtuel) : case vidée) ; poids : [1400] → [1724] (1 400 kg contredit : Wikipédia anglais et italien donnent tous deux 1 724 kg). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Recoupement du 30/12/2026 (Claude, IA) : puissance : [1673] → case vide (aucune deuxième source trouvée, case vidée). Confirmé seulement par Wikipédia (en, fr, it) : vitesse maximale. Confirmé seulement par Wikipédia (en, it) : poids. Confirmé seulement par Wikipédia (fr, it) : production.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [2.5] retiré (2,5 s : aucune deuxième source trouvée (concept virtuel) : case vidée) ; couple [1580] retiré (1 580 Nm : aucune deuxième source trouvée (concept virtuel) : case vidée) ; poids : [1400] → [1724] (1 400 kg contredit : Wikipédia anglais et italien donnent tous deux 1 724 kg). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Recoupement du 30/12/2026 (Claude, IA) : puissance : [1673] → case vide (aucune deuxième source trouvée, case vidée). Confirmé seulement par Wikipédia (en, fr, it) : vitesse maximale. Confirmé seulement par Wikipédia (en, it) : poids. Confirmé seulement par Wikipédia (fr, it) : production. 31/12/2026 (Claude, IA) : puissance 1672 ch (1 230 kW) et couple 1580 Nm repris de la page officielle de la voiture sur le site du jeu Gran Turismo ; 0 à 100 km/h : aucune source officielle.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q22249457",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q22249457",
@@ -94160,7 +94160,9 @@
       "prod.recoupement": "https://it.wikipedia.org/wiki/Bugatti_Vision_Gran_Turismo",
       "moteur.recoupement": "https://fr.wikipedia.org/wiki/Bugatti_Vision_Gran_Turismo",
       "logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
+      "puissance": "https://www.gran-turismo.com/ie/vgt/bugatti/",
+      "couple": "https://www.gran-turismo.com/ie/vgt/bugatti/"
     },
     "scoreRarete": {
       "langues": 12,
@@ -94188,8 +94190,12 @@
     "empreinte_photo": "476a65e4a04b77fe",
     "photo_preparee": "Festival automobile international 2016 - Bugatti Vision Gran Turismo - 006.jpg",
     "note_photo": 81,
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      1672
+    ],
+    "couple": [
+      1580
+    ],
     "vmax": [
       448
     ],
