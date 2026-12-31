@@ -48,7 +48,7 @@ jobs:
           python -m pip install requests pillow numpy
           python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           python -m pip install ultralytics
-          python -m pip install open-image-models fast-plate-ocr onnxruntime  # plaques d'immatriculation
+          python -m pip install open-image-models fast-plate-ocr onnxruntime scikit-learn  # plaques d'immatriculation
       - name: Appliquer les choix
         env:
           CORPS: ${{ github.event.issue.body || inputs.choix }}

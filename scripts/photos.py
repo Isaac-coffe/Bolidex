@@ -167,10 +167,15 @@ def effacer_plaque(card):
     Un échec n'empêche jamais de poser la photo : il est seulement signalé."""
     try:
         from plaques import flouter_fichier
-        n = flouter_fichier(R.ROOT / card["image"], (card.get("marque"), card.get("nom"), card.get("modele")),
-                            card.get("cat") == "Course")
+        n, doutes = flouter_fichier(R.ROOT / card["image"], (card.get("marque"), card.get("nom"), card.get("modele")),
+                                    card.get("cat") == "Course")
         if n:
             print(f"  {card['id']} : {n} plaque(s) effacée(s)")
+        doute = re.sub(r" ?Plaque : coup d'œil à donner \(robot des photos\)\.", "", card.get("doute") or "")
+        if doutes:  # ni sûr que ce soit une plaque, ni sûr que non : on n'efface pas, Claude regardera
+            doute = (doute + " Plaque : coup d'œil à donner (robot des photos).").strip()
+        if doute or card.get("doute"):
+            card["doute"] = doute
     except Exception as error:
         print(f"  plaque non vérifiée pour {card['id']} : {error}", file=sys.stderr)
 
