@@ -28,6 +28,27 @@ def vide(c, k):
     return c.get(k) in (None, "", [], {})
 
 
+# Isaac, 31/12/2026 : un nombre d'exemplaires écrit dans le texte ne doit pas manquer sur la jauge Production.
+_NB = (r"(?:\d[\d \u202f\u00a0]*(?:,\d+)?|(?:une?|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|"
+       r"vingt|trente|quarante|cinquante|soixante)(?:-\w+)*)")
+PROD_TEXTE = re.compile(rf"\b{_NB}\s+(?:millions? d['’])?(?:seuls? )?(?:exemplaires?|unités)\b|exemplaire unique|modèle unique|"
+                        rf"(?:construite?s?|produite?s?|fabriquée?s?)\s+à\s+(?:seulement |environ |près de |plus de )*{_NB}\b|"
+                        rf"\b{_NB}\b[^.,;]{{0,30}}\b(?:ont été|sont|est|a été) (?:construit|produit|fabriqu)", re.I)
+
+
+def production_oubliee(c):
+    """Nombre d'exemplaires cité dans l'historique ou l'anecdote, alors que la jauge est vide (sauf explication écrite)."""
+    if c.get("prod") or c.get("prodTxt") or "Production :" in (c.get("doute") or ""):
+        return None
+    nom = str(c.get("nom") or "")
+    for m in PROD_TEXTE.finditer((c.get("histo") or "") + " " + (c.get("info") or "")):
+        t = m.group(0).strip()
+        # « la 1100 a été produite » parle du modèle, « un exemplaire est exposé » d'une seule voiture
+        if not re.match(r"un exemplaire\b(?! unique)|une? .*(?:a été|est)", t, re.I) and re.match(r"\S+", t).group(0) not in nom.split():
+            return t
+    return None
+
+
 def manques(c, candidats):
     """Ce qui empêche la carte d'être « finie »."""
     m = []
@@ -52,6 +73,8 @@ def manques(c, candidats):
         m.append("hybride ou électrique, mais aucun moteur électrique dans la case moteur")
     if " ou " in (c.get("energie") or ""):
         m.append("plusieurs énergies dans « energie » : les lister dans « energies »")
+    if production_oubliee(c):
+        m.append(f"production vide, mais écrite dans le texte : « {production_oubliee(c)} »")
     h = c.get("histo") or ""
     if h and len(h) < HISTO_MIN:
         m.append(f"histoire trop courte ({len(h)} caractères)")
