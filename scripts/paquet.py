@@ -54,6 +54,25 @@ def emballer(liste, dossier):
     print(f"Paquet {liste} : {len(changees)} carte(s) changée(s), {copies} fichier(s), {len(supprimes)} suppression(s)")
 
 
+def sans_repetition(morceaux):
+    """Rapports de toutes les copies à la suite, chaque ligne une seule fois (Claude, IA, 31/12/2026) : data/rapport.md
+    parle de toutes les cartes, et 125 copies faisaient 149 Mo, refusés par GitHub (100 Mo au plus)."""
+    if len(morceaux) == 1:
+        return morceaux[0]
+    vues, lignes = set(), []
+    for m in morceaux:
+        for ligne in m.split("\n"):
+            if ligne.strip():
+                if ligne in vues:
+                    continue
+                vues.add(ligne)
+            elif lignes and not lignes[-1].strip():
+                continue
+            lignes.append(ligne)
+        lignes.append("")
+    return "\n".join(lignes)
+
+
 def deballer(dossiers):
     cartes = json.loads(CARTES.read_text(encoding="utf-8"))
     index = {c["id"]: i for i, c in enumerate(cartes)}
@@ -89,7 +108,7 @@ def deballer(dossiers):
         print(f"Paquet {liste} déballé : {len(changees)} carte(s)")
     CARTES.write_text(json.dumps(cartes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for chemin, morceaux in rapports.items():
-        (RACINE / chemin).write_text("\n\n".join(morceaux), encoding="utf-8")
+        (RACINE / chemin).write_text(sans_repetition(morceaux), encoding="utf-8")
 
 
 def cartes_de(liste, cartes):
