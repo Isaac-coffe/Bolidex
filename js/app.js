@@ -245,8 +245,10 @@ function dials(c) {
     return dial(fr(lo), s.u, s.lb, s.pct(lo), r.stroke, '');
   });
   const pv = c.prod ? (c.prodApprox ? '≈ ' : '') + fr(c.prod) : null;
+  // Rien sur la jauge Production : « ? inconnu », comme les autres compteurs. (Isaac, 31/12/2026 ; Claude, IA)
   out.push(c.prod
     ? dial(pv, 'ex.', 'Production', 1 - Math.log10(c.prod) / 6, r.stroke, '')
+    : !c.prodTxt ? dial(null, 'ex.', 'Production', 0, r.stroke, '')
     : `<div class="g"><div class="dial"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="#262b36" stroke-width="4" stroke-dasharray="${A} ${C}" transform="rotate(135 32 32)"/></svg><div class="val">${prodVal(c.prodTxt)}</div></div><span class="lb">Production</span><span class="rg"></span></div>`);
   return out.join('');
 }
@@ -1840,6 +1842,53 @@ ${boutons ? `<div class="ech-b">${boutons}</div>` : ''}</div>`;
 // sans gêner ce travail) : à la fin du fondu, le jeu est déjà prêt (Isaac).
 render();
 
+// Page Vérification : de tout le journal d'une carte (champ « doute »), ne montrer que ce qu'Isaac doit savoir
+// avant de valider, en quelques mots. Le journal complet reste dans data/cartes.json pour les robots.
+// Une phrase qui commence par « À VOIR : » est toujours montrée. (Isaac, 31/12/2026 ; Claude, IA)
+const CHAMPS_NOTE = {prod: 'production', production: 'production', vmax: 'vitesse', 'vitesse maximale': 'vitesse', acc: '0-100', '0-100': '0-100', '0 à 100': '0-100', puissance: 'puissance', couple: 'couple', poids: 'poids', moteur: 'moteur', 'cylindrée': 'cylindrée', boite: 'boîte', 'boîte': 'boîte', debut: 'année', 'année': 'année', 'année de début': 'année'};
+const CLES_NOTE = {production: 'prod', vitesse: 'vmax', '0-100': 'acc', puissance: 'puissance', couple: 'couple', poids: 'poids'};
+function alertes(c) {
+  const t = (c.doute || '').replace(/’/g, "'"), out = [], desaccord = new Set(), seule = new Set(), wiki = new Set();
+  const dire = s => { if (s && !out.includes(s)) out.push(s); };
+  const valeur = nom => JSON.stringify([].concat(c[CLES_NOTE[nom]] ?? []));
+  const memeValeur = (nom, texte) => valeur(nom) === JSON.stringify([].concat(JSON.parse(texte.replace(/\s/g, ''))));
+  // Chiffre gardé alors que les sources se contredisent, ou qu'il n'y en a qu'une ; oublié si le chiffre a changé depuis.
+  for (const m of t.matchAll(/(prod|production|vmax|acc|0-100|puissance|couple|poids) (\[[\d., ]+\]|\d[\d.]*) ?(?:gardé sans deuxième source|: deuxième source non trouvée)[^(]*(\((?:sources en )?désaccord)?/g)) {
+    const nom = CHAMPS_NOTE[m[1]];
+    if (!memeValeur(nom, m[2])) continue;
+    if (m[3]) desaccord.add(nom); else if (!(c.sources || {})[CLES_NOTE[nom] + '.recoupement']) seule.add(nom);
+  }
+  for (const m of t.matchAll(/Désaccord de sources sur (\w+) \(carte : (\[[\d., ]+\]|\d[\d.]*)\)/g)) {
+    const nom = CHAMPS_NOTE[m[1]];
+    if (nom && memeValeur(nom, m[2])) desaccord.add(nom);
+  }
+  for (const m of t.matchAll(/Confirmée? seulement par Wikipédia \([^)]*\) : ([^.]*)\./g)) m[1].replace(/ ?\([^)]*\)/g, '').split(/, | et /).forEach(x => { const n = CHAMPS_NOTE[x.trim()] || x.trim(); if (!CLES_NOTE[n] || valeur(n) !== '[]') wiki.add(n); });
+  if (!c.debut) dire('Année de début introuvable');
+  for (const brut of t.split(/(?<=[.!?])\s+(?=[A-ZÉÀ«])/)) {
+    let s = brut.replace(/ ?\([^()]*Claude[^()]*\)/g, '').trim(), m;
+    if ((m = s.match(/^À VOIR : (.*)/))) { dire(m[1].replace(/\.$/, '')); continue; }
+    if (/^(Carte créée|Recoupement|Fusion|Doute de|Décision|Corrigé|Relecture|Contrôle du robot|Vérifié|Cases vides|Date de début|Désaccord de sources|Confirmé|Finition|Intérêt historique|Anecdote : aucune|Historique : aucune|Année de début|Pas de photo|Photo retirée|Catégorie corrigée|Carrosserie corrigée)/.test(s)) continue;
+    if (/^Plaque : coup/.test(s)) { dire('Plaque peut-être visible sur la photo'); continue; }
+    if (/^Cadrage : coup/.test(s)) { dire('Cadrage de la photo à regarder'); continue; }
+    // Une remarque sur la catégorie ne vaut plus si la catégorie a changé depuis.
+    if ((m = s.match(/atégorie « ([^»]+) »/)) && m[1] !== c.cat) continue;
+    if (/^Photo/.test(s) && (c.photo_validee || !c.image || !/à changer|à vérifier|à regarder|réplique|aucune|pas celle|déduit|identifiée|autre voiture/.test(s))) continue;
+    if (!/^Photo/.test(s) && !/à revoir|à garder \?|à vérifier|à préciser|à confirmer|sûrement fausse|douteuse|doublon possible|en désaccord|contestée|introuvable|aucune source fiable|peut-être faux|trop larges|jamais produit en|C'est (une|un)|: c'est une? /i.test(s)) continue;
+    s = s.replace(/ ?\([^()]*\)/g, '').replace(/^Recherche faite : /, '').replace(/^Photos : (les |toutes les )?/, 'Photo : $1').replace(/^Claude, [^:]*: /, '').replace(/^\S* ?À vérifier : /i, '')
+      .replace(/[ ,:]*à changer dans Choix des photos/, ', à changer').replace(/, case (laissée )?vide.*$/, '').replace(/ : case vide.*$/, '').replace(/[ .]+$/, '');
+    dire(s.charAt(0).toUpperCase() + s.slice(1));
+  }
+  if (/silhouette devinées/.test(t)) dire('Catégorie pas encore relue par Claude');
+  if (desaccord.size) dire(`Sources en désaccord : ${[...desaccord].join(', ')}`);
+  if (seule.size) dire(`Une seule source : ${[...seule].join(', ')}`);
+  return {doutes: out, wiki: [...wiki]};
+}
+const noteVerif = c => {
+  const {doutes, wiki} = alertes(c);
+  return (doutes.length ? `<p class="vf-doute">${doutes.map(d => `⚠ ${esc(d)}`).join('<br>')}</p>` : '')
+    + (wiki.length ? `<p class="vf-wiki">Confirmé seulement par Wikipédia : ${esc(wiki.join(', '))}</p>` : '');
+};
+
 // Page de vérification (admin, …/?admin&verif=ferrari) : toutes les cartes d'une série, recto et verso côte à côte,
 // avec les doutes signalés par Claude, les plus complètes en tête. Chaque carte peut être cochée « vue » (gardé dans ce navigateur).
 // Ajoutée par Claude (IA) pour accélérer la vérification finale d'une série.
@@ -2034,14 +2083,14 @@ if (VERIF !== null) {
   try { masquerVus = localStorage.getItem('bolidex-masquer-vus') === '1'; } catch (e) {}
   const dessine = () => {
     const cartes = CARS.filter(dansSerie).sort((a, b) => manques(a) - manques(b) || ordreSerie(a).localeCompare(ordreSerie(b)))
-      .filter(c => (!seulDoutes || c.doute) && (!masquerVus || !vus.has(c.id)));
+      .filter(c => (!seulDoutes || alertes(c).doutes.length) && (!masquerVus || !vus.has(c.id)));
     const s = Math.min(1, (innerWidth - 32) / 360);
     $('count').innerHTML = `Vérification · ${esc(serie.replace('|', ' · '))} <b>${CARS.filter(c => dansSerie(c) && vus.has(c.id)).length}</b> / ${CARS.filter(dansSerie).length} vues`;
     $('grid').className = 'vf';
     $('grid').innerHTML = `<div class="vf-bar"><label class="vf-serie"><span>Série</span><select id="vf-serie" aria-label="Série">${series.map(x => `<option value="${esc(x)}"${x === serie ? ' selected' : ''}>${esc(x.replace('|', ' · '))}</option>`).join('')}</select></label><button id="vf-doutes" aria-pressed="${seulDoutes}">Seulement les doutes</button><button id="vf-vus" aria-pressed="${masquerVus}">Masquer les vues</button><button id="vf-envoi"${nEnvoi() ? '' : ' disabled'}>${libelleEnvoi()}</button><input id="vf-q" type="search" placeholder="Rechercher une carte" aria-label="Rechercher une carte" value="${esc(recherche)}"></div>`
       + (!cartes.length ? '<p class="empty">Plus aucune carte à vérifier ici. Bravo !</p>' : '') + cartes.map(c => `<section class="vf-c${vus.has(c.id) ? ' vu' : ''}" data-id="${c.id}"><div class="vf-h"><b>${esc(c.nom)}</b><span>${c.id}</span>
 <label><input type="checkbox"${vus.has(c.id) ? ' checked' : ''}> vue</label></div>
-${c.doute ? `<p class="vf-doute">⚠ ${esc(c.doute)}</p>` : ''}
+${noteVerif(c)}
 <div class="vf-cartes">${[recto(c), verso(c)].map(h => `<div class="vf-k" style="width:${360 * s}px;height:${560 * s}px"><div style="transform:scale(${s});transform-origin:top left">${h}</div></div>`).join('')}</div>
 <div class="vf-act"><input class="vf-rem" data-rem="${c.id}" type="text" placeholder="Remarque pour Claude (ce qu'il faut corriger)…" value="${esc(remarques[c.id] || '')}" aria-label="Remarque pour Claude"><button type="button" class="vf-ph" data-ph="${c.id}" aria-expanded="${ouverts.has(c.id)}">${choix[c.id] ? '📷 Photo choisie' : '📷 Changer la photo'}</button></div>
 <div class="vf-pick"${ouverts.has(c.id) ? '' : ' hidden'}>${ouverts.has(c.id) ? selecteur(c) : ''}</div></section>`).join('');
