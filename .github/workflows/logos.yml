@@ -5,7 +5,7 @@ run-name: "Logos : ${{ inputs.action || 'demande' }} ${{ inputs.listes }}"
 
 on:
   push:
-    branches: ["serie/logos"]
+    branches: ["serie/logos", "serie/logos-*"]
     paths: ["logos/demande.txt"]
   workflow_dispatch:
     inputs:
