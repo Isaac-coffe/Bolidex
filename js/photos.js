@@ -3,7 +3,9 @@
 const DEPOT = 'Isaac-coffe/Bolidex';
 // Une marque = un fichier de candidates, une demande GitHub et des choix gardés à part.
 const slug = m => String(m || 'Porsche').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const toutes = (await (await fetch('./data/cartes.json', {cache: 'no-store'})).json()).map((c, i) => ({...c, num: i + 1}));
+const PHOTOS_SITE = 'https://bolidex-photos.pages.dev/'; // même adresse que dans js/app.js (Claude, IA)
+const toutes = (await (await fetch('./data/cartes.json', {cache: 'no-store'})).json())
+  .map((c, i) => ({...c, num: i + 1, image: c.image?.startsWith('images/voitures/') ? PHOTOS_SITE + c.image : c.image}));
 // On trie par liste de marque (Porsche contient aussi Lohner-Porsche, Cisitalia…) : la liste porte le nom de sa marque principale.
 const listeDe = c => c.liste || 'porsche'; // les cartes d'avant le champ « liste » sont toutes dans la liste Porsche
 // Les listes multi-marques portent le nom de leur pays (Isaac, Claude IA).

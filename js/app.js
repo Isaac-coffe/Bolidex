@@ -16,15 +16,13 @@ const SIL = {
   vintage:'<path d="M70 70L70 34L150 30L176 34L176 70Z" fill="#c9c4b8"/><path d="M82 40L164 38L164 60L82 62Z" fill="#1f2330"/><path d="M40 82L40 72L176 66L246 66L262 76L262 82Z" fill="#d3d7df"/><circle cx="84" cy="84" r="22" fill="none" stroke="#12141b" stroke-width="5"/><circle cx="84" cy="84" r="4" fill="#8d95a3"/><circle cx="226" cy="84" r="22" fill="none" stroke="#12141b" stroke-width="5"/><circle cx="226" cy="84" r="4" fill="#8d95a3"/>'
 };
 const sil = k => `<svg viewBox="0 0 300 110" width="300" height="110" aria-hidden="true"><ellipse cx="152" cy="99" rx="140" ry="6" fill="#000" opacity=".55"/>${SIL[k]}</svg>`;
-// Photos mises en ligne par Cloudflare (dépôt Bolidex-photos), au même chemin que dans ce dépôt. C'est le seul endroit
-// de l'appli, avec PHOTOS_SITE dans sw.js, où cette adresse est écrite. Dans le fichier des cartes, les chemins ne
-// changent pas. (Isaac, Claude IA, 31/12/2026)
+// Photos des cartes, mises en ligne par Cloudflare (dépôt Bolidex-photos). Le fichier des cartes ne donne que la fin de
+// l'adresse (images/voitures/…). Pour changer d'hébergeur : PHOTOS_SITE ici, dans sw.js et dans js/photos.js.
+// (Isaac, Claude IA, 31/12/2026)
 const PHOTOS_SITE = 'https://bolidex-photos.pages.dev/';
-// Photo absente de Cloudflare (toute nouvelle, ou site en panne) : on essaie la copie de ce dépôt, puis,
-// si elle manque aussi (hors ligne), on montre la silhouette de la voiture à la place. (Claude, IA)
+// Photo introuvable (pas encore téléchargée et hors ligne, ou site en panne) : on montre la silhouette. (Claude, IA)
 document.addEventListener('error', e => {
   const img = e.target;
-  if (img.tagName === 'IMG' && img.src.startsWith(PHOTOS_SITE)) { img.src = './' + img.src.slice(PHOTOS_SITE.length); return; }
   if (img.tagName === 'IMG' && img.dataset.sil !== undefined && SIL[img.dataset.sil]) img.outerHTML = sil(img.dataset.sil);
 }, true);
 

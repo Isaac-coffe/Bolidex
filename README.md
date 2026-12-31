@@ -10,7 +10,8 @@ Bolidex est une collection de cartes de voitures en français, réalisée en HTM
 - `data/sources/<marque>.csv` : liste des cartes à enrichir.
 - `data/rapport.md` : champs manquants relevés par la dernière récupération.
 - `fonds/` : textures de cartes.
-- `images/voitures/`, `images/logos/` : images locales et logos Commons avec leurs crédits dans les cartes.
+- `images/logos/` : logos Commons, avec leurs crédits dans les cartes.
+- Les photos des cartes sont dans un autre dépôt, [Bolidex-photos](https://github.com/Isaac-coffe/Bolidex-photos), mis en ligne par Cloudflare. Les robots les y rangent avec `scripts/photos_depot.py`.
 - `scripts/recuperer.py` : récupération depuis Wikidata et Wikimedia Commons (Python 3 et `requests`).
 - `.github/workflows/` : publication Pages et récupération manuelle des données.
 
