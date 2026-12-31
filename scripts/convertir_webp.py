@@ -1,4 +1,4 @@
-"""Convertit une fois toutes les photos des cartes du JPEG au WebP qualité 85.
+"""Convertit une fois toutes les photos des cartes du JPEG au WebP (qualité : QUALITE_WEBP, dans ia_photos.py).
 
 Décision d'Isaac (décembre 2026). La photo reste la même (même cadrage, même flou) :
 seul le format change, en gardant 1 200 pixels de large au plus. Le script met à jour

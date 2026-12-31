@@ -36,6 +36,10 @@ def manques(c, candidats):
             m.append(f"{nom} vide")
     if re.search(r"silhouette devinées|sûrement fausse|» à revoir", c.get("doute") or ""):
         m.append("classement deviné, jamais relu")
+    if "Plaque : coup d'œil" in (c.get("doute") or ""):
+        m.append("plaque d'immatriculation à regarder")
+    if "Cadrage : coup d'œil" in (c.get("doute") or ""):
+        m.append("cadrage de la photo à regarder")
     mot = c.get("moteur") or ""
     if mot and (ETRANGER.search(mot) or not MOTEUR.match(mot) or len(mot) > 90):
         m.append(f"moteur à réécrire : « {mot[:50]} »")
@@ -83,11 +87,16 @@ def main():
             if m:
                 lignes.append(f"- {c['id']} ({c['nom']}) : " + " ; ".join(m))
                 compte.update(re.split(r" :| \(", x)[0] for x in m)
+        # Logos (Isaac, 31/12/2026) : une marque sans logo doit au moins avoir été cherchée (scripts/logos.py).
+        from logos import sans_logo
+        for marque, k in sans_logo(cartes, [liste]).items():
+            lignes.append(f"- marque {marque} ({k} cartes) : pas de logo, lancer le robot « Logos des marques »")
+            compte["marque sans logo, jamais cherchée"] += 1
         n = len(serie) or 1
         tech = sum(not vide(c, k) for c in serie for k in TECHNIQUE) * 100 // (n * len(TECHNIQUE))
         chif = sum(not vide(c, k) for c in serie for k in CHIFFRES) * 100 // (n * len(CHIFFRES))
         rien = sum(all(vide(c, k) for k in CHIFFRES) for c in serie)
-        print(f"\n## {liste} : {len(serie)} cartes, {len(lignes)} à finir")
+        print(f"\n## {liste} : {len(serie)} cartes, {len(lignes)} point(s) à finir")
         print(f"Cases techniques remplies : {tech} % ; chiffres remplis : {chif} % ; sans aucun chiffre : {rien} ; "
               f"sans photo posée : {sum(vide(c, 'image') for c in serie)} ; sans anecdote : {sum(vide(c, 'info') for c in serie)}")
         for k, v in compte.most_common():
@@ -97,7 +106,7 @@ def main():
             if doubles:
                 print("À regarder, même fiche Wikidata (double emploi, ou deux cartes voulues) :\n" + "\n".join(doubles))
         total += len(lignes)
-    print(f"\nÀ finir : {total} carte(s)")
+    print(f"\nÀ finir : {total}")
 
 
 if __name__ == "__main__":

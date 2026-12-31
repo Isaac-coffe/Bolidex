@@ -80,6 +80,11 @@ jobs:
           python -m pip install requests pillow numpy
           python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           python -m pip install ultralytics open_clip_torch
+          python -m pip install open-image-models fast-plate-ocr onnxruntime scikit-learn  # plaques d'immatriculation
+      - name: Apporter les photos (dépôt Bolidex-photos)
+        env:
+          PHOTOS_TOKEN: ${{ secrets.PHOTOS_TOKEN }}
+        run: python scripts/photos_depot.py apporter
       - name: Chercher, noter et choisir les photos
         env:
           MARQUE: ${{ matrix.liste }}
@@ -89,6 +94,10 @@ jobs:
           # Cartes demandées : seulement celles de cette liste ; aucune → rien à faire pour cette copie.
           if [ -n "$CARTES" ]; then CARTES=$(python scripts/paquet.py cartes "$MARQUE" "$CARTES"); [ -z "$CARTES" ] && echo "Aucune carte demandée dans $MARQUE" && exit 0; fi
           python scripts/photos.py "$MARQUE" "$CARTES"
+      - name: Ranger les photos dans Bolidex-photos
+        env:
+          PHOTOS_TOKEN: ${{ secrets.PHOTOS_TOKEN }}
+        run: python scripts/photos_depot.py ranger --groupe
       - name: Emballer le travail de cette liste
         env:
           LISTE: ${{ matrix.liste }}
@@ -121,6 +130,10 @@ jobs:
           for l in ${MARQUE//,/ }; do dossiers+=("paquets/paquet-$(echo "$l" | tr 'A-Z' 'a-z')"); done
           python scripts/paquet.py deballer "${dossiers[@]}"
           rm -rf paquets
+      - name: Mettre les photos en ligne (une seule fois pour toutes les listes)
+        env:
+          PHOTOS_TOKEN: ${{ secrets.PHOTOS_TOKEN }}
+        run: python3 scripts/photos_depot.py publier
       - name: Ouvrir une pull request de relecture
         if: ${{ inputs.branche == '' }}
         uses: peter-evans/create-pull-request@v7
@@ -139,7 +152,6 @@ jobs:
             data/cartes.json
             data/candidats/
             data/rapport-photos.md
-            images/voitures/
       - name: Déposer sur la branche de travail
         if: ${{ inputs.branche != '' }}
         env:

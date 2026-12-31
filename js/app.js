@@ -16,9 +16,15 @@ const SIL = {
   vintage:'<path d="M70 70L70 34L150 30L176 34L176 70Z" fill="#c9c4b8"/><path d="M82 40L164 38L164 60L82 62Z" fill="#1f2330"/><path d="M40 82L40 72L176 66L246 66L262 76L262 82Z" fill="#d3d7df"/><circle cx="84" cy="84" r="22" fill="none" stroke="#12141b" stroke-width="5"/><circle cx="84" cy="84" r="4" fill="#8d95a3"/><circle cx="226" cy="84" r="22" fill="none" stroke="#12141b" stroke-width="5"/><circle cx="226" cy="84" r="4" fill="#8d95a3"/>'
 };
 const sil = k => `<svg viewBox="0 0 300 110" width="300" height="110" aria-hidden="true"><ellipse cx="152" cy="99" rx="140" ry="6" fill="#000" opacity=".55"/>${SIL[k]}</svg>`;
-// Photo pas encore téléchargée (hors ligne) : on montre la silhouette de la voiture à la place. (Claude, IA)
+// Photos mises en ligne par Cloudflare (dépôt Bolidex-photos), au même chemin que dans ce dépôt. C'est le seul endroit
+// de l'appli, avec PHOTOS_SITE dans sw.js, où cette adresse est écrite. Dans le fichier des cartes, les chemins ne
+// changent pas. (Isaac, Claude IA, 31/12/2026)
+const PHOTOS_SITE = 'https://bolidex-photos.pages.dev/';
+// Photo absente de Cloudflare (toute nouvelle, ou site en panne) : on essaie la copie de ce dépôt, puis,
+// si elle manque aussi (hors ligne), on montre la silhouette de la voiture à la place. (Claude, IA)
 document.addEventListener('error', e => {
   const img = e.target;
+  if (img.tagName === 'IMG' && img.src.startsWith(PHOTOS_SITE)) { img.src = './' + img.src.slice(PHOTOS_SITE.length); return; }
   if (img.tagName === 'IMG' && img.dataset.sil !== undefined && SIL[img.dataset.sil]) img.outerHTML = sil(img.dataset.sil);
 }, true);
 
@@ -63,6 +69,7 @@ const response = await fetch('./data/cartes.json');
 if (!response.ok) throw new Error('Chargement des cartes impossible : ' + response.status);
 const CARS = await response.json();
 if (!Array.isArray(CARS)) throw new Error('Le fichier des cartes doit contenir un tableau.');
+CARS.forEach(c => { if (c.image?.startsWith('images/voitures/')) c.image = PHOTOS_SITE + c.image; });
 // Les 11 catégories du filtre, choisies par Isaac (28/12/2026). Elles sont calculées à partir des données des
 // cartes (catégorie, discipline de course, carrosserie), sans toucher au fichier des cartes ni aux robots.
 // Sportive ou Grand tourisme : version piste → Sportive ; moteur central ou arrière → Sportive ; moteur avant,
@@ -263,7 +270,7 @@ function recto(c) {
   const r = RAR[c.rar];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">${r.shine ? '<div class="shine"></div>' : ''}
 <div class="c"><div class="top"><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span><span class="yrs">${years(c)}</span></div>
-<div class="photo" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.nom)}" data-sil="${esc(c.sil || '')}">` : sil(c.sil)}</div></div>
+<div class="photo" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.nom)}" data-sil="${esc(c.sil || '')}">${c.legende_photo ? `<span class="lgd">${esc(c.legende_photo)}</span>` : ''}` : sil(c.sil)}</div></div>
 <div><div class="brand">${brandMark(c, 'logo')}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
 <div class="name">${esc(c.nom)}</div><div class="chips">${chips(c)}</div></div>
 <div class="gauges">${dials(c)}</div>
@@ -1381,7 +1388,8 @@ if (!ADMIN) {
         if (!navigator.onLine) break;
         const adresse = new URL(u, location.href).href;
         if (await cache.match(adresse)) continue;
-        try { const rep = await fetch(adresse); if (rep.ok && !(await cache.match(adresse))) await cache.put(adresse, rep); } catch (e) { break; }
+        try { const rep = await fetch(adresse); if (rep.ok && !(await cache.match(adresse))) await cache.put(adresse, rep); }
+        catch (e) { if (!adresse.startsWith(PHOTOS_SITE)) break; } // site des photos en panne : on continue avec le reste
       }
     } catch (e) {} finally { prechargement = false; }
   }

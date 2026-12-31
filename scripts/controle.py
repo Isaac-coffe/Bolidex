@@ -27,6 +27,8 @@ import re
 import sys
 from pathlib import Path
 
+from credits import MAX as MAX_CREDIT, auteur_propre
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import normes  # noqa: E402
 
@@ -97,6 +99,12 @@ def controler(carte):
         if len(valeurs) > 1 and min(valeurs) > 0 and max(valeurs) / min(valeurs) > 3 \
                 and champ not in VERIFIES.get(carte["id"], ()):
             erreurs.append(f"{champ} : écart trop grand entre versions {valeurs}")
+    if carte.get("image"):  # crédit photo : le nom de l'auteur, rien d'autre (Isaac, 31/12/2026 ; Claude, IA)
+        auteur = (carte.get("credit_image") or {}).get("auteur") or ""
+        if not auteur:
+            erreurs.append("crédit photo sans auteur : le lire sur la page Commons de la photo")
+        elif auteur != auteur_propre(auteur) or len(auteur) > MAX_CREDIT:
+            erreurs.append(f"crédit photo mal formé : « {auteur[:60]} » (python scripts/credits.py)")
     cat, debut = carte.get("cat"), carte.get("debut") or 0
     acc = carte.get("acc") or []
     if cat in SPORTIVES and debut >= 1980 and acc and max(acc) > 10 and "acc" not in VERIFIES.get(carte["id"], ()):
