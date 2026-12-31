@@ -28,48 +28,82 @@ def _detecteur():
     return create_detector(MODELE, conf_thresh=0.1)
 
 
-@lru_cache(maxsize=1)
-def _lecteur():
-    from fast_plate_ocr import LicensePlateRecognizer
-    return LicensePlateRecognizer("cct-s-v2-global-model")
-
-
-def lire(bgr, c):
-    """Texte lu dans le cadre et confiance de la lecture. Rien n'est gardé : ça sert seulement à décider."""
-    m = int((c[3] - c[1]) * .05)
-    vue = bgr[max(0, c[1] - m):c[3] + m, max(0, c[0] - m):c[2] + m]
-    lu = _lecteur().run(np.ascontiguousarray(vue), return_confidence=True)
-    lu = lu[0] if isinstance(lu, list) else lu
-    probs = lu.char_probs
-    return lu.plate.replace("_", ""), float(np.mean(probs)) if probs is not None and len(probs) else 0.0
-
-
+LECTEURS = ("cct-s-v2-global-model", "cct-xs-v2-global-model", "cct-s-v1-global-model", "cct-xs-v1-global-model")
 SOSIES = str.maketrans("0158269", "OISBZGG")   # chiffres et lettres que la lecture confond
+EXEMPLES = Path(__file__).resolve().parent.parent / "data" / "plaques-exemples.json"
+SUR, DOUTE = .65, .25      # au-dessus de SUR on efface ; entre les deux on demande un coup d'œil ; en dessous on laisse
 
 
-def est_plaque(texte, lecture, detection, mots=(), course=False):
-    """Vraie plaque à flouter ? Non pour une plaque vide, une publicité (« Castrol », « Vodafone ») ou une plaque
-    d'exposition au nom du modèle (« 508 GT », « Clio ») : elles ne disent rien sur un propriétaire."""
-    texte = re.sub(r"[^A-Z0-9]", "", texte.upper())
-    if not texte:
-        return False
-    chiffres = sum(x.isdigit() for x in texte)
-    brut = [re.sub(r"[^A-Z0-9]", "", str(m).upper()) for m in mots if m]
-    sosie = texte.translate(SOSIES)
-    for m in brut + [a + b for a in brut for b in brut if a != b]:
-        if len(m) < 2:
-            continue
-        if texte == m or (len(m) >= 4 and difflib.SequenceMatcher(None, sosie, m.translate(SOSIES)).ratio() >= .72):
-            return False
-        if len(texte) >= 3 and len(m) >= 3 and (texte in m or (m in texte and len(texte) - len(m) <= 2 and not m.isdigit())):
-            return False
-    if chiffres == 0:                     # un mot : publicité, prénom, nom de garage. Une plaque a des chiffres.
-        return 3 <= len(texte) <= 4 and detection >= .8
-    if lecture < (.9 if course else .55):
-        return False                      # logo pris pour une plaque (« V0DAF0NE »), ou plaque déjà illisible
-    if detection < .4:                    # petite plaque au loin : seulement si elle se lit parfaitement
-        return lecture >= .95 and chiffres >= 3 and len(texte) >= 6 and chiffres < len(texte)
-    return detection >= .8 or chiffres >= 2 or lecture >= .97
+@lru_cache(maxsize=1)
+def _lecteurs():
+    from fast_plate_ocr import LicensePlateRecognizer
+    return [LicensePlateRecognizer(m) for m in LECTEURS]
+
+
+@lru_cache(maxsize=1)
+def _trieur():
+    """Quatre petits modèles entraînés sur les exemples triés à l'œil ; leur avis est la moyenne des quatre."""
+    import json
+    from sklearn.ensemble import ExtraTreesClassifier, GradientBoostingClassifier, RandomForestClassifier
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
+    ex = np.array(json.loads(EXEMPLES.read_text(encoding="utf-8"))["exemples"], float)
+    modeles = [RandomForestClassifier(500, min_samples_leaf=2, random_state=0),
+               ExtraTreesClassifier(500, min_samples_leaf=2, random_state=0),
+               GradientBoostingClassifier(random_state=0, n_estimators=200, max_depth=3, subsample=.7, learning_rate=.07),
+               make_pipeline(StandardScaler(), LogisticRegression(C=.3, max_iter=3000))]
+    return [m.fit(ex[:, :-1], ex[:, -1]) for m in modeles]
+
+
+def _propre(s):
+    return re.sub("[^A-Z0-9]", "", str(s or "").upper())
+
+
+def mesures(bgr, c, mots=(), course=False):
+    """Ce que le trieur regarde. Quatre lecteurs lisent le cadre : sur une vraie plaque ils sont d'accord, sur un logo
+    non. S'y ajoutent les couleurs, la forme, la place dans l'image et la ressemblance avec le nom du modèle.
+    Les textes lus ne sont jamais enregistrés."""
+    H, W = bgr.shape[:2]
+    x1, y1, x2, y2, conf = c
+    m = int((y2 - y1) * .05)
+    vue = np.ascontiguousarray(bgr[max(0, y1 - m):y2 + m, max(0, x1 - m):x2 + m])
+    T, moy, mini = [], [], []
+    for lecteur in _lecteurs():
+        lu = lecteur.run(vue, return_confidence=True)
+        lu = lu[0] if isinstance(lu, list) else lu
+        p = np.asarray(lu.char_probs if lu.char_probs is not None else [0])
+        T.append(_propre(lu.plate)); moy.append(float(p.mean())); mini.append(float(p.min()))
+    ressemble = lambda a, b: difflib.SequenceMatcher(None, a, b).ratio() if a or b else 1
+    accord = [ressemble(T[a], T[b]) for a in range(4) for b in range(a)]
+    t, ch = T[0], [sum(x.isdigit() for x in s) for s in T]
+    noms = [_propre(x) for x in mots if x]
+    noms += [a + b for a in noms for b in noms if a != b]
+    nom = max([ressemble(s.translate(SOSIES), n.translate(SOSIES)) for s in T for n in noms if len(n) > 1 and s] or [0])
+    v = [conf, *moy, *mini, np.mean(accord), min(accord), np.mean(ch), min(ch), max(ch), len(t), np.mean([len(s) for s in T]),
+         ch[0] / max(1, len(t)), nom, sum(a.isdigit() != b.isdigit() for a, b in zip(t, t[1:])), (x2 - x1) / W, (y2 - y1) / H,
+         (x2 - x1) / (y2 - y1), (y1 + y2) / 2 / H, abs((x1 + x2) / 2 / W - .5), course, not t, np.mean([not s for s in T])]
+    masque, (X1, Y1, X2, Y2), sure, val, sens = _contour(bgr, c)
+    z, d = bgr[Y1:Y2, X1:X2], masque > .5
+    if d.sum() < 30:
+        d[:] = True
+    f, ecart = _fond(z, d, sens)
+    l = d & ~f
+    tsv = lambda bgr1: cv2.cvtColor(np.uint8([[bgr1]]), cv2.COLOR_BGR2HSV)[0, 0].astype(float)
+    hf = tsv(np.median(z[f], axis=0) if f.any() else np.zeros(3))
+    hl = tsv(np.median(z[l], axis=0) if l.any() else np.zeros(3))
+    dans = bgr[y1:y2, x1:x2]
+    s = cv2.cvtColor(dans, cv2.COLOR_BGR2HSV)[..., 1]
+    rond = lambda h: [np.cos(h[0] / 90 * np.pi) * h[1] / 255, np.sin(h[0] / 90 * np.pi) * h[1] / 255, h[1], h[2]]
+    v += [sure, val, sens, ecart, l.sum() / d.sum(), *rond(hf), *rond(hl), s.mean(), s.std(),
+          cv2.Laplacian(cv2.cvtColor(dans, cv2.COLOR_BGR2GRAY), cv2.CV_64F).std()]
+    return [float(x) for x in v]
+
+
+def avis(bgr, c, mots=(), course=False):
+    """Probabilité (0 à 1) que ce cadre soit une vraie plaque d'immatriculation."""
+    x = np.array([mesures(bgr, c, mots, course)])
+    return float(np.mean([m.predict_proba(x)[0, 1] for m in _trieur()]))
 
 
 def trouver(bgr, seuil=SEUIL):
@@ -303,36 +337,40 @@ def _effacer(sortie, bgr, c, alea, forme=None):
     return True
 
 
-def a_effacer(bgr, mots=(), course=False, seuil=SEUIL):
-    """Les vraies plaques d'immatriculation de la photo. `mots` : marque et noms du modèle de la carte."""
-    return [c for c in trouver(bgr, seuil) if est_plaque(*lire(bgr, c), c[4], mots, course)]
-
-
 def flouter(bgr, mots=(), course=False, seuil=SEUIL):
-    """Rend (photo aux plaques brouillées, nombre de plaques). La photo d'origine n'est pas modifiée."""
+    """Rend (photo aux plaques effacées, nombre effacé, nombre de cas douteux). L'original n'est pas modifié.
+    `mots` : marque et noms du modèle ; `course` : voiture de course, couverte de publicités."""
     sortie = bgr.astype(np.float32).copy()
-    alea = np.random.default_rng(1)
-    n = sum(_effacer(sortie, bgr, c, alea) for c in a_effacer(bgr, mots, course, seuil))
-    return np.clip(sortie, 0, 255).astype(np.uint8), n
+    alea, n, doutes = np.random.default_rng(1), 0, 0
+    for c in trouver(bgr, seuil):
+        p = avis(bgr, c, mots, course)
+        if p >= SUR:
+            n += _effacer(sortie, bgr, c, alea)
+        elif p >= DOUTE:
+            doutes += 1
+    return np.clip(sortie, 0, 255).astype(np.uint8), n, doutes
 
 
 def flouter_fichier(chemin, mots=(), course=False, seuil=SEUIL):
-    """Floute sur place une photo enregistrée ; n'y touche pas du tout s'il n'y a pas de plaque."""
+    """Efface sur place les plaques d'une photo ; n'y touche pas du tout s'il n'y en a pas. Rend (effacées, douteuses)."""
     from PIL import Image
     chemin = Path(chemin)
-    im = Image.open(chemin)
-    bgr = cv2.cvtColor(np.asarray(im.convert("RGB")), cv2.COLOR_RGB2BGR)
-    neuf, n = flouter(bgr, mots, course, seuil)
+    bgr = cv2.cvtColor(np.asarray(Image.open(chemin).convert("RGB")), cv2.COLOR_RGB2BGR)
+    neuf, n, doutes = flouter(bgr, mots, course, seuil)
     if n:
-        Image.fromarray(cv2.cvtColor(neuf, cv2.COLOR_BGR2RGB)).save(chemin, quality=90, **({"method": 6} if chemin.suffix == ".webp" else {}))
-    return n
+        enregistrer(neuf, chemin)
+    return n, doutes
+
+
+def enregistrer(bgr, chemin):
+    from PIL import Image
+    Image.fromarray(cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)).save(chemin, quality=90, **({"method": 6} if Path(chemin).suffix == ".webp" else {}))
 
 
 if __name__ == "__main__":
-    voir = "--voir" in sys.argv
     for f in [a for a in sys.argv[1:] if not a.startswith("--")]:
-        if voir:
+        if "--voir" in sys.argv:
             im = cv2.imread(f)
-            print(f, [(c, *lire(im, c)) for c in trouver(im)])
+            print(f, [(c[:4], round(avis(im, c), 2)) for c in trouver(im)])
         else:
-            print(f, flouter_fichier(f), "plaque(s)")
+            print(f, "effacées, douteuses :", flouter_fichier(f))
