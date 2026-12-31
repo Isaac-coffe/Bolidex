@@ -1,0 +1,18 @@
+name: Sonde vues
+# Sonde (Claude, IA, 30/12/2026) : assemble des planches de photos sur sa branche. Aucune carte modifiée. Jamais fusionnée.
+on:
+  push:
+    branches: ["robots/sonde-vues3"]
+    paths: ["sonde/vues.py"]
+permissions:
+  contents: write
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          pip install requests pillow; python -u sonde/vues.py; git add sonde && git commit -m "Sonde vues : planches" && git push
