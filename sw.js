@@ -2,11 +2,13 @@
 // pour que les téléphones téléchargent la nouvelle version.
 // La page elle-même (index.html) est aussi revérifiée sans le cache du navigateur : sinon un téléphone pouvait
 // garder l'ancienne page avec le nouveau code, et le glissement des cartes ne marchait plus (Claude, IA).
-const VERSION = 151;
+const VERSION = 152;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 // Les photos des cartes ont leur propre cache, gardé d'une version à l'autre : sinon chaque mise à jour
 // les effaçait, et il fallait tout retélécharger (et hors ligne, plus aucune photo). (Claude, IA, 27/12/2026)
 const PHOTOS = 'bolidex-photos';
+// Le site des photos (Cloudflare), même adresse que PHOTOS_SITE dans js/app.js. (Claude, IA, 31/12/2026)
+const PHOTOS_SITE = 'https://bolidex-photos.pages.dev/';
 const FILES = [
   './',
   './index.html',
@@ -109,6 +111,23 @@ const derniereVerif = new Map(); // une date par fichier (code, style, cartes)
 self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET') return;
+
+  // Photo venue de Cloudflare : demandée en mode « cors », sinon le navigateur la montre mais refuse de la garder
+  // pour le hors-ligne. Sans réponse, on prend celle gardée sur le téléphone. (Claude, IA, 31/12/2026)
+  if (request.url.startsWith(PHOTOS_SITE)) {
+    event.respondWith((async () => {
+      const cache = await caches.open(PHOTOS);
+      try {
+        const response = await fetch(request.url, {mode: 'cors', credentials: 'omit'});
+        if (response.ok) await cache.put(request.url, response.clone());
+        return response;
+      } catch (error) {
+        const cached = await cache.match(request.url, {ignoreVary: true});
+        return cached || fetch(request);
+      }
+    })());
+    return;
+  }
 
   const url = new URL(request.url);
   const sameOrigin = url.origin === self.location.origin;
