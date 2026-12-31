@@ -49,10 +49,18 @@ jobs:
           python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           python -m pip install ultralytics
           python -m pip install open-image-models fast-plate-ocr onnxruntime scikit-learn  # plaques d'immatriculation
+      - name: Apporter les photos (dépôt Bolidex-photos)
+        env:
+          PHOTOS_TOKEN: ${{ secrets.PHOTOS_TOKEN }}
+        run: python scripts/photos_depot.py apporter
       - name: Appliquer les choix
         env:
           CORPS: ${{ github.event.issue.body || inputs.choix }}
         run: python scripts/appliquer_choix.py
+      - name: Ranger les photos dans Bolidex-photos
+        env:
+          PHOTOS_TOKEN: ${{ secrets.PHOTOS_TOKEN }}
+        run: python scripts/photos_depot.py ranger
       - name: Ouvrir une pull request de relecture
         if: ${{ github.event_name == 'issues' }}
         uses: peter-evans/create-pull-request@v7
@@ -69,7 +77,6 @@ jobs:
           add-paths: |
             data/cartes.json
             data/sources/
-            images/voitures/
       - name: Déposer sur la branche de travail
         if: ${{ github.event_name == 'workflow_dispatch' }}
         env:
