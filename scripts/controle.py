@@ -132,6 +132,9 @@ def controler(carte):
             and "Intérêt historique :" not in doute_:
         erreurs.append("poids lourd, véhicule militaire ou tracteur : à écarter, ou note « Intérêt historique : » "
                        "dans le doute si Isaac l'a gardé")
+    # « energies » liste toutes les énergies du modèle ; celle qui donne le fond (« energie ») doit y être (31/12/2026).
+    if carte.get("energies") and (carte.get("energie") or "").lower() not in carte["energies"].lower().split(", "):
+        erreurs.append(f"énergies « {carte['energies']} » sans l'énergie principale « {carte.get('energie')} »")
     etiq = carte.get("etiq") or []
     for cond, tag in ((cat == "Concept", "concept"), (cat == "Utilitaire", "utilitaire"),
                       (carte.get("carro") == "Tout-terrain", "tout-terrain")):
