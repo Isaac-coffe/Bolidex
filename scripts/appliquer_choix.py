@@ -28,24 +28,28 @@ LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|aucune|validee|ret
 
 def main():
     corps = os.environ.get("CORPS", "")
-    m = re.search(r"<!-- bolidex-choix marque=([a-z0-9_-]+) -->", corps)
+    m = re.search(r"<!-- bolidex-choix marque=([a-z0-9_,-]+) -->", corps)
     if not m:
         raise SystemExit("Ce n'est pas une demande envoyée par la page de choix.")
-    marque = m.group(1)
+    listes = [x for x in m.group(1).split(",") if x]  # une ou plusieurs listes (Claude, IA)
     choix = LIGNE.findall(corps)
     if not choix:
         print("Aucune photo à changer : seulement des remarques pour Claude.")
         return
     cards = json.loads(R.CARDS_PATH.read_text(encoding="utf-8"))
     by_id = {c["id"]: c for c in cards}
-    csv_path = R.SOURCES_DIR / f"{marque}.csv"
-    with csv_path.open(encoding="utf-8-sig", newline="") as f:
-        lecteur = csv.DictReader(f)
-        champs = list(lecteur.fieldnames)
-        rows = list(lecteur)
-    if "image_commons" not in champs:
-        champs.append("image_commons")
-    par_id = {r["id"]: r for r in rows}
+    tables = {}  # chemin du CSV → (colonnes, lignes)
+    par_id = {}
+    for liste in listes:
+        csv_path = R.SOURCES_DIR / f"{liste}.csv"
+        with csv_path.open(encoding="utf-8-sig", newline="") as f:
+            lecteur = csv.DictReader(f)
+            champs = list(lecteur.fieldnames)
+            rows = list(lecteur)
+        if "image_commons" not in champs:
+            champs.append("image_commons")
+        tables[csv_path] = (champs, rows)
+        par_id.update({r["id"]: r for r in rows})
     faits = []
     for cid, valeur in choix:
         card, row = by_id.get(cid), par_id.get(cid)
@@ -126,11 +130,12 @@ def main():
         card.pop("image_a_verifier", None)
         faits.append(f"{cid} → {fichier or 'photo actuelle'}")
     R.CARDS_PATH.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    sortie = io.StringIO()
-    w = csv.DictWriter(sortie, fieldnames=champs, lineterminator="\n")
-    w.writeheader()
-    w.writerows(rows)
-    csv_path.write_text(sortie.getvalue(), encoding="utf-8")
+    for csv_path, (champs, rows) in tables.items():
+        sortie = io.StringIO()
+        w = csv.DictWriter(sortie, fieldnames=champs, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+        csv_path.write_text(sortie.getvalue(), encoding="utf-8")
     print("\n".join(["Choix appliqués :"] + faits))
 
 
