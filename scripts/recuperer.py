@@ -16,7 +16,9 @@ from pathlib import Path
 from urllib.parse import parse_qs, quote, unquote, urlparse
 
 import requests
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from credits import auteur_propre  # noqa: E402
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -284,7 +286,7 @@ def commons_file(filename, width=None):
         return None
     return {
         "info": info,
-        "auteur": plain_text(metadata.get("Artist", {}).get("value", "")),
+        "auteur": auteur_propre(plain_text((metadata.get("Artist") or metadata.get("Attribution") or {}).get("value", ""))),
         "licence": license_name,
         "lien": info.get("descriptionurl", ""),
     }
