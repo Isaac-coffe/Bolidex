@@ -125,6 +125,8 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .photo{height:204px;border-radius:12px;padding:1.5px}
 .photo>div{height:100%;border-radius:10.5px;display:flex;align-items:center;justify-content:center}
 .photo>div{overflow:hidden;position:relative}
+/* Légende posée sur la photo, ex. « Réplique » (demande d'Isaac, 31/12/2026 ; Claude, IA) */
+.photo .lgd{position:absolute;left:8px;bottom:8px;z-index:1;padding:3px 8px;border-radius:7px;background:rgba(8,9,14,.72);color:#fff;font-size:11px;font-weight:600;line-height:1.2}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
 .brand{display:flex;align-items:center;gap:8px;font-size:13px;color:#c3c7d2}
 .logo{width:36px;height:36px;display:flex;align-items:center;justify-content:center}

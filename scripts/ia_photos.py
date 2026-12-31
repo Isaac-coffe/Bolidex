@@ -461,9 +461,17 @@ def agrandir_fond(img, W, H, car, marge_max=0.10):
     return Image.fromarray(np.clip(sortie, 0, 255).astype("uint8")), a.shape[1], a.shape[0], car
 
 
-def preparer(src, dest, largeur_max=1200):
-    """Floute les personnes du fond et recadre au format carte, centré sur la voiture."""
+PART_VOITURE = {}  # {fichier préparé : part de la photo occupée par la voiture reconnue}
+PART_DOUTEUSE = 0.06  # en dessous, le robot a sans doute pris une voiture du fond (Bugatti Type 23, 31/12/2026)
+
+
+def preparer(src, dest, largeur_max=1200, entier=False):
+    """Floute les personnes du fond et recadre au format carte, centré sur la voiture.
+    entier=True : garde toute la photo (seulement mise au format), quand le robot se trompe de voiture (Claude, IA)."""
     img, W, H, objets, voitures, voiture = analyser(src)
+    PART_VOITURE[Path(dest).stem] = 1.0 if entier or not voiture else _area(voiture["boite"]) / (W * H)
+    if entier:
+        voiture = {"boite": [0, 0, W, H], "masque": None}
     if voiture:
         car = voiture["boite"]
         # 1. Flou des personnes qui ne touchent pas la voiture.
@@ -521,7 +529,8 @@ def preparer(src, dest, largeur_max=1200):
         # Si la photo est trop étroite (ou trop basse) pour montrer toute la voiture au format de
         # la carte, on prolonge doucement le fond en haut et en bas (ou sur les côtés) au lieu de
         # couper la voiture — retour d'Isaac sur la FXX et la FXX K. (Claude, IA.)
-        img, W, H, car = agrandir_fond(img, W, H, car)
+        if not entier:
+            img, W, H, car = agrandir_fond(img, W, H, car)
         img = img.crop(tuple(round(v) for v in fenetre(W, H, car)))
     return enregistrer(img, src, dest, largeur_max)
 

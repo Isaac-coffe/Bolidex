@@ -23,7 +23,8 @@ from urllib.parse import unquote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recuperer as R  # noqa: E402
 
-LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|aucune|validee|retiree|File:[^\n|<>]+?)\s*$", re.M)
+CADRAGE = "Cadrage : coup d'œil à donner (robot des photos)."
+LIGNE = re.compile(r"^- ([A-Za-z0-9][A-Za-z0-9_-]*) : (garder|aucune|validee|retiree|File:[^\n|<>]+?(?: \| entier)?)\s*$", re.M)
 
 
 def main():
@@ -52,6 +53,7 @@ def main():
         par_id.update({r["id"]: r for r in rows})
     faits = []
     for cid, valeur in choix:
+        entier = False
         card, row = by_id.get(cid), par_id.get(cid)
         if not card or not row:
             print(f"Carte inconnue, ignorée : {cid}", file=sys.stderr)
@@ -94,6 +96,9 @@ def main():
                 continue
             fichier = unquote(card.get("sources", {}).get("image", "")).rsplit("File:", 1)[-1].replace("_", " ")
         else:
+            # « File:… | entier » : garder toute la photo, sans recadrage sur la voiture (Claude, IA, 31/12/2026).
+            valeur, _, option = valeur.partition(" | ")
+            entier = option.strip() == "entier"
             fichier = valeur.removeprefix("File:").strip()
             image = R.download_vehicle_image(card, fichier, width=1600)
             if not image:
@@ -112,9 +117,15 @@ def main():
                 if image:
                     from ia_photos import empreinte
                     card["empreinte_photo"] = empreinte(R.ROOT / card["image"])
-                    chemin = preparer(R.ROOT / card["image"], R.ROOT / card["image"])  # enregistrée en WebP (Claude, IA)
+                    chemin = preparer(R.ROOT / card["image"], R.ROOT / card["image"], entier=entier)  # enregistrée en WebP (Claude, IA)
                     card["image"] = chemin.relative_to(R.ROOT).as_posix()
                     card["photo_preparee"] = fichier
+                    from ia_photos import PART_DOUTEUSE, PART_VOITURE
+                    doute = (card.get("doute") or "").replace(CADRAGE, "").strip()
+                    if PART_VOITURE.get(chemin.stem, 1) < PART_DOUTEUSE:
+                        doute = f"{doute} {CADRAGE}".strip()
+                    if doute or card.get("doute"):
+                        card["doute"] = doute
             except Exception as error:
                 print(f"Préparation impossible pour {cid} : {error}", file=sys.stderr)
         chemin = R.ROOT / card["image"]
