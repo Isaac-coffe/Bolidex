@@ -31,7 +31,10 @@ def _detecteur():
 LECTEURS = ("cct-s-v2-global-model", "cct-xs-v2-global-model", "cct-s-v1-global-model", "cct-xs-v1-global-model")
 SOSIES = str.maketrans("0158269", "OISBZGG")   # chiffres et lettres que la lecture confond
 EXEMPLES = Path(__file__).resolve().parent.parent / "data" / "plaques-exemples.json"
-SUR, DOUTE = .65, .25      # au-dessus de SUR on efface ; entre les deux on demande un coup d'œil ; en dessous on laisse
+# Le robot décide seul (Isaac, 31/12/2026 : « qu'il m'adapte directement la photo sans passer par toi »). Sur une voiture
+# de route, dans l'hésitation il EFFACE : effacer une plaque d'exposition ne gêne personne, oublier une vraie plaque si.
+# Sur une voiture de course, couverte de publicités, il n'efface que s'il est sûr. Entre DOUTE et le seuil : coup d'œil.
+SUR_ROUTE, SUR_COURSE, DOUTE = .30, .65, .15
 
 
 @lru_cache(maxsize=1)
@@ -107,18 +110,27 @@ def avis(bgr, c, mots=(), course=False):
 
 
 def trouver(bgr, seuil=SEUIL):
-    """Cadres (x1, y1, x2, y2, confiance) de tout ce qui ressemble à une plaque."""
+    """Cadres (x1, y1, x2, y2, confiance) de tout ce qui ressemble à une plaque.
+    La photo est regardée en entier, puis de plus près par morceaux qui se chevauchent : c'est ainsi que se voient les
+    petites plaques, les plaques sombres des voitures anciennes et celles des autos à l'arrière-plan."""
     H, W = bgr.shape[:2]
+    vues = [(0, 0, bgr)] + [(x, H // 5, np.ascontiguousarray(bgr[H // 5:, x:x + W // 2])) for x in (0, W // 4, W // 2)]
     cadres = []
-    for d in _detecteur().predict(bgr):
-        b, conf = d.bounding_box, float(d.confidence)
-        x1, y1, x2, y2 = max(0, b.x1), max(0, b.y1), min(W, b.x2), min(H, b.y2)
-        l, h = x2 - x1, y2 - y1
-        if conf < seuil or l < 8 or h < 5:
-            continue
-        if l > 0.42 * W or h > 0.25 * H or h > 1.6 * l:   # trop grand ou debout : pas une plaque
-            continue
-        cadres.append((x1, y1, x2, y2, conf))
+    for X, Y, vue in vues:
+        nouveaux = []
+        for d in _detecteur().predict(vue):
+            b, conf = d.bounding_box, float(d.confidence)
+            x1, y1, x2, y2 = max(0, b.x1 + X), max(0, b.y1 + Y), min(W, b.x2 + X), min(H, b.y2 + Y)
+            l, h = x2 - x1, y2 - y1
+            if conf < seuil or l < 8 or h < 5:
+                continue
+            if l > 0.42 * W or h > 0.25 * H or h > 1.6 * l:   # trop grand ou debout : pas une plaque
+                continue
+            # Morceau coupé au bord d'une vue, ou cadre déjà vu : on garde le premier trouvé.
+            if any(min(x2, c[2]) > max(x1, c[0]) and min(y2, c[3]) > max(y1, c[1]) for c in cadres):
+                continue
+            nouveaux.append((x1, y1, x2, y2, conf))
+        cadres += nouveaux
     return cadres
 
 
@@ -344,7 +356,7 @@ def flouter(bgr, mots=(), course=False, seuil=SEUIL):
     alea, n, doutes = np.random.default_rng(1), 0, 0
     for c in trouver(bgr, seuil):
         p = avis(bgr, c, mots, course)
-        if p >= SUR:
+        if p >= (SUR_COURSE if course else SUR_ROUTE):
             n += _effacer(sortie, bgr, c, alea)
         elif p >= DOUTE:
             doutes += 1
