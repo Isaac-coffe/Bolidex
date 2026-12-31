@@ -63,6 +63,12 @@ const response = await fetch('./data/cartes.json');
 if (!response.ok) throw new Error('Chargement des cartes impossible : ' + response.status);
 const CARS = await response.json();
 if (!Array.isArray(CARS)) throw new Error('Le fichier des cartes doit contenir un tableau.');
+// Photos mises en ligne par Cloudflare (dépôt Bolidex-photos), au même chemin que dans ce dépôt. C'est le seul endroit
+// de l'appli, avec PHOTOS_SITE dans sw.js, où cette adresse est écrite. Essai avec le dossier « matra » : les autres
+// photos restent sur GitHub. Dans le fichier des cartes, les chemins ne changent pas. (Isaac, Claude IA, 31/12/2026)
+const PHOTOS_SITE = 'https://bolidex-photos.pages.dev/';
+const PHOTOS_DOSSIERS = ['matra'];
+CARS.forEach(c => { if (PHOTOS_DOSSIERS.some(d => c.image?.startsWith(`images/voitures/${d}/`))) c.image = PHOTOS_SITE + c.image; });
 // Les 11 catégories du filtre, choisies par Isaac (28/12/2026). Elles sont calculées à partir des données des
 // cartes (catégorie, discipline de course, carrosserie), sans toucher au fichier des cartes ni aux robots.
 // Sportive ou Grand tourisme : version piste → Sportive ; moteur central ou arrière → Sportive ; moteur avant,
@@ -1381,7 +1387,8 @@ if (!ADMIN) {
         if (!navigator.onLine) break;
         const adresse = new URL(u, location.href).href;
         if (await cache.match(adresse)) continue;
-        try { const rep = await fetch(adresse); if (rep.ok && !(await cache.match(adresse))) await cache.put(adresse, rep); } catch (e) { break; }
+        try { const rep = await fetch(adresse); if (rep.ok && !(await cache.match(adresse))) await cache.put(adresse, rep); }
+        catch (e) { if (!adresse.startsWith(PHOTOS_SITE)) break; } // site des photos en panne : on continue avec le reste
       }
     } catch (e) {} finally { prechargement = false; }
   }
