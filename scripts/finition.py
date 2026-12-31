@@ -19,7 +19,7 @@ HISTO_MIN = 200          # en dessous, l'histoire est presque toujours une simpl
 TECHNIQUE = ("moteur", "position", "trans", "boite")
 CHIFFRES = ("puissance", "couple", "vmax", "acc", "poids", "prod")
 # Forme commune d'un moteur : « V8 4,2 L », « 4 cylindres en ligne 1,3 à 2,0 L », « 4 moteurs électriques »…
-MOTEUR = re.compile(r"^(V\d+|W\d+|Mono\w+|Bicyl\w+|Moteur électrique|Électrique|Turbine|Pile à|\d( ou \d+|, \d+ ou \d+| à \d+)? ?(cyl|moteurs?|V\d)|\d+ cylindres|\d,\d+ L)")
+MOTEUR = re.compile(r"^(V\d+|W\d+|Mono\w+|Bicyl\w+|Moteur électrique|Électrique|Turbine|Pile à|\d( ou \d+|, \d+ ou \d+| à \d+)? ?(cyl|moteurs?|V\d)|\d+ cylindres|\d+,\d+( à \d+,\d+)? L|Cylindres à plat)")
 ETRANGER = re.compile(r"\b(inline|straight|petrol|gasoline|with|and|cc|speed|DOHC|SOHC|OHV|en línea|gasolina|cilindri|Reihen|"
                       r"Essence :|Diesel :|cm ?3|cm³)|\d\.\d| ; |\||\{", re.I)
 
