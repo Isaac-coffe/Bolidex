@@ -535,10 +535,10 @@ def preparer(src, dest, largeur_max=1200, entier=False):
     return enregistrer(img, src, dest, largeur_max)
 
 
-# Format des photos des cartes : WebP qualité 85, 1 200 pixels de large au plus.
-# Décision d'Isaac (décembre 2026) : environ 35 % plus léger que le JPEG, sans perte visible,
+# Format des photos des cartes : WebP qualité 75, 1 200 pixels de large au plus.
+# Décision d'Isaac (31/12/2026, sur comparaison ; avant : 85) : environ un tiers plus léger, sans perte visible,
 # et 1 200 pixels gardent la photo nette même agrandie sur un iPhone ou une tablette. (Claude, IA.)
-QUALITE_WEBP = 85
+QUALITE_WEBP = 75
 
 
 def enregistrer(img, src, dest, largeur_max=1200):

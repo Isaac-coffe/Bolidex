@@ -376,7 +376,10 @@ def flouter_fichier(chemin, mots=(), course=False, seuil=SEUIL):
 
 def enregistrer(bgr, chemin):
     from PIL import Image
-    Image.fromarray(cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)).save(chemin, quality=90, **({"method": 6} if Path(chemin).suffix == ".webp" else {}))
+    from ia_photos import QUALITE_WEBP
+    # Même qualité que les autres photos : sinon, une photo à la plaque effacée redevenait lourde. (Claude, IA)
+    reglages = {"quality": QUALITE_WEBP, "method": 6} if Path(chemin).suffix == ".webp" else {"quality": 90}
+    Image.fromarray(cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)).save(chemin, **reglages)
 
 
 if __name__ == "__main__":
