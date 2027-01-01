@@ -2120,10 +2120,15 @@ ${noteVerif(c)}
     e.target.checked ? vus.add(sec.dataset.id) : vus.delete(sec.dataset.id);
     sec.classList.toggle('vu', e.target.checked);
     try { localStorage.setItem('bolidex-vus-' + liste, JSON.stringify([...vus])); } catch (er) {}
-    $('count').querySelector('b').textContent = vus.size;
+    $('count').querySelector('b').textContent = CARS.filter(c => dansSerie(c) && vus.has(c.id)).length;
     majEnvoi();
-    // Filtre « Masquer les vues » : la carte cochée quitte la liste après un court instant.
-    if (masquerVus && e.target.checked) setTimeout(dessine, 600);
+    // Filtre « Masquer les vues » : la carte cochée quitte la liste presque aussitôt (0,15 s, le temps de voir la coche).
+    // Seule cette carte est retirée : redessiner toute la série prenait trop de temps. (Isaac, Claude IA, 01/01/2027)
+    if (masquerVus && e.target.checked) setTimeout(() => {
+      if (!masquerVus || !vus.has(sec.dataset.id)) return; // décochée entre-temps
+      sec.remove();
+      if (!$('grid').querySelector('.vf-c')) dessine(); // plus aucune carte : message de fin
+    }, 150);
   });
   $('grid').addEventListener('click', e => {
     if (e.target.id === 'vf-doutes') { seulDoutes = !seulDoutes; dessine(); }
