@@ -40377,7 +40377,8 @@
     "note_photo": 68,
     "rar_algo": "com",
     "validee": null,
-    "photo_validee": true
+    "photo_validee": true,
+    "doute": "Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA)."
   },
   {
     "id": "pg-expert3",
@@ -60782,7 +60783,7 @@
     ],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "",
@@ -60810,7 +60811,9 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15852542",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de",
       "logo": "https://commons.wikimedia.org/wiki/File:Emblem_Venturi.JPG",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Emblem_Venturi.JPG"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Emblem_Venturi.JPG",
+      "prod": "https://www.osc.edu/research/research-reports/2013/optimizing_400_mph_aerodynamics",
+      "prod.recoupement": "https://car.osu.edu/news/2015/08/ohio-states-electric-streamliner-venturi-buckeye-bullet-3-achieves-new-international"
     },
     "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q15852542, élément sans nom relié à l'article de « Venturi Buckeye Bullet 3.0 » (catégorie Commons Buckeye Bullet 3).",
     "scoreRarete": {
@@ -61165,7 +61168,7 @@
       350
     ],
     "prod": null,
-    "prodTxt": "",
+    "prodTxt": "en production",
     "prodApprox": false,
     "moteur": "2 cylindres 0,4 L",
     "position": "Avant",
@@ -61196,7 +61199,8 @@
       "vmax.recoupement": "https://www.justice.fr/fiche/certificat-dimmatriculation-faut-immatriculer-voiture-permis",
       "vmax.recoupement2": "https://www.caroom.fr/guide/voiture-neuve/comment-choisir/carrosserie/voiture-sans-permis",
       "puissance": "https://fr.wikipedia.org/wiki/Aixam_City",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Aixam_City"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Aixam_City",
+      "prodTxt": "https://en.wikipedia.org/wiki/Aixam_City ; https://www.aixam.com/fr/l-esprit-aixam/histoire/aixam-en-quelques-dates"
     },
     "scoreRarete": {
       "langues": 3,
@@ -61313,7 +61317,10 @@
     "liste": "france",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      5.4,
+      8.2
+    ],
     "couple": [],
     "vmax": [
       45
@@ -61343,9 +61350,11 @@
       "vmax.recoupement": "https://www.justice.fr/fiche/certificat-dimmatriculation-faut-immatriculer-voiture-permis",
       "vmax.recoupement2": "https://www.automobile-propre.com/articles/lelectrique-est-il-lavenir-de-la-voiture-sans-permis/",
       "image": "https://commons.wikimedia.org/wiki/File:Bellier_Docker.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Bellier_Docker.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Bellier_Docker.jpg",
+      "puissance": "https://www.bellier.fr/docker/",
+      "puissance.recoupement": "https://gsanspermis.com/bellier-docker-pack-2010/"
     },
-    "doute": "Peu de données et pas d'article propre : carte à garder ? Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ».",
+    "doute": "Peu de données et pas d'article propre : carte à garder ? Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Puissance : 4 puis 6 kW (02/01/2027, Claude, IA). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "scoreRarete": {
       "score": 29.0,
       "detail": "production estimée (type), notoriété inconnue",
@@ -100723,7 +100732,7 @@
     "fin": "",
     "cat": "Citadine",
     "carro": "Quadricycle",
-    "energie": "",
+    "energie": "Diesel",
     "etiq": [],
     "sil": "sport",
     "wikidata": "Q140365869",
@@ -100731,7 +100740,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Date de sortie (1985, version 400 D) donnée par une seule source (AutoScout24), à vérifier. Année de début : aucune source trouvée (Claude, IA, 30/12/2026). Puissance : de 5 à 8 ch selon Wikipédia (en) seul (02/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Date de sortie (1985, version 400 D) donnée par une seule source (AutoScout24), à vérifier. Année de début : aucune source trouvée (Claude, IA, 30/12/2026). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q140365869",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q140365869",
@@ -100739,7 +100748,10 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:MULTIA_LOG_Aixam_Bleu.png",
       "image": "https://commons.wikimedia.org/wiki/File:Mopedaut%C3%B3,_Aixam_400,_2019_Veresegyh%C3%A1z.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Mopedaut%C3%B3,_Aixam_400,_2019_Veresegyh%C3%A1z.jpg",
-      "histo": "https://www.autoscout24.fr/voiture/aixam/aixam-400/ ; https://en.wikipedia.org/wiki/Aixam"
+      "histo": "https://www.autoscout24.fr/voiture/aixam/aixam-400/ ; https://en.wikipedia.org/wiki/Aixam",
+      "puissance": "https://www.largus.fr/fiche-technique/Aixam/Eco/I/1999/2+Places/400+Eco-836455.html",
+      "puissance.recoupement": "https://www.b-parts.com/auto-parts/engine-transmission/engine-aixam-400-04-kubotaz402-1996-1547498",
+      "energie": "https://www.largus.fr/fiche-technique/Aixam/Eco/I/1999/2+Places/400+Eco-836455.html"
     },
     "scoreRarete": {
       "langues": 1,
@@ -100767,7 +100779,9 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "L'Aixam 400 est une voiture sans permis de la marque française Aixam, sortie au milieu des années 1980. C'est un petit véhicule très simple mécaniquement, qui a reçu plusieurs moteurs au fil des années. Elle a été très populaire et se vend encore beaucoup d'occasion.",
-    "puissance": [],
+    "puissance": [
+      5
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -101653,7 +101667,7 @@
     "wiki_en": "Amilcar M",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1000] retiré (1 000 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, it) : puissance. Confirmé seulement par Wikipédia (en, it) : vitesse maximale.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1000] retiré (1 000 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, it) : puissance. Confirmé seulement par Wikipédia (en, it) : vitesse maximale. Production : M à M4 ; la deuxième source donne 2 650 M2 et 2 700 M3 (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3614304",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3614304",
@@ -101672,7 +101686,9 @@
       "puissance": "https://en.wikipedia.org/wiki/Amilcar_M",
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Amilcar_Serie_M",
       "vmax": "https://en.wikipedia.org/wiki/Amilcar_M",
-      "vmax.recoupement": "https://it.wikipedia.org/wiki/Amilcar_Serie_M"
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Amilcar_Serie_M",
+      "prod": "https://absolutelycars.fr/culture-automobile/amilcar-des-automobiles-legeres-comme-le-vent/",
+      "prod.recoupement": "https://www.guide-automobiles-anciennes.com/VOITURE/amilcar.htm"
     },
     "scoreRarete": {
       "langues": 3,
@@ -101719,7 +101735,10 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Amilcar.svg"
     },
     "logo_manuel": true,
-    "boite": "Manuelle 4 rapports"
+    "boite": "Manuelle 4 rapports",
+    "prod": 5350,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-cgs3",
@@ -109568,7 +109587,7 @@
     "wiki_en": "Duqueine D08",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q85845843",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q85845843",
@@ -110489,7 +110508,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : environ 20 selon une seule Wikipédia, case laissée vide (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : environ 20 selon une seule Wikipédia, case laissée vide (01/01/2027, Claude, IA). Puissance : 14,6 kW ; 5 kW selon le ministère de la Culture (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1245478",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1245478",
@@ -110498,7 +110517,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:1969_Gregoire_Charbonneaux_pic1.JPG",
       "histo": "https://de.wikipedia.org/wiki/Gr%C3%A9goire_Charbonneaux",
       "debut": "https://de.wikipedia.org/wiki/Gr%C3%A9goire_Charbonneaux",
-      "energie": "https://de.wikipedia.org/wiki/Gr%C3%A9goire_Charbonneaux"
+      "energie": "https://de.wikipedia.org/wiki/Gr%C3%A9goire_Charbonneaux",
+      "puissance": "https://lautomobileancienne.com/cge-gregoire-1971/",
+      "puissance.recoupement": "https://www.zwischengas.com/en/blog/2024/05/23/CGE-Gregoire-Charbonneaux-Jedem-seinen-Fridolin.html"
     },
     "scoreRarete": {
       "langues": 1,
@@ -110521,7 +110542,9 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "Le Grégoire Charbonneaux est un fourgon électrique à traction avant conçu en 1969 par Jean-Albert Grégoire, pionnier de la traction avant. Une petite série est produite jusqu'en 1972 pour La Poste. Il a environ 100 km d'autonomie.",
-    "puissance": [],
+    "puissance": [
+      20
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -112036,7 +112059,8 @@
       "energie": "https://fr.wikipedia.org/wiki/Ligier_JS_P325",
       "energie.recoupement": "https://de.wikipedia.org/wiki/Ligier_JS_P325",
       "puissance": "https://de.wikipedia.org/wiki/Ligier_JS_P325",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Ligier_JS_P325"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Ligier_JS_P325",
+      "prodTxt": "https://ligierautomotive.com/en/news/michelin-le-mans-cup-2026-29-ligier-js-p325-on-the-grid/"
     },
     "scoreRarete": {
       "langues": 3,
@@ -112066,7 +112090,8 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prodTxt": "en production"
   },
   {
     "id": "fr-typefx",
@@ -113338,7 +113363,7 @@
     "wiki_en": "Alpine A470",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, en) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, en) : puissance. Production : deux voitures en 2017, total non publié (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q123574894",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q123574894",
@@ -113417,7 +113442,7 @@
     "wiki_en": "Aurus 01",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, en) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, en) : puissance. Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q139394742",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q139394742",
@@ -118549,7 +118574,9 @@
       "puissance": "https://www.neozone.org/insolite/le-multipla-de-1300-ch-de-vilebrequin-1000tipla-homologue-et-vu-dans-les-rues-de-paris/",
       "puissance.recoupement": "https://www.autoblog.it/post/la-fiat-multipla-piu-estrema-di-sempre-e-tornata-e-fa-tremare-le-mans",
       "energie": "https://www.neozone.org/insolite/le-multipla-de-1300-ch-de-vilebrequin-1000tipla-homologue-et-vu-dans-les-rues-de-paris/",
-      "moteur": "https://www.neozone.org/insolite/le-multipla-de-1300-ch-de-vilebrequin-1000tipla-homologue-et-vu-dans-les-rues-de-paris/"
+      "moteur": "https://www.neozone.org/insolite/le-multipla-de-1300-ch-de-vilebrequin-1000tipla-homologue-et-vu-dans-les-rues-de-paris/",
+      "prod": "https://www.motorsdb.com/fiche-technique/auto/52562/Fiat-1000Tipla-2022",
+      "prod.recoupement": "https://fr.businessam.be/partners-gocar/222079/"
     },
     "scoreRarete": {
       "langues": 0,
@@ -118579,7 +118606,10 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "moteur": "V8 Chevrolet 6,4 L"
+    "moteur": "V8 Chevrolet 6,4 L",
+    "prod": 1,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-wmp80",
@@ -127675,7 +127705,7 @@
     "wiki_en": "Renault Latitude",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc : [6.4, 10.7] → [6.4] (seul 6,4 s (3.5 V6) est confirmé (Wikipédia anglais) ; 10,7 s non confirmé (Cararac, AutoScout24 : 9,3 à 11,9 s selon versions)). Années accordées au texte : 2010-2019 → 2010-2015 (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc : [6.4, 10.7] → [6.4] (seul 6,4 s (3.5 V6) est confirmé (Wikipédia anglais) ; 10,7 s non confirmé (Cararac, AutoScout24 : 9,3 à 11,9 s selon versions)). Années accordées au texte : 2010-2019 → 2010-2015 (01/01/2027, Claude, IA). Production : 17 300 livrées en 2011, total non publié (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q642945",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q642945",
@@ -127877,7 +127907,7 @@
     "wiki_en": "Renault R28",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (cs, en) : puissance (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (cs, en) : puissance (01/01/2027, Claude, IA). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q173369",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q173369",
@@ -129325,7 +129355,7 @@
     "wiki_en": "Renault Express (2020)",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : chiffres par année seulement (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q105737028",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q105737028",
@@ -131330,7 +131360,7 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : chiffres partiels seulement (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q63196659",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q63196659",
@@ -181470,7 +181500,8 @@
       "histo": "https://aixam.com/ressources/pages/presse/Dossier_presse_D_Truck.pdf",
       "info": "https://www.largus.fr/actualite-automobile/aixam-tiny-van-2023-le-premier-fourgon-amenage-sans-permis-30024839.html ; https://lesvoitures.fr/camping-car-aixam-d-truck-tiny-van-sans-permis-quadricycle-leger/amp/",
       "puissance": "https://www.largus.fr/fiche-technique/Aixam/D-Truck+400/I/2024/2+Places/Fourgon-1681008.html",
-      "puissance.recoupement": "https://www.auto-selection.com/fiche-technique/aixam/d-truck-400/2017/pick-up-1681005"
+      "puissance.recoupement": "https://www.auto-selection.com/fiche-technique/aixam/d-truck-400/2017/pick-up-1681005",
+      "prodTxt": "https://www.aixam-pro.com/fr/d-truck/fourgon"
     },
     "scoreRarete": {
       "langues": 0,
@@ -181505,7 +181536,8 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prodTxt": "en production"
   },
   {
     "id": "fr-12cv2",
@@ -181586,7 +181618,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA), utilitaire léger (permis B) : gardé par la règle d'Isaac du 25/12/2026 ; catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : petit diesel (4 kW), puis électrique (8 kW) (02/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA), utilitaire léger (permis B) : gardé par la règle d'Isaac du 25/12/2026 ; catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : petit diesel (4 kW), puis électrique (8 kW) (02/01/2027, Claude, IA). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q109383665",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q109383665",
