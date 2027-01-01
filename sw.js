@@ -2,7 +2,7 @@
 // pour que les téléphones téléchargent la nouvelle version.
 // La page elle-même (index.html) est aussi revérifiée sans le cache du navigateur : sinon un téléphone pouvait
 // garder l'ancienne page avec le nouveau code, et le glissement des cartes ne marchait plus (Claude, IA).
-const VERSION = 155;
+const VERSION = 157;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 // Les photos des cartes ont leur propre cache, gardé d'une version à l'autre : sinon chaque mise à jour
 // les effaçait, et il fallait tout retélécharger (et hors ligne, plus aucune photo). (Claude, IA, 27/12/2026)

@@ -26,7 +26,9 @@ permissions:
 # en attente par groupe : un groupe unique par branche annulait les lancements suivants.)
 # Ajouté par Claude (IA), décembre 2026.
 concurrency:
-  group: ${{ github.workflow }}-${{ inputs.branche || github.ref }}-${{ inputs.marque || 'choix' }}
+  # Une demande = un groupe : sinon une troisième demande annulait la deuxième, encore en attente (la demande
+  # Simca #285 a été perdue ainsi le 31/12/2026). (Claude, IA)
+  group: ${{ github.workflow }}-${{ inputs.branche || github.ref }}-${{ github.event.issue.number || 'choix' }}
   cancel-in-progress: false
 
 jobs:
@@ -71,9 +73,7 @@ jobs:
           title: "Photos : tes choix (demande #${{ github.event.issue.number }})"
           body: |
             Photos choisies dans la page de choix, demande #${{ github.event.issue.number }}.
-            Valider cette pull request ferme la demande.
-
-            Closes #${{ github.event.issue.number }}
+            ${{ contains(github.event.issue.body, 'remarque :') && 'La demande reste ouverte : Claude la ferme quand toutes tes remarques sont traitées.' || format('Valider cette pull request ferme la demande. Closes #{0}', github.event.issue.number) }}
           add-paths: |
             data/cartes.json
             data/sources/

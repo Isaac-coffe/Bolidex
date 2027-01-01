@@ -266,13 +266,20 @@ const brandMark = (c, cls) => c.logo
     : `<span class="${cls} nologo">${esc((c.marque || '').slice(0, 2).toUpperCase())}</span>`;
 // Bas du recto : si la marque de la carte n’est pas celle de sa série (Cisitalia ou Lohner-Porsche dans la série Porsche),
 // on écrit « Cisitalia · série Porsche » pour que le numéro « N° 003 / 114 » se comprenne. (Claude, IA, décembre 2026.)
+// Nom sur la carte : la parenthèse (année, génération) est écrite plus petit, et un nom très long est réduit, pour tenir
+// sur une ligne sans déborder sur les catégories (remarque d'Isaac, 01/01/2027 ; Claude, IA).
+function nomCarte(c) {
+  const [, nom, par = ''] = /^(.*?)(\s\([^)]*\))?$/.exec(c.nom) || [0, c.nom];
+  const taille = nom.length + par.length * .6;
+  return `<div class="name${taille > 27 ? ' tres-long' : taille > 21 ? ' long' : ''}">${esc(nom)}${par ? ` <small>${esc(par.trim())}</small>` : ''}</div>`;
+}
 function recto(c) {
   const r = RAR[c.rar];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">${r.shine ? '<div class="shine"></div>' : ''}
 <div class="c"><div class="top"><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span><span class="yrs">${years(c)}</span></div>
 <div class="photo" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.nom)}" data-sil="${esc(c.sil || '')}">${c.legende_photo ? `<span class="lgd">${esc(c.legende_photo)}</span>` : ''}` : sil(c.sil)}</div></div>
 <div><div class="brand">${brandMark(c, 'logo')}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
-<div class="name">${esc(c.nom)}</div><div class="chips">${chips(c)}</div></div>
+${nomCarte(c)}<div class="chips">${chips(c)}</div></div>
 <div class="gauges">${dials(c)}</div>
 <div class="foot"><span>${c.marque}${c.marque !== c.serie ? ' · série ' + esc(c.serie) : (c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : '')}</span><span class="num">${numTxt(c)}${PIXB('pixb')}</span></div></div></div></div>`;
 }
@@ -344,7 +351,8 @@ let BRANDS = [];
 const majBrands = () => { BRANDS = [...new Set(GAL.map(c => c.marque))].map(m => ({m, pays: GAL.find(c => c.marque === m).pays, n: GAL.filter(c => c.marque === m).length})); };
 majBrands();
 const initials = m => m.split(/[\s-]+/).map(w => w[0]).join('').slice(0, 3).toUpperCase();
-const SOON = ['Alpine', 'BMW', 'Citroën', 'Ferrari', 'Lamborghini', 'Mercedes-Benz', 'Peugeot', 'Renault'];
+// Seules les marques qui ont au moins une carte visible y figurent : la liste vient des cartes, rien à tenir à jour
+// quand de nouvelles cartes sont publiées (Isaac, Claude IA, 01/01/2027).
 // Écran des marques : l'emblème, sinon le badge d'initiales découpé dans le vrai logo, sinon les initiales.
 function brandLogo(m) {
   const l = LOGOS[m] || {};
@@ -353,13 +361,13 @@ function brandLogo(m) {
   return `<span class="lg ring">${esc(initials(m))}</span>`;
 }
 function drawBrands() {
-  const all = [...BRANDS.map(b => ({...b, on: 1})), ...(ADMIN ? SOON : []).filter(m => !BRANDS.some(b => b.m === m)).map(m => ({m, n: 0}))].sort((x, y) => x.m.localeCompare(y.m, 'fr'));
+  const all = [...BRANDS].sort((x, y) => x.m.localeCompare(y.m, 'fr'));
   $('bgrid').innerHTML = `<button class="bt" data-b="" aria-pressed="${!brand}"><span class="all">Toutes</span></button>`
-    + all.map(b => `<button class="bt" data-b="${esc(b.m)}" aria-pressed="${brand === b.m}" ${b.on ? '' : 'disabled'} aria-label="${esc(b.m)}${b.on ? ', ' + b.n + ' cartes' : ', à venir'}">${b.on ? `<span class="nb">${b.n}</span>` : ''}${brandLogo(b.m)}<span class="bn">${esc(b.m)}</span></button>`).join('');
+    + all.map(b => `<button class="bt" data-b="${esc(b.m)}" aria-pressed="${brand === b.m}" aria-label="${esc(b.m)}, ${b.n} carte${b.n > 1 ? 's' : ''}"><span class="nb">${b.n}</span>${brandLogo(b.m)}<span class="bn">${esc(b.m)}</span></button>`).join('');
 }
 $('brands-btn').addEventListener('click', () => { drawBrands(); $('bs').hidden = false; });
 $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
-$('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
+$('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
 // Catégories du filtre : catégorie, catégorie secondaire, et discipline de course (Rallye, Rallye-raid,
 // GT/Endurance, Formule 1 ; pas « Record », Isaac).
