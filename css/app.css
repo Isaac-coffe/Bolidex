@@ -132,6 +132,9 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .brand img.logo{object-fit:contain;width:auto;max-width:80px}
 .flag{display:flex;flex-direction:column;width:18px;height:12px;border-radius:2px;overflow:hidden}.flag i{flex:1}
 .name{font:700 28px/1.1 'Space Grotesk',sans-serif}
+.card .top~div>.name{margin-bottom:3px}
+.name small{font-size:.6em;font-weight:500;opacity:.8;white-space:nowrap}
+.card .name.long{font-size:22px}.card .name.tres-long{font-size:17px}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{font-size:11px;font-weight:600;border-radius:6px;padding:3px 8px;border:1px solid #2f3340;color:#c3c7d2;text-transform:uppercase}
 .gauges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 8px}

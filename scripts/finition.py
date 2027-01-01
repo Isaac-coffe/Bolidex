@@ -108,6 +108,9 @@ def manques(c, candidats):
     if not c.get("prod") and not c.get("prodTxt") and "Production :" not in doute:
         m.append("production vide : la chercher vraiment, ou écrire « Production : … » dans le doute")
     m += incoherences(c)
+    info = (c.get("info") or "").strip()
+    if re.match(r"(?:(?:Environ|Près de|Plus de)\s)?(?:Seule?s?\s)?[\d\s\u202f\u00a0]*\d[^.]*(?:construit|produit|fabriqu)\w*[^.]*\.$", info) and len(info) < 90 and "anecdote gardée" not in (c.get("doute") or ""):
+        m.append("anecdote à remplacer : elle ne fait que répéter la production (Isaac, 01/01/2027)")
     if production_oubliee(c):
         m.append(f"production vide, mais écrite dans le texte : « {production_oubliee(c)} »")
     h = c.get("histo") or ""
