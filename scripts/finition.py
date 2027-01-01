@@ -78,6 +78,12 @@ def incoherences(c):
     return m
 
 
+NOMBRE_NU = re.compile(r"(?:(?:Elle|Il|La voiture|Ce concept\b[^,]*) (?:a été|est|n'est|n'a été) (?:construit|produit|fabriqu)\w* (?:qu')?à .*\d|"
+                       r"(?:Environ |Près de |Plus de |Avec )?(?:Seule?s? )?(?:une vingtaine|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|\d[\d\s\u202f\u00a0]*)\b"
+                       r".*(?:été|sont) (?:construit|produit|fabriqu))", re.I)
+CONTEXTE = re.compile(r"clin d'œil|plus vendu|plus rare|comme son nom|minimum|homolog|record|musée|offert|vendue?s? [\d,]+ million|après|dont|carrossier", re.I)
+
+
 def manques(c, candidats):
     """Ce qui empêche la carte d'être « finie »."""
     m = []
@@ -108,9 +114,10 @@ def manques(c, candidats):
     if not c.get("prod") and not c.get("prodTxt") and "Production :" not in doute:
         m.append("production vide : la chercher vraiment, ou écrire « Production : … » dans le doute")
     m += incoherences(c)
-    info = (c.get("info") or "").strip()
-    if re.match(r"(?:(?:Environ|Près de|Plus de)\s)?(?:Seule?s?\s)?[\d\s\u202f\u00a0]*\d[^.]*(?:construit|produit|fabriqu)\w*[^.]*\.$", info) and len(info) < 90 and "anecdote gardée" not in (c.get("doute") or ""):
-        m.append("anecdote à remplacer : elle ne fait que répéter la production (Isaac, 01/01/2027)")
+    # Un nombre d'exemplaires n'a sa place dans l'anecdote que s'il raconte quelque chose (« la plus vendue de son époque »).
+    for ph in re.split(r"(?<=[.!?])\s", (c.get("info") or "").strip()):
+        if len(ph) < 95 and NOMBRE_NU.match(ph) and not CONTEXTE.search(ph):
+            m.append(f"anecdote : nombre d'exemplaires sans contexte, déjà dans la case production : « {ph[:60]} »")
     if production_oubliee(c):
         m.append(f"production vide, mais écrite dans le texte : « {production_oubliee(c)} »")
     h = c.get("histo") or ""
