@@ -268,10 +268,12 @@ const brandMark = (c, cls) => c.logo
 // on écrit « Cisitalia · série Porsche » pour que le numéro « N° 003 / 114 » se comprenne. (Claude, IA, décembre 2026.)
 // Nom sur la carte : la parenthèse (année, génération) est écrite plus petit, et un nom très long est réduit, pour tenir
 // sur une ligne sans déborder sur les catégories (remarque d'Isaac, 01/01/2027 ; Claude, IA). Sert au recto et au verso.
+const couperNom = c => { const [, nom, par = ''] = /^(.*?)(\s\([^)]*\))?$/.exec(c.nom) || [0, c.nom]; return [nom, par]; };
+const nomEtPar = (nom, par) => esc(nom) + (par ? ` <small>${esc(par.trim())}</small>` : '');
 function nomCarte(c) {
-  const [, nom, par = ''] = /^(.*?)(\s\([^)]*\))?$/.exec(c.nom) || [0, c.nom];
+  const [nom, par] = couperNom(c);
   const taille = nom.length + par.length * .6;
-  return `<div class="name${taille > 27 ? ' tres-long' : taille > 21 ? ' long' : ''}">${esc(nom)}${par ? ` <small>${esc(par.trim())}</small>` : ''}</div>`;
+  return `<div class="name${taille > 27 ? ' tres-long' : taille > 21 ? ' long' : ''}">${nomEtPar(nom, par)}</div>`;
 }
 function recto(c) {
   const r = RAR[c.rar];
@@ -316,7 +318,7 @@ function tile(c) {
 <div class="t-top"><span class="badge" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
 <div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async" data-sil="${esc(c.sil || '')}">` : sil(c.sil)}</div></div>
 <div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}<span class="t-mq">${esc(c.marque)}</span></div>
-<div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
+<div class="nm">${nomEtPar(...couperNom(c))}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
 <div class="t-foot"><span>${c.num ? 'N° ' + String(c.num).padStart(3, '0') : 'à publier'}</span>${PIXB('pixb')}</div></div></button>`;
 }
 
