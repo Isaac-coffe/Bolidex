@@ -2,7 +2,7 @@
 // pour que les téléphones téléchargent la nouvelle version.
 // La page elle-même (index.html) est aussi revérifiée sans le cache du navigateur : sinon un téléphone pouvait
 // garder l'ancienne page avec le nouveau code, et le glissement des cartes ne marchait plus (Claude, IA).
-const VERSION = 153;
+const VERSION = 156;
 const CACHE_NAME = `bolidex-v${VERSION}`;
 // Les photos des cartes ont leur propre cache, gardé d'une version à l'autre : sinon chaque mise à jour
 // les effaçait, et il fallait tout retélécharger (et hors ligne, plus aucune photo). (Claude, IA, 27/12/2026)
@@ -98,6 +98,12 @@ self.addEventListener('activate', event => {
     const names = await caches.keys();
     await Promise.all(names.filter(name => name.startsWith('bolidex-') && name !== CACHE_NAME && name !== PHOTOS)
       .map(name => caches.delete(name)));
+    // Anciennes photos venues de GitHub, remplacées par celles de Cloudflare : on libère la place. (Claude, IA)
+    const photos = await caches.open(PHOTOS);
+    for (const demande of await photos.keys()) {
+      const u = new URL(demande.url);
+      if (u.origin === self.location.origin && u.pathname.includes('/images/voitures/')) await photos.delete(demande);
+    }
     await self.clients.claim();
   })());
 });
@@ -133,7 +139,7 @@ self.addEventListener('fetch', event => {
   const sameOrigin = url.origin === self.location.origin;
   const dataRequest = sameOrigin && url.pathname.endsWith('/data/cartes.json');
   const appShell = sameOrigin && /\/(css\/app\.css|js\/(app|serveur|tirage|demarrage)\.js|manifest(-admin)?\.json)$/.test(url.pathname);
-  const mediaRequest = sameOrigin && /\/images\/(voitures|logos)\//.test(url.pathname);
+  const mediaRequest = sameOrigin && /\/images\/logos\//.test(url.pathname);
   const navigation = request.mode === 'navigate';
   const googleFont = url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
 

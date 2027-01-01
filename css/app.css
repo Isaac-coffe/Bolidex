@@ -97,8 +97,6 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .bt .lg.ring{width:64px;border:3px solid #fff;border-radius:50%;font-size:24px}
 .bt .bn{font-size:17px;font-weight:600;line-height:1}
 .bt .all{font-size:26px;font-weight:600}
-.bt:disabled{cursor:default;opacity:.35}
-.bt:disabled:hover{background:#1b1c1f;outline-color:transparent}
 .bt .nb{position:absolute;top:6px;right:8px;font-size:13px;color:#9aa0ab}
 .bs .x{height:44px;min-width:44px;border:0;background:#1b1c1f;color:#fff;cursor:pointer;font-size:18px}
 
@@ -201,6 +199,7 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .vf-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;font:14px Inter,sans-serif;color:#c9ced8}
 .vf-h b{color:#fff;font-size:16px}.vf-h span{color:#8d95a3}.vf-h label{margin-left:auto;display:flex;gap:6px;align-items:center}
 .vf-doute{margin:0 0 8px;padding:8px 10px;border-radius:8px;background:#3a1d12;color:#ffb38a;font:14px Inter,sans-serif}
+.vf-wiki{margin:0 0 8px;color:#8b93a3;font:13px Inter,sans-serif}
 .vf-cartes{display:flex;flex-wrap:wrap;gap:12px}
 .vf-k{overflow:hidden;flex:none}
 /* ===== Jeu : barre du bas, paquets, paramètres (Claude, IA, décembre 2026) ===== */

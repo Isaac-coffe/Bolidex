@@ -21,7 +21,7 @@ Pour toute demande, contactez le propriétaire via GitHub.
 
 Cette licence ne couvre pas les contenus qui appartiennent à d'autres :
 
-- **Les photos** du dossier `images/voitures/` et **les logos** du dossier `images/logos/` viennent de Wikimedia Commons. Chacun garde sa propre licence (domaine public, CC0, CC BY ou CC BY-SA) ; l'auteur et la licence sont indiqués dans `data/cartes.json`.
+- **Les photos** des cartes (dépôt Bolidex-photos) et **les logos** du dossier `images/logos/` viennent de Wikimedia Commons. Chacun garde sa propre licence (domaine public, CC0, CC BY ou CC BY-SA) ; l'auteur et la licence sont indiqués dans `data/cartes.json`.
 - **Les données** viennent de Wikidata (CC0) et de Wikipédia (CC BY-SA).
 - Les noms et marques des constructeurs automobiles appartiennent à leurs propriétaires. Bolidex n'est lié à aucun constructeur.
 
