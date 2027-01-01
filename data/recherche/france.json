@@ -101,14 +101,18 @@
    "trans": "Propulsion",
    "moteur": "Bicylindre en V Daimler",
    "histo": "La Panhard & Levassor de 1891 est l'une des premières automobiles à essence vendues en France. Émile Levassor invente le « système Panhard » : moteur à l'avant, boîte de vitesses et propulsion arrière. Cette architecture devient la norme pendant des décennies.",
-   "info": "Émile Levassor a gagné la course Paris-Bordeaux-Paris de 1895 en 48 heures, presque sans dormir."
+   "info": "Émile Levassor a gagné la course Paris-Bordeaux-Paris de 1895 en 48 heures, presque sans dormir.",
+   "vmax": [
+    12
+   ]
   },
   "sources": {
    "position": "https://fr.wikipedia.org/wiki/Panhard_&_Levassor_Type_A",
    "trans": "https://fr.wikipedia.org/wiki/Panhard_&_Levassor_Type_A",
    "moteur": "https://fr.wikipedia.org/wiki/Panhard_&_Levassor_Type_A",
    "histo": "https://fr.wikipedia.org/wiki/Panhard_&_Levassor_Type_A",
-   "info": "https://fr.wikipedia.org/wiki/Panhard_&_Levassor_Type_A"
+   "info": "https://fr.wikipedia.org/wiki/Panhard_&_Levassor_Type_A",
+   "vmax": "https://fr.wikipedia.org/wiki/Panhard_%26_Levassor_Type_A"
   },
   "notes": "système Panhard"
  },
@@ -1368,5 +1372,70 @@
   },
   "notes": "",
   "doute": "Peu de données et pas d'article propre : carte à garder ?"
+ },
+ "fr-plr": {
+  "valeurs": {
+   "poids": [
+    9150
+   ]
+  },
+  "sources": {
+   "poids": "https://news.michelin.co.uk/articles/50-years-of-michelin-plr-mille-pattes-the-somewhat-different-truck-tyre-tester"
+  }
+ },
+ "fr-js468": {
+  "valeurs": {
+   "poids": [
+    215
+   ],
+   "puissance": [
+    3,
+    8
+   ]
+  },
+  "sources": {
+   "poids": "https://en.wikipedia.org/wiki/Ligier_JS4",
+   "puissance": "https://fr.wikipedia.org/wiki/Ligier_JS4/6/8"
+  }
+ },
+ "fr-typed": {
+  "valeurs": {
+   "puissance": [
+    4
+   ]
+  },
+  "sources": {
+   "puissance": "https://it.wikipedia.org/wiki/De_Dion-Bouton_Type_D"
+  }
+ },
+ "fr-typee": {
+  "valeurs": {
+   "puissance": [
+    4
+   ]
+  },
+  "sources": {
+   "puissance": "https://it.wikipedia.org/wiki/De_Dion-Bouton_Type_E"
+  }
+ },
+ "fr-leclair": {
+  "valeurs": {
+   "puissance": [
+    4
+   ]
+  },
+  "sources": {
+   "puissance": "https://fr.wikipedia.org/wiki/L'%C3%89clair_(automobile)"
+  }
+ },
+ "fr-astrolab": {
+  "valeurs": {
+   "poids": [
+    280
+   ]
+  },
+  "sources": {
+   "poids": "https://www.venturi.com/en/concept-car/astrolab/"
+  }
  }
 }
