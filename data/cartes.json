@@ -42817,7 +42817,9 @@
     "liste": "citroen",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      20
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -42845,9 +42847,11 @@
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2974505",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr, it, es, nl, sv, uk",
       "logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png",
+      "puissance": "https://www.scarabeedor.org/le-vehicule",
+      "puissance.recoupement": "https://lenouvelautomobiliste.fr/culture/dossiers-sagas/37798/centenaire-citroen-la-croisiere-vers-louest-des-autochenilles-kegresse/"
     },
-    "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q2974505, élément « Citroën Kégresse » (famille d'autochenilles, décrite aussi comme véhicule militaire). Intérêt historique : gardé malgré la règle des poids lourds, militaires et tracteurs (décision d'Isaac du 30/12/2026).",
+    "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Fiche Wikidata ajoutée le 26/12/2026 (Claude, IA) : Q2974505, élément « Citroën Kégresse » (famille d'autochenilles, décrite aussi comme véhicule militaire). Intérêt historique : gardé malgré la règle des poids lourds, militaires et tracteurs (décision d'Isaac du 30/12/2026). Puissance : version B2, la première (01/01/2027, Claude, IA).",
     "scoreRarete": {
       "score": 41.6,
       "detail": "production estimée (type), article propre",
@@ -45576,7 +45580,7 @@
     "poids": [
       1450
     ],
-    "prod": null,
+    "prod": 29,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 2,0 L turbo",
@@ -45607,7 +45611,9 @@
       "fin": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_ZX_Rallye-raid",
       "vmax": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_ZX_Rallye-raid",
       "poids": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_ZX_Rallye-raid",
-      "boite": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_ZX_Rallye-raid"
+      "boite": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_ZX_Rallye-raid",
+      "prod": "https://www.aguttes.com/en/lot/167328/30543687-citroen-zx-rallye-raid-prototype-1990-chassis-ndeg",
+      "prod.recoupement": "https://www.classicdriver.com/en/car/citroen/zx/1995/935476"
     },
     "scoreRarete": {
       "langues": 3,
@@ -45841,7 +45847,7 @@
     "acc": [],
     "poids": [],
     "prod": null,
-    "prodTxt": "",
+    "prodTxt": "en production",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 2,0 à 3,0 L",
     "position": "Avant",
@@ -45865,7 +45871,8 @@
       "histo": "https://fr.wikipedia.org/wiki/Citroën_Jumper_II ; https://fr.wikipedia.org/wiki/Fiat_Ducato_III",
       "info": "https://fr.wikipedia.org/wiki/Citroën_Jumper_II",
       "image": "https://commons.wikimedia.org/wiki/File:Ambulance_de_la_protection_civile,_Tunisie,_mai_2013.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Ambulance_de_la_protection_civile,_Tunisie,_mai_2013.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Ambulance_de_la_protection_civile,_Tunisie,_mai_2013.jpg",
+      "prodTxt": "https://en.wikipedia.org/wiki/Fiat_Ducato"
     },
     "scoreRarete": {
       "langues": 2,
@@ -46368,9 +46375,9 @@
       1050,
       1311
     ],
-    "prod": null,
+    "prod": 1500000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,1 à 1,9 L",
     "position": "Avant",
     "trans": "Traction",
@@ -46399,7 +46406,10 @@
       "info": "https://fr.wikipedia.org/wiki/Citroën_Berlingo_I",
       "poids": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo_I_-_Peugeot_Partner_I",
       "puissance.recoupement": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo_I",
-      "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
+      "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "prod": "https://www.motor16.com/comerciales/citroen-berlingo-30-anos-exito",
+      "prod.recoupement": "https://fr.wikipedia.org/wiki/Usine_Stellantis_de_Vigo",
+      "prodApprox": "https://www.motor16.com/comerciales/citroen-berlingo-30-anos-exito"
     },
     "scoreRarete": {
       "langues": 2,
@@ -47474,9 +47484,9 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 20,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 2,0 L turbo",
     "position": "Avant",
     "trans": "Intégrale",
@@ -47503,7 +47513,10 @@
       "info": "https://fr.wikipedia.org/wiki/Citroën_C4_WRC",
       "image": "https://commons.wikimedia.org/wiki/File:Conrad_Rautenbach_-_Rally_Finland_2009.JPG",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Conrad_Rautenbach_-_Rally_Finland_2009.JPG",
-      "puissance.recoupement": "data/confirmations/citroen.json"
+      "puissance.recoupement": "data/confirmations/citroen.json",
+      "prod": "https://tech-racingcars.wikidot.com/citroen-c4-i-wrc",
+      "prod.recoupement": "https://www.ewrc-results.com/carinfo/8-citroen-c4-wrc/?car=244&sct=44",
+      "prodApprox": "https://tech-racingcars.wikidot.com/citroen-c4-i-wrc"
     },
     "scoreRarete": {
       "langues": 4,
@@ -47535,7 +47548,8 @@
     "empreinte_photo": "6cbcb0b4e4e03afc",
     "photo_preparee": "Conrad Rautenbach - Rally Finland 2009.JPG",
     "note_photo": 92,
-    "rar_algo": "ultra"
+    "rar_algo": "ultra",
+    "doute": "Production : 20 ou 22 selon les sources (01/01/2027, Claude, IA)."
   },
   {
     "id": "cit-c1",
@@ -47845,7 +47859,7 @@
       1715,
       1770
     ],
-    "prod": null,
+    "prod": 47763,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V6 2,4 L\nou 4 cylindres en ligne 2,2 L",
@@ -47875,7 +47889,9 @@
       "couple": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II",
       "vmax": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II",
       "acc": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II",
-      "boite": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II"
+      "boite": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II",
+      "prod": "https://fr.wikipedia.org/wiki/Citroën_C-Crosser",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Citroën_C-Crosser"
     },
     "scoreRarete": {
       "langues": 25,
@@ -47896,7 +47912,7 @@
     "empreinte_photo": "4080c7ca13333944",
     "photo_preparee": "Peugeot 4007 - Citroën C-Crosser (1).jpg",
     "note_photo": 70,
-    "doute": "Photo : c'est la Peugeot 4007 jumelle : à changer dans Choix des photos.",
+    "doute": "Photo : c'est la Peugeot 4007 jumelle : à changer dans Choix des photos. Production : confirmé seulement par Wikipédia (fr, en) (01/01/2027, Claude, IA).",
     "rar_algo": "com",
     "energies": "Essence, diesel"
   },
@@ -48481,9 +48497,9 @@
       1205,
       1430
     ],
-    "prod": null,
+    "prod": 170000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,6 à 2,0 L",
     "position": "Avant",
     "trans": "Traction",
@@ -48512,7 +48528,10 @@
       "fin": "https://fr.wikipedia.org/wiki/DS_4_I",
       "couple": "https://fr.wikipedia.org/wiki/DS_4_I",
       "vmax": "https://fr.wikipedia.org/wiki/DS_4_I",
-      "acc": "https://fr.wikipedia.org/wiki/DS_4_I"
+      "acc": "https://fr.wikipedia.org/wiki/DS_4_I",
+      "prod": "https://www.passionnement-citroen.com/post/c-est-fini-pour-les-citro%C3%ABn-c4-et-ds-4",
+      "prod.recoupement": "https://fr.wikipedia.org/wiki/DS_4_I",
+      "prodApprox": "https://www.passionnement-citroen.com/post/c-est-fini-pour-les-citro%C3%ABn-c4-et-ds-4"
     },
     "scoreRarete": {
       "langues": 2,
@@ -49298,7 +49317,7 @@
     "modele": "C3 Aircross",
     "code": "C3 Aircross",
     "debut": 2017,
-    "fin": 2020,
+    "fin": 2024,
     "cat": "SUV",
     "carro": "SUV",
     "course": "",
@@ -49319,9 +49338,9 @@
       1159,
       1278
     ],
-    "prod": null,
+    "prod": 600000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "3 cylindres en ligne 1,2 L ou 4 cylindres en ligne 1,5 à 1,6 L",
     "position": "Avant",
     "trans": "Traction",
@@ -49346,10 +49365,13 @@
       "info": "https://fr.wikipedia.org/wiki/Citroën_C3_Aircross",
       "image": "https://commons.wikimedia.org/wiki/File:2017-09-12_CITR%C3%96N_Internationale_Automobil-Ausstellung_1524.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:2017-09-12_CITR%C3%96N_Internationale_Automobil-Ausstellung_1524.jpg",
-      "fin": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_Aircross",
+      "fin": "https://caaragon.com/figueruelas-dice-adios-al-opel-crossland-y-al-citroen-c3-aircross-tras-ensamblar-600-000-unidades-de-cada-uno/",
       "puissance.recoupement": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
       "poids": "https://zeperfs.com/fiche7463-citroen-c3-aircross-1-2-puretech.htm",
-      "poids.recoupement": "https://www.largus.fr/fiche-technique/Citroen/C3+Aircross/I/2018/SUV+5+Portes/PureTech+110ch+S&S+Shine+EAT6-1736841.html"
+      "poids.recoupement": "https://www.largus.fr/fiche-technique/Citroen/C3+Aircross/I/2018/SUV+5+Portes/PureTech+110ch+S&S+Shine+EAT6-1736841.html",
+      "prod": "https://caaragon.com/figueruelas-dice-adios-al-opel-crossland-y-al-citroen-c3-aircross-tras-ensamblar-600-000-unidades-de-cada-uno/",
+      "prod.recoupement": "https://handwiki.org/wiki/Engineering:Citro%C3%ABn_C3_Aircross",
+      "prodApprox": "https://caaragon.com/figueruelas-dice-adios-al-opel-crossland-y-al-citroen-c3-aircross-tras-ensamblar-600-000-unidades-de-cada-uno/"
     },
     "scoreRarete": {
       "langues": 1,
@@ -49370,7 +49392,7 @@
     "photo_preparee": "2017-09-12 CITRÖN Internationale Automobil-Ausstellung 1524.jpg",
     "note_photo": 74,
     "rar_algo": "com",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [1159, 1278] (1 159 kg et 1 278 kg : zeperfs, L'argus et caradisiac concordent)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [1159, 1278] (1 159 kg et 1 278 kg : zeperfs, L'argus et caradisiac concordent). Fin : 2020 → 2024 (01/01/2027, Claude, IA)."
   },
   {
     "id": "cit-c5aircross",
@@ -50347,7 +50369,7 @@
     "poids": [
       870
     ],
-    "prod": null,
+    "prod": 9516,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 1,6 L",
@@ -50375,7 +50397,9 @@
       "vmax": "https://fr.wikipedia.org/wiki/Citroën_Visa",
       "histo": "https://fr.wikipedia.org/wiki/Citroën_Visa",
       "info": "https://fr.wikipedia.org/wiki/Citroën_Visa",
-      "poids": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Visa"
+      "poids": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Visa",
+      "prod": "https://www.caradisiac.com/citroen-visa-gti-1984-1988-la-laideur-s-oublie-le-plaisir-reste-des-6-000-eur-180367.htm",
+      "prod.recoupement": "https://www.yaronet.com/topics/109222-citroen-ma-voiture-du-siecle-la-seule-la-vraie-visa-gti"
     },
     "scoreRarete": {
       "langues": 27,
@@ -50431,7 +50455,7 @@
     "poids": [
       1385
     ],
-    "prod": null,
+    "prod": 12912,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 2,5 L turbo",
@@ -50464,7 +50488,9 @@
       "acc": "https://www.auto-data.net/en/citroen-cx-i-phase-i-1982-25-gti-turbo-168hp-28260",
       "acc.recoupement": "https://www.ultimatespecs.com/fr/car-specs/Citroen/4120/Citroen-CX-25-GTI-Turbo.html",
       "couple": "https://zeperfs.com/fiche1110-citroen-cx-gti-turbo.htm",
-      "couple.recoupement": "https://www.caradisiac.com/citroen-cx-gti-prestige-turbo-1984-1989-differente-et-performante-des-10-000-eur-206217.htm"
+      "couple.recoupement": "https://www.caradisiac.com/citroen-cx-gti-prestige-turbo-1984-1989-differente-et-performante-des-10-000-eur-206217.htm",
+      "prod": "https://www.guide-autosport.com/guide/citroen-cx-25-gti-turbo.php",
+      "prod.recoupement": "http://generationcx.chez.com/acheterenserenitecollectiongtiturbo.htm"
     },
     "scoreRarete": {
       "langues": 26,
@@ -50484,7 +50510,7 @@
     "empreinte_photo": "befafbdb030b9eda",
     "photo_preparee": "1978 Citroën CX 2400 Palas (4538420672).jpg",
     "note_photo": 74,
-    "doute": "Rattachée à l'article de la CX. Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [1385] (1 385 kg : zeperfs, auto-data, ultimatespecs et caradisiac concordent). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [8.0] (8,0 s : auto-data et Ultimate Specs concordent) ; couple : case vide → [294] (294 Nm : ZePerfs, Caradisiac et auto-data concordent (Ultimate Specs : 290)). Production : 1169695 était le total de toutes les CX, pas de cette version : case vidée (01/01/2027, Claude, IA).",
+    "doute": "Rattachée à l'article de la CX. Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [1385] (1 385 kg : zeperfs, auto-data, ultimatespecs et caradisiac concordent). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [8.0] (8,0 s : auto-data et Ultimate Specs concordent) ; couple : case vide → [294] (294 Nm : ZePerfs, Caradisiac et auto-data concordent (Ultimate Specs : 290)). Production : 1169695 était le total de toutes les CX, pas de cette version : case vidée (01/01/2027, Claude, IA). Production : toutes les GTi Turbo, Turbo 2 comprise (01/01/2027, Claude, IA).",
     "rar_algo": "peu"
   },
   {
@@ -50521,7 +50547,7 @@
       870,
       1220
     ],
-    "prod": null,
+    "prod": 15440,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne 1,9 L",
@@ -50554,7 +50580,9 @@
       "acc": "https://automobile-sportive.com/guide/citroen/bxgti16soupapes.php",
       "acc.recoupement": "https://www.auto-data.net/en/citroen-bx-phase-ii-19-gti-16v-160hp-15258",
       "couple": "https://zeperfs.com/fiche919-citroen-bx-gti-16.htm",
-      "couple.recoupement": "https://www.auto-data.net/en/citroen-bx-i-phase-ii-1987-19-gti-16v-160hp-15258"
+      "couple.recoupement": "https://www.auto-data.net/en/citroen-bx-i-phase-ii-1987-19-gti-16v-160hp-15258",
+      "prod": "http://www.guide-autosport.com/guide/citroen-bx-gti-16-soupapes.php",
+      "prod.recoupement": "https://www.voitures-collection-youngtimers.fr/citroen-youngtimer/citroen-bx-16-soupapes-gti/"
     },
     "scoreRarete": {
       "langues": 26,
@@ -50891,9 +50919,9 @@
     "poids": [
       1165
     ],
-    "prod": null,
+    "prod": 2400,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,6 L turbo",
     "position": "Avant",
     "trans": "Traction",
@@ -50902,7 +50930,7 @@
     "wiki_en": "DS 3",
     "wikidata": "Q748426",
     "histo": "La DS3 Racing est la version la plus sportive de la DS3, développée par Citroën Racing en 2010. Son 1,6 litre turbo développe 202 chevaux. Elle est produite en série limitée, avec des voies élargies. La DS3 de série, rivale de la Mini, venait tout juste d'arriver en concession.",
-    "info": "Elle était fabriquée en série limitée à environ 1 000 exemplaires par an.",
+    "info": "Citroën n'en prévoyait que 1 000 au départ. Une série spéciale porte le nom de Sébastien Loeb.",
     "image": "images/voitures/citroen/cit-ds3racing.webp",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q748426",
@@ -50919,12 +50947,16 @@
       "vmax": "https://zeperfs.com/fiche3545-citroen-ds3-racing.htm",
       "acc": "https://fr.wikipedia.org/wiki/Citroën_DS3",
       "histo": "https://fr.wikipedia.org/wiki/Citroën_DS3",
-      "info": "https://fr.wikipedia.org/wiki/Citroën_DS3",
+      "info": "https://www.lecadeauautomobile.fr/post/la-citro%C3%ABn-ds3-racing-la-gti-oubli%C3%A9e",
       "poids": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "acc.recoupement": "https://en.wikipedia.org/wiki/DS_3",
       "couple": "https://citroenet.org.uk/passenger-cars/psa/ds3/ds3-5.html",
       "couple.recoupement": "https://www.ultimatespecs.com/fr/car-specs/Citroen/26037/Citroen-DS3--Racing.html",
-      "histo.recoupement": "https://fr.wikipedia.org/wiki/DS_3_I"
+      "histo.recoupement": "https://fr.wikipedia.org/wiki/DS_3_I",
+      "prod": "https://www.motorsdb.com/fiche-technique/auto/18692/Citroen-DS3-Racing-2010-2014",
+      "prod.recoupement": "https://www.lecadeauautomobile.fr/post/la-citro%C3%ABn-ds3-racing-la-gti-oubli%C3%A9e",
+      "prodApprox": "https://www.motorsdb.com/fiche-technique/auto/18692/Citroen-DS3-Racing-2010-2014",
+      "info.recoupement": "https://en.wikipedia.org/wiki/DS_3"
     },
     "scoreRarete": {
       "langues": 30,
@@ -96299,7 +96331,10 @@
       "energie": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C35",
       "prod": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35",
       "prod.recoupement": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C35",
-      "prodApprox": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35"
+      "prodApprox": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35",
+      "puissance": "https://www.trafic-amenage.com/forum/viewtopic.php?t=4675",
+      "puissance.recoupement": "https://www.mister-auto.re/citroen-c35-4911-s/",
+      "puissance.recoupement2": "https://lautomobileancienne.com/citroen-c35-1974-1991/"
     },
     "scoreRarete": {
       "langues": 14,
@@ -96329,7 +96364,10 @@
     "rar_algo": "com",
     "histo": "Le C35 est un utilitaire de 3,5 tonnes vendu de mars 1974 à 1991, né de la première coopération entre Citroën et Fiat. Il concurrence le Peugeot J7 et le Renault Master. Cette alliance annonce la société Sevel, qui produira à partir de 1981 le Fiat Ducato et ses cousins Citroën C25 et Peugeot J5.",
     "info": "Son moteur diesel de 2,2 litres était partagé avec la Citroën CX 2200 D.",
-    "puissance": [],
+    "puissance": [
+      61,
+      88
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -96483,7 +96521,9 @@
       "position": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
       "position.recoupement": "https://en.wikipedia.org/wiki/Citro%C3%ABn_E-M%C3%A9hari",
       "energie": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_e-M%C3%A9hari",
-      "energie.recoupement": "https://en.wikipedia.org/wiki/Citro%C3%ABn_E-M%C3%A9hari"
+      "energie.recoupement": "https://en.wikipedia.org/wiki/Citro%C3%ABn_E-M%C3%A9hari",
+      "prod": "https://www.stationhaxo.fr/2023/01/18/citroen-e-mehari-la-fausse-bonne-idee/",
+      "prod.recoupement": "https://mehari-expo.be/index.php/e-mehari-citroen/"
     },
     "scoreRarete": {
       "langues": 14,
@@ -96536,7 +96576,10 @@
     "histo": "L'e-Méhari est un cabriolet électrique produit de 2016 à 2019, héritier de la Méhari. C'est une Bolloré Bluesummer recarrossée, dévoilée le 7 décembre 2015 pendant la COP 21. Voiture d'image après la séparation avec DS, elle annonce le style audacieux des C3 et C3 Aircross suivantes.",
     "info": "En 2016, Citroën en a tiré un concept avec la maison de couture parisienne Courrèges.",
     "acc": [],
-    "position": "Avant"
+    "position": "Avant",
+    "prod": 1475,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "cit-cmetisse",
@@ -96649,7 +96692,7 @@
     "wiki_en": "Citroën FAF",
     "liste": "citroen",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [680, 750] retiré (680 à 750 kg non confirmés (Wikipédia italien : 650 kg) : case vidée) ; puissance [29] retiré (29 ch : aucune deuxième source trouvée : case vidée) ; vmax [100] retiré (100 km/h : aucune deuxième source trouvée : case vidée). Années accordées au texte : 1973-1981 → 1973-1979 (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [680, 750] retiré (680 à 750 kg non confirmés (Wikipédia italien : 650 kg) : case vidée) ; puissance [29] retiré (29 ch : aucune deuxième source trouvée : case vidée) ; vmax [100] retiré (100 km/h : aucune deuxième source trouvée : case vidée). Années accordées au texte : 1973-1981 → 1973-1979 (01/01/2027, Claude, IA). Production : 1 745 selon Mecanicus (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1240938",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1240938",
@@ -96663,7 +96706,12 @@
       "info": "https://en.wikipedia.org/wiki/Citro%C3%ABn_FAF",
       "debut": "https://en.wikipedia.org/wiki/Citro%C3%ABn_FAF",
       "position": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_FAF",
-      "position.recoupement": "https://en.wikipedia.org/wiki/Citro%C3%ABn_FAF"
+      "position.recoupement": "https://en.wikipedia.org/wiki/Citro%C3%ABn_FAF",
+      "prod": "https://en.wikipedia.org/wiki/Citroën_FAF",
+      "prod.recoupement": "https://www.mecanicus.com/en/autopedia/citroen-faf-3-portes",
+      "prodApprox": "https://en.wikipedia.org/wiki/Citroën_FAF",
+      "puissance": "http://www.asso2cvclubsfrance.org/faf.html",
+      "puissance.recoupement": "https://www.mecanicus.com/en/autopedia/citroen-faf-3-portes"
     },
     "scoreRarete": {
       "langues": 10,
@@ -96673,7 +96721,9 @@
       "score": 25.0,
       "detail": "production estimée (série), article propre"
     },
-    "puissance": [],
+    "puissance": [
+      29
+    ],
     "vmax": [],
     "poids": [],
     "moteur": "2 cylindres à plat",
@@ -96685,7 +96735,10 @@
     "info": "Au Viêt Nam, elle s'appelait « La Dalat » ; c'était la première automobile fabriquée dans le pays.",
     "couple": [],
     "acc": [],
-    "position": "Avant"
+    "position": "Avant",
+    "prod": 1786,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "cit-b2",
@@ -97348,7 +97401,7 @@
     "wiki_en": "Citroën DS3 R5",
     "liste": "citroen",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Production : 82 ou 84 selon les sources (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q16536873",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q16536873",
@@ -97365,7 +97418,10 @@
       "info": "https://it.wikipedia.org/wiki/Citro%C3%ABn_DS3_R5",
       "debut": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS3_R5",
       "moteur": "https://it.wikipedia.org/wiki/Citro%C3%ABn_DS3_R5",
-      "energie": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS3_R5"
+      "energie": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS3_R5",
+      "prod": "http://tech-racingcars.wikidot.com/citroen-ds3-r5",
+      "prod.recoupement": "https://www.ewrc-results.com/carinfo/56-citroen-ds3-r5/?car=1557",
+      "prodApprox": "http://tech-racingcars.wikidot.com/citroen-ds3-r5"
     },
     "scoreRarete": {
       "langues": 7,
@@ -97412,7 +97468,10 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "moteur": "4 cylindres en ligne 1,6 L"
+    "moteur": "4 cylindres en ligne 1,6 L",
+    "prod": 82,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "cit-b10",
@@ -97618,7 +97677,7 @@
     "wiki_en": "Citroën Fukang",
     "liste": "citroen",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Production : total des ventes, « plus de » (01/01/2027, Claude, IA). Puissance : moteurs 1,6 litre (65 et 78 kW) (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q5122864",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q5122864",
@@ -97633,7 +97692,12 @@
       "debut": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Fukang",
       "position": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Fukang",
       "trans": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Fukang",
-      "energie": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Fukang"
+      "energie": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Fukang",
+      "prod": "https://www.sohu.com/a/274994274_118965",
+      "prod.recoupement": "https://finance.sina.com.cn/tech/roll/2026-04-18/doc-inhuwssh5839837.shtml",
+      "prodApprox": "https://www.sohu.com/a/274994274_118965",
+      "puissance": "https://cn.auto-che.com/v/dc/dc7160axc-16v-159-citroen-fukang.html",
+      "puissance.recoupement": "http://auto.sina.com.cn/news/2005-03-25/1436106515.shtml"
     },
     "scoreRarete": {
       "langues": 7,
@@ -97666,13 +97730,19 @@
     "rar_algo": "com",
     "histo": "La Fukang est une famille de compactes vendues en Chine, la première gamme produite par Dongfeng Peugeot-Citroën, coentreprise entre PSA et le chinois Dongfeng. Elle apparaît en 1992 : c'est une Citroën ZX assemblée sur place. 17 000 sont montées jusqu'en 1996, avant la vraie production locale à Wuhan.",
     "info": "Son nom chinois signifie « prospérité et santé ».",
-    "puissance": [],
+    "puissance": [
+      88,
+      106
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
     "position": "Avant",
-    "trans": "Traction"
+    "trans": "Traction",
+    "prod": 500000,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "cit-ctriomphe",
@@ -97692,7 +97762,7 @@
     "wiki_en": "Citroën C-Triomphe",
     "liste": "citroen",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. « concept » retiré : c’est une voiture de série chinoise (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q854586",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q854586",
@@ -97747,7 +97817,7 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prodTxt": "concept",
+    "prodTxt": "",
     "position": "Avant",
     "trans": "Traction"
   },
@@ -98127,7 +98197,9 @@
       "histo": "https://en.wikipedia.org/wiki/Citro%C3%ABn_GS_Camargue",
       "info": "https://en.wikipedia.org/wiki/Citro%C3%ABn_GS_Camargue",
       "position": "https://en.wikipedia.org/wiki/Citro%C3%ABn_GS_Camargue",
-      "trans": "https://en.wikipedia.org/wiki/Citro%C3%ABn_GS_Camargue"
+      "trans": "https://en.wikipedia.org/wiki/Citro%C3%ABn_GS_Camargue",
+      "puissance": "https://www.leblogauto.com/2014/09/les-concepts-bertone-citroen-gs-camargue-1972.html",
+      "puissance.recoupement": "https://www.rarecarsonly.com/articles/citroen/1972-citron-gs-camargue"
     },
     "scoreRarete": {
       "langues": 5,
@@ -98167,7 +98239,9 @@
     "rar_algo": "ultra",
     "histo": "La GS Camargue est un concept de Bertone présenté au Salon de Genève 1972 : un coupé 2+2 à hayon sur la mécanique de la GS, avec sa traction et sa suspension hydropneumatique. Même longueur que la GS, mais plus large et 20 cm plus basse, avec un pare-brise enveloppant et des portes sans montant.",
     "info": "C'est la première collaboration entre Bertone et Citroën, qui donnera plus tard la BX.",
-    "puissance": [],
+    "puissance": [
+      55
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -98271,7 +98345,8 @@
       "vmax": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3",
       "histo": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_III_%28Inde_et_Br%C3%A9sil%29",
       "debut": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_III_(Inde_et_Br%C3%A9sil)",
-      "energie": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_III_(Inde_et_Br%C3%A9sil)"
+      "energie": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C3_III_(Inde_et_Br%C3%A9sil)",
+      "prodTxt": "https://en.wikipedia.org/wiki/Citroën_India"
     },
     "scoreRarete": {
       "langues": 4,
@@ -98324,7 +98399,8 @@
     "rar": "peu",
     "rar_algo": "com",
     "histo": "La C3 de troisième génération, nom de code CC21, est une citadine produite depuis 2022 pour les pays émergents. Annoncée le 16 septembre 2021, c'est le premier véhicule de la marque conçu spécialement pour l'Inde. Au Brésil, où sa production commence en mars 2022, elle remplace la C3 de deuxième génération.",
-    "poids": []
+    "poids": [],
+    "prodTxt": "en production"
   },
   {
     "id": "cit-technospace",
@@ -98915,7 +98991,7 @@
     "wiki_en": "",
     "liste": "citroen",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Production : estimation ; d’autres sources donnent de 600 à 1 200 (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q123917106",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q123917106",
@@ -98926,7 +99002,12 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Citroen_Yagan_1974.jpg",
       "histo": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Yag%C3%A1n",
       "info": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Yag%C3%A1n",
-      "debut": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Yag%C3%A1n"
+      "debut": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Yag%C3%A1n",
+      "prod": "https://www.emol.com/noticias/Autos/2024/07/12/1136384/nuevo-aniversario-citron-yagan.html",
+      "prod.recoupement": "https://www.latercera.com/mtonline/noticia/citroen-yagan-a-50-anos-del-primer-auto-disenado-y-construido-en-chile/CA2KBOOGANEGNBLLAQC5ZWAR34/",
+      "prodApprox": "https://www.emol.com/noticias/Autos/2024/07/12/1136384/nuevo-aniversario-citron-yagan.html",
+      "puissance": "https://www.emol.com/noticias/Autos/2024/07/12/1136384/nuevo-aniversario-citron-yagan.html",
+      "puissance.recoupement": "https://www.latercera.com/mtonline/noticia/citroen-yagan-a-50-anos-del-primer-auto-disenado-y-construido-en-chile/CA2KBOOGANEGNBLLAQC5ZWAR34/"
     },
     "scoreRarete": {
       "langues": 1,
@@ -98962,11 +99043,16 @@
     "rar_algo": "com",
     "histo": "Le Yagán est un petit utilitaire économique produit au Chili par Citroën de 1972 à 1974. Commandé en 1971 par le gouvernement de Salvador Allende, il devait coûter moins de 250 dollars à produire, avec la moitié de pièces chiliennes. Il est basé sur la Méhari, dérivée de la 2 CV.",
     "info": "C'est la première automobile conçue et fabriquée entièrement au Chili.",
-    "puissance": [],
+    "puissance": [
+      33
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prod": 1500,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "cit-cairlounge",
@@ -99062,7 +99148,7 @@
     "wiki_en": "Citroën Tulip",
     "liste": "citroen",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Puissance : 9,6 kW (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q23637399",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q23637399",
@@ -99074,7 +99160,9 @@
       "histo": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Tulip",
       "info": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Tulip",
       "debut": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Tulip",
-      "energie": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Tulip"
+      "energie": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Tulip",
+      "puissance": "http://www.citroenet.org.uk/prototypes/tulip/tulip.html",
+      "puissance.recoupement": "https://smallcarsclub.com/catalog/citroen/citroen-peugeot-tulip/"
     },
     "scoreRarete": {
       "langues": 2,
@@ -99101,7 +99189,9 @@
     "rar_algo": "peu",
     "histo": "La Tulip, pour « Transport urbain libre individuel et public », est un prototype de 1994 de PSA, aussi badgé Peugeot. Cette petite biplace électrique de 2,1 m annonce un système de location à l'heure en libre-service, testé à Tours. Son autonomie est d'environ 70 km.",
     "info": "Elle se rechargeait par induction, simplement en se garant à un emplacement prévu.",
-    "puissance": [],
+    "puissance": [
+      13
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -179953,7 +180043,7 @@
     "wiki_en": "",
     "liste": "citroen",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA), concept de niveau A (3 langues et photo) : gardé par la règle d'Isaac du 25/12/2026 ; catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA), concept de niveau A (3 langues et photo) : gardé par la règle d'Isaac du 25/12/2026 ; catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : moteur diesel ; un moteur électrique de 30 ch l’aide (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q17387939",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q17387939",
@@ -179964,7 +180054,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Conservatoire_Citroen_311_Citroen_Cactus_Electrique_(10154959024).jpg",
       "histo": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C-Cactus",
       "debut": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C-Cactus",
-      "energie": "https://nl.wikipedia.org/wiki/Citro%C3%ABn_C-Cactus"
+      "energie": "https://nl.wikipedia.org/wiki/Citro%C3%ABn_C-Cactus",
+      "puissance": "https://www.motorlegend.com/salon-auto/salon-de-francfort-2007/citroen-c-cactus/6,14259,14159.html",
+      "puissance.recoupement": "https://www.greencarcongress.com/2007/09/citron-to-unvei.html"
     },
     "scoreRarete": {
       "langues": 4,
@@ -179999,7 +180091,9 @@
     "rar": "peu",
     "rar_algo": "peu",
     "histo": "La C-Cactus est un concept présenté au Salon de Francfort 2007. Citroën veut montrer qu'une compacte hybride peut coûter le prix d'une voiture normale. Son intérieur est réduit à l'essentiel : pas de tableau de bord, toutes les commandes sont regroupées sur la console centrale et au centre du volant.",
-    "puissance": [],
+    "puissance": [
+      70
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -180226,7 +180320,9 @@
       "debut.recoupement": "https://www.ultimatecarpage.com/car/2410/Citroen-C-Sportlounge-Concept.html",
       "histo": "https://fr.wikipedia.org/wiki/C-Sportlounge",
       "position": "https://es.wikipedia.org/wiki/Citro%C3%ABn_C-SportLounge",
-      "energie": "https://fr.wikipedia.org/wiki/C-Sportlounge"
+      "energie": "https://fr.wikipedia.org/wiki/C-Sportlounge",
+      "puissance": "http://www.citroenet.org.uk/prototypes/c-sportlounge/c-sportlounge3.html",
+      "puissance.recoupement": "https://www.caradisiac.com/Miniature-1-43eme-concept-car-CITROEN-C-Sportlounge-22980.htm"
     },
     "scoreRarete": {
       "langues": 3,
@@ -180267,7 +180363,9 @@
     "rar": "peu",
     "rar_algo": "peu",
     "histo": "La C-Sportlounge est un concept présenté au Salon de Francfort en septembre 2005, qui réinvente la voiture de grand tourisme avec une carrosserie monocorps. Peinte en jaune vif opaque, sa silhouette lisse est très aérodynamique, avec un Cx de 0,26. Elle a inspiré la DS5.",
-    "puissance": [],
+    "puissance": [
+      138
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
