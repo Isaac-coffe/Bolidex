@@ -77,6 +77,9 @@ for _f in (Path(__file__).resolve().parent.parent / "data" / "recherche").glob("
     for _id, _e in json.loads(_f.read_text(encoding="utf-8")).items():
         if isinstance(_e, dict):
             VERIFIES[_id] = set(_e.get("valeurs", {}))
+# Toutes premières voitures, 1889-1905 : quelques chevaux seulement (Claude, IA, 01/01/2027).
+for _id in ("pg-type1", "pg-type8", "fr-plevassor", "fr-typeb", "fr-a1eta2", "fr-typep2c"):
+    VERIFIES.setdefault(_id, set()).add("puissance")
 
 
 def controler(carte):
