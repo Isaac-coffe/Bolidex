@@ -267,11 +267,13 @@ const brandMark = (c, cls) => c.logo
 // Bas du recto : si la marque de la carte n’est pas celle de sa série (Cisitalia ou Lohner-Porsche dans la série Porsche),
 // on écrit « Cisitalia · série Porsche » pour que le numéro « N° 003 / 114 » se comprenne. (Claude, IA, décembre 2026.)
 // Nom sur la carte : la parenthèse (année, génération) est écrite plus petit, et un nom très long est réduit, pour tenir
-// sur une ligne sans déborder sur les catégories (remarque d'Isaac, 01/01/2027 ; Claude, IA).
+// sur une ligne sans déborder sur les catégories (remarque d'Isaac, 01/01/2027 ; Claude, IA). Sert au recto et au verso.
+const couperNom = c => { const [, nom, par = ''] = /^(.*?)(\s\([^)]*\))?$/.exec(c.nom) || [0, c.nom]; return [nom, par]; };
+const nomEtPar = (nom, par) => esc(nom) + (par ? ` <small>${esc(par.trim())}</small>` : '');
 function nomCarte(c) {
-  const [, nom, par = ''] = /^(.*?)(\s\([^)]*\))?$/.exec(c.nom) || [0, c.nom];
+  const [nom, par] = couperNom(c);
   const taille = nom.length + par.length * .6;
-  return `<div class="name${taille > 27 ? ' tres-long' : taille > 21 ? ' long' : ''}">${esc(nom)}${par ? ` <small>${esc(par.trim())}</small>` : ''}</div>`;
+  return `<div class="name${taille > 27 ? ' tres-long' : taille > 21 ? ' long' : ''}">${nomEtPar(nom, par)}</div>`;
 }
 function recto(c) {
   const r = RAR[c.rar];
@@ -287,7 +289,7 @@ function verso(c) {
   const r = RAR[c.rar];
   const rows = [['Moteur', c.moteur], ['Énergie', c.energies || c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [...new Set([c.famille, c.carro].filter(Boolean))].join(' · ')]];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>${PIXB('wm')}
-<div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span></div>
+<div class="c"><div class="vh">${nomCarte(c)}<span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span></div>
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
 ${c.histo ? `<p class="histo">${esc(c.histo)}</p>` : '<p class="histo" style="color:#8d95a3">Historique à venir.</p>'}
 ${c.info ? `<div class="info" style="border:1px solid ${r.chipB}"><b style="color:${r.chip}">INFO</b>${esc(c.info)}</div>` : ''}
@@ -316,7 +318,7 @@ function tile(c) {
 <div class="t-top"><span class="badge" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
 <div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async" data-sil="${esc(c.sil || '')}">` : sil(c.sil)}</div></div>
 <div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}<span class="t-mq">${esc(c.marque)}</span></div>
-<div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
+<div class="nm">${nomEtPar(...couperNom(c))}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
 <div class="t-foot"><span>${c.num ? 'N° ' + String(c.num).padStart(3, '0') : 'à publier'}</span>${PIXB('pixb')}</div></div></button>`;
 }
 
