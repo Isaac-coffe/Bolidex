@@ -25240,7 +25240,7 @@
     "empreinte_photo": "c9d8e4ecfcb99b1e",
     "note_photo": 82,
     "photo_preparee": "Renault Master (51117930383).jpg",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple [225, 400] retiré (225 à 400 Nm : pas de source pour le Master I (les fiches trouvées sont celles des Master III et IV) : case vidée) ; vmax [120] retiré (120 km/h : pas de deuxième source pour le Master I : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple [225, 400] retiré (225 à 400 Nm : pas de source pour le Master I (les fiches trouvées sont celles des Master III et IV) : case vidée) ; vmax [120] retiré (120 km/h : pas de deuxième source pour le Master I : case vidée). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA)."
   },
   {
     "id": "ren-r5turbo",
@@ -27539,7 +27539,7 @@
     "photo_preparee": "003 Salanon Combronde 00.jpg",
     "validee": null,
     "photo_validee": true,
-    "doute": "acc et couple et vmax : case vidée, chiffres de la Mégane de série (01/01/2027, Claude, IA)."
+    "doute": "acc et couple et vmax : case vidée, chiffres de la Mégane de série (01/01/2027, Claude, IA). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA)."
   },
   {
     "id": "ren-scenic1",
@@ -35018,7 +35018,7 @@
     "rar_algo": "leg",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax [230] retiré (230 km/h : pas de deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax [230] retiré (230 km/h : pas de deuxième source trouvée : case vidée). Production : 3 selon une seule source (02/01/2027, Claude, IA)."
   },
   {
     "id": "pg-605",
@@ -38633,7 +38633,8 @@
     "note_photo": 96,
     "rar_algo": "rare",
     "validee": null,
-    "photo_validee": true
+    "photo_validee": true,
+    "doute": "Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA)."
   },
   {
     "id": "pg-5082",
@@ -39608,7 +39609,10 @@
     "liste": "peugeot",
     "rar": "com",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      49,
+      62
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -39640,7 +39644,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Peugeot_404_pick-up",
       "info": "https://fr.wikipedia.org/wiki/Peugeot_404_pick-up",
       "fin": "https://fr.wikipedia.org/wiki/Peugeot_404_pick-up",
-      "prod": "https://fr.wikipedia.org/wiki/Peugeot_404_pick-up"
+      "prod": "https://fr.wikipedia.org/wiki/Peugeot_404_pick-up",
+      "puissance": "https://www.auto-forever.com/voitures/peugeot-404-pick-up/",
+      "puissance.recoupement": "https://www.guide-automobiles-anciennes.com/VOITURE/peugeot-404-pick-up-camionnette-904.htm"
     },
     "scoreRarete": {
       "langues": 1,
@@ -39669,7 +39675,7 @@
     "rar_algo": "com",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance [55, 68] retiré (55 à 68 ch : aucune fiche du pick-up trouvée : case vidée) ; vmax [108, 135] retiré (108 à 135 km/h : aucune fiche du pick-up trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance [55, 68] retiré (55 à 68 ch : aucune fiche du pick-up trouvée : case vidée) ; vmax [108, 135] retiré (108 à 135 km/h : aucune fiche du pick-up trouvée : case vidée). Puissance : diesel, puis essence ; 48 et 60 ch selon l’autre source (02/01/2027, Claude, IA)."
   },
   {
     "id": "pg-504pickup",
@@ -39741,7 +39747,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Wordmark_Peugeot_2021.svg"
     },
-    "doute": "Rattachée à l'article de la 504. Photo : voiture de course, pas le pick-up : à changer dans Choix des photos. Recoupement du 25/12/2026 (Claude, IA) : puissance : [70, 96] → [55, 96] (lautomobileancienne : 55 à 79 ch selon les moteurs ; 96 gardé (doute)). Recoupement du 25/12/2026 (Claude, IA) : vmax [143, 192] retiré (143 à 192 km/h non retrouvés (auto-data ne donne que 54 à 72 ch pour le pick-up) : case vidée).",
+    "doute": "Rattachée à l'article de la 504. Photo : voiture de course, pas le pick-up : à changer dans Choix des photos. Recoupement du 25/12/2026 (Claude, IA) : puissance : [70, 96] → [55, 96] (lautomobileancienne : 55 à 79 ch selon les moteurs ; 96 gardé (doute)). Recoupement du 25/12/2026 (Claude, IA) : vmax [143, 192] retiré (143 à 192 km/h non retrouvés (auto-data ne donne que 54 à 72 ch pour le pick-up) : case vidée). Production : 370 996 à la fin de 2000, selon une seule source (02/01/2027, Claude, IA).",
     "image": "images/voitures/peugeot/pg-504pickup.webp",
     "credit_image": {
       "auteur": "Maxi-Napo-99",
@@ -42150,7 +42156,7 @@
     "empreinte_photo": "67034130f24b8cf0",
     "photo_preparee": "Peugeot 106 - Circuit Val de Vienne - 15-11-2014 - Image Picture Photography - Organisateur - Club AGC86 Vienne - www.agc86.fr (15802198255).jpg",
     "note_photo": 75,
-    "doute": "Rattachée à l'article de la 106.",
+    "doute": "Rattachée à l'article de la 106. Production : 34 615 selon une seule source (02/01/2027, Claude, IA).",
     "rar_algo": "peu"
   },
   {
@@ -55057,7 +55063,10 @@
     "liste": "france",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      100,
+      106
+    ],
     "couple": [],
     "vmax": [
       120
@@ -55090,7 +55099,9 @@
       "info": "https://fr.wikipedia.org/wiki/Serpollet_Œuf_de_Pâques",
       "vmax.recoupement": "data/confirmations/france.json",
       "logo": "https://commons.wikimedia.org/wiki/File:Emblem_Gardner-Serpollet.jpg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Emblem_Gardner-Serpollet.jpg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Emblem_Gardner-Serpollet.jpg",
+      "puissance": "https://www.guide-automobiles-anciennes.com/VOITURE/serpollet.htm",
+      "puissance.recoupement": "https://formula143.org/2022/03/07/1902-gardner-serpollet-serpollet/"
     },
     "scoreRarete": {
       "langues": 8,
@@ -55100,7 +55111,7 @@
       "detail": "production estimée (type), article propre",
       "note_v2": 40.4
     },
-    "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Puissance : aucun chiffre trouvé (Wikipédia, 11 langues) (01/01/2027, Claude, IA).",
+    "doute": "Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Puissance : aucun chiffre trouvé (Wikipédia, 11 langues) (01/01/2027, Claude, IA). Puissance : 100 ou 106 ch selon la source (02/01/2027, Claude, IA). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "rar_algo": "leg",
     "cat2": "Avant-guerre",
     "logo": "images/logos/gardner-serpollet.webp",
@@ -55834,7 +55845,7 @@
     "photo_preparee": "Delage D8 (55110370353).jpg",
     "note_photo": 100,
     "rar_algo": "peu",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax [160] gardé sans deuxième source sûre (désaccord : 120–130 km/h (textes anglais et italien) ; non tranché)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax [160] gardé sans deuxième source sûre (désaccord : 120–130 km/h (textes anglais et italien) ; non tranché). Production : environ 2 000 de 1929 à 1933, selon une seule source (02/01/2027, Claude, IA)."
   },
   {
     "id": "fr-delahaye135",
@@ -60998,7 +61009,7 @@
       3.1
     ],
     "poids": [],
-    "prod": null,
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V8 7,0 L biturbo",
@@ -61024,7 +61035,9 @@
       "acc.recoupement": "https://www.highmotor.com/macross-epique-gt1-primer-super-deportivo-corea.html",
       "puissance": "https://www.autocar.co.uk/node/46463",
       "puissance.recoupement": "https://www.zeroto60times.com/?p=3435",
-      "debut": "https://www.autocar.co.uk/node/46463"
+      "debut": "https://www.autocar.co.uk/node/46463",
+      "prod": "https://www.autoevolution.com/news/one-of-a-kind-epique-gt1-supercar-makes-rare-appearance-in-south-korea-221444.html",
+      "prod.recoupement": "https://www.motoringweekly.com.au/2018/06/19/the-de-macross-epique-gt1/"
     },
     "scoreRarete": {
       "langues": 17,
@@ -100693,7 +100706,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Date de sortie (1985, version 400 D) donnée par une seule source (AutoScout24), à vérifier. Année de début : aucune source trouvée (Claude, IA, 30/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Date de sortie (1985, version 400 D) donnée par une seule source (AutoScout24), à vérifier. Année de début : aucune source trouvée (Claude, IA, 30/12/2026). Puissance : de 5 à 8 ch selon Wikipédia (en) seul (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q140365869",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q140365869",
@@ -101284,7 +101297,7 @@
     "wiki_en": "Amilcar Pégase",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1280] retiré (1 280 kg : Conceptcarz donne 1 520 kg (version G36) ; non confirmé : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, it) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1280] retiré (1 280 kg : Conceptcarz donne 1 520 kg (version G36) ; non confirmé : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, it) : puissance. Production : sources en désaccord (313 ou 350) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3614305",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3614305",
@@ -102956,7 +102969,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : 20 kW (27 ch) selon une seule source (02/01/2027, Claude, IA). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q120484097",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q120484097",
@@ -103070,7 +103083,7 @@
     "wiki_en": "Bolloré Bluecar",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [6.3] retiré (6,3 s : Caradisiac donne cette valeur, mais elle est peu vraisemblable pour 68 ch et 1 120 kg (sans doute un 0 à 60 km/h) : case vidée par prudence) ; couple [170] retiré (170 Nm : aucune deuxième source pour la Bluecar (Caradisiac : non communiqué) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [6.3] retiré (6,3 s : Caradisiac donne cette valeur, mais elle est peu vraisemblable pour 68 ch et 1 120 kg (sans doute un 0 à 60 km/h) : case vidée par prudence) ; couple [170] retiré (170 Nm : aucune deuxième source pour la Bluecar (Caradisiac : non communiqué) : case vidée). Production : chiffres partiels seulement (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1585019",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1585019",
@@ -103166,7 +103179,9 @@
       "info": "https://fr.wikipedia.org/wiki/Brun_C91",
       "debut": "https://fr.wikipedia.org/wiki/Brun_C91",
       "position": "https://fr.wikipedia.org/wiki/Brun_C91",
-      "energie": "https://fr.wikipedia.org/wiki/Brun_C91"
+      "energie": "https://fr.wikipedia.org/wiki/Brun_C91",
+      "prod": "https://www.ultimatecarpage.com/chassis/4502/Brun-C91-Judd-C91-001.html",
+      "prod.recoupement": "https://www.classicdriver.com/en/car/brun-technics/c91-01/1991/724704"
     },
     "scoreRarete": {
       "langues": 4,
@@ -103196,7 +103211,10 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "position": "Centrale arrière"
+    "position": "Centrale arrière",
+    "prod": 1,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-cg1000",
@@ -104349,7 +104367,7 @@
     "wiki_en": "Delage D6",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1210, 1500] retiré (1 210 à 1 500 kg non confirmés (Conceptcarz : 1 580 et 1 678 kg pour des D6-70 carrossées) : case vidée) ; puissance [82, 100] retiré (82 à 100 ch non confirmés (Wikipédia anglais : 75 hp ; Conceptcarz : 68 à 90 hp selon versions) : case vidée) ; vmax [150] retiré (150 km/h contredit (texte anglais : 135 à 140 km/h), aucune autre source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, fr, it) : puissance. Puissance : hors versions de course (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1210, 1500] retiré (1 210 à 1 500 kg non confirmés (Conceptcarz : 1 580 et 1 678 kg pour des D6-70 carrossées) : case vidée) ; puissance [82, 100] retiré (82 à 100 ch non confirmés (Wikipédia anglais : 75 hp ; Conceptcarz : 68 à 90 hp selon versions) : case vidée) ; vmax [150] retiré (150 km/h contredit (texte anglais : 135 à 140 km/h), aucune autre source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, fr, it) : puissance. Puissance : hors versions de course (01/01/2027, Claude, IA). Production : chiffres par version seulement (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3704893",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3704893",
@@ -105376,7 +105394,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1900] retiré (1 900 kg : seul le registre néerlandais en approche (1 980 kg), aucune autre source trouvée : case vidée) ; vmax : [155] → [150] (corrigé : 155 km/h remplacé par 150 km/h ; Conceptcarz (150) et Supercars.net (environ 150) concordent). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1900] retiré (1 900 kg : seul le registre néerlandais en approche (1 980 kg), aucune autre source trouvée : case vidée) ; vmax : [155] → [150] (corrigé : 155 km/h remplacé par 150 km/h ; Conceptcarz (150) et Supercars.net (environ 150) concordent). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : 66 selon une seule source (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q85177787",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q85177787",
@@ -109342,7 +109360,9 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
       "position": "https://fr.wikipedia.org/wiki/Delahaye_type_135_Dubos_%C2%AB_Gascogne_%C2%BB",
-      "energie": "https://fr.wikipedia.org/wiki/Delahaye_type_135_Dubos_%C2%AB_Gascogne_%C2%BB"
+      "energie": "https://fr.wikipedia.org/wiki/Delahaye_type_135_Dubos_%C2%AB_Gascogne_%C2%BB",
+      "puissance": "https://fr.wikipedia.org/wiki/Delahaye_type_135_Dubos_%C2%AB_Gascogne_%C2%BB",
+      "puissance.recoupement": "https://www.guide-automobiles-anciennes.com/VOITURE/delahaye-135-m-coach-gascogne-dubos-5141.htm"
     },
     "scoreRarete": {
       "langues": 1,
@@ -109352,7 +109372,9 @@
       "score": 22.6,
       "detail": "production estimée (série), article propre, plancher : voiture de sport"
     },
-    "puissance": [],
+    "puissance": [
+      110
+    ],
     "vmax": [],
     "poids": [],
     "moteur": "6 cylindres en ligne",
@@ -109389,7 +109411,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Années accordées au texte : 1912-? → 1913-? (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Années accordées au texte : 1912-? → 1913-? (01/01/2027, Claude, IA). Confirmé seulement par Wikipédia (fr) : puissance (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q116419572",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q116419572",
@@ -109397,7 +109419,8 @@
       "prod": "https://www.supercars.net/blog/?p=193769",
       "prod.recoupement": "https://www.conceptcarz.com/z24194/sales/view/photo/1247046,24194,1/auction/topSales.aspx",
       "prodApprox": "https://www.supercars.net/blog/?p=193769",
-      "debut": "https://www.supercars.net/blog/?p=193769"
+      "debut": "https://www.supercars.net/blog/?p=193769",
+      "puissance": "https://fr.wikipedia.org/wiki/Delaunay-Belleville_O6"
     },
     "scoreRarete": {
       "langues": 0,
@@ -109408,7 +109431,9 @@
     "rar": "rare",
     "rar_algo": "rare",
     "histo": "La Type O6, aussi appelée 40/50 HP, est le modèle de prestige lancé par Delaunay-Belleville en 1913. Elle a un six-cylindres de 8 litres, fait de deux blocs de trois cylindres, et un embrayage à disques multiples. Très chère, elle rivalise avec les Rolls-Royce. Environ 55 exemplaires sont faits jusqu'à fin 1916, beaucoup pour l'armée pendant la guerre.",
-    "puissance": [],
+    "puissance": [
+      100
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -110420,7 +110445,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Années accordées au texte : 2021-? → 2020-? (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Années accordées au texte : 2021-? → 2020-? (01/01/2027, Claude, IA). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q102325778",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q102325778",
@@ -110429,7 +110454,9 @@
       "histo": "https://www.motorsportmagazine.com/articles/rally/first-hydrogen-powered-dakar-rally-car-the-future-of-cross-country-rallying ; https://dirtfish.com/?p=35059 ; https://www.thecheckeredflag.co.uk/2020/11/gck-motorsport-unveil-gck-e-blast-1-rally-raid-car/",
       "logo": "https://commons.wikimedia.org/wiki/File:GCK_Motorsport_Logo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:GCK_Motorsport_Logo.png",
-      "debut": "https://www.motorsportmagazine.com/articles/rally/first-hydrogen-powered-dakar-rally-car-the-future-of-cross-country-rallying"
+      "debut": "https://www.motorsportmagazine.com/articles/rally/first-hydrogen-powered-dakar-rally-car-the-future-of-cross-country-rallying",
+      "puissance": "https://www.electrive.com/2020/11/26/gck-motorsport-reveals-battery-electric-h2-rally-cars/",
+      "puissance.recoupement": "https://dirtfish.com/off-road/dakar/the-force-behind-dakars-sustainable-hope/"
     },
     "scoreRarete": {
       "langues": 0,
@@ -110457,7 +110484,9 @@
     "rar": "rare",
     "rar_algo": "rare",
     "histo": "Le GCK e-Blast 1 est un véhicule de rallye-raid 100 % électrique, créé par l'écurie française GCK Motorsport de Guerlain Chicherit, ancien champion du monde de ski freeride. Basé sur la Peugeot 3008 DKR du Dakar, il est présenté fin 2020. Il roule sur des parcours du Dakar 2021 en Arabie saoudite, en démonstration. Il devait préparer une future voiture à hydrogène.",
-    "puissance": [],
+    "puissance": [
+      340
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -111526,7 +111555,7 @@
     "wiki_en": "Ligier JS4",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, fr) : puissance. Puissance : 3 ch (JS4), 5 ch (JS6), 7,5 à 8 ch (JS8) (01/01/2027, Claude, IA). Années accordées au texte : 1980-1987 → 1980-1983 (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, fr) : puissance. Puissance : 3 ch (JS4), 5 ch (JS6), 7,5 à 8 ch (JS8) (01/01/2027, Claude, IA). Années accordées au texte : 1980-1987 → 1980-1983 (01/01/2027, Claude, IA). Production : JS8 et versions diesel comprises (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q39059217",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q39059217",
@@ -111545,7 +111574,10 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Logo_Ligier.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Logo_Ligier.svg",
       "puissance": "https://fr.wikipedia.org/wiki/Ligier_JS4/6/8",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Ligier_JS4"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Ligier_JS4",
+      "prod": "https://www.lanemotormuseum.org/collection/cars/item/ligier-js4-1980/",
+      "prod.recoupement": "https://cars.svebas.com/ligier-js4-1980/",
+      "prodApprox": "https://www.lanemotormuseum.org/collection/cars/item/ligier-js4-1980/"
     },
     "scoreRarete": {
       "langues": 4,
@@ -111595,7 +111627,10 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Logo_Ligier.svg"
     },
     "logo_manuel": true,
-    "energies": "Essence, diesel"
+    "energies": "Essence, diesel",
+    "prod": 25000,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fr-optima",
@@ -116786,7 +116821,7 @@
     "wiki_en": "Pescarolo 03",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 1 retiré (1 exemplaire : aucune source trouvée sur le nombre construit : case vidée) ; puissance [527] retiré (527 ch : seul Wikipédia anglais (source de la carte) donne environ 520 bhp ; aucune deuxième source : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : environ 520 ch selon Wikipédia (en) seul (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 1 retiré (1 exemplaire : aucune source trouvée sur le nombre construit : case vidée) ; puissance [527] retiré (527 ch : seul Wikipédia anglais (source de la carte) donne environ 520 bhp ; aucune deuxième source : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : environ 520 ch selon Wikipédia (en) seul (01/01/2027, Claude, IA). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q65089544",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q65089544",
@@ -127138,7 +127173,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Production : 4 207 selon Wikipédia (fr) seul (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Production : 4 207 selon Wikipédia (fr) seul (01/01/2027, Claude, IA). Puissance : 40 ch selon Wikipédia (fr) seul (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3377775",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3377775",
@@ -128923,7 +128958,7 @@
     "wiki_en": "Renault Alaskan",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1932, 2435] retiré (1 932 à 2 435 kg non confirmés (Carsart : 2 086 kg ; tableau allemand : 2 009 kg) : case vidée). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Pick-up (wikidata, wikipedia en). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1932, 2435] retiré (1 932 à 2 435 kg non confirmés (Carsart : 2 086 kg ; tableau allemand : 2 009 kg) : case vidée). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Pick-up (wikidata, wikipedia en). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q21028693",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q21028693",
@@ -130366,7 +130401,7 @@
     "wiki_en": "Renault Sport R.S. 01",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [2.0, 5.0] retiré (2,0 à 5,0 s non confirmés (tableau allemand : 2,5 s) : case vidée) ; poids [1100] retiré (1 100 kg non confirmé (tableau italien : 1 145 à 1 270 kg) : case vidée) ; puissance [550] retiré (550 ch : aucune deuxième source trouvée (tableau italien : 500 à 558 ch) : case vidée). Corrigé le 26/12/2026 (Claude, IA, relecture demandée par Isaac) : voiture de course GT de la Renault Sport Trophy présentée en 2014, pas une Formule 1 (discipline « Formule 1 » → « GT/Endurance », début  → 2014). Confirmé seulement par Wikipédia (de, en, fr) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [2.0, 5.0] retiré (2,0 à 5,0 s non confirmés (tableau allemand : 2,5 s) : case vidée) ; poids [1100] retiré (1 100 kg non confirmé (tableau italien : 1 145 à 1 270 kg) : case vidée) ; puissance [550] retiré (550 ch : aucune deuxième source trouvée (tableau italien : 500 à 558 ch) : case vidée). Corrigé le 26/12/2026 (Claude, IA, relecture demandée par Isaac) : voiture de course GT de la Renault Sport Trophy présentée en 2014, pas une Formule 1 (discipline « Formule 1 » → « GT/Endurance », début  → 2014). Confirmé seulement par Wikipédia (de, en, fr) : puissance. Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q18415173",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q18415173",
@@ -133379,7 +133414,7 @@
     "modele": "Sandero RS",
     "pays": "France",
     "debut": 2015,
-    "fin": "",
+    "fin": 2021,
     "cat": "Sportive",
     "carro": "Citadine",
     "energie": "Essence",
@@ -133390,7 +133425,7 @@
     "wiki_en": "Renault Sandero RS",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Chiffres remplacés : ceux de la carte étaient ceux de la Dacia Sandero normale (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Chiffres remplacés : ceux de la carte étaient ceux de la Dacia Sandero normale (01/01/2027, Claude, IA). Production : un peu plus de 4 600, selon Renault (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q114167875",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q114167875",
@@ -133413,7 +133448,11 @@
       "poids": "https://cdn.group.renault.com/ren/ar/catalogos/sandero-rs-2-0/_ebrochure.pdf",
       "poids.recoupement": "https://www.webmotors.com.br/wm1/lancamentos/renault-sandero-r-s-entrega-muito-mais-que-uma",
       "couple": "https://es.motor1.com/news/145522/renault-sandero-rs-racing-spirit/",
-      "couple.recoupement": "https://cdn.group.renault.com/ren/ar/catalogos/sandero-rs-2-0/_ebrochure.pdf"
+      "couple.recoupement": "https://cdn.group.renault.com/ren/ar/catalogos/sandero-rs-2-0/_ebrochure.pdf",
+      "prod": "https://www.vrum.com.br/noticias/renault-sandero-r-s-2-0-ganha-kit-r-s-finale-e-deixa-de-ser-produzido/",
+      "prod.recoupement": "https://dana.com.br/canaldana/2021/12/23/renault-tira-sandero-r-s-de-linha-e-prepara-kit-especial-de-despedida/",
+      "prodApprox": "https://www.vrum.com.br/noticias/renault-sandero-r-s-2-0-ganha-kit-r-s-finale-e-deixa-de-ser-produzido/",
+      "fin": "https://fr.motor1.com/news/569093/renault-sandero-rs-collection-bresil/"
     },
     "scoreRarete": {
       "langues": 2,
@@ -133465,7 +133504,10 @@
     "poids": [
       1161,
       1190
-    ]
+    ],
+    "prod": 4600,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "ren-traficiii",
@@ -137960,7 +138002,7 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Concept (wikidata, wikipedia fr).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Concept (wikidata, wikipedia fr). Puissance : aucun chiffre trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q56878821",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56878821",
@@ -138105,7 +138147,7 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : aucun chiffre trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q50398682",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q50398682",
@@ -138167,7 +138209,7 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : aucun chiffre trouvé (recherche web) (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q57079404",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q57079404",
@@ -181261,7 +181303,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA), utilitaire léger (permis B) : gardé par la règle d'Isaac du 25/12/2026 ; catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Année de début : aucune source trouvée (Claude, IA, 30/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA), utilitaire léger (permis B) : gardé par la règle d'Isaac du 25/12/2026 ; catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Année de début : aucune source trouvée (Claude, IA, 30/12/2026). Puissance : 4 kW (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q128654298",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q128654298",
@@ -181270,7 +181312,9 @@
       "image": "https://commons.wikimedia.org/wiki/File:Aixam_D-Truck_side_view.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Aixam_D-Truck_side_view.jpg",
       "histo": "https://aixam.com/ressources/pages/presse/Dossier_presse_D_Truck.pdf",
-      "info": "https://www.largus.fr/actualite-automobile/aixam-tiny-van-2023-le-premier-fourgon-amenage-sans-permis-30024839.html ; https://lesvoitures.fr/camping-car-aixam-d-truck-tiny-van-sans-permis-quadricycle-leger/amp/"
+      "info": "https://www.largus.fr/actualite-automobile/aixam-tiny-van-2023-le-premier-fourgon-amenage-sans-permis-30024839.html ; https://lesvoitures.fr/camping-car-aixam-d-truck-tiny-van-sans-permis-quadricycle-leger/amp/",
+      "puissance": "https://www.largus.fr/fiche-technique/Aixam/D-Truck+400/I/2024/2+Places/Fourgon-1681008.html",
+      "puissance.recoupement": "https://www.auto-selection.com/fiche-technique/aixam/d-truck-400/2017/pick-up-1681005"
     },
     "scoreRarete": {
       "langues": 0,
@@ -181299,7 +181343,9 @@
     "rar_algo": "com",
     "histo": "Le D-Truck est un petit utilitaire sans permis de la gamme Aixam Pro, pour les artisans et les professionnels. Il existe en fourgon ou en plateau à ridelles et se conduit dès 14 ans avec le permis AM. En 2018, il reçoit un nouveau moteur diesel Kubota. Une version électrique, l'e-Truck, existe aussi.",
     "info": "Un vendeur de Cholet en a fait le « Tiny Van », un petit camping-car sans permis.",
-    "puissance": [],
+    "puissance": [
+      5.4
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
