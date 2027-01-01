@@ -24117,9 +24117,9 @@
       880,
       980
     ],
-    "prod": null,
+    "prod": 4090000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,3 L",
     "position": "Avant",
     "trans": "Traction",
@@ -24147,15 +24147,18 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:1973_Renault_12_TS_(9722783768).jpg",
       "acc": "https://fr.wikipedia.org/wiki/Renault_12",
       "poids": "https://fr.wikipedia.org/wiki/Renault_12",
-      "puissance.recoupement": "https://zeperfs.com/fiche8317-renault-12-ts.htm"
+      "puissance.recoupement": "https://zeperfs.com/fiche8317-renault-12-ts.htm",
+      "prod": "https://fr.wikipedia.org/wiki/Renault_12",
+      "prod.recoupement": "https://it.wikipedia.org/wiki/Renault_12",
+      "prodApprox": "https://fr.wikipedia.org/wiki/Renault_12"
     },
     "scoreRarete": {
       "langues": 28,
       "vuesAn": 241712,
       "vues12m": 36543,
-      "score": 32.1,
-      "detail": "production estimée (série), article partagé par 2 cartes",
-      "note_v2": 30.3
+      "score": 26.8,
+      "detail": "production connue, article partagé par 2 cartes",
+      "note_v2": 28.0
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
     "logo_texte": "images/logos/renault-texte.svg",
@@ -24164,7 +24167,7 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:2021_Renault_Group_logo.svg"
     },
-    "rar_algo": "peu",
+    "rar_algo": "com",
     "credit_image": {
       "auteur": "Vetatur Fumare",
       "licence": "CC BY-SA 2.0",
@@ -24176,7 +24179,7 @@
     "photo_preparee": "1973 Renault 12 TS (9722783768).jpg",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : [9.5] → [16.5, 19.0] (9,5 s était la valeur de la 12 Gordini ; 16,5–19 s (tableau français)). Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [880, 980] (880 à 980 kg (Wikipédia française) ; 900 à 930 kg (Wikipédia italienne) ; registre RDW 820 à 980 kg)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc : [9.5] → [16.5, 19.0] (9,5 s était la valeur de la 12 Gordini ; 16,5–19 s (tableau français)). Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [880, 980] (880 à 980 kg (Wikipédia française) ; 900 à 930 kg (Wikipédia italienne) ; registre RDW 820 à 980 kg). Confirmé seulement par Wikipédia (fr, it) : production. Production : monde entier, licences comprises (01/01/2027, Claude, IA)."
   },
   {
     "id": "ren-r12gordini",
@@ -26857,7 +26860,7 @@
       780,
       885
     ],
-    "prod": null,
+    "prod": 2600000,
     "prodTxt": "",
     "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,1 à 1,2 L",
@@ -26887,15 +26890,18 @@
       "vmax": "https://zeperfs.com/fiche8230-renault-twingo-1-2-16v.htm",
       "acc": "https://www.ultimatespecs.com/fr/car-specs/Renault/45507/Renault-Twingo-I-Ph2-12-16v-Expression.html",
       "poids": "https://fr.wikipedia.org/wiki/Renault_Twingo_I",
-      "couple": "https://fr.wikipedia.org/wiki/Renault_Twingo_I"
+      "couple": "https://fr.wikipedia.org/wiki/Renault_Twingo_I",
+      "prod": "https://fr.wikipedia.org/wiki/Renault_Twingo_I",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Renault_Twingo",
+      "prodApprox": "https://fr.wikipedia.org/wiki/Renault_Twingo_I"
     },
     "scoreRarete": {
       "langues": 4,
       "vuesAn": 115571,
       "vues12m": 90406,
-      "score": 23.3,
-      "detail": "production estimée (série), article propre",
-      "note_v2": 23.1
+      "score": 17.9,
+      "detail": "production connue, article propre",
+      "note_v2": 20.8
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
     "logo_texte": "images/logos/renault-texte.svg",
@@ -26915,7 +26921,7 @@
     "empreinte_photo": "d899183c4f6e7703",
     "note_photo": 75,
     "photo_preparee": "Aubigny-au-Bac - Twingo I de couleur orange tropic (01).JPG",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : case vide → [90, 200] (règle automatique 3 : deux sources indépendantes concordent). Recoupement du 25/12/2026 (Claude, IA) : vmax : [150, 175] → [150, 168] (constructeur : 150 km/h (Easy) à 168 km/h (1.2 16V) selon zeperfs ; aucune version à 175). Recoupement du 25/12/2026 (Claude, IA) : acc : [11.7, 14.0] → [11.7] (11,7 s (1.2 16V) : ultimatespecs et la carte concordent ; 14,0 s non confirmé, retiré) ; prod 2600000 retiré (2 600 000 non confirmé (2 478 648 au 30 juin 2007 en France, puis production en Colombie jusqu'en 2012 sans total) : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : case vide → [90, 200] (règle automatique 3 : deux sources indépendantes concordent). Recoupement du 25/12/2026 (Claude, IA) : vmax : [150, 175] → [150, 168] (constructeur : 150 km/h (Easy) à 168 km/h (1.2 16V) selon zeperfs ; aucune version à 175). Recoupement du 25/12/2026 (Claude, IA) : acc : [11.7, 14.0] → [11.7] (11,7 s (1.2 16V) : ultimatespecs et la carte concordent ; 14,0 s non confirmé, retiré) ; prod 2600000 retiré (2 600 000 non confirmé (2 478 648 au 30 juin 2007 en France, puis production en Colombie jusqu'en 2012 sans total) : case vidée). Confirmé seulement par Wikipédia (en, fr) : production."
   },
   {
     "id": "ren-laguna1",
@@ -36824,9 +36830,9 @@
       1600,
       1720
     ],
-    "prod": null,
+    "prod": 49000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "V6 2,4 L\nou 4 cylindres en ligne 2,2 L",
     "position": "Avant",
     "trans": "Intégrale",
@@ -36856,15 +36862,18 @@
       "vmax": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II",
       "acc": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II",
       "poids": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II",
-      "energie": "https://carlabelling.ademe.fr"
+      "energie": "https://carlabelling.ademe.fr",
+      "prod": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Peugeot_4007",
+      "prodApprox": "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander_II"
     },
     "scoreRarete": {
       "langues": 25,
       "vuesAn": 58310,
       "vues12m": 1184,
-      "score": 26.6,
-      "detail": "production estimée (série), article partagé par 2 cartes",
-      "note_v2": 29.0
+      "score": 23.4,
+      "detail": "production connue, article partagé par 2 cartes",
+      "note_v2": 27.7
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -36885,7 +36894,7 @@
     "rar_algo": "com",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : energie : Essence → Diesel (vendue en Europe en diesel 2.2 HDi (ADEME et registre néo-zélandais 100 %)).",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : energie : Essence → Diesel (vendue en Europe en diesel 2.2 HDi (ADEME et registre néo-zélandais 100 %)). Confirmé seulement par Wikipédia (en, fr) : production.",
     "energies": "Essence, diesel"
   },
   {
@@ -42920,9 +42929,9 @@
     "poids": [
       1160
     ],
-    "prod": null,
+    "prod": 110000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,5 à 2,7 L",
     "position": "Avant",
     "trans": "Propulsion",
@@ -42950,15 +42959,18 @@
       "poids": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Rosalie",
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Rosalie",
       "poids.recoupement": "https://www.citroenorigins.fr/fr/vehicule/rosalie",
-      "vmax": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Rosalie"
+      "vmax": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Rosalie",
+      "prod": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Rosalie",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Rosalie",
+      "prodApprox": "https://it.wikipedia.org/wiki/Citro%C3%ABn_Rosalie"
     },
     "scoreRarete": {
       "langues": 12,
       "vuesAn": 36253,
       "vues12m": 13989,
-      "score": 30.6,
-      "detail": "production estimée (série), article partagé par 2 cartes",
-      "note_v2": 24.5
+      "score": 25.2,
+      "detail": "production connue, article partagé par 2 cartes",
+      "note_v2": 22.2
     },
     "credit_image": {
       "auteur": "Thesupermat",
@@ -42970,8 +42982,8 @@
     "empreinte_photo": "3525a2f008497766",
     "photo_preparee": "Citroën Rosalie 7UB - 1935 - Mondial de l'Automobile de Paris 2018 - 001.jpg",
     "note_photo": 83,
-    "rar_algo": "peu",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [90, 120] (8CV : 90 km/h, 10CV : 100 km/h, 15CV Légère : 120 km/h (Wikipédia anglaise, auto-medienportal, classic-trader))."
+    "rar_algo": "com",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [90, 120] (8CV : 90 km/h, 10CV : 100 km/h, 15CV Légère : 120 km/h (Wikipédia anglaise, auto-medienportal, classic-trader)). Confirmé seulement par Wikipédia (en, it) : production. Production : 110 041 (italien) ou environ 113 000 (anglais), tous moteurs (01/01/2027, Claude, IA)."
   },
   {
     "id": "cit-petiterosalie",
@@ -56485,7 +56497,7 @@
     "energie": "Essence",
     "sil": "vintage",
     "liste": "france",
-    "rar": "peu",
+    "rar": "com",
     "verifie": false,
     "puissance": [
       42,
@@ -56500,7 +56512,7 @@
       805,
       830
     ],
-    "prod": null,
+    "prod": 166000,
     "prodTxt": "",
     "prodApprox": true,
     "moteur": "Bicylindre à plat 0,85 L",
@@ -56534,15 +56546,17 @@
       "puissance.recoupement": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
       "vmax.recoupement": "https://zeperfs.com/fiche11422-panhard-pl-17-tigre.htm",
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
+      "prod": "https://fr.wikipedia.org/wiki/Panhard_PL_17",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Panhard_PL_17"
     },
     "scoreRarete": {
       "langues": 8,
       "vuesAn": 41293,
       "vues12m": 15547,
-      "score": 32.2,
-      "detail": "production estimée (série), article propre",
-      "note_v2": 26.2
+      "score": 26.7,
+      "detail": "production connue, article propre",
+      "note_v2": 24.0
     },
     "credit_image": {
       "auteur": "KlausNahr",
@@ -56554,8 +56568,8 @@
     "empreinte_photo": "301c1a1934b4373f",
     "photo_preparee": "ICCCR 2012 Harrogate 3078 Citroen Heritage - 1961 Panhard PL 17 2.jpg",
     "note_photo": 100,
-    "rar_algo": "peu",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod 130000 retiré (130 000 exemplaires : aucune deuxième source trouvée : case vidée).",
+    "rar_algo": "com",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : prod 130000 retiré (130 000 exemplaires : aucune deuxième source trouvée : case vidée). Confirmé seulement par Wikipédia (en, fr) : production.",
     "logo": "images/logos/panhard.svg",
     "credit_logo": {
       "auteur": "HornM201",
@@ -95724,7 +95738,7 @@
     "wiki_en": "Citroën C35",
     "liste": "citroen",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1615] retiré (1 615 kg contredit (registre néerlandais : 1 720 à 2 480 kg), aucune autre source trouvée : case vidée) ; prod 145000 retiré (145 000 : aucune deuxième source trouvée : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1615] retiré (1 615 kg contredit (registre néerlandais : 1 720 à 2 480 kg), aucune autre source trouvée : case vidée) ; prod 145000 retiré (145 000 : aucune deuxième source trouvée : case vidée). Confirmé seulement par Wikipédia (de, fr) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1093561",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1093561",
@@ -95738,15 +95752,18 @@
       "histo": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35",
       "info": "https://en.wikipedia.org/wiki/Fiat_242",
       "debut": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35",
-      "energie": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C35"
+      "energie": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C35",
+      "prod": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C35",
+      "prodApprox": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C35"
     },
     "scoreRarete": {
       "langues": 14,
       "vuesAn": 19771,
       "vues12m": 6864,
-      "note_v2": 33.6,
-      "score": 26.6,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 32.3,
+      "score": 25.0,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/citroen-maj/cit-c35.webp",
     "credit_image": {
@@ -95760,7 +95777,7 @@
     "photo_preparee": "Citroen C35 (33291300308).jpg",
     "note_photo": 73,
     "poids": [],
-    "prod": null,
+    "prod": 145000,
     "prodTxt": "",
     "moteur": "4 cylindres 2,0 à 2,5 L",
     "trans": "Traction",
@@ -95772,7 +95789,8 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "energies": "Essence, diesel"
+    "energies": "Essence, diesel",
+    "prodApprox": true
   },
   {
     "id": "cit-acadiane",
@@ -104200,7 +104218,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1200] retiré (1 200 kg : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1200] retiré (1 200 kg : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, it) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3704894",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3704894",
@@ -104210,14 +104228,16 @@
       "fin": "https://it.wikipedia.org/wiki/Delage_DS",
       "histo": "https://de.wikipedia.org/wiki/Delage_Type_DS",
       "debut": "https://de.wikipedia.org/wiki/Delage_Type_DS",
-      "energie": "https://de.wikipedia.org/wiki/Delage_Type_DS"
+      "energie": "https://de.wikipedia.org/wiki/Delage_Type_DS",
+      "prod": "https://it.wikipedia.org/wiki/Delage_DS",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Delage_Type_DS"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 272,
-      "note_v2": 16.7,
-      "score": 13.1,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 22.1,
+      "score": 28.6,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/delage.svg",
     "credit_logo": {
@@ -104227,12 +104247,15 @@
     },
     "poids": [],
     "rar": "com",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La Type DS est une Delage proposée de 1930 à 1932, avec une version longue DS L. Elle succède à la Type DR et précède les D6. Son six-cylindres de 2,5 litres développe 60 ch.",
     "puissance": [],
     "couple": [],
     "vmax": [],
-    "acc": []
+    "acc": [],
+    "prod": 1070,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-typedm",
@@ -112772,7 +112795,7 @@
     "wiki_en": "Panhard et Levassor Dynamic",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1600, 1800] retiré (1 600 à 1 800 kg : aucune deuxième source trouvée : case vidée) ; prod 2592 retiré (2 592 non confirmé (Wikipédia anglais : 2 742 ; conceptcarz : 2 581 ; autres Wikipédia : 358) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1600, 1800] retiré (1 600 à 1 800 kg : aucune deuxième source trouvée : case vidée) ; prod 2592 retiré (2 592 non confirmé (Wikipédia anglais : 2 742 ; conceptcarz : 2 581 ; autres Wikipédia : 358) : case vidée). Confirmé seulement par Wikipédia (en, es, it) : production. Production : 2 742, ou 2 592 selon la Wikipédia française (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q669287",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q669287",
@@ -112790,15 +112813,18 @@
       "debut": "https://fr.wikipedia.org/wiki/Panhard_et_Levassor_Dynamic",
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
-      "energie": "https://fr.wikipedia.org/wiki/Panhard_et_Levassor_Dynamic"
+      "energie": "https://fr.wikipedia.org/wiki/Panhard_et_Levassor_Dynamic",
+      "prod": "https://en.wikipedia.org/wiki/Panhard_et_Levassor_Dynamic",
+      "prod.recoupement": "https://es.wikipedia.org/wiki/Panhard_et_Levassor_Dynamic",
+      "prodApprox": "https://en.wikipedia.org/wiki/Panhard_et_Levassor_Dynamic"
     },
     "scoreRarete": {
       "langues": 8,
       "vuesAn": 9734,
       "vues12m": 3090,
-      "note_v2": 28.8,
-      "score": 23.0,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 32.9,
+      "score": 35.5,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-dynamic.webp",
     "credit_image": {
@@ -112811,7 +112837,7 @@
     "empreinte_photo": "ccd7f11b0d870787",
     "photo_preparee": "Panhard et Levassor X76 Dynamic 1937 Musée Henri Malartre-3425.jpg",
     "note_photo": 77,
-    "prod": null,
+    "prod": 2742,
     "prodTxt": "",
     "moteur": "6 cylindres en ligne",
     "position": "Avant",
@@ -112820,8 +112846,8 @@
     "vmax": [
       130
     ],
-    "rar": "peu",
-    "rar_algo": "com",
+    "rar": "rare",
+    "rar_algo": "peu",
     "histo": "La Dynamic est une grande voiture présentée par Panhard et Levassor au Salon de Paris en octobre 1936, pour remplacer la CS. Dessinée par Louis Bionier, elle a des roues semi-carénées, un pare-brise panoramique en trois parties et des phares intégrés aux ailes, des idées reprises ensuite par d'autres marques.",
     "info": "C'est la première voiture de luxe française à coque autoporteuse.",
     "puissance": [],
@@ -112833,7 +112859,8 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prodApprox": true
   },
   {
     "id": "fr-panhardcs",
@@ -112853,7 +112880,7 @@
     "wiki_en": "Panhard CS",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 6046 retiré (6 046 non confirmé (les sources donnent des chiffres par version : 2 173 Type X72, 1 310 Type X69) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 6046 retiré (6 046 non confirmé (les sources donnent des chiffres par version : 2 173 Type X72, 1 310 Type X69) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, fr, it) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2049458",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2049458",
@@ -112870,15 +112897,17 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "position": "https://en.wikipedia.org/wiki/Panhard_CS",
       "trans": "https://en.wikipedia.org/wiki/Panhard_CS",
-      "energie": "https://fr.wikipedia.org/wiki/Panhard_et_Levassor_CS"
+      "energie": "https://fr.wikipedia.org/wiki/Panhard_et_Levassor_CS",
+      "prod": "https://fr.wikipedia.org/wiki/Panhard_et_Levassor_CS",
+      "prod.recoupement": "https://it.wikipedia.org/wiki/Panhard_%26_Levassor_CS"
     },
     "scoreRarete": {
       "langues": 7,
       "vuesAn": 3342,
       "vues12m": 1375,
-      "note_v2": 25.6,
-      "score": 20.8,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 28.8,
+      "score": 31.0,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-panhardcs.webp",
     "credit_image": {
@@ -112891,12 +112920,12 @@
     "empreinte_photo": "110910b66b5f2b17",
     "photo_preparee": "1936 Panhard & Levassor X72 Panoramique at the Musée Automobile de Vendée pic-1.JPG",
     "note_photo": 82,
-    "prod": null,
+    "prod": 6046,
     "prodTxt": "",
     "moteur": "6 cylindres en ligne",
     "boite": "Manuelle 4 rapports",
     "rar": "peu",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La CS est une voiture de luxe, le plus souvent en berline quatre portes, lancée par Panhard et Levassor fin 1929 pour 1930, comme petite sœur de la DS à huit cylindres. Le « S » veut dire « surbaissée ». Elle a un six-cylindres sans soupapes de 2,3 litres.",
     "puissance": [],
     "couple": [],
@@ -112911,7 +112940,8 @@
     },
     "logo_manuel": true,
     "position": "Avant",
-    "trans": "Propulsion"
+    "trans": "Propulsion",
+    "prodApprox": false
   },
   {
     "id": "fr-ds",
@@ -118300,7 +118330,7 @@
     "wiki_en": "Peugeot Type 5",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (de, en, it) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1866331",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1866331",
@@ -118314,15 +118344,17 @@
       "debut": "https://fr.wikipedia.org/wiki/Peugeot_Type_5",
       "position": "https://en.wikipedia.org/wiki/Peugeot_Type_5",
       "trans": "https://en.wikipedia.org/wiki/Peugeot_Type_5",
-      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_5"
+      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_5",
+      "prod": "https://en.wikipedia.org/wiki/Peugeot_Type_5",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Peugeot_Typ_5"
     },
     "scoreRarete": {
       "langues": 14,
       "vuesAn": 7347,
       "vues12m": 643,
-      "note_v2": 31.4,
-      "score": 25.0,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 42.4,
+      "score": 53.5,
+      "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -118335,8 +118367,8 @@
       400
     ],
     "moteur": "2 cylindres en V",
-    "rar": "rare",
-    "rar_algo": "com",
+    "rar": "ultra",
+    "rar_algo": "ultra",
     "histo": "La Type 5 est une Peugeot de 1894, conçue par Armand Peugeot sur la base d'un fiacre motorisé. Pilotée par Auguste Doriot, elle participe au concours Paris-Rouen de 1894, la première compétition automobile.",
     "info": "Les Peugeot remportent le premier prix de ce concours, partagé avec Panhard et Levassor.",
     "puissance": [],
@@ -118344,7 +118376,10 @@
     "vmax": [],
     "acc": [],
     "position": "Arrière",
-    "trans": "Propulsion"
+    "trans": "Propulsion",
+    "prod": 14,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "pg-type2",
@@ -120137,7 +120172,7 @@
     "wiki_en": "Peugeot Type 184",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [2500] retiré (2 500 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [2500] retiré (2 500 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, it) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2081610",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2081610",
@@ -120151,15 +120186,17 @@
       "puissance": "https://it.wikipedia.org/wiki/Peugeot_Type_184",
       "histo": "https://en.wikipedia.org/wiki/Peugeot_Type_184",
       "debut": "https://fr.wikipedia.org/wiki/Peugeot_Type_184",
-      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_184"
+      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_184",
+      "prod": "https://it.wikipedia.org/wiki/Peugeot_Type_184",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Peugeot_Typ_184"
     },
     "scoreRarete": {
       "langues": 8,
       "vuesAn": 2151,
       "vues12m": 595,
-      "note_v2": 25.4,
-      "score": 20.8,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 38.6,
+      "score": 47.0,
+      "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -120188,11 +120225,14 @@
       80,
       81
     ],
-    "rar": "peu",
-    "rar_algo": "com",
+    "rar": "rare",
+    "rar_algo": "rare",
     "histo": "La Type 184 est une grande Peugeot produite de 1928 à 1929 à l'usine d'Issy-les-Moulineaux. Plus grande que la Type 174, elle tente d'emmener la gamme vers le haut. Mais son luxe ne correspond plus au marché de l'époque, et elle est vite arrêtée.",
     "couple": [],
-    "acc": []
+    "acc": [],
+    "prod": 31,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "pg-type48",
@@ -122622,7 +122662,7 @@
     "wiki_en": "Peugeot Type 14",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, en) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q15840247",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15840247",
@@ -122632,15 +122672,17 @@
       "moteur": "https://fr.wikipedia.org/wiki/Peugeot_Type_14",
       "histo": "https://en.wikipedia.org/wiki/Peugeot_Type_14",
       "debut": "https://fr.wikipedia.org/wiki/Peugeot_Type_14",
-      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_14"
+      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_14",
+      "prod": "https://en.wikipedia.org/wiki/Peugeot_Type_14",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Peugeot_Typ_14"
     },
     "scoreRarete": {
       "langues": 6,
       "vuesAn": 1789,
       "vues12m": 414,
-      "note_v2": 23.4,
-      "score": 19.2,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 34.1,
+      "score": 47.1,
+      "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -122650,14 +122692,17 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Wordmark_Peugeot_2021.svg"
     },
     "moteur": "2 cylindres",
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "rare",
+    "rar_algo": "rare",
     "histo": "La Type 14 est une Peugeot produite de 1896 à 1898 à Audincourt. Présentée fin 1896, c'est la première nouvelle voiture d'Automobiles Peugeot, la société qu'Armand Peugeot vient de créer après sa séparation de l'entreprise familiale Peugeot Frères.",
     "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prod": 18,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "pg-type108",
@@ -122797,7 +122842,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [6, 8] retiré (6–8 ch : recherche faite ; Autoencyclopédie cite le Type 23 sans puissance : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [6, 8] retiré (6–8 ch : recherche faite ; Autoencyclopédie cite le Type 23 sans puissance : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, it) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1456770",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1456770",
@@ -122807,15 +122852,17 @@
       "moteur": "https://fr.wikipedia.org/wiki/Peugeot_Type_23",
       "histo": "https://it.wikipedia.org/wiki/Peugeot_Type_23",
       "debut": "https://fr.wikipedia.org/wiki/Peugeot_Type_23",
-      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_23"
+      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_23",
+      "prod": "https://it.wikipedia.org/wiki/Peugeot_Type_23",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Peugeot_Typ_23"
     },
     "scoreRarete": {
       "langues": 6,
       "vuesAn": 542,
       "vues12m": 384,
-      "note_v2": 22.1,
-      "score": 18.2,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 33.6,
+      "score": 47.9,
+      "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -122826,13 +122873,16 @@
     },
     "puissance": [],
     "moteur": "2 cylindres",
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "rare",
+    "rar_algo": "rare",
     "histo": "La Type 23 est une Peugeot produite de 1898 à 1901, pensée pour transporter beaucoup de passagers : une sorte de familiale avant l'heure, que le public voyait plutôt comme une limousine. Ses dimensions restaient pourtant très modestes.",
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prod": 10,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "pg-type20et29",
@@ -123535,7 +123585,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, es) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q20747663",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q20747663",
@@ -123547,15 +123597,17 @@
       "moteur": "https://fr.wikipedia.org/wiki/Peugeot_Type_143",
       "histo": "https://fr.wikipedia.org/wiki/Peugeot_Type_143",
       "debut": "https://fr.wikipedia.org/wiki/Peugeot_Type_143",
-      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_143"
+      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_143",
+      "prod": "https://de.wikipedia.org/wiki/Peugeot_Typ_143",
+      "prod.recoupement": "https://es.wikipedia.org/wiki/Peugeot_Tipo_143"
     },
     "scoreRarete": {
       "langues": 5,
       "vuesAn": 1008,
       "vues12m": 526,
-      "note_v2": 21.1,
-      "score": 17.8,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 28.2,
+      "score": 37.1,
+      "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -123576,14 +123628,17 @@
     "photo_preparee": "Peugeot 143 1.jpg",
     "note_photo": 78,
     "moteur": "4 cylindres",
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "rare",
     "histo": "La Type 143 est une Peugeot de taille moyenne commercialisée de 1910 à 1912, avec une carrosserie ouverte aux lignes simples et élégantes. Elle est propulsée par un moteur à essence, comme la plupart des voitures de son temps.",
     "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prod": 300,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "pg-type99",
@@ -123911,7 +123966,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [6, 8] retiré (6–8 ch : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [6, 8] retiré (6–8 ch : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, it) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2081602",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2081602",
@@ -123921,15 +123976,17 @@
       "moteur": "https://fr.wikipedia.org/wiki/Peugeot_Type_18",
       "histo": "https://it.wikipedia.org/wiki/Peugeot_Type_18_e_39",
       "debut": "https://fr.wikipedia.org/wiki/Peugeot_Type_18",
-      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_18"
+      "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_18",
+      "prod": "https://it.wikipedia.org/wiki/Peugeot_Type_18_e_39",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Peugeot_Typ_18"
     },
     "scoreRarete": {
       "langues": 6,
       "vuesAn": 498,
       "vues12m": 282,
-      "note_v2": 22.1,
-      "score": 18.1,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 32.3,
+      "score": 44.9,
+      "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -123940,13 +123997,16 @@
     },
     "puissance": [],
     "moteur": "2 cylindres",
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "rare",
+    "rar_algo": "rare",
     "histo": "La Type 18 est une Peugeot familiale produite de 1896 à 1901, à 26 exemplaires. En 1896, année où Peugeot devient officiellement constructeur automobile, la marque élargit sa gamme avec cette familiale un peu plus haut de gamme. En 1902, la Type 39, plus longue, la remplace.",
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prod": 26,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "pg-type35",
@@ -127402,7 +127462,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (de, fr) : production. Production : 201 ou 202 selon les sources (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2081673",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2081673",
@@ -127411,25 +127471,31 @@
       "histo": "https://fr.wikipedia.org/wiki/Peugeot_type_501",
       "info": "https://fr.wikipedia.org/wiki/Peugeot_type_501",
       "debut": "https://fr.wikipedia.org/wiki/Peugeot_type_501",
-      "energie": "https://fr.wikipedia.org/wiki/Peugeot_type_501"
+      "energie": "https://fr.wikipedia.org/wiki/Peugeot_type_501",
+      "prod": "https://fr.wikipedia.org/wiki/Peugeot_type_501",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Peugeot_Typ_501",
+      "prodApprox": "https://fr.wikipedia.org/wiki/Peugeot_type_501"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 546,
       "vues12m": 617,
-      "note_v2": 16.7,
-      "score": 13.7,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 24.3,
+      "score": 34.2,
+      "detail": "production connue, article propre"
     },
     "rar": "com",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "Le Type 501 est un utilitaire Peugeot présenté au Salon de 1912 et produit de 1913 à 1914, à 202 exemplaires, en fourgon, camion de 500 à 600 kg et taxi. Son quatre-cylindres de 10 HP entraîne les roues par un arbre de transmission. Le Type 1501 le remplace.",
     "info": "En 1914, le châssis seul, sans les pneus, coûtait 7 000 francs.",
     "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prod": 202,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "pg-type43",
@@ -128049,7 +128115,7 @@
     "wiki_en": "Renault Symbol",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [11.5, 16.5] retiré (11,5 à 16,5 s non confirmés (Caroom, auto-data : 12 à 15 s) : case vidée) ; couple [105, 200] retiré (105 à 200 Nm non confirmés (auto-data : 114 à 160 Nm selon versions) : case vidée) ; poids [1065] retiré (1 065 kg non confirmé (Caroom : 910 à 980 kg ; auto-data : 980 kg) : case vidée) ; vmax [160, 185] retiré (160 à 185 km/h non confirmés (Caroom, auto-data : 162 à 181 km/h) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [11.5, 16.5] retiré (11,5 à 16,5 s non confirmés (Caroom, auto-data : 12 à 15 s) : case vidée) ; couple [105, 200] retiré (105 à 200 Nm non confirmés (auto-data : 114 à 160 Nm selon versions) : case vidée) ; poids [1065] retiré (1 065 kg non confirmé (Caroom : 910 à 980 kg ; auto-data : 980 kg) : case vidée) ; vmax [160, 185] retiré (160 à 185 km/h non confirmés (Caroom, auto-data : 162 à 181 km/h) : case vidée). Confirmé seulement par Wikipédia (en, fr) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2702123",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2702123",
@@ -128065,15 +128131,18 @@
       "position": "https://en.wikipedia.org/wiki/Renault_Symbol",
       "histo": "https://fr.wikipedia.org/wiki/Renault_Symbol",
       "info": "https://fr.wikipedia.org/wiki/Renault_Symbol",
-      "debut": "https://fr.wikipedia.org/wiki/Renault_Symbol"
+      "debut": "https://fr.wikipedia.org/wiki/Renault_Symbol",
+      "prod": "https://fr.wikipedia.org/wiki/Renault_Symbol",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Renault_Symbol",
+      "prodApprox": "https://fr.wikipedia.org/wiki/Renault_Symbol"
     },
     "scoreRarete": {
       "langues": 20,
       "vuesAn": 138411,
       "vues12m": 18615,
-      "note_v2": 40.0,
-      "score": 30.8,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 30.3,
+      "score": 25.3,
+      "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
     "logo_texte": "images/logos/renault-texte.svg",
@@ -128105,11 +128174,14 @@
     "couple": [],
     "vmax": [],
     "acc": [],
-    "rar": "rare",
-    "rar_algo": "peu",
+    "rar": "peu",
+    "rar_algo": "com",
     "histo": "La Symbol, aussi appelée Thalia ou Clio Classic, est une citadine tricorps lancée en 1999 sous le nom de Clio Symbol. Version à coffre de la Clio II, elle est vendue dans les pays qui préfèrent ces carrosseries, et pas en Europe de l'Ouest.",
     "info": "En 2007 et en 2008, c'est la voiture la plus vendue en Turquie.",
-    "energies": "Essence, diesel"
+    "energies": "Essence, diesel",
+    "prod": 600000,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "ren-latitude",
