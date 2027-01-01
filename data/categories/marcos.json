@@ -1,0 +1,155 @@
+{
+ "marcos-gt": {
+  "nom": "GT",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Sportive",
+   "statut": "confirmé",
+   "proposee": "Sportive",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Marcos_GT",
+     "mot": "Sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Marcos_GT",
+     "mot": "voiture de sport",
+     "valeur": "Sportive"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Coupé",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Marcos_GT",
+     "mot": "2-door coupé",
+     "valeur": "Coupé"
+    }
+   ]
+  }
+ },
+ "marcos-lm600": {
+  "nom": "LM600",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Sportive",
+   "statut": "partiel",
+   "proposee": "Grand tourisme",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q110526690",
+     "mot": "Grand Tourisme",
+     "valeur": "Grand tourisme"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q110526690",
+     "mot": "grand tourer",
+     "valeur": "Grand tourisme"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "marcos-mantara": {
+  "nom": "Mantara",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Sportive",
+   "statut": "confirmé",
+   "proposee": "Sportive",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q113364637",
+     "mot": "voiture de sport",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q113364637",
+     "mot": "sports car",
+     "valeur": "Sportive"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "marcos-mantis": {
+  "nom": "Mantis",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Sportive",
+   "statut": "confirmé",
+   "proposee": "Sportive",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6757885",
+     "mot": "voiture de sport",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6757885",
+     "mot": "sports car",
+     "valeur": "Sportive"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "marcos-tso": {
+  "nom": "TSO",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "contredit",
+   "proposee": "Sportive",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Marcos_TSO",
+     "mot": "Sports car (S)",
+     "valeur": "Sportive"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Coupé",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Marcos_TSO",
+     "mot": "Coupe",
+     "valeur": "Coupé"
+    }
+   ]
+  }
+ }
+}

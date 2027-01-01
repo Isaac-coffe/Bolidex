@@ -1,0 +1,186 @@
+{
+ "armstrongsid-12hp": {
+  "nom": "12 hp",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "armstrongsid-20hp": {
+  "nom": "20 hp",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "armstrongsid-hurricane": {
+  "nom": "Hurricane",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Cabriolet",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Hurricane",
+     "mot": "four seat drophead coupé",
+     "valeur": "Cabriolet"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Hurricane",
+     "mot": "four seat drophead coupé",
+     "valeur": "Coupé"
+    }
+   ]
+  }
+ },
+ "armstrongsid-lancaster": {
+  "nom": "Lancaster",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Avant-guerre",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Lancaster",
+     "mot": "4-door 6 light saloon",
+     "valeur": "Berline"
+    },
+    {
+     "source": "date de début",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Lancaster",
+     "mot": "1945",
+     "valeur": "Avant-guerre"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Lancaster",
+     "mot": "4-door 6 light saloon",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "armstrongsid-sapphire": {
+  "nom": "Sapphire",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "armstrongsid-typhoon": {
+  "nom": "Typhoon",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Coupé",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Typhoon",
+     "mot": "four-seat fixed-head coupé",
+     "valeur": "Coupé"
+    }
+   ]
+  }
+ },
+ "armstrongsid-whitley18": {
+  "nom": "Whitley 18",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Whitley_18",
+     "mot": "4 and 6 light saloon ; limousine ; Coupé utility (pickup)",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Whitley_18",
+     "mot": "4 and 6 light saloon ; limousine ; Coupé utility (pickup)",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Coupé",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Whitley_18",
+     "mot": "4 and 6 light saloon ; limousine ; Coupé utility (pickup)",
+     "valeur": "Coupé"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Whitley_18",
+     "mot": "4 and 6 light saloon ; limousine ; Coupé utility (pickup)",
+     "valeur": "Pick-up"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Armstrong_Siddeley_Whitley_18",
+     "mot": "4 and 6 light saloon ; limousine ; Coupé utility (pickup)",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ }
+}

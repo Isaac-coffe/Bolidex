@@ -1,0 +1,521 @@
+{
+ "reliant-5cwtvan": {
+  "nom": "5 cwt Van",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Utilitaire",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "reliant-fw11": {
+  "nom": "FW11",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "reliant-fox": {
+  "nom": "Fox",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Citadine",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q940574",
+     "mot": "microcitadine",
+     "valeur": "Citadine"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q940574",
+     "mot": "microcar",
+     "valeur": "Citadine"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q940574",
+     "mot": "Segment A",
+     "valeur": "Citadine"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q940574",
+     "mot": "A-segment",
+     "valeur": "Citadine"
+    },
+    {
+     "source": "wikipedia es (carrocería)",
+     "url": "https://es.wikipedia.org/wiki/Reliant_Fox",
+     "mot": "Pickup dos puertas",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Pick-up",
+   "sources": [
+    {
+     "source": "wikipedia es (carrocería)",
+     "url": "https://es.wikipedia.org/wiki/Reliant_Fox",
+     "mot": "Pickup dos puertas",
+     "valeur": "Pick-up"
+    }
+   ]
+  }
+ },
+ "reliant-kitten": {
+  "nom": "Kitten",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Kitten",
+     "mot": "2-door saloon ; 3-door estate car/van",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Kitten",
+     "mot": "2-door saloon ; 3-door estate car/van",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Reliant_Kitten",
+     "mot": "Utilitaria",
+     "valeur": "Citadine"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Break",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Kitten",
+     "mot": "2-door saloon ; 3-door estate car/van",
+     "valeur": "Break"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Kitten",
+     "mot": "2-door saloon ; 3-door estate car/van",
+     "valeur": "Fourgon"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Kitten",
+     "mot": "2-door saloon ; 3-door estate car/van",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "reliant-rebel": {
+  "nom": "Rebel",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Rebel",
+     "mot": "2-door saloon ; 2-door estate ; van",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Rebel",
+     "mot": "2-door saloon ; 2-door estate ; van",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Reliant_Rebel",
+     "mot": "Utilitaria",
+     "valeur": "Citadine"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Break",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Rebel",
+     "mot": "2-door saloon ; 2-door estate ; van",
+     "valeur": "Break"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Rebel",
+     "mot": "2-door saloon ; 2-door estate ; van",
+     "valeur": "Fourgon"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Rebel",
+     "mot": "2-door saloon ; 2-door estate ; van",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "reliant-regal": {
+  "nom": "Regal",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Citadine",
+   "statut": "confirmé",
+   "proposee": "Citadine",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Regal",
+     "mot": "City car (A)",
+     "valeur": "Citadine"
+    },
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Reliant_Regal",
+     "mot": "Microcar",
+     "valeur": "Citadine"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "reliant-regent": {
+  "nom": "Regent",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Citadine",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "reliant-rialto": {
+  "nom": "Rialto",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Citadine",
+   "statut": "confirmé",
+   "proposee": "Citadine",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Rialto",
+     "mot": "City car (A)",
+     "valeur": "Citadine"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "reliant-robinreliant": {
+  "nom": "Robin Reliant",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Citadine",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Robin",
+     "mot": "City car (A)",
+     "valeur": "Citadine"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Robin",
+     "mot": "2-door saloon ; 3-door estate ; 3-door hatchback ; 3-door panel van",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Robin",
+     "mot": "2-door saloon ; 3-door estate ; 3-door hatchback ; 3-door panel van",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Reliant_Robin",
+     "mot": "2.5 portes, berline 3 roues",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Break",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Robin",
+     "mot": "2-door saloon ; 3-door estate ; 3-door hatchback ; 3-door panel van",
+     "valeur": "Break"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Robin",
+     "mot": "2-door saloon ; 3-door estate ; 3-door hatchback ; 3-door panel van",
+     "valeur": "Fourgon"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Robin",
+     "mot": "2-door saloon ; 3-door estate ; 3-door hatchback ; 3-door panel van",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "reliant-sabre": {
+  "nom": "Sabre",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Supercar",
+   "statut": "partiel",
+   "proposee": "Sportive",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q940538",
+     "mot": "voiture de sport",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q940538",
+     "mot": "sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Sabre",
+     "mot": "Sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia es (tipo)",
+     "url": "https://es.wikipedia.org/wiki/Reliant_Sabre",
+     "mot": "Coche deportivo",
+     "valeur": "Sportive"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Cabriolet",
+   "sources": [
+    {
+     "source": "wikipedia it (altre versioni)",
+     "url": "https://it.wikipedia.org/wiki/Reliant_Sabre",
+     "mot": "Cabriolet ; Spider",
+     "valeur": "Cabriolet"
+    },
+    {
+     "source": "wikipedia it (altre versioni)",
+     "url": "https://it.wikipedia.org/wiki/Reliant_Sabre",
+     "mot": "Cabriolet ; Spider",
+     "valeur": "Roadster"
+    }
+   ]
+  }
+ },
+ "reliant-scimitar": {
+  "nom": "Scimitar",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Sportive",
+   "statut": "confirmé",
+   "proposee": "Sportive",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1815302",
+     "mot": "voiture de sport",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1815302",
+     "mot": "sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Scimitar",
+     "mot": "Sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Reliant_Scimitar",
+     "mot": "Voiture de sport",
+     "valeur": "Sportive"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Break de chasse",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Scimitar",
+     "mot": "Coupé, shooting brake, cabriolet",
+     "valeur": "Break de chasse"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Scimitar",
+     "mot": "Coupé, shooting brake, cabriolet",
+     "valeur": "Cabriolet"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_Scimitar",
+     "mot": "Coupé, shooting brake, cabriolet",
+     "valeur": "Coupé"
+    },
+    {
+     "source": "wikipedia it (altre versioni)",
+     "url": "https://it.wikipedia.org/wiki/Reliant_Scimitar",
+     "mot": "Cabriolet ; Spider",
+     "valeur": "Cabriolet"
+    },
+    {
+     "source": "wikipedia it (altre versioni)",
+     "url": "https://it.wikipedia.org/wiki/Reliant_Scimitar",
+     "mot": "Cabriolet ; Spider",
+     "valeur": "Roadster"
+    }
+   ]
+  }
+ },
+ "reliant-scimitargt": {
+  "nom": "Scimitar GT",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Sportive",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "reliant-scimitarss1": {
+  "nom": "Scimitar SS1",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "reliant-supervan": {
+  "nom": "Supervan",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "reliant-tw9": {
+  "nom": "TW9",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Citadine",
+   "statut": "contredit",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Reliant_TW9",
+     "mot": "Light commercial vehicle",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ }
+}

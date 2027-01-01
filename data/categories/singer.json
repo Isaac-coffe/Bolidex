@@ -1,0 +1,238 @@
+{
+ "singer-vogue": {
+  "nom": "Vogue",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "singer-10": {
+  "nom": "10",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "singer-9sports": {
+  "nom": "9 sports",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Avant-guerre",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Nine",
+     "mot": "* 2/4-door saloon * 2/4-seat sports tourer * 2-seat sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Nine",
+     "mot": "* 2/4-door saloon * 2/4-seat sports tourer * 2-seat sports car",
+     "valeur": "Berline"
+    },
+    {
+     "source": "date de début",
+     "url": "https://en.wikipedia.org/wiki/Singer_Nine",
+     "mot": "1933",
+     "valeur": "Avant-guerre"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Nine",
+     "mot": "* 2/4-door saloon * 2/4-seat sports tourer * 2-seat sports car",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "singer-bantam": {
+  "nom": "Bantam",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Avant-guerre",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Bantam",
+     "mot": "2-door saloon ; 4-door saloon ; 2-door van ; 2 and 4 seat tourer",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Bantam",
+     "mot": "2-door saloon ; 4-door saloon ; 2-door van ; 2 and 4 seat tourer",
+     "valeur": "Berline"
+    },
+    {
+     "source": "date de début",
+     "url": "https://en.wikipedia.org/wiki/Singer_Bantam",
+     "mot": "1936",
+     "valeur": "Avant-guerre"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Fourgon",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Bantam",
+     "mot": "2-door saloon ; 4-door saloon ; 2-door van ; 2 and 4 seat tourer",
+     "valeur": "Fourgon"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Bantam",
+     "mot": "2-door saloon ; 4-door saloon ; 2-door van ; 2 and 4 seat tourer",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "singer-gazelle": {
+  "nom": "Gazelle",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Gazelle",
+     "mot": "4-door saloon ; 2-door convertible ; 4-door estate car",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Break",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Gazelle",
+     "mot": "4-door saloon ; 2-door convertible ; 4-door estate car",
+     "valeur": "Break"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Gazelle",
+     "mot": "4-door saloon ; 2-door convertible ; 4-door estate car",
+     "valeur": "Cabriolet"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Gazelle",
+     "mot": "4-door saloon ; 2-door convertible ; 4-door estate car",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "singer-roadster": {
+  "nom": "Roadster",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Sportive",
+   "statut": "contredit",
+   "proposee": "Avant-guerre",
+   "sources": [
+    {
+     "source": "date de début",
+     "url": "https://en.wikipedia.org/wiki/Singer_Roadster",
+     "mot": "1939",
+     "valeur": "Avant-guerre"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Cabriolet",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_Roadster",
+     "mot": "2-door convertible",
+     "valeur": "Cabriolet"
+    }
+   ]
+  }
+ },
+ "singer-sm1500": {
+  "nom": "SM1500",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Singer_SM1500",
+     "mot": "Small family car (C)",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_SM1500",
+     "mot": "4-door saloon ; 2-door coupé utility",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Coupé",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_SM1500",
+     "mot": "4-door saloon ; 2-door coupé utility",
+     "valeur": "Coupé"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Singer_SM1500",
+     "mot": "4-door saloon ; 2-door coupé utility",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ }
+}

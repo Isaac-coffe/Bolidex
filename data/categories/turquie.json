@@ -1,0 +1,245 @@
+{
+ "anadol-anadol": {
+  "nom": "Anadol",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "devrim-devrim": {
+  "nom": "Devrim",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Devrim_(automobile)",
+     "mot": "4-door sedan",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Devrim_(automobile)",
+     "mot": "4-door sedan",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "tofas-124": {
+  "nom": "124",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_124",
+     "mot": "Berline polyvalente tricorps",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "tofas-sahin": {
+  "nom": "Şahin",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Tofa%C5%9F_%C5%9Eahin",
+     "mot": "Family car",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Tofa%C5%9F_%C5%9Eahin",
+     "mot": "4-door saloon ; 5-door estate",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_131",
+     "mot": "Berline 2 et 4 portes ; familiale",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Break",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Tofa%C5%9F_%C5%9Eahin",
+     "mot": "4-door saloon ; 5-door estate",
+     "valeur": "Break"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Tofa%C5%9F_%C5%9Eahin",
+     "mot": "4-door saloon ; 5-door estate",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "togg-t10f": {
+  "nom": "T10F",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97286528",
+     "mot": "berline",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97286528",
+     "mot": "sedan",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Togg_T10F",
+     "mot": "Compact car (C)",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Togg_T10F",
+     "mot": "5-door liftback sedan",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Togg_T10F",
+     "mot": "Berline 5 portes fastback",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97286528",
+     "mot": "berline",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97286528",
+     "mot": "sedan",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Togg_T10F",
+     "mot": "5-door liftback sedan",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "togg-t10x": {
+  "nom": "T10X",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "SUV",
+   "statut": "confirmé",
+   "proposee": "SUV",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q80088527",
+     "mot": "SUV compact",
+     "valeur": "SUV"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q80088527",
+     "mot": "compact sport utility vehicle",
+     "valeur": "SUV"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Togg_T10X",
+     "mot": "SUV compact",
+     "valeur": "SUV"
+    },
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+     "mot": "Compact crossover SUV (C)",
+     "valeur": "SUV"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+     "mot": "5-door SUV",
+     "valeur": "SUV"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "SUV",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q80088527",
+     "mot": "SUV compact",
+     "valeur": "SUV"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+     "mot": "5-door SUV",
+     "valeur": "SUV"
+    }
+   ]
+  }
+ }
+}

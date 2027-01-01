@@ -1,0 +1,195 @@
+{
+ "bedford-beagle": {
+  "nom": "Beagle",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "bedford-ca": {
+  "nom": "CA",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Utilitaire",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_CA",
+     "mot": "Light commercial vehicle",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_CA",
+     "mot": "Van",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Bedford_CA",
+     "mot": "Camionnette",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Fourgon",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_CA",
+     "mot": "Van",
+     "valeur": "Fourgon"
+    }
+   ]
+  }
+ },
+ "bedford-cf": {
+  "nom": "CF",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Utilitaire",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_CF",
+     "mot": "Light commercial vehicle (M)",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_CF",
+     "mot": "Van",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Bedford_CF",
+     "mot": "Furgone",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Pick-up",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_CF",
+     "mot": "Van",
+     "valeur": "Fourgon"
+    },
+    {
+     "source": "wikipedia it (altre versioni)",
+     "url": "https://it.wikipedia.org/wiki/Bedford_CF",
+     "mot": "Camper ; Pick-up",
+     "valeur": "Pick-up"
+    }
+   ]
+  }
+ },
+ "bedford-dormobile": {
+  "nom": "Dormobile",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "bedford-ha": {
+  "nom": "HA",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Utilitaire",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_HA",
+     "mot": "Light commercial vehicle",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_HA",
+     "mot": "Car derived van",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Fourgon",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_HA",
+     "mot": "Car derived van",
+     "valeur": "Fourgon"
+    }
+   ]
+  }
+ },
+ "bedford-hc": {
+  "nom": "HC",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Utilitaire",
+   "statut": "confirmé",
+   "proposee": "Avant-guerre",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Bedford_HC",
+     "mot": "Light commercial vehicle",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Bedford_HC",
+     "mot": "Utilitaire",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "date de début",
+     "url": "https://fr.wikipedia.org/wiki/Bedford_HC",
+     "mot": "1938",
+     "valeur": "Avant-guerre"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ }
+}

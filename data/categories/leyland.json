@@ -1,0 +1,216 @@
+{
+ "leyland-convoy": {
+  "nom": "Convoy",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Utilitaire",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/LDV_Convoy",
+     "mot": "Light commercial vehicle (M)",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/LDV_Convoy",
+     "mot": "Van",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Fourgon",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/LDV_Convoy",
+     "mot": "Van",
+     "valeur": "Fourgon"
+    }
+   ]
+  }
+ },
+ "leyland-maxus": {
+  "nom": "Maxus",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Utilitaire",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/LDV_Maxus",
+     "mot": "Light commercial vehicle (M)",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/LDV_Maxus",
+     "mot": "Van ; Minibus ; Chassis cab",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/LDV_Maxus",
+     "mot": "Furgone",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Maxus_V80",
+     "mot": "Véhicule utilitaire léger",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Fourgon",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/LDV_Maxus",
+     "mot": "Van ; Minibus ; Chassis cab",
+     "valeur": "Fourgon"
+    }
+   ]
+  }
+ },
+ "leyland-p76": {
+  "nom": "P76",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Leyland_P76",
+     "mot": "Full-size car",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Leyland_P76",
+     "mot": "Berlina",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "leyland-pilot": {
+  "nom": "Pilot",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Utilitaire",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/LDV_Pilot",
+     "mot": "Van",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "leyland-princess": {
+  "nom": "Princess",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Princess_(car)",
+     "mot": "Large family car",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Princess_(car)",
+     "mot": "4-door saloon",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Leyland_Princess",
+     "mot": "Berlina",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Princess_(car)",
+     "mot": "4-door saloon",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "leyland-sherpa": {
+  "nom": "Sherpa",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Utilitaire",
+   "statut": "confirmé",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Leyland_Sherpa",
+     "mot": "Van",
+     "valeur": "Utilitaire"
+    },
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Leyland_Sherpa",
+     "mot": "Furgone",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Pick-up",
+   "sources": [
+    {
+     "source": "wikipedia it (altre versioni)",
+     "url": "https://it.wikipedia.org/wiki/Leyland_Sherpa",
+     "mot": "Minibus ; Pick-up",
+     "valeur": "Pick-up"
+    }
+   ]
+  }
+ }
+}

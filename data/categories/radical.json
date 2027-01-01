@@ -1,0 +1,141 @@
+{
+ "radical-rxc": {
+  "nom": "RXC",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "radical-sr10": {
+  "nom": "SR10",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "contredit",
+   "proposee": "Sportive",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Radical_SR3",
+     "mot": "Sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Radical_SR3",
+     "mot": "Roadster",
+     "valeur": "Sportive"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Roadster",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Radical_SR3",
+     "mot": "Roadster",
+     "valeur": "Roadster"
+    }
+   ]
+  }
+ },
+ "radical-sr4": {
+  "nom": "SR4",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ },
+ "radical-sr8": {
+  "nom": "SR8",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "contredit",
+   "proposee": "Course",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Radical_SR8",
+     "mot": "Sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Radical_SR8",
+     "mot": "Roadster",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia fr (classe)",
+     "url": "https://fr.wikipedia.org/wiki/Radical_SR8",
+     "mot": "Sport-prototypes",
+     "valeur": "Course"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Roadster",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Radical_SR8",
+     "mot": "Roadster",
+     "valeur": "Roadster"
+    }
+   ]
+  }
+ },
+ "radical-sr9": {
+  "nom": "SR9",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Course",
+   "statut": "confirmé",
+   "proposee": "Course",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1735515",
+     "mot": "modèle de voiture de course",
+     "valeur": "Course"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1735515",
+     "mot": "racing automobile model",
+     "valeur": "Course"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
+ }
+}
