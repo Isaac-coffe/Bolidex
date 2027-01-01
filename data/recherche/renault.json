@@ -9,7 +9,10 @@
     30
    ],
    "histo": "À l'automne 1898, Louis Renault, 21 ans, assemble cette petite voiturette dans le jardin familial de Boulogne-Billancourt. Elle inaugure sa boîte à prise directe, une invention qui fera la fortune de la marque. Le soir du réveillon, ses amis lui passent les douze premières commandes.",
-   "info": "En 1899, Louis Renault gagne lui-même la course Paris-Rambouillet-Paris à son volant."
+   "info": "En 1899, Louis Renault gagne lui-même la course Paris-Rambouillet-Paris à son volant.",
+   "puissance": [
+    2
+   ]
   },
   "sources": {
    "moteur": "https://fr.wikipedia.org/wiki/Renault_Type_A",
@@ -18,7 +21,8 @@
    "boite": "https://fr.wikipedia.org/wiki/Renault_Type_A",
    "vmax": "https://fr.wikipedia.org/wiki/Renault_Type_A",
    "histo": "https://fr.wikipedia.org/wiki/Renault_Type_A",
-   "info": "https://fr.wikipedia.org/wiki/Renault_Type_A"
+   "info": "https://fr.wikipedia.org/wiki/Renault_Type_A",
+   "puissance": "https://de.wikipedia.org/wiki/Renault_Type_A"
   },
   "notes": "Construite à l'automne 1898 par Louis Renault, 21 ans, avec Edward Richet dans le jardin familial de Boulogne-Billancourt ; 1re voiture à prise directe (boîte inventée par Louis Renault) ; 12 premières commandes d'amis lors d'un réveillon ; Louis Renault gagne Paris-Rambouillet-Paris 1899 ; prix ~3 500 francs ; vitesses 8, 15 et 30 km/h"
  },
@@ -2820,5 +2824,36 @@
    "boite": "https://fr.wikipedia.org/wiki/"
   },
   "notes": "70 kW, 226 Nm, 22 kWh, 185 km NEDC, 1543 kg, Bursa 2011-2014, 3935 Fluence vendues jusqu'en oct. 2014, Better Place (faillite mai 2013)"
+ },
+ "ren-typel": {
+  "valeurs": {
+   "vmax": [
+    29,
+    38
+   ]
+  },
+  "sources": {
+   "vmax": "https://de.wikipedia.org/wiki/Renault_Type_L"
+  }
+ },
+ "ren-typec": {
+  "valeurs": {
+   "puissance": [
+    3.5
+   ]
+  },
+  "sources": {
+   "puissance": "https://louwmanmuseum.nl/?p=3439"
+  }
+ },
+ "ren-typeb": {
+  "valeurs": {
+   "puissance": [
+    3
+   ]
+  },
+  "sources": {
+   "puissance": "https://fr.wikipedia.org/wiki/Renault_Type_B"
+  }
  }
 }

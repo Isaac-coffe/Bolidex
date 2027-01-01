@@ -1,0 +1,34 @@
+name: Lecture des articles
+# Robot « Lecture des articles » (Claude, IA, 01/01/2027) : relève, dans les articles Wikipédia en 11 langues, les phrases
+# sur la production et la puissance des cartes incomplètes. Ne modifie aucune carte (écrit data/lecture/<liste>.json).
+# Lancement : envoyer lecture/demande.txt sur la branche serie/lecture, une ligne par liste (« france » ou
+# « france;de:Delage|de:Delahaye » pour lire aussi des pages entières).
+on:
+  push:
+    branches: ["serie/lecture"]
+    paths: ["lecture/demande.txt"]
+permissions:
+  contents: write
+env:
+  PYTHONUNBUFFERED: "1"
+jobs:
+  lecture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install requests
+      - run: |
+          while IFS=';' read -r liste plus; do
+            [ -n "$liste" ] && { python scripts/lecture.py "$liste" "$plus" || echo "échec $liste"; }
+          done < lecture/demande.txt
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/lecture
+          git diff --cached --quiet && exit 0
+          git commit -m "Lecture des articles — Claude (IA)"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
