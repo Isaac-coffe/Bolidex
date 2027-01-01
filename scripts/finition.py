@@ -19,7 +19,7 @@ HISTO_MIN = 200          # en dessous, l'histoire est presque toujours une simpl
 TECHNIQUE = ("moteur", "position", "trans", "boite")
 CHIFFRES = ("puissance", "couple", "vmax", "acc", "poids", "prod")
 # Forme commune d'un moteur : « V8 4,2 L », « 4 cylindres en ligne 1,3 à 2,0 L », « 4 moteurs électriques »…
-MOTEUR = re.compile(r"^(V\d+|W\d+|Mono\w+|Bicyl\w+|Moteur électrique|Électrique|Turbine|Pile à|\d( ou \d+|, \d+ ou \d+| à \d+)? ?(cyl|moteurs?|V\d)|\d+ cylindres|\d+,\d+( à \d+,\d+)? L|Cylindres à plat)")
+MOTEUR = re.compile(r"^(V\d+|W\d+|Mono\w+|Bicyl\w+|Moteur électrique|Électrique|Turbine|Pile à|\d( ou \d+|, \d+ ou \d+| à \d+)? ?(cyl|moteurs?|V\d)|\d+ cylindres|\d,\d+ L)")
 ETRANGER = re.compile(r"\b(inline|straight|petrol|gasoline|with|and|cc|speed|DOHC|SOHC|OHV|en línea|gasolina|cilindri|Reihen|"
                       r"Essence :|Diesel :|cm ?3|cm³)|\d\.\d| ; |\||\{", re.I)
 
@@ -84,6 +84,32 @@ NOMBRE_NU = re.compile(r"(?:(?:Elle|Il|La voiture|Ce concept\b[^,]*) (?:a été|
 CONTEXTE = re.compile(r"clin d'œil|plus vendu|plus rare|comme son nom|minimum|homolog|record|musée|offert|vendue?s? [\d,]+ million|après|dont|carrossier", re.I)
 
 
+ANNEE = r"(1[789]\d\d|20\d\d)"
+DATE_VERBE = re.compile(r"lanc|présent|dévoil|apparu|arriv|sorti|produi|fabriqu|constru|commercialis|vendu|révél|succèd|remplac|naî|né\b|née\b|montr|conçu|créé|homologu|propos|élu", re.I)
+
+
+def ecart_dates(c):
+    """Dates du texte différentes de celles de la carte (Isaac, 01/01/2027 : Lybra, Delta). Une explication
+    « Dates : … » dans le doute rend la carte acceptable. Ajouté par Claude (IA)."""
+    if "Dates :" in (c.get("doute") or ""):
+        return []
+    h, m = re.sub(r"années " + ANNEE, "", c.get("histo") or ""), []
+    debut, fin = str(c.get("debut") or ""), str(c.get("fin") or "")
+    vues = re.findall(rf"(?<![/\d-]){ANNEE}\b", h)
+    if not debut.isdigit() or not vues:
+        return []
+    plage = re.search(rf"\bde {ANNEE} à (?:\w+ )?{ANNEE}", h)
+    if debut not in vues:
+        proches = [a for a in vues if abs(int(a) - int(debut)) <= 4]
+        phrases = [p for p in re.split(r"(?<=[.!?]) ", h) if re.search(ANNEE, p)]
+        if proches and (plage or any(DATE_VERBE.search(p) for p in phrases[:2])):
+            m.append(f"date de début : {debut} sur la carte, {proches[0]} dans le texte")
+    fins = re.findall(rf"jusqu'(?:en|à)(?: \w+){{0,2}} {ANNEE}", h + " " + (c.get("info") or "")) + ([plage.group(2)] if plage else [])
+    if fin.isdigit() and fin not in vues + fins and any(abs(int(a) - int(fin)) <= 4 for a in fins):
+        m.append(f"date de fin : {fin} sur la carte, {max(fins)} dans le texte")
+    return m
+
+
 def manques(c, candidats):
     """Ce qui empêche la carte d'être « finie »."""
     m = []
@@ -113,7 +139,7 @@ def manques(c, candidats):
         m.append("puissance vide : la chercher vraiment, ou écrire « Puissance : … » dans le doute")
     if not c.get("prod") and not c.get("prodTxt") and "Production :" not in doute:
         m.append("production vide : la chercher vraiment, ou écrire « Production : … » dans le doute")
-    m += incoherences(c)
+    m += incoherences(c) + ecart_dates(c)
     # Un nombre d'exemplaires n'a sa place dans l'anecdote que s'il raconte quelque chose (« la plus vendue de son époque »).
     for ph in re.split(r"(?<=[.!?])\s", (c.get("info") or "").strip()):
         if len(ph) < 95 and NOMBRE_NU.match(ph) and not CONTEXTE.search(ph):
