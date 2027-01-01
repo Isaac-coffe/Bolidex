@@ -49,6 +49,35 @@ def production_oubliee(c):
     return None
 
 
+# Isaac, 01/01/2027 : presque aucune carte sans puissance ni production, et jamais un texte qui contredit les jauges.
+_N = r"(\d{1,3}(?:[ \u202f\u00a0]\d{3})+|\d+(?:,\d+)?)"
+CH_TEXTE = re.compile(_N + r"(?:\s*(?:à|et|ou|puis)\s*" + _N + r")?\s*(?:ch\b|chevaux)")
+UNITES = {"vmax": ("vitesse", re.compile(r"(?<!0 à )(?<!\d)" + _N + r"\s*km/h")), "poids": ("poids", re.compile(r"pes\w+ (?:environ |seulement |près de )?" + _N + r"\s*kg"))}
+
+
+def nombre(t):
+    return float(re.sub(r"\s", "", t).replace(",", "."))
+
+
+def incoherences(c):
+    """Chiffre écrit dans le texte alors que la jauge est vide, ou puissance du texte au-dessus de la jauge."""
+    texte, m = (c.get("histo") or "") + " " + (c.get("info") or ""), []
+    jauge = c.get("puissance") or []
+    for t in CH_TEXTE.finditer(texte):
+        hauts = [nombre(x) for x in t.groups() if x]
+        if not jauge:
+            m.append(f"puissance vide, mais écrite dans le texte : « {t.group(0)} »")
+            break
+        if max(hauts) > max(jauge) * 1.03 and "Puissance :" not in (c.get("doute") or ""):
+            m.append(f"puissance du texte au-dessus de la jauge : « {t.group(0)} » contre {max(jauge)}")
+            break
+    for k, (nom, motif) in UNITES.items():
+        t = motif.search(texte)
+        if t and not c.get(k):
+            m.append(f"{nom} vide, mais chiffre dans le texte : « {t.group(0)} »")
+    return m
+
+
 def manques(c, candidats):
     """Ce qui empêche la carte d'être « finie »."""
     m = []
@@ -73,6 +102,12 @@ def manques(c, candidats):
         m.append("hybride ou électrique, mais aucun moteur électrique dans la case moteur")
     if " ou " in (c.get("energie") or ""):
         m.append("plusieurs énergies dans « energie » : les lister dans « energies »")
+    doute = c.get("doute") or ""
+    if not c.get("puissance") and "Puissance :" not in doute:
+        m.append("puissance vide : la chercher vraiment, ou écrire « Puissance : … » dans le doute")
+    if not c.get("prod") and not c.get("prodTxt") and "Production :" not in doute:
+        m.append("production vide : la chercher vraiment, ou écrire « Production : … » dans le doute")
+    m += incoherences(c)
     if production_oubliee(c):
         m.append(f"production vide, mais écrite dans le texte : « {production_oubliee(c)} »")
     h = c.get("histo") or ""
