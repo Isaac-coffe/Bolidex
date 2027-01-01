@@ -344,7 +344,8 @@ let BRANDS = [];
 const majBrands = () => { BRANDS = [...new Set(GAL.map(c => c.marque))].map(m => ({m, pays: GAL.find(c => c.marque === m).pays, n: GAL.filter(c => c.marque === m).length})); };
 majBrands();
 const initials = m => m.split(/[\s-]+/).map(w => w[0]).join('').slice(0, 3).toUpperCase();
-const SOON = ['Alpine', 'BMW', 'Citroën', 'Ferrari', 'Lamborghini', 'Mercedes-Benz', 'Peugeot', 'Renault'];
+// Seules les marques qui ont au moins une carte visible y figurent : la liste vient des cartes, rien à tenir à jour
+// quand de nouvelles cartes sont publiées (Isaac, Claude IA, 01/01/2027).
 // Écran des marques : l'emblème, sinon le badge d'initiales découpé dans le vrai logo, sinon les initiales.
 function brandLogo(m) {
   const l = LOGOS[m] || {};
@@ -353,13 +354,13 @@ function brandLogo(m) {
   return `<span class="lg ring">${esc(initials(m))}</span>`;
 }
 function drawBrands() {
-  const all = [...BRANDS.map(b => ({...b, on: 1})), ...(ADMIN ? SOON : []).filter(m => !BRANDS.some(b => b.m === m)).map(m => ({m, n: 0}))].sort((x, y) => x.m.localeCompare(y.m, 'fr'));
+  const all = [...BRANDS].sort((x, y) => x.m.localeCompare(y.m, 'fr'));
   $('bgrid').innerHTML = `<button class="bt" data-b="" aria-pressed="${!brand}"><span class="all">Toutes</span></button>`
-    + all.map(b => `<button class="bt" data-b="${esc(b.m)}" aria-pressed="${brand === b.m}" ${b.on ? '' : 'disabled'} aria-label="${esc(b.m)}${b.on ? ', ' + b.n + ' cartes' : ', à venir'}">${b.on ? `<span class="nb">${b.n}</span>` : ''}${brandLogo(b.m)}<span class="bn">${esc(b.m)}</span></button>`).join('');
+    + all.map(b => `<button class="bt" data-b="${esc(b.m)}" aria-pressed="${brand === b.m}" aria-label="${esc(b.m)}, ${b.n} carte${b.n > 1 ? 's' : ''}"><span class="nb">${b.n}</span>${brandLogo(b.m)}<span class="bn">${esc(b.m)}</span></button>`).join('');
 }
 $('brands-btn').addEventListener('click', () => { drawBrands(); $('bs').hidden = false; });
 $('bs-close').addEventListener('click', () => { $('bs').hidden = true; });
-$('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b || b.disabled) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
+$('bgrid').addEventListener('click', e => { const b = e.target.closest('.bt'); if (!b) return; brand = b.dataset.b; $('bs').hidden = true; render(); });
 $('active').addEventListener('click', e => { if (e.target.closest('.pill')) { brand = ''; render(); } });
 // Catégories du filtre : catégorie, catégorie secondaire, et discipline de course (Rallye, Rallye-raid,
 // GT/Endurance, Formule 1 ; pas « Record », Isaac).
