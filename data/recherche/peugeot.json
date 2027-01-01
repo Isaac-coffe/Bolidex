@@ -1989,7 +1989,11 @@
     208
    ],
    "histo": "La 208 de première génération remplace la 207 en 2012, plus légère et plus courte. Elle inaugure le i-Cockpit, avec un petit volant et des compteurs placés au-dessus. Elle est produite en France, en Slovaquie et au Brésil.",
-   "info": "Elle pesait environ 110 kg de moins que la 207."
+   "info": "Elle pesait environ 110 kg de moins que la 207.",
+   "couple": [
+    95,
+    300
+   ]
   },
   "sources": {
    "position": "https://fr.wikipedia.org/wiki/Peugeot_208_I",
@@ -1998,7 +2002,8 @@
    "boite": "https://fr.wikipedia.org/wiki/Peugeot_208_I",
    "puissance": "https://fr.wikipedia.org/wiki/Peugeot_208_I",
    "histo": "https://fr.wikipedia.org/wiki/Peugeot_208_I",
-   "info": "https://fr.wikipedia.org/wiki/Peugeot_208_I"
+   "info": "https://fr.wikipedia.org/wiki/Peugeot_208_I",
+   "couple": "https://www.caradisiac.com/Quelle-motorisation-choisir-90976.htm"
   },
   "notes": "i-Cockpit"
  },
@@ -3135,20 +3140,28 @@
   "valeurs": {
    "vmax": [
     18
+   ],
+   "puissance": [
+    2
    ]
   },
   "sources": {
-   "vmax": "https://it.wikipedia.org/wiki/Peugeot_Type_5"
+   "vmax": "https://it.wikipedia.org/wiki/Peugeot_Type_5",
+   "puissance": "https://en.wikipedia.org/wiki/Peugeot_Type_5"
   }
  },
  "pg-type2": {
   "valeurs": {
    "vmax": [
     18
+   ],
+   "puissance": [
+    2
    ]
   },
   "sources": {
-   "vmax": "https://it.wikipedia.org/wiki/Peugeot_Type_2"
+   "vmax": "https://it.wikipedia.org/wiki/Peugeot_Type_2",
+   "puissance": "https://en.wikipedia.org/wiki/Peugeot_Type_2"
   }
  },
  "pg-type8": {
@@ -3167,10 +3180,69 @@
    "vmax": [
     18,
     20
+   ],
+   "puissance": [
+    4
    ]
   },
   "sources": {
-   "vmax": "https://en.wikipedia.org/wiki/Peugeot_Type_7"
+   "vmax": "https://en.wikipedia.org/wiki/Peugeot_Type_7",
+   "puissance": "https://en.wikipedia.org/wiki/Peugeot_Type_7"
+  }
+ },
+ "pg-type4": {
+  "valeurs": {
+   "puissance": [
+    4
+   ],
+   "vmax": [
+    25
+   ]
+  },
+  "sources": {
+   "puissance": "https://fr.wikipedia.org/wiki/Peugeot_Type_4",
+   "vmax": "https://fr.wikipedia.org/wiki/Peugeot_Type_4"
+  }
+ },
+ "pg-type10": {
+  "valeurs": {
+   "puissance": [
+    4
+   ]
+  },
+  "sources": {
+   "puissance": "https://de.wikipedia.org/wiki/Peugeot_Typ_10"
+  }
+ },
+ "pg-type9": {
+  "valeurs": {
+   "puissance": [
+    4
+   ]
+  },
+  "sources": {
+   "puissance": "https://en.wikipedia.org/wiki/Peugeot_Type_9"
+  }
+ },
+ "pg-type14": {
+  "valeurs": {
+   "puissance": [
+    4
+   ]
+  },
+  "sources": {
+   "puissance": "https://en.wikipedia.org/wiki/Peugeot_Type_14"
+  }
+ },
+ "pg-type30": {
+  "valeurs": {
+   "puissance": [
+    3,
+    5
+   ]
+  },
+  "sources": {
+   "puissance": "https://fr.wikipedia.org/wiki/Peugeot_Type_30"
   }
  }
 }

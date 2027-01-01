@@ -27436,17 +27436,9 @@
     "puissance": [
       275
     ],
-    "couple": [
-      148,
-      380
-    ],
-    "vmax": [
-      240
-    ],
-    "acc": [
-      5.8,
-      17.8
-    ],
+    "couple": [],
+    "vmax": [],
+    "acc": [],
     "poids": [],
     "prod": null,
     "prodTxt": "",
@@ -27471,21 +27463,17 @@
       "trans": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/",
       "boite": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/",
       "puissance": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/",
-      "vmax": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/",
       "histo": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/",
       "info": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/",
       "image": "https://commons.wikimedia.org/wiki/File:003_Salanon_Combronde_00.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:003_Salanon_Combronde_00.jpg",
-      "acc": "https://en.wikipedia.org/wiki/Renault_M%C3%A9gane",
-      "couple": "https://en.wikipedia.org/wiki/Renault_M%C3%A9gane",
-      "puissance.recoupement": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/",
-      "vmax.recoupement": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/"
+      "puissance.recoupement": "https://all-andorra.com/the-racing-renault-maxi-megane-from-1996/"
     },
     "scoreRarete": {
       "langues": 37,
       "vuesAn": 725566,
       "vues12m": 155,
-      "score": 67.1,
+      "score": 66.3,
       "detail": "production estimée (type), article propre",
       "note_v2": 60.1
     },
@@ -27507,7 +27495,8 @@
     "note_photo": 85,
     "photo_preparee": "003 Salanon Combronde 00.jpg",
     "validee": null,
-    "photo_validee": true
+    "photo_validee": true,
+    "doute": "acc et couple et vmax : case vidée, chiffres de la Mégane de série (01/01/2027, Claude, IA)."
   },
   {
     "id": "ren-scenic1",
@@ -27531,10 +27520,7 @@
       64,
       139
     ],
-    "couple": [
-      107,
-      380
-    ],
+    "couple": [],
     "vmax": [
       152,
       203
@@ -27573,14 +27559,13 @@
       "boite": "https://fr.wikipedia.org/wiki/Renault_Sc%C3%A9nic_I",
       "vmax": "https://fr.wikipedia.org/wiki/Renault_Sc%C3%A9nic_I",
       "poids": "https://fr.wikipedia.org/wiki/Renault_Sc%C3%A9nic_I",
-      "couple": "https://de.wikipedia.org/wiki/Renault_Sc%C3%A9nic",
       "poids.recoupement": "https://zeperfs.com/fiche7060-renault-scenic-2-0-16v.htm"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 23139,
       "vues12m": 15089,
-      "score": 20.0,
+      "score": 19.8,
       "detail": "production estimée (série), article propre",
       "note_v2": 20.5
     },
@@ -27603,7 +27588,7 @@
     "photo_preparee": "Renault Scénic I Phase II.jpg",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [18.2, 18.6] retiré (18,2 à 18,6 s : pas de deuxième source : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [18.2, 18.6] retiré (18,2 à 18,6 s : pas de deuxième source : case vidée). Production : le texte ne compte que le RX4 (01/01/2027, Claude, IA). couple : case vidée, mélange de plusieurs générations (01/01/2027, Claude, IA)."
   },
   {
     "id": "ren-kangoo1",
@@ -27727,10 +27712,7 @@
       54,
       110
     ],
-    "couple": [
-      81,
-      300
-    ],
+    "couple": [],
     "vmax": [
       170,
       220
@@ -27768,7 +27750,6 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_Clio_dCi.jpg",
       "boite": "https://fr.wikipedia.org/wiki/Renault_Clio_II",
       "prod": "https://fr.wikipedia.org/wiki/Renault_Clio_II",
-      "couple": "https://fr.wikipedia.org/wiki/Renault_Clio_II",
       "puissance.recoupement": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
       "poids": "https://zeperfs.com/fiche10608-renault-clio-ii-1-2-16v.htm",
       "poids.recoupement": "https://www.caradisiac.com/RENAULT-CLIO-RS-2-45989.htm",
@@ -27780,7 +27761,7 @@
       "langues": 5,
       "vuesAn": 155102,
       "vues12m": 72435,
-      "score": 17.1,
+      "score": 17.0,
       "detail": "production connue, article partagé par 2 cartes",
       "note_v2": 19.3
     },
@@ -27802,7 +27783,7 @@
     "empreinte_photo": "2409283bbb3303ef",
     "note_photo": 85,
     "photo_preparee": "Renault Clio dCi.jpg",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : case vide → [81, 300] (règle automatique 3 : deux sources indépendantes concordent). Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [910, 1090] (910 kg (zeperfs et ultimatespecs) et 1 090 kg (RS : zeperfs et caradisiac) : les deux bornes sont confirmées) ; vmax : case vide → [170, 220] (170 km/h (1.2 16V, zeperfs) à 216-220 km/h (RS, automobile-sportive), hors Clio V6)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : case vide → [81, 300] (règle automatique 3 : deux sources indépendantes concordent). Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [910, 1090] (910 kg (zeperfs et ultimatespecs) et 1 090 kg (RS : zeperfs et caradisiac) : les deux bornes sont confirmées) ; vmax : case vide → [170, 220] (170 km/h (1.2 16V, zeperfs) à 216-220 km/h (RS, automobile-sportive), hors Clio V6). couple : case vidée, mélange avec la Clio V6 (01/01/2027, Claude, IA)."
   },
   {
     "id": "ren-clio2rs",
@@ -27880,7 +27861,7 @@
       "langues": 4,
       "vuesAn": 45708,
       "vues12m": 1245,
-      "score": 31.2,
+      "score": 31.0,
       "detail": "production estimée (version spéciale), article partagé par 2 cartes",
       "note_v2": 27.3
     },
@@ -27893,7 +27874,7 @@
     },
     "rar_algo": "peu",
     "photo_preparee": "2001 Renault Sport Clio (X65) 3-door hatchback (2015-07-24) 01.jpg",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [220, 222] (220 km/h (172 ch) et 222 km/h (182 ch) selon motor1 et zeperfs). Recoupement du 25/12/2026 (Claude, IA) : poids : [1021] → [1021, 1035] (DIN 1 035 kg (RS 172 phase 1, zeperfs + automobile-sportive), 1 021 kg (RS2 Ragnotti))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [220, 222] (220 km/h (172 ch) et 222 km/h (182 ch) selon motor1 et zeperfs). Recoupement du 25/12/2026 (Claude, IA) : poids : [1021] → [1021, 1035] (DIN 1 035 kg (RS 172 phase 1, zeperfs + automobile-sportive), 1 021 kg (RS2 Ragnotti)). Production : le texte ne compte que la 182 Trophy (01/01/2027, Claude, IA)."
   },
   {
     "id": "ren-clioV6",
@@ -28508,7 +28489,7 @@
     "wiki_fr": "Renault Clio S1600",
     "wiki_en": "Renault Clio S1600",
     "wikidata": "Q5114820",
-    "histo": "La Clio S1600 est une voiture de rallye préparée par Oreca, avec un moteur 1,6 litre atmosphérique de 250 ch. Seulement 103 exemplaires sont construits. Elle domine le championnat du monde des rallyes Junior.",
+    "histo": "La Clio S1600 est une voiture de rallye préparée par Oreca, avec un moteur 1,6 litre atmosphérique très poussé. Seulement 103 exemplaires sont construits. Elle domine le championnat du monde des rallyes Junior.",
     "info": "Brice Tirabassi gagne avec elle dès sa première course, au Monte-Carlo 2003, et devient champion du monde Junior.",
     "image": "images/voitures/renault/ren-clios1600.webp",
     "sources": {
@@ -28531,7 +28512,7 @@
       "langues": 5,
       "vuesAn": 155102,
       "vues12m": 92,
-      "score": 51.0,
+      "score": 50.9,
       "detail": "production connue, article partagé par 2 cartes",
       "note_v2": 38.0
     },
@@ -29019,7 +29000,7 @@
       "langues": 1,
       "vuesAn": 20866,
       "vues12m": 15792,
-      "score": 26.9,
+      "score": 27.1,
       "detail": "production estimée (version spéciale), article propre, plancher : voiture de sport",
       "note_v2": 22.0
     },
@@ -29032,7 +29013,7 @@
     },
     "rar_algo": "peu",
     "photo_preparee": "2011 Renault Clio RS (54134).jpg",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : case vide → [215] (215 Nm (zeperfs, techno-science)). Recoupement du 25/12/2026 (Claude, IA) : poids : [1204] → [1204, 1270] (automobile-sportive : 1 270 kg (RS 2006), 1 240 kg (World Series) ; 1 204 gardé (doute))."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : case vide → [215] (215 Nm (zeperfs, techno-science)). Recoupement du 25/12/2026 (Claude, IA) : poids : [1204] → [1204, 1270] (automobile-sportive : 1 270 kg (RS 2006), 1 240 kg (World Series) ; 1 204 gardé (doute)). Production : le texte ne compte que la série Red Bull (01/01/2027, Claude, IA)."
   },
   {
     "id": "ren-r26f1",
@@ -36263,7 +36244,7 @@
     "energie": "Essence",
     "sil": "sport",
     "liste": "peugeot",
-    "rar": "peu",
+    "rar": "rare",
     "verifie": false,
     "puissance": [
       110,
@@ -36285,7 +36266,7 @@
       1400,
       1585
     ],
-    "prod": null,
+    "prod": 896400,
     "prodTxt": "",
     "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,6 à 2,2 L ou V6 2,7 à 3,0 L",
@@ -36295,7 +36276,7 @@
     "wiki_fr": "Peugeot 407",
     "wiki_en": "Peugeot 407",
     "wikidata": "Q465995",
-    "histo": "La 407 remplace la 406 en 2004, avec un grand nez qui marque la nouvelle identité Peugeot. Elle existe en berline, break et coupé. Environ 860 000 exemplaires sont produits.",
+    "histo": "La 407 remplace la 406 en 2004, avec un grand nez qui marque la nouvelle identité Peugeot. Elle existe en berline, break et coupé. Près de 900 000 exemplaires sont produits.",
     "info": "Le coupé 407 a été le dernier Peugeot à moteur V6 diesel.",
     "image": "images/voitures/peugeot/pg-407.webp",
     "sources": {
@@ -36310,8 +36291,7 @@
       "moteur": "https://fr.wikipedia.org/wiki/Peugeot_407",
       "boite": "https://fr.wikipedia.org/wiki/Peugeot_407",
       "puissance": "https://fr.wikipedia.org/wiki/Peugeot_407",
-      "prodApprox": "https://fr.wikipedia.org/wiki/Peugeot_407",
-      "histo": "https://fr.wikipedia.org/wiki/Peugeot_407",
+      "histo": "https://fr.wikipedia.org/wiki/Peugeot_407 ; https://fr.motor1.com/news/720539/peugeot-407-classique-francaise-futur/",
       "info": "https://fr.wikipedia.org/wiki/Peugeot_407",
       "poids": "https://zeperfs.com/fiche1870-peugeot-407-1-8-16v.htm",
       "fin": "https://fr.wikipedia.org/wiki/Peugeot_407",
@@ -36319,15 +36299,18 @@
       "vmax": "https://fr.wikipedia.org/wiki/Peugeot_407",
       "acc": "https://fr.wikipedia.org/wiki/Peugeot_407",
       "couple.recoupement": "https://en.wikipedia.org/wiki/Peugeot_407",
-      "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3"
+      "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "prod": "https://fr.motor1.com/news/720539/peugeot-407-classique-francaise-futur/",
+      "prod.recoupement": "https://fr.wikipedia.org/wiki/Peugeot_407",
+      "prodApprox": "https://fr.motor1.com/news/720539/peugeot-407-classique-francaise-futur/"
     },
     "scoreRarete": {
       "langues": 32,
       "vuesAn": 278110,
       "vues12m": 28535,
-      "score": 33.4,
-      "detail": "production estimée (série), article propre",
-      "note_v2": 37.0
+      "score": 28.0,
+      "detail": "production connue, article propre",
+      "note_v2": 34.7
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -36346,7 +36329,7 @@
     "empreinte_photo": "9292929026369dc1",
     "photo_preparee": "BONGO TAKSO Peugeot 407.jpg",
     "note_photo": 75,
-    "doute": "Photo : carrosserie couverte d'autocollants, à changer dans Choix des photos. Recoupement du 25/12/2026 (Claude, IA) : poids : [1415, 1585] → [1400, 1585] (la 407 1.8 pèse 1 400 kg DIN selon zeperfs). Recoupement du 25/12/2026 (Claude, IA) : prod 860000 retiré (860 000 : pas de deuxième source trouvée : case vidée).",
+    "doute": "Photo : carrosserie couverte d'autocollants, à changer dans Choix des photos. Recoupement du 25/12/2026 (Claude, IA) : poids : [1415, 1585] → [1400, 1585] (la 407 1.8 pèse 1 400 kg DIN selon zeperfs). Recoupement du 25/12/2026 (Claude, IA) : prod 860000 retiré (860 000 : pas de deuxième source trouvée : case vidée). Production : 896 400 ; un ancien décompte donne 860 956 (01/01/2027, Claude, IA).",
     "rar_algo": "peu"
   },
   {
@@ -36587,7 +36570,7 @@
     "wiki_fr": "Peugeot 207",
     "wiki_en": "Peugeot 207",
     "wikidata": "Q222775",
-    "histo": "La 207 remplace la 206 en 2006, plus grande et mieux équipée. Elle existe en berline, break SW et coupé-cabriolet. Environ 3 millions d'exemplaires sont produits.",
+    "histo": "La 207 remplace la 206 en 2006, plus grande et mieux équipée. Elle existe en berline, break SW et coupé-cabriolet. Dès octobre 2010, le cap des 2 millions d'exemplaires est atteint.",
     "info": "Sa version 207 S2000 a gagné trois fois l'Intercontinental Rally Challenge.",
     "image": "images/voitures/peugeot/pg-207.webp",
     "sources": {
@@ -36603,7 +36586,7 @@
       "boite": "https://fr.wikipedia.org/wiki/Peugeot_207",
       "puissance": "https://fr.wikipedia.org/wiki/Peugeot_207",
       "prodApprox": "https://fr.wikipedia.org/wiki/Peugeot_207",
-      "histo": "https://fr.wikipedia.org/wiki/Peugeot_207",
+      "histo": "https://fr.wikipedia.org/wiki/Peugeot_207 ; https://www.media.stellantis.com/at-de/peugeot/press/wer-wird-millionar",
       "info": "https://fr.wikipedia.org/wiki/Peugeot_207",
       "poids": "https://it.wikipedia.org/wiki/Peugeot_207",
       "acc": "https://es.wikipedia.org/wiki/Peugeot_207",
@@ -36643,7 +36626,7 @@
     "rar_algo": "peu",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : [118, 285] → [118, 240] (118 Nm (1.4) : auto-data et ultimatespecs ; 240 Nm (RC) : auto-data et caradisiac ; 285 Nm non confirmé, retiré) ; prod 3000000 retiré (3 000 000 : pas de deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : [118, 285] → [118, 240] (118 Nm (1.4) : auto-data et ultimatespecs ; 240 Nm (RC) : auto-data et caradisiac ; 285 Nm non confirmé, retiré) ; prod 3000000 retiré (3 000 000 : pas de deuxième source trouvée : case vidée). Production : de 2,6 à 4,1 millions selon Wikipédia (it, fr), sources en désaccord, case laissée vide ; 2 millions en octobre 2010 (Peugeot) (01/01/2027, Claude, IA)."
   },
   {
     "id": "pg-207s2000",
@@ -44784,9 +44767,7 @@
     "vmax": [
       184
     ],
-    "acc": [
-      10.4
-    ],
+    "acc": [],
     "poids": [
       870
     ],
@@ -44820,19 +44801,17 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2017_-_Citro%C3%ABn_Visa_1000_pistes_-_1984_-_001.jpg",
       "poids": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Visa",
       "puissance.recoupement": "https://zeperfs.com/fiche4995-citroen-visa-1000-pistes.htm",
-      "vmax": "https://www.automobile-sportive.com/guide/citroen/visa1000pistes.php",
-      "acc": "https://www.automobile-sportive.com/guide/citroen/visa1000pistes.php",
-      "acc.recoupement": "https://www.autotitre.com/fiche-technique/Citro%C3%ABn/Visa/1000_pistes/1984-1985"
+      "vmax": "https://www.automobile-sportive.com/guide/citroen/visa1000pistes.php"
     },
     "scoreRarete": {
       "langues": 27,
       "vuesAn": 130901,
       "vues12m": 91,
-      "score": 50.0,
+      "score": 50.2,
       "detail": "production connue, article partagé par 3 cartes",
       "note_v2": 39.2
     },
-    "doute": "Rattachée à l'article de la Visa. Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [184] (184 km/h selon automobile-sportive ; deuxième source non trouvée (doute)). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [10.4] (10,4 s (version de série 112 ch) : Automobile-Sportive et Autotitre concordent ; aucun chiffre pour l'Évolution 145 ch).",
+    "doute": "Rattachée à l'article de la Visa. Recoupement du 25/12/2026 (Claude, IA) : vmax : case vide → [184] (184 km/h selon automobile-sportive ; deuxième source non trouvée (doute)). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [10.4] (10,4 s (version de série 112 ch) : Automobile-Sportive et Autotitre concordent ; aucun chiffre pour l'Évolution 145 ch). acc : case vidée, 10,4 s invraisemblable pour cette version (01/01/2027, Claude, IA).",
     "image": "images/voitures/citroen/cit-visa1000pistes.webp",
     "credit_image": {
       "auteur": "Thesupermat",
@@ -46731,10 +46710,7 @@
       170,
       192
     ],
-    "acc": [
-      4.0,
-      16.0
-    ],
+    "acc": [],
     "poids": [
       1300
     ],
@@ -46768,7 +46744,6 @@
       "poids": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso",
       "fin": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso",
       "vmax": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso",
-      "acc": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso",
       "couple": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso",
       "energie.recoupement": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
       "prod": "https://citroenorigins.at/fr/node/97315"
@@ -46777,7 +46752,7 @@
       "langues": 25,
       "vuesAn": 126365,
       "vues12m": 19701,
-      "score": 26.4,
+      "score": 26.2,
       "detail": "production connue, article propre",
       "note_v2": 31.4
     },
@@ -46792,7 +46767,7 @@
     "photo_preparee": "Citroen Xsara Picasso SX 2009 (54258294029).jpg",
     "note_photo": 79,
     "rar_algo": "com",
-    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 1700000 (plus de 1 700 000 exemplaires produits en Europe jusqu'en 2010 : fiche officielle Citroën Origins (chiffre arrondi, sans la Chine ni le Brésil))."
+    "doute": "Cases vides remplies le 26/12/2026 (Claude, IA) : prod : case vide → 1700000 (plus de 1 700 000 exemplaires produits en Europe jusqu'en 2010 : fiche officielle Citroën Origins (chiffre arrondi, sans la Chine ni le Brésil)). acc : case vidée, 4,0 s impossible (01/01/2027, Claude, IA)."
   },
   {
     "id": "cit-c51",
@@ -50946,7 +50921,7 @@
       "langues": 30,
       "vuesAn": 182254,
       "vues12m": 2061,
-      "score": 31.4,
+      "score": 31.8,
       "detail": "production estimée (série), article partagé par 2 cartes",
       "note_v2": 34.5
     },
@@ -50960,7 +50935,7 @@
     "empreinte_photo": "0232199ce6e42483",
     "photo_preparee": "2013 Citroën DS3 DSport e-HDi 115 in Polar White, front right.jpg",
     "note_photo": 84,
-    "doute": "Rattachée à l'article de la DS3. Recoupement du 25/12/2026 (Claude, IA) : vmax : [235] → [228, 235] (228 km/h pour la version 202 ch (zeperfs) ; 235 km/h selon Wikipédia française et anglaise). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [275] (275 Nm : Citroënët (dossier Citroën), Ultimate Specs et L'argus concordent).",
+    "doute": "Rattachée à l'article de la DS3. Recoupement du 25/12/2026 (Claude, IA) : vmax : [235] → [228, 235] (228 km/h pour la version 202 ch (zeperfs) ; 235 km/h selon Wikipédia française et anglaise). Cases vides remplies le 26/12/2026 (Claude, IA) : couple : case vide → [275] (275 Nm : Citroënët (dossier Citroën), Ultimate Specs et L'argus concordent). Production : le texte donne un rythme par an, pas un total (01/01/2027, Claude, IA).",
     "rar_algo": "peu"
   },
   {
@@ -57852,7 +57827,7 @@
       1660,
       1830
     ],
-    "prod": null,
+    "prod": 490,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "V8 5,9 à 6,3 L Chrysler",
@@ -57881,15 +57856,17 @@
       "histo": "https://fr.wikipedia.org/wiki/Facel_Vega_HK500",
       "info": "https://fr.wikipedia.org/wiki/Facel_Vega_HK500",
       "poids": "https://www.ultimatespecs.com/car-specs/Facel-Vega/14834/Facel-Vega-HK500-.html",
-      "puissance.recoupement": "https://zeperfs.com/fiche4258-facel-vega-hk-500.htm"
+      "puissance.recoupement": "https://zeperfs.com/fiche4258-facel-vega-hk-500.htm",
+      "prod": "https://rmsothebys.com/auctions/mo20/lots/r0006-1959-facel-vega-hk500/",
+      "prod.recoupement": "https://www.supercars.net/cars/475.html"
     },
     "scoreRarete": {
       "langues": 6,
       "vuesAn": 40307,
       "vues12m": 2661,
-      "score": 43.5,
-      "detail": "production estimée (série), article partagé par 2 cartes",
-      "note_v2": 45.8
+      "score": 54.1,
+      "detail": "production connue, article partagé par 2 cartes",
+      "note_v2": 50.5
     },
     "credit_image": {
       "auteur": "Rex Gray",
@@ -57901,7 +57878,7 @@
     "empreinte_photo": "808a91c86917c159",
     "photo_preparee": "1955 Facel Vega FV1 - fvr.jpg",
     "note_photo": 76,
-    "rar_algo": "rare",
+    "rar_algo": "ultra",
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : case vide → [1660, 1830] (1 830 kg (ultimatespecs) ; 1 660 à 1 800 kg (Wikipédia italienne) ; registre RDW 1 660 à 1 880 kg) ; vmax : [235] → [235, 240] (constructeur 240 km/h selon zeperfs)."
   },
   {
@@ -60751,7 +60728,7 @@
     "nom": "Épique GT1",
     "modele": "Épique GT1",
     "code": "Épique GT1",
-    "debut": 2014,
+    "debut": 2011,
     "fin": "",
     "cat": "Supercar",
     "carro": "Coupé",
@@ -60762,7 +60739,9 @@
     "liste": "france",
     "rar": "rare",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      845
+    ],
     "couple": [],
     "vmax": [],
     "acc": [
@@ -60779,8 +60758,8 @@
     "wiki_fr": "De Macross",
     "wiki_en": "Macross",
     "wikidata": "Q1810400",
-    "histo": "L'Épique GT1 est une supercar présentée en 2014 par De Macross, une petite marque créée par un Français installé au Canada. Elle annonce plus de 1 600 chevaux. Elle reste au stade de prototype.",
-    "info": "Elle a été présentée au Salon de Montréal.",
+    "histo": "L'Épique GT1 est une supercar imaginée par Keyser Hur, un homme d'affaires coréen installé au Canada, avec des lignes inspirées des voitures du Mans des années 1960 et 1970. Développée à Toronto par Multimatic, elle a un V8 Ford à compresseur de 845 ch. Elle n'entre jamais vraiment en production.",
+    "info": "Son nom a été choisi pour sonner comme celui d'une marque italienne.",
     "image": "",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1810400",
@@ -60789,20 +60768,23 @@
       "position": "https://fr.wikipedia.org/wiki/De_Macross",
       "trans": "https://fr.wikipedia.org/wiki/De_Macross",
       "moteur": "https://fr.wikipedia.org/wiki/De_Macross",
-      "histo": "https://fr.wikipedia.org/wiki/De_Macross",
-      "info": "https://fr.wikipedia.org/wiki/De_Macross",
+      "histo": "https://www.autocar.co.uk/node/46463 ; https://www.zeroto60times.com/?p=3435",
+      "info": "https://www.motoringweekly.com.au/2018/06/19/the-de-macross-epique-gt1/",
       "acc": "https://zephr.autocar.co.uk/car-news/goodwood-festival-speed/first-korean-supercar-takes-fos-bow",
-      "acc.recoupement": "https://www.highmotor.com/macross-epique-gt1-primer-super-deportivo-corea.html"
+      "acc.recoupement": "https://www.highmotor.com/macross-epique-gt1-primer-super-deportivo-corea.html",
+      "puissance": "https://www.autocar.co.uk/node/46463",
+      "puissance.recoupement": "https://www.zeroto60times.com/?p=3435",
+      "debut": "https://www.autocar.co.uk/node/46463"
     },
     "scoreRarete": {
       "langues": 17,
       "vuesAn": 440968,
-      "score": 56.4,
+      "score": 66.9,
       "detail": "production estimée (type), article propre",
-      "note_v2": 49.2
+      "note_v2": 63.8
     },
-    "doute": "Marque franco-canadienne, prototype unique : carte à garder ? Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Recoupement du 25/12/2026 (Claude, IA) : puissance [1600] retiré (1 600 ch : aucune deuxième source trouvée : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [3.1] (3,1 s (chiffre annoncé par De Macross) : Autocar et Highmotor concordent).",
-    "rar_algo": "ultra"
+    "doute": "Marque franco-canadienne, prototype unique : carte à garder ? Pas de photo trouvée par le robot : choisir dans Choix des photos, ou « Pas de photo ». Recoupement du 25/12/2026 (Claude, IA) : puissance [1600] retiré (1 600 ch : aucune deuxième source trouvée : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : acc : case vide → [3.1] (3,1 s (chiffre annoncé par De Macross) : Autocar et Highmotor concordent). À VOIR : voiture coréenne et canadienne, pas française. Texte réécrit : les « 1 600 ch » et le « fondateur français » étaient contredits par la presse. À déplacer vers le Canada ? (01/01/2027, Claude, IA).",
+    "rar_algo": "leg"
   },
   {
     "id": "fr-ligierjs50",
@@ -96208,7 +96190,7 @@
     "boite": "Manuelle 4 ou 6 ou 8 rapports",
     "rar": "peu",
     "rar_algo": "com",
-    "histo": "L'Acadiane est une petite fourgonnette dérivée de la Dyane, produite à Vigo, en Espagne, de mars 1978 à 1987. Elle remplace la 2 CV fourgonnette et clôt une lignée commencée en 1951. Avec son bicylindre de 31 ch et une meilleure aérodynamique, elle atteint 100 km/h, et elle reçoit des freins avant à disque.",
+    "histo": "L'Acadiane est une petite fourgonnette dérivée de la Dyane, produite à Vigo, en Espagne, de mars 1978 à 1987. Elle remplace la 2 CV fourgonnette et clôt une lignée commencée en 1951. Avec son bicylindre de 31 ch et une meilleure aérodynamique, elle roule plus vite, et elle reçoit des freins avant à disque.",
     "info": "Son nom mêle Dyane et AK, le code des fourgonnettes Citroën, avec un clin d'œil à l'Acadie, région du Canada.",
     "couple": [],
     "acc": [],
@@ -96967,7 +96949,7 @@
     "wiki_en": "Citroën Hypnos",
     "liste": "citroen",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → SUV (wikipedia en, wikipedia es). Date de début 2005 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 2008 — Salon de Paris 2008.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → SUV (wikipedia en, wikipedia es). Date de début 2005 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 2008 — Salon de Paris 2008. Puissance : 200 ch diesel plus 50 ch électriques (communiqué de Citroën) ; la carte comptait seulement le diesel (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2564737",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2564737",
@@ -96977,25 +96959,23 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Logo-citroen-1919.png",
       "image": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Hypnos_Concept_(14684640233).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Hypnos_Concept_(14684640233).jpg",
-      "puissance": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
       "acc": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
       "moteur": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
       "acc.recoupement": "https://www.conceptcarz.com/vehicle/z15727/news.aspx",
-      "puissance.recoupement": "https://www.autoblog.com/2008/10/06/paris-2008-citroen-hypnos-concept/",
-      "puissance.recoupement2": "https://citroenet.org.uk/prototypes/hypnos/hypnos1.html",
       "carro": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
       "carro.recoupement": "https://es.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
       "debut": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
       "debut.recoupement": "https://www.media.stellantis.com/em-en/citroen/press/citroen-hypnos-creativity-and-technologies",
       "histo": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
-      "info": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Hypnos"
+      "info": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Hypnos",
+      "puissance": "https://www.autoblog.com/2008/10/06/paris-2008-citroen-hypnos-concept/"
     },
     "scoreRarete": {
       "langues": 8,
       "vuesAn": 4731,
       "vues12m": 351,
-      "note_v2": 30.9,
-      "score": 35.9,
+      "note_v2": 33.6,
+      "score": 35.8,
       "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/citroen.webp",
@@ -97022,7 +97002,7 @@
     "photo_preparee": "Citroën Hypnos Concept (14684640233).jpg",
     "note_photo": 60,
     "puissance": [
-      200
+      250
     ],
     "acc": [
       9.4
@@ -97798,7 +97778,8 @@
     "carro": "Tout-terrain",
     "energie": "Essence",
     "etiq": [
-      "concept"
+      "concept",
+      "tout-terrain"
     ],
     "sil": "suv",
     "wikidata": "Q2974498",
@@ -97829,7 +97810,7 @@
       "vuesAn": 1768,
       "vues12m": 265,
       "note_v2": 23.4,
-      "score": 32.3,
+      "score": 32.2,
       "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/citroen.webp",
@@ -98466,14 +98447,16 @@
       "histo": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C-Airdream",
       "info": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C-Airdream",
       "debut": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C-Airdream",
-      "energie": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C-Airdream"
+      "energie": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_C-Airdream",
+      "puissance": "https://www.largus.fr/actualite-automobile/la-sm-du-futur-66800.html",
+      "puissance.recoupement": "https://www.conceptcarz.com/s6857/citroen-c-airdream-concept.aspx"
     },
     "scoreRarete": {
       "langues": 5,
       "vuesAn": 1463,
       "vues12m": 290,
-      "note_v2": 28.0,
-      "score": 32.1,
+      "note_v2": 27.3,
+      "score": 32.0,
       "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/citroen.webp",
@@ -98494,7 +98477,9 @@
     "rar_algo": "peu",
     "histo": "La C-Airdream est un concept de coupé 2+2 présenté au Mondial de Paris 2002, très fin et aérodynamique, au Cx de 0,28. Son V6 de 3 litres développe 210 ch, et son toit est entièrement vitré. Son dessin annonce celui de la C4 coupé de 2004.",
     "info": "Elle n'a ni pédales ni levier de vitesses : toutes les commandes sont sur le volant.",
-    "puissance": [],
+    "puissance": [
+      210
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -98512,7 +98497,9 @@
     "cat": "Utilitaire",
     "carro": "Fourgon",
     "energie": "Essence",
-    "etiq": [],
+    "etiq": [
+      "utilitaire"
+    ],
     "sil": "vintage",
     "wikidata": "Q2974522",
     "wiki_fr": "Citroën Type G",
@@ -98542,8 +98529,8 @@
       "langues": 3,
       "vuesAn": 3367,
       "vues12m": 982,
-      "note_v2": 21.2,
-      "score": 17.1,
+      "note_v2": 23.0,
+      "score": 23.9,
       "detail": "production estimée (série), article propre"
     },
     "logo": "images/logos/citroen.webp",
@@ -98744,7 +98731,10 @@
     "cat": "Utilitaire",
     "carro": "Tout-terrain",
     "energie": "",
-    "etiq": [],
+    "etiq": [
+      "utilitaire",
+      "tout-terrain"
+    ],
     "sil": "suv",
     "wikidata": "Q123917106",
     "wiki_fr": "",
@@ -98767,8 +98757,8 @@
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 4795,
-      "note_v2": 17.6,
-      "score": 14.2,
+      "note_v2": 18.6,
+      "score": 18.1,
       "detail": "production estimée (série), article propre"
     },
     "logo": "images/logos/citroen.webp",
@@ -98916,9 +98906,9 @@
       "langues": 2,
       "vuesAn": 1244,
       "vues12m": 1417,
-      "note_v2": 17.2,
-      "score": 14.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 23.2,
+      "score": 28.2,
+      "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/citroen.webp",
     "credit_logo": {
@@ -98934,8 +98924,8 @@
     },
     "moteur": "1 moteur électrique",
     "rar": "com",
-    "rar_algo": "com",
-    "histo": "La Tulip, pour « Transport urbain libre individuel et public », est un prototype de 1994 de PSA, aussi badgé Peugeot. Cette petite biplace électrique de 2,1 m annonce un système de location à l'heure en libre-service, testé à Tours. Elle roule à 75 km/h et parcourt 72 km.",
+    "rar_algo": "peu",
+    "histo": "La Tulip, pour « Transport urbain libre individuel et public », est un prototype de 1994 de PSA, aussi badgé Peugeot. Cette petite biplace électrique de 2,1 m annonce un système de location à l'heure en libre-service, testé à Tours. Son autonomie est d'environ 70 km.",
     "info": "Elle se rechargeait par induction, simplement en se garant à un emplacement prévu.",
     "puissance": [],
     "couple": [],
@@ -99194,14 +99184,16 @@
       "debut": "https://www.supercars.net/blog/2007-citroen-c5-airscape",
       "debut.recoupement": "https://jalopnik.com/citroen-c5-airscape-concept-291148",
       "histo": "https://www.supercars.net/blog/2007-citroen-c5-airscape ; https://www.largus.fr/actualite-automobile/citroen-c5-airscape-131591.html",
-      "info": "https://www.largus.fr/actualite-automobile/citroen-c5-airscape-131591.html"
+      "info": "https://www.largus.fr/actualite-automobile/citroen-c5-airscape-131591.html",
+      "puissance": "https://www.supercars.net/blog/2007-citroen-c5-airscape",
+      "puissance.recoupement": "https://www.largus.fr/actualite-automobile/citroen-c5-airscape-131591.html"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 9,
-      "note_v2": 14.1,
-      "score": 10.2,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 18.4,
+      "score": 24.2,
+      "detail": "production estimée (type), article propre"
     },
     "image": "images/voitures/citroen-maj/cit-c5airscape.webp",
     "credit_image": {
@@ -99218,7 +99210,9 @@
     "rar_algo": "com",
     "histo": "Le C5 Airscape est un concept de grand cabriolet présenté par Citroën au Salon de Francfort en septembre 2007. Il annonce le style de la nouvelle C5 berline, vendue quelques mois plus tard. Il a un V6 diesel HDi de 2,7 litres et environ 205 ch, avec une boîte automatique.",
     "info": "Il a été conçu avec le carrossier français Heuliez, inventeur de la Peugeot 206 CC.",
-    "puissance": [],
+    "puissance": [
+      205
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -100315,7 +100309,7 @@
     "rar": "com",
     "rar_algo": "peu",
     "histo": "La CGE Tudor est une voiture électrique française dessinée à partir de 1941 par Jean-Albert Grégoire, pionnier de la traction avant, pour la Compagnie générale d'électricité. Environ 200 exemplaires sont produits de 1941 à 1946. Son châssis est en aluminium, avec le moteur au centre.",
-    "info": "Ses batteries pesaient 460 kg, presque la moitié de ses 970 kg, et se rechargeaient au freinage.",
+    "info": "Ses batteries pesaient presque la moitié de la voiture et se rechargeaient au freinage.",
     "puissance": [],
     "couple": [],
     "vmax": [
@@ -101043,7 +101037,7 @@
     "wiki_en": "Amilcar C8",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1380] retiré (1 380 kg : aucune deuxième source trouvée : case vidée). Confirmé seulement par Wikipédia (en, it) : puissance. Puissance : 58 ch (anglais, italien) ou 63 ch (allemand) (01/01/2027, Claude, IA). Confirmé seulement par Wikipédia (en, it) : vitesse maximale.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1380] retiré (1 380 kg : aucune deuxième source trouvée : case vidée). Confirmé seulement par Wikipédia (en, it) : puissance. Puissance : 58 ch (anglais, italien) ou 63 ch (allemand) (01/01/2027, Claude, IA). Confirmé seulement par Wikipédia (en, it) : vitesse maximale. Confirmé seulement par Wikipédia (en) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3614301",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3614301",
@@ -101061,15 +101055,17 @@
       "puissance": "https://en.wikipedia.org/wiki/Amilcar_C8",
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Amilcar_C8",
       "vmax": "https://en.wikipedia.org/wiki/Amilcar_C8",
-      "vmax.recoupement": "https://it.wikipedia.org/wiki/Amilcar_C8"
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Amilcar_C8",
+      "prod": "https://en.wikipedia.org/wiki/Amilcar_C8",
+      "prodApprox": "https://en.wikipedia.org/wiki/Amilcar_C8"
     },
     "scoreRarete": {
       "langues": 4,
       "vuesAn": 1055,
       "vues12m": 790,
-      "note_v2": 20.7,
-      "score": 23.7,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 25.9,
+      "score": 35.7,
+      "detail": "production connue, article propre"
     },
     "logo_texte": "images/logos/amilcar-texte.svg",
     "credit_logo_texte": {
@@ -101079,8 +101075,8 @@
     },
     "moteur": "8 cylindres 2,3 L",
     "poids": [],
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "peu",
     "histo": "La C8 est une Amilcar produite de 1929 à 1931, vendue surtout en châssis nu, souvent carrossée en voiture de sport à deux portes. Environ 350 sont construites. Amilcar voulait monter en gamme grâce à la prospérité des années 1920.",
     "info": "C'est la première Amilcar à moteur huit cylindres.",
     "puissance": [
@@ -101098,7 +101094,10 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Amilcar.svg"
     },
     "logo_manuel": true,
-    "boite": "Manuelle 4 rapports"
+    "boite": "Manuelle 4 rapports",
+    "prod": 350,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fr-m",
@@ -101502,7 +101501,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q89464041",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q89464041",
@@ -101513,14 +101512,16 @@
       "debut": "https://de.wikipedia.org/wiki/Amilcar_Type_M_2",
       "logo": "https://commons.wikimedia.org/wiki/File:Amilcar.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Amilcar.svg",
-      "energie": "https://de.wikipedia.org/wiki/Amilcar_Type_M_2"
+      "energie": "https://de.wikipedia.org/wiki/Amilcar_Type_M_2",
+      "prod": "https://de.wikipedia.org/wiki/Amilcar_Type_M_2",
+      "prodApprox": "https://de.wikipedia.org/wiki/Amilcar_Type_M_2"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 154,
-      "note_v2": 14.1,
-      "score": 14.9,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 18.4,
+      "score": 23.7,
+      "detail": "production connue, article propre"
     },
     "logo_texte": "images/logos/amilcar-texte.svg",
     "credit_logo_texte": {
@@ -101539,8 +101540,8 @@
     "empreinte_photo": "2762c62336566e1d",
     "photo_preparee": "Amilcar Type M 2 Faux-Cabriolet 1930 (7).JPG",
     "note_photo": 59,
-    "rar": "peu",
-    "rar_algo": "peu",
+    "rar": "com",
+    "rar_algo": "com",
     "histo": "La Type M2 est une Amilcar présentée au Salon de Paris en octobre 1929, qui succède à la Type M. Très proche d'elle, elle s'en distingue surtout par une boîte à quatre vitesses. Son quatre-cylindres fait 1,2 litre. Environ 2 650 exemplaires sont construits en deux séries.",
     "puissance": [],
     "couple": [],
@@ -101553,7 +101554,10 @@
       "licence": "CC BY-SA 4.0",
       "lien": "https://commons.wikimedia.org/wiki/File:Amilcar.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 2650,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fr-m3",
@@ -101690,7 +101694,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [190] retiré (190 Nm : aucune deuxième source trouvée : case vidée) ; poids [800] retiré (800 kg : aucune deuxième source trouvée : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [190] retiré (190 Nm : aucune deuxième source trouvée : case vidée) ; poids [800] retiré (800 kg : aucune deuxième source trouvée : case vidée). Puissance : 150 ou 155 ch selon les sources (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3553295",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3553295",
@@ -101717,8 +101721,8 @@
       "langues": 1,
       "vuesAn": 2271,
       "vues12m": 1839,
-      "note_v2": 25.1,
-      "score": 34.4,
+      "note_v2": 21.0,
+      "score": 35.4,
       "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-vaillantegranddefi.webp",
@@ -101955,7 +101959,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [2200] retiré (2 200 kg : aucune deuxième source trouvée : case vidée) ; puissance [113] retiré (113 ch : aucune deuxième source trouvée : case vidée). Confirmé seulement par Wikipédia (de, fr) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [2200] retiré (2 200 kg : aucune deuxième source trouvée : case vidée) ; puissance [113] retiré (113 ch : aucune deuxième source trouvée : case vidée). Confirmé seulement par Wikipédia (de, fr) : puissance. Production : total inconnu, le texte parle de la survivante (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q20072132",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q20072132",
@@ -103036,7 +103040,7 @@
       "vuesAn": 2426,
       "vues12m": 498,
       "note_v2": 30.9,
-      "score": 46.5,
+      "score": 46.3,
       "detail": "production estimée (type), article propre"
     },
     "image": "images/voitures/france-maj/fr-couragec36.webp",
@@ -103052,7 +103056,7 @@
     "note_photo": 89,
     "rar": "rare",
     "rar_algo": "rare",
-    "histo": "La C36 est un prototype Le Mans conçu et construit par Courage Compétition, qui court de 1996 à 1998. Évolution de la C34, il a un six-cylindres à plat Porsche de 3 litres et 700 ch. Son meilleur résultat est une 3e place à Zolder en 1997.",
+    "histo": "La C36 est un prototype Le Mans conçu et construit par Courage Compétition, qui court de 1996 à 1998. Évolution de la C34, il a un six-cylindres à plat Porsche de 3 litres. Son meilleur résultat est une 3e place à Zolder en 1997.",
     "puissance": [],
     "couple": [],
     "vmax": [],
@@ -103885,7 +103889,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [7.9] retiré (7,9 s : aucune deuxième source trouvée : case vidée) ; couple [412, 441] retiré (412 à 441 Nm : Motor1 Allemagne donne 404 Nm pour le V12 ; la fourchette n'est pas confirmée : case vidée) ; poids [2200] retiré (2 200 kg : aucune deuxième source trouvée : case vidée) ; puissance : [273, 326] → [273] (seul 273 ch (V12 Jaguar) est confirmé par Motor1 France et Allemagne ; 326 ch (V8 Mercedes) non confirmé) ; vmax [240] retiré (240 km/h : aucune deuxième source trouvée : case vidée). Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Monospace (wikidata, wikipedia fr).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [7.9] retiré (7,9 s : aucune deuxième source trouvée : case vidée) ; couple [412, 441] retiré (412 à 441 Nm : Motor1 Allemagne donne 404 Nm pour le V12 ; la fourchette n'est pas confirmée : case vidée) ; poids [2200] retiré (2 200 kg : aucune deuxième source trouvée : case vidée) ; puissance : [273, 326] → [273] (seul 273 ch (V12 Jaguar) est confirmé par Motor1 France et Allemagne ; 326 ch (V8 Mercedes) non confirmé) ; vmax [240] retiré (240 km/h : aucune deuxième source trouvée : case vidée). Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Berline → Monospace (wikidata, wikipedia fr). Puissance : 273 ch (V12) ; les 326 ch du V8 n'ont qu'une source (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3020173",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3020173",
@@ -103914,8 +103918,8 @@
       "langues": 2,
       "vuesAn": 2890,
       "vues12m": 3685,
-      "note_v2": 30.4,
-      "score": 41.7,
+      "note_v2": 35.0,
+      "score": 41.6,
       "detail": "production connue, article propre"
     },
     "puissance": [
@@ -104297,7 +104301,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1370] retiré (1 370 kg contredit (Wikipédia italien : 1 300 kg), aucune autre source trouvée : case vidée) ; vmax [93] retiré (93 km/h : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1370] retiré (1 370 kg contredit (Wikipédia italien : 1 300 kg), aucune autre source trouvée : case vidée) ; vmax [93] retiré (93 km/h : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, fr) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1117947",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1117947",
@@ -104308,7 +104312,6 @@
       "image": "https://commons.wikimedia.org/wiki/File:Delage_DI_1926_(3).JPG",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Delage_DI_1926_(3).JPG",
       "fin": "https://fr.wikipedia.org/wiki/Delage_DI",
-      "puissance": "https://fr.wikipedia.org/wiki/Delage_DI",
       "prod": "https://fr.wikipedia.org/wiki/Delage_DI",
       "moteur": "https://fr.wikipedia.org/wiki/Delage_DI",
       "trans": "https://fr.wikipedia.org/wiki/Delage_DI",
@@ -104317,14 +104320,16 @@
       "debut": "https://fr.wikipedia.org/wiki/Delage_DI",
       "position": "https://fr.wikipedia.org/wiki/Delage_DI",
       "energie": "https://fr.wikipedia.org/wiki/Delage_DI",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Delage_Type_DI"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Delage_Type_DI",
+      "puissance": "https://fr.wikipedia.org/wiki/Delage_DI",
+      "puissance.recoupement": "https://de.wikipedia.org/wiki/Delage_DI"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 1474,
       "vues12m": 1061,
-      "note_v2": 20.2,
-      "score": 18.0,
+      "note_v2": 15.3,
+      "score": 24.9,
       "detail": "production connue, article propre"
     },
     "logo": "images/logos/delage.svg",
@@ -104345,7 +104350,8 @@
     "photo_preparee": "Delage DI 1926 (3).JPG",
     "note_photo": 56,
     "puissance": [
-      30
+      30,
+      50
     ],
     "vmax": [],
     "poids": [],
@@ -105849,7 +105855,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : aucun chiffre trouvé (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q85191607",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q85191607",
@@ -105863,8 +105869,8 @@
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 66,
-      "note_v2": 14.1,
-      "score": 10.4,
+      "note_v2": 15.9,
+      "score": 17.4,
       "detail": "production estimée (série), article propre"
     },
     "logo": "images/logos/delage.svg",
@@ -107009,7 +107015,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Vitesse maximale : record du 6 juillet 1924 (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q85199628",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q85199628",
@@ -107020,14 +107026,16 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Delage_DH_V12_(52343816676).jpg",
       "histo": "https://goodwood.com/grr/race/historic/this-1923-delage-dhv12-is-mighty-yet-elegant ; https://automedia.revsinstitute.org/?p=90784",
       "info": "https://gregwapling.com/hotrod/land-speed-racing-history/land-speed-racing-ernest-eldridge.html ; https://www.motorsportmagazine.com/archive/article/december-1927/6/great-racing-marquies/",
-      "debut": "https://goodwood.com/grr/race/historic/this-1923-delage-dhv12-is-mighty-yet-elegant ; https://automedia.revsinstitute.org/?p=90784"
+      "debut": "https://goodwood.com/grr/race/historic/this-1923-delage-dhv12-is-mighty-yet-elegant ; https://automedia.revsinstitute.org/?p=90784",
+      "vmax": "https://gregwapling.com/hotrod/land-speed-racing-history/land-speed-racing-ernest-eldridge.html",
+      "vmax.recoupement": "https://www.motorsportmagazine.com/archive/article/december-1927/6/great-racing-marquies/"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 168,
-      "note_v2": 14.1,
-      "score": 10.9,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 24.9,
+      "score": 46.7,
+      "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/delage.svg",
     "credit_logo": {
@@ -107046,13 +107054,15 @@
     "empreinte_photo": "9c64623c1e0e0e48",
     "photo_preparee": "Delage DH V12 (52343816676).jpg",
     "note_photo": 69,
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "rare",
     "histo": "La Delage DH est une voiture de record construite en 1923 à Paris. Elle a un énorme V12 d'environ 10,7 litres, dans un châssis court avec le poste de pilotage reculé. Le 6 juillet 1924, à Arpajon, René Thomas bat avec elle le record du monde de vitesse terrestre, à plus de 230 km/h.",
     "info": "Le record ne dure que six jours : l'Anglais Ernest Eldridge le reprend avec sa Fiat « Mephistopheles ». Ce fut l'un des derniers records battus sur une route ouverte.",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      230
+    ],
     "acc": [],
     "poids": [],
     "cat2": "Avant-guerre"
@@ -107144,7 +107154,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 1 retiré (1 contredit (sources : 2, 4, 5 ou 12), aucun chiffre concordant : case vidée) ; puissance : [240] → [187] (corrigé : 240 ch remplacé par 187 ch (184 hp selon le musée Petersen, source muséale) ; doute : 240 ch correspond peut-être au V12 de course de la Type 145) ; vmax : [230] → [193] (corrigé : 230 km/h remplacé par 193 km/h (120 mph selon le musée Petersen, source muséale)).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 1 retiré (1 contredit (sources : 2, 4, 5 ou 12), aucun chiffre concordant : case vidée) ; puissance : [240] → [187] (corrigé : 240 ch remplacé par 187 ch (184 hp selon le musée Petersen, source muséale) ; doute : 240 ch correspond peut-être au V12 de course de la Type 145) ; vmax : [230] → [193] (corrigé : 230 km/h remplacé par 193 km/h (120 mph selon le musée Petersen, source muséale)). Production : 2 (Wikipédia fr) ou 5 (it), sources en désaccord (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3021438",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3021438",
@@ -107170,7 +107180,7 @@
       "vuesAn": 3583,
       "vues12m": 2127,
       "note_v2": 35.9,
-      "score": 25.3,
+      "score": 25.1,
       "detail": "production estimée (série), article propre"
     },
     "image": "images/voitures/france-maj/fr-type165.webp",
@@ -107400,7 +107410,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Puissance : les 12 à 16 de la carte étaient des chevaux fiscaux (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q16041228",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q16041228",
@@ -107409,26 +107419,24 @@
       "image": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l%27automobile_-_Mulhouse_-_BH5A5815_(16460140828).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l%27automobile_-_Mulhouse_-_BH5A5815_(16460140828).jpg",
       "fin": "https://fr.wikipedia.org/wiki/Delahaye_Type_32",
-      "puissance": "https://fr.wikipedia.org/wiki/Delahaye_Type_32",
       "vmax": "https://fr.wikipedia.org/wiki/Delahaye_Type_32",
       "moteur": "https://fr.wikipedia.org/wiki/Delahaye_Type_32",
       "boite": "https://fr.wikipedia.org/wiki/Delahaye_Type_32",
-      "puissance.recoupement": "https://ilsjaro.home.xs4all.nl/cars/delaha1.html",
-      "puissance.recoupement2": "https://all-andorra.com/red-delahaye-coupe-chauffeur-type-32-from-1914/",
       "vmax.recoupement": "https://classiccars.fandom.com/wiki/Delahaye_58",
       "histo": "https://de.wikipedia.org/wiki/Delahaye_Type_32",
       "debut": "https://fr.wikipedia.org/wiki/Delahaye_Type_32",
       "logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
       "position": "https://fr.wikipedia.org/wiki/Delahaye_Type_32",
-      "energie": "https://de.wikipedia.org/wiki/Delahaye_Type_32"
+      "energie": "https://de.wikipedia.org/wiki/Delahaye_Type_32",
+      "puissance": "https://de.wikipedia.org/wiki/Delahaye_Type_32"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 557,
       "vues12m": 272,
-      "note_v2": 18.5,
-      "score": 15.2,
+      "note_v2": 15.0,
+      "score": 22.1,
       "detail": "production estimée (série), article propre"
     },
     "image": "images/voitures/france-maj/fr-type32.webp",
@@ -107443,8 +107451,8 @@
     "photo_preparee": "Musée de l'automobile - Mulhouse - BH5A5815 (16460140828).jpg",
     "note_photo": 67,
     "puissance": [
-      12,
-      16
+      16,
+      22
     ],
     "vmax": [
       60
@@ -107594,7 +107602,7 @@
     "marque": "Delahaye",
     "modele": "148",
     "pays": "France",
-    "debut": 1948,
+    "debut": 1936,
     "fin": 1951,
     "cat": "Berline",
     "carro": "Berline",
@@ -107606,29 +107614,33 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Année de début : 1936 (Wikipédia de), et non 1948 (01/01/2027, Claude, IA). Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3704911",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3704911",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, it",
       "fin": "https://it.wikipedia.org/wiki/Delahaye_148",
       "histo": "https://de.wikipedia.org/wiki/Delahaye_Type_148",
-      "debut": "https://it.wikipedia.org/wiki/Delahaye_148",
+      "debut": "https://de.wikipedia.org/wiki/Delahaye_Type_148",
       "logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
-      "energie": "https://de.wikipedia.org/wiki/Delahaye_Type_148"
+      "energie": "https://de.wikipedia.org/wiki/Delahaye_Type_148",
+      "puissance": "https://de.wikipedia.org/wiki/Delahaye_Type_148"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 443,
-      "note_v2": 16.7,
-      "score": 17.4,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 20.6,
+      "score": 20.4,
+      "detail": "production estimée (série), article propre"
     },
-    "rar": "peu",
-    "rar_algo": "peu",
+    "rar": "com",
+    "rar_algo": "com",
     "histo": "La Type 148 est une Delahaye de luxe produite de 1936 à 1953, qui succède à la Type 138. Elle partage la mécanique de la 135. Son six-cylindres de 3,6 litres développe 85 à 90 ch. Comme Delahaye arrête les voitures de tourisme, elle n'a pas de successeur.",
-    "puissance": [],
+    "puissance": [
+      85,
+      90
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -107652,7 +107664,9 @@
     "cat": "Utilitaire",
     "carro": "Break",
     "energie": "Essence",
-    "etiq": [],
+    "etiq": [
+      "utilitaire"
+    ],
     "sil": "sport",
     "wikidata": "Q5253076",
     "wiki_fr": "Delahaye Type 171",
@@ -108582,7 +108596,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, en) : production. Production : 37 selon la liste du Club Delahaye, 38 avec les prototypes (01/01/2027, Claude, IA). Confirmé seulement par Wikipédia (de, en) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q116470702",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q116470702",
@@ -108593,14 +108607,18 @@
       "debut": "https://de.wikipedia.org/wiki/Delahaye_Type_178",
       "logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
-      "energie": "https://de.wikipedia.org/wiki/Delahaye_Type_178"
+      "energie": "https://de.wikipedia.org/wiki/Delahaye_Type_178",
+      "prod": "https://de.wikipedia.org/wiki/Delahaye_Type_178",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Delahaye_175",
+      "puissance": "https://de.wikipedia.org/wiki/Delahaye_Type_178",
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Delahaye_175"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 314,
-      "note_v2": 14.1,
-      "score": 11.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 29.6,
+      "score": 37.0,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-type178.webp",
     "credit_image": {
@@ -108613,10 +108631,13 @@
     "empreinte_photo": "8cf8eb3135eb3b8f",
     "photo_preparee": "Dwhartwig - 23990142862.jpg",
     "note_photo": 75,
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "rare",
     "histo": "La Type 178 est une Delahaye produite de 1947 à 1950, à seulement 37 exemplaires. Basée sur la Type 175, elle a un empattement allongé, pour 4,80 m de long. Son six-cylindres de 4,5 litres développe 130 à 140 ch. Elle existe en berline et en cabriolet.",
-    "puissance": [],
+    "puissance": [
+      130,
+      140
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -108627,7 +108648,10 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 37,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-type180",
@@ -108647,7 +108671,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, en) : production. Production : 17 selon la liste du Club Delahaye, 18 avec les prototypes (01/01/2027, Claude, IA). Confirmé seulement par Wikipédia (de, en) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q116470706",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q116470706",
@@ -108658,14 +108682,18 @@
       "debut": "https://de.wikipedia.org/wiki/Delahaye_Type_180",
       "logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png",
-      "energie": "https://de.wikipedia.org/wiki/Delahaye_Type_180"
+      "energie": "https://de.wikipedia.org/wiki/Delahaye_Type_180",
+      "prod": "https://de.wikipedia.org/wiki/Delahaye_Type_180",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Delahaye_175",
+      "puissance": "https://de.wikipedia.org/wiki/Delahaye_Type_180",
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Delahaye_175"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 334,
-      "note_v2": 14.1,
-      "score": 11.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 30.6,
+      "score": 39.4,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-type180.webp",
     "credit_image": {
@@ -108678,10 +108706,13 @@
     "empreinte_photo": "4a6667492d3b371f",
     "photo_preparee": "1948 Delahaye 180 pic1.JPG",
     "note_photo": 71,
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "rare",
+    "rar_algo": "rare",
     "histo": "La Type 180 est une Delahaye produite de 1947 à 1950, à seulement 17 exemplaires. Basée sur les Types 175 et 178, elle est encore plus longue : un peu plus de 5 mètres. Son six-cylindres de 4,5 litres développe 130 à 140 ch. Elle existe en berline, limousine et cabriolet.",
-    "puissance": [],
+    "puissance": [
+      130,
+      140
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -108692,7 +108723,10 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Delahayelogo.png"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 17,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-type11",
@@ -108892,7 +108926,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Production : 14 à 16 exemplaires selon le texte, chiffre imprécis (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q110815020",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q110815020",
@@ -108908,7 +108942,7 @@
     "scoreRarete": {
       "langues": 0,
       "note_v2": 41.5,
-      "score": 60.3,
+      "score": 60.4,
       "detail": "production estimée (type), notoriété inconnue"
     },
     "image": "images/voitures/france-maj/fr-type135s.webp",
@@ -109007,7 +109041,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1800] retiré (1 800 kg : recherche faite, aucune deuxième source trouvée : case vidée) ; puissance [110] retiré (110 ch : recherche faite ; les sources ne donnent que la 135 M en général (115 bhp), rien pour le coach Gascogne : case vidée) ; vmax [150] retiré (150 km/h : recherche faite ; seule une fiche 135 M générale (160 km/h) trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1800] retiré (1 800 kg : recherche faite, aucune deuxième source trouvée : case vidée) ; puissance [110] retiré (110 ch : recherche faite ; les sources ne donnent que la 135 M en général (115 bhp), rien pour le coach Gascogne : case vidée) ; vmax [150] retiré (150 km/h : recherche faite ; seule une fiche 135 M générale (160 km/h) trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : environ 20 selon une seule Wikipédia, case laissée vide (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3021439",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3021439",
@@ -109027,18 +109061,18 @@
       "langues": 1,
       "vuesAn": 463,
       "vues12m": 449,
-      "note_v2": 14.1,
-      "score": 11.6,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 15.9,
+      "score": 22.6,
+      "detail": "production estimée (série), article propre, plancher : voiture de sport"
     },
     "puissance": [],
     "vmax": [],
     "poids": [],
     "moteur": "6 cylindres en ligne",
     "boite": "Manuelle 4 rapports",
-    "rar": "com",
-    "rar_algo": "com",
-    "histo": "Le coach Delahaye 135 « Gascogne » est carrossé par Dubos et produit à une vingtaine d'exemplaires de 1949 à 1951. Dubos travaillait avec Delahaye depuis 1937 ; après la mort de Louis Dubos en 1947, ses trois fils reprennent l'entreprise. Deux coachs sont présentés au Salon 1949.",
+    "rar": "peu",
+    "rar_algo": "peu",
+    "histo": "Le coach Delahaye 135 « Gascogne » est carrossé par Dubos et produit en toute petite série de 1949 à 1951. Dubos travaillait avec Delahaye depuis 1937 ; après la mort de Louis Dubos en 1947, ses trois fils reprennent l'entreprise. Deux coachs sont présentés au Salon 1949.",
     "couple": [],
     "acc": [],
     "logo": "images/logos/delahaye.webp",
@@ -109072,22 +109106,28 @@
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q116419572",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q116419572",
-      "histo": "https://www.supercars.net/blog/?p=193769 ; https://www.conceptcarz.com/z24194/sales/view/photo/1247046,24194,1/auction/topSales.aspx"
+      "histo": "https://www.supercars.net/blog/?p=193769 ; https://www.conceptcarz.com/z24194/sales/view/photo/1247046,24194,1/auction/topSales.aspx",
+      "prod": "https://www.supercars.net/blog/?p=193769",
+      "prod.recoupement": "https://www.conceptcarz.com/z24194/sales/view/photo/1247046,24194,1/auction/topSales.aspx",
+      "prodApprox": "https://www.supercars.net/blog/?p=193769"
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 22.8,
-      "score": 23.8,
-      "detail": "production estimée (série), notoriété inconnue"
+      "note_v2": 30.3,
+      "score": 41.3,
+      "detail": "production connue, notoriété inconnue"
     },
     "rar": "rare",
-    "rar_algo": "com",
+    "rar_algo": "rare",
     "histo": "La Type O6, aussi appelée 40/50 HP, est le modèle de prestige lancé par Delaunay-Belleville en 1913. Elle a un six-cylindres de 8 litres, fait de deux blocs de trois cylindres, et un embrayage à disques multiples. Très chère, elle rivalise avec les Rolls-Royce. Environ 55 exemplaires sont faits jusqu'à fin 1916, beaucoup pour l'armée pendant la guerre.",
     "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prod": 55,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fr-dbetrenebonnetlemans",
@@ -109556,7 +109596,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : vmax [172, 194] retiré (172 à 194 km/h : les sites trouvés donnent 198 et 200 km/h pour la FV2B ; la fourchette n'est pas confirmée : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : vmax [172, 194] retiré (172 à 194 km/h : les sites trouvés donnent 198 et 200 km/h pour la FV2B ; la fourchette n'est pas confirmée : case vidée). Puissance : de 200 à 285 ch selon les sources et les versions, case laissée vide (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q16040478",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q16040478",
@@ -109577,9 +109617,9 @@
       "langues": 1,
       "vuesAn": 3247,
       "vues12m": 2670,
-      "note_v2": 16.8,
-      "score": 17.6,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 18.5,
+      "score": 24.5,
+      "detail": "production estimée (série), article propre, plancher : marque de luxe (Facel Vega)"
     },
     "vmax": [],
     "poids": [
@@ -109587,9 +109627,9 @@
     ],
     "moteur": "V8 DeSoto",
     "boite": "Manuelle 4 rapports ou automatique",
-    "rar": "peu",
-    "rar_algo": "peu",
-    "histo": "La FV2, puis FV2B, est une grand tourisme produite par Facel-Vega de 1955 à 1956, suite des coupés FVS lancés en 1954. Elle reçoit un pare-brise panoramique et un V8 Hemi DeSoto de 4,8 litres et 200 ch.",
+    "rar": "rare",
+    "rar_algo": "rare",
+    "histo": "La FV2, puis FV2B, est une grand tourisme produite par Facel-Vega de 1955 à 1956, suite des coupés FVS lancés en 1954. Elle reçoit un pare-brise panoramique et un V8 Hemi DeSoto de 4,8 litres.",
     "info": "Son tableau de bord en tôle est peint à la main en faux bois par Marcel Bigot, chef peintre de l'usine de Dreux.",
     "puissance": [],
     "couple": [],
@@ -109613,7 +109653,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1660] retiré (1 660 kg : aucune deuxième source trouvée : case vidée) ; vmax [172, 203] retiré (172 à 203 km/h : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1660] retiré (1 660 kg : aucune deuxième source trouvée : case vidée) ; vmax [172, 203] retiré (172 à 203 km/h : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : 200 ch (FV3) puis 253 ch (FV3B) (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q16040480",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q16040480",
@@ -109624,24 +109664,29 @@
       "boite": "https://fr.wikipedia.org/wiki/Facel_Vega_FV3_et_FV3B",
       "histo": "https://fr.wikipedia.org/wiki/Facel_Vega_FV3_et_FV3B",
       "debut": "https://fr.wikipedia.org/wiki/Facel_Vega_FV3_et_FV3B",
-      "energie": "https://fr.wikipedia.org/wiki/Facel_Vega_FV3_et_FV3B"
+      "energie": "https://fr.wikipedia.org/wiki/Facel_Vega_FV3_et_FV3B",
+      "puissance": "https://www.conceptcarz.com/s9434/facel-vega-fvs.aspx",
+      "puissance.recoupement": "https://facelvegacc.com/models/fv1b/"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 11799,
       "vues12m": 8197,
-      "note_v2": 19.7,
-      "score": 19.5,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 33.9,
+      "score": 33.5,
+      "detail": "production estimée (série), article propre, plancher : marque de luxe (Facel Vega)"
     },
     "vmax": [],
     "poids": [],
     "moteur": "V8 Chrysler",
     "boite": "Manuelle 4 rapports ou automatique 2 ou 3 rapports",
-    "rar": "peu",
-    "rar_algo": "peu",
+    "rar": "rare",
+    "rar_algo": "rare",
     "histo": "La FV3, puis FV3B, est une grand tourisme produite par Facel de 1956 à 1958, suite des coupés FVS lancés en 1954. Elle a une nouvelle calandre et de gros phares superposés. Son V8 Chrysler de 4,5 litres développe 200 ch. Un seul cabriolet est construit par l'usine.",
-    "puissance": [],
+    "puissance": [
+      200,
+      253
+    ],
     "couple": [],
     "acc": []
   },
@@ -109663,7 +109708,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1750] gardé sans deuxième source sûre (1 750 kg : la base d'immatriculation néerlandaise (RDW) donne 1 660 à 1 860 kg pour les FV4 ; valeur dans la fourchette, gardée (doute : pas de deuxième source exacte)). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1750] gardé sans deuxième source sûre (1 750 kg : la base d'immatriculation néerlandaise (RDW) donne 1 660 à 1 860 kg pour les FV4 ; valeur dans la fourchette, gardée (doute : pas de deuxième source exacte)). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : 325 à 340 ch selon les sources ; les 375 ch du 6,4 litres ne sont pas confirmés (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3064112",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3064112",
@@ -109679,15 +109724,17 @@
       "vmax.recoupement": "https://www.autobild.de/marken-modelle/facel-vega/vega/fv/",
       "histo": "https://fr.wikipedia.org/wiki/Facel_Vega_FV4",
       "debut": "https://fr.wikipedia.org/wiki/Facel_Vega_FV4",
-      "energie": "https://fr.wikipedia.org/wiki/Facel_Vega_FV4"
+      "energie": "https://fr.wikipedia.org/wiki/Facel_Vega_FV4",
+      "puissance": "https://www.conceptcarz.com/w9434/facel-vega-fvs.aspx",
+      "puissance.recoupement": "https://www.carandclassic.com/car/C1708002"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 1923,
       "vues12m": 1617,
-      "note_v2": 15.6,
-      "score": 16.9,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 33.3,
+      "score": 34.1,
+      "detail": "production estimée (série), article propre, plancher : marque de luxe (Facel Vega)"
     },
     "image": "images/voitures/france-maj/fr-fv4.webp",
     "credit_image": {
@@ -109708,10 +109755,13 @@
     ],
     "moteur": "V8 Chrysler",
     "boite": "Manuelle 4 rapports ou automatique 3 rapports",
-    "rar": "peu",
-    "rar_algo": "peu",
-    "histo": "La FV4 est une grand tourisme produite par Facel-Vega de 1957 à 1958, à côté de la FV3B : une version très puissante pensée pour les clients nord-américains. Son V8 Chrysler de 5,8 litres développe 340 ch, puis 375 ch avec le 6,4 litres.",
-    "puissance": [],
+    "rar": "rare",
+    "rar_algo": "rare",
+    "histo": "La FV4 est une grand tourisme produite par Facel-Vega de 1957 à 1958, à côté de la FV3B : une version très puissante pensée pour les clients nord-américains. Son V8 Chrysler de 5,8 litres développe 325 à 340 ch ; un 6,4 litres encore plus gros suit.",
+    "puissance": [
+      325,
+      340
+    ],
     "couple": [],
     "acc": []
   },
@@ -110059,7 +110109,9 @@
     "cat": "Utilitaire",
     "carro": "Break",
     "energie": "Essence",
-    "etiq": [],
+    "etiq": [
+      "utilitaire"
+    ],
     "sil": "sport",
     "wikidata": "Q96378167",
     "wiki_fr": "Ford Abeille",
@@ -110084,8 +110136,8 @@
       "langues": 2,
       "vuesAn": 1289,
       "vues12m": 394,
-      "note_v2": 17.3,
-      "score": 14.3,
+      "note_v2": 19.0,
+      "score": 21.3,
       "detail": "production estimée (série), article propre"
     },
     "logo_texte": "images/logos/ford-texte.svg",
@@ -110123,7 +110175,9 @@
     "carro": "Tout-terrain",
     "course": "Rallye-raid",
     "energie": "Électrique",
-    "etiq": [],
+    "etiq": [
+      "tout-terrain"
+    ],
     "sil": "suv",
     "wikidata": "Q102325778",
     "wiki_fr": "",
@@ -110142,9 +110196,9 @@
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 21.0,
-      "score": 16.8,
-      "detail": "production estimée (série), notoriété inconnue"
+      "note_v2": 30.0,
+      "score": 45.5,
+      "detail": "production estimée (type), notoriété inconnue"
     },
     "logo_texte": "images/logos/gck-motorsport-texte.webp",
     "credit_logo_texte": {
@@ -110164,7 +110218,7 @@
     "photo_preparee": "GCK Motorsport .jpg",
     "note_photo": 64,
     "rar": "rare",
-    "rar_algo": "com",
+    "rar_algo": "rare",
     "histo": "Le GCK e-Blast 1 est un véhicule de rallye-raid 100 % électrique, créé par l'écurie française GCK Motorsport de Guerlain Chicherit, ancien champion du monde de ski freeride. Basé sur la Peugeot 3008 DKR du Dakar, il est présenté fin 2020. Il roule sur des parcours du Dakar 2021 en Arabie saoudite, en démonstration. Il devait préparer une future voiture à hydrogène.",
     "puissance": [],
     "couple": [],
@@ -110190,14 +110244,16 @@
     "cat": "Utilitaire",
     "carro": "Fourgon",
     "energie": "Électrique",
-    "etiq": [],
+    "etiq": [
+      "utilitaire"
+    ],
     "sil": "sport",
     "wikidata": "Q1245478",
     "wiki_fr": "",
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : environ 20 selon une seule Wikipédia, case laissée vide (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1245478",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1245478",
@@ -110211,8 +110267,8 @@
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 136,
-      "note_v2": 14.1,
-      "score": 10.8,
+      "note_v2": 15.1,
+      "score": 14.8,
       "detail": "production estimée (série), article propre"
     },
     "image": "images/voitures/france-maj/fr-charbonneaux.webp",
@@ -110228,7 +110284,7 @@
     "note_photo": 70,
     "rar": "com",
     "rar_algo": "com",
-    "histo": "Le Grégoire Charbonneaux est un fourgon électrique à traction avant conçu en 1969 par Jean-Albert Grégoire, pionnier de la traction avant. Une petite série d'environ 20 exemplaires est produite jusqu'en 1972 pour La Poste. Il atteint 80 km/h, avec 100 km d'autonomie.",
+    "histo": "Le Grégoire Charbonneaux est un fourgon électrique à traction avant conçu en 1969 par Jean-Albert Grégoire, pionnier de la traction avant. Une petite série est produite jusqu'en 1972 pour La Poste. Il a environ 100 km d'autonomie.",
     "puissance": [],
     "couple": [],
     "vmax": [],
@@ -110804,34 +110860,38 @@
     "wiki_en": "Hispano-Suiza V10 Supercharged",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [2.9] retiré (2,9 s : AllCarIndex et Ultimatecarpage donnent 3,4 s ; non confirmé : case vidée) ; couple [820] retiré (820 Nm : AllCarIndex donne 700 Nm ; non confirmé : case vidée) ; poids [1590] retiré (1 590 kg : aucune deuxième source trouvée : case vidée) ; puissance [850] retiré (850 ch : AllCarIndex et Ultimatecarpage donnent 750 ch pour ce prototype de 2010 ; non confirmé : case vidée) ; vmax [360] retiré (360 km/h : AllCarIndex dit plus de 330 km/h ; non confirmé : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Marque espagnole relancée : à vérifier si la carte a sa place dans la série France.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [2.9] retiré (2,9 s : AllCarIndex et Ultimatecarpage donnent 3,4 s ; non confirmé : case vidée) ; couple [820] retiré (820 Nm : AllCarIndex donne 700 Nm ; non confirmé : case vidée) ; poids [1590] retiré (1 590 kg : aucune deuxième source trouvée : case vidée) ; puissance [850] retiré (850 ch : AllCarIndex et Ultimatecarpage donnent 750 ch pour ce prototype de 2010 ; non confirmé : case vidée) ; vmax [360] retiré (360 km/h : AllCarIndex dit plus de 330 km/h ; non confirmé : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Marque espagnole relancée : à vérifier si la carte a sa place dans la série France. Puissance : 750 ch selon la presse du salon ; les 850 ch de Wikipédia (de) sont écartés (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q25385206",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q25385206",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, de",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Hispano-Suiza_V10_Supercharged/monthly/20251201/20261130",
-      "histo": "https://de.wikipedia.org/wiki/Hispano-Suiza_V10_Supercharged",
+      "histo": "https://de.wikipedia.org/wiki/Hispano-Suiza_V10_Supercharged ; https://www.autobild.de/artikel/hispano-suiza-auf-dem-genfer-autosalon-2010-1130739.html",
       "debut": "https://de.wikipedia.org/wiki/Hispano-Suiza_V10_Supercharged",
       "logo": "https://commons.wikimedia.org/wiki/File:Hispano_Suiza_New_Logo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Hispano_Suiza_New_Logo.png",
-      "energie": "https://fr.wikipedia.org/wiki/Hispano-Suiza"
+      "energie": "https://fr.wikipedia.org/wiki/Hispano-Suiza",
+      "puissance": "https://www.autobild.de/artikel/hispano-suiza-auf-dem-genfer-autosalon-2010-1130739.html",
+      "puissance.recoupement": "https://www.pistonheads.com/news/general-pistonheads/geneva-hispano-suiza-returns/21596"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 1303,
       "vues12m": 156,
-      "note_v2": 17.3,
-      "score": 18.3,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 38.1,
+      "score": 49.3,
+      "detail": "production estimée (type), article propre, plafond : voiture de série à production inconnue, plancher : voiture de sport de 750 ch"
     },
-    "puissance": [],
+    "puissance": [
+      750
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "rar": "peu",
-    "rar_algo": "peu",
-    "histo": "La V10 Supercharged est un concept de supercar à moteur central d'Hispano-Suiza, présenté au Salon de Genève 2010. Son V10 de 5,2 litres vient de l'Audi R8 et développe 850 ch.",
+    "rar": "rare",
+    "rar_algo": "rare",
+    "histo": "La V10 Supercharged est un concept de supercar à moteur central d'Hispano-Suiza, présenté au Salon de Genève 2010. Son V10 de 5,2 litres vient de l'Audi R8 et développe 750 ch grâce à un compresseur.",
     "logo": "images/logos/hispano-suiza.webp",
     "credit_logo": {
       "auteur": "CalifornWiki",
@@ -110962,13 +111022,16 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Hispano_Suiza_New_Logo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Hispano_Suiza_New_Logo.png",
       "puissance": "https://www.conceptcarz.com/vehicle/series.aspx?modelID=2721",
-      "puissance.recoupement": "https://www.auto123.com/en/news/1937-hispano-suiza-k6/27758/?page=2"
+      "puissance.recoupement": "https://www.auto123.com/en/news/1937-hispano-suiza-k6/27758/?page=2",
+      "prod": "https://www.conceptcarz.com/vehicle/series.aspx?modelID=2721",
+      "prod.recoupement": "https://www.auto123.com/en/news/1937-hispano-suiza-k6/27758/?page=2",
+      "prodApprox": "https://www.conceptcarz.com/vehicle/series.aspx?modelID=2721"
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 29.4,
-      "score": 23.8,
-      "detail": "production estimée (série), notoriété inconnue"
+      "note_v2": 35.2,
+      "score": 37.4,
+      "detail": "production connue, notoriété inconnue"
     },
     "logo_texte": "images/logos/hispano-suiza-texte.webp",
     "credit_logo_texte": {
@@ -110977,7 +111040,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Logo_Hispano_Suiza.png"
     },
     "rar": "rare",
-    "rar_algo": "com",
+    "rar_algo": "rare",
     "histo": "La K6 est une grande voiture de luxe présentée par Hispano-Suiza au Salon de Paris 1934. Elle remplace la HS26 « Junior ». Elle reprend le châssis de la prestigieuse J12 à douze cylindres, mais avec un six-cylindres de 5,2 litres et 120 ch, moins cher. Elle est construite en France, à environ 200 exemplaires, jusqu'en 1937.",
     "puissance": [
       120
@@ -110992,7 +111055,10 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Hispano_Suiza_New_Logo.png"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 200,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fr-m201",
@@ -111006,7 +111072,8 @@
     "carro": "Tout-terrain",
     "energie": "Essence",
     "etiq": [
-      "utilitaire"
+      "utilitaire",
+      "tout-terrain"
     ],
     "sil": "suv",
     "wikidata": "Q1630779",
@@ -111041,8 +111108,8 @@
       "langues": 7,
       "vuesAn": 26242,
       "vues12m": 8616,
-      "note_v2": 29.6,
-      "score": 22.6,
+      "note_v2": 26.9,
+      "score": 29.4,
       "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-m201.webp",
@@ -111071,7 +111138,7 @@
     "position": "Avant",
     "trans": "Intégrale",
     "rar": "peu",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La M201 est la version de la Jeep Willys produite en France sous licence par Hotchkiss à partir de 1955. Après la guerre, l'armée française utilisait plus de 18 000 Jeep Willys MB et Ford GPW venues des surplus américains.",
     "info": "Chaque véhicule mélangeait des pièces Willys, Ford et Hotchkiss, une production qui a duré jusqu'en 1978.",
     "acc": [],
@@ -111326,23 +111393,29 @@
       "wikidata": "https://www.wikidata.org/wiki/Q115680355",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q115680355",
       "histo": "https://www.pop.culture.gouv.fr/notice/palissy/PM68002075 ; https://wind-works.org/?p=29331",
-      "info": "https://www.automobile-propre.com/articles/retromobile-2020-lelectrique-au-coeur-de-lhistoire-automobile/ ; https://www.allcarindex.com/brand/france/cge"
+      "info": "https://www.automobile-propre.com/articles/retromobile-2020-lelectrique-au-coeur-de-lhistoire-automobile/ ; https://www.allcarindex.com/brand/france/cge",
+      "prod": "https://www.pop.culture.gouv.fr/notice/palissy/PM68002075",
+      "prod.recoupement": "https://wind-works.org/?p=29331",
+      "prodApprox": "https://www.pop.culture.gouv.fr/notice/palissy/PM68002075"
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 22.8,
-      "score": 23.8,
-      "detail": "production estimée (série), notoriété inconnue"
+      "note_v2": 28.6,
+      "score": 37.4,
+      "detail": "production connue, notoriété inconnue"
     },
     "rar": "rare",
-    "rar_algo": "com",
+    "rar_algo": "rare",
     "histo": "La CGE-Tudor est un petit cabriolet électrique à deux places, conçu en 1941-1942 par l'ingénieur Jean-Albert Grégoire. Il est commandé par la Compagnie Générale d'Électricité (CGE) et le fabricant de batteries Tudor, pendant l'Occupation, quand l'essence manque. Il reprend le châssis en aluminium de l'Amilcar Compound. Environ 200 exemplaires sont produits.",
     "info": "En septembre 1942, Grégoire relie Paris à Tours sans recharger, soit plus de 250 km : un record pour une voiture électrique.",
     "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": []
+    "poids": [],
+    "prod": 200,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fr-labagnole",
@@ -112177,7 +112250,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : aucun chiffre trouvé (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q123600912",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q123600912",
@@ -112191,8 +112264,8 @@
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 74,
-      "note_v2": 14.1,
-      "score": 10.4,
+      "note_v2": 15.9,
+      "score": 17.4,
       "detail": "production estimée (série), article propre"
     },
     "rar": "com",
@@ -112457,7 +112530,9 @@
     "cat": "Supercar",
     "carro": "Tout-terrain",
     "energie": "Essence",
-    "etiq": [],
+    "etiq": [
+      "tout-terrain"
+    ],
     "sil": "suv",
     "wikidata": "Q3304241",
     "wiki_fr": "Mega Track",
@@ -112495,9 +112570,9 @@
       "langues": 6,
       "vuesAn": 22931,
       "vues12m": 5355,
-      "note_v2": 29.1,
-      "score": 23.0,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 45.2,
+      "score": 54.4,
+      "detail": "production estimée (type), article propre, plafond : voiture de série à production inconnue"
     },
     "image": "images/voitures/france-maj/fr-track.webp",
     "credit_image": {
@@ -112527,7 +112602,7 @@
     "boite": "Automatique 4 rapports",
     "position": "Centrale arrière",
     "rar": "peu",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La Track est une voiture conçue par Aixam sous sa marque sportive Mega, de 1992 à 2000. Georges Blain, patron d'Aixam, spécialiste des voitures sans permis, voulait une supercar. Énorme, elle mesure plus de 5 mètres et pèse plus de 2 tonnes, avec le V12 de 395 ch de la Mercedes S600.",
     "info": "Michelin a fabriqué ses pneus de 20 pouces spécialement pour elle : c'étaient les plus grands pneus de voiture de l'époque.",
     "acc": [],
@@ -112633,7 +112708,7 @@
     "wiki_en": "Michelin PLR",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Puissance : deux moteurs de 250 ch, dont un entraîne seulement la roue d'essai (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q14943746",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q14943746",
@@ -112646,15 +112721,18 @@
       "debut": "https://fr.wikipedia.org/wiki/Michelin_PLR",
       "logo": "https://commons.wikimedia.org/wiki/File:Michelin_Wordmark.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Michelin_Wordmark.svg",
-      "energie": "https://fr.wikipedia.org/wiki/Michelin_PLR"
+      "energie": "https://fr.wikipedia.org/wiki/Michelin_PLR",
+      "puissance": "https://news.michelin.co.uk/articles/50-years-of-michelin-plr-mille-pattes-the-somewhat-different-truck-tyre-tester",
+      "vmax": "https://news.michelin.co.uk/articles/50-years-of-michelin-plr-mille-pattes-the-somewhat-different-truck-tyre-tester",
+      "poids": "https://news.michelin.co.uk/articles/50-years-of-michelin-plr-mille-pattes-the-somewhat-different-truck-tyre-tester"
     },
     "scoreRarete": {
       "langues": 5,
       "vuesAn": 8656,
       "vues12m": 731,
-      "note_v2": 25.9,
-      "score": 20.6,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 48.1,
+      "score": 36.7,
+      "detail": "production estimée (type), article propre"
     },
     "logo_texte": "images/logos/michelin-texte.svg",
     "credit_logo_texte": {
@@ -112673,15 +112751,21 @@
     "empreinte_photo": "89cdf1717931a71f",
     "photo_preparee": "Citroen DS Michelin Mobile Testbed (16341698529).jpg",
     "note_photo": 65,
-    "rar": "peu",
-    "rar_algo": "com",
+    "rar": "ultra",
+    "rar_algo": "rare",
     "histo": "Le PLR, pour « Poids lourd rapide », surnommé « Mille-pattes », est un véhicule d'essai créé par Michelin en 1972 pour tester des pneus de camion à grande vitesse. Michelin, alors propriétaire de Citroën, utilise des éléments de carrosserie de la DS. Il mesure 7,30 m et pèse 9 tonnes.",
     "info": "Il a dix roues, plus une roue d'essai au centre, et deux moteurs V8 Chevrolet de 250 ch.",
-    "puissance": [],
+    "puissance": [
+      500
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      180
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      9150
+    ],
     "logo": "images/logos/michelin.svg",
     "credit_logo": {
       "auteur": "Trademarked by Michelin/Registrado por Michelin. Upload by: Spider_pig",
@@ -112988,7 +113072,7 @@
     "wiki_en": "Nissan Townstar",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : le texte compte toutes les générations (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q108733299",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q108733299",
@@ -113015,8 +113099,8 @@
       "langues": 8,
       "vuesAn": 47278,
       "vues12m": 6683,
-      "note_v2": 32.3,
-      "score": 25.3,
+      "note_v2": 24.8,
+      "score": 25.1,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
@@ -113046,7 +113130,7 @@
       18.9
     ],
     "position": "Avant",
-    "rar": "rare",
+    "rar": "peu",
     "rar_algo": "com",
     "histo": "Le Kangoo de troisième génération est un ludospace et utilitaire léger produit depuis 2021, en thermique et en électrique E-Tech. Le Kangoo, toutes générations confondues, dépasse les quatre millions d'exemplaires depuis 1997. Il a des jumeaux : le Nissan Townstar et le Mercedes Citan.",
     "poids": [],
@@ -114600,7 +114684,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q119890914",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119890914",
@@ -114611,14 +114695,15 @@
       "debut": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X1",
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
-      "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X1"
+      "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X1",
+      "prod": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X1"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 60,
-      "note_v2": 14.1,
-      "score": 10.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 20.3,
+      "score": 27.6,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-typex1.webp",
     "credit_image": {
@@ -114632,7 +114717,7 @@
     "photo_preparee": "Panhard&Levassor Type-X1.JPG",
     "note_photo": 73,
     "rar": "com",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La Type X1 est une Panhard et Levassor produite de 1908 à 1912, avec un quatre-cylindres Krebs de 4,1 litres, classé 18 CV. 597 exemplaires sont construits, dont 250 exportés. La Type X12 lui succède en 1912.",
     "puissance": [],
     "couple": [],
@@ -114645,7 +114730,10 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 597,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-typex12",
@@ -115413,7 +115501,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q119890931",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119890931",
@@ -115425,14 +115513,15 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X47",
-      "puissance": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X47"
+      "puissance": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X47",
+      "prod": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X47"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 103,
-      "note_v2": 8.8,
-      "score": 17.6,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 11.1,
+      "score": 23.0,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-typex47.webp",
     "credit_image": {
@@ -115461,7 +115550,10 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 3015,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-typex45",
@@ -115481,7 +115573,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q119890929",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119890929",
@@ -115493,14 +115585,16 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X45",
-      "puissance": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X45"
+      "puissance": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X45",
+      "prod": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X45",
+      "prodApprox": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X45"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 118,
-      "note_v2": 8.8,
-      "score": 17.7,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 11.2,
+      "score": 23.4,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-typex45.webp",
     "credit_image": {
@@ -115529,7 +115623,10 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 2725,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fr-typex54",
@@ -115793,7 +115890,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q119890938",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119890938",
@@ -115803,17 +115900,18 @@
       "debut": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X7",
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
-      "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X7"
+      "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X7",
+      "prod": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X7"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 52,
-      "note_v2": 14.1,
-      "score": 10.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 20.7,
+      "score": 28.5,
+      "detail": "production connue, article propre"
     },
     "rar": "com",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La Type X7 est une Panhard et Levassor produite de février 1910 à octobre 1911. Son quatre-cylindres « sans soupapes » de 4,4 litres est classé 20 CV. 451 exemplaires sont construits. Les Types X9 et X14 lui succèdent.",
     "info": "C'est la première Panhard avec un moteur « sans soupapes », sous licence Knight.",
     "puissance": [],
@@ -115827,7 +115925,10 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 451,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-typex8",
@@ -115847,7 +115948,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : le texte ne compte que la première année (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q119890939",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119890939",
@@ -115861,8 +115962,8 @@
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 60,
-      "note_v2": 14.1,
-      "score": 10.3,
+      "note_v2": 15.9,
+      "score": 17.3,
       "detail": "production estimée (série), article propre"
     },
     "rar": "com",
@@ -115968,7 +116069,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q117302493",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q117302493",
@@ -115977,17 +116078,18 @@
       "debut": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X17",
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
-      "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X17"
+      "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X17",
+      "prod": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_Type_X17"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 80,
-      "note_v2": 14.1,
-      "score": 10.5,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 21.7,
+      "score": 31.0,
+      "detail": "production connue, article propre"
     },
     "rar": "com",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La Type X17 est une Panhard et Levassor construite de 1911 à 1913, à 204 exemplaires. Son quatre-cylindres de 2,6 litres, placé à l'avant, entraîne les roues arrière par un arbre de transmission. En 1913, Panhard réduit nettement sa gamme.",
     "puissance": [],
     "couple": [],
@@ -116000,7 +116102,10 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 204,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-typep2c",
@@ -116020,7 +116125,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : 14 ou 15 exemplaires selon les sources (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q119889869",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119889869",
@@ -116034,8 +116139,8 @@
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 114,
-      "note_v2": 14.1,
-      "score": 10.7,
+      "note_v2": 15.9,
+      "score": 17.7,
       "detail": "production estimée (série), article propre"
     },
     "rar": "com",
@@ -116072,7 +116177,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q119890021",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119890021",
@@ -116081,17 +116186,18 @@
       "debut": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M2E",
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
-      "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M2E"
+      "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M2E",
+      "prod": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M2E"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 143,
-      "note_v2": 14.1,
-      "score": 10.8,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 21.4,
+      "score": 30.6,
+      "detail": "production connue, article propre"
     },
     "rar": "com",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La M2E est une Panhard et Levassor lancée en 1895, qui succède à la P2D, dont elle garde le moteur de 1,2 litre. Son moteur avant entraîne les roues arrière, une disposition lancée par Panhard en 1891. 264 exemplaires sont construits jusqu'en 1898.",
     "puissance": [],
     "couple": [],
@@ -116104,7 +116210,10 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 264,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-m2a",
@@ -116176,7 +116285,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q119890184",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119890184",
@@ -116188,14 +116297,15 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M2F",
-      "puissance": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M2F"
+      "puissance": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M2F",
+      "prod": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M2F"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 107,
-      "note_v2": 8.4,
-      "score": 17.6,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 13.6,
+      "score": 29.7,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-m2f.webp",
     "credit_image": {
@@ -116209,7 +116319,7 @@
     "photo_preparee": "Panhard & Levassor, F 28, London to Brighton Veteran Car Run 2025 - geograph.org.uk - 8188279.jpg",
     "note_photo": 65,
     "rar": "com",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La M2F est une Panhard et Levassor lancée en 1896, avec un bicylindre de 1,7 litre et environ 6 ch. 338 exemplaires sont construits jusqu'en 1898, dont onze exportés. Les Types A1 et A2 lui succèdent en 1899.",
     "puissance": [
       6
@@ -116224,7 +116334,10 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 338,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-typem4e",
@@ -116244,7 +116357,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q119890208",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q119890208",
@@ -116256,14 +116369,15 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg",
       "energie": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M4E",
-      "puissance": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M4E"
+      "puissance": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M4E",
+      "prod": "https://de.wikipedia.org/wiki/Panhard_%26_Levassor_M4E"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 137,
-      "note_v2": 9.5,
-      "score": 17.8,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 17.1,
+      "score": 35.7,
+      "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-typem4e.webp",
     "credit_image": {
@@ -116277,7 +116391,7 @@
     "photo_preparee": "1898 Panhard et Levassor Wagonette (14812203425).jpg",
     "note_photo": 66,
     "rar": "com",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La M4E est une Panhard et Levassor lancée en 1896, avec un moteur de 2,4 litres et environ 8 ch. 50 exemplaires sont construits jusqu'en 1898. En 1899, les Types B1 et B2 lui succèdent, avec un moteur du même type.",
     "puissance": [
       8
@@ -116292,7 +116406,10 @@
       "licence": "CC0",
       "lien": "https://commons.wikimedia.org/wiki/File:Panhard_General_Defense_Logo.svg"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 50,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-typee2",
@@ -116479,7 +116596,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Production : de 1 111 à 1 172 selon les calculs, à vérifier (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q132852757",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q132852757",
@@ -116496,8 +116613,8 @@
       "langues": 1,
       "vuesAn": 176,
       "vues12m": 288,
-      "note_v2": 14.1,
-      "score": 11.0,
+      "note_v2": 15.9,
+      "score": 18.0,
       "detail": "production estimée (série), article propre"
     },
     "rar": "com",
@@ -117203,7 +117320,9 @@
     "carro": "Tout-terrain",
     "course": "Rallye-raid",
     "energie": "Électrique",
-    "etiq": [],
+    "etiq": [
+      "tout-terrain"
+    ],
     "sil": "suv",
     "wikidata": "Q85847292",
     "wiki_fr": "Spark Odyssey 21",
@@ -117236,7 +117355,7 @@
       "vuesAn": 7693,
       "vues12m": 193,
       "note_v2": 44.6,
-      "score": 55.8,
+      "score": 55.7,
       "detail": "production estimée (type), article propre"
     },
     "image": "images/voitures/france-maj/fr-sparkodyssey21.webp",
@@ -117288,7 +117407,7 @@
     "wiki_en": "Talbot Express",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). couple : case vidée, chiffres du Ducato, toutes générations (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1972571",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1972571",
@@ -117304,7 +117423,6 @@
       "trans": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
       "boite": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
       "position": "https://en.wikipedia.org/wiki/Fiat_Ducato",
-      "couple": "https://en.wikipedia.org/wiki/Fiat_Ducato",
       "vmax": "https://es.wikipedia.org/wiki/Furgoneta_grande_(Sevel)",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Ducato_I",
       "debut": "https://archive.commercialmotor.com/article/2nd-october-1982/10/let-there-be-lights",
@@ -117315,8 +117433,8 @@
       "langues": 8,
       "vuesAn": 8030,
       "vues12m": 473,
-      "note_v2": 26.1,
-      "score": 17.5,
+      "note_v2": 18.6,
+      "score": 17.3,
       "detail": "production connue, article propre"
     },
     "image": "images/voitures/france-maj/fr-express.webp",
@@ -117343,15 +117461,12 @@
     "trans": "Traction ou intégrale",
     "boite": "Manuelle 4 ou 5 rapports",
     "position": "Avant",
-    "couple": [
-      120,
-      400
-    ],
+    "couple": [],
     "vmax": [
       120,
       159
     ],
-    "rar": "peu",
+    "rar": "com",
     "rar_algo": "com",
     "histo": "Le Talbot Express est un utilitaire léger issu d'un accord signé en 1978 entre Fiat et PSA, frère des Fiat Ducato, Citroën C25 et Peugeot J5. Il est réservé au marché britannique, avec la conduite à droite.",
     "acc": [],
@@ -117382,7 +117497,7 @@
     "wiki_en": "Talbot Baby",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1500, 1600] retiré (1 500 à 1 600 kg : Zwischengas donne 1 670 kg à sec pour la Lago Baby 6 cylindres ; la fourchette n'est pas confirmée : case vidée) ; puissance [75] retiré (75 ch contredit (textes : 110 à 200 ch), plusieurs versions, aucune source concordante : case vidée) ; vmax [145] retiré (145 km/h contredit (textes : 160 km/h), aucune autre source trouvée : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1500, 1600] retiré (1 500 à 1 600 kg : Zwischengas donne 1 670 kg à sec pour la Lago Baby 6 cylindres ; la fourchette n'est pas confirmée : case vidée) ; puissance [75] retiré (75 ch contredit (textes : 110 à 200 ch), plusieurs versions, aucune source concordante : case vidée) ; vmax [145] retiré (145 km/h contredit (textes : 160 km/h), aucune autre source trouvée : case vidée). Production : le texte ne compte que 1953 (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3980356",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3980356",
@@ -117404,9 +117519,9 @@
       "langues": 4,
       "vuesAn": 3307,
       "vues12m": 902,
-      "note_v2": 22.6,
-      "score": 22.2,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 24.4,
+      "score": 25.0,
+      "detail": "production estimée (série), article propre"
     },
     "image": "images/voitures/france-maj/fr-talbotbaby.webp",
     "credit_image": {
@@ -117424,8 +117539,8 @@
     "moteur": "6 cylindres en ligne",
     "boite": "Manuelle 4 rapports",
     "poids": [],
-    "rar": "peu",
-    "rar_algo": "peu",
+    "rar": "com",
+    "rar_algo": "com",
     "histo": "La Baby est une grand tourisme à six cylindres lancée par Talbot en 1936, en coach, en cabriolet quatre places ou en cabriolet sportif deux places. C'est l'une des premières nouveautés de Talbot après le rachat de sa branche française par Anthony Lago.",
     "info": "Seuls quatre exemplaires ont été assemblés en 1953, dernière année de sa production.",
     "couple": [],
@@ -117750,13 +117865,17 @@
       "histo": "https://en.wikipedia.org/wiki/Talbot_Lago_Sport ; https://www.supercars.net/blog/?p=252602",
       "logo": "https://commons.wikimedia.org/wiki/File:Talbot_brand_logo_1954.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Talbot_brand_logo_1954.png",
-      "energie": "https://en.wikipedia.org/wiki/Talbot_Lago_Sport_%3B_https://www.supercars.net/blog/"
+      "energie": "https://en.wikipedia.org/wiki/Talbot_Lago_Sport_%3B_https://www.supercars.net/blog/",
+      "puissance": "https://en.wikipedia.org/wiki/Talbot_Lago_Sport",
+      "puissance.recoupement": "https://www.supercars.net/blog/?p=252602",
+      "prod": "https://en.wikipedia.org/wiki/Talbot_Lago_Sport",
+      "prod.recoupement": "https://www.supercars.net/blog/?p=252602"
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 22.8,
-      "score": 27.8,
-      "detail": "production estimée (série), notoriété inconnue"
+      "note_v2": 33.9,
+      "score": 46.4,
+      "detail": "production connue, notoriété inconnue"
     },
     "image": "images/voitures/france-maj/fr-t14ls.webp",
     "credit_image": {
@@ -117770,9 +117889,11 @@
     "photo_preparee": "Bonhams - The Paris Sale 2012 - Talbot-Lago T14 LS Spécial Coupé - 1956 - 001.jpg",
     "note_photo": 76,
     "rar": "rare",
-    "rar_algo": "peu",
+    "rar_algo": "rare",
     "histo": "La T14 LS, ou Talbot-Lago 2500 Coupé, est un coupé sportif présenté en 1955. C'est le dernier modèle de série de Talbot-Lago. Elle a un quatre-cylindres de 2,5 litres et 120 ch, conçu par la marque. Elle est très chère et se vend peu : seuls 54 exemplaires sont construits à Suresnes.",
-    "puissance": [],
+    "puissance": [
+      120
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -117783,7 +117904,10 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Talbot_brand_logo_1954.png"
     },
-    "logo_manuel": true
+    "logo_manuel": true,
+    "prod": 54,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "fr-t14america",
@@ -117865,24 +117989,37 @@
       "histo": "https://en.wikipedia.org/wiki/Venturi_Astrolab",
       "debut": "https://en.wikipedia.org/wiki/Venturi_Astrolab",
       "logo": "https://commons.wikimedia.org/wiki/File:Emblem_Venturi.JPG",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Emblem_Venturi.JPG"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Emblem_Venturi.JPG",
+      "vmax": "https://www.venturi.com/en/concept-car/astrolab/",
+      "poids": "https://www.venturi.com/en/concept-car/astrolab/",
+      "couple": "https://www.venturi.com/en/concept-car/astrolab/",
+      "puissance": "https://auto.howstuffworks.com/fuel-efficiency/hybrid-technology/venturi-astrolab.htm",
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Venturi_Astrolab"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 2735,
       "vues12m": 849,
-      "note_v2": 19.0,
-      "score": 19.2,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 17.5,
+      "score": 29.1,
+      "detail": "production estimée (type), article propre"
     },
-    "rar": "peu",
+    "rar": "com",
     "rar_algo": "peu",
     "histo": "L'Astrolab est un concept électrique de Venturi présenté au Mondial de Paris 2006, qui reçoit aussi de l'énergie de panneaux solaires. Sa carrosserie porte 3,6 m² de cellules solaires. Son moteur électrique de 22 ch l'emmène à 120 km/h.",
-    "puissance": [],
-    "couple": [],
-    "vmax": [],
+    "puissance": [
+      22
+    ],
+    "couple": [
+      50
+    ],
+    "vmax": [
+      120
+    ],
     "acc": [],
-    "poids": [],
+    "poids": [
+      280
+    ],
     "logo": "images/logos/venturi.webp",
     "credit_logo": {
       "auteur": "Buch-t",
@@ -118336,7 +118473,7 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Production : 70 en 1931 et 180 en 1932, total inconnu (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1719025",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1719025",
@@ -118468,13 +118605,15 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Merguez_Tuning_Show_IMG_8888_(53006995303).jpg",
       "histo": "https://www.neozone.org/insolite/le-multipla-de-1300-ch-de-vilebrequin-1000tipla-homologue-et-vu-dans-les-rues-de-paris/ ; https://www.autoblog.it/post/la-fiat-multipla-piu-estrema-di-sempre-e-tornata-e-fa-tremare-le-mans ; https://www.auto-motor-und-sport.de/tuning/vilebrequin-fiat-1000tipla-1-000-ps-im-multipla/",
       "info": "https://www.neozone.org/insolite/le-multipla-de-1300-ch-de-vilebrequin-1000tipla-homologue-et-vu-dans-les-rues-de-paris/ ; https://www.autoblog.it/post/la-fiat-multipla-piu-estrema-di-sempre-e-tornata-e-fa-tremare-le-mans",
-      "debut": "https://www.neozone.org/insolite/le-multipla-de-1300-ch-de-vilebrequin-1000tipla-homologue-et-vu-dans-les-rues-de-paris/ ; https://www.autoblog.it/post/la-fiat-multipla-piu-estrema-di-sempre-e-tornata-e-fa-tremare-le-mans ; https://www.auto-motor-und-sport.de/tuning/vilebrequin-fiat-1000tipla-1-000-ps-im-multipla/"
+      "debut": "https://www.neozone.org/insolite/le-multipla-de-1300-ch-de-vilebrequin-1000tipla-homologue-et-vu-dans-les-rues-de-paris/ ; https://www.autoblog.it/post/la-fiat-multipla-piu-estrema-di-sempre-e-tornata-e-fa-tremare-le-mans ; https://www.auto-motor-und-sport.de/tuning/vilebrequin-fiat-1000tipla-1-000-ps-im-multipla/",
+      "puissance": "https://www.neozone.org/insolite/le-multipla-de-1300-ch-de-vilebrequin-1000tipla-homologue-et-vu-dans-les-rues-de-paris/",
+      "puissance.recoupement": "https://www.autoblog.it/post/la-fiat-multipla-piu-estrema-di-sempre-e-tornata-e-fa-tremare-le-mans"
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 21.0,
-      "score": 16.8,
-      "detail": "production estimée (série), notoriété inconnue"
+      "note_v2": 43.8,
+      "score": 29.0,
+      "detail": "production estimée (type), notoriété inconnue"
     },
     "image": "images/voitures/france-maj/fr-1000tipla.webp",
     "credit_image": {
@@ -118488,10 +118627,12 @@
     "photo_preparee": "Merguez Tuning Show IMG 8888 (53006995303).jpg",
     "note_photo": 100,
     "rar": "peu",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "Le 1000tipla est une Fiat Multipla transformée par W Auto Sport, l'équipe des youtubeurs français de Vilebrequin, présentée en 2022. Sous la carrosserie de ce petit monospace, ils ont mis un énorme V8 Chevrolet de 6,4 litres, qui atteint près de 1 300 ch. Il a roulé sur le circuit du Mans, notamment au GP Explorer.",
     "info": "Impossible à immatriculer en France, il a été homologué au Kosovo pour pouvoir rouler sur route.",
-    "puissance": [],
+    "puissance": [
+      1300
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -118530,14 +118671,16 @@
       "histo": "https://en.wikipedia.org/wiki/WM_P80 ; https://www.autosport.com/wec/news/obituary-le-mans-24-hours-constructor-gerard-welter-1942-2018-4986713/4986713/",
       "info": "https://24h-lemans.com/en/news/peugeot-exhibition-allure-le-mans-the-wm-teams-adventure-and-400-kph-project-56557 ; https://motorsportmagazine.com/archive/article/october-2001/46/straight-fighters",
       "debut": "https://fr.wikipedia.org/wiki/WM_P80",
-      "energie": "https://fr.wikipedia.org/wiki/WM_P80"
+      "energie": "https://fr.wikipedia.org/wiki/WM_P80",
+      "vmax": "https://en.wikipedia.org/wiki/WM_P80",
+      "vmax.recoupement": "https://www.autosport.com/wec/news/obituary-le-mans-24-hours-constructor-gerard-welter-1942-2018-4986713/4986713/"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 1515,
       "vues12m": 619,
-      "note_v2": 28.5,
-      "score": 44.8,
+      "note_v2": 42.1,
+      "score": 54.0,
       "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/welter-racing.webp",
@@ -118551,12 +118694,14 @@
     ],
     "moteur": "V6",
     "boite": "Automatique 5 rapports",
-    "rar": "peu",
-    "rar_algo": "rare",
+    "rar": "ultra",
+    "rar_algo": "ultra",
     "histo": "La WM P80 est un prototype de course construit par l'équipe française de Gérard Welter et Michel Meunier, deux employés de Peugeot, pour les 24 Heures du Mans. Elle court de 1980 à 1982 avec un moteur Peugeot. En 1980, Guy Fréquelin et Roger Dorchy la mènent à la 4e place au Mans : le meilleur résultat de l'histoire de WM.",
     "info": "Plus tard, l'équipe WM s'est fixé un autre but : battre le record de vitesse au Mans. Elle y arrive en 1988, à 405 km/h.",
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      405
+    ],
     "acc": [],
     "poids": []
   },
@@ -118882,7 +119027,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : vitesse maximale.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : vitesse maximale. Production : 1 000 exemplaires avec la VC1, sans détail (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q15825945",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q15825945",
@@ -120324,7 +120469,7 @@
     "wiki_en": "Peugeot Type 183",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1200] retiré (1 200 kg : aucune deuxième source trouvée : case vidée) ; prod : 9638 → 12636 (corrigé : 9 638 remplacé par 12 636 ; Motor-car.net (12 636) et Classic & Sports Car (12 634) concordent). Confirmé seulement par Wikipédia (de, en, it) : puissance. Confirmé seulement par Wikipédia (it) : vitesse maximale.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1200] retiré (1 200 kg : aucune deuxième source trouvée : case vidée) ; prod : 9638 → 12636 (corrigé : 9 638 remplacé par 12 636 ; Motor-car.net (12 636) et Classic & Sports Car (12 634) concordent). Confirmé seulement par Wikipédia (de, en, it) : puissance. Confirmé seulement par Wikipédia (it) : vitesse maximale. Confirmé seulement par Wikipédia (de, en, it) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1540343",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1540343",
@@ -120340,9 +120485,9 @@
       "info": "https://fr.wikipedia.org/wiki/Peugeot_Type_183",
       "debut": "https://fr.wikipedia.org/wiki/Peugeot_Type_183",
       "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_183",
+      "vmax": "https://it.wikipedia.org/wiki/Peugeot_Type_183",
       "puissance": "https://en.wikipedia.org/wiki/Peugeot_Type_183",
-      "puissance.recoupement": "https://de.wikipedia.org/wiki/Peugeot_Typ_183",
-      "vmax": "https://it.wikipedia.org/wiki/Peugeot_Type_183"
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Peugeot_Type_183"
     },
     "scoreRarete": {
       "langues": 9,
@@ -120380,7 +120525,7 @@
     "info": "Une petite série a été livrée à la Gendarmerie française vers 1930.",
     "puissance": [
       38,
-      42
+      47
     ],
     "couple": [],
     "vmax": [
@@ -124844,7 +124989,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 135 retiré (135 : sources en conflit (Legend on Wheels 135 ; Conceptcarz et le texte de 325) : case vidée, doute à trancher) ; puissance [18] retiré (18 ch : Gooding précise que 18 est la puissance fiscale (puissance réelle estimée à 40 HP) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 135 retiré (135 : sources en conflit (Legend on Wheels 135 ; Conceptcarz et le texte de 325) : case vidée, doute à trancher) ; puissance [18] retiré (18 ch : Gooding précise que 18 est la puissance fiscale (puissance réelle estimée à 40 HP) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Production : 325 (Wikipédia de) ou 135 (fr), sources en désaccord (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q20746965",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q20746965",
@@ -126184,7 +126329,8 @@
     "carro": "Tout-terrain",
     "energie": "Diesel",
     "etiq": [
-      "concept"
+      "concept",
+      "tout-terrain"
     ],
     "sil": "suv",
     "wikidata": "Q648206",
@@ -126221,7 +126367,7 @@
       "vuesAn": 3222,
       "vues12m": 394,
       "note_v2": 33.8,
-      "score": 48.9,
+      "score": 48.7,
       "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
@@ -126658,7 +126804,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [3] retiré (3 ch : recherche faite ; seule GPTKB (texte généré par IA, non fiable) parle de ce type : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Puissance : 3,75 ch exactement (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [3] retiré (3 ch : recherche faite ; seule GPTKB (texte généré par IA, non fiable) parle de ce type : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Puissance : 3,75 ch exactement (01/01/2027, Claude, IA). Confirmé seulement par Wikipédia (de) : production.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q20745797",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q20745797",
@@ -126670,15 +126816,16 @@
       "debut": "https://fr.wikipedia.org/wiki/Peugeot_Type_13",
       "position": "https://fr.wikipedia.org/wiki/Peugeot_Type_13",
       "energie": "https://fr.wikipedia.org/wiki/Peugeot_Type_13",
-      "puissance": "https://de.wikipedia.org/wiki/Peugeot_Typ_13"
+      "puissance": "https://de.wikipedia.org/wiki/Peugeot_Typ_13",
+      "prod": "https://de.wikipedia.org/wiki/Peugeot_Typ_13"
     },
     "scoreRarete": {
       "langues": 5,
       "vuesAn": 644,
       "vues12m": 442,
-      "note_v2": 15.3,
-      "score": 24.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 26.0,
+      "score": 49.2,
+      "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -126692,14 +126839,17 @@
     ],
     "moteur": "2 cylindres en V",
     "boite": "Manuelle 3 rapports",
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "rare",
     "histo": "Le Type 13 est un utilitaire Peugeot produit de 1895 à 1896 à Valentigney, à cinq exemplaires. Son bicylindre fabriqué sous licence Daimler, placé à l'arrière, entraîne les roues par des chaînes.",
     "couple": [],
     "vmax": [],
     "acc": [],
     "poids": [],
-    "position": "Avant"
+    "position": "Avant",
+    "prod": 5,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "pg-type34",
@@ -127003,7 +127153,7 @@
     "moteur": "4 cylindres",
     "rar": "peu",
     "rar_algo": "rare",
-    "histo": "La Type 134 est une Peugeot haut de gamme produite de 1910 à 1912, à seulement 16 exemplaires. Elle dérive de la Type 122 de 1910, une grande voiture à quatre-cylindres de 4,8 litres capable de 82 km/h, dans la famille des Types 112 et 117.",
+    "histo": "La Type 134 est une Peugeot haut de gamme produite de 1910 à 1912, à seulement 16 exemplaires. Elle dérive de la Type 122 de 1910, une grande voiture à quatre-cylindres de 4,8 litres, dans la famille des Types 112 et 117.",
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -127949,7 +128099,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 95 retiré (95 : recherche faite ; le texte de donne 51 et aucune deuxième source ne tranche : case vidée) ; puissance [35] retiré (35 ch : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod 95 retiré (95 : recherche faite ; le texte de donne 51 et aucune deuxième source ne tranche : case vidée) ; puissance [35] retiré (35 ch : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Production : 51 (Wikipédia de) ou 95 (fr), sources en désaccord (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q20826184",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q20826184",
@@ -128024,7 +128174,9 @@
       "histo": "https://en.wikipedia.org/wiki/Peugeot_Quark",
       "energie": "https://fr.wikipedia.org/wiki/Peugeot_Quark",
       "puissance": "https://en.wikipedia.org/wiki/Peugeot_Quark",
-      "puissance.recoupement": "https://de.wikipedia.org/wiki/Peugeot_Quark"
+      "puissance.recoupement": "https://de.wikipedia.org/wiki/Peugeot_Quark",
+      "vmax": "https://www.auto123.com/en/news/2004-peugeot-quark-concept/28326/?page=2",
+      "vmax.recoupement": "https://www.conceptcarz.com/view/vehicle/z8241/peugeot-quark-concept.aspx"
     },
     "scoreRarete": {
       "langues": 4,
@@ -128051,7 +128203,9 @@
       38
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      110
+    ],
     "acc": [],
     "poids": [],
     "prodTxt": "concept"
@@ -128686,7 +128840,7 @@
     "wiki_en": "",
     "liste": "peugeot",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Année de début : aucune source trouvée (Claude, IA, 30/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Année de début : aucune source trouvée (Claude, IA, 30/12/2026). Production : projet abandonné, trois maquettes (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q116789081",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q116789081",
@@ -128699,9 +128853,9 @@
       "langues": 2,
       "vuesAn": 1203,
       "vues12m": 1326,
-      "note_v2": 17.1,
-      "score": 14.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 23.1,
+      "score": 28.2,
+      "detail": "production estimée (type), article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -128711,7 +128865,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Wordmark_Peugeot_2021.svg"
     },
     "rar": "com",
-    "rar_algo": "com",
+    "rar_algo": "peu",
     "histo": "La 303 est un projet de Peugeot de l'après-guerre, abandonné en cours de route. Elle devait remplacer la 203, alors seul modèle de la marque, en montant en gamme. Mais l'effet de la guerre rendait le projet peu rentable : Peugeot choisit plutôt la 403, sortie en 1955.",
     "info": "Seules trois maquettes ont été construites ; elles sont conservées au Musée de l'Aventure Peugeot.",
     "puissance": [],
@@ -129117,7 +129271,9 @@
     "cat": "Utilitaire",
     "carro": "Fourgon",
     "energie": "Essence",
-    "etiq": [],
+    "etiq": [
+      "utilitaire"
+    ],
     "sil": "sport",
     "wikidata": "Q3377775",
     "wiki_fr": "Peugeot Q3A",
@@ -129139,8 +129295,8 @@
       "langues": 1,
       "vuesAn": 2167,
       "vues12m": 1929,
-      "note_v2": 15.9,
-      "score": 13.0,
+      "note_v2": 17.6,
+      "score": 20.0,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
@@ -129152,7 +129308,7 @@
     },
     "rar": "com",
     "rar_algo": "com",
-    "histo": "Le Q3A est un utilitaire Peugeot vendu de 1948 à 1950. Il succède au DMA, conçu pour l'armée française mais finalement produit pour l'armée allemande. Il porte 1 400 kg pour 1 600 kg à vide. Son moteur moderne de 40 ch est bridé à 65 km/h.",
+    "histo": "Le Q3A est un utilitaire Peugeot vendu de 1948 à 1950. Il succède au DMA, conçu pour l'armée française mais finalement produit pour l'armée allemande. Il porte 1 400 kg pour 1 600 kg à vide. Son moteur moderne est volontairement bridé.",
     "info": "Ce moteur, sans bride, équipera la Peugeot 203 quelques mois plus tard.",
     "puissance": [],
     "couple": [],
@@ -129315,14 +129471,16 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Moscow_International_Automobile_Salon_2008_028.jpg",
       "histo": "https://www.topgear.com/car-news/peugeot-308-rc-z-news-peugeots-tt-yikes-2008 ; https://www.conceptcarz.com/vehicle/z17160/news.aspx",
       "info": "https://www.autocar.co.uk/node/340919 ; https://noticias.coches.com/noticias-motor/peugeot-308-rc-z-concept-2007-2/408266",
-      "debut": "https://www.topgear.com/car-news/peugeot-308-rc-z-news-peugeots-tt-yikes-2008 ; https://www.conceptcarz.com/vehicle/z17160/news.aspx"
+      "debut": "https://www.topgear.com/car-news/peugeot-308-rc-z-news-peugeots-tt-yikes-2008 ; https://www.conceptcarz.com/vehicle/z17160/news.aspx",
+      "puissance": "https://www.topgear.com/car-news/peugeot-308-rc-z-news-peugeots-tt-yikes-2008",
+      "puissance.recoupement": "https://www.conceptcarz.com/vehicle/z17160/news.aspx"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 177,
-      "note_v2": 14.1,
-      "score": 11.0,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 19.1,
+      "score": 25.0,
+      "detail": "production estimée (type), article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
     "logo_texte": "images/logos/peugeot-texte.svg",
@@ -129346,7 +129504,9 @@
     "rar_algo": "com",
     "histo": "Le 308 RC Z est un concept de coupé 2+2 présenté par Peugeot au Salon de Francfort en septembre 2007, en même temps que la nouvelle 308. Il a un moteur 1,6 litre turbo de 218 ch, dérivé de celui de la 207. Très bien accueilli, il donne naissance au coupé RCZ de série, vendu à partir de 2010, presque sans changement.",
     "info": "Peugeot ne comptait pas produire ce concept au départ : c'est son succès qui l'a fait passer en série.",
-    "puissance": [],
+    "puissance": [
+      218
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -129384,11 +129544,13 @@
       "cat": "https://en.wikipedia.org/wiki/Peugeot_RC",
       "cat.recoupement": "https://www.motorauthority.com/news/1023136_peugeot-rc-hymotion4-concept-makes-paris-motor-show-debut",
       "histo": "https://seriouswheels.com/2008-peugeot-rc-hymotion4-concept.htm ; https://carmagazine.co.uk/car-news/motor-shows-events/paris/2008/peugeot-at-the-paris-motor-show-2008",
-      "energie": "https://fr.wikipedia.org/wiki/Peugeot_RC"
+      "energie": "https://fr.wikipedia.org/wiki/Peugeot_RC",
+      "puissance": "https://seriouswheels.com/2008-peugeot-rc-hymotion4-concept.htm",
+      "puissance.recoupement": "https://carmagazine.co.uk/car-news/motor-shows-events/paris/2008/peugeot-at-the-paris-motor-show-2008"
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 27.0,
+      "note_v2": 30.2,
       "score": 30.8,
       "detail": "production estimée (type), notoriété inconnue"
     },
@@ -129406,7 +129568,9 @@
     "rar": "rare",
     "rar_algo": "peu",
     "histo": "Le RC HYmotion4 est un concept-car Peugeot présenté au Mondial de Paris en 2008. C'est une berline coupé à quatre portes et quatre places, avec quatre roues motrices grâce à un moteur hybride : un moteur essence, aidé par un moteur électrique sur les roues avant, pour environ 313 ch. Il fait le lien entre les concepts RC de 2002 et la 908 RC de 2006.",
-    "puissance": [],
+    "puissance": [
+      313
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -133207,8 +133371,8 @@
       "langues": 6,
       "vuesAn": 10563,
       "vues12m": 2723,
-      "note_v2": 27.3,
-      "score": 21.8,
+      "note_v2": 24.4,
+      "score": 21.7,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
@@ -133233,9 +133397,9 @@
       220
     ],
     "moteur": "1 moteur électrique",
-    "trans": "Traction",
+    "trans": "",
     "boite": "Réducteur",
-    "rar": "peu",
+    "rar": "com",
     "rar_algo": "com",
     "histo": "E-Tech Electric, anciennement Z.E. pour « Zéro Émission », est le nom de la gamme électrique de Renault. Annoncée par des concepts au Salon de Francfort 2009, elle est lancée en octobre 2011 avec le Kangoo Z.E., puis la Fluence, la Zoe et la Twizy. En 2021, elle comprend aussi la Mégane et le Master.",
     "couple": [],
@@ -133477,7 +133641,7 @@
     "wiki_en": "Renault 5 Turbo 3E",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [700] retiré (700 Nm non confirmé (Renault officiel ne donne que 4 800 Nm de couple à la roue) : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [700] retiré (700 Nm non confirmé (Renault officiel ne donne que 4 800 Nm de couple à la roue) : case vidée). Confirmé seulement par Wikipédia (de, fr) : production. Production : 1 980 exemplaires annoncés par Renault (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q114156294",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q114156294",
@@ -133498,15 +133662,17 @@
       "histo": "https://fr.wikipedia.org/wiki/Renault_5_Turbo_3E",
       "info": "https://fr.wikipedia.org/wiki/Renault_5_Turbo_3E",
       "energie": "https://fr.wikipedia.org/wiki/Renault_5_Turbo_3E",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Renault_5_Turbo_3E"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Renault_5_Turbo_3E",
+      "prod": "https://fr.wikipedia.org/wiki/Renault_5_Turbo_3E",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Renault_5_Turbo_3E"
     },
     "scoreRarete": {
       "langues": 4,
       "vuesAn": 8494,
       "vues12m": 503,
-      "note_v2": 42.0,
-      "score": 51.9,
-      "detail": "production estimée (type), article propre"
+      "note_v2": 38.1,
+      "score": 44.0,
+      "detail": "production connue, article propre"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
     "logo_texte": "images/logos/renault-texte.svg",
@@ -133541,10 +133707,13 @@
     "moteur": "2 moteurs électriques",
     "trans": "Propulsion",
     "couple": [],
-    "rar": "ultra",
+    "rar": "rare",
     "rar_algo": "rare",
     "histo": "La 5 Turbo 3E est une supercar électrique, héritière de la Renault 5 Turbo de 1980, produite à 1 980 exemplaires à Dieppe. Annoncée par un concept en septembre 2022 pour les 50 ans de la Renault 5, elle reprend le style musclé de l'ancienne, avec de larges ailes.",
-    "info": "Elle ne partage que quatre pièces de carrosserie avec la Renault 5 E-Tech : rétroviseurs, feux arrière, poignées et pare-brise."
+    "info": "Elle ne partage que quatre pièces de carrosserie avec la Renault 5 E-Tech : rétroviseurs, feux arrière, poignées et pare-brise.",
+    "prod": 1980,
+    "prodTxt": "",
+    "prodApprox": false
   },
   {
     "id": "ren-pulse",
@@ -133631,7 +133800,9 @@
     "cat": "Utilitaire",
     "carro": "Pick-up",
     "energie": "Essence",
-    "etiq": [],
+    "etiq": [
+      "utilitaire"
+    ],
     "sil": "sport",
     "wikidata": "Q141434558",
     "wiki_fr": "",
@@ -134262,9 +134433,9 @@
       "langues": 4,
       "vuesAn": 4284,
       "vues12m": 223,
-      "note_v2": 23.2,
-      "score": 18.5,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 29.2,
+      "score": 32.4,
+      "detail": "production estimée (type), article propre"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
     "logo_texte": "images/logos/renault-texte.svg",
@@ -134287,9 +134458,9 @@
     "puissance": [],
     "poids": [],
     "moteur": "1,6 à 2,0 L",
-    "rar": "com",
-    "rar_algo": "com",
-    "histo": "Le Be Bop est un concept présenté au Salon de Francfort 2003, en deux versions : un SUV et une version sport. Le SUV a un moteur de 1,6 litre et 114 ch et une garde au sol de 21 cm ; la version sport a un 2 litres turbo et une boîte séquentielle. Les deux ont un grand toit panoramique en verre.",
+    "rar": "peu",
+    "rar_algo": "peu",
+    "histo": "Le Be Bop est un concept présenté au Salon de Francfort 2003, en deux versions : un SUV et une version sport. Le SUV a un moteur de 1,6 litre et une garde au sol de 21 cm ; la version sport a un 2 litres turbo et une boîte séquentielle. Les deux ont un grand toit panoramique en verre.",
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -135592,7 +135763,7 @@
     "wiki_en": "Renault Sandero RS",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Chiffres remplacés : ceux de la carte étaient ceux de la Dacia Sandero normale (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q114167875",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q114167875",
@@ -135602,20 +135773,27 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_Sandero_R.S._2020_-_BugWarp_01.jpg",
       "position": "https://en.wikipedia.org/wiki/Dacia_Sandero",
       "trans": "https://en.wikipedia.org/wiki/Dacia_Sandero",
-      "puissance": "https://en.wikipedia.org/wiki/Dacia_Sandero",
-      "acc": "https://en.wikipedia.org/wiki/Dacia_Sandero",
-      "vmax": "https://en.wikipedia.org/wiki/Dacia_Sandero",
       "histo": "https://en.wikipedia.org/wiki/Dacia_Sandero",
       "info": "https://en.wikipedia.org/wiki/Dacia_Sandero",
       "debut": "https://en.wikipedia.org/wiki/Dacia_Sandero",
-      "energie": "https://fr.wikipedia.org/wiki/Dacia_Sandero"
+      "energie": "https://fr.wikipedia.org/wiki/Dacia_Sandero",
+      "puissance": "https://cdn.group.renault.com/ren/ar/catalogos/sandero-rs-2-0/_ebrochure.pdf",
+      "puissance.recoupement": "https://www.webmotors.com.br/wm1/lancamentos/renault-sandero-r-s-entrega-muito-mais-que-uma",
+      "vmax": "https://cdn.group.renault.com/ren/ar/catalogos/sandero-rs-2-0/_ebrochure.pdf",
+      "vmax.recoupement": "https://www.webmotors.com.br/wm1/lancamentos/renault-sandero-r-s-entrega-muito-mais-que-uma",
+      "acc": "https://cdn.group.renault.com/ren/ar/catalogos/sandero-rs-2-0/_ebrochure.pdf",
+      "acc.recoupement": "https://www.webmotors.com.br/wm1/lancamentos/renault-sandero-r-s-entrega-muito-mais-que-uma",
+      "poids": "https://cdn.group.renault.com/ren/ar/catalogos/sandero-rs-2-0/_ebrochure.pdf",
+      "poids.recoupement": "https://www.webmotors.com.br/wm1/lancamentos/renault-sandero-r-s-entrega-muito-mais-que-uma",
+      "couple": "https://es.motor1.com/news/145522/renault-sandero-rs-racing-spirit/",
+      "couple.recoupement": "https://cdn.group.renault.com/ren/ar/catalogos/sandero-rs-2-0/_ebrochure.pdf"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 588,
       "vues12m": 381,
-      "note_v2": 19.7,
-      "score": 24.7,
+      "note_v2": 12.9,
+      "score": 20.4,
       "detail": "production estimée (version spéciale), article propre, plancher : voiture de sport"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
@@ -135639,23 +135817,28 @@
     "position": "Avant",
     "trans": "Traction",
     "puissance": [
-      73,
-      114
+      145,
+      150
     ],
     "acc": [
-      10.8,
-      16.7
+      8,
+      8.5
     ],
     "vmax": [
-      154,
-      195
+      200,
+      202
     ],
     "rar": "peu",
     "rar_algo": "peu",
     "histo": "La Sandero R.S. 2.0 est la version sportive de la Renault Sandero, lancée au Brésil en septembre 2015. Son 2 litres de 150 ch l'emmène de 0 à 100 km/h en 8 secondes, et jusqu'à 202 km/h. Elle est arrêtée fin 2021 à cause des normes antipollution brésiliennes.",
     "info": "C'est la première Renault Sport fabriquée hors de France.",
-    "couple": [],
-    "poids": []
+    "couple": [
+      205
+    ],
+    "poids": [
+      1161,
+      1190
+    ]
   },
   {
     "id": "ren-traficiii",
@@ -135922,7 +136105,7 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [161] retiré (161 Nm : aucune deuxième source trouvée : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [161] retiré (161 Nm : aucune deuxième source trouvée : case vidée). Puissance : 20 à 30 ch selon les sources (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q16041030",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q16041030",
@@ -135951,9 +136134,9 @@
       "langues": 2,
       "vuesAn": 934,
       "vues12m": 619,
-      "note_v2": 16.7,
-      "score": 14.1,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 29.8,
+      "score": 56.5,
+      "detail": "production estimée (type), article propre"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
     "logo_texte": "images/logos/renault-texte.svg",
@@ -135987,8 +136170,8 @@
     "moteur": "4 cylindres en ligne",
     "trans": "Propulsion",
     "boite": "Manuelle 3 rapports",
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "ultra",
     "histo": "La Type K est une voiture de course Renault de 1902, avec le tout premier moteur quatre cylindres de la marque, de 3,1 à 3,7 litres et 20 à 30 ch, pour environ 130 km/h. Renault en engage trois dans la course Paris-Vienne, longue de 1 300 km à travers la Suisse et les Alpes.",
     "info": "Marcel Renault gagne cette course avec la Type K n°147, première grande victoire de la marque.",
     "acc": [],
@@ -136263,7 +136446,7 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : vitesse maximale.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : vitesse maximale. Production : aucun chiffre trouvé (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q18027218",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q18027218",
@@ -136333,7 +136516,7 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : vitesse maximale.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance. Confirmé seulement par Wikipédia (de) : vitesse maximale. Production : aucun chiffre trouvé (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q18027231",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q18027231",
@@ -139209,30 +139392,29 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [800] retiré (800 kg : aucune deuxième source trouvée : case vidée) ; vmax [40] retiré (40 km/h : aucune deuxième source trouvée : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [800] retiré (800 kg : aucune deuxième source trouvée : case vidée) ; vmax [40] retiré (40 km/h : aucune deuxième source trouvée : case vidée). Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q18027292",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q18027292",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de, fr",
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Renault_Type_M/monthly/20251201/20261130",
-      "puissance": "https://fr.wikipedia.org/wiki/Renault_Type_M",
       "moteur": "https://fr.wikipedia.org/wiki/Renault_Type_M",
       "trans": "https://fr.wikipedia.org/wiki/Renault_Type_M",
       "boite": "https://fr.wikipedia.org/wiki/Renault_Type_M",
-      "puissance.recoupement": "https://www.christies.com.cn/lot/lot-4037246",
       "histo": "https://de.wikipedia.org/wiki/Renault_Type_M",
       "info": "https://de.wikipedia.org/wiki/Renault_Type_M",
       "debut": "https://fr.wikipedia.org/wiki/Renault_Type_M",
       "position": "https://fr.wikipedia.org/wiki/Renault_Type_M",
       "energie": "https://fr.wikipedia.org/wiki/Renault_Type_M",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Renault_Type_M"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Renault_Type_M",
+      "puissance": "https://de.wikipedia.org/wiki/Renault_Type_M"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 816,
       "vues12m": 559,
-      "note_v2": 16.7,
-      "score": 13.9,
+      "note_v2": 11.0,
+      "score": 20.9,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
@@ -139243,7 +139425,7 @@
       "lien": "https://commons.wikimedia.org/wiki/File:2021_Renault_Group_logo.svg"
     },
     "puissance": [
-      6
+      8
     ],
     "vmax": [],
     "poids": [],
@@ -139498,7 +139680,7 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1050] retiré (1 050 kg : recherche faite, aucune deuxième source trouvée : case vidée) ; puissance : [14, 20] → [14] (14–20 réduit à 14 ch : Planète Renault donne 14 ch à 1 250 tr/min pour le Type S) ; vmax [70] retiré (70 km/h : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1050] retiré (1 050 kg : recherche faite, aucune deuxième source trouvée : case vidée) ; puissance : [14, 20] → [14] (14–20 réduit à 14 ch : Planète Renault donne 14 ch à 1 250 tr/min pour le Type S) ; vmax [70] retiré (70 km/h : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, fr) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q18027305",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q18027305",
@@ -139506,7 +139688,6 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Renault_Type_S/monthly/20251201/20261130",
       "image": "https://commons.wikimedia.org/wiki/File:Renault_Type_U_(b)_Doppelphaeton_1904_(4).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Renault_Type_U_(b)_Doppelphaeton_1904_(4).jpg",
-      "puissance": "https://www.planeterenault.com/15-histoire/18-entreprise/5387-1-debuts-louis-renault-sa-voiturette-1898-1914/amp/",
       "moteur": "https://fr.wikipedia.org/wiki/Renault_Type_S",
       "trans": "https://fr.wikipedia.org/wiki/Renault_Type_S",
       "boite": "https://fr.wikipedia.org/wiki/Renault_Type_S",
@@ -139514,14 +139695,16 @@
       "debut": "https://fr.wikipedia.org/wiki/Renault_Type_S",
       "position": "https://fr.wikipedia.org/wiki/Renault_Type_S",
       "energie": "https://fr.wikipedia.org/wiki/Renault_Type_S",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Renault_Type_S"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Renault_Type_S",
+      "puissance": "https://de.wikipedia.org/wiki/Renault_Type_S",
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Renault_Type_S"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 354,
       "vues12m": 242,
-      "note_v2": 16.7,
-      "score": 13.3,
+      "note_v2": 13.7,
+      "score": 20.2,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
@@ -139543,7 +139726,8 @@
     "photo_preparee": "Renault Type U (b) Doppelphaeton 1904 (4).jpg",
     "note_photo": 60,
     "puissance": [
-      14
+      14,
+      20
     ],
     "vmax": [],
     "poids": [],
@@ -140522,27 +140706,35 @@
     "wiki_en": "",
     "liste": "renault",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : 72 kW, soit 98 ch, souvent arrondis à 100 (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2143691",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2143691",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de",
       "histo": "https://de.wikipedia.org/wiki/Renault_Ellypse",
       "debut": "https://de.wikipedia.org/wiki/Renault_Ellypse",
-      "energie": "https://de.wikipedia.org/wiki/Renault_Ellypse"
+      "energie": "https://de.wikipedia.org/wiki/Renault_Ellypse",
+      "puissance": "https://www.planeterenault.com/1-gamme/9-concept-cars/215-ellypse-2002/amp/",
+      "puissance.recoupement": "https://www.ultimatespecs.com/car-specs/Renault/23455/Renault-Ellypse-Concept.html",
+      "couple": "https://www.largus.fr/actualite-automobile/concept-car-ellypse-la-citadine-ecolo-de-demain-66334.html",
+      "couple.recoupement": "https://www.planeterenault.com/1-gamme/9-concept-cars/215-ellypse-2002/amp/"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 141,
-      "note_v2": 14.1,
-      "score": 10.8,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 12.6,
+      "score": 24.8,
+      "detail": "production estimée (type), article propre"
     },
     "rar": "com",
     "rar_algo": "com",
     "histo": "L'Ellypse est un concept de Renault présenté au Mondial de Paris 2002. Son petit diesel de 1,2 litre et 98 ch, avec une injection améliorée, lui permet selon Renault de ne rejeter que 85 g de CO2 par km et de consommer seulement 3,2 litres de diesel aux 100 km.",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      98
+    ],
+    "couple": [
+      200
+    ],
     "vmax": [],
     "acc": [],
     "poids": [],
@@ -140851,14 +141043,18 @@
       "debut.recoupement": "https://classicandsportscar.com/node/59392",
       "histo": "https://de.wikipedia.org/wiki/Renault_Vesta",
       "info": "https://de.wikipedia.org/wiki/Renault_Vesta",
-      "energie": "https://de.wikipedia.org/wiki/Renault_Vesta"
+      "energie": "https://de.wikipedia.org/wiki/Renault_Vesta",
+      "puissance": "https://www.planeterenault.com/1-gamme/9-concept-cars/19-eve-eve-vesta-81-87/",
+      "puissance.recoupement": "https://en.econologie.com/renault-vesta/",
+      "vmax": "https://www.planeterenault.com/1-gamme/9-concept-cars/19-eve-eve-vesta-81-87/",
+      "vmax.recoupement": "https://en.econologie.com/renault-vesta/"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 279,
-      "note_v2": 14.1,
-      "score": 11.2,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 12.6,
+      "score": 25.2,
+      "detail": "production estimée (type), article propre"
     },
     "image": "images/voitures/renault-maj/ren-vesta.webp",
     "credit_image": {
@@ -140875,9 +141071,13 @@
     "rar_algo": "com",
     "histo": "Vesta est une série de prototypes Renault lancée en 1979, pour une petite voiture quatre places consommant au plus trois litres aux 100 km. La Vesta II, dessinée par Robert Opron, est construite à six exemplaires : 3,54 m, 473 kg et un moteur de 716 cm³ et 27 ch.",
     "info": "Lors d'un essai de 600 km, elle n'a consommé que 1,94 litre aux 100 km, à 101 km/h de moyenne.",
-    "puissance": [],
+    "puissance": [
+      27
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      138
+    ],
     "acc": [],
     "poids": [],
     "prodTxt": "concept"
@@ -141292,7 +141492,10 @@
     "cat": "Utilitaire",
     "carro": "Tout-terrain",
     "energie": "Diesel",
-    "etiq": [],
+    "etiq": [
+      "utilitaire",
+      "tout-terrain"
+    ],
     "sil": "suv",
     "wikidata": "Q3425014",
     "wiki_fr": "Renault Gamme B 4x4",
@@ -141314,7 +141517,7 @@
       "vuesAn": 2794,
       "vues12m": 2234,
       "note_v2": 16.4,
-      "score": 13.4,
+      "score": 13.3,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/renault-initiales.svg",
@@ -182196,14 +182399,16 @@
       "histo": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_GQ",
       "info": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_GQ",
       "debut": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_GQ",
-      "energie": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_GQ"
+      "energie": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_GQ",
+      "vmax": "https://carmagazine.co.uk/car-news/first-official-pictures/citroen/citroens-gqbycitron-concept-car-2010",
+      "vmax.recoupement": "https://autocar.co.uk/node/26314"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 1224,
       "vues12m": 376,
       "note_v2": 25.0,
-      "score": 29.8,
+      "score": 29.7,
       "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/citroen.webp",
@@ -182237,7 +182442,9 @@
     "info": "Ces chiffres sont théoriques : la GQ n'est qu'une maquette pleine à taille réelle, qui ne roule pas.",
     "puissance": [],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      250
+    ],
     "acc": [],
     "poids": [],
     "prodTxt": "concept"
@@ -183663,7 +183870,8 @@
     "carro": "Tout-terrain",
     "energie": "Électrique",
     "etiq": [
-      "concept"
+      "concept",
+      "tout-terrain"
     ],
     "sil": "suv",
     "wikidata": "Q3377787",
@@ -183687,7 +183895,7 @@
       "vuesAn": 673,
       "vues12m": 537,
       "note_v2": 22.7,
-      "score": 27.8,
+      "score": 27.7,
       "detail": "production estimée (type), article propre"
     },
     "logo_initiales": "images/logos/peugeot-initiales.svg",
@@ -184278,14 +184486,18 @@
       "prod.recoupement": "https://carmagazine.co.uk/car-news/motor-shows-events/frankfurt/2007/renault-laguna-coupe-concept",
       "histo": "https://it.wikipedia.org/wiki/Renault_Laguna_Coup%C3%A9_Concept",
       "debut": "https://it.wikipedia.org/wiki/Renault_Laguna_Coup%C3%A9_Concept",
-      "energie": "https://fr.wikipedia.org/wiki/Renault_Laguna_Coup%C3%A9_Concept"
+      "energie": "https://fr.wikipedia.org/wiki/Renault_Laguna_Coup%C3%A9_Concept",
+      "puissance": "https://www.autobild.de/artikel/renault-laguna-coupe-concept-419448.html",
+      "puissance.recoupement": "https://seriouswheels.com/2007-renault-laguna-concept.htm",
+      "couple": "https://www.autobild.de/artikel/renault-laguna-coupe-concept-419448.html",
+      "couple.recoupement": "https://seriouswheels.com/2007-renault-laguna-concept.htm"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 498,
       "vues12m": 259,
-      "note_v2": 31.3,
-      "score": 44.9,
+      "note_v2": 30.9,
+      "score": 44.8,
       "detail": "production connue, article propre"
     },
     "image": "images/voitures/renault-maj/ren-lagunaconcept.webp",
@@ -184307,8 +184519,14 @@
     "rar": "rare",
     "rar_algo": "rare",
     "histo": "La Laguna Coupé Concept est présentée au Salon de Francfort en septembre 2007, sur la plateforme de la Laguna de troisième génération. Renault y montre en avant-première son V6 diesel 3.0 dCi développé avec Nissan, de 265 ch.",
-    "puissance": [],
-    "couple": [],
+    "puissance": [
+      230,
+      265
+    ],
+    "couple": [
+      450,
+      550
+    ],
     "vmax": [],
     "acc": []
   },
