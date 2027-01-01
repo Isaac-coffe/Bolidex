@@ -52521,7 +52521,9 @@
       380
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      250
+    ],
     "acc": [],
     "poids": [
       750
@@ -52557,13 +52559,15 @@
       "poids.recoupement": "https://it.wikipedia.org/wiki/Bugatti_Tipo_59",
       "histo": "https://fr.wikipedia.org/wiki/Bugatti_Type_59",
       "logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
+      "vmax": "https://it.wikipedia.org/wiki/Bugatti_Tipo_59",
+      "vmax.recoupement": "https://de.wikipedia.org/wiki/Bugatti_Type_59"
     },
     "scoreRarete": {
       "langues": 6,
       "vuesAn": 11203,
       "vues12m": 3610,
-      "score": 69.3,
+      "score": 69.2,
       "detail": "production estimée (type), article propre",
       "note_v2": 55.7
     },
@@ -52584,7 +52588,7 @@
     "photo_preparee": "DSC 0047 (35675293335).jpg",
     "note_photo": 63,
     "rar_algo": "leg",
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax [280] gardé sans deuxième source sûre (désaccord : 217–241 km/h dans le texte anglais ; non tranché). Recoupement du 25/12/2026 (Claude, IA) : puissance : [250] → [250, 380] (Bugatti : environ 250 ch, jusqu'à 380 ch selon les versions du moteur (élargi sur décision d'Isaac)). Recoupement du 25/12/2026 (Claude, IA) : prod 7 retiré (7 non confirmé : Bugatti (officiel) donne 12 châssis et 8 moteurs : case vidée). Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Recoupement du 30/12/2026 (Claude, IA) : vmax : [280] → case vide (280 km/h contre 217 à 241 km/h dans Wikipédia anglaise : désaccord, case vidée). Confirmé seulement par Wikipédia (fr, it) : poids.",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax [280] gardé sans deuxième source sûre (désaccord : 217–241 km/h dans le texte anglais ; non tranché). Recoupement du 25/12/2026 (Claude, IA) : puissance : [250] → [250, 380] (Bugatti : environ 250 ch, jusqu'à 380 ch selon les versions du moteur (élargi sur décision d'Isaac)). Recoupement du 25/12/2026 (Claude, IA) : prod 7 retiré (7 non confirmé : Bugatti (officiel) donne 12 châssis et 8 moteurs : case vidée). Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Recoupement du 30/12/2026 (Claude, IA) : vmax : [280] → case vide (280 km/h contre 217 à 241 km/h dans Wikipédia anglaise : désaccord, case vidée). Confirmé seulement par Wikipédia (fr, it) : poids. Confirmé seulement par Wikipédia (de, it) : vitesse maximale.",
     "cat2": "Avant-guerre",
     "logo": "images/logos/bugatti.svg",
     "credit_logo": {
@@ -76299,9 +76303,12 @@
     "energie": "Essence",
     "sil": "vintage",
     "liste": "fiat",
-    "rar": "peu",
+    "rar": "ultra",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      130,
+      150
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -76333,14 +76340,15 @@
       "image": "https://commons.wikimedia.org/wiki/File:1-8-24,_Lyon_(circuit_de_Givors),_Grand_prix_d%27Europe_(automobile,_pesage)_(Onesimo)_Marchisio_sur_Fiat_-_btv1b531339985.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1-8-24,_Lyon_(circuit_de_Givors),_Grand_prix_d%27Europe_(automobile,_pesage)_(Onesimo)_Marchisio_sur_Fiat_-_btv1b531339985.jpg",
       "info": "https://fr.wikipedia.org/wiki/Fiat_805",
-      "histo": "https://en.wikipedia.org/wiki/Fiat_805"
+      "histo": "https://en.wikipedia.org/wiki/Fiat_805",
+      "puissance": "https://en.wikipedia.org/wiki/Fiat_805"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 701,
       "vues12m": 248,
-      "note_v2": 29.3,
-      "score": 51.1,
+      "note_v2": 42.0,
+      "score": 59.7,
       "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/fiat.svg",
@@ -76365,8 +76373,8 @@
     "empreinte_photo": "d8020a32361a02c0",
     "photo_preparee": "1-8-24, Lyon (circuit de Givors), Grand prix d'Europe (automobile, pesage) (Onesimo) Marchisio sur Fiat - btv1b531339985.jpg",
     "note_photo": 69,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [680] : deuxième source non trouvée (supercars.net donne 660 kg ; 680 kg non recoupé). Recoupement du 25/12/2026 (Claude, IA) : poids [680] retiré (680 kg : non retrouvé pour la 805 (supercars.net ne donne que 660 kg pour la 804) : case vidée). Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946.",
-    "rar_algo": "rare",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [680] : deuxième source non trouvée (supercars.net donne 660 kg ; 680 kg non recoupé). Recoupement du 25/12/2026 (Claude, IA) : poids [680] retiré (680 kg : non retrouvé pour la 805 (supercars.net ne donne que 660 kg pour la 804) : case vidée). Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Confirmé seulement par Wikipédia (en) : puissance.",
+    "rar_algo": "leg",
     "cat2": "Avant-guerre"
   },
   {
@@ -78902,9 +78910,14 @@
     "liste": "fiat",
     "rar": "peu",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      60,
+      80
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      115
+    ],
     "acc": [],
     "poids": [
       1570,
@@ -78920,7 +78933,7 @@
     "wiki_fr": "Fiat Campagnola (1974)",
     "wiki_en": "Fiat Campagnola",
     "wikidata": "Q16040791",
-    "histo": "Dévoilée au salon de Belgrade en 1974 et produite jusqu'en 1987, la Nuova Campagnola est un 4x4 permanent sur un châssis entièrement nouveau, avec quatre roues indépendantes. Elle reçoit le moteur de 1 995 cm³ de la Fiat 132, ramené à 75 ch.",
+    "histo": "Dévoilée au salon de Belgrade en 1974 et produite jusqu'en 1987, la Nuova Campagnola est un 4x4 permanent sur un châssis entièrement nouveau, avec quatre roues indépendantes. Elle reçoit le moteur de 1 995 cm³ de la Fiat 132, avec 80 ch.",
     "info": "Elle était construite dans les ateliers de Pininfarina, à Grugliasco ; la version militaire arrive en 1976.",
     "image": "images/voitures/fiat/fi-campagnola74.webp",
     "sources": {
@@ -78934,18 +78947,20 @@
       "poids": "https://www.iveco.com/SouthAfrica/press-room/Kit/Pages/Heir-to-the-Tradition-Fiat-offroad.aspx",
       "image": "https://commons.wikimedia.org/wiki/File:Fiat_%22Campagnola%22_attempted_murder_of_Pope_John_Paul_II.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Fiat_%22Campagnola%22_attempted_murder_of_Pope_John_Paul_II.jpg",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_Nuova_Campagnola",
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_Nuova_Campagnola ; https://www.iveco.com/en-us/press-room/kit/Pages/Heir_tradition_fiat.aspx",
       "info": "https://fr.wikipedia.org/wiki/Fiat_Nuova_Campagnola",
       "moteur": "https://nl.wikipedia.org/wiki/Fiat_Campagnola",
       "energies": "https://nl.wikipedia.org/wiki/Fiat_Campagnola",
-      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Campagnola"
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Campagnola",
+      "puissance": "https://www.iveco.com/en-us/press-room/kit/Pages/Heir_tradition_fiat.aspx",
+      "vmax": "https://www.iveco.com/en-us/press-room/kit/Pages/Heir_tradition_fiat.aspx"
     },
     "scoreRarete": {
       "langues": 16,
       "vuesAn": 80765,
       "vues12m": 21626,
-      "note_v2": 38.5,
-      "score": 33.1,
+      "note_v2": 31.0,
+      "score": 32.9,
       "detail": "production estimée (série), article propre"
     },
     "logo": "images/logos/fiat.svg",
@@ -78970,7 +78985,7 @@
     "empreinte_photo": "9d88b6f464251a0d",
     "photo_preparee": "Fiat \"Campagnola\" attempted murder of Pope John Paul II.jpg",
     "note_photo": 94,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1570, 1750] → [1570, 1750] : 1 570 kg à vide (Iveco) ; 1 750 kg (Wikipedia) ; 1 250-1 350 était le poids de l'ancienne Campagnola.",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1570, 1750] → [1570, 1750] : 1 570 kg à vide (Iveco) ; 1 750 kg (Wikipedia) ; 1 250-1 350 était le poids de l'ancienne Campagnola. Puissance : 80 ch à l'essence et 60 ch en diesel (Iveco, groupe Fiat) ; les 75 ch de Wikipédia (fr) sont écartés (01/01/2027, Claude, IA).",
     "rar_algo": "peu",
     "energies": "Essence, diesel"
   },
@@ -83256,7 +83271,10 @@
       70
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      110,
+      115
+    ],
     "acc": [],
     "poids": [
       1200,
@@ -83300,7 +83318,9 @@
       "prod.recoupement": "https://it.wikipedia.org/wiki/Lancia_Lambda",
       "prodApprox": "https://fr.wikipedia.org/wiki/Lancia_Lambda",
       "puissance": "https://it.wikipedia.org/wiki/Lancia_Lambda",
-      "puissance.recoupement": "https://de.wikipedia.org/wiki/Lancia_Lambda"
+      "puissance.recoupement": "https://de.wikipedia.org/wiki/Lancia_Lambda",
+      "vmax": "https://fr.wikipedia.org/wiki/Lancia_Lambda",
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Lancia_Lambda"
     },
     "scoreRarete": {
       "langues": 18,
@@ -83320,7 +83340,7 @@
     "empreinte_photo": "20c83e27150d1908",
     "photo_preparee": "Lancia Lambda - L'evoluzione dell'automobile (3800411693).jpg",
     "note_photo": 100,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1200, 1350] : deuxième source non trouvée (poids non retrouvé ailleurs). Recoupement du 25/12/2026 (Claude, IA) : prod 13000 retiré (13 000 non confirmé (autres Wikipédia : 3 150 ; ce chiffre ne concerne peut-être qu'une série) : case vidée). Confirmé seulement par Wikipédia (en, fr) : poids. Confirmé seulement par Wikipédia (es, fr, it) : production. Confirmé seulement par Wikipédia (de, en, it) : puissance.",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1200, 1350] : deuxième source non trouvée (poids non retrouvé ailleurs). Recoupement du 25/12/2026 (Claude, IA) : prod 13000 retiré (13 000 non confirmé (autres Wikipédia : 3 150 ; ce chiffre ne concerne peut-être qu'une série) : case vidée). Confirmé seulement par Wikipédia (en, fr) : poids. Confirmé seulement par Wikipédia (es, fr, it) : production. Confirmé seulement par Wikipédia (de, en, it) : puissance. Confirmé seulement par Wikipédia (fr, it) : vitesse maximale.",
     "rar_algo": "rare",
     "logo": "images/logos/lancia.webp",
     "credit_logo": {
@@ -87937,7 +87957,9 @@
     "liste": "italie",
     "rar": "ultra",
     "verifie": false,
-    "puissance": [],
+    "puissance": [
+      76
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -87969,17 +87991,18 @@
       "poids.recoupement": "https://www.carrozzieri-italiani.com/listing/auto-avio-815/",
       "poids.recoupement2": "https://www.supercars.net/blog/1940-1940-aac-tipo-815/",
       "prod": "https://en.wikipedia.org/wiki/Auto_Avio_Costruzioni_815",
-      "prod.recoupement": "https://it.wikipedia.org/wiki/Auto_Avio_Costruzioni_815"
+      "prod.recoupement": "https://it.wikipedia.org/wiki/Auto_Avio_Costruzioni_815",
+      "puissance": "https://en.wikipedia.org/wiki/Auto_Avio_Costruzioni_815"
     },
     "scoreRarete": {
       "langues": 12,
       "vuesAn": 32096,
       "vues12m": 2213,
-      "note_v2": 49.6,
-      "score": 73.7,
+      "note_v2": 49.8,
+      "score": 75.3,
       "detail": "production connue, article propre"
     },
-    "doute": "Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Confirmé seulement par Wikipédia (en, fr, it) : production. Anecdote réécrite : l’ancienne répétait la production (01/01/2027, Claude, IA).",
+    "doute": "Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Confirmé seulement par Wikipédia (en, fr, it) : production. Anecdote réécrite : l’ancienne répétait la production (01/01/2027, Claude, IA). Confirmé seulement par Wikipédia (en) : puissance. Puissance : 76,04 ch exactement (01/01/2027, Claude, IA).",
     "rar_algo": "leg",
     "cat2": "Avant-guerre"
   },
@@ -92936,7 +92959,7 @@
     "wiki_en": "Bugatti Type 52",
     "liste": "bugatti",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod : 456 → 500 (corrigé : Motor1 (500 exemplaires entre 1927 et 1936) et Automobile Propre (environ 500) concordent (la carte disait 456)) ; puissance [4] retiré (4 ch : aucune source ne donne la puissance du moteur électrique Paris-Rhône (Christie's donne seulement 15 à 20 km/h) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Recoupement du 30/12/2026 (Claude, IA) : vmax : [20] → case vide (aucune deuxième source trouvée, case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : prod : 456 → 500 (corrigé : Motor1 (500 exemplaires entre 1927 et 1936) et Automobile Propre (environ 500) concordent (la carte disait 456)) ; puissance [4] retiré (4 ch : aucune source ne donne la puissance du moteur électrique Paris-Rhône (Christie's donne seulement 15 à 20 km/h) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Recoupement du 30/12/2026 (Claude, IA) : vmax : [20] → case vide (aucune deuxième source trouvée, case vidée). Confirmé seulement par Wikipédia (de, fr) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q4986139",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q4986139",
@@ -92954,14 +92977,16 @@
       "debut": "https://fr.wikipedia.org/wiki/Bugatti_Type_52",
       "position": "https://fr.wikipedia.org/wiki/Bugatti_Type_52",
       "logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
+      "vmax": "https://fr.wikipedia.org/wiki/Bugatti_Type_52",
+      "vmax.recoupement": "https://de.wikipedia.org/wiki/Bugatti_Type_52"
     },
     "scoreRarete": {
       "langues": 5,
       "vuesAn": 5461,
       "vues12m": 1137,
-      "note_v2": 29.5,
-      "score": 30.8,
+      "note_v2": 31.3,
+      "score": 37.6,
       "detail": "production connue, article propre"
     },
     "logo_texte": "images/logos/bugatti-texte.webp",
@@ -92981,14 +93006,16 @@
     "photo_preparee": "Deauville, 15-8-27, une Bugatti de course (voiture pour enfants sur les planches de la station balnéaire) - btv1b53186683z.jpg",
     "note_photo": 76,
     "puissance": [],
-    "vmax": [],
+    "vmax": [
+      20
+    ],
     "prod": 500,
     "prodTxt": "",
     "moteur": "1 moteur électrique",
     "trans": "Propulsion",
     "boite": "Manuelle",
-    "rar": "peu",
-    "rar_algo": "peu",
+    "rar": "rare",
+    "rar_algo": "rare",
     "histo": "La Type 52, ou « Bugatti Baby », est une voiture électrique pour enfants, réplique réduite de la Type 35 de Grand Prix. Ettore Bugatti la dessine en 1926 pour les 4 ans de son fils Roland. Les clients qui la voient rouler dans la cour de l'usine de Molsheim en veulent une : elle est vendue au catalogue de 1927 à 1936, à environ 500 exemplaires.",
     "couple": [],
     "acc": [],
@@ -93868,7 +93895,7 @@
     "wiki_en": "",
     "liste": "bugatti",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [762] retiré (762 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [762] retiré (762 kg : aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q117302013",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q117302013",
@@ -93885,13 +93912,14 @@
       "position": "https://de.wikipedia.org/wiki/Bugatti_Type_68",
       "trans": "https://de.wikipedia.org/wiki/Bugatti_Type_68",
       "logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
+      "puissance": "https://de.wikipedia.org/wiki/Bugatti_Type_68"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 1285,
-      "note_v2": 30.0,
-      "score": 44.1,
+      "note_v2": 26.2,
+      "score": 51.0,
       "detail": "production connue, article propre"
     },
     "logo_texte": "images/logos/bugatti-texte.webp",
@@ -93917,7 +93945,9 @@
     "rar": "peu",
     "rar_algo": "rare",
     "histo": "La Type 68 est une toute petite voiture étudiée par Bugatti de 1942 à 1945, la seule conçue pendant la Seconde Guerre mondiale. C'est la première et unique micro-voiture de la marque. Son quatre-cylindres de 318 cm³ seulement a pourtant un compresseur et quatre soupapes par cylindre, une mécanique de voiture haut de gamme.",
-    "puissance": [],
+    "puissance": [
+      48
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -94126,7 +94156,7 @@
     "wiki_en": "",
     "liste": "bugatti",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q103839796",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q103839796",
@@ -94141,13 +94171,14 @@
       "image": "https://commons.wikimedia.org/wiki/File:Bugatti_Type_22_%22Brescia%22_16_Valve_Long_Tail_(52738318123).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:Bugatti_Type_22_%22Brescia%22_16_Valve_Long_Tail_(52738318123).jpg",
       "logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
+      "puissance": "https://de.wikipedia.org/wiki/Bugatti_Type_22"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 678,
-      "note_v2": 14.1,
-      "score": 11.9,
+      "note_v2": 20.7,
+      "score": 18.9,
       "detail": "production estimée (série), article propre"
     },
     "logo_texte": "images/logos/bugatti-texte.webp",
@@ -94160,7 +94191,10 @@
     "rar_algo": "com",
     "histo": "La Type 22 est une Bugatti sportive présentée en 1913, de la famille des Types 13 et 23, avec un empattement moyen. Son quatre-cylindres passe au fil des ans à quatre soupapes par cylindre et 1,5 litre, pour 40 à 50 ch. Beaucoup sont carrossées en roadster deux places. Sa production s'arrête en 1926.",
     "info": "Une Type 22 de 1925, tombée au fond du lac Majeur vers 1936, a été repêchée en 2009 et son épave vendue 260 500 euros.",
-    "puissance": [],
+    "puissance": [
+      40,
+      50
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -94482,7 +94516,7 @@
     "wiki_en": "",
     "liste": "bugatti",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Année de début : aucune source trouvée (Claude, IA, 30/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Année de début : aucune source trouvée (Claude, IA, 30/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q104520616",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q104520616",
@@ -94495,13 +94529,14 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
       "image": "https://commons.wikimedia.org/wiki/File:Bugatti_Type_47_2.jpg",
-      "credit_image": "https://commons.wikimedia.org/wiki/File:Bugatti_Type_47_2.jpg"
+      "credit_image": "https://commons.wikimedia.org/wiki/File:Bugatti_Type_47_2.jpg",
+      "puissance": "https://de.wikipedia.org/wiki/Bugatti_Type_47"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 613,
       "note_v2": 14.1,
-      "score": 11.9,
+      "score": 11.8,
       "detail": "production estimée (série), article propre"
     },
     "logo_texte": "images/logos/bugatti-texte.webp",
@@ -94513,7 +94548,9 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "La Type 47 est un prototype de voiture de route dérivé de la Type 45 de course. Il en garde l'étonnant moteur à 16 cylindres, fait de deux huit-cylindres côte à côte dans un seul bloc, avec deux compresseurs Roots. Ce moteur de 3 litres développe 240 ch.",
-    "puissance": [],
+    "puissance": [
+      240
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -141027,7 +141064,11 @@
       "logo": "https://commons.wikimedia.org/wiki/File:1933_Alfa_Romeo_badge.jpg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:1933_Alfa_Romeo_badge.jpg",
       "puissance": "https://en.wikipedia.org/wiki/Alfa_Romeo_Pandion",
-      "puissance.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione_Bertone_Pandion"
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione_Bertone_Pandion",
+      "vmax": "https://de.motor1.com/news/775347/alfa-romeo-pandion-concept-2010/",
+      "vmax.recoupement": "https://www.ultimatespecs.com/car-specs/Bertone/38113/Bertone-Pandion-47-V8.html",
+      "acc": "https://de.motor1.com/news/775347/alfa-romeo-pandion-concept-2010/",
+      "acc.recoupement": "https://www.ultimatespecs.com/car-specs/Bertone/38113/Bertone-Pandion-47-V8.html"
     },
     "scoreRarete": {
       "langues": 7,
@@ -141064,8 +141105,12 @@
       450
     ],
     "couple": [],
-    "vmax": [],
-    "acc": [],
+    "vmax": [
+      320
+    ],
+    "acc": [
+      3.9
+    ],
     "logo": "images/logos/alfa-romeo.webp",
     "credit_logo": {
       "auteur": "Brian Snelson",
@@ -150507,14 +150552,16 @@
       "prod": "https://en.wikipedia.org/wiki/Ferrari_340_Mexico",
       "prod.recoupement": "https://it.wikipedia.org/wiki/Ferrari_340_Mexico",
       "puissance": "https://en.wikipedia.org/wiki/Ferrari_340_Mexico",
-      "puissance.recoupement": "https://it.wikipedia.org/wiki/Ferrari_340_Mexico"
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Ferrari_340_Mexico",
+      "vmax": "https://www.ferrari.com/magazine/articles/built-to-win-the-worlds-most-dangerous-race",
+      "vmax.recoupement": "https://www.ultimatecarpage.com/spec/3120/Ferrari-340-Mexico-Vignale-Spyder.html"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 2469,
       "vues12m": 1129,
       "note_v2": 49.7,
-      "score": 70.6,
+      "score": 70.7,
       "detail": "production connue, article propre"
     },
     "logo_texte": "images/logos/ferrari-texte.svg",
@@ -150542,7 +150589,10 @@
       280
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      280,
+      282
+    ],
     "acc": [],
     "poids": [],
     "position": "Avant",
@@ -152596,7 +152646,7 @@
     "wiki_en": "Fiat 2800",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : vmax [115, 120] retiré (115 à 120 km/h : aucune deuxième source trouvée : case vidée). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikipedia en, wikipedia es). Confirmé seulement par Wikipédia (de, en, fr, it) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : vmax [115, 120] retiré (115 à 120 km/h : aucune deuxième source trouvée : case vidée). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikipedia en, wikipedia es). Confirmé seulement par Wikipédia (de, en, fr, it) : puissance. Confirmé seulement par Wikipédia (de, en, fr) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1410492",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1410492",
@@ -152619,7 +152669,9 @@
       "energie": "https://fr.wikipedia.org/wiki/Fiat_2800",
       "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_2800",
       "puissance": "https://fr.wikipedia.org/wiki/Fiat_2800",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_2800"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_2800",
+      "vmax": "https://fr.wikipedia.org/wiki/Fiat_2800",
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/Fiat_2800"
     },
     "scoreRarete": {
       "langues": 15,
@@ -152647,7 +152699,10 @@
     ],
     "prod": 625,
     "prodTxt": "",
-    "vmax": [],
+    "vmax": [
+      115,
+      130
+    ],
     "moteur": "6 cylindres en ligne",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
@@ -152792,7 +152847,7 @@
     "wiki_en": "Fiat 502",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (es, it) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2446067",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2446067",
@@ -152811,14 +152866,16 @@
       "puissance.recoupement2": "https://en.wikipedia.org/wiki/Fiat_502",
       "debut": "https://it.wikipedia.org/wiki/Fiat_502",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_502",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_502"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_502",
+      "vmax": "https://it.wikipedia.org/wiki/Fiat_502",
+      "vmax.recoupement": "https://es.wikipedia.org/wiki/Fiat_502"
     },
     "scoreRarete": {
       "langues": 15,
       "vuesAn": 5260,
       "vues12m": 245,
-      "note_v2": 30.9,
-      "score": 24.5,
+      "note_v2": 25.1,
+      "score": 31.3,
       "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
@@ -152844,11 +152901,13 @@
     "moteur": "4 cylindres en ligne",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
-    "rar": "rare",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "peu",
     "histo": "La 502, c'est la 501 avec un peu plus d'espace : son châssis est allongé de 100 mm, mais la mécanique ne change pas. Produite de 1923 à 1926, elle dépasse les 20 000 exemplaires, en berline, torpédo et coupé de ville. Robuste, elle sert aussi de base à un utilitaire, transformé en ambulance ou en voiture de pompiers.",
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      73
+    ],
     "acc": []
   },
   {
@@ -153236,7 +153295,7 @@
     "wiki_en": "Fiat 1",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1870] retiré (1 870 kg contredit (autres Wikipédia : 760 et 1 250 kg) : case vidée). Confirmé seulement par Wikipédia (fr, it) : production.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1870] retiré (1 870 kg contredit (autres Wikipédia : 760 et 1 250 kg) : case vidée). Confirmé seulement par Wikipédia (fr, it) : production. Confirmé seulement par Wikipédia (en, it) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2576425",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2576425",
@@ -153256,7 +153315,9 @@
       "debut": "https://fr.wikipedia.org/wiki/Fiat_Type_1",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Type_1",
       "prod": "https://fr.wikipedia.org/wiki/Fiat_Type_1",
-      "prod.recoupement": "https://it.wikipedia.org/wiki/Fiat_Tipo_1"
+      "prod.recoupement": "https://it.wikipedia.org/wiki/Fiat_Tipo_1",
+      "vmax": "https://en.wikipedia.org/wiki/Fiat_1",
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_Tipo_1"
     },
     "scoreRarete": {
       "langues": 14,
@@ -153302,7 +153363,9 @@
     "histo": "En 1910, Fiat remet toute sa gamme à plat et numérote ses voitures de 1 à 6. La Tipo 1 est la plus populaire, avec un moteur de 1,8 litre et 15 ch. La première série se vend à 2 521 exemplaires jusqu'en 1912, et la voiture a même droit à une version fiacre, construite à 961 exemplaires.",
     "info": "Pour la première fois chez Fiat, ses quatre cylindres sont coulés d'un seul bloc.",
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      70
+    ],
     "acc": [],
     "prod": 6181,
     "prodTxt": "",
@@ -153326,7 +153389,7 @@
     "wiki_en": "Fiat 514",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, es, fr, it) : production. Confirmé seulement par Wikipédia (en, it) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, es, fr, it) : production. Confirmé seulement par Wikipédia (en, it) : puissance. Confirmé seulement par Wikipédia (fr, it) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2554993",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2554993",
@@ -153349,7 +153412,9 @@
       "prod": "https://fr.wikipedia.org/wiki/Fiat_514",
       "prod.recoupement": "https://en.wikipedia.org/wiki/Fiat_514",
       "puissance": "https://it.wikipedia.org/wiki/Fiat_514",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_514"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_514",
+      "vmax": "https://fr.wikipedia.org/wiki/Fiat_514",
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_514"
     },
     "scoreRarete": {
       "langues": 14,
@@ -153397,7 +153462,10 @@
       37
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      80,
+      105
+    ],
     "acc": [],
     "prod": 36970,
     "prodTxt": "",
@@ -153421,7 +153489,7 @@
     "wiki_en": "Fiat Zero",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (en, es) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (en, es) : puissance. Confirmé seulement par Wikipédia (en, es, it) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2366363",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2366363",
@@ -153440,7 +153508,9 @@
       "debut": "https://fr.wikipedia.org/wiki/Fiat_Type_Z%C3%A9ro",
       "position": "https://en.wikipedia.org/wiki/Fiat_Zero",
       "puissance": "https://en.wikipedia.org/wiki/Fiat_Zero",
-      "puissance.recoupement": "https://es.wikipedia.org/wiki/Fiat_Zero"
+      "puissance.recoupement": "https://es.wikipedia.org/wiki/Fiat_Zero",
+      "vmax": "https://en.wikipedia.org/wiki/Fiat_Zero",
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_Zero"
     },
     "scoreRarete": {
       "langues": 14,
@@ -153477,7 +153547,10 @@
       18
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      70,
+      80
+    ],
     "acc": [],
     "position": "Avant"
   },
@@ -153499,7 +153572,7 @@
     "wiki_en": "Fiat 505",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [33] retiré (33 ch contredit (Classic Trader et article italien : 30 ch) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, es, it) : puissance. Puissance : 30 ch (anglais, italien, espagnol) ou 33 ch (français) (01/01/2027, Claude, IA).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [33] retiré (33 ch contredit (Classic Trader et article italien : 30 ch) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, es, it) : puissance. Puissance : 30 ch (anglais, italien, espagnol) ou 33 ch (français) (01/01/2027, Claude, IA). Confirmé seulement par Wikipédia (fr, it) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2529087",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2529087",
@@ -153519,7 +153592,9 @@
       "debut": "https://it.wikipedia.org/wiki/Fiat_505",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_505",
       "puissance": "https://it.wikipedia.org/wiki/Fiat_505",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_505"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_505",
+      "vmax": "https://fr.wikipedia.org/wiki/Fiat_505",
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_505"
     },
     "scoreRarete": {
       "langues": 14,
@@ -153567,7 +153642,9 @@
     "rar_algo": "peu",
     "histo": "La 505 est une grosse berline produite de 1919 à 1925, dérivée de la Fiat 501 avec un nouveau quatre-cylindres de 2,3 litres et 30 ch. Elle atteint 80 km/h et existe en de nombreuses versions. Sa légendaire robustesse lui vaut aussi une version utilitaire à succès, la 505 F.",
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      80
+    ],
     "acc": []
   },
   {
@@ -153668,7 +153745,7 @@
     "wiki_en": "Fiat 503",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (es, it) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2446078",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2446078",
@@ -153689,14 +153766,16 @@
       "info": "https://fr.wikipedia.org/wiki/Fiat_503",
       "debut": "https://it.wikipedia.org/wiki/Fiat_503",
       "position": "https://en.wikipedia.org/wiki/Fiat_503",
-      "energie": "https://fr.wikipedia.org/wiki/Fiat_503"
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_503",
+      "vmax": "https://it.wikipedia.org/wiki/Fiat_503",
+      "vmax.recoupement": "https://es.wikipedia.org/wiki/Fiat_503"
     },
     "scoreRarete": {
       "langues": 14,
       "vuesAn": 9778,
       "vues12m": 415,
-      "note_v2": 30.9,
-      "score": 22.8,
+      "note_v2": 25.1,
+      "score": 29.6,
       "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
@@ -153733,12 +153812,15 @@
     "moteur": "4 cylindres en ligne",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
-    "rar": "rare",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "peu",
     "histo": "La 503 est une Fiat lancée en 1926, dans la lignée des 501 et 502, sur un châssis allongé avec leur quatre-cylindres de 1,5 litre porté à 27 ch. Grande nouveauté pour l'époque, c'est l'une des toutes premières voitures avec des freins sur les quatre roues.",
     "info": "Son châssis était si robuste qu'il a servi sans modification à une petite camionnette, le « furgoncino ».",
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      72,
+      75
+    ],
     "acc": [],
     "position": "Avant"
   },
@@ -154122,7 +154204,7 @@
     "wiki_en": "Fiat 524",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1400, 1600] retiré (1 400 à 1 600 kg : aucune deuxième source trouvée (le registre vise la version camion) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, en, it) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1400, 1600] retiré (1 400 à 1 600 kg : aucune deuxième source trouvée (le registre vise la version camion) : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de, en, it) : puissance. Confirmé seulement par Wikipédia (de, it) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q520107",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q520107",
@@ -154142,7 +154224,9 @@
       "debut": "https://it.wikipedia.org/wiki/Fiat_524",
       "energie": "https://de.wikipedia.org/wiki/Fiat_524_C_/_L",
       "puissance": "https://en.wikipedia.org/wiki/Fiat_524",
-      "puissance.recoupement": "https://it.wikipedia.org/wiki/Fiat_524"
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Fiat_524",
+      "vmax": "https://it.wikipedia.org/wiki/Fiat_524",
+      "vmax.recoupement": "https://de.wikipedia.org/wiki/Fiat_524_C_/_L"
     },
     "scoreRarete": {
       "langues": 14,
@@ -154189,7 +154273,10 @@
       52
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      95,
+      100
+    ],
     "acc": []
   },
   {
@@ -156070,7 +156157,7 @@
     "wiki_en": "Fiat 519",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (en, fr, it) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (en, fr, it) : puissance. Confirmé seulement par Wikipédia (en, fr, it) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q597723",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q597723",
@@ -156093,7 +156180,9 @@
       "position": "https://en.wikipedia.org/wiki/Fiat_519",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_519",
       "puissance": "https://fr.wikipedia.org/wiki/Fiat_519",
-      "puissance.recoupement": "https://it.wikipedia.org/wiki/Fiat_519"
+      "puissance.recoupement": "https://it.wikipedia.org/wiki/Fiat_519",
+      "vmax": "https://fr.wikipedia.org/wiki/Fiat_519",
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/Fiat_519"
     },
     "scoreRarete": {
       "langues": 11,
@@ -156142,7 +156231,9 @@
       77
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      127
+    ],
     "acc": [],
     "position": "Avant"
   },
@@ -156673,7 +156764,7 @@
     "wiki_en": "",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [990] retiré (990 kg contredit (Wikipédia français : 1 340 kg), aucune autre source trouvée : case vidée) ; prod 863 retiré (863 exemplaires : Caradisiac donne 700 exemplaires (1908-1910) et 850 (1910-1912) ; 863 non confirmé : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [990] retiré (990 kg contredit (Wikipédia français : 1 340 kg), aucune autre source trouvée : case vidée) ; prod 863 retiré (863 exemplaires : Caradisiac donne 700 exemplaires (1908-1910) et 850 (1910-1912) ; 863 non confirmé : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (it) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2746184",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2746184",
@@ -156689,14 +156780,15 @@
       "histo": "https://fr.wikipedia.org/wiki/Fiat_20-30_HP",
       "debut": "https://it.wikipedia.org/wiki/Fiat_20-30_HP",
       "position": "https://fr.wikipedia.org/wiki/Fiat_20-30_HP",
-      "energie": "https://fr.wikipedia.org/wiki/Fiat_20-30_HP"
+      "energie": "https://fr.wikipedia.org/wiki/Fiat_20-30_HP",
+      "puissance": "https://it.wikipedia.org/wiki/Fiat_20-30_HP"
     },
     "scoreRarete": {
       "langues": 8,
       "vuesAn": 1505,
       "vues12m": 142,
-      "note_v2": 24.6,
-      "score": 20.4,
+      "note_v2": 29.9,
+      "score": 27.3,
       "detail": "production estimée (série), article propre"
     },
     "logo": "images/logos/fiat.svg",
@@ -156720,10 +156812,12 @@
     "moteur": "4 cylindres en ligne",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
-    "rar": "com",
+    "rar": "peu",
     "rar_algo": "com",
     "histo": "La 20-30 HP est une Fiat de classe moyenne supérieure produite de 1908 à 1910. Elle remplace la 18-24 HP, juste avant que Fiat ne renouvelle toute sa gamme avec les noms « Tipo ». Elle annonce la Tipo 3, qui lui succède.",
-    "puissance": [],
+    "puissance": [
+      35
+    ],
     "couple": [],
     "acc": [],
     "position": "Avant"
@@ -158330,7 +158424,7 @@
     "wiki_en": "Fiat S61",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (es) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q25401757",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q25401757",
@@ -158345,15 +158439,16 @@
       "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_S61",
       "trans": "https://en.wikipedia.org/wiki/Fiat_S61",
       "boite": "https://en.wikipedia.org/wiki/Fiat_S61",
-      "moteur": "https://en.wikipedia.org/wiki/Fiat_S61"
+      "moteur": "https://en.wikipedia.org/wiki/Fiat_S61",
+      "puissance": "https://es.wikipedia.org/wiki/Fiat_S61"
     },
     "scoreRarete": {
       "langues": 4,
       "vuesAn": 1800,
       "vues12m": 2077,
-      "note_v2": 21.3,
-      "score": 17.4,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 49.2,
+      "score": 64.1,
+      "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -158367,11 +158462,14 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:Fiat_logo_1968.svg"
     },
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "ultra",
+    "rar_algo": "leg",
     "histo": "La S61 est la cinquième voiture de Grand Prix de Fiat, une biplace de course dérivée d'un modèle de route et destinée surtout au marché américain. Elle court de 1911 à 1913. Victor Hémery gagne avec elle le Grand Prix de France 1911, et David Bruce-Brown finit troisième des premières 500 Miles d'Indianapolis.",
     "info": "En 1912, elle gagne l'American Grand Prize, sa victoire la plus prestigieuse.",
-    "puissance": [],
+    "puissance": [
+      115,
+      125
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -159468,15 +159566,18 @@
       "boite": "https://en.wikipedia.org/wiki/Fiat-Abarth_750",
       "histo": "https://www.stellantisheritage.com/en-uk/heritage/stories/abarth-850-TC ; https://www.media.stellantis.com/uk-en/abarth/press/turismo-competizione-a-legendary-name-at-the-roots-of-the-scorpion-brand-1623235001",
       "info": "https://carandclassic.com/l/C1809111 ; https://www.classicdriver.com/en/car/fiat/abarth/1961/251177",
-      "debut": "https://www.stellantisheritage.com/en-uk/heritage/stories/abarth-850-TC ; https://www.media.stellantis.com/uk-en/abarth/press/turismo-competizione-a-legendary-name-at-the-roots-of-the-scorpion-brand-1623235001"
+      "debut": "https://www.stellantisheritage.com/en-uk/heritage/stories/abarth-850-TC ; https://www.media.stellantis.com/uk-en/abarth/press/turismo-competizione-a-legendary-name-at-the-roots-of-the-scorpion-brand-1623235001",
+      "puissance": "https://www.heritagehubitaly.com/en-uk/heritage/stories/abarth-850-TC",
+      "vmax": "https://www.heritagehubitaly.com/en-uk/heritage/stories/abarth-850-TC",
+      "poids": "https://www.heritagehubitaly.com/en-uk/heritage/stories/abarth-850-TC"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 1233,
       "vues12m": 494,
-      "note_v2": 17.2,
-      "score": 18.3,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 19.7,
+      "score": 41.6,
+      "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -159504,14 +159605,20 @@
     "moteur": "4 cylindres en ligne 0,85 L",
     "boite": "Manuelle 4 rapports",
     "rar": "peu",
-    "rar_algo": "peu",
+    "rar_algo": "rare",
     "histo": "La Fiat-Abarth 850 TC est une petite berline de course dérivée de la Fiat 600, dévoilée en février 1961 par Carlo Abarth. Son moteur est porté à 847 cm³ et 52 ch. « TC » veut dire « Turismo Competizione ». Utilisable tous les jours comme en course, elle gagne de nombreuses épreuves en Europe.",
     "info": "Le 3 septembre 1961, aux 500 km du Nürburgring, des 850 TC prennent les trois premières places de leur classe : une version « Nürburgring » est créée pour fêter ça.",
-    "puissance": [],
+    "puissance": [
+      52
+    ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      140
+    ],
     "acc": [],
-    "poids": []
+    "poids": [
+      610
+    ]
   },
   {
     "id": "fi-fccadventure",
@@ -160241,7 +160348,7 @@
     "wiki_en": "Fiat 3",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (en, es, fr, it) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (en, es, fr, it) : puissance. Confirmé seulement par Wikipédia (en, es, it) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2746379",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2746379",
@@ -160261,7 +160368,9 @@
       "position": "https://en.wikipedia.org/wiki/Fiat_3",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Type_3",
       "puissance": "https://fr.wikipedia.org/wiki/Fiat_Type_3",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_3"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Fiat_3",
+      "vmax": "https://en.wikipedia.org/wiki/Fiat_3",
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_Tipo_3"
     },
     "scoreRarete": {
       "langues": 10,
@@ -160294,7 +160403,10 @@
       45
     ],
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      80,
+      95
+    ],
     "acc": [],
     "position": "Avant"
   },
@@ -161445,7 +161557,7 @@
     "wiki_en": "",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [650] retiré (650 kg : Ultimatecarpage (repris par GTPlanet) donne 610 kg ; non confirmé : case vidée).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [650] retiré (650 kg : Ultimatecarpage (repris par GTPlanet) donne 610 kg ; non confirmé : case vidée). Vitesse maximale : 140 km/h (Louwman Museum) ou 186 km/h (Ultimatecarpage, Wikipédia) : les sources se contredisent, case laissée vide (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q17759631",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q17759631",
@@ -161456,18 +161568,20 @@
       "prod": "https://it.wikipedia.org/wiki/Abarth_209A_Boano_Coup%C3%A9",
       "prod.recoupement": "https://www.ultimatecarpage.com/spec/5858/Abarth-209A-Boano-Coupe.html",
       "prod.recoupement2": "https://www.louwmanmuseum.nl/en/collections/automobiles/abarth-209a-coupe-boano",
-      "histo": "https://it.wikipedia.org/wiki/Abarth_209A_Boano_Coup%C3%A9",
+      "histo": "https://it.wikipedia.org/wiki/Abarth_209A_Boano_Coup%C3%A9 ; https://www.louwmanmuseum.nl/en/collections/automobiles/abarth-209a-coupe-boano",
       "info": "https://it.wikipedia.org/wiki/Abarth_209A_Boano_Coup%C3%A9",
       "debut": "https://it.wikipedia.org/wiki/Abarth_209A_Boano_Coup%C3%A9",
       "moteur": "https://nl.wikipedia.org/wiki/Abarth_209A_Boano_Coup%C3%A9",
       "logo": "https://commons.wikimedia.org/wiki/File:Abarth_emblem.jpg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Abarth_emblem.jpg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Abarth_emblem.jpg",
+      "puissance": "https://www.louwmanmuseum.nl/en/collections/automobiles/abarth-209a-coupe-boano",
+      "puissance.recoupement": "https://www.ultimatespecs.com/pl/samochody-dane-techniczne/Abarth/M6255/209-A"
     },
     "scoreRarete": {
       "langues": 2,
       "vuesAn": 595,
-      "note_v2": 29.5,
-      "score": 47.5,
+      "note_v2": 27.7,
+      "score": 50.4,
       "detail": "production connue, article propre"
     },
     "image": "images/voitures/italie-maj/it-209a.webp",
@@ -161486,9 +161600,11 @@
     "prodTxt": "",
     "rar": "peu",
     "rar_algo": "rare",
-    "histo": "La 209A Boano Coupé est un prototype réalisé par Abarth en 1955, à un seul exemplaire. Mario Felice Boano voulait une sportive pour le marché américain ; il la dessine avec Giovanni Michelotti. Avec le moteur 1,1 litre de Fiat, presque deux fois plus puissant grâce à Abarth, elle atteint 186 km/h.",
+    "histo": "La 209A Boano Coupé est un prototype réalisé par Abarth en 1955, à un seul exemplaire. Mario Felice Boano voulait une sportive pour le marché américain ; il la dessine avec Giovanni Michelotti. Abarth fait presque doubler la puissance du petit moteur 1,1 litre de Fiat : de 36 à 66 ch.",
     "info": "Ce seul exemplaire est exposé au Louwman Museum, aux Pays-Bas.",
-    "puissance": [],
+    "puissance": [
+      66
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -162279,7 +162395,7 @@
     "wiki_en": "B Engineering Edonis",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1300] retiré (1 300 kg : seul Wikipédia anglais le donne : case vidée) ; prod 3 retiré (3 contredit ; 21 est le nombre prévu (Wikipédia), la production réelle est incertaine (supercars.net) : case vidée) ; vmax [360] retiré (360 km/h : aucune deuxième source trouvée : case vidée). Confirmé seulement par Wikipédia (de, en, fr, it) : puissance.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [1300] retiré (1 300 kg : seul Wikipédia anglais le donne : case vidée) ; prod 3 retiré (3 contredit ; 21 est le nombre prévu (Wikipédia), la production réelle est incertaine (supercars.net) : case vidée) ; vmax [360] retiré (360 km/h : aucune deuxième source trouvée : case vidée). Confirmé seulement par Wikipédia (de, en, fr, it) : puissance. Vitesse maximale : 359,6 km/h exactement, à Nardo (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1642114",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1642114",
@@ -162294,7 +162410,9 @@
       "info": "https://en.wikipedia.org/wiki/B_Engineering_Edonis",
       "debut": "https://en.wikipedia.org/wiki/B_Engineering_Edonis",
       "puissance": "https://fr.wikipedia.org/wiki/Edonis_(automobile)",
-      "puissance.recoupement": "https://en.wikipedia.org/wiki/B_Engineering_Edonis"
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/B_Engineering_Edonis",
+      "vmax": "https://tyrepress.com/2002/07/edonis-pax-sets-speed-record",
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/B_Engineering_Edonis"
     },
     "scoreRarete": {
       "langues": 8,
@@ -162311,7 +162429,9 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 6 rapports",
-    "vmax": [],
+    "vmax": [
+      360
+    ],
     "rar": "rare",
     "rar_algo": "rare",
     "histo": "L'Edonis est une sportive développée en 2000 par B Engineering, conçue par Nicola Materazzi avec un style de Marc Deschamps. Basée sur la Bugatti EB110 Super Sport, elle garde son châssis en carbone et son moteur porté à 3,76 litres. 21 exemplaires devaient être produits.",
@@ -162858,20 +162978,21 @@
     "wiki_en": "",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q107293022",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q107293022",
       "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : de",
       "histo": "https://de.wikipedia.org/wiki/Bianchi_Tipo_15",
       "debut": "https://de.wikipedia.org/wiki/Bianchi_Tipo_15",
-      "energie": "https://de.wikipedia.org/wiki/Bianchi_Tipo_15"
+      "energie": "https://de.wikipedia.org/wiki/Bianchi_Tipo_15",
+      "puissance": "https://de.wikipedia.org/wiki/Bianchi_Tipo_15"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 97,
-      "note_v2": 14.1,
-      "score": 10.6,
+      "note_v2": 9.4,
+      "score": 17.6,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/bianchi-initiales.svg",
@@ -162884,7 +163005,9 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "La Tipo 15, ou 12/20 HP, est une Bianchi apparue en 1919. Après la Première Guerre mondiale, Bianchi propose un châssis unique pour faire des économies, utilisé aussi par la Tipo 12. Son quatre-cylindres de 1,7 litre remplace la Tipo S.",
-    "puissance": [],
+    "puissance": [
+      26
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -162971,7 +163094,7 @@
     "wiki_en": "",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q107293041",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q107293041",
@@ -162981,13 +163104,14 @@
       "histo": "https://de.wikipedia.org/wiki/Bianchi_S_9",
       "info": "https://de.wikipedia.org/wiki/Bianchi_S_9",
       "debut": "https://de.wikipedia.org/wiki/Bianchi_S_9",
-      "energie": "https://de.wikipedia.org/wiki/Bianchi_S_9"
+      "energie": "https://de.wikipedia.org/wiki/Bianchi_S_9",
+      "puissance": "https://de.wikipedia.org/wiki/Bianchi_S_9"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 465,
-      "note_v2": 14.1,
-      "score": 11.6,
+      "note_v2": 9.9,
+      "score": 18.6,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/bianchi-initiales.svg",
@@ -163012,7 +163136,9 @@
     "rar_algo": "com",
     "histo": "La S9 est une Bianchi présentée en juin 1934 pour succéder à la S5. Elle doit affronter les Fiat 518 et 1500 et les Lancia Augusta et Aprilia. Son quatre-cylindres de 1,5 litre développe jusqu'à 42 ch.",
     "info": "À partir de 1938, le carrossier Ambrosiano en a tiré quelques utilitaires.",
-    "puissance": [],
+    "puissance": [
+      42
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -163036,7 +163162,7 @@
     "wiki_en": "",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q107293047",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q107293047",
@@ -163044,13 +163170,14 @@
       "info": "https://de.wikipedia.org/wiki/Bianchi_Tipo_20",
       "debut": "https://de.wikipedia.org/wiki/Bianchi_Tipo_20",
       "energie": "https://de.wikipedia.org/wiki/Bianchi_Tipo_20",
-      "histo": "https://de.wikipedia.org/wiki/Bianchi_Tipo_20"
+      "histo": "https://de.wikipedia.org/wiki/Bianchi_Tipo_20",
+      "puissance": "https://de.wikipedia.org/wiki/Bianchi_Tipo_20"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 123,
-      "note_v2": 14.1,
-      "score": 10.7,
+      "note_v2": 16.7,
+      "score": 17.7,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/bianchi-initiales.svg",
@@ -163064,7 +163191,9 @@
     "rar_algo": "com",
     "histo": "Une Bianchi au Vatican : en 1926, une Tipo 20 est offerte au pape Pie XI. Cette voiture sérieuse, apparue en 1924 avec un quatre-cylindres de 2,3 litres, atteint 100 km/h et existe en berline, coupé ou roadster. L'année suivante, le futur champion Tazio Nuvolari en conduit une aux Mille Miglia et finit cinquième de sa classe.",
     "info": "Trois Tipo 20 ont pris part à la toute première Mille Miglia, en 1927.",
-    "puissance": [],
+    "puissance": [
+      58
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -163088,7 +163217,7 @@
     "wiki_en": "",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q107404364",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q107404364",
@@ -163096,13 +163225,14 @@
       "histo": "https://de.wikipedia.org/wiki/Bianchi_Tipo_C",
       "info": "https://de.wikipedia.org/wiki/Bianchi_Tipo_C",
       "debut": "https://de.wikipedia.org/wiki/Bianchi_Tipo_C",
-      "energie": "https://de.wikipedia.org/wiki/Bianchi_Tipo_C"
+      "energie": "https://de.wikipedia.org/wiki/Bianchi_Tipo_C",
+      "puissance": "https://de.wikipedia.org/wiki/Bianchi_Tipo_C"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 101,
-      "note_v2": 14.1,
-      "score": 10.6,
+      "note_v2": 13.8,
+      "score": 17.6,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/bianchi-initiales.svg",
@@ -163116,7 +163246,10 @@
     "rar_algo": "com",
     "histo": "La Tipo C est la première Bianchi à porter le nom « Tipo », présentée au Salon de Turin 1906. Son quatre-cylindres de 4,4 litres développe environ 20 à 30 ch. Suivront les Tipo A, B, G, M et S, plus petites, et les Tipo D et E, plus grosses.",
     "info": "Pendant la Première Guerre mondiale, des camions et des minibus ont été construits sur sa base.",
-    "puissance": [],
+    "puissance": [
+      20,
+      30
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -163140,7 +163273,7 @@
     "wiki_en": "",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Confirmé seulement par Wikipédia (de) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q107404373",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q107404373",
@@ -163148,13 +163281,14 @@
       "histo": "https://de.wikipedia.org/wiki/Bianchi_Tipo_S",
       "info": "https://de.wikipedia.org/wiki/Bianchi_Tipo_S",
       "debut": "https://de.wikipedia.org/wiki/Bianchi_Tipo_S",
-      "energie": "https://de.wikipedia.org/wiki/Bianchi_Tipo_S"
+      "energie": "https://de.wikipedia.org/wiki/Bianchi_Tipo_S",
+      "puissance": "https://de.wikipedia.org/wiki/Bianchi_Tipo_S"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 154,
-      "note_v2": 14.1,
-      "score": 10.9,
+      "note_v2": 8.4,
+      "score": 17.9,
       "detail": "production estimée (série), article propre"
     },
     "logo_initiales": "images/logos/bianchi-initiales.svg",
@@ -163168,7 +163302,10 @@
     "rar_algo": "com",
     "histo": "La Tipo S est une petite Bianchi mise au point à partir de 1913 par Antonio Santoni, venu d'Alfa, et vendue en 1914. Plus petite que les autres Bianchi, elle vise des clients moins fortunés. Elle a un quatre-cylindres de 1,2 litre et n'existe qu'en torpédo biplace, d'une seule couleur.",
     "info": "La première version, très spartiate, ne coûtait que 5 000 lires.",
-    "puissance": [],
+    "puissance": [
+      16,
+      20
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -163446,12 +163583,14 @@
       "cat.recoupement": "https://it.wikipedia.org/wiki/Bizzarrini_Ghepardo",
       "histo": "https://it.wikipedia.org/wiki/Bizzarrini_Ghepardo",
       "logo": "https://commons.wikimedia.org/wiki/File:Bizzarrini_Logo_Badge_Cut_out_logo_No_shadow_CMYK_Flat.jpg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bizzarrini_Logo_Badge_Cut_out_logo_No_shadow_CMYK_Flat.jpg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Bizzarrini_Logo_Badge_Cut_out_logo_No_shadow_CMYK_Flat.jpg",
+      "puissance": "https://www.autoblog.it/post/5722/bizzarrini-ghepardo-concept",
+      "puissance.recoupement": "https://www.ultimatecarpage.com/spec/2777/Bizzarrini-GTS-4.1-V-Ghepardo-Concept.html"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 894,
-      "note_v2": 26.9,
+      "note_v2": 37.2,
       "score": 41.8,
       "detail": "production connue, article propre"
     },
@@ -163468,10 +163607,12 @@
     "note_photo": 61,
     "prod": 1,
     "prodTxt": "",
-    "rar": "peu",
+    "rar": "rare",
     "rar_algo": "rare",
     "histo": "La Ghepardo est un prototype de VGM Motors vendu sous la marque Bizzarrini, présenté au Salon de Genève 2006 avec un V8 de 4,1 litres et 550 ch. Elle a aussi été exposée au concours d'élégance de la Villa d'Este, mais n'a jamais été commercialisée.",
-    "puissance": [],
+    "puissance": [
+      550
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -167649,11 +167790,13 @@
       "histo": "https://noticias.coches.com/evo-cross4-2024 ; https://www.motor16.com/noticias/evo-cross-4-pick-up-profesional-tt/ ; https://www.autonocion.com/motornocion/corvette-stingray-2027-322-kmh/",
       "debut": "https://noticias.coches.com/evo-cross4-2024 ; https://www.motor16.com/noticias/evo-cross-4-pick-up-profesional-tt/ ; https://www.autonocion.com/motornocion/corvette-stingray-2027-322-kmh/",
       "logo": "https://commons.wikimedia.org/wiki/File:EVO_logo_(2020-present).png",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:EVO_logo_(2020-present).png"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:EVO_logo_(2020-present).png",
+      "puissance": "https://www.auto-data.net/fr/evo-cross4-2.0-diesel-136hp-4wd-46086",
+      "puissance.recoupement": "https://www.motor.es/evo/cross-4-comercial/"
     },
     "scoreRarete": {
       "langues": 0,
-      "note_v2": 21.0,
+      "note_v2": 13.5,
       "score": 16.8,
       "detail": "production estimée (série), notoriété inconnue"
     },
@@ -167677,7 +167820,9 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "Le Cross 4 est un pick-up à double cabine et cinq places vendu par EVO, la marque d'entrée de gamme du groupe italien DR Automobiles, depuis 2022. Il est basé sur un pick-up chinois JAC. Il a un moteur diesel de 2 litres et 136 ch, avec quatre roues motrices. Il fait partie des pick-up les moins chers du marché.",
-    "puissance": [],
+    "puissance": [
+      136
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -168735,15 +168880,17 @@
       "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Itala_120/monthly/20251201/20261130",
       "logo": "https://commons.wikimedia.org/wiki/File:ITALA_logo.svg",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:ITALA_logo.svg",
-      "histo": "https://www.motor1.com/photos/918524/itala-120-hp-1907/ ; https://radical-mag.com/en/2025/02/11/itala-120-hp-1907-2/ ; https://www.vanderbiltcupraces.com/cars/story/itala_12_1906"
+      "histo": "https://www.motor1.com/photos/918524/itala-120-hp-1907/ ; https://radical-mag.com/en/2025/02/11/itala-120-hp-1907-2/ ; https://www.vanderbiltcupraces.com/cars/story/itala_12_1906",
+      "puissance": "https://www.conceptcarz.com/s33859/itala-120-hp.aspx",
+      "puissance.recoupement": "https://radical-mag.com/en/2025/02/11/itala-120-hp-1907-2/"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 58,
       "vues12m": 50,
-      "note_v2": 14.1,
-      "score": 10.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 23.1,
+      "score": 39.1,
+      "detail": "production estimée (type), article propre"
     },
     "logo": "images/logos/itala.svg",
     "credit_logo": {
@@ -168751,10 +168898,12 @@
       "licence": "Public domain",
       "lien": "https://commons.wikimedia.org/wiki/File:ITALA_logo.svg"
     },
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "rare",
     "histo": "L'Itala 120 HP est une voiture de course de la marque turinoise Itala, au milieu des années 1900. Son énorme quatre-cylindres d'environ 14 litres développe 120 ch. Des Itala 120 HP courent la Coupe Vanderbilt 1906 aux États-Unis, et la version 1907 remporte d'importantes victoires. Dès 1908, Itala passe à des voitures plus classiques.",
-    "puissance": [],
+    "puissance": [
+      120
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -169489,7 +169638,7 @@
     "wiki_en": "",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Année de début : aucune source trouvée (Claude, IA, 30/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Année de début : aucune source trouvée (Claude, IA, 30/12/2026). Puissance : Osella annonce « plus de 450 ch » ; environ 475 ch selon deux sources (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q56084717",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q56084717",
@@ -169499,7 +169648,11 @@
       "histo": "https://en.wikipedia.org/wiki/Osella_FA30 ; https://fia.com/node/5246 ; https://tyrepress.com/tag/research/page/51",
       "info": "https://fia.com/node/5857",
       "logo": "https://commons.wikimedia.org/wiki/File:Osella.svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Osella.svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Osella.svg",
+      "puissance": "https://www.goodwood.com/grr/race/modern/this-osella-hillclimb-run-is-so-fast-it-looks-sped-up",
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Osella_FA30",
+      "poids": "https://fia.com/node/28640",
+      "poids.recoupement": "https://www.goodwood.com/grr/race/modern/this-osella-hillclimb-run-is-so-fast-it-looks-sped-up"
     },
     "scoreRarete": {
       "langues": 1,
@@ -169529,11 +169682,15 @@
     "rar_algo": "rare",
     "histo": "L'Osella FA30 est une barquette de course italienne faite pour les courses de côte, où l'on monte une route de montagne contre la montre. Elle a un V8 Zytek de 3 litres venu de la Formule 3000, d'environ 475 ch. Avec elle, Simone Faggioli gagne plusieurs titres de champion d'Europe de la montagne, dont ceux de 2009, 2010 et 2011.",
     "info": "Son aérodynamique la plaque si fort au sol que cet effet est difficile à doser, surtout en course de côte où l'on roule peu.",
-    "puissance": [],
+    "puissance": [
+      475
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      575
+    ],
     "logo": "images/logos/osella.svg",
     "credit_logo": {
       "auteur": "Unknown author Unknown author",
@@ -171318,7 +171475,7 @@
     "wiki_en": "",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : 155 ch à l'essence, environ 149 ch au GPL (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q142282231",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q142282231",
@@ -171328,14 +171485,16 @@
       "histo": "https://it.motor1.com/news/671808/sportequipe-auto-storia/ ; https://www.automobile.it/sportequipe",
       "debut": "https://www.motor.es/noticias/sportequipe-s5-202287993.html",
       "logo": "https://commons.wikimedia.org/wiki/File:Sportequipe_logo_(2022-present).png",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Sportequipe_logo_(2022-present).png"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Sportequipe_logo_(2022-present).png",
+      "puissance": "https://autosupermarket.it/marchi/sportequipe/5",
+      "puissance.recoupement": "https://autoscout24.com/offers/sportequipe-sportequipe-5-1-5-turbo-cvt-gpl-full-opt-lpg-black-35f624a0-0df1-4e69-b756-f65ef6aaa492"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 41,
-      "note_v2": 14.1,
-      "score": 14.3,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 7.0,
+      "score": 10.3,
+      "detail": "production estimée (série), article propre"
     },
     "logo_texte": "images/logos/sportequipe-texte.webp",
     "credit_logo_texte": {
@@ -171354,12 +171513,14 @@
     "empreinte_photo": "1baa73478a31bf0e",
     "photo_preparee": "Sportequipe S5 MIMO 2022.jpg",
     "note_photo": 67,
-    "puissance": [],
+    "puissance": [
+      155
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "rar": "peu",
-    "rar_algo": "peu",
+    "rar": "com",
+    "rar_algo": "com",
     "histo": "La Sportequipe 5 est un SUV compact de Sportequipe, une marque italienne du groupe DR lancée en 2022. Elle a un moteur 1,5 litre turbo d'environ 155 ch, qui peut aussi rouler au GPL, avec une boîte automatique.",
     "poids": [],
     "logo": "images/logos/sportequipe.webp",
@@ -171398,14 +171559,16 @@
       "histo": "https://it.motor1.com/sportequipe/sportequipe-6/ ; https://www.quattroruote.it/foto/2025/09/26/sportequipe_s6_gt_-2025-.html ; https://www.auto.it/news/attualita/2025/02/20-7942952/sportequipe_6_gt_e_7_gtw_due_suv_per_chi_ama_la_competizione",
       "debut": "https://it.motor1.com/news/592518/sportequipe-ickx-dr-mimo-2022/",
       "logo": "https://commons.wikimedia.org/wiki/File:Sportequipe_logo_(2022-present).png",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Sportequipe_logo_(2022-present).png"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Sportequipe_logo_(2022-present).png",
+      "puissance": "https://noticias.coches.com/sportequipe-6-gt-2026",
+      "puissance.recoupement": "https://www.motor.es/sportequipe/sportequipe-6-gt/"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 47,
-      "note_v2": 14.1,
-      "score": 14.3,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
+      "note_v2": 7.0,
+      "score": 10.3,
+      "detail": "production estimée (série), article propre"
     },
     "logo_texte": "images/logos/sportequipe-texte.webp",
     "credit_logo_texte": {
@@ -171424,12 +171587,15 @@
     "empreinte_photo": "c6e6e6878a190f1f",
     "photo_preparee": "Sportequipe S6 MIMO 2022.jpg",
     "note_photo": 58,
-    "puissance": [],
+    "puissance": [
+      155,
+      186
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "rar": "peu",
-    "rar_algo": "peu",
+    "rar": "com",
+    "rar_algo": "com",
     "histo": "La Sportequipe 6 est un SUV familial de taille moyenne, jusqu'à sept places, de la marque italienne Sportequipe, lancée en 2022 par le groupe DR. Elle a un moteur 1,5 litre turbo, avec une version au GPL. En 2025 arrive la version sportive 6 GT, avec un 1,6 litre turbo d'environ 186 ch.",
     "poids": [],
     "logo": "images/logos/sportequipe.webp",
@@ -171634,7 +171800,7 @@
     "wiki_en": "",
     "liste": "italie",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [300] retiré (300 kg : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : poids [300] retiré (300 kg : recherche faite, aucune deuxième source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (it) : puissance.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q23301320",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q23301320",
@@ -171645,13 +171811,14 @@
       "histo": "https://it.wikipedia.org/wiki/Temperino_8/10_HP",
       "debut": "https://it.wikipedia.org/wiki/Temperino_8%2F10_HP",
       "logo": "https://commons.wikimedia.org/wiki/File:Emblem_Temperino.JPG",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Emblem_Temperino.JPG"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Emblem_Temperino.JPG",
+      "puissance": "https://it.wikipedia.org/wiki/Temperino_8/10_HP"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 365,
-      "note_v2": 14.1,
-      "score": 11.4,
+      "note_v2": 8.4,
+      "score": 18.4,
       "detail": "production estimée (série), article propre"
     },
     "image": "images/voitures/italie-maj/it-810hp.webp",
@@ -171669,7 +171836,9 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "La 8/10 HP est une petite voiture produite par Temperino de 1918 à 1924. Son bicylindre en V de 1 litre refroidi par air développe 20 ch. Avec un châssis de 300 kg, elle atteint 65 km/h, en barquette deux places ou en torpédo trois places. Elle a obtenu quelques succès en course.",
-    "puissance": [],
+    "puissance": [
+      20
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -172085,7 +172254,7 @@
     "wiki_en": "Lamborghini Flying Star II",
     "liste": "lamborghini",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : vmax [240] retiré (240 km/h : aucune deuxième source trouvée : case vidée). Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Grand tourisme → Concept (wikidata, wikipedia es, wikipedia it). Date de début 1950 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 1966 — Salon de Turin 1966. Confirmé seulement par Wikipédia (fr, it) : puissance. Confirmé seulement par Wikipédia (en, es, fr, it) : poids.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : vmax [240] retiré (240 km/h : aucune deuxième source trouvée : case vidée). Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Grand tourisme → Concept (wikidata, wikipedia es, wikipedia it). Date de début 1950 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 1966 — Salon de Turin 1966. Confirmé seulement par Wikipédia (fr, it) : puissance. Confirmé seulement par Wikipédia (en, es, fr, it) : poids. Vitesse maximale : 250 km/h selon deux sources ; 240 km/h selon Wikipédia (fr) (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2892313",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2892313",
@@ -172103,7 +172272,7 @@
       "cat.recoupement": "https://it.wikipedia.org/wiki/Lamborghini_400GT_Flying_Star_II",
       "debut": "https://en.wikipedia.org/wiki/Lamborghini_Flying_Star_II",
       "debut.recoupement": "https://www.ultimatecarpage.com/car/5577/Lamborghini-4000-GT-Touring-Flying-Star-II.html",
-      "histo": "https://fr.wikipedia.org/wiki/Lamborghini_Flying_Star_II",
+      "histo": "https://fr.wikipedia.org/wiki/Lamborghini_Flying_Star_II ; https://www.lambocars.com/400-gt-flying-star-ii-specs-performance/",
       "info": "https://fr.wikipedia.org/wiki/Lamborghini_Flying_Star_II",
       "puissance.recoupement": "https://it.wikipedia.org/wiki/Lamborghini_400GT_Flying_Star_II",
       "poids.recoupement": "https://en.wikipedia.org/wiki/Lamborghini_Flying_Star_II",
@@ -172113,14 +172282,16 @@
       "position": "https://en.wikipedia.org/wiki/Lamborghini_Flying_Star_II",
       "position.recoupement": "https://fr.wikipedia.org/wiki/Lamborghini_Flying_Star_II",
       "logo": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark_(italy,_1963-).svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark_(italy,_1963-).svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark_(italy,_1963-).svg",
+      "vmax": "https://www.lambocars.com/400-gt-flying-star-ii-specs-performance/",
+      "vmax.recoupement": "https://www.supercars.net/blog/all-brands/lamborghini/lamborghini-400-gt"
     },
     "scoreRarete": {
       "langues": 11,
       "vuesAn": 7770,
       "vues12m": 207,
       "note_v2": 56.3,
-      "score": 57.5,
+      "score": 57.4,
       "detail": "production connue, article propre"
     },
     "logo_texte": "images/logos/lamborghini-texte.svg",
@@ -172139,11 +172310,13 @@
     "puissance": [
       320
     ],
-    "vmax": [],
+    "vmax": [
+      250
+    ],
     "trans": "Propulsion",
     "rar": "ultra",
     "rar_algo": "ultra",
-    "histo": "La Flying Star II est une Lamborghini 400 GT transformée par la Carrozzeria Touring : Carlo Anderloni, fils du fondateur, lui donne des vitres latérales et un hayon, comme un break de chasse. Présentée au Salon de Turin 1966, elle ne sera jamais produite. Son V12 de 3,9 litres et 320 ch l'emmène à 240 km/h.",
+    "histo": "La Flying Star II est une Lamborghini 400 GT transformée par la Carrozzeria Touring : Carlo Anderloni, fils du fondateur, lui donne des vitres latérales et un hayon, comme un break de chasse. Présentée au Salon de Turin 1966, elle ne sera jamais produite. Son V12 de 3,9 litres et 320 ch l'emmène à 250 km/h.",
     "info": "L'unique exemplaire a été acheté par un client français, Jacques Quoirez.",
     "couple": [],
     "acc": [],
@@ -172654,14 +172827,16 @@
       "puissance.recoupement": "https://en.wikipedia.org/wiki/Lamborghini_P140",
       "moteur.recoupement": "https://de.wikipedia.org/wiki/Lamborghini_P140",
       "logo": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark_(italy,_1963-).svg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark_(italy,_1963-).svg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark_(italy,_1963-).svg",
+      "vmax": "https://www.pressreader.com/canada/national-post-latest-edition/20170728/282200830992787",
+      "vmax.recoupement": "https://supercarnostalgia.com/blog/lamborghini-p140"
     },
     "scoreRarete": {
       "langues": 5,
       "vuesAn": 14323,
       "vues12m": 8489,
       "note_v2": 41.7,
-      "score": 35.4,
+      "score": 35.2,
       "detail": "production estimée (type), article propre"
     },
     "logo_texte": "images/logos/lamborghini-texte.svg",
@@ -172697,7 +172872,9 @@
     "histo": "La P140 est une série de prototypes lancée en 1987 pour remplacer la Jalpa, avec un dessin de Marcello Gandini. Presque prête pour la production, elle est abandonnée à cause de la crise liée à la guerre du Golfe de 1990-1991. Trois à quatre prototypes sont connus. C'est la première Lamborghini à moteur V10.",
     "info": "Le premier prototype, orange, a atteint 295 km/h sur l'anneau de Nardò.",
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      295
+    ],
     "acc": [],
     "prodTxt": "concept",
     "logo": "images/logos/lamborghini.svg",
@@ -174053,7 +174230,7 @@
     "wiki_en": "Lancia Epsilon",
     "liste": "lancia",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, fr) : puissance. Confirmé seulement par Wikipédia (fr, it) : poids. Confirmé seulement par Wikipédia (de, fr, it) : production.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (en, fr) : puissance. Confirmé seulement par Wikipédia (fr, it) : poids. Confirmé seulement par Wikipédia (de, fr, it) : production. Confirmé seulement par Wikipédia (de, en, fr) : vitesse maximale.",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q179038",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q179038",
@@ -174074,14 +174251,16 @@
       "prod.recoupement": "https://fr.wikipedia.org/wiki/Lancia_Epsilon",
       "prod.recoupement2": "https://de.wikipedia.org/wiki/Lancia_Epsilon",
       "logo": "https://commons.wikimedia.org/wiki/File:Lancia_Automobiles_logo.jpg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Lancia_Automobiles_logo.jpg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Lancia_Automobiles_logo.jpg",
+      "vmax": "https://fr.wikipedia.org/wiki/Lancia_Epsilon",
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/Lancia_Epsilon"
     },
     "scoreRarete": {
       "langues": 11,
       "vuesAn": 5985,
       "vues12m": 368,
-      "note_v2": 34.6,
-      "score": 35.3,
+      "note_v2": 44.0,
+      "score": 42.3,
       "detail": "production connue, article propre"
     },
     "poids": [
@@ -174096,11 +174275,13 @@
     "trans": "Propulsion",
     "position": "Avant",
     "boite": "Manuelle 4 rapports",
-    "rar": "rare",
-    "rar_algo": "peu",
+    "rar": "ultra",
+    "rar_algo": "rare",
     "histo": "L'Epsilon est un châssis haut de gamme produit par Lancia en 1911 et 1912, livré aux carrossiers qui l'habillaient selon les désirs de chaque client. Vincenzo Lancia la lance pour répondre aux demandes d'un empattement plus long, indispensable aux grandes carrosseries. Elle est remplacée par l'Eta.",
     "couple": [],
-    "vmax": [],
+    "vmax": [
+      115
+    ],
     "acc": [],
     "logo": "images/logos/lancia.webp",
     "credit_logo": {
@@ -174890,14 +175071,16 @@
       "debut": "https://de.wikipedia.org/wiki/Lancia_Loraymo",
       "moteur": "https://de.wikipedia.org/wiki/Lancia_Loraymo",
       "logo": "https://commons.wikimedia.org/wiki/File:Lancia_Automobiles_logo.jpg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Lancia_Automobiles_logo.jpg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Lancia_Automobiles_logo.jpg",
+      "puissance": "https://www.stellantisheritage.com/en-uk/heritage/stories/lancia-loraymo",
+      "puissance.recoupement": "https://fr.motor1.com/news/756299/lancia-loraymo-am%C3%A9rique-coeur-italie/"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 256,
-      "note_v2": 14.1,
-      "score": 11.2,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 26.8,
+      "score": 29.2,
+      "detail": "production estimée (type), article propre"
     },
     "image": "images/voitures/lancia-maj/la-loraymo.webp",
     "credit_image": {
@@ -174910,10 +175093,12 @@
     "empreinte_photo": "bdfdb5f1f173272f",
     "photo_preparee": "Lancia Flaminia Loraymo (52676453112).jpg",
     "note_photo": 97,
-    "rar": "com",
-    "rar_algo": "com",
+    "rar": "peu",
+    "rar_algo": "peu",
     "histo": "La Loraymo est une étude de style du célèbre designer Raymond Loewy, présentée au Salon de Paris 1960 sur la base de la Lancia Flaminia. Son V6 de 2,5 litres, préparé par Nardi & Danese avec trois carburateurs doubles, passe de 119 à 150 ch. Peinte en or, elle a un museau très avancé et un petit aileron sur la lunette arrière.",
-    "puissance": [],
+    "puissance": [
+      150
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -176470,7 +176655,7 @@
     "wiki_en": "Maserati 250S",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Puissance : 196 ch (ConceptCarz), ce qui correspond aux 190 ch de la 200S plus les 6 ch gagnés (Wikipédia) (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3850742",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3850742",
@@ -176489,14 +176674,16 @@
       "trans": "https://en.wikipedia.org/wiki/Maserati_250S",
       "boite": "https://en.wikipedia.org/wiki/Maserati_250S",
       "logo": "https://commons.wikimedia.org/wiki/File:Maserati_-_logo.jpg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Maserati_-_logo.jpg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Maserati_-_logo.jpg",
+      "puissance": "https://www.conceptcarz.com/s24220/maserati-250s.aspx",
+      "puissance.recoupement": "https://en.wikipedia.org/wiki/Maserati_250S"
     },
     "scoreRarete": {
       "langues": 3,
       "vuesAn": 1666,
       "vues12m": 1171,
-      "note_v2": 28.7,
-      "score": 44.9,
+      "note_v2": 40.1,
+      "score": 56.9,
       "detail": "production estimée (type), article propre"
     },
     "logo_texte": "images/logos/maserati-texte.svg",
@@ -176520,10 +176707,12 @@
       660,
       760
     ],
-    "rar": "peu",
-    "rar_algo": "rare",
+    "rar": "rare",
+    "rar_algo": "ultra",
     "histo": "La 250S est une voiture de course de 1954 à 1957, tentative d'améliorer la 200S. Son quatre-cylindres porté de 2 à 2,5 litres ne gagne que 6 ch : un résultat décevant. Une première version unique, la 2500 Sport de 1954, recevait le six-cylindres de la Formule 1 250F. Seuls deux modèles sont produits.",
-    "puissance": [],
+    "puissance": [
+      196
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -176560,7 +176749,7 @@
     "wiki_en": "",
     "liste": "maserati",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [405] retiré (405 ch : étude d'étudiants de l'IED (2008), aucune deuxième source ne donne de puissance : case vidée) ; vmax [285] retiré (285 km/h : aucune deuxième source trouvée : case vidée). Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Grand tourisme → Concept (wikidata, wikipedia fr, wikipedia it). Date de début 2005 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 2008 — Salon de Genève 2008, étude des élèves de l'IED (pas Italdesign). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (fr, it) : production.",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie, carrosserie et case technique relues le 30/12/2026. Recoupement du 26/12/2026 (Claude, IA) : puissance [405] retiré (405 ch : étude d'étudiants de l'IED (2008), aucune deuxième source ne donne de puissance : case vidée) ; vmax [285] retiré (285 km/h : aucune deuxième source trouvée : case vidée). Catégorie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : Grand tourisme → Concept (wikidata, wikipedia fr, wikipedia it). Date de début 2005 retirée le 26/12/2026 (Claude, IA) : valeur par défaut de l'inventaire (date Wikidata trop imprécise), souvent fausse ; à rechercher. Date de début trouvée le 26/12/2026 (Claude, IA) : 2008 — Salon de Genève 2008, étude des élèves de l'IED (pas Italdesign). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Confirmé seulement par Wikipédia (fr, it) : production. Puissance : le prototype des étudiants n'a pas de chiffre confirmé, retiré aussi du texte (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q3297240",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q3297240",
@@ -176573,7 +176762,7 @@
       "cat.recoupement": "https://it.wikipedia.org/wiki/Maserati_Chicane",
       "debut": "https://www.carscoops.com/2008/01/geneva-show-ied-maserati-chicane/",
       "debut.recoupement": "https://carbuzz.com/news/top-5-maserati-concepts",
-      "histo": "https://fr.wikipedia.org/wiki/Maserati_Chicane",
+      "histo": "https://fr.wikipedia.org/wiki/Maserati_Chicane ; https://www.carscoops.com/2008/01/geneva-show-ied-maserati-chicane/",
       "prod.recoupement": "https://fr.wikipedia.org/wiki/Maserati_Chicane",
       "position": "https://fr.wikipedia.org/wiki/Maserati_Chicane",
       "logo": "https://commons.wikimedia.org/wiki/File:Maserati_-_logo.jpg",
@@ -176586,7 +176775,7 @@
       "vuesAn": 973,
       "vues12m": 297,
       "note_v2": 31.3,
-      "score": 45.4,
+      "score": 45.3,
       "detail": "production connue, article propre"
     },
     "logo_texte": "images/logos/maserati-texte.svg",
@@ -176602,7 +176791,7 @@
     "moteur": "V8 Maserati GranTurismo",
     "rar": "rare",
     "rar_algo": "rare",
-    "histo": "La Chicane est un concept de coupé 2+2 présenté au Salon de Genève 2008. Inspirée de la Maserati GranTurismo, elle a été conçue par des étudiants designers de l'Institut européen de design (IED) de Turin. Elle reprend le V8 de 4,2 litres et 405 ch de la GranTurismo.",
+    "histo": "La Chicane est un concept de coupé 2+2 présenté au Salon de Genève 2008. Inspirée de la Maserati GranTurismo, elle a été conçue par des étudiants designers de l'Institut européen de design (IED) de Turin. Plus compacte que la GranTurismo, elle a un V8 à l'avant et des roues arrière motrices.",
     "couple": [],
     "acc": [],
     "poids": [],
@@ -177599,14 +177788,18 @@
       "histo.recoupement": "https://www.autoblog.com/2008/04/28/carrozzeria-touring-unveils-maserati-a8-gcs-at-villa-deste/",
       "moteur": "https://de.motor1.com/news/303994/maserati-a8gcs-berlinetta-touring/",
       "logo": "https://commons.wikimedia.org/wiki/File:Maserati_-_logo.jpg",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Maserati_-_logo.jpg"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Maserati_-_logo.jpg",
+      "poids": "https://it.motor1.com/news/303587/maserati-a8-gcs-berlinetta-touring-concept-dimenticate/",
+      "poids.recoupement": "https://gtspirit.com/2008/04/28/maserati-a8-gcs-berlinetta-touring/",
+      "puissance": "https://seriouswheels.com/2008-carrozzeria-touring-superleggera-a8gcs-berlinetta-touring-based-on-maserati-coupe-gransport.htm",
+      "puissance.recoupement": "https://it.motor1.com/news/303587/maserati-a8-gcs-berlinetta-touring-concept-dimenticate/"
     },
     "scoreRarete": {
       "langues": 1,
       "vuesAn": 72,
-      "note_v2": 14.1,
-      "score": 14.4,
-      "detail": "production estimée (série), article propre, plancher : marque de luxe (Maserati)"
+      "note_v2": 26.2,
+      "score": 24.4,
+      "detail": "production estimée (type), article propre"
     },
     "image": "images/voitures/maserati-maj/ms-a8gcsberlinetta.webp",
     "credit_image": {
@@ -177619,15 +177812,19 @@
     "empreinte_photo": "7c39091113c7c6e0",
     "photo_preparee": "Maserati A8GCS Berlinetta Touring (14603448625).jpg",
     "note_photo": 75,
-    "rar": "rare",
-    "rar_algo": "rare",
+    "rar": "peu",
+    "rar_algo": "com",
     "histo": "L'A8GCS Berlinetta est un concept du carrossier milanais Touring, présenté en avril 2008 au concours d'élégance de la Villa d'Este. Elle rend hommage à l'A6GCS Berlinetta dessinée par Pininfarina en 1954 : le 6 de l'ancienne, à six cylindres, devient un 8, car elle reçoit le V8 de la Maserati GranTurismo.",
     "info": "Longue de 4,20 m seulement, elle pesait environ 1 200 kg.",
-    "puissance": [],
+    "puissance": [
+      400
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
-    "poids": [],
+    "poids": [
+      1200
+    ],
     "moteur": "V8 4,2 L",
     "prodTxt": "concept",
     "logo": "images/logos/maserati.webp",
