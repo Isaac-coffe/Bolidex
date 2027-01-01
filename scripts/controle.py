@@ -14,6 +14,7 @@ Erreurs (bloquantes, le script répond 1) :
   - (30/12/2026) étiquette de fond manquante : catégorie Concept sans « concept », Utilitaire sans « utilitaire »,
     carrosserie Tout-terrain sans « tout-terrain » (le fond de la carte serait faux) ;
   - (30/12/2026) carte de la liste MYTHIQUES (js/app.js) qui n'existe pas.
+  - (01/01/2027) date du texte différente de celle de la carte ;
 Avertissements (à regarder, non bloquants) :
   - case vide (production, couple…) : parfois la donnée n'existe pas, il faut le vérifier ;
   - concept-car sans nombre d'exemplaires ;
@@ -26,6 +27,9 @@ import json
 import re
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from finition import ecart_dates  # noqa: E402
 
 from credits import MAX as MAX_CREDIT, auteur_propre
 
@@ -78,6 +82,8 @@ for _f in (Path(__file__).resolve().parent.parent / "data" / "recherche").glob("
 def controler(carte):
     erreurs, avertissements = [], []
     sources = carte.get("sources") or {}
+    # Les dates du texte doivent être celles de la carte (Isaac, 01/01/2027 ; Claude, IA).
+    erreurs += ecart_dates(carte)
     for champ in CHIFFRES:
         valeurs = carte.get(champ)
         if valeurs is None or not isinstance(valeurs, list):
