@@ -2072,6 +2072,37 @@ if (VERIF !== null) {
     return `<div class="row">${actuelle}${autres}${option(c.id, 'aucune')}</div>${cands.length ? '' : '<p class="vf-none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>'}`;
   };
   const majEnvoi = () => { const envoi = $('vf-envoi'); if (envoi) { envoi.disabled = !nEnvoi(); envoi.textContent = libelleEnvoi(); } };
+  // Envoi d'une longue liste : copier, coller dans GitHub, puis effacer (Claude, IA, 02/01/2027).
+  const envoiLong = (corps, adresse, effacer) => {
+    document.querySelector('.vf-long')?.remove();
+    const d = document.createElement('dialog');
+    d.className = 'vf-long';
+    d.innerHTML = `<h2>Beaucoup de choix à envoyer</h2><p>GitHub refuse les liens trop longs. Tes choix restent gardés ici. Suis les 3 étapes :</p>
+<button type="button" data-l="copier">1. Copier mes choix</button>
+<p class="vf-long-aide" role="status">Le texte ci-dessous sera copié.</p><textarea readonly aria-label="Choix à envoyer"></textarea>
+<a href="${esc(adresse)}" target="_blank" rel="noopener">2. Ouvrir GitHub</a>
+<p>Dans GitHub, appuie longtemps dans la grande case, choisis « Coller », puis « Create ».</p>
+<button type="button" data-l="effacer">3. C'est créé : effacer ici les photos choisies et les remarques</button>
+<button type="button" data-l="fermer">Fermer sans rien effacer</button>`;
+    const zone = d.querySelector('textarea'), aide = d.querySelector('.vf-long-aide');
+    zone.value = corps;
+    d.addEventListener('click', async ev => {
+      const l = ev.target.dataset?.l;
+      if (l === 'copier') {
+        let ok = false;
+        try { await navigator.clipboard.writeText(corps); ok = true; } catch (er) {
+          zone.focus(); zone.setSelectionRange(0, corps.length);
+          try { ok = document.execCommand('copy'); } catch (er2) {}
+        }
+        aide.textContent = ok ? '✓ Copié. Passe à l’étape 2.' : 'La copie automatique n’a pas marché : appuie longtemps sur le texte, « Tout sélectionner », puis « Copier ».';
+      }
+      if (l === 'effacer' && confirm('La demande est bien créée sur GitHub ? Les photos choisies et les remarques vont être effacées ici.')) { effacer(); d.close(); }
+      if (l === 'fermer') d.close();
+    });
+    d.addEventListener('close', () => d.remove());
+    document.body.append(d);
+    d.showModal();
+  };
   const ouverts = new Set();
   let recherche = '';
   const norm = t => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -2168,10 +2199,14 @@ ${noteVerif(c)}
         return l.join('\n') + (remarques[id] ? `\n  remarque : ${remarques[id]}` : '');
       });
       const corps = `<!-- bolidex-choix marque=${liste} -->\nPage Vérification : cartes validées ou retirées, photos choisies et remarques pour Claude.\n\n${lignes.join('\n')}\n`;
-      window.open(`https://github.com/Isaac-coffe/Bolidex/issues/new?title=${encodeURIComponent(`Choix de photos (${serie})`)}&body=${encodeURIComponent(corps)}`, '_blank', 'noopener');
-      if (confirm('La demande GitHub est ouverte dans un nouvel onglet. Une fois créée (bouton « Create »), effacer ici les photos choisies et les remarques ? (les cases « vue » restent cochées)')) {
-        choix = {}; remarques = {}; sauverChoix(); ouverts.clear(); dessine();
-      }
+      const adresse = `https://github.com/Isaac-coffe/Bolidex/issues/new?title=${encodeURIComponent(`Choix de photos (${serie})`)}`;
+      const longue = `${adresse}&body=${encodeURIComponent(corps)}`;
+      const effacer = () => { choix = {}; remarques = {}; sauverChoix(); ouverts.clear(); dessine(); };
+      // GitHub refuse les adresses trop longues (« Your request URL is too long ») : au-delà de 6 000 caractères, on
+      // passe par copier puis coller, en une seule demande, et rien n'est effacé sans l'accord d'Isaac. (Claude, IA, 02/01/2027)
+      if (longue.length > 6000) { envoiLong(corps, adresse, effacer); return; }
+      window.open(longue, '_blank', 'noopener');
+      if (confirm('La demande GitHub est ouverte dans un nouvel onglet. Une fois créée (bouton « Create »), effacer ici les photos choisies et les remarques ? (les cases « vue » restent cochées)')) effacer();
     }
     if (e.target.id === 'vf-vus') {
       masquerVus = !masquerVus;
