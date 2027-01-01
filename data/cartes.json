@@ -76470,7 +76470,7 @@
     "energie": "Essence",
     "sil": "vintage",
     "liste": "fiat",
-    "rar": "ultra",
+    "rar": "leg",
     "verifie": false,
     "puissance": [
       320
@@ -76483,7 +76483,7 @@
     "poids": [
       1780
     ],
-    "prod": null,
+    "prod": 1,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "6 cylindres en ligne 21,7 L (avion)",
@@ -76514,14 +76514,16 @@
       "trans": "https://en.wikipedia.org/wiki/Fiat_Mephistopheles",
       "trans.recoupement": "https://es.wikipedia.org/wiki/Fiat_Mefistofele",
       "vmax": "https://en.wikipedia.org/wiki/Fiat_Mefistofele",
-      "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_Mefistofele"
+      "vmax.recoupement": "https://it.wikipedia.org/wiki/Fiat_Mefistofele",
+      "prod": "https://www.media.stellantis.com/be-fr/fiat/press/la-fiat-mefistofele-exposee-au-goodwood-festival-of-speed-2011",
+      "prod.recoupement": "https://hagerty.com/media/?p=417348"
     },
     "scoreRarete": {
       "langues": 10,
       "vuesAn": 19346,
-      "note_v2": 60.8,
-      "score": 76.1,
-      "detail": "production estimée (type), article propre"
+      "note_v2": 66.8,
+      "score": 90.1,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -76772,9 +76774,9 @@
     "poids": [
       685
     ],
-    "prod": null,
+    "prod": 113000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,0 L",
     "position": "Avant",
     "trans": "Propulsion",
@@ -76804,15 +76806,18 @@
       "puissance": "https://en.wikipedia.org/wiki/Fiat_508",
       "vmax": "https://en.wikipedia.org/wiki/Fiat_508",
       "position": "https://en.wikipedia.org/wiki/Fiat_508",
-      "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_508"
+      "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_508",
+      "prod": "https://www.museoauto.com/qrcode/fiat-508-balilla/",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Fiat_508",
+      "prodApprox": "https://www.museoauto.com/qrcode/fiat-508-balilla/"
     },
     "scoreRarete": {
       "langues": 21,
       "vuesAn": 76564,
       "vues12m": 4308,
-      "note_v2": 33.3,
-      "score": 37.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 31.0,
+      "score": 31.8,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -76836,8 +76841,8 @@
     "empreinte_photo": "be3e342f03138561",
     "photo_preparee": "Fiat 508 Berlina 3M.jpg",
     "note_photo": 99,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [20, 24] (20 ch puis 24 ch fin 1933 (Wikipédia anglaise, conceptcarz) ; 20 ch selon Caradisiac et le musée Nicolis) ; vmax : case vide → [80, 85] (80 puis 85 km/h (Wikipédia anglaise, conceptcarz, musée Nicolis)). Années accordées au texte : 1932-1939 → 1932-1937 (01/01/2027, Claude, IA).",
-    "rar_algo": "rare"
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [20, 24] (20 ch puis 24 ch fin 1933 (Wikipédia anglaise, conceptcarz) ; 20 ch selon Caradisiac et le musée Nicolis) ; vmax : case vide → [80, 85] (80 puis 85 km/h (Wikipédia anglaise, conceptcarz, musée Nicolis)). Années accordées au texte : 1932-1939 → 1932-1937 (01/01/2027, Claude, IA). Production : chiffre du musée de Turin ; les 170 176 de Wikipédia (fr) sont écartés (01/01/2027, Claude, IA).",
+    "rar_algo": "peu"
   },
   {
     "id": "fi-topolino",
@@ -77032,7 +77037,7 @@
     "empreinte_photo": "c7c70e1b2a0c86f2",
     "photo_preparee": "Payana Museum, Karnataka (2025) 190.jpg",
     "note_photo": 100,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [110] → [110, 150] (Stellantis Heritage : 145 km/h (TV) et 150 km/h (S) ; haut de fourchette élargi). Confirmé seulement par Wikipédia (de, es, fr, it) : puissance. Anecdote : retirée, elle contredisait la carte (01/01/2027, Claude, IA). Anecdote : aucune trouvée (Claude, IA, 01/01/2027).",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax : [110] → [110, 150] (Stellantis Heritage : 145 km/h (TV) et 150 km/h (S) ; haut de fourchette élargi). Confirmé seulement par Wikipédia (de, es, fr, it) : puissance. Anecdote : retirée, elle contredisait la carte (01/01/2027, Claude, IA). Anecdote : aucune trouvée (Claude, IA, 01/01/2027). Production : aucun total publié pour toute la famille, de 1937 à 1969 (01/01/2027, Claude, IA).",
     "rar_algo": "rare"
   },
   {
@@ -77147,7 +77152,7 @@
     "modele": "Campagnola",
     "code": "Campagnola",
     "debut": 1951,
-    "fin": 1987,
+    "fin": 1973,
     "cat": "SUV",
     "carro": "Tout-terrain",
     "course": "",
@@ -77173,7 +77178,7 @@
       1250,
       1350
     ],
-    "prod": null,
+    "prod": 39076,
     "prodTxt": "",
     "prodApprox": false,
     "moteur": "4 cylindres en ligne",
@@ -77201,20 +77206,22 @@
       "puissance": "https://www.wikipedia.org/wiki/Fiat_Campagnola",
       "vmax": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
       "info": "https://en.wikipedia.org/wiki/Fiat_Campagnola",
-      "fin": "https://it.wikipedia.org/wiki/Fiat_Campagnola",
+      "fin": "https://www.campagnola.org/website/i-modelli/campagnola/storia-della-campagnola",
       "puissance.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
       "poids.recoupement": "https://opendata.rdw.nl/d/m9d7-ebf2",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
       "energies": "https://fr.wikipedia.org/wiki/Fiat_Campagnola",
-      "energies.recoupement": "https://nl.wikipedia.org/wiki/Fiat_Campagnola"
+      "energies.recoupement": "https://nl.wikipedia.org/wiki/Fiat_Campagnola",
+      "prod": "https://www.autoblog.it/post/1027376/fiat-campagnola-la-fuoristrada-italiana-per-antonomasia",
+      "prod.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Campagnola"
     },
     "scoreRarete": {
       "langues": 16,
       "vuesAn": 80765,
       "vues12m": 3703,
-      "note_v2": 31.8,
-      "score": 36.1,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 30.7,
+      "score": 33.5,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -77238,8 +77245,8 @@
     "empreinte_photo": "a74f8659192f7f73",
     "photo_preparee": "Fiat Campagnola HT version.jpg",
     "note_photo": 76,
-    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [40, 63] → [40, 63] : essence 53 à 63 ch, diesel 40 à 47 ch (Wikipedia, motor1 : diesel 39-40 ch) ; poids [1250, 1350] : deuxième source non trouvée (1 250 à 1 350 kg seulement chez Wikipedia et ses copies).",
-    "rar_algo": "rare",
+    "doute": "Recoupement du 23/12/2026 (Claude, IA) : puissance [40, 63] → [40, 63] : essence 53 à 63 ch, diesel 40 à 47 ch (Wikipedia, motor1 : diesel 39-40 ch) ; poids [1250, 1350] : deuxième source non trouvée (1 250 à 1 350 kg seulement chez Wikipedia et ses copies). Fin : 1987 → 1973, la suite est la Nuova Campagnola (01/01/2027, Claude, IA).",
+    "rar_algo": "peu",
     "energies": "Essence, diesel"
   },
   {
@@ -77961,7 +77968,7 @@
     "energie": "Essence",
     "sil": "sport",
     "liste": "fiat",
-    "rar": "ultra",
+    "rar": "rare",
     "verifie": false,
     "puissance": [
       60,
@@ -77976,9 +77983,9 @@
     "poids": [
       855
     ],
-    "prod": null,
+    "prod": 1543000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne",
     "position": "Avant",
     "trans": "Propulsion",
@@ -78008,15 +78015,18 @@
       "puissance": "https://it.motor1.com/news/793723/fiat-124-berlina-storia/",
       "vmax": "https://www.ultimatespecs.com/it/auto-caratteristiche-tecniche/Fiat/20613/Fiat-124-1200.html",
       "position": "https://en.wikipedia.org/wiki/Fiat_124",
-      "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_124"
+      "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_124",
+      "prod": "https://www.ilradar.it/2025/09/04/thunderbird-beetle-fiat-124-e-panda-quattro-icone-dellauto-del-novecento/",
+      "prod.recoupement": "https://carzaa.it/auto/fiat/124-berlina",
+      "prodApprox": "https://www.ilradar.it/2025/09/04/thunderbird-beetle-fiat-124-e-panda-quattro-icone-dellauto-del-novecento/"
     },
     "scoreRarete": {
       "langues": 32,
       "vuesAn": 405805,
       "vues12m": 12793,
-      "note_v2": 41.3,
-      "score": 37.5,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 39.1,
+      "score": 32.2,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -78039,8 +78049,8 @@
     "empreinte_photo": "3a3230343cc9c0c6",
     "photo_preparee": "1971-12-23 Nairobi - May Fair Hotel.jpg",
     "note_photo": 83,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [60, 95] (1200 : 60 ch, Special 1.4 : 70 ch (motor1 Italie, ultimatespecs) ; jusqu'à 95 ch pour la Special T 1.6 (Wikipédia anglaise, registre RDW jusqu'à 117 ch avec le coupé)) ; vmax : case vide → [140, 170] (1200 : 140 km/h (ultimatespecs, conceptcarz, autoevolution) ; jusqu'à 170 km/h pour les versions les plus puissantes (Wikipédia anglaise seule)).",
-    "rar_algo": "rare"
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : puissance : case vide → [60, 95] (1200 : 60 ch, Special 1.4 : 70 ch (motor1 Italie, ultimatespecs) ; jusqu'à 95 ch pour la Special T 1.6 (Wikipédia anglaise, registre RDW jusqu'à 117 ch avec le coupé)) ; vmax : case vide → [140, 170] (1200 : 140 km/h (ultimatespecs, conceptcarz, autoevolution) ; jusqu'à 170 km/h pour les versions les plus puissantes (Wikipédia anglaise seule)). Production : voitures faites en Italie, sans les copies sous licence (Lada, Seat…) (01/01/2027, Claude, IA).",
+    "rar_algo": "peu"
   },
   {
     "id": "fi-124spider",
@@ -78073,9 +78083,9 @@
     "poids": [
       920
     ],
-    "prod": null,
+    "prod": 198000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,4 à 2,0 L",
     "position": "Avant",
     "trans": "Propulsion",
@@ -78106,15 +78116,18 @@
       "vmax": "https://fr.wikipedia.org/wiki/Fiat_124_Sport_Spider",
       "puissance.recoupement": "https://fr.wikipedia.org/wiki/Fiat_124_Sport_Spider",
       "vmax.recoupement": "https://fr.wikipedia.org/wiki/Fiat_124_Sport_Spider",
-      "histo": "https://fr.wikipedia.org/wiki/Fiat_124_Sport_Spider"
+      "histo": "https://fr.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+      "prod": "https://www.classicandsportscar.com/guides/classic-cars-a-to-z/fiat-124-spider",
+      "prod.recoupement": "https://www.zwischengas.com/en/news/Fiat-124.html",
+      "prodApprox": "https://www.classicandsportscar.com/guides/classic-cars-a-to-z/fiat-124-spider"
     },
     "scoreRarete": {
       "langues": 16,
       "vuesAn": 138024,
       "vues12m": 10672,
-      "note_v2": 41.9,
-      "score": 38.1,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 39.6,
+      "score": 32.7,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -78139,7 +78152,7 @@
     "photo_preparee": "FIAT spider rear.jpg",
     "note_photo": 84,
     "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple [138, 206] retiré (138 à 206 Nm non retrouvés (124 Sport Spider 2000 : 141 Nm chez ultimatespecs) : case vidée).",
-    "rar_algo": "rare"
+    "rar_algo": "peu"
   },
   {
     "id": "fi-dino",
@@ -78995,9 +79008,9 @@
       880,
       914
     ],
-    "prod": null,
+    "prod": 160000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 cylindres en ligne 1,3 à 1,5 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
@@ -79028,15 +79041,18 @@
       "fin": "https://it.wikipedia.org/wiki/Fiat_X1%2F9",
       "puissance": "https://it.wikipedia.org/wiki/Fiat_X1%2F9",
       "couple": "https://it.wikipedia.org/wiki/Fiat_X1%2F9",
-      "puissance.recoupement": "https://zeperfs.com/fiche4238-fiat-x1-9-1300.htm"
+      "puissance.recoupement": "https://zeperfs.com/fiche4238-fiat-x1-9-1300.htm",
+      "prod": "https://www.classicsworld.co.uk/cars/fiat-x1-9-road-test/",
+      "prod.recoupement": "https://www.plethorecars.fr/magazine/histoires-automobiles/bertone-x1-9-histoire-production-jantes-origine/",
+      "prodApprox": "https://www.classicsworld.co.uk/cars/fiat-x1-9-road-test/"
     },
     "scoreRarete": {
       "langues": 22,
       "vuesAn": 207689,
       "vues12m": 11767,
-      "note_v2": 37.2,
-      "score": 35.3,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 34.9,
+      "score": 30.0,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -79060,7 +79076,8 @@
     "empreinte_photo": "737f61f3e3e62e1e",
     "photo_preparee": "1985 Fiat X 19 1.5 VS (31654543502).jpg",
     "note_photo": 74,
-    "rar_algo": "peu"
+    "rar_algo": "peu",
+    "doute": "Production : les sources vont de 150 000 à 180 000 (01/01/2027, Claude, IA)."
   },
   {
     "id": "fi-131",
@@ -81562,9 +81579,9 @@
       1090,
       1430
     ],
-    "prod": null,
+    "prod": 790000,
     "prodTxt": "",
-    "prodApprox": false,
+    "prodApprox": true,
     "moteur": "4 ou 5 cylindres en ligne 1,2 à 2,4 L",
     "position": "Avant",
     "trans": "Traction",
@@ -81599,15 +81616,18 @@
       "trans.recoupement": "https://en.wikipedia.org/wiki/Fiat_Stilo",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Stilo",
       "energies": "https://fr.wikipedia.org/wiki/Fiat_Stilo",
-      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Stilo"
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Stilo",
+      "prod": "https://it.wikipedia.org/wiki/Fiat_Stilo",
+      "prod.recoupement": "https://techprincess.it/auto-flop-10-fallimenti-piu-clamorosi-30-anni/",
+      "prodApprox": "https://it.wikipedia.org/wiki/Fiat_Stilo"
     },
     "scoreRarete": {
       "langues": 27,
       "vuesAn": 142860,
       "vues12m": 4847,
-      "note_v2": 34.4,
-      "score": 32.1,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 32.2,
+      "score": 26.7,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -81632,7 +81652,7 @@
     "photo_preparee": "Fiat120 TrojaPalace L03. FIAT Stilo 1,4 Racing 16V.jpg",
     "note_photo": 75,
     "doute": "Recoupement du 23/12/2026 (Claude, IA) : poids [1090, 1430] : deuxième source non trouvée (seuls les poids de l'Abarth (1 265 à 1 340 kg) ont été recoupés). Recoupement du 25/12/2026 (Claude, IA) : acc [8.5] retiré (8,5 s non retrouvé : case vidée) ; couple [114, 305] retiré (114 et 305 Nm non retrouvés (ultimatespecs et zeperfs : 150 et 220 Nm) : case vidée). Cases vides remplies le 26/12/2026 (Claude, IA) : vmax : case vide → [170, 215] (170 km/h (1.2) à 215 km/h (2.4 Abarth) : Encycarpedia (106 à 134 mph), Conceptcarz (170 km/h) et Quattroruote (215 km/h) concordent).",
-    "rar_algo": "peu",
+    "rar_algo": "com",
     "energies": "Essence, diesel"
   },
   {
@@ -82448,7 +82468,7 @@
       1108
     ],
     "prod": null,
-    "prodTxt": "",
+    "prodTxt": "en production",
     "prodApprox": false,
     "moteur": "2, 3 ou 4 cylindres en ligne, seul ou avec petit moteur électrique",
     "position": "Avant",
@@ -82480,7 +82500,8 @@
       "position": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
       "energies": "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
-      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Panda_(2012)"
+      "energies.recoupement": "https://it.wikipedia.org/wiki/Fiat_Panda_(2012)",
+      "prodTxt": "https://www.media.stellantis.com/it-it/fiat/press/fiat-pandina-celebra-l-amore-per-la-panda-e-l-estensione-della-produzione-nello-stabilimento-di-pomigliano-d-arco-almeno-fino-al-2027"
     },
     "scoreRarete": {
       "langues": 4,
@@ -82512,7 +82533,7 @@
     "empreinte_photo": "9393b191794f3507",
     "photo_preparee": "2012 Fiat Panda Easy 1.2 Front.jpg",
     "note_photo": 86,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [11.0, 15.3] retiré (11,0 et 15,3 s non retrouvés (1.2 69 ch : 14,2 s) : case vidée) ; couple [88, 200] retiré (88 et 200 Nm non retrouvés (auto-data et zeperfs : 102 et 124 Nm) : case vidée).",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [11.0, 15.3] retiré (11,0 et 15,3 s non retrouvés (1.2 69 ch : 14,2 s) : case vidée) ; couple [88, 200] retiré (88 et 200 Nm non retrouvés (auto-data et zeperfs : 102 et 124 Nm) : case vidée). Production : toujours fabriquée, au moins jusqu’en 2027 (01/01/2027, Claude, IA).",
     "rar_algo": "com",
     "energies": "Essence, diesel, hybride"
   },
@@ -82674,7 +82695,7 @@
     "wiki_fr": "Fiat 500X",
     "wiki_en": "Fiat 500X",
     "wikidata": "Q4038714",
-    "histo": "La 500 se déguise en SUV : le 500X apparaît au Mondial de Paris en octobre 2014, avec la bouille ronde de la famille. Dessous, c'est un proche parent du Jeep Renegade. En 2021, il reçoit même un grand toit en toile, sur la version Dolcevita. Il quitte la scène en 2024.",
+    "histo": "La 500 se déguise en SUV : le 500X apparaît au Mondial de Paris en octobre 2014, avec la bouille ronde de la famille. Dessous, c'est un proche parent du Jeep Renegade. En 2021, il reçoit même un grand toit en toile, sur la version Dolcevita. Il quitte la scène en 2025.",
     "info": "C'est le troisième modèle de la famille 500, après la citadine et la 500L.",
     "image": "images/voitures/fiat/fi-500x.webp",
     "sources": {
@@ -139075,7 +139096,8 @@
       "puissance.recoupement": "https://www.caradisiac.com/Tous-les-modeles-50149.htm",
       "vmax": "https://fr.wikipedia.org/wiki/Simca_Ariane",
       "vmax.recoupement": "https://it.wikipedia.org/wiki/Simca_Ariane",
-      "vmax.recoupement2": "https://www.caradisiac.com/1-43eme-SIMCA-Ariane-8-70259.htm"
+      "vmax.recoupement2": "https://www.caradisiac.com/1-43eme-SIMCA-Ariane-8-70259.htm",
+      "info.recoupement": "https://www.caradisiac.com/Les-grandes-dates-50148.htm"
     },
     "scoreRarete": {
       "langues": 10,
@@ -139113,7 +139135,7 @@
     "rar": "com",
     "rar_algo": "com",
     "histo": "L'Ariane, lancée en mars 1957, est une familiale économique : Simca pose le petit moteur 4 cylindres de l'Aronde dans la grande carrosserie de la Vedette, issue de l'usine de Poissy rachetée à Ford en 1954. Après la crise de Suez de 1956, elle offre une grande voiture qui consomme peu. Elle est produite jusqu'en 1963.",
-    "info": "En 1960, une Ariane roule plus de 80 jours sur l'autodrome de Miramas et atteint 200 000 km, ce qui lui vaut 57 records du monde.",
+    "info": "En 1960, une Ariane tourne presque sans arrêt pendant 80 jours sur le circuit de Miramas. En 200 000 km, à 104 km/h de moyenne, elle bat 57 records du monde d'endurance.",
     "puissance": [
       48,
       84
@@ -151016,15 +151038,18 @@
       "position": "https://en.wikipedia.org/wiki/Fiat_1300_and_1500",
       "position.recoupement": "https://es.wikipedia.org/wiki/Fiat_1300/1500",
       "puissance": "https://it.wikipedia.org/wiki/Fiat_1300",
-      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Fiat_1300/1500"
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Fiat_1300/1500",
+      "prod": "https://www.classicandsportscar.com/guides/classic-cars-a-to-z/fiat-13001500",
+      "prod.recoupement": "https://www.classic-trader.com/it/automobili/search/fiat/1300",
+      "prodApprox": "https://www.classicandsportscar.com/guides/classic-cars-a-to-z/fiat-13001500"
     },
     "scoreRarete": {
       "langues": 25,
       "vuesAn": 102228,
       "vues12m": 4062,
-      "note_v2": 37.0,
-      "score": 35.2,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 34.7,
+      "score": 30.0,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -151068,7 +151093,10 @@
     "histo": "Les Fiat 1300 et 1500 sont des berlines produites de 1961 à 1967, avec une version break appelée Familiare. Leur moteur fait 65 ch en 1 300 cm³ et 72 ch en 1 500 cm³. Fiat veut alors combler le vide entre la 1100 et la grande 1800. Une version coupé, la 1500 TS, est dessinée par Giovanni Michelotti.",
     "info": "En Yougoslavie, où elle était aussi fabriquée, on la surnommait « Tristać », de « trista », 300 en serbe.",
     "acc": [],
-    "position": "Avant"
+    "position": "Avant",
+    "prod": 600000,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fi-132",
@@ -151198,7 +151226,7 @@
     "wiki_en": "Fiat Tempra",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc : [10.1, 17.4] → [10.1] (seul 10,1 s est confirmé (cars-data, 2.0 i.e. S) ; 17,4 s sans deuxième source) ; couple : [106, 260] → [260] (seul 260 Nm (Tempra Turbo) est confirmé (Wikipédia anglais) ; 106 Nm non confirmé (minimum trouvé : 124 Nm, cars-data)) ; poids [1170, 1250] retiré (1 170 à 1 250 kg non confirmés (auto-data : 1 080 et 1 222 kg selon versions) : case vidée) ; puissance : [48, 165] → [165] (seul 165 ch (Tempra Turbo) est confirmé (Wikipédia anglais) ; 48 ch non confirmé (plus petite version trouvée : 78 ch, cars-data)) ; vmax [160, 195] retiré (160 et 195 km/h contredits (article anglais : 213 km/h), aucune autre source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc : [10.1, 17.4] → [10.1] (seul 10,1 s est confirmé (cars-data, 2.0 i.e. S) ; 17,4 s sans deuxième source) ; couple : [106, 260] → [260] (seul 260 Nm (Tempra Turbo) est confirmé (Wikipédia anglais) ; 106 Nm non confirmé (minimum trouvé : 124 Nm, cars-data)) ; poids [1170, 1250] retiré (1 170 à 1 250 kg non confirmés (auto-data : 1 080 et 1 222 kg selon versions) : case vidée) ; puissance : [48, 165] → [165] (seul 165 ch (Tempra Turbo) est confirmé (Wikipédia anglais) ; 48 ch non confirmé (plus petite version trouvée : 78 ch, cars-data)) ; vmax [160, 195] retiré (160 et 195 km/h contredits (article anglais : 213 km/h), aucune autre source trouvée : case vidée). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : « plus d’un million » (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1132604",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1132604",
@@ -151221,15 +151249,19 @@
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Tempra",
       "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Tempra",
       "energies": "https://fr.wikipedia.org/wiki/Fiat_Tempra",
-      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Tempra"
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Tempra",
+      "prod": "https://it.motor1.com/news/238474/fiat-tempra-storia-della-media-italiana/",
+      "prod.recoupement": "https://www.autotoday.it/rubriche/auto-epoca/fiat-tempra-solida-realta-sfato-luoghi-comuni/",
+      "prod.recoupement2": "https://fr.wikipedia.org/wiki/Fiat_Tempra",
+      "prodApprox": "https://it.motor1.com/news/238474/fiat-tempra-storia-della-media-italiana/"
     },
     "scoreRarete": {
       "langues": 23,
       "vuesAn": 135469,
       "vues12m": 4328,
-      "note_v2": 40.8,
-      "score": 31.4,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 37.1,
+      "score": 25.9,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -151268,10 +151300,13 @@
     "acc": [
       10.1
     ],
-    "rar": "ultra",
-    "rar_algo": "peu",
+    "rar": "peu",
+    "rar_algo": "com",
     "histo": "La Tempra est la berline moyenne de Fiat de la première moitié des années 1990, entre la Uno et la Croma. Présentée au Salon de Genève en mars 1990, c'est la version quatre portes de la Tipo, dont elle partage la plateforme. Une version break, la Tempra SW, arrive deux mois plus tard.",
-    "energies": "Essence, diesel"
+    "energies": "Essence, diesel",
+    "prod": 1000000,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fi-linea",
@@ -151279,7 +151314,7 @@
     "marque": "Fiat",
     "modele": "Linea",
     "pays": "Italie",
-    "debut": 2006,
+    "debut": 2007,
     "fin": 2018,
     "cat": "Berline",
     "carro": "Berline",
@@ -151292,7 +151327,7 @@
     "wiki_en": "Fiat Linea",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet)). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« 1.4L FIRE I4 (Petrol) ; 1.4L FIRE T-Jet I4 (Petrol) ; 1.8L E.torQ I4 (FlexFuel) ; 1.9L Tor » → « 1,4 L FIRE 4 cylindres (essence) ; 1,4 L FIRE T-Jet 4 cylindres (essence) ») : seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia en).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée (voir le texte du moteur) (seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet)). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« 1.4L FIRE I4 (Petrol) ; 1.4L FIRE T-Jet I4 (Petrol) ; 1.8L E.torQ I4 (FlexFuel) ; 1.9L Tor » → « 1,4 L FIRE 4 cylindres (essence) ; 1,4 L FIRE T-Jet 4 cylindres (essence) ») : seul 1,4 L est confirmé (Caroom, registre néerlandais) ; 1,9 L sans deuxième source (Cararac : 1,3 et 1,6 Multijet). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia en). Début : 2006 → 2007, dates données par le constructeur Tofaş (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q864676",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q864676",
@@ -151320,11 +151355,12 @@
       "carro.recoupement": "https://en.wikipedia.org/wiki/Fiat_Linea",
       "histo": "https://fr.wikipedia.org/wiki/Fiat_Linea",
       "info": "https://en.wikipedia.org/wiki/Fiat_Linea",
-      "debut": "https://it.wikipedia.org/wiki/Fiat_Linea",
+      "debut": "https://tofas.com.tr/YatirimciIliskileri/FaaliyetRaporlari/Documents/2017FaaliyetRaporu.pdf",
       "energie": "https://en.wikipedia.org/wiki/Fiat_Linea",
       "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Linea",
       "energies": "https://en.wikipedia.org/wiki/Fiat_Linea",
-      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Linea"
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Linea",
+      "histo.recoupement": "https://tofas.com.tr/YatirimciIliskileri/FaaliyetRaporlari/Documents/2017FaaliyetRaporu.pdf"
     },
     "scoreRarete": {
       "langues": 23,
@@ -151382,7 +151418,7 @@
     ],
     "rar": "rare",
     "rar_algo": "peu",
-    "histo": "La Linea est une berline du segment C dessinée par le Centro Stile Fiat et présentée au Salon d'Istanbul en novembre 2006. Construite sur la plateforme de la Grande Punto, longue de 4,56 m avec un coffre de 500 litres, elle est produite en Turquie par Tofaş jusqu'en 2016, puis au Brésil et en Inde jusqu'en 2018.",
+    "histo": "La Linea est une berline du segment C dessinée par le Centro Stile Fiat et présentée au Salon d'Istanbul en novembre 2006. Construite sur la plateforme de la Grande Punto, longue de 4,56 m avec un coffre de 500 litres, elle est produite en Turquie par Tofaş de 2007 à 2017, au Brésil jusqu'en 2016 et en Inde jusqu'en 2018.",
     "info": "Au Brésil, c'est la première voiture avec un GPS intégré.",
     "energies": "Essence, diesel",
     "validee": true,
@@ -151406,7 +151442,7 @@
     "wiki_en": "Fiat Siena",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple : [122, 160] → [122] (seul 122 Nm est confirmé (Ficha Completa : 12,5 kgfm pour le 1.4) ; 160 Nm sans deuxième source).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple : [122, 160] → [122] (seul 122 Nm est confirmé (Ficha Completa : 12,5 kgfm pour le 1.4) ; 160 Nm sans deuxième source). Production : aucun total mondial publié (800 000 au Brésil seulement) (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1410639",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1410639",
@@ -151533,15 +151569,18 @@
       "energie": "https://de.wikipedia.org/wiki/Fiat_Regata",
       "energie.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Regata",
       "energies": "https://de.wikipedia.org/wiki/Fiat_Regata",
-      "energies.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Regata"
+      "energies.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Regata",
+      "prod": "https://www.clubalfa.it/448606-fiat-regata-40-anni-senza-colpi-di-fulmine",
+      "prod.recoupement": "https://www.automotorinews.it/2021/12/02/fiat-regata-vendita-modello-potenza-super/",
+      "prodApprox": "https://www.clubalfa.it/448606-fiat-regata-40-anni-senza-colpi-di-fulmine"
     },
     "scoreRarete": {
       "langues": 20,
       "vuesAn": 133006,
       "vues12m": 4078,
-      "note_v2": 40.0,
-      "score": 30.7,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 30.2,
+      "score": 25.3,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -151584,11 +151623,14 @@
     ],
     "moteur": "4 cylindres en ligne",
     "trans": "Traction",
-    "rar": "rare",
-    "rar_algo": "peu",
+    "rar": "peu",
+    "rar_algo": "com",
     "histo": "La Regata est une berline tricorps à traction avant produite de 1983 à 1990, sur la plateforme de la Fiat Ritmo. Elle affronte notamment les Audi 80, Citroën BX, Opel Kadett et Volkswagen Jetta. Une voiture très proche, la Seat Málaga, est vendue par Seat après la fin de ses accords de licence avec Fiat.",
     "position": "Avant",
-    "energies": "Essence, diesel"
+    "energies": "Essence, diesel",
+    "prod": 900000,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fi-idea",
@@ -151609,7 +151651,7 @@
     "wiki_en": "Fiat Idea",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [10.7, 14.6] retiré (10,7 à 14,6 s non confirmés (AutoScout24 : 11,5 à 15,4 s selon versions) : case vidée) ; cylindrée corrigée (voir le texte du moteur) (seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre)) ; poids : [1155, 1200] → [1155] (seul 1 155 kg est confirmé (carte et Wikipédia français) ; 1 200 kg sans deuxième source) ; vmax [163, 192] retiré (163 à 192 km/h non confirmés (AutoScout24 : 159 à 179 km/h selon versions) : case vidée). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Petrol engines: ; 1.2 L FIRE I4 ; 1.4 L FIRE I4 ; 1.6 L E.torQ I4 (Brazil only) ; 1.8 L X1 » → « 1,2 L FIRE 4 cylindres (essence) ») : seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Monospace (wikipedia en, wikipedia es).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc [10.7, 14.6] retiré (10,7 à 14,6 s non confirmés (AutoScout24 : 11,5 à 15,4 s selon versions) : case vidée) ; cylindrée corrigée (voir le texte du moteur) (seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre)) ; poids : [1155, 1200] → [1155] (seul 1 155 kg est confirmé (carte et Wikipédia français) ; 1 200 kg sans deuxième source) ; vmax [163, 192] retiré (163 à 192 km/h non confirmés (AutoScout24 : 159 à 179 km/h selon versions) : case vidée). Recoupement du 26/12/2026 (Claude, IA) : cylindrée corrigée dans le texte du moteur (« Petrol engines: ; 1.2 L FIRE I4 ; 1.4 L FIRE I4 ; 1.6 L E.torQ I4 (Brazil only) ; 1.8 L X1 » → « 1,2 L FIRE 4 cylindres (essence) ») : seul 1,2 L est confirmé (Caradisiac : 1.2 16V) ; 1,8 L non confirmé (versions trouvées : 1,2 à 1,9 L, dont 1,4 L au registre). Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Monospace (wikipedia en, wikipedia es). Production : aucun total publié, seulement des chiffres par pays (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q673533",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q673533",
@@ -151817,7 +151859,7 @@
     "wiki_en": "Fiat 1800 and 2100",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [150, 170] retiré (150 à 170 Nm non confirmés (tableau allemand : 113 à 144 Nm) : case vidée) ; puissance [75, 86] retiré (75 à 86 ch non confirmés (textes : 60 à 132 ch ; tableau allemand : 82 ch) : case vidée). Carte « 2100 » fondue dans celle-ci le 31/12/2026 (accord d’Isaac ; Claude, IA). Confirmé seulement par Wikipédia (de, fr) : puissance (75 ch pour la 1800, 82 ch pour la 2100).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : couple [150, 170] retiré (150 à 170 Nm non confirmés (tableau allemand : 113 à 144 Nm) : case vidée) ; puissance [75, 86] retiré (75 à 86 ch non confirmés (textes : 60 à 132 ch ; tableau allemand : 82 ch) : case vidée). Carte « 2100 » fondue dans celle-ci le 31/12/2026 (accord d’Isaac ; Claude, IA). Confirmé seulement par Wikipédia (de, fr) : puissance (75 ch pour la 1800, 82 ch pour la 2100). Production : confirmé seulement par Wikipédia (fr, es) (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q1410468",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q1410468",
@@ -151839,15 +151881,18 @@
       "couple": "https://de.wikipedia.org/wiki/Fiat_1800",
       "poids.fusion": "https://de.wikipedia.org/wiki/Fiat_1800",
       "puissance": "https://de.wikipedia.org/wiki/Fiat_1800",
-      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Fiat_1800/2100"
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Fiat_1800/2100",
+      "prod": "https://fr.wikipedia.org/wiki/Fiat_1800/2100",
+      "prod.recoupement": "https://es.wikipedia.org/wiki/Fiat_1800/2100",
+      "prodApprox": "https://fr.wikipedia.org/wiki/Fiat_1800/2100"
     },
     "scoreRarete": {
       "langues": 18,
       "vuesAn": 48537,
       "vues12m": 2101,
-      "note_v2": 38.8,
-      "score": 36.0,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 34.1,
+      "score": 30.5,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -151890,10 +151935,13 @@
     "boite": "Manuelle 4 rapports",
     "vmax": [],
     "rar": "rare",
-    "rar_algo": "rare",
+    "rar_algo": "peu",
     "histo": "Les Fiat 1800 et 2100 sont des voitures haut de gamme présentées au Salon de Genève en mars 1959 pour remplacer les 1400 et 1900. Elles prennent le sommet de la gamme Fiat, en berline, familiale et break, jusqu'en 1968. Elles partagent la même carrosserie.",
     "info": "Au Salon de Turin 1960, le carrossier Francis Lombardi en tire une limousine à sept places, la « President ».",
-    "acc": []
+    "acc": [],
+    "prod": 150000,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fi-duna",
@@ -152067,7 +152115,7 @@
     "modele": "Argo",
     "pays": "Italie",
     "debut": 2017,
-    "fin": 2022,
+    "fin": "",
     "cat": "Citadine",
     "carro": "Citadine",
     "course": "",
@@ -152079,7 +152127,7 @@
     "wiki_en": "Fiat Argo",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après les encadrés Wikipédia le 31/12/2026. Carrosserie corrigée le 26/12/2026 par le robot Catégories (Claude, IA) : case vide → Berline (wikidata, wikipedia es). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : toujours fabriquée ; la 750 000e est sortie en juin 2026 (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q30013813",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q30013813",
@@ -152095,7 +152143,6 @@
       "vmax": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%82%A2%E3%83%83%E3%83%88%E3%83%BB%E3%82%A2%E3%83%AB%E3%82%B4",
       "acc": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%82%A2%E3%83%83%E3%83%88%E3%83%BB%E3%82%A2%E3%83%AB%E3%82%B4",
       "moteur": "https://es.wikipedia.org/wiki/Fiat_Argo",
-      "fin": "https://fr.wikipedia.org/wiki/Fiat_Argo",
       "acc.recoupement": "https://www.auto-data.net/de/fiat-argo-generation-6406",
       "puissance.recoupement": "https://www.auto-data.net/it/fiat-argo-generation-6406",
       "puissance.recoupement2": "https://www.fichacompleta.com.br/en/carros/comparativo/argo-1-0-2021-vs-argo-hgt-1-8-at-2021",
@@ -152108,14 +152155,16 @@
       "trans": "https://en.wikipedia.org/wiki/Fiat_Argo",
       "trans.recoupement": "https://es.wikipedia.org/wiki/Fiat_Argo",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Argo",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Argo"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Argo",
+      "prodTxt": "https://www.autoindustria.com.br/2026/06/26/em-betim-producao-do-fiat-argo-atinge-750-mil-unidades/",
+      "histo.recoupement": "https://www.autoindustria.com.br/2026/06/26/em-betim-producao-do-fiat-argo-atinge-750-mil-unidades/"
     },
     "scoreRarete": {
       "langues": 18,
       "vuesAn": 78436,
       "vues12m": 2766,
-      "note_v2": 38.1,
-      "score": 29.8,
+      "note_v2": 30.6,
+      "score": 29.5,
       "detail": "production estimée (série), article propre"
     },
     "logo": "images/logos/fiat.svg",
@@ -152161,11 +152210,14 @@
       14.4
     ],
     "moteur": "4 cylindres en ligne 1,3 à 1,7 L",
-    "rar": "rare",
+    "rar": "peu",
     "rar_algo": "peu",
-    "histo": "L'Argo est une citadine lancée le 30 mai 2017, fabriquée dans l'immense usine Fiat de Betim, au Brésil. Elle remplace les Punto et Palio en Amérique du Sud. Sa version à coffre, la Cronos, est fabriquée en Argentine depuis 2018. Elle est restylée en 2022.",
+    "histo": "L'Argo est une citadine lancée le 30 mai 2017, fabriquée dans l'immense usine Fiat de Betim, au Brésil. Elle remplace les Punto et Palio en Amérique du Sud. Sa version à coffre, la Cronos, est fabriquée en Argentine depuis 2018. Restylée en 2022, elle se vend toujours très bien : la 750 000e sort de l'usine en juin 2026.",
     "position": "Avant",
-    "trans": "Traction"
+    "trans": "Traction",
+    "prod": null,
+    "prodApprox": false,
+    "prodTxt": "en production"
   },
   {
     "id": "fi-argenta",
@@ -156109,7 +156161,7 @@
     "wiki_en": "",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc : [8.5, 10.2] → [10.2] (seul 10,2 s est confirmé (AutoScout24 : 10,1 s pour la 2.2) ; 8,5 s sans deuxième source) ; couple [175, 400] retiré (175 à 400 Nm non confirmés (AutoScout24, Encycarpedia : 203 à 320 Nm selon versions) : case vidée) ; poids [1355, 1575] retiré (1 355 à 1 575 kg non confirmés (Caroom : 1 435 à 1 655 kg ; Wikipédia français : 1 430 à 1 650 kg) : case vidée) ; prod 133668 retiré (133 668 contredit (texte espagnol : 50 000), aucune autre source trouvée : case vidée) ; vmax : [190, 216] → [190] (seul 190 km/h est proche d'une source (AutoScout24 : 192 km/h pour le 1.9 120 ch) ; 216 km/h non confirmé (maximum trouvé : 210 km/h)). Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc : [8.5, 10.2] → [10.2] (seul 10,2 s est confirmé (AutoScout24 : 10,1 s pour la 2.2) ; 8,5 s sans deuxième source) ; couple [175, 400] retiré (175 à 400 Nm non confirmés (AutoScout24, Encycarpedia : 203 à 320 Nm selon versions) : case vidée) ; poids [1355, 1575] retiré (1 355 à 1 575 kg non confirmés (Caroom : 1 435 à 1 655 kg ; Wikipédia français : 1 430 à 1 650 kg) : case vidée) ; prod 133668 retiré (133 668 contredit (texte espagnol : 50 000), aucune autre source trouvée : case vidée) ; vmax : [190, 216] → [190] (seul 190 km/h est proche d'une source (AutoScout24 : 192 km/h pour le 1.9 120 ch) ; 216 km/h non confirmé (maximum trouvé : 210 km/h)). Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : confirmé seulement par Wikipédia (it, fr) (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2672675",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2672675",
@@ -156131,15 +156183,17 @@
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Croma_(2005)",
       "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Croma_(Typ_194)",
       "energies": "https://fr.wikipedia.org/wiki/Fiat_Croma_(2005)",
-      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Croma_(Typ_194)"
+      "energies.recoupement": "https://de.wikipedia.org/wiki/Fiat_Croma_(Typ_194)",
+      "prod": "https://it.wikipedia.org/wiki/Fiat_Croma_(2005)",
+      "prod.recoupement": "https://fr.wikipedia.org/wiki/Fiat_Croma_(2005)"
     },
     "scoreRarete": {
       "langues": 10,
       "vuesAn": 47375,
       "vues12m": 2287,
-      "note_v2": 33.6,
-      "score": 26.1,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 23.8,
+      "score": 20.7,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -156169,7 +156223,7 @@
       200
     ],
     "poids": [],
-    "prod": null,
+    "prod": 133668,
     "prodTxt": "",
     "moteur": "4 ou 5 cylindres en ligne",
     "trans": "Traction",
@@ -156180,11 +156234,12 @@
     "acc": [
       10.2
     ],
-    "rar": "rare",
+    "rar": "com",
     "rar_algo": "com",
     "histo": "La Croma de deuxième génération, produite de 2005 à 2010, ne partage que son nom avec la première. Dessinée par Italdesign Giugiaro sur la plateforme Epsilon de General Motors, c'est une grande familiale à hayon qui vise le haut de gamme, à la manière de la Renault Vel Satis.",
     "position": "Avant",
-    "energies": "Essence, diesel"
+    "energies": "Essence, diesel",
+    "prodApprox": false
   },
   {
     "id": "fi-viaggio",
@@ -156204,7 +156259,7 @@
     "wiki_en": "",
     "liste": "fiat",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc : [9.5, 10.9] → [9.5] (seul 9,5 s est confirmé (Auto-Data et Automoli, DDCT) ; 10,9 s non confirmé (autres versions : 10,5 s)) ; couple : [250] → [230] (250 Nm contredit : Auto-Data et Automoli donnent 230 Nm (1.4 T-Jet 150)) ; vmax : [160] → [196, 207] (160 km/h contredit : Auto-Data et Automoli donnent 196 km/h (boîte manuelle) et 207 km/h (DDCT)).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Recoupement du 26/12/2026 (Claude, IA) : acc : [9.5, 10.9] → [9.5] (seul 9,5 s est confirmé (Auto-Data et Automoli, DDCT) ; 10,9 s non confirmé (autres versions : 10,5 s)) ; couple : [250] → [230] (250 Nm contredit : Auto-Data et Automoli donnent 230 Nm (1.4 T-Jet 150)) ; vmax : [160] → [196, 207] (160 km/h contredit : Auto-Data et Automoli donnent 196 km/h (boîte manuelle) et 207 km/h (DDCT)). Production : total des ventes en Chine, seul pays où elle était fabriquée (01/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q2814501",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q2814501",
@@ -156230,15 +156285,18 @@
       "debut": "https://it.wikipedia.org/wiki/Fiat_Viaggio",
       "position": "https://es.wikipedia.org/wiki/Fiat_Viaggio",
       "energie": "https://fr.wikipedia.org/wiki/Fiat_Viaggio",
-      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Viaggio"
+      "energie.recoupement": "https://de.wikipedia.org/wiki/Fiat_Viaggio",
+      "prod": "https://en.wikipedia.org/wiki/GAC_Fiat_Chrysler",
+      "prod.recoupement": "https://www.goodcarbadcar.net/fiat-viaggio-sales-figures/",
+      "prodApprox": "https://en.wikipedia.org/wiki/GAC_Fiat_Chrysler"
     },
     "scoreRarete": {
       "langues": 11,
       "vuesAn": 16637,
       "vues12m": 1027,
-      "note_v2": 31.8,
-      "score": 24.9,
-      "detail": "production estimée (série), article propre"
+      "note_v2": 22.0,
+      "score": 19.5,
+      "detail": "production connue, article propre"
     },
     "logo": "images/logos/fiat.svg",
     "credit_logo": {
@@ -156283,11 +156341,14 @@
     ],
     "moteur": "4 cylindres en ligne 1,4 L turbo",
     "trans": "Traction",
-    "rar": "rare",
+    "rar": "com",
     "rar_algo": "com",
     "histo": "La Viaggio est une berline compacte présentée par Fiat au Salon de Pékin en avril 2012, pour le marché chinois. C'est la version Fiat de la Dodge Dart américaine, sur la même plateforme. C'est la première voiture produite dans l'usine GAC-Fiat de Changsha, en Chine, à partir de 2012.",
     "info": "« Viaggio » signifie « voyage » en italien ; son nom chinois, Fei Xiang, veut dire « voler ».",
-    "position": "Avant"
+    "position": "Avant",
+    "prod": 134000,
+    "prodTxt": "",
+    "prodApprox": true
   },
   {
     "id": "fi-519",
