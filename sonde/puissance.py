@@ -10,6 +10,8 @@ S = requests.Session(); S.headers["User-Agent"] = "Bolidex/1.0 (https://github.c
 LANGUES = ("fr", "en", "it", "de", "es")
 U = r"(?:ch|chevaux|CV|cv|hp|bhp|PS|kW|cavalli|caballos|horsepower)"
 VAL = re.compile(rf"\d[\d.,]*\s*(?:&nbsp;|\u00a0|\u202f)?\s*(?:[-–/à]\s*\d[\d.,]*\s*)?{U}\b|\{{\{{\s*(?:convert|cvt|conv|unité|nb|Unidad)\s*\|[^}}]*\|\s*{U}\b[^}}]*\}}\}}", re.I)
+AUTRE = re.compile(r"\d[\d.,]*\s*(?:km/h|kg)\b", re.I)
+PIEUVRE = re.compile(r"^\s*\|\s*[\w \-éèàùç]*(?:vitesse|speed|velocit|höchstgeschw|poids|weight|peso|massa|leergewicht)[\w \-éèàùç]*=\s*(.+)$", re.I | re.M)
 CHAMP = re.compile(r"^\s*\|\s*[\w \-éèàùçñáíóúüöä]*(?:puissance|power|potenza|potencia|leistung|moteur|engine|motor[ie]?)[\w \-éèàùçñáíóúüöä]*=\s*(.+)$", re.I | re.M)
 def api(h, **p):
     for i in range(6):
@@ -24,9 +26,9 @@ def page(d): return next(iter((d.get("query", {}).get("pages") or {}).values()),
 def net(t):
     t = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<!--.*?-->", "", t, flags=re.S); t = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", t)
     return re.sub(r"\s+", " ", re.sub(r"'''?|<br */?>", " ", t)).strip()
-cartes = [c for c in json.loads((R.parent / "data/cartes.json").read_text(encoding="utf-8")) if not c.get("puissance") and c.get("liste") != "secrete"]
+cartes = [c for c in json.loads((R.parent / "data/cartes.json").read_text(encoding="utf-8")) if not (c.get("puissance") and c.get("vmax") and c.get("poids")) and c.get("liste") != "secrete"]
 ETAPE = ("citroen", "renault", "peugeot", "france", "alpine", None, "porsche")
-cartes.sort(key=lambda c: c.get("liste") in ETAPE)
+cartes.sort(key=lambda c: (bool(c.get("puissance")), c.get("liste") in ETAPE))  # d'abord celles sans puissance
 out, lus, debut = {}, {}, time.time()
 def lire(l, titre):
     if (l, titre) in lus: return lus[l, titre]
@@ -35,6 +37,7 @@ def lire(l, titre):
     texte = p.get("extract") or ""
     r = {"titre": p.get("title"), "encadre": [net(m[1])[:200] for m in CHAMP.finditer(code) if re.search(r"\d", m[1])][:8],
          "phrases": [s.strip()[:280] for s in re.split(r"(?<=[.!?])\s+|\n+", texte) if VAL.search(s)][:14],
+         "autres": [net(m[0])[:160] for m in PIEUVRE.finditer(code) if re.search(r"\d", m[1])][:6] + [s.strip()[:220] for s in re.split(r"(?<=[.!?])\s+|\n+", texte) if AUTRE.search(s)][:8],
          "tableaux": [net(s)[:260] for s in re.split(r"\n\|-", code) if s.lstrip().startswith(("|", "!")) or "\n|" in s[:200] if VAL.search(s)][:12]}
     lus[l, titre] = r; time.sleep(.2); return r
 for n, c in enumerate(cartes, 1):
@@ -49,3 +52,4 @@ for n, c in enumerate(cartes, 1):
     reste = (time.time() - debut) / n * (len(cartes) - n)
     print(f"{n}/{len(cartes)} ({100 * n // len(cartes)} %) · {c['id']} · " + ("terminé" if n == len(cartes) else f"fin dans environ {max(1, round(reste / 60))} min"), flush=True)
     if n % 20 == 0 or n == len(cartes): (R / "puissance.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+# relance
