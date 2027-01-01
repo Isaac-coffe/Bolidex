@@ -30540,7 +30540,7 @@
     "photo_preparee": "Renault Twingo (23033444306).jpg",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [864] → [864, 1093] (zeperfs : 864 kg DIN (SCe 71) à 1 093 kg (Electric) ; haut de fourchette élargi)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [864] → [864, 1093] (zeperfs : 864 kg DIN (SCe 71) à 1 093 kg (Electric) ; haut de fourchette élargi). Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA)."
   },
   {
     "id": "ren-espace5",
@@ -112583,11 +112583,13 @@
     "wiki_en": "",
     "liste": "france",
     "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Anecdote : aucune trouvée (Claude, IA, 28/12/2026).",
+    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et carrosserie relues d'après le texte sourcé de la carte le 31/12/2026. Deuxième catégorie « Avant-guerre » ajoutée le 26/12/2026 (choix d'Isaac ; Claude, IA) : voiture de course d'avant 1946. Anecdote : aucune trouvée (Claude, IA, 28/12/2026). Production : de 15 à 60 selon les sources, toutes versions (02/01/2027, Claude, IA).",
     "sources": {
       "wikidata": "https://www.wikidata.org/wiki/Q29113172",
       "scoreRarete.langues": "https://www.wikidata.org/wiki/Q29113172",
-      "histo": "https://velocetoday.com/de-dietrich-and-the-paris-madrid-bugatti/ ; https://www.gazette-drouot.com/en/lots/17059743 ; https://en.wikipedia.org/wiki/%C3%89mile_Mathis ; https://www.hobbydb.com/subjects/mathis-brand"
+      "histo": "https://velocetoday.com/de-dietrich-and-the-paris-madrid-bugatti/ ; https://www.gazette-drouot.com/en/lots/17059743 ; https://en.wikipedia.org/wiki/%C3%89mile_Mathis ; https://www.hobbydb.com/subjects/mathis-brand",
+      "puissance": "https://www.traumautoarchiv.de/html/5211.html",
+      "puissance.recoupement": "https://all-andorra.com/white-mathis-biplace-sport-type-hermes-simplex-from-1904/"
     },
     "scoreRarete": {
       "langues": 0,
@@ -112599,7 +112601,9 @@
     "rar_algo": "ultra",
     "cat2": "Avant-guerre",
     "histo": "L'Hermès-Simplex est une voiture dessinée vers 1904 par le jeune Ettore Bugatti pour Émile Mathis, un grand vendeur d'automobiles de Strasbourg. Elle est construite à Graffenstaden, en Alsace, en plusieurs puissances. Elle est fabriquée jusqu'en 1907, quand Bugatti et Mathis se séparent.",
-    "puissance": [],
+    "puissance": [
+      92
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
