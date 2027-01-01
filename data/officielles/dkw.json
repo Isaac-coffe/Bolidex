@@ -1,0 +1,329 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "dkw-junior": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      34
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      695,
+      710
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-36": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      34,
+      56
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      870,
+      970
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f10": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      20
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      830,
+      870
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f1000l": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      43
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1450
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f102": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      910
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f11f12": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      45
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      730,
+      770
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f2": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      650,
+      680
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      20
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      775
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      18,
+      20
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      650,
+      820
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f7": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      700,
+      860
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      18,
+      20
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      700,
+      900
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f89": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      23
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      800,
+      935
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-f91": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      34
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      860,
+      925
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-monza": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      44
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      780,
+      820
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-schnellaster": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      945,
+      1780
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-typ48": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      26,
+      30
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      750,
+      800
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-typp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      15,
+      20
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      530,
+      600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dkw-vemagfissore": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

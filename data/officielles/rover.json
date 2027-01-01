@@ -1,0 +1,1701 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "140 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "982 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "1232 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "rover-sd1": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "SD1"
+     ],
+     "annees": [
+      1981,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      99,
+      162
+     ],
+     "poids": [
+      1300,
+      1391
+     ],
+     "cylindree": [
+      2000,
+      3470
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "3500 SD1",
+      "SD1",
+      "SD1 2600",
+      "SD1 3500",
+      "VITESSE SD1"
+     ],
+     "annees": [
+      1976,
+      1987
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2600,
+      3528
+     ],
+     "energie": {
+      "Essence": 15
+     },
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      91,
+      193
+     ],
+     "valeurs": {
+      "rdw": [
+       99,
+       162
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1300,
+      1440
+     ],
+     "valeurs": {
+      "rdw": [
+       1300,
+       1391
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rover-10": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "10",
+      "10 25",
+      "10 COUPE",
+      "10 HP",
+      "SALOON 10 25"
+     ],
+     "annees": [
+      1927,
+      1946
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      17,
+      41
+     ],
+     "poids": [
+      600,
+      1230
+     ],
+     "cylindree": [
+      1130,
+      1185
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 9
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "10",
+      "10 25",
+      "10 HP"
+     ],
+     "annees": [
+      1929,
+      1936
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1000,
+      1398
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      25
+     ],
+     "valeurs": {
+      "rdw": [
+       17,
+       41
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 64
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       600,
+       1230
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "rover-100": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "100",
+      "ROVER 100 SERIES"
+     ],
+     "annees": [
+      1995,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      70
+     ],
+     "poids": [
+      760,
+      805
+     ],
+     "cylindree": [
+      1396,
+      1396
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      103
+     ],
+     "valeurs": {
+      "rdw": [
+       70,
+       70
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      790,
+      890
+     ],
+     "valeurs": {
+      "rdw": [
+       760,
+       805
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rover-12": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-14": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "14 45"
+     ],
+     "annees": [
+      1925,
+      1925
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2132,
+      2132
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1219
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-16": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1219
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-20": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      864
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-200et25r3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      145
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-25": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 28,
+     "noms": [
+      "ROVER 25 3P 1100",
+      "ROVER 25 3P 1400 103CH",
+      "ROVER 25 3P 1600",
+      "ROVER 25 3P 1600 STEPSPEED",
+      "ROVER 25 3P 1800 BVA",
+      "ROVER 25 3P 1800 STEPSPEED",
+      "ROVER 25 3P D",
+      "ROVER 25 3P DI",
+      "ROVER 25 3P DIESEL CD",
+      "ROVER 25 3P DIESEL CG",
+      "ROVER 25 5P 1100",
+      "ROVER 25 5P 1400 103CH"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      117
+     ],
+     "energie": {
+      "Essence": 16,
+      "Diesel": 8
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "25",
+      "25 IS 16V STEPTRONIC",
+      "R 25 1 6 C2",
+      "ROVER 25"
+     ],
+     "annees": [
+      2000,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      74,
+      143
+     ],
+     "poids": [
+      995,
+      1105
+     ],
+     "cylindree": [
+      1119,
+      1994
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 206
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "25 MANUAL 5DR HATCH",
+      "25 STEPSPEED 5DR HATCH"
+     ],
+     "annees": [
+      2003,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      107,
+      107
+     ],
+     "cylindree": [
+      1589,
+      1589
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "boite": {
+      "Variation continue": 3,
+      "Automatique 4": 2,
+      "Manuelle 5": 1
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      145
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       117
+      ],
+      "rdw": [
+       74,
+       143
+      ],
+      "nz": [
+       107,
+       107
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1020,
+      1130
+     ],
+     "valeurs": {
+      "rdw": [
+       995,
+       1105
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rover-400": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "400 SERIES",
+      "ROVER 400"
+     ],
+     "annees": [
+      1998,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      141
+     ],
+     "poids": [
+      1075,
+      1195
+     ],
+     "cylindree": [
+      1588,
+      1994
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 52
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "400",
+      "400 SLDI"
+     ],
+     "annees": [
+      1997,
+      1999
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      105,
+      105
+     ],
+     "cylindree": [
+      1580,
+      1994
+     ],
+     "energie": {
+      "Essence": 5,
+      "Diesel": 3
+     },
+     "boite": {
+      "Manuelle 5": 3
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      149
+     ],
+     "valeurs": {
+      "rdw": [
+       88,
+       141
+      ],
+      "nz": [
+       105,
+       105
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1020,
+      1160
+     ],
+     "valeurs": {
+      "rdw": [
+       1075,
+       1195
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rover-45": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 31,
+     "noms": [
+      "ROVER 45 4P 1400",
+      "ROVER 45 4P 1600",
+      "ROVER 45 4P 1800",
+      "ROVER 45 4P 1800 BVA",
+      "ROVER 45 4P 2 0L V6 BVA",
+      "ROVER 45 4P 2000 V6 BVA",
+      "ROVER 45 4P D",
+      "ROVER 45 4P DI",
+      "ROVER 45 4P DIESEL CD",
+      "ROVER 45 4P DIESEL CG",
+      "ROVER 45 5P 1400",
+      "ROVER 45 5P 1600"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      101,
+      150
+     ],
+     "energie": {
+      "Essence": 19,
+      "Diesel": 8
+     }
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "ROVER 45",
+      "ROVER ROVER 45"
+     ],
+     "annees": [
+      1999,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      106,
+      146
+     ],
+     "poids": [
+      1080,
+      1240
+     ],
+     "cylindree": [
+      1588,
+      1997
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 215
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "45",
+      "45 1 8",
+      "45 IMPRESSION S3 CVT",
+      "45 STEPSPEED SALOON"
+     ],
+     "annees": [
+      2000,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      116,
+      116
+     ],
+     "cylindree": [
+      1796,
+      1796
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "boite": {
+      "Variation continue": 3
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      103,
+      150
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       101,
+       150
+      ],
+      "rdw": [
+       106,
+       146
+      ],
+      "nz": [
+       116,
+       116
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1265
+     ],
+     "valeurs": {
+      "rdw": [
+       1080,
+       1240
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "rover-6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      305
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-600": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "600 SERIES"
+     ],
+     "annees": [
+      1998,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      108,
+      150
+     ],
+     "poids": [
+      1230,
+      1288
+     ],
+     "cylindree": [
+      1850,
+      2259
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 57
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "600",
+      "600 SL"
+     ],
+     "annees": [
+      1997,
+      1999
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1997,
+      2250
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105,
+      200
+     ],
+     "valeurs": {
+      "rdw": [
+       108,
+       150
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1280,
+      1365
+     ],
+     "valeurs": {
+      "rdw": [
+       1230,
+       1288
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rover-75": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 25,
+     "noms": [
+      "ROVER 75 1 8L",
+      "ROVER 75 1 8L TURBO",
+      "ROVER 75 1 8L TURBO BVA",
+      "ROVER 75 2 5L V6",
+      "ROVER 75 2 5L V6 BVA",
+      "ROVER 75 2 5L V6 BVA LIMOUSINE",
+      "ROVER 75 CDT",
+      "ROVER 75 CDT BVA",
+      "ROVER 75 CDT BVA LIMOUSINE",
+      "ROVER 75 CDTI",
+      "ROVER 75 CDTI BVA",
+      "ROVER 75 CDTI BVA LIMOUSINE"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      116,
+      177
+     ],
+     "energie": {
+      "Essence": 11,
+      "Diesel": 10
+     }
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "75",
+      "75 2 0",
+      "75 2 5I",
+      "ROVER 75",
+      "ROVER 75 2 0I"
+     ],
+     "annees": [
+      1999,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      108,
+      269
+     ],
+     "poids": [
+      1345,
+      1700
+     ],
+     "cylindree": [
+      1796,
+      4601
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 777
+    },
+    "nz": {
+     "lignes": 38,
+     "noms": [
+      "75",
+      "75 1 8 LA",
+      "75 2 0 DIESEL SALOON",
+      "75 2 0L A",
+      "75 2 0LA",
+      "75 2 5L",
+      "75 CDTI",
+      "75 CDTI CONN SALOON",
+      "75 CDTI DIESEL SALOON",
+      "75 CLASSIC",
+      "75 CLUB",
+      "75 CLUB 2 5V6"
+     ],
+     "annees": [
+      1999,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      116,
+      260
+     ],
+     "cylindree": [
+      1796,
+      2500
+     ],
+     "energie": {
+      "Essence": 149,
+      "Diesel": 13
+     },
+     "boite": {
+      "Automatique 5": 100
+     },
+     "vehicules": 162
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      260
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       116,
+       177
+      ],
+      "rdw": [
+       108,
+       269
+      ],
+      "nz": [
+       116,
+       260
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1370,
+      1600
+     ],
+     "valeurs": {
+      "rdw": [
+       1345,
+       1700
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rover-8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      8,
+      9
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      530
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-800": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "ROVER 800 SERIES"
+     ],
+     "annees": [
+      1998,
+      1999
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      174,
+      174
+     ],
+     "poids": [
+      1325,
+      1325
+     ],
+     "cylindree": [
+      2498,
+      2498
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "800",
+      "800 COUPE",
+      "800 SLI"
+     ],
+     "annees": [
+      1995,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2490,
+      2670
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      129,
+      200
+     ],
+     "valeurs": {
+      "rdw": [
+       174,
+       174
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1325,
+       1325
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "rover-9": {
+   "bases": {
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "3 9 VOGUE A",
+      "9",
+      "9 20",
+      "RANGE ROVER 3 9 EFI",
+      "RANGE ROVER VOGUE SEI 3 9"
+     ],
+     "annees": [
+      1924,
+      1993
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      900,
+      3947
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      822
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-cityrover": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      85
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1040
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-jet1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-lightsix": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1321
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-meteor": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-p1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rover-p2": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "14 P2",
+      "P 2 14",
+      "P2 12HP",
+      "ROVER P2 16"
+     ],
+     "annees": [
+      1937,
+      1947
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      40,
+      62
+     ],
+     "poids": [
+      1360,
+      1460
+     ],
+     "cylindree": [
+      1496,
+      2147
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "P2 LIGHT 6 SALOON"
+     ],
+     "annees": [
+      1947,
+      1947
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1700,
+      1700
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       40,
+       62
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1360,
+       1460
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "rover-p3": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "P3 75",
+      "P3 SALOON"
+     ],
+     "annees": [
+      1949,
+      1949
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      82,
+      82
+     ],
+     "poids": [
+      1400,
+      1426
+     ],
+     "cylindree": [
+      2103,
+      2103
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "75 P3"
+     ],
+     "annees": [
+      1949,
+      1949
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2103,
+      2103
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       82,
+       82
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1361
+     ],
+     "valeurs": {
+      "rdw": [
+       1400,
+       1426
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rover-p4": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "100 P4 SALOON",
+      "75 P 4",
+      "75 P4",
+      "P4",
+      "P4 100",
+      "P4 100 SALOON",
+      "P4 75",
+      "P4 95",
+      "ROVER 75 P4"
+     ],
+     "annees": [
+      1950,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      87
+     ],
+     "poids": [
+      1420,
+      1544
+     ],
+     "cylindree": [
+      2103,
+      2553
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 11
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "100 P 4",
+      "P4",
+      "P4 110",
+      "P4 90"
+     ],
+     "annees": [
+      1954,
+      1963
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2600,
+      2800
+     ],
+     "energie": {
+      "Essence": 3,
+      "Diesel": 1
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       63,
+       87
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1420,
+       1544
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "rover-p5": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "P 5 MARK 111",
+      "P5",
+      "P5 3 LITRE SALOON",
+      "P5 COUPE MK11",
+      "P5 MK2",
+      "ROVER 3 LITRE P5"
+     ],
+     "annees": [
+      1962,
+      1971
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      116,
+      145
+     ],
+     "poids": [
+      1560,
+      1798
+     ],
+     "cylindree": [
+      2851,
+      2995
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 7
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "3 LITRE P 5"
+     ],
+     "annees": [
+      1960,
+      1960
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2995,
+      2995
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       116,
+       145
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1587
+     ],
+     "valeurs": {
+      "rdw": [
+       1560,
+       1798
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rover-p6": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "3500 V8 P6",
+      "P6",
+      "P6 3500"
+     ],
+     "annees": [
+      1970,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      154,
+      175
+     ],
+     "poids": [
+      1300,
+      1334
+     ],
+     "cylindree": [
+      3500,
+      3528
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "P6"
+     ],
+     "annees": [
+      1971,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3500,
+      3500
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      98,
+      153
+     ],
+     "valeurs": {
+      "rdw": [
+       154,
+       175
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1275,
+      1298
+     ],
+     "valeurs": {
+      "rdw": [
+       1300,
+       1334
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rover-streetwise": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "STREETWISE 3P 1400 4PL",
+      "STREETWISE 3P 1400 5PL",
+      "STREETWISE 3P 1600 4PL",
+      "STREETWISE 3P 1600 5PL",
+      "STREETWISE 3P 1800 STEPSPEED 4PL",
+      "STREETWISE 3P 1800 STEPSPEED 5PL",
+      "STREETWISE 3P D 4PL",
+      "STREETWISE 3P D 5PL",
+      "STREETWISE 5P 1400 4PL",
+      "STREETWISE 5P 1400 5PL",
+      "STREETWISE 5P 1600 4PL",
+      "STREETWISE 5P 1600 5PL"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      101,
+      117
+     ],
+     "energie": {
+      "Essence": 12,
+      "Diesel": 4
+     }
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "ROVER STREETWISE"
+     ],
+     "annees": [
+      2003,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      104,
+      123
+     ],
+     "poids": [
+      990,
+      1040
+     ],
+     "cylindree": [
+      1396,
+      1796
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 104
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      84,
+      117
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       101,
+       117
+      ],
+      "rdw": [
+       104,
+       123
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1215
+     ],
+     "valeurs": {
+      "rdw": [
+       990,
+       1040
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "rover-t3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

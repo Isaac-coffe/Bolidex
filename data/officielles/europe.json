@@ -1,0 +1,561 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "belgee-x70": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      177
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bulgaralpine-a110": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "sin-r1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      450,
+      650
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1250
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rimac-nevera": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1914
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2150
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "kewet-kewet": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "zenvo-aurora": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      600,
+      1250
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1360,
+      1548
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "zenvo-st1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1104
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1688
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "zenvo-ts1gt": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1119
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1580
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "zenvo-tsr": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1119
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1580
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "alta-a200": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "neorion-chicago": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "delorean-dmc12": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1233
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "shamrock-shamrock": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "raf-raf977": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1675
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "raf-m2stils": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "raf-raf10": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "raf-raf2203": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1670
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "buddy-buddy": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "think-city": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      46
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1038
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "troll-troll": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      26
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "portaro-portaro4x4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "umm-alterii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "aro-m461": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      71
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "aro-10": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      105
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1180
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "aro-24series": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      67,
+      207
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1650,
+      2000
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "oltcit-club": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      58,
+      62
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      860,
+      875
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rocar-tvautomobil": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      71,
+      80
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1775,
+      1900
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "baz-2215delfin": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "baz-baz6909": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "k1-attack": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      992
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "josse-indigo3000": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1000
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "kalmar-tjorven": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "jawa-700": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      460,
+      1160
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "laurinklemen-a": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mtx-tatrav8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "praga-bohema": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      710
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      982
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

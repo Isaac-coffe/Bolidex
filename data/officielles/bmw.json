@@ -1,0 +1,8478 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "2354 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "1589 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "9764 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "11559 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "bmw-321": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "321"
+     ],
+     "annees": [
+      1938,
+      1948
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      45,
+      45
+     ],
+     "poids": [
+      1000,
+      1090
+     ],
+     "cylindree": [
+      1957,
+      1957
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45
+     ],
+     "valeurs": {
+      "rdw": [
+       45,
+       45
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1000
+     ],
+     "valeurs": {
+      "rdw": [
+       1000,
+       1090
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-700": {
+   "bases": {
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "700",
+      "700 A",
+      "700 COUPE",
+      "700 LS",
+      "700 LS COUPE",
+      "700 LS LUXUS",
+      "700 S",
+      "BMW 700",
+      "BMW 700 SPORT COUPE"
+     ],
+     "annees": [
+      1960,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      27,
+      50
+     ],
+     "poids": [
+      570,
+      710
+     ],
+     "cylindree": [
+      692,
+      700
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 26
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      32
+     ],
+     "valeurs": {
+      "rdw": [
+       27,
+       50
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 56
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      640,
+      690
+     ],
+     "valeurs": {
+      "rdw": [
+       570,
+       710
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-turbo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      280
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1272
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-m1": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "M1"
+     ],
+     "annees": [
+      1979,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      274,
+      413
+     ],
+     "poids": [
+      1346,
+      1450
+     ],
+     "cylindree": [
+      3400,
+      3453
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       274,
+       413
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1300
+     ],
+     "valeurs": {
+      "rdw": [
+       1346,
+       1450
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-m3e90": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      420,
+      450
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1530,
+      1905
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-x3f25": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 27,
+     "noms": [
+      "SERIE X X3 SDRIVE18D",
+      "SERIE X X3 SDRIVE20I JANTES 17 18 ET 19",
+      "SERIE X X3 SDRIVE20I JANTES 17 AERO245 55",
+      "SERIE X X3 SDRIVE20I JANTES 20",
+      "SERIE X X3 XDRIVE20D",
+      "SERIE X X3 XDRIVE20I",
+      "SERIE X X3 XDRIVE28I",
+      "SERIE X X3 XDRIVE28I JANTES 17 18 ET 19",
+      "SERIE X X3 XDRIVE28I JANTES 17 AERO245 55",
+      "SERIE X X3 XDRIVE28I JANTES 20",
+      "SERIE X X3 XDRIVE30D",
+      "SERIE X X3 XDRIVE30D JANTES 17 18 ET 19"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      143,
+      313
+     ],
+     "poids": [
+      1660,
+      1860
+     ],
+     "energie": {
+      "Essence": 30,
+      "Diesel": 28
+     },
+     "boite": {
+      "Automatique 8": 79,
+      "Manuelle 6": 15
+     }
+    },
+    "epa": {
+     "lignes": 14,
+     "noms": [
+      "X3 XDRIVE 28D",
+      "X3 XDRIVE28I",
+      "X3 XDRIVE35I"
+     ],
+     "annees": [
+      2011,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      184,
+      304
+     ]
+    },
+    "rdw": {
+     "lignes": 111,
+     "noms": [
+      "BMW X3",
+      "BMW X3 28IX USA",
+      "BMW X3 XDRIVE 28I",
+      "BMW X3 XDRIVE20D",
+      "BMW X3 XDRIVE35D",
+      "X 3",
+      "X3",
+      "X3 2 0 I",
+      "X3 2 8I",
+      "X3 28I",
+      "X3 28I F25",
+      "X3 3 5 I"
+     ],
+     "annees": [
+      2012,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      142,
+      314
+     ],
+     "poids": [
+      1635,
+      1895
+     ],
+     "cylindree": [
+      1995,
+      2995
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 2994
+    },
+    "nz": {
+     "lignes": 124,
+     "noms": [
+      "X3",
+      "X3 2 0D",
+      "X3 2 0I X DRIVE",
+      "X3 2 0L TURBO",
+      "X3 2 8I X DRIVE",
+      "X3 20D",
+      "X3 20D M SPORT",
+      "X3 28I 2 0P 4WD 8AT",
+      "X3 2L DIESEL",
+      "X3 2L PETROL",
+      "X3 3 0D",
+      "X3 3 5I M SPORT"
+     ],
+     "annees": [
+      2012,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      184,
+      258
+     ],
+     "cylindree": [
+      1990,
+      2996
+     ],
+     "energie": {
+      "Diesel": 1118,
+      "Essence": 388
+     },
+     "boite": {
+      "Automatique 8": 570,
+      "Manuelle 8": 217
+     },
+     "vehicules": 1506
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       143,
+       313
+      ],
+      "epa": [
+       184,
+       304
+      ],
+      "rdw": [
+       142,
+       314
+      ],
+      "nz": [
+       184,
+       258
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      143,
+      313
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": [
+      1755,
+      1935
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1660,
+       1860
+      ],
+      "rdw": [
+       1635,
+       1895
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-serie3granturismo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1540,
+      1715
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-ix3g08": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "IX3"
+     ],
+     "annees": [
+      2020,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      123,
+      123
+     ],
+     "poids": [
+      2155,
+      2170
+     ],
+     "vehicules": 8129
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "I IX3 M SPORT",
+      "I IX3 M SPORT 74KWH EV",
+      "I IX3 M SPORT 80KWH EV",
+      "IX3"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      286,
+      286
+     ],
+     "energie": {
+      "Électrique": 447
+     },
+     "vehicules": 447
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286
+     ],
+     "valeurs": {
+      "rdw": [
+       123,
+       123
+      ],
+      "nz": [
+       286,
+       286
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2205
+     ],
+     "valeurs": {
+      "rdw": [
+       2155,
+       2170
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-1mcoupe": {
+   "bases": {
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "1M COUPE"
+     ],
+     "annees": [
+      2011,
+      2014
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      340,
+      340
+     ],
+     "cylindree": [
+      2979,
+      3999
+     ],
+     "energie": {
+      "Essence": 48
+     },
+     "boite": {
+      "Manuelle 6": 47
+     },
+     "vehicules": 48
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "nz": [
+       340,
+       340
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-25csa30csle9": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1420
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-2000gl": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      100
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-2500a33e3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      200
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1360,
+      1515
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-315": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      15,
+      18
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      510
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-320": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "DIXI 3 20 AM4"
+     ],
+     "annees": [
+      1932,
+      1932
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      764,
+      764
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      20
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      700
+     ],
+     "valeurs": {
+      "rdw": [
+       764,
+       764
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-303": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      30
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-309": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      750
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-315x2": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "315",
+      "BMW 315"
+     ],
+     "annees": [
+      1935,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      69,
+      194
+     ],
+     "poids": [
+      950,
+      1052
+     ],
+     "cylindree": [
+      1440,
+      2492
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 201
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "315"
+     ],
+     "annees": [
+      1982,
+      1982
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1600,
+      1600
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      34,
+      40
+     ],
+     "valeurs": {
+      "rdw": [
+       69,
+       194
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 385
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       950,
+       1052
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bmw-3151": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      750
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-319": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "319"
+     ],
+     "annees": [
+      1935,
+      1936
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      41,
+      65
+     ],
+     "poids": [
+      850,
+      915
+     ],
+     "cylindree": [
+      1898,
+      1898
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      55
+     ],
+     "valeurs": {
+      "rdw": [
+       41,
+       65
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      790,
+      870
+     ],
+     "valeurs": {
+      "rdw": [
+       850,
+       915
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-3191": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      780
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-320x2": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "320"
+     ],
+     "annees": [
+      1938,
+      1939
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      41,
+      41
+     ],
+     "poids": [
+      900,
+      980
+     ],
+     "cylindree": [
+      1971,
+      1971
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45
+     ],
+     "valeurs": {
+      "rdw": [
+       41,
+       41
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1000
+     ],
+     "valeurs": {
+      "rdw": [
+       900,
+       980
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-3200cs": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "3200 C S",
+      "3200 CS"
+     ],
+     "annees": [
+      1964,
+      1965
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      163,
+      163
+     ],
+     "poids": [
+      1400,
+      1540
+     ],
+     "cylindree": [
+      3146,
+      3146
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160
+     ],
+     "valeurs": {
+      "rdw": [
+       163,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1500
+     ],
+     "valeurs": {
+      "rdw": [
+       1400,
+       1540
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-326": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "326"
+     ],
+     "annees": [
+      1938,
+      1939
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      48,
+      48
+     ],
+     "poids": [
+      1080,
+      1240
+     ],
+     "cylindree": [
+      1957,
+      1957
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50
+     ],
+     "valeurs": {
+      "rdw": [
+       48,
+       48
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1100
+     ],
+     "valeurs": {
+      "rdw": [
+       1080,
+       1240
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-327": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "327",
+      "327 28",
+      "327 8",
+      "327 COUPE",
+      "BMW 327",
+      "BMW 327 28 SPORTCOUPE"
+     ],
+     "annees": [
+      1938,
+      1941
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      48,
+      82
+     ],
+     "poids": [
+      1000,
+      1440
+     ],
+     "cylindree": [
+      1950,
+      1997
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      80
+     ],
+     "valeurs": {
+      "rdw": [
+       48,
+       82
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1100
+     ],
+     "valeurs": {
+      "rdw": [
+       1000,
+       1440
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-328": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "328",
+      "BMW 328"
+     ],
+     "annees": [
+      1937,
+      1939
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      73,
+      84
+     ],
+     "poids": [
+      700,
+      880
+     ],
+     "cylindree": [
+      1957,
+      1971
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80
+     ],
+     "valeurs": {
+      "rdw": [
+       73,
+       84
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      830
+     ],
+     "valeurs": {
+      "rdw": [
+       700,
+       880
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-329": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      880
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-335": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1300
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-340": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "340",
+      "340 2"
+     ],
+     "annees": [
+      1950,
+      1952
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      53
+     ],
+     "poids": [
+      1207,
+      1260
+     ],
+     "cylindree": [
+      1971,
+      1971
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      57
+     ],
+     "valeurs": {
+      "rdw": [
+       53,
+       53
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1200
+     ],
+     "valeurs": {
+      "rdw": [
+       1207,
+       1260
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-501": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "501",
+      "501 6 BAUR",
+      "501 8 ZYLINDER",
+      "501 A",
+      "501 ACHTZYLINDER",
+      "501 B",
+      "BMW 501 8 CYLINDER"
+     ],
+     "annees": [
+      1954,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      75,
+      143
+     ],
+     "poids": [
+      1285,
+      5000
+     ],
+     "cylindree": [
+      1957,
+      3146
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      110
+     ],
+     "valeurs": {
+      "rdw": [
+       75,
+       143
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 30
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1340
+     ],
+     "valeurs": {
+      "rdw": [
+       1285,
+       5000
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-503": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "503"
+     ],
+     "annees": [
+      1957,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      131,
+      150
+     ],
+     "poids": [
+      1375,
+      1500
+     ],
+     "cylindree": [
+      3168,
+      3168
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140
+     ],
+     "valeurs": {
+      "rdw": [
+       131,
+       150
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1500
+     ],
+     "valeurs": {
+      "rdw": [
+       1375,
+       1500
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-507": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "507",
+      "BMW 507"
+     ],
+     "annees": [
+      1957,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      157,
+      157
+     ],
+     "poids": [
+      1180,
+      1180
+     ],
+     "cylindree": [
+      3146,
+      3146
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       157,
+       157
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1330
+     ],
+     "valeurs": {
+      "rdw": [
+       1180,
+       1180
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-531": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-600": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "600",
+      "600 SAXOMAT",
+      "BMW 600"
+     ],
+     "annees": [
+      1958,
+      1960
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      15,
+      27
+     ],
+     "poids": [
+      430,
+      560
+     ],
+     "cylindree": [
+      582,
+      600
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      20
+     ],
+     "valeurs": {
+      "rdw": [
+       15,
+       27
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 35
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      550
+     ],
+     "valeurs": {
+      "rdw": [
+       430,
+       560
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-f76triporteur": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      6,
+      12
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      340,
+      345
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-garmisch": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-hh": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      510
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-hydrogen7": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      260
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2300
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-isetta": {
+   "bases": {
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "BMW ISETTA 250",
+      "BMW ISETTA 250CCM",
+      "BMW ISETTA 300",
+      "ISETTA",
+      "ISETTA 250",
+      "ISETTA 250 CCM",
+      "ISETTA 300",
+      "ISETTA 300 BUBBLE WINDOW",
+      "ISETTA 300 USA",
+      "ISETTA 300CCM",
+      "ISETTA ORIGINEEL"
+     ],
+     "annees": [
+      1955,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      10,
+      15
+     ],
+     "poids": [
+      200,
+      420
+     ],
+     "cylindree": [
+      198,
+      300
+     ],
+     "cylindres": [
+      1,
+      2
+     ],
+     "vehicules": 85
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "ISETTA",
+      "ISETTA 300",
+      "ISETTA 300 PLUS"
+     ],
+     "annees": [
+      1955,
+      1963
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      236,
+      1100
+     ],
+     "energie": {
+      "Essence": 28
+     },
+     "vehicules": 28
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      12,
+      13
+     ],
+     "valeurs": {
+      "rdw": [
+       10,
+       15
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      350,
+      370
+     ],
+     "valeurs": {
+      "rdw": [
+       200,
+       420
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 43
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-m2": {
+   "bases": {
+    "epa": {
+     "lignes": 14,
+     "noms": [
+      "M2",
+      "M2 COMPETITION",
+      "M2 COUPE",
+      "M2 COUPE CS",
+      "M2 CS COUPE",
+      "M2 M XDRIVE COUPE"
+     ],
+     "annees": [
+      2016,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      370,
+      530
+     ]
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "M2",
+      "M2 COMPETITION",
+      "M2 CS",
+      "M2 M XDRIVE",
+      "M2 XDRIVE"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      363,
+      491
+     ],
+     "poids": [
+      1470,
+      1705
+     ],
+     "cylindree": [
+      2979,
+      2993
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 745
+    },
+    "nz": {
+     "lignes": 58,
+     "noms": [
+      "2 SERIES M2",
+      "2 SERIES M2 3 0P 6MT SP 2DR 4",
+      "2 SERIES M2 3 0P 7AT",
+      "2 SERIES M2 3 0P 7AT SP 2DR 4",
+      "2 SERIES M2 3 0PT 6MT SP",
+      "2 SERIES M2 3 0PT 6MT SP 2DR",
+      "2 SERIES M2 3 0PT 8AT SP",
+      "2 SERIES M2 3 0PT 8AT SP 2DR",
+      "2 SERIES M2 COMP 3 0PT",
+      "2 SERIES M2 COMP 3 0PT 7AM SP",
+      "2 SERIES M2 CS 3 0PT 6MT",
+      "2 SERIES M2 CS COUPE 3 0PT"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      370,
+      530
+     ],
+     "cylindree": [
+      2970,
+      2993
+     ],
+     "energie": {
+      "Essence": 411
+     },
+     "boite": {
+      "Automatique 7": 138,
+      "Automatique 8": 106,
+      "Manuelle 6": 29
+     },
+     "vehicules": 411
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      370,
+      450
+     ],
+     "valeurs": {
+      "epa": [
+       370,
+       530
+      ],
+      "rdw": [
+       363,
+       491
+      ],
+      "nz": [
+       370,
+       530
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 18,
+      "rdw": 9,
+      "nz": 18
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1495,
+      1550
+     ],
+     "valeurs": {
+      "rdw": [
+       1470,
+       1705
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-m3e30": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      195,
+      215
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1200,
+      1360
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-m3e36": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      243,
+      321
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1440,
+      1530
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-m3e46": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      343,
+      360
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1385,
+      1730
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-m3g80": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      480,
+      551
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1780,
+      1840
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-m4f82": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "M4 M4 COUPE"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      431,
+      431
+     ],
+     "poids": [
+      1497,
+      1497
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "boite": {
+      "Manuelle 6": 4
+     }
+    },
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "M4 COUPE",
+      "M4 GTS"
+     ],
+     "annees": [
+      2015,
+      2017
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      431,
+      507
+     ]
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "BMW M4",
+      "M4",
+      "M4 COUPE",
+      "M4 CS",
+      "M4 GTS"
+     ],
+     "annees": [
+      2014,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      424,
+      483
+     ],
+     "poids": [
+      1472,
+      1857
+     ],
+     "cylindree": [
+      2979,
+      2979
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 679
+    },
+    "nz": {
+     "lignes": 33,
+     "noms": [
+      "4 SERIES M4 3 0P 7AT",
+      "4 SERIES M4 3 0PT 7AM CV 2DR",
+      "4 SERIES M4 CS 3 0PT 7AT SP",
+      "4 SERIES M4 GTS 3 0P 7AT",
+      "M SERIES M4 COUPE 3 0P 7AT SP",
+      "M4",
+      "M4 4 SERIES F32",
+      "M4 COMPETETION PACKAGE",
+      "M4 COMPETITION",
+      "M4 COMPETITION PACKAGE",
+      "M4 COMPETITION S A",
+      "M4 COUPE"
+     ],
+     "annees": [
+      2014,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      431,
+      500
+     ],
+     "cylindree": [
+      1997,
+      3000
+     ],
+     "energie": {
+      "Essence": 161
+     },
+     "boite": {
+      "Automatique 7": 69
+     },
+     "vehicules": 161
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      430,
+      460
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       431,
+       431
+      ],
+      "epa": [
+       431,
+       507
+      ],
+      "rdw": [
+       424,
+       483
+      ],
+      "nz": [
+       431,
+       500
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 10,
+      "rdw": 5,
+      "nz": 9
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1612
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1497,
+       1497
+      ],
+      "rdw": [
+       1472,
+       1857
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7,
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-m4g82": {
+   "bases": {
+    "epa": {
+     "lignes": 22,
+     "noms": [
+      "M4 COMPETITION COUPE",
+      "M4 COMPETITION M XDRIVE COUPE",
+      "M4 COUPE",
+      "M4 CS COUPE",
+      "M4 CSL COUPE"
+     ],
+     "annees": [
+      2021,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      480,
+      551
+     ]
+    },
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "M4",
+      "M4 COMPETITION",
+      "M4 COMPETITION M XDRIVE",
+      "M4 CS",
+      "M4 CSL",
+      "M4 SERIES"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      503,
+      555
+     ],
+     "poids": [
+      1600,
+      1910
+     ],
+     "cylindree": [
+      2993,
+      2993
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 349
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "4 SERIES M4 COMP M XDRIVE",
+      "4 SERIES M4 COMP M XDRIVE 3",
+      "4 SERIES M4 COMPETITION 3 0PT",
+      "4 SERIES M4 CSL 3 0PT 8AT",
+      "4 SERIES M4 XDRIVE CONVERTIBL",
+      "M4 COMPETITION",
+      "M4 COMPETITION COUPE"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      510,
+      551
+     ],
+     "cylindree": [
+      2993,
+      2993
+     ],
+     "energie": {
+      "Essence": 67
+     },
+     "boite": {
+      "Automatique 8": 64
+     },
+     "vehicules": 67
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      480,
+      510
+     ],
+     "valeurs": {
+      "epa": [
+       480,
+       551
+      ],
+      "rdw": [
+       503,
+       555
+      ],
+      "nz": [
+       510,
+       551
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 8,
+      "rdw": 9,
+      "nz": 8
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1775,
+      1800
+     ],
+     "valeurs": {
+      "rdw": [
+       1600,
+       1910
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-m5e28": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "BMW M5",
+      "M5"
+     ],
+     "annees": [
+      1984,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      251,
+      315
+     ],
+     "poids": [
+      1360,
+      1543
+     ],
+     "cylindree": [
+      3400,
+      3535
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 26
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "535I M5",
+      "M5"
+     ],
+     "annees": [
+      1986,
+      1987
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3430,
+      3500
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286
+     ],
+     "valeurs": {
+      "rdw": [
+       251,
+       315
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1431
+     ],
+     "valeurs": {
+      "rdw": [
+       1360,
+       1543
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-m5e34": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "M 5",
+      "M5",
+      "M5 E2",
+      "M5 H",
+      "M5 U9"
+     ],
+     "annees": [
+      1991,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      313,
+      352
+     ],
+     "poids": [
+      1532,
+      1832
+     ],
+     "cylindree": [
+      3335,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 40
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "M5"
+     ],
+     "annees": [
+      1991,
+      1993
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3530,
+      3800
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      315,
+      340
+     ],
+     "valeurs": {
+      "rdw": [
+       313,
+       352
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1670
+     ],
+     "valeurs": {
+      "rdw": [
+       1532,
+       1832
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-m5e39": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "M5 BERLINE"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      400,
+      400
+     ],
+     "energie": {
+      "Essence": 1
+     }
+    },
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "M5"
+     ],
+     "annees": [
+      2000,
+      2003
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      399,
+      399
+     ]
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "BMW M5",
+      "M 5 NB91",
+      "M5"
+     ],
+     "annees": [
+      1998,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      389,
+      511
+     ],
+     "poids": [
+      1690,
+      1839
+     ],
+     "cylindree": [
+      4940,
+      4999
+     ],
+     "cylindres": [
+      8,
+      10
+     ],
+     "vehicules": 341
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "M5",
+      "M5 SEDAN 7M 4DR 5 0L",
+      "M5 SEDAN M",
+      "M5 SEDAN M E39"
+     ],
+     "annees": [
+      1999,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      401,
+      507
+     ],
+     "cylindree": [
+      4390,
+      4999
+     ],
+     "energie": {
+      "Essence": 116
+     },
+     "boite": {
+      "Manuelle 5": 38,
+      "Manuelle 7": 24
+     },
+     "vehicules": 116
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      400
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       400,
+       400
+      ],
+      "epa": [
+       399,
+       399
+      ],
+      "rdw": [
+       389,
+       511
+      ],
+      "nz": [
+       401,
+       507
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 28,
+      "nz": 27
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1720
+     ],
+     "valeurs": {
+      "rdw": [
+       1690,
+       1839
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-m5f10": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "M5 M5 BERLINE"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      560,
+      560
+     ],
+     "poids": [
+      1870,
+      1870
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "boite": {
+      "Automatique 7": 10
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "M5"
+     ],
+     "annees": [
+      2013,
+      2017
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      561,
+      561
+     ]
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "M 5",
+      "M5",
+      "M5 COMPETITION",
+      "M5 REIHE",
+      "M5 SERIES"
+     ],
+     "annees": [
+      2011,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      552,
+      633
+     ],
+     "poids": [
+      1745,
+      1995
+     ],
+     "cylindree": [
+      4395,
+      4395
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 363
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "5 SERIES M5 4 4PT 4WD 8AT SL",
+      "5 SERIES M5 CP 4 4PT 4WD 8AM",
+      "M5",
+      "M5 30E DRIVE",
+      "M5 AUTO",
+      "M5 COMPETITION PACKAGE",
+      "M5 SEDAN 7A 4DR 4 4L"
+     ],
+     "annees": [
+      2011,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      560,
+      625
+     ],
+     "cylindree": [
+      4390,
+      4400
+     ],
+     "energie": {
+      "Essence": 226
+     },
+     "boite": {
+      "Automatique 8": 144
+     },
+     "vehicules": 227
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       560,
+       560
+      ],
+      "epa": [
+       561,
+       561
+      ],
+      "rdw": [
+       552,
+       633
+      ],
+      "nz": [
+       560,
+       625
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      560,
+      561
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [
+      "rdw",
+      "nz"
+     ],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1870,
+       1870
+      ],
+      "rdw": [
+       1745,
+       1995
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1870,
+      1870
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "bmw-m5g90": {
+   "bases": {
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "M5 SEDAN"
+     ],
+     "annees": [
+      2025,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      585,
+      585
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "M5",
+      "M5 SERIES"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      589
+     ],
+     "poids": [
+      2410,
+      2455
+     ],
+     "cylindree": [
+      4395,
+      4395
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 1384
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "5 SERIES M5 4 4PT 4WD 8AT SL",
+      "5 SERIES M5 PHEV 4WD 8AT SL"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      600,
+      600
+     ],
+     "cylindree": [
+      4395,
+      4395
+     ],
+     "energie": {
+      "Hybride": 32
+     },
+     "boite": {
+      "Automatique 8": 33
+     },
+     "vehicules": 33
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      727
+     ],
+     "valeurs": {
+      "epa": [
+       585,
+       585
+      ],
+      "rdw": [
+       68,
+       589
+      ],
+      "nz": [
+       600,
+       600
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 20,
+      "rdw": 0,
+      "nz": 17
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2410,
+       2455
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bmw-m5e60e61": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-m6": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 7,
+     "noms": [
+      "M6 COUPE",
+      "M6 M6 COUPE",
+      "M6 M6 GRAN COUPE"
+     ],
+     "annees": [
+      2007,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      507,
+      560
+     ],
+     "poids": [
+      1850,
+      1875
+     ],
+     "energie": {
+      "Essence": 10
+     },
+     "boite": {
+      "Automatique 7": 6
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "M6"
+     ],
+     "annees": [
+      2006,
+      2010
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      507,
+      507
+     ]
+    },
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "BMW M6",
+      "M 6",
+      "M6",
+      "M6 COUPE",
+      "M6 GRAN COUP",
+      "M6 GRAN COUPE"
+     ],
+     "annees": [
+      1987,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      295,
+      801
+     ],
+     "poids": [
+      1610,
+      2032
+     ],
+     "cylindree": [
+      3500,
+      4999
+     ],
+     "cylindres": [
+      6,
+      10
+     ],
+     "vehicules": 337
+    },
+    "nz": {
+     "lignes": 41,
+     "noms": [
+      "6 SERIES M6 4 4P 7AT SP 2DR 4",
+      "6 SERIES M6 7A 4DR GRAN COUPE",
+      "6 SERIES M6 GRAN COUPE 4 4P",
+      "M6",
+      "M6 2DR COUPE 7A 5L V10",
+      "M6 CAB 7M 2DR 5 0L",
+      "M6 CONV 7A 2DR 4 4L",
+      "M6 COUPE",
+      "M6 COUPE 7A 2DR 4 4L",
+      "M6 COUPE 7M 2DR 5 0L",
+      "M6 E63",
+      "M6 GRAN COUPE"
+     ],
+     "annees": [
+      1987,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      507,
+      560
+     ],
+     "cylindree": [
+      4390,
+      4999
+     ],
+     "energie": {
+      "Essence": 130
+     },
+     "boite": {
+      "Manuelle 7": 37,
+      "Automatique 7": 32
+     },
+     "vehicules": 130
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      507
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       507,
+       560
+      ],
+      "epa": [
+       507,
+       507
+      ],
+      "rdw": [
+       295,
+       801
+      ],
+      "nz": [
+       507,
+       560
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 10,
+      "epa": 0,
+      "rdw": 58,
+      "nz": 10
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1500,
+      2055
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1850,
+       1875
+      ],
+      "rdw": [
+       1610,
+       2032
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 19,
+      "rdw": 7
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-m635csi": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "BMW M 635 CSI",
+      "BMW M635 CSI",
+      "M 635 CSI",
+      "M635 CS I",
+      "M635 CSI",
+      "M635CSI"
+     ],
+     "annees": [
+      1984,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      255,
+      306
+     ],
+     "poids": [
+      1400,
+      1603
+     ],
+     "cylindree": [
+      3400,
+      3500
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 83
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "M635 CSI",
+      "M635CSI"
+     ],
+     "annees": [
+      1984,
+      1989
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3450,
+      3500
+     ],
+     "energie": {
+      "Essence": 15
+     },
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286
+     ],
+     "valeurs": {
+      "rdw": [
+       255,
+       306
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1505
+     ],
+     "valeurs": {
+      "rdw": [
+       1400,
+       1603
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-m8": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "M8",
+      "M8 COMPETITION"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      613,
+      628
+     ],
+     "poids": [
+      1860,
+      2000
+     ],
+     "cylindree": [
+      4395,
+      4395
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 198
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "8 SERIES M8 COMP 4 4PT 4WD",
+      "8 SERIES M8 COMPETITION",
+      "M 8 COMPETITION",
+      "M 8 COMPETITION AUTO"
+     ],
+     "annees": [
+      2019,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      625,
+      625
+     ],
+     "cylindree": [
+      4395,
+      4395
+     ],
+     "energie": {
+      "Essence": 14
+     },
+     "boite": {
+      "Automatique 8": 11
+     },
+     "vehicules": 14
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      600,
+      640
+     ],
+     "valeurs": {
+      "rdw": [
+       613,
+       628
+      ],
+      "nz": [
+       625,
+       625
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1885,
+      2032
+     ],
+     "valeurs": {
+      "rdw": [
+       1860,
+       2000
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-neueklasse": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      130
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1050,
+      1220
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-skytop": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SKYTOP"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      634,
+      634
+     ],
+     "poids": [
+      2019,
+      2019
+     ],
+     "cylindree": [
+      4395,
+      4395
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       634,
+       634
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2019,
+       2019
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bmw-serie02": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      170
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      940,
+      1080
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie1e87": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SERIE 1"
+     ],
+     "annees": [
+      2009,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      147,
+      147
+     ],
+     "poids": [
+      1250,
+      1250
+     ],
+     "cylindree": [
+      1995,
+      1995
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       147,
+       147
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1250,
+       1250
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bmw-serie1f20": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      340
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1360,
+      1590
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie1f40": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      109,
+      306
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1365,
+      1600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie1f70": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      122,
+      300
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1425,
+      1625
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie2f22": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "SERIE 2 218D COUPE JANTES 17",
+      "SERIE 2 218D COUPE JANTES 18",
+      "SERIE 2 218I COUPE JANTES 17",
+      "SERIE 2 218I COUPE JANTES 18",
+      "SERIE 2 220D COUPE JANTES 17",
+      "SERIE 2 220D COUPE JANTES 18",
+      "SERIE 2 220D XDRIVE COUPE JANTES 17",
+      "SERIE 2 220D XDRIVE COUPE JANTES 18",
+      "SERIE 2 220I COUPE JANTES 17",
+      "SERIE 2 220I COUPE JANTES 18",
+      "SERIE 2 225D COUPE JANTES 17",
+      "SERIE 2 225D COUPE JANTES 17 ET 18"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      136,
+      326
+     ],
+     "poids": [
+      1340,
+      1525
+     ],
+     "energie": {
+      "Essence": 64,
+      "Diesel": 56
+     },
+     "boite": {
+      "Automatique 8": 70,
+      "Manuelle 6": 50
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      340
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       136,
+       326
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 9
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1425,
+      1765
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1340,
+       1525
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-serie2g42": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      156,
+      387
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1560,
+      1800
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie2activetourer": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      231
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1505,
+      1570
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie2activetourerii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      326
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1545,
+      1900
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie2grancoupe": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      306
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1425,
+      1645
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie2grancoupef74": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1495,
+      1650
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie3e21": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      143
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020,
+      1180
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie3e30": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      238
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1080,
+      1200
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie3e36": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      321
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1140,
+      1535
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie3e46": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SERIE 3"
+     ],
+     "annees": [
+      2001,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      165,
+      165
+     ],
+     "poids": [
+      1414,
+      1414
+     ],
+     "cylindree": [
+      2171,
+      2171
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105,
+      360
+     ],
+     "valeurs": {
+      "rdw": [
+       165,
+       165
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1285,
+      1705
+     ],
+     "valeurs": {
+      "rdw": [
+       1414,
+       1414
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-serie3e90": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      420
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1425,
+      1825
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie3f30": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 61,
+     "noms": [
+      "SERIE 3 316D BERLINE JANTES 16 205 60",
+      "SERIE 3 316D BERLINE JANTES 16 225 55 17 18 ET 19",
+      "SERIE 3 316D BERLINE JANTES 16 225 55 ET 17",
+      "SERIE 3 316D BERLINE JANTES 17 18 ET 19",
+      "SERIE 3 316I BERLINE JANTES 16 205 60",
+      "SERIE 3 316I BERLINE JANTES 16 225 55 17 18 ET 19",
+      "SERIE 3 316I BERLINE JANTES 16 225 55 ET 17",
+      "SERIE 3 316I BERLINE JANTES 17 18 ET 19",
+      "SERIE 3 318D BERLINE JANTES 16 205 60",
+      "SERIE 3 318D BERLINE JANTES 16 225 55 17 18 ET 19",
+      "SERIE 3 318D XDRIVE BERLINE JANTES 16 205 60",
+      "SERIE 3 318D XDRIVE BERLINE JANTES 16 225 55 17 18 ET 19"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      116,
+      313
+     ],
+     "poids": [
+      1385,
+      1655
+     ],
+     "energie": {
+      "Diesel": 140,
+      "Essence": 136,
+      "Hybride": 4
+     },
+     "boite": {
+      "Automatique 8": 146,
+      "Manuelle 6": 134
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       116,
+       313
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      116,
+      313
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": [
+      1385,
+      1675
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1385,
+       1655
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-serie3g20": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      113,
+      387
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1450,
+      1965
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie3g50": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      156,
+      443
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1935
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie3compact": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      87,
+      192
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1215,
+      1330
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie4f32": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 59,
+     "noms": [
+      "SERIE 4 418D GRAN COUPE JANTES 16",
+      "SERIE 4 418D GRAN COUPE JANTES 17",
+      "SERIE 4 418D GRAN COUPE JANTES 18 ET 19",
+      "SERIE 4 420D COUPE JANTES 17",
+      "SERIE 4 420D COUPE JANTES 18 ET 19",
+      "SERIE 4 420D GRAN COUPE JANTES 17",
+      "SERIE 4 420D GRAN COUPE JANTES 18 ET 19",
+      "SERIE 4 420D JANTES 17 ET 18",
+      "SERIE 4 420D JANTES 18 ET 19 MONTES MIXTES",
+      "SERIE 4 420D XDRIVE COUPE JANTES 17",
+      "SERIE 4 420D XDRIVE COUPE JANTES 17 ET 18",
+      "SERIE 4 420D XDRIVE COUPE JANTES 18 ET 19"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      143,
+      313
+     ],
+     "poids": [
+      1430,
+      1685
+     ],
+     "energie": {
+      "Diesel": 172,
+      "Essence": 130
+     },
+     "boite": {
+      "Automatique 8": 184,
+      "Manuelle 6": 118
+     }
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "SERIE 4"
+     ],
+     "annees": [
+      2014,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      262,
+      298
+     ],
+     "poids": [
+      1650,
+      1725
+     ],
+     "cylindree": [
+      2979,
+      2993
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      500
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       143,
+       313
+      ],
+      "rdw": [
+       262,
+       298
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1430,
+      1770
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1430,
+       1685
+      ],
+      "rdw": [
+       1650,
+       1725
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-serie4ii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184,
+      602
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1600,
+      2290
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie5e12": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      218
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1240,
+      1530
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie5e28": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      286
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1140,
+      1410
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie5e34": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      113,
+      340
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1360,
+      1720
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie5e39": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      400
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1500,
+      1845
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie5e60": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      156,
+      507
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1545,
+      1830
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie5f10": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 212,
+     "noms": [
+      "SERIE 5 518D BERLINE JANTES 17",
+      "SERIE 5 518D BERLINE JANTES 18",
+      "SERIE 5 518D BERLINE JANTES 18 ET 19 AVEC MONTE MIXTE",
+      "SERIE 5 520D BERLINE",
+      "SERIE 5 520D BERLINE JANTES 17",
+      "SERIE 5 520D BERLINE JANTES 18",
+      "SERIE 5 520D BERLINE JANTES 18 ET 19 AVEC MONTE MIXTE",
+      "SERIE 5 520D EFFICIENTDYNAMICS BERLINE",
+      "SERIE 5 520D XDRIVE BERLINE JANTES 17",
+      "SERIE 5 520D XDRIVE BERLINE JANTES 18",
+      "SERIE 5 520D XDRIVE BERLINE JANTES 18 ET 19 AVEC MONTE MIXTE",
+      "SERIE 5 520I BERLINE JANTES 17"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      143,
+      408
+     ],
+     "poids": [
+      1595,
+      1950
+     ],
+     "energie": {
+      "Diesel": 222,
+      "Essence": 148,
+      "Hybride": 18
+     },
+     "boite": {
+      "Automatique 8": 435,
+      "Manuelle 6": 164
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      408,
+      600
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       143,
+       408
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 65
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1595,
+       1950
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1595,
+      1950
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "bmw-serie5g30": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184,
+      625
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1605,
+      2035
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie5g60": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      585
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2205,
+      2425
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie5granturismo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184,
+      450
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie6e24": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      176,
+      286
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1410,
+      1515
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie6e63": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SERIE 6"
+     ],
+     "annees": [
+      2006,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      268,
+      268
+     ],
+     "poids": [
+      1695,
+      1695
+     ],
+     "cylindree": [
+      2996,
+      2996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      258,
+      507
+     ],
+     "valeurs": {
+      "rdw": [
+       268,
+       268
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1490,
+      1860
+     ],
+     "valeurs": {
+      "rdw": [
+       1695,
+       1695
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-serie6f12": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 101,
+     "noms": [
+      "SERIE 6 640D COUP JANTES 17",
+      "SERIE 6 640D COUP JANTES 18",
+      "SERIE 6 640D COUP JANTES 18 19 OU 20 AVEC MONTE MIXTE",
+      "SERIE 6 640D COUPE 19 OU 20 AVEC MONTE MIXTE",
+      "SERIE 6 640D COUPE JANTES 17",
+      "SERIE 6 640D COUPE JANTES 18",
+      "SERIE 6 640D COUPE JANTES 18 19 OU 20 AVEC MONTE MIXTE",
+      "SERIE 6 640D GRAN COUPE 19 OU 20 AVEC MONTE MIXTE",
+      "SERIE 6 640D GRAN COUPE JANTES 17",
+      "SERIE 6 640D GRAN COUPE JANTES 18",
+      "SERIE 6 640D GRAN COUPE JANTES 18 19 OU 20 AVEC MONTE MIXTE",
+      "SERIE 6 640D XDRIVE COUP JANTES 17"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      313,
+      449
+     ],
+     "poids": [
+      1660,
+      1940
+     ],
+     "energie": {
+      "Essence": 138,
+      "Diesel": 94
+     },
+     "boite": {
+      "Automatique 8": 266
+     }
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SERIE 6"
+     ],
+     "annees": [
+      2013,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      323,
+      323
+     ],
+     "poids": [
+      1725,
+      1725
+     ],
+     "cylindree": [
+      2979,
+      2979
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      313,
+      560
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       313,
+       449
+      ],
+      "rdw": [
+       323,
+       323
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1840,
+      2055
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1660,
+       1940
+      ],
+      "rdw": [
+       1725,
+       1725
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 10,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-serie6granturismo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      340
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1720,
+      1935
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie7e23": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SERIE 7"
+     ],
+     "annees": [
+      1980,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      262,
+      262
+     ],
+     "poids": [
+      1649,
+      1649
+     ],
+     "cylindree": [
+      3210,
+      3210
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      286
+     ],
+     "valeurs": {
+      "rdw": [
+       262,
+       262
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1470,
+      1629
+     ],
+     "valeurs": {
+      "rdw": [
+       1649,
+       1649
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-serie7e32": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184,
+      300
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1600,
+      1860
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie7e38": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      143,
+      326
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1745,
+      2260
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie7e65": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SERIE 7 760LI BERLINA"
+     ],
+     "annees": [
+      2006,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      444,
+      444
+     ],
+     "poids": [
+      2230,
+      2230
+     ],
+     "cylindree": [
+      5972,
+      5972
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      218,
+      500
+     ],
+     "valeurs": {
+      "rdw": [
+       444,
+       444
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1710,
+      2040
+     ],
+     "valeurs": {
+      "rdw": [
+       2230,
+       2230
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 23
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-serie7f01": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 62,
+     "noms": [
+      "SERIE 7 730D BERLINE",
+      "SERIE 7 730D XDRIVE BERLINE",
+      "SERIE 7 730LD LIMOUSINE",
+      "SERIE 7 740D BERLINE",
+      "SERIE 7 740D XDRIVE BERLINE",
+      "SERIE 7 740I BERLINE",
+      "SERIE 7 740LI LIMOUSINE",
+      "SERIE 7 750D XDRIVE",
+      "SERIE 7 750D XDRIVE BERLINE",
+      "SERIE 7 750I BERLINE",
+      "SERIE 7 750I XDRIVE BERLINE",
+      "SERIE 7 750LD XDRIVE LIMOUSINE"
+     ],
+     "annees": [
+      2011,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      245,
+      544
+     ],
+     "poids": [
+      1825,
+      2195
+     ],
+     "energie": {
+      "Essence": 44,
+      "Diesel": 36,
+      "Hybride": 12
+     },
+     "boite": {
+      "Automatique 8": 99,
+      "Automatique 6": 61
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      245,
+      544
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       245,
+       544
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1955,
+      2274
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1825,
+       2195
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-serie7g11": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      231,
+      609
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1755,
+      2295
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie7g70": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286,
+      680
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2595,
+      2640
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie8e31": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286,
+      380
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1855,
+      1975
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-serie8ii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      340,
+      625
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1905,
+      1965
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-x1e84": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 36,
+     "noms": [
+      "SERIE X X1 SDRIVE16D",
+      "SERIE X X1 SDRIVE18D",
+      "SERIE X X1 SDRIVE18I",
+      "SERIE X X1 SDRIVE20D",
+      "SERIE X X1 SDRIVE20D EFFICIENTDYNAMICS EDITION",
+      "SERIE X X1 SDRIVE20I",
+      "SERIE X X1 XDRIVE18D",
+      "SERIE X X1 XDRIVE20D",
+      "SERIE X X1 XDRIVE20I",
+      "SERIE X X1 XDRIVE23D",
+      "SERIE X X1 XDRIVE25D",
+      "SERIE X X1 XDRIVE28I"
+     ],
+     "annees": [
+      2010,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      116,
+      258
+     ],
+     "poids": [
+      1430,
+      1595
+     ],
+     "energie": {
+      "Diesel": 53,
+      "Essence": 20
+     },
+     "boite": {
+      "Manuelle 6": 78,
+      "Automatique 6": 42,
+      "Automatique 8": 28
+     }
+    },
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "X1 SDRIVE28I",
+      "X1 XDRIVE28I",
+      "X1 XDRIVE35I"
+     ],
+     "annees": [
+      2012,
+      2014
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      244,
+      304
+     ]
+    },
+    "rdw": {
+     "lignes": 83,
+     "noms": [
+      "BMW X1",
+      "BMW X1 SDRIVE 18I",
+      "BMW X1 XDRIVE 18D",
+      "E84 X1 1 8I",
+      "X 1",
+      "X1",
+      "X1 28IX",
+      "X1 DRIVE",
+      "X1 S28I",
+      "X1 SDRIVE 18D",
+      "X1 SDRIVE 18I",
+      "X1 SDRIVE 20D"
+     ],
+     "annees": [
+      2009,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      126,
+      252
+     ],
+     "poids": [
+      1405,
+      1585
+     ],
+     "cylindree": [
+      1995,
+      2996
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 3769
+    },
+    "nz": {
+     "lignes": 157,
+     "noms": [
+      "X1",
+      "X1 1 8I",
+      "X1 18I",
+      "X1 2 0D",
+      "X1 2 0I",
+      "X1 2 0I SDRIVE",
+      "X1 2000",
+      "X1 2L PETROL",
+      "X1 2L PETROL AUTO",
+      "X1 3000",
+      "X1 AUTO",
+      "X1 E84"
+     ],
+     "annees": [
+      2009,
+      2014
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      143,
+      204
+     ],
+     "cylindree": [
+      1990,
+      2990
+     ],
+     "energie": {
+      "Essence": 2031,
+      "Diesel": 599
+     },
+     "boite": {
+      "Automatique 6": 482,
+      "Automatique 8": 266
+     },
+     "vehicules": 2630
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      305
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       116,
+       258
+      ],
+      "epa": [
+       244,
+       304
+      ],
+      "rdw": [
+       126,
+       252
+      ],
+      "nz": [
+       143,
+       204
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1430,
+      1765
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1430,
+       1595
+      ],
+      "rdw": [
+       1405,
+       1585
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x1f48": {
+   "bases": {
+    "epa": {
+     "lignes": 11,
+     "noms": [
+      "X1 SDRIVE28I",
+      "X1 XDRIVE28I"
+     ],
+     "annees": [
+      2016,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      231,
+      231
+     ]
+    },
+    "rdw": {
+     "lignes": 89,
+     "noms": [
+      "BMW X1",
+      "BMW X1 SDRIVE 20IA",
+      "BMW X1 SDRIVE 28I",
+      "SERIE X1",
+      "X1",
+      "X1 DRIVE25D",
+      "X1 SDRIVE",
+      "X1 SDRIVE 18I",
+      "X1 SDRIVE 2 8I",
+      "X1 SDRIVE 28I",
+      "X1 SDRIVE16D",
+      "X1 SDRIVE18D"
+     ],
+     "annees": [
+      2017,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      201
+     ],
+     "poids": [
+      1370,
+      1720
+     ],
+     "cylindree": [
+      1499,
+      1998
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 16751
+    },
+    "nz": {
+     "lignes": 62,
+     "noms": [
+      "X1",
+      "X1 1 5L PETROL",
+      "X1 18D",
+      "X1 2L DIESEL",
+      "X1 4WD",
+      "X1 F48",
+      "X1 F48 SDRIVE 18D XLINE",
+      "X1 F48 SDRIVE 18I",
+      "X1 M SPORT 20I",
+      "X1 M X DRIVE 2 0I",
+      "X1 MANUFD 2015",
+      "X1 S DRIVE 18D"
+     ],
+     "annees": [
+      2017,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      231
+     ],
+     "cylindree": [
+      1490,
+      2000
+     ],
+     "energie": {
+      "Essence": 665,
+      "Diesel": 129
+     },
+     "boite": {
+      "Automatique 8": 373,
+      "Automatique 7": 290
+     },
+     "vehicules": 794
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      231
+     ],
+     "valeurs": {
+      "epa": [
+       231,
+       231
+      ],
+      "rdw": [
+       49,
+       201
+      ],
+      "nz": [
+       136,
+       231
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1425,
+      1660
+     ],
+     "valeurs": {
+      "rdw": [
+       1370,
+       1720
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x1u11": {
+   "bases": {
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "X1 M35I",
+      "X1 XDRIVE28I"
+     ],
+     "annees": [
+      2023,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      244,
+      316
+     ]
+    },
+    "rdw": {
+     "lignes": 37,
+     "noms": [
+      "X1",
+      "X1 DRIVE",
+      "X1 DRIVE 20D",
+      "X1 M35I XDRIVE",
+      "X1 SDRIVE",
+      "X1 SDRIVE 20I",
+      "X1 SDRIVE18D",
+      "X1 SDRIVE18I",
+      "X1 SDRIVE20D",
+      "X1 SDRIVE20I",
+      "X1 X DRIVE 28I",
+      "X1 XDRIVE 28I"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      22,
+      212
+     ],
+     "poids": [
+      1475,
+      1835
+     ],
+     "cylindree": [
+      1499,
+      1998
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 8492
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "I X1",
+      "X1",
+      "X1 IX1 EDRIVE20 65KWH",
+      "X1 IX1 X30 230KWH EV",
+      "X1 IX1 XDRIVE30 65KWH",
+      "X1 SDRIVE 18I",
+      "X1 X1 SDRIVE18I 1 5PT",
+      "X1 XDRIVE25E XLINE PHEV"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      313
+     ],
+     "cylindree": [
+      1499,
+      1499
+     ],
+     "energie": {
+      "Essence": 498,
+      "Électrique": 309,
+      "Hybride": 140
+     },
+     "boite": {
+      "Automatique 7": 636
+     },
+     "vehicules": 947
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      122,
+      317
+     ],
+     "valeurs": {
+      "epa": [
+       244,
+       316
+      ],
+      "rdw": [
+       22,
+       212
+      ],
+      "nz": [
+       136,
+       313
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1500,
+      1690
+     ],
+     "valeurs": {
+      "rdw": [
+       1475,
+       1835
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x2f39": {
+   "bases": {
+    "epa": {
+     "lignes": 13,
+     "noms": [
+      "X2 M35I",
+      "X2 SDRIVE 28I",
+      "X2 SDRIVE28I",
+      "X2 XDRIVE 28I"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      231,
+      306
+     ]
+    },
+    "rdw": {
+     "lignes": 57,
+     "noms": [
+      "BMW X2 XDRIVE 20I ADVANGE",
+      "X2",
+      "X2 M35I",
+      "X2 SDRIVE 18I",
+      "X2 SDRIVE16D",
+      "X2 SDRIVE18D",
+      "X2 SDRIVE18I",
+      "X2 SDRIVE20D",
+      "X2 SDRIVE20I",
+      "X2 SDRIVE28I",
+      "X2 X DRIVE 18D",
+      "X2 XDRIVE18D"
+     ],
+     "annees": [
+      2017,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      298
+     ],
+     "poids": [
+      1370,
+      1705
+     ],
+     "cylindree": [
+      1499,
+      1998
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 4727
+    },
+    "nz": {
+     "lignes": 56,
+     "noms": [
+      "X2",
+      "X2 20I XDRIVE",
+      "X2 2L PETROL",
+      "X2 AWD XDRIVE 201",
+      "X2 M SPORT",
+      "X2 M X DRIVE 2 0I",
+      "X2 M X DRIVE 20I",
+      "X2 M135I XDRIVE",
+      "X2 M35I",
+      "X2 M35I 2 0PT 4WD 8AT",
+      "X2 S DRIVE 18I",
+      "X2 S DRIVE 18I AUTO"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      140,
+      306
+     ],
+     "cylindree": [
+      1498,
+      1998
+     ],
+     "energie": {
+      "Essence": 832
+     },
+     "boite": {
+      "Automatique 7": 545,
+      "Automatique 8": 71
+     },
+     "vehicules": 843
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      306
+     ],
+     "valeurs": {
+      "epa": [
+       231,
+       306
+      ],
+      "rdw": [
+       49,
+       298
+      ],
+      "nz": [
+       140,
+       306
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1675
+     ],
+     "valeurs": {
+      "rdw": [
+       1370,
+       1705
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-x2u10": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "X2 M35I",
+      "X2 XDRIVE28I"
+     ],
+     "annees": [
+      2024,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      244,
+      316
+     ]
+    },
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "X2 M35 XDRIVE",
+      "X2 M35I",
+      "X2 M35I XDRIVE",
+      "X2 SDRIVE18D",
+      "X2 SDRIVE20I",
+      "X2 XDRIVE20D"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      22,
+      289
+     ],
+     "poids": [
+      1545,
+      1770
+     ],
+     "cylindree": [
+      1499,
+      1998
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 351
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "X2",
+      "X2 M35I XDRIVE 2 0PT"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      300,
+      300
+     ],
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "energie": {
+      "Essence": 111
+     },
+     "boite": {
+      "Automatique 7": 110
+     },
+     "vehicules": 111
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      300
+     ],
+     "valeurs": {
+      "epa": [
+       244,
+       316
+      ],
+      "rdw": [
+       22,
+       289
+      ],
+      "nz": [
+       300,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 5,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1645
+     ],
+     "valeurs": {
+      "rdw": [
+       1545,
+       1770
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x3e83": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 25,
+     "noms": [
+      "X3 2 0D",
+      "X3 2 0I",
+      "X3 2 5I",
+      "X3 2 5I BVA",
+      "X3 2 5SI",
+      "X3 3 0D",
+      "X3 3 0D BVA",
+      "X3 3 0I",
+      "X3 3 0I BVA",
+      "X3 3 0SD",
+      "X3 3 0SI",
+      "X3 XDRIVE20D"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      150,
+      286
+     ],
+     "energie": {
+      "Essence": 19,
+      "Diesel": 17
+     }
+    },
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "X3",
+      "X3 3 0I",
+      "X3 3 0SI"
+     ],
+     "annees": [
+      2004,
+      2008
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      187,
+      259
+     ]
+    },
+    "rdw": {
+     "lignes": 104,
+     "noms": [
+      "BMW X3",
+      "BMW X3 2 0D",
+      "BMW X3 2 5I USA",
+      "BMW X3 2 5SI",
+      "BMW X3 3 0 I",
+      "BMW X3 3 0 IA",
+      "BMW X3 3 0D",
+      "BMW X3 3 0I",
+      "BMW X3 3 0SI",
+      "X 3",
+      "X 3 0I",
+      "X3"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      141,
+      292
+     ],
+     "poids": [
+      1615,
+      1919
+     ],
+     "cylindree": [
+      1995,
+      3000
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1108
+    },
+    "nz": {
+     "lignes": 108,
+     "noms": [
+      "X3",
+      "X3 2 0 D",
+      "X3 2 0D",
+      "X3 2 0D SAV 6A 5DR 2 0L",
+      "X3 2 0D X3 2 0D SAV M E83",
+      "X3 2 5",
+      "X3 2 5 SI",
+      "X3 2 5 SI 4WD",
+      "X3 2 5 SI M SPORT",
+      "X3 2 5I",
+      "X3 2 5I M SPORT",
+      "X3 2 5I X3 2 5I SAV A E83"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      286
+     ],
+     "cylindree": [
+      1995,
+      2993
+     ],
+     "energie": {
+      "Essence": 1364,
+      "Diesel": 193
+     },
+     "boite": {
+      "Automatique 6": 148,
+      "Automatique 5": 111,
+      "Manuelle 6": 45
+     },
+     "vehicules": 1557
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       150,
+       286
+      ],
+      "epa": [
+       187,
+       259
+      ],
+      "rdw": [
+       141,
+       292
+      ],
+      "nz": [
+       150,
+       286
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      150,
+      286
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": [
+      1655,
+      1875
+     ],
+     "valeurs": {
+      "rdw": [
+       1615,
+       1919
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x3g01": {
+   "bases": {
+    "epa": {
+     "lignes": 22,
+     "noms": [
+      "X3 M",
+      "X3 M COMPETITION",
+      "X3 M40I",
+      "X3 SDRIVE30I",
+      "X3 XDRIVE30E",
+      "X3 XDRIVE30I"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      184,
+      510
+     ]
+    },
+    "rdw": {
+     "lignes": 78,
+     "noms": [
+      "BMW AWD X3 M40I",
+      "BMW X3 30I SDRIVE",
+      "BMW X3 XDRIVE20I",
+      "BMW X3 XDRIVE30D",
+      "BMW X3 XDRIVE30I",
+      "X3",
+      "X3 30I",
+      "X3 AWD M40I",
+      "X3 M",
+      "X3 M COMPETITION",
+      "X3 M40 I",
+      "X3 M40D"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      84,
+      370
+     ],
+     "poids": [
+      1690,
+      1965
+     ],
+     "cylindree": [
+      1995,
+      2998
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 12993
+    },
+    "nz": {
+     "lignes": 63,
+     "noms": [
+      "X3",
+      "X3 20D",
+      "X3 2L DIESEL",
+      "X3 40D",
+      "X3 DIESEL HYBRID",
+      "X3 M",
+      "X3 M COMPETITION",
+      "X3 M CP 3 0PT 4WD 8AT",
+      "X3 M40D",
+      "X3 M40D 3 0DT 4WD 8AT",
+      "X3 M40D 8AT",
+      "X3 M40I"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      184,
+      510
+     ],
+     "cylindree": [
+      1990,
+      2998
+     ],
+     "energie": {
+      "Essence": 498,
+      "Diesel": 322,
+      "Hybride": 138
+     },
+     "boite": {
+      "Automatique 8": 857
+     },
+     "vehicules": 958
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      510
+     ],
+     "valeurs": {
+      "epa": [
+       184,
+       510
+      ],
+      "rdw": [
+       84,
+       370
+      ],
+      "nz": [
+       184,
+       510
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1715,
+      2185
+     ],
+     "valeurs": {
+      "rdw": [
+       1690,
+       1965
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x3g45": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "X3 M50I XDRIVE",
+      "X3 XDRIVE30I"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      259,
+      380
+     ]
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       259,
+       380
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "desaccord"
+    },
+    "poids": {
+     "actuel": [
+      1930,
+      2140
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-x4f26": {
+   "bases": {
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "X4 X DRIVE",
+      "X4 X DRIVE 28I",
+      "X4 X DRIVE 3 5I",
+      "X4 X DRIVE 30I",
+      "X4 X DRIVE 35I",
+      "X4 X DRVE 35I"
+     ],
+     "annees": [
+      2015,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1990,
+      2979
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1680,
+      1860
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-x4ii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1795,
+      2045
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-x5e53": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 12,
+     "noms": [
+      "X5 3 0D",
+      "X5 3 0D BVA",
+      "X5 3 0I",
+      "X5 3 0I BVA",
+      "X5 4 4I BVA",
+      "X5 4 6IS BVA",
+      "X5 4 8IS BVA"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      184,
+      360
+     ],
+     "energie": {
+      "Essence": 14,
+      "Diesel": 6
+     }
+    },
+    "epa": {
+     "lignes": 10,
+     "noms": [
+      "X5",
+      "X5 4 6IS",
+      "X5 4 8IS"
+     ],
+     "annees": [
+      2000,
+      2005
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      228,
+      360
+     ]
+    },
+    "rdw": {
+     "lignes": 73,
+     "noms": [
+      "BMW X5",
+      "BMW X5 3 0D",
+      "BMW X5 3 0I",
+      "BMW X5 4 4",
+      "BMW X5 4 4 I",
+      "BMW X5 4 4I",
+      "BMW X5 4 6I",
+      "BMW X5 4 8 IS",
+      "BMW X5 4 8I",
+      "FB53 X5",
+      "SEREI X5 AUT",
+      "SERIE X X5 AUT"
+     ],
+     "annees": [
+      2000,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      177,
+      371
+     ],
+     "poids": [
+      1965,
+      2318
+     ],
+     "cylindree": [
+      2926,
+      4799
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 259
+    },
+    "nz": {
+     "lignes": 71,
+     "noms": [
+      "X5",
+      "X5 3 0",
+      "X5 3 0 I",
+      "X5 3 0D",
+      "X5 3 0D A SAV E53",
+      "X5 3 0D E53",
+      "X5 3 0D M SAV E53",
+      "X5 3 0D SPORT ZX52",
+      "X5 3 0I",
+      "X5 3 0I 4X4",
+      "X5 3 0I A SAV E53",
+      "X5 3 0I M SAV E53"
+     ],
+     "annees": [
+      2000,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      193,
+      360
+     ],
+     "cylindree": [
+      2620,
+      4799
+     ],
+     "energie": {
+      "Essence": 607,
+      "Diesel": 240
+     },
+     "boite": {
+      "Automatique 5": 312,
+      "Automatique 6": 245
+     },
+     "vehicules": 847
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184,
+      360
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       184,
+       360
+      ],
+      "epa": [
+       228,
+       360
+      ],
+      "rdw": [
+       177,
+       371
+      ],
+      "nz": [
+       193,
+       360
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1990,
+      2200
+     ],
+     "valeurs": {
+      "rdw": [
+       1965,
+       2318
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x5e70": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 26,
+     "noms": [
+      "SERIE X X5 M50D",
+      "SERIE X X5 XDRIVE30D",
+      "SERIE X X5 XDRIVE35I",
+      "SERIE X X5 XDRIVE40D",
+      "SERIE X X5 XDRIVE50I",
+      "X5 3 0D",
+      "X5 3 0SD",
+      "X5 3 0SI",
+      "X5 4 8I",
+      "X5 M",
+      "X5 X5 M",
+      "X5 XDRIVE30D"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      235,
+      555
+     ],
+     "poids": [
+      2070,
+      2305
+     ],
+     "energie": {
+      "Essence": 9,
+      "Diesel": 7
+     },
+     "boite": {
+      "Automatique 8": 14,
+      "Automatique 6": 4
+     }
+    },
+    "epa": {
+     "lignes": 18,
+     "noms": [
+      "X5 3 0SI",
+      "X5 4 8I",
+      "X5 XDRIVE30I",
+      "X5 XDRIVE35D",
+      "X5 XDRIVE35I",
+      "X5 XDRIVE48I",
+      "X5 XDRIVE50I",
+      "X5 XDRIVEM"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      259,
+      563
+     ]
+    },
+    "rdw": {
+     "lignes": 90,
+     "noms": [
+      "BMW X5",
+      "BMW X5 3 0D",
+      "BMW X5 3 5I",
+      "BMW X5 3 OSI",
+      "BMW X5 35I",
+      "BMW X5 4 8I",
+      "BMW X5 M",
+      "BMW X5 XDRIVE 35I",
+      "BMW X5 XDRIVE48I",
+      "BMW X5 XDRIVE50I",
+      "BWM X5 3 0SI",
+      "E70 X5 4 81"
+     ],
+     "annees": [
+      2008,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      205,
+      550
+     ],
+     "poids": [
+      1875,
+      2405
+     ],
+     "cylindree": [
+      2979,
+      4799
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 764
+    },
+    "nz": {
+     "lignes": 238,
+     "noms": [
+      "X5",
+      "X5 3 0",
+      "X5 3 0 A",
+      "X5 3 0 D",
+      "X5 3 0 D SE",
+      "X5 3 0 SD",
+      "X5 3 0 SD M SOPRT",
+      "X5 3 0 SD SPORT E70",
+      "X5 3 0 SI",
+      "X5 3 0 SI M SPORT",
+      "X5 3 0 SI XL SR",
+      "X5 3 0D"
+     ],
+     "annees": [
+      2008,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      235,
+      408
+     ],
+     "cylindree": [
+      2970,
+      4799
+     ],
+     "energie": {
+      "Diesel": 1309,
+      "Essence": 1088
+     },
+     "boite": {
+      "Automatique 8": 488,
+      "Automatique 6": 410
+     },
+     "vehicules": 2397
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      235,
+      555
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       235,
+       555
+      ],
+      "epa": [
+       259,
+       563
+      ],
+      "rdw": [
+       205,
+       550
+      ],
+      "nz": [
+       235,
+       408
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2000,
+      2305
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2070,
+       2305
+      ],
+      "rdw": [
+       1875,
+       2405
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x5f15": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 19,
+     "noms": [
+      "SERIE X X5 M50D JANTES 18 ET 19",
+      "SERIE X X5 SDRIVE25D JANTES 18 ET 19",
+      "SERIE X X5 SDRIVE25D JANTES 19 ET 20",
+      "SERIE X X5 XDRIVE25D JANTES 18 ET 19",
+      "SERIE X X5 XDRIVE25D JANTES 19 ET 20",
+      "SERIE X X5 XDRIVE30D JANTES 18 ET 19",
+      "SERIE X X5 XDRIVE30D JANTES 20",
+      "SERIE X X5 XDRIVE35I JANTES 18 ET 19",
+      "SERIE X X5 XDRIVE35I JANTES 19 ET 20",
+      "SERIE X X5 XDRIVE40D JANTES 18 ET 19",
+      "SERIE X X5 XDRIVE40D JANTES 19 ET 20",
+      "SERIE X X5 XDRIVE50I JANTES 18 ET 19"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      218,
+      449
+     ],
+     "poids": [
+      1995,
+      2190
+     ],
+     "energie": {
+      "Diesel": 66,
+      "Essence": 56
+     },
+     "boite": {
+      "Automatique 8": 122
+     }
+    },
+    "epa": {
+     "lignes": 21,
+     "noms": [
+      "X5 M",
+      "X5 SDRIVE35I",
+      "X5 XDRIVE 35D",
+      "X5 XDRIVE 50I",
+      "X5 XDRIVE35D",
+      "X5 XDRIVE35I",
+      "X5 XDRIVE40E",
+      "X5 XDRIVE50I"
+     ],
+     "annees": [
+      2014,
+      2017
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      243,
+      575
+     ]
+    },
+    "rdw": {
+     "lignes": 61,
+     "noms": [
+      "BMW X5",
+      "BMW X5 M",
+      "BMW X5 XDRIVE 50I",
+      "X5",
+      "X5 3 5I",
+      "X5 35I",
+      "X5 35I X DRIVE",
+      "X5 35I XDRIVE",
+      "X5 35IX",
+      "X5 40D XDRIVE STEPTRONIC",
+      "X5 DRIVE",
+      "X5 DRIVE 35D"
+     ],
+     "annees": [
+      2015,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      575
+     ],
+     "poids": [
+      1970,
+      2405
+     ],
+     "cylindree": [
+      1995,
+      4395
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 3744
+    },
+    "nz": {
+     "lignes": 141,
+     "noms": [
+      "X5",
+      "X5 3 0D",
+      "X5 30D",
+      "X5 30D XDRIVE M SPORT",
+      "X5 35D M SPORT",
+      "X5 35D X DRIVE M SPORT",
+      "X5 3L DIESEL XDRIVE 35D",
+      "X5 DIESEL",
+      "X5 E DRIVE",
+      "X5 F15 X DRIVE",
+      "X5 F15 XDRIVE30D",
+      "X5 HYBRID"
+     ],
+     "annees": [
+      2015,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      218,
+      575
+     ],
+     "cylindree": [
+      1990,
+      4395
+     ],
+     "energie": {
+      "Diesel": 1410,
+      "Essence": 126
+     },
+     "boite": {
+      "Automatique 8": 1075
+     },
+     "vehicules": 1605
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      218,
+      450
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       218,
+       449
+      ],
+      "epa": [
+       243,
+       575
+      ],
+      "rdw": [
+       63,
+       575
+      ],
+      "nz": [
+       218,
+       575
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 28,
+      "rdw": 28,
+      "nz": 28
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      2105,
+      2350
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1995,
+       2190
+      ],
+      "rdw": [
+       1970,
+       2405
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x5g05": {
+   "bases": {
+    "epa": {
+     "lignes": 19,
+     "noms": [
+      "X5 M",
+      "X5 M50I",
+      "X5 SDRIVE40I",
+      "X5 XDRIVE40I",
+      "X5 XDRIVE45E",
+      "X5 XDRIVE50I"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      286,
+      575
+     ]
+    },
+    "rdw": {
+     "lignes": 56,
+     "noms": [
+      "BMW X5 XDRIVE40I",
+      "X5",
+      "X5 M",
+      "X5 M COMPETITION",
+      "X5 M50",
+      "X5 M50D",
+      "X5 M50I",
+      "X5 M50I XDRIVE",
+      "X5 M60I XDRIVE",
+      "X5 SDRIVE40I",
+      "X5 X50E",
+      "X5 XDRIVE 40I"
+     ],
+     "annees": [
+      2020,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      537
+     ],
+     "poids": [
+      2110,
+      2410
+     ],
+     "cylindree": [
+      2993,
+      4395
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 15393
+    },
+    "nz": {
+     "lignes": 62,
+     "noms": [
+      "X5",
+      "X5 3 0SI",
+      "X5 30D",
+      "X5 35D M SPORT",
+      "X5 35D M SPORTS",
+      "X5 AUTO",
+      "X5 COMPETITION",
+      "X5 M COMP 4 4PT 4WD 8AT",
+      "X5 M COMPETITION",
+      "X5 M COMPETITION 4 4PT",
+      "X5 M50 D",
+      "X5 M50D"
+     ],
+     "annees": [
+      2020,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      265,
+      625
+     ],
+     "cylindree": [
+      2992,
+      4395
+     ],
+     "energie": {
+      "Diesel": 944,
+      "Hybride": 246,
+      "Essence": 217
+     },
+     "boite": {
+      "Automatique 8": 1338
+     },
+     "vehicules": 1407
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      625
+     ],
+     "valeurs": {
+      "epa": [
+       286,
+       575
+      ],
+      "rdw": [
+       68,
+       537
+      ],
+      "nz": [
+       265,
+       625
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2135,
+      2510
+     ],
+     "valeurs": {
+      "rdw": [
+       2110,
+       2410
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x5g65": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "X5 M COMPETITION",
+      "X5 M60I XDRIVE",
+      "X5 SDRIVE40I",
+      "X5 XDRIVE40I",
+      "X5 XDRIVE50E"
+     ],
+     "annees": [
+      2026,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      312,
+      626
+     ]
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "X5 40 XDRIVE",
+      "X5 40D XDRIVE",
+      "X5 M COMPETITION",
+      "X5 M60I XDRIVE",
+      "X5 XDRIVE 50E",
+      "X5 XDRIVE30D",
+      "X5 XDRIVE40D",
+      "X5 XDRIVE40I",
+      "X5 XDRIVE50E"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      377
+     ],
+     "poids": [
+      2320,
+      2395
+     ],
+     "cylindree": [
+      2998,
+      2998
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1398
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "X5 M COMPETITION 4 4PT",
+      "X5 M60I XDRIVE 4 4PT",
+      "X5 X5 XDRIVE40D 3 0DT",
+      "X5 XDRIVE30D 3 0DT 4WD",
+      "X5 XDRIVE40D 3 0DT 4WD",
+      "X5 XDRIVE50E PHEV AWD"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      298,
+      625
+     ],
+     "cylindree": [
+      2993,
+      4395
+     ],
+     "energie": {
+      "Diesel": 308,
+      "Essence": 43,
+      "Hybride": 38
+     },
+     "boite": {
+      "Automatique 8": 389
+     },
+     "vehicules": 389
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      313,
+      612
+     ],
+     "valeurs": {
+      "epa": [
+       312,
+       626
+      ],
+      "rdw": [
+       68,
+       377
+      ],
+      "nz": [
+       298,
+       625
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 2,
+      "rdw": 0,
+      "nz": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2365
+     ],
+     "valeurs": {
+      "rdw": [
+       2320,
+       2395
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-x6e71": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2070,
+      2110
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-x6f16": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2065,
+      2170
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-x6g06": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2126,
+      2395
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-x7": {
+   "bases": {
+    "epa": {
+     "lignes": 9,
+     "noms": [
+      "X7 M50I",
+      "X7 XDRIVE40I",
+      "X7 XDRIVE50I"
+     ],
+     "annees": [
+      2019,
+      2022
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      340,
+      530
+     ]
+    },
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "X7",
+      "X7 M5 0I",
+      "X7 M50D",
+      "X7 M50I",
+      "X7 M60I XDRIVE",
+      "X7 XDRIVE 30D",
+      "X7 XDRIVE 40I",
+      "X7 XDRIVE30D",
+      "X7 XDRIVE40D",
+      "X7 XDRIVE40I"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      66,
+      546
+     ],
+     "poids": [
+      2295,
+      2575
+     ],
+     "cylindree": [
+      2993,
+      4395
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 776
+    },
+    "nz": {
+     "lignes": 37,
+     "noms": [
+      "X7",
+      "X7 M50D",
+      "X7 M50D 3 0DT 4WD 8AT",
+      "X7 M50D AUTO",
+      "X7 M50I",
+      "X7 M50I 4 4PT 4WD 8AT",
+      "X7 M60I 4 4PMHT 4WD 8AT",
+      "X7 M60I 4 4PT 4WD 8AT",
+      "X7 X30D 3 0DT 4WD 8AT",
+      "X7 X40D 3 0DMHT 4WD 8AT",
+      "X7 X40I 3 0PT 4WD 8AT",
+      "X7 XDRIVE"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      265,
+      530
+     ],
+     "cylindree": [
+      2993,
+      4395
+     ],
+     "energie": {
+      "Diesel": 520,
+      "Hybride": 153,
+      "Essence": 103
+     },
+     "boite": {
+      "Automatique 8": 748
+     },
+     "vehicules": 776
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      265,
+      640
+     ],
+     "valeurs": {
+      "epa": [
+       340,
+       530
+      ],
+      "rdw": [
+       66,
+       546
+      ],
+      "nz": [
+       265,
+       530
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2320,
+      2460
+     ],
+     "valeurs": {
+      "rdw": [
+       2295,
+       2575
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-z1": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "BMW Z1",
+      "Z 1",
+      "Z1",
+      "Z1 U9"
+     ],
+     "annees": [
+      1989,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      165,
+      206
+     ],
+     "poids": [
+      1150,
+      1360
+     ],
+     "cylindree": [
+      2494,
+      2693
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 230
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "Z1"
+     ],
+     "annees": [
+      1989,
+      1989
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2494,
+      2692
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170
+     ],
+     "valeurs": {
+      "rdw": [
+       165,
+       206
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1290
+     ],
+     "valeurs": {
+      "rdw": [
+       1150,
+       1360
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-z3": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "Z3 COUPE"
+     ],
+     "annees": [
+      2000,
+      2001
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      170,
+      228
+     ]
+    },
+    "rdw": {
+     "lignes": 65,
+     "noms": [
+      "BMW Z3",
+      "BMW Z3 2 0",
+      "BMW Z3 COUPE",
+      "BMW Z3 M",
+      "BMW Z3 M COUPE",
+      "R C Z3",
+      "Z 3",
+      "Z 3 ROADSTAR",
+      "Z3",
+      "Z3 1 8",
+      "Z3 1 9",
+      "Z3 1 9I"
+     ],
+     "annees": [
+      1996,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      107,
+      240
+     ],
+     "poids": [
+      1125,
+      1369
+     ],
+     "cylindree": [
+      1796,
+      2979
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 2375
+    },
+    "nz": {
+     "lignes": 58,
+     "noms": [
+      "Z3",
+      "Z3 1 9",
+      "Z3 1 9I",
+      "Z3 2 0",
+      "Z3 2 2",
+      "Z3 2 2 I",
+      "Z3 2 21",
+      "Z3 2 2I",
+      "Z3 2 8",
+      "Z3 212I",
+      "Z3 3 0",
+      "Z3 3 0 COUPE"
+     ],
+     "annees": [
+      1996,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      321
+     ],
+     "cylindree": [
+      1890,
+      2970
+     ],
+     "energie": {
+      "Essence": 972
+     },
+     "boite": {
+      "Manuelle 5": 2
+     },
+     "vehicules": 972
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      325
+     ],
+     "valeurs": {
+      "epa": [
+       170,
+       228
+      ],
+      "rdw": [
+       107,
+       240
+      ],
+      "nz": [
+       150,
+       321
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1150,
+      1400
+     ],
+     "valeurs": {
+      "rdw": [
+       1125,
+       1369
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-z4e85": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 10,
+     "noms": [
+      "Z4 2 2I",
+      "Z4 2 2I BVA",
+      "Z4 2 5I",
+      "Z4 2 5I BVA",
+      "Z4 3 0I",
+      "Z4 3 0I BVA",
+      "Z4 3 0SI COUPE",
+      "Z4 M COUPE"
+     ],
+     "annees": [
+      2005,
+      2008
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      170,
+      343
+     ],
+     "energie": {
+      "Essence": 12
+     }
+    },
+    "epa": {
+     "lignes": 9,
+     "noms": [
+      "Z4 3 0 SI COUPE",
+      "Z4 3 0I",
+      "Z4 3 0SI",
+      "Z4 COUPE"
+     ],
+     "annees": [
+      2006,
+      2008
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      218,
+      259
+     ]
+    },
+    "rdw": {
+     "lignes": 84,
+     "noms": [
+      "BMW Z 4",
+      "BMW Z4",
+      "BMW Z4 2 0I",
+      "BMW Z4 2 2I",
+      "BMW Z4 2 5I",
+      "BMW Z4 3 0L",
+      "BMW Z4 3 0SI",
+      "BMW Z4 3 OSI",
+      "Z 4",
+      "Z 4 2 2I",
+      "Z 4 2 5I",
+      "Z 4 3 0 I"
+     ],
+     "annees": [
+      2003,
+      2008
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      98,
+      338
+     ],
+     "poids": [
+      1180,
+      1410
+     ],
+     "cylindree": [
+      1995,
+      3246
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 873
+    },
+    "nz": {
+     "lignes": 60,
+     "noms": [
+      "Z4",
+      "Z4 2 0I M SPORT",
+      "Z4 2 2 I",
+      "Z4 2 2I",
+      "Z4 2 5",
+      "Z4 2 5 I",
+      "Z4 2 5 SI",
+      "Z4 2 5I",
+      "Z4 2 5I AUTO",
+      "Z4 2 5I SE",
+      "Z4 2 5L SE AUTO",
+      "Z4 2 5SI W O XL"
+     ],
+     "annees": [
+      2002,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      265,
+      343
+     ],
+     "cylindree": [
+      2170,
+      3240
+     ],
+     "energie": {
+      "Essence": 580
+     },
+     "boite": {
+      "Automatique 6": 17,
+      "Manuelle 6": 5
+     },
+     "vehicules": 580
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      343
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       170,
+       343
+      ],
+      "epa": [
+       218,
+       259
+      ],
+      "rdw": [
+       98,
+       338
+      ],
+      "nz": [
+       265,
+       343
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1295,
+      1465
+     ],
+     "valeurs": {
+      "rdw": [
+       1180,
+       1410
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-z4e89": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 15,
+     "noms": [
+      "SERIE Z Z4 SDRIVE18I",
+      "SERIE Z Z4 SDRIVE20I",
+      "SERIE Z Z4 SDRIVE28I",
+      "SERIE Z Z4 SDRIVE35I",
+      "SERIE Z Z4 SDRIVE35IS",
+      "Z4 SDRIVE23I",
+      "Z4 SDRIVE30I",
+      "Z4 SDRIVE35I"
+     ],
+     "annees": [
+      2009,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      156,
+      340
+     ],
+     "poids": [
+      1395,
+      1525
+     ],
+     "energie": {
+      "Essence": 30
+     },
+     "boite": {
+      "Manuelle 6": 18,
+      "Automatique 8": 14,
+      "Automatique 7": 8
+     }
+    },
+    "epa": {
+     "lignes": 20,
+     "noms": [
+      "Z4 SDRIVE28I",
+      "Z4 SDRIVE30I",
+      "Z4 SDRIVE35I",
+      "Z4 SDRIVE35IS"
+     ],
+     "annees": [
+      2009,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      244,
+      340
+     ]
+    },
+    "rdw": {
+     "lignes": 64,
+     "noms": [
+      "BMW Z4 SDRIVE 35I",
+      "BMW Z4 SDRIVE28I",
+      "Z 4",
+      "Z4",
+      "Z4 28I",
+      "Z4 3 0",
+      "Z4 35I",
+      "Z4 REIHE",
+      "Z4 S DRIVE 23I",
+      "Z4 SDRIVE",
+      "Z4 SDRIVE 23I",
+      "Z4 SDRIVE 28I"
+     ],
+     "annees": [
+      2010,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      160,
+      392
+     ],
+     "poids": [
+      1370,
+      1510
+     ],
+     "cylindree": [
+      1997,
+      2996
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1641
+    },
+    "nz": {
+     "lignes": 35,
+     "noms": [
+      "Z4",
+      "Z4 20I",
+      "Z4 20ICONV8A2DR2 0L 2 0",
+      "Z4 28I SDRIVE",
+      "Z4 35ISCONV7A2DR3 0 3 0",
+      "Z4 GT SPIRIT",
+      "Z4 M SPORT",
+      "Z4 M SPORT AUTO",
+      "Z4 S DRIVE 20I",
+      "Z4 S DRIVE 23I",
+      "Z4 S DRIVE 32I",
+      "Z4 S DRIVE 35I"
+     ],
+     "annees": [
+      2010,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      184,
+      340
+     ],
+     "cylindree": [
+      1990,
+      2990
+     ],
+     "energie": {
+      "Essence": 161
+     },
+     "boite": {
+      "Automatique 8": 12,
+      "Automatique 7": 1
+     },
+     "vehicules": 161
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      156,
+      340
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       156,
+       340
+      ],
+      "epa": [
+       244,
+       340
+      ],
+      "rdw": [
+       160,
+       392
+      ],
+      "nz": [
+       184,
+       340
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 15,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1480,
+      1580
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1395,
+       1525
+      ],
+      "rdw": [
+       1370,
+       1510
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-z4g29": {
+   "bases": {
+    "epa": {
+     "lignes": 14,
+     "noms": [
+      "Z4 M40I",
+      "Z4 SDRIVE30I"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      228,
+      387
+     ]
+    },
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "BMW Z4 SDRIVE",
+      "Z4",
+      "Z4 M40I",
+      "Z4 SDRIVE20I",
+      "Z4 SDRIVE30I"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      201,
+      350
+     ],
+     "poids": [
+      1380,
+      1540
+     ],
+     "cylindree": [
+      1998,
+      2998
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 2758
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "Z4",
+      "Z4 M40I",
+      "Z4 M40I 3 0PT 8AT",
+      "Z4 S DRIVE 2 0I",
+      "Z4 S DRIVE 20I",
+      "Z4 S DRIVE 30 I",
+      "Z4 SDRIVE20I M SPORT"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      340,
+      387
+     ],
+     "cylindree": [
+      1998,
+      2998
+     ],
+     "energie": {
+      "Essence": 58
+     },
+     "boite": {
+      "Automatique 8": 35
+     },
+     "vehicules": 58
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      197,
+      387
+     ],
+     "valeurs": {
+      "epa": [
+       228,
+       387
+      ],
+      "rdw": [
+       201,
+       350
+      ],
+      "nz": [
+       340,
+       387
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1405,
+      1535
+     ],
+     "valeurs": {
+      "rdw": [
+       1380,
+       1540
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-z8": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "Z8"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      400,
+      400
+     ],
+     "energie": {
+      "Essence": 1
+     }
+    },
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "Z8"
+     ],
+     "annees": [
+      2000,
+      2000
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      399,
+      399
+     ]
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "ALPINA Z8",
+      "BMW Z8",
+      "Z 8",
+      "Z8",
+      "Z8 ALPINA"
+     ],
+     "annees": [
+      2000,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      365,
+      426
+     ],
+     "poids": [
+      1290,
+      1692
+     ],
+     "cylindree": [
+      4837,
+      4950
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 40
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      381,
+      400
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       400,
+       400
+      ],
+      "epa": [
+       399,
+       399
+      ],
+      "rdw": [
+       365,
+       426
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1585
+     ],
+     "valeurs": {
+      "rdw": [
+       1290,
+       1692
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bmw-ivisiondee": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bmw-i32013": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "SERIE I I3",
+      "SERIE I I3 AVEC PROLONGATEUR D AUTONOMIE"
+     ],
+     "annees": [
+      2014,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      38,
+      102
+     ],
+     "poids": [
+      1195,
+      1315
+     ],
+     "energie": {
+      "Électrique": 2,
+      "Hybride": 2
+     },
+     "boite": {
+      "Variation continue": 4
+     }
+    },
+    "epa": {
+     "lignes": 10,
+     "noms": [
+      "I3 BEV",
+      "I3 REX"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      11,
+      170
+     ]
+    },
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "BMW I3",
+      "I 3",
+      "I3",
+      "I3 REX"
+     ],
+     "annees": [
+      2014,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      19,
+      179
+     ],
+     "poids": [
+      1095,
+      1475
+     ],
+     "cylindree": [
+      647,
+      647
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 21
+    },
+    "nz": {
+     "lignes": 70,
+     "noms": [
+      "I 3 RANGE EXTENDER",
+      "I I3 120AH EV AT HA",
+      "I I3 120AH PXEV AT HA",
+      "I I3 94AH 125KW EV AT",
+      "I I3 94AH EV AT HA 5DR",
+      "I I3 94AH REX PXEV AT",
+      "I I3 REX 94AH 125KW EV",
+      "I I3 REX 94AH PXEV AT",
+      "I I3 REX HATCH AT",
+      "I I3 REX HATCH AT PXEV",
+      "I3",
+      "I3 ACTIVE HYBRID"
+     ],
+     "annees": [
+      2013,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      170,
+      170
+     ],
+     "cylindree": [
+      1,
+      750
+     ],
+     "energie": {
+      "Hybride": 620,
+      "Électrique": 370
+     },
+     "vehicules": 990
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       38,
+       102
+      ],
+      "epa": [
+       11,
+       170
+      ],
+      "rdw": [
+       19,
+       179
+      ],
+      "nz": [
+       170,
+       170
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 79,
+      "epa": 94,
+      "rdw": 0,
+      "nz": 8
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1195,
+      1315
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1195,
+       1315
+      ],
+      "rdw": [
+       1095,
+       1475
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-i32026": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "I3 40 XDRIVE",
+      "I3 50 XDRIVE"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      235
+     ],
+     "poids": [
+      2065,
+      2180
+     ],
+     "vehicules": 413
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      374,
+      850
+     ],
+     "valeurs": {
+      "rdw": [
+       88,
+       235
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2205
+     ],
+     "valeurs": {
+      "rdw": [
+       2065,
+       2180
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-i4": {
+   "bases": {
+    "epa": {
+     "lignes": 34,
+     "noms": [
+      "I4 EDRIVE 35 GRAN COUPE 18 WHEELS",
+      "I4 EDRIVE 35 GRAN COUPE 19 WHEELS",
+      "I4 EDRIVE 40 GRAN COUPE 18 WHEELS",
+      "I4 EDRIVE 40 GRAN COUPE 19 WHEELS",
+      "I4 EDRIVE35 GRAN COUPE 18 WHEELS",
+      "I4 EDRIVE35 GRAN COUPE 19 WHEELS",
+      "I4 EDRIVE40 GRAN COUPE 18 WHEELS",
+      "I4 EDRIVE40 GRAN COUPE 19 WHEELS",
+      "I4 M50 GRAN COUPE 19 WHEELS",
+      "I4 M50 GRAN COUPE 20 WHEELS",
+      "I4 M50 XDRIVE GRAN COUPE 19 WHEELS",
+      "I4 M50 XDRIVE GRAN COUPE 20 WHEELS"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      286,
+      601
+     ]
+    },
+    "rdw": {
+     "lignes": 29,
+     "noms": [
+      "I4",
+      "I4 EDRIVE 40",
+      "I4 EDRIVE35",
+      "I4 EDRIVE40",
+      "I4 EDRIVE40 GRAN COUPE",
+      "I4 M50",
+      "I4 M50 XDRIVE",
+      "I4 M60 XDRIVE",
+      "I4 XDRIVE40"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      93,
+      156
+     ],
+     "poids": [
+      1965,
+      2190
+     ],
+     "vehicules": 11442
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "4 SERIES I4 EDRIVE35 67KWH EV",
+      "4 SERIES I4 EDRIVE40 81KWH EV",
+      "4 SERIES I4 EDRIVE40 84KWH EV",
+      "4 SERIES I4 EDRIVE40 EV FD SL",
+      "4 SERIES I4 M50 81KWH EV 4WD",
+      "4 SERIES I4 M50 84KWH EV 4WD",
+      "I4",
+      "I4 E DRIVE 40",
+      "I4 E DRIVE40",
+      "I4 M50"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 354
+     },
+     "vehicules": 354
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      272,
+      601
+     ],
+     "valeurs": {
+      "epa": [
+       286,
+       601
+      ],
+      "rdw": [
+       93,
+       156
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2125,
+      2290
+     ],
+     "valeurs": {
+      "rdw": [
+       1965,
+       2190
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-i8": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "I8"
+     ],
+     "annees": [
+      2014,
+      2017
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      234,
+      234
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "I8"
+     ],
+     "annees": [
+      2014,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      106,
+      233
+     ],
+     "poids": [
+      1460,
+      1513
+     ],
+     "cylindree": [
+      1499,
+      1499
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 21,
+     "noms": [
+      "I I8 PHEV 4WD 6AT SP",
+      "I I8 PHEV 6AT SP 2DR",
+      "I8",
+      "I8 1 5PHEV 6AT SP 2D",
+      "I8 E DRIVE",
+      "I8 EDRIVE",
+      "I8 EDRIVE HYBRID",
+      "I8 HYBRID"
+     ],
+     "annees": [
+      2014,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      231,
+      231
+     ],
+     "cylindree": [
+      1490,
+      1499
+     ],
+     "energie": {
+      "Hybride": 47
+     },
+     "boite": {
+      "Automatique 6": 22
+     },
+     "vehicules": 47
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      131,
+      374
+     ],
+     "valeurs": {
+      "epa": [
+       234,
+       234
+      ],
+      "rdw": [
+       106,
+       233
+      ],
+      "nz": [
+       231,
+       231
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1485
+     ],
+     "valeurs": {
+      "rdw": [
+       1460,
+       1513
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-ix": {
+   "bases": {
+    "epa": {
+     "lignes": 35,
+     "noms": [
+      "IX M60 21 WHEELS",
+      "IX M60 22 WHEELS",
+      "IX M70 21 WHEELS",
+      "IX M70 22 WHEELS",
+      "IX M70 23 WHEELS",
+      "IX XDRIVE40 20 WHEELS",
+      "IX XDRIVE40 21 WHEELS",
+      "IX XDRIVE40 22 WHEELS",
+      "IX XDRIVE45 20 WHEELS",
+      "IX XDRIVE45 21 WHEELS",
+      "IX XDRIVE45 22 WHEELS",
+      "IX XDRIVE45 23 WHEELS"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      326,
+      578
+     ]
+    },
+    "rdw": {
+     "lignes": 26,
+     "noms": [
+      "IX M60",
+      "IX M70 XDRIVE",
+      "IX XDRIVE",
+      "IX XDRIVE 50",
+      "IX XDRIVE40",
+      "IX XDRIVE45",
+      "IX XDRIVE50",
+      "IX XDRIVE60",
+      "M440 I X DRIVE"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      66,
+      210
+     ],
+     "poids": [
+      2340,
+      2570
+     ],
+     "cylindree": [
+      3000,
+      3000
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 3009
+    },
+    "nz": {
+     "lignes": 25,
+     "noms": [
+      "I IX M60 109KWH EV 4WD",
+      "I IX M60 112KWH EV 4WD",
+      "I IX XDRIVE40 77KWH EV",
+      "I IX XDRIVE40 ELECTRIC",
+      "I IX XDRIVE50 109KWH",
+      "I IX XDRIVE50 112KWH",
+      "I X",
+      "IX",
+      "IX XDRIVE 50"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      523,
+      523
+     ],
+     "energie": {
+      "Électrique": 241
+     },
+     "vehicules": 241
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      326,
+      659
+     ],
+     "valeurs": {
+      "epa": [
+       326,
+       578
+      ],
+      "rdw": [
+       66,
+       210
+      ],
+      "nz": [
+       523,
+       523
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2440,
+      2659
+     ],
+     "valeurs": {
+      "rdw": [
+       2340,
+       2570
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bmw-ix3na5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      320,
+      612
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2285
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

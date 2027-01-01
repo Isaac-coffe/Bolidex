@@ -1,0 +1,5416 @@
+{
+ "bases": {
+  "ademe": "2 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1229 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "404 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "6394 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "4578 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "volvo-ov4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      28
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1170
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-amazon": {
+   "bases": {
+    "rdw": {
+     "lignes": 72,
+     "noms": [
+      "121 AMAZON",
+      "121 AMAZON AUTOMAT",
+      "122 S AMAZON",
+      "131 AMAZON",
+      "13134VD AMAZON",
+      "22244 VD 122 AMAZON",
+      "2D AMAZON 131341T 2600",
+      "2D AMAZON SPORT 13235 VE 2600 64",
+      "AMAZON",
+      "AMAZON 121",
+      "AMAZON 121 AUTOMAAT",
+      "AMAZON 122"
+     ],
+     "annees": [
+      1957,
+      1970
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      112
+     ],
+     "poids": [
+      1030,
+      1255
+     ],
+     "cylindree": [
+      1580,
+      1999
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 118
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "121 AMAZON",
+      "132S AMAZON"
+     ],
+     "annees": [
+      1967,
+      1970
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1780,
+      1780
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      110
+     ],
+     "valeurs": {
+      "rdw": [
+       62,
+       112
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1150,
+      1180
+     ],
+     "valeurs": {
+      "rdw": [
+       1030,
+       1255
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-p1800": {
+   "bases": {
+    "rdw": {
+     "lignes": 76,
+     "noms": [
+      "P 1800",
+      "P 1800 5",
+      "P 1800 E",
+      "P 1800 E AUTOMATIC",
+      "P 1800 ES",
+      "P 1800 ES AUT",
+      "P 1800 ES OVERDRIVE",
+      "P 1800 P",
+      "P 1800 S",
+      "P 1800 S COUPE",
+      "P 1800 S OVERDRIVE",
+      "P 1800 SPORT"
+     ],
+     "annees": [
+      1961,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      47,
+      141
+     ],
+     "poids": [
+      920,
+      1230
+     ],
+     "cylindree": [
+      1767,
+      2300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 425
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "CAR P1800",
+      "P 1800 ES",
+      "P1800",
+      "P1800 E",
+      "P1800 S",
+      "P1800 S COUPE"
+     ],
+     "annees": [
+      1963,
+      1973
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1778,
+      2000
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       47,
+       141
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 41
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1130,
+      1175
+     ],
+     "valeurs": {
+      "rdw": [
+       920,
+       1230
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-145": {
+   "bases": {
+    "rdw": {
+     "lignes": 62,
+     "noms": [
+      "145",
+      "145 110",
+      "145 134",
+      "145 136",
+      "145 194",
+      "145 394",
+      "145 DE LUXE",
+      "145 DE LUXE AUTOMATIC",
+      "145 E DE LUXE",
+      "145 E DE LUXE AUTOMATIC",
+      "145 EXPRESS",
+      "145 F"
+     ],
+     "annees": [
+      1968,
+      1975
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      73,
+      133
+     ],
+     "poids": [
+      1211,
+      1380
+     ],
+     "cylindree": [
+      1954,
+      2316
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 304
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "145"
+     ],
+     "annees": [
+      1970,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1978,
+      1990
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      124
+     ],
+     "valeurs": {
+      "rdw": [
+       73,
+       133
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1170,
+      1315
+     ],
+     "valeurs": {
+      "rdw": [
+       1211,
+       1380
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-240": {
+   "bases": {
+    "rdw": {
+     "lignes": 321,
+     "noms": [
+      "240",
+      "240 2 3I",
+      "240 AUTOMATIC",
+      "240 CLASSIC",
+      "240 CLASSIC A U9",
+      "240 CLASSIC U9",
+      "240 D",
+      "240 DC",
+      "240 DIESEL",
+      "240 DL",
+      "240 DL A B6",
+      "240 DL A K6"
+     ],
+     "annees": [
+      1975,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      78,
+      219
+     ],
+     "poids": [
+      1169,
+      1427
+     ],
+     "cylindree": [
+      1986,
+      2435
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 3385
+    },
+    "nz": {
+     "lignes": 26,
+     "noms": [
+      "240",
+      "240 DL",
+      "240 EL",
+      "240 GL",
+      "240 GL AUTO",
+      "240 GL TURBO",
+      "240 GLE",
+      "240 GLE SEDAN",
+      "240 GLT",
+      "240 SE",
+      "240 SEDAN"
+     ],
+     "annees": [
+      1981,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1308,
+      5700
+     ],
+     "energie": {
+      "Essence": 41
+     },
+     "vehicules": 41
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82,
+      155
+     ],
+     "valeurs": {
+      "rdw": [
+       78,
+       219
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 41
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1270,
+      1465
+     ],
+     "valeurs": {
+      "rdw": [
+       1169,
+       1427
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-ex30": {
+   "bases": {
+    "epa": {
+     "lignes": 8,
+     "noms": [
+      "EX30 CROSS COUNTRY 18 INCH WHEELS",
+      "EX30 CROSS COUNTRY 19 INCH WHEELS",
+      "EX30 SINGLE MOTOR EXTENDED RANGE",
+      "EX30 SINGLE MOTOR EXTENDED RANGE 18 INCH WHEEL",
+      "EX30 TWIN PERFORMANCE 19 INCH WHEELS",
+      "EX30 TWIN PERFORMANCE 20 INCH WHEELS"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      272,
+      428
+     ]
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "EX30",
+      "EX30 CROSS COUNTRY"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      100,
+      160
+     ],
+     "poids": [
+      1740,
+      1860
+     ],
+     "vehicules": 21585
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "EX30",
+      "EX30 CROSS COUNTRY ULTRA",
+      "EX30 EXTENDED RANGE",
+      "EX30 PLUS 200KWH EV AT",
+      "EX30 PLUS 69KWH EV AT SME",
+      "EX30 ULTRA 200KWH EV AT",
+      "EX30 ULTRA 69KWH EV 4WD T",
+      "EX30 ULTRA 69KWH EV AT",
+      "EX30 ULTRA 69KWH EV AT P5",
+      "EX30 ULTRA 69KWH EV SMER"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      428,
+      428
+     ],
+     "energie": {
+      "Électrique": 377
+     },
+     "vehicules": 377
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      428
+     ],
+     "valeurs": {
+      "epa": [
+       272,
+       428
+      ],
+      "rdw": [
+       100,
+       160
+      ],
+      "nz": [
+       428,
+       428
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 36,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1830,
+      1943
+     ],
+     "valeurs": {
+      "rdw": [
+       1740,
+       1860
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-ex60": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "EX60 P10 AWD ELECTRIC",
+      "EX60 P6 ELECTRIC"
+     ],
+     "annees": [
+      2027,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "EX60"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      351,
+      351
+     ],
+     "poids": [
+      2250,
+      2250
+     ],
+     "vehicules": 300
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      374,
+      680
+     ],
+     "valeurs": {
+      "rdw": [
+       351,
+       351
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2189,
+      2405
+     ],
+     "valeurs": {
+      "rdw": [
+       2250,
+       2250
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-164": {
+   "bases": {
+    "rdw": {
+     "lignes": 65,
+     "noms": [
+      "164",
+      "164 134",
+      "164 135",
+      "164 136",
+      "164 3000 AUTOMATIC",
+      "164 AUT",
+      "164 AUTOM",
+      "164 AUTOMAAT",
+      "164 AUTOMATIC",
+      "164 E",
+      "164 E AUTOMATIC",
+      "164 E OVERDRIVE"
+     ],
+     "annees": [
+      1969,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      38,
+      186
+     ],
+     "poids": [
+      1196,
+      1476
+     ],
+     "cylindree": [
+      2890,
+      3980
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 654
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "164",
+      "164 156",
+      "164 AUTO",
+      "164 AUTOMATIC",
+      "164 E"
+     ],
+     "annees": [
+      1969,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2978,
+      3300
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      160
+     ],
+     "valeurs": {
+      "rdw": [
+       38,
+       186
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1451
+     ],
+     "valeurs": {
+      "rdw": [
+       1196,
+       1476
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-260": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "260",
+      "260 GLE",
+      "260 GLE AUTOMATIC"
+     ],
+     "annees": [
+      1976,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      84,
+      163
+     ],
+     "poids": [
+      1314,
+      1449
+     ],
+     "cylindree": [
+      2316,
+      2849
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      79,
+      155
+     ],
+     "valeurs": {
+      "rdw": [
+       84,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1335,
+      1470
+     ],
+     "valeurs": {
+      "rdw": [
+       1314,
+       1449
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-262c": {
+   "bases": {
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "262 C",
+      "262 C AUTO",
+      "262 C AUTOMATIC",
+      "262C",
+      "262C 2 7 BERTONE",
+      "262C BERTONE",
+      "P 262 C",
+      "VOLVO 262 C",
+      "VOLVO 262 C BERTONE COUP"
+     ],
+     "annees": [
+      1977,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      113,
+      164
+     ],
+     "poids": [
+      1265,
+      1456
+     ],
+     "cylindree": [
+      2112,
+      2847
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 41
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140,
+      155
+     ],
+     "valeurs": {
+      "rdw": [
+       113,
+       164
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1425,
+      1440
+     ],
+     "valeurs": {
+      "rdw": [
+       1265,
+       1456
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-340360": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      118
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      960,
+      1100
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-400series": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-440460": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      120
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      993,
+      1069
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-480": {
+   "bases": {
+    "rdw": {
+     "lignes": 93,
+     "noms": [
+      "480",
+      "480 E",
+      "480 ES",
+      "480 ES 2 0 AUT",
+      "480 ES 2 0 I",
+      "480 ES 2 0 I AUTOMATIC",
+      "480 ES AUTOMATIC U9",
+      "480 ES B6",
+      "480 ES K6",
+      "480 ES U9",
+      "480 GT",
+      "480 GT 2 0 I"
+     ],
+     "annees": [
+      1986,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      95,
+      124
+     ],
+     "poids": [
+      908,
+      1070
+     ],
+     "cylindree": [
+      1700,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 746
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "480",
+      "480 ES",
+      "480 TURBO"
+     ],
+     "annees": [
+      1989,
+      1993
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1712,
+      1998
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      96,
+      124
+     ],
+     "valeurs": {
+      "rdw": [
+       95,
+       124
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1016,
+      1079
+     ],
+     "valeurs": {
+      "rdw": [
+       908,
+       1070
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-66": {
+   "bases": {
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "642910 VOLVO 66",
+      "643910 66 DL COMBI",
+      "66",
+      "66 DL",
+      "66 DL COMBI",
+      "66 GL",
+      "VOLVO 66",
+      "VOLVO 66 DL",
+      "VOLVO 66 GL"
+     ],
+     "annees": [
+      1976,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      25,
+      76
+     ],
+     "poids": [
+      735,
+      968
+     ],
+     "cylindree": [
+      1100,
+      1300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 33
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      47,
+      57
+     ],
+     "valeurs": {
+      "rdw": [
+       25,
+       76
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 33
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      845
+     ],
+     "valeurs": {
+      "rdw": [
+       735,
+       968
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-740": {
+   "bases": {
+    "rdw": {
+     "lignes": 249,
+     "noms": [
+      "740",
+      "740 813",
+      "740 842",
+      "740 883 GL",
+      "740 D",
+      "740 DIESEL",
+      "740 GL",
+      "740 GL A",
+      "740 GL A B6",
+      "740 GL A DIESEL",
+      "740 GL A K6",
+      "740 GL A TD"
+     ],
+     "annees": [
+      1983,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      177
+     ],
+     "poids": [
+      1190,
+      1474
+     ],
+     "cylindree": [
+      1986,
+      2473
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1611
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "740",
+      "740 GL",
+      "740 GLE",
+      "740 GLE 16 VALVE",
+      "740 GLE 16V",
+      "740 GLE EST",
+      "740 GLT",
+      "740 TURBO",
+      "740 TURBO E7B230",
+      "740 TURBO INTERCOOLER",
+      "740 WENTWORTH",
+      "GLE 740 GLE"
+     ],
+     "annees": [
+      1985,
+      1993
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1980,
+      3500
+     ],
+     "energie": {
+      "Essence": 45
+     },
+     "vehicules": 45
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       77,
+       177
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1190,
+       1474
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-760": {
+   "bases": {
+    "rdw": {
+     "lignes": 86,
+     "noms": [
+      "760",
+      "760 GLC",
+      "760 GLE",
+      "760 GLE A",
+      "760 GLE A K6",
+      "760 GLE AUTO",
+      "760 GLE AUTOMATIC",
+      "760 GLE D5",
+      "760 GLE K6",
+      "760 GLE LIMOUSINE",
+      "760 GLE OVERDRIVE",
+      "760 GLE TD"
+     ],
+     "annees": [
+      1982,
+      1990
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      99,
+      245
+     ],
+     "poids": [
+      1245,
+      1540
+     ],
+     "cylindree": [
+      2000,
+      2922
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 283
+    },
+    "nz": {
+     "lignes": 19,
+     "noms": [
+      "760",
+      "760 GLE",
+      "760 TURBO",
+      "760 TURBO AUTO",
+      "760 TURBO INTERCOOLER",
+      "GLE 760"
+     ],
+     "annees": [
+      1983,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2200,
+      2849
+     ],
+     "energie": {
+      "Essence": 40
+     },
+     "vehicules": 41
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       99,
+       245
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1245,
+       1540
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-780": {
+   "bases": {
+    "rdw": {
+     "lignes": 29,
+     "noms": [
+      "780",
+      "780 BERTONE",
+      "780 BERTONE U9",
+      "780 K6",
+      "780 TD",
+      "780 TURBO",
+      "780 TURBO K6",
+      "780 TURBO U9",
+      "780 U9",
+      "VOLVO 780"
+     ],
+     "annees": [
+      1986,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      125,
+      201
+     ],
+     "poids": [
+      1390,
+      1603
+     ],
+     "cylindree": [
+      1986,
+      2850
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 130
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "780"
+     ],
+     "annees": [
+      1990,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2840,
+      2840
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      129,
+      200
+     ],
+     "valeurs": {
+      "rdw": [
+       125,
+       201
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1390,
+       1603
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-850": {
+   "bases": {
+    "rdw": {
+     "lignes": 202,
+     "noms": [
+      "850",
+      "850 2 0 I",
+      "850 2 0 I 20V",
+      "850 2 0 I 20V AUT",
+      "850 2 0 I AUT",
+      "850 2 0 I AUTOMATIC",
+      "850 2 0 T 5",
+      "850 2 5 20 V",
+      "850 2 5 GLE",
+      "850 2 5 I",
+      "850 2 5 I 20 AUT",
+      "850 2 5 I 20 V AUT"
+     ],
+     "annees": [
+      1991,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      120,
+      259
+     ],
+     "poids": [
+      1326,
+      1612
+     ],
+     "cylindree": [
+      1984,
+      2461
+     ],
+     "cylindres": [
+      5,
+      5
+     ],
+     "vehicules": 3056
+    },
+    "nz": {
+     "lignes": 55,
+     "noms": [
+      "850",
+      "850 854 T 5",
+      "850 CD SEDAN AUTO",
+      "850 EST",
+      "850 GLE",
+      "850 GLE SE SEDAN AUTO",
+      "850 GLE SEDAN",
+      "850 GLE SEDAN AUTO",
+      "850 GLT",
+      "850 GLT 2 5",
+      "850 GLT SE SEDAN",
+      "850 GLT SEDAN"
+     ],
+     "annees": [
+      1992,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      140,
+      241
+     ],
+     "cylindree": [
+      1984,
+      2435
+     ],
+     "energie": {
+      "Essence": 124
+     },
+     "boite": {
+      "Automatique 4": 18
+     },
+     "vehicules": 124
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      126,
+      250
+     ],
+     "valeurs": {
+      "rdw": [
+       120,
+       259
+      ],
+      "nz": [
+       140,
+       241
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1348,
+      1455
+     ],
+     "valeurs": {
+      "rdw": [
+       1326,
+       1612
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-940": {
+   "bases": {
+    "rdw": {
+     "lignes": 161,
+     "noms": [
+      "940",
+      "940 2 3",
+      "940 2 3 I C",
+      "940 2 3 I C AUT",
+      "940 2 3 T",
+      "940 2 3 T AUT",
+      "940 2 4 T D",
+      "940 2 4 T D AUT",
+      "940 CLASSIC",
+      "940 GL",
+      "940 GL 940 SE",
+      "940 GL A T D"
+     ],
+     "annees": [
+      1990,
+      1999
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      106,
+      174
+     ],
+     "poids": [
+      1324,
+      1537
+     ],
+     "cylindree": [
+      1986,
+      2385
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3661
+    },
+    "nz": {
+     "lignes": 47,
+     "noms": [
+      "1990 940 NZ",
+      "940",
+      "940 2 3",
+      "940 2 3 TURBO AUTO",
+      "940 CLASSIC",
+      "940 GL",
+      "940 GL SEDAN",
+      "940 GLE",
+      "940 GLE CARAVAN",
+      "940 GLE SEDAN",
+      "940 GLE T",
+      "940 POLAR"
+     ],
+     "annees": [
+      1990,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      122,
+      122
+     ],
+     "cylindree": [
+      1984,
+      3800
+     ],
+     "energie": {
+      "Essence": 71,
+      "Diesel": 5
+     },
+     "vehicules": 78
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       106,
+       174
+      ],
+      "nz": [
+       122,
+       122
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1324,
+       1537
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-960": {
+   "bases": {
+    "rdw": {
+     "lignes": 50,
+     "noms": [
+      "960",
+      "960 2 5 24V",
+      "960 2 5 I 24V",
+      "960 2 5 I 24V AUT",
+      "960 2 5I 24V AUT",
+      "960 24V",
+      "960 3 0 I 24V AUT",
+      "960 3 0I 24V AUT",
+      "960 AUTO",
+      "960 AUTOMAAT",
+      "960 EXECUTIVE",
+      "960 EXECUTIVE U9"
+     ],
+     "annees": [
+      1990,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      159,
+      216
+     ],
+     "poids": [
+      1390,
+      1766
+     ],
+     "cylindree": [
+      2000,
+      2999
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 648
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "960",
+      "960 2 5",
+      "960 2 5 24V",
+      "960 2 5 AUTO",
+      "960 24V",
+      "960 EX",
+      "960 EXECUTIVE",
+      "960 LIMO",
+      "960 ROYAL",
+      "960 SE SEDAN",
+      "960 SE SEDAN AUTO",
+      "960 SEDAN"
+     ],
+     "annees": [
+      1990,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      204,
+      204
+     ],
+     "cylindree": [
+      2316,
+      4000
+     ],
+     "energie": {
+      "Essence": 48
+     },
+     "boite": {
+      "Automatique 4": 2
+     },
+     "vehicules": 48
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       159,
+       216
+      ],
+      "nz": [
+       204,
+       204
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1390,
+       1766
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-c30": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 70,
+     "noms": [
+      "C30 1 6 100CH BVM5",
+      "C30 1 6D",
+      "C30 1 6D 110CH FAP BVM5",
+      "C30 1 6D DRIVE 110CH FAP BVM5",
+      "C30 1 6D DRIVE START STOP 110CH FAP BVM5",
+      "C30 1 6D DRIVE START STOP 99G 110CH FAP BVM5",
+      "C30 1 6D FAP BVM5",
+      "C30 1 6L 100CH",
+      "C30 1 6L 100CH BVM5",
+      "C30 1 8L 125CH",
+      "C30 1 8L 125CH BVM5",
+      "C30 1 8L FLEXIFUEL"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      100,
+      230
+     ],
+     "poids": [
+      1244,
+      1376
+     ],
+     "energie": {
+      "Essence": 30,
+      "Diesel": 30,
+      "Éthanol": 5
+     },
+     "boite": {
+      "Manuelle 6": 15,
+      "Automatique 6": 6,
+      "Manuelle 5": 4,
+      "Automatique 5": 3
+     }
+    },
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "C30 FWD",
+      "C30 T5 FWD"
+     ],
+     "annees": [
+      2008,
+      2013
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      230,
+      230
+     ]
+    },
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "C 30",
+      "C 30 T5 2 0",
+      "C30",
+      "C30 1 6 COUPE",
+      "C30 COUPE",
+      "C30 R DESIGN",
+      "C30 T 5",
+      "C30 T5",
+      "C30 T5 COUPE",
+      "VOLVO C30",
+      "VOLVO C30 2 4I COUP"
+     ],
+     "annees": [
+      2006,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      104,
+      233
+     ],
+     "poids": [
+      1175,
+      1379
+     ],
+     "cylindree": [
+      1560,
+      2521
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 8030
+    },
+    "nz": {
+     "lignes": 47,
+     "noms": [
+      "C30",
+      "C30 1 6D",
+      "C30 2 0",
+      "C30 2 4",
+      "C30 2 4 LE 3DR 5SP A",
+      "C30 2 4 S 3DR 5SP A",
+      "C30 2 4I",
+      "C30 2 4I R",
+      "C30 2 5T 3DR 5SP A",
+      "C30 20E ACTIVE",
+      "C30 24I",
+      "C30 24IR"
+     ],
+     "annees": [
+      2007,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      230
+     ],
+     "cylindree": [
+      1990,
+      2521
+     ],
+     "energie": {
+      "Essence": 734
+     },
+     "boite": {
+      "Automatique 5": 73
+     },
+     "vehicules": 738
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      253
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       100,
+       230
+      ],
+      "epa": [
+       230,
+       230
+      ],
+      "rdw": [
+       104,
+       233
+      ],
+      "nz": [
+       136,
+       230
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1331,
+      1347
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1244,
+       1376
+      ],
+      "rdw": [
+       1175,
+       1379
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7,
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-c40": {
+   "bases": {
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "C40 RECHARGE",
+      "C40 RECHARGE TWIN"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      251,
+      408
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "C40"
+     ],
+     "annees": [
+      2021,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      238
+     ],
+     "poids": [
+      1945,
+      2085
+     ],
+     "vehicules": 4751
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "C40",
+      "C40 P6 PLUS RECHARGE 69K",
+      "C40 P8 ULTIMATE RECHARGE",
+      "C40 RECHARGE",
+      "C40 RECHARGE TWIN",
+      "C40 RECHARGE TWIN MOTOR"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      231,
+      408
+     ],
+     "energie": {
+      "Électrique": 102
+     },
+     "vehicules": 102
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       251,
+       408
+      ],
+      "rdw": [
+       111,
+       238
+      ],
+      "nz": [
+       231,
+       408
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      251,
+      408
+     ],
+     "source": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1945,
+       2085
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-c70": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 49,
+     "noms": [
+      "C70 2 0 D FAP POWERSHIFT",
+      "C70 2 0D 136CH FAP BVM6",
+      "C70 2 0D 136CH FAP POWERSHIFT",
+      "C70 2 0D FAP",
+      "C70 2 4 140CH BVA5",
+      "C70 2 4 140CH BVM5",
+      "C70 2 4 170CH BVA5",
+      "C70 2 4 170CH BVM5",
+      "C70 2 4L 140CH",
+      "C70 2 4L 140CH BVA5",
+      "C70 2 4L 170CH",
+      "C70 2 4L 170CH BVA5"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      136,
+      230
+     ],
+     "poids": [
+      1642,
+      1673
+     ],
+     "energie": {
+      "Essence": 30,
+      "Diesel": 18
+     },
+     "boite": {
+      "Manuelle 6": 6,
+      "Automatique 6": 6,
+      "Automatique 5": 3
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "C70 COUPE",
+      "C70 T5 FWD"
+     ],
+     "annees": [
+      2000,
+      2013
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      193,
+      239
+     ]
+    },
+    "rdw": {
+     "lignes": 62,
+     "noms": [
+      "C 70",
+      "C 70 T 5",
+      "C70",
+      "C70 2 4",
+      "C70 2 4 I",
+      "C70 2 4 T AUT CONV",
+      "C70 2 4I",
+      "C70 COUPE",
+      "C70 T5",
+      "C70 TURBO",
+      "VOLVO C 70",
+      "VOLVO C70"
+     ],
+     "annees": [
+      1998,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      137,
+      255
+     ],
+     "poids": [
+      1418,
+      1730
+     ],
+     "cylindree": [
+      1984,
+      2521
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 5503
+    },
+    "nz": {
+     "lignes": 50,
+     "noms": [
+      "C70",
+      "C70 2 0D",
+      "C70 2 3 AUTO",
+      "C70 2 3 T5 2DR 4SP A P",
+      "C70 2 3 T5 2DR 5SP A",
+      "C70 2 3 T5 2DR 5SP MAN",
+      "C70 2 4 2DR 5SP A",
+      "C70 2 4I",
+      "C70 2 4T 2DR 4SP A P",
+      "C70 2 5T 2DR 4SP A P",
+      "C70 2 5T 2DR 5SP A",
+      "C70 2 5T AWD"
+     ],
+     "annees": [
+      1997,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      170,
+      239
+     ],
+     "cylindree": [
+      1950,
+      2521
+     ],
+     "energie": {
+      "Essence": 197
+     },
+     "boite": {
+      "Automatique 4": 29,
+      "Automatique 5": 29
+     },
+     "vehicules": 201
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      253
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       136,
+       230
+      ],
+      "epa": [
+       193,
+       239
+      ],
+      "rdw": [
+       137,
+       255
+      ],
+      "nz": [
+       170,
+       239
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1720,
+      1755
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1642,
+       1673
+      ],
+      "rdw": [
+       1418,
+       1730
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-duett": {
+   "bases": {
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "210 DUETT",
+      "21134 C DUETT P 210",
+      "21134 F DUETT",
+      "211341 M DUETT",
+      "DUETT",
+      "DUETT 210",
+      "DUETT P 210",
+      "DUETT P210",
+      "P 210 DUETT",
+      "P210 DUETT"
+     ],
+     "annees": [
+      1961,
+      1969
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      105
+     ],
+     "poids": [
+      1047,
+      1240
+     ],
+     "cylindree": [
+      1580,
+      1986
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 23
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       63,
+       105
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1047,
+       1240
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-es90": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "ES90"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      197,
+      319
+     ],
+     "poids": [
+      2310,
+      2510
+     ],
+     "vehicules": 331
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      333,
+      680
+     ],
+     "valeurs": {
+      "rdw": [
+       197,
+       319
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2500,
+      2600
+     ],
+     "valeurs": {
+      "rdw": [
+       2310,
+       2510
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-ex90": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "EX90",
+      "EX90 TWIN MOTOR",
+      "EX90 TWIN MOTOR 21 INCH WHEELS"
+     ],
+     "annees": [
+      2025,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      333,
+      679
+     ]
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "EX90"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      151,
+      340
+     ],
+     "poids": [
+      2485,
+      2680
+     ],
+     "vehicules": 1525
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "EX90 PLUS TM 106KWH EVAWD",
+      "EX90 ULTRA TMP 106KWH EV"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      455,
+      455
+     ],
+     "energie": {
+      "Électrique": 33
+     },
+     "vehicules": 33
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      279,
+      517
+     ],
+     "valeurs": {
+      "epa": [
+       333,
+       679
+      ],
+      "rdw": [
+       151,
+       340
+      ],
+      "nz": [
+       455,
+       455
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 31,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2818
+     ],
+     "valeurs": {
+      "rdw": [
+       2485,
+       2680
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-gtz": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-lcp2000": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      707
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-p1900": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "P 1900"
+     ],
+     "annees": [
+      1957,
+      1957
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      76,
+      76
+     ],
+     "poids": [
+      1020,
+      1020
+     ],
+     "cylindree": [
+      1398,
+      1398
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70
+     ],
+     "valeurs": {
+      "rdw": [
+       76,
+       76
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      969
+     ],
+     "valeurs": {
+      "rdw": [
+       1020,
+       1020
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-pv36carioca": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1660
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-pv60": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "PV 60",
+      "PV60"
+     ],
+     "annees": [
+      1946,
+      1950
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      83,
+      85
+     ],
+     "poids": [
+      1420,
+      1470
+     ],
+     "cylindree": [
+      3670,
+      3670
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       83,
+       85
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1630
+     ],
+     "valeurs": {
+      "rdw": [
+       1420,
+       1470
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-pv444": {
+   "bases": {
+    "rdw": {
+     "lignes": 69,
+     "noms": [
+      "P V 444 04",
+      "PV 444",
+      "PV 444 03",
+      "PV 444 AK",
+      "PV 444 AS",
+      "PV 444 B",
+      "PV 444 BS",
+      "PV 444 C",
+      "PV 444 CS",
+      "PV 444 CSQ",
+      "PV 444 D",
+      "PV 444 DS"
+     ],
+     "annees": [
+      1947,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      40,
+      72
+     ],
+     "poids": [
+      890,
+      1080
+     ],
+     "cylindree": [
+      1394,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 160
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       40,
+       72
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      962
+     ],
+     "valeurs": {
+      "rdw": [
+       890,
+       1080
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-pv51": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "VOLVO PV 51 SPECIAL"
+     ],
+     "annees": [
+      1938,
+      1938
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      79,
+      79
+     ],
+     "poids": [
+      1361,
+      1361
+     ],
+     "cylindree": [
+      3670,
+      3670
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       79,
+       79
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1540
+     ],
+     "valeurs": {
+      "rdw": [
+       1361,
+       1361
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-pv544": {
+   "bases": {
+    "rdw": {
+     "lignes": 57,
+     "noms": [
+      "11124 DART PV 544",
+      "11134 E PV544",
+      "11134E PV 544",
+      "11134F PV 544",
+      "P V 544",
+      "PV 544",
+      "PV 544 05 A",
+      "PV 544 110",
+      "PV 544 11134",
+      "PV 544 111340",
+      "PV 544 11134C SPECIAL",
+      "PV 544 A"
+     ],
+     "annees": [
+      1958,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      59,
+      119
+     ],
+     "poids": [
+      900,
+      1090
+     ],
+     "cylindree": [
+      1580,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 530
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "PV544"
+     ],
+     "annees": [
+      1960,
+      1960
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1500,
+      1500
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       59,
+       119
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       900,
+       1090
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-pv650series": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-pv800": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1790
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-s40": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 91,
+     "noms": [
+      "S40 1 6 100CH BVM5",
+      "S40 1 6D",
+      "S40 1 6D 110CH FAP BVM5",
+      "S40 1 6D DRIVE 110CH FAP BVM5",
+      "S40 1 6D DRIVE START STOP 110CH FAP BVM5",
+      "S40 1 6D FAP",
+      "S40 1 6L 100CH",
+      "S40 1 8L",
+      "S40 1 8L 125CH",
+      "S40 1 8L BVA",
+      "S40 1 8L FLEXIFUEL",
+      "S40 1 8L FLEXIFUEL BVM5"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      100,
+      230
+     ],
+     "energie": {
+      "Essence": 58,
+      "Diesel": 34,
+      "Éthanol": 5,
+      "GPL": 2
+     },
+     "boite": {
+      "Manuelle 6": 4,
+      "Manuelle 5": 2,
+      "Automatique 6": 2,
+      "Automatique 5": 1
+     }
+    },
+    "epa": {
+     "lignes": 18,
+     "noms": [
+      "S40",
+      "S40 2 4I FWD",
+      "S40 AWD",
+      "S40 FWD",
+      "S40 T5 AWD"
+     ],
+     "annees": [
+      2000,
+      2010
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      162,
+      230
+     ]
+    },
+    "rdw": {
+     "lignes": 34,
+     "noms": [
+      "S 40",
+      "S40",
+      "S40 1 8 I 16V",
+      "S40 1 8 I 16V AUT",
+      "S40 2 0 I 16V",
+      "S40 2 0 I 16V AUT",
+      "S40 2 4I",
+      "S40 T5",
+      "VOLVO S40",
+      "VOLVO S40 2 4L"
+     ],
+     "annees": [
+      1996,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      106,
+      239
+     ],
+     "poids": [
+      1205,
+      1422
+     ],
+     "cylindree": [
+      1560,
+      2521
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 6721
+    },
+    "nz": {
+     "lignes": 105,
+     "noms": [
+      "S40",
+      "S40 1 6",
+      "S40 1 8",
+      "S40 1 8 4DR 4SP A P",
+      "S40 1 8 4DR 5SP M P",
+      "S40 1 8 A",
+      "S40 1 8 AUTO",
+      "S40 1 9 T4 4DR 4SP A P",
+      "S40 1 9 T4 4DR 5SP M P",
+      "S40 2 0",
+      "S40 2 0 4DR 5SP A",
+      "S40 2 0 S40 4DR 4SP A P"
+     ],
+     "annees": [
+      1997,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      122,
+      220
+     ],
+     "cylindree": [
+      1560,
+      2525
+     ],
+     "energie": {
+      "Essence": 469
+     },
+     "boite": {
+      "Automatique 5": 80,
+      "Automatique 4": 15,
+      "Manuelle 5": 9
+     },
+     "vehicules": 473
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      74,
+      230
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       100,
+       230
+      ],
+      "epa": [
+       162,
+       230
+      ],
+      "rdw": [
+       106,
+       239
+      ],
+      "nz": [
+       122,
+       220
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1205,
+       1422
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-s60": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 152,
+     "noms": [
+      "S60 2 4D",
+      "S60 2 4D 163CH",
+      "S60 2 4D 163CH BVA6",
+      "S60 2 4D 163CH BVA6 FAP",
+      "S60 2 4D 163CH BVM6 FAP",
+      "S60 2 4D 7CV",
+      "S60 2 4D BVA",
+      "S60 2 4D FAP 126CH",
+      "S60 2 4D FAP 126CH BVM5",
+      "S60 2 4L 140CH",
+      "S60 2 4L 140CH BVA",
+      "S60 2 4L 140CH BVA5"
+     ],
+     "annees": [
+      2003,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      114,
+      299
+     ],
+     "poids": [
+      1405,
+      1576
+     ],
+     "energie": {
+      "Essence": 84,
+      "Diesel": 79,
+      "Gaz naturel": 4,
+      "GPL": 4
+     },
+     "boite": {
+      "Automatique 6": 62,
+      "Manuelle 6": 57,
+      "Automatique 8": 8
+     }
+    },
+    "epa": {
+     "lignes": 56,
+     "noms": [
+      "S60",
+      "S60 AWD",
+      "S60 B5",
+      "S60 B5 AWD",
+      "S60 FWD",
+      "S60 INSCRIPTION T5 AWD",
+      "S60 INSCRIPTION T5 FWD",
+      "S60 POLESTAR AWD",
+      "S60 R AWD",
+      "S60 T5 AWD",
+      "S60 T5 AWD INSCRIPTION",
+      "S60 T5 FWD"
+     ],
+     "annees": [
+      2001,
+      2025
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      167,
+      367
+     ]
+    },
+    "rdw": {
+     "lignes": 80,
+     "noms": [
+      "S 60",
+      "S 60 2 6 T AWD",
+      "S 60 T5",
+      "S 60 T8 TWIN ENGINE",
+      "S60",
+      "S60 2 0 T",
+      "S60 2 0T",
+      "S60 2 4 123KW",
+      "S60 2 4 170 PK AUT",
+      "S60 2 4 T",
+      "S60 2 5T",
+      "S60 2 5T AWD"
+     ],
+     "annees": [
+      2000,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      28,
+      308
+     ],
+     "poids": [
+      1381,
+      1960
+     ],
+     "cylindree": [
+      1498,
+      2953
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 14059
+    },
+    "nz": {
+     "lignes": 135,
+     "noms": [
+      "S60",
+      "S60 1 6L PETROL",
+      "S60 1600",
+      "S60 2 0 T",
+      "S60 2 0T",
+      "S60 2 0T AT ABS 2WD",
+      "S60 2 3 R AWD 4DR 5SP M",
+      "S60 2 4",
+      "S60 2 4 20V 4DR 5SP A",
+      "S60 2 4 20V 4DR 5SP M",
+      "S60 2 4T 4DR 5SP A",
+      "S60 2 4T 4DR AWD 5SP A"
+     ],
+     "annees": [
+      2000,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      299
+     ],
+     "cylindree": [
+      1560,
+      2950
+     ],
+     "energie": {
+      "Essence": 745,
+      "Diesel": 47
+     },
+     "boite": {
+      "Automatique 8": 77,
+      "Automatique 5": 65,
+      "Automatique 6": 65
+     },
+     "vehicules": 809
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      114,
+      367
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       114,
+       299
+      ],
+      "epa": [
+       167,
+       367
+      ],
+      "rdw": [
+       28,
+       308
+      ],
+      "nz": [
+       163,
+       299
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1480,
+      1751
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1405,
+       1576
+      ],
+      "rdw": [
+       1381,
+       1960
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-s70": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "S70"
+     ],
+     "annees": [
+      2000,
+      2000
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      170,
+      239
+     ]
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "S 70",
+      "S 70 2 5 20V",
+      "S70",
+      "S70 T5",
+      "S70 TURBO"
+     ],
+     "annees": [
+      1997,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      121,
+      248
+     ],
+     "poids": [
+      1369,
+      1506
+     ],
+     "cylindree": [
+      1984,
+      2461
+     ],
+     "cylindres": [
+      5,
+      5
+     ],
+     "vehicules": 1051
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "S70",
+      "S70 2 0T",
+      "S70 2 4",
+      "S70 2 4 2OV 4DR 4SP A P",
+      "S70 2 4 AUTO",
+      "S70 2 5 20V",
+      "S70 2 5 20V SEDAN AUTO",
+      "S70 2 5 T 4DR 4SP A P",
+      "S70 24",
+      "S70 25 SE",
+      "S70 LIMITED EDITION"
+     ],
+     "annees": [
+      1997,
+      2000
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      170,
+      204
+     ],
+     "cylindree": [
+      1984,
+      2435
+     ],
+     "energie": {
+      "Essence": 30
+     },
+     "boite": {
+      "Automatique 4": 12
+     },
+     "vehicules": 30
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      126,
+      250
+     ],
+     "valeurs": {
+      "epa": [
+       170,
+       239
+      ],
+      "rdw": [
+       121,
+       248
+      ],
+      "nz": [
+       170,
+       204
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1411,
+      1514
+     ],
+     "valeurs": {
+      "rdw": [
+       1369,
+       1506
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-s80": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 22,
+     "noms": [
+      "S80 2 4D",
+      "S80 2 4D BVA",
+      "S80 2 4L 140CH",
+      "S80 2 4L 140CH BVA",
+      "S80 2 4L 140CH GPL",
+      "S80 2 4L 140CH GPL BVA",
+      "S80 2 4L 170CH",
+      "S80 2 4L 170CH BVA",
+      "S80 2 9L",
+      "S80 2 9L BVA",
+      "S80 D5",
+      "S80 D5 BVA"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      131,
+      196
+     ],
+     "energie": {
+      "Essence": 11,
+      "Diesel": 9,
+      "GPL": 4
+     }
+    },
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "S80",
+      "S80 FWD",
+      "S80 S80 EXECUTIVE",
+      "S80 S80 PREMIER"
+     ],
+     "annees": [
+      2000,
+      2006
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      196,
+      272
+     ]
+    },
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "S 80",
+      "S80",
+      "S80 3 2 AWD EXEC",
+      "S80 AWD",
+      "S80 USA AUSF",
+      "S80 WIMAN",
+      "VOLVO S80"
+     ],
+     "annees": [
+      1998,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      130,
+      321
+     ],
+     "poids": [
+      1439,
+      1763
+     ],
+     "cylindree": [
+      2400,
+      4414
+     ],
+     "cylindres": [
+      5,
+      8
+     ],
+     "vehicules": 3597
+    },
+    "nz": {
+     "lignes": 55,
+     "noms": [
+      "S80",
+      "S80 2 0 4DR 5SP A",
+      "S80 2 0 T",
+      "S80 2 0T",
+      "S80 2 4 D5 4DR 6SP A SED",
+      "S80 2 5 4DR 4SP A",
+      "S80 2 5 T",
+      "S80 2 5T",
+      "S80 2 8T6",
+      "S80 2 9",
+      "S80 2 9 4DR 4SP A P",
+      "S80 2 9T6A"
+     ],
+     "annees": [
+      1998,
+      2007
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      179,
+      315
+     ],
+     "cylindree": [
+      1984,
+      4414
+     ],
+     "energie": {
+      "Essence": 163
+     },
+     "boite": {
+      "Automatique 6": 24,
+      "Automatique 4": 11,
+      "Automatique 5": 4
+     },
+     "vehicules": 167
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      109,
+      315
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       131,
+       196
+      ],
+      "epa": [
+       196,
+       272
+      ],
+      "rdw": [
+       130,
+       321
+      ],
+      "nz": [
+       179,
+       315
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1618,
+      1816
+     ],
+     "valeurs": {
+      "rdw": [
+       1439,
+       1763
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-s902016": {
+   "bases": {
+    "epa": {
+     "lignes": 18,
+     "noms": [
+      "S90 B5",
+      "S90 B6 AWD",
+      "S90 T5 AWD",
+      "S90 T5 FWD",
+      "S90 T8 AWD",
+      "S90 T8 AWD RECHARGE EXTENDED RANGE"
+     ],
+     "annees": [
+      2017,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      250,
+      317
+     ]
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "S90",
+      "S90 EXCELLENCE",
+      "S90 T8 TWIN ENGINE"
+     ],
+     "annees": [
+      2016,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      28,
+      329
+     ],
+     "poids": [
+      1583,
+      2019
+     ],
+     "cylindree": [
+      1969,
+      1969
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1830
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "S90 INSCRIPTION",
+      "S90 T5",
+      "S90 T8 AWD R DESIGN PHEV"
+     ],
+     "annees": [
+      2017,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1969,
+      1969
+     ],
+     "energie": {
+      "Diesel": 1,
+      "Essence": 1,
+      "Hybride": 1
+     },
+     "boite": {
+      "Automatique 8": 1
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      320
+     ],
+     "valeurs": {
+      "epa": [
+       250,
+       317
+      ],
+      "rdw": [
+       28,
+       329
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1800,
+      2150
+     ],
+     "valeurs": {
+      "rdw": [
+       1583,
+       2019
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-t6": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 14,
+     "noms": [
+      "S80 EXECUTIVE T6 285CH AWD BVA6",
+      "S80 S80 EXECUTIVE T6 304CH AWD BVA6",
+      "S80 S80 EXECUTIVE T6 304CH AWD GEARTRONIC 6",
+      "S80 S80 T6 304CH AWD BVA6",
+      "S80 S80 T6 304CH AWD GEARTRONIC 6",
+      "S80 T6 285CH AWD BVA6",
+      "S80 T6 AWD BV A6",
+      "S80 T6 AWD BVA6",
+      "S80 T6 AWD BVA6 EXECUTIVE"
+     ],
+     "annees": [
+      2007,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      286,
+      305
+     ],
+     "poids": [
+      1654,
+      1664
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "boite": {
+      "Automatique 6": 10
+     }
+    },
+    "epa": {
+     "lignes": 16,
+     "noms": [
+      "S80 T6 AWD",
+      "V60 T6 AWD",
+      "V90CC T6 AWD",
+      "XC60 T6 AWD",
+      "XC90 T6 AWD"
+     ],
+     "annees": [
+      2010,
+      2022
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      253,
+      320
+     ]
+    },
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "S 80 T6",
+      "S80 T6",
+      "V60 T6 RECHARGE AUTOMAAT",
+      "V60 T6 TWIN ENGINE",
+      "VOVLO XC90 T6 AWD",
+      "X90 T6 AWD",
+      "XC 60 T6",
+      "XC 90 T6 AWD",
+      "XC T6 AWD",
+      "XC60 T6",
+      "XC60 T6 AWD",
+      "XC60 T6 MOMENTUM"
+     ],
+     "annees": [
+      2003,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      28,
+      306
+     ],
+     "poids": [
+      1961,
+      1961
+     ],
+     "cylindree": [
+      1969,
+      1969
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 833
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "S80 T6",
+      "S80 T6 3 0 P",
+      "S80 T6 3 0P 4WD 6AT SL 4",
+      "S80 T6 AWD",
+      "XC60 T6 AWD R DESIGN 2 0P",
+      "XC90 T6",
+      "XC90 T6 AWD INSCRIPTION 2",
+      "XC90 T6 AWD MOMENTUM 2 0P",
+      "XC90 T6 AWD R DESIGN 2 0P"
+     ],
+     "annees": [
+      2009,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      320,
+      334
+     ],
+     "cylindree": [
+      1969,
+      1969
+     ],
+     "energie": {
+      "Essence": 259
+     },
+     "boite": {
+      "Automatique 8": 254
+     },
+     "vehicules": 259
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       286,
+       305
+      ],
+      "epa": [
+       253,
+       320
+      ],
+      "rdw": [
+       28,
+       306
+      ],
+      "nz": [
+       320,
+       334
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      253,
+      320
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1654,
+       1664
+      ],
+      "rdw": [
+       1961,
+       1961
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1654,
+      1664
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "rdw"
+     ],
+     "rempli": true
+    }
+   }
+  },
+  "volvo-tr670series": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-v402012": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 90,
+     "noms": [
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY D2 115CH BVM6",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY D2 115CH POWERSHIFT 6",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY D3 150CH BVM6",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY D3 150CH GEARTRONIC 6",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY D4 177CH BVM6",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY D4 177CH GEARTRONIC 6",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY D4 190CH BVM6",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY D4 190CH GEARTRONIC 8",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY T4 180CH AWD GEARTRONIC ",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY T4 180CH BVM6",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY T4 180CH POWERSHIFT 6",
+      "V40 CROSS COUNTRY V40 CROSS COUNTRY T5 190CH AWD 8"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      114,
+      254
+     ],
+     "poids": [
+      1282,
+      1460
+     ],
+     "energie": {
+      "Diesel": 110,
+      "Essence": 64
+     },
+     "boite": {
+      "Manuelle 6": 94,
+      "Automatique 6": 86,
+      "Automatique 8": 10
+     }
+    },
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "V 40",
+      "V 40 T4",
+      "V40",
+      "V40 AWD",
+      "V40 CROSS COUNTRY",
+      "V40 D2",
+      "V40 D3",
+      "V40 T2",
+      "V40 T3",
+      "V40 T3 R DESIGN",
+      "V40 T5",
+      "VOLVO V40"
+     ],
+     "annees": [
+      2012,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      248
+     ],
+     "poids": [
+      1257,
+      1420
+     ],
+     "cylindree": [
+      1498,
+      1984
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 38196
+    },
+    "nz": {
+     "lignes": 129,
+     "noms": [
+      "V40",
+      "V40 1 5L PETROL",
+      "V40 1 6L PETROL",
+      "V40 2 0D CROSS COUNTRY",
+      "V40 2L AUTO R DESIGN",
+      "V40 2L DIESEL",
+      "V40 2L PETROL",
+      "V40 AUTO",
+      "V40 AWD CROSS COUNTRY",
+      "V40 C COUNTRY D4 LUXURY",
+      "V40 C COUNTRY T5 INSCRIP",
+      "V40 C COUNTRY T5 LUXURY"
+     ],
+     "annees": [
+      2012,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      18,
+      254
+     ],
+     "cylindree": [
+      1497,
+      2497
+     ],
+     "energie": {
+      "Essence": 1210,
+      "Diesel": 171
+     },
+     "boite": {
+      "Automatique 6": 318,
+      "Automatique 8": 224
+     },
+     "vehicules": 1381
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      254
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       114,
+       254
+      ],
+      "rdw": [
+       111,
+       248
+      ],
+      "nz": [
+       18,
+       254
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 0,
+      "nz": 84
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1366
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1282,
+       1460
+      ],
+      "rdw": [
+       1257,
+       1420
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-v50": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 85,
+     "noms": [
+      "V50 1 6 100CH BVM5",
+      "V50 1 6D",
+      "V50 1 6D DRIVE 110CH FAP BVM5",
+      "V50 1 6D DRIVE START STOP 110CH FAP BVM5",
+      "V50 1 6D FAP",
+      "V50 1 6L 100CH",
+      "V50 1 8 125CH FLEXIFUEL BVM5",
+      "V50 1 8L 125CH",
+      "V50 1 8L 125CH FLEXIFUEL",
+      "V50 2 0 145CH BVM5",
+      "V50 2 0 145CH FLEXIFUEL BVM5",
+      "V50 2 0D"
+     ],
+     "annees": [
+      2005,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      100,
+      230
+     ],
+     "energie": {
+      "Essence": 54,
+      "Diesel": 33,
+      "Éthanol": 5
+     },
+     "boite": {
+      "Manuelle 6": 4,
+      "Manuelle 5": 2,
+      "Automatique 6": 2,
+      "Automatique 5": 1
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "V50 AWD",
+      "V50 FWD",
+      "V50 T5 AWD"
+     ],
+     "annees": [
+      2006,
+      2010
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      170,
+      230
+     ]
+    },
+    "rdw": {
+     "lignes": 40,
+     "noms": [
+      "V 50",
+      "V 50 2 4",
+      "V 50 2 4I",
+      "V 50 D5",
+      "V50",
+      "V50 2 4",
+      "V50 2 4I",
+      "V50 24I",
+      "V50 T5",
+      "V50 T5 AWD",
+      "VOLVO V50",
+      "VOLVO V50 2 4"
+     ],
+     "annees": [
+      2004,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      108,
+      225
+     ],
+     "poids": [
+      1223,
+      1470
+     ],
+     "cylindree": [
+      1560,
+      2521
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 18406
+    },
+    "nz": {
+     "lignes": 88,
+     "noms": [
+      "V50",
+      "V50 2 0",
+      "V50 2 0E",
+      "V50 2 0L",
+      "V50 2 4",
+      "V50 2 4 D5 S 5DR 5SP A",
+      "V50 2 4 I",
+      "V50 2 4 LE 5DR 5SP A",
+      "V50 2 4 S 5DR 5SP A",
+      "V50 2 4I",
+      "V50 2 4I 5DR 5SP A",
+      "V50 2 4I SE 5DR 5SP A"
+     ],
+     "annees": [
+      2004,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      230
+     ],
+     "cylindree": [
+      1990,
+      2521
+     ],
+     "energie": {
+      "Essence": 976
+     },
+     "boite": {
+      "Automatique 5": 116
+     },
+     "vehicules": 998
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      230
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       100,
+       230
+      ],
+      "epa": [
+       170,
+       230
+      ],
+      "rdw": [
+       108,
+       225
+      ],
+      "nz": [
+       136,
+       230
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1459,
+      1686
+     ],
+     "valeurs": {
+      "rdw": [
+       1223,
+       1470
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-v60": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 78,
+     "noms": [
+      "V60 HYBRID V60 PLUG IN HYBRID D6 GEARTRONIC 6 AWD",
+      "V60 V60 D2 115CH STOP START BVM6",
+      "V60 V60 D2 115CH STOP START ET OU 19 POWERSHIFT 6",
+      "V60 V60 D2 115CH STOP START POWERSHIFT 6",
+      "V60 V60 D2 ENVIRO 115CH BVM6",
+      "V60 V60 D3 136CH STOP START BVM6",
+      "V60 V60 D3 136CH STOP START GEARTRONIC 6",
+      "V60 V60 D3 163CH FAP BVA6",
+      "V60 V60 D3 163CH FAP STOP START BVM6",
+      "V60 V60 D4 163CH AWD GEARTRONIC 6",
+      "V60 V60 D4 163CH STOP START BVM6",
+      "V60 V60 D4 163CH STOP START GEARTRONIC 6"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      114,
+      245
+     ],
+     "poids": [
+      1453,
+      1879
+     ],
+     "energie": {
+      "Diesel": 62,
+      "Essence": 30,
+      "Hybride": 6
+     },
+     "boite": {
+      "Automatique 6": 76,
+      "Manuelle 6": 59,
+      "Automatique 8": 8
+     }
+    },
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "V60 POLESTAR AWD"
+     ],
+     "annees": [
+      2018,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      367,
+      367
+     ]
+    },
+    "rdw": {
+     "lignes": 38,
+     "noms": [
+      "V 60",
+      "V 60 T8 TWIN ENGINE",
+      "V60",
+      "V60 CROSS COUNTRY",
+      "V60 PLUG IN HYBRID",
+      "V60 POLESTAR",
+      "V60 PREMIER",
+      "V60 SE D4 AUTO",
+      "V60 T5",
+      "V60 T5 AUT",
+      "V60 T8 TWIN ENGINE",
+      "V60 TWIN ENGINE"
+     ],
+     "annees": [
+      2010,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      27,
+      322
+     ],
+     "poids": [
+      1431,
+      1961
+     ],
+     "cylindree": [
+      1498,
+      2953
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 31243
+    },
+    "nz": {
+     "lignes": 91,
+     "noms": [
+      "V60",
+      "V60 1 6L",
+      "V60 1 6L PETROL",
+      "V60 1 6L PETROL AUTO",
+      "V60 1 6L T4 R DESIGN",
+      "V60 C COUNTRY D4 AWD LUX",
+      "V60 C COUNTRY T5 AWD LUX",
+      "V60 CROSSCOUNTRY D4",
+      "V60 CROSSCOUNTRY T5",
+      "V60 D2",
+      "V60 D3",
+      "V60 D4"
+     ],
+     "annees": [
+      2011,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      305
+     ],
+     "cylindree": [
+      1560,
+      2953
+     ],
+     "energie": {
+      "Essence": 709,
+      "Diesel": 69
+     },
+     "boite": {
+      "Automatique 6": 134,
+      "Automatique 8": 49
+     },
+     "vehicules": 781
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      88,
+      333
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       114,
+       245
+      ],
+      "epa": [
+       367,
+       367
+      ],
+      "rdw": [
+       27,
+       322
+      ],
+      "nz": [
+       163,
+       305
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 10,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1540,
+      1635
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1453,
+       1879
+      ],
+      "rdw": [
+       1431,
+       1961
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-v70": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 170,
+     "noms": [
+      "V70 1 6D DRIVE 110CH FAP BVM5",
+      "V70 2 0 145CH BVM5",
+      "V70 2 0 145CH FLEXIFUEL BVM5",
+      "V70 2 0 BVM5",
+      "V70 2 0 FLEXIFUEL BVM5",
+      "V70 2 0D 136CH FAP BVM6",
+      "V70 2 0D BVM6",
+      "V70 2 0T 203CH POWERSHIFT",
+      "V70 2 4 D 163CH",
+      "V70 2 4 D 163CH BVA6",
+      "V70 2 4 D FAP 163CH",
+      "V70 2 4 D FAP 163CH BVA6"
+     ],
+     "annees": [
+      2003,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      299
+     ],
+     "poids": [
+      1506,
+      1695
+     ],
+     "energie": {
+      "Diesel": 97,
+      "Essence": 76,
+      "Éthanol": 9,
+      "Gaz naturel": 4,
+      "GPL": 4
+     },
+     "boite": {
+      "Automatique 6": 57,
+      "Manuelle 6": 42,
+      "Automatique 8": 8
+     }
+    },
+    "epa": {
+     "lignes": 14,
+     "noms": [
+      "V70",
+      "V70 FWD",
+      "V70 R AWD",
+      "V70 XC AWD"
+     ],
+     "annees": [
+      2000,
+      2007
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      167,
+      304
+     ]
+    },
+    "rdw": {
+     "lignes": 226,
+     "noms": [
+      "S PLUS V70",
+      "S V70",
+      "V 70",
+      "V 70 2 0",
+      "V 70 2 4",
+      "V 70 2 4T",
+      "V 70 CROSS COUNTRY XC AWD",
+      "V 70 R",
+      "V 70 R AWD",
+      "V 70 T5",
+      "V 70 XC",
+      "V70"
+     ],
+     "annees": [
+      1996,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      109,
+      296
+     ],
+     "poids": [
+      1425,
+      1728
+     ],
+     "cylindree": [
+      1560,
+      3192
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 48093
+    },
+    "nz": {
+     "lignes": 137,
+     "noms": [
+      "V70",
+      "V70 2 0 T",
+      "V70 2 0 T A",
+      "V70 2 0T",
+      "V70 2 3 R 5DR 4SP A P",
+      "V70 2 3 T AWD 5DR 5SP",
+      "V70 2 3 T5 5DR 4SP A P",
+      "V70 2 3T5 5DR 5SP A",
+      "V70 2 4",
+      "V70 2 4 20V 5DR 5SP A",
+      "V70 2 4 5DR 5SP A",
+      "V70 2 4 R 5DR 4SP A P"
+     ],
+     "annees": [
+      1997,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      170,
+      299
+     ],
+     "cylindree": [
+      1984,
+      3199
+     ],
+     "energie": {
+      "Essence": 514
+     },
+     "boite": {
+      "Automatique 5": 85,
+      "Automatique 4": 21,
+      "Automatique 6": 13
+     },
+     "vehicules": 525
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      111,
+      304
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       299
+      ],
+      "epa": [
+       167,
+       304
+      ],
+      "rdw": [
+       109,
+       296
+      ],
+      "nz": [
+       170,
+       299
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1506,
+       1695
+      ],
+      "rdw": [
+       1425,
+       1728
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    }
+   }
+  },
+  "volvo-v902016": {
+   "bases": {
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "V 90 CROSS COUNTRY",
+      "V90",
+      "V90 CROSS COUNTRY",
+      "V90 T4 AUT",
+      "V90 T5",
+      "V90 T5 AWD CROSS COUNTRY",
+      "V90 T8 TE",
+      "V90 T8 TWIN ENGINE"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      28,
+      330
+     ],
+     "poids": [
+      1597,
+      2000
+     ],
+     "cylindree": [
+      1969,
+      1969
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 9228
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "V90",
+      "V90 3 DOOR HEARSE",
+      "V90 3DR HEARSE",
+      "V90 B6 HYBRID",
+      "V90 CROSS COUNTRY",
+      "V90 CROSS COUNTRY D4",
+      "V90 CROSS COUNTRY D5 AWD INSCRIPTION 2",
+      "V90 D4",
+      "V90 D5 AWD",
+      "V90 INSCRIPTION D4",
+      "V90 R DESIGN B4 MHEV",
+      "V90 T4"
+     ],
+     "annees": [
+      2016,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      235,
+      235
+     ],
+     "cylindree": [
+      1960,
+      1969
+     ],
+     "energie": {
+      "Diesel": 58,
+      "Essence": 21
+     },
+     "boite": {
+      "Automatique 8": 47
+     },
+     "vehicules": 82
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      320
+     ],
+     "valeurs": {
+      "rdw": [
+       28,
+       330
+      ],
+      "nz": [
+       235,
+       235
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1825,
+      2100
+     ],
+     "valeurs": {
+      "rdw": [
+       1597,
+       2000
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volvo-venusbilo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volvo-xc40": {
+   "bases": {
+    "epa": {
+     "lignes": 19,
+     "noms": [
+      "XC40 B4",
+      "XC40 B5 AWD",
+      "XC40 P8 AWD",
+      "XC40 RECHARGE",
+      "XC40 RECHARGE TWIN",
+      "XC40 T4 FWD",
+      "XC40 T5 AWD"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      190,
+      408
+     ]
+    },
+    "rdw": {
+     "lignes": 36,
+     "noms": [
+      "VOLVO XC40",
+      "XC 40",
+      "XC 40 T5",
+      "XC 40 T5 AWD",
+      "XC 40 ULTIMATE",
+      "XC40",
+      "XC40 B4 ULTRA BLACK EDITION",
+      "XC40 PLUS B3 MHEV AUTO",
+      "XC40 T2",
+      "XC40 T4",
+      "XC40 T4 AWD",
+      "XC40 T5"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      252
+     ],
+     "poids": [
+      1468,
+      2088
+     ],
+     "cylindree": [
+      1477,
+      1969
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 70741
+    },
+    "nz": {
+     "lignes": 71,
+     "noms": [
+      "XC40",
+      "XC40 B4",
+      "XC40 B4 4WD R DESIGN",
+      "XC40 B4 AWD",
+      "XC40 B4 MHEV AUTO",
+      "XC40 B4 PLUS 2 0PMHT",
+      "XC40 B4 PLUS 2 0PMHT 8AT",
+      "XC40 B4 ULTIMATE BRIGHT 2",
+      "XC40 B4 ULTIMATE DARK 2 0",
+      "XC40 B4 ULTRA DARK 2 0P",
+      "XC40 B4 ULTRA DARK 2 0PMH",
+      "XC40 B5"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      190,
+      408
+     ],
+     "cylindree": [
+      1477,
+      1969
+     ],
+     "energie": {
+      "Essence": 1141,
+      "Hybride": 492,
+      "Électrique": 230
+     },
+     "boite": {
+      "Automatique 8": 1409,
+      "Automatique 7": 149
+     },
+     "vehicules": 1863
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       190,
+       408
+      ],
+      "rdw": [
+       49,
+       252
+      ],
+      "nz": [
+       190,
+       408
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      190,
+      408
+     ],
+     "source": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1468,
+       2088
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volvo-xc60": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 54,
+     "noms": [
+      "XC60 2 0T 203CH POWERSHIFT",
+      "XC60 2 4D 163CH AWD BVA6",
+      "XC60 2 4D 163CH AWD BVM6",
+      "XC60 2 4D 163CH AWD FAP BVA6",
+      "XC60 2 4D 163CH AWD FAP BVM6",
+      "XC60 2 4D 175CH 2WD FAP BVA6",
+      "XC60 2 4D DRIVE 175CH 2WD FAP BVM6",
+      "XC60 3 2 238CH AWD BVA6",
+      "XC60 D5 185CH AWD BVA6",
+      "XC60 D5 185CH AWD BVM6",
+      "XC60 D5 205CH AWD FAP BVA6",
+      "XC60 D5 205CH AWD FAP BVM6"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      136,
+      245
+     ],
+     "poids": [
+      1621,
+      1730
+     ],
+     "energie": {
+      "Diesel": 55,
+      "Essence": 8
+     },
+     "boite": {
+      "Manuelle 6": 35,
+      "Automatique 6": 33,
+      "Automatique 8": 8
+     }
+    },
+    "epa": {
+     "lignes": 22,
+     "noms": [
+      "XC60 3 2 AWD",
+      "XC60 3 2 AWD PZEV",
+      "XC60 3 2 FWD",
+      "XC60 3 2 FWD PZEV",
+      "XC60 AWD",
+      "XC60 AWD 3 2",
+      "XC60 T5 AWD",
+      "XC60 T5 FWD"
+     ],
+     "annees": [
+      2009,
+      2017
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      228,
+      285
+     ]
+    },
+    "rdw": {
+     "lignes": 86,
+     "noms": [
+      "VOLVO D PLUS XC60",
+      "VOLVO XC 60",
+      "VOLVO XC 60 3 2",
+      "VOLVO XC 60 T5",
+      "VOLVO XC60",
+      "VOLVO XC60 2 0T",
+      "VOLVO XC60 3 0",
+      "VOLVO XC60 3 2",
+      "VOLVO XC60 3 2 AWD",
+      "VOLVO XC60 3 2 FWD",
+      "XC 60",
+      "XC 60 2 0 T"
+     ],
+     "annees": [
+      2008,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      29,
+      327
+     ],
+     "poids": [
+      1596,
+      2039
+     ],
+     "cylindree": [
+      1969,
+      3192
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 24423
+    },
+    "nz": {
+     "lignes": 135,
+     "noms": [
+      "XC60",
+      "XC60 2 0T",
+      "XC60 2 4 D5 AWD 5DR 6SP A",
+      "XC60 2L PETROL",
+      "XC60 3 0 AT ABS D AB 4WD",
+      "XC60 3 2P 5DR 6SP A ESTAT",
+      "XC60 3L PETROL",
+      "XC60 AWD",
+      "XC60 AWD D5",
+      "XC60 AWDT6R DESIGN",
+      "XC60 D4",
+      "XC60 D4 AWD"
+     ],
+     "annees": [
+      2008,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      185,
+      254
+     ],
+     "cylindree": [
+      1960,
+      2953
+     ],
+     "energie": {
+      "Essence": 963,
+      "Diesel": 661
+     },
+     "boite": {
+      "Automatique 6": 538,
+      "Automatique 8": 409
+     },
+     "vehicules": 1653
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      320
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       136,
+       245
+      ],
+      "epa": [
+       228,
+       285
+      ],
+      "rdw": [
+       29,
+       327
+      ],
+      "nz": [
+       185,
+       254
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 28,
+      "epa": 0,
+      "rdw": 2,
+      "nz": 3
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1641,
+      1737
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1621,
+       1730
+      ],
+      "rdw": [
+       1596,
+       2039
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-xc70": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 55,
+     "noms": [
+      "XC70 2 4D 163CH FAP AWD BVA6",
+      "XC70 2 4D 163CH FAP AWD BVM6",
+      "XC70 2 4D 175CH FAP BVA6",
+      "XC70 2 4D 175CH FAP BVM6",
+      "XC70 2 5LT",
+      "XC70 2 5LT BVA",
+      "XC70 2 5LT BVA5",
+      "XC70 3 2L 230CH BVA6",
+      "XC70 3 2L 230CH BVA6 AWD",
+      "XC70 D5",
+      "XC70 D5 185CH",
+      "XC70 D5 185CH BVA6"
+     ],
+     "annees": [
+      2003,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      163,
+      238
+     ],
+     "poids": [
+      1631,
+      1736
+     ],
+     "energie": {
+      "Diesel": 53,
+      "Essence": 8
+     },
+     "boite": {
+      "Manuelle 6": 27,
+      "Automatique 6": 23,
+      "Automatique 8": 4
+     }
+    },
+    "epa": {
+     "lignes": 21,
+     "noms": [
+      "XC 70 AWD",
+      "XC70 3 2 AWD",
+      "XC70 3 2 AWD PZEV",
+      "XC70 3 2 FWD",
+      "XC70 3 2 FWD PZEV",
+      "XC70 AWD",
+      "XC70 T5 AWD",
+      "XC70 T5 FWD"
+     ],
+     "annees": [
+      2003,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      210,
+      285
+     ]
+    },
+    "rdw": {
+     "lignes": 111,
+     "noms": [
+      "SALOON XC70",
+      "VILVO XC70 4WD",
+      "VOLVO XC 70",
+      "VOLVO XC 70 AWD",
+      "VOLVO XC 70 FWD",
+      "VOLVO XC70",
+      "VOLVO XC70 2 5T",
+      "VOLVO XC70 2 5T AWD",
+      "VOLVO XC70 2 5T AWD AUT",
+      "VOLVO XC70 3 2 AWD",
+      "VOLVO XC70 CROSSCOUNTRY",
+      "XC 70"
+     ],
+     "annees": [
+      1999,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      162,
+      301
+     ],
+     "poids": [
+      1606,
+      1910
+     ],
+     "cylindree": [
+      1969,
+      3192
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 9203
+    },
+    "nz": {
+     "lignes": 88,
+     "noms": [
+      "XC70",
+      "XC70 2 4 D5 AWD 5DR 5SP A",
+      "XC70 2 5 T",
+      "XC70 2 5 T AWD",
+      "XC70 2 5 T AWD 5DR 5SP A",
+      "XC70 2 5T",
+      "XC70 2 5T AWD",
+      "XC70 2 5T AWD 5DR 5SP A",
+      "XC70 2 5T AWD CROSSCOUNTR",
+      "XC70 2 5T LE AWD",
+      "XC70 25 T AWD",
+      "XC70 25T"
+     ],
+     "annees": [
+      2003,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      185,
+      238
+     ],
+     "cylindree": [
+      1998,
+      3192
+     ],
+     "energie": {
+      "Essence": 295,
+      "Diesel": 170
+     },
+     "boite": {
+      "Automatique 6": 154,
+      "Automatique 5": 71
+     },
+     "vehicules": 465
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      304
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       163,
+       238
+      ],
+      "epa": [
+       210,
+       285
+      ],
+      "rdw": [
+       162,
+       301
+      ],
+      "nz": [
+       185,
+       238
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1715
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1631,
+       1736
+      ],
+      "rdw": [
+       1606,
+       1910
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volvo-xc90": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 76,
+     "noms": [
+      "XC90 2 5LT",
+      "XC90 2 5LT 7PL",
+      "XC90 2 5LT 7PL BVA",
+      "XC90 2 5LT 7PL BVA5",
+      "XC90 2 5LT BVA",
+      "XC90 2 5LT BVA 7PL",
+      "XC90 2 5LT BVA5",
+      "XC90 3 2 238CH BVA6 7PL",
+      "XC90 3 2L 230CH BVA6",
+      "XC90 3 2L 230CH BVA6 5PL",
+      "XC90 3 2L 230CH BVA6 7PL",
+      "XC90 D5"
+     ],
+     "annees": [
+      2003,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      163,
+      315
+     ],
+     "poids": [
+      1924,
+      2104
+     ],
+     "energie": {
+      "Diesel": 50,
+      "Essence": 40
+     },
+     "boite": {
+      "Automatique 8": 16,
+      "Automatique 6": 8
+     }
+    },
+    "epa": {
+     "lignes": 29,
+     "noms": [
+      "XC 90 AWD",
+      "XC 90 FWD",
+      "XC90 3 2 AWD",
+      "XC90 3 2 FWD",
+      "XC90 AWD",
+      "XC90 FWD",
+      "XC90 FWD 3 2",
+      "XC90 T5 AWD",
+      "XC90 T5 FWD",
+      "XC90 T8 AWD",
+      "XC90 V8 AWD"
+     ],
+     "annees": [
+      2003,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      210,
+      317
+     ]
+    },
+    "rdw": {
+     "lignes": 175,
+     "noms": [
+      "C XC90",
+      "GREENTIMER XC90",
+      "STATIONWAGON XC90",
+      "VOLVO XC 90",
+      "VOLVO XC 90 2 5",
+      "VOLVO XC 90 2 5T AWD",
+      "VOLVO XC 90 3 2",
+      "VOLVO XC90",
+      "VOLVO XC90 2 5T",
+      "VOLVO XC90 2 5T AWD",
+      "VOLVO XC90 3 2",
+      "VOLVO XC90 3 2 AWD"
+     ],
+     "annees": [
+      2002,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      31,
+      330
+     ],
+     "poids": [
+      1842,
+      2221
+     ],
+     "cylindree": [
+      1969,
+      4414
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 16324
+    },
+    "nz": {
+     "lignes": 201,
+     "noms": [
+      "XC90",
+      "XC90 2 4 D5 AWD 5DR 5SP A",
+      "XC90 2 4 D5 AWD 5DR 6SP A",
+      "XC90 2 4 D5 SE AWD 5DR A",
+      "XC90 2 5 AWD",
+      "XC90 2 5 T",
+      "XC90 2 5 T AWD",
+      "XC90 2 5 TAWD",
+      "XC90 2 5 TSE",
+      "XC90 2 5T",
+      "XC90 2 5T 4WD",
+      "XC90 2 5T A T ABS"
+     ],
+     "annees": [
+      2003,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      185,
+      320
+     ],
+     "cylindree": [
+      1969,
+      4410
+     ],
+     "energie": {
+      "Essence": 823,
+      "Diesel": 721
+     },
+     "boite": {
+      "Automatique 8": 405,
+      "Automatique 6": 260,
+      "Automatique 5": 82
+     },
+     "vehicules": 1580
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      163,
+      455
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       163,
+       315
+      ],
+      "epa": [
+       210,
+       317
+      ],
+      "rdw": [
+       31,
+       330
+      ],
+      "nz": [
+       185,
+       320
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1976,
+      2127
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1924,
+       2104
+      ],
+      "rdw": [
+       1842,
+       2221
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  }
+ }
+}

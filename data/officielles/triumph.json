@@ -1,0 +1,2368 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "943 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "4138 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "triumph-dolomite19341940": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "DOLOMITE"
+     ],
+     "annees": [
+      1938,
+      1939
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      62
+     ],
+     "poids": [
+      812,
+      1300
+     ],
+     "cylindree": [
+      1767,
+      1767
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "DOLOMITE"
+     ],
+     "annees": [
+      1937,
+      1939
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1400,
+      1991
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      140
+     ],
+     "valeurs": {
+      "rdw": [
+       62,
+       62
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       812,
+       1300
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "triumph-tr3": {
+   "bases": {
+    "rdw": {
+     "lignes": 45,
+     "noms": [
+      "20 TR 3",
+      "SPORT TR 3",
+      "T R 3",
+      "TR 3",
+      "TR 3 A",
+      "TR 3 B",
+      "TR3",
+      "TR3 A",
+      "TR3 B",
+      "TR3 ROATSTER",
+      "TR3 SPORT",
+      "TRIUMPH SPORTS TR3 A"
+     ],
+     "annees": [
+      1955,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      56,
+      137
+     ],
+     "poids": [
+      800,
+      1040
+     ],
+     "cylindree": [
+      1600,
+      2200
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 284
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "TR3",
+      "TR3 A",
+      "TR3 B",
+      "TR3 SPORT"
+     ],
+     "annees": [
+      1955,
+      1962
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1800,
+      2200
+     ],
+     "energie": {
+      "Essence": 40
+     },
+     "vehicules": 40
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      96,
+      106
+     ],
+     "valeurs": {
+      "rdw": [
+       56,
+       137
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 29
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      955
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       1040
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "triumph-herald": {
+   "bases": {
+    "rdw": {
+     "lignes": 47,
+     "noms": [
+      "1200 HERALD",
+      "13 60 HERALD",
+      "HERALD",
+      "HERALD 12 50",
+      "HERALD 12 50 SALOON",
+      "HERALD 12 50CONVERTIBLE",
+      "HERALD 1200",
+      "HERALD 1200 ESTETE",
+      "HERALD 13 60",
+      "HERALD 13 60 CONVERTILBE",
+      "HERALD 13 60 SALOON",
+      "HERALD 13 60 SPORTS"
+     ],
+     "annees": [
+      1960,
+      1971
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      37,
+      101
+     ],
+     "poids": [
+      690,
+      920
+     ],
+     "cylindree": [
+      1147,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 176
+    },
+    "nz": {
+     "lignes": 58,
+     "noms": [
+      "1200 HERALD",
+      "13 60 HERALD",
+      "HERALD",
+      "HERALD 1000",
+      "HERALD 12 50",
+      "HERALD 1200",
+      "HERALD 1200E",
+      "HERALD 13 160",
+      "HERALD 13 60",
+      "HERALD 1360",
+      "HERALD 1969",
+      "HERALD 3 60"
+     ],
+     "annees": [
+      1959,
+      1972
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      948,
+      3500
+     ],
+     "energie": {
+      "Essence": 526
+     },
+     "vehicules": 526
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       37,
+       101
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      725,
+      865
+     ],
+     "valeurs": {
+      "rdw": [
+       690,
+       920
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "triumph-italia": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "ITALIA"
+     ],
+     "annees": [
+      1960,
+      1960
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1060,
+      1060
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      975
+     ],
+     "valeurs": {
+      "rdw": [
+       1060,
+       1060
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "triumph-1020": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      20,
+      35
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      864
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "triumph-1300": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "1300",
+      "1300 TC"
+     ],
+     "annees": [
+      1968,
+      1971
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      82
+     ],
+     "poids": [
+      880,
+      950
+     ],
+     "cylindree": [
+      1296,
+      1296
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 9
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "1300",
+      "1300 TC"
+     ],
+     "annees": [
+      1967,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1296,
+      1298
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       67,
+       82
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       880,
+       950
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "triumph-1500": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "1500 TC",
+      "SPILFIRE 1500 TC",
+      "SPTIFIRE 1500 TC"
+     ],
+     "annees": [
+      1975,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      803,
+      803
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "1500",
+      "1500 TC"
+     ],
+     "annees": [
+      1971,
+      1976
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1493,
+      1500
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      62,
+      66
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      949
+     ],
+     "valeurs": {
+      "rdw": [
+       803,
+       803
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "triumph-1800saloon": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "triumph-2000": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "2000",
+      "2000 MK II",
+      "2000 MK1",
+      "2000 MK2",
+      "SPARTAN 2000"
+     ],
+     "annees": [
+      1964,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      86,
+      102
+     ],
+     "poids": [
+      840,
+      1251
+     ],
+     "cylindree": [
+      1996,
+      1998
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 32
+    },
+    "nz": {
+     "lignes": 48,
+     "noms": [
+      "2000",
+      "2000 AUTO",
+      "2000 AUTOMAT",
+      "2000 B U",
+      "2000 MAN",
+      "2000 MK 1",
+      "2000 MK 11",
+      "2000 MK 2",
+      "2000 MK2",
+      "2000 MKII",
+      "2000 O D",
+      "2000 SALOON"
+     ],
+     "annees": [
+      1964,
+      1978
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      998,
+      4416
+     ],
+     "energie": {
+      "Essence": 304
+     },
+     "vehicules": 304
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       86,
+       102
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1170,
+      1243
+     ],
+     "valeurs": {
+      "rdw": [
+       840,
+       1251
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 28
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "triumph-acclaim": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "ACCLAIM HL",
+      "ACCLAIM HLS",
+      "ACCLAIM HLS AUTOMATIC"
+     ],
+     "annees": [
+      1982,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      65,
+      66
+     ],
+     "poids": [
+      715,
+      860
+     ],
+     "cylindree": [
+      1300,
+      1335
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       65,
+       66
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      785
+     ],
+     "valeurs": {
+      "rdw": [
+       715,
+       860
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "triumph-dolomite": {
+   "bases": {
+    "rdw": {
+     "lignes": 26,
+     "noms": [
+      "DOLOMITE",
+      "DOLOMITE 1500 HL",
+      "DOLOMITE 1850 HL",
+      "DOLOMITE 1850 HL AUTOM",
+      "DOLOMITE AUTOMATIC",
+      "DOLOMITE SPRINT",
+      "TRIUMPH DOLOMITE"
+     ],
+     "annees": [
+      1973,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      75,
+      136
+     ],
+     "poids": [
+      927,
+      1040
+     ],
+     "cylindree": [
+      1850,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 171
+    },
+    "nz": {
+     "lignes": 21,
+     "noms": [
+      "DOLOMITE",
+      "DOLOMITE 1850",
+      "DOLOMITE AUT",
+      "DOLOMITE AUTOMATIC",
+      "DOLOMITE D",
+      "DOLOMITE O D",
+      "DOLOMITE SPR",
+      "DOLOMITE SPRINT",
+      "DOLOMITE SPRINT 16 VALVE",
+      "DOLOMITE TC"
+     ],
+     "annees": [
+      1972,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1100,
+      2900
+     ],
+     "energie": {
+      "Essence": 111
+     },
+     "vehicules": 111
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      129
+     ],
+     "valeurs": {
+      "rdw": [
+       75,
+       136
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1040
+     ],
+     "valeurs": {
+      "rdw": [
+       927,
+       1040
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "triumph-fury": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "triumph-gt6": {
+   "bases": {
+    "rdw": {
+     "lignes": 50,
+     "noms": [
+      "G T 6",
+      "G T 6 MK 2",
+      "GT 6",
+      "GT 6 MK 2",
+      "GT 6 MK 3",
+      "GT 6 MK III",
+      "GT 6 MK III US",
+      "GT 6 PLUS",
+      "GT 6 SPORTS",
+      "GT6",
+      "GT6 MARK II",
+      "GT6 MK 111"
+     ],
+     "annees": [
+      1966,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      91,
+      125
+     ],
+     "poids": [
+      792,
+      956
+     ],
+     "cylindree": [
+      1974,
+      2000
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 114
+    },
+    "nz": {
+     "lignes": 28,
+     "noms": [
+      "G T 6",
+      "GT 6",
+      "GT6",
+      "GT6 MARK 2",
+      "GT6 MARK 3",
+      "GT6 MH11",
+      "GT6 MK 3",
+      "GT6 MK II",
+      "GT6 MK III",
+      "GT6 MK2",
+      "GT6 MK3",
+      "GT6 MKIII"
+     ],
+     "annees": [
+      1967,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1990,
+      2500
+     ],
+     "energie": {
+      "Essence": 106
+     },
+     "vehicules": 106
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      105
+     ],
+     "valeurs": {
+      "rdw": [
+       91,
+       125
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       792,
+       956
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "triumph-gloria": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "GLORIA"
+     ],
+     "annees": [
+      1936,
+      1936
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      996,
+      996
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "GLORIA",
+      "GLORIA SIX"
+     ],
+     "annees": [
+      1934,
+      1936
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1232,
+      1991
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1016,
+      1321
+     ],
+     "valeurs": {
+      "rdw": [
+       996,
+       996
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "triumph-mayflower": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "MAYFLOWER"
+     ],
+     "annees": [
+      1950,
+      1953
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      43,
+      43
+     ],
+     "poids": [
+      920,
+      960
+     ],
+     "cylindree": [
+      1247,
+      1247
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "MAY FLOWER",
+      "MAYFLOWER"
+     ],
+     "annees": [
+      1949,
+      1953
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      998,
+      1248
+     ],
+     "energie": {
+      "Essence": 17
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      38,
+      39
+     ],
+     "valeurs": {
+      "rdw": [
+       43,
+       43
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       920,
+       960
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "triumph-renown": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "RENOWN SALOON",
+      "RENOWN TDC 2000 MK 2"
+     ],
+     "annees": [
+      1951,
+      1952
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      74,
+      74
+     ],
+     "poids": [
+      1260,
+      1276
+     ],
+     "cylindree": [
+      2088,
+      2088
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "RENOWN"
+     ],
+     "annees": [
+      1949,
+      1953
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      800,
+      2088
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      69
+     ],
+     "valeurs": {
+      "rdw": [
+       74,
+       74
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1260,
+       1276
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "triumph-roadster": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      68
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1115,
+      1150
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "triumph-scorpion": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "SCORPION"
+     ],
+     "annees": [
+      1931,
+      1931
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1203,
+      1203
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "triumph-spitfire": {
+   "bases": {
+    "rdw": {
+     "lignes": 152,
+     "noms": [
+      "MK 3 SPITFIRE",
+      "MK3 SPITFIRE",
+      "SPITFIRE",
+      "SPITFIRE 1200",
+      "SPITFIRE 1300 MK4",
+      "SPITFIRE 1500",
+      "SPITFIRE 1500 SOFTTOP",
+      "SPITFIRE 1500 TC",
+      "SPITFIRE 1500 TD",
+      "SPITFIRE 1500 TL",
+      "SPITFIRE 1500 U5",
+      "SPITFIRE 1500 US"
+     ],
+     "annees": [
+      1962,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      122
+     ],
+     "poids": [
+      715,
+      860
+     ],
+     "cylindree": [
+      1147,
+      1500
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1617
+    },
+    "nz": {
+     "lignes": 66,
+     "noms": [
+      "1965 SPITFIRE",
+      "MK4 SPITFIRE",
+      "SPIT FIRE",
+      "SPITFIRE",
+      "SPITFIRE 130",
+      "SPITFIRE 150",
+      "SPITFIRE 1500",
+      "SPITFIRE 1V",
+      "SPITFIRE 3",
+      "SPITFIRE 4",
+      "SPITFIRE 4 MK2",
+      "SPITFIRE 55 631 FC"
+     ],
+     "annees": [
+      1963,
+      1981
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1146,
+      1600
+     ],
+     "energie": {
+      "Essence": 423
+     },
+     "vehicules": 423
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      75
+     ],
+     "valeurs": {
+      "rdw": [
+       55,
+       122
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 63
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      711,
+      798
+     ],
+     "valeurs": {
+      "rdw": [
+       715,
+       860
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "triumph-stag": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "STAG",
+      "STAG DAYTONA",
+      "STAG SPORTS",
+      "STAG US",
+      "TRIUMPH STAG"
+     ],
+     "annees": [
+      1970,
+      1978
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      60,
+      199
+     ],
+     "poids": [
+      1120,
+      1370
+     ],
+     "cylindree": [
+      2976,
+      3000
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 347
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "STAG",
+      "STAG AUTO",
+      "STAG COUPE",
+      "STAG II",
+      "STAG MARK II",
+      "STAG MK2",
+      "STAG O D",
+      "STAG O DRIVE",
+      "STAG V8"
+     ],
+     "annees": [
+      1970,
+      1978
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2297,
+      4948
+     ],
+     "energie": {
+      "Essence": 317
+     },
+     "vehicules": 317
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      129,
+      148
+     ],
+     "valeurs": {
+      "rdw": [
+       60,
+       199
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 34
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1270
+     ],
+     "valeurs": {
+      "rdw": [
+       1120,
+       1370
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "triumph-super7": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SUPER 7"
+     ],
+     "annees": [
+      1928,
+      1928
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      11,
+      11
+     ],
+     "poids": [
+      690,
+      690
+     ],
+     "cylindree": [
+      832,
+      832
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "BABY SUPER7",
+      "SUPER 7"
+     ],
+     "annees": [
+      1930,
+      1930
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      700,
+      832
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       11,
+       11
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      570
+     ],
+     "valeurs": {
+      "rdw": [
+       690,
+       690
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "triumph-super9": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "triumph-tr2": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "20 TR 2",
+      "TR 2",
+      "TR2",
+      "TRIUMPH TR2"
+     ],
+     "annees": [
+      1953,
+      1956
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      82,
+      109
+     ],
+     "poids": [
+      840,
+      990
+     ],
+     "cylindree": [
+      1991,
+      2138
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 49
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "TR 2",
+      "TR2",
+      "TR2 LONGDOOR",
+      "TR2 SPORTS",
+      "TR2 SPORTS 20",
+      "TR2 SPORTSCAR"
+     ],
+     "annees": [
+      1953,
+      1956
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1600,
+      2100
+     ],
+     "energie": {
+      "Essence": 49
+     },
+     "vehicules": 49
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       82,
+       109
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      953
+     ],
+     "valeurs": {
+      "rdw": [
+       840,
+       990
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "triumph-tr250": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "TR 250",
+      "TR 250 CONVENTIBLE",
+      "TR250",
+      "TRIUMPH TR 250"
+     ],
+     "annees": [
+      1967,
+      1969
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      93,
+      172
+     ],
+     "poids": [
+      960,
+      1156
+     ],
+     "cylindree": [
+      2423,
+      2500
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 116
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "TR 250",
+      "TR250"
+     ],
+     "annees": [
+      1967,
+      1968
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2495,
+      2500
+     ],
+     "energie": {
+      "Essence": 9
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       93,
+       172
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       960,
+       1156
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "triumph-tr4": {
+   "bases": {
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "TR 4",
+      "TR 4 AIRS",
+      "TR 4 YRS",
+      "TR4",
+      "TR4 1RS",
+      "TR4 CONV",
+      "TR4 PLUS OVERDRIVE",
+      "TR4 SPORT",
+      "TRIUMPH TR 4",
+      "TRIUMPH TR4"
+     ],
+     "annees": [
+      1961,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      178
+     ],
+     "poids": [
+      825,
+      1100
+     ],
+     "cylindree": [
+      1991,
+      2498
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 230
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "TR4",
+      "TR4 COUPE",
+      "TR4 GTR4A DOVE",
+      "TR4 IRS",
+      "TR4 SPORTS"
+     ],
+     "annees": [
+      1962,
+      1966
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1800,
+      2250
+     ],
+     "energie": {
+      "Essence": 44
+     },
+     "vehicules": 44
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      101
+     ],
+     "valeurs": {
+      "rdw": [
+       88,
+       178
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 76
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      966
+     ],
+     "valeurs": {
+      "rdw": [
+       825,
+       1100
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "triumph-tr4a": {
+   "bases": {
+    "rdw": {
+     "lignes": 32,
+     "noms": [
+      "SPORT TR 4A",
+      "TR 4 A",
+      "TR 4 A IRS",
+      "TR 4A",
+      "TR 4A IRS",
+      "TR4 A",
+      "TR4 A IRS",
+      "TR4A",
+      "TR4A 1 RS",
+      "TR4A 12S",
+      "TR4A 1RS",
+      "TR4A IRS"
+     ],
+     "annees": [
+      1965,
+      1968
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      141
+     ],
+     "poids": [
+      939,
+      1080
+     ],
+     "cylindree": [
+      2000,
+      2200
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 105
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "TR 4A",
+      "TR4 A",
+      "TR4 A IRS",
+      "TR4 TR4A",
+      "TR4A",
+      "TR4A IRS"
+     ],
+     "annees": [
+      1965,
+      1968
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      900,
+      2240
+     ],
+     "energie": {
+      "Essence": 21
+     },
+     "vehicules": 21
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105
+     ],
+     "valeurs": {
+      "rdw": [
+       90,
+       141
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 34
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1016
+     ],
+     "valeurs": {
+      "rdw": [
+       939,
+       1080
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "triumph-tr5": {
+   "bases": {
+    "rdw": {
+     "lignes": 24,
+     "noms": [
+      "T R 5",
+      "TR 5",
+      "TR 5 250",
+      "TR 5 P1",
+      "TR 5 PI",
+      "TR5",
+      "TR5 P I",
+      "TR5 PI",
+      "TR5 PI HARD TOP",
+      "TR5 TR5",
+      "TRIUMPH TR 5"
+     ],
+     "annees": [
+      1965,
+      1969
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      137,
+      170
+     ],
+     "poids": [
+      965,
+      1083
+     ],
+     "cylindree": [
+      2423,
+      2500
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 70
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "ADVENTURER TR5",
+      "TR5",
+      "TR5 2500 PI",
+      "TR5 PI",
+      "TR5 PI 2500",
+      "TR5 TROPHY",
+      "TR5 TROPHY TRAIL",
+      "TROPHY TR5"
+     ],
+     "annees": [
+      1951,
+      1973
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      498,
+      2500
+     ],
+     "energie": {
+      "Essence": 26
+     },
+     "vehicules": 26
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       137,
+       170
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       965,
+       1083
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "triumph-tr6": {
+   "bases": {
+    "rdw": {
+     "lignes": 54,
+     "noms": [
+      "TR 6",
+      "TR 6 COUPE",
+      "TR 6 INJECTION",
+      "TR 6 OVERDRIVE",
+      "TR 6 P1",
+      "TR 6 PI",
+      "TR 6 PI 2500",
+      "TR 6 USA",
+      "TR6",
+      "TR6 INJECTION",
+      "TR6 P I",
+      "TR6 P J"
+     ],
+     "annees": [
+      1968,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      82,
+      163
+     ],
+     "poids": [
+      970,
+      1130
+     ],
+     "cylindree": [
+      1995,
+      2500
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1239
+    },
+    "nz": {
+     "lignes": 41,
+     "noms": [
+      "1968 TR6",
+      "SAINT TR6",
+      "TIGER TR6",
+      "TR 6",
+      "TR 6 TROPHY",
+      "TR6",
+      "TR6 BONNEVILLE",
+      "TR6 BONNEVILLE 650",
+      "TR6 CONVERTABLE",
+      "TR6 COUPE",
+      "TR6 INJECTION",
+      "TR6 P I"
+     ],
+     "annees": [
+      1968,
+      1976
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      650,
+      4600
+     ],
+     "energie": {
+      "Essence": 189
+     },
+     "vehicules": 189
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      106,
+      154
+     ],
+     "valeurs": {
+      "rdw": [
+       82,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1130
+     ],
+     "valeurs": {
+      "rdw": [
+       970,
+       1130
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "triumph-tr7": {
+   "bases": {
+    "rdw": {
+     "lignes": 29,
+     "noms": [
+      "TR 7",
+      "TR 7 5",
+      "TR 7 US",
+      "TR7",
+      "TR7 4 SPEED",
+      "TR7 COUPE",
+      "TR7 SPORTS",
+      "TR7 US",
+      "TRIUMPH TR7"
+     ],
+     "annees": [
+      1975,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      163
+     ],
+     "poids": [
+      1005,
+      1130
+     ],
+     "cylindree": [
+      1854,
+      3740
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 193
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "BONNEVILLE TR7 T140",
+      "T R 7",
+      "TIGER TR7",
+      "TIGER TR7 RV",
+      "TR 7",
+      "TR7",
+      "TR7 COUPE",
+      "TR7 RV",
+      "TR7 SP",
+      "TR7 SPORT",
+      "TR7 SPORTS",
+      "TR7 TIGER"
+     ],
+     "annees": [
+      1976,
+      1982
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      200,
+      5000
+     ],
+     "energie": {
+      "Essence": 119
+     },
+     "vehicules": 119
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105,
+      127
+     ],
+     "valeurs": {
+      "rdw": [
+       90,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 28
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1101
+     ],
+     "valeurs": {
+      "rdw": [
+       1005,
+       1130
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "triumph-tr8": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "TR 8",
+      "TR8"
+     ],
+     "annees": [
+      1979,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      135,
+      153
+     ],
+     "poids": [
+      1120,
+      1190
+     ],
+     "cylindree": [
+      3470,
+      3532
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 27
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "TR 8",
+      "TR8",
+      "TR8 CONV"
+     ],
+     "annees": [
+      1978,
+      1981
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1,
+      4000
+     ],
+     "energie": {
+      "Essence": 10
+     },
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       135,
+       153
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1204
+     ],
+     "valeurs": {
+      "rdw": [
+       1120,
+       1190
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "triumph-toledo": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "TOLEDO"
+     ],
+     "annees": [
+      1971,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      64
+     ],
+     "poids": [
+      839,
+      873
+     ],
+     "cylindree": [
+      1496,
+      1496
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "TOLEDO"
+     ],
+     "annees": [
+      1971,
+      1977
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1296,
+      1500
+     ],
+     "energie": {
+      "Essence": 78
+     },
+     "vehicules": 78
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       64,
+       64
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      889
+     ],
+     "valeurs": {
+      "rdw": [
+       839,
+       873
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "triumph-vitesse1936": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "VITESSE 6 MK11",
+      "VITESSE BURLINGTON ARROW",
+      "VITESSE MARK II",
+      "VITESSE MK 2"
+     ],
+     "annees": [
+      1973,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      108,
+      108
+     ],
+     "poids": [
+      893,
+      1013
+     ],
+     "cylindree": [
+      2000,
+      2000
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "VITESSE"
+     ],
+     "annees": [
+      1937,
+      1937
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1991,
+      1991
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       108,
+       108
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       893,
+       1013
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "triumph-vitesse1962": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      104
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      940
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

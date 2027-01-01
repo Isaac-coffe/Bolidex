@@ -1,0 +1,1392 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "277 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "571 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "vauxhall-104": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      914
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-12": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "12",
+      "NOVA 1 2",
+      "NOVA 1 2 L",
+      "NOVA 12"
+     ],
+     "annees": [
+      1948,
+      1987
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      724,
+      916
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "12",
+      "12 SIX",
+      "CORSA 1 2",
+      "HIX 12",
+      "HIX 12 12HP",
+      "I 12"
+     ],
+     "annees": [
+      1934,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1200,
+      1531
+     ],
+     "energie": {
+      "Essence": 17
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       724,
+       916
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-124": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "DX 12 4"
+     ],
+     "annees": [
+      1939,
+      1939
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1498,
+      1498
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      12
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-1214hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-1440": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "14 40"
+     ],
+     "annees": [
+      1927,
+      1927
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1500,
+      1500
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-146": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "14 6"
+     ],
+     "annees": [
+      1946,
+      1946
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      16,
+      16
+     ],
+     "poids": [
+      1110,
+      1110
+     ],
+     "cylindree": [
+      1781,
+      1781
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       16,
+       16
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1110,
+       1110
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-18hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-2060": {
+   "bases": {
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "20 60",
+      "20 60 BEDFORD SALOON",
+      "20 60 R",
+      "20 60 T"
+     ],
+     "annees": [
+      1928,
+      1930
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2762,
+      3125
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1143
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-2360": {
+   "bases": {
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "23 60"
+     ],
+     "annees": [
+      1923,
+      1924
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3969,
+      4500
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1626
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-3098": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1321,
+      1575
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-atype": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      39,
+      61
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-btype": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      30
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-bigsix": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "BIG SIX GROSVERNER LIMOUSINE"
+     ],
+     "annees": [
+      1934,
+      1934
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1688,
+      1688
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "BIG SIX"
+     ],
+     "annees": [
+      1934,
+      1934
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3200,
+      3200
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1688,
+       1688
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-cadet": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "VX SALD CADET"
+     ],
+     "annees": [
+      1932,
+      1932
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1340,
+      1340
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "CADET VXSA"
+     ],
+     "annees": [
+      1931,
+      1931
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3180,
+      3180
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1340,
+       1340
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-cavalier": {
+   "bases": {
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "CAVALIER",
+      "CAVALIER 1 6 L",
+      "CAVALIER 1 6 SH",
+      "CAVALIER 16 GLS",
+      "CAVALIER 1600 GL",
+      "CAVALIER 1600 L",
+      "CAVALIER 2000 GL",
+      "CAVALIER 2000 GLS AUTOMATIC",
+      "CAVALIER GL",
+      "CAVALIER HATCHBACK 16 S",
+      "CAVALIER HATCHBACK 2 0S",
+      "CAVALIER HATCHBACK 20S AUTOMATIC"
+     ],
+     "annees": [
+      1977,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      87
+     ],
+     "poids": [
+      875,
+      1160
+     ],
+     "cylindree": [
+      1256,
+      1600
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 33
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "CAVALIER",
+      "CAVALIER GL",
+      "CAVALIER GL 2 0I",
+      "CAVALIER GLS",
+      "CAVALIER SRI"
+     ],
+     "annees": [
+      1976,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1600,
+      2400
+     ],
+     "energie": {
+      "Essence": 9
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       53,
+       87
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       875,
+       1160
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-chevette": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "CHEVETTE AERO",
+      "CHEVETTE GL",
+      "CHEVETTE L",
+      "VAUXHALL CHEVETTE"
+     ],
+     "annees": [
+      1975,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      141
+     ],
+     "poids": [
+      826,
+      865
+     ],
+     "cylindree": [
+      1256,
+      2300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 14
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "CHEVETTE",
+      "CHEVETTE 1 3",
+      "CHEVETTE 4DO",
+      "CHEVETTE 4DR",
+      "CHEVETTE EST",
+      "CHEVETTE GL",
+      "CHEVETTE H B",
+      "CHEVETTE H V",
+      "CHEVETTE HAT",
+      "CHEVETTE HB",
+      "CHEVETTE HS",
+      "CHEVETTE RTS"
+     ],
+     "annees": [
+      1976,
+      1981
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1200,
+      5736
+     ],
+     "energie": {
+      "Essence": 195
+     },
+     "vehicules": 195
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       64,
+       141
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      846
+     ],
+     "valeurs": {
+      "rdw": [
+       826,
+       865
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "vauxhall-cresta": {
+   "bases": {
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "CRESTA",
+      "CRESTA DE LUXE",
+      "CRESTA PA",
+      "CRESTA PC DE LUXE",
+      "WEYVERN CRESTA"
+     ],
+     "annees": [
+      1955,
+      1970
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      119
+     ],
+     "poids": [
+      1126,
+      1404
+     ],
+     "cylindree": [
+      2262,
+      2651
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 20
+    },
+    "nz": {
+     "lignes": 26,
+     "noms": [
+      "CRESTA",
+      "CRESTA 3 3",
+      "CRESTA DELUX",
+      "CRESTA DELUXE",
+      "CRESTA PB",
+      "CRESTA PC",
+      "CRESTA PCS 51",
+      "CRESTA SERIES PA",
+      "PC CRESTA"
+     ],
+     "annees": [
+      1955,
+      1971
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2200,
+      5733
+     ],
+     "energie": {
+      "Essence": 151
+     },
+     "vehicules": 151
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       67,
+       119
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1126,
+       1404
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-dtype": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-equus": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-firenza": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "FIRENZA",
+      "FIRENZA SL"
+     ],
+     "annees": [
+      1971,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      139
+     ],
+     "poids": [
+      832,
+      1036
+     ],
+     "cylindree": [
+      1198,
+      2300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "FIRENZA",
+      "FIRENZA SL"
+     ],
+     "annees": [
+      1971,
+      1973
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1256,
+      2300
+     ],
+     "energie": {
+      "Essence": 15
+     },
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      124,
+      133
+     ],
+     "valeurs": {
+      "rdw": [
+       63,
+       139
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       832,
+       1036
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-lightsix": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "LIGHT SIX 14 HP"
+     ],
+     "annees": [
+      1937,
+      1937
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      67
+     ],
+     "poids": [
+      1130,
+      1130
+     ],
+     "cylindree": [
+      1781,
+      1781
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      36,
+      48
+     ],
+     "valeurs": {
+      "rdw": [
+       67,
+       67
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 40
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1130,
+       1130
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-magnum": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "MAGNUM",
+      "MAGNUM 1800 COUPE",
+      "MAGNUM 2300 COUPE"
+     ],
+     "annees": [
+      1974,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1009,
+      1060
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 6
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "MAGNUM",
+      "MAGNUM 1300",
+      "MAGNUM 1800",
+      "MAGNUM AUTO"
+     ],
+     "annees": [
+      1976,
+      1977
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1256,
+      3800
+     ],
+     "energie": {
+      "Essence": 36
+     },
+     "vehicules": 37
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      975
+     ],
+     "valeurs": {
+      "rdw": [
+       1009,
+       1060
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "vauxhall-princehenry": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1250
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-vxr8": {
+   "bases": {
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "VXR8",
+      "VXR8 WILKINSHAW BATHURST"
+     ],
+     "annees": [
+      2009,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6162,
+      6200
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1832
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "vauxhall-velox": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "VELOX",
+      "VELOX LIP"
+     ],
+     "annees": [
+      1948,
+      1957
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      58,
+      66
+     ],
+     "poids": [
+      970,
+      1140
+     ],
+     "cylindree": [
+      2262,
+      2276
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 15
+    },
+    "nz": {
+     "lignes": 46,
+     "noms": [
+      "PAX VELOX",
+      "PB VELOX",
+      "VAUXH VELOX",
+      "VELOX",
+      "VELOX A",
+      "VELOX DELUXIE",
+      "VELOX E I P",
+      "VELOX EBP UTY",
+      "VELOX EIP",
+      "VELOX EIP U",
+      "VELOX EP",
+      "VELOX LIP"
+     ],
+     "annees": [
+      1948,
+      1966
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1594,
+      3300
+     ],
+     "energie": {
+      "Essence": 430
+     },
+     "vehicules": 431
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      117
+     ],
+     "valeurs": {
+      "rdw": [
+       58,
+       66
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       970,
+       1140
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-victor": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "FBD VICTOR",
+      "VAUXHALL VICTOR",
+      "VICTOR",
+      "VICTOR 101",
+      "VICTOR 101 SUPER",
+      "VICTOR 1600",
+      "VICTOR 2300 AUTOMATIC",
+      "VICTOR 2300 SL",
+      "VICTOR DE LUXE",
+      "VICTOR SUPER"
+     ],
+     "annees": [
+      1957,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      43,
+      77
+     ],
+     "poids": [
+      931,
+      1182
+     ],
+     "cylindree": [
+      1500,
+      1599
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 26
+    },
+    "nz": {
+     "lignes": 55,
+     "noms": [
+      "FB VICTOR",
+      "VICTOR",
+      "VICTOR 101",
+      "VICTOR 101 SUPER",
+      "VICTOR 1600",
+      "VICTOR 2000",
+      "VICTOR 2000S",
+      "VICTOR 3 3",
+      "VICTOR 3 30",
+      "VICTOR 33",
+      "VICTOR 3300",
+      "VICTOR 490"
+     ],
+     "annees": [
+      1957,
+      1976
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1500,
+      5735
+     ],
+     "energie": {
+      "Essence": 213
+     },
+     "vehicules": 214
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       43,
+       77
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       931,
+       1182
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-viva": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "VIVA",
+      "VIVA 1800 AUTOMATIC",
+      "VIVA AUTOMATIC",
+      "VIVA DE LUXE",
+      "VIVA HB",
+      "VIVA SL"
+     ],
+     "annees": [
+      1965,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      23,
+      72
+     ],
+     "poids": [
+      740,
+      982
+     ],
+     "cylindree": [
+      1100,
+      1200
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 30
+    },
+    "nz": {
+     "lignes": 52,
+     "noms": [
+      "COUPE VIVA",
+      "HB VIVA",
+      "HC VIVA",
+      "VIVA",
+      "VIVA 1300",
+      "VIVA 1300L",
+      "VIVA 1750",
+      "VIVA 1800",
+      "VIVA 1800 AU",
+      "VIVA 2 DOOR",
+      "VIVA 4 DOOR",
+      "VIVA 4 DR"
+     ],
+     "annees": [
+      1963,
+      1977
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1050,
+      6177
+     ],
+     "energie": {
+      "Essence": 365
+     },
+     "vehicules": 365
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      44,
+      55
+     ],
+     "valeurs": {
+      "rdw": [
+       23,
+       72
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 31
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       740,
+       982
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "vauxhall-wyvern": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "WYVERN"
+     ],
+     "annees": [
+      1950,
+      1955
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      29,
+      48
+     ],
+     "poids": [
+      970,
+      1070
+     ],
+     "cylindree": [
+      1442,
+      1508
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "WYVERN",
+      "WYVERN FOUR",
+      "WYVERN LIX"
+     ],
+     "annees": [
+      1949,
+      1956
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1200,
+      2262
+     ],
+     "energie": {
+      "Essence": 22
+     },
+     "vehicules": 23
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      46
+     ],
+     "valeurs": {
+      "rdw": [
+       29,
+       48
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       970,
+       1070
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  }
+ }
+}

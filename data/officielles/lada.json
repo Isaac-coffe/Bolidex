@@ -1,0 +1,851 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "35 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "395 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "133 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "lada-110": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020,
+      1060
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-111": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "LADA 111"
+     ],
+     "annees": [
+      2007,
+      2007
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      89,
+      89
+     ],
+     "energie": {
+      "Essence": 1
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       89,
+       89
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      89,
+      89
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-112": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "LADA 112"
+     ],
+     "annees": [
+      2007,
+      2007
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      89,
+      89
+     ],
+     "energie": {
+      "Essence": 1
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       89,
+       89
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      89,
+      89
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": [
+      1530
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-21012102": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      63,
+      69
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      955
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-21032106": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      69,
+      77
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1030
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-210421052107": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      77
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      995,
+      1060
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-2114": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-2115": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-2190": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      59,
+      98
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1080
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-aura": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      122,
+      132
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1400
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-chevroletniva": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      90
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1120
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-ellada": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-iskra": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      106
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-kalina": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      89
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1080,
+      1215
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-largus": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "LARGUS"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      86,
+      86
+     ],
+     "poids": [
+      1160,
+      1160
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      106
+     ],
+     "valeurs": {
+      "rdw": [
+       86,
+       86
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1260
+     ],
+     "valeurs": {
+      "rdw": [
+       1160,
+       1160
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lada-nadejda": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1400
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-niva": {
+   "bases": {
+    "rdw": {
+     "lignes": 37,
+     "noms": [
+      "2121 NIVA 1600",
+      "LADA NIVA",
+      "LADA NIVA L KOSAK",
+      "NIVA",
+      "NIVA 1600",
+      "NIVA 1600 4X4",
+      "NIVA 2121",
+      "NIVA 2121 5 SPEED",
+      "NIVA 2121 5 SPEED K6",
+      "NIVA 2121 5 SPEED U9",
+      "NIVA 5 SPEED",
+      "NIVA VAZ 2121E"
+     ],
+     "annees": [
+      1978,
+      1990
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      85
+     ],
+     "poids": [
+      1050,
+      1230
+     ],
+     "cylindree": [
+      1557,
+      1690
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 78
+    },
+    "nz": {
+     "lignes": 30,
+     "noms": [
+      "2121 NIVA",
+      "21212 NIVA",
+      "COSSACK NIVA",
+      "NIVA",
+      "NIVA 1600",
+      "NIVA 1600 4WD",
+      "NIVA 2121",
+      "NIVA 4 X 4",
+      "NIVA 4WD",
+      "NIVA 4X4",
+      "NIVA AX4",
+      "NIVA COSSACK"
+     ],
+     "annees": [
+      1983,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1500,
+      2000
+     ],
+     "energie": {
+      "Essence": 111
+     },
+     "vehicules": 116
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      124
+     ],
+     "valeurs": {
+      "rdw": [
+       68,
+       85
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1150,
+      1350
+     ],
+     "valeurs": {
+      "rdw": [
+       1050,
+       1230
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lada-oka": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      850
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-priora": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1088
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-revolution": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      167,
+      248
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      650,
+      1150
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-samara": {
+   "bases": {
+    "rdw": {
+     "lignes": 53,
+     "noms": [
+      "LADA SAMARA",
+      "SAMARA 1 1 E2",
+      "SAMARA 1 1 K6",
+      "SAMARA 1 1 K9",
+      "SAMARA 1 1 N9",
+      "SAMARA 1 3",
+      "SAMARA 1 3 5 SP GLS K6",
+      "SAMARA 1 3 E2",
+      "SAMARA 1 3 K6",
+      "SAMARA 1 3 K9",
+      "SAMARA 1 3 L",
+      "SAMARA 1 3 SEDAN K9"
+     ],
+     "annees": [
+      1986,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      71
+     ],
+     "poids": [
+      900,
+      960
+     ],
+     "cylindree": [
+      1099,
+      1499
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 165
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "2108 SAMARA",
+      "21088 SAMARA",
+      "2109 SAMARA",
+      "SAMARA",
+      "SAMARA 2109",
+      "SAMARA SL"
+     ],
+     "annees": [
+      1988,
+      1994
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      75,
+      75
+     ],
+     "cylindree": [
+      1499,
+      1600
+     ],
+     "energie": {
+      "Essence": 36
+     },
+     "vehicules": 36
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       55,
+       71
+      ],
+      "nz": [
+       75,
+       75
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1220
+     ],
+     "valeurs": {
+      "rdw": [
+       900,
+       960
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 26
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "lada-vaz2113": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-vaz1004": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-vaz2106": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      75
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1030
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-vaz2108": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "VAZ 2108"
+     ],
+     "annees": [
+      1998,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      950,
+      960
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       950,
+       960
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "lada-vaz2122": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-vaz2801": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-vaz2802": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lada-vesta": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "LADA VESTA",
+      "VESTA"
+     ],
+     "annees": [
+      2017,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      95,
+      131
+     ],
+     "poids": [
+      1160,
+      1292
+     ],
+     "cylindree": [
+      1596,
+      1774
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       95,
+       131
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1230,
+      1270
+     ],
+     "valeurs": {
+      "rdw": [
+       1160,
+       1292
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lada-xray": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1190,
+      1300
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

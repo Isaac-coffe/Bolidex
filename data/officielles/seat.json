@@ -1,0 +1,2806 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "966 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "882 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "96 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "seat-1200sport": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "1200 SPORT"
+     ],
+     "annees": [
+      1978,
+      1978
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      63
+     ],
+     "poids": [
+      821,
+      821
+     ],
+     "cylindree": [
+      1197,
+      1197
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      67,
+      77
+     ],
+     "valeurs": {
+      "rdw": [
+       63,
+       63
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      805,
+      815
+     ],
+     "valeurs": {
+      "rdw": [
+       821,
+       821
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-124": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "124",
+      "124 D",
+      "FL 124"
+     ],
+     "annees": [
+      1974,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      61,
+      71
+     ],
+     "poids": [
+      800,
+      940
+     ],
+     "cylindree": [
+      1197,
+      1197
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      114
+     ],
+     "valeurs": {
+      "rdw": [
+       61,
+       71
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      855,
+      950
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       940
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-124sport": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-127": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "127",
+      "127 3 PUERTAS",
+      "127 SPORT COUP 1430",
+      "127 SPORT COUPE 1430"
+     ],
+     "annees": [
+      1974,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      44,
+      73
+     ],
+     "poids": [
+      700,
+      838
+     ],
+     "cylindree": [
+      903,
+      1438
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       44,
+       73
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      800
+     ],
+     "valeurs": {
+      "rdw": [
+       700,
+       838
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "seat-1283p": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      67,
+      77
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      850
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-131": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "131 1430",
+      "131 SUPER MIRAFIORI 2500 D",
+      "131 SUPERMIRAFIORI"
+     ],
+     "annees": [
+      1979,
+      1983
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      61,
+      69
+     ],
+     "poids": [
+      915,
+      1196
+     ],
+     "cylindree": [
+      1430,
+      1438
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      114
+     ],
+     "valeurs": {
+      "rdw": [
+       61,
+       69
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      970,
+      1035
+     ],
+     "valeurs": {
+      "rdw": [
+       915,
+       1196
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-132": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      109
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1070,
+      1215
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-133": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SEAT 133"
+     ],
+     "annees": [
+      1976,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      31,
+      31
+     ],
+     "poids": [
+      670,
+      670
+     ],
+     "cylindree": [
+      843,
+      843
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      37,
+      44
+     ],
+     "valeurs": {
+      "rdw": [
+       31,
+       31
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      690,
+      715
+     ],
+     "valeurs": {
+      "rdw": [
+       670,
+       670
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-1400": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      44,
+      58
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1130,
+      1240
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-1430": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      118
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      910,
+      960
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-1500": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "1500 C TURISMO"
+     ],
+     "annees": [
+      1972,
+      1972
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1300,
+      1300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1210
+     ],
+     "valeurs": {
+      "rdw": [
+       1300,
+       1300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-600": {
+   "bases": {
+    "rdw": {
+     "lignes": 32,
+     "noms": [
+      "600",
+      "600 D",
+      "600 D TURISMO",
+      "600 E",
+      "600 L",
+      "600 L ESPECIAL",
+      "600 T",
+      "600 TURISMO",
+      "ABARTH 600",
+      "COSTA 600",
+      "JUNGLA 600",
+      "SEAT 600"
+     ],
+     "annees": [
+      1959,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      18,
+      69
+     ],
+     "poids": [
+      480,
+      670
+     ],
+     "cylindree": [
+      600,
+      982
+     ],
+     "cylindres": [
+      2,
+      4
+     ],
+     "vehicules": 49
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22,
+      29
+     ],
+     "valeurs": {
+      "rdw": [
+       18,
+       69
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 138
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      600
+     ],
+     "valeurs": {
+      "rdw": [
+       480,
+       670
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "seat-800": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "800",
+      "SEAT 800"
+     ],
+     "annees": [
+      1965,
+      1967
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      30,
+      31
+     ],
+     "poids": [
+      625,
+      656
+     ],
+     "cylindree": [
+      767,
+      767
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      32
+     ],
+     "valeurs": {
+      "rdw": [
+       30,
+       31
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      635
+     ],
+     "valeurs": {
+      "rdw": [
+       625,
+       656
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-850": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "850",
+      "850 D",
+      "850 E",
+      "850 E SPECIAL",
+      "850 N",
+      "850 SPECIAL",
+      "SEAT 850",
+      "SEAT 850 CUPE"
+     ],
+     "annees": [
+      1968,
+      1975
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      31,
+      54
+     ],
+     "poids": [
+      640,
+      741
+     ],
+     "cylindree": [
+      800,
+      843
+     ],
+     "cylindres": [
+      2,
+      4
+     ],
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      37,
+      52
+     ],
+     "valeurs": {
+      "rdw": [
+       31,
+       54
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      714
+     ],
+     "valeurs": {
+      "rdw": [
+       640,
+       741
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-alhambra": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 104,
+     "noms": [
+      "ALHAMBRA 1 8L 150CH",
+      "ALHAMBRA 1 8L 150CH TIPTRONIC",
+      "ALHAMBRA 1 9TDI 115CH",
+      "ALHAMBRA 1 9TDI 115CH TIPTRONIC",
+      "ALHAMBRA 1 9TDI 130CH",
+      "ALHAMBRA 1 9TDI 90CH",
+      "ALHAMBRA 1800 20VT",
+      "ALHAMBRA 1800 20VT TIPTRONIC",
+      "ALHAMBRA 1900 TD 115CH 4",
+      "ALHAMBRA 1900 TDI 115CH",
+      "ALHAMBRA 1900 TDI 115CH TIPTRONIC",
+      "ALHAMBRA 1900 TDI 90CH"
+     ],
+     "annees": [
+      2001,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      204
+     ],
+     "poids": [
+      1648,
+      1867
+     ],
+     "energie": {
+      "Diesel": 87,
+      "Essence": 37
+     },
+     "boite": {
+      "Manuelle 6": 84,
+      "Automatique 6": 56
+     }
+    },
+    "rdw": {
+     "lignes": 40,
+     "noms": [
+      "ALHAMBRA",
+      "ALHAMBRA 1 4 TSI",
+      "ALHAMBRA 1 4 TSI 150 HK 110 KW",
+      "ALHAMBRA 1 9 TDI",
+      "ALHAMBRA 2 0D",
+      "SEAT ALHAMBRA",
+      "SEAT ALHAMBRA 1 4 TSI"
+     ],
+     "annees": [
+      1996,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      112,
+      225
+     ],
+     "poids": [
+      1553,
+      1842
+     ],
+     "cylindree": [
+      1390,
+      2792
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 2701
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "ALHAMBRA TDI",
+      "ALHAMBRA XCELLENCE TDI"
+     ],
+     "annees": [
+      2015,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1968,
+      1968
+     ],
+     "energie": {
+      "Diesel": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      220
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       204
+      ],
+      "rdw": [
+       112,
+       225
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1703,
+      1923
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1648,
+       1867
+      ],
+      "rdw": [
+       1553,
+       1842
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-altea": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 181,
+     "noms": [
+      "ALTEA 1 4L 85CH",
+      "ALTEA 1 4L TSI 125CH",
+      "ALTEA 1 6 TDI 105CH",
+      "ALTEA 1 6 TDI 105CH DSG",
+      "ALTEA 1 6 TDI 105CH FAP",
+      "ALTEA 1 6 TDI 105CH PLUS START STOP",
+      "ALTEA 1 6L 102CH",
+      "ALTEA 1 8 TSI 160CH DSG 7",
+      "ALTEA 1 8L TSI 160CH",
+      "ALTEA 1 8L TSI 160CH DSG 7",
+      "ALTEA 1 9 TDI 90CH",
+      "ALTEA 1 9TDI 105CH"
+     ],
+     "annees": [
+      2005,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      86,
+      200
+     ],
+     "poids": [
+      1285,
+      1540
+     ],
+     "energie": {
+      "Diesel": 127,
+      "Essence": 56
+     },
+     "boite": {
+      "Manuelle 6": 54,
+      "Manuelle 5": 38,
+      "Automatique 7": 24,
+      "Automatique 6": 6
+     }
+    },
+    "rdw": {
+     "lignes": 44,
+     "noms": [
+      "ALTEA",
+      "ALTEA 1 4 TSI",
+      "ALTEA 1 6",
+      "ALTEA 2 0 TDI",
+      "ALTEA 4 FREETRACK",
+      "ALTEA ALTE",
+      "ALTEA FREETRACK",
+      "ALTEA XL",
+      "ALTEA XL 1 8 TFSI",
+      "SEAT ALTEA",
+      "SEAT ALTEA XL"
+     ],
+     "annees": [
+      2004,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      93,
+      202
+     ],
+     "poids": [
+      1255,
+      1449
+     ],
+     "cylindree": [
+      1197,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 12795
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      211
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       86,
+       200
+      ],
+      "rdw": [
+       93,
+       202
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1291,
+      1504
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1285,
+       1540
+      ],
+      "rdw": [
+       1255,
+       1449
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-arona": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "ARONA",
+      "ARONA 1 0 TSI",
+      "ARONA 1 0 TSI 95",
+      "ARONA FR",
+      "SEAT ARONA"
+     ],
+     "annees": [
+      2017,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      155
+     ],
+     "poids": [
+      1064,
+      1197
+     ],
+     "cylindree": [
+      999,
+      1498
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 18014
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "ARONA FR 1 0P 7AM",
+      "ARONA FR 1 6P 6AT",
+      "ARONA FR 110 1 5P 7AM",
+      "ARONA STYLE 1 0P 7AM",
+      "ARONA STYLE 1 6P 6AT"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      110,
+      116
+     ],
+     "cylindree": [
+      999,
+      1598
+     ],
+     "energie": {
+      "Essence": 176
+     },
+     "boite": {
+      "Automatique 7": 139,
+      "Automatique 6": 37
+     },
+     "vehicules": 176
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       90,
+       155
+      ],
+      "nz": [
+       110,
+       116
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1165,
+      1210
+     ],
+     "valeurs": {
+      "rdw": [
+       1064,
+       1197
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-arosa": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "AROSA 1 4TDI",
+      "AROSA 1 7SDI",
+      "AROSA 1000",
+      "AROSA 1400",
+      "AROSA 1400 BVA",
+      "AROSA 1400 TDI",
+      "AROSA 1700 SDI",
+      "AROSA SPORT 1400 16V 100CH"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      50,
+      101
+     ],
+     "energie": {
+      "Essence": 11,
+      "Diesel": 9
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "AROSA",
+      "AROSA 1 4 AUT"
+     ],
+     "annees": [
+      1997,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      51,
+      107
+     ],
+     "poids": [
+      839,
+      935
+     ],
+     "cylindree": [
+      997,
+      1716
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3636
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      101
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       50,
+       101
+      ],
+      "rdw": [
+       51,
+       107
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      864,
+      985
+     ],
+     "valeurs": {
+      "rdw": [
+       839,
+       935
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-ateca": {
+   "bases": {
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "ATECA",
+      "ATECA 1 4 TSI 4D",
+      "ATECA 1 5 TSI",
+      "ATECA 1 5 TSI 150 DSG7",
+      "ATECA 1 5 TSI 150 SUV DSG7",
+      "CUPRA ATECA",
+      "CURPA ATECA",
+      "SEAT ATECA"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      107,
+      307
+     ],
+     "poids": [
+      1180,
+      1515
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 16466
+    },
+    "nz": {
+     "lignes": 29,
+     "noms": [
+      "ATECA",
+      "ATECA EXCELLANCE TDI",
+      "ATECA FR 1 4P 7AM",
+      "ATECA FR 1 4P 8AT",
+      "ATECA FR 4DRIVE 2 0P 4WD",
+      "ATECA SE TSI",
+      "ATECA STYLE 1 4P 7AM",
+      "ATECA STYLE 1 4P 8AT",
+      "ATECA XCELLENCE 1 4P 7AM",
+      "ATECA XCELLENCE 4DRIVE 2 0",
+      "ATECA XPERIENCE 1 4P 8AT",
+      "CUPRA ATECA 2 0P 4WD 7AM"
+     ],
+     "annees": [
+      2017,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      300
+     ],
+     "cylindree": [
+      1395,
+      1984
+     ],
+     "energie": {
+      "Essence": 239,
+      "Diesel": 27
+     },
+     "boite": {
+      "Automatique 7": 207,
+      "Automatique 8": 55
+     },
+     "vehicules": 266
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      190
+     ],
+     "valeurs": {
+      "rdw": [
+       107,
+       307
+      ],
+      "nz": [
+       150,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 62,
+      "nz": 58
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1280,
+      1589
+     ],
+     "valeurs": {
+      "rdw": [
+       1180,
+       1515
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-cordoba": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 37,
+     "noms": [
+      "CORDOBA 1 4 TDI 70CH",
+      "CORDOBA 1 4L 100CH",
+      "CORDOBA 1 4L 16V 75CH",
+      "CORDOBA 1 4L 16V 75CH BVA4",
+      "CORDOBA 1 4L 16V 85CH",
+      "CORDOBA 1 4L 75CH",
+      "CORDOBA 1 4L 75CH TIPTRONIC",
+      "CORDOBA 1 4TDI 70CH",
+      "CORDOBA 1 4TDI 75CH",
+      "CORDOBA 1 9SDI 64CH",
+      "CORDOBA 1 9TDI 100CH",
+      "CORDOBA 1 9TDI 130CH"
+     ],
+     "annees": [
+      2001,
+      2008
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      131
+     ],
+     "energie": {
+      "Diesel": 28,
+      "Essence": 27
+     }
+    },
+    "rdw": {
+     "lignes": 49,
+     "noms": [
+      "CORDOBA",
+      "CORDOBA 1 4",
+      "CORDOBA 1 4 16V",
+      "CORDOBA 1 4 CLX",
+      "CORDOBA 1 4 CLX E2",
+      "CORDOBA 1 4 COMFORT",
+      "CORDOBA 1 6",
+      "CORDOBA 1 6 CLX",
+      "CORDOBA 1 6 CLX E2",
+      "CORDOBA 1 6 GLX",
+      "CORDOBA 1 6 GLX E2",
+      "CORDOBA 1 6 LATINO"
+     ],
+     "annees": [
+      1994,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      57,
+      149
+     ],
+     "poids": [
+      950,
+      1207
+     ],
+     "cylindree": [
+      1198,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 1462
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "CORDOBA 1 6 MANUAL",
+      "CORDOBA 1 8 AUTO",
+      "CORDOBA VARIO"
+     ],
+     "annees": [
+      1998,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      75,
+      90
+     ],
+     "cylindree": [
+      1598,
+      1896
+     ],
+     "energie": {
+      "Essence": 8,
+      "Diesel": 1
+     },
+     "boite": {
+      "Manuelle 5": 7,
+      "Automatique 4": 1
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      156
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       131
+      ],
+      "rdw": [
+       57,
+       149
+      ],
+      "nz": [
+       75,
+       90
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      990
+     ],
+     "valeurs": {
+      "rdw": [
+       950,
+       1207
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-exeo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 59,
+     "noms": [
+      "EXEO 1 6 102CH",
+      "EXEO 1 8L T 150CH",
+      "EXEO 1 8T 150CH",
+      "EXEO 2 0 TDI FAP 143CH",
+      "EXEO 2 0 TDI FAP 170CH",
+      "EXEO 2 0 TSI 200CH",
+      "EXEO 2 0L TDI 143CH",
+      "EXEO 2 0L TDI 170CH",
+      "EXEO 2 0L TDI FAP 120CH",
+      "EXEO 2 0L TDI FAP 143CH",
+      "EXEO 2 0L TDI FAP 170CH",
+      "EXEO EXEO 1 8 TSI 120CH"
+     ],
+     "annees": [
+      2009,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      102,
+      211
+     ],
+     "poids": [
+      1420,
+      1530
+     ],
+     "energie": {
+      "Diesel": 30,
+      "Essence": 16
+     },
+     "boite": {
+      "Manuelle 6": 62,
+      "Variation continue": 16
+     }
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "EXEO",
+      "EXEO ST",
+      "EXEO ST 2 0 TSI"
+     ],
+     "annees": [
+      2009,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      94,
+      213
+     ],
+     "poids": [
+      1285,
+      1505
+     ],
+     "cylindree": [
+      1595,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 720
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      102,
+      210
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       102,
+       211
+      ],
+      "rdw": [
+       94,
+       213
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1310,
+      1455
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1420,
+       1530
+      ],
+      "rdw": [
+       1285,
+       1505
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 8,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-fura": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "FURA GL",
+      "FURA L"
+     ],
+     "annees": [
+      1984,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      34,
+      45
+     ],
+     "poids": [
+      707,
+      748
+     ],
+     "cylindree": [
+      896,
+      903
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 37
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       34,
+       45
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      760
+     ],
+     "valeurs": {
+      "rdw": [
+       707,
+       748
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-ibizai": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      103
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      970
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-ibizaii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      180
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1080
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-ibizaiii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      180
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1248
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-ibizaiv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      192
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      974,
+      1172
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-ibizav": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      150
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1140
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-inca": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "INCA 1900 SDI",
+      "INCA COMBI PLUS 1 9SDI"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      64,
+      64
+     ],
+     "energie": {
+      "Diesel": 1
+     }
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "INCA",
+      "INCA 1 4",
+      "INCA 1 4 LIGHT"
+     ],
+     "annees": [
+      1996,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      68
+     ],
+     "poids": [
+      1065,
+      1150
+     ],
+     "cylindree": [
+      1390,
+      1896
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      75
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       64,
+       64
+      ],
+      "rdw": [
+       63,
+       68
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1035,
+      1135
+     ],
+     "valeurs": {
+      "rdw": [
+       1065,
+       1150
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-leoni": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      225
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1483
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-leonii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 13,
+     "noms": [
+      "LEON II 1 6L 102CH",
+      "LEON II 1 9 TDI 105CH",
+      "LEON II 1 9 TDI 105CH FAP",
+      "LEON II 2 0 FSI 150CH",
+      "LEON II 2 0 FSI 150CH TIPTRONIC",
+      "LEON II 2 0 TDI 140CH",
+      "LEON II 2 0 TDI 140CH DSG",
+      "LEON II 2 0 TDI 140CH DSG FAP",
+      "LEON II 2 0 TDI 140CH FAP",
+      "LEON II 2 0 TDI 170CH FAP",
+      "LEON II 2 0 TSI 200CH DSG FR",
+      "LEON II 2 0 TSI 200CH FR"
+     ],
+     "annees": [
+      2007,
+      2007
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      102,
+      241
+     ],
+     "energie": {
+      "Diesel": 8,
+      "Essence": 6
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      310
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       102,
+       241
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1537
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-leoniii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      310
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1200,
+      1600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-leoniv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      204
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1260,
+      1708
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-marbella": {
+   "bases": {
+    "rdw": {
+     "lignes": 42,
+     "noms": [
+      "MARBELLA",
+      "MARBELLA 0 9I 30KW",
+      "MARBELLA CLX E2",
+      "MARBELLA E2",
+      "MARBELLA FUN",
+      "MARBELLA FUN E2",
+      "MARBELLA GL",
+      "MARBELLA GL K6",
+      "MARBELLA GL K9",
+      "MARBELLA GL S6",
+      "MARBELLA GLX K6",
+      "MARBELLA L"
+     ],
+     "annees": [
+      1987,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      31,
+      45
+     ],
+     "poids": [
+      630,
+      720
+     ],
+     "cylindree": [
+      843,
+      903
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 139
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40
+     ],
+     "valeurs": {
+      "rdw": [
+       31,
+       45
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      720
+     ],
+     "valeurs": {
+      "rdw": [
+       630,
+       720
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "seat-mii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 18,
+     "noms": [
+      "MII MII 1 0 60CH",
+      "MII MII 1 0 60CH AUTO",
+      "MII MII 1 0 60CH ECOMOTIVE",
+      "MII MII 1 0 75CH",
+      "MII MII 1 0 75CH AUTO",
+      "MII MII 1 0 75CH ECOMOTIVE",
+      "MII MII 1 0 75CH S S"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      75
+     ],
+     "poids": [
+      854,
+      865
+     ],
+     "energie": {
+      "Essence": 28
+     },
+     "boite": {
+      "Manuelle 5": 28,
+      "Automatique 5": 8
+     }
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "MII",
+      "MII 1 0 60",
+      "SEAT MII"
+     ],
+     "annees": [
+      2011,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      84
+     ],
+     "poids": [
+      826,
+      1135
+     ],
+     "cylindree": [
+      999,
+      999
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 20632
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      75
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       75
+      ],
+      "rdw": [
+       63,
+       84
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      929
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       854,
+       865
+      ],
+      "rdw": [
+       826,
+       1135
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 8,
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "seat-malaga": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "MALAGA GL 1 5",
+      "MALAGA GL 1 5 K6",
+      "MALAGA GLX 1 5",
+      "MALAGA GLX U9",
+      "MALAGA GLXI K6",
+      "MALAGA I U9",
+      "MALAGA L 1 2 K6",
+      "MALAGA L 1 5 K6",
+      "MALAGA XL 1 5 K6"
+     ],
+     "annees": [
+      1985,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      69,
+      100
+     ],
+     "poids": [
+      910,
+      1013
+     ],
+     "cylindree": [
+      1193,
+      1461
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 29
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       69,
+       100
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      965,
+      1010
+     ],
+     "valeurs": {
+      "rdw": [
+       910,
+       1013
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-panda": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "FURGON PANDA CHATO 35",
+      "PANDA 45"
+     ],
+     "annees": [
+      1980,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      35,
+      47
+     ],
+     "poids": [
+      590,
+      765
+     ],
+     "cylindree": [
+      836,
+      903
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       35,
+       47
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      680
+     ],
+     "valeurs": {
+      "rdw": [
+       590,
+       765
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "seat-ritmo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      95
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      850,
+      955
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "seat-ronda": {
+   "bases": {
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "RONDA 1 2 GL",
+      "RONDA 1 2 GLX",
+      "RONDA 1 2 L",
+      "RONDA 1 2 L ECONOMIC",
+      "RONDA 1 6 GLX",
+      "RONDA 1 6 SX",
+      "RONDA GL 1 2",
+      "RONDA GL 1 5",
+      "RONDA GLX 1 2",
+      "RONDA GLX 1 5"
+     ],
+     "annees": [
+      1983,
+      1987
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      56,
+      100
+     ],
+     "poids": [
+      895,
+      947
+     ],
+     "cylindree": [
+      1193,
+      1592
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 30
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      118
+     ],
+     "valeurs": {
+      "rdw": [
+       56,
+       100
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       895,
+       947
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "seat-tarraco": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "TARRACO",
+      "TARRACO 1 4 HYBRIDE",
+      "TARRACO 2 0 TSI"
+     ],
+     "annees": [
+      2018,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      76,
+      197
+     ],
+     "poids": [
+      1474,
+      1768
+     ],
+     "cylindree": [
+      1395,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6718
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "TARRACO FR 1 4P 6AM",
+      "TARRACO FR 4DRIVE 2 0P 4WD",
+      "TARRACO STYLE 1 4P 6AM",
+      "TARRACO STYLE 4DRIVE 2 0P",
+      "TARRACO XCELLENCE 1 4P 6AM",
+      "TARRACO XCELLENCE 4DRIVE 2 0"
+     ],
+     "annees": [
+      2019,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      190
+     ],
+     "cylindree": [
+      1395,
+      1984
+     ],
+     "energie": {
+      "Essence": 211
+     },
+     "boite": {
+      "Automatique 7": 176,
+      "Automatique 6": 35
+     },
+     "vehicules": 211
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      190
+     ],
+     "valeurs": {
+      "rdw": [
+       76,
+       197
+      ],
+      "nz": [
+       150,
+       190
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1599,
+      1868
+     ],
+     "valeurs": {
+      "rdw": [
+       1474,
+       1768
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-toledoi": {
+   "bases": {
+    "rdw": {
+     "lignes": 48,
+     "noms": [
+      "SEAT TOLEDO",
+      "TOLEDO 1 6 AFT 74KW",
+      "TOLEDO 1 6 CL",
+      "TOLEDO 1 6 CL E2",
+      "TOLEDO 1 6 CL U9",
+      "TOLEDO 1 6 E",
+      "TOLEDO 1 8 CL E2",
+      "TOLEDO 1 8 CL U9",
+      "TOLEDO 1 8 DREAM",
+      "TOLEDO 1 8 GL",
+      "TOLEDO 1 8 GL E2",
+      "TOLEDO 1 8 GL U9"
+     ],
+     "annees": [
+      1991,
+      1997
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      75,
+      153
+     ],
+     "poids": [
+      1000,
+      1150
+     ],
+     "cylindree": [
+      1595,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 83
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       75,
+       153
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1000,
+      1150
+     ],
+     "valeurs": {
+      "rdw": [
+       1000,
+       1150
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-toledoii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 11,
+     "noms": [
+      "TOLEDO 1600 105CH",
+      "TOLEDO 1800 125CH",
+      "TOLEDO 1800 125CH BVA",
+      "TOLEDO 1800 20VT 180CH",
+      "TOLEDO 1900 TDI 110CH",
+      "TOLEDO 1900 TDI 150CH",
+      "TOLEDO 1900 TDI 90CH",
+      "TOLEDO 2 3 V5 170CH",
+      "TOLEDO TDI 110CH",
+      "TOLEDO TDI 150CH",
+      "TOLEDO TDI 90CH"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      179
+     ],
+     "energie": {
+      "Diesel": 18,
+      "Essence": 15
+     }
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "TOLEDO"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      173
+     ],
+     "poids": [
+      1129,
+      1314
+     ],
+     "cylindree": [
+      1595,
+      2324
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 339
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      180
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       179
+      ],
+      "rdw": [
+       90,
+       173
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1129,
+       1314
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "seat-toledoiii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 29,
+     "noms": [
+      "TOLEDO 1 6L 102CH",
+      "TOLEDO 1 9TDI 105CH",
+      "TOLEDO 1 9TDI 105CH DSG FAP",
+      "TOLEDO 1 9TDI 105CH FAP",
+      "TOLEDO 2 0 FSI 150CH",
+      "TOLEDO 2 0 FSI 150CH TIPTRONIC",
+      "TOLEDO 2 0L FSI 150CH",
+      "TOLEDO 2 0L FSI 150CH TIPTRONIC",
+      "TOLEDO 2 0TDI 140CH",
+      "TOLEDO 2 0TDI 140CH DSG",
+      "TOLEDO 2 0TDI 140CH DSG FAP",
+      "TOLEDO 2 0TDI 140CH FAP"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      102,
+      170
+     ],
+     "energie": {
+      "Diesel": 25,
+      "Essence": 11
+     }
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "TOLEDO"
+     ],
+     "annees": [
+      2006,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      96,
+      167
+     ],
+     "poids": [
+      1166,
+      1434
+     ],
+     "cylindree": [
+      1595,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 163
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      200
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       102,
+       170
+      ],
+      "rdw": [
+       96,
+       167
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1166,
+       1434
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "seat-toledoiv": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 22,
+     "noms": [
+      "TOLEDO NOUVELLE TOLEDO 1 2 75CH",
+      "TOLEDO NOUVELLE TOLEDO 1 2 TSI 105CH",
+      "TOLEDO NOUVELLE TOLEDO 1 2 TSI 105CH ECOMOTIVE",
+      "TOLEDO NOUVELLE TOLEDO 1 2 TSI 105CH ECOMOTIVE JANTES 16 OU ",
+      "TOLEDO NOUVELLE TOLEDO 1 2 TSI 85CH",
+      "TOLEDO NOUVELLE TOLEDO 1 4 TSI 122CH",
+      "TOLEDO NOUVELLE TOLEDO 1 6 TDI 105CH",
+      "TOLEDO NOUVELLE TOLEDO 1 6 TDI 105CH ECOMOTIVE",
+      "TOLEDO NOUVELLE TOLEDO 1 6 TDI 105CH ECOMOTIVE JANTES 16 OU ",
+      "TOLEDO TOLEDO 1 2 TSI 105CH",
+      "TOLEDO TOLEDO 1 2 TSI 85CH",
+      "TOLEDO TOLEDO 1 4 TSI 122CH DSG"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      122
+     ],
+     "poids": [
+      1060,
+      1210
+     ],
+     "energie": {
+      "Essence": 24,
+      "Diesel": 22
+     },
+     "boite": {
+      "Manuelle 5": 26,
+      "Automatique 7": 12,
+      "Manuelle 6": 8
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "TOLEDO"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      79,
+      133
+     ],
+     "poids": [
+      1055,
+      1165
+     ],
+     "cylindree": [
+      999,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 869
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      85,
+      122
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       122
+      ],
+      "rdw": [
+       79,
+       133
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 12,
+      "rdw": 9
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1155,
+      1265
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1060,
+       1210
+      ],
+      "rdw": [
+       1055,
+       1165
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 8,
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "seat-trans": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      42
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      740
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

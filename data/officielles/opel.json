@@ -1,0 +1,6562 @@
+{
+ "bases": {
+  "ademe": "8 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "1468 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "5975 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "269 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "opel-kapitan": {
+   "bases": {
+    "rdw": {
+     "lignes": 59,
+     "noms": [
+      "2 5 KAPITAN",
+      "2 5 KAPITAN 51",
+      "KAPITAN",
+      "KAPITAN 1962",
+      "KAPITAN 2 5",
+      "KAPITAN 26",
+      "KAPITAN 2800",
+      "KAPITAN 52",
+      "KAPITAN 55",
+      "KAPITAN A",
+      "KAPITAN AMBULANCE",
+      "KAPITAN B"
+     ],
+     "annees": [
+      1939,
+      1971
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      51,
+      184
+     ],
+     "poids": [
+      1090,
+      1595
+     ],
+     "cylindree": [
+      2456,
+      5700
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 204
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "KAPITAN"
+     ],
+     "annees": [
+      1953,
+      1953
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2500,
+      2500
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       51,
+       184
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 104
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1230,
+      1380
+     ],
+     "valeurs": {
+      "rdw": [
+       1090,
+       1595
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-commodorea": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "COMMODORE A",
+      "COMMODORE A COUPE",
+      "COMMODORE A GS",
+      "COMMODORE A GS COUPE"
+     ],
+     "annees": [
+      1968,
+      1971
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      137
+     ],
+     "poids": [
+      1070,
+      1200
+     ],
+     "cylindree": [
+      2461,
+      2490
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       111,
+       137
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1025,
+      1240
+     ],
+     "valeurs": {
+      "rdw": [
+       1070,
+       1200
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-commodoreb": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      160
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1065,
+      1230
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-rekordd": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "REKORD D",
+      "REKORD D CARAVAN",
+      "REKORD D COUPE"
+     ],
+     "annees": [
+      1972,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      80
+     ],
+     "poids": [
+      1020,
+      1236
+     ],
+     "cylindree": [
+      1698,
+      2068
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       53,
+       80
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1065,
+      1230
+     ],
+     "valeurs": {
+      "rdw": [
+       1020,
+       1236
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-k180": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      925
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-commodorec": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "COMMODORE C"
+     ],
+     "annees": [
+      1980,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      108,
+      114
+     ],
+     "poids": [
+      1220,
+      1292
+     ],
+     "cylindree": [
+      2461,
+      2461
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      130
+     ],
+     "valeurs": {
+      "rdw": [
+       108,
+       114
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1145,
+      1305
+     ],
+     "valeurs": {
+      "rdw": [
+       1220,
+       1292
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-corsaa": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "CORSA A",
+      "CORSA A C15D",
+      "CORSA A LL"
+     ],
+     "annees": [
+      1982,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      40,
+      85
+     ],
+     "poids": [
+      635,
+      860
+     ],
+     "cylindree": [
+      986,
+      1488
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       40,
+       85
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      735,
+      930
+     ],
+     "valeurs": {
+      "rdw": [
+       635,
+       860
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-corsab": {
+   "bases": {
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "CORSA B",
+      "CORSA B ECO",
+      "CORSA B SWING",
+      "OPEL CORSA B",
+      "OPEL CORSA B CARAVAN GL"
+     ],
+     "annees": [
+      1994,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      155
+     ],
+     "poids": [
+      837,
+      972
+     ],
+     "cylindree": [
+      973,
+      1998
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 3865
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      109
+     ],
+     "valeurs": {
+      "rdw": [
+       39,
+       155
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 42
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      835,
+      945
+     ],
+     "valeurs": {
+      "rdw": [
+       837,
+       972
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-vectrab": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "VECTRA B",
+      "VECTRA B CARAVAN"
+     ],
+     "annees": [
+      1995,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      69,
+      189
+     ],
+     "poids": [
+      1137,
+      1395
+     ],
+     "cylindree": [
+      1598,
+      2962
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1157
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      220
+     ],
+     "valeurs": {
+      "rdw": [
+       69,
+       189
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1137,
+       1395
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "opel-arena": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      170
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-corsac": {
+   "bases": {
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "CORSA C",
+      "CORSA C 1 2",
+      "CORSA C 14"
+     ],
+     "annees": [
+      2000,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      121
+     ],
+     "poids": [
+      880,
+      1010
+     ],
+     "cylindree": [
+      973,
+      1796
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 21288
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      43,
+      92
+     ],
+     "valeurs": {
+      "rdw": [
+       53,
+       121
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 32
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      905,
+      1040
+     ],
+     "valeurs": {
+      "rdw": [
+       880,
+       1010
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-vectrac": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "VECTRA C",
+      "VECTRA C STATIONWAGON"
+     ],
+     "annees": [
+      2002,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      114,
+      159
+     ],
+     "poids": [
+      1275,
+      1405
+     ],
+     "cylindree": [
+      1796,
+      2198
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 916
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      74,
+      222
+     ],
+     "valeurs": {
+      "rdw": [
+       114,
+       159
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1395,
+      1638
+     ],
+     "valeurs": {
+      "rdw": [
+       1275,
+       1405
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-corsad": {
+   "bases": {
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "CORSA D",
+      "CORSA D 1 4",
+      "CORSA D 1 4T",
+      "CORSA D 1 6T",
+      "CORSA D 1 6T OPC",
+      "CORSA D 14",
+      "CORSA D 16",
+      "CORSA D 16 T GSI",
+      "CORSA D 16 T OPC",
+      "CORSA D 16T GSI",
+      "CORSA D 16T OPC",
+      "CORSA D A14XEL"
+     ],
+     "annees": [
+      2007,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      83,
+      200
+     ],
+     "poids": [
+      1040,
+      1241
+     ],
+     "cylindree": [
+      1362,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 54
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      44,
+      155
+     ],
+     "valeurs": {
+      "rdw": [
+       83,
+       200
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 29
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1100,
+      1354
+     ],
+     "valeurs": {
+      "rdw": [
+       1040,
+       1241
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-insigniaa": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "INSIGNIA A 16T",
+      "INSIGNIA A 2 OT",
+      "INSIGNIA A 20T",
+      "INSIGNIA A 20T 4X4",
+      "INSIGNIA A 20T4X4",
+      "OPEL INSIGNIA A 20T"
+     ],
+     "annees": [
+      2009,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      179,
+      226
+     ],
+     "poids": [
+      1545,
+      1817
+     ],
+     "cylindree": [
+      1598,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      325
+     ],
+     "valeurs": {
+      "rdw": [
+       179,
+       226
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1513,
+      1865
+     ],
+     "valeurs": {
+      "rdw": [
+       1545,
+       1817
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-corsae": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "CORSA E",
+      "CORSA E 1 0T",
+      "CORSA E 1 4",
+      "CORSA E B14XEL",
+      "OPEL CORSA E",
+      "OPEL CORSA E 1 4"
+     ],
+     "annees": [
+      2014,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      114
+     ],
+     "poids": [
+      1041,
+      1137
+     ],
+     "cylindree": [
+      999,
+      1398
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 32477
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      207
+     ],
+     "valeurs": {
+      "rdw": [
+       63,
+       114
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1045,
+      1124
+     ],
+     "valeurs": {
+      "rdw": [
+       1041,
+       1137
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-corsaf": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      136
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1165
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-astral": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "ASTRA L"
+     ],
+     "annees": [
+      2022,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      130,
+      130
+     ],
+     "poids": [
+      1271,
+      1271
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      225
+     ],
+     "valeurs": {
+      "rdw": [
+       130,
+       130
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1332,
+      1678
+     ],
+     "valeurs": {
+      "rdw": [
+       1271,
+       1271
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-rockse": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      8
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      483
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1l": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      745
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-12l": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "1 2L"
+     ],
+     "annees": [
+      1931,
+      1933
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      770,
+      775
+     ],
+     "cylindree": [
+      1186,
+      1186
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22,
+      23
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      750
+     ],
+     "valeurs": {
+      "rdw": [
+       770,
+       775
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-18l": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "1 8 L SALOON"
+     ],
+     "annees": [
+      1932,
+      1932
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      962,
+      962
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      32,
+      34
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1280,
+      1380
+     ],
+     "valeurs": {
+      "rdw": [
+       962,
+       962
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-13l": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      23,
+      24
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      987
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1012ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      890
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1018ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1030ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1040ps": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "10 40 PS LIMOUSINE"
+     ],
+     "annees": [
+      1928,
+      1928
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      45,
+      45
+     ],
+     "poids": [
+      1550,
+      1550
+     ],
+     "cylindree": [
+      2620,
+      2620
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       45,
+       45
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1260,
+      1550
+     ],
+     "valeurs": {
+      "rdw": [
+       1550,
+       1550
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-123literrennwagen": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      260
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1214ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1330ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1430ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1560ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1605,
+      1790
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1618ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      550,
+      700
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-1635ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-2450ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-2530ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-2555ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-3250ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-3360hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-3540ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-4ps": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "4PS",
+      "4PS 20"
+     ],
+     "annees": [
+      1927,
+      1929
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      12,
+      23
+     ],
+     "poids": [
+      763,
+      770
+     ],
+     "cylindree": [
+      1010,
+      1010
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      12
+     ],
+     "valeurs": {
+      "rdw": [
+       12,
+       23
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 92
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      570,
+      870
+     ],
+     "valeurs": {
+      "rdw": [
+       763,
+       770
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-48ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      8
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      525
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-512ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-6": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "6 2 LITER"
+     ],
+     "annees": [
+      1934,
+      1934
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      42,
+      42
+     ],
+     "poids": [
+      940,
+      940
+     ],
+     "cylindree": [
+      1932,
+      1932
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       42,
+       42
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1060,
+      1200
+     ],
+     "valeurs": {
+      "rdw": [
+       940,
+       940
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-614ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-616ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-734ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-816ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-820ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-840ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1170,
+      1320
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-9ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      550,
+      575
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-925ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-adam": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 10,
+     "noms": [
+      "ADAM ADAM 1 0 ECOTEC START STOP BVM6",
+      "ADAM ADAM 1 2 TWINPORT BVM5",
+      "ADAM ADAM 1 4 TWINPORT 100CH BVM5",
+      "ADAM ADAM 1 4 TWINPORT 87CH START STOP BVM5",
+      "ADAM ADAM 1 4 TWINPORT START STOP BVM5",
+      "ADAM ADAM S 1 4 150CH START STOP BVM5"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      150
+     ],
+     "poids": [
+      1011,
+      1184
+     ],
+     "energie": {
+      "Essence": 92
+     },
+     "boite": {
+      "Manuelle 5": 82,
+      "Manuelle 6": 10
+     }
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "ADAM",
+      "ADAM 14 NEH",
+      "ADAM 14NEH",
+      "ADAM 14XER",
+      "OPEL ADAM"
+     ],
+     "annees": [
+      2013,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      74,
+      142
+     ],
+     "poids": [
+      986,
+      1063
+     ],
+     "cylindree": [
+      999,
+      1398
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 11261
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      115
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       150
+      ],
+      "rdw": [
+       74,
+       142
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 30,
+      "rdw": 23
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1086,
+      1135
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1011,
+       1184
+      ],
+      "rdw": [
+       986,
+       1063
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7,
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-admiral": {
+   "bases": {
+    "rdw": {
+     "lignes": 38,
+     "noms": [
+      "ADMIRAL",
+      "ADMIRAL 2 8",
+      "ADMIRAL 2 8 S AUTOMATIC",
+      "ADMIRAL 2 8S AUTOMATIC",
+      "ADMIRAL 2800 S AUTOMATIC",
+      "ADMIRAL 2800S",
+      "ADMIRAL A",
+      "ADMIRAL AMBULANCE",
+      "ADMIRAL AUT",
+      "ADMIRAL AUTOMAAT",
+      "ADMIRAL AUTOMATIC",
+      "ADMIRAL B"
+     ],
+     "annees": [
+      1938,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      119,
+      228
+     ],
+     "poids": [
+      1359,
+      1760
+     ],
+     "cylindree": [
+      2605,
+      2935
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 139
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      190
+     ],
+     "valeurs": {
+      "rdw": [
+       119,
+       228
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1350,
+      1550
+     ],
+     "valeurs": {
+      "rdw": [
+       1359,
+       1760
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-agila": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 44,
+     "noms": [
+      "AGILA 1 0 BVM5",
+      "AGILA 1 0 ECOFLEX BVM5",
+      "AGILA 1 0L 12V",
+      "AGILA 1 0L ECOFLEX BVM5",
+      "AGILA 1 0L TWINPORT",
+      "AGILA 1 0L TWINPORT BVM5",
+      "AGILA 1 2 BVA4",
+      "AGILA 1 2 BVM5",
+      "AGILA 1 2L 16V",
+      "AGILA 1 2L BVA4",
+      "AGILA 1 2L BVM5",
+      "AGILA 1 2L TWINPORT"
+     ],
+     "annees": [
+      2003,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      58,
+      94
+     ],
+     "poids": [
+      975,
+      1040
+     ],
+     "energie": {
+      "Essence": 45,
+      "Diesel": 5
+     },
+     "boite": {
+      "Manuelle 5": 35,
+      "Automatique 4": 9
+     }
+    },
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "AGILA",
+      "AGILA 1 0",
+      "AGILA 1 2",
+      "AGILA B 12",
+      "AGILA Z1 0XEP",
+      "OPEL AGILA",
+      "OPEL AGILA 12",
+      "OPEL AGILA B 12"
+     ],
+     "annees": [
+      2000,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      91
+     ],
+     "poids": [
+      915,
+      1015
+     ],
+     "cylindree": [
+      973,
+      1242
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 42749
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      86
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       58,
+       94
+      ],
+      "rdw": [
+       55,
+       91
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 11,
+      "rdw": 6
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      965,
+      1020
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       975,
+       1040
+      ],
+      "rdw": [
+       915,
+       1015
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-ampera": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "AMPERA AMPERA"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      86,
+      86
+     ],
+     "poids": [
+      1657,
+      1660
+     ],
+     "energie": {
+      "Hybride": 6
+     },
+     "boite": {
+      "Variation continue": 8
+     }
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "AMPERA"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      141,
+      141
+     ],
+     "poids": [
+      1632,
+      1632
+     ],
+     "cylindree": [
+      1398,
+      1398
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1332
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      147
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       86,
+       86
+      ],
+      "rdw": [
+       141,
+       141
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 41,
+      "rdw": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1721
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1657,
+       1660
+      ],
+      "rdw": [
+       1632,
+       1632
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-amperae": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "AMPERA E",
+      "AMPERA E EV"
+     ],
+     "annees": [
+      2017,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      69,
+      70
+     ],
+     "poids": [
+      1591,
+      1620
+     ],
+     "vehicules": 2603
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       69,
+       70
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1591,
+       1620
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "opel-antara": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 42,
+     "noms": [
+      "ANTARA 2 0L CDTI 127 CH BVM5",
+      "ANTARA 2 0L CDTI 150 CH BVA5",
+      "ANTARA 2 0L CDTI 150 CH BVM5",
+      "ANTARA 2 0L CDTI 4X2 127 CH BVM5",
+      "ANTARA 2 0L CDTI 4X2 150 CH BVM5",
+      "ANTARA 2 0L CDTI BVA5 CLIM",
+      "ANTARA 2 0L CDTI BVM5 CLIM",
+      "ANTARA 2 4L ECOTEC BVM5",
+      "ANTARA 2 4L ECOTEC BVM5 4X2",
+      "ANTARA 3 2L V6 BVA5",
+      "ANTARA ANTARA 2 2 CDTI 163CH 4X2 START STOP BVM6",
+      "ANTARA ANTARA 2 2 CDTI 163CH 4X4 START STOP BVM6"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      126,
+      227
+     ],
+     "poids": [
+      1675,
+      1921
+     ],
+     "energie": {
+      "Diesel": 52,
+      "Essence": 17
+     },
+     "boite": {
+      "Manuelle 6": 42,
+      "Automatique 6": 9
+     }
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "ANTARA",
+      "ANTARA 4X4",
+      "ANTARA A 32 4X4"
+     ],
+     "annees": [
+      2006,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      141,
+      231
+     ],
+     "poids": [
+      1630,
+      1836
+     ],
+     "cylindree": [
+      1991,
+      3195
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1478
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140,
+      268
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       126,
+       227
+      ],
+      "rdw": [
+       141,
+       231
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 10,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1885,
+      1996
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1675,
+       1921
+      ],
+      "rdw": [
+       1630,
+       1836
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 11,
+      "rdw": 14
+     },
+     "verdict": "divergence"
+    }
+   }
+  },
+  "opel-asconaa": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "ASCONA A VOYAGE"
+     ],
+     "annees": [
+      1973,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      201,
+      201
+     ],
+     "poids": [
+      1040,
+      1040
+     ],
+     "cylindree": [
+      2000,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       201,
+       201
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 123
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      870,
+      1025
+     ],
+     "valeurs": {
+      "rdw": [
+       1040,
+       1040
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-asconab": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "ASCONA B",
+      "ASCONA B 19S"
+     ],
+     "annees": [
+      1976,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      156
+     ],
+     "poids": [
+      880,
+      1044
+     ],
+     "cylindree": [
+      1566,
+      2410
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      144
+     ],
+     "valeurs": {
+      "rdw": [
+       54,
+       156
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      900,
+      1100
+     ],
+     "valeurs": {
+      "rdw": [
+       880,
+       1044
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-asconac": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "ASCONA C",
+      "ASCONA C 16 S AUTOMATIC"
+     ],
+     "annees": [
+      1981,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      61,
+      155
+     ],
+     "poids": [
+      860,
+      1100
+     ],
+     "cylindree": [
+      1281,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 22
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       61,
+       155
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      920,
+      1090
+     ],
+     "valeurs": {
+      "rdw": [
+       860,
+       1100
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-astraf": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "ASTRA F",
+      "ASTRA F CARA",
+      "ASTRA F CARAVAN",
+      "ASTRA F GSI 2 0 16V",
+      "ASTRA F GSI C2 0XE",
+      "ASTRA F GSI TAILGATE",
+      "OPEL ASTRA F",
+      "OPEL ASTRA F CABR"
+     ],
+     "annees": [
+      1991,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      59,
+      157
+     ],
+     "poids": [
+      965,
+      1179
+     ],
+     "cylindree": [
+      1389,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 102
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       59,
+       157
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      940,
+      1275
+     ],
+     "valeurs": {
+      "rdw": [
+       965,
+       1179
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-astrag": {
+   "bases": {
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "ASTRA G",
+      "ASTRA G 1 4 CARAVAN",
+      "ASTRA G 1 6 CARAVAN",
+      "ASTRA G CA",
+      "ASTRA G CARAVAN",
+      "ASTRA G CARAVAN CNG",
+      "ASTRA G COUPE"
+     ],
+     "annees": [
+      1998,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      192
+     ],
+     "poids": [
+      1055,
+      1315
+     ],
+     "cylindree": [
+      1598,
+      2198
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2648
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "ASTRA G COUPE"
+     ],
+     "annees": [
+      2001,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2190,
+      2190
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      444
+     ],
+     "valeurs": {
+      "rdw": [
+       68,
+       192
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1050,
+      1445
+     ],
+     "valeurs": {
+      "rdw": [
+       1055,
+       1315
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-astrah": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "ASTRA H 16",
+      "ASTRA H 16R",
+      "ASTRA H ELEGANCE"
+     ],
+     "annees": [
+      2004,
+      2008
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      97,
+      121
+     ],
+     "poids": [
+      1090,
+      1270
+     ],
+     "cylindree": [
+      1595,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "ASTRA H"
+     ],
+     "annees": [
+      2006,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      59,
+      110
+     ],
+     "valeurs": {
+      "rdw": [
+       97,
+       121
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1145,
+      1570
+     ],
+     "valeurs": {
+      "rdw": [
+       1090,
+       1270
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-astraj": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "ASTRA J",
+      "ASTRA J 1 4",
+      "ASTRA J 14 NEL",
+      "ASTRA J 14XER ST",
+      "ASTRA J 16",
+      "ASTRA J 16T ST",
+      "ASTRA J 16XHT ST",
+      "ASTRA J A14NET ST",
+      "OPEL ASTRA J 16T"
+     ],
+     "annees": [
+      2010,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      100,
+      184
+     ],
+     "poids": [
+      1370,
+      1540
+     ],
+     "cylindree": [
+      1362,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      280
+     ],
+     "valeurs": {
+      "rdw": [
+       100,
+       184
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1298,
+      1538
+     ],
+     "valeurs": {
+      "rdw": [
+       1370,
+       1540
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-astrak": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "ASTRA K",
+      "ASTRA K 14XFT"
+     ],
+     "annees": [
+      2016,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      120,
+      147
+     ],
+     "poids": [
+      1247,
+      1365
+     ],
+     "cylindree": [
+      1399,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      200
+     ],
+     "valeurs": {
+      "rdw": [
+       120,
+       147
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      946,
+      1130
+     ],
+     "valeurs": {
+      "rdw": [
+       1247,
+       1365
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 24
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-calibra": {
+   "bases": {
+    "rdw": {
+     "lignes": 98,
+     "noms": [
+      "CALIBRA",
+      "CALIBRA 2 0 16V",
+      "CALIBRA 4WD C2 0LET E2",
+      "CALIBRA 4WD C2 0LET U9",
+      "CALIBRA 4WD C2 OLET E2",
+      "CALIBRA 4WD C2 OXE E2",
+      "CALIBRA 4WD C20XE U9",
+      "CALIBRA A",
+      "CALIBRA C 2 0 LET 4 WD",
+      "CALIBRA C2 0NE",
+      "CALIBRA C2 0NE AUTOMATIC",
+      "CALIBRA C2 0NE AUTOMATIC E2"
+     ],
+     "annees": [
+      1990,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      108,
+      201
+     ],
+     "poids": [
+      1160,
+      1410
+     ],
+     "cylindree": [
+      1998,
+      2498
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 663
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "CALIBRA",
+      "CALIBRA 16V",
+      "CALIBRA 16V 2 0L L BACK 5SP",
+      "CALIBRA 2 0 COUPE 1",
+      "CALIBRA 2 0 L BACK",
+      "CALIBRA 20I"
+     ],
+     "annees": [
+      1990,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1990,
+      2000
+     ],
+     "energie": {
+      "Essence": 21
+     },
+     "vehicules": 21
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      204
+     ],
+     "valeurs": {
+      "rdw": [
+       108,
+       201
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1190,
+      1375
+     ],
+     "valeurs": {
+      "rdw": [
+       1160,
+       1410
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-cascada": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 15,
+     "noms": [
+      "CASCADA CASCADA 1 4 TURBO START STOP BVM6",
+      "CASCADA CASCADA 1 6 TURBO 200CH START STOP BVM6",
+      "CASCADA CASCADA 1 6 TURBO BVA6",
+      "CASCADA CASCADA 1 6 TURBO START STOP BVM6",
+      "CASCADA CASCADA 2 0 CDTI BI TURBO START STOP BVM6",
+      "CASCADA CASCADA 2 0 CDTI BVA6",
+      "CASCADA CASCADA 2 0 CDTI START STOP BVM6"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      140,
+      200
+     ],
+     "poids": [
+      1658,
+      1826
+     ],
+     "energie": {
+      "Essence": 40,
+      "Diesel": 32
+     },
+     "boite": {
+      "Manuelle 6": 46,
+      "Automatique 6": 26
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "CASCADA"
+     ],
+     "annees": [
+      2013,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      116,
+      188
+     ],
+     "poids": [
+      1601,
+      1743
+     ],
+     "cylindree": [
+      1362,
+      1956
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1020
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120,
+      200
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       140,
+       200
+      ],
+      "rdw": [
+       116,
+       188
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1701,
+      1816
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1658,
+       1826
+      ],
+      "rdw": [
+       1601,
+       1743
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-combo": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "COMBO",
+      "COMBO B",
+      "COMBO C1 4NZ",
+      "COMBO C1 4SE",
+      "COMBO TOUR C1 4NZ",
+      "COMBO TOUR X1 4SZ",
+      "COMBO X1 4SZ",
+      "KADETT COMBO 1 3 S",
+      "KADETT COMBO 1 3S AUT"
+     ],
+     "annees": [
+      1987,
+      1999
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      64
+     ],
+     "poids": [
+      980,
+      1215
+     ],
+     "cylindree": [
+      1389,
+      1686
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 21
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      135
+     ],
+     "valeurs": {
+      "rdw": [
+       53,
+       64
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       980,
+       1215
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "opel-crossland": {
+   "bases": {
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "CROSSLAND",
+      "CROSSLAND X",
+      "CROSSLAND X 1 2",
+      "CROSSLAND X 1 2 83 HK SUV",
+      "CROSSLAND X 1 2T AUT",
+      "CROSSLAND X 12XHL",
+      "CROSSLAND X 12XHT",
+      "OPEL CROSSLAND"
+     ],
+     "annees": [
+      2017,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      79,
+      139
+     ],
+     "poids": [
+      1063,
+      1212
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 29411
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      81,
+      130
+     ],
+     "valeurs": {
+      "rdw": [
+       79,
+       139
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1163,
+      1319
+     ],
+     "valeurs": {
+      "rdw": [
+       1063,
+       1212
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-diplomat": {
+   "bases": {
+    "rdw": {
+     "lignes": 26,
+     "noms": [
+      "DIPLOMAT",
+      "DIPLOMAT 5 4 AUTOMATIC",
+      "DIPLOMAT A",
+      "DIPLOMAT AUTOMATIC",
+      "DIPLOMAT B",
+      "DIPLOMAT B28E",
+      "DIPLOMAT V8"
+     ],
+     "annees": [
+      1965,
+      1978
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      131,
+      260
+     ],
+     "poids": [
+      1490,
+      1790
+     ],
+     "cylindree": [
+      2784,
+      5357
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 105
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140,
+      230
+     ],
+     "valeurs": {
+      "rdw": [
+       131,
+       260
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1495,
+      1720
+     ],
+     "valeurs": {
+      "rdw": [
+       1490,
+       1790
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-frontera1991": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 9,
+     "noms": [
+      "FRONTERA COURT 2 2DTI 16V",
+      "FRONTERA COURT 2 2DTI 16V BVA",
+      "FRONTERA COURT 3 2L V6 24V",
+      "FRONTERA LONG 2 2DTI 16V",
+      "FRONTERA LONG 2 2DTI 16V BVA",
+      "FRONTERA LONG 3 2L V6 24V",
+      "FRONTERA LONG 3 2L V6 24V BVA"
+     ],
+     "annees": [
+      2001,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      116,
+      205
+     ],
+     "energie": {
+      "Essence": 3,
+      "Diesel": 2
+     }
+    },
+    "rdw": {
+     "lignes": 40,
+     "noms": [
+      "FRONTERA",
+      "FRONTERA 2 3 DTR 4X4",
+      "FRONTERA 2 3DTR 4X4",
+      "FRONTERA 4JB1 T 4X4",
+      "FRONTERA B",
+      "FRONTERA C2 4NE 4X4",
+      "FRONTERA C2 4NE 4X4 E2",
+      "FRONTERA C2 4NE 4X4 U9",
+      "FRONTERA L C2 4NE 4X4 E2",
+      "FRONTERA SPORT",
+      "FRONTERA SPORT C2 ONE E2",
+      "FRONTERA SPORT SOFT TOP 4JB1 T 4X4"
+     ],
+     "annees": [
+      1992,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      113,
+      210
+     ],
+     "poids": [
+      1580,
+      2300
+     ],
+     "cylindree": [
+      1998,
+      3165
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 320
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      205
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       116,
+       205
+      ],
+      "rdw": [
+       113,
+       210
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1600,
+      1872
+     ],
+     "valeurs": {
+      "rdw": [
+       1580,
+       2300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-frontera2024": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "FRONTERA"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      138
+     ],
+     "poids": [
+      1288,
+      1510
+     ],
+     "cylindree": [
+      1199,
+      1199
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 5200
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      156
+     ],
+     "valeurs": {
+      "rdw": [
+       64,
+       138
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1514
+     ],
+     "valeurs": {
+      "rdw": [
+       1288,
+       1510
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-gt": {
+   "bases": {
+    "rdw": {
+     "lignes": 79,
+     "noms": [
+      "1900 G T",
+      "1900 GT",
+      "1900S GT",
+      "A L GT",
+      "G T",
+      "G T 1900",
+      "G T JUNIOR",
+      "GT",
+      "GT 1",
+      "GT 1 7S",
+      "GT 1 9",
+      "GT 1100"
+     ],
+     "annees": [
+      1968,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      82,
+      155
+     ],
+     "poids": [
+      834,
+      1000
+     ],
+     "cylindree": [
+      1800,
+      2410
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1005
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "GT",
+      "GT 1900"
+     ],
+     "annees": [
+      1972,
+      1973
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1900,
+      1956
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      59,
+      88
+     ],
+     "valeurs": {
+      "rdw": [
+       82,
+       155
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 76
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      845,
+      940
+     ],
+     "valeurs": {
+      "rdw": [
+       834,
+       1000
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-gtroadster": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "GT",
+      "OPEL GT"
+     ],
+     "annees": [
+      2007,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      268,
+      268
+     ],
+     "poids": [
+      1306,
+      1306
+     ],
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 282
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       268,
+       268
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1395,
+      1406
+     ],
+     "valeurs": {
+      "rdw": [
+       1306,
+       1306
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-gtxexperimental": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-grandland": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "GRANDLAND",
+      "GRANDLAND X"
+     ],
+     "annees": [
+      2017,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      204
+     ],
+     "poids": [
+      1250,
+      2155
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 24092
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "GRANDLAND MHEV 1 2PMHT 6AT SV",
+      "GRANDLAND SRI 1 2PT 8AT SV",
+      "GRANDLAND SRI PHEV 8AT SV 5DR"
+     ],
+     "annees": [
+      2023,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      131,
+      136
+     ],
+     "cylindree": [
+      1199,
+      1598
+     ],
+     "energie": {
+      "Essence": 44,
+      "Hybride": 18
+     },
+     "boite": {
+      "Automatique 8": 61
+     },
+     "vehicules": 62
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       49,
+       204
+      ],
+      "nz": [
+       131,
+       136
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1353,
+      1575
+     ],
+     "valeurs": {
+      "rdw": [
+       1250,
+       2155
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-hydrogen4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2010
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-insigniab": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "OPEL INSIGNIA B 15XHT"
+     ],
+     "annees": [
+      2019,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      167,
+      167
+     ],
+     "poids": [
+      1437,
+      1437
+     ],
+     "cylindree": [
+      1490,
+      1490
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      91,
+      169
+     ],
+     "valeurs": {
+      "rdw": [
+       167,
+       167
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1441,
+      1807
+     ],
+     "valeurs": {
+      "rdw": [
+       1437,
+       1437
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-kadb": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      129,
+      230
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1475,
+      1720
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-kadett1936": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "KADETT",
+      "KADETT DE LUXE",
+      "KADETT K 38",
+      "OPEL KADETT"
+     ],
+     "annees": [
+      1937,
+      1939
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      21,
+      24
+     ],
+     "poids": [
+      657,
+      810
+     ],
+     "cylindree": [
+      1066,
+      1074
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      23
+     ],
+     "valeurs": {
+      "rdw": [
+       21,
+       24
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      757
+     ],
+     "valeurs": {
+      "rdw": [
+       657,
+       810
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-kadetta": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "KADETT A",
+      "KADETT A COUPE",
+      "KADETT A SUPER L"
+     ],
+     "annees": [
+      1963,
+      1965
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      42,
+      44
+     ],
+     "poids": [
+      665,
+      770
+     ],
+     "cylindree": [
+      993,
+      993
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40
+     ],
+     "valeurs": {
+      "rdw": [
+       42,
+       44
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      670,
+      685
+     ],
+     "valeurs": {
+      "rdw": [
+       665,
+       770
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-kadettb": {
+   "bases": {
+    "rdw": {
+     "lignes": 34,
+     "noms": [
+      "KADETT B",
+      "KADETT B CARAVAN",
+      "KADETT B CARAVAN L",
+      "KADETT B COUPE",
+      "KADETT B COUPE F",
+      "KADETT B COUPE RALLY 19S",
+      "KADETT B COUPE RALLYE",
+      "KADETT B L",
+      "KADETT B LF",
+      "KADETT B LS",
+      "KADETT B RALLY COUPE F",
+      "KADETT B RALLYE COUPE"
+     ],
+     "annees": [
+      1966,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      109
+     ],
+     "poids": [
+      650,
+      940
+     ],
+     "cylindree": [
+      1071,
+      1897
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 38
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       39,
+       109
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      745,
+      955
+     ],
+     "valeurs": {
+      "rdw": [
+       650,
+       940
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-kadettc": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "KADETT C",
+      "KADETT C AERO",
+      "KADETT C BERLINA",
+      "KADETT C CITY",
+      "KADETT C COUPE"
+     ],
+     "annees": [
+      1974,
+      1979
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      48,
+      204
+     ],
+     "poids": [
+      685,
+      971
+     ],
+     "cylindree": [
+      1187,
+      2398
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       48,
+       204
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 77
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      765,
+      960
+     ],
+     "valeurs": {
+      "rdw": [
+       685,
+       971
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-kadettd": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "KADETT D",
+      "KADETT D CARAVAN"
+     ],
+     "annees": [
+      1981,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      116
+     ],
+     "poids": [
+      800,
+      1040
+     ],
+     "cylindree": [
+      1281,
+      1771
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      53,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       53,
+       116
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      815,
+      1060
+     ],
+     "valeurs": {
+      "rdw": [
+       800,
+       1040
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-kadette": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "KADETT E",
+      "KADETT E 16I CVAN",
+      "KADETT E CARAVAN",
+      "KADETT E GL",
+      "KADETT E GSI",
+      "KADETT E GSI 2 0I 16V"
+     ],
+     "annees": [
+      1985,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      198
+     ],
+     "poids": [
+      750,
+      1102
+     ],
+     "cylindree": [
+      1281,
+      2498
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       54,
+       198
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      830,
+      1040
+     ],
+     "valeurs": {
+      "rdw": [
+       750,
+       1102
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-karl": {
+   "bases": {
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "KARL",
+      "KARL 1 0",
+      "KARL 1 0 75HK 5 DORS",
+      "KARL ROCKS",
+      "KARL ROCKS VIVA ROCKS",
+      "KARL VIVA"
+     ],
+     "annees": [
+      2015,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      77
+     ],
+     "poids": [
+      838,
+      839
+     ],
+     "cylindree": [
+      999,
+      999
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 38488
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75
+     ],
+     "valeurs": {
+      "rdw": [
+       77,
+       77
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      959
+     ],
+     "valeurs": {
+      "rdw": [
+       838,
+       839
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-manta": {
+   "bases": {
+    "rdw": {
+     "lignes": 315,
+     "noms": [
+      "19N MANTA",
+      "IRMSCHER MANTA 20 GTE",
+      "MANTA",
+      "MANTA 1 2",
+      "MANTA 1 3 S",
+      "MANTA 1 3N",
+      "MANTA 1 6",
+      "MANTA 1 6 COUPE",
+      "MANTA 1 6 N",
+      "MANTA 1 6S",
+      "MANTA 1 8 S",
+      "MANTA 1 8 S AUTOMATIC"
+     ],
+     "annees": [
+      1970,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      292
+     ],
+     "poids": [
+      901,
+      1150
+     ],
+     "cylindree": [
+      1200,
+      3000
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 2726
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "981 MANTA",
+      "MANTA",
+      "MANTA 1900 SR BERLINETTA",
+      "MANTA BERLINETTA",
+      "MANTA COUPE",
+      "MANTA GSI",
+      "MANTA GT E",
+      "MANTA GT E EXECLUSIVE",
+      "MANTA GTE"
+     ],
+     "annees": [
+      1972,
+      1989
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1796,
+      2470
+     ],
+     "energie": {
+      "Essence": 25
+     },
+     "vehicules": 25
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      105
+     ],
+     "valeurs": {
+      "rdw": [
+       54,
+       292
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 178
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1060
+     ],
+     "valeurs": {
+      "rdw": [
+       901,
+       1150
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-merivaa": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "MERIVA A",
+      "MERIVA A 16 T OPC",
+      "MERIVA A 16A OPC",
+      "MERIVA A 16T OPC",
+      "OPEL MERIVA A 16T OPC"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      87,
+      131
+     ],
+     "poids": [
+      1178,
+      1280
+     ],
+     "cylindree": [
+      1364,
+      1796
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 24162
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      180
+     ],
+     "valeurs": {
+      "rdw": [
+       87,
+       131
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1255,
+      1385
+     ],
+     "valeurs": {
+      "rdw": [
+       1178,
+       1280
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-merivab": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "MERIVA B"
+     ],
+     "annees": [
+      2010,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      92,
+      125
+     ],
+     "poids": [
+      1218,
+      1403
+     ],
+     "cylindree": [
+      1364,
+      1686
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      140
+     ],
+     "valeurs": {
+      "rdw": [
+       92,
+       125
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1360,
+      1503
+     ],
+     "valeurs": {
+      "rdw": [
+       1218,
+       1403
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-mokkaa": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      152
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1447,
+      1501
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-mokkab": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      280
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1270,
+      1672
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-monterey": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "MONTEREY 4JG2 TURBO 4X4"
+     ],
+     "annees": [
+      1992,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      2060,
+      2060
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      106
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1290,
+      1695
+     ],
+     "valeurs": {
+      "rdw": [
+       2060,
+       2060
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 37
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-monza": {
+   "bases": {
+    "rdw": {
+     "lignes": 108,
+     "noms": [
+      "MONZA",
+      "MONZA 2 2I",
+      "MONZA 2 2I AUTOMATIC",
+      "MONZA 2 5 E",
+      "MONZA 2 5 E AUTOMATIC",
+      "MONZA 2 5E",
+      "MONZA 2 8 AUTOMATIC",
+      "MONZA 2 8 H",
+      "MONZA 2 8 H AUTOM",
+      "MONZA 2 8 H AUTOMATIC",
+      "MONZA 2 8 S",
+      "MONZA 2 8H AUTOMATIC"
+     ],
+     "annees": [
+      1978,
+      1987
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      110,
+      214
+     ],
+     "poids": [
+      1260,
+      1540
+     ],
+     "cylindree": [
+      2182,
+      3801
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 350
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "MONZA",
+      "MONZA A",
+      "MONZA AUTO",
+      "MONZA C",
+      "MONZA GSE",
+      "MONZA GSI 3 0"
+     ],
+     "annees": [
+      1978,
+      1986
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2935,
+      5700
+     ],
+     "energie": {
+      "Essence": 18
+     },
+     "vehicules": 18
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      180
+     ],
+     "valeurs": {
+      "rdw": [
+       110,
+       214
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 19
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1375,
+      1420
+     ],
+     "valeurs": {
+      "rdw": [
+       1260,
+       1540
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-moonlightroadster": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      34
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      900
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-movano": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 19,
+     "noms": [
+      "MOVANO 2 2CDTI",
+      "MOVANO 2 5CDTI",
+      "MOVANO 2 5L CDTI 120CH BVA6",
+      "MOVANO 2 5L CDTI 120CH BVM6",
+      "MOVANO 2 5L CDTI 120CH EASYTRONIC",
+      "MOVANO 2 5L CDTI 145CH BVM6",
+      "MOVANO 2 5L CDTI 145CH EASYTRONIC",
+      "MOVANO 3 0CDTI",
+      "MOVANO COMBI 1 9DTI",
+      "MOVANO COMBI 2 2DTI",
+      "MOVANO COMBI 2 5DTI",
+      "MOVANO COMBI 2 8DTI"
+     ],
+     "annees": [
+      2001,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      82,
+      145
+     ],
+     "energie": {
+      "Diesel": 21
+     }
+    },
+    "rdw": {
+     "lignes": 225,
+     "noms": [
+      "MOVANO",
+      "MOVANO 1 9DTI 2 8T L1H1",
+      "MOVANO 1 9DTI EURO3 2 8T L1H1",
+      "MOVANO 2",
+      "MOVANO 2 1 9CDTI 2 8T L1H1",
+      "MOVANO 2 2 5CDT",
+      "MOVANO 2 2 5CDTI",
+      "MOVANO 2 2 5CDTI 107KW DPF E4 3 3T L2H2",
+      "MOVANO 2 2 5CDTI 107KW DPF E4 3 3T L2H2 TECSHIFT",
+      "MOVANO 2 2 5CDTI 107KW DPF E4 3 5T L1H1",
+      "MOVANO 2 2 5CDTI 107KW DPF E4 3 5T L1H2",
+      "MOVANO 2 2 5CDTI 107KW DPF E4 3 5T L2H2"
+     ],
+     "annees": [
+      1999,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      74,
+      160
+     ],
+     "poids": [
+      1706,
+      3037
+     ],
+     "cylindree": [
+      1870,
+      2953
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 537
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       82,
+       145
+      ],
+      "rdw": [
+       74,
+       160
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 45,
+      "rdw": 60
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      2800,
+      3500
+     ],
+     "valeurs": {
+      "rdw": [
+       1706,
+       3037
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 39
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-olympia": {
+   "bases": {
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "1 5 OLYMPIA 47",
+      "1 5 OLYMPIA 51",
+      "OLYMPIA",
+      "OLYMPIA 1 5",
+      "OLYMPIA 1500",
+      "OLYMPIA 50",
+      "OLYMPIA 53",
+      "OLYMPIA CARAVAN",
+      "OLYMPIA COACH 1500",
+      "OLYMPIA OL38",
+      "OLYMPIA RECORD",
+      "OPEL OLYMPIA"
+     ],
+     "annees": [
+      1937,
+      1954
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      26,
+      56
+     ],
+     "poids": [
+      700,
+      1000
+     ],
+     "cylindree": [
+      1288,
+      1488
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 111
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      37,
+      39
+     ],
+     "valeurs": {
+      "rdw": [
+       26,
+       56
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 44
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      910,
+      920
+     ],
+     "valeurs": {
+      "rdw": [
+       700,
+       1000
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 23
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-olympiaa": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "OLYMPIA A",
+      "OLYMPIA A COUPE"
+     ],
+     "annees": [
+      1968,
+      1970
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      63
+     ],
+     "poids": [
+      780,
+      840
+     ],
+     "cylindree": [
+      1160,
+      1160
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       63,
+       63
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      770,
+      880
+     ],
+     "valeurs": {
+      "rdw": [
+       780,
+       840
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-olympiarekord": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "OLYMPIA REKORD",
+      "OLYMPIA REKORD CARAVAN"
+     ],
+     "annees": [
+      1953,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      37,
+      55
+     ],
+     "poids": [
+      795,
+      982
+     ],
+     "cylindree": [
+      1477,
+      1680
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 23
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      45
+     ],
+     "valeurs": {
+      "rdw": [
+       37,
+       55
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      895,
+      1050
+     ],
+     "valeurs": {
+      "rdw": [
+       795,
+       982
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-omegaa": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "OMEGA A",
+      "OMEGA A 30I 24V",
+      "OMEGA A CARAVAN",
+      "OMEGA A EVO 500",
+      "OMEGA A EVO 500 U9",
+      "OMEGA A LOTUS",
+      "OMEGA A VARAVAN"
+     ],
+     "annees": [
+      1986,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      117,
+      227
+     ],
+     "poids": [
+      1130,
+      1740
+     ],
+     "cylindree": [
+      1984,
+      2969
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      73,
+      204
+     ],
+     "valeurs": {
+      "rdw": [
+       117,
+       227
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1150,
+      1370
+     ],
+     "valeurs": {
+      "rdw": [
+       1130,
+       1740
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-omegab": {
+   "bases": {
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "OMEGA B",
+      "OMEGA B 30 V6",
+      "OMEGA B CARAVAN",
+      "OMEGA B X3 0XE AUTOMATIC"
+     ],
+     "annees": [
+      1995,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      91,
+      221
+     ],
+     "poids": [
+      1435,
+      1684
+     ],
+     "cylindree": [
+      1995,
+      3175
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 616
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       91,
+       221
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1475,
+      1733
+     ],
+     "valeurs": {
+      "rdw": [
+       1435,
+       1684
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-omegaevo500": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      230
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1465
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-p4": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "P 4",
+      "P4",
+      "P4 LIMOUSINE"
+     ],
+     "annees": [
+      1935,
+      1937
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      23,
+      59
+     ],
+     "poids": [
+      625,
+      832
+     ],
+     "cylindree": [
+      1066,
+      1186
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      23
+     ],
+     "valeurs": {
+      "rdw": [
+       23,
+       59
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 157
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      755
+     ],
+     "valeurs": {
+      "rdw": [
+       625,
+       832
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-patentmotorwagensystemel": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      4
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      520
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-rak1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-regent": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2200
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-rekorda": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "REKORD A",
+      "REKORD A COUPE"
+     ],
+     "annees": [
+      1964,
+      1965
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      58,
+      73
+     ],
+     "poids": [
+      967,
+      970
+     ],
+     "cylindree": [
+      1680,
+      1680
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       58,
+       73
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      970,
+      1135
+     ],
+     "valeurs": {
+      "rdw": [
+       967,
+       970
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-rekordb": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "OLYMPIA REKORD B",
+      "OLYMPIA REKORD B COUPE",
+      "OLYMPIA REKORD B L",
+      "REKORD B",
+      "REKORD B 1 9",
+      "REKORD B 1700"
+     ],
+     "annees": [
+      1965,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      59,
+      91
+     ],
+     "poids": [
+      944,
+      1070
+     ],
+     "cylindree": [
+      1475,
+      1875
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       59,
+       91
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      990,
+      1135
+     ],
+     "valeurs": {
+      "rdw": [
+       944,
+       1070
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-rekordc": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "OPEL REKORD C 1700",
+      "REKORD C",
+      "REKORD C COUPE SPRINT",
+      "REKORD C L",
+      "REKORD C MOT 1 5",
+      "REKORD C SPRINT",
+      "REKORDC CARAVAN"
+     ],
+     "annees": [
+      1968,
+      1971
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      134
+     ],
+     "poids": [
+      970,
+      1198
+     ],
+     "cylindree": [
+      1492,
+      2753
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      58,
+      106
+     ],
+     "valeurs": {
+      "rdw": [
+       62,
+       134
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 26
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1025,
+      1240
+     ],
+     "valeurs": {
+      "rdw": [
+       970,
+       1198
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-rekorde": {
+   "bases": {
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "REKORD E",
+      "REKORD E 2 0S",
+      "REKORD E 2000",
+      "REKORD E CARAVAN"
+     ],
+     "annees": [
+      1978,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      75,
+      170
+     ],
+     "poids": [
+      1000,
+      1291
+     ],
+     "cylindree": [
+      1771,
+      2996
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 22
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       75,
+       170
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 48
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1115,
+      1346
+     ],
+     "valeurs": {
+      "rdw": [
+       1000,
+       1291
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-rekordp1": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "OLYMPIA REKORD P1",
+      "REKORD P 1"
+     ],
+     "annees": [
+      1957,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      43,
+      54
+     ],
+     "poids": [
+      896,
+      960
+     ],
+     "cylindree": [
+      1477,
+      1488
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      55
+     ],
+     "valeurs": {
+      "rdw": [
+       43,
+       54
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      910,
+      1015
+     ],
+     "valeurs": {
+      "rdw": [
+       896,
+       960
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-rekordp2": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      60
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      910,
+      1015
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-senator": {
+   "bases": {
+    "rdw": {
+     "lignes": 160,
+     "noms": [
+      "OPEL SENATOR",
+      "OPEL SENATOR TD",
+      "SENATOR",
+      "SENATOR 2 2I",
+      "SENATOR 2 2I AUTOMATIC",
+      "SENATOR 2 3 TD",
+      "SENATOR 2 3 TD AUTOMATIC",
+      "SENATOR 2 5 E",
+      "SENATOR 2 5 E AUTOMATIC",
+      "SENATOR 2 5 I",
+      "SENATOR 2 5 J BEGRAFENISAUTO",
+      "SENATOR 2 5E"
+     ],
+     "annees": [
+      1978,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      99,
+      213
+     ],
+     "poids": [
+      1280,
+      1638
+     ],
+     "cylindree": [
+      2197,
+      2969
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 465
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "SENATOR",
+      "SENATOR 3 0I",
+      "SENATOR CD"
+     ],
+     "annees": [
+      1982,
+      1991
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2960,
+      2968
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140,
+      272
+     ],
+     "valeurs": {
+      "rdw": [
+       99,
+       213
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1440,
+      1640
+     ],
+     "valeurs": {
+      "rdw": [
+       1280,
+       1638
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-signum": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 22,
+     "noms": [
+      "SIGNUM 1 8L 16V CLIM",
+      "SIGNUM 1 9CDTI BVA6 CLIM",
+      "SIGNUM 1 9CDTI BVM6 CLIM",
+      "SIGNUM 1 9L CDTI BVA6 CLIM",
+      "SIGNUM 1 9L CDTI BVM6 CLIM",
+      "SIGNUM 2 2L BVA CLIM",
+      "SIGNUM 2 2L DIRECT BVA5 CLIM",
+      "SIGNUM 2 8L V6 BVA6 CLIM",
+      "SIGNUM 2 8L V6 BVM6 CLIM",
+      "SIGNUM 3 0DTI BVA CLIM",
+      "SIGNUM 3 0DTI BVM6 CLIM",
+      "SIGNUM 3 0L V6 CDTI BVA6 CLIM"
+     ],
+     "annees": [
+      2005,
+      2008
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      120,
+      250
+     ],
+     "energie": {
+      "Diesel": 28,
+      "Essence": 18
+     }
+    },
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "OPEL SIGNUM",
+      "SIGNUM"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      109,
+      251
+     ],
+     "poids": [
+      1380,
+      1635
+     ],
+     "cylindree": [
+      1796,
+      3175
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 313
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "SIGNUM"
+     ],
+     "annees": [
+      2004,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3170,
+      3170
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      250
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       120,
+       250
+      ],
+      "rdw": [
+       109,
+       251
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1490,
+      1715
+     ],
+     "valeurs": {
+      "rdw": [
+       1380,
+       1635
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-sintra": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "OPEL SINTRA",
+      "SINTRA"
+     ],
+     "annees": [
+      1997,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      120,
+      204
+     ],
+     "poids": [
+      1595,
+      1780
+     ],
+     "cylindree": [
+      2171,
+      2962
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 28
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       120,
+       204
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1670,
+      1770
+     ],
+     "valeurs": {
+      "rdw": [
+       1595,
+       1780
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-speedster": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "SPEEDSTER 2 0 TURBO",
+      "SPEEDSTER 2 0L TURBO",
+      "SPEEDSTER 2 2L 16V"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      147,
+      200
+     ],
+     "energie": {
+      "Essence": 3
+     }
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "OPEL SPEEDSTER",
+      "OPEL SPEEDSTER TURBO",
+      "SPEEDSTER",
+      "SPEEDSTER 22"
+     ],
+     "annees": [
+      2001,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      141,
+      205
+     ],
+     "poids": [
+      845,
+      905
+     ],
+     "cylindree": [
+      1998,
+      2198
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 203
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "SPEEDSTER"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2190,
+      2190
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      147,
+      200
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       147,
+       200
+      ],
+      "rdw": [
+       141,
+       205
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      870,
+      930
+     ],
+     "valeurs": {
+      "rdw": [
+       845,
+       905
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-super6": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "SUPER 6",
+      "SUPER 6 25104"
+     ],
+     "annees": [
+      1937,
+      1938
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      51,
+      56
+     ],
+     "poids": [
+      1150,
+      1280
+     ],
+     "cylindree": [
+      2473,
+      2475
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55
+     ],
+     "valeurs": {
+      "rdw": [
+       51,
+       56
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1145
+     ],
+     "valeurs": {
+      "rdw": [
+       1150,
+       1280
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-tigra": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 15,
+     "noms": [
+      "TIGRA 1 3L CDTI BVM5 BVM5CLIM",
+      "TIGRA 1 3L CDTI BVM5 LIM",
+      "TIGRA 1 4L TWINPORT BVA CLIM",
+      "TIGRA 1 4L TWINPORT BVM5 CLIM",
+      "TIGRA 1 4L TWINPORT CLIM",
+      "TIGRA 1 4L TWINPORT EASYTRONIC CLIM",
+      "TIGRA 1 8L 16V BVM5 CLIM",
+      "TIGRA 1 8L 16V CLIM"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      69,
+      125
+     ],
+     "energie": {
+      "Essence": 12,
+      "Diesel": 3
+     }
+    },
+    "rdw": {
+     "lignes": 24,
+     "noms": [
+      "OPEL TIGRA",
+      "OPEL TIGRA A",
+      "TIGRA",
+      "TIGRA A"
+     ],
+     "annees": [
+      1994,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      84,
+      152
+     ],
+     "poids": [
+      941,
+      1199
+     ],
+     "cylindree": [
+      1364,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2686
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "TIGRA"
+     ],
+     "annees": [
+      1996,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1380,
+      1380
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      106
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       69,
+       125
+      ],
+      "rdw": [
+       84,
+       152
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 23,
+      "rdw": 43
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      980,
+      1075
+     ],
+     "valeurs": {
+      "rdw": [
+       941,
+       1199
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-tigratwintop": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      125
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1160,
+      1234
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "opel-vectraa": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "VECTRA A"
+     ],
+     "annees": [
+      1991,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      145,
+      156
+     ],
+     "poids": [
+      1050,
+      1229
+     ],
+     "cylindree": [
+      1998,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      57,
+      204
+     ],
+     "valeurs": {
+      "rdw": [
+       145,
+       156
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1005,
+      1415
+     ],
+     "valeurs": {
+      "rdw": [
+       1050,
+       1229
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "opel-vivaro": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 103,
+     "noms": [
+      "VIVARO 1 9DI CLIM",
+      "VIVARO 1 9DTI BVM6",
+      "VIVARO 1 9L CDTI BVM6",
+      "VIVARO 2 0L 16V BVM6",
+      "VIVARO 2 5DTI BVM6 CLIM",
+      "VIVARO 2 5L CDTI BVA6",
+      "VIVARO 2 5L CDTI BVM6",
+      "VIVARO COMBI 1 9DI",
+      "VIVARO COMBI 1 9DTI",
+      "VIVARO COMBI 2 0 16V",
+      "VIVARO COMBI K2700 2 0 16V BVM6",
+      "VIVARO COMBI K2700 2 0 CDTI 115CH BVM6"
+     ],
+     "annees": [
+      2001,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      82,
+      145
+     ],
+     "poids": [
+      1900,
+      1913
+     ],
+     "energie": {
+      "Diesel": 124,
+      "Essence": 20
+     },
+     "boite": {
+      "Manuelle 6": 75,
+      "Automatique 6": 30
+     }
+    },
+    "rdw": {
+     "lignes": 246,
+     "noms": [
+      "OPEL VIVARO",
+      "VIVARO",
+      "VIVARO 1 9 DTI",
+      "VIVARO 1 9DI",
+      "VIVARO 1 9DI 2 7T",
+      "VIVARO 1 9DI 2 7T L1H1",
+      "VIVARO 1 9DI 2 7T L1H1 CREWCAB",
+      "VIVARO 1 9DI 2 9T",
+      "VIVARO 1 9DI 2 9T L1H2",
+      "VIVARO 1 9DI 2 9T L2H1",
+      "VIVARO 1 9DI 2 9T L2H2",
+      "VIVARO 1 9DTI"
+     ],
+     "annees": [
+      2001,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      78,
+      160
+     ],
+     "poids": [
+      1711,
+      2400
+     ],
+     "cylindree": [
+      1870,
+      2464
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1456
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "VIVARO",
+      "VIVARO CD TI",
+      "VIVARO CDTI",
+      "VIVARO CDTI 2900"
+     ],
+     "annees": [
+      2008,
+      2014
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1995,
+      1998
+     ],
+     "energie": {
+      "Diesel": 17
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82,
+      180
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       82,
+       145
+      ],
+      "rdw": [
+       78,
+       160
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1572,
+      2264
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1900,
+       1913
+      ],
+      "rdw": [
+       1711,
+       2400
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 17,
+      "rdw": 8
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "opel-zafiralife": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "VIVARO ZAFIRA LIFE",
+      "ZAFIRA LIFE"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      180
+     ],
+     "poids": [
+      1634,
+      2289
+     ],
+     "cylindree": [
+      1499,
+      1997
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 699
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      180
+     ],
+     "valeurs": {
+      "rdw": [
+       62,
+       180
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1700,
+      2264
+     ],
+     "valeurs": {
+      "rdw": [
+       1634,
+       2289
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  }
+ }
+}

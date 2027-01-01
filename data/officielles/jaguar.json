@@ -1,0 +1,3771 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "309 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "179 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "3036 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "3456 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "jaguar-ss1": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "SS1 16HP",
+      "SS1 20 HP",
+      "SS1 AIRLINE COUPE 20HP"
+     ],
+     "annees": [
+      1934,
+      1935
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      20,
+      68
+     ],
+     "poids": [
+      1350,
+      1560
+     ],
+     "cylindree": [
+      2552,
+      2552
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      48,
+      70
+     ],
+     "valeurs": {
+      "rdw": [
+       20,
+       68
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1043
+     ],
+     "valeurs": {
+      "rdw": [
+       1350,
+       1560
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 23
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "jaguar-mark2": {
+   "bases": {
+    "rdw": {
+     "lignes": 61,
+     "noms": [
+      "3 4 L DN MARK 2",
+      "3 8 MARK 2",
+      "JAGUAR MARK2 4L",
+      "MARK 2",
+      "MARK 2 2 4 L",
+      "MARK 2 2 4L",
+      "MARK 2 3 4 L",
+      "MARK 2 3 4L",
+      "MARK 2 3 8",
+      "MARK 2 3 8 AUTM",
+      "MARK 2 3 8 AUTOMATIC",
+      "MARK 2 3 8 L"
+     ],
+     "annees": [
+      1960,
+      1968
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      122,
+      285
+     ],
+     "poids": [
+      1418,
+      1569
+     ],
+     "cylindree": [
+      2483,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 151
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "3 4 MARK 2",
+      "3 4 MARK2",
+      "3 8 MARK 2",
+      "340 MARK 2",
+      "MARK 2",
+      "MARK 2 3 4",
+      "MARK 2 3 4 SALOON"
+     ],
+     "annees": [
+      1961,
+      1968
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2483,
+      3781
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       122,
+       285
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1440
+     ],
+     "valeurs": {
+      "rdw": [
+       1418,
+       1569
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-markix": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "MARK 1X",
+      "MARK IX",
+      "MARK IX AUTOMATIC"
+     ],
+     "annees": [
+      1959,
+      1961
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      183,
+      232
+     ],
+     "poids": [
+      1770,
+      1850
+     ],
+     "cylindree": [
+      3781,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 8
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "JAGUA MARK",
+      "MARK IX"
+     ],
+     "annees": [
+      1959,
+      1962
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3442,
+      3781
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       183,
+       232
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1814
+     ],
+     "valeurs": {
+      "rdw": [
+       1770,
+       1850
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-typee": {
+   "bases": {
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "E TYPE E TYPE SERIES",
+      "XKE E TYPE E TYPE"
+     ],
+     "annees": [
+      1969,
+      1969
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4000,
+      4200
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      265,
+      304
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "jaguar-xj220": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "XJ220",
+      "XJ220 U9"
+     ],
+     "annees": [
+      1993,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      547,
+      551
+     ],
+     "poids": [
+      1390,
+      1460
+     ],
+     "cylindree": [
+      3498,
+      3498
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      549
+     ],
+     "valeurs": {
+      "rdw": [
+       547,
+       551
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1470
+     ],
+     "valeurs": {
+      "rdw": [
+       1390,
+       1460
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-420etdaimlersovereign": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      248
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1676
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "jaguar-epace": {
+   "bases": {
+    "epa": {
+     "lignes": 12,
+     "noms": [
+      "E PACE",
+      "E PACE 250PS",
+      "E PACE 300PS",
+      "E PACE MHEV"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      252,
+      304
+     ]
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "E PACE",
+      "E PACE 2 0 AUT AWD",
+      "JAGUAR E PACE"
+     ],
+     "annees": [
+      2017,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      25,
+      288
+     ],
+     "poids": [
+      1713,
+      2102
+     ],
+     "cylindree": [
+      1498,
+      1999
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 691
+    },
+    "nz": {
+     "lignes": 78,
+     "noms": [
+      "E PACE",
+      "E PACE 300 SPORT 2 0PT 4WD",
+      "E PACE 4WD",
+      "E PACE A250",
+      "E PACE AWD MA CLASS AWD",
+      "E PACE AWD PETROL",
+      "E PACE D150 AWD",
+      "E PACE D150 AWD S 2 0DT 4WD",
+      "E PACE D150 MA CLASS",
+      "E PACE D150 S",
+      "E PACE D180",
+      "E PACE D180 AWD"
+     ],
+     "annees": [
+      2018,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      179,
+      300
+     ],
+     "cylindree": [
+      1990,
+      2000
+     ],
+     "energie": {
+      "Essence": 886,
+      "Diesel": 126
+     },
+     "boite": {
+      "Automatique 9": 888
+     },
+     "vehicules": 1012
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      300
+     ],
+     "valeurs": {
+      "epa": [
+       252,
+       304
+      ],
+      "rdw": [
+       25,
+       288
+      ],
+      "nz": [
+       179,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1775,
+      2320
+     ],
+     "valeurs": {
+      "rdw": [
+       1713,
+       2102
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-fpace": {
+   "bases": {
+    "epa": {
+     "lignes": 16,
+     "noms": [
+      "F PACE",
+      "F PACE MHEV",
+      "F PACE SVR"
+     ],
+     "annees": [
+      2017,
+      2025
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      182,
+      583
+     ]
+    },
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "F PACE",
+      "F PACE 25D AWD",
+      "F PACE R SPORT",
+      "F PACE S AWD",
+      "JAGUAR F PACE",
+      "JAGUAR F PACE 20D AWD",
+      "JAGUAR F PACE 25T AWD"
+     ],
+     "annees": [
+      2016,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      60,
+      555
+     ],
+     "poids": [
+      1686,
+      2154
+     ],
+     "cylindree": [
+      1997,
+      5000
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 1665
+    },
+    "nz": {
+     "lignes": 152,
+     "noms": [
+      "F PACE",
+      "F PACE 2 0 AWD",
+      "F PACE 2 0D 180PS R SPORT",
+      "F PACE 2 0D AWD",
+      "F PACE 20D AWD",
+      "F PACE 20D AWD R SPORT",
+      "F PACE 20D PORTFOLIO 2 0D",
+      "F PACE 20D PRESTIGE 2 0D",
+      "F PACE 20D R SPORT 2 0D 4WD",
+      "F PACE 230D",
+      "F PACE 25D",
+      "F PACE 25D AWD R SPORT"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      179,
+      575
+     ],
+     "cylindree": [
+      1990,
+      5000
+     ],
+     "energie": {
+      "Essence": 1043,
+      "Diesel": 505
+     },
+     "boite": {
+      "Automatique 8": 1394
+     },
+     "vehicules": 1614
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      163,
+      575
+     ],
+     "valeurs": {
+      "epa": [
+       182,
+       583
+      ],
+      "rdw": [
+       60,
+       555
+      ],
+      "nz": [
+       179,
+       575
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1690,
+      1884
+     ],
+     "valeurs": {
+      "rdw": [
+       1686,
+       2154
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-ftype": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "F TYPE F TYPE 3 0L V6 SURALIMENTE 250 KW NON TSS ET ACTIVE E",
+      "F TYPE F TYPE 3 0L V6 SURALIMENTE 250 KW TSS ET ACTIVE EXHAU",
+      "F TYPE F TYPE 3 0L V6 SURALIMENTE 280 KW TSS ET ACTIVE EXHAU",
+      "F TYPE F TYPE 5 0L V8 SURALIMENTE TSS",
+      "F TYPE F TYPE R V8 5L ESSENCE SURALIMENTE 550CH CEE COUPE",
+      "F TYPE F TYPE S V6 3L ESSENCE SURALIMENTE 380CH CEE AVEC ECH",
+      "F TYPE F TYPE V6 3L ESSENCE SURALIMENTE 340CH CEE AVEC ECHAP",
+      "F TYPE F TYPE V6 3L ESSENCE SURALIMENTE 340CH CEE COUPE"
+     ],
+     "annees": [
+      2013,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      340,
+      551
+     ],
+     "poids": [
+      1572,
+      1812
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "boite": {
+      "Automatique 8": 16
+     }
+    },
+    "epa": {
+     "lignes": 30,
+     "noms": [
+      "F TYPE",
+      "F TYPE AWD",
+      "F TYPE MANUAL",
+      "F TYPE P450 RWD",
+      "F TYPE R GEN 2",
+      "F TYPE S",
+      "F TYPE SVR GEN 2"
+     ],
+     "annees": [
+      2014,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      345,
+      583
+     ]
+    },
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "F TYPE",
+      "F TYPE P300 R DYNAMIC",
+      "F TYPE S",
+      "F TYPE S V6",
+      "F TYPE SVR",
+      "F TYPE V8 S",
+      "JAGUAR F TYPE",
+      "JAGUAR F TYPE COUPE",
+      "JAGUAR F TYPE S"
+     ],
+     "annees": [
+      2013,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      298,
+      584
+     ],
+     "poids": [
+      1515,
+      1811
+     ],
+     "cylindree": [
+      221,
+      5000
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 964
+    },
+    "nz": {
+     "lignes": 135,
+     "noms": [
+      "F TYPE",
+      "F TYPE 3 0 S",
+      "F TYPE 3 0 V6 380PS COUPE",
+      "F TYPE 3 0 V6 S",
+      "F TYPE 3 0 V6 SC CONVERTIBL",
+      "F TYPE 3 0 V6 SC S CONVERTI",
+      "F TYPE 3 0 V6 SUPERCHARGED",
+      "F TYPE 3 0L V6",
+      "F TYPE 3 0SC",
+      "F TYPE 3 0SC S ST2",
+      "F TYPE 3 0SC ST2",
+      "F TYPE 300PS R DYNAMIC RWD"
+     ],
+     "annees": [
+      2013,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      300,
+      575
+     ],
+     "cylindree": [
+      1995,
+      5000
+     ],
+     "energie": {
+      "Essence": 480
+     },
+     "boite": {
+      "Automatique 8": 234
+     },
+     "vehicules": 480
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300,
+      575
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       340,
+       551
+      ],
+      "epa": [
+       345,
+       583
+      ],
+      "rdw": [
+       298,
+       584
+      ],
+      "nz": [
+       300,
+       575
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 1,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1597,
+      1665
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1572,
+       1812
+      ],
+      "rdw": [
+       1515,
+       1811
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-ipace": {
+   "bases": {
+    "epa": {
+     "lignes": 11,
+     "noms": [
+      "I PACE",
+      "I PACE EV400",
+      "I PACE EV400 20 INCH TIRES",
+      "I PACE EV400 22 INCH TIRES",
+      "I PACE EV400 AUTONOMOUS",
+      "I PACE SE"
+     ],
+     "annees": [
+      2019,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      406,
+      406
+     ]
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "I PACE",
+      "I PACE EV400",
+      "I PACE EV4000",
+      "JAGUAR I PACE",
+      "JAUGAR I PACE"
+     ],
+     "annees": [
+      2018,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      244,
+      244
+     ],
+     "poids": [
+      2144,
+      2144
+     ],
+     "vehicules": 2756
+    },
+    "nz": {
+     "lignes": 46,
+     "noms": [
+      "I PACE",
+      "I PACE 400PS BLACK EV 4WD",
+      "I PACE 400PS HSE",
+      "I PACE 400PS HSE EV 4WD AT",
+      "I PACE 400PS R DYNAMIC HSE",
+      "I PACE 400PS S EV 4WD AT",
+      "I PACE 400PS SE EV 4WD AT",
+      "I PACE E400 S",
+      "I PACE EV 400",
+      "I PACE EV 400 AWD ELECTRIC",
+      "I PACE EV 400 HSE AWD",
+      "I PACE EV400"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      400,
+      400
+     ],
+     "cylindree": [
+      1,
+      1
+     ],
+     "energie": {
+      "Électrique": 328
+     },
+     "vehicules": 328
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      320,
+      400
+     ],
+     "valeurs": {
+      "epa": [
+       406,
+       406
+      ],
+      "rdw": [
+       244,
+       244
+      ],
+      "nz": [
+       400,
+       400
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 2,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2133
+     ],
+     "valeurs": {
+      "rdw": [
+       2144,
+       2144
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-mark1": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "3 4 LITER MARK 1",
+      "MARK 1",
+      "MARK 1 2 4"
+     ],
+     "annees": [
+      1957,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      121,
+      215
+     ],
+     "poids": [
+      1320,
+      1480
+     ],
+     "cylindree": [
+      2483,
+      3442
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "MARK 1",
+      "MARK 1 2 4",
+      "MARK 1 2 4 SE",
+      "MARK 1 3 4",
+      "MARK 1 SALOON"
+     ],
+     "annees": [
+      1955,
+      1959
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2400,
+      3800
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      112,
+      114
+     ],
+     "valeurs": {
+      "rdw": [
+       121,
+       215
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 89
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1320,
+       1480
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "jaguar-markiv": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "3 5 L SALOON MARK IV",
+      "MARK IV",
+      "MARK IV SALOON 3 5 LITRE"
+     ],
+     "annees": [
+      1948,
+      1948
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      118,
+      118
+     ],
+     "poids": [
+      1450,
+      1670
+     ],
+     "cylindree": [
+      3485,
+      3485
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "MARK IV"
+     ],
+     "annees": [
+      1946,
+      1948
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1775,
+      3500
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       118,
+       118
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1450,
+       1670
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "jaguar-markv": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "MARK V",
+      "MARK V 3 5",
+      "MARK V 3 5 LITER",
+      "MARK V 3 5 LITRE DROPHEAD COUPE",
+      "MARK V D H C"
+     ],
+     "annees": [
+      1950,
+      1951
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      71,
+      164
+     ],
+     "poids": [
+      1500,
+      1680
+     ],
+     "cylindree": [
+      3485,
+      3500
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 8
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "MARK V"
+     ],
+     "annees": [
+      1949,
+      1951
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3442,
+      3500
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      103,
+      127
+     ],
+     "valeurs": {
+      "rdw": [
+       71,
+       164
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 29
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1500,
+       1680
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "jaguar-markvii": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "MARK 7",
+      "MARK VII",
+      "MARK VII 3 5 LITRE"
+     ],
+     "annees": [
+      1951,
+      1956
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      152,
+      228
+     ],
+     "poids": [
+      1675,
+      1800
+     ],
+     "cylindree": [
+      3417,
+      3500
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 11
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "MARK 7",
+      "MARK 7M",
+      "MARK SEVEN",
+      "MARK VII",
+      "MARK VII 7M",
+      "MARK VII M",
+      "MARK VII SEDAN",
+      "MK MARK 7"
+     ],
+     "annees": [
+      1951,
+      1956
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2500,
+      3500
+     ],
+     "energie": {
+      "Essence": 21
+     },
+     "vehicules": 21
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      192,
+      193
+     ],
+     "valeurs": {
+      "rdw": [
+       152,
+       228
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1677,
+      1689
+     ],
+     "valeurs": {
+      "rdw": [
+       1675,
+       1800
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-markviii": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "MARK 1X",
+      "MARK V111",
+      "MARK VIII"
+     ],
+     "annees": [
+      1957,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      235,
+      235
+     ],
+     "poids": [
+      1787,
+      1820
+     ],
+     "cylindree": [
+      3781,
+      3781
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "MARK 8",
+      "MARK ONE",
+      "MARK VIII MARK 8"
+     ],
+     "annees": [
+      1957,
+      1958
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2400,
+      3500
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       235,
+       235
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1702
+     ],
+     "valeurs": {
+      "rdw": [
+       1787,
+       1820
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-markx": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "420 G MARK X",
+      "MARK 10",
+      "MARK 11 SALOON",
+      "MARK 3 4",
+      "MARK 8 B",
+      "MARK 9",
+      "MARK X",
+      "MARK X LIMOUSINE"
+     ],
+     "annees": [
+      1963,
+      1971
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      242,
+      291
+     ],
+     "poids": [
+      1420,
+      1910
+     ],
+     "cylindree": [
+      3781,
+      4235
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 20
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "MARK 10",
+      "MARK 11",
+      "MARK 3",
+      "MARK TEN",
+      "MARK X"
+     ],
+     "annees": [
+      1963,
+      1967
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3440,
+      4235
+     ],
+     "energie": {
+      "Essence": 8,
+      "Diesel": 1
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250,
+      269
+     ],
+     "valeurs": {
+      "rdw": [
+       242,
+       291
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1905
+     ],
+     "valeurs": {
+      "rdw": [
+       1420,
+       1910
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "jaguar-stype1963": {
+   "bases": {
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "3 4 S TYPE",
+      "3 8 S TYPE",
+      "MK 11 S TYPE",
+      "S TYPE",
+      "S TYPE 3 4",
+      "S TYPE 3 8",
+      "S TYPE 3 8 LITRE",
+      "S TYPE 3 8S",
+      "S TYPE SPORTS"
+     ],
+     "annees": [
+      1965,
+      1967
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      212,
+      219
+     ],
+     "poids": [
+      1060,
+      1673
+     ],
+     "cylindree": [
+      3781,
+      3800
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 16
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "3 4 S TYPE",
+      "3 8 S TYPE",
+      "3 8 STYPE",
+      "S TYPE",
+      "S TYPE 3 8",
+      "S TYPE TYPE",
+      "STYPE"
+     ],
+     "annees": [
+      1964,
+      1968
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3400,
+      3806
+     ],
+     "energie": {
+      "Essence": 37
+     },
+     "vehicules": 37
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      213,
+      223
+     ],
+     "valeurs": {
+      "rdw": [
+       212,
+       219
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1625
+     ],
+     "valeurs": {
+      "rdw": [
+       1060,
+       1673
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 35
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "jaguar-stype1999": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 20,
+     "noms": [
+      "S TYPE 2 5L V6",
+      "S TYPE 2 5L V6 BVA",
+      "S TYPE 2 5L V6 CLASSIQUE SPORT",
+      "S TYPE 2 5L V6 CLASSIQUE SPORT BVA",
+      "S TYPE 2 7L D",
+      "S TYPE 2 7L D BVA",
+      "S TYPE 3 0L V6",
+      "S TYPE 3 0L V6 BVA",
+      "S TYPE 3 0L V6 CLASSIQUE SPORT",
+      "S TYPE 3 0L V6 CLASSIQUE SPORT BVA",
+      "S TYPE 4 2L BVA",
+      "S TYPE 4 2L CLASSIQUE BVA"
+     ],
+     "annees": [
+      2003,
+      2007
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      200,
+      395
+     ],
+     "energie": {
+      "Essence": 16,
+      "Diesel": 5
+     }
+    },
+    "rdw": {
+     "lignes": 60,
+     "noms": [
+      "JAGUAR S TYPE",
+      "JAGUAR S TYPE 3 0",
+      "JAGUAR S TYPE 3 0L V6",
+      "JAGUAR S TYPE 3 0L V6 EXECUTIVE",
+      "JAGUAR S TYPE 4 0 V8",
+      "JAGUAR S TYPE 4 0L V8",
+      "JAGUAR S TYPE R",
+      "JAGUAR S TYPE S TYPE R",
+      "S TYPE",
+      "S TYPE 2 7 D V6 EXECUTIVE",
+      "S TYPE 3 0",
+      "S TYPE 3 0 AUT"
+     ],
+     "annees": [
+      1999,
+      2008
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      172,
+      397
+     ],
+     "poids": [
+      1515,
+      1800
+     ],
+     "cylindree": [
+      2497,
+      4200
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 100
+    },
+    "nz": {
+     "lignes": 155,
+     "noms": [
+      "S TYPE",
+      "S TYPE 2 5",
+      "S TYPE 2 5 SE",
+      "S TYPE 2 5 V6 SE 4DR 6SP AP",
+      "S TYPE 2 5E",
+      "S TYPE 2 5SE",
+      "S TYPE 2 7D 6A 4D SEDAN",
+      "S TYPE 3 0",
+      "S TYPE 3 0 EXECUTIVE",
+      "S TYPE 3 0 S E",
+      "S TYPE 3 0 SE",
+      "S TYPE 3 0 SP"
+     ],
+     "annees": [
+      1999,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      190,
+      1358
+     ],
+     "cylindree": [
+      2490,
+      4196
+     ],
+     "energie": {
+      "Essence": 1001
+     },
+     "boite": {
+      "Automatique 6": 189,
+      "Automatique 5": 170
+     },
+     "vehicules": 1028
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      197,
+      394
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       200,
+       395
+      ],
+      "rdw": [
+       172,
+       397
+      ],
+      "nz": [
+       190,
+       1358
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1,
+      "nz": 245
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1800
+     ],
+     "valeurs": {
+      "rdw": [
+       1515,
+       1800
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "jaguar-ssjaguar100": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      102,
+      125
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1043
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "jaguar-ss2": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "SS 2 1 2 LITRE"
+     ],
+     "annees": [
+      1936,
+      1936
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2664,
+      2664
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "jaguar-ss90": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SS 90"
+     ],
+     "annees": [
+      1935,
+      1935
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      65,
+      65
+     ],
+     "poids": [
+      1090,
+      1090
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68
+     ],
+     "valeurs": {
+      "rdw": [
+       65,
+       65
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1143
+     ],
+     "valeurs": {
+      "rdw": [
+       1090,
+       1090
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-type01": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1029
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "jaguar-xtype": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 27,
+     "noms": [
+      "X TYPE 2 0L",
+      "X TYPE 2 0L BVA",
+      "X TYPE 2 0L CLASSIQUE SPORT",
+      "X TYPE 2 0L CLASSIQUE SPORT BVA",
+      "X TYPE 2 2L",
+      "X TYPE 2 5L",
+      "X TYPE 2 5L BVA",
+      "X TYPE 2 5L CLASSIQUE SPORT",
+      "X TYPE 2 5L CLASSIQUE SPORT BVA",
+      "X TYPE 2 5LV6",
+      "X TYPE 2 5LV6 BVA5",
+      "X TYPE 3 0L"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      155,
+      230
+     ],
+     "energie": {
+      "Essence": 24,
+      "Diesel": 3
+     }
+    },
+    "rdw": {
+     "lignes": 114,
+     "noms": [
+      "JAGUAR X TYPE",
+      "JAGUAR X TYPE 2 5 V6 SE",
+      "JAGUAR X TYPE 3 0 V6",
+      "JAGUAR X TYPE 3 0 V6 SE",
+      "X TYPE",
+      "X TYPE 2 0 V6",
+      "X TYPE 2 0 V6 EXECUTIVE",
+      "X TYPE 2 0 V6 SPORT",
+      "X TYPE 2 0D I4",
+      "X TYPE 2 0D I4 EXECUTIVE",
+      "X TYPE 2 0D I4 SE",
+      "X TYPE 2 0D I4 SPORT"
+     ],
+     "annees": [
+      2001,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      122,
+      238
+     ],
+     "poids": [
+      1332,
+      1566
+     ],
+     "cylindree": [
+      1998,
+      2967
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1172
+    },
+    "nz": {
+     "lignes": 143,
+     "noms": [
+      "X TYPE",
+      "X TYPE 2 0",
+      "X TYPE 2 0 SE",
+      "X TYPE 2 0 V6",
+      "X TYPE 2 0 V6 SE",
+      "X TYPE 2 0 V6 SE SD",
+      "X TYPE 2 0D",
+      "X TYPE 2 0L V6",
+      "X TYPE 2 0SE",
+      "X TYPE 2 1",
+      "X TYPE 2 1 V6",
+      "X TYPE 2 1 V6 4DR 5SP AP"
+     ],
+     "annees": [
+      2001,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      145,
+      1358
+     ],
+     "cylindree": [
+      2009,
+      2968
+     ],
+     "energie": {
+      "Essence": 843
+     },
+     "boite": {
+      "Automatique 5": 217,
+      "Automatique 6": 36
+     },
+     "vehicules": 883
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      128,
+      231
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       155,
+       230
+      ],
+      "rdw": [
+       122,
+       238
+      ],
+      "nz": [
+       145,
+       1358
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3,
+      "nz": 488
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1502,
+      1605
+     ],
+     "valeurs": {
+      "rdw": [
+       1332,
+       1566
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "jaguar-xe": {
+   "bases": {
+    "epa": {
+     "lignes": 10,
+     "noms": [
+      "XE",
+      "XE AWD",
+      "XE PROJECT 8"
+     ],
+     "annees": [
+      2017,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      182,
+      608
+     ]
+    },
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "JAGUAR XE",
+      "JAGUAR XE 25T",
+      "JAGUAR XE R SPORT",
+      "JAGUAR XE SV PROJECT 8",
+      "XE",
+      "XE 180D"
+     ],
+     "annees": [
+      2015,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      163,
+      348
+     ],
+     "poids": [
+      1400,
+      1654
+     ],
+     "cylindree": [
+      1997,
+      2995
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1079
+    },
+    "nz": {
+     "lignes": 109,
+     "noms": [
+      "XE",
+      "XE 2 0",
+      "XE 2 0 I4D TSS",
+      "XE 2 0 I4P GTDI",
+      "XE 2 0 I4P R SPORT",
+      "XE 2 0 I4P TSS",
+      "XE 2 0 R SPORT",
+      "XE 2 0 T",
+      "XE 2 0D",
+      "XE 2 0I 200PS PRESTIGE",
+      "XE 2 0T",
+      "XE 20 T"
+     ],
+     "annees": [
+      2015,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      179,
+      381
+     ],
+     "cylindree": [
+      1990,
+      2998
+     ],
+     "energie": {
+      "Essence": 444,
+      "Diesel": 127
+     },
+     "boite": {
+      "Automatique 8": 357
+     },
+     "vehicules": 571
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      163,
+      600
+     ],
+     "valeurs": {
+      "epa": [
+       182,
+       608
+      ],
+      "rdw": [
+       163,
+       348
+      ],
+      "nz": [
+       179,
+       381
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1474,
+      1665
+     ],
+     "valeurs": {
+      "rdw": [
+       1400,
+       1654
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-xfx250": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 60,
+     "noms": [
+      "XF 2 7L BI TURBO BVA",
+      "XF 3 0L V6 BVA",
+      "XF 4 2L V8 BVA",
+      "XF 4 2L V8 SURALIMENTU BVA",
+      "XF SPORTBRAKE XF SPORTBRAKE 2 2L DIESEL 163CH 135G",
+      "XF SPORTBRAKE XF SPORTBRAKE 2 2L DIESEL 163CH CEE",
+      "XF SPORTBRAKE XF SPORTBRAKE 2 2L DIESEL 163CH CEE AVEC JANTE",
+      "XF SPORTBRAKE XF SPORTBRAKE 2 2L DIESEL 163CH CEE JANTES 17",
+      "XF SPORTBRAKE XF SPORTBRAKE 2 2L DIESEL 200CH CEE 139G",
+      "XF SPORTBRAKE XF SPORTBRAKE 2 2L DIESEL 200CH CEE AVEC JANTE",
+      "XF SPORTBRAKE XF SPORTBRAKE 2 2L DIESEL ECO TSS",
+      "XF SPORTBRAKE XF SPORTBRAKE 2 2L DIESEL TSS"
+     ],
+     "annees": [
+      2008,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      163,
+      551
+     ],
+     "poids": [
+      1655,
+      2055
+     ],
+     "energie": {
+      "Diesel": 53,
+      "Essence": 34
+     },
+     "boite": {
+      "Automatique 8": 83,
+      "Automatique 6": 6
+     }
+    },
+    "epa": {
+     "lignes": 16,
+     "noms": [
+      "XF",
+      "XF 3 0",
+      "XF 3 0 AWD",
+      "XF 3 0 FFV",
+      "XF R",
+      "XF SUPERCHARGED",
+      "XF V8 5 0"
+     ],
+     "annees": [
+      2010,
+      2014
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      243,
+      517
+     ]
+    },
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "JAGUAR XF",
+      "JAGUAR XF 3 0L V6",
+      "JAGUAR XF 4 2L V8",
+      "JAGUAR XF SPORTBRAKE",
+      "JAGUR XF 4 2",
+      "XF",
+      "XF 3 0 L DIESEL S",
+      "XF 3 0 V6",
+      "XF 3 0 V6D",
+      "XF 4 2 SV8",
+      "XF 4 2L V8",
+      "XF R"
+     ],
+     "annees": [
+      2007,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      155,
+      501
+     ],
+     "poids": [
+      1630,
+      1934
+     ],
+     "cylindree": [
+      1999,
+      5000
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 1396
+    },
+    "nz": {
+     "lignes": 266,
+     "noms": [
+      "XF",
+      "XF 14D 2 2 AUTO",
+      "XF 2 0 GTDI",
+      "XF 2 0 P TSS",
+      "XF 2 0 TSS",
+      "XF 2 0I LUXURY",
+      "XF 2 0L GTDI",
+      "XF 2 0P TSS",
+      "XF 2 2",
+      "XF 2 2 14D AUTO",
+      "XF 2 2 AUTO",
+      "XF 2 2 I4D"
+     ],
+     "annees": [
+      2008,
+      2014
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      190,
+      510
+     ],
+     "cylindree": [
+      1990,
+      5000
+     ],
+     "energie": {
+      "Essence": 1197,
+      "Diesel": 550
+     },
+     "boite": {
+      "Automatique 8": 198,
+      "Automatique 6": 171
+     },
+     "vehicules": 1747
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      163,
+      550
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       163,
+       551
+      ],
+      "epa": [
+       243,
+       517
+      ],
+      "rdw": [
+       155,
+       501
+      ],
+      "nz": [
+       190,
+       510
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1850
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1655,
+       2055
+      ],
+      "rdw": [
+       1630,
+       1934
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 11,
+      "rdw": 12
+     },
+     "verdict": "divergence"
+    }
+   }
+  },
+  "jaguar-xfx260": {
+   "bases": {
+    "epa": {
+     "lignes": 23,
+     "noms": [
+      "XF",
+      "XF AWD",
+      "XF AWD SPORTBRAKE",
+      "XF P250",
+      "XF P300 AWD",
+      "XF SPORTBRAKE"
+     ],
+     "annees": [
+      2016,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      253,
+      385
+     ]
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "JAGUAR XF",
+      "XF",
+      "XF S"
+     ],
+     "annees": [
+      2017,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      25,
+      381
+     ],
+     "poids": [
+      1580,
+      1871
+     ],
+     "cylindree": [
+      1997,
+      2995
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 441
+    },
+    "nz": {
+     "lignes": 53,
+     "noms": [
+      "XF",
+      "XF 20D AWD",
+      "XF 20D PORTFOLIO 2 0D 8",
+      "XF 20D PRESTIGE 2 0D",
+      "XF 20D PRESTIGE 2 0D 8A",
+      "XF 20D R SPORT 2 0D 8AT",
+      "XF 25D PORTFOLIO 2 0D",
+      "XF 25D R SPORT 2 0D 8AT",
+      "XF 25T",
+      "XF 25T PORTFOLIO 2 0P",
+      "XF 25T R SPORT 2 0P 8AT",
+      "XF 300 SPORT 2 0P 4WD"
+     ],
+     "annees": [
+      2017,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      179,
+      381
+     ],
+     "cylindree": [
+      1990,
+      2995
+     ],
+     "energie": {
+      "Essence": 91,
+      "Diesel": 53
+     },
+     "boite": {
+      "Automatique 8": 72
+     },
+     "vehicules": 144
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      163,
+      300
+     ],
+     "valeurs": {
+      "epa": [
+       253,
+       385
+      ],
+      "rdw": [
+       25,
+       381
+      ],
+      "nz": [
+       179,
+       381
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 28,
+      "rdw": 27,
+      "nz": 27
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1545,
+      1855
+     ],
+     "valeurs": {
+      "rdw": [
+       1580,
+       1871
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-xjx300": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "XJ 6",
+      "XJ EXECUTIVE 3 2",
+      "XJ SPORT 3 2",
+      "XJ SPORT 4 0"
+     ],
+     "annees": [
+      1996,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      199,
+      249
+     ],
+     "poids": [
+      1700,
+      1792
+     ],
+     "cylindree": [
+      3239,
+      3980
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 31
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "XJ 3 2 SPORT",
+      "XJ 4 0 SPORT",
+      "XJ SPORT 300"
+     ],
+     "annees": [
+      1996,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      226,
+      226
+     ],
+     "cylindree": [
+      3239,
+      3980
+     ],
+     "energie": {
+      "Essence": 14
+     },
+     "boite": {
+      "Automatique 4": 13
+     },
+     "vehicules": 14
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      331
+     ],
+     "valeurs": {
+      "rdw": [
+       199,
+       249
+      ],
+      "nz": [
+       226,
+       226
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 32
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1700,
+       1792
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "jaguar-xjx308": {
+   "bases": {
+    "rdw": {
+     "lignes": 28,
+     "noms": [
+      "JAGUAR JAGUAR XJ",
+      "JAGUAR XJ",
+      "JAGUAR XJ 8",
+      "JAGUAR XJ DAIMLER",
+      "JAGUAR XJ EXECUTIVE",
+      "JAGUAR XJ SOVEREIGN 4 0L",
+      "JAGUAR XJ SPORT",
+      "XJ",
+      "XJ 3 0 V6",
+      "XJ 3 5 V8",
+      "XJ 4 0 L DAIMLER SIX",
+      "XJ 4 2 V8"
+     ],
+     "annees": [
+      1999,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      225,
+      401
+     ],
+     "poids": [
+      1514,
+      1741
+     ],
+     "cylindree": [
+      2967,
+      4196
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 656
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "SOVEREIGN XJ",
+      "SOVEREIGN XJ EXECUTIVE",
+      "XJ",
+      "XJ EXCUTIVE",
+      "XJ EXECUTIVE",
+      "XJ EXECUTIVE 8",
+      "XJ EXECUTIVE V8",
+      "XJ SOVEREIGN",
+      "XJ SUPER V8",
+      "XJ V6 SPORT",
+      "XJ V8 SOVEREIGN 3 2"
+     ],
+     "annees": [
+      1999,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2967,
+      4190
+     ],
+     "energie": {
+      "Essence": 24
+     },
+     "vehicules": 24
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      243,
+      375
+     ],
+     "valeurs": {
+      "rdw": [
+       225,
+       401
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1514,
+       1741
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "jaguar-xjx351": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 36,
+     "noms": [
+      "NOUVELLE XJ 3L DIESEL LWB",
+      "NOUVELLE XJ 5L",
+      "NOUVELLE XJ 5L LWB",
+      "NOUVELLE XJ 5L SURALIMENTE",
+      "NOUVELLE XJ 5L SURALIMENTE LWB",
+      "XJ XJ AWD V6 3 0L SURALIMENTE 5PL LWB TSS",
+      "XJ XJ AWD V6 3 0L SURALIMENTE 5PL TSS",
+      "XJ XJ V6 3 0L DIESEL",
+      "XJ XJ V6 3 0L DIESEL 4PL LWB TSS",
+      "XJ XJ V6 3 0L DIESEL 5PL LWB TSS",
+      "XJ XJ V6 3 0L DIESEL 5PL TSS",
+      "XJ XJ V6 3 0L DIESEL LWB"
+     ],
+     "annees": [
+      2010,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      275,
+      551
+     ],
+     "poids": [
+      1738,
+      2075
+     ],
+     "energie": {
+      "Essence": 28,
+      "Diesel": 12
+     },
+     "boite": {
+      "Automatique 8": 34,
+      "Automatique 6": 22
+     }
+    },
+    "epa": {
+     "lignes": 23,
+     "noms": [
+      "XJ",
+      "XJ 3 0",
+      "XJ 3 0 AWD",
+      "XJ 3 0 FFV",
+      "XJ AWD LWB",
+      "XJ SUPERCHARGED"
+     ],
+     "annees": [
+      2010,
+      2019
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      345,
+      477
+     ]
+    },
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "JAGUAR XJ",
+      "JAGUAR XJ VANDEN PLAS",
+      "XJ",
+      "XJ 3 0SC",
+      "XJ 5 0 AUT",
+      "XJ 5 0 S C",
+      "XJ L",
+      "XJ SUPERCHARGED"
+     ],
+     "annees": [
+      2009,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      211,
+      571
+     ],
+     "poids": [
+      1578,
+      1951
+     ],
+     "cylindree": [
+      1999,
+      5000
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 576
+    },
+    "nz": {
+     "lignes": 148,
+     "noms": [
+      "XJ",
+      "XJ 2 0 TSS SWB SR",
+      "XJ 3 0",
+      "XJ 3 0 D",
+      "XJ 3 0 DIESEL",
+      "XJ 3 0 DIESEL LWB",
+      "XJ 3 0 DIESEL LWB PL AT",
+      "XJ 3 0 DIESEL SWB",
+      "XJ 3 0 DIESEL SWB PL",
+      "XJ 3 0 L DIESEL",
+      "XJ 3 0 PREMIUM LUXURY",
+      "XJ 3 0 S C"
+     ],
+     "annees": [
+      2009,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      275,
+      551
+     ],
+     "cylindree": [
+      1999,
+      5000
+     ],
+     "energie": {
+      "Essence": 288,
+      "Diesel": 164
+     },
+     "boite": {
+      "Automatique 6": 45,
+      "Automatique 8": 31
+     },
+     "vehicules": 452
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      275,
+      550
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       275,
+       551
+      ],
+      "epa": [
+       345,
+       477
+      ],
+      "rdw": [
+       211,
+       571
+      ],
+      "nz": [
+       275,
+       551
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1755,
+      1915
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1738,
+       2075
+      ],
+      "rdw": [
+       1578,
+       1951
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-xjxj40": {
+   "bases": {
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "JAGUAR XJ",
+      "JAGUAR XJ JAGUAR V12",
+      "JAGUAR XJ SC",
+      "XJ",
+      "XJ 12 SOVEREIGN",
+      "XJ 6",
+      "XJ 6 3 2",
+      "XJ 6 3 6 K6",
+      "XJ 6 4 2",
+      "XJ SC",
+      "XJ SC 3 6",
+      "XJ SC 3 6 TARGA"
+     ],
+     "annees": [
+      1986,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      198,
+      307
+     ],
+     "poids": [
+      1620,
+      1900
+     ],
+     "cylindree": [
+      3590,
+      5345
+     ],
+     "cylindres": [
+      6,
+      12
+     ],
+     "vehicules": 77
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "XJ 6",
+      "XJ 6 2 9",
+      "XJ 6 36",
+      "XJ SC",
+      "XJ SC V12",
+      "XJ SL",
+      "XJ V12"
+     ],
+     "annees": [
+      1986,
+      1992
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2900,
+      5345
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       198,
+       307
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1825
+     ],
+     "valeurs": {
+      "rdw": [
+       1620,
+       1900
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "jaguar-xjmarki": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      142,
+      269
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1630,
+      1800
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "jaguar-xjmkiii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      204,
+      400
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1790
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "jaguar-xj13": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      998
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "jaguar-xjs": {
+   "bases": {
+    "rdw": {
+     "lignes": 100,
+     "noms": [
+      "JAGUAR XJ S HE",
+      "JAGUAR XJS",
+      "JAGUAR XJS 4 0 CONVERTIB",
+      "JAGUAR XJS 4 0 COUPE A",
+      "JAGUAR XJS 4 0 I",
+      "JAGUAR XJS V12",
+      "X J S",
+      "XJ S",
+      "XJ S 3 6",
+      "XJ S HE",
+      "XJ S MANUAL",
+      "XJ S V12"
+     ],
+     "annees": [
+      1975,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      151,
+      331
+     ],
+     "poids": [
+      1530,
+      1941
+     ],
+     "cylindree": [
+      3239,
+      5993
+     ],
+     "cylindres": [
+      6,
+      12
+     ],
+     "vehicules": 435
+    },
+    "nz": {
+     "lignes": 141,
+     "noms": [
+      "3 6 XJS",
+      "3 6 XJS SPORTS",
+      "4 2 XJS AUTO",
+      "LISTER XJS MANUAL",
+      "V12 XJS",
+      "X J S",
+      "XJ S",
+      "XJS",
+      "XJS 3 6",
+      "XJS 3 6 COUPE",
+      "XJS 3 6 SPORTS",
+      "XJS 3 6C"
+     ],
+     "annees": [
+      1975,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      226,
+      314
+     ],
+     "cylindree": [
+      2800,
+      53430
+     ],
+     "energie": {
+      "Essence": 612
+     },
+     "vehicules": 613
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       151,
+       331
+      ],
+      "nz": [
+       226,
+       314
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1800
+     ],
+     "valeurs": {
+      "rdw": [
+       1530,
+       1941
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "jaguar-xkx100": {
+   "bases": {
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "JAGUAR XK 8",
+      "JAGUAR XK R",
+      "XK",
+      "XK 2 DOOR 4 SEAT COUPE",
+      "XK 8",
+      "XK 8 COUPE",
+      "XK R",
+      "XK R8 S"
+     ],
+     "annees": [
+      1997,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      244,
+      401
+     ],
+     "poids": [
+      1570,
+      1789
+     ],
+     "cylindree": [
+      3929,
+      4196
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 41
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "XK",
+      "XK 4 2P 6A 2D CONVERTIB",
+      "XK 4 2P 6A 2D COUPE",
+      "XK R",
+      "XK S"
+     ],
+     "annees": [
+      1996,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      305,
+      405
+     ],
+     "cylindree": [
+      3990,
+      4196
+     ],
+     "energie": {
+      "Essence": 25
+     },
+     "boite": {
+      "Automatique 6": 9
+     },
+     "vehicules": 25
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      284,
+      396
+     ],
+     "valeurs": {
+      "rdw": [
+       244,
+       401
+      ],
+      "nz": [
+       305,
+       405
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1,
+      "nz": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1690,
+      1825
+     ],
+     "valeurs": {
+      "rdw": [
+       1570,
+       1789
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-xkx150": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "XK COUPE",
+      "XK COUPE XK V8 5 0L COUPE",
+      "XK COUPE XK V8 5L ESSENCE 385CH CEE COUPE"
+     ],
+     "annees": [
+      2010,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      385,
+      385
+     ],
+     "poids": [
+      1644,
+      1644
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "boite": {
+      "Automatique 6": 7
+     }
+    },
+    "epa": {
+     "lignes": 12,
+     "noms": [
+      "XK COUPE",
+      "XK R"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      390,
+      517
+     ]
+    },
+    "rdw": {
+     "lignes": 37,
+     "noms": [
+      "JAGUAR XK",
+      "JAGUAR XK 4 2L V8 CONVERTIBILE",
+      "JAGUAR XK COUP",
+      "JAGUAR XK COUPE",
+      "JAGUAR XK KABRIO",
+      "JAGUAR XK R",
+      "XK",
+      "XK 3 5L V8 CONVERTIBILE",
+      "XK 4 2",
+      "XK CONVERIBLE",
+      "XK COUP",
+      "XK COUPE"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      257,
+      413
+     ],
+     "poids": [
+      1560,
+      1846
+     ],
+     "cylindree": [
+      3555,
+      5000
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 107
+    },
+    "nz": {
+     "lignes": 74,
+     "noms": [
+      "XK",
+      "XK 4 2",
+      "XK 4 2 COUPE",
+      "XK 4 2 COUPE AUTO",
+      "XK 4 2P 2D 6A CONVERTIB",
+      "XK 4 2P 2D 6A COUPE",
+      "XK 4 2P SC 2D 6A CONVER",
+      "XK 4 2P SC 2D 6A COUPE",
+      "XK 5 0 SIGNATURE",
+      "XK 5 0 V8 LUXURY",
+      "XK 5 0 V8 SIGNATURE",
+      "XK 5 0L PORTFOLIO"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      305,
+      551
+     ],
+     "cylindree": [
+      4190,
+      5000
+     ],
+     "energie": {
+      "Essence": 388
+     },
+     "boite": {
+      "Automatique 6": 92
+     },
+     "vehicules": 388
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300,
+      550
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       385,
+       385
+      ],
+      "epa": [
+       390,
+       517
+      ],
+      "rdw": [
+       257,
+       413
+      ],
+      "nz": [
+       305,
+       551
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1575,
+      1800
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1644,
+       1644
+      ],
+      "rdw": [
+       1560,
+       1846
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-xk120": {
+   "bases": {
+    "rdw": {
+     "lignes": 59,
+     "noms": [
+      "JAGUAR XK 120 OTS",
+      "ROADSTAR XK 120",
+      "X K 120",
+      "XK 120",
+      "XK 120 3 4 LITER",
+      "XK 120 3 5 LITRE",
+      "XK 120 C BAROU",
+      "XK 120 COUPE",
+      "XK 120 D H C",
+      "XK 120 DHC",
+      "XK 120 DROPHEAD COUPE",
+      "XK 120 FHC"
+     ],
+     "annees": [
+      1949,
+      1955
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      116,
+      268
+     ],
+     "poids": [
+      1020,
+      5000
+     ],
+     "cylindree": [
+      3224,
+      3800
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 149
+    },
+    "nz": {
+     "lignes": 20,
+     "noms": [
+      "XK 120",
+      "XK 120 COUPE",
+      "XK 120 DROPHEAD",
+      "XK 120 DROPHEAD COUPE",
+      "XK 120 OTS",
+      "XK 120 SE",
+      "XK 120 SPORTS",
+      "XK120",
+      "XK120 SE COUPE"
+     ],
+     "annees": [
+      1948,
+      1954
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2400,
+      4235
+     ],
+     "energie": {
+      "Essence": 48
+     },
+     "vehicules": 48
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160
+     ],
+     "valeurs": {
+      "rdw": [
+       116,
+       268
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 68
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1150
+     ],
+     "valeurs": {
+      "rdw": [
+       1020,
+       5000
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "jaguar-xk140": {
+   "bases": {
+    "rdw": {
+     "lignes": 54,
+     "noms": [
+      "3 4L XK140",
+      "JAGUAR XK 140",
+      "JAGUAR XK 140 DHC",
+      "JAGUAR XK 140 SE",
+      "XK 140",
+      "XK 140 3 4",
+      "XK 140 3 4 DHC",
+      "XK 140 3 4 LITRE",
+      "XK 140 C",
+      "XK 140 COUPE",
+      "XK 140 DH C",
+      "XK 140 DHC"
+     ],
+     "annees": [
+      1954,
+      1957
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      100,
+      230
+     ],
+     "poids": [
+      1220,
+      1640
+     ],
+     "cylindree": [
+      3400,
+      3781
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 145
+    },
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "XK 140",
+      "XK 140 3 4 DHC",
+      "XK 140 DHC",
+      "XK 140 FIXED HEAD COUPE",
+      "XK 140 MC",
+      "XK XK140",
+      "XK140",
+      "XK140 COUPE",
+      "XK140 MC"
+     ],
+     "annees": [
+      1954,
+      1957
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2500,
+      4235
+     ],
+     "energie": {
+      "Essence": 39
+     },
+     "vehicules": 39
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      213
+     ],
+     "valeurs": {
+      "rdw": [
+       100,
+       230
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1422,
+      1473
+     ],
+     "valeurs": {
+      "rdw": [
+       1220,
+       1640
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "jaguar-xk150": {
+   "bases": {
+    "rdw": {
+     "lignes": 70,
+     "noms": [
+      "JAGUAR XK 150 3 4 LITRE S",
+      "JAGUAR XK 150 COUPE",
+      "JAGUAR XK150",
+      "X K 150",
+      "X K 150 FHC",
+      "XK 150",
+      "XK 150 3 4 DHC",
+      "XK 150 3 4 L",
+      "XK 150 3 4 LITRE",
+      "XK 150 3 4 LITRE S",
+      "XK 150 3 5 LITER ROADLOTER 2HD",
+      "XK 150 3 8"
+     ],
+     "annees": [
+      1957,
+      1961
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      142,
+      276
+     ],
+     "poids": [
+      1208,
+      1710
+     ],
+     "cylindree": [
+      3400,
+      5700
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 240
+    },
+    "nz": {
+     "lignes": 20,
+     "noms": [
+      "XK 150",
+      "XK 150 3 8 S F H C",
+      "XK 150 3 8S",
+      "XK 150 3 8S O T S",
+      "XK 150 COUPE",
+      "XK 150 DHC",
+      "XK 150 DROPHEAD COUP",
+      "XK 150 FHC",
+      "XK 150 OTS",
+      "XK 150 S",
+      "XK 150 XK150 COUPE",
+      "XK XK150"
+     ],
+     "annees": [
+      1957,
+      1960
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2500,
+      3800
+     ],
+     "energie": {
+      "Essence": 62
+     },
+     "vehicules": 62
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      193,
+      269
+     ],
+     "valeurs": {
+      "rdw": [
+       142,
+       276
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1346
+     ],
+     "valeurs": {
+      "rdw": [
+       1208,
+       1710
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "jaguar-xkss": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "XK SS",
+      "XKSS"
+     ],
+     "annees": [
+      1962,
+      1964
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      274,
+      274
+     ],
+     "poids": [
+      907,
+      1000
+     ],
+     "cylindree": [
+      3781,
+      3781
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250
+     ],
+     "valeurs": {
+      "rdw": [
+       274,
+       274
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      921
+     ],
+     "valeurs": {
+      "rdw": [
+       907,
+       1000
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  }
+ }
+}

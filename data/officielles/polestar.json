@@ -1,0 +1,542 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "23 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "30 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "66 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "polestar-2": {
+   "bases": {
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "POLESTAR 2",
+      "POLESTAR 2 DUAL MOTOR",
+      "POLESTAR 2 DUAL MOTOR 19 INCH WHEELS",
+      "POLESTAR 2 DUAL MOTOR PERFORMANCE PACK",
+      "POLESTAR 2 SINGLE MOTOR",
+      "POLESTAR 2 SINGLE MOTOR 19 INCH WHEELS",
+      "POLESTAR 2 SINGLE MOTOR 20 INCH WHEELS"
+     ],
+     "annees": [
+      2021,
+      2025
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      299,
+      476
+     ]
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "2",
+      "POLESTAR 2"
+     ],
+     "annees": [
+      2020,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      109,
+      267
+     ],
+     "poids": [
+      1913,
+      2098
+     ],
+     "vehicules": 15178
+    },
+    "nz": {
+     "lignes": 42,
+     "noms": [
+      "2 LRDM PERFORMANCE EV",
+      "2 LRDM PLUS 82KWH EV",
+      "2 LRSM 82KWH EV FD",
+      "2 LRSM PLUS 82KWH EV",
+      "POLESTAR 2 69KWH RWD 200KW",
+      "POLESTAR 2 ELECTRIC",
+      "POLESTAR 2 LRDM 78KWH EV 4WD FD",
+      "POLESTAR 2 LRDM PLUS",
+      "POLESTAR 2 LRDM PLUS 78KWH EV",
+      "POLESTAR 2 LRSM 78KWH EV FD",
+      "POLESTAR 2 LRSM 78KWH FWD",
+      "POLESTAR 2 LRSM PLUS 78KWH EV"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 2046
+     },
+     "vehicules": 2046
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      224,
+      422
+     ],
+     "valeurs": {
+      "epa": [
+       299,
+       476
+      ],
+      "rdw": [
+       109,
+       267
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 13,
+      "rdw": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2108,
+      2173
+     ],
+     "valeurs": {
+      "rdw": [
+       1913,
+       2098
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "polestar-1": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "POLESTAR 1"
+     ],
+     "annees": [
+      2020,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      326,
+      326
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "POLESTAR 1"
+     ],
+     "annees": [
+      2020,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      99,
+      296
+     ],
+     "poids": [
+      2320,
+      2320
+     ],
+     "cylindree": [
+      1969,
+      1969
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 33
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "1 PK"
+     ],
+     "annees": [
+      2020,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1969,
+      1969
+     ],
+     "energie": {
+      "Hybride": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      600
+     ],
+     "valeurs": {
+      "epa": [
+       326,
+       326
+      ],
+      "rdw": [
+       99,
+       296
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 46,
+      "rdw": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2345
+     ],
+     "valeurs": {
+      "rdw": [
+       2320,
+       2320
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "polestar-3": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "POLESTAR 3 DUAL MOTOR",
+      "POLESTAR 3 LONG RANGE DUAL MOTOR 21 INCH WHEELS",
+      "POLESTAR 3 LONG RANGE SINGLE MOTOR 20 INCH WHEEL",
+      "POLESTAR 3 LONG RANGE SINGLE MOTOR 21 INCH WHEEL",
+      "POLESTAR 3 LONG RANGE SINGLE MOTOR 22 INCH WHEEL"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      299,
+      679
+     ]
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "POLESTAR 3"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      145,
+      325
+     ],
+     "poids": [
+      2290,
+      2560
+     ],
+     "vehicules": 472
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "3 DUAL MOTOR 106KWH EV",
+      "3 LRDM 111KWH EV AWD",
+      "3 LRDM 360KW 111KWH EV",
+      "3 LRDM PERFORMANCE",
+      "3 LRDM PLUS 111KWH EV",
+      "3 LRSM 111KWH EV FD",
+      "3 PERFORMANCE 106KWH"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      517,
+      680
+     ],
+     "energie": {
+      "Électrique": 55
+     },
+     "vehicules": 55
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      489,
+      517
+     ],
+     "valeurs": {
+      "epa": [
+       299,
+       679
+      ],
+      "rdw": [
+       145,
+       325
+      ],
+      "nz": [
+       517,
+       680
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 39,
+      "rdw": 0,
+      "nz": 32
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2584,
+      2670
+     ],
+     "valeurs": {
+      "rdw": [
+       2290,
+       2560
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "polestar-4": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "POLESTAR 4 LONG RANGE DUAL MOTOR",
+      "POLESTAR 4 LONG RANGE DUAL MOTOR PERFORMANCE",
+      "POLESTAR 4 LONG RANGE SINGLE MOTOR"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      272,
+      543
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "4",
+      "POLESTAR 4"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      94,
+      200
+     ],
+     "poids": [
+      2205,
+      2350
+     ],
+     "vehicules": 2348
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "4 DM 100KWH EVAWD FD",
+      "4 LRDM 100KWH EV AWD",
+      "4 LRSM 100KWH EV FD",
+      "4 LRSM PLUS 100KWH EV"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      544,
+      544
+     ],
+     "energie": {
+      "Électrique": 96
+     },
+     "vehicules": 96
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      276
+     ],
+     "valeurs": {
+      "epa": [
+       272,
+       543
+      ],
+      "rdw": [
+       94,
+       200
+      ],
+      "nz": [
+       544,
+       544
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 97,
+      "rdw": 0,
+      "nz": 97
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      2232,
+      2351
+     ],
+     "valeurs": {
+      "rdw": [
+       2205,
+       2350
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "polestar-5": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "POLESTAR 5"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      385,
+      385
+     ],
+     "poids": [
+      2475,
+      2475
+     ],
+     "vehicules": 18
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "5 DUAL MOTOR 112KWH EV",
+      "5 PERFORMANCE 112KWH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      884,
+      884
+     ],
+     "energie": {
+      "Électrique": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      748,
+      884
+     ],
+     "valeurs": {
+      "rdw": [
+       385,
+       385
+      ],
+      "nz": [
+       884,
+       884
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2462,
+      2503
+     ],
+     "valeurs": {
+      "rdw": [
+       2475,
+       2475
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "polestar-6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

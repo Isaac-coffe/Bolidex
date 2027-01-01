@@ -1,0 +1,3207 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "84 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "121 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "548 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "424 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "astonmartin-vanquishii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "VANQUISH VANQUISH"
+     ],
+     "annees": [
+      2013,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      574,
+      574
+     ],
+     "poids": [
+      1739,
+      1739
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "boite": {
+      "Automatique 6": 16
+     }
+    },
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "VANQUISH"
+     ],
+     "annees": [
+      2015,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      576,
+      576
+     ]
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "DB VANQUISH V12",
+      "VANQUISH",
+      "VANQUISH COUPE",
+      "VANQUISH S"
+     ],
+     "annees": [
+      2013,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      567,
+      592
+     ],
+     "poids": [
+      1639,
+      1714
+     ],
+     "cylindree": [
+      5935,
+      5935
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 45
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "VANQUISH",
+      "VANQUISH COUPE",
+      "VANQUISH COUPE 5 9P 6AT",
+      "VANQUISH COUPE 5 9P 8AT",
+      "VANQUISH COUPE 5 9P 8AT SP 2D",
+      "VANQUISH S 5 9P 8AT",
+      "VANQUISH V12 AUTO"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      572,
+      576
+     ],
+     "cylindree": [
+      5930,
+      5997
+     ],
+     "energie": {
+      "Essence": 32
+     },
+     "boite": {
+      "Automatique 6": 14,
+      "Automatique 8": 12
+     },
+     "vehicules": 32
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      565,
+      568
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       574,
+       574
+      ],
+      "epa": [
+       576,
+       576
+      ],
+      "rdw": [
+       567,
+       592
+      ],
+      "nz": [
+       572,
+       576
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "epa": 1,
+      "rdw": 4,
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1746
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1739,
+       1739
+      ],
+      "rdw": [
+       1639,
+       1714
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-2litresports": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1143
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-cygnet": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "CYGNET CYGNET"
+     ],
+     "annees": [
+      2011,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      98,
+      98
+     ],
+     "poids": [
+      988,
+      988
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "boite": {
+      "Manuelle 6": 10,
+      "Variation continue": 10
+     }
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "CYGNET"
+     ],
+     "annees": [
+      2011,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      101,
+      101
+     ],
+     "poids": [
+      963,
+      963
+     ],
+     "cylindree": [
+      1329,
+      1329
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      98
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       98,
+       98
+      ],
+      "rdw": [
+       101,
+       101
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      988
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       988,
+       988
+      ],
+      "rdw": [
+       963,
+       963
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-dbar1": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "ASTON MARTIN DB AR1"
+     ],
+     "annees": [
+      2004,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      428,
+      428
+     ],
+     "poids": [
+      1750,
+      1750
+     ],
+     "cylindree": [
+      5935,
+      5935
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       428,
+       428
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1750,
+       1750
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "astonmartin-dbmarkiii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1361
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-db11": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "DB11"
+     ],
+     "annees": [
+      2017,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      608,
+      608
+     ]
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "DB11",
+      "DB11 AMR"
+     ],
+     "annees": [
+      2016,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      499,
+      635
+     ],
+     "poids": [
+      1735,
+      1845
+     ],
+     "cylindree": [
+      3982,
+      5204
+     ],
+     "cylindres": [
+      8,
+      12
+     ],
+     "vehicules": 94
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "DB11",
+      "DB11 5 2P 8AT",
+      "DB11 AMR 5 2P 8AT",
+      "DB11 V12",
+      "DB11 V12 AUTO"
+     ],
+     "annees": [
+      2016,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      609,
+      639
+     ],
+     "cylindree": [
+      5200,
+      5204
+     ],
+     "energie": {
+      "Essence": 66
+     },
+     "boite": {
+      "Automatique 8": 57
+     },
+     "vehicules": 66
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      510,
+      639
+     ],
+     "valeurs": {
+      "epa": [
+       608,
+       608
+      ],
+      "rdw": [
+       499,
+       635
+      ],
+      "nz": [
+       609,
+       639
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1760,
+      1870
+     ],
+     "valeurs": {
+      "rdw": [
+       1735,
+       1845
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-db12": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "DB12 S"
+     ],
+     "annees": [
+      2026,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      710,
+      710
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "DB12",
+      "DB12 S"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      670,
+      696
+     ],
+     "poids": [
+      1795,
+      1802
+     ],
+     "cylindree": [
+      3982,
+      3982
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 32
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      680
+     ],
+     "valeurs": {
+      "epa": [
+       710,
+       710
+      ],
+      "rdw": [
+       670,
+       696
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 4,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1685,
+      1796
+     ],
+     "valeurs": {
+      "rdw": [
+       1795,
+       1802
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-db2": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "D B 2",
+      "DB 2",
+      "DB2",
+      "DB2 DROPHEAD COUPE",
+      "DB2 MK1",
+      "DB2 SALOON",
+      "DB2 VINTAGE"
+     ],
+     "annees": [
+      1950,
+      1954
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      102,
+      141
+     ],
+     "poids": [
+      1016,
+      1280
+     ],
+     "cylindree": [
+      2580,
+      2922
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 14
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "DB2"
+     ],
+     "annees": [
+      1952,
+      1952
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2580,
+      2580
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105,
+      125
+     ],
+     "valeurs": {
+      "rdw": [
+       102,
+       141
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1200,
+      1207
+     ],
+     "valeurs": {
+      "rdw": [
+       1016,
+       1280
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "astonmartin-db24": {
+   "bases": {
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "ASTON MARTIN DB2 4 SALOON",
+      "DB 2 4",
+      "DB 2 4 MARK III",
+      "DB 2 4 MARK III SALOON",
+      "DB 2 4 MK III",
+      "DB 2 4 MK1",
+      "DB 2 4 MK3",
+      "DB 2 4 MKII",
+      "DB 2 4 MKIII",
+      "DB 24",
+      "DB 24 DHC",
+      "DB2 4"
+     ],
+     "annees": [
+      1954,
+      1958
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      126,
+      207
+     ],
+     "poids": [
+      1080,
+      1443
+     ],
+     "cylindree": [
+      2580,
+      3000
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 31
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "DB2 4",
+      "DB2 DB2 4 MKII"
+     ],
+     "annees": [
+      1954,
+      1957
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2580,
+      3000
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      125
+     ],
+     "valeurs": {
+      "rdw": [
+       126,
+       207
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 66
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1257
+     ],
+     "valeurs": {
+      "rdw": [
+       1080,
+       1443
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "astonmartin-db4": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "DB 4",
+      "DB4",
+      "DB4 SERIES 1",
+      "DB4 SERIES 4 SALOON"
+     ],
+     "annees": [
+      1959,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      240,
+      282
+     ],
+     "poids": [
+      1260,
+      1496
+     ],
+     "cylindree": [
+      3670,
+      4700
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 11
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "DB4"
+     ],
+     "annees": [
+      1962,
+      1963
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3670,
+      3670
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      266,
+      302
+     ],
+     "valeurs": {
+      "rdw": [
+       240,
+       282
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1308
+     ],
+     "valeurs": {
+      "rdw": [
+       1260,
+       1496
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-db4gt": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      302
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1269
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-db4gtzagato": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      318,
+      357
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1225
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-db5": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "ASTON MARTIN DB5 SALOON",
+      "DB 5",
+      "DB5",
+      "DB5 SALOON"
+     ],
+     "annees": [
+      1964,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      272,
+      334
+     ],
+     "poids": [
+      1365,
+      1540
+     ],
+     "cylindree": [
+      3968,
+      3996
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 26
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "DB5",
+      "DB5 COUPE"
+     ],
+     "annees": [
+      1964,
+      1965
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3995,
+      3996
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286
+     ],
+     "valeurs": {
+      "rdw": [
+       272,
+       334
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1502
+     ],
+     "valeurs": {
+      "rdw": [
+       1365,
+       1540
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-db6": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "DB 6",
+      "DB6",
+      "DB6 SUPERLEGGERA"
+     ],
+     "annees": [
+      1966,
+      1970
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      283,
+      330
+     ],
+     "poids": [
+      1475,
+      1580
+     ],
+     "cylindree": [
+      3995,
+      4000
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 9
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "DB6",
+      "DB6 SUPERLEGGERA"
+     ],
+     "annees": [
+      1967,
+      1969
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3995,
+      3996
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      282,
+      330
+     ],
+     "valeurs": {
+      "rdw": [
+       283,
+       330
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1474
+     ],
+     "valeurs": {
+      "rdw": [
+       1475,
+       1580
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-db7": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "DB 7 GT COUPE"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      432,
+      432
+     ]
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "ASTON MARTIN DB7",
+      "DB 7",
+      "DB7",
+      "DB7 COUPE",
+      "DB7 COUPE 2 DOOR COUPE"
+     ],
+     "annees": [
+      1995,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      298,
+      418
+     ],
+     "poids": [
+      1570,
+      1930
+     ],
+     "cylindree": [
+      3228,
+      5935
+     ],
+     "cylindres": [
+      6,
+      12
+     ],
+     "vehicules": 36
+    },
+    "nz": {
+     "lignes": 18,
+     "noms": [
+      "DB7",
+      "DB7 AUTO",
+      "DB7 COUPE",
+      "DB7 COUPE AUTO",
+      "DB7 DB7 COUPE",
+      "DB7 GTA",
+      "DB7 LAGONDA",
+      "DB7 MAN"
+     ],
+     "annees": [
+      1995,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      340,
+      420
+     ],
+     "cylindree": [
+      1800,
+      6000
+     ],
+     "energie": {
+      "Essence": 31
+     },
+     "boite": {
+      "Automatique 4": 7,
+      "Automatique 5": 2,
+      "Manuelle 5": 1
+     },
+     "vehicules": 31
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       432,
+       432
+      ],
+      "rdw": [
+       298,
+       418
+      ],
+      "nz": [
+       340,
+       420
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "desaccord"
+    },
+    "poids": {
+     "actuel": [
+      1775
+     ],
+     "valeurs": {
+      "rdw": [
+       1570,
+       1930
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "astonmartin-db7zagato": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "DB7 ZAGATO"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      420,
+      420
+     ],
+     "poids": [
+      1829,
+      1829
+     ],
+     "cylindree": [
+      6000,
+      6000
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       420,
+       420
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1740
+     ],
+     "valeurs": {
+      "rdw": [
+       1829,
+       1829
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-db9": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 7,
+     "noms": [
+      "DB9",
+      "DB9 COUPE BVA",
+      "DB9 DB9"
+     ],
+     "annees": [
+      2005,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      457,
+      518
+     ],
+     "poids": [
+      1760,
+      1855
+     ],
+     "energie": {
+      "Essence": 45
+     },
+     "boite": {
+      "Automatique 6": 52,
+      "Manuelle 6": 18
+     }
+    },
+    "epa": {
+     "lignes": 15,
+     "noms": [
+      "DB9",
+      "DB9 COUPE",
+      "DB9 COUPE MANUAL"
+     ],
+     "annees": [
+      2005,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      456,
+      517
+     ]
+    },
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "ASTON MARTIN DB9",
+      "DB 9",
+      "DB 9 COUPE",
+      "DB9",
+      "DB9 AUTO",
+      "DB9 COUPE",
+      "DB9 GT"
+     ],
+     "annees": [
+      2004,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      441,
+      540
+     ],
+     "poids": [
+      1610,
+      1905
+     ],
+     "cylindree": [
+      5935,
+      5935
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 203
+    },
+    "nz": {
+     "lignes": 34,
+     "noms": [
+      "DB9",
+      "DB9 5 9P 6AT",
+      "DB9 COUPE",
+      "DB9 COUPE 5 9P 6AT",
+      "DB9 GL",
+      "DB9 GT 5 9P 6AT",
+      "DB9 V12",
+      "DB9 V12 AUTO",
+      "DB9 VIRAGE"
+     ],
+     "annees": [
+      2004,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      455,
+      548
+     ],
+     "cylindree": [
+      5930,
+      5998
+     ],
+     "energie": {
+      "Essence": 140
+     },
+     "boite": {
+      "Automatique 6": 66
+     },
+     "vehicules": 140
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      455,
+      547
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       457,
+       518
+      ],
+      "epa": [
+       456,
+       517
+      ],
+      "rdw": [
+       441,
+       540
+      ],
+      "nz": [
+       455,
+       548
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1710,
+      1785
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1760,
+       1855
+      ],
+      "rdw": [
+       1610,
+       1905
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-dbr22": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      715
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-dbs": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "ASTON MARTIN DBS",
+      "D B S",
+      "DBS",
+      "DBS C"
+     ],
+     "annees": [
+      1967,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      252,
+      395
+     ],
+     "poids": [
+      1511,
+      1837
+     ],
+     "cylindree": [
+      3994,
+      5430
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 15
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "DBS",
+      "DBS 6",
+      "DBS MARTIN 8"
+     ],
+     "annees": [
+      1970,
+      1972
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3995,
+      5430
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      283,
+      325
+     ],
+     "valeurs": {
+      "rdw": [
+       252,
+       395
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1588
+     ],
+     "valeurs": {
+      "rdw": [
+       1511,
+       1837
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-dbssuperleggera": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "DBS SUPERLEGGERA V12 AUTO"
+     ],
+     "annees": [
+      2019,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      725,
+      725
+     ],
+     "poids": [
+      1950,
+      1950
+     ],
+     "cylindree": [
+      5200,
+      5200
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "DBS SUPERLEGGERA",
+      "DBS SUPERLEGGERA V12 A"
+     ],
+     "annees": [
+      2018,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5200,
+      5204
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      725
+     ],
+     "valeurs": {
+      "rdw": [
+       725,
+       725
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1693,
+      1863
+     ],
+     "valeurs": {
+      "rdw": [
+       1950,
+       1950
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "astonmartin-dbsv12": {
+   "bases": {
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "DBS V12",
+      "DBS V12 2 PLUS 2 AUTO"
+     ],
+     "annees": [
+      2008,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5935,
+      6000
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      517
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1695,
+      1810
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-dbx": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "DBX",
+      "DBX 707"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      558,
+      717
+     ]
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "DBX",
+      "DBX S"
+     ],
+     "annees": [
+      2020,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      536,
+      719
+     ],
+     "poids": [
+      2220,
+      2275
+     ],
+     "cylindree": [
+      3982,
+      3982
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 50
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "DBX",
+      "DBX 4 0P 4WD 9AT",
+      "DBX 707",
+      "DBX 707 4 0P 4WD 9AT",
+      "DBX 707 4 0PT 4WD 9AT"
+     ],
+     "annees": [
+      2020,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      551,
+      707
+     ],
+     "cylindree": [
+      3982,
+      3982
+     ],
+     "energie": {
+      "Essence": 130
+     },
+     "boite": {
+      "Automatique 9": 122
+     },
+     "vehicules": 130
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      435,
+      727
+     ],
+     "valeurs": {
+      "epa": [
+       558,
+       717
+      ],
+      "rdw": [
+       536,
+       719
+      ],
+      "nz": [
+       551,
+       707
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2245
+     ],
+     "valeurs": {
+      "rdw": [
+       2220,
+       2275
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-halfordspecial": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-lagonda": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "LAGONDA",
+      "LAGONDA AUTO"
+     ],
+     "annees": [
+      1980,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      198,
+      371
+     ],
+     "poids": [
+      1825,
+      2057
+     ],
+     "cylindree": [
+      5304,
+      5340
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 9
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "LAGONDA",
+      "LAGONDA AUTO"
+     ],
+     "annees": [
+      1980,
+      1991
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5340,
+      5340
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      304
+     ],
+     "valeurs": {
+      "rdw": [
+       198,
+       371
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2000,
+      2064
+     ],
+     "valeurs": {
+      "rdw": [
+       1825,
+       2057
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-lemans": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "LE MANS",
+      "LEMANS",
+      "SHORT LEMANS"
+     ],
+     "annees": [
+      1932,
+      1935
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      15,
+      104
+     ],
+     "poids": [
+      990,
+      1030
+     ],
+     "cylindree": [
+      1494,
+      1496
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       15,
+       104
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      965
+     ],
+     "valeurs": {
+      "rdw": [
+       990,
+       1030
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-one77": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "ONE 77 ONE 77"
+     ],
+     "annees": [
+      2011,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      760,
+      760
+     ],
+     "poids": [
+      1740,
+      1740
+     ],
+     "boite": {
+      "Automatique 6": 10
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      750
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       760,
+       760
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1630
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1740,
+       1740
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-v12speedster": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      700
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1765
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-v8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1820
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-v81996": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "V8 SALOON",
+      "V8 VANTAGES R",
+      "V8 VINTAGE",
+      "VINTAGE V8"
+     ],
+     "annees": [
+      1972,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      379,
+      441
+     ],
+     "poids": [
+      1545,
+      1760
+     ],
+     "cylindree": [
+      4280,
+      4735
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "DB5 V8",
+      "V8 COUPE"
+     ],
+     "annees": [
+      1972,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5340,
+      5400
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       379,
+       441
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1545,
+       1760
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "astonmartin-v8vantage": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "V8 VANTAGE"
+     ],
+     "annees": [
+      1978,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      300,
+      346
+     ],
+     "poids": [
+      1720,
+      1740
+     ],
+     "cylindree": [
+      5304,
+      5340
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "V8 VANTAGE"
+     ],
+     "annees": [
+      1977,
+      1977
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5340,
+      5340
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       300,
+       346
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1820
+     ],
+     "valeurs": {
+      "rdw": [
+       1720,
+       1740
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-v8zagato": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      432
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1650,
+      1685
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-valen": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      850
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1664
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-valhalla": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "VALHALLA"
+     ],
+     "annees": [
+      2026,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      829,
+      829
+     ]
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "VALHALLA"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      826,
+      826
+     ],
+     "poids": [
+      1860,
+      1860
+     ],
+     "cylindree": [
+      3982,
+      3982
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1079
+     ],
+     "valeurs": {
+      "epa": [
+       829,
+       829
+      ],
+      "rdw": [
+       826,
+       826
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 23,
+      "rdw": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1655
+     ],
+     "valeurs": {
+      "rdw": [
+       1860,
+       1860
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "astonmartin-valiant": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      745
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-valkyrie": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "VALKYRIE"
+     ],
+     "annees": [
+      2022,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      1015,
+      1015
+     ],
+     "poids": [
+      1335,
+      1335
+     ],
+     "cylindree": [
+      6499,
+      6499
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "VALKYRIE 6 5P 7AT"
+     ],
+     "annees": [
+      2023,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      1014,
+      1014
+     ],
+     "cylindree": [
+      6499,
+      6499
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "boite": {
+      "Automatique 7": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1176
+     ],
+     "valeurs": {
+      "rdw": [
+       1015,
+       1015
+      ],
+      "nz": [
+       1014,
+       1014
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 14
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1030
+     ],
+     "valeurs": {
+      "rdw": [
+       1335,
+       1335
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 23
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "astonmartin-valour": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "VALOUR"
+     ],
+     "annees": [
+      2024,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      725,
+      725
+     ]
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      715
+     ],
+     "valeurs": {
+      "epa": [
+       725,
+       725
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1780
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-vanquish": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "VANQUISH 2PL CG",
+      "VANQUISH 4PL CG"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      469,
+      469
+     ],
+     "energie": {
+      "Essence": 2
+     }
+    },
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "ASTON MARTIN VANQUISH",
+      "V12 VANQUISH"
+     ],
+     "annees": [
+      2002,
+      2004
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      466,
+      466
+     ]
+    },
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "A V12 VANQUISH",
+      "ASTON MARTIN V12 VANQUISH",
+      "ASTON MARTIN VANQUISH",
+      "V12 VANQUISH",
+      "V12 VANQUISH S",
+      "VANQUISH",
+      "VANQUISH S",
+      "VANQUISH V12"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      458,
+      530
+     ],
+     "poids": [
+      1680,
+      1881
+     ],
+     "cylindree": [
+      5935,
+      5935
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 53
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "V12 VANQUISH",
+      "VANQUISH",
+      "VANQUISH S",
+      "VANQUISH V12",
+      "VANQUISH V12 COUPE 5 9P 5AT"
+     ],
+     "annees": [
+      2002,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      466,
+      466
+     ],
+     "cylindree": [
+      5930,
+      5935
+     ],
+     "energie": {
+      "Essence": 17
+     },
+     "boite": {
+      "Automatique 5": 6
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      466,
+      527
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       469,
+       469
+      ],
+      "epa": [
+       466,
+       466
+      ],
+      "rdw": [
+       458,
+       530
+      ],
+      "nz": [
+       466,
+       466
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1835
+     ],
+     "valeurs": {
+      "rdw": [
+       1680,
+       1881
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-vanquish2024": {
+   "bases": {
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "VANQUISH"
+     ],
+     "annees": [
+      2025,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      836,
+      836
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "VANQUISH"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      837,
+      838
+     ],
+     "poids": [
+      1885,
+      1888
+     ],
+     "cylindree": [
+      5204,
+      5204
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 20
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "VANQUISH COUPE 5 2PT 8AT"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      835,
+      835
+     ],
+     "cylindree": [
+      5204,
+      5204
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "boite": {
+      "Automatique 8": 6
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      835
+     ],
+     "valeurs": {
+      "epa": [
+       836,
+       836
+      ],
+      "rdw": [
+       837,
+       838
+      ],
+      "nz": [
+       835,
+       835
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1910
+     ],
+     "valeurs": {
+      "rdw": [
+       1885,
+       1888
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-vanquishzagato": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "VANQUISH ZAGATO"
+     ],
+     "annees": [
+      2017,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      600,
+      600
+     ],
+     "poids": [
+      1740,
+      1740
+     ],
+     "cylindree": [
+      5935,
+      5935
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "VANQUISH ZAGATO 5 9P 8AT"
+     ],
+     "annees": [
+      2017,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      589,
+      589
+     ],
+     "cylindree": [
+      5935,
+      5935
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "boite": {
+      "Automatique 8": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      600
+     ],
+     "valeurs": {
+      "rdw": [
+       600,
+       600
+      ],
+      "nz": [
+       589,
+       589
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1740,
+       1740
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "astonmartin-vantage1972": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1588
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-vantage2005": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      385,
+      603
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1610,
+      1680
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-vantage2018": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "V12 VANTAGE",
+      "VANTAGE",
+      "VANTAGE MANUAL"
+     ],
+     "annees": [
+      2020,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      510,
+      710
+     ]
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "V12 VANTAGE",
+      "VANTAGE",
+      "VANTAGE F1 EDITION",
+      "VANTAGE S"
+     ],
+     "annees": [
+      1963,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      407,
+      712
+     ],
+     "poids": [
+      1595,
+      1965
+     ],
+     "cylindree": [
+      3982,
+      5340
+     ],
+     "cylindres": [
+      8,
+      12
+     ],
+     "vehicules": 66
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "VANTAGE",
+      "VANTAGE 3D",
+      "VANTAGE 4 0P 8AT",
+      "VANTAGE AMR 4 0P 7MT",
+      "VANTAGE COUPE 4 0PT 8AT",
+      "VANTAGE F1 4 0P 8AT",
+      "VANTAGE HATCHBACK 4 0PT 8AT",
+      "VANTAGE S COUPE 4 0PT 8AT",
+      "VANTAGE V12 5 2P 8AT",
+      "VANTAGE V600"
+     ],
+     "annees": [
+      1998,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      510,
+      700
+     ],
+     "cylindree": [
+      3980,
+      5204
+     ],
+     "energie": {
+      "Essence": 71
+     },
+     "boite": {
+      "Automatique 8": 62
+     },
+     "vehicules": 71
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      510,
+      665
+     ],
+     "valeurs": {
+      "epa": [
+       510,
+       710
+      ],
+      "rdw": [
+       407,
+       712
+      ],
+      "nz": [
+       510,
+       700
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 7,
+      "rdw": 7,
+      "nz": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1595,
+       1965
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "astonmartin-victor": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      836
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1630
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "astonmartin-virage": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "VIRAGE VIRAGE"
+     ],
+     "annees": [
+      2011,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      496,
+      497
+     ],
+     "poids": [
+      1785,
+      1890
+     ],
+     "boite": {
+      "Automatique 6": 24
+     }
+    },
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "VIRAGE"
+     ],
+     "annees": [
+      2012,
+      2012
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      497,
+      497
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "VIRAGE"
+     ],
+     "annees": [
+      2011,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      485,
+      506
+     ],
+     "poids": [
+      1685,
+      1760
+     ],
+     "cylindree": [
+      5935,
+      5935
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 9
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "VIRAGE",
+      "VIRAGE COUPE",
+      "VIRAGE COUPE 5 9P 6AT",
+      "VIRAGE V12"
+     ],
+     "annees": [
+      2011,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      496,
+      496
+     ],
+     "cylindree": [
+      5935,
+      5953
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "boite": {
+      "Automatique 6": 6
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      497
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       496,
+       497
+      ],
+      "epa": [
+       497,
+       497
+      ],
+      "rdw": [
+       485,
+       506
+      ],
+      "nz": [
+       496,
+       496
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1785,
+      1890
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1785,
+       1890
+      ],
+      "rdw": [
+       1685,
+       1760
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "astonmartin-viragev8": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "VIRAGE AUT U9",
+      "VIRAGE U9"
+     ],
+     "annees": [
+      1991,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      322,
+      322
+     ],
+     "poids": [
+      1876,
+      1876
+     ],
+     "cylindree": [
+      5340,
+      5340
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "VIRAGE"
+     ],
+     "annees": [
+      1990,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5354,
+      5354
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       322,
+       322
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1876,
+       1876
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "astonmartin-vulcan": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      831
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1350
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

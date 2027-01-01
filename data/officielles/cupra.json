@@ -1,0 +1,446 @@
+{
+ "bases": {
+  "ademe": "2 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "121 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "68 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "cupra-raval": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "RAVAL 155KW",
+      "RAVAL 166KW",
+      "RAVAL 99KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      65,
+      67
+     ],
+     "poids": [
+      1487,
+      1539
+     ],
+     "vehicules": 3734
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      226
+     ],
+     "valeurs": {
+      "rdw": [
+       65,
+       67
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1589,
+      1615
+     ],
+     "valeurs": {
+      "rdw": [
+       1487,
+       1539
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cupra-born": {
+   "bases": {
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "BORN",
+      "BORN 140 KW 58 61 KWH",
+      "BORN 150 KW 58 62 KWH",
+      "BORN 150 KW 60 63 KWH",
+      "BORN 170 KW 58 62 KWH",
+      "BORN 170 KW 60 63 KWH",
+      "BORN 170 KW 77 82 KWH",
+      "BORN 170 KW 79 84 KWH",
+      "BORN 240 KW 79 84 KWH",
+      "CUPRA BORN 58 KWH"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      98,
+      108
+     ],
+     "poids": [
+      1711,
+      1877
+     ],
+     "vehicules": 10319
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "BORN V PLUS 77KWH EV AT"
+     ],
+     "annees": [
+      2023,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 159
+     },
+     "vehicules": 159
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      325
+     ],
+     "valeurs": {
+      "rdw": [
+       98,
+       108
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1736
+     ],
+     "valeurs": {
+      "rdw": [
+       1711,
+       1877
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cupra-formentor": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "FORMENTOR",
+      "FORMENTOR E HYBRID",
+      "FORMENTOR VZ E HYBRID"
+     ],
+     "annees": [
+      2020,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      389
+     ],
+     "poids": [
+      1352,
+      1642
+     ],
+     "cylindree": [
+      1395,
+      2480
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 12234
+    },
+    "nz": {
+     "lignes": 20,
+     "noms": [
+      "FORMENTOR",
+      "FORMENTOR PHEV 6AM",
+      "FORMENTOR V 1 5P 7AM",
+      "FORMENTOR V 1 5PMH 7AM",
+      "FORMENTOR V 4DRIVE 2 0P 4WD",
+      "FORMENTOR V E HYBRID PHEV 6AM",
+      "FORMENTOR VZ 2 0P 4WD 7AM"
+     ],
+     "annees": [
+      2021,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      333
+     ],
+     "cylindree": [
+      1395,
+      1984
+     ],
+     "energie": {
+      "Essence": 699,
+      "Hybride": 146
+     },
+     "boite": {
+      "Automatique 7": 729,
+      "Automatique 6": 115
+     },
+     "vehicules": 845
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      310
+     ],
+     "valeurs": {
+      "rdw": [
+       70,
+       389
+      ],
+      "nz": [
+       150,
+       333
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25,
+      "nz": 7
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1437,
+      1596
+     ],
+     "valeurs": {
+      "rdw": [
+       1352,
+       1642
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "cupra-tavascan": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "TAVASCAN"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      31,
+      118
+     ],
+     "poids": [
+      1996,
+      2173
+     ],
+     "vehicules": 3107
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "TAVASCAN V 82KWH EV AT",
+      "TAVASCAN V 82KWH EVRWD AT",
+      "TAVASCAN VZ 82KWH EV 4WD AT"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      286,
+      286
+     ],
+     "energie": {
+      "Électrique": 31
+     },
+     "vehicules": 31
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286,
+      340
+     ],
+     "valeurs": {
+      "rdw": [
+       31,
+       118
+      ],
+      "nz": [
+       286,
+       286
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2273
+     ],
+     "valeurs": {
+      "rdw": [
+       1996,
+       2173
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "cupra-terramar": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "TERRAMAR",
+      "TERRAMAR E HYBRID"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      139,
+      262
+     ],
+     "poids": [
+      1599,
+      1844
+     ],
+     "cylindree": [
+      1498,
+      1498
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3281
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "TERRAMAR V 1 5PMH 7AM",
+      "TERRAMAR V 4DRIVE 2 0P AWD",
+      "TERRAMAR V PHEV PHEV 6AM",
+      "TERRAMAR VZ 2 0P AWD 7AM"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      265
+     ],
+     "cylindree": [
+      1498,
+      1984
+     ],
+     "energie": {
+      "Essence": 181,
+      "Hybride": 89
+     },
+     "boite": {
+      "Automatique 7": 236,
+      "Automatique 6": 34
+     },
+     "vehicules": 270
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      272
+     ],
+     "valeurs": {
+      "rdw": [
+       139,
+       262
+      ],
+      "nz": [
+       150,
+       265
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1563,
+      1829
+     ],
+     "valeurs": {
+      "rdw": [
+       1599,
+       1844
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  }
+ }
+}

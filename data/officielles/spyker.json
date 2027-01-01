@@ -1,0 +1,113 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "spyker-60hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "spyker-c12": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      500
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1400
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "spyker-c12zagato": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1480
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "spyker-c8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      406,
+      629
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1250,
+      1424
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "spyker-d8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      544
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1850
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "spyker-silvestrisv8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      269
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      960
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

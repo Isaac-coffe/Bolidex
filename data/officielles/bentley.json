@@ -1,0 +1,2696 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "97 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "61 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "814 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "541 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "bentley-mothergun": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      340
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2300
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bentley-s2": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "BENTLEY S2",
+      "S 2",
+      "S2",
+      "S2 CONTINTENTAL MULLINER",
+      "S2 SALOON",
+      "S2 STANDARD SALOON"
+     ],
+     "annees": [
+      1960,
+      1962
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      144,
+      262
+     ],
+     "poids": [
+      1980,
+      2160
+     ],
+     "cylindree": [
+      6230,
+      6700
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 20
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "S 2",
+      "S S2",
+      "S2"
+     ],
+     "annees": [
+      1960,
+      1962
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6230,
+      6700
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       144,
+       262
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1980,
+       2160
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bentley-statelimousine": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      3390
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bentley-3litre": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "3 LITRE",
+      "3 LITRE SPEEDMODEL"
+     ],
+     "annees": [
+      1924,
+      1925
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      73,
+      86
+     ],
+     "poids": [
+      1490,
+      1679
+     ],
+     "cylindree": [
+      2996,
+      2996
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "3 LITRE"
+     ],
+     "annees": [
+      1923,
+      1925
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1590,
+      3000
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      85
+     ],
+     "valeurs": {
+      "rdw": [
+       73,
+       86
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1270
+     ],
+     "valeurs": {
+      "rdw": [
+       1490,
+       1679
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bentley-3litrex2": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      111,
+      112
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bentley-4litre": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bentley-8litre": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "8 LITRE"
+     ],
+     "annees": [
+      1931,
+      1932
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      212,
+      225
+     ],
+     "poids": [
+      2267,
+      2497
+     ],
+     "cylindree": [
+      7983,
+      7983
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      225
+     ],
+     "valeurs": {
+      "rdw": [
+       212,
+       225
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2495,
+      2500
+     ],
+     "valeurs": {
+      "rdw": [
+       2267,
+       2497
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-arnage": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 9,
+     "noms": [
+      "ARNAGE",
+      "ARNAGE LWB",
+      "ARNAGE RED LABEL"
+     ],
+     "annees": [
+      2003,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      406,
+      507
+     ],
+     "energie": {
+      "Essence": 37
+     }
+    },
+    "rdw": {
+     "lignes": 32,
+     "noms": [
+      "ARNAGE",
+      "ARNAGE AUTO",
+      "ARNAGE R",
+      "ARNAGE RL",
+      "ARNAGE T",
+      "BENTLEY ARNAGE",
+      "BENTLEY ARNAGE J",
+      "BENTLEY ARNAGE LE MANS",
+      "BENTLEY ARNAGE LWB",
+      "BENTLEY ARNAGE R",
+      "BENTLEY ARNAGE T"
+     ],
+     "annees": [
+      1998,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      338,
+      511
+     ],
+     "poids": [
+      2269,
+      2635
+     ],
+     "cylindree": [
+      4398,
+      6761
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 148
+    },
+    "nz": {
+     "lignes": 30,
+     "noms": [
+      "ARNAGE",
+      "ARNAGE AUTO",
+      "ARNAGE LE MANS",
+      "ARNAGE R",
+      "ARNAGE R 6 8P 4AT",
+      "ARNAGE RBS",
+      "ARNAGE RED LABEL",
+      "ARNAGE RED LABEL 6 75 TURBO",
+      "ARNAGE RED LABEL 6 8P 4AT",
+      "ARNAGE RL",
+      "ARNAGE T",
+      "ARNAGE T AUTO"
+     ],
+     "annees": [
+      1999,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      354,
+      620
+     ],
+     "cylindree": [
+      4398,
+      6761
+     ],
+     "energie": {
+      "Essence": 50
+     },
+     "boite": {
+      "Automatique 4": 14,
+      "Automatique 5": 1
+     },
+     "vehicules": 50
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      456,
+      507
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       406,
+       507
+      ],
+      "rdw": [
+       338,
+       511
+      ],
+      "nz": [
+       354,
+       620
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 11,
+      "rdw": 1,
+      "nz": 22
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      2585,
+      2655
+     ],
+     "valeurs": {
+      "rdw": [
+       2269,
+       2635
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bentley-azure": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "AZURE"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      389,
+      426
+     ],
+     "energie": {
+      "Essence": 6
+     }
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "AZURE",
+      "AZURE MULLINER",
+      "BENTLEY AZURE"
+     ],
+     "annees": [
+      1996,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      373,
+      442
+     ],
+     "poids": [
+      2400,
+      2735
+     ],
+     "cylindree": [
+      6750,
+      6761
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 29
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "AZURE",
+      "AZURE A",
+      "AZURE AUTO"
+     ],
+     "annees": [
+      1996,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      389,
+      389
+     ],
+     "cylindree": [
+      6740,
+      6750
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "boite": {
+      "Automatique 4": 1
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      456,
+      507
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       389,
+       426
+      ],
+      "rdw": [
+       373,
+       442
+      ],
+      "nz": [
+       389,
+       389
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 15,
+      "rdw": 0,
+      "nz": 15
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      2610
+     ],
+     "valeurs": {
+      "rdw": [
+       2400,
+       2735
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-bacalar": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      659
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bentley-barnatohassanspecial": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      225
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1470
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bentley-batur": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      740
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bentley-bentayga": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "BENTAYGA",
+      "BENTAYGA V8",
+      "BENTAYGA W12"
+     ],
+     "annees": [
+      2017,
+      2020
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      340,
+      608
+     ]
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "BENTAYGA",
+      "BENTAYGA ARTENARA HYBRID",
+      "BENTAYGA HYBRID",
+      "BENTAYGA SPEED",
+      "BENTAYGA V8",
+      "BENTAYGA V8 DIESEL",
+      "BENTAYGA W12",
+      "BENTLEY BENTAYGA"
+     ],
+     "annees": [
+      2016,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      422,
+      618
+     ],
+     "poids": [
+      2370,
+      2620
+     ],
+     "cylindree": [
+      2995,
+      5950
+     ],
+     "cylindres": [
+      6,
+      12
+     ],
+     "vehicules": 163
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "BENTAYGA",
+      "BENTAYGA 4 0DT 4WD 8AT ZF",
+      "BENTAYGA 4 0P 4WD 8AT",
+      "BENTAYGA 6 0L W12 TWIN TURBO",
+      "BENTAYGA 6 0PT 4WD 8AT ZF",
+      "BENTAYGA SPEED",
+      "BENTAYGA SPEED 6 0P 4WD 8AT",
+      "BENTAYGA V8 AUTO",
+      "BENTAYGA W12",
+      "BENTAYGA W12 AUTO"
+     ],
+     "annees": [
+      2016,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      435,
+      635
+     ],
+     "cylindree": [
+      3956,
+      5998
+     ],
+     "energie": {
+      "Essence": 99,
+      "Diesel": 39
+     },
+     "boite": {
+      "Automatique 8": 117
+     },
+     "vehicules": 138
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      435,
+      635
+     ],
+     "valeurs": {
+      "epa": [
+       340,
+       608
+      ],
+      "rdw": [
+       422,
+       618
+      ],
+      "nz": [
+       435,
+       635
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 22,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2440
+     ],
+     "valeurs": {
+      "rdw": [
+       2370,
+       2620
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-brooklands1992": {
+   "bases": {
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "BENTLEY BROOKLANDS",
+      "BROOKLANDS",
+      "BROOKLANDS AUTO",
+      "BROOKLANDS LWB",
+      "BROOKLANDS R",
+      "BROOKLANDS U9"
+     ],
+     "annees": [
+      1992,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      229,
+      361
+     ],
+     "poids": [
+      2310,
+      2431
+     ],
+     "cylindree": [
+      6750,
+      6761
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 18
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "BROOKLANDS",
+      "BROOKLANDS 4 DOOR SALOON",
+      "BROOKLANDS R MULLINER"
+     ],
+     "annees": [
+      1993,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      299,
+      299
+     ],
+     "cylindree": [
+      6740,
+      6750
+     ],
+     "energie": {
+      "Essence": 15
+     },
+     "boite": {
+      "Automatique 4": 1
+     },
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      245,
+      305
+     ],
+     "valeurs": {
+      "rdw": [
+       229,
+       361
+      ],
+      "nz": [
+       299,
+       299
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2310,
+       2431
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bentley-brooklands2008": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "BROOKLANDS",
+      "BROOKLANDS BROOKLANDS"
+     ],
+     "annees": [
+      2008,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      537,
+      537
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "boite": {
+      "Automatique 6": 2
+     }
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "BENTLEY BROOKLANDS"
+     ],
+     "annees": [
+      2008,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      529,
+      529
+     ],
+     "poids": [
+      2680,
+      2680
+     ],
+     "cylindree": [
+      6761,
+      6761
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 7
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "BROOKLANDS",
+      "BROOKLANDS COUPE 6 8P 4WD 6AT"
+     ],
+     "annees": [
+      2008,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      537,
+      537
+     ],
+     "cylindree": [
+      6761,
+      6761
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "boite": {
+      "Automatique 6": 1
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      537
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       537,
+       537
+      ],
+      "rdw": [
+       529,
+       529
+      ],
+      "nz": [
+       537,
+       537
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2650
+     ],
+     "valeurs": {
+      "rdw": [
+       2680,
+       2680
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-continental": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "CONTINENTAL",
+      "CONTINENTAL D H COUPE",
+      "CONTINENTAL GTC S",
+      "CONTINENTAL MULLINER PARK WARD TWO DOOR SALOON",
+      "S I CONTINENTAL PARK WARD"
+     ],
+     "annees": [
+      1956,
+      1964
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      264,
+      516
+     ],
+     "poids": [
+      1870,
+      2611
+     ],
+     "cylindree": [
+      3996,
+      3996
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 6
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "CONTINENTAL"
+     ],
+     "annees": [
+      1962,
+      1962
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6230,
+      6230
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       264,
+       516
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1870,
+       2611
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bentley-continentalflyingspur": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "CONTINENTAL FLYING SPUR",
+      "CONTINENTAL FS CONTINENTAL FLYING SPUR",
+      "CONTINENTAL FS SPEED CONTINENTAL FLYING SPUR SPEED"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      560,
+      610
+     ],
+     "poids": [
+      2525,
+      2525
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "boite": {
+      "Automatique 6": 24
+     }
+    },
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "BENTLEY CONTINENTAL FLYING SPUR",
+      "BENTLEY CONTINENTAL FLYING SPUR SPEED",
+      "CONTINENTAL FLYING SPUR"
+     ],
+     "annees": [
+      2005,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      554,
+      601
+     ],
+     "poids": [
+      2447,
+      2500
+     ],
+     "cylindree": [
+      5998,
+      6000
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 89
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "CONTINENTAL FLYING SPUR",
+      "CONTINENTAL FLYING SPUR 6 0P 4WD",
+      "CONTINENTAL FLYING SPUR 6 0P 6AT",
+      "CONTINENTAL FLYING SPUR A",
+      "CONTINENTAL FLYING SPUR SPEED"
+     ],
+     "annees": [
+      2005,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      559,
+      610
+     ],
+     "cylindree": [
+      5990,
+      6000
+     ],
+     "energie": {
+      "Essence": 48
+     },
+     "boite": {
+      "Automatique 6": 20
+     },
+     "vehicules": 48
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      560,
+      610
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       560,
+       610
+      ],
+      "rdw": [
+       554,
+       601
+      ],
+      "nz": [
+       559,
+       610
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2475
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2525,
+       2525
+      ],
+      "rdw": [
+       2447,
+       2500
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-continentalgt": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 28,
+     "noms": [
+      "CONTINENTAL GT",
+      "CONTINENTAL GT CONTINENTAL GT",
+      "CONTINENTAL GT CONV CONTINENTAL GT CONV",
+      "CONTINENTAL GT SPEED",
+      "CONTINENTAL GT SPEED CONTINENTAL GT SPEED",
+      "CONTINENTAL GT SPEED CONV CONTINENTAL GT SPEED CONV",
+      "CONTINENTAL GT V8 CONTINENTAL GT V8",
+      "CONTINENTAL GT V8 CONV CONTINENTAL GT V8 CONV",
+      "CONTINENTAL GT V8 S CONTINENTAL GT V8 S",
+      "CONTINENTAL GT V8 S CONV CONTINENTAL GT V8 S CONV"
+     ],
+     "annees": [
+      2005,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      507,
+      635
+     ],
+     "poids": [
+      2295,
+      2495
+     ],
+     "energie": {
+      "Essence": 87
+     },
+     "boite": {
+      "Automatique 8": 76,
+      "Automatique 6": 18
+     }
+    },
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "CONTINENTAL GT"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      507,
+      625
+     ]
+    },
+    "rdw": {
+     "lignes": 58,
+     "noms": [
+      "BENTLEY CONTINENTAL GT",
+      "BENTLEY CONTINENTAL GT SPEED",
+      "BENTLEY CONTINENTAL GT V8",
+      "BENTLEY CONTINENTAL GT V8 S",
+      "BENTLY CONTINENTAL GT",
+      "CONTINENTAL GT",
+      "CONTINENTAL GT AUTO",
+      "CONTINENTAL GT S",
+      "CONTINENTAL GT SPEED",
+      "CONTINENTAL GT SPEED A",
+      "CONTINENTAL GT V8",
+      "CONTINENTAL GT V8 S"
+     ],
+     "annees": [
+      2004,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      499,
+      626
+     ],
+     "poids": [
+      2010,
+      2465
+     ],
+     "cylindree": [
+      3993,
+      5998
+     ],
+     "cylindres": [
+      8,
+      12
+     ],
+     "vehicules": 465
+    },
+    "nz": {
+     "lignes": 72,
+     "noms": [
+      "CONTINENTAL GT",
+      "CONTINENTAL GT 6 0",
+      "CONTINENTAL GT 6 0 COUPE",
+      "CONTINENTAL GT 6 0P 4WD 6AT",
+      "CONTINENTAL GT 6 0P 4WD 8AT ZF",
+      "CONTINENTAL GT 6 0P 6AT",
+      "CONTINENTAL GT AUTO",
+      "CONTINENTAL GT AUTO COUPE",
+      "CONTINENTAL GT COUPE",
+      "CONTINENTAL GT MDS AUTO",
+      "CONTINENTAL GT S V8",
+      "CONTINENTAL GT S V8 AUTO"
+     ],
+     "annees": [
+      2004,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      507,
+      625
+     ],
+     "cylindree": [
+      3993,
+      6000
+     ],
+     "energie": {
+      "Essence": 171
+     },
+     "boite": {
+      "Automatique 6": 40,
+      "Automatique 8": 15
+     },
+     "vehicules": 171
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      507,
+      710
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       507,
+       635
+      ],
+      "epa": [
+       507,
+       625
+      ],
+      "rdw": [
+       499,
+       626
+      ],
+      "nz": [
+       507,
+       625
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2385
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2295,
+       2495
+      ],
+      "rdw": [
+       2010,
+       2465
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bentley-continentalr": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "CONTINENTAL R"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      389,
+      426
+     ],
+     "energie": {
+      "Essence": 6
+     }
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "CONTINENTAL R",
+      "CONTINENTAL R MULLINER",
+      "CONTINENTAL R U9"
+     ],
+     "annees": [
+      1992,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      303,
+      428
+     ],
+     "poids": [
+      2290,
+      2525
+     ],
+     "cylindree": [
+      6753,
+      6761
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 26
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "CONTINENTAL R",
+      "CONTINENTAL R 2 DOOR COUPE",
+      "CONTINENTAL R COUPE"
+     ],
+     "annees": [
+      1992,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      385,
+      385
+     ],
+     "cylindree": [
+      6740,
+      6750
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "boite": {
+      "Automatique 4": 1
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      326,
+      440
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       389,
+       426
+      ],
+      "rdw": [
+       303,
+       428
+      ],
+      "nz": [
+       385,
+       385
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2422
+     ],
+     "valeurs": {
+      "rdw": [
+       2290,
+       2525
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-corniche": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "CORNICHE"
+     ],
+     "annees": [
+      1971,
+      1972
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      189,
+      189
+     ],
+     "poids": [
+      2220,
+      2300
+     ],
+     "cylindree": [
+      6750,
+      6750
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       189,
+       189
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2220,
+       2300
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bentley-eight": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "BENTLEY EIGHT",
+      "EIGHT",
+      "EIGHT U9"
+     ],
+     "annees": [
+      1985,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      187,
+      252
+     ],
+     "poids": [
+      2145,
+      2240
+     ],
+     "cylindree": [
+      6749,
+      6750
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 21
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "EIGHT"
+     ],
+     "annees": [
+      1984,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6700,
+      6750
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      245
+     ],
+     "valeurs": {
+      "rdw": [
+       187,
+       252
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2320
+     ],
+     "valeurs": {
+      "rdw": [
+       2145,
+       2240
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-flyingspur": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 6,
+     "noms": [
+      "FLYING SPUR V8 FLYING SPUR V8",
+      "FLYING SPUR W12 FLYING SPUR W12"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      507,
+      625
+     ],
+     "poids": [
+      2417,
+      2490
+     ],
+     "energie": {
+      "Essence": 48
+     },
+     "boite": {
+      "Automatique 8": 48
+     }
+    },
+    "epa": {
+     "lignes": 10,
+     "noms": [
+      "FLYING SPUR",
+      "FLYING SPUR HYBRID"
+     ],
+     "annees": [
+      2021,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      550,
+      782
+     ]
+    },
+    "rdw": {
+     "lignes": 60,
+     "noms": [
+      "BENTLEY CONT FLYING SPUR",
+      "BENTLEY FLYING SPUR V8",
+      "BENTLEY FLYING SPUR W12",
+      "CONT FLYING SPUR",
+      "FLYING SPUR",
+      "FLYING SPUR AZURE",
+      "FLYING SPUR AZURE HYBRID",
+      "FLYING SPUR AZURE V8",
+      "FLYING SPUR HYBRID",
+      "FLYING SPUR MULLINER",
+      "FLYING SPUR MULLINER HYBRID",
+      "FLYING SPUR MULLINER W12"
+     ],
+     "annees": [
+      2005,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      649
+     ],
+     "poids": [
+      2305,
+      2623
+     ],
+     "cylindree": [
+      2894,
+      5998
+     ],
+     "cylindres": [
+      6,
+      12
+     ],
+     "vehicules": 244
+    },
+    "nz": {
+     "lignes": 42,
+     "noms": [
+      "FLYING SPUR",
+      "FLYING SPUR 4 0P TT",
+      "FLYING SPUR AZURE HYBRID PHEV",
+      "FLYING SPUR HYBRID PHEV 4WD 8AT",
+      "FLYING SPUR MULLINER PHEV 4WD",
+      "FLYING SPUR MULLINER W12",
+      "FLYING SPUR MULLINER W12 AUTO",
+      "FLYING SPUR NEW",
+      "FLYING SPUR PHEV 4WD 8AT",
+      "FLYING SPUR S V8 4 0P 4WD 8AT",
+      "FLYING SPUR SPEED 6 0PT AWD 8AT",
+      "FLYING SPUR SPEED PHEV 4WD 8AT"
+     ],
+     "annees": [
+      2005,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      507,
+      635
+     ],
+     "cylindree": [
+      2894,
+      5998
+     ],
+     "energie": {
+      "Essence": 65,
+      "Hybride": 6
+     },
+     "boite": {
+      "Automatique 8": 44
+     },
+     "vehicules": 71
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      507,
+      635
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       507,
+       625
+      ],
+      "epa": [
+       550,
+       782
+      ],
+      "rdw": [
+       111,
+       649
+      ],
+      "nz": [
+       507,
+       635
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 23,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2330,
+      2505
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2417,
+       2490
+      ],
+      "rdw": [
+       2305,
+       2623
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-markv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bentley-markvi": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "4 25 LITRE MARK VI",
+      "BENTLEY MARK VI",
+      "MARK 6",
+      "MARK 6 SALOON",
+      "MARK 6R",
+      "MARK SIX 4 LITER",
+      "MARK VI",
+      "MARK VI ALPINE",
+      "MARK VI SALOON",
+      "MARK VI SPECIAL",
+      "MARK VI TYPE R"
+     ],
+     "annees": [
+      1947,
+      1953
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      26,
+      196
+     ],
+     "poids": [
+      1230,
+      1980
+     ],
+     "cylindree": [
+      4250,
+      6561
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 47
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "MARK 6",
+      "MARK V1",
+      "MARK VI",
+      "MARK VI COUPE"
+     ],
+     "annees": [
+      1947,
+      1952
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3200,
+      4900
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       26,
+       196
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1850
+     ],
+     "valeurs": {
+      "rdw": [
+       1230,
+       1980
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 34
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bentley-mulsanne1980": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "MULSANNE",
+      "MULSANNE S",
+      "MULSANNE S LWB U9",
+      "MULSANNE S U9",
+      "MULSANNE TURBO"
+     ],
+     "annees": [
+      1981,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      186,
+      326
+     ],
+     "poids": [
+      2000,
+      2319
+     ],
+     "cylindree": [
+      6749,
+      6761
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 38
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "MULSANNE",
+      "MULSANNE L",
+      "MULSANNE S",
+      "MULSANNE SALOON",
+      "MULSANNE TURBO"
+     ],
+     "annees": [
+      1982,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6747,
+      6985
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      172,
+      304
+     ],
+     "valeurs": {
+      "rdw": [
+       186,
+       326
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2245,
+      2320
+     ],
+     "valeurs": {
+      "rdw": [
+       2000,
+       2319
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bentley-mulsanne2010": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 6,
+     "noms": [
+      "MULSANNE MULSANNE",
+      "MULSANNE SPEED MULSANNE SPEED"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      513,
+      537
+     ],
+     "poids": [
+      2685,
+      2685
+     ],
+     "energie": {
+      "Essence": 24
+     },
+     "boite": {
+      "Automatique 8": 30
+     }
+    },
+    "epa": {
+     "lignes": 10,
+     "noms": [
+      "MULSANNE",
+      "MULSANNE SPEED"
+     ],
+     "annees": [
+      2011,
+      2020
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      512,
+      537
+     ]
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "BENTLEY MULSANNE",
+      "BENTLEY MULSANNE SPEED",
+      "MULSANNE",
+      "MULSANNE EXTENDED WHEELBASE",
+      "MULSANNE SPEED"
+     ],
+     "annees": [
+      2010,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      476,
+      525
+     ],
+     "poids": [
+      2560,
+      2705
+     ],
+     "cylindree": [
+      6752,
+      6752
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 34
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "MULSANNE",
+      "MULSANNE 6 8P 8AT",
+      "MULSANNE EWB 6 8P 8AT",
+      "MULSANNE SPEED",
+      "MULSANNE SPEED 6 8P 8AT 2F",
+      "MULSANNE SPEED 6 8P 8AT SL 4D",
+      "MULSANNE SPEED V8",
+      "MULSANNE SPEED V8 AUTO",
+      "MULSANNE V8",
+      "MULSANNE V8 AUTO",
+      "MULSANNE V8 MDS AUTO"
+     ],
+     "annees": [
+      2011,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      513,
+      537
+     ],
+     "cylindree": [
+      6740,
+      6752
+     ],
+     "energie": {
+      "Essence": 38
+     },
+     "boite": {
+      "Automatique 8": 16
+     },
+     "vehicules": 38
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      513,
+      537
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       513,
+       537
+      ],
+      "epa": [
+       512,
+       537
+      ],
+      "rdw": [
+       476,
+       525
+      ],
+      "nz": [
+       513,
+       537
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2650
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2685,
+       2685
+      ],
+      "rdw": [
+       2560,
+       2705
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-rtype": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "R TYPE",
+      "R TYPE CONTINENTAL",
+      "R TYPE CONTINENTAL FASTBACK",
+      "R TYPE DROPHEAD COUPE",
+      "R TYPE HOOPER COUPE",
+      "RTYPE MARK VII 4 6 SUNROOF SLOON"
+     ],
+     "annees": [
+      1952,
+      1955
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      129,
+      184
+     ],
+     "poids": [
+      1340,
+      1980
+     ],
+     "cylindree": [
+      4250,
+      4900
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 14
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "R TYPE"
+     ],
+     "annees": [
+      1953,
+      1954
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4500,
+      5400
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140,
+      153
+     ],
+     "valeurs": {
+      "rdw": [
+       129,
+       184
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1880
+     ],
+     "valeurs": {
+      "rdw": [
+       1340,
+       1980
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 29
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bentley-s1": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "2 AXLE RIGID BODY SALOON S1",
+      "S 1",
+      "S 1 SALOON",
+      "S1",
+      "S1 A SERIE",
+      "S1 SALOON"
+     ],
+     "annees": [
+      1955,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      140,
+      203
+     ],
+     "poids": [
+      1170,
+      2148
+     ],
+     "cylindree": [
+      4300,
+      4900
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 29
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "S 1",
+      "S1"
+     ],
+     "annees": [
+      1955,
+      1958
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2800,
+      5000
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       140,
+       203
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1924
+     ],
+     "valeurs": {
+      "rdw": [
+       1170,
+       2148
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 39
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "bentley-s3": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "BENTLEY S3",
+      "S 3",
+      "S3",
+      "S3 SALOON",
+      "S3 SERIES",
+      "SALOON S3"
+     ],
+     "annees": [
+      1962,
+      1965
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      160,
+      245
+     ],
+     "poids": [
+      1860,
+      2190
+     ],
+     "cylindree": [
+      6141,
+      6230
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 22
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "S3"
+     ],
+     "annees": [
+      1962,
+      1965
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6230,
+      6250
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       160,
+       245
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1918
+     ],
+     "valeurs": {
+      "rdw": [
+       1860,
+       2190
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-speedsix": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SPEEDSIX"
+     ],
+     "annees": [
+      1927,
+      1927
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1810,
+      1810
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "SPEED SIX"
+     ],
+     "annees": [
+      1929,
+      1929
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      8000,
+      8000
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1810,
+       1810
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "bentley-tseries": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "T SERIES"
+     ],
+     "annees": [
+      1968,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      179,
+      179
+     ],
+     "poids": [
+      2030,
+      2230
+     ],
+     "cylindree": [
+      6200,
+      6200
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 5
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "T SERIES",
+      "T SERIES SERIES"
+     ],
+     "annees": [
+      1967,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6230,
+      6750
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       179,
+       179
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      2103
+     ],
+     "valeurs": {
+      "rdw": [
+       2030,
+       2230
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "bentley-torcal": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      821,
+      888
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2700
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "bentley-turbor": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "BENTELT TURBO R",
+      "BENTLEY TURBO R LWB",
+      "TURBO R",
+      "TURBO R LWB U9",
+      "TURBO R U9"
+     ],
+     "annees": [
+      1985,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      296,
+      385
+     ],
+     "poids": [
+      2200,
+      2447
+     ],
+     "cylindree": [
+      6728,
+      6800
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 36
+    },
+    "nz": {
+     "lignes": 20,
+     "noms": [
+      "TURBO R",
+      "TURBO R AUTO",
+      "TURBO R L",
+      "TURBO R R",
+      "TURBO R RL",
+      "TURBO R RT",
+      "TURBO R SALOON"
+     ],
+     "annees": [
+      1985,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      354,
+      354
+     ],
+     "cylindree": [
+      6500,
+      6750
+     ],
+     "energie": {
+      "Essence": 42
+     },
+     "boite": {
+      "Automatique 4": 1
+     },
+     "vehicules": 42
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      360
+     ],
+     "valeurs": {
+      "rdw": [
+       296,
+       385
+      ],
+      "nz": [
+       354,
+       354
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7,
+      "nz": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2450
+     ],
+     "valeurs": {
+      "rdw": [
+       2200,
+       2447
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  }
+ }
+}

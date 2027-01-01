@@ -1,0 +1,736 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "austin-cambridge": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-vandenplasprincess": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      104,
+      177
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-westminster": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-10": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      21
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-10hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-124": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      24
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-126": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-14": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      39,
+      46
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1140
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-15hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1219
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-1520": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-16": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      711,
+      1283
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-16hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1372
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-18": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1575
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-1824": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-2530": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-3litre": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1499
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-30hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-40hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-7": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      375
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-7cv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      381
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-a30": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-a35": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      685
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-a40": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-a40devon": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      41
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      966
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-a40somerset": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1012
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-a40sports": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      47
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      965
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-a70": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-a90atlantic": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      88
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-allegro": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      92
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      869
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-ambassador": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      88,
+      101
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1263
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-apache": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      62
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      889
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-arrow": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      20
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      605
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-etmorris11001300": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      832
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-fx3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-fx4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-freeway": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-gipsy": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      62
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-kimberley": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      102,
+      117
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-maestro": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      62,
+      152
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      875,
+      1095
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-maxi": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      978
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-metro": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      53,
+      103
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-montego": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      949,
+      1185
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-princess": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      122,
+      130
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-sheerline": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      125
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1880,
+      2032
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-twelve1921": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      826,
+      1219
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-twelve1939": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1225
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "austin-twenty": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

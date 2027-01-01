@@ -1,0 +1,5969 @@
+{
+ "bases": {
+  "ademe": "10 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "2519 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "736 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "4113 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "6437 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "audi-a4b5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1170,
+      1620
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a4b6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      344
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1295,
+      1895
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a4b7": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1300,
+      1845
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a4b8": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "A4 B8 2 0L TFSI"
+     ],
+     "annees": [
+      2011,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2000,
+      2000
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120,
+      450
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1485,
+      1870
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-rs7": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "RS 7 SPORTBACK RS 7 SPORTBACK V8 4 0 TFSI 560CH QUATTRO TIPT"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      560,
+      560
+     ],
+     "poids": [
+      1920,
+      1930
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "boite": {
+      "Automatique 8": 6
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "RS7"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      568,
+      568
+     ]
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "RS 7 SPORTBACK",
+      "RS 7 SPORTBACK PERFORMANCE",
+      "RS7 QUATRO",
+      "RS7 SPORTBACK PERFORMANCE"
+     ],
+     "annees": [
+      2013,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      570,
+      678
+     ],
+     "poids": [
+      1895,
+      2040
+     ],
+     "cylindree": [
+      3993,
+      3996
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 125
+    },
+    "nz": {
+     "lignes": 15,
+     "noms": [
+      "RS7",
+      "RS7 QUATTRO",
+      "RS7 QUATTRO V8",
+      "RS7 RS 7 SPORTBACK 4 0 T",
+      "RS7 RS7 PERFORMANCE 4 0P",
+      "RS7 SPORTBACK4 0TFS 4 0P",
+      "RS7 TFSI V8 QUATTRO"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      560,
+      605
+     ],
+     "cylindree": [
+      3990,
+      4000
+     ],
+     "energie": {
+      "Essence": 85
+     },
+     "boite": {
+      "Automatique 8": 67
+     },
+     "vehicules": 85
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      560,
+      600
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       560,
+       560
+      ],
+      "epa": [
+       568,
+       568
+      ],
+      "rdw": [
+       570,
+       678
+      ],
+      "nz": [
+       560,
+       605
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 13,
+      "nz": 1
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1920
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1920,
+       1930
+      ],
+      "rdw": [
+       1895,
+       2040
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-a4b9": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      450
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1395,
+      1900
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a6etron": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "A6 E TRON",
+      "A6 E TRON QUATTRO",
+      "A6 E TRON QUATTRO ULTRA",
+      "A6 E TRON ULTRA",
+      "A6 E TRON ULTRA QUATTRO"
+     ],
+     "annees": [
+      2025,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      367,
+      428
+     ]
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "A6 E TRON S LINE 270KWH EV AT",
+      "A6 E TRON S LINE QUATTRO",
+      "A6 E TRON S LINE QUATTRO 95KWH",
+      "A6 E TRON SEDAN 95KWH EV AWD"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      428,
+      428
+     ],
+     "energie": {
+      "Électrique": 29
+     },
+     "vehicules": 29
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      367,
+      551
+     ],
+     "valeurs": {
+      "epa": [
+       367,
+       428
+      ],
+      "nz": [
+       428,
+       428
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2175,
+      2410
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-q9": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "Q9"
+     ],
+     "annees": [
+      2027,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      435,
+      435
+     ]
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "Q9"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      283,
+      283
+     ],
+     "poids": [
+      2505,
+      2505
+     ],
+     "cylindree": [
+      2967,
+      2967
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      245,
+      600
+     ],
+     "valeurs": {
+      "epa": [
+       435,
+       435
+      ],
+      "rdw": [
+       283,
+       283
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2530
+     ],
+     "valeurs": {
+      "rdw": [
+       2505,
+       2505
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-100c1": {
+   "bases": {
+    "rdw": {
+     "lignes": 26,
+     "noms": [
+      "100",
+      "100 COUPE S",
+      "100 COUPE S AUT",
+      "100 COUPE S AUTOMATIC",
+      "100 GL",
+      "100 L",
+      "100 LS",
+      "100 LS AUTOMATIC",
+      "100 S COUPE",
+      "AUDI 100 4T",
+      "AUDI 100 COUPE S"
+     ],
+     "annees": [
+      1970,
+      1975
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      78,
+      122
+     ],
+     "poids": [
+      1014,
+      1152
+     ],
+     "cylindree": [
+      1760,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 54
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "100 COUPE S",
+      "100 LS",
+      "100 S COUPE"
+     ],
+     "annees": [
+      1974,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1760,
+      1871
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       78,
+       122
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1050,
+      1120
+     ],
+     "valeurs": {
+      "rdw": [
+       1014,
+       1152
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-100c2": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "100 CD 5E",
+      "100 CS",
+      "100 L",
+      "AUDI 100",
+      "AUDI 100 5 E L 5 E GL 5 E",
+      "AUDI 100 GLS"
+     ],
+     "annees": [
+      1978,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      73,
+      143
+     ],
+     "poids": [
+      1070,
+      1240
+     ],
+     "cylindree": [
+      1960,
+      2119
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 6
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "100 GL SE"
+     ],
+     "annees": [
+      1978,
+      1978
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2200,
+      2200
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      136
+     ],
+     "valeurs": {
+      "rdw": [
+       73,
+       143
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1100,
+      1210
+     ],
+     "valeurs": {
+      "rdw": [
+       1070,
+       1240
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-100c3": {
+   "bases": {
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "100",
+      "100 2 22",
+      "100 2 3E",
+      "100 CD",
+      "100 CS",
+      "A 100 K",
+      "AUD1 100 CD",
+      "AUDI 100",
+      "AUDI 100 C",
+      "AUDI 100 CS",
+      "AUDI 100 CS TURBO"
+     ],
+     "annees": [
+      1984,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      222
+     ],
+     "poids": [
+      990,
+      1400
+     ],
+     "cylindree": [
+      1588,
+      2370
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 78
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "100",
+      "100 2 2 EF",
+      "100 C3QUATTRO",
+      "100 CD",
+      "100 TURBO"
+     ],
+     "annees": [
+      1984,
+      1989
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      226,
+      2300
+     ],
+     "energie": {
+      "Essence": 10
+     },
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      165
+     ],
+     "valeurs": {
+      "rdw": [
+       67,
+       222
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 35
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1080,
+      1500
+     ],
+     "valeurs": {
+      "rdw": [
+       990,
+       1400
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-100c4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82,
+      280
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1080,
+      1730
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-200c2": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      170
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1260
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-200c3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1260,
+      1520
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-200quattrotransam": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-225": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      55
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1325,
+      1350
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-50": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "50 GL",
+      "50 LS"
+     ],
+     "annees": [
+      1975,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      53,
+      64
+     ],
+     "poids": [
+      684,
+      684
+     ],
+     "cylindree": [
+      1085,
+      1100
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       53,
+       64
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      685
+     ],
+     "valeurs": {
+      "rdw": [
+       684,
+       684
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-60": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "60",
+      "60 L"
+     ],
+     "annees": [
+      1972,
+      1972
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      58,
+      59
+     ],
+     "poids": [
+      944,
+      992
+     ],
+     "cylindree": [
+      1496,
+      1496
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      72,
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       58,
+       59
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      980,
+      1100
+     ],
+     "valeurs": {
+      "rdw": [
+       944,
+       992
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-80b1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      81
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      835,
+      855
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-80b2": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      112
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      910,
+      1120
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-80b3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020,
+      1240
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-80b4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1190,
+      1520
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-90": {
+   "bases": {
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "90",
+      "AUDI 80 AUDI 90",
+      "AUDI 90",
+      "AUDI 90 2 3E",
+      "AUDI 90 COUPE",
+      "AUDI 90 TD"
+     ],
+     "annees": [
+      1985,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      178
+     ],
+     "poids": [
+      920,
+      1352
+     ],
+     "cylindree": [
+      1588,
+      2309
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 34
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "90",
+      "90 2 2 E",
+      "90 2 3 E",
+      "90 2 3E",
+      "90 23E",
+      "90 COUPE",
+      "90 GT QUATRO",
+      "90 QUATRO",
+      "AUDI 90"
+     ],
+     "annees": [
+      1985,
+      1991
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1990,
+      2309
+     ],
+     "energie": {
+      "Essence": 19
+     },
+     "vehicules": 19
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      170
+     ],
+     "valeurs": {
+      "rdw": [
+       63,
+       178
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       920,
+       1352
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "audi-90quattroimsagto": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      720
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1206
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-920": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1640,
+      1655
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a1gb": {
+   "bases": {
+    "rdw": {
+     "lignes": 29,
+     "noms": [
+      "A1",
+      "A1 ALLSTREET",
+      "A1 CITY CARVER",
+      "A1 CITYCARVER",
+      "A1 SPORTBACK",
+      "AUDI A1"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      204
+     ],
+     "poids": [
+      1035,
+      1265
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 18854
+    },
+    "nz": {
+     "lignes": 40,
+     "noms": [
+      "A1",
+      "A1 30 TFSI ADVANCE 81KW",
+      "A1 30 TFSI ADVANCED 1 0",
+      "A1 35 TFSI",
+      "A1 35 TFSI S LINE 1 5P",
+      "A1 35 TFSI S LINE 1 5PT",
+      "A1 A1 30TFSI 1 0P",
+      "A1 A1 30TFSI ADVANCED 1",
+      "A1 A1 35TFSI S LINE 1 5",
+      "A1 A1 SPORTBACK 1 4 TFS",
+      "A1 A1 SPORTBACK 40 TFSI",
+      "A1 ADVANCED SPORTBACK"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      110,
+      435
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "energie": {
+      "Essence": 831
+     },
+     "boite": {
+      "Automatique 7": 780
+     },
+     "vehicules": 831
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      207
+     ],
+     "valeurs": {
+      "rdw": [
+       77,
+       204
+      ],
+      "nz": [
+       110,
+       435
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 110
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1065,
+      1335
+     ],
+     "valeurs": {
+      "rdw": [
+       1035,
+       1265
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-a18x": {
+   "bases": {
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "A1 8X"
+     ],
+     "annees": [
+      2016,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      999,
+      1395
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82,
+      231
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1040,
+      1400
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 7,
+     "noms": [
+      "A2 1 4L 75CH",
+      "A2 1 4TDI 75CH",
+      "A2 1 4TDI 90CH",
+      "A2 1 6L FSI",
+      "A2 1 6L FSI 110CH"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      110
+     ],
+     "energie": {
+      "Essence": 10,
+      "Diesel": 8
+     }
+    },
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "A 2",
+      "A2",
+      "A2 1 2 TDI",
+      "A2 1 4",
+      "A2 1 4 5V",
+      "A2 1 6FSI",
+      "AUDI A2"
+     ],
+     "annees": [
+      2000,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      116
+     ],
+     "poids": [
+      830,
+      1100
+     ],
+     "cylindree": [
+      1191,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 3290
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "A2",
+      "A2 1 4",
+      "A2 1 4 TDI",
+      "A2 1 4 TDI MAN",
+      "A2 1 6 FSI SE",
+      "A2 FSI",
+      "A2 FSI SPORT",
+      "A2 SE",
+      "A2 TDI SE"
+     ],
+     "annees": [
+      2001,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      75,
+      75
+     ],
+     "cylindree": [
+      1390,
+      1598
+     ],
+     "energie": {
+      "Essence": 8,
+      "Diesel": 3
+     },
+     "boite": {
+      "Manuelle 5": 1
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      61,
+      110
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       110
+      ],
+      "rdw": [
+       63,
+       116
+      ],
+      "nz": [
+       75,
+       75
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      895,
+      1030
+     ],
+     "valeurs": {
+      "rdw": [
+       830,
+       1100
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-a2etron": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "A2 E TRON 125 KW",
+      "A2 E TRON 140 KW",
+      "A2 E TRON 170 KW",
+      "A2 E TRON 240 KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      104,
+      109
+     ],
+     "poids": [
+      1815,
+      1905
+     ],
+     "vehicules": 71
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      326
+     ],
+     "valeurs": {
+      "rdw": [
+       104,
+       109
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1915,
+      2005
+     ],
+     "valeurs": {
+      "rdw": [
+       1815,
+       1905
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-a38l": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      225
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1090,
+      1320
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a38p": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "A3 8P"
+     ],
+     "annees": [
+      2012,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1800,
+      1800
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1280,
+      1650
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a38v": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105,
+      400
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1225,
+      1695
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a38y": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      310,
+      333
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1255,
+      1660
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a58t": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      165,
+      450
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1495,
+      1610
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a5f5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      470
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1465,
+      1935
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a6allroadquattro": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "A6 ALLROAD QUATTRO",
+      "A6 ALLROAD QUATTRO 4 2 V8",
+      "A6 ALLROAD QUATTRO V",
+      "AUDI A6 ALLROAD QUATTRO"
+     ],
+     "annees": [
+      2004,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      159,
+      346
+     ],
+     "poids": [
+      1735,
+      1885
+     ],
+     "cylindree": [
+      2698,
+      4163
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 498
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "A6 ALLROAD QUATTRO",
+      "A6 ALLROAD QUATTRO 4 2",
+      "A6 ALLROAD QUATTRO AU",
+      "A6 ALLROAD QUATTRO TDI"
+     ],
+     "annees": [
+      2003,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2496,
+      4200
+     ],
+     "energie": {
+      "Essence": 21,
+      "Diesel": 4
+     },
+     "vehicules": 25
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      204,
+      349
+     ],
+     "valeurs": {
+      "rdw": [
+       159,
+       346
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1930,
+      1985
+     ],
+     "valeurs": {
+      "rdw": [
+       1735,
+       1885
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-a6c4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      326
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1235,
+      1670
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a6c5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1320,
+      1765
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a6c6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1445,
+      1950
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a6c7": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1460,
+      1950
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a6c8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1715,
+      2150
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a6c9": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      270
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1845,
+      2075
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a7c7": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      605
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1735,
+      2030
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a7ii": {
+   "bases": {
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "A7",
+      "A7 55 TFSIE",
+      "A7 55 TFSIE QUATTRO",
+      "AUDI A7 QUATTRO"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      251,
+      340
+     ]
+    },
+    "rdw": {
+     "lignes": 22,
+     "noms": [
+      "A7 50 TFSI E",
+      "A7 55 TFSI",
+      "A7 55 TFSI E",
+      "A7 S5 TFSI E",
+      "A7 SPORTBACK"
+     ],
+     "annees": [
+      2018,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      25,
+      334
+     ],
+     "poids": [
+      1605,
+      2040
+     ],
+     "cylindree": [
+      1798,
+      2995
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 973
+    },
+    "nz": {
+     "lignes": 25,
+     "noms": [
+      "A7",
+      "A7 55 TFSI QUATTRO",
+      "A7 A7 SPORTBACK 3 0 BIT",
+      "A7 HYBRID",
+      "A7 MHEV 55 SPORT TFSI",
+      "A7 QUATTRO",
+      "A7 QUATTRO HYBRID",
+      "A7 S LINE QUATTRO",
+      "A7 S LINE TDI QUATTRO",
+      "A7 S LINE TFSI QUATTRO",
+      "A7 SPORT 40 TDI S A",
+      "A7 SPORTBACK"
+     ],
+     "annees": [
+      2018,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      313,
+      313
+     ],
+     "cylindree": [
+      1968,
+      2995
+     ],
+     "energie": {
+      "Hybride": 26,
+      "Essence": 20,
+      "Diesel": 17
+     },
+     "boite": {
+      "Automatique 8": 11
+     },
+     "vehicules": 63
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      367
+     ],
+     "valeurs": {
+      "epa": [
+       251,
+       340
+      ],
+      "rdw": [
+       25,
+       334
+      ],
+      "nz": [
+       313,
+       313
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1755,
+      2000
+     ],
+     "valeurs": {
+      "rdw": [
+       1605,
+       2040
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-a8d2": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "A8 L",
+      "A8 QUATTRO"
+     ],
+     "annees": [
+      2000,
+      2002
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      314,
+      314
+     ]
+    },
+    "rdw": {
+     "lignes": 64,
+     "noms": [
+      "4D AUDI A8",
+      "A8",
+      "A8 128 KW",
+      "A8 128 KW AUT",
+      "A8 169 KW AUT",
+      "A8 169 KW QUATTRO AUT",
+      "A8 2 8",
+      "A8 2 8 QUAT AUT",
+      "A8 220 KW AUT",
+      "A8 4 2 QUATTRO",
+      "A8 4 2 QUATTRO AUTO",
+      "A8 6 0"
+     ],
+     "annees": [
+      1994,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      139,
+      413
+     ],
+     "poids": [
+      1535,
+      2047
+     ],
+     "cylindree": [
+      2496,
+      5998
+     ],
+     "cylindres": [
+      6,
+      12
+     ],
+     "vehicules": 652
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "A8",
+      "A8 2 8",
+      "A8 2 8 A",
+      "A8 3 7 QUATTRO",
+      "A8 4 2 AUTO",
+      "A8 4 2 QUATTRO",
+      "A8 4 2 QUATTRO AUTO",
+      "A8 4 2 QUATTRO TIP",
+      "A8 4 2 T TRONIC",
+      "A8 4 2L QUATTRO T T",
+      "A8 4 2QUATTRO",
+      "A8 QUATTRO"
+     ],
+     "annees": [
+      1995,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      299,
+      334
+     ],
+     "cylindree": [
+      2771,
+      4200
+     ],
+     "energie": {
+      "Essence": 43
+     },
+     "boite": {
+      "Automatique 5": 6,
+      "Automatique 6": 6,
+      "Automatique 4": 5
+     },
+     "vehicules": 43
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      420
+     ],
+     "valeurs": {
+      "epa": [
+       314,
+       314
+      ],
+      "rdw": [
+       139,
+       413
+      ],
+      "nz": [
+       299,
+       334
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1460,
+      1950
+     ],
+     "valeurs": {
+      "rdw": [
+       1535,
+       2047
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-a8d3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      210,
+      450
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1800,
+      1995
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a8d4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1870,
+      2170
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-a8d5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1995,
+      2405
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-abtaudittr": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      360
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1080
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-cabriolet": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      175
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1370,
+      1455
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-coupeb3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      113,
+      230
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1170,
+      1400
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-coupegt": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "AUDI COUPE GT",
+      "COUPE GT"
+     ],
+     "annees": [
+      1983,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      273
+     ],
+     "poids": [
+      1004,
+      1080
+     ],
+     "cylindree": [
+      1984,
+      2226
+     ],
+     "cylindres": [
+      5,
+      5
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "COUPE GT",
+      "COUPE GT AUTO"
+     ],
+     "annees": [
+      1982,
+      1988
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1924,
+      2244
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      136
+     ],
+     "valeurs": {
+      "rdw": [
+       111,
+       273
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 101
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      950,
+      1300
+     ],
+     "valeurs": {
+      "rdw": [
+       1004,
+       1080
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-forschungsauto": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      108
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1179
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-front": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1325
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-nuvolari": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1001
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-q2": {
+   "bases": {
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "A3 LIM Q2 0TFSI",
+      "AUDI Q2",
+      "Q2",
+      "Q2 1 4 TFSI",
+      "Q2 1 6 TDI",
+      "Q2 2 0TFSI",
+      "Q2 30TFSI ADVANCED EDITION"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      107,
+      184
+     ],
+     "poids": [
+      1180,
+      1405
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 18790
+    },
+    "nz": {
+     "lignes": 67,
+     "noms": [
+      "A4 A4 ALLROAD Q 2 0TDI",
+      "Q2",
+      "Q2 1L PETROL AUTO",
+      "Q2 2 0 TFSI QUATTRO 2 0",
+      "Q2 35 TFSI",
+      "Q2 35 TFSI 1 5PT 7AT",
+      "Q2 35 TFSI S TRONIC 1 4",
+      "Q2 35 TFSI S TRONIC 1 5",
+      "Q2 40 TFSI Q S LINE 2 0",
+      "Q2 40 TFSI QUATTRO",
+      "Q2 40 TFSI S LINE",
+      "Q2 40 TSFI QUATTRO"
+     ],
+     "annees": [
+      2016,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      300
+     ],
+     "cylindree": [
+      1395,
+      1984
+     ],
+     "energie": {
+      "Essence": 1812
+     },
+     "boite": {
+      "Automatique 7": 1811
+     },
+     "vehicules": 1881
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       107,
+       184
+      ],
+      "nz": [
+       150,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1280,
+      1585
+     ],
+     "valeurs": {
+      "rdw": [
+       1180,
+       1405
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-q38u": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      125,
+      367
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1385,
+      1730
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-q3ii": {
+   "bases": {
+    "epa": {
+     "lignes": 9,
+     "noms": [
+      "Q3",
+      "Q3 40 TFSI QUATTRO",
+      "Q3 S LINE 45 TFSI QUATTRO"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      187,
+      231
+     ]
+    },
+    "rdw": {
+     "lignes": 29,
+     "noms": [
+      "AUDI Q3",
+      "AUDI Q3 2 0T",
+      "Q3",
+      "Q3 1 4 TFSI",
+      "Q3 2 0T",
+      "Q3 2 0TFSI QUAT",
+      "Q3 35 TFSI",
+      "Q3 40 TFSI QUATTRO",
+      "Q3 45",
+      "Q3 45 TFSI E 5DRS S TRONIC",
+      "Q3 QUATTRO",
+      "Q3 S LINE"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      22,
+      254
+     ],
+     "poids": [
+      1360,
+      1600
+     ],
+     "cylindree": [
+      1395,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 11316
+    },
+    "nz": {
+     "lignes": 50,
+     "noms": [
+      "Q3",
+      "Q3 35 TFSI",
+      "Q3 35 TFSI ADVANCED 1 4",
+      "Q3 35 TFSI S TRONIC",
+      "Q3 40 TFSI",
+      "Q3 40 TFSI QUATTRO",
+      "Q3 45 TFSI E PHEV 6HD",
+      "Q3 45 TFSI Q S LINE 2 0",
+      "Q3 45TFSI 180KWQ S LINE",
+      "Q3 Q3 2 0 TFSI Q 132 KW",
+      "Q3 Q3 35 TFSI ADVANCED",
+      "Q3 Q3 45 TFSI ADVANCED"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      245
+     ],
+     "cylindree": [
+      1395,
+      1984
+     ],
+     "energie": {
+      "Essence": 1119
+     },
+     "boite": {
+      "Automatique 7": 1024,
+      "Automatique 6": 58
+     },
+     "vehicules": 1164
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      400
+     ],
+     "valeurs": {
+      "epa": [
+       187,
+       231
+      ],
+      "rdw": [
+       22,
+       254
+      ],
+      "nz": [
+       150,
+       245
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1535,
+      1655
+     ],
+     "valeurs": {
+      "rdw": [
+       1360,
+       1600
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "audi-q3iii": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "Q3 Q3 SPORTBACK Q3 SPORTBACK 35 TFSI 150CH BVM6"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      150,
+      150
+     ],
+     "poids": [
+      1450,
+      1450
+     ],
+     "cylindree": [
+      1498,
+      1498
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "boite": {
+      "Manuelle 6": 1
+     }
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "Q3"
+     ],
+     "annees": [
+      2026,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      259,
+      259
+     ]
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      148
+     ],
+     "valeurs": {
+      "ademe": [
+       150,
+       150
+      ],
+      "epa": [
+       259,
+       259
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 1,
+      "epa": 75
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      3693
+     ],
+     "valeurs": {
+      "ademe": [
+       1450,
+       1450
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 61
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "audi-q4etron": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "Q4 E TRON 40",
+      "Q4 E TRON 50",
+      "Q4 E TRON 50 SPORTBACK"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      204,
+      299
+     ]
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "AUDI Q4 E TRON",
+      "Q4 E TRON",
+      "Q4 E TRON PERFORMANCE",
+      "Q4 E TRON QUATTRO",
+      "Q4 E TRON QUATTRO PERF"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      83,
+      118
+     ],
+     "poids": [
+      1940,
+      2145
+     ],
+     "vehicules": 2002
+    },
+    "nz": {
+     "lignes": 31,
+     "noms": [
+      "Q4 E TRON",
+      "Q4 E TRON 40 S LINE",
+      "Q4 E TRON 55 E TRON 250KWH EV",
+      "Q4 E TRON ADV 40 E TRON 77KWH",
+      "Q4 E TRON ADV 40 E TRON 82KWH",
+      "Q4 E TRON ADV 45 E TRON 210KWH",
+      "Q4 E TRON ADV 45 E TRON 77KWH",
+      "Q4 E TRON S LINE",
+      "Q4 E TRON S LINE 50 E TRON",
+      "Q4 E TRON S LINE 50 E TRON 77K",
+      "Q4 E TRON S LINE 50 E TRON 82K",
+      "Q4 E TRON S LINE 55 E TRON"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      204,
+      340
+     ],
+     "energie": {
+      "Électrique": 311
+     },
+     "vehicules": 311
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      340
+     ],
+     "valeurs": {
+      "epa": [
+       204,
+       299
+      ],
+      "rdw": [
+       83,
+       118
+      ],
+      "nz": [
+       204,
+       340
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1890,
+      2210
+     ],
+     "valeurs": {
+      "rdw": [
+       1940,
+       2145
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-q58r": {
+   "bases": {
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "Q5 8R",
+      "Q5 8R V6 TDI S LINE"
+     ],
+     "annees": [
+      2011,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2967,
+      2998
+     ],
+     "energie": {
+      "Diesel": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      180,
+      354
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1755,
+      2075
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-q5fy": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      367
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1795,
+      2105
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-q5gu": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1910,
+      2245
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-q6etron": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "Q6 E TRON",
+      "Q6 E TRON QUATTRO",
+      "Q6 E TRON ULTRA"
+     ],
+     "annees": [
+      2025,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      306,
+      428
+     ]
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "AUDI Q6 E TRON",
+      "Q6 E TRON QUATRO"
+     ],
+     "annees": [
+      2024,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      163,
+      163
+     ],
+     "poids": [
+      2300,
+      2400
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "Q6 E TRON ADVANCED 225KWH EV",
+      "Q6 E TRON S LINE 95KWH EV AWD",
+      "Q6 E TRON S LINE QUATTRO 95KWH",
+      "Q6 E TRON SQ6 360KWH EV AWD AT",
+      "Q6 E TRON SQ6 SPORTBACK 95KWH",
+      "Q6 E TRON SQ6 SPORTBACK EV AWD"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      428,
+      489
+     ],
+     "energie": {
+      "Électrique": 125
+     },
+     "vehicules": 125
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      388,
+      517
+     ],
+     "valeurs": {
+      "epa": [
+       306,
+       428
+      ],
+      "rdw": [
+       163,
+       163
+      ],
+      "nz": [
+       428,
+       489
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 21,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2400,
+      2425
+     ],
+     "valeurs": {
+      "rdw": [
+       2300,
+       2400
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-q74l": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "Q7 4L"
+     ],
+     "annees": [
+      2012,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2967,
+      2967
+     ],
+     "energie": {
+      "Diesel": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      204,
+      500
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2195,
+      2710
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-q74m": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      177,
+      507
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1985,
+      2535
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-q8": {
+   "bases": {
+    "epa": {
+     "lignes": 12,
+     "noms": [
+      "Q8",
+      "Q8 QUATTRO",
+      "RS Q8",
+      "RS Q8 PERFORMANCE"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      340,
+      640
+     ]
+    },
+    "rdw": {
+     "lignes": 39,
+     "noms": [
+      "AUDI Q8 HYBRID",
+      "Q8",
+      "Q8 50 TDI",
+      "Q8 55 TFSI E",
+      "Q8 55 TFSI E QUATTRO",
+      "Q8 55 TFSI QUATTRO",
+      "Q8 560 TFSI E",
+      "Q8 60 TFSI E",
+      "Q8 PREMIUM PLUS S LINE",
+      "Q8 QUATTRO I HEV",
+      "RS Q8"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      639
+     ],
+     "poids": [
+      2080,
+      2415
+     ],
+     "cylindree": [
+      2967,
+      3996
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 5839
+    },
+    "nz": {
+     "lignes": 76,
+     "noms": [
+      "Q8",
+      "Q8 3 0DT 4WD 8AT",
+      "Q8 5 0 TDI QUATTRO",
+      "Q8 50 TDI QUATTRO",
+      "Q8 50TDI QUATTRO 286PS",
+      "Q8 50TDI QUATTRO SLINE",
+      "Q8 55 TFSI",
+      "Q8 55 TFSI 3 0P 4WD 8AT",
+      "Q8 55 TFSI 3 0PEHT 4WD",
+      "Q8 55 TFSI 3 0PT AWD",
+      "Q8 HYBRID",
+      "Q8 PHEV 4WD 8AT"
+     ],
+     "annees": [
+      2018,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      286,
+      640
+     ],
+     "cylindree": [
+      2967,
+      3996
+     ],
+     "energie": {
+      "Essence": 405,
+      "Diesel": 336,
+      "Hybride": 127
+     },
+     "boite": {
+      "Automatique 8": 788
+     },
+     "vehicules": 872
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      381,
+      600
+     ],
+     "valeurs": {
+      "epa": [
+       340,
+       640
+      ],
+      "rdw": [
+       68,
+       639
+      ],
+      "nz": [
+       286,
+       640
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 11,
+      "rdw": 6,
+      "nz": 25
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      2270
+     ],
+     "valeurs": {
+      "rdw": [
+       2080,
+       2415
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-quattro": {
+   "bases": {
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "200 QUATTRO",
+      "80 COUPE QUATTRO",
+      "80 QUATTRO",
+      "85 COUPE QUATTRO",
+      "85 QUATTRO",
+      "A6 AV E TRON QUATTRO",
+      "A6 SB E TRON QUATTRO",
+      "AUDI 200 QUATTRO",
+      "AUDI 80 QUATTRO",
+      "AUDI 85 AUDI 80 QUATTRO",
+      "AUDI COUPE QUATTRO",
+      "AUDI QUATTRO"
+     ],
+     "annees": [
+      1981,
+      1992
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      65,
+      234
+     ],
+     "poids": [
+      1100,
+      2300
+     ],
+     "cylindree": [
+      1760,
+      2771
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 87
+    },
+    "nz": {
+     "lignes": 40,
+     "noms": [
+      "200 AVANTE QUATTRO",
+      "200 QUATTRO",
+      "200 QUATTRO EXCLUSIV",
+      "80 QUATTRO",
+      "AUDI QUATTRO COUPE",
+      "COUPE QUATTRO",
+      "GT QUATTRO",
+      "QUATTRO",
+      "QUATTRO 20 VALVE",
+      "QUATTRO 200",
+      "QUATTRO 20V",
+      "QUATTRO 4X4 TURBO CO"
+     ],
+     "annees": [
+      1981,
+      1991
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1800,
+      3562
+     ],
+     "energie": {
+      "Essence": 107
+     },
+     "vehicules": 107
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       65,
+       234
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1280
+     ],
+     "valeurs": {
+      "rdw": [
+       1100,
+       2300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "audi-r842": {
+   "bases": {
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "R8 4 2 FSI",
+      "R8 4 2 FSI Q R TRONIC",
+      "R8 4 2 QUATTRO",
+      "R8 4 2 QUATTRO MAN",
+      "R8 4 2 QUATTRO R TRONIC"
+     ],
+     "annees": [
+      2007,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      409,
+      420
+     ],
+     "cylindree": [
+      4163,
+      4163
+     ],
+     "energie": {
+      "Essence": 37
+     },
+     "boite": {
+      "Automatique 6": 25,
+      "Manuelle 6": 9
+     },
+     "vehicules": 37
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      570
+     ],
+     "valeurs": {
+      "nz": [
+       409,
+       420
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 28
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1635
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-r84s": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      540,
+      620
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1590,
+      1870
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-rsq3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "RS Q3 RS Q3 2 5 TFSI 310CH QUATTRO S TRONIC"
+     ],
+     "annees": [
+      2014,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      310,
+      310
+     ],
+     "poids": [
+      1655,
+      1655
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "boite": {
+      "Automatique 7": 2
+     }
+    },
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "AUDI RS Q3 SPORTBACK",
+      "RS Q3",
+      "RS Q3 PERFORMANCE",
+      "RS Q3 QUATTRO",
+      "RS Q3 SPORTBACK"
+     ],
+     "annees": [
+      2013,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      306,
+      410
+     ],
+     "poids": [
+      1630,
+      1690
+     ],
+     "cylindree": [
+      2480,
+      2480
+     ],
+     "cylindres": [
+      5,
+      5
+     ],
+     "vehicules": 923
+    },
+    "nz": {
+     "lignes": 37,
+     "noms": [
+      "Q3 RS Q3",
+      "Q3 RS Q3 2 5PT 4WD 7AT",
+      "Q3 RS Q3 294 KW 2 5PT",
+      "Q3 RS Q3 PERFORMANCE 2",
+      "Q3 RS Q3 PERFORMANCE2 5",
+      "Q3 RS Q3 SPORTBACK 2 5P",
+      "Q3 RSQ3",
+      "Q3 RSQ3 2 5TFSI Q S TRO",
+      "Q3 RSQ3 2 5TFSI Q STRON",
+      "RS Q3",
+      "RSQ3",
+      "RSQ3 QUATTRO"
+     ],
+     "annees": [
+      2014,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      310,
+      400
+     ],
+     "cylindree": [
+      2480,
+      2480
+     ],
+     "energie": {
+      "Essence": 693
+     },
+     "boite": {
+      "Automatique 7": 626
+     },
+     "vehicules": 693
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      310,
+      400
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       310,
+       310
+      ],
+      "rdw": [
+       306,
+       410
+      ],
+      "nz": [
+       310,
+       400
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1730,
+      1790
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1655,
+       1655
+      ],
+      "rdw": [
+       1630,
+       1690
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-rs2": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "RS2"
+     ],
+     "annees": [
+      1994,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      311,
+      311
+     ],
+     "poids": [
+      1535,
+      1535
+     ],
+     "cylindree": [
+      2225,
+      2225
+     ],
+     "cylindres": [
+      5,
+      5
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "RS2"
+     ],
+     "annees": [
+      1994,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2226,
+      2226
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      315
+     ],
+     "valeurs": {
+      "rdw": [
+       311,
+       311
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1650
+     ],
+     "valeurs": {
+      "rdw": [
+       1535,
+       1535
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-rs3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "RS 3 SPORTBACK RS 3 SPORTBACK 2 5 TFSI 367 CH QUATTRO S TRON"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      367,
+      367
+     ],
+     "poids": [
+      1520,
+      1520
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "boite": {
+      "Automatique 7": 4
+     }
+    },
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "RS3"
+     ],
+     "annees": [
+      2019,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      399,
+      407
+     ]
+    },
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "AUDI RS3 SB QUATTRO",
+      "QUATTRO RS 3 SPORTBACK",
+      "RS 3",
+      "RS 3 LIMOUSINE",
+      "RS 3 SPORTBACK",
+      "RS3",
+      "RS3 LIMOUSINE",
+      "RS3 QUATTRO",
+      "RS3 SB QUATTRO"
+     ],
+     "annees": [
+      2011,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      369,
+      474
+     ],
+     "poids": [
+      1485,
+      1550
+     ],
+     "cylindree": [
+      2480,
+      2480
+     ],
+     "cylindres": [
+      5,
+      5
+     ],
+     "vehicules": 1518
+    },
+    "nz": {
+     "lignes": 35,
+     "noms": [
+      "A3 RS 3 SPORTBACK",
+      "A3 RS 3 SPORTBACK 2 5 T",
+      "A3 RS3",
+      "A3 RS3 SEDAN 2 5PT 4WD",
+      "A3 RS3 SPORTBACK 2 5PT",
+      "RS3",
+      "RS3 QUATTRO",
+      "RS3 QUATTRO TFSI",
+      "RS3 S TRONIC",
+      "RS3 SB 2 5 TFSI QUATTRO",
+      "RS3 SEDAN",
+      "RS3 SPORTBACK"
+     ],
+     "annees": [
+      2011,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      340,
+      400
+     ],
+     "cylindree": [
+      2480,
+      2480
+     ],
+     "energie": {
+      "Essence": 599
+     },
+     "boite": {
+      "Automatique 7": 382,
+      "Automatique 8": 168
+     },
+     "vehicules": 599
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      340,
+      407
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       367,
+       367
+      ],
+      "epa": [
+       399,
+       407
+      ],
+      "rdw": [
+       369,
+       474
+      ],
+      "nz": [
+       340,
+       400
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 16,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1585,
+      1650
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1520,
+       1520
+      ],
+      "rdw": [
+       1485,
+       1550
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-rs4": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "RS4"
+     ],
+     "annees": [
+      2007,
+      2008
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      426,
+      426
+     ]
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "AUDI RS4",
+      "QUATTRO AUDI RS4",
+      "QUATTRO AUDI RS4 4 2",
+      "RS4",
+      "RS4 4 2"
+     ],
+     "annees": [
+      2000,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      389,
+      451
+     ],
+     "poids": [
+      1465,
+      1850
+     ],
+     "cylindree": [
+      2671,
+      4163
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 16
+    },
+    "nz": {
+     "lignes": 37,
+     "noms": [
+      "A4 QUATTRO RS4",
+      "QUATTRO RS4",
+      "RS4",
+      "RS4 4 2 M6Q",
+      "RS4 ADVANT",
+      "RS4 FS1 QUATRO",
+      "RS4 FSI",
+      "RS4 FSI QUATTRO",
+      "RS4 FSI QUATTRO AUTO",
+      "RS4 QUATTRO",
+      "RS4 SEDAN MANUAL",
+      "RS4 TFSI QUATTRO"
+     ],
+     "annees": [
+      2001,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      420,
+      420
+     ],
+     "cylindree": [
+      1460,
+      4200
+     ],
+     "energie": {
+      "Essence": 244
+     },
+     "boite": {
+      "Manuelle 6": 97
+     },
+     "vehicules": 244
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      450
+     ],
+     "valeurs": {
+      "epa": [
+       426,
+       426
+      ],
+      "rdw": [
+       389,
+       451
+      ],
+      "nz": [
+       420,
+       420
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 5,
+      "rdw": 0,
+      "nz": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1790
+     ],
+     "valeurs": {
+      "rdw": [
+       1465,
+       1850
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "audi-rs5": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "RS5 COUPE RS 5 COUPE V8 FSI 450CH QUATTRO S TRONIC 7"
+     ],
+     "annees": [
+      2013,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      450,
+      450
+     ],
+     "poids": [
+      1715,
+      1715
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "boite": {
+      "Automatique 7": 4
+     }
+    },
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "RS5"
+     ],
+     "annees": [
+      2013,
+      2022
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      450,
+      514
+     ]
+    },
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "AUDI RS5",
+      "QUATTRO AUDI RS5",
+      "RS 5",
+      "RS 5 COUP",
+      "RS 5 COUPE",
+      "RS 5 LIMOUSINE",
+      "RS 5 SPORTBACK",
+      "RS 5 SPORTBACK TFSI SPORTBACK QUATTRO",
+      "RS5",
+      "RS5 COUPE",
+      "RS5 QUATTRO",
+      "RS5 SPORTBACK"
+     ],
+     "annees": [
+      2010,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      438,
+      541
+     ],
+     "poids": [
+      1630,
+      1810
+     ],
+     "cylindree": [
+      2894,
+      4163
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 406
+    },
+    "nz": {
+     "lignes": 39,
+     "noms": [
+      "A5 S LINE RS5",
+      "RS5",
+      "RS5 4 2 FSI QUATTRO",
+      "RS5 4 2 V8 QUATTRO",
+      "RS5 4 2L PETROL",
+      "RS5 CAB4 2FSIQSTRON 4 2P",
+      "RS5 COUPE 4",
+      "RS5 F SI QUARTTR",
+      "RS5 FSI QUATTRO",
+      "RS5 FSI QUATTRO AUTO",
+      "RS5 FSI QUATTRO S A",
+      "RS5 QUATTRO"
+     ],
+     "annees": [
+      2010,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      450,
+      450
+     ],
+     "cylindree": [
+      2894,
+      4163
+     ],
+     "energie": {
+      "Essence": 338
+     },
+     "boite": {
+      "Automatique 8": 162,
+      "Automatique 7": 106
+     },
+     "vehicules": 339
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      450
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       450,
+       450
+      ],
+      "epa": [
+       450,
+       514
+      ],
+      "rdw": [
+       438,
+       541
+      ],
+      "nz": [
+       450,
+       450
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 14,
+      "rdw": 20,
+      "nz": 0
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1715,
+      1730
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1715,
+       1715
+      ],
+      "rdw": [
+       1630,
+       1810
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-rs6": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "RS6"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      456,
+      456
+     ]
+    },
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "AUDI RS6",
+      "AUDI RS6 QUATTRO",
+      "QUATTRO RS6",
+      "RS 6",
+      "RS6",
+      "RS6 4 2",
+      "RS6 QUATTRO",
+      "RS6 QUATTRO AUTO"
+     ],
+     "annees": [
+      2002,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      439,
+      597
+     ],
+     "poids": [
+      1800,
+      2210
+     ],
+     "cylindree": [
+      3996,
+      5000
+     ],
+     "cylindres": [
+      8,
+      10
+     ],
+     "vehicules": 32
+    },
+    "nz": {
+     "lignes": 59,
+     "noms": [
+      "A6 QUATTRO RS6",
+      "A6 RS6",
+      "A6 RS6 SEDAN",
+      "QUATTRO RS6",
+      "RS6",
+      "RS6 4G",
+      "RS6 ADVANT",
+      "RS6 AVANTE",
+      "RS6 AVTFSIQTIP 4 0P 8AT",
+      "RS6 LAUNCH ED TFSI MHEV",
+      "RS6 PERFORMANCE QUATTRO",
+      "RS6 PERFORMANCE TFSI"
+     ],
+     "annees": [
+      2002,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      450,
+      605
+     ],
+     "cylindree": [
+      3990,
+      4995
+     ],
+     "energie": {
+      "Essence": 381
+     },
+     "boite": {
+      "Automatique 8": 222,
+      "Automatique 6": 36
+     },
+     "vehicules": 382
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      450,
+      580
+     ],
+     "valeurs": {
+      "epa": [
+       456,
+       456
+      ],
+      "rdw": [
+       439,
+       597
+      ],
+      "nz": [
+       450,
+       605
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 3,
+      "nz": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1840,
+      2025
+     ],
+     "valeurs": {
+      "rdw": [
+       1800,
+       2210
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-s1": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "S1 S1 2 0 TFSI 231CH",
+      "S1 SPORTBACK S1 2 0 TFSI 231CH"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      231,
+      231
+     ],
+     "poids": [
+      1315,
+      1340
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "boite": {
+      "Manuelle 6": 8
+     }
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "S1",
+      "S1 SPORTBACK"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      227,
+      308
+     ],
+     "poids": [
+      1260,
+      1315
+     ],
+     "cylindree": [
+      1984,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 152
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "A1 S1 QUATTRO 2 0P 4WD",
+      "S1",
+      "S1 QUATTRO"
+     ],
+     "annees": [
+      2014,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      231,
+      231
+     ],
+     "cylindree": [
+      1980,
+      1984
+     ],
+     "energie": {
+      "Essence": 63
+     },
+     "boite": {
+      "Manuelle 6": 34
+     },
+     "vehicules": 63
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      256
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       231,
+       231
+      ],
+      "rdw": [
+       227,
+       308
+      ],
+      "nz": [
+       231,
+       231
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 20,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1315
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1315,
+       1340
+      ],
+      "rdw": [
+       1260,
+       1315
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-s2": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "S2"
+     ],
+     "annees": [
+      1991,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      212,
+      223
+     ],
+     "poids": [
+      1457,
+      1541
+     ],
+     "cylindree": [
+      2226,
+      2226
+     ],
+     "cylindres": [
+      5,
+      5
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "80 S2",
+      "COUPE S2",
+      "COUPE S2 6SPD",
+      "S2"
+     ],
+     "annees": [
+      1991,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      230,
+      230
+     ],
+     "cylindree": [
+      2226,
+      2226
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "boite": {
+      "Manuelle 6": 3
+     },
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      220,
+      230
+     ],
+     "valeurs": {
+      "rdw": [
+       212,
+       223
+      ],
+      "nz": [
+       230,
+       230
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1525
+     ],
+     "valeurs": {
+      "rdw": [
+       1457,
+       1541
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-s3": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 1,
+     "noms": [
+      "S3 3P 225CH BV6"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      224,
+      224
+     ],
+     "energie": {
+      "Essence": 1
+     }
+    },
+    "rdw": {
+     "lignes": 34,
+     "noms": [
+      "A3 S3",
+      "AUDI A3 S3",
+      "AUDI A3 WAHL AUDI S3",
+      "AUDI A3 WAHLW AUDI S3",
+      "AUDI S3",
+      "AUDI S3 QUATTRO",
+      "S3",
+      "S3 QUATRO",
+      "S3 QUATTRO"
+     ],
+     "annees": [
+      1997,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      93,
+      261
+     ],
+     "poids": [
+      1065,
+      1594
+     ],
+     "cylindree": [
+      1595,
+      3189
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 291
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "S3",
+      "S3 1 8T 3DR QUATTRO",
+      "S3 1 8T 3DR QUATTRO MAN",
+      "S3 QUATTRO"
+     ],
+     "annees": [
+      1999,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      209,
+      224
+     ],
+     "cylindree": [
+      1781,
+      1800
+     ],
+     "energie": {
+      "Essence": 73
+     },
+     "boite": {
+      "Manuelle 6": 38,
+      "Manuelle 5": 31
+     },
+     "vehicules": 73
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      225
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       224,
+       224
+      ],
+      "rdw": [
+       93,
+       261
+      ],
+      "nz": [
+       209,
+       224
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 16,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1090,
+      1320
+     ],
+     "valeurs": {
+      "rdw": [
+       1065,
+       1594
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-s4": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 12,
+     "noms": [
+      "S4 3 0 TFSI 333 CH",
+      "S4 3 0 TFSI 333 CH S TRONIC",
+      "S4 345CH",
+      "S4 345CH BV6",
+      "S4 345CH TIPTRONIC",
+      "S4 LIMOUSINE S4 V6 3 0 TFSI 333CH QUATTRO S TRONIC 7",
+      "S4 S4 3 0 TFSI 333CH QUATTRO",
+      "S4 S4 3 0 TFSI 333CH QUATTRO S TRONIC 7",
+      "S4 V8 4 2L 344CH QUATTRO",
+      "S4 V8 4 2L 344CH QUATTRO TIPTRONIC"
+     ],
+     "annees": [
+      2003,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      333,
+      344
+     ],
+     "poids": [
+      1705,
+      1705
+     ],
+     "energie": {
+      "Essence": 26
+     },
+     "boite": {
+      "Automatique 7": 7,
+      "Manuelle 6": 1
+     }
+    },
+    "epa": {
+     "lignes": 18,
+     "noms": [
+      "S4",
+      "S4 SEDAN"
+     ],
+     "annees": [
+      2000,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      253,
+      359
+     ]
+    },
+    "rdw": {
+     "lignes": 104,
+     "noms": [
+      "80 AUDI A4 S4",
+      "8D AUDI A4 S4",
+      "8D AUDI S4",
+      "A4 S4",
+      "A4 WW AUDI S4",
+      "AUDI A4 S4",
+      "AUDI A4 WW AUDI S4",
+      "AUDI S4",
+      "AUDI S4 3 0 TFSI QUATTRO",
+      "AUDI S4 AV 3 0TFSI",
+      "AUDI S4 AV QU 3 0TFSI",
+      "AUDI S4 AV QUATTRO B7"
+     ],
+     "annees": [
+      1992,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      93,
+      447
+     ],
+     "poids": [
+      1270,
+      1845
+     ],
+     "cylindree": [
+      1595,
+      4163
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 875
+    },
+    "nz": {
+     "lignes": 148,
+     "noms": [
+      "A4 S4",
+      "A6 S4",
+      "QUATTRO S4",
+      "QUATTRO S4 2 7",
+      "S4",
+      "S4 2 7 TURBO MAN",
+      "S4 3 0",
+      "S4 3 0 TFSI",
+      "S4 3 0 TFSI QUATTRO",
+      "S4 3 0 TFSI S TRONIC",
+      "S4 3 0 TFSI SEDAN",
+      "S4 3 0 V6T QUATTRO"
+     ],
+     "annees": [
+      1993,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      265,
+      354
+     ],
+     "cylindree": [
+      2671,
+      4165
+     ],
+     "energie": {
+      "Essence": 1106
+     },
+     "boite": {
+      "Manuelle 6": 150,
+      "Automatique 6": 45,
+      "Automatique 8": 33,
+      "Automatique 7": 18
+     },
+     "vehicules": 1109
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      265
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       333,
+       344
+      ],
+      "epa": [
+       253,
+       359
+      ],
+      "rdw": [
+       93,
+       447
+      ],
+      "nz": [
+       265,
+       354
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 30,
+      "epa": 35,
+      "rdw": 69,
+      "nz": 34
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1705,
+      1910
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1705,
+       1705
+      ],
+      "rdw": [
+       1270,
+       1845
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 26
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "audi-s5": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 13,
+     "noms": [
+      "S5 COUPE S5 COUPE V6 3 0 TFSI 333CH QUATTRO S TRONIC 7",
+      "S5 S5 SPORTBACK V6 3 0 TFSI 333CH QUATTRO S TRONIC 7",
+      "S5 S5 V8 4 2 FSI 354CH QUATTRO",
+      "S5 S5 V8 4 2 FSI 354CH QUATTRO TIPTRONIC 6",
+      "S5 SPORTBACK",
+      "S5 SPORTBACK S5 SPORTBACK V6 3 0 TFSI 333CH QUATTRO S TRONIC",
+      "S5 V8 4 2 FSI 354 CH",
+      "S5 V8 4 2 FSI 354 CH TIPTRONIC",
+      "S5 V8 4 2 FSI 354CH QUATTRO BV6"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      333,
+      354
+     ],
+     "poids": [
+      1675,
+      1745
+     ],
+     "energie": {
+      "Essence": 23
+     },
+     "boite": {
+      "Automatique 7": 13,
+      "Manuelle 6": 1,
+      "Automatique 6": 1
+     }
+    },
+    "epa": {
+     "lignes": 9,
+     "noms": [
+      "S5"
+     ],
+     "annees": [
+      2008,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      338,
+      359
+     ]
+    },
+    "rdw": {
+     "lignes": 52,
+     "noms": [
+      "AUDI S 5",
+      "AUDI S5",
+      "AUDI S5 3 0 TFSI QUATTRO",
+      "AUDI S5 COUPE QUATTRO",
+      "AUDI S5 QUATTRO S TRONIC",
+      "S 5 COUP 4 2 FSI QUATTRO",
+      "S5",
+      "S5 3 0 TFSI",
+      "S5 3 0TFSI",
+      "S5 4 2 FSI QUATRO",
+      "S5 CAB 3 0TFSI",
+      "S5 COUP"
+     ],
+     "annees": [
+      2007,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      322,
+      423
+     ],
+     "poids": [
+      1575,
+      1805
+     ],
+     "cylindree": [
+      2995,
+      4163
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 925
+    },
+    "nz": {
+     "lignes": 140,
+     "noms": [
+      "A5 S5",
+      "A5 S5 TFSI",
+      "A5 S5 TFSI QUATTRO",
+      "A5 S5 TFSI QUATTRO AUTO",
+      "A5 S5 TSFI QUATTRO AUTO",
+      "S5",
+      "S5 3 0 QUATTRO",
+      "S5 3 0TSFIQ STRON 245KW",
+      "S5 4 2 FSI",
+      "S5 4 2 FSI QU",
+      "S5 4 2 FSI QU AT ABS",
+      "S5 4 2 FSI QUATTRO"
+     ],
+     "annees": [
+      2007,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      333,
+      354
+     ],
+     "cylindree": [
+      2990,
+      4200
+     ],
+     "energie": {
+      "Essence": 732
+     },
+     "boite": {
+      "Automatique 7": 199,
+      "Automatique 8": 81,
+      "Automatique 6": 59,
+      "Manuelle 6": 35
+     },
+     "vehicules": 732
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      354
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       333,
+       354
+      ],
+      "epa": [
+       338,
+       359
+      ],
+      "rdw": [
+       322,
+       423
+      ],
+      "nz": [
+       333,
+       354
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "epa": 5,
+      "rdw": 19,
+      "nz": 6
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1630
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1675,
+       1745
+      ],
+      "rdw": [
+       1575,
+       1805
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-s6": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 10,
+     "noms": [
+      "S6 340CH BV6",
+      "S6 340CH TIPTRONIC",
+      "S6 LIMOUSINE S6 V8 4 0 TFSI 420 CH QUATTRO S TRONIC 7",
+      "S6 LIMOUSINE S6 V8 4 0 TFSI 420CH QUATTRO S TRONIC 7",
+      "S6 LIMOUSINE S6 V8 4 0 TFSI 450CH QUATTRO S TRONIC 7 19",
+      "S6 LIMOUSINE S6 V8 4 0 TFSI 450CH QUATTRO S TRONIC 7 20 ET 2",
+      "S6 V10 5 2 FSI 435CH QUATTRO TIPTRONIC"
+     ],
+     "annees": [
+      2003,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      340,
+      450
+     ],
+     "poids": [
+      1895,
+      1895
+     ],
+     "energie": {
+      "Essence": 19
+     },
+     "boite": {
+      "Automatique 7": 10
+     }
+    },
+    "epa": {
+     "lignes": 8,
+     "noms": [
+      "S6"
+     ],
+     "annees": [
+      2007,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      435,
+      456
+     ]
+    },
+    "rdw": {
+     "lignes": 68,
+     "noms": [
+      "A6 S6",
+      "AUDI A6 S6",
+      "AUDI A6 S6 ALLROAD",
+      "AUDI A6 WW AUDI S6",
+      "AUDI A6 WW AUDI S6 WW AUD",
+      "AUDI S6",
+      "AUDI S6 4 2 QUATTRO LIMOU",
+      "AUDI S6 QUATTRO",
+      "AUDIA6 WW AUDI S6",
+      "S 6",
+      "S6",
+      "S6 5 2FSI"
+     ],
+     "annees": [
+      1994,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      147,
+      455
+     ],
+     "poids": [
+      1500,
+      2276
+     ],
+     "cylindree": [
+      1896,
+      5204
+     ],
+     "cylindres": [
+      4,
+      10
+     ],
+     "vehicules": 530
+    },
+    "nz": {
+     "lignes": 64,
+     "noms": [
+      "A6 QUATTRO S6",
+      "S6",
+      "S6 4 0 TFSI Q S TRONIC",
+      "S6 4 0 TFSI QUATTRO",
+      "S6 5 2 FSI QUATTRO",
+      "S6 AV 4 0TFSI Q S TRON",
+      "S6 AVANTE",
+      "S6 BASE GRADE",
+      "S6 BLACK EDITION TFSI",
+      "S6 QUATTRO AUTO",
+      "S6 S6 QUATTRO",
+      "S6 S6 SEDAN 4 0 TFSI 33"
+     ],
+     "annees": [
+      1994,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      230,
+      450
+     ],
+     "cylindree": [
+      2226,
+      5205
+     ],
+     "energie": {
+      "Essence": 264
+     },
+     "boite": {
+      "Automatique 7": 82,
+      "Automatique 5": 26,
+      "Automatique 6": 25
+     },
+     "vehicules": 265
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      230,
+      450
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       340,
+       450
+      ],
+      "epa": [
+       435,
+       456
+      ],
+      "rdw": [
+       147,
+       455
+      ],
+      "nz": [
+       230,
+       450
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 1,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1445,
+      2100
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1895,
+       1895
+      ],
+      "rdw": [
+       1500,
+       2276
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 24,
+      "rdw": 4
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "audi-s8": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 6,
+     "noms": [
+      "S8 S8 V8 4 0 TFSI 520 CH QUATTRO TIPTRONIC 8",
+      "S8 S8 V8 4 0 TFSI 520CH QUATTRO TIPTRONIC 8",
+      "S8 V10 5 2 FSI 450CH QUATTRO TIPTRONIC"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      450,
+      519
+     ],
+     "poids": [
+      1975,
+      1990
+     ],
+     "energie": {
+      "Essence": 18
+     },
+     "boite": {
+      "Automatique 8": 8
+     }
+    },
+    "epa": {
+     "lignes": 20,
+     "noms": [
+      "S8",
+      "S8 PLUS",
+      "S8 QUATTRO"
+     ],
+     "annees": [
+      2001,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      365,
+      1013
+     ]
+    },
+    "rdw": {
+     "lignes": 67,
+     "noms": [
+      "4D AUDI S8",
+      "A8 S8 A8L",
+      "AUDI A8 S8 A8L",
+      "AUDI S8",
+      "AUDI S8 5 2 FSI",
+      "AUDI S8 5 2FSI",
+      "AUDI S8 QUATTRO",
+      "AUDI S8 QUATTRO 4 0",
+      "S 8",
+      "S 8 QUATTRO",
+      "S8",
+      "S8 4 2 AUT 5V"
+     ],
+     "annees": [
+      1997,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      331,
+      674
+     ],
+     "poids": [
+      1705,
+      2205
+     ],
+     "cylindree": [
+      3993,
+      5204
+     ],
+     "cylindres": [
+      8,
+      10
+     ],
+     "vehicules": 738
+    },
+    "nz": {
+     "lignes": 64,
+     "noms": [
+      "A8 S8 420 KW 4 0PT",
+      "S8",
+      "S8 4 0 T FSI 382KW",
+      "S8 4 2 QUATTRO",
+      "S8 4 2 T TRONIC",
+      "S8 4 2L QUATTRO T T",
+      "S8 5 2 QUATTRO TIP",
+      "S8 5 2 QUATTRO V10",
+      "S8 FSI 5 2",
+      "S8 QUATRO V8 TFSI",
+      "S8 QUATRRO",
+      "S8 QUATTRO"
+     ],
+     "annees": [
+      1997,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      340,
+      605
+     ],
+     "cylindree": [
+      3992,
+      5205
+     ],
+     "energie": {
+      "Essence": 233
+     },
+     "boite": {
+      "Automatique 8": 103,
+      "Automatique 6": 36,
+      "Automatique 5": 26
+     },
+     "vehicules": 233
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      331,
+      605
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       450,
+       519
+      ],
+      "epa": [
+       365,
+       1013
+      ],
+      "rdw": [
+       331,
+       674
+      ],
+      "nz": [
+       340,
+       605
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 67,
+      "rdw": 11,
+      "nz": 0
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1730,
+      1990
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1975,
+       1990
+      ],
+      "rdw": [
+       1705,
+       2205
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 12,
+      "rdw": 1
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "audi-tt8j": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160,
+      360
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1315,
+      1610
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-tt8n": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "TT 8N"
+     ],
+     "annees": [
+      2006,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      249,
+      249
+     ],
+     "poids": [
+      1424,
+      1424
+     ],
+     "cylindree": [
+      1780,
+      1780
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      250
+     ],
+     "valeurs": {
+      "rdw": [
+       249,
+       249
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1205,
+      1395
+     ],
+     "valeurs": {
+      "rdw": [
+       1424,
+       1424
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "audi-ttfv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      180,
+      400
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1285,
+      1570
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-typea": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1400
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-typeb": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      28
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      830
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-typecalpensieger": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      35
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      920
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-typee": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1225
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-typeg": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1250
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-typem": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2500
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-typep": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      30
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      825
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-typerimperator": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2300
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-typet": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1800
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-v8": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "A8 V8",
+      "V8"
+     ],
+     "annees": [
+      1989,
+      1994
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      239,
+      257
+     ],
+     "poids": [
+      1619,
+      1760
+     ],
+     "cylindree": [
+      3560,
+      3562
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 4
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "V8"
+     ],
+     "annees": [
+      1990,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3200,
+      3600
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250,
+      280
+     ],
+     "valeurs": {
+      "rdw": [
+       239,
+       257
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1710,
+      1810
+     ],
+     "valeurs": {
+      "rdw": [
+       1619,
+       1760
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "audi-zwickau": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2100
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "audi-etron": {
+   "bases": {
+    "epa": {
+     "lignes": 19,
+     "noms": [
+      "A8 E TRON",
+      "AUDI E TRON 55 QUATTRO SPORTBACK",
+      "E TRON",
+      "E TRON 55 QUATTRO",
+      "E TRON S",
+      "E TRON SPORTBACK",
+      "Q5 E TRON",
+      "SQ6 E TRON",
+      "SQ8 E TRON",
+      "SQ8 E TRON 20",
+      "SQ8 E TRON SPORTBACK 20",
+      "SQ8 E TRON SPORTBACK 21 22"
+     ],
+     "annees": [
+      2019,
+      2025
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      251,
+      503
+     ]
+    },
+    "rdw": {
+     "lignes": 58,
+     "noms": [
+      "A3 40 E TRON",
+      "A3 E TRON",
+      "A3 SPORTBACK E TRON",
+      "AUDI E TRON",
+      "AUDI SQ6 E TRON",
+      "AUDI SQ8 ETRON",
+      "E TRON",
+      "E TRON 50",
+      "E TRON 55",
+      "E TRON 55 QU",
+      "E TRON 55QU",
+      "E TRON S"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      66,
+      296
+     ],
+     "poids": [
+      1530,
+      2630
+     ],
+     "cylindree": [
+      1395,
+      1395
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 15981
+    },
+    "nz": {
+     "lignes": 34,
+     "noms": [
+      "A3 SPORTBACK E TRON",
+      "E TRON",
+      "E TRON 300KW EV 4WD AT",
+      "E TRON 55 QUATTRO",
+      "E TRON 95KWH EV 4WD AT",
+      "E TRON E TRON 50 QUATTRO",
+      "E TRON E TRON S SPORTBACK",
+      "E TRON E TRON S SPORTBACK 9",
+      "E TRON E TRON S SPORTBACK E",
+      "E TRON QUATTRO",
+      "E TRON S QUATTRO",
+      "E TRON SPORTBACK"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      503
+     ],
+     "cylindree": [
+      1,
+      1395
+     ],
+     "energie": {
+      "Électrique": 540,
+      "Hybride": 48
+     },
+     "boite": {
+      "Variation continue": 48
+     },
+     "vehicules": 588
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      503
+     ],
+     "valeurs": {
+      "epa": [
+       251,
+       503
+      ],
+      "rdw": [
+       66,
+       296
+      ],
+      "nz": [
+       150,
+       503
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2445,
+      2555
+     ],
+     "valeurs": {
+      "rdw": [
+       1530,
+       2630
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 37
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "audi-etrongt": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "E TRON GT",
+      "RS E TRON GT"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      476,
+      646
+     ]
+    },
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "AUDI E TRON GT",
+      "AUDI RS E TRON GT QU",
+      "E TRON GT",
+      "E TRON GT QUATTRO",
+      "RS E TRON GT",
+      "RS E TRON GT PERFORMANCE",
+      "S E TRON GT"
+     ],
+     "annees": [
+      2021,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      96,
+      230
+     ],
+     "poids": [
+      2250,
+      2320
+     ],
+     "vehicules": 1045
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "E TRON GT",
+      "E TRON GT QUATTRO 93KWH EV 4WD",
+      "E TRON GT RS E TRON 440KW EV",
+      "E TRON GT RS E TRON 93KWH EV",
+      "E TRON GT RS E TRON GT 83KWH",
+      "RS E TRON GT"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      646,
+      646
+     ],
+     "energie": {
+      "Électrique": 148
+     },
+     "vehicules": 148
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      646
+     ],
+     "valeurs": {
+      "epa": [
+       476,
+       646
+      ],
+      "rdw": [
+       96,
+       230
+      ],
+      "nz": [
+       646,
+       646
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 26,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2200
+     ],
+     "valeurs": {
+      "rdw": [
+       2250,
+       2320
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  }
+ }
+}

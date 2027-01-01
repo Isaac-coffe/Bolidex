@@ -1,0 +1,2540 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "20 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "73 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "66 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "383 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "rollsroyce-phantomv": {
+   "bases": {
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "PHANTOM",
+      "PHANTOM V",
+      "PHANTOM V LIMOUSINE"
+     ],
+     "annees": [
+      1960,
+      1967
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6230,
+      6750
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2540
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-phantomvii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "PHANTOM PHANTOM"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      460,
+      460
+     ],
+     "poids": [
+      2560,
+      2670
+     ],
+     "energie": {
+      "Essence": 48
+     },
+     "boite": {
+      "Automatique 8": 32,
+      "Automatique 7": 16
+     }
+    },
+    "epa": {
+     "lignes": 10,
+     "noms": [
+      "PHANTOM",
+      "PHANTOM EWB"
+     ],
+     "annees": [
+      2010,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      459,
+      459
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "PHANTOM",
+      "PHANTOM DROPHEAD COUP"
+     ],
+     "annees": [
+      2006,
+      2008
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      441,
+      476
+     ],
+     "poids": [
+      2595,
+      2612
+     ],
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "PHANTOM",
+      "PHANTOM AUTO",
+      "PHANTOM DROPHEAD AUTO",
+      "PHANTOM FK62",
+      "PHANTOM SEDAN",
+      "PHANTOM SERIES 2",
+      "PHANTOM V12 SWB AUTO"
+     ],
+     "annees": [
+      2003,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      460,
+      460
+     ],
+     "cylindree": [
+      6740,
+      6750
+     ],
+     "energie": {
+      "Essence": 21
+     },
+     "boite": {
+      "Automatique 6": 1
+     },
+     "vehicules": 21
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      460
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       460,
+       460
+      ],
+      "epa": [
+       459,
+       459
+      ],
+      "rdw": [
+       441,
+       476
+      ],
+      "nz": [
+       460,
+       460
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2550,
+      2670
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2560,
+       2670
+      ],
+      "rdw": [
+       2595,
+       2612
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-spectre": {
+   "bases": {
+    "epa": {
+     "lignes": 11,
+     "noms": [
+      "BLACK BADGE SPECTRE 22 WHEELS",
+      "BLACK BADGE SPECTRE 23 WHEELS",
+      "SPECTRE 22 WHEELS",
+      "SPECTRE 23 WHEELS"
+     ],
+     "annees": [
+      2024,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      1,
+      659
+     ]
+    },
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "BLACK BADGE SPECTRE",
+      "SPECTRE"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      81,
+      246
+     ],
+     "poids": [
+      2865,
+      2920
+     ],
+     "vehicules": 11
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "SPECTRE 107KWH EV 4WD AT",
+      "SPECTRE 485KWH EV 4WD AT"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 9
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      585
+     ],
+     "valeurs": {
+      "epa": [
+       1,
+       659
+      ],
+      "rdw": [
+       81,
+       246
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 100,
+      "rdw": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2975
+     ],
+     "valeurs": {
+      "rdw": [
+       2865,
+       2920
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-10hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-100ex": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-15hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      15
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-20hp1905": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      20
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-2025hp": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "20 25 HP"
+     ],
+     "annees": [
+      1930,
+      1930
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3700,
+      3700
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1192
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-2530": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "25 30"
+     ],
+     "annees": [
+      1936,
+      1936
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      107,
+      107
+     ],
+     "poids": [
+      1861,
+      1861
+     ],
+     "cylindree": [
+      4257,
+      4257
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "25 30",
+      "25 30 DE VILLE SEDANCA"
+     ],
+     "annees": [
+      1937,
+      1938
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4200,
+      4257
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       107,
+       107
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1861,
+       1861
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "rollsroyce-30hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      30
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-boattail": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      571
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-camargue": {
+   "bases": {
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "CAMARGUE"
+     ],
+     "annees": [
+      1980,
+      1981
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6750,
+      6750
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2329
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-corniche1971": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "CORNICHE"
+     ],
+     "annees": [
+      1979,
+      1983
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      186,
+      227
+     ],
+     "poids": [
+      2180,
+      2280
+     ],
+     "cylindree": [
+      6681,
+      6750
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "CORNICHE",
+      "CORNICHE 111",
+      "CORNICHE 2",
+      "CORNICHE 2 DOOR",
+      "CORNICHE III",
+      "CORNICHE V8"
+     ],
+     "annees": [
+      1971,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5000,
+      6996
+     ],
+     "energie": {
+      "Essence": 18
+     },
+     "vehicules": 18
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      329
+     ],
+     "valeurs": {
+      "rdw": [
+       186,
+       227
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2223,
+      2735
+     ],
+     "valeurs": {
+      "rdw": [
+       2180,
+       2280
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-corniche2000": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CORNICHE"
+     ],
+     "annees": [
+      2000,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      344,
+      344
+     ],
+     "poids": [
+      2715,
+      2715
+     ],
+     "cylindree": [
+      6750,
+      6750
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "CORNICHE"
+     ],
+     "annees": [
+      2001,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6750,
+      6750
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      339
+     ],
+     "valeurs": {
+      "rdw": [
+       344,
+       344
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2736
+     ],
+     "valeurs": {
+      "rdw": [
+       2715,
+       2715
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-cullinan": {
+   "bases": {
+    "epa": {
+     "lignes": 11,
+     "noms": [
+      "CULLINAN",
+      "CULLINAN BLACK BADGE"
+     ],
+     "annees": [
+      2019,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      571,
+      599
+     ]
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "BLACK BADGE CULLINAN",
+      "CULLINAN",
+      "CULLINAN BLACK BADGE"
+     ],
+     "annees": [
+      2018,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      558,
+      609
+     ],
+     "poids": [
+      2635,
+      2700
+     ],
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 21
+    },
+    "nz": {
+     "lignes": 19,
+     "noms": [
+      "CULLINAN 6 7P 8AT",
+      "CULLINAN 6 7P AWD 8AT",
+      "CULLINAN 6 7P RWD 8AT SL 5DR",
+      "CULLINAN BLACK BADGE",
+      "CULLINAN BLACK BADGE 6 7P",
+      "CULLINAN BLACK BADGE 6 7P 4WD",
+      "CULLINAN BLACK BADGE 6 7P AWD",
+      "CULLINAN SERIES II 6 8L V12",
+      "CULLINAN V12"
+     ],
+     "annees": [
+      2019,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      571,
+      608
+     ],
+     "cylindree": [
+      6740,
+      6749
+     ],
+     "energie": {
+      "Essence": 49
+     },
+     "boite": {
+      "Automatique 8": 45
+     },
+     "vehicules": 49
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      571,
+      600
+     ],
+     "valeurs": {
+      "epa": [
+       571,
+       599
+      ],
+      "rdw": [
+       558,
+       609
+      ],
+      "nz": [
+       571,
+       608
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 2,
+      "nz": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2660
+     ],
+     "valeurs": {
+      "rdw": [
+       2635,
+       2700
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-dawn": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "DAWN"
+     ],
+     "annees": [
+      2016,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      571,
+      571
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "DAWN"
+     ],
+     "annees": [
+      2016,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      573,
+      609
+     ],
+     "poids": [
+      2535,
+      2535
+     ],
+     "cylindree": [
+      6592,
+      6592
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 20
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "DAWN",
+      "DAWN 6 6P 8AT",
+      "DAWN 6 6P 8AT CV 2DR 4S",
+      "DAWN BLACK BADGE V12",
+      "DAWN V12",
+      "DAWN V12 AUTO"
+     ],
+     "annees": [
+      2016,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      571,
+      571
+     ],
+     "cylindree": [
+      6592,
+      6592
+     ],
+     "energie": {
+      "Essence": 16
+     },
+     "boite": {
+      "Automatique 8": 3
+     },
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      571,
+      601
+     ],
+     "valeurs": {
+      "epa": [
+       571,
+       571
+      ],
+      "rdw": [
+       573,
+       609
+      ],
+      "nz": [
+       571,
+       571
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2560
+     ],
+     "valeurs": {
+      "rdw": [
+       2535,
+       2535
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-droptail": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      593
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-ghost": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "GHOST GHOST"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      571,
+      601
+     ],
+     "poids": [
+      2360,
+      2450
+     ],
+     "energie": {
+      "Essence": 40
+     },
+     "boite": {
+      "Automatique 8": 40
+     }
+    },
+    "epa": {
+     "lignes": 12,
+     "noms": [
+      "GHOST",
+      "GHOST EWB"
+     ],
+     "annees": [
+      2010,
+      2019
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      571,
+      633
+     ]
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "GHOST",
+      "ROLLS ROYCE GHOST"
+     ],
+     "annees": [
+      2014,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      563,
+      596
+     ],
+     "poids": [
+      1335,
+      2335
+     ],
+     "cylindree": [
+      6592,
+      6592
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 6
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "GHOST",
+      "GHOST EWB",
+      "GHOST SEDAN",
+      "GHOST V12",
+      "GHOST V12 AUTO",
+      "GHOST V12 EWB AUTO",
+      "GHOST V12 SWB AUTO"
+     ],
+     "annees": [
+      2010,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      571,
+      571
+     ],
+     "cylindree": [
+      6590,
+      6600
+     ],
+     "energie": {
+      "Essence": 47
+     },
+     "boite": {
+      "Automatique 8": 15
+     },
+     "vehicules": 47
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      570,
+      611
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       571,
+       601
+      ],
+      "epa": [
+       571,
+       633
+      ],
+      "rdw": [
+       563,
+       596
+      ],
+      "nz": [
+       571,
+       571
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 4,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2470
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2360,
+       2450
+      ],
+      "rdw": [
+       1335,
+       2335
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 46
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "rollsroyce-ghostii": {
+   "bases": {
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "GHOST",
+      "GHOST BLACK BADGE"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      571,
+      633
+     ]
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "GHOST"
+     ],
+     "annees": [
+      2022,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      558,
+      558
+     ],
+     "poids": [
+      2465,
+      2465
+     ],
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "GHOST 6 7P 8AT",
+      "GHOST 6 7PT 4WD 8AT SL 4DR",
+      "GHOST BLACK BADGE 6 7PT"
+     ],
+     "annees": [
+      2022,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      571,
+      600
+     ],
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "energie": {
+      "Essence": 10
+     },
+     "boite": {
+      "Automatique 8": 10
+     },
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      571
+     ],
+     "valeurs": {
+      "epa": [
+       571,
+       633
+      ],
+      "rdw": [
+       558,
+       558
+      ],
+      "nz": [
+       571,
+       600
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 11,
+      "rdw": 0,
+      "nz": 5
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2490,
+      2530
+     ],
+     "valeurs": {
+      "rdw": [
+       2465,
+       2465
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-phantom2017": {
+   "bases": {
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "PHANTOM",
+      "PHANTOM EWB"
+     ],
+     "annees": [
+      2017,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      459,
+      571
+     ]
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "PHANTOM"
+     ],
+     "annees": [
+      2018,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      563,
+      584
+     ],
+     "poids": [
+      2535,
+      2660
+     ],
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "PHANTOM",
+      "PHANTOM 6 7PT 8AT",
+      "PHANTOM V12"
+     ],
+     "annees": [
+      2018,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      571,
+      571
+     ],
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "energie": {
+      "Essence": 9
+     },
+     "boite": {
+      "Automatique 8": 6
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      571
+     ],
+     "valeurs": {
+      "epa": [
+       459,
+       571
+      ],
+      "rdw": [
+       563,
+       584
+      ],
+      "nz": [
+       571,
+       571
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 20,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2600
+     ],
+     "valeurs": {
+      "rdw": [
+       2535,
+       2660
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-phantomcoupe": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "PHANTOM COUPE PHANTOM COUPE"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      460,
+      460
+     ],
+     "poids": [
+      2580,
+      2580
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "boite": {
+      "Automatique 8": 8,
+      "Automatique 7": 4
+     }
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "PHANTOM COUPE"
+     ],
+     "annees": [
+      2009,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      476,
+      476
+     ],
+     "poids": [
+      2595,
+      2595
+     ],
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "PHANTOM COUPE"
+     ],
+     "annees": [
+      2009,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      460,
+      460
+     ],
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "boite": {
+      "Automatique 6": 1
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      460
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       460,
+       460
+      ],
+      "rdw": [
+       476,
+       476
+      ],
+      "nz": [
+       460,
+       460
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2590
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2580,
+       2580
+      ],
+      "rdw": [
+       2595,
+       2595
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-phantomdropheadcoupe": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "PHANTOM DROPHEAD COU PHANTOM DROPHEAD COUPE",
+      "PHANTOM DROPHEAD COUPE PHANTOM DROPHEAD COUPE"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      460,
+      460
+     ],
+     "poids": [
+      2630,
+      2630
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "boite": {
+      "Automatique 8": 8,
+      "Automatique 7": 4
+     }
+    },
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "PHANTOM DROPHEAD COUPE"
+     ],
+     "annees": [
+      2008,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      444,
+      468
+     ],
+     "poids": [
+      2550,
+      2619
+     ],
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "PHANTOM DROP HEAD COUPE",
+      "PHANTOM DROPHEAD COUPE"
+     ],
+     "annees": [
+      2008,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6749,
+      6749
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      460
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       460,
+       460
+      ],
+      "rdw": [
+       444,
+       468
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2620
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2630,
+       2630
+      ],
+      "rdw": [
+       2550,
+       2619
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-phantomi": {
+   "bases": {
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "PHANTOM",
+      "PHANTOM 1",
+      "PHANTOM I",
+      "PHANTOM P1 40 50"
+     ],
+     "annees": [
+      1925,
+      1928
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5000,
+      7768
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1450
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-phantomii": {
+   "bases": {
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "PHANTOM II",
+      "PHANTOM II 40 50"
+     ],
+     "annees": [
+      1929,
+      1934
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      7600,
+      8000
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1495
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-phantomiii": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "PHANTOM 3"
+     ],
+     "annees": [
+      1937,
+      1937
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      180,
+      180
+     ],
+     "poids": [
+      2555,
+      2555
+     ],
+     "cylindree": [
+      7340,
+      7340
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "PHANTOM 111"
+     ],
+     "annees": [
+      1937,
+      1938
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      7000,
+      7340
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       180,
+       180
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1837,
+      3500
+     ],
+     "valeurs": {
+      "rdw": [
+       2555,
+       2555
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 28
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "rollsroyce-phantomiv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1497
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-phantomvi": {
+   "bases": {
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "PHANTOM",
+      "PHANTOM HEARSE"
+     ],
+     "annees": [
+      1970,
+      1973
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6230,
+      6250
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2500
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-silvercloud": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "ROLLS ROYCE SILVER CLOUD II",
+      "SILVER CLOUD III"
+     ],
+     "annees": [
+      1962,
+      1965
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      187,
+      209
+     ],
+     "poids": [
+      2020,
+      2190
+     ],
+     "cylindree": [
+      6230,
+      6250
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 3
+    },
+    "nz": {
+     "lignes": 18,
+     "noms": [
+      "SILVER CLOUD",
+      "SILVER CLOUD 1",
+      "SILVER CLOUD 11",
+      "SILVER CLOUD 2",
+      "SILVER CLOUD 3",
+      "SILVER CLOUD III",
+      "SILVER CLOUD SERIES 3"
+     ],
+     "annees": [
+      1955,
+      1965
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3000,
+      6800
+     ],
+     "energie": {
+      "Essence": 36
+     },
+     "vehicules": 36
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      155
+     ],
+     "valeurs": {
+      "rdw": [
+       187,
+       209
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 35
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2108
+     ],
+     "valeurs": {
+      "rdw": [
+       2020,
+       2190
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-silverdawn": {
+   "bases": {
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "SILVER DAWN"
+     ],
+     "annees": [
+      1949,
+      1954
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      3000,
+      4566
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-silverghost": {
+   "bases": {
+    "nz": {
+     "lignes": 13,
+     "noms": [
+      "40 50 SILVER GHOST",
+      "SILVER GHOST",
+      "SILVER GHOST 40 50",
+      "SILVER GHOST SPEEDSTER"
+     ],
+     "annees": [
+      1907,
+      1925
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5820,
+      7764
+     ],
+     "energie": {
+      "Essence": 15
+     },
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      80
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1760
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-silverseraph": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "SILVER SERAPH SILVER"
+     ],
+     "annees": [
+      1998,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5370,
+      5370
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      326
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2302
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-silvershadow": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "SILVER SHADOW"
+     ],
+     "annees": [
+      1970,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      175,
+      213
+     ],
+     "poids": [
+      2050,
+      2135
+     ],
+     "cylindree": [
+      6750,
+      6750
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 2
+    },
+    "nz": {
+     "lignes": 39,
+     "noms": [
+      "SILVER SHADOW",
+      "SILVER SHADOW 1",
+      "SILVER SHADOW 11",
+      "SILVER SHADOW 2",
+      "SILVER SHADOW CORNIC",
+      "SILVER SHADOW H J MULLINER",
+      "SILVER SHADOW I",
+      "SILVER SHADOW II",
+      "SILVER SHADOW II 75 TH ANIVERSARY",
+      "SILVER SHADOW LWB",
+      "SILVER SHADOW SALOON",
+      "SILVERSHADOW"
+     ],
+     "annees": [
+      1967,
+      1980
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      5000,
+      6850
+     ],
+     "energie": {
+      "Essence": 179
+     },
+     "vehicules": 179
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200
+     ],
+     "valeurs": {
+      "rdw": [
+       175,
+       213
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2108
+     ],
+     "valeurs": {
+      "rdw": [
+       2050,
+       2135
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "rollsroyce-silverspirit": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SILVER SPIRIT"
+     ],
+     "annees": [
+      1981,
+      1981
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      220,
+      220
+     ],
+     "poids": [
+      2207,
+      2207
+     ],
+     "cylindree": [
+      6750,
+      6750
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 25,
+     "noms": [
+      "SILVER SPIRIT",
+      "SILVER SPIRIT 11",
+      "SILVER SPIRIT 111",
+      "SILVER SPIRIT 2",
+      "SILVER SPIRIT HEARSE",
+      "SILVER SPIRIT II",
+      "SILVER SPIRIT III"
+     ],
+     "annees": [
+      1981,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      354,
+      354
+     ],
+     "cylindree": [
+      5700,
+      7000
+     ],
+     "energie": {
+      "Essence": 70
+     },
+     "boite": {
+      "Automatique 4": 1
+     },
+     "vehicules": 70
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       220,
+       220
+      ],
+      "nz": [
+       354,
+       354
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      2585
+     ],
+     "valeurs": {
+      "rdw": [
+       2207,
+       2207
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "rollsroyce-silverwraith": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SILVER WRAITH"
+     ],
+     "annees": [
+      1957,
+      1957
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      195,
+      195
+     ],
+     "poids": [
+      2290,
+      2290
+     ],
+     "cylindree": [
+      4887,
+      4887
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "SILVER WRAITH",
+      "SILVER WRAITH WRAI58A"
+     ],
+     "annees": [
+      1947,
+      1958
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4250,
+      4900
+     ],
+     "energie": {
+      "Essence": 9
+     },
+     "vehicules": 9
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       195,
+       195
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1812,
+      2084
+     ],
+     "valeurs": {
+      "rdw": [
+       2290,
+       2290
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "rollsroyce-sweptail": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      459
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-twenty1922": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-v8": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-wraith": {
+   "bases": {
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "WRAITH",
+      "WRAITH WEC12"
+     ],
+     "annees": [
+      1938,
+      1939
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4257,
+      4257
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1900
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "rollsroyce-wraithcoupe": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 2,
+     "noms": [
+      "WRAITH WRAITH"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      632,
+      632
+     ],
+     "poids": [
+      2360,
+      2360
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "boite": {
+      "Automatique 8": 8
+     }
+    },
+    "epa": {
+     "lignes": 8,
+     "noms": [
+      "WRAITH"
+     ],
+     "annees": [
+      2014,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      633,
+      633
+     ]
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "ROLLS ROYCE WRAITH",
+      "WRAITH"
+     ],
+     "annees": [
+      2014,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      629,
+      629
+     ],
+     "poids": [
+      2335,
+      2335
+     ],
+     "cylindree": [
+      6592,
+      6592
+     ],
+     "cylindres": [
+      12,
+      12
+     ],
+     "vehicules": 11
+    },
+    "nz": {
+     "lignes": 20,
+     "noms": [
+      "WRAITH",
+      "WRAITH 6 6P 8AT SP 2DR 4S",
+      "WRAITH 6 6PT 8AT",
+      "WRAITH A8 V12 7 0L",
+      "WRAITH V12",
+      "WRAITH V12 AUTO",
+      "WRAITH V12 BLACK BADGE"
+     ],
+     "annees": [
+      2013,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      632,
+      632
+     ],
+     "cylindree": [
+      6592,
+      6592
+     ],
+     "energie": {
+      "Essence": 32
+     },
+     "boite": {
+      "Automatique 8": 16
+     },
+     "vehicules": 32
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      632
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       632,
+       632
+      ],
+      "epa": [
+       633,
+       633
+      ],
+      "rdw": [
+       629,
+       629
+      ],
+      "nz": [
+       632,
+       632
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2440
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2360,
+       2360
+      ],
+      "rdw": [
+       2335,
+       2335
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1109 @@
+{
+ "bases": {
+  "ademe": "7 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "220 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "139 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "4 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "dacia-1100": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      760
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-1300": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "1300",
+      "1300 L"
+     ],
+     "annees": [
+      1972,
+      1977
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      51,
+      51
+     ],
+     "poids": [
+      830,
+      830
+     ],
+     "cylindree": [
+      1289,
+      1289
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54
+     ],
+     "valeurs": {
+      "rdw": [
+       51,
+       51
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      900,
+      980
+     ],
+     "valeurs": {
+      "rdw": [
+       830,
+       830
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "dacia-1310": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "1310"
+     ],
+     "annees": [
+      1984,
+      1984
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      58,
+      58
+     ],
+     "poids": [
+      960,
+      960
+     ],
+     "cylindree": [
+      1289,
+      1289
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       58,
+       58
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      900
+     ],
+     "valeurs": {
+      "rdw": [
+       960,
+       960
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "dacia-1320": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-1325": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      73
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      935
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-2000": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      96,
+      115
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-bigster": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "BIGSTER",
+      "BIGSTER JOURNEY"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      20,
+      141
+     ],
+     "poids": [
+      1325,
+      1511
+     ],
+     "cylindree": [
+      1199,
+      1799
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 3384
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140,
+      155
+     ],
+     "valeurs": {
+      "rdw": [
+       20,
+       141
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1364,
+      1440
+     ],
+     "valeurs": {
+      "rdw": [
+       1325,
+       1511
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "dacia-dokker": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 13,
+     "noms": [
+      "DOKKER DOKKER 1 2 TCE 115CH",
+      "DOKKER DOKKER 1 5 DCI 75CH",
+      "DOKKER DOKKER 1 5 DCI 90CH",
+      "DOKKER DOKKER 1 6 MPI 85CH",
+      "DOKKER DOKKER 10 ANS 1 6 MPI 85CH GPL",
+      "DOKKER DOKKER 10 ANS DCI 75CH",
+      "DOKKER DOKKER 10 ANS DCI 90CH",
+      "DOKKER DOKKER 10 ANS TCE 115CH",
+      "DOKKER DOKKER DCI 75CH ECO2",
+      "DOKKER DOKKER EMBLEME DCI 90CH ECO2",
+      "DOKKER DOKKER EMBLEME TCE 115CH",
+      "DOKKER DOKKER STEPWAY DCI 90CH"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      116
+     ],
+     "poids": [
+      1090,
+      1351
+     ],
+     "energie": {
+      "Diesel": 14,
+      "Essence": 10,
+      "GPL": 4
+     },
+     "boite": {
+      "Manuelle 5": 28
+     }
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "DOKKER",
+      "DOKKER 1 2",
+      "DOKKER 1 3"
+     ],
+     "annees": [
+      2013,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      79,
+      131
+     ],
+     "poids": [
+      1065,
+      1300
+     ],
+     "cylindree": [
+      1197,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1877
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      130
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       116
+      ],
+      "rdw": [
+       79,
+       131
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1095,
+      1205
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1090,
+       1351
+      ],
+      "rdw": [
+       1065,
+       1300
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "dacia-dusteri": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      135
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1160,
+      1280
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-dusterii": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "DUSTER"
+     ],
+     "annees": [
+      2024,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      20,
+      146
+     ],
+     "poids": [
+      1221,
+      1365
+     ],
+     "cylindree": [
+      999,
+      1789
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 3611
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       20,
+       146
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1179,
+      1405
+     ],
+     "valeurs": {
+      "rdw": [
+       1221,
+       1365
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "dacia-dusteriii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86,
+      164
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1304,
+      1390
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-jogger": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "JOGGER"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      20,
+      130
+     ],
+     "poids": [
+      1151,
+      1363
+     ],
+     "cylindree": [
+      999,
+      1789
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 8785
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      140
+     ],
+     "valeurs": {
+      "rdw": [
+       20,
+       130
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1176,
+      1385
+     ],
+     "valeurs": {
+      "rdw": [
+       1151,
+       1363
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "dacia-lodgy": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 31,
+     "noms": [
+      "LODGY LODGY 10 ANS 1 6 MPI 85CH GPL 5PL",
+      "LODGY LODGY 10 ANS 1 6 MPI 85CH GPL 7PL",
+      "LODGY LODGY 10 ANS DCI 110CH 5PL",
+      "LODGY LODGY 10 ANS DCI 110CH 7PL",
+      "LODGY LODGY 10 ANS DCI 90CH 5PL",
+      "LODGY LODGY 10 ANS DCI 90CH 7PL",
+      "LODGY LODGY 10 ANS TCE 115CH 5PL",
+      "LODGY LODGY 10 ANS TCE 115CH 7PL",
+      "LODGY LODGY 5PL 1 5 DCI 110CH FAP",
+      "LODGY LODGY 5PL 1 5 DCI 90CH FAP",
+      "LODGY LODGY 5PL 1 6 MPI 85CH",
+      "LODGY LODGY 7PL 1 5 DCI 110CH FAP"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      80,
+      116
+     ],
+     "poids": [
+      1090,
+      1350
+     ],
+     "energie": {
+      "Diesel": 28,
+      "Essence": 20,
+      "GPL": 8
+     },
+     "boite": {
+      "Manuelle 5": 46,
+      "Manuelle 6": 20
+     }
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "LODGY",
+      "LODGY 1 3",
+      "LODGY SD JSDBC"
+     ],
+     "annees": [
+      2012,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      86,
+      127
+     ],
+     "poids": [
+      1145,
+      1274
+     ],
+     "cylindree": [
+      1197,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3517
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      85,
+      130
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       80,
+       116
+      ],
+      "rdw": [
+       86,
+       127
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1090,
+      1240
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1090,
+       1350
+      ],
+      "rdw": [
+       1145,
+       1274
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "dacia-logani": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      975,
+      1265
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-loganii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      100
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      998
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-loganiii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-lastun": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      590
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-nova": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      63,
+      73
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      940
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-pickup": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      73
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1125,
+      1270
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-sanderoi": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      90
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      975,
+      1105
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-sanderoii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      100
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-sanderoiii": {
+   "bases": {
+    "ademe": {
+     "lignes": 3,
+     "noms": [
+      "SANDERO SANDERO SANDERO 101CH",
+      "SANDERO SANDERO SANDERO 67CH",
+      "SANDERO SANDERO SANDERO 91CH"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      67,
+      101
+     ],
+     "poids": [
+      1015,
+      1154
+     ],
+     "cylindree": [
+      999,
+      999
+     ],
+     "energie": {
+      "Essence": 14,
+      "GPL": 8
+     },
+     "boite": {
+      "Manuelle 6": 12,
+      "Manuelle 5": 6,
+      "Variation continue": 4
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      73,
+      114
+     ],
+     "valeurs": {
+      "ademe": [
+       67,
+       101
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 8
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1036,
+      1130
+     ],
+     "valeurs": {
+      "ademe": [
+       1015,
+       1154
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "dacia-solenza": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      76
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1035
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "dacia-spring": {
+   "bases": {
+    "ademe": {
+     "lignes": 1,
+     "noms": [
+      "SPRING SPRING SPRING 19KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "poids": [
+      937,
+      937
+     ],
+     "energie": {
+      "Électrique": 2
+     },
+     "boite": {
+      "Variation continue": 2
+     }
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "SPRING"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      27,
+      44
+     ],
+     "poids": [
+      909,
+      970
+     ],
+     "vehicules": 6591
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      31,
+      102
+     ],
+     "valeurs": {
+      "rdw": [
+       27,
+       44
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1045,
+      1287
+     ],
+     "valeurs": {
+      "ademe": [
+       937,
+       937
+      ],
+      "rdw": [
+       909,
+       970
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 10,
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "dacia-striker": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "STRIKER"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      101,
+      145
+     ],
+     "poids": [
+      1375,
+      1423
+     ],
+     "cylindree": [
+      1199,
+      1789
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 38
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140,
+      155
+     ],
+     "valeurs": {
+      "rdw": [
+       101,
+       145
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1400
+     ],
+     "valeurs": {
+      "rdw": [
+       1375,
+       1423
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "dacia-supernova": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SUPERNOVA"
+     ],
+     "annees": [
+      2002,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      77
+     ],
+     "poids": [
+      850,
+      850
+     ],
+     "cylindree": [
+      1390,
+      1390
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75
+     ],
+     "valeurs": {
+      "rdw": [
+       77,
+       77
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      950
+     ],
+     "valeurs": {
+      "rdw": [
+       850,
+       850
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  }
+ }
+}

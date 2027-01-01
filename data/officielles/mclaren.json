@@ -1,0 +1,1043 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "31 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "142 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "mclaren-720s": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "720S COUPE"
+     ],
+     "annees": [
+      2019,
+      2022
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      720,
+      720
+     ]
+    },
+    "nz": {
+     "lignes": 9,
+     "noms": [
+      "720S",
+      "720S 4 0P 7AT",
+      "720S V8 S A"
+     ],
+     "annees": [
+      2017,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      721,
+      721
+     ],
+     "cylindree": [
+      3990,
+      3994
+     ],
+     "energie": {
+      "Essence": 41
+     },
+     "boite": {
+      "Automatique 7": 39
+     },
+     "vehicules": 41
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       720,
+       720
+      ],
+      "nz": [
+       721,
+       721
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      720,
+      720
+     ],
+     "source": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-540c": {
+   "bases": {
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "540C 3 8P 7AT"
+     ],
+     "annees": [
+      2016,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      540,
+      540
+     ],
+     "cylindree": [
+      3799,
+      3799
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "boite": {
+      "Automatique 7": 6
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      570
+     ],
+     "valeurs": {
+      "nz": [
+       540,
+       540
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-570s": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "570S COUPE"
+     ],
+     "annees": [
+      2016,
+      2020
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      570,
+      570
+     ]
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "570S",
+      "570S 3 8P 7AT",
+      "570S 3 8P 7AT SP 2DR 2S",
+      "570S COUPE",
+      "570S COUPE S A"
+     ],
+     "annees": [
+      2016,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      570,
+      570
+     ],
+     "cylindree": [
+      1,
+      3799
+     ],
+     "energie": {
+      "Essence": 26
+     },
+     "boite": {
+      "Automatique 7": 20
+     },
+     "vehicules": 26
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      570
+     ],
+     "valeurs": {
+      "epa": [
+       570,
+       570
+      ],
+      "nz": [
+       570,
+       570
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-600lt": {
+   "bases": {
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "600LT",
+      "600LT 3 8P 7AT",
+      "600LT V8",
+      "600LT V8 S A"
+     ],
+     "annees": [
+      2019,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      600,
+      600
+     ],
+     "cylindree": [
+      3790,
+      3799
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "boite": {
+      "Automatique 7": 8
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      600
+     ],
+     "valeurs": {
+      "nz": [
+       600,
+       600
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1356
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-650s": {
+   "bases": {
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "650S",
+      "650S 3 8P 7AT",
+      "650S COUPE"
+     ],
+     "annees": [
+      2014,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      650,
+      650
+     ],
+     "cylindree": [
+      3790,
+      3995
+     ],
+     "energie": {
+      "Essence": 15
+     },
+     "boite": {
+      "Automatique 7": 11
+     },
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      650
+     ],
+     "valeurs": {
+      "nz": [
+       650,
+       650
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1330
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-750s": {
+   "bases": {
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "750S",
+      "750S 4 0P 7AT"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      751,
+      751
+     ],
+     "cylindree": [
+      3990,
+      3994
+     ],
+     "energie": {
+      "Essence": 13
+     },
+     "boite": {
+      "Automatique 7": 11
+     },
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "nz": [
+       751,
+       751
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-765lt": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "765LT COUPE"
+     ],
+     "annees": [
+      2021,
+      2022
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      765,
+      765
+     ]
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "765LT",
+      "765LT 4 0P 7AT",
+      "765LT COUPE"
+     ],
+     "annees": [
+      2020,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      765,
+      765
+     ],
+     "cylindree": [
+      3990,
+      3994
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "boite": {
+      "Automatique 7": 8
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      765
+     ],
+     "valeurs": {
+      "epa": [
+       765,
+       765
+      ],
+      "nz": [
+       765,
+       765
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1229,
+      1278
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-artura": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "ARTURA"
+     ],
+     "annees": [
+      2023,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      585,
+      585
+     ]
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "ARTURA",
+      "ARTURA PHEV 8AT",
+      "ARTURA V6 PHEV S A"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2990,
+      2993
+     ],
+     "energie": {
+      "Hybride": 11
+     },
+     "boite": {
+      "Automatique 8": 8
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      680,
+      700
+     ],
+     "valeurs": {
+      "epa": [
+       585,
+       585
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 14
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1498,
+      1560
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-elva": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "ELVA"
+     ],
+     "annees": [
+      2021,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      815,
+      815
+     ]
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      815
+     ],
+     "valeurs": {
+      "epa": [
+       815,
+       815
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1269
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-f1": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "F1"
+     ],
+     "annees": [
+      1996,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6064,
+      6064
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-gt": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "GT"
+     ],
+     "annees": [
+      2020,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      620,
+      620
+     ]
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "GT 4",
+      "GT 4 0P 7AT"
+     ],
+     "annees": [
+      2020,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      620,
+      620
+     ],
+     "cylindree": [
+      3994,
+      3994
+     ],
+     "energie": {
+      "Essence": 17
+     },
+     "boite": {
+      "Automatique 7": 16
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      620
+     ],
+     "valeurs": {
+      "epa": [
+       620,
+       620
+      ],
+      "nz": [
+       620,
+       620
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1530
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-mp412c": {
+   "bases": {
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "MP4 12C COUPE"
+     ],
+     "annees": [
+      2012,
+      2014
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      600,
+      626
+     ]
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "MP4 12C",
+      "MP4 12C COUPE 3 8P 7AT"
+     ],
+     "annees": [
+      2012,
+      2014
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      625,
+      625
+     ],
+     "cylindree": [
+      3790,
+      3798
+     ],
+     "energie": {
+      "Essence": 22
+     },
+     "boite": {
+      "Automatique 7": 5
+     },
+     "vehicules": 22
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      608,
+      625
+     ],
+     "valeurs": {
+      "epa": [
+       600,
+       626
+      ],
+      "nz": [
+       625,
+       625
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1434
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-maclaren675lt": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      675
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1358
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-mcl6gt": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-p1": {
+   "bases": {
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "P1"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      917,
+      917
+     ]
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "P1 3 8P 7AT"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      916,
+      916
+     ],
+     "cylindree": [
+      3799,
+      3799
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "boite": {
+      "Automatique 7": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      737
+     ],
+     "valeurs": {
+      "epa": [
+       917,
+       917
+      ],
+      "nz": [
+       916,
+       916
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 24,
+      "nz": 24
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1490
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-sabre": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      835
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-senna": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "SENNA"
+     ],
+     "annees": [
+      2019,
+      2019
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      800,
+      800
+     ]
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "SENNA",
+      "SENNA 4 0P 7AT",
+      "SENNA V8"
+     ],
+     "annees": [
+      2018,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      799,
+      799
+     ],
+     "cylindree": [
+      3994,
+      3994
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "boite": {
+      "Automatique 7": 5
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      799
+     ],
+     "valeurs": {
+      "epa": [
+       800,
+       800
+      ],
+      "nz": [
+       799,
+       799
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1374
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-solusgt": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      840
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1000
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-speedtail": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "SPEEDTAIL"
+     ],
+     "annees": [
+      2020,
+      2020
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      757,
+      757
+     ]
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "SPEEDTAIL 4 0PH 7AT"
+     ],
+     "annees": [
+      2021,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      1050,
+      1050
+     ],
+     "cylindree": [
+      4000,
+      4000
+     ],
+     "energie": {
+      "Hybride": 1
+     },
+     "boite": {
+      "Automatique 7": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1050
+     ],
+     "valeurs": {
+      "epa": [
+       757,
+       757
+      ],
+      "nz": [
+       1050,
+       1050
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 28,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1430,
+      1597
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mclaren-w1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1275
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1399
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

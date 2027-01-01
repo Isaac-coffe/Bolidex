@@ -1,0 +1,96 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "maybach-57et62": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      550,
+      630
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2735,
+      2805
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "maybach-dsh": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2000
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "maybach-w3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1650
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "maybach-w5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1750
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "maybach-zeppelin": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      148,
+      200
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2800,
+      3000
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

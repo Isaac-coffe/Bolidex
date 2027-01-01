@@ -1,0 +1,1348 @@
+{
+ "bases": {
+  "ademe": "26 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "301 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "272 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "1213 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "1076 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "mini-mini": {
+   "bases": {
+    "rdw": {
+     "lignes": 65,
+     "noms": [
+      "AUSTIN MINI COOPER",
+      "MINI",
+      "MINI 1000",
+      "MINI 1000K",
+      "MINI 13",
+      "MINI 1300",
+      "MINI 850",
+      "MINI B39",
+      "MINI CLUBMAN",
+      "MINI COOPER",
+      "MINI COOPER 1 3",
+      "MINI COOPER 1 3I"
+     ],
+     "annees": [
+      1966,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      26,
+      122
+     ],
+     "poids": [
+      624,
+      1050
+     ],
+     "cylindree": [
+      1273,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1141
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "COOPER MINI COOPER MANUAL"
+     ],
+     "annees": [
+      2001,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      116,
+      116
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "boite": {
+      "Manuelle 5": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      34,
+      90
+     ],
+     "valeurs": {
+      "rdw": [
+       26,
+       122
+      ],
+      "nz": [
+       116,
+       116
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 36,
+      "nz": 29
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      580,
+      686
+     ],
+     "valeurs": {
+      "rdw": [
+       624,
+       1050
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mini-moke": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "MOKE"
+     ],
+     "annees": [
+      1974,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      36,
+      40
+     ],
+     "poids": [
+      570,
+      680
+     ],
+     "cylindree": [
+      986,
+      998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       36,
+       40
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      406,
+      578
+     ],
+     "valeurs": {
+      "rdw": [
+       570,
+       680
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 29
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mini-hatchr50": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      122,
+      258
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1160,
+      1265
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mini-aceman": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "ACEMAN SE"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      97,
+      97
+     ],
+     "poids": [
+      1685,
+      1685
+     ],
+     "vehicules": 2095
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "ACEMAN",
+      "ACEMAN S",
+      "ACEMAN SE 54KWH EV FD"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 154
+     },
+     "vehicules": 154
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184,
+      218
+     ],
+     "valeurs": {
+      "rdw": [
+       97,
+       97
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1720,
+      1785
+     ],
+     "valeurs": {
+      "rdw": [
+       1685,
+       1685
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mini-clubman": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 41,
+     "noms": [
+      "MINI COOPER CLUBMAN",
+      "MINI COOPER D CLUBMAN",
+      "MINI COOPER S CLUBMAN",
+      "MINI JOHN COOPER WORKS CLUBMAN",
+      "MINI MINI COOPER CLUBMAN",
+      "MINI MINI COOPER D CLUBMAN",
+      "MINI MINI COOPER S CLUBMAN",
+      "MINI MINI COOPER SD CLUBMAN",
+      "MINI MINI JOHN COOPER WORKS CLUBMAN",
+      "MINI MINI ONE CLUBMAN",
+      "MINI MINI ONE D CLUBMAN",
+      "MINI ONE CLUBMAN"
+     ],
+     "annees": [
+      2008,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      211
+     ],
+     "poids": [
+      1140,
+      1255
+     ],
+     "energie": {
+      "Essence": 54,
+      "Diesel": 26
+     },
+     "boite": {
+      "Manuelle 6": 53,
+      "Automatique 6": 39
+     }
+    },
+    "epa": {
+     "lignes": 49,
+     "noms": [
+      "COOPER S CLUBMAN",
+      "COOPER S CLUBMAN ALL4",
+      "JCW CLUBMAN ALL4",
+      "JOHN COOPER WORKS CLUBMAN",
+      "MINI CLUBMAN",
+      "MINI COOPER CLUBMAN",
+      "MINI COOPER CLUBMAN ALL4",
+      "MINI COOPER JCW CLUBMAN",
+      "MINI COOPER S CLUBMAN",
+      "MINI COOPER S CLUBMAN ALL4",
+      "MINI JOHN COOPER WORKS CLUBMAN ALL4"
+     ],
+     "annees": [
+      2010,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      124,
+      305
+     ]
+    },
+    "rdw": {
+     "lignes": 172,
+     "noms": [
+      "CLUBMAN",
+      "CLUBMAN ALL 4",
+      "CLUBMAN COOPER",
+      "CLUBMAN COOPER D",
+      "CLUBMAN COOPER S",
+      "CLUBMAN COOPER S ALL4",
+      "CLUBMAN COOPER SD",
+      "CLUBMAN COOPER SD ALL4",
+      "CLUBMAN JCW ALL4",
+      "CLUBMAN JOHN COOPER WORKS",
+      "CLUBMAN JOHN COOPER WORKS ALL4",
+      "CLUBMAN JWC ALL 4"
+     ],
+     "annees": [
+      2007,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      93,
+      309
+     ],
+     "poids": [
+      1115,
+      1525
+     ],
+     "cylindree": [
+      1397,
+      1998
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 16624
+    },
+    "nz": {
+     "lignes": 103,
+     "noms": [
+      "CLUBMAN",
+      "CLUBMAN COOPER",
+      "CLUBMAN COOPER 1 5P 6AT SL 5",
+      "CLUBMAN COOPER 1 5P 6MT SL 5",
+      "CLUBMAN COOPER D",
+      "CLUBMAN COOPER D 1 6D 6MT SL",
+      "CLUBMAN COOPER S",
+      "CLUBMAN COOPER S 2 0P 6MT SL",
+      "CLUBMAN COOPER S 2 0P 8AT SL",
+      "CLUBMAN COOPER S 2 0PT",
+      "CLUBMAN COOPER SD",
+      "CLUBMAN JCW 2 0P 4WD 8AT"
+     ],
+     "annees": [
+      2008,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      306
+     ],
+     "cylindree": [
+      1498,
+      1998
+     ],
+     "energie": {
+      "Essence": 637
+     },
+     "boite": {
+      "Automatique 8": 235,
+      "Automatique 6": 116,
+      "Automatique 7": 101,
+      "Manuelle 6": 35
+     },
+     "vehicules": 647
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      102,
+      306
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       211
+      ],
+      "epa": [
+       124,
+       305
+      ],
+      "rdw": [
+       93,
+       309
+      ],
+      "nz": [
+       136,
+       306
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 12,
+      "epa": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1160,
+      1480
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1140,
+       1255
+      ],
+      "rdw": [
+       1115,
+       1525
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mini-clubvanetmonospace": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mini-countryman": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 65,
+     "noms": [
+      "MINI MINI COOPER COUNTRYMAN",
+      "MINI MINI COOPER COUNTRYMAN 16 ET 17",
+      "MINI MINI COOPER COUNTRYMAN 18 ET 19",
+      "MINI MINI COOPER COUNTRYMAN ALL4 16 ET 17",
+      "MINI MINI COOPER COUNTRYMAN ALL4 18 ET 19",
+      "MINI MINI COOPER COUNTRYMAN ALL4 BVA6 16 ET 17",
+      "MINI MINI COOPER COUNTRYMAN ALL4 BVA6 18 ET 19",
+      "MINI MINI COOPER D COUNTRYMAN",
+      "MINI MINI COOPER D COUNTRYMAN ALL4",
+      "MINI MINI COOPER D COUNTRYMAN ALL4 BVA6 16 ET 17",
+      "MINI MINI COOPER D COUNTRYMAN ALL4 BVA6 18 ET 19",
+      "MINI MINI COOPER D COUNTRYMAN ALL4 BVM6 16 ET 17"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      218
+     ],
+     "poids": [
+      1265,
+      1430
+     ],
+     "energie": {
+      "Essence": 84,
+      "Diesel": 72
+     },
+     "boite": {
+      "Manuelle 6": 109,
+      "Automatique 6": 98
+     }
+    },
+    "epa": {
+     "lignes": 56,
+     "noms": [
+      "COOPER COUNTRYMAN",
+      "COOPER COUNTRYMAN ALL4",
+      "COOPER S COUNTRYMAN",
+      "COOPER S COUNTRYMAN ALL4",
+      "JCW COUNTRYMAN ALL4",
+      "JOHN COOPER WORKS ALL4 COUNTRYMAN",
+      "JOHN COOPER WORKS COUNTRYMAN ALL4",
+      "MINI COOPER COUNTRYMAN",
+      "MINI COOPER COUNTRYMAN ALL4",
+      "MINI COOPER S COUNTRYMAN",
+      "MINI COOPER S COUNTRYMAN ALL4",
+      "MINI COOPER SE COUNTRYMAN ALL4"
+     ],
+     "annees": [
+      2011,
+      2022
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      124,
+      305
+     ]
+    },
+    "rdw": {
+     "lignes": 180,
+     "noms": [
+      "COOPER 1 6D COUNTRYMAN LHD",
+      "COOPER COUNTRYMAN",
+      "COOPER COUNTRYMAN S ALL 4",
+      "COOPER D COUNTRYMAN",
+      "COOPER D COUNTRYMAN ALL4",
+      "COOPER S ALL4 COUNTRYMAN",
+      "COOPER S COUNTRY MAN",
+      "COOPER S COUNTRYMAN",
+      "COOPER S COUNTRYMAN ALL4",
+      "COOPER SD COUNTRYMAN",
+      "COOPER SD COUNTRYMAN ALL4",
+      "COUNTRYMAN"
+     ],
+     "annees": [
+      2010,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      47,
+      242
+     ],
+     "poids": [
+      1240,
+      1690
+     ],
+     "cylindree": [
+      1499,
+      1998
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 19754
+    },
+    "nz": {
+     "lignes": 154,
+     "noms": [
+      "COOPER COUNTRY MAN",
+      "COOPER COUNTRYMAN",
+      "COOPER COUNTRYMAN 1 6",
+      "COOPER COUNTRYMAN AUTO",
+      "COOPER COUNTRYMAN F60",
+      "COOPER COUNTRYMAN S",
+      "COOPER COUNTRYMAN S JCW",
+      "COOPER COUNTRYMAN SAV 6A 5DR 1 6L",
+      "COOPER COUNTRYMAN SAV 6M 5DR 1 6L",
+      "COOPER COUNTRYMAN SD ALL4",
+      "COOPER COUNTRYMAN SE",
+      "COOPER COUNTRYMAN TURBO"
+     ],
+     "annees": [
+      2011,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      122,
+      306
+     ],
+     "cylindree": [
+      1499,
+      1998
+     ],
+     "energie": {
+      "Essence": 2396,
+      "Hybride": 847
+     },
+     "boite": {
+      "Automatique 6": 2141,
+      "Automatique 7": 699,
+      "Automatique 8": 271
+     },
+     "vehicules": 3292
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      163,
+      313
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       218
+      ],
+      "epa": [
+       124,
+       305
+      ],
+      "rdw": [
+       47,
+       242
+      ],
+      "nz": [
+       122,
+       306
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 45,
+      "epa": 24,
+      "rdw": 0,
+      "nz": 25
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1335,
+      1470
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1265,
+       1430
+      ],
+      "rdw": [
+       1240,
+       1690
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mini-coupe": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 15,
+     "noms": [
+      "MINI MINI COOPER COUPE",
+      "MINI MINI COOPER COUPE 15 ET 16 ET 17",
+      "MINI MINI COOPER S COUPE",
+      "MINI MINI COOPER S COUPE 16 ET 17",
+      "MINI MINI COOPER SD COUPE",
+      "MINI MINI COOPER SD COUPE 16 ET 17",
+      "MINI MINI JOHN COOPER WORKS COUPE",
+      "MINI MINI JOHN COOPER WORKS COUPE 17"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      122,
+      211
+     ],
+     "poids": [
+      1090,
+      1200
+     ],
+     "energie": {
+      "Essence": 34,
+      "Diesel": 10
+     },
+     "boite": {
+      "Manuelle 6": 30,
+      "Automatique 6": 28
+     }
+    },
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "COOPER COUPE",
+      "COOPER S COUPE",
+      "COOPER SD COUPE",
+      "JCW COUPE",
+      "JOHN COOPER WORKS COUPE",
+      "JOHNCOOPERWORKS COUPE"
+     ],
+     "annees": [
+      2011,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      219
+     ],
+     "poids": [
+      1065,
+      1165
+     ],
+     "cylindree": [
+      1598,
+      1995
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 65
+    },
+    "nz": {
+     "lignes": 17,
+     "noms": [
+      "COOPER COUPE",
+      "COOPER COUPE 6A 3DR 1 6L",
+      "COOPER COUPE 6M 3DR 1 6L",
+      "COOPER S COUPE 6A 2DR 1 6L",
+      "COOPER S COUPE 6A 3DR 1 6L",
+      "COOPER S COUPE 6M 2DR 1 6L",
+      "JOHN COOPER WORKS COUPE 6A 2DR 1 6L",
+      "JOHN COOPER WORKS COUPE 6A 3DR 1 6L",
+      "JOHN COOPER WORKS COUPE 6M 2DR 1 6L"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      109,
+      211
+     ],
+     "cylindree": [
+      1560,
+      1598
+     ],
+     "energie": {
+      "Essence": 51
+     },
+     "boite": {
+      "Automatique 6": 27,
+      "Manuelle 6": 24
+     },
+     "vehicules": 53
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       122,
+       211
+      ],
+      "rdw": [
+       111,
+       219
+      ],
+      "nz": [
+       109,
+       211
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      122,
+      211
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       1090,
+       1200
+      ],
+      "rdw": [
+       1065,
+       1165
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1090,
+      1200
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [],
+     "rempli": true
+    }
+   }
+  },
+  "mini-e": {
+   "bases": {
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "1000 E",
+      "1000 E K9",
+      "1000 E S6",
+      "1300 E TURBO K9",
+      "COOPER E",
+      "COUNTRYMAN E",
+      "HL E",
+      "JCW E"
+     ],
+     "annees": [
+      1982,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      106
+     ],
+     "poids": [
+      620,
+      1840
+     ],
+     "cylindree": [
+      998,
+      1098
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6524
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "COOPER E 41KWH EV FD HA 3DR",
+      "COOPER JCW E 49KWH EV FD HA",
+      "COOPER S CROSSOVER E ALL4",
+      "COUNTRYMAN E 66KWH EV FD SV 5DR"
+     ],
+     "annees": [
+      2017,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1490,
+      1490
+     ],
+     "energie": {
+      "Électrique": 200
+     },
+     "vehicules": 201
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       39,
+       106
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       620,
+       1840
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "mini-electric": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1365
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mini-hatchf56": {
+   "bases": {
+    "nz": {
+     "lignes": 72,
+     "noms": [
+      "COOPER HATCH 1 5P 6AT HA 5",
+      "HATCH COOPER 1 5P 6AT HA 3",
+      "HATCH COOPER 1 5P 6AT HA 5",
+      "HATCH COOPER 1 5P 6MT HA 3",
+      "HATCH COOPER 1 5P 6MT HA 5",
+      "HATCH COOPER 1 5PT 6MT",
+      "HATCH COOPER 1 5PT 6MT HA",
+      "HATCH COOPER 1 5PT 7AT",
+      "HATCH COOPER 1 5PT 7AT HA",
+      "HATCH COOPER S 2 0P 6AT H",
+      "HATCH COOPER S 2 0P 6MT H",
+      "HATCH COOPER S 2 0PT"
+     ],
+     "annees": [
+      2016,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      231
+     ],
+     "cylindree": [
+      1499,
+      1998
+     ],
+     "energie": {
+      "Essence": 2153,
+      "Électrique": 812
+     },
+     "boite": {
+      "Automatique 7": 1109,
+      "Automatique 6": 605,
+      "Manuelle 6": 243,
+      "Automatique 8": 196
+     },
+     "vehicules": 2965
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184
+     ],
+     "valeurs": {
+      "nz": [
+       136,
+       231
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 26
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mini-hatchr56": {
+   "bases": {
+    "nz": {
+     "lignes": 67,
+     "noms": [
+      "COOPER D HATCH 6A 2DR 1 5L",
+      "COOPER D HATCH 6A 2DR 2 0L",
+      "COOPER D HATCH 6M 2DR 1 5L",
+      "COOPER D HATCH 6M 2DR 1 6L",
+      "COOPER HATCH 6A 2DR 1 5L",
+      "COOPER HATCH 6A 2DR 1 6I",
+      "COOPER HATCH 6A 2DR 1 6L",
+      "COOPER HATCH 6M 2DR 1 5L",
+      "COOPER HATCH 6M 2DR 1 6I",
+      "COOPER HATCH 6M 2DR 1 6L",
+      "COOPER S HATCH 6A 2DR 1 6I",
+      "COOPER S HATCH 6A 2DR 1 6L"
+     ],
+     "annees": [
+      2008,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      95,
+      211
+     ],
+     "cylindree": [
+      1060,
+      1598
+     ],
+     "energie": {
+      "Essence": 1079
+     },
+     "boite": {
+      "Automatique 6": 628,
+      "Manuelle 6": 489
+     },
+     "vehicules": 1119
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      210
+     ],
+     "valeurs": {
+      "nz": [
+       95,
+       211
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1135,
+      1230
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mini-j01": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184,
+      258
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1615,
+      1730
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mini-marcos": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "MARCOS"
+     ],
+     "annees": [
+      1970,
+      1970
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      42,
+      42
+     ],
+     "poids": [
+      523,
+      523
+     ],
+     "cylindree": [
+      848,
+      848
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      34
+     ],
+     "valeurs": {
+      "rdw": [
+       42,
+       42
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 24
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      476
+     ],
+     "valeurs": {
+      "rdw": [
+       523,
+       523
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mini-paceman": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 23,
+     "noms": [
+      "MINI MINI COOPER ALL4 PACEMAN BVA6 16 ET 17",
+      "MINI MINI COOPER ALL4 PACEMAN BVA6 18 ET 19",
+      "MINI MINI COOPER D PACEMAN ALL4 BVA6 16 ET 17",
+      "MINI MINI COOPER D PACEMAN ALL4 BVA6 18 ET 19",
+      "MINI MINI COOPER D PACEMAN ALL4 BVM6 16 ET 17",
+      "MINI MINI COOPER D PACEMAN ALL4 BVM6 18 ET 19",
+      "MINI MINI COOPER D PACEMAN BVA6 16 ET 17",
+      "MINI MINI COOPER D PACEMAN BVA6 18 ET 19",
+      "MINI MINI COOPER D PACEMAN BVM6 M6 16 ET 17",
+      "MINI MINI COOPER D PACEMAN BVM6 M6 18 ET 19",
+      "MINI MINI COOPER PACEMAN 16 ET 17",
+      "MINI MINI COOPER PACEMAN 18 ET 19"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      111,
+      218
+     ],
+     "poids": [
+      1255,
+      1420
+     ],
+     "energie": {
+      "Essence": 36,
+      "Diesel": 32
+     },
+     "boite": {
+      "Automatique 6": 34,
+      "Manuelle 6": 34
+     }
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "COOPER S PACEMAN",
+      "MINI COOPER S PACEMAN",
+      "PACEMAN COOPER",
+      "PACEMAN COOPER S",
+      "PACEMAN COOPER S ALL4"
+     ],
+     "annees": [
+      2012,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      127,
+      191
+     ],
+     "poids": [
+      1230,
+      1460
+     ],
+     "cylindree": [
+      1598,
+      1598
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "COOPER PACEMAN",
+      "COOPER S PACEMAN",
+      "PACEMAN",
+      "PACEMAN COOPER",
+      "PACEMAN COOPER S",
+      "PACEMAN COOPER S 6A 3DR COU",
+      "PACEMAN COOPER S 6M 3DR COU"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      222,
+      222
+     ],
+     "cylindree": [
+      1590,
+      1598
+     ],
+     "energie": {
+      "Essence": 81
+     },
+     "boite": {
+      "Automatique 6": 38,
+      "Manuelle 6": 9
+     },
+     "vehicules": 82
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       111,
+       218
+      ],
+      "rdw": [
+       127,
+       191
+      ],
+      "nz": [
+       222,
+       222
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 40,
+      "rdw": 4,
+      "nz": 21
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1330,
+      1475
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1255,
+       1420
+      ],
+      "rdw": [
+       1230,
+       1460
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mini-roadster": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1260
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mini-wildgoose": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

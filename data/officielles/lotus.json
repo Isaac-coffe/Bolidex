@@ -1,0 +1,1894 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "28 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "31 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "484 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "417 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "lotus-europa": {
+   "bases": {
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "EUROPA",
+      "EUROPA S2",
+      "EUROPA SPECIAL",
+      "EUROPA TC",
+      "EUROPA TWIN CAM",
+      "LOTUS EUROPA",
+      "LOTUS EUROPA S2",
+      "S2 EUROPA"
+     ],
+     "annees": [
+      1967,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      136
+     ],
+     "poids": [
+      618,
+      770
+     ],
+     "cylindree": [
+      1470,
+      1647
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 77
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "EUROPA",
+      "EUROPA S2",
+      "EUROPA SPECI",
+      "EUROPA SPECIAL",
+      "EUROPA SPORTS COUPE",
+      "EUROPA TWIN CAM SPECIAL",
+      "JPS EUROPA"
+     ],
+     "annees": [
+      1968,
+      1975
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1470,
+      3500
+     ],
+     "energie": {
+      "Essence": 22
+     },
+     "vehicules": 23
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       70,
+       136
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      612,
+      712
+     ],
+     "valeurs": {
+      "rdw": [
+       618,
+       770
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lotus-elanm100": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-europas": {
+   "bases": {
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "EUROPA S"
+     ],
+     "annees": [
+      2007,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1998,
+      2000
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      225
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      995
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-evora": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "EVORA EVORA 2 PLUS 0",
+      "EVORA EVORA 2 PLUS 2",
+      "EVORA EVORA IPS 2 PLUS 0",
+      "EVORA EVORA IPS 2 PLUS 2",
+      "EVORA S EVORA S 2 PLUS 0",
+      "EVORA S EVORA S 2 PLUS 2",
+      "EVORA S EVORA S IPS 2 PLUS 0",
+      "EVORA S EVORA S IPS 2 PLUS 2"
+     ],
+     "annees": [
+      2013,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      280,
+      350
+     ],
+     "poids": [
+      1383,
+      1442
+     ],
+     "energie": {
+      "Essence": 64
+     },
+     "boite": {
+      "Manuelle 6": 32,
+      "Automatique 6": 32
+     }
+    },
+    "epa": {
+     "lignes": 12,
+     "noms": [
+      "EVORA",
+      "EVORA 400",
+      "EVORA GT",
+      "EVORA S IPS"
+     ],
+     "annees": [
+      2010,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      280,
+      422
+     ]
+    },
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "COUPE EVORA",
+      "EVORA",
+      "EVORA 400",
+      "EVORA GT 410",
+      "EVORA GT430",
+      "EVORA GT430 SPORT",
+      "EVORA S",
+      "EVORA SPORT 410",
+      "EVORA SPORT 410 4 SEAT AUTO",
+      "EVORA SPORT 410 4 SEAT MANUAL",
+      "LOTUS EVORA S"
+     ],
+     "annees": [
+      2009,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      268,
+      442
+     ],
+     "poids": [
+      1300,
+      1424
+     ],
+     "cylindree": [
+      3456,
+      3456
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 84
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "EVORA",
+      "EVORA 2 PLUS 2 IPS",
+      "EVORA 4 V6",
+      "EVORA 400",
+      "EVORA GT 410 SPORT",
+      "EVORA GT410",
+      "EVORA GT410 SPORT",
+      "EVORA S",
+      "EVORA S 2 PLUS 2",
+      "EVORA SPORT 410"
+     ],
+     "annees": [
+      2010,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      280,
+      351
+     ],
+     "cylindree": [
+      3450,
+      3500
+     ],
+     "energie": {
+      "Essence": 24
+     },
+     "boite": {
+      "Manuelle 6": 3,
+      "Automatique 6": 1
+     },
+     "vehicules": 24
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      280,
+      436
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       280,
+       350
+      ],
+      "epa": [
+       280,
+       422
+      ],
+      "rdw": [
+       268,
+       442
+      ],
+      "nz": [
+       280,
+       351
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 1,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1248,
+      1442
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1383,
+       1442
+      ],
+      "rdw": [
+       1300,
+       1424
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 10,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lotus-emeya": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "EMEYA"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      104,
+      327
+     ],
+     "poids": [
+      2455,
+      2575
+     ],
+     "vehicules": 38
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "EMEYA S 102KWH EV 4WD AT"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      612,
+      918
+     ],
+     "valeurs": {
+      "rdw": [
+       104,
+       327
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2550
+     ],
+     "valeurs": {
+      "rdw": [
+       2455,
+       2575
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lotus-15": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      450,
+      562
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-17": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      340
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-19": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      454,
+      562
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-2eleven": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "2 ELEVEN"
+     ],
+     "annees": [
+      2008,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1796,
+      1796
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      252
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      670
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-23": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      110
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      454
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-340r": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "340 R",
+      "340R"
+     ],
+     "annees": [
+      2000,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      179,
+      179
+     ],
+     "poids": [
+      676,
+      676
+     ],
+     "cylindree": [
+      1796,
+      1796
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      177
+     ],
+     "valeurs": {
+      "rdw": [
+       179,
+       179
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      701
+     ],
+     "valeurs": {
+      "rdw": [
+       676,
+       676
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lotus-38": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      507
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      612
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-62": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      567
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-66": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      842
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      800
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-carlton": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      382
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1655
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-cortina": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "CORTINA"
+     ],
+     "annees": [
+      1964,
+      1964
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1558,
+      1558
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      106,
+      190
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      800
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-eclat": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "76 ECLAT",
+      "ECLAT",
+      "ECLAT 520",
+      "ECLAT 521"
+     ],
+     "annees": [
+      1976,
+      1983
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      161,
+      170
+     ],
+     "poids": [
+      975,
+      1120
+     ],
+     "cylindree": [
+      1954,
+      2200
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 8
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "ECLAT"
+     ],
+     "annees": [
+      1976,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1973,
+      2174
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       161,
+       170
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1055
+     ],
+     "valeurs": {
+      "rdw": [
+       975,
+       1120
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lotus-elan": {
+   "bases": {
+    "rdw": {
+     "lignes": 73,
+     "noms": [
+      "ELAN",
+      "ELAN 1600 S1",
+      "ELAN 1600 SPRINT",
+      "ELAN 2 PLUS 2",
+      "ELAN 3 SE",
+      "ELAN COUPE",
+      "ELAN COUPE S3",
+      "ELAN COUPE SE",
+      "ELAN DHC SPRINT SPORTS",
+      "ELAN DROPHEAD COUPE",
+      "ELAN PLUS 2",
+      "ELAN PLUS 2 S"
+     ],
+     "annees": [
+      1962,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      100,
+      167
+     ],
+     "poids": [
+      600,
+      950
+     ],
+     "cylindree": [
+      1539,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 95
+    },
+    "nz": {
+     "lignes": 40,
+     "noms": [
+      "ELAN",
+      "ELAN 130",
+      "ELAN 1600",
+      "ELAN 2",
+      "ELAN 2 PLUS 2",
+      "ELAN 54",
+      "ELAN CONVERT",
+      "ELAN COUPE",
+      "ELAN COUPE PLUS 2",
+      "ELAN DHC SPRINT",
+      "ELAN FHC S3",
+      "ELAN PLUS 2"
+     ],
+     "annees": [
+      1963,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1553,
+      1998
+     ],
+     "energie": {
+      "Essence": 69
+     },
+     "vehicules": 69
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       100,
+       167
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      686
+     ],
+     "valeurs": {
+      "rdw": [
+       600,
+       950
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "lotus-eletre": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "ELETRE R LONG RANGE",
+      "ELETRE R PERFORMANCE",
+      "ELETRE S LONG RANGE",
+      "ELETRE S PERFORMANCE"
+     ],
+     "annees": [
+      2025,
+      2025
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      611,
+      918
+     ]
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "ELETRE",
+      "ELETRE X"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      107,
+      336
+     ],
+     "poids": [
+      2465,
+      2645
+     ],
+     "cylindree": [
+      1974,
+      1974
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 264
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "ELETRE ELETRE 112KWH EV 4WD",
+      "ELETRE R 112KWH EV 4WD 2AT",
+      "ELETRE S 112KWH EV 4WD AT"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 15
+     },
+     "vehicules": 15
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      612,
+      918
+     ],
+     "valeurs": {
+      "epa": [
+       611,
+       918
+      ],
+      "rdw": [
+       107,
+       336
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2565,
+      2715
+     ],
+     "valeurs": {
+      "rdw": [
+       2465,
+       2645
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lotus-eleven": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      412
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-elise": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "ELISE ELISE",
+      "ELISE ELISE S",
+      "ELISE S ELISE S"
+     ],
+     "annees": [
+      2013,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      136,
+      220
+     ],
+     "poids": [
+      876,
+      924
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "boite": {
+      "Manuelle 6": 12
+     }
+    },
+    "rdw": {
+     "lignes": 92,
+     "noms": [
+      "ELISE",
+      "ELISE 111",
+      "ELISE 111 R",
+      "ELISE 111 S",
+      "ELISE 111R",
+      "ELISE 111S",
+      "ELISE 220 CUP",
+      "ELISE 3",
+      "ELISE CR",
+      "ELISE CUP 250",
+      "ELISE S",
+      "ELISE SC T"
+     ],
+     "annees": [
+      1996,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      114,
+      268
+     ],
+     "poids": [
+      599,
+      910
+     ],
+     "cylindree": [
+      1598,
+      2354
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 597
+    },
+    "nz": {
+     "lignes": 66,
+     "noms": [
+      "ELISE",
+      "ELISE 1 6",
+      "ELISE 1 6 SPORT",
+      "ELISE 1 8",
+      "ELISE 1 8 S",
+      "ELISE 1 8 SPORT",
+      "ELISE 111",
+      "ELISE 111 S",
+      "ELISE 1111A",
+      "ELISE 1115A",
+      "ELISE 1117A",
+      "ELISE 111R"
+     ],
+     "annees": [
+      1997,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      295
+     ],
+     "cylindree": [
+      1590,
+      2000
+     ],
+     "energie": {
+      "Essence": 154
+     },
+     "boite": {
+      "Manuelle 6": 20
+     },
+     "vehicules": 155
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120,
+      160
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       136,
+       220
+      ],
+      "rdw": [
+       114,
+       268
+      ],
+      "nz": [
+       136,
+       295
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 38,
+      "rdw": 68,
+      "nz": 84
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      720
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       876,
+       924
+      ],
+      "rdw": [
+       599,
+       910
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 18,
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "lotus-elite14": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      504
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-emira": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "EMIRA"
+     ],
+     "annees": [
+      2024,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      365,
+      422
+     ]
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "EMIRA",
+      "EMIRA TURBO SE",
+      "EMIRA TURBO SE RACING LINE"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      374,
+      407
+     ],
+     "poids": [
+      1430,
+      1475
+     ],
+     "cylindree": [
+      1991,
+      3456
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 37
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "EMIRA",
+      "EMIRA FIRST EDITION 2 0PT",
+      "EMIRA FIRST EDITION 3 5PS",
+      "EMIRA SPORT 2 0PT 8AM",
+      "EMIRA SPORT 3 5PS 6MT"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      364,
+      405
+     ],
+     "cylindree": [
+      1991,
+      3456
+     ],
+     "energie": {
+      "Essence": 47
+     },
+     "boite": {
+      "Manuelle 6": 35,
+      "Automatique 8": 10
+     },
+     "vehicules": 47
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      364,
+      405
+     ],
+     "valeurs": {
+      "epa": [
+       365,
+       422
+      ],
+      "rdw": [
+       374,
+       407
+      ],
+      "nz": [
+       364,
+       405
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 4,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1487
+     ],
+     "valeurs": {
+      "rdw": [
+       1430,
+       1475
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lotus-esprit": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "LOTUS ESPRIT V8"
+     ],
+     "annees": [
+      2000,
+      2004
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      355,
+      355
+     ]
+    },
+    "rdw": {
+     "lignes": 56,
+     "noms": [
+      "82 C1 ESPRIT S4 GT3",
+      "85 ESPRIT S 3",
+      "ESPRIT",
+      "ESPRIT 2S",
+      "ESPRIT GT3",
+      "ESPRIT S TURBO",
+      "ESPRIT S2 2 2",
+      "ESPRIT S3",
+      "ESPRIT S3 2 2",
+      "ESPRIT S4",
+      "ESPRIT S4 GT3",
+      "ESPRIT S4S"
+     ],
+     "annees": [
+      1977,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      148,
+      356
+     ],
+     "poids": [
+      900,
+      1355
+     ],
+     "cylindree": [
+      1969,
+      3506
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 95
+    },
+    "nz": {
+     "lignes": 42,
+     "noms": [
+      "ESPRIT",
+      "ESPRIT 3",
+      "ESPRIT ESPRIT TURBO",
+      "ESPRIT HC",
+      "ESPRIT SE TURBO",
+      "ESPRIT SERIES 4 SPORT",
+      "ESPRIT SIII",
+      "ESPRIT SPORT 350",
+      "ESPRIT TURBO",
+      "ESPRIT TURBO SE",
+      "ESPRIT V8",
+      "ESPRIT V8 GT"
+     ],
+     "annees": [
+      1976,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1973,
+      3506
+     ],
+     "energie": {
+      "Essence": 62
+     },
+     "vehicules": 62
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      354
+     ],
+     "valeurs": {
+      "epa": [
+       355,
+       355
+      ],
+      "rdw": [
+       148,
+       356
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1220
+     ],
+     "valeurs": {
+      "rdw": [
+       900,
+       1355
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 26
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "lotus-evija": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      2039,
+      2040
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1887
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-excel": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "ECLAT EXCEL",
+      "ECLAT EXCEL S A",
+      "ECLAT EXCEL S E",
+      "EXCEL SE"
+     ],
+     "annees": [
+      1984,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      152,
+      189
+     ],
+     "poids": [
+      1040,
+      1235
+     ],
+     "cylindree": [
+      2156,
+      2174
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 13
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "EXCEL",
+      "EXCEL S A",
+      "EXCEL S E ECLAT",
+      "EXCEL SE"
+     ],
+     "annees": [
+      1983,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1900,
+      2300
+     ],
+     "energie": {
+      "Essence": 20
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      180
+     ],
+     "valeurs": {
+      "rdw": [
+       152,
+       189
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1135
+     ],
+     "valeurs": {
+      "rdw": [
+       1040,
+       1235
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "lotus-exige": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 4,
+     "noms": [
+      "EXIGE EXIGE S",
+      "EXIGE S EXIGE S",
+      "EXIGE S EXIGE S NON AIRBAG"
+     ],
+     "annees": [
+      2013,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      350,
+      350
+     ],
+     "poids": [
+      1176,
+      1176
+     ],
+     "energie": {
+      "Essence": 12
+     },
+     "boite": {
+      "Manuelle 6": 12
+     }
+    },
+    "rdw": {
+     "lignes": 45,
+     "noms": [
+      "EXIGE",
+      "EXIGE CUP 260",
+      "EXIGE CUP 430",
+      "EXIGE S",
+      "EXIGE S 240",
+      "EXIGE S AUTO",
+      "EXIGE S NON AIRBAG",
+      "EXIGE S RACE AND PREMIUM SPORT",
+      "EXIGE S TOUR SPORTS",
+      "EXIGE SPORT 350",
+      "EXIGE SPORT 380",
+      "EXIGE SPORT 410"
+     ],
+     "annees": [
+      2000,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      175,
+      425
+     ],
+     "poids": [
+      760,
+      1157
+     ],
+     "cylindree": [
+      1796,
+      3456
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 124
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "EXIGE",
+      "EXIGE 3 5P 6MT CV 2DR 2S",
+      "EXIGE 3 5P 6MT SP 2DR 2S",
+      "EXIGE 350 SPORT",
+      "EXIGE 420 FINAL EDITION",
+      "EXIGE 5",
+      "EXIGE CUP 260",
+      "EXIGE CUP 430 FINAL EDITIO",
+      "EXIGE S",
+      "EXIGE S V6",
+      "EXIGE S V6 CUP CAR",
+      "EXIGE SPORT 390 FINAL EDIT"
+     ],
+     "annees": [
+      2000,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      351,
+      435
+     ],
+     "cylindree": [
+      1790,
+      3500
+     ],
+     "energie": {
+      "Essence": 36
+     },
+     "boite": {
+      "Manuelle 6": 16
+     },
+     "vehicules": 36
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      177,
+      190
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       350,
+       350
+      ],
+      "rdw": [
+       175,
+       425
+      ],
+      "nz": [
+       351,
+       435
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 84,
+      "rdw": 124,
+      "nz": 129
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      780
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1176,
+       1176
+      ],
+      "rdw": [
+       760,
+       1157
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 34,
+      "rdw": 3
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "lotus-mark9": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      490
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-marki": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      495
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-markvi": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "MARK VI"
+     ],
+     "annees": [
+      1955,
+      1955
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      490,
+      490
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       490,
+       490
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "lotus-markviii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-seven": {
+   "bases": {
+    "rdw": {
+     "lignes": 29,
+     "noms": [
+      "LOTUS SEVEN",
+      "LOTUS SEVEN S2",
+      "SEVEN",
+      "SEVEN 1 8 DTS",
+      "SEVEN GT S2",
+      "SEVEN S",
+      "SEVEN S 1",
+      "SEVEN S 2",
+      "SEVEN S 3",
+      "SEVEN S 4",
+      "SEVEN S1",
+      "SEVEN S3"
+     ],
+     "annees": [
+      1958,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      82,
+      126
+     ],
+     "poids": [
+      440,
+      618
+     ],
+     "cylindree": [
+      1498,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 35
+    },
+    "nz": {
+     "lignes": 22,
+     "noms": [
+      "SEVEN",
+      "SEVEN MK IV",
+      "SEVEN MK4",
+      "SEVEN REPLICA",
+      "SEVEN S3",
+      "SEVEN S3 TC",
+      "SEVEN S4",
+      "SEVEN SA",
+      "SEVEN SERIES 3",
+      "SEVEN SERIES ONE",
+      "SEVEN SERIES2",
+      "SEVEN SEVEN S4"
+     ],
+     "annees": [
+      1958,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1098,
+      1600
+     ],
+     "energie": {
+      "Essence": 22
+     },
+     "vehicules": 22
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       82,
+       126
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       440,
+       618
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "lotus-t125": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      649
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      650
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-t128lemans": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      450,
+      456
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "lotus-theory1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

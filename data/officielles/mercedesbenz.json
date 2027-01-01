@@ -1,0 +1,11357 @@
+{
+ "bases": {
+  "ademe": "9 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "4333 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "1593 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "16350 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "12967 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "mercedesbenz-benzpatentmotorwagen": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      3
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      340
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-170vw136": {
+   "bases": {
+    "rdw": {
+     "lignes": 65,
+     "noms": [
+      "170",
+      "170 A",
+      "170 D",
+      "170 D A",
+      "170 DA",
+      "170 DA 136160",
+      "170 DA JL",
+      "170 DA OTP",
+      "170 DB",
+      "170 DIESEL",
+      "170 DS",
+      "170 DSL"
+     ],
+     "annees": [
+      1938,
+      1956
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      33,
+      58
+     ],
+     "poids": [
+      1070,
+      1420
+     ],
+     "cylindree": [
+      1685,
+      1800
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 138
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "170 DA",
+      "170 DS",
+      "170 SD 170",
+      "170 VA"
+     ],
+     "annees": [
+      1951,
+      1954
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1500,
+      1767
+     ],
+     "energie": {
+      "Diesel": 4,
+      "Essence": 1
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22,
+      64
+     ],
+     "valeurs": {
+      "rdw": [
+       33,
+       58
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1000,
+      1240
+     ],
+     "valeurs": {
+      "rdw": [
+       1070,
+       1420
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-220a280sew111": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      200
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1168,
+      1690
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-slr107": {
+   "bases": {
+    "rdw": {
+     "lignes": 133,
+     "noms": [
+      "0099 350 SL",
+      "107 560 SL",
+      "107 SL",
+      "230 SL",
+      "230 SL AUTOMAAT",
+      "280 SL",
+      "280 SL 8",
+      "280 SL AUTOMAAT",
+      "280 SL AUTOMATIC",
+      "280 SL C",
+      "350 S L",
+      "350 S L C"
+     ],
+     "annees": [
+      1971,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      85,
+      304
+     ],
+     "poids": [
+      1400,
+      1730
+     ],
+     "cylindree": [
+      2700,
+      5600
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 3012
+    },
+    "nz": {
+     "lignes": 60,
+     "noms": [
+      "280 SL",
+      "280 SL AUTO CONVERTI",
+      "350 SL",
+      "350 SL C",
+      "350 SL COUPE",
+      "380 SL",
+      "420 SL",
+      "450 SL",
+      "450 SL CONVERTABLE",
+      "450 SL SPORT",
+      "500 SL",
+      "500 SL AUTO"
+     ],
+     "annees": [
+      1971,
+      1988
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2745,
+      5600
+     ],
+     "energie": {
+      "Essence": 150
+     },
+     "vehicules": 150
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      157,
+      240
+     ],
+     "valeurs": {
+      "rdw": [
+       85,
+       304
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 27
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1500,
+      1720
+     ],
+     "valeurs": {
+      "rdw": [
+       1400,
+       1730
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classesw126": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      121,
+      299
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1560,
+      1830
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeew210": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      359,
+      381
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2710
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeew211": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1570,
+      1990
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeaw169": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 3,
+     "noms": [
+      "CLASSE A A E CELL",
+      "CLASSE A NOUVELLE A 160 BVA",
+      "CLASSE A NOUVELLE A 160 BVM5"
+     ],
+     "annees": [
+      2011,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      95
+     ],
+     "boite": {
+      "Variation continue": 5,
+      "Manuelle 5": 5
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82,
+      193
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       95
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 17
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1225,
+      1365
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classebw245": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      142
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1300,
+      1435
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-sprinterw906": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classecw204": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 111,
+     "noms": [
+      "CLASSE C C 160 COUPE SPORT BVA5",
+      "CLASSE C C 160 COUPE SPORT BVM6",
+      "CLASSE C C 200 BE COUPE BVA7",
+      "CLASSE C C 200 BE COUPE BVM6",
+      "CLASSE C C 200 BERLINE BVA5",
+      "CLASSE C C 200 BERLINE BVA7",
+      "CLASSE C C 200 BERLINE BVM6",
+      "CLASSE C C 200 CDI BERLINE BVA5",
+      "CLASSE C C 200 CDI BERLINE BVA5 FAP",
+      "CLASSE C C 200 CDI BERLINE BVA7 FAP",
+      "CLASSE C C 200 CDI BERLINE BVM6",
+      "CLASSE C C 200 CDI BERLINE BVM6 FAP"
+     ],
+     "annees": [
+      2011,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      129,
+      517
+     ],
+     "poids": [
+      1425,
+      1720
+     ],
+     "energie": {
+      "Diesel": 992,
+      "Essence": 288
+     },
+     "boite": {
+      "Automatique 7": 1865,
+      "Manuelle 6": 1084,
+      "Automatique 5": 217
+     }
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CLASSE C"
+     ],
+     "annees": [
+      2013,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      181,
+      181
+     ],
+     "poids": [
+      1565,
+      1565
+     ],
+     "cylindree": [
+      2143,
+      2143
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       129,
+       517
+      ],
+      "rdw": [
+       181,
+       181
+      ]
+     },
+     "reference": [
+      "ademe_archives"
+     ],
+     "verdict": "couverture partielle"
+    },
+    "poids": {
+     "actuel": [
+      1455,
+      1795
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1425,
+       1720
+      ],
+      "rdw": [
+       1565,
+       1565
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classeew212": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 165,
+     "noms": [
+      "CLASSE E E 200 BERLINE BVA7",
+      "CLASSE E E 200 BERLINE BVM6",
+      "CLASSE E E 200 BLUETEC BERLINE BVA7 FAP",
+      "CLASSE E E 200 BLUETEC BERLINE BVM6 FAP",
+      "CLASSE E E 200 CDI BERLINE BVA5 FAP",
+      "CLASSE E E 200 CDI BERLINE BVA7 FAP",
+      "CLASSE E E 200 CDI BERLINE BVM6 FAP",
+      "CLASSE E E 200 CGI BERLINE BVA5",
+      "CLASSE E E 200 CGI BERLINE BVA7",
+      "CLASSE E E 200 CGI BERLINE BVM6",
+      "CLASSE E E 200 NATURAL GAS DRIVE",
+      "CLASSE E E 220 BLUETEC 4MATIC BERLINE BA7 FAP"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      136,
+      585
+     ],
+     "poids": [
+      1540,
+      1970
+     ],
+     "energie": {
+      "Diesel": 5134,
+      "Essence": 2562,
+      "Hybride": 240,
+      "Gaz naturel": 80
+     },
+     "boite": {
+      "Automatique 7": 6703,
+      "Manuelle 6": 3192,
+      "Automatique 9": 662,
+      "Automatique 5": 236
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      525
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       136,
+       585
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 11
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1540,
+      2000
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1540,
+       1970
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classebw246": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 39,
+     "noms": [
+      "CLASSE B B 160 CDI BVA7 FAP",
+      "CLASSE B B 160 CDI BVM6 FAP",
+      "CLASSE B B 200 BVA7",
+      "CLASSE B B 200 BVM6",
+      "CLASSE B B 200 CDI 4MATIC BVA7 FAP",
+      "CLASSE B B 200 CDI BVA7 FAP",
+      "CLASSE B B 200 CDI BVM6 FAP",
+      "CLASSE B B 200 NATURAL GAS",
+      "CLASSE B B 200 NATURAL GAS DRIVE BVA7",
+      "CLASSE B B 200 NATURAL GAS DRIVE BVM6",
+      "CLASSE B B 220 4MATIC BVA7",
+      "CLASSE B B 220 BVA7"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      211
+     ],
+     "poids": [
+      1320,
+      1650
+     ],
+     "energie": {
+      "Diesel": 588,
+      "Essence": 344,
+      "Gaz naturel": 96,
+      "Électrique": 12
+     },
+     "boite": {
+      "Automatique 7": 700,
+      "Manuelle 6": 376,
+      "Variation continue": 12
+     }
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CLASSE B"
+     ],
+     "annees": [
+      2013,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1425,
+      1425
+     ],
+     "cylindree": [
+      1595,
+      1595
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      211
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       211
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1435,
+      1650
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1320,
+       1650
+      ],
+      "rdw": [
+       1425,
+       1425
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 8,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classeaw176": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 36,
+     "noms": [
+      "CLASSE A A 160 CDI BVA7 FAP",
+      "CLASSE A A 160 CDI BVM6 FAP",
+      "CLASSE A A 200 BERLINE BVA7",
+      "CLASSE A A 200 BERLINE BVM6",
+      "CLASSE A A 200 BVA7",
+      "CLASSE A A 200 BVM6",
+      "CLASSE A A 200 CDI 4MATIC BVA7 FAP",
+      "CLASSE A A 200 CDI BERLINE BVA7 FAP",
+      "CLASSE A A 200 CDI BERLINE BVM6 FAP",
+      "CLASSE A A 200 CDI BVA7 FAP",
+      "CLASSE A A 200 CDI BVM6 FAP",
+      "CLASSE A A 220 4 MATIC BVA7"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      360
+     ],
+     "poids": [
+      1295,
+      1480
+     ],
+     "energie": {
+      "Diesel": 532,
+      "Essence": 364
+     },
+     "boite": {
+      "Automatique 7": 672,
+      "Manuelle 6": 224
+     }
+    },
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "CLASSE A"
+     ],
+     "annees": [
+      2014,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      95,
+      219
+     ],
+     "poids": [
+      1220,
+      1365
+     ],
+     "cylindree": [
+      1461,
+      1991
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      218
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       360
+      ],
+      "rdw": [
+       95,
+       219
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 65,
+      "rdw": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1295,
+      1555
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1295,
+       1480
+      ],
+      "rdw": [
+       1220,
+       1365
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-slr231": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 9,
+     "noms": [
+      "CLASSE SL SL 350 BVA7",
+      "CLASSE SL SL 400 BVA7",
+      "CLASSE SL SL 500 BVA7"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      306,
+      455
+     ],
+     "poids": [
+      1610,
+      1710
+     ],
+     "energie": {
+      "Essence": 232
+     },
+     "boite": {
+      "Automatique 7": 260
+     }
+    },
+    "epa": {
+     "lignes": 15,
+     "noms": [
+      "SL 400",
+      "SL 450",
+      "SL 550"
+     ],
+     "annees": [
+      2012,
+      2020
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      334,
+      455
+     ]
+    },
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "PLANXISTERIA XATIVA SL",
+      "SL 350",
+      "SL 400",
+      "SL 450",
+      "SL 500",
+      "SL 550"
+     ],
+     "annees": [
+      2013,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      298,
+      510
+     ],
+     "poids": [
+      1585,
+      1820
+     ],
+     "cylindree": [
+      2996,
+      4663
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 166
+    },
+    "nz": {
+     "lignes": 69,
+     "noms": [
+      "A CLASS A180 1 6P 6M SL 4DR",
+      "A CLASS A180 1 6P 7AT SL 4DR",
+      "A CLASS A200 1 6P 7AT SL 4DR",
+      "A CLASS A200 D 2 1D 7AT SL 4",
+      "A180 1 6P 7AT SL 4DR",
+      "C CLASS C 200 2 0P 7AT SL 4D",
+      "C CLASS C 200 BT 1 6D 7AT SL",
+      "C CLASS C 250 2 0P 7AT SL 4D",
+      "C CLASS C 250 BT 2 1D 7AT SL",
+      "C CLASS C 63 S 4 0P 7AT SL 4",
+      "C200 2 0P 7AT SL 4D",
+      "C250 250 BT 2 1D 7AT SL"
+     ],
+     "annees": [
+      2013,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      122,
+      510
+     ],
+     "cylindree": [
+      1595,
+      4663
+     ],
+     "energie": {
+      "Essence": 1581,
+      "Diesel": 88
+     },
+     "boite": {
+      "Automatique 7": 1642
+     },
+     "vehicules": 1670
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      306,
+      630
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       306,
+       455
+      ],
+      "epa": [
+       334,
+       455
+      ],
+      "rdw": [
+       298,
+       510
+      ],
+      "nz": [
+       122,
+       510
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 60
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1675,
+      1845
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1610,
+       1710
+      ],
+      "rdw": [
+       1585,
+       1820
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classecw205": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CLASSE C"
+     ],
+     "annees": [
+      2019,
+      2019
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      159,
+      159
+     ],
+     "poids": [
+      1360,
+      1360
+     ],
+     "cylindree": [
+      1595,
+      1595
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      510
+     ],
+     "valeurs": {
+      "rdw": [
+       159,
+       159
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1320,
+      1730
+     ],
+     "valeurs": {
+      "rdw": [
+       1360,
+       1360
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classeew213": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      184,
+      612
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1605,
+      2048
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeaw177": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CLASSE A"
+     ],
+     "annees": [
+      2021,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      69,
+      69
+     ],
+     "poids": [
+      1580,
+      1580
+     ],
+     "cylindree": [
+      1332,
+      1332
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      109,
+      224
+     ],
+     "valeurs": {
+      "rdw": [
+       69,
+       69
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1350,
+      1570
+     ],
+     "valeurs": {
+      "rdw": [
+       1580,
+       1580
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-classebw247": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      224
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1405,
+      1750
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-eqv": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "EQV"
+     ],
+     "annees": [
+      2020,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      114
+     ],
+     "poids": [
+      2525,
+      2956
+     ],
+     "vehicules": 1679
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "V CLASS EQV 300 AVANTGARDE M"
+     ],
+     "annees": [
+      2022,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      204,
+      204
+     ],
+     "energie": {
+      "Électrique": 18
+     },
+     "vehicules": 18
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       77,
+       114
+      ],
+      "nz": [
+       204,
+       204
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2525,
+       2956
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "mercedesbenz-glah247": {
+   "bases": {
+    "epa": {
+     "lignes": 12,
+     "noms": [
+      "AMG GLA 35 4MATIC",
+      "AMG GLA 45 4MATIC",
+      "GLA 250",
+      "GLA 250 4MATIC"
+     ],
+     "annees": [
+      2021,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      224,
+      387
+     ]
+    },
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "AMG GLA 35",
+      "AMG GLA 35 4MATIC",
+      "AMG GLA 45",
+      "AMG GLA 45 S",
+      "AMG GLA 45 S 4MATIC PLUS",
+      "GLA 200",
+      "GLA 200 4MATIC",
+      "GLA 200 D",
+      "GLA 220 4MATIC",
+      "GLA 220 D",
+      "GLA 220 D 4MATIC",
+      "GLA 250"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      21,
+      220
+     ],
+     "poids": [
+      1385,
+      1710
+     ],
+     "cylindree": [
+      1332,
+      1991
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2990
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "GLA 200",
+      "GLA 200 1 3P 7AT",
+      "GLA 200 CITY EDITION 1 3",
+      "GLA 200D",
+      "GLA 250 4MATIC 2 0P 4WD",
+      "GLA 35",
+      "GLA 35 AMG 4MATIC 2 0P",
+      "GLA 45 S AMG 4MATIC PLUS 2 0"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      421
+     ],
+     "cylindree": [
+      1332,
+      1991
+     ],
+     "energie": {
+      "Essence": 333
+     },
+     "boite": {
+      "Automatique 8": 190,
+      "Automatique 7": 141
+     },
+     "vehicules": 334
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      224
+     ],
+     "valeurs": {
+      "epa": [
+       224,
+       387
+      ],
+      "rdw": [
+       21,
+       220
+      ],
+      "nz": [
+       163,
+       421
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 73,
+      "rdw": 0,
+      "nz": 88
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1485,
+      1670
+     ],
+     "valeurs": {
+      "rdw": [
+       1385,
+       1710
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classecw206": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      476
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-eqs": {
+   "bases": {
+    "epa": {
+     "lignes": 21,
+     "noms": [
+      "AMG EQS 4MATIC PLUS",
+      "EQS 450 4MATIC",
+      "EQS 450 PLUS",
+      "EQS 500 4MATIC",
+      "EQS 580 4MATIC"
+     ],
+     "annees": [
+      2022,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      334,
+      658
+     ]
+    },
+    "rdw": {
+     "lignes": 35,
+     "noms": [
+      "AMG EQS 53 4MATIC PLUS",
+      "EQS 350",
+      "EQS 400",
+      "EQS 450 4MATIC",
+      "EQS 450 PLUS",
+      "EQS 500 4MATIC",
+      "EQS 580 4MATIC",
+      "EQS KLASSE",
+      "MAYBACH EQS 680"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      133,
+      253
+     ],
+     "poids": [
+      2290,
+      2790
+     ],
+     "vehicules": 1579
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "EQS 450",
+      "EQS 450 4M 108KWH EV 4WD",
+      "EQS 450 AMG",
+      "EQS 450 PLUS",
+      "EQS 53 AMG 108KWH EV 4WD",
+      "EQS MAYBACH 116KWH EV"
+     ],
+     "annees": [
+      2022,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 35
+     },
+     "vehicules": 35
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      292,
+      523
+     ],
+     "valeurs": {
+      "epa": [
+       334,
+       658
+      ],
+      "rdw": [
+       133,
+       253
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 26,
+      "rdw": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2480,
+      2585
+     ],
+     "valeurs": {
+      "rdw": [
+       2290,
+       2790
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classeew214": {
+   "bases": {
+    "ademe": {
+     "lignes": 6,
+     "noms": [
+      "E 200 CLASSE E E 220 D",
+      "E 200 CLASSE E E 220 D 4MATIC ALL TERRAIN",
+      "E 300 CLASSE E E 300 DE",
+      "E 300 CLASSE E E 300 E",
+      "E 400 CLASSE E E 400 D 4MATIC",
+      "E 53 AMG CLASSE E AMG E 53 4MATIC PLUS"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      194,
+      435
+     ],
+     "poids": [
+      1850,
+      2070
+     ],
+     "cylindree": [
+      1950,
+      2999
+     ],
+     "energie": {
+      "Hybride": 19,
+      "Diesel": 3
+     },
+     "boite": {
+      "Automatique 9": 22
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      197,
+      381
+     ],
+     "valeurs": {
+      "ademe": [
+       194,
+       435
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 14
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1825,
+      2265
+     ],
+     "valeurs": {
+      "ademe": [
+       1850,
+       2070
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-glah248": {
+   "bases": {
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "AMG GLA 35 4MATIC",
+      "GLA 250",
+      "GLA 250 4MATIC"
+     ],
+     "annees": [
+      2026,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      224,
+      306
+     ]
+    },
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "GLA 200",
+      "GLA 250 E",
+      "GLA 250 E PLUG IN HYBRID",
+      "GLA 250 PLUS",
+      "GLA 350 4MATIC"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      172,
+      205
+     ],
+     "poids": [
+      1710,
+      2055
+     ],
+     "cylindree": [
+      1332,
+      1332
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1603
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "GLA 200 1 3PT 7AT",
+      "GLA 250 4MATIC 2 0P 4WD",
+      "GLA 250 E PHEV 8AT",
+      "GLA 35 AMG 4MATIC 2 0P"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      306
+     ],
+     "cylindree": [
+      1332,
+      1991
+     ],
+     "energie": {
+      "Essence": 71,
+      "Hybride": 37
+     },
+     "boite": {
+      "Automatique 8": 74,
+      "Automatique 7": 34
+     },
+     "vehicules": 108
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       224,
+       306
+      ],
+      "rdw": [
+       172,
+       205
+      ],
+      "nz": [
+       163,
+       306
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "desaccord"
+    },
+    "poids": {
+     "actuel": [
+      2145,
+      2235
+     ],
+     "valeurs": {
+      "rdw": [
+       1710,
+       2055
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-130": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "130 H"
+     ],
+     "annees": [
+      1935,
+      1935
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      30,
+      30
+     ],
+     "poids": [
+      1021,
+      1021
+     ],
+     "cylindree": [
+      1299,
+      1299
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       30,
+       30
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1125
+     ],
+     "valeurs": {
+      "rdw": [
+       1021,
+       1021
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-1570100ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2200,
+      3200
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-150w30": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      980
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-170w15": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "170",
+      "W15 170"
+     ],
+     "annees": [
+      1932,
+      1933
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      30,
+      30
+     ],
+     "poids": [
+      1020,
+      1098
+     ],
+     "cylindree": [
+      1692,
+      1692
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      32
+     ],
+     "valeurs": {
+      "rdw": [
+       30,
+       30
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1050,
+      1200
+     ],
+     "valeurs": {
+      "rdw": [
+       1020,
+       1098
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-170hw28": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "170H"
+     ],
+     "annees": [
+      1936,
+      1936
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      34,
+      34
+     ],
+     "poids": [
+      1150,
+      1150
+     ],
+     "cylindree": [
+      1685,
+      1685
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      38
+     ],
+     "valeurs": {
+      "rdw": [
+       34,
+       34
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1150,
+       1150
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "mercedesbenz-170s": {
+   "bases": {
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "170 S",
+      "170 S 4D",
+      "170 S D",
+      "170 S DIESEL",
+      "170 S V",
+      "170S",
+      "170S BC",
+      "170S D"
+     ],
+     "annees": [
+      1949,
+      1956
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      36,
+      59
+     ],
+     "poids": [
+      840,
+      1720
+     ],
+     "cylindree": [
+      1697,
+      1767
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 82
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      52
+     ],
+     "valeurs": {
+      "rdw": [
+       36,
+       59
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1220,
+      1310
+     ],
+     "valeurs": {
+      "rdw": [
+       840,
+       1720
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 31
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-180w120": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 90,
+     "noms": [
+      "B 180 CDI BA",
+      "B 180 CDI BA FAP",
+      "B 180 CDI BM6",
+      "B 180 CDI BM6 FAP",
+      "B 180 CDI BVA",
+      "B 180 CDI BVA FAP",
+      "B 180 CDI BVM6",
+      "B 180 CDI BVM6 FAP",
+      "C 180 CGI BERLINE BVA5",
+      "C 180 K BERLINE",
+      "C 180 K BERLINE BOITE SEQUENTRONIC",
+      "C 180 K BERLINE BVA"
+     ],
+     "annees": [
+      2003,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      184
+     ],
+     "energie": {
+      "Diesel": 504,
+      "Essence": 253
+     }
+    },
+    "rdw": {
+     "lignes": 229,
+     "noms": [
+      "180",
+      "180 4D",
+      "180 A",
+      "180 B",
+      "180 C",
+      "180 D",
+      "180 DB",
+      "180 DC",
+      "180 E",
+      "180 IL",
+      "A 180",
+      "A 180 AMG"
+     ],
+     "annees": [
+      1953,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      22,
+      166
+     ],
+     "poids": [
+      1230,
+      1590
+     ],
+     "cylindree": [
+      1332,
+      1998
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 83031
+    },
+    "nz": {
+     "lignes": 78,
+     "noms": [
+      "180",
+      "180 180D",
+      "180 B",
+      "180 C",
+      "180 C ELEGANCE",
+      "180 CIA",
+      "180 D",
+      "180 DIESEL",
+      "180 E",
+      "180 SLC",
+      "A 180 CDI AVANTGARDE",
+      "A 180 CDI ELEGANCE"
+     ],
+     "annees": [
+      1954,
+      2019
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      116,
+      156
+     ],
+     "cylindree": [
+      1595,
+      1799
+     ],
+     "energie": {
+      "Essence": 678
+     },
+     "boite": {
+      "Automatique 7": 534,
+      "Automatique 5": 47
+     },
+     "vehicules": 686
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      65
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       184
+      ],
+      "rdw": [
+       22,
+       166
+      ],
+      "nz": [
+       116,
+       156
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 183,
+      "rdw": 155,
+      "nz": 140
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1230,
+       1590
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "mercedesbenz-190w121": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "A 190 BOITE SPORT",
+      "A 190 BVA",
+      "A 190 FAMILY BOITE SPORT",
+      "A 190 FAMILY BVA"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      125,
+      125
+     ],
+     "energie": {
+      "Essence": 16
+     }
+    },
+    "rdw": {
+     "lignes": 65,
+     "noms": [
+      "190",
+      "190 121 010",
+      "190 AUTOMAAT",
+      "190 B",
+      "190 BINZ",
+      "190 C",
+      "190 C W110",
+      "190 D",
+      "190 D AUT",
+      "190 D AUTOMATIC",
+      "190 D UNIVERSEEL",
+      "190 D6"
+     ],
+     "annees": [
+      1956,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      37,
+      132
+     ],
+     "poids": [
+      1055,
+      1410
+     ],
+     "cylindree": [
+      1884,
+      2200
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 638
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "190",
+      "190 B",
+      "190 D",
+      "190 DC",
+      "A 190"
+     ],
+     "annees": [
+      1956,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      125,
+      125
+     ],
+     "cylindree": [
+      1400,
+      1987
+     ],
+     "energie": {
+      "Essence": 18,
+      "Diesel": 3
+     },
+     "boite": {
+      "Automatique 5": 1
+     },
+     "vehicules": 21
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      80
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       125,
+       125
+      ],
+      "rdw": [
+       37,
+       132
+      ],
+      "nz": [
+       125,
+       125
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 56,
+      "rdw": 65,
+      "nz": 56
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1055,
+       1410
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "mercedesbenz-190w201": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      72,
+      235
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1080,
+      1340
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-190sl": {
+   "bases": {
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "190 SL",
+      "190 SL 121042",
+      "190 SL CABR",
+      "190 SL CONV",
+      "190 SL COUPE",
+      "190SL",
+      "190SL 121042",
+      "MERCEDES 190SL",
+      "MERCEDES BENZ 190 SL",
+      "T 190 SL"
+     ],
+     "annees": [
+      1955,
+      1964
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      170
+     ],
+     "poids": [
+      1000,
+      1231
+     ],
+     "cylindree": [
+      1884,
+      2270
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 487
+    },
+    "nz": {
+     "lignes": 11,
+     "noms": [
+      "190 SL",
+      "190SL"
+     ],
+     "annees": [
+      1955,
+      1963
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1400,
+      2000
+     ],
+     "energie": {
+      "Essence": 20
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105
+     ],
+     "valeurs": {
+      "rdw": [
+       64,
+       170
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 62
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1150
+     ],
+     "valeurs": {
+      "rdw": [
+       1000,
+       1231
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-190a230w110": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1250,
+      1325
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-200a280ew114w115": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      185
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1330
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-219w105": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "219",
+      "219 105 010 N",
+      "219 105 011 N"
+     ],
+     "annees": [
+      1956,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      76,
+      110
+     ],
+     "poids": [
+      1250,
+      12505
+     ],
+     "cylindree": [
+      2195,
+      2200
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 21
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "219"
+     ],
+     "annees": [
+      1957,
+      1959
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2195,
+      2200
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      86
+     ],
+     "valeurs": {
+      "rdw": [
+       76,
+       110
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 28
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1260,
+      1275
+     ],
+     "valeurs": {
+      "rdw": [
+       1250,
+       12505
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-220w180": {
+   "bases": {
+    "rdw": {
+     "lignes": 24,
+     "noms": [
+      "220",
+      "220 AC",
+      "220 AG",
+      "220 D",
+      "220 S",
+      "220 S AC",
+      "220 S COUPE",
+      "220 S LHD",
+      "220 S SEDAN",
+      "220 SB",
+      "220 SEB",
+      "220 SEC"
+     ],
+     "annees": [
+      1957,
+      1960
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      76,
+      140
+     ],
+     "poids": [
+      1225,
+      1450
+     ],
+     "cylindree": [
+      2171,
+      2200
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 144
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "220",
+      "220 S"
+     ],
+     "annees": [
+      1957,
+      1959
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2200,
+      2500
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      85,
+      106
+     ],
+     "valeurs": {
+      "rdw": [
+       76,
+       140
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 32
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1300,
+      1450
+     ],
+     "valeurs": {
+      "rdw": [
+       1225,
+       1450
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-220w187": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "220",
+      "220 A",
+      "220 B",
+      "220 C B",
+      "220 S",
+      "220 W187"
+     ],
+     "annees": [
+      1951,
+      1953
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      72,
+      122
+     ],
+     "poids": [
+      1225,
+      1475
+     ],
+     "cylindree": [
+      2171,
+      2195
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 39
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "220",
+      "220 KAROSSERIE"
+     ],
+     "annees": [
+      1953,
+      1953
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2200,
+      2300
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80
+     ],
+     "valeurs": {
+      "rdw": [
+       72,
+       122
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 52
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1350,
+      1440
+     ],
+     "valeurs": {
+      "rdw": [
+       1225,
+       1475
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-220sew128": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "220 SE",
+      "220 SE COUPE",
+      "220 SE PONTON",
+      "220SE"
+     ],
+     "annees": [
+      1958,
+      1961
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      101,
+      175
+     ],
+     "poids": [
+      1305,
+      1520
+     ],
+     "cylindree": [
+      2180,
+      2685
+     ],
+     "cylindres": [
+      5,
+      6
+     ],
+     "vehicules": 47
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "220SE"
+     ],
+     "annees": [
+      1961,
+      1961
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2195,
+      2200
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120
+     ],
+     "valeurs": {
+      "rdw": [
+       101,
+       175
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 46
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1370,
+      1470
+     ],
+     "valeurs": {
+      "rdw": [
+       1305,
+       1520
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-230w143": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1220,
+      1450
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-230w153": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      58
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1120,
+      1470
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-24100140ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      160
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2000,
+      3300
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-260d": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1530
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-2895ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1800
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-300sw188": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "300 S",
+      "300 S COUPE",
+      "300S",
+      "300S COUPE",
+      "MERCEDES BENZ 300 S",
+      "MERCEDES BENZ 300 S COUPE"
+     ],
+     "annees": [
+      1952,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      98,
+      169
+     ],
+     "poids": [
+      1390,
+      1800
+     ],
+     "cylindree": [
+      2975,
+      3000
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 21
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      175
+     ],
+     "valeurs": {
+      "rdw": [
+       98,
+       169
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1670
+     ],
+     "valeurs": {
+      "rdw": [
+       1390,
+       1800
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-300sew112": {
+   "bases": {
+    "rdw": {
+     "lignes": 26,
+     "noms": [
+      "112 300SE",
+      "300 SE",
+      "300 SE AUTOMATIC",
+      "300 SE C",
+      "300 SE COUPE",
+      "300 SE COUPE AUTOMAAT",
+      "300 SE LANG",
+      "300SE",
+      "300SE C",
+      "MERCEDES 300SE C",
+      "MERCEDS BENZ 300 SE"
+     ],
+     "annees": [
+      1962,
+      1968
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      152,
+      304
+     ],
+     "poids": [
+      1400,
+      1792
+     ],
+     "cylindree": [
+      2975,
+      5547
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 72
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "300 SE",
+      "300SE"
+     ],
+     "annees": [
+      1965,
+      1967
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2996,
+      3000
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      170
+     ],
+     "valeurs": {
+      "rdw": [
+       152,
+       304
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 79
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1345,
+      1575
+     ],
+     "valeurs": {
+      "rdw": [
+       1400,
+       1792
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-300sl": {
+   "bases": {
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "300 SL",
+      "300 SL COUPE",
+      "300SL",
+      "300SL COUPE"
+     ],
+     "annees": [
+      1956,
+      1963
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      206,
+      292
+     ],
+     "poids": [
+      1160,
+      1430
+     ],
+     "cylindree": [
+      2966,
+      3000
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 51
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      215,
+      243
+     ],
+     "valeurs": {
+      "rdw": [
+       206,
+       292
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1295,
+      1330
+     ],
+     "valeurs": {
+      "rdw": [
+       1160,
+       1430
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-300slw194": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "300SL"
+     ],
+     "annees": [
+      1952,
+      1952
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      173,
+      173
+     ],
+     "poids": [
+      1173,
+      1173
+     ],
+     "cylindree": [
+      2995,
+      2995
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      175
+     ],
+     "valeurs": {
+      "rdw": [
+       173,
+       173
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1035,
+      1100
+     ],
+     "valeurs": {
+      "rdw": [
+       1173,
+       1173
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-300slr": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      998
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-300dw189": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "GLE 300 D 4MATIC"
+     ],
+     "annees": [
+      2016,
+      2016
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      203,
+      203
+     ]
+    },
+    "rdw": {
+     "lignes": 135,
+     "noms": [
+      "123130 300D",
+      "300 D",
+      "300 D 4 MATIC",
+      "300 D AMBULANCE",
+      "300 D AUTOMAAT",
+      "300 D AUTOMATIC",
+      "300 D AUTOMATIK",
+      "300 D KAMPEERAUTO",
+      "300 D LANG",
+      "300 D OXYKAT",
+      "300 D TURBO",
+      "300 D TURBO 4 MATIC"
+     ],
+     "annees": [
+      1952,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      25,
+      274
+     ],
+     "poids": [
+      1270,
+      1825
+     ],
+     "cylindree": [
+      1950,
+      3005
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1673
+    },
+    "nz": {
+     "lignes": 29,
+     "noms": [
+      "300 D",
+      "300D",
+      "300D TURBO DIESEL",
+      "E 300D",
+      "GLE 300D 2 0DT 4WD 9AT",
+      "GLE 300D NIGHT EDITION 2"
+     ],
+     "annees": [
+      1959,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      269,
+      269
+     ],
+     "cylindree": [
+      1286,
+      3040
+     ],
+     "energie": {
+      "Diesel": 176
+     },
+     "boite": {
+      "Automatique 9": 123
+     },
+     "vehicules": 177
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       203,
+       203
+      ],
+      "rdw": [
+       25,
+       274
+      ],
+      "nz": [
+       269,
+       269
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "desaccord"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1270,
+       1825
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "mercedesbenz-300adenauerw186": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-300sel63": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "300 SEL 6 3",
+      "300 SEL 63"
+     ],
+     "annees": [
+      1968,
+      1973
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      254,
+      339
+     ],
+     "poids": [
+      1673,
+      1910
+     ],
+     "cylindree": [
+      6289,
+      6332
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 34
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "300 SEL 6 3",
+      "300SEL 6 3"
+     ],
+     "annees": [
+      1969,
+      1972
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6300,
+      6332
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250
+     ],
+     "valeurs": {
+      "rdw": [
+       254,
+       339
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 36
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1780
+     ],
+     "valeurs": {
+      "rdw": [
+       1673,
+       1910
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-320w142": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "320",
+      "320 A",
+      "320 B",
+      "320 D",
+      "W 142 320"
+     ],
+     "annees": [
+      1938,
+      1942
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      80,
+      84
+     ],
+     "poids": [
+      1860,
+      2060
+     ],
+     "cylindree": [
+      3405,
+      3405
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      78,
+      80
+     ],
+     "valeurs": {
+      "rdw": [
+       80,
+       84
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1725,
+      1950
+     ],
+     "valeurs": {
+      "rdw": [
+       1860,
+       2060
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-35hp": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      35
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1112
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-450sel69": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "450 SEL 6 9",
+      "450SEL6 9"
+     ],
+     "annees": [
+      1976,
+      1979
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      249,
+      289
+     ],
+     "poids": [
+      1750,
+      1960
+     ],
+     "cylindree": [
+      6786,
+      6836
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 13
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "450 SEL 6 9",
+      "450SEL6 9"
+     ],
+     "annees": [
+      1978,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6834,
+      6900
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      253,
+      286
+     ],
+     "valeurs": {
+      "rdw": [
+       249,
+       289
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1985
+     ],
+     "valeurs": {
+      "rdw": [
+       1750,
+       1960
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-500kw29": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "500 K"
+     ],
+     "annees": [
+      1937,
+      1937
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      207,
+      207
+     ],
+     "poids": [
+      2436,
+      2436
+     ],
+     "cylindree": [
+      5019,
+      5019
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      180
+     ],
+     "valeurs": {
+      "rdw": [
+       207,
+       207
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2240,
+      2300
+     ],
+     "valeurs": {
+      "rdw": [
+       2436,
+       2436
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-500e": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "500 E",
+      "500 E AUTO",
+      "500 E U9",
+      "500E"
+     ],
+     "annees": [
+      1991,
+      1995
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      318,
+      333
+     ],
+     "poids": [
+      1600,
+      1783
+     ],
+     "cylindree": [
+      4971,
+      5000
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 91
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "500 E"
+     ],
+     "annees": [
+      1995,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      4970,
+      4970
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      326
+     ],
+     "valeurs": {
+      "rdw": [
+       318,
+       333
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1710
+     ],
+     "valeurs": {
+      "rdw": [
+       1600,
+       1783
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-540kw24": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      160
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2170,
+      2500
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-600w100": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "600",
+      "600 AUTOMATIC",
+      "600 LIMOUSINE",
+      "600 PULLMAN"
+     ],
+     "annees": [
+      1964,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      236,
+      265
+     ],
+     "poids": [
+      2340,
+      2740
+     ],
+     "cylindree": [
+      6289,
+      6332
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 32
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "600 GROSSER LIMOUSINE",
+      "600 PULLMAN LIMOUSINE",
+      "600 V8"
+     ],
+     "annees": [
+      1965,
+      1972
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      6000,
+      6332
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      250
+     ],
+     "valeurs": {
+      "rdw": [
+       236,
+       265
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2990,
+      3280
+     ],
+     "valeurs": {
+      "rdw": [
+       2340,
+       2740
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-770": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      405
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2700
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-amgc590": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      544,
+      1169
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2450,
+      2460
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-amgg636x6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-amggtc190": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "GT AMG GT",
+      "GT AMG GT COUPE BVA7",
+      "GT AMG GT S",
+      "GT AMG GT S COUPE BVA7",
+      "SLS AMG AMG GT S COUPE BVA7"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      462,
+      510
+     ],
+     "poids": [
+      1540,
+      1570
+     ],
+     "energie": {
+      "Essence": 26
+     },
+     "boite": {
+      "Automatique 7": 26
+     }
+    },
+    "epa": {
+     "lignes": 19,
+     "noms": [
+      "AMG GT",
+      "AMG GT 53 4MATIC PLUS",
+      "AMG GT 63 4MATIC PLUS",
+      "AMG GT 63 S 4MATIC PLUS",
+      "AMG GT BLACK SERIES",
+      "AMG GT C",
+      "AMG GT R",
+      "AMG GT R COUPE",
+      "AMG GT S"
+     ],
+     "annees": [
+      2016,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      435,
+      730
+     ]
+    },
+    "rdw": {
+     "lignes": 75,
+     "noms": [
+      "AMG GT",
+      "AMG GT 4 DOOR COUPE CLASS",
+      "AMG GT 43",
+      "AMG GT 43 4MATIC PLUS",
+      "AMG GT 53 4 MATIC",
+      "AMG GT 53 4MATIC PLUS",
+      "AMG GT 63 4MATIC PLUS",
+      "AMG GT 63 S 4MATIC",
+      "AMG GT 63 S 4MATIC PLUS",
+      "AMG GT 63 S E PERFORMANCE",
+      "AMG GT BLACK SERIES",
+      "AMG GT C"
+     ],
+     "annees": [
+      2014,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      28,
+      692
+     ],
+     "poids": [
+      1515,
+      2280
+     ],
+     "cylindree": [
+      2999,
+      3982
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 940
+    },
+    "nz": {
+     "lignes": 43,
+     "noms": [
+      "AMG GT",
+      "AMG GT C",
+      "AMG GT COUPE",
+      "AMG GT R",
+      "AMG GT R PREMIUM",
+      "AMG GT R PREMIUM AUTO",
+      "AMG GT R PRO",
+      "AMG GT S",
+      "AMG GT S 4 0P 7AM SP 2DR",
+      "AMG GT V8",
+      "AMG GT V8 BITURBO",
+      "MERCEDES AMG GT 3 0PT 4WD 9AM"
+     ],
+     "annees": [
+      2015,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      435,
+      730
+     ],
+     "cylindree": [
+      2999,
+      3982
+     ],
+     "energie": {
+      "Essence": 122
+     },
+     "boite": {
+      "Automatique 7": 72,
+      "Automatique 9": 19
+     },
+     "vehicules": 122
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      421,
+      830
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       462,
+       510
+      ],
+      "epa": [
+       435,
+       730
+      ],
+      "rdw": [
+       28,
+       692
+      ],
+      "nz": [
+       435,
+       730
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1615
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1540,
+       1570
+      ],
+      "rdw": [
+       1515,
+       2280
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-amggtc192": {
+   "bases": {
+    "epa": {
+     "lignes": 22,
+     "noms": [
+      "AMG GT 43 COUPE",
+      "AMG GT 53 4MATIC PLUS",
+      "AMG GT 63 4DR COUPE",
+      "AMG GT 63 4MATIC PLUS",
+      "AMG GT 63 4MATIC PLUS COUPE",
+      "AMG GT 63 S 4MATIC PLUS",
+      "AMG GT 63 S E PERFORMANCE",
+      "AMG GT 63 S E PERFORMANCE COUPE"
+     ],
+     "annees": [
+      2023,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      422,
+      1169
+     ]
+    },
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "AMG GT 43",
+      "AMG GT 43 4MATIC PLUS",
+      "AMG GT 53 4MATIC PLUS",
+      "AMG GT 55 4MATIC PLUS",
+      "AMG GT 63 4MATIC PLUS",
+      "AMG GT 63 PRO 4MATIC PLUS",
+      "AMG GT 63 S 4MATIC PLUS",
+      "AMG GT 63 S E PERFORMANCE",
+      "AMG GT 63 SE PERFORMANCE",
+      "AMG GT BLACK SERIES"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      97,
+      647
+     ],
+     "poids": [
+      1690,
+      2280
+     ],
+     "cylindree": [
+      1991,
+      3982
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 144
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "MERCEDES AMG GT 63 4MATIC PLUS 2DR COUPE",
+      "MERCEDES AMG GT 63 PRO 4MATIC PLUS COUPE",
+      "MERCEDES AMG GT 63 S E 4DR COUPE",
+      "MERCEDES AMG GT 63 S E 4DR COUPE PHE",
+      "MERCEDES AMG GT C 4 0PT 7AM"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      557,
+      639
+     ],
+     "cylindree": [
+      3982,
+      3982
+     ],
+     "energie": {
+      "Essence": 13,
+      "Hybride": 6
+     },
+     "boite": {
+      "Automatique 9": 18,
+      "Automatique 7": 1
+     },
+     "vehicules": 19
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      421,
+      762
+     ],
+     "valeurs": {
+      "epa": [
+       422,
+       1169
+      ],
+      "rdw": [
+       97,
+       647
+      ],
+      "nz": [
+       557,
+       639
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 53,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1790,
+      2195
+     ],
+     "valeurs": {
+      "rdw": [
+       1690,
+       2280
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-amggt4portes": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      456
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1970
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-amggtsuv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      544,
+      1169
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2695
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-amgprojectone": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      1063
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1695
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-amgpurespeed": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "AMG PURESPEED"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      586,
+      586
+     ],
+     "poids": [
+      1860,
+      1860
+     ],
+     "cylindree": [
+      3982,
+      3982
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      585
+     ],
+     "valeurs": {
+      "rdw": [
+       586,
+       586
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1960
+     ],
+     "valeurs": {
+      "rdw": [
+       1860,
+       1860
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-amgslr232": {
+   "bases": {
+    "epa": {
+     "lignes": 15,
+     "noms": [
+      "AMG SL 43",
+      "AMG SL 55 4MATIC PLUS",
+      "AMG SL 63 4MATIC PLUS",
+      "AMG SL 63 S E PERFORMANCE"
+     ],
+     "annees": [
+      2022,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      380,
+      611
+     ]
+    },
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "AMG SL 43",
+      "AMG SL 55 4MATIC PLUS",
+      "AMG SL 63 4MATIC PLUS",
+      "AMG SL 63 S E PERFORMANCE"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      119,
+      627
+     ],
+     "poids": [
+      1710,
+      2095
+     ],
+     "cylindree": [
+      1991,
+      3982
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 318
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      381,
+      816
+     ],
+     "valeurs": {
+      "epa": [
+       380,
+       611
+      ],
+      "rdw": [
+       119,
+       627
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1810,
+      2195
+     ],
+     "valeurs": {
+      "rdw": [
+       1710,
+       2095
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-benz1030ps": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      750,
+      1630
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-benzideal": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      425,
+      600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-benzparsifal": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      800,
+      1400
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-benzpatentmotorwagennumb": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      3
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      360
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-benzprinzheinrichwagen": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1250
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-benztropfenwagen": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      750
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-benzvelo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      280,
+      850
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-benzvictoria": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      650
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-brabusev12": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-brabusrocket": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      800
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-cclasswitheqtechnology": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      422,
+      680
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2415,
+      2460
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-clc215": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "CL 500 BVA",
+      "CL 500 BVA7",
+      "CL 500 ZAS BVA",
+      "CL 55 AMG BVA",
+      "CL 600 BVA",
+      "CL 65 AMG BVA"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      299,
+      612
+     ],
+     "energie": {
+      "Essence": 10
+     }
+    },
+    "rdw": {
+     "lignes": 28,
+     "noms": [
+      "CL 420",
+      "CL 420 COUPE",
+      "CL 500",
+      "CL 55 AMG",
+      "CL 600",
+      "CL 600 COUPE",
+      "CL 600 KAT",
+      "CL 65 AMG",
+      "MERCEDES BENZ CL 600"
+     ],
+     "annees": [
+      1998,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      289,
+      508
+     ],
+     "poids": [
+      1765,
+      2055
+     ],
+     "cylindree": [
+      4966,
+      5980
+     ],
+     "cylindres": [
+      8,
+      12
+     ],
+     "vehicules": 325
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "500 CL",
+      "600 CL",
+      "CL 5 5P5SPA5DRCOUPE",
+      "CL 500",
+      "CL 55",
+      "CL 55 AMG",
+      "CL 55AMGP5SPA",
+      "CL 600",
+      "CL 600 AUTO",
+      "CL 600 COUPE",
+      "CL 63AMG",
+      "CL 65 AMG COUPE"
+     ],
+     "annees": [
+      1998,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      306,
+      500
+     ],
+     "cylindree": [
+      4960,
+      5987
+     ],
+     "energie": {
+      "Essence": 88
+     },
+     "boite": {
+      "Automatique 5": 75
+     },
+     "vehicules": 88
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      306,
+      612
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       299,
+       612
+      ],
+      "rdw": [
+       289,
+       508
+      ],
+      "nz": [
+       306,
+       500
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1865,
+      2155
+     ],
+     "valeurs": {
+      "rdw": [
+       1765,
+       2055
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-clc216": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 50,
+     "noms": [
+      "CL 500",
+      "CL 500 4MATIC",
+      "CL 500 BVA7",
+      "CL 600",
+      "CL 600 BVA5",
+      "CL 63 AMG",
+      "CL 63 AMG BVA7",
+      "CL 65 AMG",
+      "CLASSE CL CL 500 4MATIC BVA7",
+      "CLASSE CL CL 500 BVA7",
+      "CLASSE CL CL 600 BVA5",
+      "CLASSE CL CL 63 AMG"
+     ],
+     "annees": [
+      2007,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      387,
+      630
+     ],
+     "poids": [
+      1995,
+      2170
+     ],
+     "energie": {
+      "Essence": 242
+     },
+     "boite": {
+      "Automatique 7": 248,
+      "Automatique 5": 94
+     }
+    },
+    "epa": {
+     "lignes": 20,
+     "noms": [
+      "CL 550 4MATIC",
+      "CL 600",
+      "CL 63 AMG",
+      "CL 65 AMG"
+     ],
+     "annees": [
+      2010,
+      2014
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      387,
+      630
+     ]
+    },
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "CL 500",
+      "CL 500 4MATIC",
+      "CL 550",
+      "CL 600",
+      "CL 63",
+      "CL 63 AMG",
+      "CL 65 AMG"
+     ],
+     "annees": [
+      2008,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      304,
+      609
+     ],
+     "poids": [
+      1765,
+      2140
+     ],
+     "cylindree": [
+      4663,
+      6209
+     ],
+     "cylindres": [
+      8,
+      12
+     ],
+     "vehicules": 146
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "CL 500 CGI",
+      "CL 500CGI GRAND EDITION",
+      "CL 550",
+      "CL 550 AMG SPORT",
+      "CL 63",
+      "CL 63 AMG",
+      "CL 63 AMG A",
+      "CL 65 AMG",
+      "CL CL 600",
+      "CL CL500",
+      "CL CL63 AMG"
+     ],
+     "annees": [
+      2008,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      387,
+      612
+     ],
+     "cylindree": [
+      4663,
+      6209
+     ],
+     "energie": {
+      "Essence": 36
+     },
+     "boite": {
+      "Automatique 7": 28
+     },
+     "vehicules": 36
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      388,
+      630
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       387,
+       630
+      ],
+      "epa": [
+       387,
+       630
+      ],
+      "rdw": [
+       304,
+       609
+      ],
+      "nz": [
+       387,
+       612
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1995,
+      2245
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1995,
+       2170
+      ],
+      "rdw": [
+       1765,
+       2140
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-cl203": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      122,
+      354
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1465,
+      1570
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-clac117": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 34,
+     "noms": [
+      "CLASSE CLA CLA 200",
+      "CLASSE CLA CLA 200 BVA7",
+      "CLASSE CLA CLA 200 BVM6",
+      "CLASSE CLA CLA 200 CDI",
+      "CLASSE CLA CLA 200 CDI 4MATIC",
+      "CLASSE CLA CLA 200 CDI 4MATIC BVA7",
+      "CLASSE CLA CLA 200 CDI BVA7 FAP",
+      "CLASSE CLA CLA 200 CDI BVM6 FAP",
+      "CLASSE CLA CLA 220 CDI",
+      "CLASSE CLA CLA 220 CDI 4MATIC",
+      "CLASSE CLA CLA 220 CDI 4MATIC BVA7 FAP",
+      "CLASSE CLA CLA 220 CDI BVA7 FAP"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      136,
+      360
+     ],
+     "poids": [
+      1320,
+      1540
+     ],
+     "energie": {
+      "Diesel": 530,
+      "Essence": 476
+     },
+     "boite": {
+      "Automatique 7": 770,
+      "Manuelle 6": 236
+     }
+    },
+    "epa": {
+     "lignes": 15,
+     "noms": [
+      "CLA 250",
+      "CLA 250 4MATIC",
+      "CLA 45 AMG 4MATIC"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      211,
+      360
+     ]
+    },
+    "rdw": {
+     "lignes": 80,
+     "noms": [
+      "AMG CLA 45",
+      "AMG CLA 45 4MATIC",
+      "CLA",
+      "CLA 200",
+      "CLA 200 4MATIC",
+      "CLA 200 CDI",
+      "CLA 200 CDI 4MATIC",
+      "CLA 200 D",
+      "CLA 200 D 4MATIC",
+      "CLA 220 4MATIC",
+      "CLA 220 CDI",
+      "CLA 220 CDI 4MATIC"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      127,
+      388
+     ],
+     "poids": [
+      1295,
+      1540
+     ],
+     "cylindree": [
+      1595,
+      2143
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4578
+    },
+    "nz": {
+     "lignes": 76,
+     "noms": [
+      "AMG CLA 200",
+      "AMG CLA 45",
+      "CLA",
+      "CLA 200",
+      "CLA 200 1 6P 7AT",
+      "CLA 200 AMG",
+      "CLA 200 COUPE",
+      "CLA 200 SB 1 6P 7AT",
+      "CLA 200D",
+      "CLA 220",
+      "CLA 250",
+      "CLA 250 SPORT 4M 2 0P"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      381
+     ],
+     "cylindree": [
+      1595,
+      1991
+     ],
+     "energie": {
+      "Essence": 808
+     },
+     "boite": {
+      "Automatique 7": 761
+     },
+     "vehicules": 811
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      109,
+      211
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       136,
+       360
+      ],
+      "epa": [
+       211,
+       360
+      ],
+      "rdw": [
+       127,
+       388
+      ],
+      "nz": [
+       156,
+       381
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 71,
+      "epa": 71,
+      "rdw": 84,
+      "nz": 81
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1390,
+      1615
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1320,
+       1540
+      ],
+      "rdw": [
+       1295,
+       1540
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-clac118": {
+   "bases": {
+    "epa": {
+     "lignes": 20,
+     "noms": [
+      "AMG CLA 35 4MATIC",
+      "AMG CLA 45 4MATIC",
+      "AMG CLA 45 4MATIC PLUS",
+      "AMG CLA 45 S 4MATIC PLUS",
+      "CLA 250",
+      "CLA 250 4MATIC"
+     ],
+     "annees": [
+      2020,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      224,
+      422
+     ]
+    },
+    "rdw": {
+     "lignes": 51,
+     "noms": [
+      "AMG CLA 35",
+      "AMG CLA 35 4MATIC",
+      "AMG CLA 45",
+      "AMG CLA 45 S",
+      "AMG CLA 45 S 4MATIC PLUS",
+      "AMG CLA 45S",
+      "CLA",
+      "CLA 200",
+      "CLA 200 4MATIC",
+      "CLA 200 D",
+      "CLA 200 D 4MATIC",
+      "CLA 220"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      307
+     ],
+     "poids": [
+      1335,
+      1675
+     ],
+     "cylindree": [
+      1332,
+      1991
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6476
+    },
+    "nz": {
+     "lignes": 19,
+     "noms": [
+      "CLA",
+      "CLA 200",
+      "CLA 200 1 3P 7AT",
+      "CLA 200D",
+      "CLA 250 4M 2 0P 4WD 7AT",
+      "CLA 35 AMG 4 MATIC",
+      "CLA 35 AMG 4M 2 0P 4WD",
+      "CLA 45 S 4M 2 0P 4WD 8AT"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      421
+     ],
+     "cylindree": [
+      1332,
+      1991
+     ],
+     "energie": {
+      "Essence": 143
+     },
+     "boite": {
+      "Automatique 7": 103,
+      "Automatique 8": 38
+     },
+     "vehicules": 145
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      224
+     ],
+     "valeurs": {
+      "epa": [
+       224,
+       422
+      ],
+      "rdw": [
+       70,
+       307
+      ],
+      "nz": [
+       163,
+       421
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 88,
+      "rdw": 37,
+      "nz": 88
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1395,
+      1991
+     ],
+     "valeurs": {
+      "rdw": [
+       1335,
+       1675
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-clac178": {
+   "bases": {
+    "epa": {
+     "lignes": 11,
+     "noms": [
+      "AMG CLA 35 4MATIC",
+      "AMG CLA 45 S 4MATIC PLUS",
+      "CLA 220",
+      "CLA 250",
+      "CLA 250 4MATIC",
+      "CLA 250 PLUS WITH EQ TECHNOLOGY",
+      "CLA 250 PLUS WITH EQ TECHNOLOGY R22",
+      "CLA 350 4MATIC WITH EQ TECHNOLOGY"
+     ],
+     "annees": [
+      2026,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      191,
+      422
+     ]
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      224,
+      354
+     ],
+     "valeurs": {
+      "epa": [
+       191,
+       422
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 19
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2045,
+      2135
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-clkc208": {
+   "bases": {
+    "rdw": {
+     "lignes": 40,
+     "noms": [
+      "200 CLK",
+      "320 CLK",
+      "430 CLK",
+      "CLK",
+      "CLK 200",
+      "CLK 200 COMPRESSOR",
+      "CLK 200 KOMP",
+      "CLK 200 KOMPRESSOR",
+      "CLK 230",
+      "CLK 230 ELEGANCE KOMP AUT",
+      "CLK 230 KOMPRESSOR",
+      "CLK 320"
+     ],
+     "annees": [
+      1997,
+      2001
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      128,
+      286
+     ],
+     "poids": [
+      1275,
+      1620
+     ],
+     "cylindree": [
+      1998,
+      4266
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 1791
+    },
+    "nz": {
+     "lignes": 87,
+     "noms": [
+      "200 CLK",
+      "230 CLK",
+      "230 CLK KOMPRESSOR",
+      "230 KOMPRESSOR CLK",
+      "320 CLK",
+      "C LK 230K",
+      "C LK 320",
+      "CLK",
+      "CLK 200",
+      "CLK 200 AMG",
+      "CLK 200 KOMPRESSOR",
+      "CLK 230"
+     ],
+     "annees": [
+      1997,
+      2001
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      193,
+      347
+     ],
+     "cylindree": [
+      1990,
+      5439
+     ],
+     "energie": {
+      "Essence": 239
+     },
+     "boite": {
+      "Automatique 5": 139
+     },
+     "vehicules": 239
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      347
+     ],
+     "valeurs": {
+      "rdw": [
+       128,
+       286
+      ],
+      "nz": [
+       193,
+       347
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1375,
+      1755
+     ],
+     "valeurs": {
+      "rdw": [
+       1275,
+       1620
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-clkc209": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 77,
+     "noms": [
+      "CLK 200 K COUPE",
+      "CLK 200 K COUPE BVA",
+      "CLK 200 K COUPE BVA5",
+      "CLK 200 K COUPE BVM6",
+      "CLK 220 CDI COUPE BVA5",
+      "CLK 220 CDI COUPE BVA5 FAP",
+      "CLK 220 CDI COUPE BVM6",
+      "CLK 220 CDI COUPE BVM6 FAP",
+      "CLK 240 COUPE",
+      "CLK 240 COUPE BVA",
+      "CLK 270 CDI",
+      "CLK 270 CDI BVA"
+     ],
+     "annees": [
+      2005,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      136,
+      481
+     ],
+     "energie": {
+      "Diesel": 214,
+      "Essence": 195
+     }
+    },
+    "rdw": {
+     "lignes": 56,
+     "noms": [
+      "350 CLK",
+      "CLK",
+      "CLK 200",
+      "CLK 200 K",
+      "CLK 200 KOMPRESSOR",
+      "CLK 220 CDI",
+      "CLK 230 KOMPRESSOR",
+      "CLK 240",
+      "CLK 270 CDI",
+      "CLK 280",
+      "CLK 300",
+      "CLK 320"
+     ],
+     "annees": [
+      2005,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      152,
+      369
+     ],
+     "poids": [
+      1440,
+      1740
+     ],
+     "cylindree": [
+      1796,
+      5439
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 1096
+    },
+    "nz": {
+     "lignes": 117,
+     "noms": [
+      "320 CLK",
+      "350 CLK",
+      "CLK",
+      "CLK 2 4P5SPA2DRCCABELEG",
+      "CLK 2 4P5SPA2DRCPE ELEG",
+      "CLK 200",
+      "CLK 200 AVANTGARDE",
+      "CLK 200 AVANTGARDE AUTO",
+      "CLK 200 CARLSSON",
+      "CLK 200 K",
+      "CLK 200 K AVANTGARDE",
+      "CLK 200 K AVANTGARGE AUTO"
+     ],
+     "annees": [
+      2005,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      170,
+      507
+     ],
+     "cylindree": [
+      1290,
+      6208
+     ],
+     "energie": {
+      "Essence": 499
+     },
+     "boite": {
+      "Automatique 7": 166,
+      "Automatique 5": 71
+     },
+     "vehicules": 502
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      582
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       136,
+       481
+      ],
+      "rdw": [
+       152,
+       369
+      ],
+      "nz": [
+       170,
+       507
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 9,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1540,
+      1875
+     ],
+     "valeurs": {
+      "rdw": [
+       1440,
+       1740
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-clsc218": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 63,
+     "noms": [
+      "CLASSE CLS CLS 220 BLUETEC COUPE BVA9 FAP",
+      "CLASSE CLS CLS 250 BLUETEC 4MATIC COUPE BVA9 FAP",
+      "CLASSE CLS CLS 250 BLUETEC COUPE BVA9 FAP",
+      "CLASSE CLS CLS 250 CDI BVA7 FAP",
+      "CLASSE CLS CLS 250 CDI COUPE BVA7 FAP",
+      "CLASSE CLS CLS 300 BVA7",
+      "CLASSE CLS CLS 350 BLUETEC 4MATIC BVA7 FAP",
+      "CLASSE CLS CLS 350 BLUETEC 4MATIC COUPE BVA7 FAP",
+      "CLASSE CLS CLS 350 BVA7",
+      "CLASSE CLS CLS 350 CDI 4MATIC BVA7 FAP",
+      "CLASSE CLS CLS 350 CDI 4MATIC COUPE BVA7 FAP",
+      "CLASSE CLS CLS 350 CDI BVA7"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      170,
+      585
+     ],
+     "poids": [
+      1660,
+      1950
+     ],
+     "energie": {
+      "Essence": 656,
+      "Diesel": 360
+     },
+     "boite": {
+      "Automatique 7": 1174,
+      "Automatique 9": 76
+     }
+    },
+    "epa": {
+     "lignes": 25,
+     "noms": [
+      "CLS 400",
+      "CLS 400 4MATIC",
+      "CLS 550",
+      "CLS 550 4MATIC",
+      "CLS 63 AMG",
+      "CLS 63 AMG 4MATIC"
+     ],
+     "annees": [
+      2011,
+      2017
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      334,
+      558
+     ]
+    },
+    "rdw": {
+     "lignes": 88,
+     "noms": [
+      "AMG CLS 63 4MATIC",
+      "CLASSE CLS",
+      "CLS 220 BLUETEC",
+      "CLS 220 D",
+      "CLS 250 BLUETEC",
+      "CLS 250 BLUETEC 4MATIC",
+      "CLS 250 CDI",
+      "CLS 250 D",
+      "CLS 250 D 4MATIC",
+      "CLS 350",
+      "CLS 350 BLUE EFFICIENCY",
+      "CLS 350 BLUE EFFIVIENCY"
+     ],
+     "annees": [
+      2012,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      170,
+      582
+     ],
+     "poids": [
+      1635,
+      1930
+     ],
+     "cylindree": [
+      2143,
+      5461
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 845
+    },
+    "nz": {
+     "lignes": 90,
+     "noms": [
+      "BENZ CLS 250",
+      "CLS",
+      "CLS 220",
+      "CLS 220 AMG",
+      "CLS 220D",
+      "CLS 220D AMG",
+      "CLS 250 CDI",
+      "CLS 250 CDI BLUEEFFICIEN",
+      "CLS 350",
+      "CLS 350 AMG",
+      "CLS 350 AMG BLUE CY SPORT A",
+      "CLS 350 AMG LINE"
+     ],
+     "annees": [
+      2012,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      204,
+      585
+     ],
+     "cylindree": [
+      2143,
+      5461
+     ],
+     "energie": {
+      "Essence": 169,
+      "Diesel": 81
+     },
+     "boite": {
+      "Automatique 7": 65,
+      "Automatique 9": 5
+     },
+     "vehicules": 250
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      585
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       170,
+       585
+      ],
+      "epa": [
+       334,
+       558
+      ],
+      "rdw": [
+       170,
+       582
+      ],
+      "nz": [
+       204,
+       585
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1660,
+      1950
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1660,
+       1950
+      ],
+      "rdw": [
+       1635,
+       1930
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-clsc219": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 26,
+     "noms": [
+      "CLS 320 CDI BVA7",
+      "CLS 320 CDI BVA7 FAP",
+      "CLS 350 BVA7",
+      "CLS 350 CGI BVA7",
+      "CLS 500 BVA7",
+      "CLS 55 AMG BVA",
+      "CLS 63 AMG BVA7"
+     ],
+     "annees": [
+      2005,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      211,
+      514
+     ],
+     "energie": {
+      "Essence": 69,
+      "Diesel": 68
+     }
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "CLS 550",
+      "CLS 63 AMG"
+     ],
+     "annees": [
+      2010,
+      2010
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      387,
+      514
+     ]
+    },
+    "rdw": {
+     "lignes": 56,
+     "noms": [
+      "CLS",
+      "CLS 280",
+      "CLS 300",
+      "CLS 320 CDI",
+      "CLS 350",
+      "CLS 350 CDI",
+      "CLS 350 CGI",
+      "CLS 500",
+      "CLS 500 550",
+      "CLS 500 COUPE",
+      "CLS 55 AMG",
+      "CLS 550"
+     ],
+     "annees": [
+      2004,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      222,
+      506
+     ],
+     "poids": [
+      1555,
+      1954
+     ],
+     "cylindree": [
+      2987,
+      6208
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 1201
+    },
+    "nz": {
+     "lignes": 61,
+     "noms": [
+      "320 CLS",
+      "350 CLS",
+      "350 CLS 350",
+      "500 CLS",
+      "BENZ CLS 320 CDI AUTO",
+      "CLS",
+      "CLS 320",
+      "CLS 320 CDI",
+      "CLS 320 CDI AUTO",
+      "CLS 350",
+      "CLS 350 AMG",
+      "CLS 350 GRAND EDIT N CDI A"
+     ],
+     "annees": [
+      2005,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      272,
+      514
+     ],
+     "cylindree": [
+      2987,
+      6208
+     ],
+     "energie": {
+      "Essence": 511,
+      "Diesel": 41
+     },
+     "boite": {
+      "Automatique 7": 176
+     },
+     "vehicules": 552
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      224,
+      514
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       211,
+       514
+      ],
+      "epa": [
+       387,
+       514
+      ],
+      "rdw": [
+       222,
+       506
+      ],
+      "nz": [
+       272,
+       514
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1660,
+      1870
+     ],
+     "valeurs": {
+      "rdw": [
+       1555,
+       1954
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-clsc257": {
+   "bases": {
+    "epa": {
+     "lignes": 12,
+     "noms": [
+      "AMG CLS 53 4MATIC PLUS",
+      "CLS 450",
+      "CLS 450 4MATIC",
+      "CLS 550",
+      "CLS 550 4MATIC",
+      "CLS 63 AMG 4MATIC"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      367,
+      558
+     ]
+    },
+    "rdw": {
+     "lignes": 30,
+     "noms": [
+      "AMG CLS 53 4MATIC",
+      "CLS 220 D",
+      "CLS 350",
+      "CLS 350 D",
+      "CLS 350 D 4MATIC",
+      "CLS 400 D 4MATIC",
+      "CLS 450 4MATIC"
+     ],
+     "annees": [
+      2019,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      26,
+      431
+     ],
+     "poids": [
+      1665,
+      1880
+     ],
+     "cylindree": [
+      1950,
+      2999
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 204
+    },
+    "nz": {
+     "lignes": 14,
+     "noms": [
+      "AMG CLS 53",
+      "CLS 220D",
+      "CLS 220D AMG",
+      "CLS 350",
+      "CLS 350 AMG LINE PREM PLUS",
+      "CLS 350 D AMG LINE 4MATIC",
+      "CLS 450",
+      "CLS 450 3 0P 9AT",
+      "CLS 450 4MATIC",
+      "CLS 53 AMG 4MATIC",
+      "CLS CLS 53 4MATIC PLUS COUPE"
+     ],
+     "annees": [
+      2019,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      367,
+      435
+     ],
+     "cylindree": [
+      1949,
+      2999
+     ],
+     "energie": {
+      "Essence": 29,
+      "Diesel": 7,
+      "Hybride": 6
+     },
+     "boite": {
+      "Automatique 9": 28
+     },
+     "vehicules": 42
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      435
+     ],
+     "valeurs": {
+      "epa": [
+       367,
+       558
+      ],
+      "rdw": [
+       26,
+       431
+      ],
+      "nz": [
+       367,
+       435
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 28,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1825,
+      1980
+     ],
+     "valeurs": {
+      "rdw": [
+       1665,
+       1880
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-citanw415": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 10,
+     "noms": [
+      "CITAN CITAN COMBI 108 CDI",
+      "CITAN CITAN COMBI 109 CDI",
+      "CITAN CITAN COMBI EXTRA LONG 109 CDI 90CH",
+      "CITAN CITAN COMBI EXTRA LONG 111 CDI 110CH",
+      "CITAN CITAN COMBI LONG 108 CDI 75CH",
+      "CITAN CITAN COMBI LONG 109 CDI 90CH",
+      "CITAN CITAN COMBI LONG 111 CDI 110CH",
+      "CITAN CITAN COMBI LONG 112 114CH"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      114
+     ],
+     "poids": [
+      1320,
+      1430
+     ],
+     "energie": {
+      "Diesel": 104,
+      "Essence": 4
+     },
+     "boite": {
+      "Manuelle 5": 88,
+      "Manuelle 6": 20
+     }
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "CITAN",
+      "MERCEDESBENZ CITAN"
+     ],
+     "annees": [
+      2012,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      76,
+      122
+     ],
+     "poids": [
+      1295,
+      1535
+     ],
+     "cylindree": [
+      1197,
+      1461
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 776
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "CITAN",
+      "CITAN 109"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1461,
+      1461
+     ],
+     "energie": {
+      "Diesel": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      114
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       114
+      ],
+      "rdw": [
+       76,
+       122
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1295,
+      1465
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1320,
+       1430
+      ],
+      "rdw": [
+       1295,
+       1535
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-citanw420": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "CITAN"
+     ],
+     "annees": [
+      2023,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      89,
+      139
+     ],
+     "poids": [
+      1456,
+      1610
+     ],
+     "cylindree": [
+      1332,
+      1461
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 29
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      131
+     ],
+     "valeurs": {
+      "rdw": [
+       89,
+       139
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1381,
+      1636
+     ],
+     "valeurs": {
+      "rdw": [
+       1456,
+       1610
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classeaw168": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82,
+      140
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1095,
+      1190
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classecw202": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      347
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1275,
+      1570
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classecw203": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      367
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1455,
+      1705
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classecle": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      204,
+      449
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1790,
+      2110
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeew123": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      185
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1340,
+      1625
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeew124": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1260,
+      1720
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeecoupec207": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      170,
+      408
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1585,
+      1945
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeecoupec238": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1645,
+      2055
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classegw460": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1740,
+      2175
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classegw463": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CLASSE G"
+     ],
+     "annees": [
+      1998,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      206,
+      206
+     ],
+     "poids": [
+      2065,
+      2065
+     ],
+     "cylindree": [
+      3199,
+      3199
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       206,
+       206
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      1935,
+      3010
+     ],
+     "valeurs": {
+      "rdw": [
+       2065,
+       2065
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classeglb": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      306
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1550,
+      1820
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeglceqtechnology": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      354,
+      680
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2370,
+      2570
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classeglk": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "CLASSE GLK GLK 220 4MATIC BVA7 FAP",
+      "CLASSE GLK GLK 220 CDI 4MATIC BVA7 FAP",
+      "CLASSE GLK GLK 250 4MATIC BVA7 FAP",
+      "CLASSE GLK GLK 250 CDI 4MATIC BVA7",
+      "CLASSE GLK GLK 300 4MATIC BVA7",
+      "CLASSE GLK GLK 350 4MATIC BVA7",
+      "CLASSE GLK GLK 350 CDI 4MATIC BVA7",
+      "CLASSE GLK GLK 350 CDI 4MATIC BVA7 FAP"
+     ],
+     "annees": [
+      2011,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      170,
+      272
+     ],
+     "boite": {
+      "Automatique 7": 32
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      144,
+      306
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       170,
+       272
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1850
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classer": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 38,
+     "noms": [
+      "CLASSE R R 300 BVA7",
+      "CLASSE R R 300 CDI 4MATIC COURT BVA7",
+      "CLASSE R R 300 CDI 4MATIC COURT BVA7 FAP",
+      "CLASSE R R 300 CDI COURT BVA7",
+      "CLASSE R R 300 CDI COURT BVA7 FAP",
+      "CLASSE R R 300 COURT BVA7",
+      "CLASSE R R 300 LONG BVA7",
+      "CLASSE R R 350 4MATIC COURT BVA7",
+      "CLASSE R R 350 4MATIC LONG BVA7",
+      "CLASSE R R 350 BLUETEC LONG 4MATIC FAP",
+      "CLASSE R R 350 CDI 4MATIC BVA7",
+      "CLASSE R R 350 CDI 4MATIC COURT BVA7"
+     ],
+     "annees": [
+      2011,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      190,
+      387
+     ],
+     "poids": [
+      2105,
+      2255
+     ],
+     "energie": {
+      "Essence": 272,
+      "Diesel": 232
+     },
+     "boite": {
+      "Automatique 7": 1594
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      510
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       190,
+       387
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2130,
+      2375
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2105,
+       2255
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-classesw108w109": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      250
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1470,
+      1730
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classesw116": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      122,
+      225
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1660,
+      1985
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classesw140": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classesw220": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      197,
+      612
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1770,
+      3385
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classesw221": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      235,
+      612
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1955,
+      2270
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classesw222": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      204,
+      630
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1850
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classesw223": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286,
+      612
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1995,
+      2350
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classescoupec140": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classescoupec217": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      367,
+      630
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2070
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-classex": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "CLASSE E220"
+     ],
+     "annees": [
+      2018,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1945,
+      1945
+     ],
+     "cylindree": [
+      1950,
+      1950
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "E CLASS E 400"
+     ],
+     "annees": [
+      2017,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2996,
+      2996
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      163,
+      258
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2136,
+      2389
+     ],
+     "valeurs": {
+      "rdw": [
+       1945,
+       1945
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-eqa": {
+   "bases": {
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "EQA 250",
+      "EQA 250 PLUS",
+      "EQA 300 4MATIC",
+      "EQA 350 4MATIC",
+      "EQA CLASS",
+      "EQA KLASSE"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      200
+     ],
+     "poids": [
+      1940,
+      2005
+     ],
+     "vehicules": 5752
+    },
+    "nz": {
+     "lignes": 15,
+     "noms": [
+      "EQA",
+      "EQA 250",
+      "EQA 250 140KW EV FD",
+      "EQA 250 66KWH EV FD",
+      "EQA 250 AMG",
+      "EQA 250 PLUS 70KWH EV FD",
+      "EQA 350 4MATIC EV 4WD FD",
+      "EQA AMG",
+      "EQA ELECTRIC 250",
+      "EQA EQA250"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 480
+     },
+     "vehicules": 480
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      292
+     ],
+     "valeurs": {
+      "rdw": [
+       111,
+       200
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2040
+     ],
+     "valeurs": {
+      "rdw": [
+       1940,
+       2005
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-eqb": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "EQB 250 PLUS",
+      "EQB 300 4MATIC",
+      "EQB 350 4MATIC"
+     ],
+     "annees": [
+      2022,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      191,
+      292
+     ]
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "EQB 250",
+      "EQB 250 PLUS",
+      "EQB 300 4MATIC",
+      "EQB 350 4MATIC"
+     ],
+     "annees": [
+      2021,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      115,
+      177
+     ],
+     "poids": [
+      2005,
+      2075
+     ],
+     "vehicules": 3829
+    },
+    "nz": {
+     "lignes": 18,
+     "noms": [
+      "EQB",
+      "EQB 250",
+      "EQB 250 5 SEATS 66KWH",
+      "EQB 250 7 SEATS 140KWH",
+      "EQB 250 ELECTRIC",
+      "EQB 250 PLUS EV FD",
+      "EQB 350",
+      "EQB 350 4MATIC",
+      "EQB 350 4MATIC 66KWH EV",
+      "EQB 350 4MATIC EV 4WD FD"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      190,
+      190
+     ],
+     "energie": {
+      "Électrique": 97
+     },
+     "vehicules": 97
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      292
+     ],
+     "valeurs": {
+      "epa": [
+       191,
+       292
+      ],
+      "rdw": [
+       115,
+       177
+      ],
+      "nz": [
+       190,
+       190
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2110,
+      2175
+     ],
+     "valeurs": {
+      "rdw": [
+       2005,
+       2075
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-eqc": {
+   "bases": {
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "EQC 400",
+      "EQC 400 4MATIC",
+      "EQC KLASSE"
+     ],
+     "annees": [
+      2019,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      204,
+      204
+     ],
+     "poids": [
+      2395,
+      2395
+     ],
+     "vehicules": 2412
+    },
+    "nz": {
+     "lignes": 21,
+     "noms": [
+      "EQC",
+      "EQC 400",
+      "EQC 400 4MATIC",
+      "EQC 400 4MATIC 300KW EV",
+      "EQC 400 4MATIC EAL 300KW",
+      "EQC 400 4MATIC EAL 80KWH",
+      "EQC 400 4MATIC SPORT",
+      "EQC 400 4MATIC SPORT 300"
+     ],
+     "annees": [
+      2019,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      408,
+      408
+     ],
+     "cylindree": [
+      1,
+      1
+     ],
+     "energie": {
+      "Électrique": 403
+     },
+     "vehicules": 403
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286,
+      408
+     ],
+     "valeurs": {
+      "rdw": [
+       204,
+       204
+      ],
+      "nz": [
+       408,
+       408
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2425
+     ],
+     "valeurs": {
+      "rdw": [
+       2395,
+       2395
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-eqe": {
+   "bases": {
+    "epa": {
+     "lignes": 15,
+     "noms": [
+      "AMG EQE 4MATIC PLUS",
+      "EQE 350 4MATIC",
+      "EQE 350 PLUS",
+      "EQE 500 4MATIC"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      292,
+      626
+     ]
+    },
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "AMG EQE 43 4MATIC",
+      "AMG EQE 53 4MATIC PLUS",
+      "EQE 300",
+      "EQE 350",
+      "EQE 350 4MATIC",
+      "EQE 350 PLUS",
+      "EQE 500 4MATIC"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      132,
+      177
+     ],
+     "poids": [
+      2255,
+      2675
+     ],
+     "vehicules": 3687
+    },
+    "nz": {
+     "lignes": 26,
+     "noms": [
+      "AMG EQE",
+      "EQE 300 89KWH EV AT",
+      "EQE 350 4MATIC",
+      "EQE 350 4MATIC 90KWH EV",
+      "EQE 53 4MATIC PLUS 460KWH EV",
+      "EQE 53 4MATIC PLUS 90KWH EV",
+      "EQE 53 4MATIC PLUS EV 4WD AT",
+      "EQE 89KWH EV AT",
+      "EQE EQE 300 89KWH EV 4WD",
+      "EQE EQE 350 4MATIC 89KWH",
+      "EQE EQE 350 4MATIC EV",
+      "EQE EQE 53 4MATIC PLUS 90KWH"
+     ],
+     "annees": [
+      2023,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      292,
+      625
+     ],
+     "energie": {
+      "Électrique": 235
+     },
+     "vehicules": 235
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      245,
+      626
+     ],
+     "valeurs": {
+      "epa": [
+       292,
+       626
+      ],
+      "rdw": [
+       132,
+       177
+      ],
+      "nz": [
+       292,
+       625
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2355,
+      2525
+     ],
+     "valeurs": {
+      "rdw": [
+       2255,
+       2675
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-eqesuv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      245,
+      687
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2430,
+      2690
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-eqssuv": {
+   "bases": {
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "EQS EQS SUV 450 4M 108KW",
+      "EQS EQS SUV 450 4M 265KW"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      360,
+      360
+     ],
+     "energie": {
+      "Électrique": 65
+     },
+     "vehicules": 65
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      360,
+      658
+     ],
+     "valeurs": {
+      "nz": [
+       360,
+       360
+      ]
+     },
+     "ecarts_pct": {
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2805,
+      2900
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-fcell": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-f700": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1700
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-g4w31": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      115
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      3700
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-glx164": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 32,
+     "noms": [
+      "CLASSE GL GL 350 BLUETEC 4MATIC BVA7 FAP",
+      "CLASSE GL GL 350 CDI 4MATIC BVA7",
+      "CLASSE GL GL 350 CDI 4MATIC BVA7 FAP",
+      "CLASSE GL GL 450 4MATIC BVA7",
+      "CLASSE GL GL 450 CDI 4MATIC BVA7 FAP",
+      "CLASSE GL GL 500 4MATIC BVA7",
+      "GL 320 CDI 4 MATIC BVA7",
+      "GL 320 CDI 4 MATIC BVA7 FAP",
+      "GL 320 CDI 4MATIC",
+      "GL 320 CDI BVA7",
+      "GL 320 CDI BVA7 FAP",
+      "GL 420 CDI BVA7 FAP"
+     ],
+     "annees": [
+      2007,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      211,
+      387
+     ],
+     "energie": {
+      "Diesel": 187,
+      "Essence": 80
+     },
+     "boite": {
+      "Automatique 7": 128
+     }
+    },
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "GL 350 BLUETEC",
+      "GL 350 BLUETEC 4MATIC",
+      "GL 450 4MATIC",
+      "GL 550 4MATIC"
+     ],
+     "annees": [
+      2010,
+      2011
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      213,
+      387
+     ]
+    },
+    "rdw": {
+     "lignes": 69,
+     "noms": [
+      "450 GL",
+      "GL",
+      "GL 320",
+      "GL 320 CDI",
+      "GL 320 CDI 4MATIC",
+      "GL 350",
+      "GL 350 BLUETEC 4MATIC",
+      "GL 350 CDI 4MATIC",
+      "GL 420 CDI",
+      "GL 420 CDI 4MATIC",
+      "GL 420GDI",
+      "GL 450"
+     ],
+     "annees": [
+      2006,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      204,
+      405
+     ],
+     "poids": [
+      2230,
+      2606
+     ],
+     "cylindree": [
+      2987,
+      5462
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 460
+    },
+    "nz": {
+     "lignes": 36,
+     "noms": [
+      "320 GL",
+      "320 GL CDI",
+      "320 GL CDI 4 MATIC",
+      "350 GL 350 CDI 4 MATIC",
+      "420 GL",
+      "420 GL CDI",
+      "GL 320",
+      "GL 320 CDI",
+      "GL 320 CDI 4 MATIC A",
+      "GL 350 CDI",
+      "GL 350 CDI 4 MATIC",
+      "GL 420"
+     ],
+     "annees": [
+      2006,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      224,
+      387
+     ],
+     "cylindree": [
+      2987,
+      5461
+     ],
+     "energie": {
+      "Diesel": 154,
+      "Essence": 42
+     },
+     "boite": {
+      "Automatique 7": 168
+     },
+     "vehicules": 196
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      155,
+      388
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       211,
+       387
+      ],
+      "epa": [
+       213,
+       387
+      ],
+      "rdw": [
+       204,
+       405
+      ],
+      "nz": [
+       224,
+       387
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2430,
+      2550
+     ],
+     "valeurs": {
+      "rdw": [
+       2230,
+       2606
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-glx166": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 14,
+     "noms": [
+      "CLASSE GL GL 350 BLUETEC 4MATIC",
+      "CLASSE GL GL 350 BLUETEC 4MATIC BVA7",
+      "CLASSE GL GL 350 BLUETEC 4MATIC BVA7 FAP",
+      "CLASSE GL GL 400 4MATIC BVA7",
+      "CLASSE GL GL 500 4 MATIC BVA7",
+      "CLASSE GL GL 500 4MATIC BVA7",
+      "CLASSE GL GL 63 AMG BVA7",
+      "CLASSE GL GL63 AMG BVA7"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      258,
+      557
+     ],
+     "poids": [
+      2350,
+      2505
+     ],
+     "energie": {
+      "Diesel": 156,
+      "Essence": 120
+     },
+     "boite": {
+      "Automatique 7": 276
+     }
+    },
+    "epa": {
+     "lignes": 18,
+     "noms": [
+      "GL 350 BLUETEC 4MATIC",
+      "GL 450 4MATIC",
+      "GL 550 4MATIC",
+      "GL 63 AMG"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      243,
+      543
+     ]
+    },
+    "rdw": {
+     "lignes": 25,
+     "noms": [
+      "GL",
+      "GL 350",
+      "GL 350 BLUETEC 4MATIC",
+      "GL 400 4MATIC",
+      "GL 450",
+      "GL 450 4MATIC",
+      "GL 450 MATIC",
+      "GL 500",
+      "GL 500 4MATIC",
+      "GL 550 4MATIC",
+      "GL 63",
+      "GL 63 AMG"
+     ],
+     "annees": [
+      2014,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      267,
+      561
+     ],
+     "poids": [
+      2325,
+      2610
+     ],
+     "cylindree": [
+      2987,
+      5461
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 154
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "GL 350",
+      "GL 350 BLUETEC",
+      "GL 400",
+      "GL 63",
+      "GL 63 AMG",
+      "GL 63 AMG AUTO",
+      "GL 63AMG",
+      "GL A180",
+      "GL A250",
+      "GL C200",
+      "GL C43",
+      "GL C63S AMG"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      258,
+      435
+     ],
+     "cylindree": [
+      2987,
+      5461
+     ],
+     "energie": {
+      "Diesel": 168,
+      "Essence": 16
+     },
+     "boite": {
+      "Automatique 7": 169
+     },
+     "vehicules": 184
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      258,
+      585
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       258,
+       557
+      ],
+      "epa": [
+       243,
+       543
+      ],
+      "rdw": [
+       267,
+       561
+      ],
+      "nz": [
+       258,
+       435
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 6,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2455,
+      2580
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2350,
+       2505
+      ],
+      "rdw": [
+       2325,
+       2610
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-glax156": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 19,
+     "noms": [
+      "CLASSE GLA GLA 200",
+      "CLASSE GLA GLA 200 BVA7",
+      "CLASSE GLA GLA 200 BVM6",
+      "CLASSE GLA GLA 200 CDI 4MATIC BVA7 FAP",
+      "CLASSE GLA GLA 200 CDI BVA7 FAP",
+      "CLASSE GLA GLA 200 CDI BVM6 FAP",
+      "CLASSE GLA GLA 220 CDI 4MATIC BVA7 FAP",
+      "CLASSE GLA GLA 220 CDI BVA7 FAP",
+      "CLASSE GLA GLA 250 4MATIC BVA7",
+      "CLASSE GLA GLA 250 BVA7",
+      "CLASSE GLA GLA 45 AMG 4MATIC BVA7"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      136,
+      360
+     ],
+     "poids": [
+      1320,
+      1520
+     ],
+     "energie": {
+      "Diesel": 220,
+      "Essence": 192
+     },
+     "boite": {
+      "Automatique 7": 320,
+      "Manuelle 6": 92
+     }
+    },
+    "epa": {
+     "lignes": 12,
+     "noms": [
+      "GLA 250",
+      "GLA 250 4MATIC",
+      "GLA 45 AMG 4MATIC"
+     ],
+     "annees": [
+      2015,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      211,
+      360
+     ]
+    },
+    "rdw": {
+     "lignes": 74,
+     "noms": [
+      "250 GLA 4 MATIC",
+      "AMG GLA 45",
+      "CLASSE GLA",
+      "GLA",
+      "GLA 200",
+      "GLA 200 CDI",
+      "GLA 200 CDI 4MATIC",
+      "GLA 200 D",
+      "GLA 200 D 4MATIC",
+      "GLA 200 EC",
+      "GLA 220 4MATIC",
+      "GLA 220 CDI"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      143,
+      388
+     ],
+     "poids": [
+      1295,
+      1520
+     ],
+     "cylindree": [
+      1595,
+      2143
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4580
+    },
+    "nz": {
+     "lignes": 48,
+     "noms": [
+      "250 GLA",
+      "AMG GLA 45",
+      "GLA",
+      "GLA 2 0 PETROL AUTO",
+      "GLA 200",
+      "GLA 200D AMG",
+      "GLA 220",
+      "GLA 220 4 MATIC",
+      "GLA 220 4MATIC",
+      "GLA 220 AMGLINE PREM PLUS CDI",
+      "GLA 220 D 2 1D 7AT",
+      "GLA 220D"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      136,
+      381
+     ],
+     "cylindree": [
+      1990,
+      2143
+     ],
+     "energie": {
+      "Essence": 568,
+      "Diesel": 201
+     },
+     "boite": {
+      "Automatique 7": 717
+     },
+     "vehicules": 769
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      109,
+      211
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       136,
+       360
+      ],
+      "epa": [
+       211,
+       360
+      ],
+      "rdw": [
+       143,
+       388
+      ],
+      "nz": [
+       136,
+       381
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 71,
+      "epa": 71,
+      "rdw": 84,
+      "nz": 81
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1395,
+      1595
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1320,
+       1520
+      ],
+      "rdw": [
+       1295,
+       1520
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-glbx244": {
+   "bases": {
+    "epa": {
+     "lignes": 23,
+     "noms": [
+      "AMG GLB 35 4MATIC",
+      "GLB 250",
+      "GLB 250 4MATIC",
+      "GLB 250 PLUS ELECTRIC",
+      "GLB 250 PLUS ELECTRIC 83R",
+      "GLB 350 4MATIC ELECTRIC"
+     ],
+     "annees": [
+      2020,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      224,
+      306
+     ]
+    },
+    "rdw": {
+     "lignes": 71,
+     "noms": [
+      "AMG GLB 35",
+      "AMG GLB 35 4MATIC",
+      "GLB",
+      "GLB 200",
+      "GLB 200 4MATIC",
+      "GLB 200 AMG",
+      "GLB 200 AMG LINE",
+      "GLB 200 D",
+      "GLB 200 D 4MATIC",
+      "GLB 200D",
+      "GLB 220 4MATIC",
+      "GLB 220 D"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      153,
+      310
+     ],
+     "poids": [
+      1455,
+      2100
+     ],
+     "cylindree": [
+      1332,
+      1991
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 3443
+    },
+    "nz": {
+     "lignes": 27,
+     "noms": [
+      "GLB 200",
+      "GLB 200 1 3P 7AT",
+      "GLB 200 AMG",
+      "GLB 250",
+      "GLB 250 4M 2 0P 4WD 8AT",
+      "GLB 250 4MATIC",
+      "GLB 35 AMG",
+      "GLB 35 AMG 4M 2 0P 4WD"
+     ],
+     "annees": [
+      2020,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      306
+     ],
+     "cylindree": [
+      1332,
+      1991
+     ],
+     "energie": {
+      "Essence": 683
+     },
+     "boite": {
+      "Automatique 8": 437,
+      "Automatique 7": 238
+     },
+     "vehicules": 683
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       224,
+       306
+      ],
+      "rdw": [
+       153,
+       310
+      ],
+      "nz": [
+       163,
+       306
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "desaccord"
+    },
+    "poids": {
+     "actuel": [
+      1840,
+      2275
+     ],
+     "valeurs": {
+      "rdw": [
+       1455,
+       2100
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 21
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-glcx253": {
+   "bases": {
+    "epa": {
+     "lignes": 38,
+     "noms": [
+      "AMG GLC 43 4MATIC",
+      "AMG GLC 43 4MATIC COUPE",
+      "AMG GLC 63 4MATIC",
+      "AMG GLC 63 4MATIC COUPE",
+      "AMG GLC 63 S 4MATIC",
+      "AMG GLC 63 S 4MATIC COUPE",
+      "AMG GLC 63 S 4MATIC PLUS",
+      "AMG GLC 63 S 4MATIC PLUS COUPE",
+      "GLC 300",
+      "GLC 300 4MATIC",
+      "GLC 300 4MATIC COUPE",
+      "GLC 350E 4MATIC"
+     ],
+     "annees": [
+      2016,
+      2021
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      193,
+      510
+     ]
+    },
+    "rdw": {
+     "lignes": 137,
+     "noms": [
+      "300 GLC 4 MATIC",
+      "AMG GLC 43",
+      "AMG GLC 43 3 0 4MATIC BITURB",
+      "AMG GLC 43 4MATIC",
+      "AMG GLC 63",
+      "AMG GLC 63 4MATIC",
+      "AMG GLC 63 4MATIC PLUS",
+      "AMG GLC 63 S 4 MATIC",
+      "AMG GLC 63 S 4 MATIC PLUS",
+      "AMG GLC 63 S 4MATIC",
+      "AMG GLC 63 S 4MATIC PLUS",
+      "GLC"
+     ],
+     "annees": [
+      2015,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      83,
+      489
+     ],
+     "poids": [
+      1635,
+      1940
+     ],
+     "cylindree": [
+      1950,
+      3982
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 15946
+    },
+    "nz": {
+     "lignes": 161,
+     "noms": [
+      "250 GLC 250",
+      "AMG GLC 43",
+      "AMG GLC 43 4MATIC PREM PLUS A",
+      "AMG GLC 63",
+      "AMG GLC 63 S",
+      "AMG GLC 63S",
+      "GLC",
+      "GLC 2 0P 9AT",
+      "GLC 200",
+      "GLC 200 2 0P 9AT",
+      "GLC 220",
+      "GLC 220 D 4M AMG LINE"
+     ],
+     "annees": [
+      2015,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      184,
+      510
+     ],
+     "cylindree": [
+      1990,
+      3982
+     ],
+     "energie": {
+      "Essence": 1668,
+      "Diesel": 445
+     },
+     "boite": {
+      "Automatique 9": 1889
+     },
+     "vehicules": 2172
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      320
+     ],
+     "valeurs": {
+      "epa": [
+       193,
+       510
+      ],
+      "rdw": [
+       83,
+       489
+      ],
+      "nz": [
+       184,
+       510
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 59,
+      "rdw": 53,
+      "nz": 59
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1735,
+      1845
+     ],
+     "valeurs": {
+      "rdw": [
+       1635,
+       1940
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-glcx254": {
+   "bases": {
+    "epa": {
+     "lignes": 28,
+     "noms": [
+      "AMG GLC 43 4MATIC",
+      "AMG GLC 43 4MATIC COUPE",
+      "AMG GLC 53 4MATIC PLUS",
+      "AMG GLC 63 S E PERFORMANCE",
+      "GLC 300",
+      "GLC 300 4MATIC",
+      "GLC 300 4MATIC COUPE",
+      "GLC 350 E 4MATIC WITH EQ HYBRID TECHNOLOGY",
+      "GLC 400 4MATIC ELECTRIC"
+     ],
+     "annees": [
+      2023,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      259,
+      476
+     ]
+    },
+    "rdw": {
+     "lignes": 36,
+     "noms": [
+      "AMG GLC 43 4MATIC",
+      "AMG GLC 53 4MATIC PLUS",
+      "AMG GLC 63S E PERFORMANCE",
+      "GLC 200 4MATIC",
+      "GLC 200 D 4MATIC",
+      "GLC 220",
+      "GLC 220 D 4MATIC",
+      "GLC 250 ELECTRIC",
+      "GLC 300",
+      "GLC 300 4MATIC",
+      "GLC 300 4MATIC ELECTRIC",
+      "GLC 300 DE 4MATIC"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      95,
+      345
+     ],
+     "poids": [
+      2035,
+      2435
+     ],
+     "cylindree": [
+      1993,
+      1999
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6958
+    },
+    "nz": {
+     "lignes": 38,
+     "noms": [
+      "GLC 300",
+      "GLC 300 2 0PMH 4WD 9AT",
+      "GLC 300 4MATIC",
+      "GLC 300 COUPE 2 0PMH 4WD",
+      "GLC 300 COUPE 2 0PMHT",
+      "GLC 350 E 4MATIC SUV",
+      "GLC 400 ELECTRIC LAUNCH",
+      "GLC 400 MATIC ELECTRIC",
+      "GLC 43 AMG",
+      "GLC 43 AMG 2 0PMHT 4WD",
+      "GLC 43 AMG 3 0PT 4WD 9AT",
+      "GLC 43 AMG COUPE 2 0PMHT"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      204,
+      680
+     ],
+     "cylindree": [
+      1991,
+      1999
+     ],
+     "energie": {
+      "Hybride": 829
+     },
+     "boite": {
+      "Automatique 9": 833
+     },
+     "vehicules": 844
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      197,
+      381
+     ],
+     "valeurs": {
+      "epa": [
+       259,
+       476
+      ],
+      "rdw": [
+       95,
+       345
+      ],
+      "nz": [
+       204,
+       680
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 25,
+      "rdw": 0,
+      "nz": 78
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1925,
+      2415
+     ],
+     "valeurs": {
+      "rdw": [
+       2035,
+       2435
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-glev167": {
+   "bases": {
+    "epa": {
+     "lignes": 37,
+     "noms": [
+      "AMG GLE 43 4MATIC",
+      "AMG GLE 43 4MATIC COUPE",
+      "AMG GLE 53 4MATIC PLUS",
+      "AMG GLE 53 4MATIC PLUS COUPE",
+      "AMG GLE 63",
+      "AMG GLE 63 S",
+      "AMG GLE 63 S 4MATIC PLUS",
+      "AMG GLE 63 S 4MATIC PLUS COUPE",
+      "AMG GLE 63 S COUPE",
+      "GLE 350",
+      "GLE 350 4MATIC",
+      "GLE 400 4MATIC"
+     ],
+     "annees": [
+      2018,
+      2023
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      259,
+      611
+     ]
+    },
+    "rdw": {
+     "lignes": 147,
+     "noms": [
+      "AMG GLE 43",
+      "AMG GLE 53",
+      "AMG GLE 53 4 MATIC PLUS COUPE",
+      "AMG GLE 53 4MATIC PLUS",
+      "AMG GLE 53 4MATIC PLUS COUPE",
+      "AMG GLE 53 HYBRID",
+      "AMG GLE 53 HYBRID 4MATIC PLUS",
+      "AMG GLE 53 HYBRID COUPE",
+      "AMG GLE 53 S 4MATIC PLUS",
+      "AMG GLE 63",
+      "AMG GLE 63 4MATIC PLUS",
+      "AMG GLE 63 S"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      72,
+      625
+     ],
+     "poids": [
+      2085,
+      2700
+     ],
+     "cylindree": [
+      1950,
+      3982
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 6366
+    },
+    "nz": {
+     "lignes": 92,
+     "noms": [
+      "AMG GLE 350D",
+      "AMG GLE 400 AMG LINE",
+      "AMG GLE 43 PREMIUM",
+      "AMG GLE 63S",
+      "GLE 350 D AMG",
+      "GLE 350D",
+      "GLE 350D 3 0D 4WD 9AT",
+      "GLE 350D 4MATIC",
+      "GLE 350D AMG",
+      "GLE 350D AMG LINE",
+      "GLE 350D COUPE 3 0D 4WD",
+      "GLE 400 D 4MATIC"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      204,
+      612
+     ],
+     "cylindree": [
+      2143,
+      3982
+     ],
+     "energie": {
+      "Diesel": 820,
+      "Essence": 309,
+      "Hybride": 107
+     },
+     "boite": {
+      "Automatique 9": 1167
+     },
+     "vehicules": 1236
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      245,
+      612
+     ],
+     "valeurs": {
+      "epa": [
+       259,
+       611
+      ],
+      "rdw": [
+       72,
+       625
+      ],
+      "nz": [
+       204,
+       612
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 2,
+      "nz": 17
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2165,
+      2220
+     ],
+     "valeurs": {
+      "rdw": [
+       2085,
+       2700
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-glsx167": {
+   "bases": {
+    "epa": {
+     "lignes": 33,
+     "noms": [
+      "AMG GLS 63",
+      "AMG GLS 63 4MATIC PLUS",
+      "GLS 450 4MATIC",
+      "GLS 550 4MATIC",
+      "GLS 580 4MATIC",
+      "GLS 600 4MATIC MAYBACH",
+      "GLS 650 4MATIC MAYBACH",
+      "MAYBACH GLS 680"
+     ],
+     "annees": [
+      2019,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      367,
+      611
+     ]
+    },
+    "rdw": {
+     "lignes": 62,
+     "noms": [
+      "AMG GLS 63",
+      "AMG GLS 63 4MATIC PLUS",
+      "GLS",
+      "GLS 350 D 4MATIC",
+      "GLS 350D",
+      "GLS 400 4MATIC",
+      "GLS 400 D 4MATIC",
+      "GLS 450",
+      "GLS 450 4 MATIC",
+      "GLS 450 4MATIC",
+      "GLS 450 D 4MATIC",
+      "GLS 500 4MATIC"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      270,
+      787
+     ],
+     "poids": [
+      2360,
+      2705
+     ],
+     "cylindree": [
+      2925,
+      3982
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 550
+    },
+    "nz": {
+     "lignes": 41,
+     "noms": [
+      "GLS 350 D 3 0D 4WD 9AT S",
+      "GLS 350D",
+      "GLS 350D 4MATIC",
+      "GLS 350D 4MATIC SPORT",
+      "GLS 4 0PT 4WD 9AT 600MAY",
+      "GLS 400 AMG",
+      "GLS 400 D",
+      "GLS 400D 2 9DT 4WD 9AT",
+      "GLS 400D 4MATIC",
+      "GLS 400D AMG 4MAT",
+      "GLS 450 3 0PT 4WD 9AT",
+      "GLS 450D 4MATIC 3 0DT"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      330,
+      612
+     ],
+     "cylindree": [
+      2925,
+      3982
+     ],
+     "energie": {
+      "Diesel": 866,
+      "Essence": 146
+     },
+     "boite": {
+      "Automatique 9": 1004
+     },
+     "vehicules": 1012
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286,
+      517
+     ],
+     "valeurs": {
+      "epa": [
+       367,
+       611
+      ],
+      "rdw": [
+       270,
+       787
+      ],
+      "nz": [
+       330,
+       612
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 18,
+      "rdw": 52,
+      "nz": 18
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      2410,
+      2415
+     ],
+     "valeurs": {
+      "rdw": [
+       2360,
+       2705
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-grandprix": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      108,
+      125
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-hwaevo": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1360
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-harburgertransporter": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-knight": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1700,
+      2075
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-mb100": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1710,
+      1750
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-mlw163": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 7,
+     "noms": [
+      "ML 270 CDI",
+      "ML 270 CDI BVA",
+      "ML 320 BVA",
+      "ML 350 BVA",
+      "ML 400 CDI BVA",
+      "ML 500 BVA",
+      "ML 55 AMG BVA"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      163,
+      347
+     ],
+     "energie": {
+      "Diesel": 9,
+      "Essence": 9
+     }
+    },
+    "rdw": {
+     "lignes": 46,
+     "noms": [
+      "163 ML 270 CDI",
+      "163 ML 320",
+      "ML",
+      "ML 230",
+      "ML 270 CDI",
+      "ML 320",
+      "ML 320 AUTO",
+      "ML 350",
+      "ML 400",
+      "ML 400 CDI",
+      "ML 430",
+      "ML 500"
+     ],
+     "annees": [
+      1997,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      150,
+      357
+     ],
+     "poids": [
+      1830,
+      2236
+     ],
+     "cylindree": [
+      2295,
+      5439
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 1214
+    },
+    "nz": {
+     "lignes": 48,
+     "noms": [
+      "350 ML",
+      "C200 ML",
+      "E200 ML",
+      "E200 ML AUTO",
+      "E200 ML KOMPRESSOR",
+      "ML",
+      "ML 2 7D5SP5DRSW",
+      "ML 270",
+      "ML 270 CD1",
+      "ML 270 CDI",
+      "ML 270CDI",
+      "ML 3 7P5SP5DRSW"
+     ],
+     "annees": [
+      1998,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      347
+     ],
+     "cylindree": [
+      2680,
+      5439
+     ],
+     "energie": {
+      "Essence": 317,
+      "Diesel": 104
+     },
+     "boite": {
+      "Automatique 5": 387
+     },
+     "vehicules": 421
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      347
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       163,
+       347
+      ],
+      "rdw": [
+       150,
+       357
+      ],
+      "nz": [
+       163,
+       347
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1935,
+      2335
+     ],
+     "valeurs": {
+      "rdw": [
+       1830,
+       2236
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-mlw164": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 75,
+     "noms": [
+      "CLASSE M ML 300 CDI 4MATIC BVA7",
+      "CLASSE M ML 300 CDI 4MATIC BVA7 FAP",
+      "CLASSE M ML 350 4MATIC BVA7",
+      "CLASSE M ML 350 BE 4MATIC BVA7 FAP",
+      "CLASSE M ML 350 BLUETEC 4MATIC BVA7 FAP",
+      "CLASSE M ML 350 CDI 4MATIC BVA7",
+      "CLASSE M ML 350 CDI 4MATIC BVA7 FAP",
+      "CLASSE M ML 350 CDI BE 4MATIC BVA7 FAP",
+      "CLASSE M ML 450 CDI 4MATIC BVA7 FAP",
+      "CLASSE M ML 500 4MATIC BVA7",
+      "CLASSE M ML 63 AMG BVA7",
+      "ML 280 CDI BVA7"
+     ],
+     "annees": [
+      2007,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      190,
+      510
+     ],
+     "energie": {
+      "Diesel": 406,
+      "Essence": 122
+     },
+     "boite": {
+      "Automatique 7": 328
+     }
+    },
+    "epa": {
+     "lignes": 10,
+     "noms": [
+      "ML 350",
+      "ML 350 4MATIC",
+      "ML 350 BLUETEC",
+      "ML 550 4MATIC",
+      "ML 63 AMG"
+     ],
+     "annees": [
+      2009,
+      2011
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      213,
+      510
+     ]
+    },
+    "rdw": {
+     "lignes": 91,
+     "noms": [
+      "350 ML 4 MATIC",
+      "420 ML",
+      "CLASSE ML 63 AMG",
+      "MERCEDES BENZ ML 350",
+      "MERCEDES BENZ ML 63",
+      "MERCEDES ML 500",
+      "ML",
+      "ML 250 BLUETEC",
+      "ML 250 BLUETEC 4MATIC",
+      "ML 280 CDI",
+      "ML 280 CDI 4 MATIC",
+      "ML 280 CDI 4MATIC"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      178,
+      516
+     ],
+     "poids": [
+      2030,
+      2340
+     ],
+     "cylindree": [
+      2143,
+      6209
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 2381
+    },
+    "nz": {
+     "lignes": 80,
+     "noms": [
+      "500 ML",
+      "M CLASS ML 350 BLUETEC 3 0D",
+      "M CLASS ML 63 AMG 6 2P 7AT",
+      "ML 250",
+      "ML 250 BLUE TEC",
+      "ML 250 BLUETEC",
+      "ML 280",
+      "ML 280 CD",
+      "ML 280 CDI",
+      "ML 280 CDI SE AUTO",
+      "ML 280 CDI SPORT AUTO",
+      "ML 280 ED S CDI4 MATIC"
+     ],
+     "annees": [
+      2007,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      156,
+      525
+     ],
+     "cylindree": [
+      2143,
+      6208
+     ],
+     "energie": {
+      "Diesel": 656,
+      "Essence": 220
+     },
+     "boite": {
+      "Automatique 7": 812
+     },
+     "vehicules": 876
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      510
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       190,
+       510
+      ],
+      "epa": [
+       213,
+       510
+      ],
+      "rdw": [
+       178,
+       516
+      ],
+      "nz": [
+       156,
+       525
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 1,
+      "nz": 18
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      2060,
+      2380
+     ],
+     "valeurs": {
+      "rdw": [
+       2030,
+       2340
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-mletglew166": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2000,
+      2390
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-necar5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-renntransporter": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      192
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2100
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-slr129": {
+   "bases": {
+    "rdw": {
+     "lignes": 67,
+     "noms": [
+      "280 SL",
+      "320 SL",
+      "350 SL",
+      "500 SL",
+      "500 SL U9",
+      "600 SL",
+      "600 SL 600 SL V12",
+      "600 SL U9",
+      "MERCEDES 280 SL",
+      "MERCEDES BENZ 500 SL",
+      "MERCEDES BENZ SL 280",
+      "MERCEDES BENZ SL 500"
+     ],
+     "annees": [
+      1991,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      197,
+      404
+     ],
+     "poids": [
+      1620,
+      1981
+     ],
+     "cylindree": [
+      2799,
+      5994
+     ],
+     "cylindres": [
+      6,
+      12
+     ],
+     "vehicules": 506
+    },
+    "nz": {
+     "lignes": 59,
+     "noms": [
+      "280 SL",
+      "320 SL",
+      "320 SL AUTO",
+      "500 S L AUTO",
+      "500 SL",
+      "500 SL AUTO",
+      "500 SL SPORT",
+      "560 SL",
+      "600 SL",
+      "S500L SL",
+      "SL",
+      "SL 280"
+     ],
+     "annees": [
+      1991,
+      2000
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      193,
+      394
+     ],
+     "cylindree": [
+      2799,
+      5987
+     ],
+     "energie": {
+      "Essence": 308
+     },
+     "boite": {
+      "Automatique 4": 51,
+      "Automatique 5": 5
+     },
+     "vehicules": 308
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      565
+     ],
+     "valeurs": {
+      "rdw": [
+       197,
+       404
+      ],
+      "nz": [
+       193,
+       394
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1700,
+      2050
+     ],
+     "valeurs": {
+      "rdw": [
+       1620,
+       1981
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-slr230": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 36,
+     "noms": [
+      "CLASSE SL SL 280 BVA7",
+      "CLASSE SL SL 350 BVA7",
+      "CLASSE SL SL 500 BVA7",
+      "CLASSE SL SL 600 BVA5",
+      "SL 280",
+      "SL 350",
+      "SL 350 BOITE SEQUENTRONIC",
+      "SL 350 BVA",
+      "SL 350 BVA7",
+      "SL 500",
+      "SL 500 BVA",
+      "SL 500 BVA7"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      231,
+      517
+     ],
+     "energie": {
+      "Essence": 43
+     },
+     "boite": {
+      "Automatique 7": 3,
+      "Automatique 5": 2
+     }
+    },
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "SL 550",
+      "SL CLASS"
+     ],
+     "annees": [
+      2004,
+      2011
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      306,
+      387
+     ]
+    },
+    "rdw": {
+     "lignes": 43,
+     "noms": [
+      "350 SL",
+      "B 655 SL",
+      "MERCEDES BENZ SL 350",
+      "MERCEDES BENZ SL 500",
+      "MMB39G5JZ532 CLASSE SL",
+      "SL",
+      "SL 280",
+      "SL 350",
+      "SL 500",
+      "SL 500 AUTO",
+      "SL 500 USA",
+      "SL 550"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      222,
+      528
+     ],
+     "poids": [
+      1620,
+      1977
+     ],
+     "cylindree": [
+      2996,
+      5513
+     ],
+     "cylindres": [
+      6,
+      12
+     ],
+     "vehicules": 904
+    },
+    "nz": {
+     "lignes": 49,
+     "noms": [
+      "350 SL",
+      "SL 3 5P5SP2DR",
+      "SL 350",
+      "SL 350 AUTO",
+      "SL 350 CARLSSON",
+      "SL 5 0P5SP2DRCOUPE",
+      "SL 5 5P5SP2DR",
+      "SL 5 5P5SP2DRCOUPE",
+      "SL 500",
+      "SL 55",
+      "SL 55 AMGV8 KOMPRESSOR",
+      "SL 6 0P5SP2DR"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      245,
+      517
+     ],
+     "cylindree": [
+      3498,
+      5513
+     ],
+     "energie": {
+      "Essence": 215
+     },
+     "boite": {
+      "Automatique 5": 145,
+      "Automatique 7": 25
+     },
+     "vehicules": 215
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      231,
+      670
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       231,
+       517
+      ],
+      "epa": [
+       306,
+       387
+      ],
+      "rdw": [
+       222,
+       528
+      ],
+      "nz": [
+       245,
+       517
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1755,
+      2120
+     ],
+     "valeurs": {
+      "rdw": [
+       1620,
+       1977
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-slpagodew113": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "230 SL PAGODE"
+     ],
+     "annees": [
+      1966,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      171,
+      171
+     ],
+     "poids": [
+      1295,
+      1295
+     ],
+     "cylindree": [
+      2306,
+      2306
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      170
+     ],
+     "valeurs": {
+      "rdw": [
+       171,
+       171
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1300
+     ],
+     "valeurs": {
+      "rdw": [
+       1295,
+       1295
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-slkr170": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 7,
+     "noms": [
+      "SLK 200 K",
+      "SLK 200 K BVA",
+      "SLK 230 K",
+      "SLK 230 K BVA",
+      "SLK 32 AMG BVA",
+      "SLK 320",
+      "SLK 320 BVA"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      163,
+      354
+     ],
+     "energie": {
+      "Essence": 7
+     }
+    },
+    "rdw": {
+     "lignes": 64,
+     "noms": [
+      "170 SLK 230",
+      "230 SLK",
+      "230 SLK KOMPRESSOR",
+      "CLASSE SLK",
+      "SLK",
+      "SLK 200",
+      "SLK 200 K",
+      "SLK 200 KOMPRESSOR",
+      "SLK 200 KOMPRESSZOR",
+      "SLK 200K",
+      "SLK 2030",
+      "SLK 230"
+     ],
+     "annees": [
+      1996,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      128,
+      213
+     ],
+     "poids": [
+      1170,
+      1350
+     ],
+     "cylindree": [
+      1998,
+      3199
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 4298
+    },
+    "nz": {
+     "lignes": 81,
+     "noms": [
+      "200 SLK",
+      "200 SLK KOMPRESSOR",
+      "230 KOMPRESSOR SLK",
+      "230 SLK",
+      "230 SLK AUTO",
+      "230 SLK KOMPRESSOR",
+      "320 SLK",
+      "KOMPRESSOR SLK",
+      "KOMPRESSOR SLK 230",
+      "SLK",
+      "SLK 200",
+      "SLK 200 AUTO"
+     ],
+     "annees": [
+      1996,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      170,
+      354
+     ],
+     "cylindree": [
+      1998,
+      3200
+     ],
+     "energie": {
+      "Essence": 354
+     },
+     "boite": {
+      "Automatique 5": 127
+     },
+     "vehicules": 354
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      353
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       163,
+       354
+      ],
+      "rdw": [
+       128,
+       213
+      ],
+      "nz": [
+       170,
+       354
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1270,
+      1495
+     ],
+     "valeurs": {
+      "rdw": [
+       1170,
+       1350
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-slkr171": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 35,
+     "noms": [
+      "SLK 200 K",
+      "SLK 200 K BVA",
+      "SLK 200K BVA5",
+      "SLK 200K BVM6",
+      "SLK 280 BVA7",
+      "SLK 280 BVM6",
+      "SLK 300 BVA7",
+      "SLK 300 BVM6",
+      "SLK 350",
+      "SLK 350 BVA7",
+      "SLK 350 BVM6",
+      "SLK 55 AMG BVA7"
+     ],
+     "annees": [
+      2005,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      163,
+      360
+     ],
+     "energie": {
+      "Essence": 85
+     }
+    },
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "SLK 300",
+      "SLK 350",
+      "SLK 55 AMG"
+     ],
+     "annees": [
+      2010,
+      2010
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      231,
+      360
+     ]
+    },
+    "rdw": {
+     "lignes": 37,
+     "noms": [
+      "MERCEDES BENZ SLK 200",
+      "MERCEDES SLK 55 AMG",
+      "SLK",
+      "SLK 200",
+      "SLK 200 KOMPRESSOR",
+      "SLK 200K",
+      "SLK 250",
+      "SLK 280",
+      "SLK 300",
+      "SLK 350",
+      "SLK 55 AMG",
+      "SLK 55AMG"
+     ],
+     "annees": [
+      2006,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      154,
+      356
+     ],
+     "poids": [
+      1290,
+      1500
+     ],
+     "cylindree": [
+      1796,
+      5439
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 1837
+    },
+    "nz": {
+     "lignes": 57,
+     "noms": [
+      "350 SLK",
+      "SLK",
+      "SLK 200",
+      "SLK 200 AMG",
+      "SLK 200 K A",
+      "SLK 200 KOMPERSSOR",
+      "SLK 200 KOMPRESSOR",
+      "SLK 200 KOMPRESSOR AUTO",
+      "SLK 200 KOMPRESSOR AUTP",
+      "SLK 200K 6SP",
+      "SLK 280",
+      "SLK 280 7G TRONIC"
+     ],
+     "annees": [
+      2006,
+      2010
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      163,
+      360
+     ],
+     "cylindree": [
+      1790,
+      5439
+     ],
+     "energie": {
+      "Essence": 359
+     },
+     "boite": {
+      "Automatique 7": 85,
+      "Automatique 6": 28
+     },
+     "vehicules": 359
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      163,
+      400
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       163,
+       360
+      ],
+      "epa": [
+       231,
+       360
+      ],
+      "rdw": [
+       154,
+       356
+      ],
+      "nz": [
+       163,
+       360
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1390,
+      1540
+     ],
+     "valeurs": {
+      "rdw": [
+       1290,
+       1500
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-slkr172": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 36,
+     "noms": [
+      "CLASSE SLK SLK 200 BVA7",
+      "CLASSE SLK SLK 200 BVM6",
+      "CLASSE SLK SLK 250 BVA7",
+      "CLASSE SLK SLK 250 BVM6",
+      "CLASSE SLK SLK 250 CDI BVA7 FAP",
+      "CLASSE SLK SLK 250 CDI BVM6 FAP",
+      "CLASSE SLK SLK 350 BE BVA7",
+      "CLASSE SLK SLK 350 BVA7",
+      "CLASSE SLK SLK 55 AMG BVA7"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      184,
+      421
+     ],
+     "poids": [
+      1360,
+      1535
+     ],
+     "energie": {
+      "Essence": 216,
+      "Diesel": 208
+     },
+     "boite": {
+      "Automatique 7": 312,
+      "Manuelle 6": 224
+     }
+    },
+    "epa": {
+     "lignes": 17,
+     "noms": [
+      "SLK 250",
+      "SLK 300",
+      "SLK 350",
+      "SLK 55 AMG"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      204,
+      422
+     ]
+    },
+    "rdw": {
+     "lignes": 24,
+     "noms": [
+      "SLK 200",
+      "SLK 250",
+      "SLK 250 CDI",
+      "SLK 250 D",
+      "SLK 300",
+      "SLK 350",
+      "SLK 55 AMG"
+     ],
+     "annees": [
+      2013,
+      2020
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      176,
+      416
+     ],
+     "poids": [
+      1335,
+      1529
+     ],
+     "cylindree": [
+      1796,
+      5461
+     ],
+     "cylindres": [
+      4,
+      8
+     ],
+     "vehicules": 521
+    },
+    "nz": {
+     "lignes": 39,
+     "noms": [
+      "SLK",
+      "SLK 200",
+      "SLK 200 AMG",
+      "SLK 200 AMG SPORT",
+      "SLK 200 CGI",
+      "SLK 200 COUPE",
+      "SLK 200A",
+      "SLK 250",
+      "SLK 250 AMG SPORT",
+      "SLK 250 BE ECO",
+      "SLK 250 CDI",
+      "SLK 250 CGI"
+     ],
+     "annees": [
+      2013,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      184,
+      421
+     ],
+     "cylindree": [
+      1790,
+      5461
+     ],
+     "energie": {
+      "Essence": 116,
+      "Diesel": 10
+     },
+     "boite": {
+      "Automatique 7": 56,
+      "Automatique 9": 7
+     },
+     "vehicules": 126
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      156,
+      422
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       184,
+       421
+      ],
+      "epa": [
+       204,
+       422
+      ],
+      "rdw": [
+       176,
+       416
+      ],
+      "nz": [
+       184,
+       421
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1435,
+      1540
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1360,
+       1535
+      ],
+      "rdw": [
+       1335,
+       1529
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-slrmclaren": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "SLR MC LAREN",
+      "SLR MCLAREN"
+     ],
+     "annees": [
+      2005,
+      2010
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      590,
+      645
+     ],
+     "poids": [
+      1634,
+      1725
+     ],
+     "cylindree": [
+      5439,
+      5439
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      626,
+      650
+     ],
+     "valeurs": {
+      "rdw": [
+       590,
+       645
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1792
+     ],
+     "valeurs": {
+      "rdw": [
+       1634,
+       1725
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-slsamg": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 8,
+     "noms": [
+      "CLASSE SLS SLS AMG ELECTRIC DRIVE",
+      "SLS AMG SLS",
+      "SLS AMG SLS AMG COUPE BVA7",
+      "SLS AMG SLS AMG GT BLACK SERIES COUPE BVA7",
+      "SLS AMG SLS AMG GT COUPE BVA7"
+     ],
+     "annees": [
+      2011,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      571,
+      631
+     ],
+     "poids": [
+      1550,
+      2110
+     ],
+     "energie": {
+      "Essence": 32,
+      "Électrique": 8
+     },
+     "boite": {
+      "Automatique 7": 40,
+      "Automatique": 8
+     }
+    },
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "SLS AMG",
+      "SLS AMG BLACK SERIES COUPE"
+     ],
+     "annees": [
+      2011,
+      2014
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      571,
+      631
+     ]
+    },
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "SLS AMG",
+      "SLS AMG BLACK SERIES",
+      "SLS AMG GT"
+     ],
+     "annees": [
+      2010,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      561,
+      641
+     ],
+     "poids": [
+      1525,
+      1719
+     ],
+     "cylindree": [
+      6208,
+      6208
+     ],
+     "cylindres": [
+      8,
+      8
+     ],
+     "vehicules": 204
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "SLS AMG",
+      "SLS AMG 6 3",
+      "SLS AMG COUPE C197",
+      "SLS CLASS SLSAMG 6 2P 7AM SP 2"
+     ],
+     "annees": [
+      2010,
+      2014
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      571,
+      631
+     ],
+     "cylindree": [
+      6208,
+      6300
+     ],
+     "energie": {
+      "Essence": 20
+     },
+     "boite": {
+      "Automatique 7": 14
+     },
+     "vehicules": 20
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      551,
+      816
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       571,
+       631
+      ],
+      "epa": [
+       571,
+       631
+      ],
+      "rdw": [
+       561,
+       641
+      ],
+      "nz": [
+       571,
+       631
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1620
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1550,
+       2110
+      ],
+      "rdw": [
+       1525,
+       1719
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-ssk": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "SSK"
+     ],
+     "annees": [
+      1929,
+      1930
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      186,
+      208
+     ],
+     "poids": [
+      1810,
+      1850
+     ],
+     "cylindree": [
+      7020,
+      7020
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       186,
+       208
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1400,
+      2000
+     ],
+     "valeurs": {
+      "rdw": [
+       1810,
+       1850
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 23
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-sskl": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      300
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1352
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-simplex": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SIMPLEX 40 45 HP"
+     ],
+     "annees": [
+      1904,
+      1904
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      37,
+      37
+     ],
+     "poids": [
+      1276,
+      1276
+     ],
+     "cylindree": [
+      6129,
+      6129
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      22,
+      70
+     ],
+     "valeurs": {
+      "rdw": [
+       37,
+       37
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1400
+     ],
+     "valeurs": {
+      "rdw": [
+       1276,
+       1276
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-sprinterw901w905": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-sprinterw907": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-typs": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120,
+      180
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-vle": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      276,
+      415
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2862
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-vaneo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "VANEO",
+      "VANEO 1 6L",
+      "VANEO 1 6L BVA",
+      "VANEO 1 9L",
+      "VANEO 1 9L BVA",
+      "VANEO CDI",
+      "VANEO CDI 1 7",
+      "VANEO CDI 1 7 BVA"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      125
+     ],
+     "energie": {
+      "Essence": 10,
+      "Diesel": 6
+     }
+    },
+    "rdw": {
+     "lignes": 21,
+     "noms": [
+      "VANEO",
+      "VANEO 1 6",
+      "VANEO 1 7 CDI",
+      "VANEO 1 9",
+      "VANEO CDI"
+     ],
+     "annees": [
+      2002,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      88,
+      128
+     ],
+     "poids": [
+      1190,
+      1365
+     ],
+     "cylindree": [
+      1598,
+      1898
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 187
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "VANEO",
+      "VANEO 1 9"
+     ],
+     "annees": [
+      2003,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1890,
+      1890
+     ],
+     "energie": {
+      "Essence": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      125
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       125
+      ],
+      "rdw": [
+       88,
+       128
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1330,
+      1425
+     ],
+     "valeurs": {
+      "rdw": [
+       1190,
+       1365
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-vitow447": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 7,
+     "noms": [
+      "VITO COMBI 110 CDI",
+      "VITO COMBI 113 CDI",
+      "VITO COMBI 113 CDI 4X4",
+      "VITO COMBI 116 CDI",
+      "VITO COMBI 116 CDI 4X4",
+      "VITO COMBI 122 CDI",
+      "VITO COMBI 3 5 E"
+     ],
+     "annees": [
+      2014,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      95,
+      258
+     ],
+     "poids": [
+      1830,
+      2600
+     ],
+     "energie": {
+      "Diesel": 19180,
+      "Essence": 600
+     },
+     "boite": {
+      "Manuelle 6": 10516,
+      "Automatique 5": 9264
+     }
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "MERCEDES VITO",
+      "VITO",
+      "VITO 114CDI L KAWA",
+      "VITO 116 4X4",
+      "VITO BUSINESS",
+      "VITO BUSINESSVAN",
+      "VITO TOUWDF4 RER"
+     ],
+     "annees": [
+      2015,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      79,
+      244
+     ],
+     "poids": [
+      1810,
+      2700
+     ],
+     "cylindree": [
+      1598,
+      2143
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 381
+    },
+    "nz": {
+     "lignes": 94,
+     "noms": [
+      "VITO",
+      "VITO 109 CDI",
+      "VITO 109 CDI MT LONG",
+      "VITO 109 VITO LWB FL AU 1",
+      "VITO 109 VITO MSB LWB FL",
+      "VITO 109 VITO MWB FL AU 1",
+      "VITO 109CDI",
+      "VITO 110 CDI KA C WORKER",
+      "VITO 111 CDI",
+      "VITO 111 CDI KA C 1 6D",
+      "VITO 111 CDI KA E 1 6D",
+      "VITO 113 CDI CREWBUS L"
+     ],
+     "annees": [
+      2015,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      95,
+      190
+     ],
+     "cylindree": [
+      1598,
+      2143
+     ],
+     "energie": {
+      "Diesel": 567
+     },
+     "boite": {
+      "Automatique 7": 426,
+      "Automatique 9": 56,
+      "Manuelle 6": 48
+     },
+     "vehicules": 567
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      88,
+      211
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       95,
+       258
+      ],
+      "rdw": [
+       79,
+       244
+      ],
+      "nz": [
+       95,
+       190
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 22,
+      "rdw": 16,
+      "nz": 0
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1790,
+      2190
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1830,
+       2600
+      ],
+      "rdw": [
+       1810,
+       2700
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-vitow638": {
+   "bases": {
+    "rdw": {
+     "lignes": 68,
+     "noms": [
+      "MERCEDES VITO",
+      "VITO",
+      "VITO 108 CDI",
+      "VITO 108 CDI KAMPEERAUTO",
+      "VITO 108 D",
+      "VITO 108 D KAMPEERAUTO",
+      "VITO 108D",
+      "VITO 110 CDI",
+      "VITO 110 CDI KAMPEERAUTO",
+      "VITO 110 D",
+      "VITO 110 D KAMPEERAUTO",
+      "VITO 110D"
+     ],
+     "annees": [
+      1996,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      75,
+      139
+     ],
+     "poids": [
+      1590,
+      2169
+     ],
+     "cylindree": [
+      1998,
+      2299
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 309
+    },
+    "nz": {
+     "lignes": 30,
+     "noms": [
+      "VITO",
+      "VITO 108",
+      "VITO 108 CDI",
+      "VITO 108 D",
+      "VITO 108CDI",
+      "VITO 108D",
+      "VITO 110",
+      "VITO 110 CDI",
+      "VITO 110CD1",
+      "VITO 110CDI",
+      "VITO 110CDIL",
+      "VITO 112"
+     ],
+     "annees": [
+      1997,
+      2002
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      82,
+      102
+     ],
+     "cylindree": [
+      1998,
+      2299
+     ],
+     "energie": {
+      "Diesel": 42,
+      "Essence": 13
+     },
+     "boite": {
+      "Manuelle 5": 14,
+      "Automatique 4": 2
+     },
+     "vehicules": 55
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      79,
+      174
+     ],
+     "valeurs": {
+      "rdw": [
+       75,
+       139
+      ],
+      "nz": [
+       82,
+       102
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1925,
+      1995
+     ],
+     "valeurs": {
+      "rdw": [
+       1590,
+       2169
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-vitow639": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 46,
+     "noms": [
+      "VITO 109 CDI",
+      "VITO 111 CDI",
+      "VITO 111 CDI 4X4",
+      "VITO 115 CDI",
+      "VITO 115 CDI 4X4",
+      "VITO 120 CDI",
+      "VITO 126",
+      "VITO 2 2 CDI",
+      "VITO COMBI 109 CDI COMPACT",
+      "VITO COMBI 109 CDI EXTRA LONG",
+      "VITO COMBI 109 CDI LONG",
+      "VITO COMBI 110 CDI"
+     ],
+     "annees": [
+      2005,
+      2013
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      88,
+      258
+     ],
+     "poids": [
+      1830,
+      2600
+     ],
+     "energie": {
+      "Diesel": 20997,
+      "Essence": 663
+     },
+     "boite": {
+      "Manuelle 6": 21726,
+      "Automatique 5": 19694
+     }
+    },
+    "rdw": {
+     "lignes": 96,
+     "noms": [
+      "639 V ITO 111 CDI",
+      "639 VITO",
+      "639 VITO 109 CDI",
+      "639 VITO 110 CDI",
+      "639 VITO 111 CDI",
+      "639 VITO 113 CDI",
+      "639 VITO 115 CDI",
+      "639 VITO 116 CDI",
+      "639 VITO 119",
+      "639 VITO 120 CDI",
+      "639 VITO 122 CDI",
+      "639 VITO III CDI"
+     ],
+     "annees": [
+      2005,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      80,
+      234
+     ],
+     "poids": [
+      1690,
+      2442
+     ],
+     "cylindree": [
+      2143,
+      2987
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1489
+    },
+    "nz": {
+     "lignes": 116,
+     "noms": [
+      "VITO",
+      "VITO 109 CDI KA L",
+      "VITO 109CDI",
+      "VITO 109CDI KA C",
+      "VITO 109CDI KA E",
+      "VITO 110 CDI KA C WORKER",
+      "VITO 110 CDI KA L",
+      "VITO 111 CDI",
+      "VITO 111 CDI KA E",
+      "VITO 111 CDI KA E CREWBUS",
+      "VITO 111 CDI KA L",
+      "VITO 111 CDI KA L SILVER"
+     ],
+     "annees": [
+      2005,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      88,
+      224
+     ],
+     "cylindree": [
+      2143,
+      2987
+     ],
+     "energie": {
+      "Diesel": 502
+     },
+     "boite": {
+      "Manuelle 6": 447,
+      "Automatique 5": 30
+     },
+     "vehicules": 502
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      88,
+      258
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       88,
+       258
+      ],
+      "rdw": [
+       80,
+       234
+      ],
+      "nz": [
+       88,
+       224
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1790,
+      2190
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1830,
+       2600
+      ],
+      "rdw": [
+       1690,
+       2442
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 2,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "mercedesbenz-w02": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      38
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1150,
+      1430
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w08": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      100
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1820,
+      2350
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w10": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      70,
+      78
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1550,
+      1760
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w11": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1150,
+      1300
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w152": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1880
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w18": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1725,
+      1980
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w21": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "W21"
+     ],
+     "annees": [
+      1934,
+      1934
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      130,
+      130
+     ],
+     "poids": [
+      1488,
+      1488
+     ],
+     "cylindree": [
+      2525,
+      2525
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      55
+     ],
+     "valeurs": {
+      "rdw": [
+       130,
+       130
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 136
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1130,
+      1500
+     ],
+     "valeurs": {
+      "rdw": [
+       1488,
+       1488
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 24
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "mercedesbenz-w22": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      144
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2100
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w03": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1880,
+      1950
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w125": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      570
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      744,
+      749
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w149": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      53,
+      64
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w154": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      480
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      900
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w165": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      254
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      715
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w25": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "mercedesbenz-w37": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1450,
+      1600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

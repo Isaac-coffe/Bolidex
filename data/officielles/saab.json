@@ -1,0 +1,1537 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "345 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "24 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "2081 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "550 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "saab-95": {
+   "bases": {
+    "rdw": {
+     "lignes": 40,
+     "noms": [
+      "95",
+      "95 B",
+      "95 B DE LUXE",
+      "95 DE LUXE",
+      "95 L",
+      "95 L ELEKTRISK",
+      "95 L V4",
+      "95 V",
+      "95 V 4",
+      "95 V4",
+      "95 V4 LHD",
+      "SAAB 95 B DE LUXE"
+     ],
+     "annees": [
+      1962,
+      1979
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      72
+     ],
+     "poids": [
+      860,
+      1008
+     ],
+     "cylindree": [
+      841,
+      1500
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 179
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "93 95 V4",
+      "95"
+     ],
+     "annees": [
+      1963,
+      1975
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      850,
+      1499
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       39,
+       72
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      990
+     ],
+     "valeurs": {
+      "rdw": [
+       860,
+       1008
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 13
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "saab-600": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "SAAB LANCIA 600 GLS"
+     ],
+     "annees": [
+      1985,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      86,
+      86
+     ],
+     "poids": [
+      950,
+      950
+     ],
+     "cylindree": [
+      1500,
+      1500
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      85
+     ],
+     "valeurs": {
+      "rdw": [
+       86,
+       86
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       950,
+       950
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "saab-91x": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "saab-92x": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "9 2X"
+     ],
+     "annees": [
+      2006,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      182,
+      182
+     ],
+     "poids": [
+      1389,
+      1389
+     ],
+     "cylindree": [
+      2457,
+      2457
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      165,
+      230
+     ],
+     "valeurs": {
+      "rdw": [
+       182,
+       182
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1402,
+      1455
+     ],
+     "valeurs": {
+      "rdw": [
+       1389,
+       1389
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "saab-93": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 153,
+     "noms": [
+      "9 3 9 3 BERLINE DE SPORT 1 9 TTID 130CH ECOPOWER BVM6",
+      "9 3 9 3 BERLINE DE SPORT 1 9 TTID 160CH BVA6",
+      "9 3 9 3 BERLINE DE SPORT 1 9 TTID 160CH BVM6",
+      "9 3 9 3 BERLINE DE SPORT 1 9 TTID 160CH ECOPOWER BVM6",
+      "9 3 9 3 BERLINE DE SPORT 1 9 TTID 180CH BVA6",
+      "9 3 9 3 BERLINE DE SPORT 1 9 TTID 180CH BVM6",
+      "9 3 9 3 BERLINE DE SPORT 1 9 TTID 180CH ECOPOWER BVM6",
+      "9 3 9 3 BERLINE DE SPORT 2 0T BIOPOWER 163CH XWD BVM6",
+      "9 3 9 3 BERLINE DE SPORT 2 0T BIOPOWER 175CH BVA5",
+      "9 3 9 3 BERLINE DE SPORT 2 0T BIOPOWER 175CH BVM6",
+      "9 3 9 3 BERLINE DE SPORT 2 0T BIOPOWER 200CH BVA5",
+      "9 3 9 3 BERLINE DE SPORT 2 0T BIOPOWER 200CH BVM6"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      120,
+      280
+     ],
+     "energie": {
+      "Essence": 54,
+      "Diesel": 44,
+      "Éthanol": 26
+     },
+     "boite": {
+      "Manuelle 6": 20,
+      "Automatique 6": 6,
+      "Automatique 5": 4
+     }
+    },
+    "epa": {
+     "lignes": 9,
+     "noms": [
+      "9 3 SEDAN AWD",
+      "9 3 SPORT SEDAN",
+      "9 3 SPORTCOMBI",
+      "SAAB 9 3",
+      "SAAB 9 3 VIGGEN"
+     ],
+     "annees": [
+      2000,
+      2012
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      188,
+      233
+     ]
+    },
+    "rdw": {
+     "lignes": 318,
+     "noms": [
+      "9 3",
+      "9 3 1 8 T",
+      "9 3 2 0",
+      "9 3 2 0 BIO POWER",
+      "9 3 2 0 BIOPOWER",
+      "9 3 2 0 KAT",
+      "9 3 2 0 LPT",
+      "9 3 2 0 T",
+      "9 3 2 0 T BIOPOWER",
+      "9 3 2 0 T XWD",
+      "9 3 2 0 TS",
+      "9 3 2 0T"
+     ],
+     "annees": [
+      1998,
+      2015
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      117,
+      290
+     ],
+     "poids": [
+      1275,
+      1675
+     ],
+     "cylindree": [
+      1796,
+      2792
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 18510
+    },
+    "nz": {
+     "lignes": 130,
+     "noms": [
+      "9 3",
+      "9 3 1 8 T",
+      "9 3 1 8T",
+      "9 3 1 8T LINEAR",
+      "9 3 1 8T SPORT LIMOUS",
+      "9 3 1 9 TDI",
+      "9 3 1 9 TID",
+      "9 3 2",
+      "9 3 2 0 T",
+      "9 3 2 0T",
+      "9 3 20T",
+      "9 3 4D 2 0 LPT"
+     ],
+     "annees": [
+      1998,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      133,
+      1332
+     ],
+     "cylindree": [
+      1900,
+      2792
+     ],
+     "energie": {
+      "Essence": 296,
+      "Diesel": 26
+     },
+     "boite": {
+      "Automatique 4": 65,
+      "Automatique 5": 29,
+      "Automatique 6": 20
+     },
+     "vehicules": 322
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      230
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       120,
+       280
+      ],
+      "epa": [
+       188,
+       233
+      ],
+      "rdw": [
+       117,
+       290
+      ],
+      "nz": [
+       133,
+       1332
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 22,
+      "epa": 1,
+      "rdw": 26,
+      "nz": 479
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      1440,
+      1605
+     ],
+     "valeurs": {
+      "rdw": [
+       1275,
+       1675
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "saab-94x": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "9 4X",
+      "9 4X AERO",
+      "9 4X AERO TURBO6 XWD",
+      "9 4X PREMIUM",
+      "94X",
+      "SAAB 9 4X",
+      "SAAB 9 4X BASE XWD",
+      "SAAB 9 4X PREMIUM"
+     ],
+     "annees": [
+      2011,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      255,
+      315
+     ],
+     "poids": [
+      1805,
+      2092
+     ],
+     "cylindree": [
+      2792,
+      2997
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 36
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      265,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       255,
+       315
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2010,
+      2135
+     ],
+     "valeurs": {
+      "rdw": [
+       1805,
+       2092
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "saab-95x2": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 63,
+     "noms": [
+      "9 5 9 5 BERLINE 1 6T 180CH BVM6",
+      "9 5 9 5 BERLINE 2 0 TID 160CH BVA6",
+      "9 5 9 5 BERLINE 2 0 TID 160CH BVM6",
+      "9 5 9 5 BERLINE 2 0 TTID 160CH BVA6",
+      "9 5 9 5 BERLINE 2 0 TTID 190CH BVM6",
+      "9 5 9 5 BERLINE 2 0 TTID 190CH ECOPOWER BVM6",
+      "9 5 9 5 BERLINE 2 0 TTID 190CH XWD BVM6",
+      "9 5 9 5 BERLINE 2 0T BIOPOWER 220CH BVA6",
+      "9 5 9 5 BERLINE 2 0T BIOPOWER 220CH BVM6",
+      "9 5 9 5 BERLINE 2 0T BIOPOWER 220CH XWD BVA6",
+      "9 5 9 5 BERLINE 2 0T BIOPOWER 220CH XWD BVM6",
+      "9 5 9 5 BERLINE 2 8T V6 300CH XWD BVA6"
+     ],
+     "annees": [
+      2003,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      120,
+      300
+     ],
+     "energie": {
+      "Essence": 31,
+      "Diesel": 13,
+      "Éthanol": 12
+     },
+     "boite": {
+      "Manuelle 6": 10,
+      "Automatique 6": 8
+     }
+    },
+    "epa": {
+     "lignes": 7,
+     "noms": [
+      "9 5 SEDAN",
+      "9 5 SEDAN AWD",
+      "SAAB 9 5"
+     ],
+     "annees": [
+      2000,
+      2012
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      172,
+      304
+     ]
+    },
+    "rdw": {
+     "lignes": 163,
+     "noms": [
+      "9 5",
+      "9 5 2 0 BIOPOWER",
+      "9 5 2 0 LPT",
+      "9 5 2 0 T BIOPOWER",
+      "9 5 2 0LPT",
+      "9 5 2 0T",
+      "9 5 2 0T BIOPOWER",
+      "9 5 2 0T VECTOR 4D FWD",
+      "9 5 2 3 LPT",
+      "9 5 2 3 T BIOPOWER",
+      "9 5 2 3 TS",
+      "9 5 2 3LPT"
+     ],
+     "annees": [
+      1997,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      116,
+      300
+     ],
+     "poids": [
+      1470,
+      1905
+     ],
+     "cylindree": [
+      1598,
+      2962
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 4846
+    },
+    "nz": {
+     "lignes": 69,
+     "noms": [
+      "9 5",
+      "9 5 2 0 EST",
+      "9 5 2 0 T",
+      "9 5 2 0E",
+      "9 5 2 0T",
+      "9 5 2 3 T LINEAR",
+      "9 5 4D 2 0 LPT",
+      "9 5 4D A",
+      "9 5 4D2 0 LPT",
+      "9 5 95GRIFFIN",
+      "9 5 AERO",
+      "9 5 AERO SEDAN A"
+     ],
+     "annees": [
+      1997,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      260
+     ],
+     "cylindree": [
+      1980,
+      3000
+     ],
+     "energie": {
+      "Essence": 146
+     },
+     "boite": {
+      "Automatique 4": 26,
+      "Automatique 5": 25
+     },
+     "vehicules": 146
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120,
+      310
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       120,
+       300
+      ],
+      "epa": [
+       172,
+       304
+      ],
+      "rdw": [
+       116,
+       300
+      ],
+      "nz": [
+       150,
+       260
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1570
+     ],
+     "valeurs": {
+      "rdw": [
+       1470,
+       1905
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "saab-97x": {
+   "bases": {
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "9 7 X",
+      "9 7X",
+      "9 7X 5 3",
+      "9 7X 5 3I",
+      "9 7X L6 4 2",
+      "9 7X V8 5 3",
+      "97 X",
+      "97X",
+      "SAAB 9 7 X",
+      "SAAB 9 7X",
+      "SAAB 9 7X 5 3",
+      "SAAB 9 7X 5 3I"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      280,
+      313
+     ],
+     "poids": [
+      2015,
+      2246
+     ],
+     "cylindree": [
+      4128,
+      5328
+     ],
+     "cylindres": [
+      6,
+      8
+     ],
+     "vehicules": 97
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      285,
+      390
+     ],
+     "valeurs": {
+      "rdw": [
+       280,
+       313
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2140,
+      2168
+     ],
+     "valeurs": {
+      "rdw": [
+       2015,
+       2246
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "saab-90": {
+   "bases": {
+    "rdw": {
+     "lignes": 13,
+     "noms": [
+      "90",
+      "90 B6",
+      "90 BA25C",
+      "SAAB 90",
+      "SAAB 90 BA25C",
+      "SAAB 90 BA25C P",
+      "SAAB 90 YS3BL24C",
+      "SAAB 90 YS3BL25C"
+     ],
+     "annees": [
+      1984,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      94,
+      107
+     ],
+     "poids": [
+      1025,
+      1181
+     ],
+     "cylindree": [
+      1971,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 90
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       94,
+       107
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1225
+     ],
+     "valeurs": {
+      "rdw": [
+       1025,
+       1181
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "saab-900": {
+   "bases": {
+    "rdw": {
+     "lignes": 408,
+     "noms": [
+      "900",
+      "900 2 0 TURBO",
+      "900 2 0I",
+      "900 2 0I COUPE",
+      "900 2 0T",
+      "900 2 0T COUPE",
+      "900 2 3 I DX78B CAB",
+      "900 2 3I",
+      "900 2 3I COUPE",
+      "900 2 5I",
+      "900 2 5I COUPE",
+      "900 3 TURBO"
+     ],
+     "annees": [
+      1978,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      100,
+      192
+     ],
+     "poids": [
+      1120,
+      1400
+     ],
+     "cylindree": [
+      1971,
+      2498
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 2919
+    },
+    "nz": {
+     "lignes": 79,
+     "noms": [
+      "900",
+      "900 2 3",
+      "900 5 DOOR",
+      "900 AERO",
+      "900 AERO COUPE",
+      "900 AERO TURBO 16V",
+      "900 CONVERTABLE TURBO",
+      "900 CV",
+      "900 EMS",
+      "900 I",
+      "900 I 16V 3DR",
+      "900 I 3 DOOR AUTO"
+     ],
+     "annees": [
+      1983,
+      1998
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      311,
+      311
+     ],
+     "cylindree": [
+      1980,
+      2498
+     ],
+     "energie": {
+      "Essence": 172
+     },
+     "vehicules": 172
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      100,
+      185
+     ],
+     "valeurs": {
+      "rdw": [
+       100,
+       192
+      ],
+      "nz": [
+       311,
+       311
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4,
+      "nz": 68
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1252,
+      1411
+     ],
+     "valeurs": {
+      "rdw": [
+       1120,
+       1400
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "saab-9000": {
+   "bases": {
+    "rdw": {
+     "lignes": 167,
+     "noms": [
+      "9000",
+      "9000 AERO",
+      "9000 CD 2 0 ECOPOWER",
+      "9000 CD 2 0I",
+      "9000 CD 2 3 ECOPOWER",
+      "9000 CD 2 3 TURBO",
+      "9000 CD 2 3I",
+      "9000 CD 2 3I E2",
+      "9000 CD 3 0I",
+      "9000 CD GRIFFIN 3 0I",
+      "9000 CD I 2 3 U9",
+      "9000 CD T"
+     ],
+     "annees": [
+      1985,
+      1999
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      121,
+      234
+     ],
+     "poids": [
+      1265,
+      1528
+     ],
+     "cylindree": [
+      1985,
+      2962
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 568
+    },
+    "nz": {
+     "lignes": 34,
+     "noms": [
+      "9000",
+      "9000 3 0V6 GRIFFINA",
+      "9000 AERO",
+      "9000 AERO HO",
+      "9000 CD",
+      "9000 CD AUTO",
+      "9000 CD TURBO",
+      "9000 CDE AUTO",
+      "9000 CDI 2 3 M",
+      "9000 CS",
+      "9000 CS 2 3 TURBO",
+      "9000 CS AERO"
+     ],
+     "annees": [
+      1986,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      211
+     ],
+     "cylindree": [
+      1985,
+      3000
+     ],
+     "energie": {
+      "Essence": 44
+     },
+     "boite": {
+      "Automatique 4": 2,
+      "Manuelle 5": 1
+     },
+     "vehicules": 44
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      125,
+      225
+     ],
+     "valeurs": {
+      "rdw": [
+       121,
+       234
+      ],
+      "nz": [
+       150,
+       211
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1410,
+      1475
+     ],
+     "valeurs": {
+      "rdw": [
+       1265,
+       1528
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "saab-92": {
+   "bases": {
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "92 B",
+      "92 B DE LUXE",
+      "SAAB 92 B DE LUXE",
+      "SAAB 92 DE LUXE"
+     ],
+     "annees": [
+      1950,
+      1956
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      21,
+      27
+     ],
+     "poids": [
+      665,
+      890
+     ],
+     "cylindree": [
+      746,
+      764
+     ],
+     "cylindres": [
+      2,
+      2
+     ],
+     "vehicules": 13
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      35
+     ],
+     "valeurs": {
+      "rdw": [
+       21,
+       27
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      880
+     ],
+     "valeurs": {
+      "rdw": [
+       665,
+       890
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 24
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "saab-93x2": {
+   "bases": {
+    "rdw": {
+     "lignes": 19,
+     "noms": [
+      "93",
+      "93 A",
+      "93 B",
+      "93 B DE LUXE",
+      "93 DE LUXE",
+      "93 F",
+      "93 F DE LUXE",
+      "SAAB 93",
+      "SAAB 93 B DE LUXE",
+      "SAAB 93 B DELUXE",
+      "SAAB 93 DE LUXE"
+     ],
+     "annees": [
+      1956,
+      1960
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      24,
+      72
+     ],
+     "poids": [
+      687,
+      859
+     ],
+     "cylindree": [
+      748,
+      1498
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 45
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "93"
+     ],
+     "annees": [
+      1959,
+      1959
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      748,
+      748
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      33
+     ],
+     "valeurs": {
+      "rdw": [
+       24,
+       72
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 118
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      810
+     ],
+     "valeurs": {
+      "rdw": [
+       687,
+       859
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "saab-94": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "saab-96": {
+   "bases": {
+    "rdw": {
+     "lignes": 78,
+     "noms": [
+      "96",
+      "96 2 TAKT",
+      "96 DE LUXE",
+      "96 GI",
+      "96 GL",
+      "96 GL 4V",
+      "96 L V4",
+      "96 LUXE",
+      "96 MONTE CARLO 850 T",
+      "96 S",
+      "96 SEDAN",
+      "96 SPORT"
+     ],
+     "annees": [
+      1960,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      36,
+      90
+     ],
+     "poids": [
+      770,
+      974
+     ],
+     "cylindree": [
+      748,
+      1500
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 253
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "96",
+      "96 LV4",
+      "96 V4"
+     ],
+     "annees": [
+      1962,
+      1977
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      841,
+      1498
+     ],
+     "energie": {
+      "Essence": 10
+     },
+     "vehicules": 10
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      38,
+      65
+     ],
+     "valeurs": {
+      "rdw": [
+       36,
+       90
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 38
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      873,
+      950
+     ],
+     "valeurs": {
+      "rdw": [
+       770,
+       974
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "saab-99": {
+   "bases": {
+    "rdw": {
+     "lignes": 127,
+     "noms": [
+      "99",
+      "99 2 0 LE",
+      "99 E",
+      "99 EA4",
+      "99 EM2",
+      "99 EM4",
+      "99 EMS",
+      "99 EMS TURBO",
+      "99 GI VERLENGD",
+      "99 GL",
+      "99 GL 2SN CM5",
+      "99 GL 4SN CM5"
+     ],
+     "annees": [
+      1969,
+      1985
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      77,
+      194
+     ],
+     "poids": [
+      1035,
+      1240
+     ],
+     "cylindree": [
+      1709,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 728
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "99",
+      "99 E",
+      "99 L",
+      "99 TURBO"
+     ],
+     "annees": [
+      1971,
+      1981
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1709,
+      1998
+     ],
+     "energie": {
+      "Essence": 5
+     },
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      145
+     ],
+     "valeurs": {
+      "rdw": [
+       77,
+       194
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 34
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1130,
+      1220
+     ],
+     "valeurs": {
+      "rdw": [
+       1035,
+       1240
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "saab-catherina": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "saab-gt750": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "93B GT750"
+     ],
+     "annees": [
+      1959,
+      1959
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      50,
+      50
+     ],
+     "poids": [
+      815,
+      815
+     ],
+     "cylindree": [
+      748,
+      748
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      55
+     ],
+     "valeurs": {
+      "rdw": [
+       50,
+       50
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       815,
+       815
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "saab-sonett": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "saab-toad": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

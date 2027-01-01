@@ -1,0 +1,517 @@
+{
+ "bases": {
+  "ademe": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "296 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "0 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "314 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "198 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "smart-1": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "1"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      161
+     ],
+     "poids": [
+      1755,
+      1875
+     ],
+     "vehicules": 1152
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "1 BRABUS",
+      "1 BRABUS 66KWH EV AWD",
+      "1 PREMIUM 66KWH EV AT",
+      "1 PRO PLUS 66KWH EV AT"
+     ],
+     "annees": [
+      2024,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 16
+     },
+     "vehicules": 16
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      272,
+      428
+     ],
+     "valeurs": {
+      "rdw": [
+       54,
+       161
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1820,
+      1900
+     ],
+     "valeurs": {
+      "rdw": [
+       1755,
+       1875
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "smart-hashtag3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      272,
+      428
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1820
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "smart-2": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      82
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1130
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "smart-6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      435
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1990,
+      2099
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "smart-forfour": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 93,
+     "noms": [
+      "FORFOUR FORFOUR 45 KW",
+      "FORFOUR FORFOUR 45 KW BVM5",
+      "FORFOUR FORFOUR 52 KW",
+      "FORFOUR FORFOUR 52 KW BVM5",
+      "FORFOUR FORFOUR 66 KW",
+      "FORFOUR FORFOUR 66KW",
+      "SMART FORFOUR 1 0L BVM5",
+      "SMART FORFOUR 1 1L",
+      "SMART FORFOUR 1 1L BVA6",
+      "SMART FORFOUR 1 1L BVM5",
+      "SMART FORFOUR 1 3L",
+      "SMART FORFOUR 1 3L BVA"
+     ],
+     "annees": [
+      2005,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      61,
+      177
+     ],
+     "poids": [
+      895,
+      920
+     ],
+     "energie": {
+      "Essence": 218,
+      "Diesel": 200
+     },
+     "boite": {
+      "Manuelle 5": 24
+     }
+    },
+    "rdw": {
+     "lignes": 61,
+     "noms": [
+      "EQ FORFOUR",
+      "FOR FOUR",
+      "FORFOUR",
+      "FORFOUR 1 0",
+      "FORFOUR 1 1",
+      "FORFOUR 1 3",
+      "FORFOUR 1 5",
+      "FORFOUR BRABUS",
+      "FORFOUR CDI",
+      "FORFOUR ED",
+      "SMART FOR FOUR 1 3",
+      "SMART FORFOUR"
+     ],
+     "annees": [
+      2004,
+      2022
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      114
+     ],
+     "poids": [
+      875,
+      1100
+     ],
+     "cylindree": [
+      898,
+      1499
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 5755
+    },
+    "nz": {
+     "lignes": 29,
+     "noms": [
+      "FORFOUR",
+      "FORFOUR 1 3",
+      "FORFOUR 1 5",
+      "FORFOUR BRABUS",
+      "FORFOUR FOR FOUR",
+      "FORFOUR FORFOUR",
+      "FORFOUR FORFOUR 1 3",
+      "FORFOUR FORFOUR1 5",
+      "FORFOUR MERCEDES",
+      "FORFOUR MERCEDES BENZ",
+      "FORFOUR PASSION",
+      "FORFOUR PRIME"
+     ],
+     "annees": [
+      2004,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      95,
+      177
+     ],
+     "cylindree": [
+      898,
+      2000
+     ],
+     "energie": {
+      "Essence": 105
+     },
+     "boite": {
+      "Automatique 6": 15,
+      "Manuelle 5": 3
+     },
+     "vehicules": 105
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      177
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       61,
+       177
+      ],
+      "rdw": [
+       49,
+       114
+      ],
+      "nz": [
+       95,
+       177
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      970,
+      1090
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       895,
+       920
+      ],
+      "rdw": [
+       875,
+       1100
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 8,
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "smart-fortwo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 85,
+     "noms": [
+      "FORTWO FORTWO COUPE 45 KW",
+      "FORTWO FORTWO COUPE 52 KW",
+      "FORTWO FORTWO COUPE 52 KW BVM5",
+      "FORTWO FORTWO COUPE 66 KW",
+      "FORTWO FORTWO COUPE 66 KW BVM5",
+      "FORTWO SMART FORTWO BRABUS COUPE ED 35KW",
+      "FORTWO SMART FORTWO COUPE",
+      "FORTWO SMART FORTWO COUPE 62KW",
+      "FORTWO SMART FORTWO COUPE BRABUS 75KW",
+      "FORTWO SMART FORTWO COUPE CDI 40KW",
+      "FORTWO SMART FORTWO COUPE ED 35KW",
+      "FORTWO SMART FORTWO COUPE ELECTRIC"
+     ],
+     "annees": [
+      2005,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      41,
+      102
+     ],
+     "poids": [
+      750,
+      925
+     ],
+     "energie": {
+      "Essence": 235,
+      "Diesel": 35,
+      "Électrique": 25
+     },
+     "boite": {
+      "Manuelle 5": 179,
+      "Automatique": 24,
+      "Automatique 6": 8,
+      "Manuelle": 5
+     }
+    },
+    "rdw": {
+     "lignes": 90,
+     "noms": [
+      "EQ FORTWO COUPE",
+      "FORTWO",
+      "FORTWO COUPE",
+      "FORTWO COUPE BRABUS",
+      "FORTWO COUPE CDI",
+      "FORTWO COUPE ED",
+      "FORTWO COUPE MHD",
+      "FORTWO COUPE MHD FORTWO C",
+      "FORTWO ELECTRIC",
+      "FORTWO ELECTRIC DRIVE",
+      "FORTWO PASSION MHD AUTO",
+      "FORTWO TURBO"
+     ],
+     "annees": [
+      2001,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      89
+     ],
+     "poids": [
+      705,
+      995
+     ],
+     "cylindree": [
+      698,
+      1000
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 5992
+    },
+    "nz": {
+     "lignes": 76,
+     "noms": [
+      "COUPE FORTWO PASSION 71",
+      "FORTWO",
+      "FORTWO BRABUS",
+      "FORTWO C450",
+      "FORTWO CABRI0",
+      "FORTWO CITY PASSION",
+      "FORTWO CITY PASSION BRABUS",
+      "FORTWO COUPE",
+      "FORTWO COUPE 1 0L",
+      "FORTWO COUPE EV",
+      "FORTWO COUPE MHD",
+      "FORTWO E DRIVE"
+     ],
+     "annees": [
+      2001,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      61,
+      71
+     ],
+     "cylindree": [
+      1,
+      1000
+     ],
+     "energie": {
+      "Essence": 371,
+      "Électrique": 76
+     },
+     "boite": {
+      "Automatique 6": 96,
+      "Automatique 5": 41
+     },
+     "vehicules": 448
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      102
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       41,
+       102
+      ],
+      "rdw": [
+       55,
+       89
+      ],
+      "nz": [
+       61,
+       71
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 24,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      790
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       750,
+       925
+      ],
+      "rdw": [
+       705,
+       995
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "smart-hashtag5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      340,
+      646
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2450
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "smart-roadster": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      61,
+      101
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      790,
+      915
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,9179 @@
+{
+ "bases": {
+  "ademe": "27 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "ademe_archives": "2941 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "eee": "0 lignes ; entrepôt : indisponible le 2026-12-24 (https://discodata.eea.europa.eu/sql : en maintenance (503)) : aucune donnée",
+  "epa": "351 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "rdw": "16529 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "nz": "7548 lignes ; entrepôt : à jour, données du 2026-12-24",
+  "japon": "0 lignes ; entrepôt : à jour, données du 2026-12-24"
+ },
+ "cartes": {
+  "volkswagen-coccinelle": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "COCCINELLE"
+     ],
+     "annees": [
+      1958,
+      1975
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      34,
+      43
+     ],
+     "poids": [
+      724,
+      955
+     ],
+     "cylindree": [
+      1200,
+      1584
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      24,
+      50
+     ],
+     "valeurs": {
+      "rdw": [
+       34,
+       43
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      730,
+      930
+     ],
+     "valeurs": {
+      "rdw": [
+       724,
+       955
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-passatb1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      110
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      880,
+      995
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-golfi": {
+   "bases": {
+    "rdw": {
+     "lignes": 365,
+     "noms": [
+      "155 GOLF",
+      "155221 GOLF GLS",
+      "155223 GOLF CABR GLS A",
+      "155332 GOLF GLI",
+      "17 GOLF",
+      "17 VW GOLF",
+      "171 GOLF",
+      "171010 GOLF",
+      "171021 GOLF S",
+      "171023 GOLF",
+      "171023 GOLF LS AUTOMATIC",
+      "171023 GOLF S"
+     ],
+     "annees": [
+      1974,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      45,
+      253
+     ],
+     "poids": [
+      680,
+      1040
+     ],
+     "cylindree": [
+      1069,
+      3189
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 2658
+    },
+    "nz": {
+     "lignes": 33,
+     "noms": [
+      "GOLF",
+      "GOLF C",
+      "GOLF CABRIOL",
+      "GOLF D",
+      "GOLF E",
+      "GOLF GLE",
+      "GOLF GLI",
+      "GOLF GLS",
+      "GOLF GT1",
+      "GOLF GTI",
+      "GOLF GTS 1600",
+      "GOLF L"
+     ],
+     "annees": [
+      1974,
+      1982
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1093,
+      2000
+     ],
+     "energie": {
+      "Essence": 79,
+      "Diesel": 9
+     },
+     "vehicules": 88
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      49,
+      112
+     ],
+     "valeurs": {
+      "rdw": [
+       45,
+       253
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 126
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      790,
+      973
+     ],
+     "valeurs": {
+      "rdw": [
+       680,
+       1040
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-poloi": {
+   "bases": {
+    "rdw": {
+     "lignes": 31,
+     "noms": [
+      "861011 POLO",
+      "861021 POLO S",
+      "861031 POLO GT",
+      "861111 POLO L",
+      "861121 POLO LS",
+      "861131 POLO LS",
+      "861231 POLO GLS",
+      "86HA1 VW POLO",
+      "POLO",
+      "POLO GLS",
+      "POLO L",
+      "POLO L S"
+     ],
+     "annees": [
+      1975,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      32,
+      109
+     ],
+     "poids": [
+      660,
+      720
+     ],
+     "cylindree": [
+      783,
+      1272
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 103
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      34,
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       32,
+       109
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 82
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      685,
+      700
+     ],
+     "valeurs": {
+      "rdw": [
+       660,
+       720
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-derby": {
+   "bases": {
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "865021 DERBY S",
+      "865111 DERBY L",
+      "865121 DERBY LS",
+      "865131 DERBY LS",
+      "865231 DERBY GLS",
+      "DERBY",
+      "DERBY C",
+      "DERBY LS",
+      "VOLKSWAGEN DERBY"
+     ],
+     "annees": [
+      1977,
+      1982
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      138
+     ],
+     "poids": [
+      635,
+      784
+     ],
+     "cylindree": [
+      900,
+      1300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 73
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "DERBY"
+     ],
+     "annees": [
+      1979,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1500,
+      1500
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      60
+     ],
+     "valeurs": {
+      "rdw": [
+       39,
+       138
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 130
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      745
+     ],
+     "valeurs": {
+      "rdw": [
+       635,
+       784
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-gol": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "GOL"
+     ],
+     "annees": [
+      2005,
+      2005
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      91,
+      91
+     ],
+     "poids": [
+      1010,
+      1010
+     ],
+     "cylindree": [
+      1600,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      125
+     ],
+     "valeurs": {
+      "rdw": [
+       91,
+       91
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      895,
+      1120
+     ],
+     "valeurs": {
+      "rdw": [
+       1010,
+       1010
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-passatii": {
+   "bases": {
+    "rdw": {
+     "lignes": 160,
+     "noms": [
+      "321031 PASSAT S",
+      "321131 605 PASSAT LS",
+      "321131 PASSAT LS",
+      "321133 PASSAT LS AUTOMATIC",
+      "321191 PASSAT L DIESEL",
+      "323131 605 PASSAT LS",
+      "323131 PASSAT LS",
+      "323191 PASSAT L DIESEL",
+      "PASSAT",
+      "PASSAT 1 6 D",
+      "PASSAT 1 6D",
+      "PASSAT 1 8 GL"
+     ],
+     "annees": [
+      1980,
+      1989
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      54,
+      121
+     ],
+     "poids": [
+      860,
+      1192
+     ],
+     "cylindree": [
+      1471,
+      1994
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 430
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "CSL PASSAT",
+      "PASSAT"
+     ],
+     "annees": [
+      1981,
+      1988
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1200,
+      2200
+     ],
+     "energie": {
+      "Essence": 7
+     },
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      117
+     ],
+     "valeurs": {
+      "rdw": [
+       54,
+       121
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       860,
+       1192
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volkswagen-poloii": {
+   "bases": {
+    "rdw": {
+     "lignes": 238,
+     "noms": [
+      "POLO",
+      "POLO 29 KW",
+      "POLO 33 KW",
+      "POLO 33 KW E2",
+      "POLO 33 KW U9",
+      "POLO 33KW",
+      "POLO 33KW K6",
+      "POLO 40 KW K6",
+      "POLO 40KW U9",
+      "POLO C",
+      "POLO C 29 KW",
+      "POLO C 29KW"
+     ],
+     "annees": [
+      1983,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      34,
+      113
+     ],
+     "poids": [
+      630,
+      811
+     ],
+     "cylindree": [
+      1000,
+      1300
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1373
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "POLO",
+      "POLO C"
+     ],
+     "annees": [
+      1986,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1043,
+      1043
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      40,
+      115
+     ],
+     "valeurs": {
+      "rdw": [
+       34,
+       113
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      736,
+      804
+     ],
+     "valeurs": {
+      "rdw": [
+       630,
+       811
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-golfii": {
+   "bases": {
+    "rdw": {
+     "lignes": 599,
+     "noms": [
+      "171010 GOLF",
+      "GOLF",
+      "GOLF 1 6",
+      "GOLF 1 6 GL",
+      "GOLF 1 6 TD",
+      "GOLF 1 8",
+      "GOLF 1 8 GTI",
+      "GOLF 1 8 GTI 16V",
+      "GOLF 1 8 GTI 82 KW",
+      "GOLF 1 8 I",
+      "GOLF 1 8 INY",
+      "GOLF 1 8 INY 16V"
+     ],
+     "annees": [
+      1985,
+      1990
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      49,
+      252
+     ],
+     "poids": [
+      745,
+      1214
+     ],
+     "cylindree": [
+      1263,
+      3189
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 7377
+    },
+    "nz": {
+     "lignes": 54,
+     "noms": [
+      "GOLF",
+      "GOLF 1 8 GT1 16V",
+      "GOLF 16V",
+      "GOLF 3 DOOR",
+      "GOLF 3DR GTI",
+      "GOLF C",
+      "GOLF CD",
+      "GOLF CI",
+      "GOLF CL",
+      "GOLF CL I",
+      "GOLF CLI",
+      "GOLF CLIPPER CABRIOL"
+     ],
+     "annees": [
+      1985,
+      1990
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1580,
+      18000
+     ],
+     "energie": {
+      "Essence": 206,
+      "Diesel": 13
+     },
+     "vehicules": 219
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      210
+     ],
+     "valeurs": {
+      "rdw": [
+       49,
+       252
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      725,
+      1245
+     ],
+     "valeurs": {
+      "rdw": [
+       745,
+       1214
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-passatb3": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      160
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-golfiii": {
+   "bases": {
+    "rdw": {
+     "lignes": 190,
+     "noms": [
+      "GOLF",
+      "GOLF 2 0 GL",
+      "GOLF 2 0 GTI",
+      "GOLF 2 0 I",
+      "GOLF 2 8 VR6",
+      "GOLF 44 KW",
+      "GOLF 44 KW E2",
+      "GOLF 55 KW",
+      "GOLF 55 KW E2",
+      "GOLF 66 KW AUT U9",
+      "GOLF 66 KW E2",
+      "GOLF CABR"
+     ],
+     "annees": [
+      1993,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      58,
+      190
+     ],
+     "poids": [
+      960,
+      1260
+     ],
+     "cylindree": [
+      1390,
+      2792
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 3434
+    },
+    "nz": {
+     "lignes": 36,
+     "noms": [
+      "GOLF",
+      "GOLF CL",
+      "GOLF CL DIESEL",
+      "GOLF DIESEL",
+      "GOLF GL 1 8 5 DR MAN",
+      "GOLF GL 1 8 MAN",
+      "GOLF GL 2 0 5DR AUTO",
+      "GOLF GLI",
+      "GOLF GS",
+      "GOLF GTI",
+      "GOLF GTI 16V",
+      "GOLF VR6"
+     ],
+     "annees": [
+      1994,
+      1996
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      90,
+      174
+     ],
+     "cylindree": [
+      1780,
+      2792
+     ],
+     "energie": {
+      "Essence": 76,
+      "Diesel": 8
+     },
+     "boite": {
+      "Manuelle 5": 9,
+      "Automatique 4": 2
+     },
+     "vehicules": 84
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      190
+     ],
+     "valeurs": {
+      "rdw": [
+       58,
+       190
+      ],
+      "nz": [
+       90,
+       174
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1115
+     ],
+     "valeurs": {
+      "rdw": [
+       960,
+       1260
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-passatb4": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      184
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-poloiii": {
+   "bases": {
+    "rdw": {
+     "lignes": 52,
+     "noms": [
+      "6N POLO",
+      "POLO",
+      "POLO 1 0 L",
+      "POLO 1 4",
+      "POLO 1 4 5V",
+      "POLO 1 4 L",
+      "POLO 1 6",
+      "POLO 33 KW",
+      "POLO 37 KW",
+      "POLO 40 KW",
+      "POLO 44 KW",
+      "POLO 44 KW AUT"
+     ],
+     "annees": [
+      1996,
+      2000
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      52,
+      120
+     ],
+     "poids": [
+      855,
+      1034
+     ],
+     "cylindree": [
+      999,
+      1896
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4224
+    },
+    "nz": {
+     "lignes": 28,
+     "noms": [
+      "POLO",
+      "POLO 1 4 5 DR MAN",
+      "POLO 1 4 AUTO",
+      "POLO 1 4 MANUAL",
+      "POLO 1 6",
+      "POLO 1 6 3 DR MAN",
+      "POLO 1 6 5 DR AUTO",
+      "POLO 1 6 5 DR MAN",
+      "POLO 1 6 GTI",
+      "POLO 1 6 MAN",
+      "POLO GP AUTO",
+      "POLO GP MANUAL"
+     ],
+     "annees": [
+      1996,
+      2000
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      60,
+      125
+     ],
+     "cylindree": [
+      1000,
+      1600
+     ],
+     "energie": {
+      "Essence": 230
+     },
+     "boite": {
+      "Manuelle 5": 28,
+      "Automatique 4": 20
+     },
+     "vehicules": 230
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      125
+     ],
+     "valeurs": {
+      "rdw": [
+       52,
+       120
+      ],
+      "nz": [
+       60,
+       125
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      915,
+      1106
+     ],
+     "valeurs": {
+      "rdw": [
+       855,
+       1034
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-passatb5": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      275
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1300
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-golfiv": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 13,
+     "noms": [
+      "GOLF PACK TDI 110CH",
+      "GOLF PACK TDI 90CH",
+      "GOLF SDI",
+      "GOLF TDI 100CH",
+      "GOLF TDI 100CH 4MOTION",
+      "GOLF TDI 100CH TIPTRONIC",
+      "GOLF TDI 115CH",
+      "GOLF TDI 115CH 4MOTION",
+      "GOLF TDI 115CH TIPTRONIC",
+      "GOLF TDI 130CH",
+      "GOLF TDI 130CH 4MOTION",
+      "GOLF TDI 130CH TIPTRONIC"
+     ],
+     "annees": [
+      2001,
+      2001
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      68,
+      150
+     ]
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "GOLF"
+     ],
+     "annees": [
+      2001,
+      2002
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      117,
+      117
+     ]
+    },
+    "rdw": {
+     "lignes": 57,
+     "noms": [
+      "1E GOLF",
+      "1J GOLF",
+      "GOLF",
+      "GOLF 1 4",
+      "GOLF 1 4I",
+      "GOLF 1 6",
+      "GOLF 1 6 4P AUT",
+      "GOLF 1 6 KAT",
+      "GOLF 1 8 5V 2P",
+      "GOLF 1 8 5V 4P",
+      "GOLF 1 9 TDI",
+      "GOLF 1 9 TDI 5V 4P"
+     ],
+     "annees": [
+      1999,
+      2002
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      206
+     ],
+     "poids": [
+      1037,
+      1415
+     ],
+     "cylindree": [
+      1390,
+      2792
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 12100
+    },
+    "nz": {
+     "lignes": 89,
+     "noms": [
+      "GOLF",
+      "GOLF 1 6",
+      "GOLF 1 6 5 DR AUTO",
+      "GOLF 1 6 5 DR MAN",
+      "GOLF 1 6 AUTO",
+      "GOLF 1 6 MAN",
+      "GOLF 1 6 MANUAL",
+      "GOLF 1 6 SR",
+      "GOLF 1 6A",
+      "GOLF 1 8",
+      "GOLF 1 8 GTI",
+      "GOLF 1 8 GTI 3 DR MAN"
+     ],
+     "annees": [
+      1999,
+      2002
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      101,
+      193
+     ],
+     "cylindree": [
+      1590,
+      2771
+     ],
+     "energie": {
+      "Essence": 1280
+     },
+     "boite": {
+      "Manuelle 5": 263,
+      "Automatique 4": 137,
+      "Automatique 5": 68,
+      "Manuelle 6": 50
+     },
+     "vehicules": 1345
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      241
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       68,
+       150
+      ],
+      "epa": [
+       117,
+       117
+      ],
+      "rdw": [
+       67,
+       206
+      ],
+      "nz": [
+       101,
+       193
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1083,
+      1477
+     ],
+     "valeurs": {
+      "rdw": [
+       1037,
+       1415
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-newbeetle": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 23,
+     "noms": [
+      "NEW BEETLE 1 4L 75CH",
+      "NEW BEETLE 1 6L",
+      "NEW BEETLE 1 6L 102CH",
+      "NEW BEETLE 1 8T",
+      "NEW BEETLE 1 8TURBO 150CH",
+      "NEW BEETLE 1 9TDI 105CH",
+      "NEW BEETLE GP 1 6L 102CH",
+      "NEW BEETLE GP 1 6L 102CH TIPTRONIC",
+      "NEW BEETLE GP TDI 105CH",
+      "NEW BEETLE TDI 100CH",
+      "NEW BEETLE V5",
+      "NEW BEETLE V5 170CH"
+     ],
+     "annees": [
+      2001,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      170
+     ],
+     "energie": {
+      "Essence": 24,
+      "Diesel": 6
+     }
+    },
+    "epa": {
+     "lignes": 10,
+     "noms": [
+      "NEW BEETLE"
+     ],
+     "annees": [
+      2000,
+      2009
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      91,
+      152
+     ]
+    },
+    "rdw": {
+     "lignes": 37,
+     "noms": [
+      "NEW BEETLE",
+      "NEW BEETLE 1 8 T",
+      "NEW BEETLE 2 0 I",
+      "NEW BEETLE 2 5",
+      "NEW BEETLE 2 5 L",
+      "NEW BEETLE 85 KW",
+      "NEW BEETLE CABIROLET",
+      "NEW BEETLE COMVERTIBLE",
+      "NEW BEETLE GL",
+      "NEW BEETLE GLS",
+      "NEW BEETLE GLS 2DR",
+      "NEW BEETLE GLS L285 2 0I GT"
+     ],
+     "annees": [
+      1998,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      177
+     ],
+     "poids": [
+      1125,
+      1494
+     ],
+     "cylindree": [
+      1390,
+      2500
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 2149
+    },
+    "nz": {
+     "lignes": 3,
+     "noms": [
+      "BEETLE NEW BEETLE",
+      "BEETLE NEW BEETLE 1 6"
+     ],
+     "annees": [
+      2000,
+      2007
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1590,
+      1985
+     ],
+     "energie": {
+      "Essence": 3
+     },
+     "vehicules": 3
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      225
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       170
+      ],
+      "epa": [
+       91,
+       152
+      ],
+      "rdw": [
+       67,
+       177
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1180,
+      1515
+     ],
+     "valeurs": {
+      "rdw": [
+       1125,
+       1494
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-poloiv": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      150
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      880,
+      1160
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-fox": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 12,
+     "noms": [
+      "FOX 1 2L 55CH",
+      "FOX 1 4L 75CH",
+      "FOX 1 4TDI 70CH",
+      "FOX TDI 70CH"
+     ],
+     "annees": [
+      2007,
+      2010
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      54,
+      75
+     ],
+     "energie": {
+      "Essence": 8,
+      "Diesel": 4
+     }
+    },
+    "rdw": {
+     "lignes": 14,
+     "noms": [
+      "FOX",
+      "FOX 1 2",
+      "FOX 1 4",
+      "FOX 1 4 5V",
+      "VOLKSWAGEN FOX"
+     ],
+     "annees": [
+      2005,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      57,
+      74
+     ],
+     "poids": [
+      953,
+      993
+     ],
+     "cylindree": [
+      1198,
+      1390
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 15516
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      56,
+      76
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       54,
+       75
+      ],
+      "rdw": [
+       57,
+       74
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      998,
+      1168
+     ],
+     "valeurs": {
+      "rdw": [
+       953,
+       993
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-golfv": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 52,
+     "noms": [
+      "GOLF 1 4L 16S 80CH",
+      "GOLF 1 4L 16S TSI 140CH",
+      "GOLF 1 4L 16S TSI 140CH DSG6",
+      "GOLF 1 4L 16S TSI 170CH",
+      "GOLF 1 4L 16S TSI 170CH DSG6",
+      "GOLF 1 6L 102CH",
+      "GOLF 1 6L 16S FSI 115CH",
+      "GOLF 1 6L 16S FSI 115CH TIPTRONIC",
+      "GOLF 1 9TDI 105CH",
+      "GOLF 1 9TDI 105CH 4MOTION",
+      "GOLF 1 9TDI 105CH DSG6",
+      "GOLF 1 9TDI 90CH"
+     ],
+     "annees": [
+      2005,
+      2007
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      75,
+      250
+     ],
+     "energie": {
+      "Essence": 48,
+      "Diesel": 35
+     }
+    },
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "GOLF"
+     ],
+     "annees": [
+      2004,
+      2006
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      101,
+      117
+     ]
+    },
+    "rdw": {
+     "lignes": 50,
+     "noms": [
+      "GOLF",
+      "GOLF 1 4 16V TRENDLINE",
+      "GOLF 1 4 KAT",
+      "GOLF 1 4 TSI",
+      "GOLF 1 6",
+      "GOLF 1 6 COMFORTLINE",
+      "GOLF 1 6 FSI",
+      "GOLF 1 9",
+      "GOLF 1 9 TDI",
+      "GOLF 2 0",
+      "GOLF 2 0 4P AUT",
+      "GOLF 2 0 FSI"
+     ],
+     "annees": [
+      2005,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      246
+     ],
+     "poids": [
+      1128,
+      1516
+     ],
+     "cylindree": [
+      1390,
+      3189
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 17924
+    },
+    "nz": {
+     "lignes": 175,
+     "noms": [
+      "GOLF",
+      "GOLF 1 4L GT",
+      "GOLF 1 6",
+      "GOLF 1 6 FSI",
+      "GOLF 1 6 FSI 6A",
+      "GOLF 1 6 FSI MAN",
+      "GOLF 1 6 FSI TIP",
+      "GOLF 1 6L FSI",
+      "GOLF 1 8T GTI",
+      "GOLF 1 9 TDI",
+      "GOLF 1 9 TDI 6DSG",
+      "GOLF 1 9 TDI DSG"
+     ],
+     "annees": [
+      2005,
+      2007
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      105,
+      250
+     ],
+     "cylindree": [
+      1380,
+      3189
+     ],
+     "energie": {
+      "Essence": 7042,
+      "Diesel": 450
+     },
+     "boite": {
+      "Automatique 6": 1219,
+      "Manuelle 6": 252,
+      "Variation continue": 89
+     },
+     "vehicules": 7493
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      250
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       75,
+       250
+      ],
+      "epa": [
+       101,
+       117
+      ],
+      "rdw": [
+       67,
+       246
+      ],
+      "nz": [
+       105,
+       250
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1164,
+      1617
+     ],
+     "valeurs": {
+      "rdw": [
+       1128,
+       1516
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-jettav": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      102,
+      200
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1042,
+      1434
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-passatb6": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1343,
+      1764
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-tiguani": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      211
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1491,
+      1727
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-golfvi": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 39,
+     "noms": [
+      "GOLF 1 4 16S 80CH BVM5",
+      "GOLF 1 4 TSI 122CH BVM6",
+      "GOLF 1 4 TSI 122CH CH DSG7",
+      "GOLF 1 4 TSI 160CH BVM6",
+      "GOLF 1 4 TSI 160CH DSG7",
+      "GOLF 1 6 TDI 105CH FAP CR BLUEMOTION DSG7",
+      "GOLF 1 6 TDI 105CH FAP CR BVM5",
+      "GOLF 1 6 TDI 105CH FAP CR BVM5 BLUEMOTION",
+      "GOLF 1 6 TDI 105CH FAP CR BVM5 BLUEMOTION 99G",
+      "GOLF 1 6 TDI 90CH FAP CR BVM5",
+      "GOLF 2 0 GTD 170CH FAP CR BVM6",
+      "GOLF 2 0 GTD 170CH FAP CR DSG6"
+     ],
+     "annees": [
+      2010,
+      2011
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      80,
+      271
+     ],
+     "energie": {
+      "Diesel": 11,
+      "Essence": 9
+     },
+     "boite": {
+      "Manuelle 6": 8,
+      "Manuelle 5": 5,
+      "Automatique 6": 4,
+      "Automatique 7": 3
+     }
+    },
+    "epa": {
+     "lignes": 2,
+     "noms": [
+      "GOLF"
+     ],
+     "annees": [
+      2010,
+      2011
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      142,
+      172
+     ]
+    },
+    "rdw": {
+     "lignes": 43,
+     "noms": [
+      "GOLF",
+      "GOLF 1 4 TSI",
+      "GOLF 1 4 TSI AUT",
+      "GOLF 1 6 TDI BLUEMOTION",
+      "GOLF 2 0 GTI",
+      "GOLF 2 5",
+      "GOLF CAB 1 2 BMT",
+      "GOLF GTI",
+      "GOLF GTI EDITION 35",
+      "GOLF GTI USA",
+      "GOLF MATCH TDI TECH",
+      "GOLF R"
+     ],
+     "annees": [
+      2008,
+      2013
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      83,
+      232
+     ],
+     "poids": [
+      1117,
+      1403
+     ],
+     "cylindree": [
+      1197,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 13065
+    },
+    "nz": {
+     "lignes": 103,
+     "noms": [
+      "GOLF",
+      "GOLF 1 2 77KW",
+      "GOLF 1 4",
+      "GOLF 1 4 118KW",
+      "GOLF 1 4 118KW TSI H LINE",
+      "GOLF 1 4 90KW",
+      "GOLF 1 4 90KW COMFORTLINE",
+      "GOLF 1 4 90KW TSI",
+      "GOLF 1 4 90KWTSI CMFTLINE",
+      "GOLF 1 4 TSI",
+      "GOLF 1 4L TSI",
+      "GOLF 103KW TDI 6MAN"
+     ],
+     "annees": [
+      2010,
+      2012
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      105,
+      271
+     ],
+     "cylindree": [
+      1190,
+      1985
+     ],
+     "energie": {
+      "Essence": 3117
+     },
+     "boite": {
+      "Automatique 7": 348,
+      "Automatique 6": 304
+     },
+     "vehicules": 3216
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      80,
+      270
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       80,
+       271
+      ],
+      "epa": [
+       142,
+       172
+      ],
+      "rdw": [
+       83,
+       232
+      ],
+      "nz": [
+       105,
+       271
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1217,
+      1541
+     ],
+     "valeurs": {
+      "rdw": [
+       1117,
+       1403
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-polov": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 80,
+     "noms": [
+      "NOUVELLE POLO 1 2 60CH",
+      "NOUVELLE POLO 1 2 70CH",
+      "NOUVELLE POLO 1 2 TDI 75CH BLUEMOTION",
+      "NOUVELLE POLO 1 2 TSI 105CH",
+      "NOUVELLE POLO 1 2 TSI 105CH DSG7",
+      "NOUVELLE POLO 1 4 85CH",
+      "NOUVELLE POLO 1 4 85CH DSG7",
+      "NOUVELLE POLO 1 6 TDI 105CH",
+      "NOUVELLE POLO 1 6 TDI 75CH",
+      "NOUVELLE POLO 1 6 TDI 90CH",
+      "NOUVELLE POLO 1 6 TDI 90CH BLUEMOTION TECHNOLOGY",
+      "NOUVELLE POLO 1 6 TDI 90CH DSG7"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      192
+     ],
+     "poids": [
+      975,
+      1205
+     ],
+     "energie": {
+      "Essence": 46,
+      "Diesel": 32
+     },
+     "boite": {
+      "Manuelle 5": 67,
+      "Automatique 7": 38,
+      "Manuelle 6": 12
+     }
+    },
+    "rdw": {
+     "lignes": 83,
+     "noms": [
+      "CROSS POLO",
+      "POLO",
+      "POLO 1 0 MPI",
+      "POLO 1 0 MPI BMT",
+      "POLO 1 0 TSI",
+      "POLO 1 0 TSI BMT",
+      "POLO 1 2",
+      "POLO 1 2 BLUE MOTION",
+      "POLO 1 2 BLUE MOTION 1 2 TSI",
+      "POLO 1 2 TSI",
+      "POLO 1 2 TSI BMT",
+      "POLO 1 2 TSI BMT 90 DSG7"
+     ],
+     "annees": [
+      2011,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      57,
+      190
+     ],
+     "poids": [
+      950,
+      1172
+     ],
+     "cylindree": [
+      999,
+      1798
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 104657
+    },
+    "nz": {
+     "lignes": 160,
+     "noms": [
+      "CROOS POLO",
+      "CROSS POLO",
+      "CROSS POLO 1 2 77 KW TSI",
+      "CROSS POLO 1 2 77KW",
+      "CROSS POLO 1 2 77KW AUTO",
+      "CROSS POLO 1 2 AT",
+      "CROSS POLO 1 2 TSI",
+      "CROSS POLO 1 2L PETROL",
+      "CROSS POLO 1200",
+      "CROSS POLO BLUESTONE",
+      "CROSS POLO GTI",
+      "CROSS POLO TSI"
+     ],
+     "annees": [
+      2011,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      86,
+      192
+     ],
+     "cylindree": [
+      1190,
+      1798
+     ],
+     "energie": {
+      "Essence": 6699
+     },
+     "boite": {
+      "Automatique 7": 3576,
+      "Manuelle 5": 392
+     },
+     "vehicules": 6704
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      220
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       192
+      ],
+      "rdw": [
+       57,
+       190
+      ],
+      "nz": [
+       86,
+       192
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1067,
+      1269
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       975,
+       1205
+      ],
+      "rdw": [
+       950,
+       1172
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 9,
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-passatvii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 102,
+     "noms": [
+      "PASSAT 1 4 16S TSI 122CH",
+      "PASSAT 1 6 TDI 105CH CR FAP BLUEMOTION",
+      "PASSAT 1 8 16S TSI 160CH",
+      "PASSAT 1 8 16S TSI 160CH DSG",
+      "PASSAT 2 0 16S FSI 150CH 4MOTION",
+      "PASSAT 2 0 16S FSI 200CH",
+      "PASSAT 2 0 16S TDI 140CH CR FAP BLUEMOTION",
+      "PASSAT 2 0 16S TDI CR 140CH FAP",
+      "PASSAT 2 0 16S TDI CR 140CH FAP 4MOTION",
+      "PASSAT 2 0 16S TDI CR 140CH FAP DSG",
+      "PASSAT 2 0 16S TDI CR 143CH FAP BLUE TDI",
+      "PASSAT 2 0 16S TDI CR 143CH FAP DSG BLUE TDI"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      105,
+      299
+     ],
+     "poids": [
+      1081,
+      1651
+     ],
+     "energie": {
+      "Diesel": 93,
+      "Essence": 27
+     },
+     "boite": {
+      "Manuelle 6": 81,
+      "Automatique 6": 43,
+      "Automatique 7": 31
+     }
+    },
+    "epa": {
+     "lignes": 6,
+     "noms": [
+      "PASSAT"
+     ],
+     "annees": [
+      2010,
+      2015
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      142,
+      284
+     ]
+    },
+    "rdw": {
+     "lignes": 23,
+     "noms": [
+      "PASSAT",
+      "PASSAT 1 4 TSI",
+      "PASSAT 1 4TSI BMT",
+      "PASSAT 1 8 TSI",
+      "PASSAT 2 0 DBM T4M",
+      "PASSAT 2 0 TDI",
+      "PASSAT 2 0T",
+      "PASSAT S",
+      "PASSAT SE",
+      "PASSAT TSI",
+      "PASSAT VAR R36",
+      "VOLKSWAGEN PASSAT"
+     ],
+     "annees": [
+      2010,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      71,
+      215
+     ],
+     "poids": [
+      1287,
+      1635
+     ],
+     "cylindree": [
+      1390,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 26207
+    },
+    "nz": {
+     "lignes": 147,
+     "noms": [
+      "PASSAT",
+      "PASSAT 1 4 TSI",
+      "PASSAT 1 4T",
+      "PASSAT 1 8 TSI",
+      "PASSAT 1 8 TSI AI 3624H7 HD",
+      "PASSAT 1 8 TSI AT",
+      "PASSAT 1 8 TSI AT 3624H7",
+      "PASSAT 1 8T",
+      "PASSAT 118 TSI",
+      "PASSAT 118TSI",
+      "PASSAT 118TSI SED H L",
+      "PASSAT 125 CR VAR"
+     ],
+     "annees": [
+      2010,
+      2016
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      140,
+      280
+     ],
+     "cylindree": [
+      1380,
+      3590
+     ],
+     "energie": {
+      "Diesel": 1161,
+      "Essence": 1120
+     },
+     "boite": {
+      "Automatique 6": 1198,
+      "Automatique 7": 360
+     },
+     "vehicules": 2311
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "ademe_archives": [
+       105,
+       299
+      ],
+      "epa": [
+       142,
+       284
+      ],
+      "rdw": [
+       71,
+       215
+      ],
+      "nz": [
+       140,
+       280
+      ]
+     },
+     "reference": [
+      "ademe_archives",
+      "epa"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      105,
+      299
+     ],
+     "source": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3 ; https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "registres_au_dessus": [],
+     "rempli": true
+    },
+    "poids": {
+     "actuel": [
+      1473,
+      1672
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1081,
+       1651
+      ],
+      "rdw": [
+       1287,
+       1635
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 27,
+      "rdw": 13
+     },
+     "verdict": "divergence"
+    }
+   }
+  },
+  "volkswagen-coccinelleiii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 33,
+     "noms": [
+      "BEETLE COCCINELLE 1 2 TSI 105CH BMV6",
+      "BEETLE COCCINELLE 1 2 TSI 105CH BVM6",
+      "BEETLE COCCINELLE 1 2 TSI 105CH DSG7",
+      "BEETLE COCCINELLE 1 4 TSI 150CH BMV6",
+      "BEETLE COCCINELLE 1 4 TSI 150CH DSG7",
+      "BEETLE COCCINELLE 1 4 TSI 160CH BVM6",
+      "BEETLE COCCINELLE 1 4 TSI 160CH DSG7",
+      "BEETLE COCCINELLE 1 6 TDI 105CH BVM5",
+      "BEETLE COCCINELLE 1 6 TDI 105CH DSG7",
+      "BEETLE COCCINELLE 2 0 TDI 110CH BMV5",
+      "BEETLE COCCINELLE 2 0 TDI 110CH DGS7",
+      "BEETLE COCCINELLE 2 0 TDI 140CH BVM6"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      105,
+      220
+     ],
+     "poids": [
+      1199,
+      1370
+     ],
+     "energie": {
+      "Essence": 30,
+      "Diesel": 24
+     },
+     "boite": {
+      "Manuelle 6": 24,
+      "Automatique 7": 20,
+      "Automatique 6": 14,
+      "Manuelle 5": 8
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105,
+      220
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       105,
+       220
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1274,
+      1505
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1199,
+       1370
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-golfvii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 80,
+     "noms": [
+      "GOLF E GOLF 115CH",
+      "GOLF GOLF 1 2 TSI 105CH BVM6",
+      "GOLF GOLF 1 2 TSI 105CH DSG7",
+      "GOLF GOLF 1 2 TSI 85CH BVM5",
+      "GOLF GOLF 1 4 TSI 122CH BVM6",
+      "GOLF GOLF 1 4 TSI 122CH DSG7",
+      "GOLF GOLF 1 4 TSI 140CH ACT",
+      "GOLF GOLF 1 4 TSI 140CH ACT DSG7",
+      "GOLF GOLF 1 4 TSI 150CH ACT BVM6 3P",
+      "GOLF GOLF 1 4 TSI 150CH ACT BVM6 5P",
+      "GOLF GOLF 1 4 TSI 150CH ACT DSG7 3P",
+      "GOLF GOLF 1 4 TSI ACT 150CH DSG7 5P"
+     ],
+     "annees": [
+      2013,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      86,
+      300
+     ],
+     "poids": [
+      1130,
+      1539
+     ],
+     "energie": {
+      "Essence": 86,
+      "Diesel": 66,
+      "Hybride": 6,
+      "Électrique": 2
+     },
+     "boite": {
+      "Manuelle 6": 66,
+      "Automatique 6": 40,
+      "Automatique 7": 26,
+      "Manuelle 5": 26,
+      "Automatique": 2
+     }
+    },
+    "epa": {
+     "lignes": 16,
+     "noms": [
+      "E GOLF",
+      "GOLF",
+      "GOLF ALLTRACK",
+      "GOLF R"
+     ],
+     "annees": [
+      2013,
+      2018
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      117,
+      296
+     ]
+    },
+    "rdw": {
+     "lignes": 99,
+     "noms": [
+      "E GOLF",
+      "GOLF",
+      "GOLF 1 2 TSI",
+      "GOLF 1 4",
+      "GOLF 1 4 GTE AUT",
+      "GOLF 1 4 TSI",
+      "GOLF 1 4 TSI 125",
+      "GOLF 1 4 TSI HYBRID 204 DSG6",
+      "GOLF 1 5 TSI 5",
+      "GOLF 1 6 TDI BMT 110",
+      "GOLF 14 TSI",
+      "GOLF 2 0"
+     ],
+     "annees": [
+      2012,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      65,
+      311
+     ],
+     "poids": [
+      1127,
+      1515
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 82418
+    },
+    "nz": {
+     "lignes": 361,
+     "noms": [
+      "E GOLF",
+      "E GOLF ELECTRIC",
+      "E GOLF EV",
+      "GOLF",
+      "GOLF 1 2",
+      "GOLF 1 2 DSG",
+      "GOLF 1 2 TSI",
+      "GOLF 1 2L PETROL",
+      "GOLF 1 4",
+      "GOLF 1 4 AUTO",
+      "GOLF 1 4 GTE",
+      "GOLF 1 4 TSI"
+     ],
+     "annees": [
+      2014,
+      2018
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      105,
+      300
+     ],
+     "cylindree": [
+      1190,
+      1990
+     ],
+     "energie": {
+      "Essence": 9211
+     },
+     "boite": {
+      "Automatique 7": 4014,
+      "Automatique 6": 1215
+     },
+     "vehicules": 10010
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      85,
+      310
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       86,
+       300
+      ],
+      "epa": [
+       117,
+       296
+      ],
+      "rdw": [
+       65,
+       311
+      ],
+      "nz": [
+       105,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1130,
+      1374
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1130,
+       1539
+      ],
+      "rdw": [
+       1127,
+       1515
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-passatb8": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "PASSAT B8 1 8 TFSI"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1798,
+      1798
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      120,
+      280
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1405,
+      1562
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-atlas": {
+   "bases": {
+    "epa": {
+     "lignes": 13,
+     "noms": [
+      "ATLAS",
+      "ATLAS 4MOTION",
+      "ATLAS CROSS SPORT",
+      "ATLAS CROSS SPORT AWD",
+      "ATLAS PEAK EDITION"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      238,
+      284
+     ]
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "ATLAS"
+     ],
+     "annees": [
+      2018,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      225,
+      290
+     ],
+     "poids": [
+      1844,
+      2721
+     ],
+     "cylindree": [
+      1984,
+      3600
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 24
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      186,
+      299
+     ],
+     "valeurs": {
+      "epa": [
+       238,
+       284
+      ],
+      "rdw": [
+       225,
+       290
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1945,
+      2125
+     ],
+     "valeurs": {
+      "rdw": [
+       1844,
+       2721
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-arteon": {
+   "bases": {
+    "epa": {
+     "lignes": 8,
+     "noms": [
+      "ARTEON",
+      "ARTEON 4MOTION",
+      "ARTEON PA"
+     ],
+     "annees": [
+      2019,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      272,
+      304
+     ]
+    },
+    "rdw": {
+     "lignes": 10,
+     "noms": [
+      "ARTEON",
+      "VOLKSWAGEN ARTEON"
+     ],
+     "annees": [
+      2017,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      73,
+      315
+     ],
+     "poids": [
+      1404,
+      1715
+     ],
+     "cylindree": [
+      1395,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4202
+    },
+    "nz": {
+     "lignes": 22,
+     "noms": [
+      "ARTEON",
+      "ARTEON 206KW TSI R L 4M 2 0",
+      "ARTEON 206TSI R LINE",
+      "ARTEON 4 MOTION",
+      "ARTEON 4 MOTION R",
+      "ARTEON 4 MOTION R LINE",
+      "ARTEON ELEGANCE 4 MOTION",
+      "ARTEON R",
+      "ARTEON R LINE",
+      "ARTEON R LINE 4 MOTION",
+      "ARTEON R LINE 4MOTION",
+      "ARTEON R LINE TSI 4MOTION"
+     ],
+     "annees": [
+      2017,
+      2022
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      280,
+      280
+     ],
+     "cylindree": [
+      1980,
+      1984
+     ],
+     "energie": {
+      "Essence": 174
+     },
+     "boite": {
+      "Automatique 7": 119
+     },
+     "vehicules": 174
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      304
+     ],
+     "valeurs": {
+      "epa": [
+       272,
+       304
+      ],
+      "rdw": [
+       73,
+       315
+      ],
+      "nz": [
+       280,
+       280
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1601,
+      1828
+     ],
+     "valeurs": {
+      "rdw": [
+       1404,
+       1715
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-polovi": {
+   "bases": {
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "POLO",
+      "POLO 1 0 MPI",
+      "POLO 1 0 TSI",
+      "POLO 1 0 TSI 95 DSG7",
+      "POLO 1 0 TSI DSG7",
+      "POLO 2 0 TSI 200 DSG6",
+      "POLO GTI",
+      "POLO SEDAN 1 6",
+      "VOLKSWAGEN POLO"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      76,
+      205
+     ],
+     "poids": [
+      1020,
+      1272
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 75088
+    },
+    "nz": {
+     "lignes": 38,
+     "noms": [
+      "POLO",
+      "POLO 2 0 GTI",
+      "POLO 70TSI 1 0L 7SPD DSG",
+      "POLO 85 TSI COMFORTLINE",
+      "POLO GTI",
+      "POLO GTI TSI 147KW 2 0PT",
+      "POLO LIFE 1 0PT 7AT DSG",
+      "POLO R LINE",
+      "POLO TSI 70KW 1 0P 5MT",
+      "POLO TSI 70KW 1 0P 7AT DS",
+      "POLO TSI DSG 1 0PT",
+      "POLO TSI DSG 1 0PT DSG"
+     ],
+     "annees": [
+      2019,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      95,
+      200
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "energie": {
+      "Essence": 1912
+     },
+     "boite": {
+      "Automatique 7": 1264,
+      "Automatique 6": 491
+     },
+     "vehicules": 1912
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      65,
+      207
+     ],
+     "valeurs": {
+      "rdw": [
+       76,
+       205
+      ],
+      "nz": [
+       95,
+       200
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1105,
+      1180
+     ],
+     "valeurs": {
+      "rdw": [
+       1020,
+       1272
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-jettavii": {
+   "bases": {
+    "epa": {
+     "lignes": 15,
+     "noms": [
+      "JETTA",
+      "JETTA GLI",
+      "JETTA SE SEL"
+     ],
+     "annees": [
+      2020,
+      2027
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      149,
+      231
+     ]
+    },
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "JETTA",
+      "JETTA GLI",
+      "VW JETTA R LINE"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      156,
+      239
+     ],
+     "poids": [
+      1330,
+      1499
+     ],
+     "cylindree": [
+      1395,
+      2000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      112,
+      231
+     ],
+     "valeurs": {
+      "epa": [
+       149,
+       231
+      ],
+      "rdw": [
+       156,
+       239
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1331
+     ],
+     "valeurs": {
+      "rdw": [
+       1330,
+       1499
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-golfviii": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "GOLF GTI",
+      "GOLF R"
+     ],
+     "annees": [
+      2022,
+      2024
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      244,
+      319
+     ]
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "GOLF",
+      "GOLF GTE",
+      "GOLF GTI",
+      "GOLF R LINE ETSI S A"
+     ],
+     "annees": [
+      2023,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      103,
+      317
+     ],
+     "poids": [
+      1157,
+      1568
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 14814
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "GOLF",
+      "GOLF ETSI",
+      "GOLF GTE DSG PHEV 6AT",
+      "GOLF GTI",
+      "GOLF GTI 2 0PT 7AT",
+      "GOLF GTI DSG 2 0PT",
+      "GOLF LIFE 1 4PT 8AT",
+      "GOLF R",
+      "GOLF R 2 0PT 4WD 7AT",
+      "GOLF R DSG 2 0PT 4WD 7AT",
+      "GOLF R LINE 1 4PT 8AT",
+      "GOLF TSI R LINE 1 4PT"
+     ],
+     "annees": [
+      2023,
+      2025
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      333
+     ],
+     "cylindree": [
+      1394,
+      1984
+     ],
+     "energie": {
+      "Essence": 976,
+      "Hybride": 97
+     },
+     "boite": {
+      "Automatique 8": 498,
+      "Automatique 7": 473,
+      "Automatique 6": 94
+     },
+     "vehicules": 1074
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      320
+     ],
+     "valeurs": {
+      "epa": [
+       244,
+       319
+      ],
+      "rdw": [
+       103,
+       317
+      ],
+      "nz": [
+       150,
+       333
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0,
+      "nz": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1255,
+      1465
+     ],
+     "valeurs": {
+      "rdw": [
+       1157,
+       1568
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-id3": {
+   "bases": {
+    "rdw": {
+     "lignes": 48,
+     "noms": [
+      "ID 3",
+      "ID 3 GTX 210 KW",
+      "ID 3 GTX PERF 240 KW",
+      "ID 3 NEO 125KW",
+      "ID 3 NEO 140KW",
+      "ID 3 NEO 170KW",
+      "ID 3 PRO 107 KW",
+      "ID 3 PRO 150 KW",
+      "ID 3 PRO 150KW",
+      "ID 3 PRO S 150 KW",
+      "ID 3 PRO S 170 KW",
+      "ID 3 PRO S PERF 170 KW"
+     ],
+     "annees": [
+      2020,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      97,
+      107
+     ],
+     "poids": [
+      1681,
+      1866
+     ],
+     "vehicules": 31490
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "ID3",
+      "ID3 1ST EDITION",
+      "ID3 FIRST EDITION",
+      "ID3 LIFE",
+      "ID3 LIFE PRO",
+      "ID3 TECH",
+      "ID3 TOUR"
+     ],
+     "annees": [
+      2020,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 23
+     },
+     "vehicules": 23
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      326
+     ],
+     "valeurs": {
+      "rdw": [
+       97,
+       107
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1812,
+      1928
+     ],
+     "valeurs": {
+      "rdw": [
+       1681,
+       1866
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-idbuzz": {
+   "bases": {
+    "epa": {
+     "lignes": 4,
+     "noms": [
+      "ID BUZZ",
+      "ID BUZZ 4MOTION"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      286,
+      340
+     ]
+    },
+    "rdw": {
+     "lignes": 51,
+     "noms": [
+      "ID BUZZ",
+      "ID BUZZ 150 KW",
+      "ID BUZZ 150KW",
+      "ID BUZZ 210 KW",
+      "ID BUZZ 4MOTION KR 250 KW",
+      "ID BUZZ 4MOTION LR 250 KW",
+      "ID BUZZ GTX KR 250 KW",
+      "ID BUZZ GTX LR 250 KW",
+      "ID BUZZ MODIFIED PARTITION WALL",
+      "ID BUZZ PRO 150 KW",
+      "ID BUZZ PRO 210 KW",
+      "ID BUZZ PRO 4MOTION"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      98,
+      137
+     ],
+     "poids": [
+      2359,
+      2765
+     ],
+     "vehicules": 2495
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "ID BUZZ",
+      "ID BUZZ LWB 91KWH EV FD",
+      "ID BUZZ LWB GTX 91KWH EV 4WD",
+      "ID BUZZ NWB 84KWH EV FD"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 46
+     },
+     "vehicules": 46
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      204,
+      339
+     ],
+     "valeurs": {
+      "epa": [
+       286,
+       340
+      ],
+      "rdw": [
+       98,
+       137
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2484
+     ],
+     "valeurs": {
+      "rdw": [
+       2359,
+       2765
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-id5": {
+   "bases": {
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "ID 5 GTX 220 KW",
+      "ID 5 GTX 250KW",
+      "ID 5 PRO 128 KW",
+      "ID 5 PRO 150 KW",
+      "ID 5 PRO 210KW",
+      "ID 5 PURE 125KW",
+      "ID5 PRO PERFORMANCE"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      30,
+      117
+     ],
+     "poids": [
+      2010,
+      2143
+     ],
+     "vehicules": 2939
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "ID 5 5 PERFORMACE TECHPRO",
+      "ID 5 GTX 82KWH EV 4WD FD",
+      "ID 5 PRO 2WD 82KWH EV"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "energie": {
+      "Électrique": 411
+     },
+     "vehicules": 411
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       30,
+       117
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       2010,
+       2143
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volkswagen-id7": {
+   "bases": {
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "ID 7 GTX",
+      "ID 7 PRO",
+      "ID 7 PRO 210KW",
+      "ID 7 PRO S",
+      "ID 7 PURE"
+     ],
+     "annees": [
+      2023,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      84,
+      121
+     ],
+     "poids": [
+      1962,
+      2130
+     ],
+     "vehicules": 1657
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      286,
+      345
+     ],
+     "valeurs": {
+      "rdw": [
+       84,
+       121
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2172,
+      2250
+     ],
+     "valeurs": {
+      "rdw": [
+       1962,
+       2130
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-tayron": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "TAYRON"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      79,
+      185
+     ],
+     "poids": [
+      1623,
+      1848
+     ],
+     "cylindree": [
+      1498,
+      1498
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5833
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "TAYRON ELEGANCE AWD 2 0PT",
+      "TAYRON R LINE AWD 2 0PT 4WD",
+      "TAYRON STYLE AWD 2 0PT 4WD"
+     ],
+     "annees": [
+      2025,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      204,
+      265
+     ],
+     "cylindree": [
+      1984,
+      1984
+     ],
+     "energie": {
+      "Essence": 259
+     },
+     "boite": {
+      "Automatique 7": 259
+     },
+     "vehicules": 259
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      220
+     ],
+     "valeurs": {
+      "rdw": [
+       79,
+       185
+      ],
+      "nz": [
+       204,
+       265
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 20
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1682,
+      1948
+     ],
+     "valeurs": {
+      "rdw": [
+       1623,
+       1848
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-idpolo": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "ID POLO 155KW",
+      "ID POLO 85KW",
+      "ID POLO 99KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      64,
+      64
+     ],
+     "poids": [
+      1469,
+      1476
+     ],
+     "vehicules": 1977
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      150,
+      211
+     ],
+     "valeurs": {
+      "rdw": [
+       64,
+       64
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1575
+     ],
+     "valeurs": {
+      "rdw": [
+       1469,
+       1476
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-181": {
+   "bases": {
+    "rdw": {
+     "lignes": 28,
+     "noms": [
+      "181",
+      "181 JEEP",
+      "181 KUBBEL",
+      "181 KUBEL",
+      "181 TERREINWAGEN",
+      "181 THING",
+      "KUBEL 181",
+      "M 181",
+      "VOLKSWAGEN 181",
+      "VW 181",
+      "VW 181 K BEL",
+      "VW 181 KURIERWAGEN"
+     ],
+     "annees": [
+      1968,
+      1978
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      36,
+      61
+     ],
+     "poids": [
+      780,
+      980
+     ],
+     "cylindree": [
+      1200,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 77
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "181",
+      "BEETLE 181 KURIER",
+      "KUBEL 181",
+      "TYPE 181",
+      "TYPE 181 THING"
+     ],
+     "annees": [
+      1970,
+      1978
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1580,
+      2180
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      44,
+      48
+     ],
+     "valeurs": {
+      "rdw": [
+       36,
+       61
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 27
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      995
+     ],
+     "valeurs": {
+      "rdw": [
+       780,
+       980
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-411et412": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      69,
+      86
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1020,
+      1120
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-amarok": {
+   "bases": {
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "AMAROK"
+     ],
+     "annees": [
+      2011,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      149,
+      216
+     ],
+     "poids": [
+      1788,
+      2810
+     ],
+     "cylindree": [
+      1968,
+      2967
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 12
+    },
+    "nz": {
+     "lignes": 260,
+     "noms": [
+      "AMAROK",
+      "AMAROK 132 KW 4WD 8A",
+      "AMAROK 132 KW 4X4",
+      "AMAROK 132KW TDI 4WD DC",
+      "AMAROK 2 0 TDI",
+      "AMAROK 2 0L TDI400",
+      "AMAROK 2H",
+      "AMAROK 2H TDI1400 HIGHLINE",
+      "AMAROK 2H TDI420",
+      "AMAROK 2H V6",
+      "AMAROK 2HV6TDI 580 ULTIMATE",
+      "AMAROK 3 0 TDI"
+     ],
+     "annees": [
+      2010,
+      2021
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      140,
+      258
+     ],
+     "cylindree": [
+      1968,
+      2970
+     ],
+     "energie": {
+      "Diesel": 7246
+     },
+     "boite": {
+      "Automatique 8": 5433,
+      "Manuelle 6": 1405
+     },
+     "vehicules": 7247
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      122,
+      224
+     ],
+     "valeurs": {
+      "rdw": [
+       149,
+       216
+      ],
+      "nz": [
+       140,
+       258
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 15
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1792,
+      1958
+     ],
+     "valeurs": {
+      "rdw": [
+       1788,
+       2810
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-auto2000": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      780
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-bora": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 32,
+     "noms": [
+      "BORA 1 6L 102CH BVA",
+      "BORA 1 6L 16V",
+      "BORA 1 6L 16V 105CH",
+      "BORA 1 6L BVA",
+      "BORA 1 8T 180CH",
+      "BORA PACK TDI 110CH",
+      "BORA TDI 100CH",
+      "BORA TDI 100CH 4MOTION",
+      "BORA TDI 100CH TIPTRONIC",
+      "BORA TDI 115CH",
+      "BORA TDI 115CH 4MOTION",
+      "BORA TDI 115CH TIPTRONIC"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      101,
+      204
+     ],
+     "energie": {
+      "Diesel": 42,
+      "Essence": 27
+     }
+    },
+    "rdw": {
+     "lignes": 15,
+     "noms": [
+      "BORA",
+      "BORA 1 6",
+      "BORA 2 5",
+      "BORA 4 MOTION",
+      "BORA V6 4 MOTION",
+      "BORA V6 4MOTION 1J",
+      "BORA VR6"
+     ],
+     "annees": [
+      1999,
+      2007
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      204
+     ],
+     "poids": [
+      1124,
+      1428
+     ],
+     "cylindree": [
+      1390,
+      2324
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 2338
+    },
+    "nz": {
+     "lignes": 31,
+     "noms": [
+      "BORA",
+      "BORA 1 6",
+      "BORA 2 3 V5",
+      "BORA 2 8V6",
+      "BORA 2L MAN SEDAN",
+      "BORA 4MOTION",
+      "BORA S TDI",
+      "BORA TDI",
+      "BORA TDI SPORT",
+      "BORA V5",
+      "BORA V6",
+      "BORA V6 4 MOTION"
+     ],
+     "annees": [
+      1999,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      116,
+      116
+     ],
+     "cylindree": [
+      1896,
+      2798
+     ],
+     "energie": {
+      "Essence": 126
+     },
+     "boite": {
+      "Manuelle 5": 1
+     },
+     "vehicules": 130
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      68,
+      204
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       101,
+       204
+      ],
+      "rdw": [
+       67,
+       204
+      ],
+      "nz": [
+       116,
+       116
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1124,
+       1428
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volkswagen-brasilia": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "102 BRASILIA",
+      "BRASILIA",
+      "VOLKSWAGEN BRASILIA"
+     ],
+     "annees": [
+      1975,
+      1979
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      51,
+      65
+     ],
+     "poids": [
+      830,
+      877
+     ],
+     "cylindree": [
+      1584,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      54
+     ],
+     "valeurs": {
+      "rdw": [
+       51,
+       65
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      890
+     ],
+     "valeurs": {
+      "rdw": [
+       830,
+       877
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-ctrek": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1235,
+      1395
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-cc": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      140,
+      299
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1430,
+      1656
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-caddytyp14": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1000,
+      1080
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-caddytyp2k": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      69,
+      170
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-caddytyp9k": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      57,
+      90
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-caddytyp9u": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      75
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1140,
+      1210
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-caddyv": {
+   "bases": {
+    "ademe": {
+     "lignes": 14,
+     "noms": [
+      "CADDY CADDY CADDY 5 CADDY LIFE 2 0 TDI 102CH BVM6",
+      "CADDY CADDY CADDY 5 CADDY LIFE STYLE 1 5 TSI 114CH BOITE DSG",
+      "CADDY CADDY CADDY 5 CADDY LIFE STYLE 1 5 TSI 114CH DSG7",
+      "CADDY CADDY CADDY 5 CADDY LIFE STYLE 2 0 TDI 102CH BVM6 5PL",
+      "CADDY CADDY CADDY 5 CADDY LIFE STYLE 2 0 TDI 102CH BVM6 7PL",
+      "CADDY CADDY CADDY 5 CADDY LIFE STYLE 2 0 TDI 122CH BOITE DSG",
+      "CADDY CADDY CADDY 5 CADDY LIFE STYLE 2 0 TDI 122CH DSG7",
+      "CADDY CADDY CADDY 5 MAXI CADDY LIFE 2 0 TDI 102CH BVM6",
+      "CADDY CADDY CADDY 5 MAXI CADDY LIFE STYLE 1 5 TSI 114CH DSG7",
+      "CADDY CADDY CADDY 5 MAXI CADDY LIFE STYLE 2 0 TDI 122CH DSG7"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      102,
+      122
+     ],
+     "poids": [
+      1497,
+      1646
+     ],
+     "cylindree": [
+      1498,
+      1968
+     ],
+     "energie": {
+      "Diesel": 36,
+      "Essence": 21
+     },
+     "boite": {
+      "Automatique 7": 52,
+      "Manuelle 6": 5
+     }
+    },
+    "ademe_archives": {
+     "lignes": 274,
+     "noms": [
+      "CADDY 5PL 1 4L 75CH",
+      "CADDY 5PL 1 6L 102CH",
+      "CADDY 5PL 1 9TDI 105CH",
+      "CADDY 5PL 2 0SDI 70CH",
+      "CADDY 7PL 1 4L 75CH",
+      "CADDY 7PL 1 6L 102CH",
+      "CADDY 7PL 1 9TDI 105CH",
+      "CADDY 7PL 2 0SDI 70CH",
+      "CADDY CADDY 7 2 0 ECOFUEL",
+      "CADDY CADDY CONFORTLINE 1 2 TSI 105CH",
+      "CADDY CADDY CONFORTLINE 1 6 CR TDI 102CH",
+      "CADDY CADDY CONFORTLINE 1 6 CR TDI 102CH DSG"
+     ],
+     "annees": [
+      2001,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      170
+     ],
+     "poids": [
+      1313,
+      1688
+     ],
+     "energie": {
+      "Diesel": 1126,
+      "Essence": 286,
+      "Gaz naturel": 77
+     },
+     "boite": {
+      "Manuelle 5": 680,
+      "Automatique 6": 352,
+      "Manuelle 6": 279,
+      "Automatique 7": 218
+     }
+    },
+    "rdw": {
+     "lignes": 126,
+     "noms": [
+      "ABT E CADDY",
+      "CADDY",
+      "CADDY 1 2 TSI",
+      "CADDY 1 2 TSI 85 HK",
+      "CADDY 1 4",
+      "CADDY 1 9",
+      "CADDY 44 KW",
+      "CADDY 55",
+      "CADDY 55 KW",
+      "CADDY 55 KW 500",
+      "CADDY 55 KW AUT",
+      "CADDY 55 KW AUTOMATIC"
+     ],
+     "annees": [
+      1983,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      71,
+      144
+     ],
+     "poids": [
+      1242,
+      1924
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 12445
+    },
+    "nz": {
+     "lignes": 143,
+     "noms": [
+      "CADDY",
+      "CADDY 1 4 TSI",
+      "CADDY 1 6 TDI",
+      "CADDY 1 6TDI",
+      "CADDY 1 9 TDI",
+      "CADDY 2 0 TDI",
+      "CADDY BEACH 1 4PT 7AT DSG",
+      "CADDY BLUEMOTION",
+      "CADDY C20 LIFE TSI",
+      "CADDY C20 TDI 75",
+      "CADDY CALIFORNIA 1 5PT DSG",
+      "CADDY CALIFORNIA 2 0DT DSG"
+     ],
+     "annees": [
+      1985,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      84,
+      125
+     ],
+     "cylindree": [
+      1197,
+      1968
+     ],
+     "energie": {
+      "Essence": 826,
+      "Diesel": 327
+     },
+     "boite": {
+      "Automatique 7": 692,
+      "Manuelle 5": 173,
+      "Automatique 6": 126,
+      "Manuelle 6": 89
+     },
+     "vehicules": 1153
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      150
+     ],
+     "valeurs": {
+      "ademe": [
+       102,
+       122
+      ],
+      "ademe_archives": [
+       60,
+       170
+      ],
+      "rdw": [
+       71,
+       144
+      ],
+      "nz": [
+       84,
+       125
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 0,
+      "ademe_archives": 20,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "ademe": [
+       1497,
+       1646
+      ],
+      "ademe_archives": [
+       1313,
+       1688
+      ],
+      "rdw": [
+       1242,
+       1924
+      ]
+     },
+     "reference": [
+      "ademe",
+      "ademe_archives"
+     ],
+     "verdict": "a remplir",
+     "valeur": [
+      1313,
+      1688
+     ],
+     "source": "https://www.data.gouv.fr/datasets/ademe-car-labelling ; https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "registres_au_dessus": [
+      "rdw"
+     ],
+     "rempli": true
+    }
+   }
+  },
+  "volkswagen-chico": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-citigolf": {
+   "bases": {
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "CITIGOLF"
+     ],
+     "annees": [
+      1986,
+      1986
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1300,
+      1300
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      122
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      900
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-combit1": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      25,
+      44
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1200,
+      1600
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-corrado": {
+   "bases": {
+    "rdw": {
+     "lignes": 103,
+     "noms": [
+      "CORRADO",
+      "CORRADO 1 8 KAT",
+      "CORRADO 1 8T",
+      "CORRADO 100 KW",
+      "CORRADO 100 KW AUT E2",
+      "CORRADO 100 KW AUT U9",
+      "CORRADO 100 KW E2",
+      "CORRADO 100 KW U9",
+      "CORRADO 100KW U9",
+      "CORRADO 102KW",
+      "CORRADO 110KW K6",
+      "CORRADO 118 KW"
+     ],
+     "annees": [
+      1988,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      110,
+      308
+     ],
+     "poids": [
+      1015,
+      1260
+     ],
+     "cylindree": [
+      1781,
+      3200
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 954
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "CORRADO",
+      "CORRADO 16V",
+      "CORRADO 16V COUPE",
+      "CORRADO G60",
+      "CORRADO VR6"
+     ],
+     "annees": [
+      1989,
+      1995
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1780,
+      2861
+     ],
+     "energie": {
+      "Essence": 17
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      107,
+      190
+     ],
+     "valeurs": {
+      "rdw": [
+       110,
+       308
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 62
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1210,
+      1274
+     ],
+     "valeurs": {
+      "rdw": [
+       1015,
+       1260
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-countrybuggy": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      774
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-crafter": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 262,
+     "noms": [
+      "CRAFTER 30 COMBI 3250 BAS TDI 109CH",
+      "CRAFTER 30 COMBI 3250 BAS TDI 109CH SHIFMATIC",
+      "CRAFTER 30 COMBI 3250 BAS TDI 136CH",
+      "CRAFTER 30 COMBI 3250 BAS TDI 136CH SHIFTMATIC",
+      "CRAFTER 30 COMBI 3250 BAS TDI 164CH",
+      "CRAFTER 30 COMBI 3665 BAS TDI 109CH",
+      "CRAFTER 30 COMBI 3665 BAS TDI 109CH SHIFTMATIC",
+      "CRAFTER 30 COMBI 3665 BAS TDI 136CH",
+      "CRAFTER 30 COMBI 3665 BAS TDI 136CH SHIFTMATIC",
+      "CRAFTER 30 COMBI 3665 BAS TDI 164CH",
+      "CRAFTER 30 COMBI 3665 SURELEVE TDI 109CH",
+      "CRAFTER 30 COMBI 3665 SURELEVE TDI 109CH SHIFTMATIC"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      109,
+      163
+     ],
+     "poids": [
+      1901,
+      2784
+     ],
+     "energie": {
+      "Diesel": 26990
+     },
+     "boite": {
+      "Manuelle 6": 26909,
+      "Automatique 6": 10
+     }
+    },
+    "rdw": {
+     "lignes": 339,
+     "noms": [
+      "CRAFTER",
+      "CRAFTER 100 KW EURO5",
+      "CRAFTER 2 5 TDI",
+      "CRAFTER 2 5 TDI 100 KW",
+      "CRAFTER 2 5 TDI 100KW",
+      "CRAFTER 2 5 TDI 120 KW",
+      "CRAFTER 2 5 TDI 35",
+      "CRAFTER 2 5 TDI 65 KW",
+      "CRAFTER 2 5 TDI 80 KW",
+      "CRAFTER 28 2 5 TDI 80 KW",
+      "CRAFTER 28 2 5 TDI 80 KW ASG",
+      "CRAFTER 28 BESTEL L1 H1 2 5 TDI 80 KW"
+     ],
+     "annees": [
+      2006,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      76,
+      195
+     ],
+     "poids": [
+      1876,
+      3325
+     ],
+     "cylindree": [
+      1968,
+      2461
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 2499
+    },
+    "nz": {
+     "lignes": 216,
+     "noms": [
+      "CRAFTER",
+      "CRAFTER 109 LWB",
+      "CRAFTER 2ED2J5",
+      "CRAFTER 2EH",
+      "CRAFTER 2EH2J5",
+      "CRAFTER 2EX2B5 H",
+      "CRAFTER 2EX2BE H",
+      "CRAFTER 2EX2BEH",
+      "CRAFTER 2EX2J5",
+      "CRAFTER 30 MWB 103 2 0D 6MT",
+      "CRAFTER 35",
+      "CRAFTER 35 100TDI 6 S"
+     ],
+     "annees": [
+      2006,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      109,
+      163
+     ],
+     "cylindree": [
+      1968,
+      2500
+     ],
+     "energie": {
+      "Diesel": 1706
+     },
+     "boite": {
+      "Automatique 6": 768,
+      "Manuelle 6": 757
+     },
+     "vehicules": 1706
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      88,
+      179
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       109,
+       163
+      ],
+      "rdw": [
+       76,
+       195
+      ],
+      "nz": [
+       109,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 9,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1303,
+      2502
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1901,
+       2784
+      ],
+      "rdw": [
+       1876,
+       3325
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 31,
+      "rdw": 31
+     },
+     "verdict": "divergence"
+    }
+   }
+  },
+  "volkswagen-ea48": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      18
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      575
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-eos": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 49,
+     "noms": [
+      "EOS 1 4 TSI 122CH",
+      "EOS 1 4 TSI 160CH",
+      "EOS 1 6L 16S FSI 115CH",
+      "EOS 2 0 TDI 140CH CR FAP",
+      "EOS 2 0 TDI 140CH CR FAP DSG6",
+      "EOS 2 0 TDI 140CH FAP",
+      "EOS 2 0 TDI 140CH FAP DSG",
+      "EOS 2 0 TSI 210CH",
+      "EOS 2 0 TSI 210CH DSG6",
+      "EOS 2 0L 16S FSI 150CH",
+      "EOS 2 0T 16S FSI 200CH",
+      "EOS 2 0T 16S FSI 200CH DSG6"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      116,
+      260
+     ],
+     "poids": [
+      1430,
+      1539
+     ],
+     "energie": {
+      "Essence": 32,
+      "Diesel": 20
+     },
+     "boite": {
+      "Manuelle 6": 19,
+      "Automatique 6": 18
+     }
+    },
+    "epa": {
+     "lignes": 8,
+     "noms": [
+      "EOS"
+     ],
+     "annees": [
+      2007,
+      2015
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      203,
+      253
+     ]
+    },
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "EOS",
+      "EOS 1 4 TSI",
+      "EOS 1 4TSI",
+      "EOS 2 0",
+      "EOS 2 0 16V TURBO FSI H",
+      "EOS 2 0 6V",
+      "EOS 2 0 FSI",
+      "EOS 2 0 TDI",
+      "EOS 2 0 TSI",
+      "EOS 2 0T",
+      "EOS 2 OT",
+      "EOS 3 2"
+     ],
+     "annees": [
+      2006,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      122,
+      255
+     ],
+     "poids": [
+      1397,
+      1602
+     ],
+     "cylindree": [
+      1390,
+      3189
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 3403
+    },
+    "nz": {
+     "lignes": 51,
+     "noms": [
+      "EOS",
+      "EOS 2 0",
+      "EOS 2 0 EOS",
+      "EOS 2 0 FSI",
+      "EOS 2 0 TDI",
+      "EOS 2 0 TFSI 6DSG",
+      "EOS 2 0 TFSI 6M",
+      "EOS 2 0 TSI",
+      "EOS 2 0FSI",
+      "EOS 2 0T",
+      "EOS 2 0TSI",
+      "EOS 20T"
+     ],
+     "annees": [
+      2006,
+      2014
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      200,
+      250
+     ],
+     "cylindree": [
+      1968,
+      3189
+     ],
+     "energie": {
+      "Essence": 718
+     },
+     "boite": {
+      "Automatique 6": 598
+     },
+     "vehicules": 723
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      260
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       116,
+       260
+      ],
+      "epa": [
+       203,
+       253
+      ],
+      "rdw": [
+       122,
+       255
+      ],
+      "nz": [
+       200,
+       250
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1544,
+      1702
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1430,
+       1539
+      ],
+      "rdw": [
+       1397,
+       1602
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7,
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-golfcabriolet": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-golfplus": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 70,
+     "noms": [
+      "GOLF PLUS 1 4 16S 80CH BVM5",
+      "GOLF PLUS 1 4 TSI 122 CH DSG7",
+      "GOLF PLUS 1 4 TSI 122CH",
+      "GOLF PLUS 1 4 TSI 122CH BVM6",
+      "GOLF PLUS 1 4 TSI 122CH DSG7",
+      "GOLF PLUS 1 4L 16S 80CH",
+      "GOLF PLUS 1 4L 16S TSI 140CH",
+      "GOLF PLUS 1 4L 16S TSI 140CH DSG6",
+      "GOLF PLUS 1 4L TSI 122CH",
+      "GOLF PLUS 1 6 90CH",
+      "GOLF PLUS 1 6 TDI 105CH BVM5",
+      "GOLF PLUS 1 6 TDI 105CH BVM5 BLUEMOTION"
+     ],
+     "annees": [
+      2007,
+      2014
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      80,
+      140
+     ],
+     "poids": [
+      1280,
+      1426
+     ],
+     "energie": {
+      "Diesel": 42,
+      "Essence": 26
+     },
+     "boite": {
+      "Manuelle 5": 22,
+      "Automatique 7": 15,
+      "Manuelle 6": 14,
+      "Automatique 6": 7
+     }
+    },
+    "rdw": {
+     "lignes": 17,
+     "noms": [
+      "GOLF PLUS",
+      "GOLF PLUS 1 2 TSI",
+      "GOLF PLUS 1 4 TSI",
+      "GOLF PLUS 1 6 FSI",
+      "GOLF PLUS CROSS FUN",
+      "GOLF PLUS TSI"
+     ],
+     "annees": [
+      2005,
+      2014
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      73,
+      163
+     ],
+     "poids": [
+      1237,
+      1402
+     ],
+     "cylindree": [
+      1197,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 21422
+    },
+    "nz": {
+     "lignes": 19,
+     "noms": [
+      "GOLF PLUS",
+      "GOLF PLUS 1 6",
+      "GOLF PLUS 1 6L",
+      "GOLF PLUS 2 0 FSI",
+      "GOLF PLUS 2 0 TSI",
+      "GOLF PLUS 2 0FSI",
+      "GOLF PLUS 20 FSI",
+      "GOLF PLUS FSI"
+     ],
+     "annees": [
+      2004,
+      2009
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1380,
+      1989
+     ],
+     "energie": {
+      "Essence": 53
+     },
+     "vehicules": 53
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      160
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       80,
+       140
+      ],
+      "rdw": [
+       73,
+       163
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1293,
+      1501
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1280,
+       1426
+      ],
+      "rdw": [
+       1237,
+       1402
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 1,
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-golfsportsvan": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 20,
+     "noms": [
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 2 TSI 85CH BVM5",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 4 TSI 125CH BVM6",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 4 TSI 125CH BVM6 17",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 4 TSI 125CH DSG7",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 4 TSI 125CH DSG7 17",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 4 TSI 150CH BVM6",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 4 TSI 150CH BVM6 17",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 4 TSI 150CH DSG7",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 4 TSI 150CH DSG7 17",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 6 TDI 110CH BLUEMOT",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 6 TDI 110CH BVM5",
+      "GOLF SPORTSVAN NOUVELLE GOLF SPORTSVAN 1 6 TDI 110CH BVM5 17"
+     ],
+     "annees": [
+      2015,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      86,
+      150
+     ],
+     "poids": [
+      1245,
+      1417
+     ],
+     "energie": {
+      "Diesel": 22,
+      "Essence": 18
+     },
+     "boite": {
+      "Manuelle 6": 14,
+      "Automatique 7": 12,
+      "Manuelle 5": 10,
+      "Automatique 6": 4
+     }
+    },
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "GOLF SPORTSVAN",
+      "GOLF SPORTSVAN 1 4"
+     ],
+     "annees": [
+      2014,
+      2021
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      154
+     ],
+     "poids": [
+      1219,
+      1374
+     ],
+     "cylindree": [
+      999,
+      1968
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 15802
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      85,
+      150
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       86,
+       150
+      ],
+      "rdw": [
+       90,
+       154
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 3
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1327,
+      1535
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1245,
+       1417
+      ],
+      "rdw": [
+       1219,
+       1374
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 6,
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-idcross": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "ID CROSS 155KW"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      67,
+      67
+     ],
+     "poids": [
+      1531,
+      1532
+     ],
+     "vehicules": 345
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      116,
+      211
+     ],
+     "valeurs": {
+      "rdw": [
+       67,
+       67
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1616,
+      1632
+     ],
+     "valeurs": {
+      "rdw": [
+       1531,
+       1532
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-idlife": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      234
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-idtiguan": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      190,
+      299
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2073,
+      2237
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-id4": {
+   "bases": {
+    "epa": {
+     "lignes": 20,
+     "noms": [
+      "ID 4",
+      "ID 4 AWD PRO",
+      "ID 4 AWD PRO S",
+      "ID 4 PRO",
+      "ID 4 PRO S",
+      "ID 4 S"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      204,
+      340
+     ]
+    },
+    "rdw": {
+     "lignes": 57,
+     "noms": [
+      "ID 4",
+      "ID 4 CROZZ PRO",
+      "ID 4 CROZZ PURE PLUS",
+      "ID 4 GTX 220 KW",
+      "ID 4 GTX 250KW",
+      "ID 4 PRO",
+      "ID 4 PRO 128 KW",
+      "ID 4 PRO 150 KW",
+      "ID 4 PRO 210KW",
+      "ID 4 PRO 4MOTION 195 KW",
+      "ID 4 PRO 4MOTION 210KW",
+      "ID 4 PRO 4MOTION 220KW"
+     ],
+     "annees": [
+      2020,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      84,
+      117
+     ],
+     "poids": [
+      1868,
+      2136
+     ],
+     "vehicules": 25284
+    },
+    "nz": {
+     "lignes": 23,
+     "noms": [
+      "ID 4",
+      "ID 4 GTX",
+      "ID 4 GTX 82KWH EV 4WD FD",
+      "ID 4 GTX AWD EVALUATION 8",
+      "ID 4 PRO",
+      "ID 4 PRO 2WD 82KWH EV",
+      "ID 4 PRO 82KWH EV FD",
+      "ID 4 PRO PERFROMANCE",
+      "ID 4 PURE 2WD EVALUATION",
+      "ID4",
+      "ID4 1ST EDITION",
+      "ID4 FIRST EDITION"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      170,
+      299
+     ],
+     "energie": {
+      "Électrique": 814
+     },
+     "vehicules": 814
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "epa": [
+       204,
+       340
+      ],
+      "rdw": [
+       84,
+       117
+      ],
+      "nz": [
+       170,
+       299
+      ]
+     },
+     "reference": [
+      "epa"
+     ],
+     "verdict": "desaccord"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1868,
+       2136
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volkswagen-jettai": {
+   "bases": {
+    "rdw": {
+     "lignes": 113,
+     "noms": [
+      "161021 JETTA S",
+      "161023 JETTA S AUTOMATIC",
+      "161060 JETTA",
+      "161091 JETTA DIESEL",
+      "161121 JETTA LS",
+      "161123 JETTA LS AUTOMATIC",
+      "161160 JETTA L",
+      "161191 JETTA L DIESEL",
+      "161221 JETTA GLS",
+      "161223 JETTA GLS AUTOMATIC",
+      "161232 JETTA GLI",
+      "161260 JETTA GL"
+     ],
+     "annees": [
+      1979,
+      1983
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      50,
+      175
+     ],
+     "poids": [
+      725,
+      1000
+     ],
+     "cylindree": [
+      1263,
+      3000
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 373
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "JETTA"
+     ],
+     "annees": [
+      1982,
+      1982
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2000,
+      2000
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      136
+     ],
+     "valeurs": {
+      "rdw": [
+       50,
+       175
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 29
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      805,
+      1390
+     ],
+     "valeurs": {
+      "rdw": [
+       725,
+       1000
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 10
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-jettaii": {
+   "bases": {
+    "epa": {
+     "lignes": 5,
+     "noms": [
+      "JETTA"
+     ],
+     "annees": [
+      2000,
+      2004
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      91,
+      203
+     ]
+    },
+    "rdw": {
+     "lignes": 7,
+     "noms": [
+      "JETTA",
+      "JETTA GL",
+      "JETTA GLS",
+      "JETTA VR6"
+     ],
+     "annees": [
+      2001,
+      2004
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      111,
+      192
+     ],
+     "poids": [
+      1230,
+      1410
+     ],
+     "cylindree": [
+      1781,
+      2771
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 11
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "JETTA"
+     ],
+     "annees": [
+      2003,
+      2003
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2800,
+      2800
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      55,
+      150
+     ],
+     "valeurs": {
+      "epa": [
+       91,
+       203
+      ],
+      "rdw": [
+       111,
+       192
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 35,
+      "rdw": 28
+     },
+     "verdict": "divergence"
+    },
+    "poids": {
+     "actuel": [
+      910,
+      1010
+     ],
+     "valeurs": {
+      "rdw": [
+       1230,
+       1410
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 26
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-jettavi": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 5,
+     "noms": [
+      "JETTA JETTA 1 2 TSI 105CH BVM6",
+      "JETTA JETTA 1 6 TDI 105CH BMT BVM5",
+      "JETTA JETTA 1 6 TDI 105CH BMT DSG7",
+      "JETTA JETTA HYBRID 1 4 TSI 170CH DSG7"
+     ],
+     "annees": [
+      2014,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      105,
+      105
+     ],
+     "poids": [
+      1227,
+      1430
+     ],
+     "energie": {
+      "Diesel": 4,
+      "Hybride": 4,
+      "Essence": 2
+     },
+     "boite": {
+      "Automatique 7": 6,
+      "Manuelle 6": 2,
+      "Manuelle 5": 2
+     }
+    },
+    "epa": {
+     "lignes": 8,
+     "noms": [
+      "JETTA",
+      "JETTA HYBRID",
+      "JETTA SPORTWAGEN"
+     ],
+     "annees": [
+      2014,
+      2017
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      117,
+      213
+     ]
+    },
+    "rdw": {
+     "lignes": 11,
+     "noms": [
+      "JETTA",
+      "JETTA GLI",
+      "JETTA HYBRIDE",
+      "JETTA SE TSI",
+      "JETTA SEL",
+      "JETTA TSI SE",
+      "VOLKSWAGEN JETTA"
+     ],
+     "annees": [
+      2015,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      20,
+      214
+     ],
+     "poids": [
+      1166,
+      1429
+     ],
+     "cylindree": [
+      1197,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 73
+    },
+    "nz": {
+     "lignes": 6,
+     "noms": [
+      "JETTA",
+      "JETTA 1 4 TSI",
+      "JETTA SPORTLINE 155",
+      "JETTA TSI"
+     ],
+     "annees": [
+      2015,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1,
+      2000
+     ],
+     "energie": {
+      "Essence": 18,
+      "Diesel": 1
+     },
+     "vehicules": 19
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      105,
+      211
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       105,
+       105
+      ],
+      "epa": [
+       117,
+       213
+      ],
+      "rdw": [
+       20,
+       214
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 1,
+      "rdw": 1
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1272,
+      1453
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1227,
+       1430
+      ],
+      "rdw": [
+       1166,
+       1429
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 4,
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-k70": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "K 70",
+      "K 70 LS",
+      "K70",
+      "VOLKSWAGEN K70",
+      "VW K 70"
+     ],
+     "annees": [
+      1970,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      71,
+      94
+     ],
+     "poids": [
+      950,
+      1130
+     ],
+     "cylindree": [
+      1594,
+      1800
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      100
+     ],
+     "valeurs": {
+      "rdw": [
+       71,
+       94
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1100
+     ],
+     "valeurs": {
+      "rdw": [
+       950,
+       1130
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-karmannghia": {
+   "bases": {
+    "rdw": {
+     "lignes": 133,
+     "noms": [
+      "1200 KARMANN GHIA",
+      "1200 KARMANN GHIA COUPE",
+      "1300 KARMANN GHIA",
+      "14 KARMANN GHIA",
+      "14 KARMANN GHIA COUPE",
+      "141 KARMANN GHIA",
+      "143 KARMANN GHIA COUPE",
+      "143032 KARMANN GHIA AUTOMATIC",
+      "143041 KARMANN GHIA",
+      "143042 KARMANN GHIA",
+      "1500 KARMANN GHIA",
+      "1600 KARMANN GHIA"
+     ],
+     "annees": [
+      1956,
+      1976
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      25,
+      103
+     ],
+     "poids": [
+      720,
+      990
+     ],
+     "cylindree": [
+      1184,
+      1971
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 457
+    },
+    "nz": {
+     "lignes": 22,
+     "noms": [
+      "KARMANN GHIA",
+      "KARMANN GHIA 1600 TL",
+      "KARMANN GHIA COUPE"
+     ],
+     "annees": [
+      1956,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1184,
+      2180
+     ],
+     "energie": {
+      "Essence": 126
+     },
+     "vehicules": 127
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      34,
+      50
+     ],
+     "valeurs": {
+      "rdw": [
+       25,
+       103
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 106
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      820
+     ],
+     "valeurs": {
+      "rdw": [
+       720,
+       990
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-kubelwagen": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "82 KUBELWAGEN",
+      "82 VW KUBELWAGEN S A TROPEN",
+      "KUBEL WAGEN",
+      "KUBELWAGEN",
+      "KUBELWAGEN 18 63",
+      "KUBELWAGEN 82",
+      "TYP 82 KUBELWAGEN",
+      "VW KUBELWAGEN"
+     ],
+     "annees": [
+      1942,
+      1975
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      21,
+      51
+     ],
+     "poids": [
+      615,
+      880
+     ],
+     "cylindree": [
+      985,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 12
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       21,
+       51
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      725,
+      1160
+     ],
+     "valeurs": {
+      "rdw": [
+       615,
+       880
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 15
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-lt": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 22,
+     "noms": [
+      "LT 28 COMBI 9PL EPT 3000 TDI 109CH",
+      "LT 28 COMBI 9PL EPT 3000 TDI 83CH",
+      "LT 28 COMBI 9PL EPT 3000 TDI 95CH",
+      "LT 28 COMBI 9PL EPT 3550 TDI 109CH",
+      "LT 28 COMBI 9PL EPT 3550 TDI 83CH",
+      "LT 28 COMBI 9PL EPT 3550 TDI 95CH",
+      "LT 32 COMBI SURLV 9PL EPT 3550 TDI 109CH",
+      "LT 32 COMBI SURLV 9PL EPT 3550 TDI 83CH",
+      "LT 32 COMBI SURLV 9PL EPT 3550 TDI 95CH",
+      "LT 35 COMBI SURLV 9PL EPT 4025 TDI 109CH",
+      "LT 35 COMBI SURLV 9PL EPT 4025 TDI 83CH",
+      "LT 35 COMBI SURLV 9PL EPT 4025 TDI 95CH"
+     ],
+     "annees": [
+      2003,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      83,
+      109
+     ],
+     "energie": {
+      "Diesel": 40
+     }
+    },
+    "rdw": {
+     "lignes": 567,
+     "noms": [
+      "28 LT 28 D KAMPEERAUTO",
+      "28 LT 28 D M 263 KAMPEERAUTO",
+      "28 LT KAMPEERAUTO",
+      "281011 L T 28 KAMPEERAUTO",
+      "281011 LT 28 KAMPEERAUTO",
+      "281011 LT 28 KAMPEERWAGEN",
+      "281011 LT 31 KAMPEERAUTO",
+      "281031 LT 31 D KAMPEERAUTO",
+      "281131 LT 31 D KAMPEERAUTO",
+      "281211 LT 28 KAMPEERAUTO",
+      "281211 LT 31 KAMPEERAUTO",
+      "281221 LT 28D M263 KAMPEERAUTO"
+     ],
+     "annees": [
+      1975,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      62,
+      171
+     ],
+     "poids": [
+      1774,
+      3236
+     ],
+     "cylindree": [
+      1960,
+      2799
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 1119
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "LT 31",
+      "LT 46"
+     ],
+     "annees": [
+      1981,
+      2006
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1984,
+      2400
+     ],
+     "energie": {
+      "Essence": 1,
+      "Diesel": 1
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      75,
+      158
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       83,
+       109
+      ],
+      "rdw": [
+       62,
+       171
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1774,
+       3236
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volkswagen-lupo": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 16,
+     "noms": [
+      "LUPO 1 4L",
+      "LUPO 1 4L 16S",
+      "LUPO 1 4L 16S BVA",
+      "LUPO 1 4L 16V 75CH",
+      "LUPO 1 4L 16V 75CH BVA",
+      "LUPO 1 4L 60CH",
+      "LUPO 3L TDI",
+      "LUPO 3L TDI 61CH TIPTRONIC",
+      "LUPO GTI",
+      "LUPO SDI",
+      "LUPO SDI 60CH",
+      "LUPO TDI 75CH"
+     ],
+     "annees": [
+      2001,
+      2005
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      125
+     ],
+     "energie": {
+      "Essence": 18,
+      "Diesel": 14
+     }
+    },
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "LUPO",
+      "LUPO 1 2 TDI",
+      "VOLKSWAGEN LUPO"
+     ],
+     "annees": [
+      1998,
+      2006
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      52,
+      128
+     ],
+     "poids": [
+      803,
+      950
+     ],
+     "cylindree": [
+      997,
+      1598
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 5206
+    },
+    "nz": {
+     "lignes": 15,
+     "noms": [
+      "LUPO",
+      "LUPO 1 4",
+      "LUPO 1 4 S",
+      "LUPO GTI",
+      "LUPO GTI 16V",
+      "LUPO LUPO 1 4L L BACK MNL",
+      "LUPO SPORT"
+     ],
+     "annees": [
+      1999,
+      2005
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      75,
+      75
+     ],
+     "cylindree": [
+      999,
+      1597
+     ],
+     "energie": {
+      "Essence": 47
+     },
+     "boite": {
+      "Manuelle 5": 1
+     },
+     "vehicules": 47
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      125
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       125
+      ],
+      "rdw": [
+       52,
+       128
+      ],
+      "nz": [
+       75,
+       75
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      975
+     ],
+     "valeurs": {
+      "rdw": [
+       803,
+       950
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-passatb9": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      272
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1572,
+      1855
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-passatnms": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      130,
+      284
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1435,
+      1730
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-phaeton": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 48,
+     "noms": [
+      "PHAETON 3 0TDI V6 225CH 4MOTION FAP",
+      "PHAETON 3 2L V6 241CH 4MOTION",
+      "PHAETON 4 2L V8 335CH 4MOTION",
+      "PHAETON 6 0L W12 450CH 4MOTION",
+      "PHAETON PHAETON V6 4MOTION",
+      "PHAETON PHAETON V6 4MOTION BERLINE",
+      "PHAETON PHAETON V6 4MOTION LIMOUSINE",
+      "PHAETON PHAETON V6 TDI 4MOTION BERLINE",
+      "PHAETON PHAETON V6 TDI 4MOTION LIMOUSINE",
+      "PHAETON PHAETON V8 4MOTION",
+      "PHAETON V10 TDI 313CH 4MOTION TIPTRONIC 4PL",
+      "PHAETON V10 TDI 313CH 4MOTION TIPTRONIC 5PL"
+     ],
+     "annees": [
+      2003,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      224,
+      450
+     ],
+     "poids": [
+      2079,
+      2260
+     ],
+     "energie": {
+      "Essence": 47,
+      "Diesel": 22
+     },
+     "boite": {
+      "Automatique 6": 38
+     }
+    },
+    "epa": {
+     "lignes": 3,
+     "noms": [
+      "PHAETON"
+     ],
+     "annees": [
+      2004,
+      2006
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      426,
+      456
+     ]
+    },
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "PHAETON",
+      "PHAETON 3 2 V6 AUT",
+      "PHAETON 4 2 FSI",
+      "PHAETON 4 MOTION",
+      "PHAETON W12",
+      "VOLKSWAGEN PHAETON 4 2 FSI"
+     ],
+     "annees": [
+      2002,
+      2016
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      213,
+      463
+     ],
+     "poids": [
+      2010,
+      2464
+     ],
+     "cylindree": [
+      2967,
+      5998
+     ],
+     "cylindres": [
+      6,
+      12
+     ],
+     "vehicules": 311
+    },
+    "nz": {
+     "lignes": 22,
+     "noms": [
+      "PHAETON",
+      "PHAETON 3 0 V6 TDI",
+      "PHAETON 3 0V6 TDI 6A",
+      "PHAETON 3 6 V6",
+      "PHAETON 4 2 LWB 6A",
+      "PHAETON 4 2 V8",
+      "PHAETON 4 2 V8 AT 3D95FA",
+      "PHAETON 4 2 V8 TIP",
+      "PHAETON 5S",
+      "PHAETON V10",
+      "PHAETON V10 TDI TIP",
+      "PHAETON V10TDI"
+     ],
+     "annees": [
+      2004,
+      2013
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      224,
+      334
+     ],
+     "cylindree": [
+      2967,
+      4921
+     ],
+     "energie": {
+      "Diesel": 19,
+      "Essence": 10
+     },
+     "boite": {
+      "Automatique 6": 15
+     },
+     "vehicules": 29
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      225,
+      450
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       224,
+       450
+      ],
+      "epa": [
+       426,
+       456
+      ],
+      "rdw": [
+       213,
+       463
+      ],
+      "nz": [
+       224,
+       334
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "epa": 1,
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2184,
+      2449
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       2079,
+       2260
+      ],
+      "rdw": [
+       2010,
+       2464
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 5,
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-routan": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "ROUTAN",
+      "ROUTAN SE",
+      "ROUTAN SEL",
+      "VOLKSWAGEN ROUTAN",
+      "VW ROUTAN",
+      "VW ROUTAN SEL"
+     ],
+     "annees": [
+      2008,
+      2012
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      178,
+      298
+     ],
+     "poids": [
+      1854,
+      2205
+     ],
+     "cylindree": [
+      3597,
+      3952
+     ],
+     "cylindres": [
+      6,
+      6
+     ],
+     "vehicules": 41
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      200,
+      287
+     ],
+     "valeurs": {
+      "rdw": [
+       178,
+       298
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2096
+     ],
+     "valeurs": {
+      "rdw": [
+       1854,
+       2205
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-sp2": {
+   "bases": {
+    "rdw": {
+     "lignes": 3,
+     "noms": [
+      "SP 2",
+      "VW SP 2"
+     ],
+     "annees": [
+      1972,
+      1974
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      66,
+      81
+     ],
+     "poids": [
+      710,
+      913
+     ],
+     "cylindree": [
+      1678,
+      1700
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      54,
+      65
+     ],
+     "valeurs": {
+      "rdw": [
+       66,
+       81
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      890
+     ],
+     "valeurs": {
+      "rdw": [
+       710,
+       913
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 20
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-samba": {
+   "bases": {
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "241 KLEINBUS SAMBA",
+      "MICROBUS DE LUXE SAMBA",
+      "SAMBA",
+      "T1 SAMBA",
+      "TRANSPORTER SAMBA",
+      "VOLKSWAGEN T1 SAMBA"
+     ],
+     "annees": [
+      1955,
+      1975
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      33,
+      79
+     ],
+     "poids": [
+      1030,
+      1230
+     ],
+     "cylindree": [
+      1192,
+      1990
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 19
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       33,
+       79
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1030,
+       1230
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volkswagen-santana": {
+   "bases": {
+    "rdw": {
+     "lignes": 33,
+     "noms": [
+      "SANTANA",
+      "SANTANA C DIESEL 40KW",
+      "SANTANA CD",
+      "SANTANA CL 5 AUTOMATIC 85KW",
+      "SANTANA CL 63KW",
+      "SANTANA CL DIESEL 40KW",
+      "SANTANA CL DIESEL AUTOMATIC 40KW",
+      "SANTANA CX 44 KW",
+      "SANTANA CX 55KW",
+      "SANTANA CX 66 KW",
+      "SANTANA GL 5 85KW",
+      "SANTANA GL 5 AUTOMATIC 85KW"
+     ],
+     "annees": [
+      1982,
+      1986
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      123
+     ],
+     "poids": [
+      830,
+      1115
+     ],
+     "cylindree": [
+      1570,
+      1994
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 60
+    },
+    "nz": {
+     "lignes": 5,
+     "noms": [
+      "SANTANA",
+      "SANTANA GI",
+      "SANTANA XI5"
+     ],
+     "annees": [
+      1984,
+      1988
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1780,
+      2000
+     ],
+     "energie": {
+      "Essence": 6
+     },
+     "vehicules": 6
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       55,
+       123
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      965,
+      1100
+     ],
+     "valeurs": {
+      "rdw": [
+       830,
+       1115
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 14
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-schwimmwagen": {
+   "bases": {
+    "rdw": {
+     "lignes": 6,
+     "noms": [
+      "166 SCHWIMMWAGEN",
+      "SCHWIMMWAGEN",
+      "TYPE 166 SCHWIMMWAGEN",
+      "VW SCHWIMMWAGEN"
+     ],
+     "annees": [
+      1943,
+      1944
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      23,
+      26
+     ],
+     "poids": [
+      730,
+      860
+     ],
+     "cylindree": [
+      1100,
+      1131
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 7
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      25
+     ],
+     "valeurs": {
+      "rdw": [
+       23,
+       26
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1345
+     ],
+     "valeurs": {
+      "rdw": [
+       730,
+       860
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 46
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-sciroccoi": {
+   "bases": {
+    "rdw": {
+     "lignes": 109,
+     "noms": [
+      "521421 SCIROCCO",
+      "53 SCIROCCO GL",
+      "53 SCIROCCO GT",
+      "531010 SCIROCCO",
+      "531010 SCIROCCO OF 531110 SCIROCCO L",
+      "531021 SCIROCCO",
+      "531021 SCIROCCO S",
+      "531023 SCIROCCO S AUTOMATIC",
+      "531110 SCIROCCO L",
+      "531121 SCIROCCO",
+      "531121 SCIROCCO LS",
+      "531123 SCIROCCO"
+     ],
+     "annees": [
+      1974,
+      1980
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      48,
+      231
+     ],
+     "poids": [
+      725,
+      960
+     ],
+     "cylindree": [
+      1085,
+      1781
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 405
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "SCIROCCO"
+     ],
+     "annees": [
+      1976,
+      1979
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1500,
+      1600
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      110
+     ],
+     "valeurs": {
+      "rdw": [
+       48,
+       231
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 110
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      780,
+      855
+     ],
+     "valeurs": {
+      "rdw": [
+       725,
+       960
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-sciroccoii": {
+   "bases": {
+    "rdw": {
+     "lignes": 161,
+     "noms": [
+      "531221 SCIROCCO GT",
+      "531221 SCIROCCO TS",
+      "SCIROCCO",
+      "SCIROCCO 1 6 KAT",
+      "SCIROCCO 16V",
+      "SCIROCCO 16V 95 KW K6",
+      "SCIROCCO 16V 95KW",
+      "SCIROCCO 16V 95KW U9",
+      "SCIROCCO CL",
+      "SCIROCCO CL 40KW",
+      "SCIROCCO CL 51KW",
+      "SCIROCCO CL 55 KW"
+     ],
+     "annees": [
+      1983,
+      1993
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      70,
+      211
+     ],
+     "poids": [
+      775,
+      1080
+     ],
+     "cylindree": [
+      1576,
+      2791
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 577
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "SCIROCCO",
+      "SCIROCCO GT",
+      "SCIROCCO GTI",
+      "SCIROCCO GTL"
+     ],
+     "annees": [
+      1983,
+      1989
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1595,
+      1781
+     ],
+     "energie": {
+      "Essence": 11
+     },
+     "vehicules": 11
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      139
+     ],
+     "valeurs": {
+      "rdw": [
+       70,
+       211
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 52
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      830,
+      1000
+     ],
+     "valeurs": {
+      "rdw": [
+       775,
+       1080
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-sciroccoiii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 71,
+     "noms": [
+      "SCIROCCO 1 4 TSI 122CH",
+      "SCIROCCO 1 4 TSI 160CH",
+      "SCIROCCO 1 4 TSI 160CH DSG7",
+      "SCIROCCO 2 0 TDI 140CH FAP",
+      "SCIROCCO 2 0 TDI 140CH FAP DSG6",
+      "SCIROCCO 2 0 TDI 170CH FAP",
+      "SCIROCCO 2 0 TDI 170CH FAP DSG6",
+      "SCIROCCO 2 0 TSI 200CH",
+      "SCIROCCO 2 0 TSI 200CH DSG6",
+      "SCIROCCO 2 0 TSI 210CH",
+      "SCIROCCO 2 0 TSI 210CH DSG6",
+      "SCIROCCO 2 0 TSI 265CH"
+     ],
+     "annees": [
+      2009,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      122,
+      280
+     ],
+     "poids": [
+      1205,
+      1375
+     ],
+     "energie": {
+      "Essence": 50,
+      "Diesel": 30
+     },
+     "boite": {
+      "Manuelle 6": 52,
+      "Automatique 6": 36,
+      "Automatique 7": 7
+     }
+    },
+    "rdw": {
+     "lignes": 28,
+     "noms": [
+      "SCIROCCO",
+      "SCIROCCO 1 4 TSI",
+      "SCIROCCO 1 4TSI",
+      "SCIROCCO 2 0 R",
+      "SCIROCCO 2 0 TSI",
+      "SCIROCCO 2 0 TSI AUT",
+      "SCIROCCO 2 0 TSI R",
+      "SCIROCCO 2 0TSI",
+      "VOLKSWAGEN SCIROCCO",
+      "VW SCIROCCO",
+      "VW SCIROCCO 1 4 TSI",
+      "VW SCIROCCO 1 4TSI"
+     ],
+     "annees": [
+      2008,
+      2018
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      122,
+      276
+     ],
+     "poids": [
+      1180,
+      1350
+     ],
+     "cylindree": [
+      1390,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 5240
+    },
+    "nz": {
+     "lignes": 55,
+     "noms": [
+      "SCIROCCO",
+      "SCIROCCO 1 4 A",
+      "SCIROCCO 1 4 AT TSI",
+      "SCIROCCO 1 4 TSI",
+      "SCIROCCO 1 4 TSI AT",
+      "SCIROCCO 1 4 TSI AT 1372Q5",
+      "SCIROCCO 1 4L AT",
+      "SCIROCCO 1 4L AT TSI",
+      "SCIROCCO 1 4L AT TSI 1372Q5",
+      "SCIROCCO 1 4L TSI",
+      "SCIROCCO 1 4TSI AT 1372Q5",
+      "SCIROCCO 2 0 R 188 TSID6F"
+     ],
+     "annees": [
+      2009,
+      2017
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      160,
+      265
+     ],
+     "cylindree": [
+      1380,
+      1984
+     ],
+     "energie": {
+      "Essence": 391
+     },
+     "boite": {
+      "Automatique 6": 121,
+      "Automatique 7": 31
+     },
+     "vehicules": 392
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      122,
+      280
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       122,
+       280
+      ],
+      "rdw": [
+       122,
+       276
+      ],
+      "nz": [
+       160,
+       265
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1298,
+      1450
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1205,
+       1375
+      ],
+      "rdw": [
+       1180,
+       1350
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 7,
+      "rdw": 9
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-sharani": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 39,
+     "noms": [
+      "SHARAN 1 8T",
+      "SHARAN 1 8T TIPTRONIC",
+      "SHARAN 1 8TURBO 150CH",
+      "SHARAN 1 8TURBO 150CH TIPTRONIC",
+      "SHARAN 1 9TDI 115CH",
+      "SHARAN 1 9TDI 115CH 4MOTION",
+      "SHARAN 1 9TDI 115CH TIPTRONIC",
+      "SHARAN 2 0 TDI 140CH BLUEMOTION",
+      "SHARAN 2 0L",
+      "SHARAN 2 0L 115CH",
+      "SHARAN 2 0L TIPTRONIC",
+      "SHARAN 2 0TDI 140CH"
+     ],
+     "annees": [
+      2001,
+      2009
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      90,
+      204
+     ],
+     "energie": {
+      "Diesel": 66,
+      "Essence": 57
+     }
+    },
+    "rdw": {
+     "lignes": 18,
+     "noms": [
+      "SHARAN",
+      "SHARAN CARAT 128 KW AUT",
+      "SHARAN GL 128 KW",
+      "SHARAN GL 128 KW AUT",
+      "SHARAN GL 85 KW"
+     ],
+     "annees": [
+      1996,
+      2009
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      91,
+      212
+     ],
+     "poids": [
+      1534,
+      1765
+     ],
+     "cylindree": [
+      1781,
+      2792
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 585
+    },
+    "nz": {
+     "lignes": 21,
+     "noms": [
+      "SHARAN",
+      "SHARAN 1 8T",
+      "SHARAN 2 8",
+      "SHARAN 2 8 V6",
+      "SHARAN 2 8 V6 4MOTION MAN",
+      "SHARAN 2 8 V6 TIP",
+      "SHARAN 4M V6 MANUAL",
+      "SHARAN GL VR6 2 8 AUTO",
+      "SHARAN TDI",
+      "SHARAN V6 TIP",
+      "SHARAN VR6"
+     ],
+     "annees": [
+      1997,
+      2008
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      174,
+      204
+     ],
+     "cylindree": [
+      1781,
+      2792
+     ],
+     "energie": {
+      "Essence": 29,
+      "Diesel": 3
+     },
+     "boite": {
+      "Automatique 5": 9,
+      "Automatique 4": 4,
+      "Manuelle 6": 2,
+      "Manuelle 5": 2
+     },
+     "vehicules": 32
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      204
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       90,
+       204
+      ],
+      "rdw": [
+       91,
+       212
+      ],
+      "nz": [
+       174,
+       204
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 4,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1715,
+      2047
+     ],
+     "valeurs": {
+      "rdw": [
+       1534,
+       1765
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-sharanii": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 54,
+     "noms": [
+      "SHARAN NOUVEAU SHARAN 1 4 TSI 150 BVM6 BMT",
+      "SHARAN NOUVEAU SHARAN 1 4 TSI 150 DSG6 BMT",
+      "SHARAN NOUVEAU SHARAN 1 4 TSI 150CH BVM6 BMT",
+      "SHARAN NOUVEAU SHARAN 1 4 TSI 150CH DSG6 BMT",
+      "SHARAN NOUVEAU SHARAN 2 0 TDI 115 FAP BVM6 BMT",
+      "SHARAN NOUVEAU SHARAN 2 0 TDI 115CH FAP BVM6 BMT",
+      "SHARAN NOUVEAU SHARAN 2 0 TDI 140 FAP 4M BVM6",
+      "SHARAN NOUVEAU SHARAN 2 0 TDI 140 FAP BVM6 BMT",
+      "SHARAN NOUVEAU SHARAN 2 0 TDI 140 FAP DSG6 BMT",
+      "SHARAN NOUVEAU SHARAN 2 0 TDI 140CH FAP BVM6 4MOTION",
+      "SHARAN NOUVEAU SHARAN 2 0 TDI 140CH FAP BVM6 BMT",
+      "SHARAN NOUVEAU SHARAN 2 0 TDI 140CH FAP DSG6 BMT"
+     ],
+     "annees": [
+      2011,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      116,
+      200
+     ],
+     "poids": [
+      1648,
+      1870
+     ],
+     "energie": {
+      "Diesel": 62,
+      "Essence": 12
+     },
+     "boite": {
+      "Manuelle 6": 71,
+      "Automatique 6": 30
+     }
+    },
+    "rdw": {
+     "lignes": 20,
+     "noms": [
+      "SHARAN",
+      "SHARAN 1 4 TSI",
+      "SHARAN 1 4TSI",
+      "SHARAN 2 0D4M BMT",
+      "VOLKSWAGEN SHARAN",
+      "VW SHARAN 1 4 B M T",
+      "VW SHARAN 2 0 TDI",
+      "VW SHARAN 2 0D BMT",
+      "VW SHARAN 2 0TDI 7"
+     ],
+     "annees": [
+      2012,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      124,
+      225
+     ],
+     "poids": [
+      1595,
+      1874
+     ],
+     "cylindree": [
+      1390,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2404
+    },
+    "nz": {
+     "lignes": 31,
+     "noms": [
+      "SHARAN",
+      "SHARAN 1 4 110KW",
+      "SHARAN 1 4 TSI",
+      "SHARAN 1 4L PETROL",
+      "SHARAN 2 0 TDI",
+      "SHARAN 2 0 TSI",
+      "SHARAN 2 0 TSI AT",
+      "SHARAN 2 0 TSI AT 7N14H3",
+      "SHARAN 2 0 TSI AT7N14H3",
+      "SHARAN 2 0TSI",
+      "SHARAN 2 0TSI AT 7N14H3",
+      "SHARAN HIGHLINE 162KW SG 2"
+     ],
+     "annees": [
+      2012,
+      2023
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      170,
+      220
+     ],
+     "cylindree": [
+      1380,
+      2012
+     ],
+     "energie": {
+      "Essence": 213
+     },
+     "boite": {
+      "Automatique 6": 68
+     },
+     "vehicules": 218
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      220
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       116,
+       200
+      ],
+      "rdw": [
+       124,
+       225
+      ],
+      "nz": [
+       170,
+       220
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 2,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1703,
+      1970
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       1648,
+       1870
+      ],
+      "rdw": [
+       1595,
+       1874
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 3,
+      "rdw": 6
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-tcross": {
+   "bases": {
+    "rdw": {
+     "lignes": 12,
+     "noms": [
+      "T CROSS",
+      "T CROSS 1 0 TSI 95HK",
+      "T CROSS HIGHLINE"
+     ],
+     "annees": [
+      2018,
+      2025
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      102,
+      146
+     ],
+     "poids": [
+      1145,
+      1238
+     ],
+     "cylindree": [
+      999,
+      1498
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 28400
+    },
+    "nz": {
+     "lignes": 24,
+     "noms": [
+      "T CROSS",
+      "T CROSS 1 0 TSI FIRST",
+      "T CROSS 85 TSI LIFE AUTO",
+      "T CROSS 85TSI LIFE DSG",
+      "T CROSS TSI DSG 1 0PT",
+      "T CROSS TSI FIRST PLUS",
+      "T CROSS TSI HIGHLINE DSG 1 0",
+      "T CROSS TSI LIFE DSG 1 0PT",
+      "T CROSS TSI R LINE DSG 2WD 1",
+      "T CROSS TSI STYLE DSG 1 0PT"
+     ],
+     "annees": [
+      2020,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      116,
+      150
+     ],
+     "cylindree": [
+      999,
+      1498
+     ],
+     "energie": {
+      "Essence": 1374
+     },
+     "boite": {
+      "Automatique 7": 1354
+     },
+     "vehicules": 1374
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      152
+     ],
+     "valeurs": {
+      "rdw": [
+       102,
+       146
+      ],
+      "nz": [
+       116,
+       150
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1195,
+      1455
+     ],
+     "valeurs": {
+      "rdw": [
+       1145,
+       1238
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 4
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-troc": {
+   "bases": {
+    "rdw": {
+     "lignes": 16,
+     "noms": [
+      "T ROC",
+      "T ROC 1 0 TSI",
+      "T ROC 1 5 TSI",
+      "T ROC 1 5 TSI 150HK",
+      "T ROC 1 5 TSI 150HK DSG7",
+      "T ROC 1 5 TSI EVO 150HK DSG7",
+      "T ROC 2 0 TSI 4M",
+      "VOLKSWAGEN T ROC 1 5 TSI"
+     ],
+     "annees": [
+      2017,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      105,
+      300
+     ],
+     "poids": [
+      1170,
+      1475
+     ],
+     "cylindree": [
+      999,
+      1984
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 52520
+    },
+    "nz": {
+     "lignes": 38,
+     "noms": [
+      "T ROC",
+      "T ROC 140TSI",
+      "T ROC 4 MOTION",
+      "T ROC 4MOTOIN",
+      "T ROC LIFE 1 4PT 8AT",
+      "T ROC R",
+      "T ROC R 2 0PT 4WD 7AT",
+      "T ROC R LINE 2WD 1 4PT",
+      "T ROC R LINE TSI",
+      "T ROC R LINE TSI 4MOTION 2",
+      "T ROC R TSI 4MOTION",
+      "T ROC TSI LIFE 2WD 1 4PT"
+     ],
+     "annees": [
+      2018,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      300
+     ],
+     "cylindree": [
+      1395,
+      1984
+     ],
+     "energie": {
+      "Essence": 2494
+     },
+     "boite": {
+      "Automatique 7": 1583,
+      "Automatique 8": 888
+     },
+     "vehicules": 2499
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      300
+     ],
+     "valeurs": {
+      "rdw": [
+       105,
+       300
+      ],
+      "nz": [
+       150,
+       300
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1420
+     ],
+     "valeurs": {
+      "rdw": [
+       1170,
+       1475
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 18
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-trocii": {
+   "bases": {
+    "ademe": {
+     "lignes": 6,
+     "noms": [
+      "T ROC T ROC T ROC 1 0 TSI 110CH TRACTION SUV BVM6 PN DE 16 A",
+      "T ROC T ROC T ROC 1 5 TSI 150CH TRACTION SUV BVM6 PN DE 16 A",
+      "T ROC T ROC T ROC 1 5 TSI 150CH TRACTION SUV DSG7 PN DE 16 A",
+      "T ROC T ROC T ROC 2 0 TDI 115CH TRACTION SUV BVM6 PN DE 16 A",
+      "T ROC T ROC T ROC 2 0 TDI 150CH 4MOTION SUV DSG7 PN DE 17 A ",
+      "T ROC T ROC T ROC 2 0 TDI 150CH TRACTION SUV DSG7 PN DE 16 A"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+     "puissance": [
+      110,
+      150
+     ],
+     "poids": [
+      1226,
+      1485
+     ],
+     "cylindree": [
+      999,
+      1968
+     ],
+     "energie": {
+      "Essence": 24,
+      "Diesel": 18
+     },
+     "boite": {
+      "Automatique 7": 26,
+      "Manuelle 6": 16
+     }
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      333
+     ],
+     "valeurs": {
+      "ademe": [
+       110,
+       150
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 4
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1465
+     ],
+     "valeurs": {
+      "ademe": [
+       1226,
+       1485
+      ]
+     },
+     "ecarts_pct": {
+      "ademe": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-t7": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "VENTJE T7"
+     ],
+     "annees": [
+      2026,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      103,
+      184
+     ],
+     "poids": [
+      2329,
+      2742
+     ],
+     "cylindree": [
+      1996,
+      2488
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 17
+    },
+    "nz": {
+     "lignes": 10,
+     "noms": [
+      "T7 MULTIVAN ENERGETIC",
+      "T7 MULTIVAN FAMILY 2 0D",
+      "T7 MULTIVAN FAMILY PHEV",
+      "T7 MULTIVAN LIFE PHEV"
+     ],
+     "annees": [
+      2022,
+      2026
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      150,
+      218
+     ],
+     "cylindree": [
+      1395,
+      1968
+     ],
+     "energie": {
+      "Hybride": 160,
+      "Diesel": 20
+     },
+     "boite": {
+      "Automatique 6": 160,
+      "Automatique 7": 20
+     },
+     "vehicules": 180
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      136,
+      245
+     ],
+     "valeurs": {
+      "rdw": [
+       103,
+       184
+      ],
+      "nz": [
+       150,
+       218
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1941,
+      2411
+     ],
+     "valeurs": {
+      "rdw": [
+       2329,
+       2742
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 17
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-taigo": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "TAIGO",
+      "TAIGO 1 5"
+     ],
+     "annees": [
+      2021,
+      2026
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      99,
+      158
+     ],
+     "poids": [
+      1117,
+      1204
+     ],
+     "cylindree": [
+      999,
+      1498
+     ],
+     "cylindres": [
+      3,
+      4
+     ],
+     "vehicules": 11297
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      95,
+      150
+     ],
+     "valeurs": {
+      "rdw": [
+       99,
+       158
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1220,
+      1304
+     ],
+     "valeurs": {
+      "rdw": [
+       1117,
+       1204
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 8
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-taos": {
+   "bases": {
+    "epa": {
+     "lignes": 1,
+     "noms": [
+      "TAOS"
+     ],
+     "annees": [
+      2022,
+      2022
+     ],
+     "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+     "puissance": [
+      160,
+      160
+     ]
+    },
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "TAOS"
+     ],
+     "annees": [
+      2023,
+      2023
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      168,
+      168
+     ],
+     "poids": [
+      1441,
+      1441
+     ],
+     "cylindree": [
+      1498,
+      1498
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      190
+     ],
+     "valeurs": {
+      "epa": [
+       160,
+       160
+      ],
+      "rdw": [
+       168,
+       168
+      ]
+     },
+     "ecarts_pct": {
+      "epa": 0,
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1405,
+      1590
+     ],
+     "valeurs": {
+      "rdw": [
+       1441,
+       1441
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 2
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-taro": {
+   "bases": {
+    "rdw": {
+     "lignes": 2,
+     "noms": [
+      "TARO 4X4",
+      "TARO EXTRA"
+     ],
+     "annees": [
+      1991,
+      1996
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      90,
+      114
+     ],
+     "poids": [
+      1570,
+      2095
+     ],
+     "cylindree": [
+      2366,
+      2446
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      79,
+      87
+     ],
+     "valeurs": {
+      "rdw": [
+       90,
+       114
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 31
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1230,
+      1460
+     ],
+     "valeurs": {
+      "rdw": [
+       1570,
+       2095
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 22
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-tiguanii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      320
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1490,
+      1980
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-tiguaniii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      115,
+      272
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1587,
+      1909
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-touaregi": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      163,
+      450
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2194,
+      2785
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-touaregii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-touaregiii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      231,
+      462
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      2020,
+      2481
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-tourani": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      177
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1423,
+      1682
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-touranii": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      110,
+      190
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": [
+      1436,
+      1645
+     ],
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-transportert3": {
+   "bases": {
+    "rdw": {
+     "lignes": 4,
+     "noms": [
+      "TRANSPORTER T3"
+     ],
+     "annees": [
+      1982,
+      1988
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      68,
+      125
+     ],
+     "poids": [
+      1470,
+      2200
+     ],
+     "cylindree": [
+      1888,
+      1984
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 6
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "TRANSPORTER T3"
+     ],
+     "annees": [
+      1991,
+      1991
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2110,
+      2110
+     ],
+     "energie": {
+      "Essence": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      50,
+      112
+     ],
+     "valeurs": {
+      "rdw": [
+       68,
+       125
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1395
+     ],
+     "valeurs": {
+      "rdw": [
+       1470,
+       2200
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-transportert4": {
+   "bases": {
+    "rdw": {
+     "lignes": 5,
+     "noms": [
+      "TRANSPORTER T4",
+      "TRANSPORTER T4 TDI 75 KW AUT"
+     ],
+     "annees": [
+      1992,
+      2003
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      79,
+      119
+     ],
+     "poids": [
+      1420,
+      2104
+     ],
+     "cylindree": [
+      1896,
+      2461
+     ],
+     "cylindres": [
+      4,
+      5
+     ],
+     "vehicules": 6
+    },
+    "nz": {
+     "lignes": 1,
+     "noms": [
+      "TRANSPORTER T4 TDI"
+     ],
+     "annees": [
+      2004,
+      2004
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      2461,
+      2461
+     ],
+     "energie": {
+      "Diesel": 1
+     },
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      61,
+      204
+     ],
+     "valeurs": {
+      "rdw": [
+       79,
+       119
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1615,
+      2800
+     ],
+     "valeurs": {
+      "rdw": [
+       1420,
+       2104
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 12
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-transportert5": {
+   "bases": {
+    "rdw": {
+     "lignes": 8,
+     "noms": [
+      "TRANSPORTER T5",
+      "TRANSPORTER T5 4 MOTION AMBULANCE",
+      "TRANSPORTER T5 AMBULANCE",
+      "TRANSPORTER T5 CAMPER"
+     ],
+     "annees": [
+      2005,
+      2008
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      129,
+      191
+     ],
+     "poids": [
+      1940,
+      2710
+     ],
+     "cylindree": [
+      2461,
+      2461
+     ],
+     "cylindres": [
+      5,
+      5
+     ],
+     "vehicules": 17
+    },
+    "nz": {
+     "lignes": 7,
+     "noms": [
+      "TRANSPORTER T5",
+      "TRANSPORTER T5 2 0 TDI",
+      "TRANSPORTER T5 2 0 TDI A T",
+      "TRANSPORTER T5 2 0 TDI M T LWB"
+     ],
+     "annees": [
+      2005,
+      2015
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1968,
+      2461
+     ],
+     "energie": {
+      "Diesel": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      84,
+      235
+     ],
+     "valeurs": {
+      "rdw": [
+       129,
+       191
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      2299,
+      2549
+     ],
+     "valeurs": {
+      "rdw": [
+       1940,
+       2710
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 16
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-transportert6": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "TRANSPORTER T6 LONG"
+     ],
+     "annees": [
+      2017,
+      2017
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "poids": [
+      1952,
+      1952
+     ],
+     "cylindree": [
+      1968,
+      1968
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    },
+    "nz": {
+     "lignes": 2,
+     "noms": [
+      "TRANSPORTER T6"
+     ],
+     "annees": [
+      2019,
+      2024
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1968,
+      2000
+     ],
+     "energie": {
+      "Diesel": 2
+     },
+     "vehicules": 2
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      90,
+      204
+     ],
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       1952,
+       1952
+      ]
+     },
+     "verdict": "registre seul"
+    }
+   }
+  },
+  "volkswagen-type147kleinlieferwagen": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-type14a": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-type2t2": {
+   "bases": {
+    "rdw": {
+     "lignes": 27,
+     "noms": [
+      "BUS TYPE 2 SPORT JOKER",
+      "TYPE 2",
+      "TYPE 2 211",
+      "TYPE 2 221",
+      "TYPE 2 255A",
+      "TYPE 2 28",
+      "TYPE 2 BUS",
+      "TYPE 2 CAMPER",
+      "TYPE 2 MICROBUS ACHTZITTER",
+      "TYPE 2 T1",
+      "TYPE 2 T2",
+      "TYPE 2 T3"
+     ],
+     "annees": [
+      1956,
+      1991
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      39,
+      141
+     ],
+     "poids": [
+      970,
+      1750
+     ],
+     "cylindree": [
+      1192,
+      2095
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 30
+    },
+    "nz": {
+     "lignes": 4,
+     "noms": [
+      "COMBI TYPE 2",
+      "COMBI TYPE 2 TRANSPORTER",
+      "TYPE 2"
+     ],
+     "annees": [
+      1960,
+      1977
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1600,
+      1975
+     ],
+     "energie": {
+      "Essence": 4
+     },
+     "vehicules": 4
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      47,
+      70
+     ],
+     "valeurs": {
+      "rdw": [
+       39,
+       141
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 101
+     },
+     "verdict": "a verifier"
+    },
+    "poids": {
+     "actuel": [
+      1285,
+      1325
+     ],
+     "valeurs": {
+      "rdw": [
+       970,
+       1750
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 25
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-type3": {
+   "bases": {
+    "rdw": {
+     "lignes": 9,
+     "noms": [
+      "PONTON TYPE 3",
+      "TL TYPE 3 FASTBACK",
+      "TYPE 3",
+      "TYPE3"
+     ],
+     "annees": [
+      1962,
+      1972
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      41,
+      60
+     ],
+     "poids": [
+      780,
+      1410
+     ],
+     "cylindree": [
+      1483,
+      1600
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 12
+    },
+    "nz": {
+     "lignes": 8,
+     "noms": [
+      "1500 TYPE 3",
+      "1600 TYPE 3",
+      "FASTBACK TYPE 3",
+      "TYPE 3",
+      "TYPE 3 1600 NOTCHBACK",
+      "TYPE 3 SQUAREBACK"
+     ],
+     "annees": [
+      1964,
+      1974
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "cylindree": [
+      1300,
+      1600
+     ],
+     "energie": {
+      "Essence": 8
+     },
+     "vehicules": 8
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      45,
+      56
+     ],
+     "valeurs": {
+      "rdw": [
+       41,
+       60
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 7
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      880
+     ],
+     "valeurs": {
+      "rdw": [
+       780,
+       1410
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 11
+     },
+     "verdict": "a verifier"
+    }
+   }
+  },
+  "volkswagen-type34": {
+   "bases": {
+    "rdw": {
+     "lignes": 1,
+     "noms": [
+      "TYPE 34"
+     ],
+     "annees": [
+      1966,
+      1966
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      55,
+      55
+     ],
+     "poids": [
+      910,
+      910
+     ],
+     "cylindree": [
+      1584,
+      1584
+     ],
+     "cylindres": [
+      4,
+      4
+     ],
+     "vehicules": 1
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "valeurs": {
+      "rdw": [
+       55,
+       55
+      ]
+     },
+     "verdict": "registre seul"
+    },
+    "poids": {
+     "actuel": [
+      910,
+      940
+     ],
+     "valeurs": {
+      "rdw": [
+       910,
+       910
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 0
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-vento": {
+   "bases": {
+    "rdw": {
+     "lignes": 93,
+     "noms": [
+      "VENTO",
+      "VENTO 1 8 KAT",
+      "VENTO 55 KW E2",
+      "VENTO 66 KW",
+      "VENTO CL",
+      "VENTO CL 55 KW",
+      "VENTO CL 55 KW AUT E2",
+      "VENTO CL 55 KW E2",
+      "VENTO CL 55 KW U9",
+      "VENTO CL 66 KW AUT E2",
+      "VENTO CL 66 KW E2",
+      "VENTO CL 66 KW U9"
+     ],
+     "annees": [
+      1992,
+      1998
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      65,
+      179
+     ],
+     "poids": [
+      1049,
+      1219
+     ],
+     "cylindree": [
+      1598,
+      2792
+     ],
+     "cylindres": [
+      4,
+      6
+     ],
+     "vehicules": 348
+    },
+    "nz": {
+     "lignes": 12,
+     "noms": [
+      "VENTO",
+      "VENTO CLI",
+      "VENTO GL 2 0 AUTO",
+      "VENTO GLI",
+      "VENTO VR 6",
+      "VENTO VR6"
+     ],
+     "annees": [
+      1992,
+      1997
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      116,
+      116
+     ],
+     "cylindree": [
+      1595,
+      2790
+     ],
+     "energie": {
+      "Essence": 17
+     },
+     "boite": {
+      "Automatique 4": 1
+     },
+     "vehicules": 17
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      64,
+      174
+     ],
+     "valeurs": {
+      "rdw": [
+       65,
+       179
+      ],
+      "nz": [
+       116,
+       116
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 3,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1105,
+      1265
+     ],
+     "valeurs": {
+      "rdw": [
+       1049,
+       1219
+      ]
+     },
+     "ecarts_pct": {
+      "rdw": 5
+     },
+     "verdict": "confirme"
+    }
+   }
+  },
+  "volkswagen-volksrod": {
+   "bases": {},
+   "decisions": {
+    "puissance": {
+     "actuel": null,
+     "verdict": "introuvable"
+    },
+    "poids": {
+     "actuel": null,
+     "verdict": "introuvable"
+    }
+   }
+  },
+  "volkswagen-up": {
+   "bases": {
+    "ademe_archives": {
+     "lignes": 27,
+     "noms": [
+      "UP E UP 82CH",
+      "UP ECO UP 1 0 68 GNV",
+      "UP NOUVELLE UP 1 0 MPI 60CH",
+      "UP NOUVELLE UP 1 0 MPI 60CH BMT",
+      "UP NOUVELLE UP 1 0 MPI 75CH",
+      "UP NOUVELLE UP 1 0 MPI 75CH BMT",
+      "UP UP 1 0 60 MPI",
+      "UP UP 1 0 60 MPI ASG5",
+      "UP UP 1 0 60 MPI BMT",
+      "UP UP 1 0 75 MPI",
+      "UP UP 1 0 75 MPI ASG5",
+      "UP UP 1 0 75 MPI BMT"
+     ],
+     "annees": [
+      2012,
+      2015
+     ],
+     "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+     "puissance": [
+      60,
+      82
+     ],
+     "poids": [
+      854,
+      1139
+     ],
+     "energie": {
+      "Essence": 40,
+      "Électrique": 4,
+      "Gaz naturel": 2
+     },
+     "boite": {
+      "Manuelle 5": 38,
+      "Automatique 5": 12,
+      "Automatique": 4
+     }
+    },
+    "rdw": {
+     "lignes": 49,
+     "noms": [
+      "UP",
+      "UP 1 0",
+      "UP 1 0 BMT",
+      "UP 1 0 BMT 44KW",
+      "UP 1 0 BMT 55 KW",
+      "UP 1 0 CROSS 55 KW",
+      "UP 1 0 FSI BMT 60 HK",
+      "UP 1 0 MPI",
+      "UP 1 0 MPI 44KW",
+      "UP 1 0 MPI 55KW",
+      "UP CROSS",
+      "UP GTI"
+     ],
+     "annees": [
+      2011,
+      2024
+     ],
+     "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+     "puissance": [
+      63,
+      116
+     ],
+     "poids": [
+      826,
+      1148
+     ],
+     "cylindree": [
+      999,
+      999
+     ],
+     "cylindres": [
+      3,
+      3
+     ],
+     "vehicules": 124323
+    },
+    "nz": {
+     "lignes": 16,
+     "noms": [
+      "E UP",
+      "UP",
+      "UP 1 0P 5AT HA 5DR 4S",
+      "UP CROOS",
+      "UP GTI",
+      "UP MANUAL",
+      "UP UP"
+     ],
+     "annees": [
+      2012,
+      2020
+     ],
+     "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+     "puissance": [
+      75,
+      75
+     ],
+     "cylindree": [
+      990,
+      999
+     ],
+     "energie": {
+      "Essence": 78
+     },
+     "boite": {
+      "Automatique 5": 2,
+      "Manuelle 5": 1
+     },
+     "vehicules": 80
+    }
+   },
+   "decisions": {
+    "puissance": {
+     "actuel": [
+      60,
+      116
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       60,
+       82
+      ],
+      "rdw": [
+       63,
+       116
+      ],
+      "nz": [
+       75,
+       75
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 0,
+      "rdw": 0,
+      "nz": 0
+     },
+     "verdict": "confirme"
+    },
+    "poids": {
+     "actuel": [
+      1139,
+      1229
+     ],
+     "valeurs": {
+      "ademe_archives": [
+       854,
+       1139
+      ],
+      "rdw": [
+       826,
+       1148
+      ]
+     },
+     "ecarts_pct": {
+      "ademe_archives": 25,
+      "rdw": 27
+     },
+     "verdict": "divergence"
+    }
+   }
+  }
+ }
+}
