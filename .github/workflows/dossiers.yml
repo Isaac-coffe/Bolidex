@@ -1,0 +1,45 @@
+name: Dossiers
+# Robot Dossiers (Claude, IA, 02/01/2027) : fiches entières et phrases utiles de Wikipédia pour le lot Europe.
+# N'écrit aucune carte ; le résultat va sur la branche serie/europe-dossiers, qui ne se fusionne jamais.
+run-name: "Dossiers : lot Europe"
+
+on:
+  push:
+    branches: ["serie/europe"]
+    paths: ["scripts/dossiers.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  dossiers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install requests
+      - run: python scripts/dossiers.py
+      - name: Déposer les dossiers sur leur branche
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          mv dossiers /tmp/dossiers
+          branche=serie/europe-dossiers
+          if git fetch --depth 1 origin "$branche"; then
+            git checkout -f -B depot FETCH_HEAD
+          else
+            git checkout --orphan depot
+          fi
+          git rm -rfq --cached . && git clean -fdxq
+          mv /tmp/dossiers dossiers
+          git add -f dossiers
+          git diff --cached --quiet && echo "Rien de nouveau" && exit 0
+          git commit -qm "Dossiers du lot Europe"
+          git push origin "HEAD:refs/heads/$branche"
