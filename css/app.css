@@ -132,6 +132,10 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .brand img.logo{object-fit:contain;width:auto;max-width:80px}
 .flag{display:flex;flex-direction:column;width:18px;height:12px;border-radius:2px;overflow:hidden}.flag i{flex:1}
 .name{font:700 28px/1.1 'Space Grotesk',sans-serif}
+.card .top~div>.name{margin-bottom:3px}
+.name small{font-size:.6em;font-weight:500;opacity:.8;white-space:nowrap}
+.tile .nm small{font-size:.72em;font-weight:600;opacity:.8;white-space:nowrap}
+.card .name.long{font-size:22px}.card .name.tres-long{font-size:17px}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{font-size:11px;font-weight:600;border-radius:6px;padding:3px 8px;border:1px solid #2f3340;color:#c3c7d2;text-transform:uppercase}
 .gauges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 8px}
@@ -146,7 +150,8 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .g .rg{font-size:9px;color:#8d95a3;text-align:center;line-height:1.2;min-height:11px}
 .foot{margin-top:auto;display:flex;justify-content:space-between;font-size:11px;color:#8a8fa0}
 .vh{display:flex;justify-content:space-between;align-items:center}
-.vh .name{font-size:20px}
+.vh .name{font-size:20px;min-width:0}.vh .bdg{flex:none}.vh{gap:8px}
+.card .vh .name.long{font-size:17px}.card .vh .name.tres-long{font-size:14px}
 .vh .bdg{font-size:10px;padding:4px 10px}
 .specs{font-size:12px}
 .specs div{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.09)}
@@ -426,6 +431,12 @@ body.grille-3 .t-foot{font-size:8.5px}
 @media (max-width:640px){body.grille-3 .tlogo.plate.long{width:48px;height:16px;padding:2px 4px}}
 .pose .dedans{transition:transform .8s cubic-bezier(.45,.05,.25,1)} /* rapprochement fluide (Isaac, Claude IA) */
 /* Page Vérification + choix des photos (fusion demandée par Isaac, Claude IA) */
+.vf-long{max-width:440px;width:calc(100vw - 32px);box-sizing:border-box;border:1px solid #5a4a24;border-radius:14px;background:#15171d;color:#eef0f4;padding:18px;font:15px/1.45 Inter,sans-serif}
+.vf-long::backdrop{background:rgba(0,0,0,.7)}
+.vf-long h2{margin:0 0 8px;font-size:18px}
+.vf-long p{margin:8px 0;color:#a3abb9}
+.vf-long button,.vf-long a{display:block;width:100%;box-sizing:border-box;min-height:44px;padding:10px 12px;margin-top:10px;border:1px solid #5a4a24;border-radius:10px;background:#211c10;color:#e8c66a;font:600 15px Inter,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.vf-long textarea{width:100%;box-sizing:border-box;height:90px;border:1px solid #2a2e38;border-radius:8px;background:#0c0d11;color:#a3abb9;font:12px monospace}
 .vf-act{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .vf-rem{flex:1 1 220px;height:40px;border:1px solid #2a2e38;background:#15171d;color:#eef0f4;border-radius:8px;padding:0 12px;font:15px Inter,sans-serif}
 .vf-rem:focus{border-color:#e8c66a;outline:none}

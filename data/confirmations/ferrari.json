@@ -29517,5 +29517,125 @@
     "pistes": []
    }
   }
+ },
+ "it-ferrari365pberlinettaspe": {
+  "nom": "Pininfarina Ferrari 365 P Berlinetta Speciale",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     380
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
+      "valeur": [
+       380.0,
+       380.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
+      "valeur": [
+       380.0,
+       380.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     245
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
+      "valeur": [
+       245.0,
+       245.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
+      "valeur": [
+       245.0,
+       245.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1020
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Ferrari_365_P_Pininfarina",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
+      "valeur": [
+       1020.0,
+       1020.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
+      "valeur": [
+       1020.0,
+       1020.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2,
+    "source_carte": "https://it.wikipedia.org/wiki/Ferrari_365_P_Pininfarina",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
+      "valeur": [
+       2.0,
+       2.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
  }
 }

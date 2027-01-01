@@ -266,13 +266,22 @@ const brandMark = (c, cls) => c.logo
     : `<span class="${cls} nologo">${esc((c.marque || '').slice(0, 2).toUpperCase())}</span>`;
 // Bas du recto : si la marque de la carte n’est pas celle de sa série (Cisitalia ou Lohner-Porsche dans la série Porsche),
 // on écrit « Cisitalia · série Porsche » pour que le numéro « N° 003 / 114 » se comprenne. (Claude, IA, décembre 2026.)
+// Nom sur la carte : la parenthèse (année, génération) est écrite plus petit, et un nom très long est réduit, pour tenir
+// sur une ligne sans déborder sur les catégories (remarque d'Isaac, 01/01/2027 ; Claude, IA). Sert au recto et au verso.
+const couperNom = c => { const [, nom, par = ''] = /^(.*?)(\s\([^)]*\))?$/.exec(c.nom) || [0, c.nom]; return [nom, par]; };
+const nomEtPar = (nom, par) => esc(nom) + (par ? ` <small>${esc(par.trim())}</small>` : '');
+function nomCarte(c) {
+  const [nom, par] = couperNom(c);
+  const taille = nom.length + par.length * .6;
+  return `<div class="name${taille > 27 ? ' tres-long' : taille > 21 ? ' long' : ''}">${nomEtPar(nom, par)}</div>`;
+}
 function recto(c) {
   const r = RAR[c.rar];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt="">${r.shine ? '<div class="shine"></div>' : ''}
 <div class="c"><div class="top"><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span><span class="yrs">${years(c)}</span></div>
 <div class="photo" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.nom)}" data-sil="${esc(c.sil || '')}">${c.legende_photo ? `<span class="lgd">${esc(c.legende_photo)}</span>` : ''}` : sil(c.sil)}</div></div>
 <div><div class="brand">${brandMark(c, 'logo')}${flag(c.pays)}<span>${c.marque} · ${c.pays}</span></div>
-<div class="name">${esc(c.nom)}</div><div class="chips">${chips(c)}</div></div>
+${nomCarte(c)}<div class="chips">${chips(c)}</div></div>
 <div class="gauges">${dials(c)}</div>
 <div class="foot"><span>${c.marque}${c.marque !== c.serie ? ' · série ' + esc(c.serie) : (c.fond !== 'defaut' ? ' · ' + esc(FONDS[c.fond].toLowerCase()) : '')}</span><span class="num">${numTxt(c)}${PIXB('pixb')}</span></div></div></div></div>`;
 }
@@ -280,7 +289,7 @@ function verso(c) {
   const r = RAR[c.rar];
   const rows = [['Moteur', c.moteur], ['Énergie', c.energies || c.energie], ['Position du moteur', c.position], ['Transmission', c.trans], ['Boîte', c.boite], ['Catégorie', [...new Set([c.famille, c.carro].filter(Boolean))].join(' · ')]];
   return `<div class="card" style="background:${r.frame}"><div class="card-in"><img class="bg" src="fonds/${c.fond}.jpg" alt=""><div class="veil"></div>${PIXB('wm')}
-<div class="c"><div class="vh"><span class="name">${esc(c.nom)}</span><span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span></div>
+<div class="c"><div class="vh">${nomCarte(c)}<span class="bdg" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span></div>
 <div class="specs">${rows.map(([k, v]) => `<div><span>${k}</span><span>${esc(v || '—')}</span></div>`).join('')}</div>
 ${c.histo ? `<p class="histo">${esc(c.histo)}</p>` : '<p class="histo" style="color:#8d95a3">Historique à venir.</p>'}
 ${c.info ? `<div class="info" style="border:1px solid ${r.chipB}"><b style="color:${r.chip}">INFO</b>${esc(c.info)}</div>` : ''}
@@ -309,7 +318,7 @@ function tile(c) {
 <div class="t-top"><span class="badge" style="background:${r.badge}${r.txt ? ';color:' + r.txt : ''}">${r.n}</span>${favs.has(c.id) ? '<span class="star">★</span>' : ''}</div>
 <div class="pic" style="background:${r.frame}"><div style="background:radial-gradient(ellipse at 50% 78%,${r.glow} 0%,#12141c 62%,#0d0f16 100%)">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" decoding="async" data-sil="${esc(c.sil || '')}">` : sil(c.sil)}</div></div>
 <div class="t-brand">${brandMark(c, 'tlogo')}${flag(c.pays)}<span class="t-mq">${esc(c.marque)}</span></div>
-<div class="nm">${esc(c.nom)}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
+<div class="nm">${nomEtPar(...couperNom(c))}</div><div class="sub">${years(c)}${pw ? ' · ' + fr(pw) + ' ch' : ''}</div>
 <div class="t-foot"><span>${c.num ? 'N° ' + String(c.num).padStart(3, '0') : 'à publier'}</span>${PIXB('pixb')}</div></div></button>`;
 }
 
@@ -2063,6 +2072,37 @@ if (VERIF !== null) {
     return `<div class="row">${actuelle}${autres}${option(c.id, 'aucune')}</div>${cands.length ? '' : '<p class="vf-none">Pas encore de candidates : lance le robot « Chercher les photos ».</p>'}`;
   };
   const majEnvoi = () => { const envoi = $('vf-envoi'); if (envoi) { envoi.disabled = !nEnvoi(); envoi.textContent = libelleEnvoi(); } };
+  // Envoi d'une longue liste : copier, coller dans GitHub, puis effacer (Claude, IA, 02/01/2027).
+  const envoiLong = (corps, adresse, effacer) => {
+    document.querySelector('.vf-long')?.remove();
+    const d = document.createElement('dialog');
+    d.className = 'vf-long';
+    d.innerHTML = `<h2>Beaucoup de choix à envoyer</h2><p>GitHub refuse les liens trop longs. Tes choix restent gardés ici. Suis les 3 étapes :</p>
+<button type="button" data-l="copier">1. Copier mes choix</button>
+<p class="vf-long-aide" role="status">Le texte ci-dessous sera copié.</p><textarea readonly aria-label="Choix à envoyer"></textarea>
+<a href="${esc(adresse)}" target="_blank" rel="noopener">2. Ouvrir GitHub</a>
+<p>Dans GitHub, appuie longtemps dans la grande case, choisis « Coller », puis « Create ».</p>
+<button type="button" data-l="effacer">3. C'est créé : effacer ici les photos choisies et les remarques</button>
+<button type="button" data-l="fermer">Fermer sans rien effacer</button>`;
+    const zone = d.querySelector('textarea'), aide = d.querySelector('.vf-long-aide');
+    zone.value = corps;
+    d.addEventListener('click', async ev => {
+      const l = ev.target.dataset?.l;
+      if (l === 'copier') {
+        let ok = false;
+        try { await navigator.clipboard.writeText(corps); ok = true; } catch (er) {
+          zone.focus(); zone.setSelectionRange(0, corps.length);
+          try { ok = document.execCommand('copy'); } catch (er2) {}
+        }
+        aide.textContent = ok ? '✓ Copié. Passe à l’étape 2.' : 'La copie automatique n’a pas marché : appuie longtemps sur le texte, « Tout sélectionner », puis « Copier ».';
+      }
+      if (l === 'effacer' && confirm('La demande est bien créée sur GitHub ? Les photos choisies et les remarques vont être effacées ici.')) { effacer(); d.close(); }
+      if (l === 'fermer') d.close();
+    });
+    d.addEventListener('close', () => d.remove());
+    document.body.append(d);
+    d.showModal();
+  };
   const ouverts = new Set();
   let recherche = '';
   const norm = t => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -2111,10 +2151,15 @@ ${noteVerif(c)}
     e.target.checked ? vus.add(sec.dataset.id) : vus.delete(sec.dataset.id);
     sec.classList.toggle('vu', e.target.checked);
     try { localStorage.setItem('bolidex-vus-' + liste, JSON.stringify([...vus])); } catch (er) {}
-    $('count').querySelector('b').textContent = vus.size;
+    $('count').querySelector('b').textContent = CARS.filter(c => dansSerie(c) && vus.has(c.id)).length;
     majEnvoi();
-    // Filtre « Masquer les vues » : la carte cochée quitte la liste après un court instant.
-    if (masquerVus && e.target.checked) setTimeout(dessine, 600);
+    // Filtre « Masquer les vues » : la carte cochée quitte la liste presque aussitôt (0,15 s, le temps de voir la coche).
+    // Seule cette carte est retirée : redessiner toute la série prenait trop de temps. (Isaac, Claude IA, 01/01/2027)
+    if (masquerVus && e.target.checked) setTimeout(() => {
+      if (!masquerVus || !vus.has(sec.dataset.id)) return; // décochée entre-temps
+      sec.remove();
+      if (!$('grid').querySelector('.vf-c')) dessine(); // plus aucune carte : message de fin
+    }, 150);
   });
   $('grid').addEventListener('click', e => {
     if (e.target.id === 'vf-doutes') { seulDoutes = !seulDoutes; dessine(); }
@@ -2154,10 +2199,14 @@ ${noteVerif(c)}
         return l.join('\n') + (remarques[id] ? `\n  remarque : ${remarques[id]}` : '');
       });
       const corps = `<!-- bolidex-choix marque=${liste} -->\nPage Vérification : cartes validées ou retirées, photos choisies et remarques pour Claude.\n\n${lignes.join('\n')}\n`;
-      window.open(`https://github.com/Isaac-coffe/Bolidex/issues/new?title=${encodeURIComponent(`Choix de photos (${serie})`)}&body=${encodeURIComponent(corps)}`, '_blank', 'noopener');
-      if (confirm('La demande GitHub est ouverte dans un nouvel onglet. Une fois créée (bouton « Create »), effacer ici les photos choisies et les remarques ? (les cases « vue » restent cochées)')) {
-        choix = {}; remarques = {}; sauverChoix(); ouverts.clear(); dessine();
-      }
+      const adresse = `https://github.com/Isaac-coffe/Bolidex/issues/new?title=${encodeURIComponent(`Choix de photos (${serie})`)}`;
+      const longue = `${adresse}&body=${encodeURIComponent(corps)}`;
+      const effacer = () => { choix = {}; remarques = {}; sauverChoix(); ouverts.clear(); dessine(); };
+      // GitHub refuse les adresses trop longues (« Your request URL is too long ») : au-delà de 6 000 caractères, on
+      // passe par copier puis coller, en une seule demande, et rien n'est effacé sans l'accord d'Isaac. (Claude, IA, 02/01/2027)
+      if (longue.length > 6000) { envoiLong(corps, adresse, effacer); return; }
+      window.open(longue, '_blank', 'noopener');
+      if (confirm('La demande GitHub est ouverte dans un nouvel onglet. Une fois créée (bouton « Create »), effacer ici les photos choisies et les remarques ? (les cases « vue » restent cochées)')) effacer();
     }
     if (e.target.id === 'vf-vus') {
       masquerVus = !masquerVus;

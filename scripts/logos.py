@@ -143,7 +143,10 @@ def fond_blanc(chemin):
             l, h = (float(re.search(rf'\b{k}\s*=\s*["\']([\d.]+)', racine.group(0)).group(1)) for k in ("width", "height"))
         b = max(l, h) * .07
         tete = re.sub(r'\s(viewBox|width|height)\s*=\s*("[^"]*"|\'[^\']*\')', "", racine.group(0))
-        tete = tete[:-1] + f' viewBox="{x - b:g} {y - b:g} {l + 2 * b:g} {h + 2 * b:g}">'
+        # La taille est indispensable : sans elle, le logo fait 0 pixel dans l'écran des marques (Isaac, 01/01/2027 ; Claude, IA).
+        k = 512 / max(l + 2 * b, h + 2 * b)
+        tete = (tete[:-1] + f' viewBox="{x - b:g} {y - b:g} {l + 2 * b:g} {h + 2 * b:g}"'
+                + f' width="{(l + 2 * b) * k:.0f}" height="{(h + 2 * b) * k:.0f}">')
         rect = f'<rect x="{x - b:g}" y="{y - b:g}" width="{l + 2 * b:g}" height="{h + 2 * b:g}" rx="{b * 1.4:g}" fill="#fff"/>'
         chemin.write_text(t[:racine.start()] + tete + rect + t[racine.end():], encoding="utf-8")
     else:
