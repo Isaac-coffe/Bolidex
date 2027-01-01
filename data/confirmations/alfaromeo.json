@@ -21761,5 +21761,211 @@
     ]
    }
   }
+ },
+ "fi-alfaromeo2300": {
+  "nom": "Fiat Alfa Romeo 2300",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140,
+     163
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_2300",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_2300",
+      "valeur": [
+       123.0,
+       130.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_2300",
+      "valeur": [
+       149.0,
+       149.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     214,
+     235
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_2300",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     170,
+     195
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_2300",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_2300",
+      "valeur": [
+       175.0,
+       175.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_2300",
+      "valeur": [
+       170.0,
+       185.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_2300",
+      "valeur": [
+       170.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.8,
+     12.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_2300",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_2300",
+      "valeur": [
+       11.0,
+       12.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1360,
+     1412
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alfa_Romeo_2300",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_2300",
+      "valeur": [
+       1360.0,
+       1360.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 29954,
+    "source_carte": "https://fr.wikipedia.org/wiki/Alfa_Romeo_2300",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alfa_Romeo_2300",
+      "valeur": [
+       29954.0,
+       29954.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Alfa_Romeo_2300",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "it-alfaromeose048sp": {
+  "nom": "Abarth Alfa Romeo SE 048SP",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_SE_048SP",
+      "valeur": [
+       629.0,
+       689.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Sport_Prototipo",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     }
+    ]
+   }
+  }
  }
 }

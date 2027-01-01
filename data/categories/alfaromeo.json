@@ -5347,5 +5347,106 @@
    "proposee": null,
    "sources": []
   }
+ },
+ "fi-alfaromeo2300": {
+  "nom": "Alfa Romeo 2300",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_2300",
+     "mot": "Berlina",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_2300",
+     "mot": "4-door saloon",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_2300",
+     "mot": "Executive car (E)",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia es (segmento)",
+     "url": "https://es.wikipedia.org/wiki/Alfa_Romeo_2300",
+     "mot": "Segmento E",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia es (carrocería)",
+     "url": "https://es.wikipedia.org/wiki/Alfa_Romeo_2300",
+     "mot": "Sedan, cuatro puertas",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_2300",
+     "mot": "4-door saloon",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia es (carrocería)",
+     "url": "https://es.wikipedia.org/wiki/Alfa_Romeo_2300",
+     "mot": "Sedan, cuatro puertas",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "it-alfaromeose048sp": {
+  "nom": "Alfa Romeo SE 048SP",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "contredit",
+   "proposee": "Concept",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3611014",
+     "mot": "voiture de sport",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3611014",
+     "mot": "sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3611014",
+     "mot": "prototype automobile",
+     "valeur": "Concept"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3611014",
+     "mot": "concept car",
+     "valeur": "Concept"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  }
  }
 }
