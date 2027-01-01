@@ -149,7 +149,8 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .g .rg{font-size:9px;color:#8d95a3;text-align:center;line-height:1.2;min-height:11px}
 .foot{margin-top:auto;display:flex;justify-content:space-between;font-size:11px;color:#8a8fa0}
 .vh{display:flex;justify-content:space-between;align-items:center}
-.vh .name{font-size:20px}
+.vh .name{font-size:20px;min-width:0}.vh .bdg{flex:none}.vh{gap:8px}
+.card .vh .name.long{font-size:17px}.card .vh .name.tres-long{font-size:14px}
 .vh .bdg{font-size:10px;padding:4px 10px}
 .specs{font-size:12px}
 .specs div{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.09)}
