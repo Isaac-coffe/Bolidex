@@ -2440,47 +2440,6 @@
    "sources": []
   }
  },
- "it-alfaromeose048sp": {
-  "nom": "Alfa Romeo SE 048SP",
-  "nouvelle": true,
-  "cat": {
-   "valeur": "Berline",
-   "statut": "contredit",
-   "proposee": "Concept",
-   "sources": [
-    {
-     "source": "wikidata",
-     "url": "https://www.wikidata.org/wiki/Q3611014",
-     "mot": "voiture de sport",
-     "valeur": "Sportive"
-    },
-    {
-     "source": "wikidata",
-     "url": "https://www.wikidata.org/wiki/Q3611014",
-     "mot": "sports car",
-     "valeur": "Sportive"
-    },
-    {
-     "source": "wikidata",
-     "url": "https://www.wikidata.org/wiki/Q3611014",
-     "mot": "prototype automobile",
-     "valeur": "Concept"
-    },
-    {
-     "source": "wikidata",
-     "url": "https://www.wikidata.org/wiki/Q3611014",
-     "mot": "concept car",
-     "valeur": "Concept"
-    }
-   ]
-  },
-  "carro": {
-   "valeur": "",
-   "statut": "rien trouvé",
-   "proposee": null,
-   "sources": []
-  }
- },
  "it-500c": {
   "nom": "500C",
   "nouvelle": true,
@@ -2801,22 +2760,6 @@
   },
   "carro": {
    "valeur": "Coupé",
-   "statut": "rien trouvé",
-   "proposee": null,
-   "sources": []
-  }
- },
- "it-fiat850": {
-  "nom": "Fiat 850",
-  "nouvelle": true,
-  "cat": {
-   "valeur": "Sportive",
-   "statut": "rien trouvé",
-   "proposee": null,
-   "sources": []
-  },
-  "carro": {
-   "valeur": "",
    "statut": "rien trouvé",
    "proposee": null,
    "sources": []
@@ -7633,60 +7576,6 @@
    "sources": []
   }
  },
- "it-ferrari365pberlinettaspe": {
-  "nom": "Ferrari 365 P Berlinetta Speciale",
-  "nouvelle": true,
-  "cat": {
-   "valeur": "Supercar",
-   "statut": "contredit",
-   "proposee": "Concept",
-   "sources": [
-    {
-     "source": "wikidata",
-     "url": "https://www.wikidata.org/wiki/Q3743092",
-     "mot": "prototype automobile",
-     "valeur": "Concept"
-    },
-    {
-     "source": "wikidata",
-     "url": "https://www.wikidata.org/wiki/Q3743092",
-     "mot": "concept car",
-     "valeur": "Concept"
-    },
-    {
-     "source": "wikipedia it (tipo)",
-     "url": "https://it.wikipedia.org/wiki/Ferrari_365_P_Pininfarina",
-     "mot": "Concept car",
-     "valeur": "Concept"
-    },
-    {
-     "source": "wikipedia en (body style)",
-     "url": "https://en.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
-     "mot": "2-door 3-seat berlinetta",
-     "valeur": "Berline"
-    }
-   ]
-  },
-  "carro": {
-   "valeur": "",
-   "statut": "contredit",
-   "proposee": "Coupé",
-   "sources": [
-    {
-     "source": "wikipedia en (body style)",
-     "url": "https://en.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
-     "mot": "2-door 3-seat berlinetta",
-     "valeur": "Coupé"
-    },
-    {
-     "source": "wikipedia en (body style)",
-     "url": "https://en.wikipedia.org/wiki/Ferrari_365_P_Berlinetta_Speciale",
-     "mot": "2-door 3-seat berlinetta",
-     "valeur": "Berline"
-    }
-   ]
-  }
- },
  "it-pf200": {
   "nom": "PF 200",
   "nouvelle": true,
@@ -9683,6 +9572,160 @@
      "valeur": "Pick-up"
     }
    ]
+  }
+ },
+ "fi-autobianchia111": {
+  "nom": "Autobianchi A111",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "confirmé",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Autobianchi_A111",
+     "mot": "Berlina 3 volumi",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Autobianchi_A111",
+     "mot": "Family car",
+     "valeur": "Berline"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Autobianchi_A111",
+     "mot": "4-door saloon",
+     "valeur": "Berline"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Berline",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Autobianchi_A111",
+     "mot": "4-door saloon",
+     "valeur": "Berline"
+    }
+   ]
+  }
+ },
+ "fi-autobianchistellina": {
+  "nom": "Autobianchi Stellina",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "contredit",
+   "proposee": "Sportive",
+   "sources": [
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q786142",
+     "mot": "voiture de sport",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikidata",
+     "url": "https://www.wikidata.org/wiki/Q786142",
+     "mot": "sports car",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia it (tipo)",
+     "url": "https://it.wikipedia.org/wiki/Autobianchi_Stellina",
+     "mot": "Spyder",
+     "valeur": "Sportive"
+    },
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Autobianchi_Stellina",
+     "mot": "Spider",
+     "valeur": "Sportive"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Cabriolet",
+   "sources": [
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Autobianchi_Stellina",
+     "mot": "2-door cabriolet",
+     "valeur": "Cabriolet"
+    }
+   ]
+  }
+ },
+ "fi-autobianchigiardiniera": {
+  "nom": "Autobianchi Giardiniera",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Berline",
+   "statut": "partiel",
+   "proposee": "Utilitaire",
+   "sources": [
+    {
+     "source": "wikipedia en (class)",
+     "url": "https://en.wikipedia.org/wiki/Autobianchi_Giardiniera",
+     "mot": "Supermini",
+     "valeur": "Citadine"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Autobianchi_Giardiniera",
+     "mot": "3-door estate ; van",
+     "valeur": "Utilitaire"
+    }
+   ]
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "contredit",
+   "proposee": "Break",
+   "sources": [
+    {
+     "source": "wikipedia it (altre versioni)",
+     "url": "https://it.wikipedia.org/wiki/Autobianchi_Giardiniera",
+     "mot": "Furgone",
+     "valeur": "Fourgon"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Autobianchi_Giardiniera",
+     "mot": "3-door estate ; van",
+     "valeur": "Break"
+    },
+    {
+     "source": "wikipedia en (body style)",
+     "url": "https://en.wikipedia.org/wiki/Autobianchi_Giardiniera",
+     "mot": "3-door estate ; van",
+     "valeur": "Fourgon"
+    }
+   ]
+  }
+ },
+ "fi-abarth850tcberlina": {
+  "nom": "Abarth 850TC Berlina",
+  "nouvelle": true,
+  "cat": {
+   "valeur": "Sportive",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
+  },
+  "carro": {
+   "valeur": "",
+   "statut": "rien trouvé",
+   "proposee": null,
+   "sources": []
   }
  }
 }

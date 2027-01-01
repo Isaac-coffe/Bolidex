@@ -13521,5 +13521,90 @@
     ]
    }
   }
+ },
+ "fi-maseratia6gcm": {
+  "nom": "Fiat Maserati A6GCM",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     162,
+     200
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Maserati_A6_GCM",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6_GCM",
+      "valeur": [
+       162.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_A6GCM",
+      "valeur": [
+       162.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     250,
+     280
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Maserati_A6GCM",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     760
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Maserati_A6GCM",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Maserati_A6_GCM",
+      "valeur": [
+       12.0,
+       12.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Maserati_A6GCM",
+      "valeur": [
+       12.0,
+       12.0
+      ]
+     }
+    ]
+   }
+  }
  }
 }
