@@ -9958,7 +9958,7 @@
     "prod": 251,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "4 cylindres 747 cm³ (Renault 4CV)",
+    "moteur": "4 cylindres en ligne 0,7 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 3 ou 5 rapports",
@@ -10051,7 +10051,7 @@
     "prod": 2660,
     "prodApprox": true,
     "prodTxt": "",
-    "moteur": "4 cylindres 845 à 998 cm³ (Renault Dauphine)",
+    "moteur": "4 cylindres en ligne 0,8 à 1,0 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 4 ou 5 rapports",
@@ -10131,7 +10131,9 @@
     "course": "",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      70
+    ],
     "couple": [],
     "vmax": [
       135,
@@ -10144,7 +10146,7 @@
     "prod": 822,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "4 cylindres 845 cm³ (Renault Dauphine)",
+    "moteur": "4 cylindres en ligne 0,8 à 1,0 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 4 rapports",
@@ -10180,7 +10182,9 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "vmax.recoupement": "https://fr.wikipedia.org/wiki/Willys_Interlagos",
-      "poids.recoupement": "https://en.wikipedia.org/wiki/Willys_Interlagos"
+      "poids.recoupement": "https://en.wikipedia.org/wiki/Willys_Interlagos",
+      "puissance": "https://fr.wikipedia.org/wiki/Willys_Interlagos",
+      "puissance.recoupement": "https://pt.wikipedia.org/wiki/Willys_Interlagos"
     },
     "rar_algo": "peu",
     "image": "images/voitures/alpine/alp-interlagos.webp",
@@ -10210,7 +10214,7 @@
     },
     "photo_validee": true,
     "validee": null,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [14.1, 20.1] retiré (14,1 à 20,1 s : aucune deuxième source trouvée : case vidée) ; puissance [40, 70] retiré (40 à 70 ch : aucune deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [14.1, 20.1] retiré (14,1 à 20,1 s : aucune deuxième source trouvée : case vidée) ; puissance [40, 70] retiré (40 à 70 ch : aucune deuxième source trouvée : case vidée). Puissance : version la plus puissante, en chevaux SAE (02/01/2027, Claude, IA). Confirmé seulement par Wikipédia (fr, pt) : puissance. (02/01/2027, Claude, IA)."
   },
   {
     "id": "alp-a110",
@@ -10248,7 +10252,7 @@
     "prod": 8000,
     "prodApprox": true,
     "prodTxt": "",
-    "moteur": "4 cylindres 956 à 1 605 cm³",
+    "moteur": "4 cylindres en ligne 1,0 à 1,6 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 4 ou 5 rapports",
@@ -10347,10 +10351,10 @@
     ],
     "acc": [],
     "poids": [],
-    "prod": null,
-    "prodApprox": true,
+    "prod": 263,
+    "prodApprox": false,
     "prodTxt": "",
-    "moteur": "4 cylindres 956 à 1 296 cm³",
+    "moteur": "4 cylindres en ligne 1,0 à 1,3 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 4 ou 5 rapports",
@@ -10392,7 +10396,9 @@
       "logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "puissance.recoupement": "https://en.wikipedia.org/wiki/Alpine_A110",
-      "vmax.recoupement": "https://en.wikipedia.org/wiki/Alpine_A110"
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/Alpine_A110",
+      "prod": "https://www.carjager.com/blog/article/alpine-a110-gt4-la-rare-22-signee-cg.html",
+      "prod.recoupement": "https://www.curbsideclassic.com/curbside-classics-european/curbside-classic-1963-alpine-a110-gt4-in-the-family-way/"
     },
     "image_choix": "manuel",
     "empreinte_photo": "f8d1840143064c58",
@@ -10432,7 +10438,9 @@
     "course": "GT/Endurance",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      115
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -10442,7 +10450,7 @@
     "prod": 3,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "4 cylindres Renault-Gordini 1 001 à 1 149 cm³",
+    "moteur": "4 cylindres en ligne 1,0 à 1,1 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -10473,7 +10481,9 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "image": "https://commons.wikimedia.org/wiki/File:1964_Renault_Alpine_M64_(32128693256).jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1964_Renault_Alpine_M64_(32128693256).jpg",
-      "prod.recoupement": "https://www.conceptcarz.com/s27769/Alpine-M64.aspx"
+      "prod.recoupement": "https://www.conceptcarz.com/s27769/Alpine-M64.aspx",
+      "puissance": "https://rmsothebys.com/en/auctions/mc14/monaco/lots/r173-1964-alpine-m64/181731",
+      "puissance.recoupement": "https://www.24h-en-piste.com/fr/AfficherDetails.php?Type=Course&Annee=1964&Numero=46"
     },
     "logo_texte": "images/logos/alpine-texte.webp",
     "credit_logo_texte": {
@@ -10531,10 +10541,10 @@
     "poids": [
       670
     ],
-    "prod": null,
+    "prod": 7,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "4 cylindres Renault-Gordini 1 à 1,5 L",
+    "moteur": "4 cylindres en ligne 1,0 à 1,5 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -10569,7 +10579,9 @@
       "histo": "https://fr.wikipedia.org/wiki/Alpine_A210",
       "logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
-      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Alpine_A210"
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Alpine_A210",
+      "prod": "https://www.artcurial.com/ventes/2769/lots/20-a",
+      "prod.recoupement": "https://www.alpinelab.de/en/post/a210-le-mans-1967-1969-1"
     },
     "logo_texte": "images/logos/alpine-texte.webp",
     "credit_logo_texte": {
@@ -10599,7 +10611,7 @@
     "logo_manuel": true,
     "photo_validee": true,
     "validee": null,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax [270] gardé sans deuxième source sûre (désaccord : 252 (Wikipédia française) et 290 (tableau allemand) ; non tranché)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : vmax [270] gardé sans deuxième source sûre (désaccord : 252 (Wikipédia française) et 290 (tableau allemand) ; non tranché). Production : 8 selon une autre source (02/01/2027, Claude, IA)."
   },
   {
     "id": "alp-a220",
@@ -10626,7 +10638,7 @@
     "prod": 8,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V8 Renault-Gordini 2 996 cm³",
+    "moteur": "V8 3,0 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -10722,7 +10734,7 @@
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "4 cylindres 1 605 à 1 796 cm³",
+    "moteur": "4 cylindres en ligne 1,6 à 1,8 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -10789,7 +10801,7 @@
     "logo_manuel": true,
     "photo_validee": true,
     "validee": null,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [6.3] retiré (6,3 s : aucune deuxième source trouvée : case vidée) ; couple [122, 144] retiré (122 à 144 Nm : aucune deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : acc [6.3] retiré (6,3 s : aucune deuxième source trouvée : case vidée) ; couple [122, 144] retiré (122 à 144 Nm : aucune deuxième source trouvée : case vidée). Production : aucun total publié ; environ 40 voitures d’usine pour la seule année 1971 (02/01/2027, Claude, IA)."
   },
   {
     "id": "alp-a310",
@@ -10822,7 +10834,7 @@
     "prod": 2340,
     "prodApprox": true,
     "prodTxt": "",
-    "moteur": "4 cylindres 1 605 cm³ (Renault 16)",
+    "moteur": "4 cylindres en ligne 1,6 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -10911,10 +10923,10 @@
     "vmax": [],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 4,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V6 Renault-Gordini 1 997 cm³",
+    "moteur": "V6 2,0 L",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -10944,7 +10956,9 @@
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "image": "https://commons.wikimedia.org/wiki/File:1975_Alpine_A441-3_at_RMMR_2022.jpg",
       "credit_image": "https://commons.wikimedia.org/wiki/File:1975_Alpine_A441-3_at_RMMR_2022.jpg",
-      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Alpine_A441"
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Alpine_A441",
+      "prod": "https://it.wikipedia.org/wiki/Alpine_A441",
+      "prod.recoupement": "https://www.motorsdb.com/fiche-technique/auto/48026/Alpine-A441-1974"
     },
     "rar_algo": "ultra",
     "histo": "Barquette de course légère à moteur V6 Renault-Gordini de 2 litres, l'A441 marque l'arrivée sérieuse de Renault en endurance. En 1974, elle remporte toutes les courses du championnat d'Europe des voitures de sport 2 litres, et Alain Serpaggi devient champion devant ses équipiers. Ce V6 deviendra ensuite, turbocompressé, l'arme de l'A442 au Mans.",
@@ -10973,7 +10987,7 @@
     "photo_preparee": "1975 Alpine A441-3 at RMMR 2022.jpg",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [720] retiré (720 kg : aucune deuxième source trouvée : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [720] retiré (720 kg : aucune deuxième source trouvée : case vidée). Production : 3 selon une autre source (02/01/2027, Claude, IA)."
   },
   {
     "id": "alp-a442",
@@ -11000,10 +11014,10 @@
     "poids": [
       715
     ],
-    "prod": null,
+    "prod": 4,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V6 turbo Renault-Gordini 1 997 cm³",
+    "moteur": "V6 2,0 L turbo",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -11035,7 +11049,9 @@
       "poids": "https://www.ultimatecarpage.com/forum/showthread.php?p=44223",
       "logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
-      "vmax.recoupement": "https://theoriginals.renault.com/en/alpine-a-442-b"
+      "vmax.recoupement": "https://theoriginals.renault.com/en/alpine-a-442-b",
+      "prod": "https://rmsothebys.com/auctions/jg21/lots/r0006-1976-renaultalpine-a442/",
+      "prod.recoupement": "https://www.ultimatecarpage.com/car/2299/Renault-Alpine-A442.html"
     },
     "logo_texte": "images/logos/alpine-texte.webp",
     "credit_logo_texte": {
@@ -11091,7 +11107,7 @@
     "prod": 1,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V6 turbo Renault-Gordini 1 496 cm³",
+    "moteur": "V6 1,5 L turbo",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 6 rapports",
@@ -11187,7 +11203,7 @@
     "prod": 9276,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V6 PRV 2 664 cm³",
+    "moteur": "V6 2,7 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 4 puis 5 rapports",
@@ -11272,7 +11288,9 @@
     "course": "Rallye",
     "etiq": [],
     "energie": "Essence",
-    "puissance": [],
+    "puissance": [
+      270
+    ],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -11280,7 +11298,7 @@
     "prod": null,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V6 PRV 2 664 à 2 849 cm³",
+    "moteur": "V6 2,7 à 2,8 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -11311,7 +11329,9 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:1979_Alpine_A310_V6_Groupe_4,_Tour_Auto_2015,_Toulouse.jpg",
       "histo": "https://fr.wikipedia.org/wiki/Alpine_A310",
       "logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
+      "puissance": "https://echoretro.fr/youngtimer-alpine-a-310-v6-1977-1985/",
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Alpine_A310"
     },
     "logo_texte": "images/logos/alpine-texte.webp",
     "credit_logo_texte": {
@@ -11341,7 +11361,7 @@
     "photo_preparee": "1979 Alpine A310 V6 Groupe 4, Tour Auto 2015, Toulouse.jpg",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [1030, 1060] retiré (1 030 et 1 060 kg non confirmés (autres Wikipédia : 840 à 1 018 kg) : case vidée) ; puissance [180, 200] retiré (180 et 200 ch non confirmés : case vidée)."
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids [1030, 1060] retiré (1 030 et 1 060 kg non confirmés (autres Wikipédia : 840 à 1 018 kg) : case vidée) ; puissance [180, 200] retiré (180 et 200 ch non confirmés : case vidée). Puissance : environ 270 ch ; jusqu’à 275 ch selon Wikipédia (02/01/2027, Claude, IA). Production : 7 selon un seul forum (02/01/2027, Claude, IA)."
   },
   {
     "id": "alp-a443",
@@ -11366,10 +11386,10 @@
     ],
     "acc": [],
     "poids": [],
-    "prod": null,
+    "prod": 1,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V6 turbo Renault-Gordini 2 138 cm³",
+    "moteur": "V6 2,1 L turbo",
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -11399,7 +11419,9 @@
       "puissance": "https://media.alpinecars.com/alpines-heritage-in-action-at-le-mans-classic/?lang=fra",
       "vmax": "Wikipédia (24 Heures du Mans 1978)",
       "logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
-      "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png"
+      "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
+      "prod": "https://www.ultimatecarpage.com/chassis/1063/Renault-Alpine-A443-443-0.html",
+      "prod.recoupement": "https://www.racingsportscars.com/type/Alpine/A443.html"
     },
     "logo_texte": "images/logos/alpine-texte.webp",
     "credit_logo_texte": {
@@ -11465,7 +11487,7 @@
     "prod": 6494,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V6 PRV 2 849 cm³, ou 2 458 cm³ turbo",
+    "moteur": "V6 2,5 L turbo ou 2,8 L",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -11560,7 +11582,7 @@
     "prod": 325,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V6 PRV turbo 2 458 cm³",
+    "moteur": "V6 2,5 L turbo",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -11663,7 +11685,7 @@
     "prod": 818,
     "prodApprox": false,
     "prodTxt": "",
-    "moteur": "V6 PRV turbo 2 975 cm³",
+    "moteur": "V6 3,0 L turbo",
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 rapports",
@@ -11947,7 +11969,7 @@
     "poids": [
       900
     ],
-    "prod": null,
+    "prod": 2,
     "prodApprox": false,
     "prodTxt": "",
     "moteur": "V8 Nissan 4,5 L",
@@ -11983,7 +12005,9 @@
       "puissance": "https://www.racecar.com/news/78848/motorsport/two-alpine-a460-prototypes-hunting-for-success-in-2016-fia-wec8207",
       "logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
       "credit_logo": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
-      "vmax": "https://fr.wikipedia.org/wiki/Oreca_05"
+      "vmax": "https://fr.wikipedia.org/wiki/Oreca_05",
+      "prod": "https://www.motorlegend.com/actualite-automobile/wec-alpine-devoile-son-a460-lmp2/13883.html",
+      "prod.recoupement": "https://www.automotivpress.fr/alpine-a460-nouvelle-etape-en-lmp2-fia-wec/"
     },
     "logo_texte": "images/logos/alpine-texte.webp",
     "credit_logo_texte": {
@@ -12218,7 +12242,7 @@
     "logo_manuel": true,
     "photo_validee": true,
     "validee": null,
-    "doute": "Corrigé le 26/12/2026 (Claude, IA, vérification demandée par Isaac) : prod 28701 retirée (c'était la production de l'A110 de route) ; nombre d'A110 Rally construites par Signatech introuvable dans les sources, case laissée vide."
+    "doute": "Corrigé le 26/12/2026 (Claude, IA, vérification demandée par Isaac) : prod 28701 retirée (c'était la production de l'A110 de route) ; nombre d'A110 Rally construites par Signatech introuvable dans les sources, case laissée vide. Production : première série de 20 annoncée, total jamais publié (02/01/2027, Claude, IA)."
   },
   {
     "id": "alp-a480",
@@ -12306,7 +12330,8 @@
     },
     "logo_manuel": true,
     "photo_validee": true,
-    "validee": null
+    "validee": null,
+    "doute": "Production : 2 châssis selon une seule source (02/01/2027, Claude, IA)."
   },
   {
     "id": "alp-a521",
@@ -12395,7 +12420,8 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png"
     },
     "photo_validee": true,
-    "validee": null
+    "validee": null,
+    "doute": "Production : aucun total trouvé (recherche web) (02/01/2027, Claude, IA)."
   },
   {
     "id": "alp-alpenglow",
@@ -12684,7 +12710,8 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png"
     },
     "photo_validee": true,
-    "validee": null
+    "validee": null,
+    "doute": "Production : au moins 7 châssis selon une seule source (02/01/2027, Claude, IA)."
   },
   {
     "id": "alp-a290",
@@ -92671,62 +92698,6 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Emblem_Iso_Rivolta_noBG.png"
     },
     "logo_manuel": true
-  },
-  {
-    "id": "alp-a350",
-    "nom": "A350",
-    "marque": "Alpine",
-    "modele": "A350",
-    "pays": "France",
-    "debut": 1968,
-    "fin": "",
-    "cat": "Sportive",
-    "carro": "",
-    "course": "",
-    "energie": "",
-    "etiq": [],
-    "sil": "sport",
-    "wikidata": "Q9149090",
-    "wiki_fr": "Alpine A350",
-    "wiki_en": "Alpine A350",
-    "liste": "alpine",
-    "maj_inventaire": "25/12/2026",
-    "doute": "Carte créée le 25/12/2026 depuis l'inventaire Wikidata (Claude, IA) : catégorie et silhouette devinées d'après le nom et l'année, à vérifier. Recoupement du 26/12/2026 (Claude, IA) : poids [540] retiré (540 kg : aucune deuxième source trouvée : case vidée).",
-    "sources": {
-      "wikidata": "https://www.wikidata.org/wiki/Q9149090",
-      "scoreRarete.langues": "https://www.wikidata.org/wiki/Q9149090",
-      "scoreRarete.vuesAn": "Wikimedia, visites moyennes par an sur 3 ans, langues : en, fr, it, ja, pt, pl",
-      "scoreRarete.vues12m": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/all-access/user/Alpine_A350/monthly/20251201/20261130",
-      "puissance": "https://en.wikipedia.org/wiki/Alpine_A350",
-      "histo": "https://fr.wikipedia.org/wiki/Alpine_A350",
-      "info": "https://en.wikipedia.org/wiki/Alpine_A350",
-      "debut": "https://en.wikipedia.org/wiki/Alpine_A350"
-    },
-    "scoreRarete": {
-      "langues": 6,
-      "vuesAn": 4625,
-      "vues12m": 4357,
-      "note_v2": 25.5,
-      "score": 24.6,
-      "detail": "production estimée (série), article propre, plancher : voiture de sport"
-    },
-    "logo_texte": "images/logos/alpine-texte.webp",
-    "credit_logo_texte": {
-      "auteur": "Alpine-Renault",
-      "licence": "Public domain",
-      "lien": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png"
-    },
-    "puissance": [
-      299
-    ],
-    "poids": [],
-    "rar": "peu",
-    "rar_algo": "peu",
-    "histo": "Jean Rédélé, le fondateur d'Alpine, voulait courir en Formule 1 depuis 1963. En 1968, Alpine construit l'A350, une monoplace pensée entièrement française : châssis dessiné par Richard Bouleau, V8 Renault-Gordini de 3 litres et pneus Michelin, avec le pétrolier Elf. Mauro Bianchi l'essaie en vue du Grand Prix de France 1968.",
-    "info": "Le seul exemplaire construit a été détruit quelques mois après le Grand Prix de France 1968.",
-    "couple": [],
-    "vmax": [],
-    "acc": []
   },
   {
     "id": "bug-eb218",
