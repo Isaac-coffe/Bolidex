@@ -152,7 +152,7 @@ def preparer_carte(card):
     chemin = R.ROOT / card["image"]
     try:
         card["empreinte_photo"] = empreinte(chemin)  # avant recadrage, pour comparer avec les candidates
-        chemin = preparer(chemin, chemin)  # enregistrée en WebP (Claude, IA)
+        chemin = preparer(chemin, chemin, annee=card.get("debut"))  # enregistrée en WebP (Claude, IA)
         card["photo_preparee"] = nom_fichier(card)
     except Exception as error:
         print(f"  préparation impossible pour {card['id']} : {error}", file=sys.stderr)

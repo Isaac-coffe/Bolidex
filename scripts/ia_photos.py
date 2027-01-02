@@ -465,8 +465,22 @@ PART_VOITURE = {}  # {fichier préparé : part de la photo occupée par la voitu
 PART_DOUTEUSE = 0.06  # en dessous, le robot a sans doute pris une voiture du fond (Bugatti Type 23, 31/12/2026)
 
 
-def preparer(src, dest, largeur_max=1200, entier=False):
-    """Floute les personnes du fond et recadre au format carte, centré sur la voiture.
+def photo_ancienne(img, annee=None):
+    """Vraie pour une photo en noir et blanc ou sépia d'une voiture d'avant 1990 : la foule fait partie de l'image,
+    on ne floute personne (demande d'Isaac, 02/01/2027, sur la Maserati 350S aux Mille Miglia 1956 ; Claude, IA).
+    Une photo sépia a la même teinte partout : on mesure l'écart à la teinte médiane, en gardant les plus petites
+    touches de couleur (99,5 %), pour ne pas confondre avec une voiture grise photographiée en couleurs."""
+    if annee and annee >= 1990:
+        return False
+    petit = img.convert("RGB")
+    petit.thumbnail((200, 200))
+    ab = _lab(petit)[:, :, 1:]
+    return float(np.percentile(np.linalg.norm(ab - np.median(ab, axis=(0, 1)), axis=2), 99.5)) < 8
+
+
+def preparer(src, dest, largeur_max=1200, entier=False, annee=None):
+    """Floute les personnes du fond (sauf sur une photo ancienne) et recadre au format carte, centré sur la voiture.
+    annee : année de début de la voiture.
     entier=True : garde toute la photo (seulement mise au format), quand le robot se trompe de voiture (Claude, IA)."""
     img, W, H, objets, voitures, voiture = analyser(src)
     PART_VOITURE[Path(dest).stem] = 1.0 if entier or not voiture else _area(voiture["boite"]) / (W * H)
@@ -489,7 +503,7 @@ def preparer(src, dest, largeur_max=1200, entier=False):
         # Le flou est léger : on peut flouter aussi les personnes collées à la voiture
         # (la voiture est protégée). Jamais le pilote.
         cm = masque_voiture(voiture, W, H)
-        gens = [o for o in objets if o["classe"] == 0 and o["masque"] is not None and len(o["masque"]) > 2
+        gens = [] if photo_ancienne(img, annee) else [o for o in objets if o["classe"] == 0 and o["masque"] is not None and len(o["masque"]) > 2
                 and not est_pilote(o, car, cm)]
         sortie = np.asarray(img, dtype=np.float32).copy()
         for o in gens:
