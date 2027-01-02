@@ -117,7 +117,7 @@ def main():
                 if image:
                     from ia_photos import empreinte
                     card["empreinte_photo"] = empreinte(R.ROOT / card["image"])
-                    chemin = preparer(R.ROOT / card["image"], R.ROOT / card["image"], entier=entier)  # enregistrée en WebP (Claude, IA)
+                    chemin = preparer(R.ROOT / card["image"], R.ROOT / card["image"], entier=entier, annee=card.get("debut"))  # enregistrée en WebP (Claude, IA)
                     card["image"] = chemin.relative_to(R.ROOT).as_posix()
                     card["photo_preparee"] = fichier
                     from ia_photos import PART_DOUTEUSE, PART_VOITURE
