@@ -531,7 +531,7 @@ addEventListener('resize', () => { if (!$('ov').hidden) fit(); });
 
 // ===== Jeu (version joueur) : barre du bas, paquets, paramètres. Écrit par Claude (IA), décembre 2026. =====
 // Tout est gardé sur le téléphone (localStorage) : la collection, les paquets en réserve, l'heure du suivant.
-const PAQUET = {cartes: 5, delai: 30 * 60e3, max: 3, offerts: 3}; // 1 paquet toutes les 30 min (20 avant le 02/01/2027), réserve de 3, 3 offerts au départ (Isaac). Le serveur vérifie ce délai : changer aussi supabase/functions/des/index.ts
+const PAQUET = {cartes: 5, delai: 25 * 60e3, max: 3, offerts: 3}; // 1 paquet toutes les 25 min (20 avant le 02/01/2027), réserve de 3, 3 offerts au départ (Isaac). Le serveur vérifie ce délai : changer aussi supabase/functions/des/index.ts
 // Chances de tirage par carte (sans doublon). Si une rareté est épuisée, son poids se répartit sur les autres.
 // Poids de tirage PAR CARTE selon son niveau (Isaac, Claude IA, décembre 2026) : une légendaire donnée sort
 // 5 fois moins souvent qu'une commune donnée, quel que soit le nombre de cartes de chaque niveau. Les chances
@@ -2073,7 +2073,36 @@ if (VERIF !== null) {
   };
   const majEnvoi = () => { const envoi = $('vf-envoi'); if (envoi) { envoi.disabled = !nEnvoi(); envoi.textContent = libelleEnvoi(); } };
   // Envoi d'une longue liste : copier, coller dans GitHub, puis effacer (Claude, IA, 02/01/2027).
-  const envoiLong = (corps, adresse, effacer) => {
+  // Après l'envoi : un bandeau demande si la demande est bien créée, puis efface ici les photos choisies et les remarques.
+  // Il est gardé sur le téléphone et attend le retour de GitHub : avant, la question s'affichait pendant que le téléphone
+  // changeait d'application, on ne la voyait pas et rien n'était effacé. Seul ce qui a été envoyé est effacé : une
+  // remarque ajoutée ou modifiée depuis reste. (Isaac, Claude IA, 02/01/2027)
+  const CLE_ENVOI = CLE + '-envoi';
+  const bandeauEnvoi = () => {
+    document.querySelector('.vf-envoye')?.remove();
+    let envoye = null;
+    try { envoye = JSON.parse(localStorage.getItem(CLE_ENVOI)); } catch (e) {}
+    if (!envoye) return;
+    const b = document.createElement('div');
+    b.className = 'vf-envoye'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Demande envoyée');
+    b.innerHTML = '<p>As-tu bien créé la demande sur GitHub (bouton « Create ») ?</p><button type="button" data-e="oui">Oui, effacer ici</button><button type="button" data-e="non">Non, tout garder</button>';
+    b.addEventListener('click', ev => {
+      const rep = ev.target.dataset?.e; if (!rep) return;
+      try { localStorage.removeItem(CLE_ENVOI); } catch (e) {}
+      b.remove();
+      if (rep !== 'oui') return;
+      Object.entries(envoye.choix || {}).forEach(([id, v]) => { if (choix[id] === v) delete choix[id]; });
+      Object.entries(envoye.remarques || {}).forEach(([id, v]) => { if (remarques[id] === v) delete remarques[id]; });
+      sauverChoix(); ouverts.clear(); dessine();
+    });
+    document.body.append(b);
+  };
+  const noterEnvoi = () => {
+    if (!Object.keys(choix).length && !Object.keys(remarques).length) return; // seulement des cartes vues : rien à effacer
+    try { localStorage.setItem(CLE_ENVOI, JSON.stringify({choix, remarques})); } catch (e) {}
+    bandeauEnvoi();
+  };
+  const envoiLong = (corps, adresse) => {
     document.querySelector('.vf-long')?.remove();
     const d = document.createElement('dialog');
     d.className = 'vf-long';
@@ -2082,8 +2111,7 @@ if (VERIF !== null) {
 <p class="vf-long-aide" role="status">Le texte ci-dessous sera copié.</p><textarea readonly aria-label="Choix à envoyer"></textarea>
 <a href="${esc(adresse)}" target="_blank" rel="noopener">2. Ouvrir GitHub</a>
 <p>Dans GitHub, appuie longtemps dans la grande case, choisis « Coller », puis « Create ».</p>
-<button type="button" data-l="effacer">3. C'est créé : effacer ici les photos choisies et les remarques</button>
-<button type="button" data-l="fermer">Fermer sans rien effacer</button>`;
+<button type="button" data-l="fermer">3. Fermer (on te demandera si c'est bien créé)</button>`;
     const zone = d.querySelector('textarea'), aide = d.querySelector('.vf-long-aide');
     zone.value = corps;
     d.addEventListener('click', async ev => {
@@ -2096,7 +2124,7 @@ if (VERIF !== null) {
         }
         aide.textContent = ok ? '✓ Copié. Passe à l’étape 2.' : 'La copie automatique n’a pas marché : appuie longtemps sur le texte, « Tout sélectionner », puis « Copier ».';
       }
-      if (l === 'effacer' && confirm('La demande est bien créée sur GitHub ? Les photos choisies et les remarques vont être effacées ici.')) { effacer(); d.close(); }
+      if (ev.target.closest('a')) noterEnvoi();
       if (l === 'fermer') d.close();
     });
     d.addEventListener('close', () => d.remove());
@@ -2201,12 +2229,11 @@ ${noteVerif(c)}
       const corps = `<!-- bolidex-choix marque=${liste} -->\nPage Vérification : cartes validées ou retirées, photos choisies et remarques pour Claude.\n\n${lignes.join('\n')}\n`;
       const adresse = `https://github.com/Isaac-coffe/Bolidex/issues/new?title=${encodeURIComponent(`Choix de photos (${serie})`)}`;
       const longue = `${adresse}&body=${encodeURIComponent(corps)}`;
-      const effacer = () => { choix = {}; remarques = {}; sauverChoix(); ouverts.clear(); dessine(); };
       // GitHub refuse les adresses trop longues (« Your request URL is too long ») : au-delà de 6 000 caractères, on
       // passe par copier puis coller, en une seule demande, et rien n'est effacé sans l'accord d'Isaac. (Claude, IA, 02/01/2027)
-      if (longue.length > 6000) { envoiLong(corps, adresse, effacer); return; }
+      if (longue.length > 6000) { envoiLong(corps, adresse); return; }
+      noterEnvoi(); // avant d'ouvrir GitHub : sur téléphone, l'appli peut être mise en pause aussitôt
       window.open(longue, '_blank', 'noopener');
-      if (confirm('La demande GitHub est ouverte dans un nouvel onglet. Une fois créée (bouton « Create »), effacer ici les photos choisies et les remarques ? (les cases « vue » restent cochées)')) effacer();
     }
     if (e.target.id === 'vf-vus') {
       masquerVus = !masquerVus;
@@ -2219,6 +2246,7 @@ ${noteVerif(c)}
   let largeur = innerWidth;
   addEventListener('resize', () => { if (innerWidth === largeur) return; largeur = innerWidth; dessine(); filtre(); });
   dessine();
+  bandeauEnvoi();
 }
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(error => console.error('Installation hors ligne indisponible', error));

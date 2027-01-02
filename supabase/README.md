@@ -21,7 +21,7 @@ La clé « service role » ne va jamais dans ce dépôt ni dans une conversation
 ### Limite acceptée : l'horloge du téléphone (décision d'Isaac, 29/12/2026)
 
 Le serveur recale l'heure de chaque paquet sur sa propre horloge (écart mesuré à la reconnexion), refuse les paquets
-« dans le futur » ou d'avant la dernière connexion, et rejoue la règle « réserve de 3, puis 1 toutes les 30 minutes ».
+« dans le futur » ou d'avant la dernière connexion, et rejoue la règle « réserve de 3, puis 1 toutes les 25 minutes ».
 Un joueur hors ligne qui avance l'horloge de son téléphone peut donc seulement **rattraper** les paquets qu'il n'a pas
 ouverts à temps (contourner le plafond de 3 en réserve) : jamais plus qu'un joueur présent à chaque recharge depuis
 sa dernière connexion, et 40 paquets au plus (les dés d'avance). Pour le serveur, c'est le même historique qu'un joueur
