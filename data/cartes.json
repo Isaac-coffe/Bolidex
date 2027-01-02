@@ -13,9 +13,7 @@
     "course": "",
     "etiq": [],
     "energie": "Électrique",
-    "puissance": [
-      5
-    ],
+    "puissance": [],
     "couple": [],
     "vmax": [],
     "acc": [],
@@ -81,7 +79,8 @@
       "lien": "https://commons.wikimedia.org/wiki/File:Emblem_Lohner-Porsche.JPG"
     },
     "logo_manuel": true,
-    "liste": "porsche"
+    "liste": "porsche",
+    "doute": "Puissance : 5 ch retirés, aucune source ne les confirme pour la voiture de base. (02/01/2027, Claude, IA)."
   },
   {
     "id": "typ64",
@@ -2079,7 +2078,14 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_911_Carrera_RS_2.7",
       "position": "https://fr.wikipedia.org/wiki/Porsche_911_Carrera_RS_2.7",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_911_Carrera_RS_2.7",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_911_Carrera_RS_2.7"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_911_Carrera_RS_2.7",
+      "puissance": "https://newsroom.porsche.com/pdf/792283d4-abbe-4111-b281-c3deb716bb3e",
+      "couple": "https://newsroom.porsche.com/pdf/eddfac02-c1d0-4502-8185-9a2c154c18fd",
+      "vmax": "https://newsroom.porsche.com/pdf/792283d4-abbe-4111-b281-c3deb716bb3e",
+      "acc": "https://newsroom.porsche.com/pdf/eddfac02-c1d0-4502-8185-9a2c154c18fd",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_911_(1963)",
+      "prod": "https://newsroom.porsche.com/pdf/fc0dce69-e3ad-48ad-9701-5d05e8c6ba6a",
+      "prod.recoupement": "https://en.wikipedia.org/wiki/Porsche_911_(classic)"
     },
     "sil": "sport",
     "logo": "",
@@ -2225,7 +2231,7 @@
       5.5
     ],
     "poids": [
-      1140,
+      1195,
       1335
     ],
     "prod": 20642,
@@ -2269,7 +2275,14 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_930",
       "position": "https://fr.wikipedia.org/wiki/Porsche_930",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_930",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_930"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_930",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_930",
+      "puissance.recoupement": "https://de.wikipedia.org/wiki/Porsche_930",
+      "couple": "https://de.wikipedia.org/wiki/Porsche_930",
+      "couple.recoupement": "https://en.wikipedia.org/wiki/Porsche_930",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_930",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_930",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_930"
     },
     "sil": "sport",
     "logo_texte": "images/logos/porsche-texte.svg",
@@ -3014,7 +3027,9 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_956",
       "position": "https://fr.wikipedia.org/wiki/Porsche_956",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_956",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_956"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_956",
+      "puissance": "https://de.wikipedia.org/wiki/Porsche_956",
+      "prod": "https://media.porsche.com/mediakit/40-years-group-c/003-datenblaetter/Datenblatt-Porsche-956_1982.pdf"
     },
     "sil": "proto",
     "logo": "",
@@ -3169,7 +3184,11 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_911_SC_RS",
       "position": "https://fr.wikipedia.org/wiki/Porsche_911_SC_RS",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_911_SC_RS",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_911_SC_RS"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_911_SC_RS",
+      "puissance": "https://www.carscoops.com/2024/05/the-911-sc-rs-is-so-rare-even-some-porsche-fans-dont-know-about-it/",
+      "puissance.recoupement": "https://www.elferspot.com/en/?p=3691755",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_911_SC_RS",
+      "prod.recoupement": "https://www.total911.com/datafile/911-sc-rs/"
     },
     "sil": "sport",
     "logo": "",
@@ -3187,7 +3206,7 @@
     "rar_algo": "ultra",
     "photo_validee": true,
     "validee": null,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [960] → [960, 1057] (zeperfs : 1 057 kg DIN ; 960 gardé (poids à sec probable)) ; puissance [255] gardé sans deuxième source sûre (Porsche parle de 250 ch pour la SC RS ; la carte dit 255 — écart à trancher par Isaac).",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : poids : [960] → [960, 1057] (zeperfs : 1 057 kg DIN ; 960 gardé (poids à sec probable)) ; puissance [255] gardé sans deuxième source sûre (Porsche parle de 250 ch pour la SC RS ; la carte dit 255 — écart à trancher par Isaac). Puissance : 255 ch confirmés par deux sources. Production : 20, plus une gardée par Porsche selon certaines sources. (02/01/2027, Claude, IA).",
     "liste": "porsche"
   },
   {
@@ -3223,7 +3242,7 @@
     "position": "Centrale arrière",
     "trans": "Propulsion",
     "boite": "Manuelle 5 puis 6 rapports",
-    "histo": "Successeur de la 956, la 962 a été allongée pour respecter le règlement américain IMSA, qui imposait les pieds du pilote derrière l'axe avant. Elle a dominé l'endurance pendant une décennie, avec deux victoires au Mans, en 1986 et 1987, et d'innombrables succès en IMSA. Beaucoup ont été vendues à des écuries privées.",
+    "histo": "Successeur de la 956, la 962 apparaît en 1984. Elle a été allongée pour respecter le règlement américain IMSA, qui imposait les pieds du pilote derrière l'axe avant. Elle a dominé l'endurance pendant une décennie, avec deux victoires au Mans, en 1986 et 1987, et d'innombrables succès en IMSA. Beaucoup ont été vendues à des écuries privées.",
     "info": "En 1994, une version homologuée pour la route, la Dauer 962 Le Mans, a encore gagné Le Mans.",
     "rar": "ultra",
     "scoreRarete": {
@@ -3308,7 +3327,7 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "",
-    "histo": "Ce petit roadster étudié au milieu des années 1980 devait offrir une Porsche plus abordable. Des prototypes ont été construits avec des pièces des 924, 944 et 911. Le projet est abandonné après la crise boursière d’octobre 1987, quand les ventes s’effondrent.",
+    "histo": "Ce petit roadster étudié à partir de 1984 devait offrir une Porsche plus abordable. Des prototypes ont été construits avec des pièces des 924, 944 et 911. Le projet est abandonné après la crise boursière d’octobre 1987, quand les ventes s’effondrent.",
     "info": "Le projet est né d’une étude menée avec l’espagnol Seat, qui s’est ensuite retiré.",
     "rar": "com",
     "scoreRarete": {
@@ -3479,7 +3498,7 @@
     "position": "Arrière",
     "trans": "Intégrale",
     "boite": "Manuelle 6 rapports",
-    "histo": "Avant même la 959 de route, Porsche a engagé des versions rallye-raid de sa supercar au Paris-Dakar. En 1986, René Metge et Dominique Lemoyne ont gagné, et une autre 959 a pris la deuxième place, preuve de l'efficacité de leur transmission intégrale pilotée électroniquement.",
+    "histo": "Avant même la 959 de route, Porsche a engagé dès 1985 des versions rallye-raid de sa supercar au Paris-Dakar. En 1986, René Metge et Dominique Lemoyne ont gagné, et une autre 959 a pris la deuxième place, preuve de l'efficacité de leur transmission intégrale pilotée électroniquement.",
     "info": "Au Paris-Dakar 1986, les 959 finissent première, deuxième et sixième. Jacky Ickx est deuxième.",
     "rar": "ultra",
     "scoreRarete": {
@@ -3606,7 +3625,19 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_959",
       "position": "https://fr.wikipedia.org/wiki/Porsche_959",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_959",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_959"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_959",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_959",
+      "puissance.recoupement": "https://de.wikipedia.org/wiki/Porsche_959",
+      "couple": "https://en.wikipedia.org/wiki/Porsche_959",
+      "couple.recoupement": "https://de.wikipedia.org/wiki/Porsche_959",
+      "vmax": "https://fr.wikipedia.org/wiki/Porsche_959",
+      "vmax.recoupement": "https://de.wikipedia.org/wiki/Porsche_959",
+      "acc": "https://fr.wikipedia.org/wiki/Porsche_959",
+      "acc.recoupement": "https://de.wikipedia.org/wiki/Porsche_959",
+      "poids": "https://en.wikipedia.org/wiki/Porsche_959",
+      "poids.recoupement": "https://fr.wikipedia.org/wiki/Porsche_959",
+      "prod": "https://en.wikipedia.org/wiki/Porsche_959",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Porsche_959"
     },
     "sil": "sport",
     "logo": "",
@@ -5559,7 +5590,7 @@
     ],
     "poids": [
       2160,
-      2355
+      2430
     ],
     "prod": 276000,
     "prodApprox": true,
@@ -5604,7 +5635,14 @@
       "moteur": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
       "position": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+      "puissance.recoupement": "https://fr.wikipedia.org/wiki/Porsche_Cayenne",
+      "vmax": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+      "vmax.recoupement": "https://fr.wikipedia.org/wiki/Porsche_Cayenne",
+      "acc": "https://fr.wikipedia.org/wiki/Porsche_Cayenne",
+      "poids": "https://fr.wikipedia.org/wiki/Porsche_Cayenne",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_Cayenne"
     },
     "sil": "suv",
     "logo": "",
@@ -5622,7 +5660,7 @@
     "rar_algo": "peu",
     "validee": null,
     "photo_validee": true,
-    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : [310, 750] → [310] (310 Nm (V6) : zeperfs, auto-data et Wikipédia concordent ; 750 Nm non confirmé pour la 955, retiré).",
+    "doute": "Recoupement du 25/12/2026 (Claude, IA) : couple : [310, 750] → [310] (310 Nm (V6) : zeperfs, auto-data et Wikipédia concordent ; 750 Nm non confirmé pour la 955, retiré). Accélération, poids et production : une seule source pour l’instant, à recouper. (02/01/2027, Claude, IA).",
     "liste": "porsche"
   },
   {
@@ -5694,7 +5732,19 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_Carrera_GT",
       "position": "https://fr.wikipedia.org/wiki/Porsche_Carrera_GT",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_Carrera_GT",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_Carrera_GT"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "puissance.recoupement": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "couple": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "couple.recoupement": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "vmax": "https://fr.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "acc": "https://fr.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "acc.recoupement": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "poids": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "poids.recoupement": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "prod": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT"
     },
     "sil": "sport",
     "logo": "",
@@ -7238,7 +7288,18 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_918_Spyder",
       "position": "https://fr.wikipedia.org/wiki/Porsche_918_Spyder",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_918_Spyder",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_918_Spyder"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_918_Spyder",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+      "puissance.recoupement": "https://de.wikipedia.org/wiki/Porsche_918",
+      "couple": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+      "couple.recoupement": "https://de.wikipedia.org/wiki/Porsche_918",
+      "vmax": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+      "vmax.recoupement": "https://de.wikipedia.org/wiki/Porsche_918",
+      "acc": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+      "acc.recoupement": "https://de.wikipedia.org/wiki/Porsche_918",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_918",
+      "prod": "https://fr.wikipedia.org/wiki/Porsche_918_Spyder",
+      "prod.recoupement": "https://de.wikipedia.org/wiki/Porsche_918"
     },
     "sil": "sport",
     "logo": "",
@@ -7273,7 +7334,7 @@
     "etiq": [],
     "energie": "Essence",
     "puissance": [
-      245,
+      211,
       440
     ],
     "couple": [
@@ -7281,8 +7342,8 @@
       550
     ],
     "vmax": [
-      225,
-      272
+      216,
+      270
     ],
     "acc": [
       4.3,
@@ -7292,14 +7353,14 @@
       1795,
       1945
     ],
-    "prod": 800000,
+    "prod": 850000,
     "prodApprox": true,
     "prodTxt": "",
     "moteur": "4 cylindres 2,0 L turbo à V6 2,9 L biturbo",
     "position": "Avant",
     "trans": "Intégrale",
     "boite": "Double embrayage 7 rapports",
-    "histo": "SUV compact dérivé de l'Audi Q5, le Macan devient rapidement la Porsche la plus vendue. Il ouvre la marque à une nouvelle clientèle.",
+    "histo": "SUV compact dérivé de l'Audi Q5, le Macan devient rapidement la Porsche la plus vendue. Il ouvre la marque à une nouvelle clientèle. Lancé en 2014, il est aussi la première Porsche à quatre cylindres depuis la 968. La version à essence s’arrête à l’été 2026, deux ans après l’arrivée du Macan électrique.",
     "info": "Son nom vient du mot indonésien qui signifie « tigre ».",
     "rar": "com",
     "scoreRarete": {
@@ -7327,13 +7388,19 @@
       "credit_image": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_GTS_(95B)_front.jpg",
       "acc.recoupement": "https://newsroom.porsche.com/en/2019/products/porsche-macan-turbo-suv-top-model-biturbo-engine-18475.html",
       "couple.recoupement": "https://newsroom.porsche.com/dam/jcr:699435b8-f6b7-4ae6-a9eb-a2984f9e4650/PAG_MacanTurbo_TD_EN.pdf",
-      "prod.recoupement": "https://newsroom.porsche.com/en_US/2024/products/porsche_takes_the_all-electric_2024_Macan_to_a_new_level.html",
       "info": "https://en.wikipedia.org/wiki/Porsche_Macan",
       "histo": "https://en.wikipedia.org/wiki/Porsche_Macan",
       "moteur": "https://en.wikipedia.org/wiki/Porsche_Macan",
       "position": "https://en.wikipedia.org/wiki/Porsche_Macan",
       "trans": "https://en.wikipedia.org/wiki/Porsche_Macan",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_Macan"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_Macan",
+      "puissance": "https://en.wikipedia.org/wiki/Porsche_Macan",
+      "couple": "https://en.wikipedia.org/wiki/Porsche_Macan",
+      "vmax": "https://en.wikipedia.org/wiki/Porsche_Macan",
+      "acc": "https://en.wikipedia.org/wiki/Porsche_Macan",
+      "poids": "https://en.wikipedia.org/wiki/Porsche_Macan",
+      "prod": "https://download.newsroom.porsche.com/en/press-kits/the-new-porsche-macan/Kurzfassung.html",
+      "prodApprox": "https://download.newsroom.porsche.com/en/press-kits/the-new-porsche-macan/Kurzfassung.html"
     },
     "sil": "suv",
     "rar_algo": "com",
@@ -7342,7 +7409,8 @@
     "image_choix": "manuel",
     "validee": null,
     "photo_validee": true,
-    "liste": "porsche"
+    "liste": "porsche",
+    "doute": "Puissance, couple, vitesse, accélération et poids : une seule source pour l’instant, à recouper. (02/01/2027, Claude, IA). Production : plus de 850 000 livrés de 2014 à début 2024, selon Porsche (02/01/2027, Claude, IA)."
   },
   {
     "id": "919",
@@ -8547,7 +8615,7 @@
     "position": "Essieux avant et arrière",
     "trans": "Propulsion ou intégrale",
     "boite": "Automatique 2 rapports",
-    "histo": "Première Porsche 100 % électrique de série, issue du concept Mission E de 2015. Son architecture 800 volts permet des recharges très rapides.",
+    "histo": "Première Porsche 100 % électrique de série, issue du concept Mission E de 2015. Son architecture 800 volts permet des recharges très rapides. Vendue depuis 2019, elle existe aussi en break surélevé, le Cross Turismo, et en break sportif, le Sport Turismo.",
     "info": "D’après Porsche, son nom veut dire « jeune cheval fougueux » en turc, clin d’œil au cheval du blason.",
     "rar": "peu",
     "scoreRarete": {
@@ -8580,7 +8648,16 @@
       "moteur": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
       "position": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
       "trans": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
-      "boite": "https://fr.wikipedia.org/wiki/Porsche_Taycan"
+      "boite": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
+      "puissance": "https://fr.wikipedia.org/wiki/Porsche_Taycan",
+      "puissance.recoupement": "https://de.wikipedia.org/wiki/Porsche_Taycan",
+      "couple": "https://en.wikipedia.org/wiki/Porsche_Taycan",
+      "couple.recoupement": "https://de.wikipedia.org/wiki/Porsche_Taycan",
+      "vmax": "https://de.wikipedia.org/wiki/Porsche_Taycan",
+      "vmax.recoupement": "https://en.wikipedia.org/wiki/Porsche_Taycan",
+      "acc": "https://de.wikipedia.org/wiki/Porsche_Taycan",
+      "poids": "https://de.wikipedia.org/wiki/Porsche_Taycan",
+      "poids.recoupement": "https://en.wikipedia.org/wiki/Porsche_Taycan"
     },
     "sil": "sport",
     "logo": "",
@@ -9153,7 +9230,7 @@
     "position": "Arrière",
     "trans": "Propulsion",
     "boite": "Double embrayage 7 rapports",
-    "histo": "La GT3 RS 992 pousse l'aérodynamique à l'extrême, avec un aileron géant à réglage actif. Elle génère jusqu'à 860 kg d'appui à 285 km/h.",
+    "histo": "La GT3 RS 992 pousse l'aérodynamique à l'extrême, avec un aileron géant à réglage actif. Elle génère jusqu'à 860 kg d'appui à 285 km/h. Sa vitesse de pointe, 296 km/h, est plus basse que celle d’une GT3 : tout est pensé pour coller à la route en virage.",
     "info": "En octobre 2022, elle boucle la Nordschleife du Nürburgring en 6 min 44 s avec Jörg Bergmeister.",
     "rar": "rare",
     "scoreRarete": {
@@ -9189,7 +9266,13 @@
       "moteur": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "position": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
       "trans": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
-      "boite": "https://en.wikipedia.org/wiki/Porsche_911_GT3"
+      "boite": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "puissance": "https://porsche.com/latin-america-en/_haiti_/models/911/911-gt3-rs",
+      "couple": "https://porsche.com/latin-america-en/_haiti_/models/911/911-gt3-rs",
+      "vmax": "https://porsche.com/latin-america-en/_haiti_/models/911/911-gt3-rs",
+      "acc": "https://porsche.com/latin-america-en/_haiti_/models/911/911-gt3-rs",
+      "poids": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "poids.recoupement": "https://fr.wikipedia.org/wiki/Porsche_911_GT3"
     },
     "sil": "sport",
     "logo": "",
