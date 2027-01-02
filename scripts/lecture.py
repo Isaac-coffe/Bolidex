@@ -3,6 +3,9 @@
 puissance). Pour chaque carte d'une liste à qui il manque une production, une puissance, un moteur ou un texte, relit les
 articles Wikipédia dans 11 langues et note les phrases qui parlent du nombre d'exemplaires ou de la puissance.
 Il ne modifie AUCUNE carte : Claude lit les phrases et décide.
+Avec « textes » dans les pages en plus (ajout du 02/01/2027), toutes les cartes de la liste sont lues et le texte complet
+des articles fr, en et de est gardé dans data/lecture/<liste>-textes.json, pour sourcer moteur, position et anecdote.
+Ce fichier reste sur la branche du robot, il ne va jamais sur main.
 Sortie : data/lecture/<liste>.json. Usage : python scripts/lecture.py <liste> [pages en plus, « de:Delage|fr:Delahaye »]"""
 import csv, json, re, sys
 from pathlib import Path
@@ -82,7 +85,8 @@ def extrait(t):
 
 def main(liste, plus=""):
     cartes = [c for c in json.loads((R.ROOT / "data/cartes.json").read_text(encoding="utf-8")) if c.get("liste") == liste]
-    cartes = [c for c in cartes if not (c.get("prod") or c.get("prodTxt")) or not c.get("puissance") or not c.get("moteur") or len(c.get("histo") or "") < 200]
+    complet = "textes" in plus.split("|")
+    cartes = [c for c in cartes if complet or not (c.get("prod") or c.get("prodTxt")) or not c.get("puissance") or not c.get("moteur") or len(c.get("histo") or "") < 200]
     rangs = {r["id"]: r for r in csv.DictReader(open(R.ROOT / f"data/sources/{liste}.csv", encoding="utf-8"))}
     titres = {c["id"]: {l: t for l in ("fr", "en") if (t := R.article_title(rangs.get(c["id"], {}).get(f"wiki_{l}") or c.get(f"wiki_{l}")))} for c in cartes}
     q = {c["id"]: c.get("wikidata") or rangs.get(c["id"], {}).get("wikidata") for c in cartes}
@@ -104,6 +108,13 @@ def main(liste, plus=""):
         brut = re.sub(r"<ref[^>/]*/>|<ref.*?</ref>", "", textes[l].get(t, ""), flags=re.S)
         res[f"page {l}:{t}"] = {"lignes": [n[:400] for x in brut.split("\n") if (n := F.nettoyer(x)) and re.search(r"\d", n) and (PROD.search(n) or PUIS.search(n))][:150]}
     d = R.ROOT / "data/lecture"; d.mkdir(exist_ok=True)
+    if complet:
+        def propre(t):
+            t = re.sub(r"<ref[^>/]*/>|<ref.*?</ref>|<!--.*?-->", "", t, flags=re.S)
+            return "\n".join(n for x in t.split("\n") if (n := F.nettoyer(x).strip()))[:40000]
+        pages = {l: {t for ts in titres.values() if (t := ts.get(l))} for l in ("fr", "en", "de")}
+        (d / f"{liste}-textes.json").write_text(json.dumps({"cartes": titres, "pages": {l: {t: propre(textes[l].get(t, "")) for t in sorted(p)}
+                                                for l, p in pages.items()}}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (d / f"{liste}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(liste, len(cartes), "cartes lues")
 
