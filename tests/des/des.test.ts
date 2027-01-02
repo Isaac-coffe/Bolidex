@@ -20,7 +20,7 @@ let ok = 0; const verif = (c: boolean, m: string) => { if (!c) throw new Error('
 const jour = (t: number) => new Date(t).toISOString().slice(0, 10);
 
 // Un téléphone honnête qui ouvre ses paquets avec les dés reçus (comme le fera l'appli).
-function telephone(des: any[], coll: Set<string>, debut: number, combien: number, ecart = 31 * 60e3, premierFait = '') {
+function telephone(des: any[], coll: Set<string>, debut: number, combien: number, ecart = 26 * 60e3, premierFait = '') {
   const out: any[] = []; let t = debut;
   for (const d of des.slice(0, combien)) {
     const premier = premierFait !== jour(t);
@@ -80,8 +80,8 @@ verif(r6.paquets.length === 0, 'dé déjà rendu : ignoré');
 console.log('7. Tricheur : avancer l\'horloge pour ouvrir 10 paquets d\'un coup');
 BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; BASE.joueurs[A].paquets_maj = new Date().toISOString();
 const avant = BASE.cartes[A].size;
-p = telephone(r6.des, new Set(BASE.cartes[A]), Date.now() + 1000, 10, 31 * 60e3); // le téléphone prétend 5 h 10 plus tard
-let r7 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now() + 10 * 31 * 60e3}); // et ment aussi sur « maintenant »
+p = telephone(r6.des, new Set(BASE.cartes[A]), Date.now() + 1000, 10, 26 * 60e3); // le téléphone prétend 4 h 20 plus tard
+let r7 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now() + 10 * 26 * 60e3}); // et ment aussi sur « maintenant »
 const acc7 = r7.paquets.filter((x: any) => x.statut === 'accepte').length;
 verif(acc7 <= 3, `seulement ${acc7} paquets acceptés sur 10 (la réserve de 3), les autres refusés : ` + [...new Set(r7.paquets.filter((x: any) => x.statut === 'refuse').map((x: any) => x.motif))].join(', '));
 
@@ -93,11 +93,11 @@ console.log('9. Catalogue inconnu');
 let r9 = await appel(A, S1, {paquets: [{numero: r7.des[0].numero, ouvert_le: Date.now(), cartes: []}], empreinte: 'inconnue', maintenant: Date.now()});
 verif(r9.statut === 409 && r9.message === 'catalogue_inconnu', 'mis de côté : catalogue_inconnu (le téléphone réessaiera)');
 
-console.log('10. Joueur honnête hors ligne une journée : 40 paquets, un toutes les 31 minutes');
+console.log('10. Joueur honnête hors ligne une journée : 40 paquets, un toutes les 26 minutes');
 const des10 = (await appel(A, S1, {paquets: [], maintenant: Date.now()})).des;
-// Les dés ont été reçus il y a 22 heures, puis plus de réseau.
-BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; BASE.joueurs[A].paquets_maj = new Date(Date.now() - 22 * 3600e3).toISOString(); BASE.joueurs[A].jour_choix = null;
-p = telephone(des10, new Set(BASE.cartes[A]), Date.now() - 21 * 3600e3, 40, 31 * 60e3);
+// Les dés ont été reçus il y a 19 heures, puis plus de réseau.
+BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; BASE.joueurs[A].paquets_maj = new Date(Date.now() - 19 * 3600e3).toISOString(); BASE.joueurs[A].jour_choix = null;
+p = telephone(des10, new Set(BASE.cartes[A]), Date.now() - 18 * 3600e3, 40, 26 * 60e3);
 let r10 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now()});
 const acc10 = r10.paquets.filter((x: any) => x.statut === 'accepte').length;
 verif(acc10 === 40, `${acc10} paquets sur 40 acceptés` + (acc10 < 40 ? ' : ' + JSON.stringify(r10.paquets.find((x: any) => x.statut !== 'accepte')) : ''));
@@ -114,9 +114,9 @@ verif(r11a.exclues.length === 1 && r11a.exclues[0] === X, 'le téléphone reçoi
 // Le téléphone tire avec sa collection + X ; pendant ce temps l'ami accepte : X arrive, G part.
 BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; BASE.joueurs[A].paquets_maj = new Date(Date.now() - 3 * 3600e3).toISOString(); BASE.joueurs[A].jour_choix = null;
 const vueTel = new Set<string>([...r11a.cartes, ...r11a.exclues]);
-p = telephone(r11a.des, vueTel, Date.now() - 3 * 3600e3, 5, 31 * 60e3);
+p = telephone(r11a.des, vueTel, Date.now() - 3 * 3600e3, 5, 26 * 60e3);
 BASE.cartes[A].add(X); BASE.cartes[A].delete(G); BASE.joueurs[A].exclues = [];
-const sansRegle = telephone(r11a.des, new Set(BASE.cartes[A]), Date.now() - 3 * 3600e3, 5, 31 * 60e3);
+const sansRegle = telephone(r11a.des, new Set(BASE.cartes[A]), Date.now() - 3 * 3600e3, 5, 26 * 60e3);
 verif(JSON.stringify(sansRegle.map((x: any) => x.cartes)) !== JSON.stringify(p.map((x: any) => x.cartes)), 'sans la liste du téléphone, le serveur aurait trouvé d\'autres cartes (paquets refusés)');
 const r11 = await appel(A, S1, {paquets: p, empreinte: EMP, maintenant: Date.now()});
 verif(r11.paquets.every((x: any) => x.statut === 'accepte'), '5 paquets acceptés malgré l\'échange : ' + r11.paquets.map((x: any) => x.motif || x.statut).join(', '));
@@ -129,12 +129,12 @@ verif(r12a.cadeaux.length === 1 && r12a.cadeaux[0].id === 7 && r12a.cadeaux[0].d
 BASE.joueurs[A].paquets_n = 3; BASE.joueurs[A].paquets_prochain = null; BASE.joueurs[A].paquets_maj = new Date(Date.now() - 3 * 3600e3).toISOString(); BASE.joueurs[A].jour_choix = null;
 const tel12 = new Set<string>([...r12a.cartes, ...r12a.exclues]);
 const t12 = Date.now() - 2 * 3600e3;
-const avant12 = telephone(r12a.des, tel12, t12, 1, 31 * 60e3);
+const avant12 = telephone(r12a.des, tel12, t12, 1, 26 * 60e3);
 const leg = T.paquet(cat, tel12, 123456789, {marque: '', theme: 'legende'}).map((c: any) => c.id);
 leg.forEach((id: string) => tel12.add(id));
 const cad12 = {numero: -7, cadeau: 7, ouvert_le: t12 + 60e3, premier: false, jour: jour(t12), choix: {marque: '', theme: 'legende'}, cartes: leg};
 const dejaJour = avant12[0].premier && avant12[0].choix.marque ? jour(t12) : '';
-const apres12 = telephone(r12a.des.slice(1), tel12, t12 + 31 * 60e3, 2, 31 * 60e3, dejaJour);
+const apres12 = telephone(r12a.des.slice(1), tel12, t12 + 26 * 60e3, 2, 26 * 60e3, dejaJour);
 verif(leg.length === 1 && ['leg', 'secret'].includes(cat.find((c: any) => c.id === leg[0]).rar), 'le paquet offert donne une légendaire : ' + leg[0]);
 const r12 = await appel(A, S1, {paquets: [...avant12, cad12, ...apres12], empreinte: EMP, maintenant: Date.now()});
 verif(r12.paquets.length === 4 && r12.paquets.every((x: any) => x.statut === 'accepte'), '4 paquets acceptés, dans l\'ordre du téléphone : ' + r12.paquets.map((x: any) => x.motif || x.statut).join(', '));

@@ -199,6 +199,10 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 40px}
 .vf-serie select,#vf-q{height:34px;border:1px solid #5a4a24;background:#16120a;color:#eef0f4;border-radius:8px;padding:0 10px;font:600 14px Inter,sans-serif}
 #vf-q{flex:1 1 180px;min-width:150px} /* recherche et menu des séries (Claude, IA) */
 .vf-bar a[aria-current],.vf-bar button[aria-pressed=true]{background:#e8c66a;color:#16120a}
+.vf-envoye{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;max-width:520px;margin:0 auto;padding:12px;display:flex;flex-wrap:wrap;gap:8px;border:1px solid #e8c66a;border-radius:14px;background:#16120a;box-shadow:0 8px 30px #000c}
+.vf-envoye p{flex:1 0 100%;margin:0;color:#f3e6c0;font:600 15px/1.35 Inter,sans-serif}
+.vf-envoye button{flex:1;min-height:44px;padding:8px 10px;border:1px solid #5a4a24;border-radius:8px;background:none;color:#e8c66a;font:600 14px Inter,sans-serif;cursor:pointer}
+.vf-envoye button[data-e=oui]{background:#e8c66a;color:#16120a}
 .vf-c{margin:0 0 28px;padding:12px;border:1px solid #2a2d3a;border-radius:14px;background:#0f1119}
 .vf-c.vu{opacity:.55}
 .vf-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;font:14px Inter,sans-serif;color:#c9ced8}
