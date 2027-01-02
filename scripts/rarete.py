@@ -56,8 +56,8 @@ RAPPORT = RACINE / "data" / "rapport-rarete.md"
 # Production inconnue : estimation prudente selon le type (0 = très produite, 1 = pièce unique).
 PRODUCTION_INCONNUE = {"Course": 0.60, "Supercar": 0.50, "Curiosité": 0.50}
 # Concept-cars (décision d'Isaac, 2 janvier 2027, écrite par Claude IA) : être construit à 1, 2 ou 3 exemplaires est
-# normal pour un concept, ce n'est pas une rareté. Même note basse pour tous, quel que soit le nombre construit.
-PRODUCTION_CONCEPT = 0.20
+# normal pour un concept, ce n'est pas une rareté. La production ne leur rapporte donc rien.
+PRODUCTION_CONCEPT = 0.0
 PRODUCTION_SERIE_SPECIALE = 0.35   # nom de version sportive ou limitée (RS, GT3, Speedster…)
 PRODUCTION_INCONNUE_DEFAUT = 0.15  # voiture de série : sans doute produite en grand nombre
 SPECIALES = re.compile(r"\b(RS|RSR|GT1|GT2|GT3|GT4|R|S/T|Speedster|Clubsport|Sport Classic|Safari|Dakar|"
@@ -71,7 +71,7 @@ def borne(x):
 def production(c):
     """1 exemplaire = 1 ; 100 = 0,6 ; 1 000 = 0,4 ; 10 000 = 0,2 ; 100 000 et plus = 0."""
     if c.get("cat") == "Concept":
-        return PRODUCTION_CONCEPT, "concept : surtout la notoriété"
+        return PRODUCTION_CONCEPT, "concept : notoriété seule"
     prod = c.get("prod")
     if isinstance(prod, list):
         prod = prod[-1] if prod else None

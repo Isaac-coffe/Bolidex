@@ -93,11 +93,11 @@ def signaux(cartes, palm):
             for c in cartes}
 
 
-# Concept-cars (décision d'Isaac, 2 janvier 2027, écrite par Claude IA) : c'est surtout la notoriété qui compte
-# (80 %), car un concept qui a marqué le design, la technique ou une gamme a des articles et des lecteurs. La
-# production est une note basse, la même pour tous (20 %). La puissance ne compte pas. Un concept important mais
-# mal noté se corrige à la main, avec sa raison, dans data/rarete/ajustements.json.
-POIDS_CONCEPT = {"production": 0.20, "notoriete": 0.80}
+# Concept-cars (décision d'Isaac, 2 janvier 2027, écrite par Claude IA) : seule la notoriété compte, et la note
+# s'arrête à 75 sur 100, car un concept reste anecdotique à côté d'une vraie voiture. Ni la production, ni la
+# puissance, ni le prestige ne comptent. Un concept à l'intérêt historique réel mais mal noté se corrige à la
+# main, avec sa raison, dans data/rarete/ajustements.json.
+POIDS_CONCEPT = {"notoriete": 0.75}
 
 
 def note_carte(c, s, poids):
