@@ -44,7 +44,7 @@ def config(t):
         r.add((nb({"seis": "6"}.get(x, x)), "à plat"))
     for m in re.finditer(rf"(?<![a-z0-9])(?:straight|inline|in-line|i|l|r)[- ]?(2|3|4|5|6|8|twin|three|four|five|six|eight){PAS}|(?<![\d.,]){LG}[- ]?c[yi]l\w*\.?,? ?(?:en l[ií][gn]\w*|in[- ]?line|in linea)|(?<![\d.,]){LG} en l[ií][gn]\w*", u):
         r.add((nb(next(x for x in m.groups() if x)), "en ligne"))
-    if re.search(r"single[- ]cyl|, single\b|single$|monoc[yi]l|einzyl|1[- ]cyl", u) and not r:
+    if re.search(r"single[- ]?cyl|, single$|single$|monoc[yi]l|einzyl|1[- ]cyl", u) and not r:
         r.add((1, "en ligne"))
     if not r:
         for m in re.finditer(rf"(?<![\d.,]){LG}[- ]?(?:cyl|zyl|cil)", u):
